@@ -1,31 +1,32 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "gadgets",
   "media": [
     {
-      "id": "sharp-simple-smartphone8",
+      "id": "protector-led-pin-deepfake",
       "type": "image",
-      "src": "pipeline/media/sharp-simple-smartphone8.jpg"
+      "src": "pipeline/media/protector-led-pin-deepfake.jpg"
     },
     {
-      "id": "xda-esp32-agent-test",
-      "type": "image",
-      "src": "pipeline/media/xda-esp32-agent-test.jpg"
+      "id": "invisispeech-tongue-silent-speech",
+      "type": "video",
+      "src": "pipeline/media/invisispeech-tongue-silent-speech.mp4",
+      "poster": "pipeline/media/invisispeech-tongue-silent-speech.jpg"
     },
     {
-      "id": "moe-smartglasses-detect",
+      "id": "chatgpt-android-agent-teardown",
       "type": "image",
-      "src": "pipeline/media/moe-smartglasses-detect.jpg"
+      "src": "pipeline/media/chatgpt-android-agent-teardown.jpg"
     },
     {
-      "id": "sheiko-gpsfree-autopilot",
+      "id": "lenovo-chatgpt-preload-windows",
       "type": "image",
-      "src": "pipeline/media/sheiko-gpsfree-autopilot.jpg"
+      "src": "pipeline/media/lenovo-chatgpt-preload-windows.jpg"
     },
     {
-      "id": "s27-oneui95-ai-teardown",
+      "id": "coloros17-ai-subscription-oneplus",
       "type": "image",
-      "src": "pipeline/media/s27-oneui95-ai-teardown.jpg"
+      "src": "pipeline/media/coloros17-ai-subscription-oneplus.jpg"
     }
   ]
 }

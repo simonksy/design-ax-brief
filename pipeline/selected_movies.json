@@ -1,96 +1,137 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "movies",
   "items": [
     {
+      "rank": 1,
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "YoloLiv Mozi: AI camera and lighting control",
-      "url": "https://www.redsharknews.com/yololiv-mozi-ai-camera-lighting-control",
-      "source": "RedShark News",
-      "published_iso": "2026-11-27T08:18:02Z",
-      "og_image": "https://www.redsharknews.com/hubfs/yololiv%20mozi.jpg",
-      "excerpt": "YoloLiv Mozi adjusts the YoloCam S3 and up to four lights from a reference image or prompt. The Early Preview is open now.",
-      "rationale": "New hardware-plus-AI product: you set camera and lights by matching a reference image or typing a prompt. The Early Preview is open now, so small crews can try it right away."
+      "title": "Google brings 15-second clips and scene extension to Flow with Omni 1.2",
+      "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-24T03:49:17-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "Google's AI filmmaking workbench Flow now runs Gemini Omni 1.2 Flash, with 15-second generations, scene extension and more precise editing. Off-list source; Omni 1.2 itself was introduced earlier in November.",
+      "rationale": "Concrete tool release for filmmakers: Flow gains 15-second shots and scene extension, which changes how AI shots are blocked and extended tomorrow."
     },
     {
+      "rank": 2,
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "title": "How to Make Pro-Level AI Animation (Complete Guide)",
-      "url": "https://www.youtube.com/watch?v=dRDU8HXVzi8",
-      "source": "Curious Refuge (YouTube)",
-      "published_iso": "2026-11-27T11:00:23-08:00",
-      "og_image": "https://i.ytimg.com/vi/dRDU8HXVzi8/maxresdefault.jpg",
-      "excerpt": "Learn how to make pro-level 2D animation with AI. Albert Bozesan breaks down the workflow he uses to make his animated sitcom Tarmac, from building reusable ...",
-      "rationale": "A fresh, step-by-step guide to the workflow behind a real animated series (reusable characters and assets). Highly actionable for creators."
+      "title": "多平台处置AI魔改红楼梦等影视内容 (NRTA cites platforms removing AI-altered classic film/TV content)",
+      "url": "https://m.sohu.com/a/1107710593_161795",
+      "source": "南都N视频 (via Sohu)",
+      "published_iso": "2026-11-28T20:56:36+08:00",
+      "og_image": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
+      "excerpt": "On Nov. 28 China's National Radio and Television Administration published enforcement cases: Tencent removed AI-altered versions of classics such as 'Romance of the Three Kingdoms' and 'Water Margin', and Xiaohongshu and iQiyi took down AI-altered 'Dream of the Red Chamber' short videos, part of a campaign against AI 'mogai' content. Off-list source: formal regulatory action not covered on-list.",
+      "rationale": "Regulator's first published enforcement cases (named platforms, named takedowns) against AI-altered classic film/TV — a new official action, not commentary."
     },
     {
+      "rank": 3,
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "4BY4's AI PIXELL Upscales Three AI Films to 4K for Theater Screening in Seoul",
-      "url": "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/",
-      "source": "K-EnterTech Hub",
-      "published_iso": "2026-11-27T02:49:36Z",
-      "og_image": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/f7ul89_202611270248.jpg",
-      "excerpt": "Korean content AI company 4BY4 used its AI PIXELL solution to enhance and upscale three AI films to 4K for THE COLLABORATION 2026, a project pairing seven Korean film directors with nine AI directors. The films screen at CGV Apgujeong on Nov. 27.",
-      "rationale": "A follow-up with a concrete new deployment: PIXELL took three AI-generated films to 4K for a cinema screening. This answers the 'delivery' problem of AI film output reaching theaters."
+      "title": "Exclusive: AI Designs Fantasy Prince's Iconic White Cloak in Disney+ Series",
+      "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+      "source": "The Chosun Ilbo (English)",
+      "published_iso": "2026-11-28T11:04:48+00:00",
+      "og_image": "https://www.chosun.com/resizer/v2/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png?auth=451d0a882e6ec7ab9b7da07283c21df5ca3db976918bd14916b947119acd9bc9&width=700&height=367&smart=true",
+      "excerpt": "Costume designer Seo Seung-yeon and actor Lee Jong-suk used AI-generated mockups to design Prince Heinrey's white cape in Disney+ 'The Remarried Empress', blending the AI concept with luxury fabrics. Off-list source: no on-list outlet covered it.",
+      "rationale": "Fresh craft angle — AI mockups in costume design on a Disney+ series — a department not covered in the last 30 days."
     },
     {
+      "rank": 4,
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "title": "The Chroma Awards Are Back as ElevenLabs' Flagship Competition for AI Creators is Live",
-      "url": "https://nofilmschool.com/chroma-awards-season-2",
-      "source": "No Film School",
-      "published_iso": "2026-11-24T19:30:02Z",
-      "og_image": "https://nofilmschool.com/media-library/image.png?id=68759724&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
-      "excerpt": "Celebrate the best AI-made work in film, music videos, ads, games, and behind-the-scenes content and enter for the chance to win $450,000+ in cash and travel prizes now until January 7th, 2027.",
-      "rationale": "An open call with a concrete deadline (Jan 7, 2027) and a $450K+ prize pool across film, music video, ad and BTS categories. Creators can act on it now."
-    },
-    {
-      "tool": "Movies",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "title": "Rian Johnson, a Vocal AI Critic, Warns Against Totally 'Demonizing' AI and Says His 'Poker Face' Revival With Peter Dinklage Is Dead",
-      "url": "https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/",
-      "source": "Variety",
-      "published_iso": "2026-11-23T14:00:31Z",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2306414526_703a9f.jpg?w=1000&h=563&crop=1",
-      "excerpt": "Rian Johnson talks status of his Warner Bros. deal, AI and his new sci-fi thriller, while confirming that Peter DInklage's Poker Face revival is dead.",
-      "rationale": "A notable shift from a prominent AI critic toward a more nuanced stance, which helps read where Hollywood sentiment is heading. Fifth distinct outlet."
+      "title": "AI character chats keep drama fans paying after the finale",
+      "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
+      "source": "K-EnterTech Hub",
+      "published_iso": "2026-11-26T03:13:08+00:00",
+      "og_image": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/z2pq6j_202611260308.jpg",
+      "excerpt": "Modive CEO Lim Da-sol told ICNX 2026 that drama fans pay to keep chatting with AI versions of characters between episodes: on Moit, 65% of two-time payers paid again, and 'Grand Prince Geumseong' users averaged 5h05m a day. Modive is moving into interactive drama and an AI idol series.",
+      "rationale": "Hard usage numbers on AI character chat as a post-broadcast drama revenue line, plus a move into interactive drama."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.redsharknews.com/yololiv-mozi-ai-camera-lighting-control": {
+      "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=19ngvIWpK_U",
+        "nearest": "https://www.provideocoalition.com/avids-ready-to-play-brings-ai-video-generation-directly-into-media-composer/",
         "new_action": ""
       },
-      "https://www.youtube.com/watch?v=dRDU8HXVzi8": {
-        "verdict": "new",
-        "nearest": "https://senalnews.com/en/content/animaj-unveiled-flipmove-an-artist-led-ai-animation-workflow",
-        "new_action": ""
-      },
-      "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/": {
+      "https://m.sohu.com/a/1107710593_161795": {
         "verdict": "follow-up",
-        "nearest": "https://www.koreajoongangdaily.com/entertainment/seven-directors-to-unveil-ai-short-films-at-seoul-independent-film-festival/12955399",
-        "new_action": "4BY4 deployed AI PIXELL to upscale three AI films to 4K for the theatrical screening at CGV Apgujeong. This is a new vendor deployment, distinct from the 11-15 PIXELL Mac/Resolve/Nuke release card and the 11-27 ElevenLabs audio-partner card."
+        "nearest": "https://www.yna.co.kr/view/AKR20261108050600083",
+        "new_action": "NRTA on Nov. 28 published named enforcement cases: Tencent, Xiaohongshu and iQiyi removed AI-altered classics (Three Kingdoms, Water Margin, Dream of the Red Chamber); the 11-09 card only announced the crackdown campaign."
       },
-      "https://nofilmschool.com/chroma-awards-season-2": {
+      "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/": {
         "verdict": "new",
-        "nearest": "https://www.wired.me/story/can-dubais-dollar1-million-ai-film-award-help-ai-cinema-be-taken-seriously",
+        "nearest": "",
         "new_action": ""
       },
-      "https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/": {
+      "https://www.kentertechhub.com/icnx-modive-moit-en/": {
         "verdict": "new",
-        "nearest": "https://www.hollywoodreporter.com/movies/movie-news/christopher-hampton-glenn-close-oscar-ai-google-1236756060/",
+        "nearest": "https://www.kentertechhub.com/icnx-westworld-ai-vfx-en/",
         "new_action": ""
       }
     },
-    "note": "Dropped: Fincher 'Cliff Booth' AI (Variety #6 and Verge #7, cluster c5), which is reactions/interviews on the 11-22 Deadline card with no new action (brief also bars it). Tencent Hy3D 3.6 (TechNode) is assigned to design only per the brief. Seedance 2.5 4K API (TechNode 11-17) is a likely repeat of the 10-29 Seedance 4K and 11-14 Flash/API cards, and stale. Not picked on merit: India AI Talent Mission at WAVES (government workforce target, weak film/creator hook), Perell writer craft opinion (evergreen), Radeus Labs SFF workstation (generic hardware, AI incidental, no og_image). Cross-section: published_urls.json was too large to scan in full with Read-only tools. Orchestrator should exact-grep 'yololiv', 'Mozi', 'Chroma Awards', 'chroma-awards', 'dRDU8HXVzi8', 'Tarmac', '4by4-ai-pixell-ai-films' and 'Rian Johnson' across all sections before roll (Chroma/ElevenLabs could have run in music or marketing)."
-  }
+    "note": "Dropped as duplicates: Yonhap 정통사극 (AKR20261127167100005) — trend piece on KBS '문무' AI battle scenes, same running story as movies 11-13 sports.khan 202611122200006 with no new action; Definition Magazine Adobe Premiere/After Effects — recap of Adobe MAX announcements already carded 11-11 (redsharknews adobe-max-2026-premiere-color-mode-mcp) and 11-13 Firefly. Not picked on merit: Hudson AI dubbing (K-EnterTech, 11-19, saturated dubbing angle and outlet cap), CES 2027 by-the-numbers (weak preview). Cross-section caveat: I could not exact-grep pipeline/published_urls.json (5,136 lines, Read-only tools); orchestrator should confirm 'Omni 1.2'/'Flow' (gadgets/design) and 'NRTA'/'魔改' (politics) did not run in another section."
+  },
+  "picks": [
+    {
+      "rank": 1,
+      "tool": "Movies",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "title": "Google brings 15-second clips and scene extension to Flow with Omni 1.2",
+      "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-24T03:49:17-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "Google's AI filmmaking workbench Flow now runs Gemini Omni 1.2 Flash, with 15-second generations, scene extension and more precise editing. Off-list source; Omni 1.2 itself was introduced earlier in November.",
+      "rationale": "Concrete tool release for filmmakers: Flow gains 15-second shots and scene extension, which changes how AI shots are blocked and extended tomorrow."
+    },
+    {
+      "rank": 2,
+      "tool": "Movies",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "title": "多平台处置AI魔改红楼梦等影视内容 (NRTA cites platforms removing AI-altered classic film/TV content)",
+      "url": "https://m.sohu.com/a/1107710593_161795",
+      "source": "南都N视频 (via Sohu)",
+      "published_iso": "2026-11-28T20:56:36+08:00",
+      "og_image": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
+      "excerpt": "On Nov. 28 China's National Radio and Television Administration published enforcement cases: Tencent removed AI-altered versions of classics such as 'Romance of the Three Kingdoms' and 'Water Margin', and Xiaohongshu and iQiyi took down AI-altered 'Dream of the Red Chamber' short videos, part of a campaign against AI 'mogai' content. Off-list source: formal regulatory action not covered on-list.",
+      "rationale": "Regulator's first published enforcement cases (named platforms, named takedowns) against AI-altered classic film/TV — a new official action, not commentary."
+    },
+    {
+      "rank": 3,
+      "tool": "Movies",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "title": "Exclusive: AI Designs Fantasy Prince's Iconic White Cloak in Disney+ Series",
+      "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+      "source": "The Chosun Ilbo (English)",
+      "published_iso": "2026-11-28T11:04:48+00:00",
+      "og_image": "https://www.chosun.com/resizer/v2/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png?auth=451d0a882e6ec7ab9b7da07283c21df5ca3db976918bd14916b947119acd9bc9&width=700&height=367&smart=true",
+      "excerpt": "Costume designer Seo Seung-yeon and actor Lee Jong-suk used AI-generated mockups to design Prince Heinrey's white cape in Disney+ 'The Remarried Empress', blending the AI concept with luxury fabrics. Off-list source: no on-list outlet covered it.",
+      "rationale": "Fresh craft angle — AI mockups in costume design on a Disney+ series — a department not covered in the last 30 days."
+    },
+    {
+      "rank": 4,
+      "tool": "Movies",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "title": "AI character chats keep drama fans paying after the finale",
+      "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
+      "source": "K-EnterTech Hub",
+      "published_iso": "2026-11-26T03:13:08+00:00",
+      "og_image": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/z2pq6j_202611260308.jpg",
+      "excerpt": "Modive CEO Lim Da-sol told ICNX 2026 that drama fans pay to keep chatting with AI versions of characters between episodes: on Moit, 65% of two-time payers paid again, and 'Grand Prince Geumseong' users averaged 5h05m a day. Modive is moving into interactive drama and an AI idol series.",
+      "rationale": "Hard usage numbers on AI character chat as a post-broadcast drama revenue line, plus a move into interactive drama."
+    }
+  ]
 }

@@ -1,107 +1,158 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "games",
-  "user_selection": null,
-  "items": [
+  "picks": [
     {
-      "rank": 1,
+      "title": "Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default",
+      "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+      "source": "Wccftech",
       "tool": "Games",
-      "category": "games",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "KRAFTON Officially Launches In-House LLM 'Raon-1 mini'",
-      "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
-      "source": "Inven Global",
-      "published_iso": "2026-11-25T05:09:20Z",
-      "og_image": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
-      "excerpt": "KRAFTON released the full version of Raon-1 mini, its self-developed 30B-parameter MoE language model (about 4B active), free on Hugging Face with adjustable reasoning levels.",
-      "rationale": "This is the official full release of a model that was only revealed on 10-22. It is free on Hugging Face as a 30B MoE with about 4B active parameters and adjustable reasoning, so studios can download and test it now."
+      "rationale": "New engine build: AllToolsets is now on by default so connected AI agents can edit Blueprints and assets, debug and profile with no setup. Changes how UE teams work right away.",
+      "published_iso": "2026-11-22T16:16:43+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg",
+      "excerpt": "UE 5.9 Preview 2 enables the AllToolsets plugin by default so connected AI agents get Blueprint editing, asset management, scene manipulation, debugging and profiling tools without setup; Epic also improved MCP integration, added safeguards for AI Blueprint editing, and the experimental Unreal Canvas mixes content creation with AI generation. New build after the 11-11 Preview 1 card."
     },
     {
-      "rank": 2,
+      "title": "Access Asset Store and AI Generators using the Unity CLI",
+      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "source": "Unity Blog",
       "tool": "Games",
-      "category": "games",
       "accent": "#0070f3",
       "motif": "cube",
-      "title": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
-      "url": "https://www.eurogamer.net/games-without-ai-steam-event",
-      "source": "Eurogamer",
-      "published_iso": "2026-11-26T12:22:30Z",
-      "og_image": "https://assetsio.gnwcdn.com/games-without-AI.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "After Steam Next Fest drew criticism for AI slop, a third-party 'Games Without AI' Steam event showcases 96 indie titles whose developers attest they were made without generative AI.",
-      "rationale": "A new third-party Steam event that lists 96 indie games whose developers attest they used no generative AI. It turns 'made without AI' into a way for players to find games, and the event itself is new rather than more commentary on Steam slop."
+      "rationale": "New Unity CLI feature, from Unity itself: coding agents can pull single prefabs from the Asset Store or generate missing assets with 60+ AI generators straight into a project.",
+      "published_iso": "2026-11-23T00:00:00Z",
+      "og_image": null,
+      "excerpt": "The Unity CLI now connects coding agents (Claude Code, Codex, Grok Build, Google Antigravity) to the Unity Asset Store and 60+ AI asset generators, so an agent can search, pull a single prefab out of a pack, or generate a missing asset straight into a project. New feature after the 11-17 Unity CLI 1.0 card."
     },
     {
-      "rank": 3,
+      "title": "Introducing Voice Isolator",
+      "url": "https://inworld.ai/blog/introducing-voice-isolator",
+      "source": "Inworld AI",
       "tool": "Games",
-      "category": "games",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "title": "시프트업, 국제 기계번역 대회 WMT 2026에서 최상위 그룹 선정",
-      "url": "https://www.inews24.com/view/2030133",
-      "source": "아이뉴스24",
-      "published_iso": "2026-11-25T10:24:45+09:00",
-      "og_image": "https://image.inews24.com/v1/996edb739c7200.jpg",
-      "excerpt": "시프트업의 자체 개발 AI 번역 시스템이 WMT 2026 기계번역 대회에서 최상위 그룹에 선정됐다. 게임 현지화용 번역 기술이다.",
-      "rationale": "A game studio's in-house localization translation system placed in the top group at WMT, a standard academic benchmark. It is a concrete result on AI localization quality, and it is unrelated to the earlier Stellar Blade music-video controversy."
-    },
-    {
-      "rank": 4,
-      "tool": "Games",
-      "category": "games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "title": "NVIDIA DLSS 5 Costs Red Dead Redemption 2 31% of Its 4K Performance, Yet It Almost Turns the Game Into A Movie With Natural Lighting",
-      "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
-      "source": "Wccftech",
-      "published_iso": "2026-11-27T11:42:14Z",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-DLSS-5-Red-Dead-Redemption-2-1920x1080.jpg",
-      "excerpt": "A comparison of RDR2 with DLSS 5 neural rendering shows a single pass beats a double pass for lighting and character fidelity, at a 31% 4K frame-rate cost on an RTX 5080.",
-      "rationale": "The only DLSS 5 card allowed today. It meets the brief's bar with a new game (RDR2) and a new measurement (31% 4K cost on an RTX 5080, single pass beating double pass), neither of which has been published before."
+      "rationale": "Inworld's first open-source model (Apache 2.0, 48 kHz, offline and realtime checkpoints). Audio and voice teams can use it to clean dialogue right away. It is a separate product from SAVA.",
+      "published_iso": "2026-11-18T00:00:00Z",
+      "og_image": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg",
+      "excerpt": "Inworld's first open-source model: Voice Isolator removes background chatter, music and transients while keeping timbre, laughs and breaths; two 48 kHz checkpoints (offline and realtime streaming with 20 ms look-ahead), code and weights under Apache 2.0 on GitHub/Hugging Face. Separate product from the SAVA card of 11-19."
     },
     {
-      "rank": 5,
+      "title": "AI 시대, 중요성 커진 창의력…넥슨은 어떻게 창작 역량 쌓을까",
+      "url": "https://www.inews24.com/view/2031396",
+      "source": "아이뉴스24",
       "tool": "Games",
-      "category": "games",
       "accent": "#eb367f",
       "motif": "cube",
-      "title": "Resident Evil Creator Wishes AI Would 'Vanish Entirely,' Fearing Mass Job Losses",
-      "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397",
-      "source": "Kotaku",
-      "published_iso": "2026-11-23T11:45:49Z",
-      "og_image": "https://kotaku.com/app/uploads/2026/11/Resident-Evil-2005-original-art-Capcom.jpg",
-      "excerpt": "At a G-CON 2026 panel, Shinji Mikami and Stellar Blade's Kim Hyung-tae laid out opposing views on AI in game development, with Mikami fearing mass job losses.",
-      "rationale": "Two well-known directors, Shinji Mikami and Kim Hyung-tae, gave opposing views on AI on the same G-CON 2026 panel. It is a new event with its own statements, not a reaction to a story we already published."
+      "rationale": "A new event: Nexon's internal AX contest Nexathon drew 189 entries, and 20 teams pitched AI-built results in the final. A concrete look at how a major studio builds AI creative skills.",
+      "published_iso": "2026-11-27T17:06:26+09:00",
+      "og_image": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+      "excerpt": "Nexon ran its in-house 'Creative Attack' program Nov 24-26 in Pangyo, capped by the finals of 'Nexathon', an internal AX contest where staff build ideas with AI: 189 entries on the theme 'new creative experiences in the AX era', 20 teams pitched AI-built results in the final."
+    },
+    {
+      "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
+      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+      "source": "Eurogamer",
+      "tool": "Games",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "A creator's view from a whitelist outlet: publishers are already marketing games as human-made, and Martin is drawing all the art for Signet City himself. Adds a positioning angle for art direction.",
+      "published_iso": "2026-11-26T14:18:20+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Gareth Damian Martin (Jump Over the Age) says gen-AI saturation means publishers like Fellow Traveller already want to counter-market games as human-made; Martin is doing the art personally on new game Signet City."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini": {
+      "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/": {
         "verdict": "follow-up",
-        "nearest": "https://www.gamemeca.com/view.php?gid=1782130",
-        "new_action": "Official full release of Raon-1 mini on Hugging Face under Apache 2.0 (games 10-22 card games-raon1mini covered only the reveal; that card is outside the 30-day digest)"
+        "nearest": "https://80.lv/articles/unreal-engine-5-9-preview-is-out-it-was-built-with-ai/",
+        "new_action": "New build UE 5.9 Preview 2: AllToolsets AI agent plugin enabled by default, improved MCP integration, AI Blueprint-edit safeguards, experimental Unreal Canvas (also distinct from the 11-22 unrealengine.com Blueprints/UE6 path post)"
       },
-      "https://www.eurogamer.net/games-without-ai-steam-event": {
+      "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents": {
+        "verdict": "follow-up",
+        "nearest": "https://unity.com/the-unity-cli-1.0-is-here",
+        "new_action": "New Unity CLI capability: coding agents access the Asset Store (single-prefab extraction) and 60+ AI asset generators directly into projects"
+      },
+      "https://inworld.ai/blog/introducing-voice-isolator": {
         "verdict": "new",
-        "nearest": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
+        "nearest": "https://inworld.ai/blog/introducing-sava",
         "new_action": ""
       },
-      "https://www.inews24.com/view/2030133": {
+      "https://www.inews24.com/view/2031396": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/": {
+      "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city": {
         "verdict": "new",
-        "nearest": "https://www.pcgamer.com/hardware/graphics-cards/amdlss5-gets-nvidias-neural-rendering-running-on-amd-graphics-cards-and-claims-64-percent-better-performance-than-other-mods/",
-        "new_action": ""
-      },
-      "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397": {
-        "verdict": "new",
-        "nearest": "https://www.gamesradar.com/games/action/stellar-blade-blood-rain-is-handmade-from-start-to-finish-after-ai-music-video-backlash-shift-up-boss-says-but-uh-the-devs-are-still-using-ai/",
+        "nearest": "https://www.eurogamer.net/games-without-ai-steam-event",
         "new_action": ""
       }
     },
-    "note": "Dropped: NVIDIA Everstone 'Where Winds Meet' DLSS 5 Q&A (DLSS 5 for Where Winds Meet already covered by wccftech 10-14; a developer interview is not a new release; also only one DLSS 5 card is allowed). GamesRadar Sweeney on Ubisoft AI (reaction to the Ubisoft report published 11-26). GamesIndustry.biz GTA 6 pirate ports opinion (commentary on the 11-25 recomp crackdown). RPS tinyBuild 'game feel' (commentary in the AI-clone running story, 11-14/11-24). Unity Asset Store + CLI agents (overlaps the Unity CLI 1.0 card on 11-17 and the Unite Tokyo recap's AI Asset Library search on 11-22; no og_image). Unity vibe-code blog (evergreen guidance). Unreal MCP Terminal plugin video (same Unreal MCP running story as the 11-20 card). Lower priority, not duplicates: Nexon creative program (internal event), Citizen Sleeper and Rogue Duck interviews, Crack G-STAR interview, Dexerto Lucia AI girlfriends, Bowser AI image apology, RPS editors' letter. Cross-check: the published_urls.json games block was read in full and none of the 5 URLs is in it. Other sections' blocks were not exhaustively scanned (Read-only tools, no grep), so the orchestrator should run its archive.json key-term scan for Raon-1, WMT/Shift Up, Games Without AI, Mikami and RDR2 DLSS 5."
-  }
+    "note": "Dropped as duplicate/follow-up without a new action: 80.lv 'Ubisoft says generative AI isn't mandatory' is a clarifying statement on the 11-26 pitch-policy story (gamesindustry.biz), with no new policy, so it counts as a reaction. Not picked (low priority/weak, not duplicates): Unity 'vibe code vs infrastructure' (vendor guidance; Unity already has one pick), 4Gamer Crack G-STAR sponsor interview (an interview, and it risks crossing into books' 11-20 Wrtn/Crack story), Dexerto GTA 6 Lucia AI girlfriends (weak games-dev hook), Mobidictum Rogue Duck interview (low priority). Five distinct outlets."
+  },
+  "items": [
+    {
+      "title": "Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default",
+      "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+      "source": "Wccftech",
+      "tool": "Games",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "rationale": "New engine build: AllToolsets is now on by default so connected AI agents can edit Blueprints and assets, debug and profile with no setup. Changes how UE teams work right away.",
+      "published_iso": "2026-11-22T16:16:43+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg",
+      "excerpt": "UE 5.9 Preview 2 enables the AllToolsets plugin by default so connected AI agents get Blueprint editing, asset management, scene manipulation, debugging and profiling tools without setup; Epic also improved MCP integration, added safeguards for AI Blueprint editing, and the experimental Unreal Canvas mixes content creation with AI generation. New build after the 11-11 Preview 1 card."
+    },
+    {
+      "title": "Access Asset Store and AI Generators using the Unity CLI",
+      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "source": "Unity Blog",
+      "tool": "Games",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "rationale": "New Unity CLI feature, from Unity itself: coding agents can pull single prefabs from the Asset Store or generate missing assets with 60+ AI generators straight into a project.",
+      "published_iso": "2026-11-23T00:00:00Z",
+      "og_image": null,
+      "excerpt": "The Unity CLI now connects coding agents (Claude Code, Codex, Grok Build, Google Antigravity) to the Unity Asset Store and 60+ AI asset generators, so an agent can search, pull a single prefab out of a pack, or generate a missing asset straight into a project. New feature after the 11-17 Unity CLI 1.0 card."
+    },
+    {
+      "title": "Introducing Voice Isolator",
+      "url": "https://inworld.ai/blog/introducing-voice-isolator",
+      "source": "Inworld AI",
+      "tool": "Games",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "rationale": "Inworld's first open-source model (Apache 2.0, 48 kHz, offline and realtime checkpoints). Audio and voice teams can use it to clean dialogue right away. It is a separate product from SAVA.",
+      "published_iso": "2026-11-18T00:00:00Z",
+      "og_image": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg",
+      "excerpt": "Inworld's first open-source model: Voice Isolator removes background chatter, music and transients while keeping timbre, laughs and breaths; two 48 kHz checkpoints (offline and realtime streaming with 20 ms look-ahead), code and weights under Apache 2.0 on GitHub/Hugging Face. Separate product from the SAVA card of 11-19."
+    },
+    {
+      "title": "AI 시대, 중요성 커진 창의력…넥슨은 어떻게 창작 역량 쌓을까",
+      "url": "https://www.inews24.com/view/2031396",
+      "source": "아이뉴스24",
+      "tool": "Games",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "rationale": "A new event: Nexon's internal AX contest Nexathon drew 189 entries, and 20 teams pitched AI-built results in the final. A concrete look at how a major studio builds AI creative skills.",
+      "published_iso": "2026-11-27T17:06:26+09:00",
+      "og_image": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+      "excerpt": "Nexon ran its in-house 'Creative Attack' program Nov 24-26 in Pangyo, capped by the finals of 'Nexathon', an internal AX contest where staff build ideas with AI: 189 entries on the theme 'new creative experiences in the AX era', 20 teams pitched AI-built results in the final."
+    },
+    {
+      "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
+      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+      "source": "Eurogamer",
+      "tool": "Games",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "A creator's view from a whitelist outlet: publishers are already marketing games as human-made, and Martin is drawing all the art for Signet City himself. Adds a positioning angle for art direction.",
+      "published_iso": "2026-11-26T14:18:20+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Gareth Damian Martin (Jump Over the Age) says gen-AI saturation means publishers like Fellow Traveller already want to counter-market games as human-made; Martin is doing the art personally on new game Signet City."
+    }
+  ]
 }

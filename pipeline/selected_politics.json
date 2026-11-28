@@ -1,96 +1,168 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "politics",
-  "dedup": {
-    "checks": {
-      "https://www.tokenpost.com/news/regulation/62603": {
-        "verdict": "new",
-        "nearest": "https://sarajacobs.house.gov/news/press-releases/jacobs-maloy-beyer-release-outline-for-sweeping-bipartisan-ai-safety-legislation",
-        "new_action": ""
-      },
-      "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501": {
-        "verdict": "new",
-        "nearest": "https://www.rapporteur.com/news/norway-suspends-electricity-grid-access-for-new-data-centres/",
-        "new_action": ""
-      },
-      "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080": {
-        "verdict": "new",
-        "nearest": "https://tribune.com.pk/story/2636906/ecp-proposes-rule-amendments-to-curb-ai-misuse-during-polls",
-        "new_action": ""
-      },
-      "https://www.yna.co.kr/view/AKR20261127026700052": {
-        "verdict": "new",
-        "nearest": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt",
-        "new_action": ""
-      },
-      "https://www.cn-insight.kr/news/articleView.html?idxno=3408": {
-        "verdict": "new",
-        "nearest": "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/",
-        "new_action": ""
-      }
-    },
-    "note": "Dropped as published duplicates: Verge Character.AI 42 state AGs (same bankruptcy-auction chat-sale story as the 11-25 ctnewsjunkie card, per the brief), dginclusion 행안부 공공 AI 가이드라인 (likely-repeat of the 11-25 korea.kr card), BBC Verify and DW Taiwan deepfakes (fact-check and analysis in the running Taiwan election-influence story carded 11-13, 11-21, 11-22 and 11-26, with no new government action), and 靑 AI수석 시험 AI 기업 책임 (a statement in the exam-cheating running story after the 11-22 TF card, with no new decision). Cluster c12 (ANTARA Indonesia 3 measures and Taipei Times Singapore 'engaging'): Singapore is a non-confirmation. Indonesia is the only one with a government response, so it is the best alternate, but I left it out because the halted Nvidia shipments were dropped yesterday as a running story. Not picked on merit: The Register ARTEX (Microsoft threat intel; ARTEX already ran in politics 10-11, and the closest card is the 11-17 FBI/AWS one), The Register India UP AI Stack (a tender, and leaving it out keeps The Register to 1), POLITICO Poland Palantir (a minister defending an existing deal), Canada C$700M AI Compute Access Fund (compute funding with no og_image; a strong alternate), MIT TR open records (feature), Rapporteur MEPs nudifier letter (a letter, overlaps the 11-26 GOSRN card), 안철수 AI 봇 법안 (an alternate; I kept Korea to 1 bill-free pick plus 1 enforcement pick), and The Diplomat US-China talks (analysis). Outlets: 5 distinct, each with 1 card. Axes: policy x2, elections x2, geopolitics x1. I could not grep published_urls.json across sections because it is too large for Read. The orchestrator should exact-grep these 5 URLs plus 'Recursive Self-Improvement', 'datacenter consultation', 'deepfake inquiry', '경남지사 딥페이크', '러시아 AI 국가전략' before roll."
-  },
-  "items": [
+  "picks": [
     {
-      "title": "House Lawmakers Introduce Bill Requiring Reports on AI-Built Models",
-      "url": "https://www.tokenpost.com/news/regulation/62603",
-      "source": "TokenPost",
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "source": "The Decoder",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "rationale": "AI policy, new bill: the bipartisan Recursive Self-Improvement Safety Act (Gottheimer and Moran, Nov 24) would require frontier developers above a compute threshold and $100M+ in training spend to file quarterly reports with a new Commerce office on AI involvement in their own R&D. Civil penalties go up to $10M.",
-      "published_iso": "2026-11-26T04:45:06Z",
-      "og_image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-      "excerpt": "Reps. Josh Gottheimer and Nathaniel Moran introduced the bipartisan Recursive Self-Improvement Safety Act on Nov 24. Developers above a compute threshold who spent $100M+ on training would file quarterly reports on AI involvement and human oversight in R&D with a new Commerce office, with civil penalties up to $10M. Off-list; primary not located."
+      "axis": "policy_regulation",
+      "rationale": "New official action: Commons science committee chair Liam Byrne's Nov 27 letter sets a Dec 4 deadline for the full METR AI R&D report, a concrete test of parliamentary oversight of frontier-lab safety evidence.",
+      "published_iso": "2026-11-28T13:42:00+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png",
+      "excerpt": "Commons Business, Innovation, Science and Trade Committee chair Liam Byrne wrote to Anthropic (letter dated Nov 27) demanding the full, unredacted METR report on AI R&D acceleration by Dec 4, plus an explanation of the redactions."
     },
     {
-      "title": "UK government rejects national consultation on AI datacenters",
-      "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-      "source": "The Register",
+      "title": "日방위성, 새 조직 만들어 AI 활용 확대…데이터 일원화해 관리",
+      "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+      "source": "연합뉴스",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "AI infrastructure policy, official response: after a petition passed 39,000 signatures, the UK government refused a UK-wide consultation on the environmental impact of AI datacenters. It said environmental checks will stay project by project, which affects how AI compute gets sited in Britain.",
-      "published_iso": "2026-11-27T12:38:00Z",
-      "og_image": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "excerpt": "The UK government rejected calls for a UK-wide public consultation on the environmental impact of AI datacenters, even though a petition passed 39,000 signatures. Ministers pointed to environmental checks done project by project instead."
+      "axis": "geopolitics",
+      "rationale": "Official release: Japan's Defense Ministry 'Defense AI Vision' creates a unified AI-data organization and keeps final command decisions and accountability with humans.",
+      "published_iso": "2026-11-28T11:49:13+09:00",
+      "og_image": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+      "excerpt": "일본 방위성이 AI 데이터를 일원 관리할 조직 신설을 골자로 한 '디펜스 AI 비전'을 발표했다. 레이더·위성 정보를 AI로 가시화해 지휘 결심을 돕되, 최종 판단과 책임은 인간이 지도록 했다."
     },
     {
-      "title": "Parliamentary inquiry pushes for ban on election AI deepfakes",
-      "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
-      "source": "ABC (Australia)",
+      "title": "We'd be 'stupid' not to: Poland defends $300M military AI deal with Palantir",
+      "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
+      "source": "POLITICO Europe",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "AI in elections, official report: a bipartisan Australian parliamentary inquiry recommended examining electoral-law changes that would outlaw deepfakes in election material and political ads. This is a concrete step toward a national ban on synthetic campaign media.",
-      "published_iso": "2026-11-25T20:10:00Z",
-      "og_image": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-      "excerpt": "A bipartisan Australian parliamentary inquiry called for a committee to examine changes to electoral law that would outlaw deepfakes in election material and political ads. Off-list outlet."
+      "axis": "geopolitics",
+      "rationale": "Concrete government procurement: Poland signed a five-year $300M Palantir Maven contract; the defense minister's attributed defense frames the European tech-sovereignty debate.",
+      "published_iso": "2026-11-27T14:41:55+00:00",
+      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg",
+      "excerpt": "Poland signed a five-year, $300M purchase of Palantir's Maven military AI software; the defense minister defended it despite concerns over reliance on American technology and remote-shutoff risk."
     },
     {
-      "title": "'경남지사 선거 딥페이크 의혹' 12명 송치…박완수 지사 불송치",
-      "url": "https://www.yna.co.kr/view/AKR20261127026700052",
-      "source": "연합뉴스",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "AI in elections, enforcement: police closed the probe into deepfake videos and alleged official interference in the Gyeongnam governor race from the June 3 local elections. They referred 12 campaign staff and officials to prosecutors and did not refer Governor Park Wan-su.",
-      "published_iso": "2026-11-27T08:49:22+09:00",
-      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-      "excerpt": "경찰이 6·3 지방선거 당시 경남지사 후보 캠프에서 불거진 딥페이크 영상·관권선거 의혹 수사를 마치고 캠프 관계자와 공무원 등 12명을 송치했고, 박완수 지사는 불송치했다. 외부 매체(off-list)."
+      "axis": "policy_regulation",
+      "rationale": "Official release from the UK AI Security Institute questioning simulated-sabotage tests for agent monitors, which bears directly on how regulators will judge lab safety claims.",
+      "published_iso": "2026-11-28T18:46:09+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png",
+      "excerpt": "The UK AI Security Institute questions whether simulated sabotage tests for AI monitors prove anything, in a new study on how labs evaluate agent-control safeguards."
     },
     {
-      "title": "러시아 소버린 AI 지원 계획...자국 모델 지원 4대 요건 제시",
-      "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
-      "source": "중국통신",
+      "title": "Conservative MP Mims Davies says her likeness used in deepfake AI porn",
+      "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+      "source": "BBC News",
       "tool": "Politics",
       "accent": "#ff5a4d",
       "motif": "cube",
-      "rationale": "AI geopolitics, executive order: Putin ordered an update to Russia's national AI strategy to 2036 and approval of an action plan. He set four requirements for state support of domestic models and floated a mandatory AI-model and agent choice screen on domestic mobile operating systems.",
-      "published_iso": "2026-11-27T15:49:12+09:00",
-      "og_image": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-      "excerpt": "푸틴 러시아 대통령이 26일 '2036년까지의 러시아 AI 국가전략' 갱신과 국가 행동계획 승인을 지시하고, 자국 AI 모델 지원 요건 4가지를 제시했다. 국내 모바일 운영체제에 AI 모델·에이전트 선택 화면을 의무화하는 방안도 포함됐다. 외부 매체(off-list)."
+      "axis": "elections_public_opinion",
+      "rationale": "Elections/public-life axis: a sitting UK MP reports being targeted by sexual deepfakes and warns it will deter women from public office (attributed claim).",
+      "published_iso": "2026-11-26T11:43:52Z",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51dd/live/02d08c20-e985-11f1-99a1-253766e7ad8b.jpg",
+      "excerpt": "UK MP Mims Davies says her likeness was used in AI deepfake pornography and warns it will put women off careers in public life."
+    }
+  ],
+  "dedup": {
+    "checks": {
+      "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": {
+        "verdict": "new",
+        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
+        "new_action": ""
+      },
+      "https://www.yna.co.kr/view/AKR20261128029000073": {
+        "verdict": "new",
+        "nearest": "https://www.yna.co.kr/view/AKR20261121004500072",
+        "new_action": ""
+      },
+      "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/": {
+        "verdict": "new",
+        "nearest": "https://www.theguardian.com/technology/2026/nov/09/revealed-palantir-lobbied-minister-to-stretch-ai-tools-reach-to-nhs-gp-records",
+        "new_action": ""
+      },
+      "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.bbc.co.uk/news/videos/c6x289n79vx1o": {
+        "verdict": "new",
+        "nearest": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
+        "new_action": ""
+      }
+    },
+    "note": "Dropped: Japan AI law penalties (Japan Times), the same running story as 11-15 yna AKR20261112066200009 (penalties planned); the panel's draft outline is not yet a submitted bill. Banned Blackwell chips in Shanghai (Decoder/Bloomberg) is extra reporting on the Alice Huang/Megaspeed story (11-14, 11-18, 11-24 cards), with no new official action. US chip curbs hurting Chinese labs (Taipei Times) is sourced analysis on the running export-control story. OpenAI counter-sues Apple (BBC) is assigned to gadgets by the orchestrator. ARTEX (Register) needs a new action relative to the 10-11 card and is a vendor threat report, so skipped. GS Donghae AIDC groundbreaking (etnews) follows the 11-23 AIDC permitting card and is compute/infrastructure. 금속탐지기 exam checks (yna) are reactions to an exam-cheating story already carried 11-08 to 11-22. LAUSD disabling Google AI (yna) continues 11-15 Ars schools moratorium. Spain 29-N meme campaign (elDiario) is analysis next to the 11-27 Sánchez AI video card. Dutch lawmakers vs US chip curbs (Semafor, off-list) is a reaction. India cradle-to-grave oversight (Register) is vague proposals, lower priority. Outlets: Decoder x2, Yonhap, POLITICO Europe, BBC."
+  },
+  "items": [
+    {
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "source": "The Decoder",
+      "tool": "Politics",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "axis": "policy_regulation",
+      "rationale": "New official action: Commons science committee chair Liam Byrne's Nov 27 letter sets a Dec 4 deadline for the full METR AI R&D report, a concrete test of parliamentary oversight of frontier-lab safety evidence.",
+      "published_iso": "2026-11-28T13:42:00+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png",
+      "excerpt": "Commons Business, Innovation, Science and Trade Committee chair Liam Byrne wrote to Anthropic (letter dated Nov 27) demanding the full, unredacted METR report on AI R&D acceleration by Dec 4, plus an explanation of the redactions."
+    },
+    {
+      "title": "日방위성, 새 조직 만들어 AI 활용 확대…데이터 일원화해 관리",
+      "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+      "source": "연합뉴스",
+      "tool": "Politics",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "axis": "geopolitics",
+      "rationale": "Official release: Japan's Defense Ministry 'Defense AI Vision' creates a unified AI-data organization and keeps final command decisions and accountability with humans.",
+      "published_iso": "2026-11-28T11:49:13+09:00",
+      "og_image": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+      "excerpt": "일본 방위성이 AI 데이터를 일원 관리할 조직 신설을 골자로 한 '디펜스 AI 비전'을 발표했다. 레이더·위성 정보를 AI로 가시화해 지휘 결심을 돕되, 최종 판단과 책임은 인간이 지도록 했다."
+    },
+    {
+      "title": "We'd be 'stupid' not to: Poland defends $300M military AI deal with Palantir",
+      "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
+      "source": "POLITICO Europe",
+      "tool": "Politics",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "axis": "geopolitics",
+      "rationale": "Concrete government procurement: Poland signed a five-year $300M Palantir Maven contract; the defense minister's attributed defense frames the European tech-sovereignty debate.",
+      "published_iso": "2026-11-27T14:41:55+00:00",
+      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg",
+      "excerpt": "Poland signed a five-year, $300M purchase of Palantir's Maven military AI software; the defense minister defended it despite concerns over reliance on American technology and remote-shutoff risk."
+    },
+    {
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
+      "tool": "Politics",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "axis": "policy_regulation",
+      "rationale": "Official release from the UK AI Security Institute questioning simulated-sabotage tests for agent monitors, which bears directly on how regulators will judge lab safety claims.",
+      "published_iso": "2026-11-28T18:46:09+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png",
+      "excerpt": "The UK AI Security Institute questions whether simulated sabotage tests for AI monitors prove anything, in a new study on how labs evaluate agent-control safeguards."
+    },
+    {
+      "title": "Conservative MP Mims Davies says her likeness used in deepfake AI porn",
+      "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+      "source": "BBC News",
+      "tool": "Politics",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "axis": "elections_public_opinion",
+      "rationale": "Elections/public-life axis: a sitting UK MP reports being targeted by sexual deepfakes and warns it will deter women from public office (attributed claim).",
+      "published_iso": "2026-11-26T11:43:52Z",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51dd/live/02d08c20-e985-11f1-99a1-253766e7ad8b.jpg",
+      "excerpt": "UK MP Mims Davies says her likeness was used in AI deepfake pornography and warns it will put women off careers in public life."
     }
   ]
 }

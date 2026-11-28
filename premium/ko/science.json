@@ -17181,6 +17181,110 @@
           "x": "이론 연구라 실험 검증은 없고, 동료 심사도 거치지 않았다."
         }
       ]
+    },
+    "science/bluequbit-bluesv-simulator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+        },
+        {
+          "t": "p",
+          "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체하는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계는 처음부터 끝까지 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증해, 보통 여러 분기가 걸리는 개발을 몇 주 만에 끝냈다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원하므로 사용자가 코드를 고칠 필요가 없다."
+        },
+        {
+          "t": "p",
+          "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크 결과, bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰다. 가장 크고 깊은 회로에서는 1.4× 이상 빨랐다. 10-core Intel Xeon 프로세서에서도 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+        },
+        {
+          "t": "p",
+          "x": "작은 회로를 대량으로 돌릴 때 설정 부담이 없도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰인다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이다. 사양 기반 에이전트 엔지니어링으로 만들 핵심 SDK 구성 요소 여러 개 가운데 첫 번째라는 설명이다."
+        }
+      ]
+    },
+    "science/cornell-oneshot-zero-one-law": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+          "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "어떤 실험은 데이터를 모을 기회가 단 한 번뿐이다. 그래도 그 한 번이면 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다고 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면 거의 모든 무작위 실험도 성공한다는 내용이다."
+        },
+        {
+          "t": "p",
+          "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+          "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 이 결과를 적용할 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만 해당하고 잡음 없는 환경이 전제다. 잡음이 있는 경우는 아직 연구 중이다."
+        }
+      ]
+    },
+    "science/verschure-esra-free-will": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+          "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure는 자유의지가 실재하며 측정할 수도 있다고 본다. 그는 Philosophical Transactions of the Royal Society B에 실린 논문 두 편에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 통제 역량 여섯 가지로, Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
+        },
+        {
+          "t": "p",
+          "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻지 않는다. 대신 스스로 대안을 만드는지, 약속을 지키는지, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분하는지 묻는다."
+        },
+        {
+          "t": "p",
+          "x": "Verschure는 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다고 본다. 2026년에 일어난 AI 관련(AI-related) 보안 사고 두 건을 두고 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
+        }
+      ]
+    },
+    "science/jet-model-sae-weight-edit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로 가중치를 직접 고쳐, 입자물리 파운데이션 모델의 원치 않는 특성을 없앨 수 있음을 보인다. 제트로 학습한 파운데이션 모델은 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨졌다. 메커니즘 분석으로 원인이 된 어텐션 헤드를 찾았고, 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 것이 결함의 기원임을 추적했다."
+        },
+        {
+          "t": "p",
+          "x": "결함을 고치는 표적 접근법은 두 가지다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집 모두 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 건드리지 않는다. 미세조정과 비교해도 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만든 편집인데도 효과는 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
+        }
+      ]
+    },
+    "science/birmingham-cage-catalysts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
+          "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+        },
+        {
+          "t": "p",
+          "x": "버밍엄·에든버러·옥스퍼드 대학 연구진이 머신러닝과 고속 스크리닝 기법을 결합해 효소처럼 작동하는 인공 촉매, 팔라듐 기반 분자 케이지를 연구했다(Journal of the American Chemical Society)."
+        },
+        {
+          "t": "p",
+          "x": "주저자 Dr. Jamie Lewis는 \"전통적으로 더 나은 케이지 촉매를 찾는 일은 고된 시행착오 실험에 크게 의존해 왔다\"고 말했다. 에든버러의 Prof. Paul Lusby 연구팀은 케이지를 하나씩 따로 만들어 시험하지 않고 용액 안에서 곧바로 조립·평가하는 방식으로 30개 구조를 살폈다. 가장 뛰어난 케이지의 활성은 가장 약한 케이지보다 10,000배 넘게 높았다."
+        },
+        {
+          "t": "p",
+          "x": "옥스퍼드의 Prof. Fernanda Duarte 연구팀은 반응 속도 데이터를 머신러닝으로 분석했다. 각 케이지는 모양·크기·부피·정전기적 특성을 담은 특징으로 기술했다. Tomasz Piskorz는 \"머신러닝은 이런 특징과 반응성의 상관관계를 찾아내 놀라울 만큼 정확한 모델로 이어질 수 있다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "성능은 작고 단단한 케이지가 가장 좋았다. 금속 원자의 정확한 배열이 공동 크기보다 중요했고, 내부 전기 환경도 반응을 도왔다. 케이지 안쪽의 미묘한 각도는 활성을 가장 강하게 예측하는 요인 가운데 하나였다. 연구팀은 이 접근법이 에너지 사용과 폐기물을 줄이는 촉매 설계에 도움이 될 수 있다고 밝혔다."
+        }
+      ]
     }
   }
 }

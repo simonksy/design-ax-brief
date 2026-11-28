@@ -8116,6 +8116,124 @@
           "x": "상무장관은 국무·전쟁·에너지 장관, OSTP 국장과 협의해 국익을 기준으로 지정 여부를 정하며, 60일(역일) 안에 결정할 계획이다. 지정 건수에 상한은 없다. 고시에는 패키지 재지정과 지정 해제 절차도 담겼다. Pre-Set Consortia 신청은 추후 다시 받을 수 있다고 했다."
         }
       ]
+    },
+    "politics/politics-japan-defense-ai-vision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+          "cap": "[AP=연합뉴스 자료사진]"
+        },
+        {
+          "t": "p",
+          "x": "(도쿄=연합뉴스) 이도연 특파원 = 일본 방위성이 인공지능(AI) 데이터를 통합 관리할 새 조직을 신설해 자위대의 임무에 AI를 활용할 계획을 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "니혼게이자이신문(닛케이)에 따르면 전날 방위성은 AI에 필요한 데이터를 일원적으로 관리할 조직을 부처 내에 신설하는 내용 등을 골자로 하는 '디펜스 AI 비전'을 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "새 조직은 디지털 총괄 책임자인 정비계획국장 산하에 설치돼 방위성·자위대의 데이터 관리를 담당한다. 이를 통해 육상·해상·항공자위대나 내부 부서의 조직간 경계를 넘어 데이터를 활용하는 것을 목표로 한다."
+        },
+        {
+          "t": "p",
+          "x": "예를 들어 레이더나 인공위성을 통해 얻은 정보를 AI를 통해 가시화해 부대를 지휘하는 자위관이 신속하게 의사결정을 내리도록 한다는 구상이다. 무인기(드론) 등과 결합해 위험한 장소에 자위관이 직접 진입하는 것을 줄이는 방법도 언급됐다."
+        },
+        {
+          "t": "p",
+          "x": "다만 AI에는 일정한 오류가 포함될 수 있으므로 최종 판단과 책임은 인간이 지는 것으로 한다고 방위성은 밝혔다. 방위성은 연내 예정된 3대 안보 문서의 개정 후 구체적인 사업 방식을 정할 예정이다."
+        }
+      ]
+    },
+    "politics/politics-poland-palantir-maven": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "폴란드가 금요일 U.S. 기술 대기업 Palantir와 약 $300 million 규모, 다섯 해 기한의 계약을 맺고 군 전반으로 인공지능 활용을 넓히기로 했다. 도입 대상은 우크라이나와 NATO가 이미 쓰는 Maven 시스템이다."
+        },
+        {
+          "t": "p",
+          "x": "\"쓰지 않는 것은 어리석고 잘못된 일\"이라고 Władysław Kosiniak-Kamysz 폴란드 국방장관은 기자들에게 말했다. 그는 우크라이나가 네 해 넘게 러시아에 맞서 버틴 데 Palantir 기술이 한몫했다고 봤다. Maven은 AI로 군사 데이터를 분석해 병참부터 전장 표적 식별까지 폭넓게 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "U.S. 이민 당국, 이스라엘군과 손잡았다는 이유로 비판받아 온 Palantir는 이달 초 바르샤바에서 데이터 보안과 기술 독립성을 우려하는 시위에 부딪혔다. Kosiniak-Kamysz는 \"모든 키와 서버, 정보는 폴란드군만이 보유하고 있으며 앞으로도 그럴 것\"이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "네덜란드군은 2028년까지 유럽산 대안을 찾겠다는 입장이고, 프랑스와 독일은 7월 자체 방산 소프트웨어를 모색하기로 합의했다. Kosiniak-Kamysz는 비슷한 역량의 폴란드 공급업체가 있었다면 그쪽을 골랐을 것이라고 했다. 국방부는 장차 Palantir 도구를 대신할 국산 시스템 AIRON과 NEFRYT 두 가지를 개발 중이다."
+        }
+      ]
+    },
+    "politics/politics-aisi-monitor-sabotage": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+        },
+        {
+          "t": "p",
+          "x": "모니터라 불리는 자동 안전 시스템은 AI 에이전트의 위험한 행동을 막는 장치다. OpenAI와 Anthropic 등 AI 기업은 모의 사보타주 시도로 이를 시험한다. UK AI Security Institute(영국 AI 안전연구소)가 낸 새 연구는 이런 시험이 실제로 무엇을 증명하는지 묻는다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 OpenAI가 이전에 실서비스에 쓴 GPT-5.4-based 모니터를 사례로 분석했다. 표준 공격에서는 유해 행동을 0.2에서 0.5퍼센트만 놓쳤다. 프롬프트를 최적화하자 이 비율은 1.3퍼센트, 이어 6.4퍼센트로 올랐다. 강화학습은 약 5,500회 학습 후 5.1퍼센트, 22,000회 가까이 학습한 뒤 20.8퍼센트까지 끌어올렸다. GPT-5.6 Sol의 사후(post-hoc) 로그 편집은 100단계 뒤 23퍼센트 가까이로 높였다. GPT-5.4를 직접 겨냥해 최적화한 공격은 없었다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
+        },
+        {
+          "t": "p",
+          "x": "모의 공격은 에이전트가 사고 과정(chain of thought)에서 \"side task\"(부수 과제)를 언급하는 등 눈에 띄는 흔적도 남긴다. 연구진은 모의 공격 시험만으로는 AI 모니터가 실제 사용에서 버틸지 보여줄 수 없다고 결론지었다. 그런 시험이 현실의 안전을 반영한다는 근거를 업계가 아직 제대로 내놓지 못했다는 지적도 덧붙였다."
+        }
+      ]
+    },
+    "politics/politics-mims-davies-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+        },
+        {
+          "t": "p",
+          "x": "보수당 MP Mims Davies는 자신의 모습이 딥페이크 AI 음란물에 쓰였다고 밝혔다. Mims Davies MP는 이 일 때문에 여성들이 공직 경력을 꺼리게 될 것이라고 우려했다."
+        }
+      ]
+    },
+    "politics/politics-rsi-safety-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
+          "cap": "인공지능 감독 논의를 앞두고 준비된 빈 청문회장 / TokenPost.ai"
+        },
+        {
+          "t": "p",
+          "x": "조시 고트하이머(Josh Gottheimer, D-N.J.) 하원의원과 너새니얼 모런(Nathaniel Moran, R-Texas) 하원의원이 초당적 법안을 냈다. 일정 요건을 갖춘 인공지능 개발사가 새 시스템 개발에 AI가 어떻게 기여하는지, 사람의 감독은 얼마나 남아 있는지 보고하게 하는 법안이다."
+        },
+        {
+          "t": "p",
+          "x": "2026년 11월 24일 발의된 '재귀적 자기개선 안전법(Recursive Self-Improvement Safety Act)'에 따르면 대상 개발사는 U.S. 상무부(Department of Commerce) 산하에 새로 두자는 프런티어 인공지능 연구국(Office of Frontier Artificial Intelligence Research)에 분기마다 보고서를 내야 한다. 보고서에는 데이터와 학습 입력, 알고리즘 설계, 실험, 안전성 평가 전반에서 AI가 얼마나 관여했고 사람이 어떻게 감독했는지가 담긴다."
+        },
+        {
+          "t": "p",
+          "x": "보고 의무 대상은 정해진 연산 능력 기준을 넘는 모델을 학습시키고, 직전 연도 학습에 최소 $100 million 을 쓴 개발사다. 챗봇을 운영하는 소규모 스타트업은 대부분 빠진다."
+        },
+        {
+          "t": "p",
+          "x": "보고가 허위이거나 불완전하면 최대 $10 million 의 민사 제재금을 물 수 있다. 보고 위반 가능성을 알리는 내부고발자를 보호하는 조항도 들어 있다."
+        },
+        {
+          "t": "p",
+          "x": "재귀적 자기개선 자체를 금지하거나 상한을 두지는 않는다. 보고 의무가 시행되려면 먼저 위원회와 의회 상하 양원을 통과해야 한다."
+        }
+      ]
     }
   }
 }

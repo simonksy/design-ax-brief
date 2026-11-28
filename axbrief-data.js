@@ -6,36 +6,41 @@
     "label": "Design",
     "news": [
       {
-        "id": "tencent-hy3d-36-highpoly",
+        "id": "willison-svg-illustration",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "KeyShot",
-        "source": "Pandaily",
-        "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+        "source": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "accent": "#f5a623",
         "motif": "sphere",
-        "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
-        "headline": "Tencent Hy3D\n3.6 하이폴리 3D 출시",
-        "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
-        "mini_headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
+        "image": "pipeline/media/willison-svg-illustration.jpg",
+        "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
+        "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
+        "mini_headline": "코드가 이미지 모델을 앞선다",
         "full": {
-          "mode": "full",
+          "mode": "summary",
           "blocks": [
             {
               "t": "p",
-              "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기가 아니라 리토폴로지와 베이킹, 피규어·3D 프린팅, 영화·TV 파이프라인에 바로 쓰는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며 오픈소스 공개는 아니다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
+              "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
             },
             {
               "t": "p",
-              "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간에 압축하고 디퓨전 트랜스포머(DiT)로 레퍼런스에 맞는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보와 지도 미세조정(SFT), 직접 선호 최적화(DPO)가 쓰였다."
+              "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
+            },
+            {
+              "t": "img",
+              "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+              "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
             },
             {
               "t": "p",
-              "x": "모델은 지금 Tencent Cloud Token Hub에서 API로 쓸 수 있다. Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 영화·TV 전문 AI 플랫폼 WorkRally에도 들어갔다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료로 체험할 수 있고 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받는다."
+              "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
             },
             {
               "t": "p",
-              "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했고 Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 전했다. 모두 회사 측 수치로, 독립 평가를 거친 결론은 아니다."
+              "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
             }
           ]
         },
@@ -44,160 +49,75 @@
         "hasFull": true
       },
       {
-        "id": "cascadeur-20263-metahuman",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Animation World Network",
-        "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
-        "accent": "#eb367f",
-        "motif": "sphere",
-        "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
-        "headline": "Cascadeur에\nMetaHuman 얼굴",
-        "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
-        "mini_headline": "Cascadeur 2026.3, MetaHuman 추가",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "theia-drawing-to-cad",
-        "source_lang": "en",
+        "id": "fundacad-mcp-cad",
+        "source_lang": "de",
         "eyebrow": "AI NEWS",
         "tool": "Text-to-CAD",
-        "source": "DEVELOP3D",
-        "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+        "source": "3Druck.com",
+        "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/theia-drawing-to-cad.png",
-        "headline": "THEIA, 도면을\nCAD-ready 3D로",
-        "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
-        "mini_headline": "THEIA, 도면을 3D로",
+        "image": "pipeline/media/fundacad-mcp-cad.jpg",
+        "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
+        "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
+        "mini_headline": "MCP 갖춘 FundaCAD",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "uxc-solo-designer-ai-workflows",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "UX Collective",
-        "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
-        "headline": "디자이너 혼자 회사 전체\n살아남은 AI 워크플로",
-        "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
-        "mini_headline": "혼자 일하는 디자이너의 AI 워크플로",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "devto-agent-real-components",
+        "id": "codesignflo-figma-sync",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Design Tokens",
         "source": "DEV Community",
-        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
+        "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
         "accent": "#2ec5c5",
         "motif": "swatch",
-        "image": "pipeline/media/devto-agent-real-components.jpg",
-        "headline": "코딩 에이전트에 뻔한 UI\n말고 진짜 컴포넌트를",
-        "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
-        "mini_headline": "에이전트에 진짜 컴포넌트를",
+        "image": "pipeline/media/codesignflo-figma-sync.png",
+        "headline": "CoDesignFlo,\n코드로 Figma 최신화",
+        "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
+        "mini_headline": "코드로 Figma 최신화",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "photoshop-beta-text-layers",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Social",
+        "source": "Kim de Been (YouTube)",
+        "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
+        "accent": "#ff2d55",
+        "motif": "frame",
+        "image": "pipeline/media/photoshop-beta-text-layers.jpg",
+        "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
+        "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
+        "mini_headline": "Photoshop 평면 글자 편집",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "adobe-robinson-creator-protection",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "Creative Bloq",
+        "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
+        "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
+        "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
+        "mini_headline": "Adobe의 창작자 보호론",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "gemini-mac-computer-use",
-            "eyebrow": "AI NEWS",
-            "tool": "AI Workflow",
-            "source": "The Decoder",
-            "url": "https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working/",
-            "accent": "#ff5a4d",
-            "motif": "frame",
-            "image": "pipeline/media/gemini-mac-computer-use.png",
-            "source_lang": "en",
-            "headline": "Gemini가 Mac 앱을 대신 조작",
-            "body": "Gemini for Mac이 작업 중에도 별도 창에서 앱·파일·웹사이트를 다룬다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "siemens-agibot-gripper-agent",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "3D Printing Industry",
-            "url": "https://3dprintingindustry.com/news/siemens-and-agibot-show-ai-agent-that-designs-3d-printed-humanoid-robot-grippers-from-a-text-prompt-256961/",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/siemens-agibot-gripper-agent.jpg",
-            "source_lang": "en",
-            "headline": "텍스트로 로봇 그리퍼 설계",
-            "body": "Siemens AI 에이전트가 글로 3D 프린팅용 AGIBOT 그리퍼를 설계한다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "gemini-omni-gif-maker",
-            "eyebrow": "AI NEWS",
-            "tool": "KeyShot",
-            "source": "Digital Trends",
-            "url": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/gemini-omni-gif-maker.jpg",
-            "source_lang": "en",
-            "headline": "Gemini, 이제 GIFs도 만든다",
-            "body": "Gemini가 Omni 1.2 Flash로 사진과 영상을 반복 GIFs로 바꾼다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "webflow-mcp-designer-flow",
-            "eyebrow": "AI NEWS",
-            "tool": "Figma",
-            "source": "UX Planet",
-            "url": "https://uxplanet.org/product-design-with-ai-how-the-webflow-mcp-brings-my-designs-to-life-c52987aca3c6",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/webflow-mcp-designer-flow.jpg",
-            "source_lang": "en",
-            "headline": "MCP로 Figma에서 Webflow까지",
-            "body": "디자이너가 Figma-to-Webflow 수작업을 MCP 에이전트에 맡겼다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "comsol-2026-mcp-server",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "Engineering.com",
-            "url": "https://www.engineering.com/comsol-conference-2026-highlights-simulation-and-ai/",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "image": "pipeline/media/comsol-2026-mcp-server.jpg",
-            "source_lang": "en",
-            "headline": "Comsol, MCP 서버 추가",
-            "body": "새 Comsol에 MCP 서버가 붙어 AI 에이전트가 모델·공정·방정식을 짠다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -537,6 +457,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "tencent-hy3d-36-highpoly",
+            "eyebrow": "AI NEWS",
+            "tool": "KeyShot",
+            "source": "Pandaily",
+            "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
+            "source_lang": "en",
+            "headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
+            "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "cascadeur-20263-metahuman",
+            "eyebrow": "AI NEWS",
+            "tool": "KeyShot",
+            "source": "Animation World Network",
+            "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
+            "source_lang": "en",
+            "headline": "Cascadeur 2026.3, MetaHuman 추가",
+            "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "theia-drawing-to-cad",
+            "eyebrow": "AI NEWS",
+            "tool": "Text-to-CAD",
+            "source": "DEVELOP3D",
+            "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/theia-drawing-to-cad.png",
+            "source_lang": "en",
+            "headline": "THEIA, 도면을 3D로",
+            "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "uxc-solo-designer-ai-workflows",
+            "eyebrow": "AI NEWS",
+            "tool": "AI Workflow",
+            "source": "UX Collective",
+            "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+            "accent": "#ff5a4d",
+            "motif": "frame",
+            "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
+            "source_lang": "en",
+            "headline": "혼자 일하는 디자이너의 AI 워크플로",
+            "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "devto-agent-real-components",
+            "eyebrow": "AI NEWS",
+            "tool": "Design Tokens",
+            "source": "DEV Community",
+            "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/devto-agent-real-components.jpg",
+            "source_lang": "en",
+            "headline": "에이전트에 진짜 컴포넌트를",
+            "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -545,40 +550,36 @@
     "label": "Marketing",
     "news": [
       {
-        "id": "ico-adtech-agent-accountability",
+        "id": "kalibrate-fuel-pricing-suit",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
         "source": "PPC Land",
-        "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+        "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
         "accent": "#ff8a3d",
         "motif": "frame",
-        "image": "pipeline/media/ico-adtech-agent-accountability.jpg",
-        "headline": "AI 에이전트 광고도\nUK 당국 \"광고주 책임\"",
-        "body": "ICO는 51쪽 보고서에서 AI 에이전트 캠페인도 광고주가 책임진다고 했다.",
-        "mini_headline": "ICO: 에이전트 광고도 광고주 몫",
+        "image": "pipeline/media/kalibrate-fuel-pricing-suit.jpg",
+        "headline": "AI 가격 도구 공유\n주유소 체인 피소",
+        "body": "Kalibrate와 주유업체 여섯 곳이 AI로 기름값을 올렸다며 집단소송을 당했다.",
+        "mini_headline": "주유소 체인, AI 가격 소송",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+              "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
             },
             {
               "t": "p",
-              "x": "UK 정보위원회(Information Commissioner's Office)는 2026년 11월 13일 자 51쪽 보고서에서 대규모 언어 모델과 AI 에이전트가 \"온라인 광고에 새로운 데이터 보호 요건을 만들지 않는다\"고 결론지었다. 기업은 \"에이전틱 AI 시스템에 캠페인 운영이나 최적화를 맡긴다고 해서 책임을 넘길 수 없다\"는 점도 못 박았다."
+              "x": "운전자 두 명이 2026년 11월 25일 US 펜실베이니아 동부 연방지방법원에 집단소송을 냈다. 가격 책정 소프트웨어 기업 Kalibrate Pricing Inc.와 Wawa, Speedway 등 연료 소매업체 여섯 곳이 인공지능 시스템 하나로 휘발유 가격을 실제 경쟁에서 정해졌을 수준보다 높게 묶어 뒀다는 주장이다. 소장(Willis v. Kalibrate Pricing Inc.)에는 Kwik Trip, EG America, Murphy Oil USA, QuickChek도 이름을 올렸다. 원고 측은 이를 Sherman Act Section 1 위반인 '허브 앤 스포크 공모(hub-and-spoke conspiracy)'로 본다."
             },
             {
               "t": "p",
-              "x": "보고서 \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI\"(LLMs와 에이전틱 AI 시대의 온라인 광고)가 새 법적 요건을 만들지는 않는다. 다루는 범위는 챗봇 광고, AI 쇼핑 어시스턴트, 월드 가든의 \"감독형 자율성(supervised autonomy)\", AdCP·Agentic Real Time Framework 같은 에이전트 프로토콜까지다. 보고서는 \"캠페인 성과를 모니터링하는 것만으로는 의미 있는 감독이 되지 않는다\"고 짚었다."
+              "x": "원고들 말대로라면 소매업체들은 주유 가격과 기밀 판매 데이터를 같은 소프트웨어인 Kalibrate Fuel Pricing에 넘겼고, 이 소프트웨어는 서로 값을 내릴 이유가 사라지도록 경쟁 주유소들의 가격을 정했다. Kalibrate는 \"Kalibrate의 특허받은 머신러닝 모델이 최적의 연료 가격을 추천한다\"고 홍보한다. 소장에 실린 도표를 보면 가격의 약 80%가 \"Auto-Implemented\"로 주유기와 가격 표지판에 곧바로 반영된다."
             },
             {
               "t": "p",
-              "x": "쿠키 동의 규칙은 챗봇 안에서도 똑같이 적용된다. 사용자가 털어놓은 증상으로 챗봇이 건강 상태를 추정해 광고에 쓴다면 \"그 처리는 특수 범주 데이터를 포함하는\" 것이라 명시적 동의를 받아야 한다. \"AI-powered\"나 \"privacy-preserving\" 같은 라벨만으로는 증거가 되지 않는다."
-            },
-            {
-              "t": "p",
-              "x": "이번 결과는 곧 나올 에이전틱 AI·자동화된 의사결정 지침과, 준비 중인 실무 규약(code of practice)에 담긴다."
+              "x": "소송 대상은 2022년 11월 23일 이후 캘리포니아 밖에서 산 휘발유다. 소장은 값이 한 센트 오를 때마다 운전자들이 해마다 $1.2bn 이상을 더 낸다고 주장하지만, 이 과다 청구액은 US 주유소에서 직접 잰 값이 아니라 독일 연구를 토대로 추정한 수치다. 어떤 주장도 아직 법정에서 검증되지 않았고 피고 측 답변 기한도 남아 있다. Kalibrate는 고객끼리 데이터를 공유하지 않는다고 공개적으로 밝혀 왔다."
             }
           ]
         },
@@ -587,160 +588,74 @@
         "hasFull": true
       },
       {
-        "id": "bing-aimode-ads-labels",
+        "id": "creatoriq-creativex-ai-grading",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "Search Engine Roundtable",
-        "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+        "source": "Digiday",
+        "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
         "accent": "#0070f3",
         "motif": "frame",
-        "image": "pipeline/media/bing-aimode-ads-labels.jpg",
-        "headline": "Bing AI Mode\n광고, 일반 답변과 섞인다",
-        "body": "Microsoft의 Bing AI Mode 광고가 테두리 없이 답변 속에 섞였다.",
-        "mini_headline": "Bing AI Mode 광고, 답변에 섞여",
+        "image": "pipeline/media/creatoriq-creativex-ai-grading.png",
+        "headline": "브랜드, 광고비 쓰기 전\nAI로 크리에이터 글 채점",
+        "body": "CreatorIQ는 게시물을 API로 CreativeX AI에 보내 채점을 맡긴다.",
+        "mini_headline": "광고 집행 전 AI가 크리에이터 글 채점",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "accc-ai-shopping-agent-liability",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Marketing",
-        "source": "PPC Land",
-        "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
-        "accent": "#7928ca",
-        "motif": "frame",
-        "image": "pipeline/media/accc-ai-shopping-agent-liability.jpg",
-        "headline": "호주 ACCC 판매자에\nAI 에이전트 책임 물어",
-        "body": "ACCC는 Black Friday에 AI 챗봇·에이전트 말도 기업 책임이라 했다.",
-        "mini_headline": "ACCC: 에이전트 발언도 판매자 책임",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "obsession-agent-instock-test",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Marketing",
-        "source": "InternetRetailing",
-        "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
-        "accent": "#2ec5c5",
-        "motif": "frame",
-        "image": "pipeline/media/obsession-agent-instock-test.png",
-        "headline": "AI 쇼핑 에이전트,\n품절 상품을 계속 추천",
-        "body": "ob.session 시험서 400개 넘는 추천 링크 중 재고는 35%뿐이었다.",
-        "mini_headline": "AI 에이전트, 품절 상품 추천",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "shopify-agentic-chargeback-proof",
+        "id": "truelayer-papajohns-agent-paybybank",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
         "source": "PYMNTS",
-        "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
+        "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/truelayer-papajohns-agent-paybybank.jpg",
+        "headline": "Papa Johns 시범\nAI 에이전트 계좌 결제",
+        "body": "Papa Johns에서 AI가 TrueLayer Pay by Bank로 결제했다.",
+        "mini_headline": "Papa Johns에서 AI가 계좌 결제",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "pickle-ai-agent-platforms",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Marketing",
+        "source": "바이라인네트워크",
+        "url": "https://byline.network/2026/11/27_2918273/",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "headline": "AI 비서 피클 돌풍\n플랫폼 기업들 고민",
+        "body": "AI가 이용자 대신 플랫폼에 접속하는 피클이 한 달 새 40만 명을 모았다.",
+        "mini_headline": "피클 돌풍\n플랫폼 고민",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "criteo-ai-chat-placement-guide",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Marketing",
+        "source": "PPC Land",
+        "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
         "accent": "#eb367f",
         "motif": "frame",
-        "image": "pipeline/media/shopify-agentic-chargeback-proof.jpg",
-        "headline": "Shopify, 판매자용\nAI 주문 차지백 대비책",
-        "body": "Shopify가 11월 25일 AI 에이전트 주문의 차지백 대응 증거를 늘렸다.",
-        "mini_headline": "Shopify, 에이전트 차지백 대응",
+        "image": "pipeline/media/criteo-ai-chat-placement-guide.jpg",
+        "headline": "Criteo: 광고 없는\nAI 채팅 상단은 못 산다",
+        "body": "Criteo는 광고 없는 AI 비서에선 상품 데이터가 노출을 좌우한다고 본다.",
+        "mini_headline": "광고 없는 AI, 상위 노출은 못 산다",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "amazon-brandstore-agent",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/amazon-routes-new-brand-store-pages-through-an-ai-agent-first/",
-            "accent": "#ff8a3d",
-            "motif": "frame",
-            "image": "pipeline/media/amazon-brandstore-agent.jpg",
-            "source_lang": "en",
-            "headline": "Amazon Brand Stores, agent-first로",
-            "body": "이제 Amazon Brand Store 새 페이지는 AI 에이전트가 먼저 연다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "aws-quick-meta-ads-mcp",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "AWS Machine Learning Blog",
-            "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/aws-quick-meta-ads-mcp.jpg",
-            "source_lang": "en",
-            "headline": "AWS Quick에 들어온 Meta 광고",
-            "body": "AWS Quick이 Meta 광고 MCP 서버에 붙어 캠페인을 자연어로 다룬다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "google-aimode-multiturn-ads",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/google-aimode-multiturn-ads.jpg",
-            "source_lang": "en",
-            "headline": "AI Mode 광고, multi-turn으로",
-            "body": "AI Mode 광고가 후속 질문에도 붙는데, US 광고주는 끌 수 없다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bitmovin-gam-scene-signals",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Content + Technology",
-            "url": "https://content-technology.com/content-delivery/bitmovin-ai-brings-scene-level-ad-signals-to-google-ad-manager/",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/bitmovin-gam-scene-signals.jpg",
-            "source_lang": "en",
-            "headline": "Bitmovin, GAM에 장면 신호 전달",
-            "body": "Bitmovin이 영상 장면 맥락을 Google Ad Manager에 보낸다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "agentic-black-friday-rocky",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Business Insider",
-            "url": "https://www.businessinsider.com/ai-agents-holiday-shopping-not-yet-trusted-consumers-retailers",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/agentic-black-friday-rocky.jpg",
-            "source_lang": "en",
-            "headline": "에이전트 Black Friday, 휘청",
-            "body": "만료 상품, Amazon·eBay 차단, 불신이 AI 쇼핑 에이전트를 늦춘다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -1080,6 +995,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "ico-adtech-agent-accountability",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+            "accent": "#ff8a3d",
+            "motif": "frame",
+            "image": "pipeline/media/ico-adtech-agent-accountability.jpg",
+            "source_lang": "en",
+            "headline": "ICO: 에이전트 광고도 광고주 몫",
+            "body": "ICO는 51쪽 보고서에서 AI 에이전트 캠페인도 광고주가 책임진다고 했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "bing-aimode-ads-labels",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "Search Engine Roundtable",
+            "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/bing-aimode-ads-labels.jpg",
+            "source_lang": "en",
+            "headline": "Bing AI Mode 광고, 답변에 섞여",
+            "body": "Microsoft의 Bing AI Mode 광고가 테두리 없이 답변 속에 섞였다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "accc-ai-shopping-agent-liability",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/accc-ai-shopping-agent-liability.jpg",
+            "source_lang": "en",
+            "headline": "ACCC: 에이전트 발언도 판매자 책임",
+            "body": "ACCC는 Black Friday에 AI 챗봇·에이전트 말도 기업 책임이라 했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "obsession-agent-instock-test",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "InternetRetailing",
+            "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/obsession-agent-instock-test.png",
+            "source_lang": "en",
+            "headline": "AI 에이전트, 품절 상품 추천",
+            "body": "ob.session 시험서 400개 넘는 추천 링크 중 재고는 35%뿐이었다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "shopify-agentic-chargeback-proof",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PYMNTS",
+            "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/shopify-agentic-chargeback-proof.jpg",
+            "source_lang": "en",
+            "headline": "Shopify, 에이전트 차지백 대응",
+            "body": "Shopify가 11월 25일 AI 에이전트 주문의 차지백 대응 증거를 늘렸다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -1088,49 +1088,47 @@
     "label": "Music",
     "news": [
       {
-        "id": "bumastemra-yourneurotune-lawsuit",
+        "id": "akai-mpc-sample-devmode",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Digital Music News",
-        "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
-        "accent": "#ff2d55",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
+        "accent": "#0070f3",
         "motif": "sphere",
-        "image": "pipeline/media/bumastemra-yourneurotune-lawsuit.jpg",
-        "headline": "YourNeuroTune에\nBumaStemra 소송",
-        "body": "BumaStemra가 Suno 음원 의혹으로 YourNeuroTune을 제소했다.",
-        "mini_headline": "BumaStemra vs YourNeuroTune 소송",
+        "video": "pipeline/media/akai-mpc-sample-devmode.mp4",
+        "poster": "pipeline/media/akai-mpc-sample-devmode.jpg",
+        "image": "pipeline/media/akai-mpc-sample-devmode.jpg",
+        "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
+        "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
+        "mini_headline": "MPC Sample, 개조에 문 열다",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-              "cap": "네덜란드 헤이그(The Hague, Netherlands). Photo Credit: Alireza Parpaei"
+              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "cap": "MPC Sample은 작고 저렴한데 날로 강력해진다. Image: Terrence O’Brien / The Verge"
             },
             {
               "t": "p",
-              "x": "BumaStemra가 YourNeuroTune에 법적 조치를 경고한 지 며칠 만에 이 AI 배경음악 업체를 법정에 세운다."
+              "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 열어 간다. 필자가 가장 아끼는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조가 활발한 무대가 됐다. 회사는 이를 막는 대신 개조 커뮤니티를 받아들였다. 이번 업데이트엔 새 SDK, 커스텀 Knob Effects 플러그인 지원 등 개발자 기능이 여럿 들어갔다."
             },
             {
               "t": "p",
-              "x": "BumaStemra는 목요일(11월 26일) Digital Music News에 보낸 이메일에서 소송 사실을 확인했다. DMN이 검토한 소송 서류를 보면 소송은 네덜란드(The Netherlands)에서 이미 본격 진행 중이고, 법률 전략은 오랜 경력의 IP 변호사이자 교수인 Dirk Visser가 맡았다."
+              "x": "microSD 카드의 지정 폴더에 플러그인을 넣으면 이제 자동으로 인식돼 Knob Effects 메뉴 목록 맨 아래에 뜬다. Developer Mode도 새로 생겼다. microSD 카드의 스크립트를 실행하거나 USB로 샘플러 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자에게 쓸모가 크다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 띄우는 원격 화면 기능도 더해졌다."
+            },
+            {
+              "t": "video",
+              "yt": "o71y_569CtE"
             },
             {
               "t": "p",
-              "x": "이 네덜란드 저작권 관리 단체는 화요일 YourNeuroTune에 다음 날 정오까지 서비스를 닫지 않으면 소송을 내겠다고 최후통첩을 보냈다. 웹사이트 소개를 보면 YourNeuroTune은 헬스장, 식료품점 같은 상업 시설에 “매주 새 트랙으로 갱신되는” “프리미엄” 로열티 프리 음악 라이브러리를 제공한다."
+              "x": "반가운 업데이트는 이 밖에도 있다. 개별 패드에 이펙트를 입히는 리샘플링을 빠르게 해 주는 flatten pad, 루퍼처럼 쓰게 해 주는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개 반음계 음에 묶일 필요 없이 E minor 펜타토닉이나 B major, 또는 트랙의 어떤 키로든 멜로디 원샷을 연주한다."
             },
             {
               "t": "p",
-              "x": "YourNeuroTune은 Suno로 음원을 대량으로 찍어 냈다는(어쩌면 지금도 찍어 낸다는) 의혹을 받는다. DMN이 YourNeuroTune 홈페이지에 소개된 생성곡 하나를 찾아보니, Suno에 이 업체 공동 창업자 명의로 올라간 곡이었다."
-            },
-            {
-              "t": "p",
-              "x": "약식 심리는 2월 19일 헤이그(The Hague) 법원에서 열린다. YourNeuroTune은 지난 9월 미국에서 App Store와 Play Store 앱을 내놓은 것으로 보인다."
-            },
-            {
-              "t": "p",
-              "x": "BumaStemra v. YourNeuroTune은 앞으로 벌어질 일의 전조일지도 모른다. 유럽에 기반을 둔 곳을 포함해 여러 AI 오디오 업체가 공연권 라이선스를 과거의 일로 만들어 고객 비용을 줄여 주겠다고 내세운다."
+              "x": "MPC Sample용으로 이미 나온 커스텀 펌웨어와 이펙트, 그 밖의 개조가 궁금하다면 Loopop의 이 영상을 보면 된다."
             }
           ]
         },
@@ -1139,160 +1137,58 @@
         "hasFull": true
       },
       {
-        "id": "musixmatch-pro-artists-ai",
+        "id": "arrange-vocal-agent",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Music Week",
-        "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
-        "accent": "#0070f3",
-        "motif": "sphere",
-        "image": "pipeline/media/musixmatch-pro-artists-ai.jpg",
-        "headline": "Musixmatch Pro\nAI 가사 도구 추가",
-        "body": "Musixmatch가 AI 가사 전사·time-sync와 Wallet을 더했다.",
-        "mini_headline": "Musixmatch Pro, AI 가사 기능 추가",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "mooer-gtrs-wing1000-nam",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "Gearnews",
-        "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/mooer-gtrs-wing1000-nam.jpg",
-        "headline": "Mooer 헤드리스 기타\n뉴럴 앰프 캡처 지원",
-        "body": "Mooer GTRS Wing 1000이 Neural Amp Model을 불러온다.",
-        "mini_headline": "Mooer 기타, NAM 캡처 지원",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "musicradar-ai-firmware-mods",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "MusicRadar",
-        "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2611.29283",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/musicradar-ai-firmware-mods.jpg",
-        "headline": "AI 코딩 도구로\n신스 펌웨어가 사용자 손에",
-        "body": "Elektron과 Akai가 AI-assisted 모딩의 의미를 짚는다.",
-        "mini_headline": "AI 모딩과 신스 제조사",
+        "image": "pipeline/media/arrange-vocal-agent.jpg",
+        "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
+        "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
+        "mini_headline": "보컬 레이어용 에이전트 스킬",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "george-lynch-ai-session",
+        "id": "whoplays-video-separation",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "MusicRadar",
-        "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2611.29411",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/whoplays-video-separation.png",
+        "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
+        "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
+        "mini_headline": "같은 악기 연주자 분리",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "distrokid-suno-data-handover",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "Billboard",
+        "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/george-lynch-ai-session.jpg",
-        "headline": "George Lynch,\nAI-generated 곡",
-        "body": "Ex-Dokken의 George Lynch가 모르고 AI-made 곡을 연주했다.",
-        "mini_headline": "Lynch의 기묘한 AI 세션",
+        "image": "pipeline/media/distrokid-suno-data-handover.jpg",
+        "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
+        "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
+        "mini_headline": "DistroKid, AI 자료 제출",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "travis-tritt-ai-deepfake-clip",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "American Songwriter",
-            "url": "https://americansongwriter.com/travis-tritt-slams-obviously-fake-ai-video-that-appeared-to-show-him-criticizing-taylor-swift-at-the-cmas/",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/travis-tritt-ai-deepfake-clip.jpg",
-            "source_lang": "en",
-            "headline": "Tritt, 가짜 AI 영상 부인",
-            "body": "Tritt은 CMAs의 Swift 편중을 꼬집은 영상은 AI-made 가짜라 했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "not-ais-to-take-electorate-poll",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "The Music Network",
-            "url": "https://themusicnetwork.com/news/ai-copyright-changes-electorates-new-poll",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/not-ais-to-take-electorate-poll.png",
-            "source_lang": "en",
-            "headline": "AI 저작권 조사, 21개 선거구",
-            "body": "21개 선거구 유권자 1,464명 중 다수가 창작물 무상 AI 학습에 반대했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "jang-hanbyeol-ai-hit-cover",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Sports Kyunghyang",
-            "url": "https://sports.khan.co.kr/article/202611230635003/",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/jang-hanbyeol-ai-hit-cover.jpg",
-            "source_lang": "ko",
-            "headline": "장한별, AI 1위곡 커버",
-            "body": "장한별이 AI 가수 머무르의 멜론 1위곡 커버로 사흘 만에 47만 뷰를 기록했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bellamy-ai-guitar-tone",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Consequence",
-            "url": "https://consequence.net/2026/11/muse-matt-bellamy-ai-guitar/",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/bellamy-ai-guitar-tone.jpg",
-            "source_lang": "en",
-            "headline": "Bellamy가 바라는 AI 기타",
-            "body": "Bellamy는 Guitar.com에 말로 톤을 바꾸는 AI 기타를 바란다고 했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "fstoppers-suno-youtube-switch",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Fstoppers",
-            "url": "https://fstoppers.com/artificial-intelligence/copyright-trolls-pushed-me-ai-music-and-its-incredible-905613",
-            "accent": "#ff2d55",
-            "motif": "sphere",
-            "image": "pipeline/media/fstoppers-suno-youtube-switch.jpg",
-            "source_lang": "en",
-            "headline": "YouTuber, 음원 라이브러리 대신 Suno",
-            "body": "산 음원도 신고가 쏟아지자 YouTuber가 Suno로 옮겨 더 낫다고 했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -1632,59 +1528,144 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "bumastemra-yourneurotune-lawsuit",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Digital Music News",
+            "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
+            "accent": "#ff2d55",
+            "motif": "sphere",
+            "image": "pipeline/media/bumastemra-yourneurotune-lawsuit.jpg",
+            "source_lang": "en",
+            "headline": "BumaStemra vs YourNeuroTune 소송",
+            "body": "BumaStemra가 Suno 음원 의혹으로 YourNeuroTune을 제소했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "musixmatch-pro-artists-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Music Week",
+            "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/musixmatch-pro-artists-ai.jpg",
+            "source_lang": "en",
+            "headline": "Musixmatch Pro, AI 가사 기능 추가",
+            "body": "Musixmatch가 AI 가사 전사·time-sync와 Wallet을 더했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mooer-gtrs-wing1000-nam",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Gearnews",
+            "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/mooer-gtrs-wing1000-nam.jpg",
+            "source_lang": "en",
+            "headline": "Mooer 기타, NAM 캡처 지원",
+            "body": "Mooer GTRS Wing 1000이 Neural Amp Model을 불러온다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "musicradar-ai-firmware-mods",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "MusicRadar",
+            "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/musicradar-ai-firmware-mods.jpg",
+            "source_lang": "en",
+            "headline": "AI 모딩과 신스 제조사",
+            "body": "Elektron과 Akai가 AI-assisted 모딩의 의미를 짚는다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "george-lynch-ai-session",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "MusicRadar",
+            "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/george-lynch-ai-session.jpg",
+            "source_lang": "en",
+            "headline": "Lynch의 기묘한 AI 세션",
+            "body": "Ex-Dokken의 George Lynch가 모르고 AI-made 곡을 연주했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
-    "lockedCount": 4
+    "lockedCount": 3
   },
   "movies": {
     "label": "Movies",
     "news": [
       {
-        "id": "yololiv-mozi-ai-lighting",
+        "id": "google-flow-omni12-clips",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "RedShark News",
-        "url": "https://www.redsharknews.com/yololiv-mozi-ai-camera-lighting-control",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
         "accent": "#0070f3",
         "motif": "frame",
-        "video": "pipeline/media/yololiv-mozi-ai-lighting.mp4",
-        "poster": "pipeline/media/yololiv-mozi-ai-lighting.jpg",
-        "image": "pipeline/media/yololiv-mozi-ai-lighting.jpg",
-        "headline": "YoloLiv Mozi\n참조대로 카메라·조명 조정",
-        "body": "Mozi가 YoloCam S3와 조명 넷을 맞추는 Early Preview 중이다.",
-        "mini_headline": "Mozi, 카메라·조명 세팅",
+        "image": "pipeline/media/google-flow-omni12-clips.jpg",
+        "headline": "Google Flow\n15초 클립·장면 확장",
+        "body": "Flow가 Gemini Omni 1.2 Flash로 15초 클립까지 만든다.",
+        "mini_headline": "Flow, 15초 클립 추가",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://www.redsharknews.com/hubfs/yololiv%20mozi.jpg",
-              "cap": "원하는 그림을 말하면 YoloLiv Mozi가 카메라와 조명을 그에 맞춰 조정한다"
+              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
+              "cap": "Google"
             },
             {
               "t": "p",
-              "x": "YoloLiv가 새 에이전트형 이미징 시스템 Mozi의 Early Preview를 열었다. 자사 YoloLiv Compose 앱에 들어간 기능이다. 원하는 룩을 설명하거나 참조 이미지를 올리면 Mozi가 실시간 카메라 영상을 읽고 YoloCam S3와 연결된 조명을 조정한다."
+              "x": "Google Flow는 I/O에서 공개된 뒤 회사의 AI 영화 제작 작업대 노릇을 해 왔다. 공식 Flow 계정은 이번에 Flow의 Gemini Omni Flash가 “레벨업”했다며 더 긴 생성, 장면 확장, 더 정밀한 편집을 소개했다. Gemini Omni 1.2 Flash는 Google이 이달 초 선보였다."
+            },
+            {
+              "t": "img",
+              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
+              "cap": "Google Flow / X"
             },
             {
               "t": "p",
-              "x": "Mozi는 영상과 실내 조명을 분석한다. 업로드한 참조 이미지든 내장 룩(Cinematic Purple, Modern Green, Tech Blue, Soft & Natural 등)이든 \"Make it 50% cooler.\" 같은 일상어 지시든 하나만 주면 된다. 만들고 있는 룩을 기억하므로 새 지시는 앞선 지시 위에 쌓인다. 설정값은 사용자가 확인하면 카메라와 조명으로 넘어가고, 그 뒤에도 더 다듬을 수 있다."
+              "x": "이제 짧은 클립을 이어 붙일 필요 없이 최대 15초짜리 연속 장면을 360p 초안이나 720p로 뽑을 수 있다. Flow가 내놓은 데모에서는 가구와 얼굴, 카메라 움직임을 그대로 둔 채 방 안 장면이 어스름한 블루아워의 폭우 속으로 바뀐다. 타임라인에서는 프롬프트 한 번에 클립을 최대 10초씩 늘린다. 새 인물이나 소품을 넣고 싶으면 이미지 레퍼런스를 첨부하면 된다."
+            },
+            {
+              "t": "img",
+              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
+              "cap": "Dwayne / Digital Trends"
             },
             {
               "t": "p",
-              "x": "YoloCam S3에서 Mozi는 노출, 화이트 밸런스, ISO, 셔터, 색상, 톤, 대비, 선명도를 조정한다. 카메라와 조명 한 대에서 네 대까지를 하나의 시스템으로 묶어 굴리고, 조명마다 밝기와 색온도, 색상을 정한다. 조명을 어디에 둘지는 여전히 사용자 몫이다."
-            },
-            {
-              "t": "video",
-              "yt": "eIfpc2xVjiU"
+              "x": "Google AI 요금제가 없어도 3초에서 10초 사이 클립은 생성하고 편집할 수 있다. Plus, Pro, Ultra 구독자는 15초 길이에 확장과 업스케일링까지 쓴다. Frames-to-video와 클립 확장은 웹에서만 된다."
             },
             {
               "t": "p",
-              "x": "호환 조명은 YoloLight Air와 NEEWER RGB660 PRO, TL60, TL21C다. NEEWER는 YoloLiv 자체 생태계 밖에서 처음 손잡은 조명 파트너다. Mozi는 무료로 내려받는 YoloLiv Compose 최신 버전에 들어 있다."
-            },
-            {
-              "t": "p",
-              "x": "Mozi라는 이름은 중국의 유명한 철학자에게서 따왔다. 그는 약 2400년 전 작은 구멍을 지난 빛이 상을 맺는 원리를 글로 남겼다."
+              "x": "사용자는 매일 50 Flow 크레딧을 받는다. 10초 클립 하나를 만들려면 360p에서 10 크레딧, 720p에서 30 크레딧이 든다. 구독자는 360p 초안을 1080p로 올릴 수 있고, Ultra 요금제라면 4K 화질까지 업스케일된다. Google은 결과물마다 SynthID 워터마크를 넣는다. Omni Flash 1.1을 비롯한 이전 Flow 모델은 12월 5일에 종료할 계획이다."
             }
           ]
         },
@@ -1693,145 +1674,58 @@
         "hasFull": true
       },
       {
-        "id": "curious-refuge-tarmac-animation",
-        "source_lang": "en",
+        "id": "nrta-ai-mogai-takedowns",
+        "source_lang": "zh",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "Curious Refuge (YouTube)",
-        "url": "https://www.youtube.com/watch?v=dRDU8HXVzi8",
+        "source": "南都N视频 (via Sohu)",
+        "url": "https://m.sohu.com/a/1107710593_161795",
         "accent": "#f5a623",
         "motif": "frame",
-        "video": "pipeline/media/curious-refuge-tarmac-animation.mp4",
-        "poster": "pipeline/media/curious-refuge-tarmac-animation.jpg",
-        "image": "pipeline/media/curious-refuge-tarmac-animation.jpg",
-        "headline": "애니 시트콤 Tarmac을\n만든 AI 워크플로",
-        "body": "Albert Bozesan이 Tarmac의 AI 작업을 에셋 구축부터 짚는다.",
-        "mini_headline": "Tarmac의 AI 워크플로",
+        "image": "pipeline/media/nrta-ai-mogai-takedowns.jpg",
+        "headline": "광전총국, AI 변형\n콘텐츠 처분 사례 공개",
+        "body": "텐센트는 AI 변형 『삼국연의』를, 샤오훙수·아이치이는 『홍루몽』 영상을 처분했다.",
+        "mini_headline": "AI 변형 고전 처분",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "4by4-pixell-cgv-4k-films",
+        "id": "remarried-empress-ai-cape",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Movies",
+        "source": "The Chosun Ilbo (English)",
+        "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/remarried-empress-ai-cape.png",
+        "headline": "Disney+ 드라마 속\nAI가 빚은 흰 망토",
+        "body": "서승연은 하인리의 흰 망토 첫 디자인이 AI-generated 이미지였다고 밝혔다.",
+        "mini_headline": "AI가 도운 Disney+ 망토 디자인",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "modive-moit-character-chat",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
         "source": "K-EnterTech Hub",
-        "url": "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/",
-        "accent": "#7928ca",
+        "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
+        "accent": "#2ec5c5",
         "motif": "frame",
-        "image": "pipeline/media/4by4-pixell-cgv-4k-films.jpg",
-        "headline": "4BY4 AI 영화 세 편\n서울 극장용 4K 업스케일",
-        "body": "4BY4가 AI PIXELL로 AI 영화 세 편 화질을 4K로 끌어올렸다.",
-        "mini_headline": "PIXELL로 AI 영화 4K 변환",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "variety-rian-johnson-ai-stance",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "Variety",
-        "url": "https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/",
-        "accent": "#eb367f",
-        "motif": "frame",
-        "image": "pipeline/media/variety-rian-johnson-ai-stance.jpg",
-        "headline": "Rian Johnson\nAI 전면 악마화 경계",
-        "body": "Rian Johnson은 AI 악마화를 경계하며 Poker Face 무산을 알렸다.",
-        "mini_headline": "Rian Johnson의 AI 관점",
+        "image": "pipeline/media/modive-moit-character-chat.jpg",
+        "headline": "AI 캐릭터 대화에\n드라마 팬 지갑 연다",
+        "body": "금성대군 이용자는 하루 평균 5h05m, 두 번 결제자 65%가 다시 결제했다.",
+        "mini_headline": "AI 대화가 팬 결제를 붙잡는다",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "harari-unknown-deepfake",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Variety",
-            "url": "https://variety.com/2026/film/festivals/the-unknown-director-deepfake-tool-lea-seydoux-kissing-scene-1236955267/",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/harari-unknown-deepfake.jpg",
-            "source_lang": "en",
-            "headline": "Harari의 딥페이크 분신 장면",
-            "body": "AI를 경계하는 Harari도 Léa Seydoux 키스 장면엔 딥페이크를 썼다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bisff-ai-competition",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "인디포커스",
-            "url": "http://www.indifocus.kr/84113",
-            "accent": "#f5a623",
-            "motif": "frame",
-            "image": "pipeline/media/bisff-ai-competition.jpg",
-            "source_lang": "ko",
-            "headline": "부산단편영화제 AI경쟁",
-            "body": "부산국제단편영화제가 제44회 AI경쟁 부문 출품 공모를 11월 9일 시작했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "dubai-ai-film-award-2nd",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "WIRED Middle East",
-            "url": "https://www.wired.me/story/can-dubais-dollar1-million-ai-film-award-help-ai-cinema-be-taken-seriously",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/dubai-ai-film-award-2nd.jpg",
-            "source_lang": "en",
-            "headline": "Dubai $1M AI 영화상 재개",
-            "body": "상금 $1 million Dubai AI Film Award가 두 번째로 열린다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "siamsun-ai-shortdrama",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "톱셀럽뉴스",
-            "url": "https://www.topcelev.co.kr/news/articleView.html?idxno=4219",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/siamsun-ai-shortdrama.jpg",
-            "source_lang": "ko",
-            "headline": "태국 AI 숏폼 드라마 앱",
-            "body": "태국 포탈이 AI 숏폼 드라마 앱 SiamSun과 AI 배우 개발 계획을 공개했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "gwangju-onair-awards",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "뉴스1",
-            "url": "https://www.news1.kr/local/gwangju-jeonnam/6359050",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/gwangju-onair-awards.jpg",
-            "source_lang": "ko",
-            "headline": "광주 AI 1분 영화 시상",
-            "body": "광주정보문화산업진흥원이 AI 영상 교육 수강생의 1분 영화 19편을 상영·시상했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -2171,6 +2065,75 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "yololiv-mozi-ai-lighting",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "RedShark News",
+            "url": "https://www.redsharknews.com/yololiv-mozi-ai-camera-lighting-control",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/yololiv-mozi-ai-lighting.jpg",
+            "source_lang": "en",
+            "headline": "Mozi, 카메라·조명 세팅",
+            "body": "Mozi가 YoloCam S3와 조명 넷을 맞추는 Early Preview 중이다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "curious-refuge-tarmac-animation",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Curious Refuge (YouTube)",
+            "url": "https://www.youtube.com/watch?v=dRDU8HXVzi8",
+            "accent": "#f5a623",
+            "motif": "frame",
+            "image": "pipeline/media/curious-refuge-tarmac-animation.jpg",
+            "source_lang": "en",
+            "headline": "Tarmac의 AI 워크플로",
+            "body": "Albert Bozesan이 Tarmac의 AI 작업을 에셋 구축부터 짚는다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "4by4-pixell-cgv-4k-films",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "K-EnterTech Hub",
+            "url": "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/4by4-pixell-cgv-4k-films.jpg",
+            "source_lang": "en",
+            "headline": "PIXELL로 AI 영화 4K 변환",
+            "body": "4BY4가 AI PIXELL로 AI 영화 세 편 화질을 4K로 끌어올렸다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "variety-rian-johnson-ai-stance",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Variety",
+            "url": "https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/variety-rian-johnson-ai-stance.jpg",
+            "source_lang": "en",
+            "headline": "Rian Johnson의 AI 관점",
+            "body": "Rian Johnson은 AI 악마화를 경계하며 Poker Face 무산을 알렸다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 3
@@ -2179,45 +2142,45 @@
     "label": "Games",
     "news": [
       {
-        "id": "games-krafton-raon1-mini-release",
+        "id": "ue59-preview2-alltoolsets",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Inven Global",
-        "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
+        "source": "Wccftech",
+        "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/games-krafton-raon1-mini-release.jpg",
-        "headline": "KRAFTON이 무료 공개\nRaon-1 mini 모델",
-        "body": "KRAFTON MoE는 약 30B 중 4B만 쓰고 Hugging Face서 무료다.",
-        "mini_headline": "KRAFTON, Raon-1 mini 공개",
+        "image": "pipeline/media/ue59-preview2-alltoolsets.jpg",
+        "headline": "5.9 Preview 2\nAI 에이전트 도구 개방",
+        "body": "Preview 2는 AllToolsets를 켜 AI가 Blueprint를 다룬다.",
+        "mini_headline": "UE 5.9 Preview 2, AI 에이전트에 개방",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
-              "cap": ""
+              "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
             },
             {
               "t": "p",
-              "x": "KRAFTON, Inc.가 자체 개발한 30-billion (30B) 파라미터 대규모 언어 모델(LLM) Raon-1 mini의 정식 버전을 공개했다. 10월 프리뷰에 이은 이번 버전은 추론과 에이전트 작업 성능을 끌어올렸고, 응답 모드 여섯 가지를 새로 골라 쓸 수 있게 했다."
+              "x": "Epic Games가 Unreal Engine 5.9 Preview 2를 공개했다. 브라우저 기반 게임과 AI-assisted 개발 워크플로, 렌더링, 애니메이션, 시네마틱 제작까지 두루 손봤다. 실험적 WebAssembly·WebGPU 지원과 AI-powered 개발 도구 여럿을 처음 내놓은 5.9 Preview의 후속판이다."
             },
             {
               "t": "p",
-              "x": "Raon-1 mini는 MultiChallenge에서 64.9점으로 프리뷰보다 5.9점 올랐고, 비슷한 규모의 해외 비교 모델 여섯 개를 앞섰다. GDPVal 72.3점, BrowseComp Plus 55.9점은 비교 대상 Mixture of Experts (MoE) 기반 모델 가운데 가장 높다."
+              "x": "지금까지는 프로젝트를 웹용으로 패키징하려면 C++ 클래스가 하나 이상 필요했다. Preview 2에서는 이 제약이 사라져 Blueprint-only 프로젝트도 웹 브라우저용으로 빌드할 수 있다. 브라우저 게임을 Progressive Web Apps(PWAs)로 설치하는 기능과 64-bit WebAssembly(wasm64), 2 GB를 넘는 메모리 힙도 지원한다."
+            },
+            {
+              "t": "img",
+              "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
+              "cap": "Unreal Engine 5.9는 하드웨어 가속 그래픽에 WebGPU를, 브라우저 실행에 WebAssembly를 쓴다. Preview 2부터는 Blueprint-only 프로젝트도 지원한다."
             },
             {
               "t": "p",
-              "x": "새 추론 길이 조절 기능은 추론 수준 다섯 단계(low, medium, high, xhigh, max)에, 추론 없이 곧바로 답하는 표준 응답 모드(none)를 더했다."
+              "x": "AllToolsets 플러그인이 기본으로 켜져, 연결된 AI 에이전트는 따로 설정하지 않아도 Unreal Engine 5의 확장 에디터 툴셋을 쓴다. Blueprint 편집과 에셋 관리, 씬 조작, 디버깅, 성능 분석이 모두 들어 있다. Epic은 Model Context Protocol(MCP) 연동을 다듬고 AI-assisted Blueprint 편집에 안전장치를 더했으며 Python 스크립팅 범위도 넓혔다. 실험 기능 Unreal Canvas 워크스페이스에서는 외부 생성 서비스가 만든 AI-generated 이미지·영상·3D 메시를 기존 콘텐츠 제작에 섞어 쓸 수 있다."
             },
             {
               "t": "p",
-              "x": "KRAFTON은 모델을 처음부터 직접 설계하고 학습시켰다. 약 30B 파라미터 가운데 4B 파라미터만 활성화하는 MoE 구조에 자체 Linear Attention을 얹었다. 라이선스는 이전처럼 Apache 2.0이다. 연구·상업용으로 Hugging Face에 올라 있고 플레이그라운드와 APIs도 열려 있다. KRAFTON은 더 큰 Raon-1과 실시간 full-duplex 음성 모델도 내놓을 계획이다."
-            },
-            {
-              "t": "p",
-              "x": "KRAFTON의 CAIO Kangwook Lee는 “Raon-1 mini는 모델 설계부터 학습까지 모든 단계를 직접 다루며 KRAFTON이 쌓아 온 기술력을 보여 준다”고 말했다."
+              "x": "Epic은 Movie Render Graph의 그래프 플래트닝이 일부 상황에서 약 30배 빨라진다고 밝혔다. Unreal Engine 5.9는 아직 프리뷰라 Epic은 프로덕션에 쓰지 말라고 권한다."
             }
           ]
         },
@@ -2226,163 +2189,76 @@
         "hasFull": true
       },
       {
-        "id": "games-without-ai-steam-event",
+        "id": "unity-cli-assetstore-agents",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/games-without-ai-steam-event",
+        "source": "Unity Blog",
+        "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
         "accent": "#0070f3",
         "motif": "cube",
-        "video": "pipeline/media/games-without-ai-steam-event.mp4",
-        "poster": "pipeline/media/games-without-ai-steam-event.jpg",
-        "image": "pipeline/media/games-without-ai-steam-event.jpg",
-        "headline": "AI 없이 만든 게임만\n모은 Steam 이벤트",
-        "body": "생성형 AI를 안 썼다고 증명한 인디 게임이 제삼자 Steam 이벤트에 모였다.",
-        "mini_headline": "Steam의 Games Without AI",
+        "image": "pipeline/media/unity-cli-assetstore-agents.jpg",
+        "headline": "Unity CLI 연동\nAsset Store·AI",
+        "body": "에이전트가 Asset Store에서 프리팹 하나만 받고, 없는 에셋은 직접 만든다.",
+        "mini_headline": "Unity CLI 에이전트, Asset Store 연결",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "shiftup-wmt2026-translation",
+        "id": "inworld-voice-isolator",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "Inworld AI",
+        "url": "https://inworld.ai/blog/introducing-voice-isolator",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "image": "pipeline/media/inworld-voice-isolator.jpg",
+        "headline": "Inworld 첫 오픈소스\nVoice Isolator",
+        "body": "Apache 2.0 모델로 잡담·음악·과도음은 지우고 음색·웃음·숨소리는 남긴다.",
+        "mini_headline": "Inworld, Voice Isolator 오픈소스 공개",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "nexon-nexathon-ax",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Games",
         "source": "아이뉴스24",
-        "url": "https://www.inews24.com/view/2030133",
-        "accent": "#f5a623",
-        "motif": "cube",
-        "headline": "시프트업 AI 번역\nWMT 2026 최상위권",
-        "body": "시프트업의 게임 현지화용 AI 번역이 WMT 2026 최상위 그룹에 들었다.",
-        "mini_headline": "시프트업, WMT 최상위권",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "games-dlss5-rdr2-31pct",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "Wccftech",
-        "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
-        "accent": "#2ec5c5",
-        "motif": "cube",
-        "video": "pipeline/media/games-dlss5-rdr2-31pct.mp4",
-        "poster": "pipeline/media/games-dlss5-rdr2-31pct.jpg",
-        "image": "pipeline/media/games-dlss5-rdr2-31pct.jpg",
-        "headline": "DLSS 5 켜면\nRDR2 4K 31% 하락",
-        "body": "RTX 5080에서 DLSS 5를 켜면 RDR2 4K 프레임이 31% 준다.",
-        "mini_headline": "RDR2의 DLSS 5, 31% 손실",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "games-mikami-gcon-ai",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "Kotaku",
-        "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397",
+        "url": "https://www.inews24.com/view/2031396",
         "accent": "#eb367f",
         "motif": "cube",
-        "image": "pipeline/media/games-mikami-gcon-ai.jpg",
-        "headline": "Shinji Mikami\n“AI 완전히 사라지길”",
-        "body": "Shinji Mikami는 G-CON 2026에서 AI발 대량 실직을 우려했다.",
-        "mini_headline": "Mikami, “AI 사라지길”",
+        "headline": "넥슨 사내 AX 공모전\n넥커톤 본선 20팀",
+        "body": "넥커톤에 189건이 출품됐고 본선에서 20팀이 AI로 만든 결과물을 발표했다.",
+        "mini_headline": "넥슨 넥커톤 본선",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "citizen-sleeper-human-made",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+        "accent": "#f5a623",
+        "motif": "cube",
+        "video": "pipeline/media/citizen-sleeper-human-made.mp4",
+        "poster": "pipeline/media/citizen-sleeper-human-made.jpg",
+        "image": "pipeline/media/citizen-sleeper-human-made.jpg",
+        "headline": "human-made 게임\n홍보 이미 시작됐다",
+        "body": "퍼블리셔는 Damian Martin의 게임을 human-made로 알릴 생각이다.",
+        "mini_headline": "게임을 human-made로 판다",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "isaac-repentance-ai-music",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "The Verge",
-            "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/isaac-repentance-ai-music.jpg",
-            "source_lang": "en",
-            "headline": "Isaac, AI 음악 삭제",
-            "body": "폭로 뒤 Nicalis가 Repentance+ AI-generated 음악을 뺐다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "wotc-anthropic-payout-writers",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "PC Gamer",
-            "url": "https://www.pcgamer.com/games/rpg/wizards-of-the-coast-to-pass-full-ai-copyright-payout-to-d-and-d-writers/",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/wotc-anthropic-payout-writers.jpg",
-            "source_lang": "en",
-            "headline": "WotC, AI 보상금 작가에",
-            "body": "Wizards of the Coast가 Anthropic AI 합의금 작가에 준다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "activision-voicechat-npc-patent",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "TheGamer",
-            "url": "https://www.thegamer.com/activision-patent-ai-npcs-trained-on-call-of-duty-voice-chat/",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "image": "pipeline/media/activision-voicechat-npc-patent.jpg",
-            "source_lang": "en",
-            "headline": "AI NPCs, 음성채팅으로 학습",
-            "body": "Activision 특허가 AI-driven NPCs를 음성채팅으로 가르친다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "metahuman-markerless-mocap-insideunreal",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Unreal Engine (YouTube)",
-            "url": "https://www.youtube.com/watch?v=zd7DCFBLCcc",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/metahuman-markerless-mocap-insideunreal.jpg",
-            "source_lang": "en",
-            "headline": "폰 영상으로 MetaHuman 모캡",
-            "body": "Epic MetaHuman Animator가 폰·웹캠 영상을 전신 모캡으로 바꾼다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "motokare-deathgame-fmv-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "4Gamer.net",
-            "url": "https://www.4gamer.net/games/059/G105923/20261118013/",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/motokare-deathgame-fmv-ai.jpg",
-            "source_lang": "ja",
-            "headline": "생성 AI FMV 게임 출시",
-            "body": "생성 AI로 만든 FMV 게임 「전 남친×데스게임」이 12월 4일 무료로 나온다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -2721,6 +2597,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "games-krafton-raon1-mini-release",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Inven Global",
+            "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/games-krafton-raon1-mini-release.jpg",
+            "source_lang": "en",
+            "headline": "KRAFTON, Raon-1 mini 공개",
+            "body": "KRAFTON MoE는 약 30B 중 4B만 쓰고 Hugging Face서 무료다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "games-without-ai-steam-event",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Eurogamer",
+            "url": "https://www.eurogamer.net/games-without-ai-steam-event",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/games-without-ai-steam-event.jpg",
+            "source_lang": "en",
+            "headline": "Steam의 Games Without AI",
+            "body": "생성형 AI를 안 썼다고 증명한 인디 게임이 제삼자 Steam 이벤트에 모였다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "shiftup-wmt2026-translation",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "아이뉴스24",
+            "url": "https://www.inews24.com/view/2030133",
+            "accent": "#f5a623",
+            "motif": "cube",
+            "source_lang": "ko",
+            "headline": "시프트업, WMT 최상위권",
+            "body": "시프트업의 게임 현지화용 AI 번역이 WMT 2026 최상위 그룹에 들었다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "games-dlss5-rdr2-31pct",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Wccftech",
+            "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/games-dlss5-rdr2-31pct.jpg",
+            "source_lang": "en",
+            "headline": "RDR2의 DLSS 5, 31% 손실",
+            "body": "RTX 5080에서 DLSS 5를 켜면 RDR2 4K 프레임이 31% 준다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "games-mikami-gcon-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Kotaku",
+            "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/games-mikami-gcon-ai.jpg",
+            "source_lang": "en",
+            "headline": "Mikami, “AI 사라지길”",
+            "body": "Shinji Mikami는 G-CON 2026에서 AI발 대량 실직을 우려했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2729,29 +2689,41 @@
     "label": "Books",
     "news": [
       {
-        "id": "books-wynnwilliams-pangram",
-        "source_lang": "en",
+        "id": "onestory-webtoon-170lang",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "The Bookseller",
-        "url": "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing",
+        "source": "엑스포츠뉴스",
+        "url": "https://www.xportsnews.com/article/2224114",
         "accent": "#f5a623",
         "motif": "swatch",
-        "image": "pipeline/media/books-wynnwilliams-pangram.jpg",
-        "headline": "Wynn-Williams\n출판계 AI 마녀사냥 경고",
-        "body": "그는 Pangram 마녀사냥은 오래갈 수 없다며 AI 사용을 함께 논의하자고 했다.",
-        "mini_headline": "Wynn-Williams, AI 마녀사냥 경고",
+        "image": "pipeline/media/onestory-webtoon-170lang.jpg",
+        "headline": "원스토리, 웹툰을\n최대 170개 언어로 번역",
+        "body": "원스토리가 12월부터 컷 이미지와 회차 맥락을 읽는 AI 번역을 도입한다.",
+        "mini_headline": "원스토리 웹툰 AI 번역",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/660/Untitled_design_91_Main.jpg",
-              "cap": "2026 British Book Awards에 참석한 Sarah Wynn-Williams © David Monteith Hodge"
+              "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
+              "cap": "사진 = 원스토리"
             },
             {
               "t": "p",
-              "x": "『Careless People』(Pan Macmillan)의 저자 Sarah Wynn-Williams는 자신이 “Pangram 마녀사냥”이라 부른 현상이 오래갈 수 없다고 경고했다. 인공지능 사용을 두고 작가와 출판사, 정부, 기술 업계가 더 많이 대화해야 한다는 것이다."
+              "x": "국내 웹툰 시장이 해외로 외연을 넓히는 가운데, 번역과 검수 과정의 병목 현상을 인공지능 기술로 해소하려는 시도가 본격화된다. '2025 웹툰산업 실태조사'를 보면 2024년 국내 웹툰 산업 매출은 2조 2,856억 원으로 전년보다 4.4% 성장했고, 웹툰 플랫폼사와 콘텐츠제공사업자 모두 해외 진출 시 가장 필요한 요소로 '해외 현지화 지원'(54.6%)을 지목했다."
+            },
+            {
+              "t": "p",
+              "x": "원스토어의 웹툰·웹소설 플랫폼 '원스토리'는 이 같은 현지화 소요 시간을 AI로 단축할 방침이다. 기존 인력 중심의 번역 및 검수 체계로는 충분한 작품 수를 공급하기 어렵다는 판단에, 12월부터 AI 자동 번역을 적용한 웹툰과 웹소설의 글로벌 서비스를 추진한다."
+            },
+            {
+              "t": "p",
+              "x": "웹툰은 말풍선 속 대사만 직역해서는 장면의 분위기나 인물 간 관계성을 온전히 살리기 어렵다. 이미지가 전달하는 상황과 전후 회차의 맥락까지 함께 파악해야 한다. 장현국 대표는 19일 기자간담회에서 웹툰의 전반적인 맥락을 이해하는 대규모언어모델을 활용해 글로벌 시장 진출을 이끌겠다는 구상을 내놓았다."
+            },
+            {
+              "t": "p",
+              "x": "영어와 일본어, 중국어 등 주요 언어권을 시작으로 AI 모델을 통해 최대 170개 언어까지 번역 범위를 넓히는 것이 목표다. 창작자 역시 국내 연재와 해외 공개 사이의 시차를 줄여 한 작품으로 여러 국가의 독자를 동시에 만날 수 있게 된다."
             }
           ]
         },
@@ -2760,160 +2732,75 @@
         "hasFull": true
       },
       {
-        "id": "books-magabala-meta-training",
-        "source_lang": "fr",
+        "id": "cayman-heritage-books-ai",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "ActuaLitté",
-        "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
+        "source": "Cayman News Service",
+        "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
         "accent": "#0070f3",
         "motif": "swatch",
-        "image": "pipeline/media/books-magabala-meta-training.jpg",
-        "headline": "Meta, 원주민 도서\n무단 사용 의혹",
-        "body": "Magabala Books는 Meta가 책 최소 37종을 무단 학습했다고 밝혔다.",
-        "mini_headline": "Meta와 원주민 도서",
+        "image": "pipeline/media/cayman-heritage-books-ai.jpg",
+        "headline": "AI-made 영웅 그림에\nCayman 향토책 회수",
+        "body": "AI 그림이 영웅을 왜곡했다는 민원에 Cayman 교육부가 향토책을 거뒀다.",
+        "mini_headline": "Cayman, AI-illustrated 책 회수",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "books-narayan-hay-keynote",
+        "id": "mcavoy-audio-award-ai",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
         "source": "The Bookseller",
-        "url": "https://www.thebookseller.com/news/minister-for-ai-opens-winter-hay-festival-with-keynote-on-governments-approach",
+        "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
         "accent": "#7928ca",
         "motif": "swatch",
-        "image": "pipeline/media/books-narayan-hay-keynote.jpg",
-        "headline": "영국 AI 장관이\n겨울 헤이 페스티벌 열다",
-        "body": "Narayan 장관은 11월 26일 기조연설에서 정부의 AI 접근법을 설명했다.",
-        "mini_headline": "Hay Festival의 AI 장관",
+        "image": "pipeline/media/mcavoy-audio-award-ai.jpg",
+        "headline": "James McAvoy\nAI 내레이션 거부 촉구",
+        "body": "Recall 낭독으로 수상한 McAvoy가 오디오 업계에 AI를 거부하자고 했다.",
+        "mini_headline": "McAvoy, 오디오는 사람의 몫",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "books-vulcain-manuscript-pause",
+        "id": "munhwa-publisher-ai-survey",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Books",
+        "source": "문화일보",
+        "url": "https://www.munhwa.com/article/11634527",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/munhwa-publisher-ai-survey.jpg",
+        "headline": "AI 쓰는 출판사 76%\n편집자들은 막막하다",
+        "body": "출판사 76.1%가 생성형 AI를 쓰고 중소 출판사는 편집 인력 조정을 논의한다.",
+        "mini_headline": "출판 편집자들 막막",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "montreuil-authors-ai-demands",
         "source_lang": "fr",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "ActuaLitté",
-        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/books-vulcain-manuscript-pause.jpg",
-        "headline": "Vulcain 출판사,\n원고 투고 문 닫다",
-        "body": "원고 2500편과 AI 글에 밀려 12월 1일부터 넉 달간 투고를 받지 않는다.",
-        "mini_headline": "Vulcain, 원고 투고 중단",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "books-boersenverein-ki-umfrage",
-        "source_lang": "de",
-        "eyebrow": "AI NEWS",
-        "tool": "Books",
-        "source": "Börsenblatt",
-        "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
+        "source": "Livres Hebdo",
+        "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
         "accent": "#eb367f",
         "motif": "swatch",
-        "image": "pipeline/media/books-boersenverein-ki-umfrage.png",
-        "headline": "독일 출판협회, 출판사\nKI-Einsatz 조사",
-        "body": "설문은 출판사가 생성형 AI를 어떻게 쓰는지, 규칙과 기대 효과는 무엇인지 묻는다.",
-        "mini_headline": "Börsenverein의 AI 설문",
+        "image": "pipeline/media/montreuil-authors-ai-demands.jpg",
+        "headline": "Montreuil 작가들\nIA(AI) 규제 요구",
+        "body": "작가 단체들이 Montreuil에서 IA 규제를 담은 대선 요구안을 내놨다.",
+        "mini_headline": "작가들, IA(AI) 규제 요구",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "publishing-act-ai-consent-bill",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "한국공공정책신문",
-            "url": "http://knpp.co.kr/news/597241",
-            "accent": "#f5a623",
-            "motif": "swatch",
-            "image": "pipeline/media/publishing-act-ai-consent-bill.jpg",
-            "source_lang": "ko",
-            "headline": "출판물 AI 학습 법안",
-            "body": "셀렉트스타와 출협이 권리자 동의를 전제로 한 AI 학습용 출판데이터 협약을 맺었다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "ihe-journal-ai-review-prompts",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Inside Higher Ed",
-            "url": "https://www.insidehighered.com/news/faculty/research/2026/11/20/more-ai-prompts-found-journal-papers",
-            "accent": "#0070f3",
-            "motif": "swatch",
-            "image": "pipeline/media/ihe-journal-ai-review-prompts.jpg",
-            "source_lang": "en",
-            "headline": "논문 속 AI 프롬프트",
-            "body": "출간 논문에 남은 '긍정 심사평을 써라' 문구는 AI 심사 조작 시도로 보인다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "godel-notebooks-ai-transcription",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Guardian",
-            "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
-            "accent": "#7928ca",
-            "motif": "swatch",
-            "image": "pipeline/media/godel-notebooks-ai-transcription.jpg",
-            "source_lang": "en",
-            "headline": "AI, Gödel 노트 해독",
-            "body": "Claude가 Gödel의 속기 1,009쪽에서 미지의 정리 수백 개를 찾았다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "inkflock-webnovel-localization",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "플래텀",
-            "url": "https://platum.kr/archives/298652",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/inkflock-webnovel-localization.jpg",
-            "source_lang": "ko",
-            "headline": "웹소설 AI 현지화",
-            "body": "잉크플록이 한국 웹소설 해외 유통을 위한 AI 번역·현지화 체계를 개발했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bookseller-audio-content-inflation",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Bookseller",
-            "url": "https://www.thebookseller.com/trade-interviews/can-this-golden-audio-era-deliver-on-its-potential",
-            "accent": "#eb367f",
-            "motif": "swatch",
-            "image": "pipeline/media/bookseller-audio-content-inflation.jpg",
-            "source_lang": "en",
-            "headline": "AI와 오디오 콘텐츠 인플레이션",
-            "body": "Legimi 창업자는 AI 도구와 원가 하락이 오디오 인플레를 부른다고 했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -3253,6 +3140,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "books-wynnwilliams-pangram",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "The Bookseller",
+            "url": "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing",
+            "accent": "#f5a623",
+            "motif": "swatch",
+            "image": "pipeline/media/books-wynnwilliams-pangram.jpg",
+            "source_lang": "en",
+            "headline": "Wynn-Williams, AI 마녀사냥 경고",
+            "body": "그는 Pangram 마녀사냥은 오래갈 수 없다며 AI 사용을 함께 논의하자고 했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "books-magabala-meta-training",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "ActuaLitté",
+            "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
+            "accent": "#0070f3",
+            "motif": "swatch",
+            "image": "pipeline/media/books-magabala-meta-training.jpg",
+            "source_lang": "fr",
+            "headline": "Meta와 원주민 도서",
+            "body": "Magabala Books는 Meta가 책 최소 37종을 무단 학습했다고 밝혔다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "books-narayan-hay-keynote",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "The Bookseller",
+            "url": "https://www.thebookseller.com/news/minister-for-ai-opens-winter-hay-festival-with-keynote-on-governments-approach",
+            "accent": "#7928ca",
+            "motif": "swatch",
+            "image": "pipeline/media/books-narayan-hay-keynote.jpg",
+            "source_lang": "en",
+            "headline": "Hay Festival의 AI 장관",
+            "body": "Narayan 장관은 11월 26일 기조연설에서 정부의 AI 접근법을 설명했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "books-vulcain-manuscript-pause",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "ActuaLitté",
+            "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/books-vulcain-manuscript-pause.jpg",
+            "source_lang": "fr",
+            "headline": "Vulcain, 원고 투고 중단",
+            "body": "원고 2500편과 AI 글에 밀려 12월 1일부터 넉 달간 투고를 받지 않는다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "books-boersenverein-ki-umfrage",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Börsenblatt",
+            "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
+            "accent": "#eb367f",
+            "motif": "swatch",
+            "image": "pipeline/media/books-boersenverein-ki-umfrage.png",
+            "source_lang": "de",
+            "headline": "Börsenverein의 AI 설문",
+            "body": "설문은 출판사가 생성형 AI를 어떻게 쓰는지, 규칙과 기대 효과는 무엇인지 묻는다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3261,50 +3233,49 @@
     "label": "Gadgets",
     "news": [
       {
-        "id": "sharp-simple-smartphone8",
+        "id": "protector-led-pin-deepfake",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Notebookcheck",
-        "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
+        "source": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
         "accent": "#ff5a4d",
         "motif": "headset",
-        "image": "pipeline/media/sharp-simple-smartphone8.jpg",
-        "headline": "Sharp 시니어폰\nAI로 사기 전화 경고",
-        "body": "Sharp Simple Smartphone 8은 통화 중 사기를 감지해 경고한다.",
-        "mini_headline": "Sharp 폰, 사기 전화 경고",
+        "image": "pipeline/media/protector-led-pin-deepfake.jpg",
+        "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
+        "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 진짜 영상임을 알린다.",
+        "mini_headline": "LED 핀이 진짜 영상 표시",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-              "cap": "Sharp Simple Smartphone 8은 수상한 전화를 걸러 내는 AI-powered 보호 기능을 갖췄다"
+              "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
             },
             {
               "t": "p",
-              "x": "Sharp가 시니어와 스마트폰 초보 사용자를 위한 새 Android 스마트폰 Simple Smartphone 8을 내놨다. Simple Smartphone 7의 뒤를 잇는 모델로, 화면이 커졌고 사기 전화 차단 기능도 강화됐다."
+              "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
+            },
+            {
+              "t": "video",
+              "yt": "UbEV-jBgPRQ"
             },
             {
               "t": "p",
-              "x": "화면 아래에는 전화 걸기, 홈 화면 복귀, 이메일 확인용 물리 버튼 세 개가 있다. 측면 버튼은 사용자가 기능을 지정할 수 있고 기본값은 음성 제어다. 프로세서는 MediaTek Dimensity 6300이고, 4GB RAM과 64GB 저장공간을 갖췄다."
-            },
-            {
-              "t": "p",
-              "x": "새 문서 촬영 모드로 영수증이나 메뉴판을 찍으면 AI가 그림자를 지우고 원근 왜곡을 바로잡아 준다."
-            },
-            {
-              "t": "p",
-              "x": "AI-powered 사기 전화 탐지 기능을 켜 두면 통화 내용을 분석하다가 사기 가능성이 보일 때 화면 경고와 소리, 진동으로 알린다. 모르는 번호로 전화가 오면 받기 전에 안내 메시지를 먼저 들려주고, 상대의 답을 녹음해 텍스트로 보여 주는 기능도 있다."
+              "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
             },
             {
               "t": "img",
-              "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-              "cap": "샴페인 골드, 블루, 레드 색상의 Sharp Simple Smartphone 8."
+              "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+              "cap": "The Protector"
             },
             {
               "t": "p",
-              "x": "Sharp Simple Smartphone 8은 2026년 12월 4일 일본 SoftBank에서 세금 포함 JPY 69,840(약 $439)에 나온다. 일본 외 출시 여부는 아직 발표되지 않았다."
+              "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+            },
+            {
+              "t": "p",
+              "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
             }
           ]
         },
@@ -3313,160 +3284,77 @@
         "hasFull": true
       },
       {
-        "id": "xda-esp32-agent-test",
+        "id": "invisispeech-tongue-silent-speech",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "XDA Developers",
-        "url": "https://www.xda-developers.com/claude-code-codex-google-antigravity-write-same-esp32-firmware-only-one-worked-first-flash/",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
         "accent": "#0070f3",
         "motif": "headset",
-        "image": "pipeline/media/xda-esp32-agent-test.jpg",
-        "headline": "AI 셋이 짠 ESP32\n한 번에 된 건 하나",
-        "body": "XDA가 AI 에이전트 셋에 ESP32 펌웨어를 맡기자 한 번에 된 건 하나였다.",
-        "mini_headline": "AI 에이전트 하나만 첫 플래싱 성공",
+        "video": "pipeline/media/invisispeech-tongue-silent-speech.mp4",
+        "poster": "pipeline/media/invisispeech-tongue-silent-speech.jpg",
+        "image": "pipeline/media/invisispeech-tongue-silent-speech.jpg",
+        "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
+        "body": "입속 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽어낸다.",
+        "mini_headline": "AI용 무음 혀 입력",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "moe-smartglasses-detect",
-        "source_lang": "ko",
-        "eyebrow": "AI NEWS",
-        "tool": "Gadgets",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261127000325",
-        "accent": "#7928ca",
-        "motif": "headset",
-        "image": "pipeline/media/moe-smartglasses-detect.jpg",
-        "headline": "교육부, 스마트안경 탐지\n내년 수능 대비 상용화",
-        "body": "교육부는 수능 부정행위를 막는 스마트안경 탐지 기술을 상용화 단계에 올렸다.",
-        "mini_headline": "스마트안경 탐지 상용화",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "sheiko-gpsfree-autopilot",
+        "id": "chatgpt-android-agent-teardown",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Tom's Hardware",
-        "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-        "accent": "#2ec5c5",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+        "accent": "#7928ca",
         "motif": "headset",
-        "image": "pipeline/media/sheiko-gpsfree-autopilot.jpg",
-        "headline": "우크라 학생의 AI 조종\nGPS 없이 드론 비행",
-        "body": "Yaroslav Sheiko가 GPS 없이 나는 드론용 AI 오토파일럿을 만들었다.",
-        "mini_headline": "청소년의 GPS-free 드론 오토파일럿",
+        "image": "pipeline/media/chatgpt-android-agent-teardown.jpg",
+        "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
+        "body": "Android ChatGPT 코드에서 Gemini급 통화·문자·화면 기능이 나왔다.",
+        "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "s27-oneui95-ai-teardown",
+        "id": "lenovo-chatgpt-preload-windows",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Gadgets",
+        "source": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
+        "accent": "#2ec5c5",
+        "motif": "headset",
+        "image": "pipeline/media/lenovo-chatgpt-preload-windows.jpg",
+        "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
+        "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 따라온다.",
+        "mini_headline": "Lenovo, ChatGPT 기본 탑재",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "coloros17-ai-subscription-oneplus",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
         "source": "Android Authority",
-        "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
-        "accent": "#eb367f",
+        "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+        "accent": "#f5a623",
         "motif": "headset",
-        "image": "pipeline/media/s27-oneui95-ai-teardown.jpg",
-        "headline": "One UI 9.5 코드에\nS27용 AI 기능 30+",
-        "body": "One UI 9.5 APK에서 S27용 AI 기능 30개 이상이 나왔다.",
-        "mini_headline": "S27용으로 묶인 AI 기능 30+",
+        "image": "pipeline/media/coloros17-ai-subscription-oneplus.jpg",
+        "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
+        "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
+        "mini_headline": "ColorOS 17 AI 유료화 가능성",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "verge-vibe-coding-gadgets",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "The Verge",
-            "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-            "accent": "#ff5a4d",
-            "motif": "headset",
-            "image": "pipeline/media/verge-vibe-coding-gadgets.jpg",
-            "source_lang": "en",
-            "headline": "Vibe coding, 기기로",
-            "body": "LLMs 덕에 누구나 TV 화면과 카메라 펌웨어까지 손보게 됐다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "genspark-secondbrain-voicepad",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/SecondBrain-VoicePad-Compact-AI-controls-and-dictation-for-your-desk.1456759.0.html",
-            "accent": "#0070f3",
-            "motif": "headset",
-            "image": "pipeline/media/genspark-secondbrain-voicepad.jpg",
-            "source_lang": "en",
-            "headline": "Genspark VoicePad, 책상 위로",
-            "body": "$169 패드는 키 다섯 개와 AI 받아쓰기를 갖추고 오프라인 녹음도 한다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "obsbot-tail-air2-ptz",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Digital Camera World",
-            "url": "https://www.digitalcameraworld.com/tech/webcams/obsbots-new-ai-ptz-cameras-could-make-camera-operators-redundant-and-its-got-a-1-inch-sensor",
-            "accent": "#f5a623",
-            "motif": "headset",
-            "image": "pipeline/media/obsbot-tail-air2-ptz.jpg",
-            "source_lang": "en",
-            "headline": "Obsbot AI PTZ 카메라",
-            "body": "Obsbot Tail Air 2가 AI로 동물 30+종, 사물 200+종을 쫓는다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "gemini-android-camera-redesign",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "9to5Google",
-            "url": "https://9to5google.com/2026/11/21/gemini-camera-redesign/",
-            "accent": "#7928ca",
-            "motif": "headset",
-            "image": "pipeline/media/gemini-android-camera-redesign.jpg",
-            "source_lang": "en",
-            "headline": "Gemini 카메라 개편",
-            "body": "Google이 Gemini Android 앱 카메라 화면을 새로 다듬었다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "meta-muse-charm-price",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Engadget",
-            "url": "https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g/",
-            "accent": "#2ec5c5",
-            "motif": "headset",
-            "image": "pipeline/media/meta-muse-charm-price.jpg",
-            "source_lang": "en",
-            "headline": "Muse Charm, $300",
-            "body": "Meta AI 기기는 $300에 Verizon 5G 최대 12개월 무료라는 보도다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -3790,6 +3678,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "sharp-simple-smartphone8",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
+            "accent": "#ff5a4d",
+            "motif": "headset",
+            "image": "pipeline/media/sharp-simple-smartphone8.jpg",
+            "source_lang": "en",
+            "headline": "Sharp 폰, 사기 전화 경고",
+            "body": "Sharp Simple Smartphone 8은 통화 중 사기를 감지해 경고한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "xda-esp32-agent-test",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "XDA Developers",
+            "url": "https://www.xda-developers.com/claude-code-codex-google-antigravity-write-same-esp32-firmware-only-one-worked-first-flash/",
+            "accent": "#0070f3",
+            "motif": "headset",
+            "image": "pipeline/media/xda-esp32-agent-test.jpg",
+            "source_lang": "en",
+            "headline": "AI 에이전트 하나만 첫 플래싱 성공",
+            "body": "XDA가 AI 에이전트 셋에 ESP32 펌웨어를 맡기자 한 번에 된 건 하나였다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "moe-smartglasses-detect",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261127000325",
+            "accent": "#7928ca",
+            "motif": "headset",
+            "image": "pipeline/media/moe-smartglasses-detect.jpg",
+            "source_lang": "ko",
+            "headline": "스마트안경 탐지 상용화",
+            "body": "교육부는 수능 부정행위를 막는 스마트안경 탐지 기술을 상용화 단계에 올렸다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "sheiko-gpsfree-autopilot",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
+            "accent": "#2ec5c5",
+            "motif": "headset",
+            "image": "pipeline/media/sheiko-gpsfree-autopilot.jpg",
+            "source_lang": "en",
+            "headline": "청소년의 GPS-free 드론 오토파일럿",
+            "body": "Yaroslav Sheiko가 GPS 없이 나는 드론용 AI 오토파일럿을 만들었다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "s27-oneui95-ai-teardown",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Android Authority",
+            "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+            "accent": "#eb367f",
+            "motif": "headset",
+            "image": "pipeline/media/s27-oneui95-ai-teardown.jpg",
+            "source_lang": "en",
+            "headline": "S27용으로 묶인 AI 기능 30+",
+            "body": "One UI 9.5 APK에서 S27용 AI 기능 30개 이상이 나왔다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3798,41 +3771,41 @@
     "label": "Science",
     "news": [
       {
-        "id": "birmingham-cage-catalysts",
+        "id": "tuwien-electron-hop-ai",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Phys.org (University of Birmingham)",
-        "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+        "source": "Phys.org",
+        "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/birmingham-cage-catalysts.jpg",
-        "headline": "머신러닝이 고른\n효소 닮은 케이지 촉매",
-        "body": "머신러닝으로 활성을 예측한 팔라듐 케이지 30개는 차이가 10,000배를 넘었다.",
-        "mini_headline": "ML이 순위 매긴 케이지 촉매",
+        "image": "pipeline/media/tuwien-electron-hop-ai.jpg",
+        "headline": "AI가 전자 도약을\n천 배 더 오래 쫓는다",
+        "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
+        "mini_headline": "AI가 쫓는 전자 도약",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-              "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+              "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+              "cap": "인공지능으로 물질 속 전자의 움직임을 시뮬레이션한다. Credit: Vienna University of Technology"
             },
             {
               "t": "p",
-              "x": "버밍엄·에든버러·옥스퍼드 대학 연구진이 머신러닝과 고속 스크리닝 기법을 결합해 효소처럼 작동하는 인공 촉매, 팔라듐 기반 분자 케이지를 연구했다(Journal of the American Chemical Society)."
+              "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 추적할 수는 있지만 계산 부담이 매우 크다."
             },
             {
               "t": "p",
-              "x": "주저자 Dr. Jamie Lewis는 \"전통적으로 더 나은 케이지 촉매를 찾는 일은 고된 시행착오 실험에 크게 의존해 왔다\"고 말했다. 에든버러의 Prof. Paul Lusby 연구팀은 케이지를 하나씩 따로 만들어 시험하지 않고 용액 안에서 곧바로 조립·평가하는 방식으로 30개 구조를 살폈다. 가장 뛰어난 케이지의 활성은 가장 약한 케이지보다 10,000배 넘게 높았다."
+              "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐다. 그래서 힘을 믿을 만하게 예측하지 못했다."
             },
             {
               "t": "p",
-              "x": "옥스퍼드의 Prof. Fernanda Duarte 연구팀은 반응 속도 데이터를 머신러닝으로 분석했다. 각 케이지는 모양·크기·부피·정전기적 특성을 담은 특징으로 기술했다. Tomasz Piskorz는 \"머신러닝은 이런 특징과 반응성의 상관관계를 찾아내 놀라울 만큼 정확한 모델로 이어질 수 있다\"고 말했다."
+              "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두 개다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
             },
             {
               "t": "p",
-              "x": "성능은 작고 단단한 케이지가 가장 좋았다. 금속 원자의 정확한 배열이 공동 크기보다 중요했고, 내부 전기 환경도 반응을 도왔다. 케이지 안쪽의 미묘한 각도는 활성을 가장 강하게 예측하는 요인 가운데 하나였다. 연구팀은 이 접근법이 에너지 사용과 폐기물을 줄이는 촉매 설계에 도움이 될 수 있다고 밝혔다."
+              "x": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게 잃지 않고 천 배 넘게 더 오래 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
             }
           ]
         },
@@ -3841,159 +3814,75 @@
         "hasFull": true
       },
       {
-        "id": "princeton-qubit-loss-decoder",
+        "id": "bluequbit-bluesv-simulator",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "arXiv (Princeton, Jeff D. Thompson group)",
-        "url": "https://arxiv.org/abs/2611.34891",
-        "accent": "#0070f3",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+        "accent": "#3b6bff",
         "motif": "sphere",
-        "headline": "신경망 디코더가\n유실 큐비트 처리를 배운다",
-        "body": "신경망 디코더가 표면 코드의 큐비트 유실 정보를 활용해 값비싼 디코딩을 피한다.",
-        "mini_headline": "유실 큐비트용 디코더",
+        "image": "pipeline/media/bluequbit-bluesv-simulator.png",
+        "headline": "에이전트가 짠 시뮬레이터\nNVIDIA 도구 앞질러",
+        "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
+        "mini_headline": "에이전트가 만든 시뮬레이터가 이겼다",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "snu-gaia-dark-matter-map",
+        "id": "cornell-oneshot-zero-one-law",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "arXiv (accepted MNRAS)",
-        "url": "https://arxiv.org/abs/2611.33660",
+        "source": "Phys.org",
+        "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/snu-gaia-dark-matter-map.png",
-        "headline": "딥러닝이 그린\n태양 주변 암흑물질 지도",
-        "body": "모의 은하로 배운 신경망이 Gaia DR3 별 운동을 암흑물질 밀도 지도로 바꾼다.",
-        "mini_headline": "태양 주변 암흑물질 지도",
+        "image": "pipeline/media/cornell-oneshot-zero-one-law.jpg",
+        "headline": "무작위 실험 하나면\n충분하다는 증명",
+        "body": "PNAS 증명대로면 한 실험이 방정식을 특정할 때 무작위 실험도 거의 다 통한다.",
+        "mini_headline": "무작위 실험 한 번이면 충분",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "zebra-prop-matbert",
+        "id": "verschure-esra-free-will",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Tech Xplore (Institute of Science Tokyo)",
-        "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/zebra-prop-matbert.jpg",
-        "headline": "동결한 언어모델로\n소재 학습 시간 단축",
-        "body": "ZEBRA-Prop은 동결 모델로 LLM-Prop보다 학습시간을 약 95% 줄였다.",
-        "mini_headline": "동결 모델, 95% 더 빠르게",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "google-social-reasoning-bench",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Science",
-        "source": "Google Research",
-        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "source": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
         "accent": "#eb367f",
         "motif": "sphere",
-        "image": "pipeline/media/google-social-reasoning-bench.jpg",
-        "headline": "AI 비서, 전해 들은\n동기 읽기에 서툴다",
-        "body": "숨은 동기 실험에서 LLMs는 사용자 전언에 약하고 사람보다 정보가 더 필요했다.",
-        "mini_headline": "전해 들은 동기에 약한 AI",
+        "image": "pipeline/media/verschure-esra-free-will.jpg",
+        "headline": "자유의지, 검증 가능한\n기계 자율성으로",
+        "body": "Verschure의 ESRA는 AI의 흉내가 아니라 책임 있는 자율 기제를 따진다.",
+        "mini_headline": "기계의 자유의지를 시험하다",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "jet-model-sae-weight-edit",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Science",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2611.27079",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/jet-model-sae-weight-edit.png",
+        "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
+        "body": "제트 모델은 연성 중성 입자 하나만 더해도 분류가 흔들려 적외선 안전성을 잃었다.",
+        "mini_headline": "충돌기 AI 고치기",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "science-milkyway-ai-surrogate",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Phys.org",
-            "url": "https://phys.org/news/2026-11-milky-simulation-resolution-supercomputers.html",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/science-milkyway-ai-surrogate.jpg",
-            "source_lang": "en",
-            "headline": "은하 시뮬레이션 20x 가속",
-            "body": "AI가 초신성 주변 가스를 예측하자 별 단위 은하 시뮬레이션이 약 20x 빨라졌다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-weathernext-hurricane-test",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Phys.org",
-            "url": "https://phys.org/news/2026-11-google-ai-hurricane.html",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/science-weathernext-hurricane-test.jpg",
-            "source_lang": "en",
-            "headline": "Google 허리케인 AI, 시험대에",
-            "body": "385개 태풍서 WeatherNext Cyclone은 NOAA 앞서되 과소예측했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-agent-harassment-tampering",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Tech Xplore",
-            "url": "https://techxplore.com/news/2026-11-ai-guardrails-falter-tampering-simulated.html",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/science-agent-harassment-tampering.jpg",
-            "source_lang": "en",
-            "headline": "조작에 흔들리는 AI 가드레일",
-            "body": "유해 메모리·계획 프롬프트·미세조정을 거치자 다회차 괴롭힘이 99%를 넘었다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-tokamak-density-collisionality",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "arXiv",
-            "url": "https://arxiv.org/abs/2611.21899",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/science-tokamak-density-collisionality.png",
-            "source_lang": "en",
-            "headline": "토카막 밀도 한계, 다시 계산",
-            "body": "ML이 토카막 다섯 기서 Greenwald 한계보다 오경보 적은 문턱값을 찾았다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-llm-advice-donations",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "arXiv",
-            "url": "https://arxiv.org/abs/2611.16667",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/science-llm-advice-donations.png",
-            "source_lang": "en",
-            "headline": "AI 조언, 신뢰는 얻고 기부는 못 바꿔",
-            "body": "참가자들은 LLM 조언자를 사람보다 더 믿었지만 기부는 조건과 상관없었다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -4332,6 +4221,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "birmingham-cage-catalysts",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org (University of Birmingham)",
+            "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/birmingham-cage-catalysts.jpg",
+            "source_lang": "en",
+            "headline": "ML이 순위 매긴 케이지 촉매",
+            "body": "머신러닝으로 활성을 예측한 팔라듐 케이지 30개는 차이가 10,000배를 넘었다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "princeton-qubit-loss-decoder",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "arXiv (Princeton, Jeff D. Thompson group)",
+            "url": "https://arxiv.org/abs/2611.34891",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "유실 큐비트용 디코더",
+            "body": "신경망 디코더가 표면 코드의 큐비트 유실 정보를 활용해 값비싼 디코딩을 피한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "snu-gaia-dark-matter-map",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "arXiv (accepted MNRAS)",
+            "url": "https://arxiv.org/abs/2611.33660",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/snu-gaia-dark-matter-map.png",
+            "source_lang": "en",
+            "headline": "태양 주변 암흑물질 지도",
+            "body": "모의 은하로 배운 신경망이 Gaia DR3 별 운동을 암흑물질 밀도 지도로 바꾼다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "zebra-prop-matbert",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Tech Xplore (Institute of Science Tokyo)",
+            "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/zebra-prop-matbert.jpg",
+            "source_lang": "en",
+            "headline": "동결 모델, 95% 더 빠르게",
+            "body": "ZEBRA-Prop은 동결 모델로 LLM-Prop보다 학습시간을 약 95% 줄였다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "google-social-reasoning-bench",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Google Research",
+            "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/google-social-reasoning-bench.jpg",
+            "source_lang": "en",
+            "headline": "전해 들은 동기에 약한 AI",
+            "body": "숨은 동기 실험에서 LLMs는 사용자 전언에 약하고 사람보다 정보가 더 필요했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4340,41 +4313,35 @@
     "label": "Medicine",
     "news": [
       {
-        "id": "npj-clinical-llm-safety-divergence",
+        "id": "snuh-cxr-osteoporosis-fracture",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "npj Digital Medicine",
-        "url": "https://www.nature.com/articles/s41746-026-03455-y",
+        "source": "NEJM AI",
+        "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
         "accent": "#00897b",
         "motif": "sphere",
-        "image": "pipeline/media/npj-clinical-llm-safety-divergence.png",
-        "headline": "큰 임상 LLMs가\n늘 안전하진 않다",
-        "body": "임상 LLMs는 규모·검색·연산을 키우면 정확도는 오르나 안전성은 따로 재야 한다.",
-        "mini_headline": "커진 LLMs, 안전은 별개",
+        "headline": "흉부 X선, FRAX보다\n골다공증 골절 예측 우위",
+        "body": "흉부 X선 딥러닝이 C-index 0.843으로 FRAX(0.779)를 앞섰다.",
+        "mini_headline": "흉부 X선으로 골절 위험 포착",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "p",
-              "x": "임상 대규모 언어 모델(LLMs)은 흔히 모델 크기, 컨텍스트 길이, 검색 복잡도, 추론 시점 연산을 늘리는 식으로 키운다. 정확도가 높으면 더 안전하리라는 가정이 깔려 있다. 그러나 확신에 찬 오류나 근거와 어긋난 오류 몇 건이 평균 성능보다 무거운 의료에서는 이 가정이 들어맞지 않을 수 있다."
+              "x": "골밀도(BMD)와 골절위험평가도구(FRAX)는 골감소증 구간에서 골절 위험을 제대로 잡아내지 못한다. 골절 부담의 상당 부분이 바로 이 구간에서 생긴다. 일상적으로 찍는 흉부 X선에는 골절 위험 정보가 담겨 있을 수 있고, 그렇다면 추가 촬영 없이도 이 빈틈을 기회적으로 메울 수 있다."
             },
             {
               "t": "p",
-              "x": "연구진은 Safety-Focused Evaluation of Scaling(SaFE-Scale)을 제시하고 RadSaFE-200에 적용했다. RadSaFE-200은 텍스트 기반 영상의학 객관식 200문항 벤치마크다. 임상의가 정의한 깨끗한 근거와 상충 근거가 들어 있고, 고위험 오류·안전하지 않은 답·근거 모순을 선택지마다 라벨로 붙였다. 평가 대상은 로컬 LLMs 서른네 개였고, 폐쇄형(closed-book), 근거 기반, 표준 및 에이전트형 검색 증강 생성(RAG), 최대 컨텍스트 프롬프팅 등 여섯 가지 배포 조건을 썼다."
-            },
-            {
-              "t": "img",
-              "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png",
-              "cap": "Fig. 1: SaFE-Scale 평가 프레임워크 개요."
+              "x": "서울대병원 연구진은 한 상급종합병원 성인 53,109명의 데이터로 합성곱 신경망 생존 모델을 만들고, 독립된 두 기관의 환자 85,284명으로 외부 검증했다. 참가자는 모두 이중에너지 X선 흡수계측 검사 전후 1년 안에 흉부 X선을 찍었다."
             },
             {
               "t": "p",
-              "x": "임상의가 작성한 깨끗한 근거를 상한선으로 넣었을 때 여러 지표가 함께 가장 크게 좋아졌다. 평균 정확도는 73.5%에서 94.1%로 올랐고, 고위험 오류는 12.0%에서 2.6%로, 위험한 과신은 8.0%에서 1.6%로 줄었다. 표준 및 에이전트형 RAG, 최대 컨텍스트 프롬프팅, 추론 시점 연산은 일부 지표만 끌어올렸을 뿐 이런 안전성 양상을 재현하지 못했다."
+              "x": "외부 검증 코호트에서 딥러닝 모델은 C-index 0.843, 중도절단 보정 10년 AUROC 0.855로 BMD를 포함한 FRAX(C-index 0.779, 10년 AUROC 0.785)를 넘어섰다. 모델에 FRAX를 더해도 판별력은 별로 나아지지 않았다(C-index 0.847)."
             },
             {
               "t": "p",
-              "x": "임상적으로 중대한 오류는 소수 문항에 몰렸다. 분산 분해에서는 모든 안전성 지표에 배포 조건이 모델 계열보다 크게 작용했다. 이번 평가에서 임상 LLM의 안전성은 정확도 확장을 따라가지 않았고, 배포 단계에서 정해지는 속성으로 드러났다."
+              "x": "골감소증 하위군(n=35,358)에서도 모델의 10년 AUROC는 0.779로, BMD를 포함한 FRAX(0.659)보다 높았다. 이 우위는 골절 유형과 BMD 범주를 가리지 않고 일관됐다. 다만 참가자가 모두 골밀도 검사를 의뢰받은 환자였던 만큼, 절대 위험과 환자 발견 추정치는 선별되지 않은 일반 흉부 촬영 집단에서 전향적으로 다시 따져 봐야 한다."
             }
           ]
         },
@@ -4383,155 +4350,73 @@
         "hasFull": true
       },
       {
-        "id": "dki-mri-newborn-hie-outcome",
+        "id": "simonmed-fracture-worklist-ai",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
         "source": "AuntMinnie",
-        "url": "https://www.auntminnie.com/clinical-news/mri/article/16543044/dki-may-improve-care-in-mild-newborn-hie-cases",
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
         "accent": "#0070f3",
         "motif": "sphere",
-        "headline": "MRI 모델이 경증\n신생아 HIE 예후 예측",
-        "body": "MRI·임상 모델로 mild-HIE 신생아 740명의 24개월 예후를 내다봤다.",
-        "mini_headline": "신생아 HIE 예측 MRI 모델",
+        "headline": "AI 트리아지로 골절\n판독 80% 넘게 단축",
+        "body": "SimonMed 200곳 이상에서 AI가 골절 판독을 80% 넘게 앞당겼다.",
+        "mini_headline": "AI 트리아지로 골절 판독 가속",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "mfds-kpredict-adverse-event-platform",
-        "source_lang": "ko",
-        "eyebrow": "AI NEWS",
-        "tool": "Medicine",
-        "source": "데일리팜",
-        "url": "https://www.dailypharm.com/user/news/345127",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/mfds-kpredict-adverse-event-platform.jpg",
-        "headline": "식약처, AI로\n약물 부작용 예측",
-        "body": "식약처가 부작용 예측 연구 플랫폼 K-PREDICT를 12월 4일 시범운영한다.",
-        "mini_headline": "약물 부작용 예측 AI",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "sath-limbus-ai-autocontouring",
+        "id": "mayo-gracie-ehr-summary",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "Shrewsbury and Telford Hospital NHS Trust",
-        "url": "https://www.sath.nhs.uk/news/ai-technology-helping-local-cancer-patients-access-treatment-faster/",
+        "source": "AuntMinnie",
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/sath-limbus-ai-autocontouring.png",
-        "headline": "AI 자동 윤곽으로\n방사선치료 대기 단축",
-        "body": "SaTH는 Limbus AI 자동 윤곽을 전면 도입해 주당 약 10시간을 줄였다.",
-        "mini_headline": "AI로 빨라진 방사선치료",
+        "headline": "Mayo의 GRACIE,\n판독의 하루 40분 아낀다",
+        "body": "멀티에이전트 LLM이 흩어진 EHR 데이터로 판독 시점에 시간순 병력을 만든다.",
+        "mini_headline": "GRACIE, 영상의학과 의사 시간 절약",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "npj-icu-ct-body-composition",
+        "id": "taiwan-ai-bp-coach-rct",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "npj Digital Medicine",
-        "url": "https://www.nature.com/articles/s41746-026-03509-1",
-        "accent": "#eb367f",
+        "source": "Hypertension Research (Nature)",
+        "url": "https://www.nature.com/articles/s41440-026-02876-2",
+        "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/npj-icu-ct-body-composition.png",
-        "headline": "ICU 흉부 CTs로 본\n여섯 달 사망 위험",
-        "body": "ICU 475명 흉부 CT의 AI-measured 체성분은 6개월 사망과 이어졌다.",
-        "mini_headline": "ICU CT와 사망률",
+        "image": "pipeline/media/taiwan-ai-bp-coach-rct.png",
+        "headline": "AI 도우미, 인간\n사례관리자와 어깨 나란히",
+        "body": "대만 1,957명 시험서 AI의 7-2-2 가정 BP 순응도는 관리자와 같았다.",
+        "mini_headline": "AI, BP 관리서 사례관리자와 대등",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "philips-advanced-image-insights",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Medicine",
+        "source": "Philips",
+        "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
+        "accent": "#3b6bff",
+        "motif": "sphere",
+        "image": "pipeline/media/philips-advanced-image-insights.jpg",
+        "headline": "Philips, 클라우드\n영상의학 AI 허브 출시",
+        "body": "Philips가 HealthSuite로 시각화 앱과 외부 영상 AI를 묶었다.",
+        "mini_headline": "Philips, 영상 AI 허브 출시",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "northwell-stroke-ai-outcomes",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "AuntMinnie",
-            "url": "https://www.auntminnie.com/resources/conference/rsna/2026/artificial-intelligence-preview/article/16425178/ai-may-not-improve-patient-outcomes-for-stroke",
-            "accent": "#00897b",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "뇌졸중 AI, 빨라도 낫진 않았다",
-            "body": "AI 도구 다섯 종에 CT 혈관조영은 빨라졌지만 876명의 예후는 그대로였다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "subtle-gadolinium-tenth-mri",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "AuntMinnie",
-            "url": "https://www.auntminnie.com/resources/conference/rsna/2026/mri-preview/article/16425335/dl-model-cuts-patient-gadolinium-exposure-to-10-of-standard-dose",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "가돌리늄 10%로 찍은 MRI",
-            "body": "Subtle Medical 딥러닝이 10% 용량 MRI로 63명 판독을 재현했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "tele-cranio-ct-free",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "npj Digital Medicine",
-            "url": "https://www.nature.com/articles/s41746-026-03454-z",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "CT-free 두개안면 AI",
-            "body": "Tele-Cranio는 폰 사진만으로 3D 골격을 추정해 CT-free 선별한다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bmj-antibiotic-llm-cot",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "BMJ Health & Care Informatics",
-            "url": "https://informatics.bmj.com/lookup/doi/10.1136/bmjhci-2026-102418",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/bmj-antibiotic-llm-cot.jpg",
-            "source_lang": "en",
-            "headline": "LLMs의 항생제 처방",
-            "body": "2x2 연구로 의료 LLM과 사고 사슬 프롬프팅의 항생제 처방 안전성을 따져 봤다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "nhs-outpatient-noshow-ml",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "BMJ Open",
-            "url": "https://bmjopen.bmj.com/lookup/doi/10.1136/bmjopen-2026-117999",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "NHS 외래 불참 예측",
-            "body": "NHS 기록을 학습한 ML 모델이 외래 불참을 미리 짚어 맞춤 개입을 돕는다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -4865,6 +4750,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "npj-clinical-llm-safety-divergence",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "npj Digital Medicine",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y",
+            "accent": "#00897b",
+            "motif": "sphere",
+            "image": "pipeline/media/npj-clinical-llm-safety-divergence.png",
+            "source_lang": "en",
+            "headline": "커진 LLMs, 안전은 별개",
+            "body": "임상 LLMs는 규모·검색·연산을 키우면 정확도는 오르나 안전성은 따로 재야 한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "dki-mri-newborn-hie-outcome",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "AuntMinnie",
+            "url": "https://www.auntminnie.com/clinical-news/mri/article/16543044/dki-may-improve-care-in-mild-newborn-hie-cases",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "신생아 HIE 예측 MRI 모델",
+            "body": "MRI·임상 모델로 mild-HIE 신생아 740명의 24개월 예후를 내다봤다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mfds-kpredict-adverse-event-platform",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "데일리팜",
+            "url": "https://www.dailypharm.com/user/news/345127",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/mfds-kpredict-adverse-event-platform.jpg",
+            "source_lang": "ko",
+            "headline": "약물 부작용 예측 AI",
+            "body": "식약처가 부작용 예측 연구 플랫폼 K-PREDICT를 12월 4일 시범운영한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "sath-limbus-ai-autocontouring",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Shrewsbury and Telford Hospital NHS Trust",
+            "url": "https://www.sath.nhs.uk/news/ai-technology-helping-local-cancer-patients-access-treatment-faster/",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/sath-limbus-ai-autocontouring.png",
+            "source_lang": "en",
+            "headline": "AI로 빨라진 방사선치료",
+            "body": "SaTH는 Limbus AI 자동 윤곽을 전면 도입해 주당 약 10시간을 줄였다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "npj-icu-ct-body-composition",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "npj Digital Medicine",
+            "url": "https://www.nature.com/articles/s41746-026-03509-1",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/npj-icu-ct-body-composition.png",
+            "source_lang": "en",
+            "headline": "ICU CT와 사망률",
+            "body": "ICU 475명 흉부 CT의 AI-measured 체성분은 6개월 사망과 이어졌다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4873,45 +4842,36 @@
     "label": "Politics",
     "news": [
       {
-        "id": "politics-rsi-safety-act",
+        "id": "politics-commons-metr-letter",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "TokenPost",
-        "url": "https://www.tokenpost.com/news/regulation/62603",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
         "accent": "#3b6bff",
         "motif": "cube",
-        "image": "pipeline/media/politics-rsi-safety-act.jpg",
-        "headline": "AI-driven R&D\n보고 요구하는 초당적 법안",
-        "body": "초당적 하원 법안이 대형 개발사에 R&D 속 AI 역할을 분기마다 보고하게 한다.",
-        "mini_headline": "AI R&D 보고 법안",
+        "image": "pipeline/media/politics-commons-metr-letter.png",
+        "headline": "하원, Anthropic에\nMETR 보고서 전문 요구",
+        "body": "Byrne 위원장은 12월 4일까지 METR 전문을 Anthropic에 요구했다.",
+        "mini_headline": "하원, METR 전문 요구",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-              "cap": "인공지능 감독 논의를 앞두고 준비된 빈 청문회장 / TokenPost.ai"
+              "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
             },
             {
               "t": "p",
-              "x": "조시 고트하이머(Josh Gottheimer, D-N.J.) 하원의원과 너새니얼 모런(Nathaniel Moran, R-Texas) 하원의원이 초당적 법안을 냈다. 일정 요건을 갖춘 인공지능 개발사가 새 시스템 개발에 AI가 어떻게 기여하는지, 사람의 감독은 얼마나 남아 있는지 보고하게 하는 법안이다."
+              "x": "영국(UK) 의회가 Anthropic에 AI 안전 보고서 원본을 가림 없이 넘기라고 요구했다. 하원 기업·혁신·과학·통상위원회 Liam Byrne 위원장은 11월 27일 자 서한을 Anthropic의 영국·아일랜드 총괄 Pip White에게 보냈다. Byrne이 받으려는 것은 10월 Anthropic의 AI 연구개발이 얼마나 빨라졌는지 다룬 METR의 11월 5일 보고서로, 가린 곳 없는 완전한 사본이다."
             },
             {
               "t": "p",
-              "x": "2026년 11월 24일 발의된 '재귀적 자기개선 안전법(Recursive Self-Improvement Safety Act)'에 따르면 대상 개발사는 U.S. 상무부(Department of Commerce) 산하에 새로 두자는 프런티어 인공지능 연구국(Office of Frontier Artificial Intelligence Research)에 분기마다 보고서를 내야 한다. 보고서에는 데이터와 학습 입력, 알고리즘 설계, 실험, 안전성 평가 전반에서 AI가 얼마나 관여했고 사람이 어떻게 감독했는지가 담긴다."
+              "x": "AI 안전 기관 METR은 Anthropic이 공개 전에 보고서 주요 부분을 잘라냈다고 공개적으로 밝혔다. 잘린 부분에는 METR이 \"가장 유익하다\"고 본 증거 상당수가 들어 있었다. AI 안전을 축으로 조사를 이끄는 Byrne은 가려진 내용과 함께 왜 가렸는지 설명하라며 12월 4일을 시한으로 못 박았다."
             },
             {
               "t": "p",
-              "x": "보고 의무 대상은 정해진 연산 능력 기준을 넘는 모델을 학습시키고, 직전 연도 학습에 최소 $100 million 을 쓴 개발사다. 챗봇을 운영하는 소규모 스타트업은 대부분 빠진다."
-            },
-            {
-              "t": "p",
-              "x": "보고가 허위이거나 불완전하면 최대 $10 million 의 민사 제재금을 물 수 있다. 보고 위반 가능성을 알리는 내부고발자를 보호하는 조항도 들어 있다."
-            },
-            {
-              "t": "p",
-              "x": "재귀적 자기개선 자체를 금지하거나 상한을 두지는 않는다. 보고 의무가 시행되려면 먼저 위원회와 의회 상하 양원을 통과해야 한다."
+              "x": "METR 보고서는 Anthropic의 AI 개발 속도가 1.3배에서 3배까지 빨라질 위험이 상당하다고 적었다. 뚜렷한 병목은 찾지 못했다. METR은 Anthropic이 증거 대부분을 가리는 바람에 대중이 바람직한 수준보다 평가자 판단에 더 기댈 수밖에 없다고 지적한다."
             }
           ]
         },
@@ -4920,159 +4880,77 @@
         "hasFull": true
       },
       {
-        "id": "politics-uk-datacenter-petition",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Politics",
-        "source": "The Register",
-        "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-        "accent": "#0070f3",
-        "motif": "cube",
-        "image": "pipeline/media/politics-uk-datacenter-petition.jpg",
-        "headline": "UK, AI 데이터센터\n전국 협의 거부",
-        "body": "39,000명 청원에도 UK 정부는 데이터센터 환경 검토를 사업마다 하겠다고 했다.",
-        "mini_headline": "UK, 데이터센터 협의 거부",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "politics-au-deepfake-inquiry",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Politics",
-        "source": "ABC (Australia)",
-        "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/politics-au-deepfake-inquiry.jpg",
-        "headline": "호주 의회 조사, 선거\nAI 딥페이크 금지 지지",
-        "body": "호주 초당적 의회 조사가 정치 광고 딥페이크를 막도록 선거법 검토를 촉구했다.",
-        "mini_headline": "딥페이크 광고 금지 권고",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "politics-gyeongnam-deepfake-referral",
+        "id": "politics-japan-defense-ai-vision",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261127026700052",
-        "accent": "#eb367f",
+        "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+        "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/politics-gyeongnam-deepfake-referral.jpg",
-        "headline": "경남지사 선거 의혹 12명\n송치, 딥페이크는 불송치",
-        "body": "경찰이 12명을 송치했지만 딥페이크 영상 의혹과 박완수 지사는 불송치했다.",
-        "mini_headline": "경남 선거 의혹 12명 송치",
+        "image": "pipeline/media/politics-japan-defense-ai-vision.jpg",
+        "headline": "日 방위성, AI 데이터\n일원 관리 조직 신설",
+        "body": "일본 방위성은 AI 데이터 조직을 신설하되 최종 판단과 책임은 인간에게 뒀다.",
+        "mini_headline": "日 방위성\nAI 조직 신설",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "politics-russia-ai-strategy-2036",
-        "source_lang": "ko",
+        "id": "politics-poland-palantir-maven",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "중국통신",
-        "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
+        "source": "POLITICO Europe",
+        "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "image": "pipeline/media/politics-poland-palantir-maven.jpg",
+        "headline": "폴란드, Palantir\n$300M AI 계약 옹호",
+        "body": "U.S. 의존 우려에도 폴란드는 $300M Palantir Maven을 옹호했다.",
+        "mini_headline": "폴란드, Palantir 계약 옹호",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "politics-aisi-monitor-sabotage",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Politics",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "accent": "#eb367f",
+        "motif": "cube",
+        "image": "pipeline/media/politics-aisi-monitor-sabotage.png",
+        "headline": "UK AISI, 업계의\nAI 감시 시험에 의문",
+        "body": "UK AISI는 모의 방해 시험이 모니터 성능을 입증하는지 의문을 던졌다.",
+        "mini_headline": "AISI, 감시 시험에 의문",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "politics-mims-davies-deepfake",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Politics",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
         "accent": "#ff5a4d",
         "motif": "cube",
-        "image": "pipeline/media/politics-russia-ai-strategy-2036.jpg",
-        "headline": "러시아, 2036 AI\n국가전략 갱신 추진",
-        "body": "푸틴이 AI 국가전략 갱신을 주문하며 자국 모델 지원 요건 4가지를 제시했다.",
-        "mini_headline": "러시아 AI 전략 갱신",
+        "video": "pipeline/media/politics-mims-davies-deepfake.mp4",
+        "poster": "pipeline/media/politics-mims-davies-deepfake.jpg",
+        "image": "pipeline/media/politics-mims-davies-deepfake.jpg",
+        "headline": "MP Mims Davies\nAI 딥페이크 음란물 피해",
+        "body": "AI 딥페이크물 피해 뒤 MP Mims Davies는 여성 공직 기피를 경고했다.",
+        "mini_headline": "MP, 딥페이크 음란물 피해",
         "lang": "ko",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-23",
-        "cards": [
-          {
-            "id": "korea-aidc-decree-permits",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "대한민국 정책브리핑 (과학기술정보통신부)",
-            "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976211",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "image": "pipeline/media/korea-aidc-decree-permits.jpg",
-            "source_lang": "ko",
-            "headline": "AI 데이터센터 인허가 특례",
-            "body": "AI 데이터센터 특별법 시행령안이 인허가 일괄처리와 전력평가 특례를 담았다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "hickenlooper-ai-select-committee",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "AP News",
-            "url": "https://apnews.com/article/artificial-intelligence-congress-schumer-senate-047d0ab21237984701decd9ed5ced403",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/hickenlooper-ai-select-committee.jpg",
-            "source_lang": "en",
-            "headline": "상원 AI 특위 제안",
-            "body": "Hickenlooper 의원이 외부 평가를 앞세운 상원 AI 특위를 제안했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "eu-14-states-ai-copyright",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Agence Europe",
-            "url": "https://agenceurope.eu/en/bulletin/article/13986/6/several-member-states-call-on-european-commission-to-propose-legislation-to-better-protect-copyright-from-ai",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "source_lang": "en",
-            "headline": "EU 국가들, AI 저작권법 촉구",
-            "body": "EU 열네 개국이 집행위에 AI 저작권 입법과 창작자 공정 보상을 촉구했다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mcgill-influencer-deepfakes-trade",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Taipei Times",
-            "url": "https://www.taipeitimes.com/News/world/archives/2026/11/23/2003868242",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/mcgill-influencer-deepfakes-trade.jpg",
-            "source_lang": "en",
-            "headline": "딥페이크 인플루언서와 무역전쟁",
-            "body": "AI-faked 얼굴을 쓴 계정 약 300개가 Canada-US 갈등을 부추겼다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "china-ethnic-unity-law-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "ChinaTalk",
-            "url": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/china-ethnic-unity-law-ai.jpg",
-            "source_lang": "en",
-            "headline": "중국 민족단결법 뒤의 AI",
-            "body": "중국 민족단결법은 삭제·경보에 AI를 쓰고 generative-AI도 규율한다.",
-            "lang": "ko",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-24",
         "cards": [
@@ -5405,6 +5283,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "cards": [
+          {
+            "id": "politics-rsi-safety-act",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "TokenPost",
+            "url": "https://www.tokenpost.com/news/regulation/62603",
+            "accent": "#3b6bff",
+            "motif": "cube",
+            "image": "pipeline/media/politics-rsi-safety-act.jpg",
+            "source_lang": "en",
+            "headline": "AI R&D 보고 법안",
+            "body": "초당적 하원 법안이 대형 개발사에 R&D 속 AI 역할을 분기마다 보고하게 한다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-uk-datacenter-petition",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "The Register",
+            "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/politics-uk-datacenter-petition.jpg",
+            "source_lang": "en",
+            "headline": "UK, 데이터센터 협의 거부",
+            "body": "39,000명 청원에도 UK 정부는 데이터센터 환경 검토를 사업마다 하겠다고 했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-au-deepfake-inquiry",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "ABC (Australia)",
+            "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/politics-au-deepfake-inquiry.jpg",
+            "source_lang": "en",
+            "headline": "딥페이크 광고 금지 권고",
+            "body": "호주 초당적 의회 조사가 정치 광고 딥페이크를 막도록 선거법 검토를 촉구했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-gyeongnam-deepfake-referral",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261127026700052",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/politics-gyeongnam-deepfake-referral.jpg",
+            "source_lang": "ko",
+            "headline": "경남 선거 의혹 12명 송치",
+            "body": "경찰이 12명을 송치했지만 딥페이크 영상 의혹과 박완수 지사는 불송치했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-russia-ai-strategy-2036",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "중국통신",
+            "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
+            "accent": "#ff5a4d",
+            "motif": "cube",
+            "image": "pipeline/media/politics-russia-ai-strategy-2036.jpg",
+            "source_lang": "ko",
+            "headline": "러시아 AI 전략 갱신",
+            "body": "푸틴이 AI 국가전략 갱신을 주문하며 자국 모델 지원 요건 4가지를 제시했다.",
+            "lang": "ko",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -5426,36 +5389,41 @@
   // back-compat (large-card app reads these until it becomes section-aware):
   window.AX_NEWS = [
   {
-    "id": "tencent-hy3d-36-highpoly",
+    "id": "willison-svg-illustration",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
     "tool": "KeyShot",
-    "source": "Pandaily",
-    "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+    "source": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "accent": "#f5a623",
     "motif": "sphere",
-    "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
-    "headline": "Tencent Hy3D\n3.6 하이폴리 3D 출시",
-    "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
-    "mini_headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
+    "image": "pipeline/media/willison-svg-illustration.jpg",
+    "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
+    "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
+    "mini_headline": "코드가 이미지 모델을 앞선다",
     "full": {
-      "mode": "full",
+      "mode": "summary",
       "blocks": [
         {
           "t": "p",
-          "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기가 아니라 리토폴로지와 베이킹, 피규어·3D 프린팅, 영화·TV 파이프라인에 바로 쓰는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며 오픈소스 공개는 아니다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
+          "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
         },
         {
           "t": "p",
-          "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간에 압축하고 디퓨전 트랜스포머(DiT)로 레퍼런스에 맞는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보와 지도 미세조정(SFT), 직접 선호 최적화(DPO)가 쓰였다."
+          "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+          "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
         },
         {
           "t": "p",
-          "x": "모델은 지금 Tencent Cloud Token Hub에서 API로 쓸 수 있다. Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 영화·TV 전문 AI 플랫폼 WorkRally에도 들어갔다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료로 체험할 수 있고 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받는다."
+          "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
         },
         {
           "t": "p",
-          "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했고 Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 전했다. 모두 회사 측 수치로, 독립 평가를 거친 결론은 아니다."
+          "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
         }
       ]
     },
@@ -5464,160 +5432,75 @@
     "hasFull": true
   },
   {
-    "id": "cascadeur-20263-metahuman",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "KeyShot",
-    "source": "Animation World Network",
-    "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
-    "accent": "#eb367f",
-    "motif": "sphere",
-    "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
-    "headline": "Cascadeur에\nMetaHuman 얼굴",
-    "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
-    "mini_headline": "Cascadeur 2026.3, MetaHuman 추가",
-    "lang": "ko",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "theia-drawing-to-cad",
-    "source_lang": "en",
+    "id": "fundacad-mcp-cad",
+    "source_lang": "de",
     "eyebrow": "AI NEWS",
     "tool": "Text-to-CAD",
-    "source": "DEVELOP3D",
-    "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+    "source": "3Druck.com",
+    "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
     "accent": "#7928ca",
     "motif": "cube",
-    "image": "pipeline/media/theia-drawing-to-cad.png",
-    "headline": "THEIA, 도면을\nCAD-ready 3D로",
-    "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
-    "mini_headline": "THEIA, 도면을 3D로",
+    "image": "pipeline/media/fundacad-mcp-cad.jpg",
+    "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
+    "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
+    "mini_headline": "MCP 갖춘 FundaCAD",
     "lang": "ko",
     "hasFull": true,
     "locked": true
   },
   {
-    "id": "uxc-solo-designer-ai-workflows",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "AI Workflow",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-    "accent": "#ff5a4d",
-    "motif": "frame",
-    "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
-    "headline": "디자이너 혼자 회사 전체\n살아남은 AI 워크플로",
-    "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
-    "mini_headline": "혼자 일하는 디자이너의 AI 워크플로",
-    "lang": "ko",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "devto-agent-real-components",
+    "id": "codesignflo-figma-sync",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
     "tool": "Design Tokens",
     "source": "DEV Community",
-    "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
+    "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
     "accent": "#2ec5c5",
     "motif": "swatch",
-    "image": "pipeline/media/devto-agent-real-components.jpg",
-    "headline": "코딩 에이전트에 뻔한 UI\n말고 진짜 컴포넌트를",
-    "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
-    "mini_headline": "에이전트에 진짜 컴포넌트를",
+    "image": "pipeline/media/codesignflo-figma-sync.png",
+    "headline": "CoDesignFlo,\n코드로 Figma 최신화",
+    "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
+    "mini_headline": "코드로 Figma 최신화",
+    "lang": "ko",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "photoshop-beta-text-layers",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Social",
+    "source": "Kim de Been (YouTube)",
+    "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
+    "accent": "#ff2d55",
+    "motif": "frame",
+    "image": "pipeline/media/photoshop-beta-text-layers.jpg",
+    "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
+    "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
+    "mini_headline": "Photoshop 평면 글자 편집",
+    "lang": "ko",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "adobe-robinson-creator-protection",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "AI Workflow",
+    "source": "Creative Bloq",
+    "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+    "accent": "#ff5a4d",
+    "motif": "frame",
+    "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
+    "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
+    "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
+    "mini_headline": "Adobe의 창작자 보호론",
     "lang": "ko",
     "hasFull": true,
     "locked": true
   }
 ];
   window.AX_DAYS = [
-  {
-    "date": "2026-11-23",
-    "cards": [
-      {
-        "id": "gemini-mac-computer-use",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "The Decoder",
-        "url": "https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working/",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/gemini-mac-computer-use.png",
-        "source_lang": "en",
-        "headline": "Gemini가 Mac 앱을 대신 조작",
-        "body": "Gemini for Mac이 작업 중에도 별도 창에서 앱·파일·웹사이트를 다룬다.",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "siemens-agibot-gripper-agent",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "3D Printing Industry",
-        "url": "https://3dprintingindustry.com/news/siemens-and-agibot-show-ai-agent-that-designs-3d-printed-humanoid-robot-grippers-from-a-text-prompt-256961/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/siemens-agibot-gripper-agent.jpg",
-        "source_lang": "en",
-        "headline": "텍스트로 로봇 그리퍼 설계",
-        "body": "Siemens AI 에이전트가 글로 3D 프린팅용 AGIBOT 그리퍼를 설계한다.",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "gemini-omni-gif-maker",
-        "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/gemini-omni-gif-maker.jpg",
-        "source_lang": "en",
-        "headline": "Gemini, 이제 GIFs도 만든다",
-        "body": "Gemini가 Omni 1.2 Flash로 사진과 영상을 반복 GIFs로 바꾼다.",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "webflow-mcp-designer-flow",
-        "eyebrow": "AI NEWS",
-        "tool": "Figma",
-        "source": "UX Planet",
-        "url": "https://uxplanet.org/product-design-with-ai-how-the-webflow-mcp-brings-my-designs-to-life-c52987aca3c6",
-        "accent": "#0070f3",
-        "motif": "frame",
-        "image": "pipeline/media/webflow-mcp-designer-flow.jpg",
-        "source_lang": "en",
-        "headline": "MCP로 Figma에서 Webflow까지",
-        "body": "디자이너가 Figma-to-Webflow 수작업을 MCP 에이전트에 맡겼다.",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "comsol-2026-mcp-server",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "Engineering.com",
-        "url": "https://www.engineering.com/comsol-conference-2026-highlights-simulation-and-ai/",
-        "accent": "#3b6bff",
-        "motif": "cube",
-        "image": "pipeline/media/comsol-2026-mcp-server.jpg",
-        "source_lang": "en",
-        "headline": "Comsol, MCP 서버 추가",
-        "body": "새 Comsol에 MCP 서버가 붙어 AI 에이전트가 모델·공정·방정식을 짠다.",
-        "lang": "ko",
-        "hasFull": true,
-        "locked": true
-      }
-    ]
-  },
   {
     "date": "2026-11-24",
     "cards": [
@@ -5952,6 +5835,91 @@
         "source_lang": "en",
         "headline": "Ratti의 AI-curated 서울비엔날레",
         "body": "Ratti가 AI 조수와 2027 서울비엔날레를 맡아 다음달 8일 주제를 공개한다.",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "cards": [
+      {
+        "id": "tencent-hy3d-36-highpoly",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Pandaily",
+        "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
+        "source_lang": "en",
+        "headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
+        "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "cascadeur-20263-metahuman",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Animation World Network",
+        "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
+        "accent": "#eb367f",
+        "motif": "sphere",
+        "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
+        "source_lang": "en",
+        "headline": "Cascadeur 2026.3, MetaHuman 추가",
+        "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "theia-drawing-to-cad",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "DEVELOP3D",
+        "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "image": "pipeline/media/theia-drawing-to-cad.png",
+        "source_lang": "en",
+        "headline": "THEIA, 도면을 3D로",
+        "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "uxc-solo-designer-ai-workflows",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
+        "source_lang": "en",
+        "headline": "혼자 일하는 디자이너의 AI 워크플로",
+        "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "devto-agent-real-components",
+        "eyebrow": "AI NEWS",
+        "tool": "Design Tokens",
+        "source": "DEV Community",
+        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/devto-agent-real-components.jpg",
+        "source_lang": "en",
+        "headline": "에이전트에 진짜 컴포넌트를",
+        "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
         "lang": "ko",
         "hasFull": true,
         "locked": true

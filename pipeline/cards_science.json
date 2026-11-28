@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "science",
   "cards": [
     {
-      "id": "birmingham-cage-catalysts",
+      "id": "tuwien-electron-hop-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "머신러닝이 고른\n효소 닮은 케이지 촉매",
-      "body": "머신러닝으로 활성을 예측한 팔라듐 케이지 30개는 차이가 10,000배를 넘었다.",
-      "mini_headline": "ML이 순위 매긴 케이지 촉매",
+      "headline": "AI가 전자 도약을\n천 배 더 오래 쫓는다",
+      "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
+      "mini_headline": "AI가 쫓는 전자 도약",
       "tool": "Science",
-      "source": "Phys.org (University of Birmingham)",
-      "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,179 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-            "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+            "cap": "인공지능으로 물질 속 전자의 움직임을 시뮬레이션한다. Credit: Vienna University of Technology"
           },
           {
             "t": "p",
-            "x": "버밍엄·에든버러·옥스퍼드 대학 연구진이 머신러닝과 고속 스크리닝 기법을 결합해 효소처럼 작동하는 인공 촉매, 팔라듐 기반 분자 케이지를 연구했다(Journal of the American Chemical Society)."
+            "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 추적할 수는 있지만 계산 부담이 매우 크다."
           },
           {
             "t": "p",
-            "x": "주저자 Dr. Jamie Lewis는 \"전통적으로 더 나은 케이지 촉매를 찾는 일은 고된 시행착오 실험에 크게 의존해 왔다\"고 말했다. 에든버러의 Prof. Paul Lusby 연구팀은 케이지를 하나씩 따로 만들어 시험하지 않고 용액 안에서 곧바로 조립·평가하는 방식으로 30개 구조를 살폈다. 가장 뛰어난 케이지의 활성은 가장 약한 케이지보다 10,000배 넘게 높았다."
+            "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐다. 그래서 힘을 믿을 만하게 예측하지 못했다."
           },
           {
             "t": "p",
-            "x": "옥스퍼드의 Prof. Fernanda Duarte 연구팀은 반응 속도 데이터를 머신러닝으로 분석했다. 각 케이지는 모양·크기·부피·정전기적 특성을 담은 특징으로 기술했다. Tomasz Piskorz는 \"머신러닝은 이런 특징과 반응성의 상관관계를 찾아내 놀라울 만큼 정확한 모델로 이어질 수 있다\"고 말했다."
+            "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두 개다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
           },
           {
             "t": "p",
-            "x": "성능은 작고 단단한 케이지가 가장 좋았다. 금속 원자의 정확한 배열이 공동 크기보다 중요했고, 내부 전기 환경도 반응을 도왔다. 케이지 안쪽의 미묘한 각도는 활성을 가장 강하게 예측하는 요인 가운데 하나였다. 연구팀은 이 접근법이 에너지 사용과 폐기물을 줄이는 촉매 설계에 도움이 될 수 있다고 밝혔다."
+            "x": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게 잃지 않고 천 배 넘게 더 오래 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Machine learning sorts\nenzyme-like cage catalysts",
-          "body": "Machine learning predicted cage activity, and 30 palladium cages tested in solution varied more than 10,000-fold.",
-          "mini_headline": "ML ranks cage catalysts",
+          "headline": "AI tracks electron hops\na thousand times longer",
+          "body": "TU Wien pairs two neural networks to predict when an electron leaves its atom and where it gets trapped next.",
+          "mini_headline": "AI follows electron hops",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "Artificial intelligence helps simulate the movement of electrons through materials. Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "Researchers from the universities of Birmingham, Edinburgh and Oxford combined machine learning with a rapid screening method to study palladium-based molecular cages that act as artificial, enzyme-like catalysts (Journal of the American Chemical Society)."
+                "x": "Even if all the atoms stay where they are, electrons can jump from one atom to another, changing the forces between atoms and the material's chemical reactivity. Quantum-mechanical calculations can track this, but they are extremely computationally demanding."
               },
               {
                 "t": "p",
-                "x": "\"Traditionally, discovering better cage catalysts has relied heavily on laborious trial-and-error experimentation,\" said lead author Dr. Jamie Lewis. Instead of preparing and testing each cage separately, Prof. Paul Lusby's group in Edinburgh assembled and assessed cages directly in solution, evaluating 30 structures; the best were more than 10,000 times more active than the least effective."
+                "x": "\"Previous AI methods quickly reach their limits, especially when it comes to the movement of electrons within a material,\" says Michele Reticcioli of TU Wien. Earlier models knew the positions of all the atoms, but not which atoms were hosting additional, localized electrons, so they could not reliably predict the forces."
               },
               {
                 "t": "p",
-                "x": "Prof. Fernanda Duarte's group in Oxford analysed the reaction-rate data with machine learning, describing the cages by features that capture their shape, size, volume and electrostatics. \"Machine learning can correlate such features with reactivity, leading to a model with remarkable accuracy,\" said Tomasz Piskorz."
+                "x": "The new method, published in ACS Nano, explicitly distinguishes between atoms that host additional electrons and those that do not. Two neural networks were developed: one predicts when an electron might leave its current position, the other determines where the electron is likely to become trapped next."
               },
               {
                 "t": "p",
-                "x": "Compact, rigid cages performed best; the precise arrangement of metal atoms mattered more than cavity size, the internal electrical environment helped the reaction, and subtle angles within the cage were among the strongest predictors of activity. The team says the approach could help design catalysts that cut energy use and waste."
+                "x": "While conventional quantum-mechanical simulations follow the material only for very short periods, the method tracks how electrons move between atoms over a thousand times longer, with no significant loss of accuracy. \"Phenomena on the surface of titanium oxide that we could previously only observe can now be explained for the first time,\" says Reticcioli."
               }
             ]
           }
         },
         "ko": {
-          "headline": "머신러닝이 고른\n효소 닮은 케이지 촉매",
-          "body": "머신러닝으로 활성을 예측한 팔라듐 케이지 30개는 차이가 10,000배를 넘었다.",
-          "mini_headline": "ML이 순위 매긴 케이지 촉매",
+          "headline": "AI가 전자 도약을\n천 배 더 오래 쫓는다",
+          "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
+          "mini_headline": "AI가 쫓는 전자 도약",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "인공지능으로 물질 속 전자의 움직임을 시뮬레이션한다. Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "버밍엄·에든버러·옥스퍼드 대학 연구진이 머신러닝과 고속 스크리닝 기법을 결합해 효소처럼 작동하는 인공 촉매, 팔라듐 기반 분자 케이지를 연구했다(Journal of the American Chemical Society)."
+                "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 추적할 수는 있지만 계산 부담이 매우 크다."
               },
               {
                 "t": "p",
-                "x": "주저자 Dr. Jamie Lewis는 \"전통적으로 더 나은 케이지 촉매를 찾는 일은 고된 시행착오 실험에 크게 의존해 왔다\"고 말했다. 에든버러의 Prof. Paul Lusby 연구팀은 케이지를 하나씩 따로 만들어 시험하지 않고 용액 안에서 곧바로 조립·평가하는 방식으로 30개 구조를 살폈다. 가장 뛰어난 케이지의 활성은 가장 약한 케이지보다 10,000배 넘게 높았다."
+                "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐다. 그래서 힘을 믿을 만하게 예측하지 못했다."
               },
               {
                 "t": "p",
-                "x": "옥스퍼드의 Prof. Fernanda Duarte 연구팀은 반응 속도 데이터를 머신러닝으로 분석했다. 각 케이지는 모양·크기·부피·정전기적 특성을 담은 특징으로 기술했다. Tomasz Piskorz는 \"머신러닝은 이런 특징과 반응성의 상관관계를 찾아내 놀라울 만큼 정확한 모델로 이어질 수 있다\"고 말했다."
+                "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두 개다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
               },
               {
                 "t": "p",
-                "x": "성능은 작고 단단한 케이지가 가장 좋았다. 금속 원자의 정확한 배열이 공동 크기보다 중요했고, 내부 전기 환경도 반응을 도왔다. 케이지 안쪽의 미묘한 각도는 활성을 가장 강하게 예측하는 요인 가운데 하나였다. 연구팀은 이 접근법이 에너지 사용과 폐기물을 줄이는 촉매 설계에 도움이 될 수 있다고 밝혔다."
+                "x": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게 잃지 않고 천 배 넘게 더 오래 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習で選ぶ\n酵素のようなケージ触媒",
-          "body": "機械学習が活性を予測し、パラジウムケージ30種の活性は10,000倍超の差があった。",
-          "mini_headline": "MLがケージ触媒を順位付け",
+          "headline": "AIが電子の跳躍を\n千倍長く追跡",
+          "body": "TU Wienは二つのニューラルネットで、電子が原子を離れる時と次に捕まる場所を予測する。",
+          "mini_headline": "AIが電子の跳躍を追う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "人工知能が物質中の電子の動きのシミュレーションを助ける。Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "バーミンガム大学、エディンバラ大学、オックスフォード大学の研究者らは、機械学習と迅速なスクリーニング手法を組み合わせ、人工の酵素様触媒として働くパラジウム系分子ケージを調べた(Journal of the American Chemical Society)。"
+                "x": "すべての原子がその場にとどまっていても、電子はある原子から別の原子へ飛び移ることがあり、原子間の力や物質の化学反応性を変える。量子力学計算でこれを追跡できるが、計算負荷は極めて大きい。"
               },
               {
                 "t": "p",
-                "x": "筆頭著者のDr. Jamie Lewisは「従来、より優れたケージ触媒の発見は、手間のかかる試行錯誤の実験に大きく頼ってきた」と述べた。エディンバラのProf. Paul Lusbyのグループは、ケージを一つずつ準備して試験する代わりに溶液中で直接組み立てて評価し、30の構造を検討した。最も優れたものは、最も効果の低いものより10,000倍以上活性が高かった。"
+                "x": "「従来のAI手法は、特に物質内の電子の動きに関してすぐに限界に達する」とTU WienのMichele Reticcioliは言う。以前のモデルはすべての原子の位置を把握していたが、どの原子が追加の局在電子を抱えているかは分からず、力を確実に予測できなかった。"
               },
               {
                 "t": "p",
-                "x": "オックスフォードのProf. Fernanda Duarteのグループは反応速度データを機械学習で解析し、形状、大きさ、体積、静電的性質をとらえる特徴量でケージを記述した。Tomasz Piskorzは「機械学習はこうした特徴量と反応性を関連づけることができ、驚くほど高精度なモデルにつながる」と述べた。"
+                "x": "ACS Nanoに発表された新手法は、追加の電子を抱える原子とそうでない原子を明示的に区別する。二つのニューラルネットワークが開発された。一つは電子が現在の位置を離れる時期を予測し、もう一つは電子が次に捕まる可能性の高い場所を割り出す。"
               },
               {
                 "t": "p",
-                "x": "最も性能が高かったのはコンパクトで剛直なケージだった。金属原子の正確な配置は空洞の大きさより重要で、内部の電気的環境は反応を助け、ケージ内の微妙な角度は活性を最も強く予測する指標の一つだった。研究チームは、この手法がエネルギー使用と廃棄物を減らす触媒の設計に役立つ可能性があるとしている。"
+                "x": "従来の量子力学シミュレーションは物質をごく短い時間しか追えないが、この手法は電子が原子間を移動する様子を千倍以上長く、精度を大きく損なうことなく追跡する。「これまで観察するしかなかった酸化チタン表面の現象を、初めて説明できるようになった」とReticcioliは語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习筛选\n类酶笼状催化剂",
-          "body": "机器学习预测了笼的活性，在溶液中测试的30个钯笼活性相差超过10,000倍。",
-          "mini_headline": "ML为笼状催化剂排序",
+          "headline": "AI追踪电子跃迁\n时长延长一千倍",
+          "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
+          "mini_headline": "AI追踪电子跃迁",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "人工智能帮助模拟电子在材料中的运动。Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "来自伯明翰大学、爱丁堡大学和牛津大学的研究人员将机器学习与快速筛选方法相结合，研究了可充当人工类酶催化剂的钯基分子笼（Journal of the American Chemical Society）。"
+                "x": "即使所有原子都停留在原位，电子也能从一个原子跳到另一个原子，从而改变原子间的作用力和材料的化学反应活性。量子力学计算可以追踪这一过程，但计算量极大。"
               },
               {
                 "t": "p",
-                "x": "第一作者Dr. Jamie Lewis表示：“传统上，寻找更好的笼状催化剂在很大程度上依赖费力的试错实验。”爱丁堡Prof. Paul Lusby的团队没有逐一制备和测试每个笼，而是直接在溶液中组装并评估，共考察了30种结构；表现最好的笼活性比效果最差的高出10,000倍以上。"
+                "x": "“以往的AI方法很快就会碰到极限，尤其是在材料内部电子运动方面，”TU Wien的Michele Reticcioli说。早期模型知道所有原子的位置，却不知道哪些原子承载着额外的局域电子，因此无法可靠地预测作用力。"
               },
               {
                 "t": "p",
-                "x": "牛津Prof. Fernanda Duarte的团队用机器学习分析反应速率数据，并以刻画形状、尺寸、体积和静电特性的特征来描述这些笼。Tomasz Piskorz说：“机器学习可以把这些特征与反应性关联起来，得到精度非凡的模型。”"
+                "x": "这项发表在ACS Nano上的新方法明确区分了承载额外电子的原子和不承载的原子。研究人员开发了两个神经网络：一个预测电子何时可能离开当前位置，另一个判断电子接下来最可能被困在哪里。"
               },
               {
                 "t": "p",
-                "x": "紧凑、刚性的笼表现最好；金属原子的精确排布比空腔大小更重要，内部电环境有助于反应，而笼内细微的角度是活性最强的预测因素之一。团队表示，这一方法有望帮助设计降低能耗和减少废物的催化剂。"
+                "x": "传统量子力学模拟只能在极短时间内跟踪材料，而该方法追踪电子在原子间移动的时长延长了一千多倍，且精度没有明显损失。“以前我们只能观察到的氧化钛表面现象，如今首次得到了解释，”Reticcioli说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje automático ordena\njaulas catalíticas tipo enzima",
-          "body": "El aprendizaje automático predijo la actividad de jaulas: 30 de paladio en solución variaron más de 10,000 veces.",
-          "mini_headline": "El ML clasifica catalizadores de jaula",
+          "headline": "La AI sigue saltos de electrones\nmil veces más tiempo",
+          "body": "TU Wien combina dos redes neuronales para predecir cuándo un electrón deja su átomo y dónde queda atrapado después.",
+          "mini_headline": "La AI sigue los saltos de electrones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "La inteligencia artificial ayuda a simular el movimiento de los electrones en los materiales. Crédito: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "Investigadores de las universidades de Birmingham, Edimburgo y Oxford combinaron el aprendizaje automático con un método de cribado rápido para estudiar jaulas moleculares basadas en paladio que actúan como catalizadores artificiales similares a enzimas (Journal of the American Chemical Society)."
+                "x": "Aunque todos los átomos permanezcan en su sitio, los electrones pueden saltar de un átomo a otro, lo que cambia las fuerzas entre los átomos y la reactividad química del material. Los cálculos de mecánica cuántica pueden seguir este proceso, pero exigen un enorme esfuerzo computacional."
               },
               {
                 "t": "p",
-                "x": "\"Tradicionalmente, descubrir mejores catalizadores de jaula ha dependido en gran medida de una laboriosa experimentación de ensayo y error\", afirmó el autor principal, el Dr. Jamie Lewis. En lugar de preparar y probar cada jaula por separado, el grupo del Prof. Paul Lusby en Edimburgo ensambló y evaluó las jaulas directamente en solución y analizó 30 estructuras; las mejores fueron más de 10,000 veces más activas que la menos eficaz."
+                "x": "\"Los métodos de AI anteriores llegan rápidamente a sus límites, sobre todo en lo que respecta al movimiento de los electrones dentro de un material\", afirma Michele Reticcioli, de TU Wien. Los modelos previos conocían la posición de todos los átomos, pero no qué átomos albergaban electrones adicionales localizados, por lo que no podían predecir las fuerzas de forma fiable."
               },
               {
                 "t": "p",
-                "x": "El grupo de la Prof. Fernanda Duarte en Oxford analizó los datos de velocidad de reacción con aprendizaje automático y describió las jaulas mediante rasgos que capturan su forma, tamaño, volumen y electrostática. \"El aprendizaje automático puede correlacionar esos rasgos con la reactividad, lo que da lugar a un modelo de notable precisión\", dijo Tomasz Piskorz."
+                "x": "El nuevo método, publicado en ACS Nano, distingue explícitamente entre los átomos que albergan electrones adicionales y los que no. Se desarrollaron dos redes neuronales: una predice cuándo un electrón podría abandonar su posición actual y la otra determina dónde es probable que quede atrapado a continuación."
               },
               {
                 "t": "p",
-                "x": "Las jaulas compactas y rígidas fueron las de mejor rendimiento; la disposición precisa de los átomos metálicos importó más que el tamaño de la cavidad, el entorno eléctrico interno favoreció la reacción y ciertos ángulos sutiles dentro de la jaula figuraron entre los predictores más fuertes de la actividad. El equipo afirma que el enfoque podría ayudar a diseñar catalizadores que reduzcan el consumo de energía y los residuos."
+                "x": "Mientras que las simulaciones cuánticas convencionales siguen el material solo durante periodos muy cortos, el método rastrea cómo se mueven los electrones entre átomos durante más de mil veces más tiempo, sin una pérdida significativa de precisión. \"Fenómenos en la superficie del óxido de titanio que antes solo podíamos observar pueden explicarse ahora por primera vez\", dice Reticcioli."
               }
             ]
           }
@@ -199,125 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "머신러닝이 고른\n효소 닮은 케이지 촉매",
-          "body": "머신러닝이 활성을 예측했고, 팔라듐 케이지 30개는 10,000배 넘게 달랐다.",
-          "mini_headline": "ML이 순위 매긴 케이지 촉매",
+          "headline": "AI, 전자 도약을\n천 배 더 오래 추적",
+          "body": "TU Wien은 두 신경망으로 전자가 원자를 떠날 때와 다음 갇힐 곳을 예측한다.",
+          "mini_headline": "AI가 쫓는 전자 도약",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "인공지능이 물질 속 전자의 움직임을 시뮬레이션하는 데 도움을 준다. Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "버밍엄·에든버러·옥스퍼드 대학 연구진이 머신러닝과 고속 스크리닝 기법을 결합해, 효소처럼 작동하는 인공 촉매인 팔라듐 기반 분자 케이지를 연구했다(Journal of the American Chemical Society)."
+                "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있고, 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 이를 추적할 수 있지만 계산 부담이 매우 크다."
               },
               {
                 "t": "p",
-                "x": "주저자 Dr. Jamie Lewis는 \"전통적으로 더 나은 케이지 촉매를 찾는 일은 고된 시행착오 실험에 크게 의존해 왔다\"고 말했다. 에든버러의 Prof. Paul Lusby 연구팀은 케이지를 하나씩 따로 준비하고 시험하는 대신 용액 안에서 바로 조립하고 평가해 30개 구조를 검토했다. 가장 뛰어난 케이지는 가장 효과가 낮은 케이지보다 활성이 10,000배 넘게 높았다."
+                "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐기에 힘을 믿을 만하게 예측하지 못했다."
               },
               {
                 "t": "p",
-                "x": "옥스퍼드의 Prof. Fernanda Duarte 연구팀은 반응 속도 데이터를 머신러닝으로 분석하면서, 케이지의 모양·크기·부피·정전기적 특성을 담은 특징으로 각 케이지를 기술했다. Tomasz Piskorz는 \"머신러닝은 이런 특징과 반응성의 상관관계를 찾아내 놀라울 만큼 정확한 모델로 이어질 수 있다\"고 말했다."
+                "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진은 두 개의 신경망을 개발했다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
               },
               {
                 "t": "p",
-                "x": "작고 단단한 케이지가 가장 좋은 성능을 보였다. 금속 원자의 정확한 배열이 공동 크기보다 중요했고, 내부 전기 환경은 반응을 도왔으며, 케이지 내부의 미묘한 각도는 활성을 가장 강하게 예측하는 요인에 속했다. 연구팀은 이 접근법이 에너지 사용과 폐기물을 줄이는 촉매 설계에 도움이 될 수 있다고 밝혔다."
+                "x": "기존 양자역학 시뮬레이션은 물질을 아주 짧은 시간 동안만 따라가지만, 이 방법은 전자가 원자 사이를 오가는 과정을 천 배 넘게 더 오래, 정확도의 큰 손실 없이 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習で選ぶ\n酵素のようなケージ触媒",
-          "body": "機械学習が活性を予測し、パラジウムケージ30種の活性は10,000倍超の差があった。",
-          "mini_headline": "MLがケージ触媒を順位付け",
+          "headline": "AIが電子の跳躍を\n千倍長く追跡",
+          "body": "TU Wienは二つのニューラルネットで、電子が原子を離れる時と次に捕まる場所を予測する。",
+          "mini_headline": "AIが電子の跳躍を追う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "人工知能が物質中の電子の動きのシミュレーションを助ける。Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "バーミンガム大学、エディンバラ大学、オックスフォード大学の研究者らは、機械学習と迅速なスクリーニング手法を組み合わせ、人工の酵素様触媒として働くパラジウム系分子ケージを調べた(Journal of the American Chemical Society)。"
+                "x": "すべての原子がその場にとどまっていても、電子はある原子から別の原子へ飛び移ることがあり、原子間の力や物質の化学反応性を変える。量子力学計算でこれを追跡できるが、計算負荷は極めて大きい。"
               },
               {
                 "t": "p",
-                "x": "筆頭著者のDr. Jamie Lewisは「従来、より優れたケージ触媒の発見は、手間のかかる試行錯誤の実験に大きく頼ってきた」と述べた。エディンバラのProf. Paul Lusbyのグループは、ケージを一つずつ準備して試験する代わりに溶液中で直接組み立てて評価し、30の構造を検討した。最も優れたものは、最も効果の低いものより10,000倍以上活性が高かった。"
+                "x": "「従来のAI手法は、特に物質内の電子の動きに関してすぐに限界に達する」とTU WienのMichele Reticcioliは言う。以前のモデルはすべての原子の位置を把握していたが、どの原子が追加の局在電子を抱えているかは分からず、力を確実に予測できなかった。"
               },
               {
                 "t": "p",
-                "x": "オックスフォードのProf. Fernanda Duarteのグループは反応速度データを機械学習で解析し、形状、大きさ、体積、静電的性質をとらえる特徴量でケージを記述した。Tomasz Piskorzは「機械学習はこうした特徴量と反応性を関連づけることができ、驚くほど高精度なモデルにつながる」と述べた。"
+                "x": "ACS Nanoに発表された新手法は、追加の電子を抱える原子とそうでない原子を明示的に区別する。二つのニューラルネットワークが開発された。一つは電子が現在の位置を離れる時期を予測し、もう一つは電子が次に捕まる可能性の高い場所を割り出す。"
               },
               {
                 "t": "p",
-                "x": "最も性能が高かったのはコンパクトで剛直なケージだった。金属原子の正確な配置は空洞の大きさより重要で、内部の電気的環境は反応を助け、ケージ内の微妙な角度は活性を最も強く予測する指標の一つだった。研究チームは、この手法がエネルギー使用と廃棄物を減らす触媒の設計に役立つ可能性があるとしている。"
+                "x": "従来の量子力学シミュレーションは物質をごく短い時間しか追えないが、この手法は電子が原子間を移動する様子を千倍以上長く、精度を大きく損なうことなく追跡する。「これまで観察するしかなかった酸化チタン表面の現象を、初めて説明できるようになった」とReticcioliは語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习筛选\n类酶笼状催化剂",
-          "body": "机器学习预测了笼的活性，在溶液中测试的30个钯笼活性相差超过10,000倍。",
-          "mini_headline": "ML为笼状催化剂排序",
+          "headline": "AI追踪电子跃迁\n时长延长一千倍",
+          "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
+          "mini_headline": "AI追踪电子跃迁",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "人工智能帮助模拟电子在材料中的运动。Credit: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "来自伯明翰大学、爱丁堡大学和牛津大学的研究人员将机器学习与快速筛选方法相结合，研究了可充当人工类酶催化剂的钯基分子笼（Journal of the American Chemical Society）。"
+                "x": "即使所有原子都停留在原位，电子也能从一个原子跳到另一个原子，从而改变原子间的作用力和材料的化学反应活性。量子力学计算可以追踪这一过程，但计算量极大。"
               },
               {
                 "t": "p",
-                "x": "第一作者Dr. Jamie Lewis表示：“传统上，寻找更好的笼状催化剂在很大程度上依赖费力的试错实验。”爱丁堡Prof. Paul Lusby的团队没有逐一制备和测试每个笼，而是直接在溶液中组装并评估，共考察了30种结构；表现最好的笼活性比效果最差的高出10,000倍以上。"
+                "x": "“以往的AI方法很快就会碰到极限，尤其是在材料内部电子运动方面，”TU Wien的Michele Reticcioli说。早期模型知道所有原子的位置，却不知道哪些原子承载着额外的局域电子，因此无法可靠地预测作用力。"
               },
               {
                 "t": "p",
-                "x": "牛津Prof. Fernanda Duarte的团队用机器学习分析反应速率数据，并以刻画形状、尺寸、体积和静电特性的特征来描述这些笼。Tomasz Piskorz说：“机器学习可以把这些特征与反应性关联起来，得到精度非凡的模型。”"
+                "x": "这项发表在ACS Nano上的新方法明确区分了承载额外电子的原子和不承载的原子。研究人员开发了两个神经网络：一个预测电子何时可能离开当前位置，另一个判断电子接下来最可能被困在哪里。"
               },
               {
                 "t": "p",
-                "x": "紧凑、刚性的笼表现最好；金属原子的精确排布比空腔大小更重要，内部电环境有助于反应，而笼内细微的角度是活性最强的预测因素之一。团队表示，这一方法有望帮助设计降低能耗和减少废物的催化剂。"
+                "x": "传统量子力学模拟只能在极短时间内跟踪材料，而该方法追踪电子在原子间移动的时长延长了一千多倍，且精度没有明显损失。“以前我们只能观察到的氧化钛表面现象，如今首次得到了解释，”Reticcioli说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje automático ordena\njaulas catalíticas tipo enzima",
-          "body": "El aprendizaje automático predijo la actividad de jaulas: 30 de paladio en solución variaron más de 10,000 veces.",
-          "mini_headline": "El ML clasifica catalizadores de jaula",
+          "headline": "La AI sigue saltos de electrones\nmil veces más tiempo",
+          "body": "TU Wien combina dos redes neuronales para predecir cuándo un electrón deja su átomo y dónde queda atrapado después.",
+          "mini_headline": "La AI sigue los saltos de electrones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-                "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+                "cap": "La inteligencia artificial ayuda a simular el movimiento de los electrones en los materiales. Crédito: Vienna University of Technology"
               },
               {
                 "t": "p",
-                "x": "Investigadores de las universidades de Birmingham, Edimburgo y Oxford combinaron el aprendizaje automático con un método de cribado rápido para estudiar jaulas moleculares basadas en paladio que actúan como catalizadores artificiales similares a enzimas (Journal of the American Chemical Society)."
+                "x": "Aunque todos los átomos permanezcan en su sitio, los electrones pueden saltar de un átomo a otro, lo que cambia las fuerzas entre los átomos y la reactividad química del material. Los cálculos de mecánica cuántica pueden seguir este proceso, pero exigen un enorme esfuerzo computacional."
               },
               {
                 "t": "p",
-                "x": "\"Tradicionalmente, descubrir mejores catalizadores de jaula ha dependido en gran medida de una laboriosa experimentación de ensayo y error\", afirmó el autor principal, el Dr. Jamie Lewis. En lugar de preparar y probar cada jaula por separado, el grupo del Prof. Paul Lusby en Edimburgo ensambló y evaluó las jaulas directamente en solución y analizó 30 estructuras; las mejores fueron más de 10,000 veces más activas que la menos eficaz."
+                "x": "\"Los métodos de AI anteriores llegan rápidamente a sus límites, sobre todo en lo que respecta al movimiento de los electrones dentro de un material\", afirma Michele Reticcioli, de TU Wien. Los modelos previos conocían la posición de todos los átomos, pero no qué átomos albergaban electrones adicionales localizados, por lo que no podían predecir las fuerzas de forma fiable."
               },
               {
                 "t": "p",
-                "x": "El grupo de la Prof. Fernanda Duarte en Oxford analizó los datos de velocidad de reacción con aprendizaje automático y describió las jaulas mediante rasgos que capturan su forma, tamaño, volumen y electrostática. \"El aprendizaje automático puede correlacionar esos rasgos con la reactividad, lo que da lugar a un modelo de notable precisión\", dijo Tomasz Piskorz."
+                "x": "El nuevo método, publicado en ACS Nano, distingue explícitamente entre los átomos que albergan electrones adicionales y los que no. Se desarrollaron dos redes neuronales: una predice cuándo un electrón podría abandonar su posición actual y la otra determina dónde es probable que quede atrapado a continuación."
               },
               {
                 "t": "p",
-                "x": "Las jaulas compactas y rígidas fueron las de mejor rendimiento; la disposición precisa de los átomos metálicos importó más que el tamaño de la cavidad, el entorno eléctrico interno favoreció la reacción y ciertos ángulos sutiles dentro de la jaula figuraron entre los predictores más fuertes de la actividad. El equipo afirma que el enfoque podría ayudar a diseñar catalizadores que reduzcan el consumo de energía y los residuos."
+                "x": "Mientras que las simulaciones cuánticas convencionales siguen el material solo durante periodos muy cortos, el método rastrea cómo se mueven los electrones entre átomos durante más de mil veces más tiempo, sin una pérdida significativa de precisión. \"Fenómenos en la superficie del óxido de titanio que antes solo podíamos observar pueden explicarse ahora por primera vez\", dice Reticcioli."
               }
             ]
           }
@@ -325,231 +325,271 @@
       }
     },
     {
-      "id": "princeton-qubit-loss-decoder",
+      "id": "bluequbit-bluesv-simulator",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "신경망 디코더가\n유실 큐비트 처리를 배운다",
-      "body": "신경망 디코더가 표면 코드의 큐비트 유실 정보를 활용해 값비싼 디코딩을 피한다.",
-      "mini_headline": "유실 큐비트용 디코더",
+      "headline": "에이전트가 짠 시뮬레이터\nNVIDIA 도구 앞질러",
+      "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
+      "mini_headline": "에이전트가 만든 시뮬레이터가 이겼다",
       "tool": "Science",
-      "source": "arXiv (Princeton, Jeff D. Thompson group)",
-      "url": "https://arxiv.org/abs/2611.34891",
-      "accent": "#0070f3",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+      "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "큐비트 유실은 여러 양자 하드웨어 플랫폼에서 주된 오류 원인이다. 큐비트 리셋에 유실 판별 측정이 포함되면 이 정보로 디코딩을 개선하고 오버헤드를 크게 줄일 수 있다. 문제는 유실 시뮬레이션과 디코딩이 통상의 안정자 체계를 벗어나 비용이 크다는 점이다. 고율 qLDPC 코드 연구가 드물었던 것도 이 때문이다."
+            "t": "img",
+            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
           },
           {
             "t": "p",
-            "x": "J. Wilson Staples, Winston Fu, Yihe Dong, Jeff D. Thompson은 이 문제를 우회하는 유실 인지형 합성곱 신경망(CNN) 디코더 프레임워크를 제시했다. 학습을 가능하게 한 것은 새 샘플러 slim이다. slim은 Pauli 잡음과 유실이 있는 회로에서도 순수 Pauli 잡음용 최신 기법에 견줄 만한 처리량을 낸다."
+            "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체하는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계는 처음부터 끝까지 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증해, 보통 여러 분기가 걸리는 개발을 몇 주 만에 끝냈다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원하므로 사용자가 코드를 고칠 필요가 없다."
           },
           {
             "t": "p",
-            "x": "유실이 있는 표면 코드에서 이 디코더는 계산 비용이 큰 최대 가능도 오류(MLE) 디코더와 같은 정확도를 내면서 지연 시간은 훨씬 짧다. 워킹 신드롬 추출 회로를 쓰는 [[144,12,12]] 이변수 바이시클(Gross) 코드에서는 물리 오류율이 1% 미만일 때, 순수 유실 모델의 논리 오류율이 같은 물리 오류율의 순수 Pauli 모델보다 1,000배 넘게 낮았다."
+            "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크 결과, bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰다. 가장 크고 깊은 회로에서는 1.4× 이상 빨랐다. 10-core Intel Xeon 프로세서에서도 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+          },
+          {
+            "t": "p",
+            "x": "작은 회로를 대량으로 돌릴 때 설정 부담이 없도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰인다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이다. 사양 기반 에이전트 엔지니어링으로 만들 핵심 SDK 구성 요소 여러 개 가운데 첫 번째라는 설명이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Neural decoders learn\nto handle lost qubits",
-          "body": "Neural decoders use qubit-loss data in the surface code, avoiding costly decoding outside the stabilizer framework.",
-          "mini_headline": "Decoders for lost qubits",
+          "headline": "Agent-coded simulator\noutpaces NVIDIA's library",
+          "body": "BlueQubit's bluesv, an exact state-vector simulator verified against numerical oracles, works with Qiskit and Cirq.",
+          "mini_headline": "Agent-built simulator wins",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qubit loss is a significant source of error in many quantum hardware platforms. When qubit reset includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead, but the cost of loss simulation and decoding, which falls outside the usual stabilizer framework, has limited such studies for high-rate qLDPC codes."
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples, Winston Fu, Yihe Dong and Jeff D. Thompson present a loss-aware convolutional neural-network (CNN) decoder framework that circumvents this challenge. Training is enabled by a new sampler, slim, whose throughput for circuits with Pauli noise and loss is comparable to the state of the art for pure Pauli noise."
+                "x": "BlueQubit has introduced bluesv, an exact quantum state-vector simulator engineered entirely through automated agentic coding workflows to serve as a drop-in replacement for NVIDIA's cuStateVec library. Built in weeks rather than a typical multi-quarter development cycle using Anthropic's Claude Code verified against deterministic numerical oracles, the library provides direct API compatibility with Qiskit, Cirq, and PennyLane across single and double floating-point precision without requiring user code changes."
               },
               {
                 "t": "p",
-                "x": "On the surface code with loss, the decoder matches the accuracy of computationally expensive most-likely error (MLE) decoders at much lower latency. For the [[144,12,12]] bivariate bicycle (Gross) code with a walking syndrome extraction circuit, at physical error rates below 1% a pure loss model gives a more than 1,000-fold lower logical error rate than a pure Pauli model at the same physical error rate."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "신경망 디코더가\n유실 큐비트 처리를 배운다",
-          "body": "신경망 디코더가 표면 코드의 큐비트 유실 정보를 활용해 값비싼 디코딩을 피한다.",
-          "mini_headline": "유실 큐비트용 디코더",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "큐비트 유실은 여러 양자 하드웨어 플랫폼에서 주된 오류 원인이다. 큐비트 리셋에 유실 판별 측정이 포함되면 이 정보로 디코딩을 개선하고 오버헤드를 크게 줄일 수 있다. 문제는 유실 시뮬레이션과 디코딩이 통상의 안정자 체계를 벗어나 비용이 크다는 점이다. 고율 qLDPC 코드 연구가 드물었던 것도 이 때문이다."
+                "x": "In benchmark tests against qsim on an NVIDIA A100 GPU across randomly generated circuits spanning 22 to 30 qubits and depths from 10 to 100, bluesv outperformed cuStateVec at every measured point and achieved more than a 1.4× speedup on the largest, deepest circuits. On a 10-core Intel Xeon processor, bluesv outpaced qsim's CPU backend across all tested sizes, delivering 1.5× to 1.6× speedups at depth 10 and roughly 1.8× speedups at depth 30 for circuits of 26 qubits or more while matching reference outputs to machine precision."
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples, Winston Fu, Yihe Dong, Jeff D. Thompson은 이 문제를 우회하는 유실 인지형 합성곱 신경망(CNN) 디코더 프레임워크를 제시했다. 학습을 가능하게 한 것은 새 샘플러 slim이다. slim은 Pauli 잡음과 유실이 있는 회로에서도 순수 Pauli 잡음용 최신 기법에 견줄 만한 처리량을 낸다."
-              },
-              {
-                "t": "p",
-                "x": "유실이 있는 표면 코드에서 이 디코더는 계산 비용이 큰 최대 가능도 오류(MLE) 디코더와 같은 정확도를 내면서 지연 시간은 훨씬 짧다. 워킹 신드롬 추출 회로를 쓰는 [[144,12,12]] 이변수 바이시클(Gross) 코드에서는 물리 오류율이 1% 미만일 때, 순수 유실 모델의 논리 오류율이 같은 물리 오류율의 순수 Pauli 모델보다 1,000배 넘게 낮았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ニューラル復号器が\n消失量子ビットの扱いを学ぶ",
-          "body": "ニューラル復号器は表面符号で量子ビット消失の情報を使い、高コストな復号を回避する。",
-          "mini_headline": "消失量子ビット向け復号器",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "量子ビットの消失は、多くの量子ハードウェアプラットフォームで重要な誤り源である。量子ビットのリセットに消失を判別する測定が含まれる場合、その情報は復号を改善し、オーバーヘッドを大幅に減らせる。しかし、通常のスタビライザー枠組みの外にある消失のシミュレーションと復号のコストが、高レートqLDPC符号での研究を制限してきた。"
-              },
-              {
-                "t": "p",
-                "x": "J. Wilson Staples、Winston Fu、Yihe Dong、Jeff D. Thompsonは、この課題を回避する消失対応の畳み込みニューラルネットワーク(CNN)復号器フレームワークを提示した。学習を可能にしたのは新しいサンプラーslimで、Pauliノイズと消失を含む回路でのスループットは、純粋なPauliノイズ向けの最先端手法に匹敵する。"
-              },
-              {
-                "t": "p",
-                "x": "消失のある表面符号では、この復号器は計算コストの高い最尤誤り(MLE)復号器と同等の精度を、はるかに低いレイテンシで達成する。ウォーキング・シンドローム抽出回路を用いた[[144,12,12]]二変数バイシクル(Gross)符号では、物理誤り率が1%未満のとき、純粋な消失モデルの論理誤り率は、同じ物理誤り率の純粋なPauliモデルより1,000倍以上低い。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "神经解码器学会\n处理丢失的量子比特",
-          "body": "神经解码器在表面码中利用量子比特丢失信息，避开稳定子框架之外的高昂解码。",
-          "mini_headline": "面向丢失量子比特的解码器",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "量子比特丢失是许多量子硬件平台中的重要误差来源。当量子比特重置包含可分辨丢失的测量时，这一信息可以改进解码并大幅降低开销；但丢失的模拟与解码超出了常规稳定子框架，成本高昂，限制了针对高码率qLDPC码的此类研究。"
-              },
-              {
-                "t": "p",
-                "x": "J. Wilson Staples、Winston Fu、Yihe Dong和Jeff D. Thompson提出了一个可感知丢失的卷积神经网络（CNN）解码器框架，绕开了这一难题。训练依靠新的采样器slim实现，它在含Pauli噪声和丢失的电路上的吞吐量，可与纯Pauli噪声下的最先进水平相当。"
-              },
-              {
-                "t": "p",
-                "x": "在含丢失的表面码上，该解码器以低得多的延迟达到了计算代价高昂的最可能错误（MLE）解码器的精度。对于采用行走式综合征提取电路的[[144,12,12]]双变量自行车（Gross）码，在物理错误率低于1%时，纯丢失模型的逻辑错误率比相同物理错误率下的纯Pauli模型低1,000倍以上。"
+                "x": "Packaged as a self-contained binary to eliminate setup overhead for high-throughput batches of smaller circuits, bluesv is now live in production powering the BlueQubit SDK and hosted cloud platform. BlueQubit stated that bluesv will be released as open-source software and represents the first of several core SDK components the company plans to build through specification-driven agentic engineering."
               }
             ]
           }
         },
         "es": {
-          "headline": "Redes neuronales aprenden a\ndecodificar cúbits perdidos",
-          "body": "Decodificadores neuronales usan datos de pérdida de cúbits en el código de superficie y abaratan la decodificación.",
-          "mini_headline": "Decodificadores para cúbits perdidos",
+          "headline": "Simulador creado con Claude Code\nsupera a cuStateVec de NVIDIA",
+          "body": "El simulador exacto bluesv de BlueQubit, verificado con oráculos numéricos, funciona con Qiskit y Cirq.",
+          "mini_headline": "Gana un simulador Agent-built",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "La pérdida de cúbits es una fuente importante de error en muchas plataformas de hardware cuántico. Cuando el reinicio de los cúbits incluye mediciones que detectan la pérdida, esa información puede mejorar la decodificación y reducir sustancialmente la sobrecarga, pero el coste de simular y decodificar la pérdida, que queda fuera del marco estabilizador habitual, ha limitado estos estudios en los códigos qLDPC de alta tasa."
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples, Winston Fu, Yihe Dong y Jeff D. Thompson presentan un marco de decodificador basado en una red neuronal convolucional (CNN) consciente de la pérdida que sortea este problema. El entrenamiento es posible gracias a un nuevo muestreador, slim, cuyo rendimiento en circuitos con ruido de Pauli y pérdida es comparable al estado del arte para ruido de Pauli puro."
+                "x": "BlueQubit ha presentado bluesv, un simulador cuántico exacto de vector de estado desarrollado por completo mediante flujos de trabajo automatizados de programación agéntica para sustituir directamente la biblioteca cuStateVec de NVIDIA. Construida en semanas, en lugar del habitual ciclo de desarrollo de varios trimestres, con Claude Code de Anthropic verificado frente a oráculos numéricos deterministas, la biblioteca ofrece compatibilidad directa de API con Qiskit, Cirq y PennyLane en precisión de coma flotante simple y doble, sin que el usuario tenga que cambiar su código."
               },
               {
                 "t": "p",
-                "x": "En el código de superficie con pérdida, el decodificador iguala la precisión de los costosos decodificadores de error más probable (MLE) con una latencia mucho menor. Para el código bivariado de bicicleta (Gross) [[144,12,12]] con un circuito de extracción de síndrome itinerante, con tasas de error físico inferiores al 1%, un modelo de pérdida pura ofrece una tasa de error lógico más de 1,000 veces menor que un modelo de Pauli puro con la misma tasa de error físico."
+                "x": "En pruebas de rendimiento frente a qsim en una GPU NVIDIA A100, con circuitos generados aleatoriamente de 22 a 30 cúbits y profundidades de 10 a 100, bluesv superó a cuStateVec en todos los puntos medidos y logró una aceleración de más de 1.4× en los circuitos más grandes y profundos. En un procesador Intel Xeon de 10 núcleos, bluesv superó al backend de CPU de qsim en todos los tamaños probados, con aceleraciones de 1.5× a 1.6× a profundidad 10 y de aproximadamente 1.8× a profundidad 30 en circuitos de 26 cúbits o más, y reprodujo las salidas de referencia con precisión de máquina."
+              },
+              {
+                "t": "p",
+                "x": "Empaquetado como un binario autónomo para eliminar la sobrecarga de configuración en lotes de alto rendimiento de circuitos pequeños, bluesv ya funciona en producción e impulsa el SDK de BlueQubit y su plataforma alojada en la nube. BlueQubit afirmó que bluesv se publicará como software de código abierto y que es el primero de varios componentes centrales del SDK que la empresa planea crear mediante ingeniería agéntica guiada por especificaciones."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "에이전트가 짠 시뮬레이터\nNVIDIA 도구 앞질러",
+          "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
+          "mini_headline": "에이전트가 만든 시뮬레이터가 이겼다",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+              },
+              {
+                "t": "p",
+                "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체하는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계는 처음부터 끝까지 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증해, 보통 여러 분기가 걸리는 개발을 몇 주 만에 끝냈다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원하므로 사용자가 코드를 고칠 필요가 없다."
+              },
+              {
+                "t": "p",
+                "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크 결과, bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰다. 가장 크고 깊은 회로에서는 1.4× 이상 빨랐다. 10-core Intel Xeon 프로세서에서도 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+              },
+              {
+                "t": "p",
+                "x": "작은 회로를 대량으로 돌릴 때 설정 부담이 없도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰인다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이다. 사양 기반 에이전트 엔지니어링으로 만들 핵심 SDK 구성 요소 여러 개 가운데 첫 번째라는 설명이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "エージェント製シミュレータ\nNVIDIA製ライブラリ超え",
+          "body": "BlueQubitのbluesvはQiskitとCirqに対応する検証済みシミュレータだ。",
+          "mini_headline": "エージェント製シミュレータが勝利",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+              },
+              {
+                "t": "p",
+                "x": "BlueQubitは、NVIDIAのcuStateVecライブラリをそのまま置き換えられる厳密な量子状態ベクトルシミュレータ「bluesv」を発表した。開発はすべて自動化されたエージェント型コーディングのワークフローで行われた。AnthropicのClaude Codeを使い、決定論的な数値オラクルで検証しながら、通常なら数四半期かかる開発を数週間で仕上げた。このライブラリはQiskit、Cirq、PennyLaneとAPIレベルで直接互換があり、単精度と倍精度の浮動小数点に対応し、ユーザー側のコード変更は不要である。"
+              },
+              {
+                "t": "p",
+                "x": "NVIDIA A100 GPU上で、22〜30 量子ビット、深さ10〜100のランダム生成回路を用いてqsimと比較したベンチマークでは、bluesvは測定したすべての点でcuStateVecを上回り、最も大きく深い回路では1.4× を超える高速化を達成した。10-core のIntel Xeonプロセッサでは、試したすべての規模でqsimのCPUバックエンドを上回った。26 量子ビット以上の回路では、深さ10で1.5× 〜1.6× 、深さ30で約1.8× の高速化を示し、出力はマシン精度で参照値と一致した。"
+              },
+              {
+                "t": "p",
+                "x": "小規模回路を大量に処理する際のセットアップ負荷をなくすため自己完結型バイナリとしてパッケージ化されたbluesvは、すでに本番環境で稼働し、BlueQubit SDKとホスト型クラウドプラットフォームを支えている。BlueQubitは、bluesvをオープンソースとして公開する予定で、仕様駆動のエージェント型エンジニアリングで構築する複数の中核SDKコンポーネントの第一弾になると述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "智能体编写的模拟器\n超越NVIDIA函数库",
+          "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
+          "mini_headline": "智能体打造的模拟器胜出",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+              },
+              {
+                "t": "p",
+                "x": "BlueQubit推出了bluesv，这是一款精确的量子态矢量模拟器，完全通过自动化的智能体编程工作流开发，可直接替代NVIDIA的cuStateVec库。该库借助Anthropic的Claude Code构建，并以确定性数值预言机进行验证，仅用数周便完成，而非通常需要数个季度的开发周期。它在API层面直接兼容Qiskit、Cirq和PennyLane，支持单精度与双精度浮点，用户无需修改代码。"
+              },
+              {
+                "t": "p",
+                "x": "在NVIDIA A100 GPU上，以22至30 个量子比特、深度10至100的随机生成电路与qsim进行的基准测试中，bluesv在每个测量点都超过了cuStateVec，并在规模最大、深度最深的电路上实现了超过1.4× 的加速。在10-core Intel Xeon处理器上，bluesv在所有测试规模下都快于qsim的CPU后端：对于26 个量子比特及以上的电路，深度10时加速1.5× 至1.6× ，深度30时加速约1.8× ，同时输出在机器精度内与参考结果一致。"
+              },
+              {
+                "t": "p",
+                "x": "bluesv被打包为独立的二进制文件，以消除高通量批量运行小型电路时的配置开销，目前已投入生产，为BlueQubit SDK及其托管云平台提供支持。BlueQubit表示，bluesv将以开源软件形式发布，它是该公司计划通过规范驱动的智能体工程打造的多个核心SDK组件中的第一个。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "신경망 디코더가\n유실 큐비트 처리를 배운다",
-          "body": "신경망 디코더가 표면 코드의 큐비트 유실 정보를 써서 값비싼 디코딩을 피한다.",
-          "mini_headline": "유실 큐비트용 디코더",
+        "es": {
+          "headline": "Simulador creado con Claude Code\nsupera a cuStateVec de NVIDIA",
+          "body": "El simulador exacto bluesv de BlueQubit, verificado con oráculos numéricos, funciona con Qiskit y Cirq.",
+          "mini_headline": "Gana un simulador Agent-built",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "큐비트 유실은 여러 양자 하드웨어 플랫폼에서 주요한 오류 원인이다. 큐비트 리셋에 유실 판별 측정이 포함되면 이 정보로 디코딩을 개선하고 오버헤드를 크게 줄일 수 있다. 하지만 유실 시뮬레이션과 디코딩은 통상의 안정자 체계를 벗어나 비용이 많이 들고, 이 때문에 고율 qLDPC 코드에 대한 연구는 제한적이었다."
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples, Winston Fu, Yihe Dong, Jeff D. Thompson은 이 문제를 우회하는 유실 인지형 합성곱 신경망(CNN) 디코더 프레임워크를 제시한다. 학습은 새 샘플러 slim으로 가능해졌다. slim은 Pauli 잡음과 유실이 있는 회로에서도 순수 Pauli 잡음용 최신 기법에 견줄 만한 처리량을 낸다."
+                "x": "BlueQubit ha presentado bluesv, un simulador cuántico exacto de vector de estado desarrollado por completo mediante flujos de trabajo automatizados de programación agéntica para sustituir directamente la biblioteca cuStateVec de NVIDIA. Construida en semanas, en lugar del habitual ciclo de desarrollo de varios trimestres, con Claude Code de Anthropic verificado frente a oráculos numéricos deterministas, la biblioteca ofrece compatibilidad directa de API con Qiskit, Cirq y PennyLane en precisión de coma flotante simple y doble, sin que el usuario tenga que cambiar su código."
               },
               {
                 "t": "p",
-                "x": "유실이 있는 표면 코드에서 이 디코더는 계산 비용이 큰 최대 가능도 오류(MLE) 디코더와 같은 정확도를 훨씬 낮은 지연 시간으로 달성한다. 워킹 신드롬 추출 회로를 쓰는 [[144,12,12]] 이변수 바이시클(Gross) 코드에서는 물리 오류율이 1% 미만일 때, 순수 유실 모델의 논리 오류율이 같은 물리 오류율의 순수 Pauli 모델보다 1,000배 넘게 낮았다."
+                "x": "En pruebas de rendimiento frente a qsim en una GPU NVIDIA A100, con circuitos generados aleatoriamente de 22 a 30 cúbits y profundidades de 10 a 100, bluesv superó a cuStateVec en todos los puntos medidos y logró una aceleración de más de 1.4× en los circuitos más grandes y profundos. En un procesador Intel Xeon de 10 núcleos, bluesv superó al backend de CPU de qsim en todos los tamaños probados, con aceleraciones de 1.5× a 1.6× a profundidad 10 y de aproximadamente 1.8× a profundidad 30 en circuitos de 26 cúbits o más, y reprodujo las salidas de referencia con precisión de máquina."
+              },
+              {
+                "t": "p",
+                "x": "Empaquetado como un binario autónomo para eliminar la sobrecarga de configuración en lotes de alto rendimiento de circuitos pequeños, bluesv ya funciona en producción e impulsa el SDK de BlueQubit y su plataforma alojada en la nube. BlueQubit afirmó que bluesv se publicará como software de código abierto y que es el primero de varios componentes centrales del SDK que la empresa planea crear mediante ingeniería agéntica guiada por especificaciones."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "에이전트 코딩 시뮬레이터\nNVIDIA 도구 앞질러",
+          "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
+          "mini_headline": "에이전트가 만든 시뮬레이터의 승리",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+              },
+              {
+                "t": "p",
+                "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체할 수 있는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계 전 과정은 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증했으며, 보통 여러 분기가 걸리는 개발 주기 대신 몇 주 만에 완성했다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원해, 사용자가 코드를 고칠 필요가 없다."
+              },
+              {
+                "t": "p",
+                "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크에서 bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰고, 가장 크고 깊은 회로에서는 1.4× 이상의 속도 향상을 기록했다. 10-core Intel Xeon 프로세서에서는 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+              },
+              {
+                "t": "p",
+                "x": "작은 회로를 대량으로 돌릴 때 설정 부담을 없애도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰이고 있다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이며, 이것이 사양 기반 에이전트 엔지니어링으로 만들 여러 핵심 SDK 구성 요소 가운데 첫 번째라고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ニューラル復号器が\n消失量子ビットの扱いを学ぶ",
-          "body": "ニューラル復号器は表面符号で量子ビット消失の情報を使い、高コストな復号を回避する。",
-          "mini_headline": "消失量子ビット向け復号器",
+          "headline": "エージェント製シミュレータ\nNVIDIA製ライブラリ超え",
+          "body": "BlueQubitのbluesvはQiskitとCirqに対応する検証済みシミュレータだ。",
+          "mini_headline": "エージェント製シミュレータが勝利",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "量子ビットの消失は、多くの量子ハードウェアプラットフォームで重要な誤り源である。量子ビットのリセットに消失を判別する測定が含まれる場合、その情報は復号を改善し、オーバーヘッドを大幅に減らせる。しかし、通常のスタビライザー枠組みの外にある消失のシミュレーションと復号のコストが、高レートqLDPC符号での研究を制限してきた。"
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples、Winston Fu、Yihe Dong、Jeff D. Thompsonは、この課題を回避する消失対応の畳み込みニューラルネットワーク(CNN)復号器フレームワークを提示した。学習を可能にしたのは新しいサンプラーslimで、Pauliノイズと消失を含む回路でのスループットは、純粋なPauliノイズ向けの最先端手法に匹敵する。"
+                "x": "BlueQubitは、NVIDIAのcuStateVecライブラリをそのまま置き換えられる厳密な量子状態ベクトルシミュレータ「bluesv」を発表した。開発はすべて自動化されたエージェント型コーディングのワークフローで行われた。AnthropicのClaude Codeを使い、決定論的な数値オラクルで検証しながら、通常なら数四半期かかる開発を数週間で仕上げた。このライブラリはQiskit、Cirq、PennyLaneとAPIレベルで直接互換があり、単精度と倍精度の浮動小数点に対応し、ユーザー側のコード変更は不要である。"
               },
               {
                 "t": "p",
-                "x": "消失のある表面符号では、この復号器は計算コストの高い最尤誤り(MLE)復号器と同等の精度を、はるかに低いレイテンシで達成する。ウォーキング・シンドローム抽出回路を用いた[[144,12,12]]二変数バイシクル(Gross)符号では、物理誤り率が1%未満のとき、純粋な消失モデルの論理誤り率は、同じ物理誤り率の純粋なPauliモデルより1,000倍以上低い。"
+                "x": "NVIDIA A100 GPU上で、22〜30 量子ビット、深さ10〜100のランダム生成回路を用いてqsimと比較したベンチマークでは、bluesvは測定したすべての点でcuStateVecを上回り、最も大きく深い回路では1.4× を超える高速化を達成した。10-core のIntel Xeonプロセッサでは、試したすべての規模でqsimのCPUバックエンドを上回った。26 量子ビット以上の回路では、深さ10で1.5× 〜1.6× 、深さ30で約1.8× の高速化を示し、出力はマシン精度で参照値と一致した。"
+              },
+              {
+                "t": "p",
+                "x": "小規模回路を大量に処理する際のセットアップ負荷をなくすため自己完結型バイナリとしてパッケージ化されたbluesvは、すでに本番環境で稼働し、BlueQubit SDKとホスト型クラウドプラットフォームを支えている。BlueQubitは、bluesvをオープンソースとして公開する予定で、仕様駆動のエージェント型エンジニアリングで構築する複数の中核SDKコンポーネントの第一弾になると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "神经解码器学会\n处理丢失的量子比特",
-          "body": "神经解码器在表面码中利用量子比特丢失信息，避开稳定子框架之外的高昂解码。",
-          "mini_headline": "面向丢失量子比特的解码器",
+          "headline": "智能体编写的模拟器\n超越NVIDIA函数库",
+          "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
+          "mini_headline": "智能体打造的模拟器胜出",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "量子比特丢失是许多量子硬件平台中的重要误差来源。当量子比特重置包含可分辨丢失的测量时，这一信息可以改进解码并大幅降低开销；但丢失的模拟与解码超出了常规稳定子框架，成本高昂，限制了针对高码率qLDPC码的此类研究。"
+                "t": "img",
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples、Winston Fu、Yihe Dong和Jeff D. Thompson提出了一个可感知丢失的卷积神经网络（CNN）解码器框架，绕开了这一难题。训练依靠新的采样器slim实现，它在含Pauli噪声和丢失的电路上的吞吐量，可与纯Pauli噪声下的最先进水平相当。"
+                "x": "BlueQubit推出了bluesv，这是一款精确的量子态矢量模拟器，完全通过自动化的智能体编程工作流开发，可直接替代NVIDIA的cuStateVec库。该库借助Anthropic的Claude Code构建，并以确定性数值预言机进行验证，仅用数周便完成，而非通常需要数个季度的开发周期。它在API层面直接兼容Qiskit、Cirq和PennyLane，支持单精度与双精度浮点，用户无需修改代码。"
               },
               {
                 "t": "p",
-                "x": "在含丢失的表面码上，该解码器以低得多的延迟达到了计算代价高昂的最可能错误（MLE）解码器的精度。对于采用行走式综合征提取电路的[[144,12,12]]双变量自行车（Gross）码，在物理错误率低于1%时，纯丢失模型的逻辑错误率比相同物理错误率下的纯Pauli模型低1,000倍以上。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Redes neuronales aprenden a\ndecodificar cúbits perdidos",
-          "body": "Decodificadores neuronales usan datos de pérdida de cúbits en el código de superficie y abaratan la decodificación.",
-          "mini_headline": "Decodificadores para cúbits perdidos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "La pérdida de cúbits es una fuente importante de error en muchas plataformas de hardware cuántico. Cuando el reinicio de los cúbits incluye mediciones que detectan la pérdida, esa información puede mejorar la decodificación y reducir sustancialmente la sobrecarga, pero el coste de simular y decodificar la pérdida, que queda fuera del marco estabilizador habitual, ha limitado estos estudios en los códigos qLDPC de alta tasa."
+                "x": "在NVIDIA A100 GPU上，以22至30 个量子比特、深度10至100的随机生成电路与qsim进行的基准测试中，bluesv在每个测量点都超过了cuStateVec，并在规模最大、深度最深的电路上实现了超过1.4× 的加速。在10-core Intel Xeon处理器上，bluesv在所有测试规模下都快于qsim的CPU后端：对于26 个量子比特及以上的电路，深度10时加速1.5× 至1.6× ，深度30时加速约1.8× ，同时输出在机器精度内与参考结果一致。"
               },
               {
                 "t": "p",
-                "x": "J. Wilson Staples, Winston Fu, Yihe Dong y Jeff D. Thompson presentan un marco de decodificador basado en una red neuronal convolucional (CNN) consciente de la pérdida que sortea este problema. El entrenamiento es posible gracias a un nuevo muestreador, slim, cuyo rendimiento en circuitos con ruido de Pauli y pérdida es comparable al estado del arte para ruido de Pauli puro."
-              },
-              {
-                "t": "p",
-                "x": "En el código de superficie con pérdida, el decodificador iguala la precisión de los costosos decodificadores de error más probable (MLE) con una latencia mucho menor. Para el código bivariado de bicicleta (Gross) [[144,12,12]] con un circuito de extracción de síndrome itinerante, con tasas de error físico inferiores al 1%, un modelo de pérdida pura ofrece una tasa de error lógico más de 1,000 veces menor que un modelo de Pauli puro con la misma tasa de error físico."
+                "x": "bluesv被打包为独立的二进制文件，以消除高通量批量运行小型电路时的配置开销，目前已投入生产，为BlueQubit SDK及其托管云平台提供支持。BlueQubit表示，bluesv将以开源软件形式发布，它是该公司计划通过规范驱动的智能体工程打造的多个核心SDK组件中的第一个。"
               }
             ]
           }
@@ -557,171 +597,201 @@
       }
     },
     {
-      "id": "snu-gaia-dark-matter-map",
+      "id": "cornell-oneshot-zero-one-law",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "딥러닝이 그린\n태양 주변 암흑물질 지도",
-      "body": "모의 은하로 배운 신경망이 Gaia DR3 별 운동을 암흑물질 밀도 지도로 바꾼다.",
-      "mini_headline": "태양 주변 암흑물질 지도",
+      "headline": "무작위 실험 하나면\n충분하다는 증명",
+      "body": "PNAS 증명대로면 한 실험이 방정식을 특정할 때 무작위 실험도 거의 다 통한다.",
+      "mini_headline": "무작위 실험 한 번이면 충분",
       "tool": "Science",
-      "source": "arXiv (accepted MNRAS)",
-      "url": "https://arxiv.org/abs/2611.33660",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+            "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+          },
+          {
             "t": "p",
-            "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang, Ji-hoon Kim(서울대학교 등)은 딥러닝으로 태양 근방의 국소 암흑물질 밀도를 추정했다. 모델은 우주론적 시뮬레이션 속 별의 운동학이 암흑물질 밀도장과 어떻게 대응하는지 배웠다."
+            "x": "어떤 실험은 데이터를 모을 기회가 단 한 번뿐이다. 그래도 그 한 번이면 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다고 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면 거의 모든 무작위 실험도 성공한다는 내용이다."
+          },
+          {
+            "t": "p",
+            "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
           },
           {
             "t": "img",
-            "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-            "cap": "그림 2: 두 아키텍처에 쓰인 데이터 준비 파이프라인의 개략도."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+            "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
           },
           {
             "t": "p",
-            "x": "학습 데이터는 FIRE-2 시뮬레이션 모음의 우리은하 유사 은하 7개에서 얻었고, 접선 속도와 시선 속도를 입력으로 썼다. VNet과 ViT-VNet 모두 대규모 밀도 기울기를 재현했지만 소규모 요동은 평탄하게 뭉개졌다."
-          },
-          {
-            "t": "p",
-            "x": "Gaia DR3 데이터에 적용하자 두 모델은 국소 암흑물질 밀도를 각각 0.80과 1.12 GeV cm^-3(VNet과 ViT-VNet)로 산출했다. 이번 연구는 Gaia DR4를 포함한 향후 천체측정 자료로 국소 암흑물질 지도를 만드는 첫걸음이다. 논문은 MNRAS에 게재 승인됐다(Nov. 24, 2026)."
+            "x": "열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 이 결과를 적용할 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만 해당하고 잡음 없는 환경이 전제다. 잡음이 있는 경우는 아직 연구 중이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Deep learning maps\ndark matter near the Sun",
-          "body": "Networks trained on simulated Milky Ways turn real Gaia DR3 star motions into a local dark matter density map.",
-          "mini_headline": "Mapping local dark matter",
+          "headline": "One random experiment can be\nenough, a proof shows",
+          "body": "A PNAS proof shows that if any single experiment can pin down a system's equations, almost any random one will too.",
+          "mini_headline": "One random shot suffices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "Zero level set of a 3D analytic function. Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang and Ji-hoon Kim (Seoul National University and others) use deep learning to infer the local dark matter density in the solar neighbourhood, learning the mapping between stellar kinematics and the dark matter density field from cosmological simulations."
+                "x": "Some experiments provide only one chance to gather data, but that one shot can be enough for scientists to learn the equations governing a physical system, Cornell researchers have found. With collaborators at Imperial College London and NYU's Courant Institute, they proved a zero-one law in PNAS: for a broad class of machine learning models, if any single experiment can identify the model, then almost any randomized experiment will succeed."
+              },
+              {
+                "t": "p",
+                "x": "\"We don't need to find the perfect experiment; instead, we can pick any old one at random,\" said coauthor Alex Townsend. \"There was nothing in between,\" said Samuel Otto. \"It was 100% or 0%.\""
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "Figure 2: Schematic diagram of the data preparation pipeline used for the two architectures."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "Identifiability across analytic systems. Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "The training set comes from 7 Milky Way-like galaxies in the FIRE-2 simulation suite, with tangential velocities and radial velocity as inputs. VNet and ViT-VNet both reproduce the large-scale density gradient, while small-scale fluctuations are smoothed."
-              },
-              {
-                "t": "p",
-                "x": "Applied to Gaia DR3 data, the models give local dark matter densities of 0.80 and 1.12 GeV cm^-3 (VNet and ViT-VNet). The work is a first step towards local dark matter maps from future astrometry including Gaia DR4; it was accepted in MNRAS on Nov. 24, 2026."
+                "x": "The result could apply to costly, destructive or hard-to-repeat experiments, from bridge displacement under a train to reaction-diffusion chemistry; the paper demonstrates it with simulations of fluid flow and chaotic motion. It applies only to models linear in their parameters, not neural networks, and only in a noiseless setting; work on the noisy case is in progress."
               }
             ]
           }
         },
         "ko": {
-          "headline": "딥러닝이 그린\n태양 주변 암흑물질 지도",
-          "body": "모의 은하로 배운 신경망이 Gaia DR3 별 운동을 암흑물질 밀도 지도로 바꾼다.",
-          "mini_headline": "태양 주변 암흑물질 지도",
+          "headline": "무작위 실험 하나면\n충분하다는 증명",
+          "body": "PNAS 증명대로면 한 실험이 방정식을 특정할 때 무작위 실험도 거의 다 통한다.",
+          "mini_headline": "무작위 실험 한 번이면 충분",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang, Ji-hoon Kim(서울대학교 등)은 딥러닝으로 태양 근방의 국소 암흑물질 밀도를 추정했다. 모델은 우주론적 시뮬레이션 속 별의 운동학이 암흑물질 밀도장과 어떻게 대응하는지 배웠다."
+                "x": "어떤 실험은 데이터를 모을 기회가 단 한 번뿐이다. 그래도 그 한 번이면 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다고 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면 거의 모든 무작위 실험도 성공한다는 내용이다."
+              },
+              {
+                "t": "p",
+                "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "그림 2: 두 아키텍처에 쓰인 데이터 준비 파이프라인의 개략도."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "학습 데이터는 FIRE-2 시뮬레이션 모음의 우리은하 유사 은하 7개에서 얻었고, 접선 속도와 시선 속도를 입력으로 썼다. VNet과 ViT-VNet 모두 대규모 밀도 기울기를 재현했지만 소규모 요동은 평탄하게 뭉개졌다."
-              },
-              {
-                "t": "p",
-                "x": "Gaia DR3 데이터에 적용하자 두 모델은 국소 암흑물질 밀도를 각각 0.80과 1.12 GeV cm^-3(VNet과 ViT-VNet)로 산출했다. 이번 연구는 Gaia DR4를 포함한 향후 천체측정 자료로 국소 암흑물질 지도를 만드는 첫걸음이다. 논문은 MNRAS에 게재 승인됐다(Nov. 24, 2026)."
+                "x": "열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 이 결과를 적용할 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만 해당하고 잡음 없는 환경이 전제다. 잡음이 있는 경우는 아직 연구 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "深層学習で描く\n太陽近傍の暗黒物質",
-          "body": "模擬銀河で学習したネットワークがGaia DR3の恒星運動から局所暗黒物質密度図を作る。",
-          "mini_headline": "太陽近傍の暗黒物質を地図化",
+          "headline": "無作為な実験は\n一つで足りると証明",
+          "body": "PNASの証明によれば、ある実験で方程式を特定できるなら、ほぼどの無作為な実験でも可能だ。",
+          "mini_headline": "無作為な一回で十分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 解析関数のゼロ等位集合。Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim、Ho Seong Hwang、Sungwook E. Hong、Donghui Jeong、Mingyeong Yang、Ji-hoon Kim(ソウル大学ほか)は、深層学習を用いて太陽近傍の局所暗黒物質密度を推定した。宇宙論的シミュレーションから、恒星の運動学と暗黒物質密度場の対応関係を学習させている。"
+                "x": "データを集める機会が一度しかない実験もあるが、その一回で物理系を支配する方程式を学ぶのに十分な場合があることを、Cornellの研究者らが明らかにした。Imperial College LondonとNYUのCourant Instituteの共同研究者とともに、彼らはPNASでゼロワン法則(zero-one law)を証明した。幅広い種類の機械学習モデルについて、ある単一の実験でモデルを特定できるなら、ほぼどの無作為な実験でも成功するというものだ。"
+              },
+              {
+                "t": "p",
+                "x": "「完璧な実験を探す必要はない。代わりに、どれでも無作為に選べばよい」と共著者のAlex Townsendは述べた。Samuel Ottoは「その中間はなかった」と言い、「100%か0%かだった」と語った。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "図2:二つのアーキテクチャで用いたデータ準備パイプラインの概略図。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "解析的な系全体にわたる識別可能性。Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "訓練データはFIRE-2シミュレーション群に含まれる天の川銀河に似た7つの銀河から得たもので、接線速度と視線速度を入力とした。VNetとViT-VNetはいずれも大規模な密度勾配を再現したが、小規模な揺らぎは平滑化された。"
-              },
-              {
-                "t": "p",
-                "x": "Gaia DR3のデータに適用すると、局所暗黒物質密度は0.80および1.12 GeV cm^-3(VNetとViT-VNet)となった。この研究はGaia DR4を含む将来の位置天文観測から局所暗黒物質地図を得るための第一歩であり、MNRASに受理された(Nov. 24, 2026)。"
+                "x": "この成果は、列車通過時の橋の変位から反応拡散系の化学まで、費用がかかる、破壊的、あるいは繰り返しが難しい実験に応用できる可能性がある。論文では流体の流れとカオス運動のシミュレーションでこれを実証している。ただし対象はニューラルネットワークではなくパラメータについて線形なモデルに限られ、ノイズのない設定に限られる。ノイズがある場合の研究は進行中だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "深度学习绘制\n太阳附近的暗物质",
-          "body": "在模拟银河系上训练的网络，把Gaia DR3 恒星运动转化为本地暗物质密度图。",
-          "mini_headline": "绘制本地暗物质分布",
+          "headline": "证明：一次随机实验\n可能就已足够",
+          "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
+          "mini_headline": "一次随机实验即足够",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 解析函数的零水平集。Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim、Ho Seong Hwang、Sungwook E. Hong、Donghui Jeong、Mingyeong Yang和Ji-hoon Kim（首尔大学等）利用深度学习推断太阳邻域的本地暗物质密度，从宇宙学模拟中学习恒星运动学与暗物质密度场之间的映射关系。"
+                "x": "有些实验只提供一次收集数据的机会，但Cornell研究人员发现，这一次可能就足以让科学家掌握支配某个物理系统的方程。他们与Imperial College London和NYU的Courant Institute的合作者一道，在PNAS上证明了一条零一律（zero-one law）：对于一大类机器学习模型，只要有任何单个实验能够识别该模型，那么几乎任何随机实验都会成功。"
+              },
+              {
+                "t": "p",
+                "x": "“我们不需要寻找完美的实验，而是可以随便随机挑一个，”合著者Alex Townsend说。“中间状态根本不存在，”Samuel Otto说，“要么100%，要么0%。”"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "图2：两种架构所用数据准备流程的示意图。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "解析系统中的可识别性。Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "训练集来自FIRE-2模拟套件中的7个类银河系星系，以切向速度和径向速度作为输入。VNet和ViT-VNet都再现了大尺度密度梯度，而小尺度涨落被平滑掉了。"
-              },
-              {
-                "t": "p",
-                "x": "将模型应用于Gaia DR3数据后，得到的本地暗物质密度分别为0.80和1.12 GeV cm^-3（VNet和ViT-VNet）。这项工作是利用包括Gaia DR4在内的未来天体测量数据绘制本地暗物质地图的第一步；论文已被MNRAS接收（Nov. 24, 2026）。"
+                "x": "这一结果可适用于成本高昂、具有破坏性或难以重复的实验，从火车驶过时桥梁的位移到反应扩散化学；论文用流体流动和混沌运动的模拟进行了演示。它仅适用于参数呈线性的模型，不适用于神经网络，且只在无噪声的条件下成立；针对有噪声情形的研究正在进行中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje profundo mapea\nla materia oscura cerca del Sol",
-          "body": "Redes entrenadas con galaxias simuladas convierten datos estelares de Gaia DR3 en un mapa local de materia oscura.",
-          "mini_headline": "Mapa de la materia oscura local",
+          "headline": "Un solo experimento al azar\npuede bastar, según una prueba",
+          "body": "Según una demostración en PNAS, si un experimento fija las ecuaciones de un sistema, casi cualquiera al azar lo hace.",
+          "mini_headline": "Basta un solo intento al azar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "Conjunto de nivel cero de una función analítica 3D. Crédito: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang y Ji-hoon Kim (Universidad Nacional de Seúl y otros) usan aprendizaje profundo para inferir la densidad local de materia oscura en la vecindad solar, aprendiendo la relación entre la cinemática estelar y el campo de densidad de materia oscura a partir de simulaciones cosmológicas."
+                "x": "Algunos experimentos ofrecen una sola oportunidad para recopilar datos, pero ese único intento puede bastar para que los científicos conozcan las ecuaciones que rigen un sistema físico, según han descubierto investigadores de Cornell. Junto con colaboradores del Imperial College London y del Courant Institute de NYU, demostraron en PNAS una ley de cero-uno (zero-one law): para una amplia clase de modelos de aprendizaje automático, si algún experimento individual puede identificar el modelo, casi cualquier experimento aleatorio lo conseguirá."
+              },
+              {
+                "t": "p",
+                "x": "\"No necesitamos encontrar el experimento perfecto; podemos elegir cualquiera al azar\", dijo el coautor Alex Townsend. \"No había nada intermedio\", dijo Samuel Otto. \"Era 100% o 0%\"."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "Figura 2: Diagrama esquemático del proceso de preparación de datos usado para las dos arquitecturas."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "Identificabilidad en sistemas analíticos. Crédito: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "El conjunto de entrenamiento procede de 7 galaxias similares a la Vía Láctea del conjunto de simulaciones FIRE-2, con las velocidades tangenciales y la velocidad radial como entradas. VNet y ViT-VNet reproducen el gradiente de densidad a gran escala, mientras que las fluctuaciones a pequeña escala quedan suavizadas."
-              },
-              {
-                "t": "p",
-                "x": "Aplicados a datos de Gaia DR3, los modelos dan densidades locales de materia oscura de 0.80 y 1.12 GeV cm^-3 (VNet y ViT-VNet). El trabajo es un primer paso hacia mapas locales de materia oscura a partir de la astrometría futura, incluida Gaia DR4; fue aceptado en MNRAS el 24 de noviembre de 2026."
+                "x": "El resultado podría aplicarse a experimentos costosos, destructivos o difíciles de repetir, desde el desplazamiento de un puente al paso de un tren hasta la química de reacción-difusión; el artículo lo demuestra con simulaciones de flujo de fluidos y movimiento caótico. Solo se aplica a modelos lineales en sus parámetros, no a redes neuronales, y únicamente en un entorno sin ruido; el trabajo sobre el caso con ruido está en curso."
               }
             ]
           }
@@ -729,109 +799,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "딥러닝이 그린\n태양 주변 암흑물질 지도",
-          "body": "모의 은하로 배운 신경망이 Gaia DR3 별 운동을 암흑물질 밀도 지도로 바꾼다.",
-          "mini_headline": "태양 주변 암흑물질 지도",
+          "headline": "무작위 실험 하나로\n충분하다는 증명",
+          "body": "PNAS 증명에 따르면 한 실험이 방정식을 특정하면 무작위 실험도 거의 다 된다.",
+          "mini_headline": "무작위 실험 한 번이면 충분",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang, Ji-hoon Kim(서울대학교 등)은 딥러닝으로 태양 근방의 국소 암흑물질 밀도를 추정했다. 연구진은 우주론적 시뮬레이션에서 별의 운동학과 암흑물질 밀도장 사이의 대응 관계를 학습시켰다."
+                "x": "어떤 실험은 데이터를 모을 기회를 단 한 번만 주지만, 그 한 번으로도 과학자가 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다는 사실을 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면, 거의 모든 무작위 실험도 성공한다는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "그림 2: 두 아키텍처에 쓰인 데이터 준비 파이프라인의 개략도."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "학습 데이터는 FIRE-2 시뮬레이션 모음의 우리은하 유사 은하 7개에서 얻었고, 접선 속도와 시선 속도를 입력으로 썼다. VNet과 ViT-VNet 모두 대규모 밀도 기울기를 재현했지만, 소규모 요동은 평탄하게 뭉개졌다."
-              },
-              {
-                "t": "p",
-                "x": "Gaia DR3 데이터에 적용하자 두 모델은 국소 암흑물질 밀도를 각각 0.80과 1.12 GeV cm^-3(VNet과 ViT-VNet)로 산출했다. 이 연구는 Gaia DR4를 포함한 향후 천체측정 자료로 국소 암흑물질 지도를 만드는 첫걸음이며, 논문은 MNRAS에 게재 승인됐다(Nov. 24, 2026)."
+                "x": "이 결과는 열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 적용될 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만, 그리고 잡음 없는 환경에서만 적용되며, 잡음이 있는 경우에 대한 연구는 진행 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "深層学習で描く\n太陽近傍の暗黒物質",
-          "body": "模擬銀河で学習したネットワークがGaia DR3の恒星運動から局所暗黒物質密度図を作る。",
-          "mini_headline": "太陽近傍の暗黒物質を地図化",
+          "headline": "無作為な実験は\n一つで足りると証明",
+          "body": "PNASの証明によれば、ある実験で方程式を特定できるなら、ほぼどの無作為な実験でも可能だ。",
+          "mini_headline": "無作為な一回で十分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 解析関数のゼロ等位集合。Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim、Ho Seong Hwang、Sungwook E. Hong、Donghui Jeong、Mingyeong Yang、Ji-hoon Kim(ソウル大学ほか)は、深層学習を用いて太陽近傍の局所暗黒物質密度を推定した。宇宙論的シミュレーションから、恒星の運動学と暗黒物質密度場の対応関係を学習させている。"
+                "x": "データを集める機会が一度しかない実験もあるが、その一回で物理系を支配する方程式を学ぶのに十分な場合があることを、Cornellの研究者らが明らかにした。Imperial College LondonとNYUのCourant Instituteの共同研究者とともに、彼らはPNASでゼロワン法則(zero-one law)を証明した。幅広い種類の機械学習モデルについて、ある単一の実験でモデルを特定できるなら、ほぼどの無作為な実験でも成功するというものだ。"
+              },
+              {
+                "t": "p",
+                "x": "「完璧な実験を探す必要はない。代わりに、どれでも無作為に選べばよい」と共著者のAlex Townsendは述べた。Samuel Ottoは「その中間はなかった」と言い、「100%か0%かだった」と語った。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "図2:二つのアーキテクチャで用いたデータ準備パイプラインの概略図。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "解析的な系全体にわたる識別可能性。Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "訓練データはFIRE-2シミュレーション群に含まれる天の川銀河に似た7つの銀河から得たもので、接線速度と視線速度を入力とした。VNetとViT-VNetはいずれも大規模な密度勾配を再現したが、小規模な揺らぎは平滑化された。"
-              },
-              {
-                "t": "p",
-                "x": "Gaia DR3のデータに適用すると、局所暗黒物質密度は0.80および1.12 GeV cm^-3(VNetとViT-VNet)となった。この研究はGaia DR4を含む将来の位置天文観測から局所暗黒物質地図を得るための第一歩であり、MNRASに受理された(Nov. 24, 2026)。"
+                "x": "この成果は、列車通過時の橋の変位から反応拡散系の化学まで、費用がかかる、破壊的、あるいは繰り返しが難しい実験に応用できる可能性がある。論文では流体の流れとカオス運動のシミュレーションでこれを実証している。ただし対象はニューラルネットワークではなくパラメータについて線形なモデルに限られ、ノイズのない設定に限られる。ノイズがある場合の研究は進行中だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "深度学习绘制\n太阳附近的暗物质",
-          "body": "在模拟银河系上训练的网络，把Gaia DR3 恒星运动转化为本地暗物质密度图。",
-          "mini_headline": "绘制本地暗物质分布",
+          "headline": "证明：一次随机实验\n可能就已足够",
+          "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
+          "mini_headline": "一次随机实验即足够",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "3D 解析函数的零水平集。Credit: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim、Ho Seong Hwang、Sungwook E. Hong、Donghui Jeong、Mingyeong Yang和Ji-hoon Kim（首尔大学等）利用深度学习推断太阳邻域的本地暗物质密度，从宇宙学模拟中学习恒星运动学与暗物质密度场之间的映射关系。"
+                "x": "有些实验只提供一次收集数据的机会，但Cornell研究人员发现，这一次可能就足以让科学家掌握支配某个物理系统的方程。他们与Imperial College London和NYU的Courant Institute的合作者一道，在PNAS上证明了一条零一律（zero-one law）：对于一大类机器学习模型，只要有任何单个实验能够识别该模型，那么几乎任何随机实验都会成功。"
+              },
+              {
+                "t": "p",
+                "x": "“我们不需要寻找完美的实验，而是可以随便随机挑一个，”合著者Alex Townsend说。“中间状态根本不存在，”Samuel Otto说，“要么100%，要么0%。”"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "图2：两种架构所用数据准备流程的示意图。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "解析系统中的可识别性。Credit: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "训练集来自FIRE-2模拟套件中的7个类银河系星系，以切向速度和径向速度作为输入。VNet和ViT-VNet都再现了大尺度密度梯度，而小尺度涨落被平滑掉了。"
-              },
-              {
-                "t": "p",
-                "x": "将模型应用于Gaia DR3数据后，得到的本地暗物质密度分别为0.80和1.12 GeV cm^-3（VNet和ViT-VNet）。这项工作是利用包括Gaia DR4在内的未来天体测量数据绘制本地暗物质地图的第一步；论文已被MNRAS接收（Nov. 24, 2026）。"
+                "x": "这一结果可适用于成本高昂、具有破坏性或难以重复的实验，从火车驶过时桥梁的位移到反应扩散化学；论文用流体流动和混沌运动的模拟进行了演示。它仅适用于参数呈线性的模型，不适用于神经网络，且只在无噪声的条件下成立；针对有噪声情形的研究正在进行中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje profundo mapea\nla materia oscura cerca del Sol",
-          "body": "Redes entrenadas con galaxias simuladas convierten datos estelares de Gaia DR3 en un mapa local de materia oscura.",
-          "mini_headline": "Mapa de la materia oscura local",
+          "headline": "Un solo experimento al azar\npuede bastar, según una prueba",
+          "body": "Según una demostración en PNAS, si un experimento fija las ecuaciones de un sistema, casi cualquiera al azar lo hace.",
+          "mini_headline": "Basta un solo intento al azar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+                "cap": "Conjunto de nivel cero de una función analítica 3D. Crédito: Proceedings of the National Academy of Sciences (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, Donghui Jeong, Mingyeong Yang y Ji-hoon Kim (Universidad Nacional de Seúl y otros) usan aprendizaje profundo para inferir la densidad local de materia oscura en la vecindad solar, aprendiendo la relación entre la cinemática estelar y el campo de densidad de materia oscura a partir de simulaciones cosmológicas."
+                "x": "Algunos experimentos ofrecen una sola oportunidad para recopilar datos, pero ese único intento puede bastar para que los científicos conozcan las ecuaciones que rigen un sistema físico, según han descubierto investigadores de Cornell. Junto con colaboradores del Imperial College London y del Courant Institute de NYU, demostraron en PNAS una ley de cero-uno (zero-one law): para una amplia clase de modelos de aprendizaje automático, si algún experimento individual puede identificar el modelo, casi cualquier experimento aleatorio lo conseguirá."
+              },
+              {
+                "t": "p",
+                "x": "\"No necesitamos encontrar el experimento perfecto; podemos elegir cualquiera al azar\", dijo el coautor Alex Townsend. \"No había nada intermedio\", dijo Samuel Otto. \"Era 100% o 0%\"."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.33660v1/Fig2_Diagram_datapreppipeline.png",
-                "cap": "Figura 2: Diagrama esquemático del proceso de preparación de datos usado para las dos arquitecturas."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+                "cap": "Identificabilidad en sistemas analíticos. Crédito: Proceedings of the National Academy of Sciences (2026)"
               },
               {
                 "t": "p",
-                "x": "El conjunto de entrenamiento procede de 7 galaxias similares a la Vía Láctea del conjunto de simulaciones FIRE-2, con las velocidades tangenciales y la velocidad radial como entradas. VNet y ViT-VNet reproducen el gradiente de densidad a gran escala, mientras que las fluctuaciones a pequeña escala quedan suavizadas."
-              },
-              {
-                "t": "p",
-                "x": "Aplicados a datos de Gaia DR3, los modelos dan densidades locales de materia oscura de 0.80 y 1.12 GeV cm^-3 (VNet y ViT-VNet). El trabajo es un primer paso hacia mapas locales de materia oscura a partir de la astrometría futura, incluida Gaia DR4; fue aceptado en MNRAS el 24 de noviembre de 2026."
+                "x": "El resultado podría aplicarse a experimentos costosos, destructivos o difíciles de repetir, desde el desplazamiento de un puente al paso de un tren hasta la química de reacción-difusión; el artículo lo demuestra con simulaciones de flujo de fluidos y movimiento caótico. Solo se aplica a modelos lineales en sus parámetros, no a redes neuronales, y únicamente en un entorno sin ruido; el trabajo sobre el caso con ruido está en curso."
               }
             ]
           }
@@ -839,297 +929,15 @@
       }
     },
     {
-      "id": "zebra-prop-matbert",
+      "id": "verschure-esra-free-will",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "동결한 언어모델로\n소재 학습 시간 단축",
-      "body": "ZEBRA-Prop은 동결 모델로 LLM-Prop보다 학습시간을 약 95% 줄였다.",
-      "mini_headline": "동결 모델, 95% 더 빠르게",
+      "headline": "자유의지, 검증 가능한\n기계 자율성으로",
+      "body": "Verschure의 ESRA는 AI의 흉내가 아니라 책임 있는 자율 기제를 따진다.",
+      "mini_headline": "기계의 자유의지를 시험하다",
       "tool": "Science",
-      "source": "Tech Xplore (Institute of Science Tokyo)",
-      "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-            "cap": "ZEBRA-Prop은 소재 물성 예측에 효율적인 언어모델 접근법을 제시한다. Credit: Institute of Science Tokyo"
-          },
-          {
-            "t": "p",
-            "x": "Institute of Science Tokyo 연구진이 물질의 구조·조성 정보를 여러 개의 텍스트 설명으로 바꿔 밴드갭, 형성 에너지, 유전 상수 같은 물성을 예측하는 경량 프레임워크 ZEBRA-Prop을 개발했다(Advanced Intelligent Systems)."
-          },
-          {
-            "t": "p",
-            "x": "재료과학 문헌으로 사전 학습한 언어모델 MatBERT는 미세 조정 없이 동결한 채 쓰고, 여기서 나온 임베딩은 작은 신경망이 결합한다. ZEBRA-Prop은 LLM-Prop보다 학습 시간이 약 95% 짧아 일반 PC에서도 돌아간다."
-          },
-          {
-            "t": "p",
-            "x": "Materials Project에서 파생한 두 데이터셋으로 시험해 보니 텍스트 설명을 여러 개 결합하면 예측이 나아졌다. Akira Takahashi 부교수는 \"합성 조건이나 실험 기록 같은 정보로도 확장될 가능성이 있다\"고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A frozen language model\ncuts materials training",
-          "body": "ZEBRA-Prop feeds frozen MatBERT text embeddings to a small network, cutting training time about 95% versus LLM-Prop.",
-          "mini_headline": "Frozen model, 95% faster",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop offers an efficient language-model approach to materials property prediction. Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Researchers at the Institute of Science Tokyo developed ZEBRA-Prop, a lightweight framework that converts a material's structural and compositional information into multiple textual descriptions and predicts properties such as band gap, formation energy and dielectric constants (Advanced Intelligent Systems)."
-              },
-              {
-                "t": "p",
-                "x": "It uses MatBERT, a language model pretrained on materials-science literature, kept frozen rather than fine-tuned; a small neural network combines the resulting embeddings. ZEBRA-Prop reduces training time by approximately 95% compared with LLM-Prop, enough to run on a regular PC."
-              },
-              {
-                "t": "p",
-                "x": "Tests on two datasets derived from the Materials Project showed that combining multiple textual descriptions improved predictions. Associate Professor Akira Takahashi said \"it could potentially be extended to information, such as synthesis conditions and experimental records.\""
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "동결한 언어모델로\n소재 학습 시간 단축",
-          "body": "ZEBRA-Prop은 동결 모델로 LLM-Prop보다 학습시간을 약 95% 줄였다.",
-          "mini_headline": "동결 모델, 95% 더 빠르게",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop은 소재 물성 예측에 효율적인 언어모델 접근법을 제시한다. Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyo 연구진이 물질의 구조·조성 정보를 여러 개의 텍스트 설명으로 바꿔 밴드갭, 형성 에너지, 유전 상수 같은 물성을 예측하는 경량 프레임워크 ZEBRA-Prop을 개발했다(Advanced Intelligent Systems)."
-              },
-              {
-                "t": "p",
-                "x": "재료과학 문헌으로 사전 학습한 언어모델 MatBERT는 미세 조정 없이 동결한 채 쓰고, 여기서 나온 임베딩은 작은 신경망이 결합한다. ZEBRA-Prop은 LLM-Prop보다 학습 시간이 약 95% 짧아 일반 PC에서도 돌아간다."
-              },
-              {
-                "t": "p",
-                "x": "Materials Project에서 파생한 두 데이터셋으로 시험해 보니 텍스트 설명을 여러 개 결합하면 예측이 나아졌다. Akira Takahashi 부교수는 \"합성 조건이나 실험 기록 같은 정보로도 확장될 가능성이 있다\"고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "凍結した言語モデルで\n材料の学習を短縮",
-          "body": "ZEBRA-Propは凍結MatBERTで学習時間をLLM-Prop比で約95%短縮した。",
-          "mini_headline": "凍結モデルで95%高速化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Propは、材料特性予測に効率的な言語モデルのアプローチを提供する。Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyoの研究者らは、材料の構造と組成の情報を複数のテキスト記述に変換し、バンドギャップ、生成エネルギー、誘電率などの特性を予測する軽量フレームワークZEBRA-Propを開発した(Advanced Intelligent Systems)。"
-              },
-              {
-                "t": "p",
-                "x": "材料科学の文献で事前学習した言語モデルMatBERTを、ファインチューニングせず凍結したまま用い、得られた埋め込みを小型のニューラルネットワークが統合する。ZEBRA-PropはLLM-Propと比べて学習時間を約95%短縮し、一般的なPCでも動かせる。"
-              },
-              {
-                "t": "p",
-                "x": "Materials Projectに由来する二つのデータセットで試験したところ、複数のテキスト記述を組み合わせると予測が改善した。Akira Takahashi准教授は「合成条件や実験記録といった情報にも拡張できる可能性がある」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "冻结的语言模型\n缩短材料训练",
-          "body": "ZEBRA-Prop用冻结的MatBERT嵌入，训练时间比LLM-Prop减少约95%。",
-          "mini_headline": "冻结模型，提速95%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop为材料性质预测提供了一种高效的语言模型方法。Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyo的研究人员开发了轻量级框架ZEBRA-Prop，它将材料的结构与成分信息转换为多段文本描述，并预测带隙、形成能和介电常数等性质（Advanced Intelligent Systems）。"
-              },
-              {
-                "t": "p",
-                "x": "该框架使用在材料科学文献上预训练的语言模型MatBERT，并将其冻结而非微调；由一个小型神经网络整合所得的嵌入。与LLM-Prop相比，ZEBRA-Prop将训练时间缩短约95%，足以在普通PC上运行。"
-              },
-              {
-                "t": "p",
-                "x": "在基于Materials Project的两个数据集上的测试表明，组合多段文本描述可以改善预测。副教授Akira Takahashi表示：“它有可能扩展到合成条件和实验记录等信息。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un modelo de lenguaje congelado\nagiliza el entrenamiento",
-          "body": "ZEBRA-Prop usa MatBERT congelado y una red pequeña, y recorta el entrenamiento cerca del 95% frente a LLM-Prop.",
-          "mini_headline": "Modelo congelado, 95% más rápido",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop ofrece un enfoque eficiente basado en modelos de lenguaje para predecir propiedades de materiales. Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores del Institute of Science Tokyo desarrollaron ZEBRA-Prop, un marco ligero que convierte la información estructural y de composición de un material en múltiples descripciones textuales y predice propiedades como la banda prohibida, la energía de formación y las constantes dieléctricas (Advanced Intelligent Systems)."
-              },
-              {
-                "t": "p",
-                "x": "Utiliza MatBERT, un modelo de lenguaje preentrenado con literatura de ciencia de materiales, que se mantiene congelado en lugar de ajustarse; una pequeña red neuronal combina los embeddings resultantes. ZEBRA-Prop reduce el tiempo de entrenamiento aproximadamente un 95% respecto a LLM-Prop, lo suficiente para ejecutarse en un PC normal."
-              },
-              {
-                "t": "p",
-                "x": "Las pruebas con dos conjuntos de datos derivados del Materials Project mostraron que combinar múltiples descripciones textuales mejoraba las predicciones. El profesor asociado Akira Takahashi afirmó que \"podría extenderse potencialmente a información como las condiciones de síntesis y los registros experimentales\"."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "동결한 언어모델로\n소재 학습 시간 단축",
-          "body": "ZEBRA-Prop은 동결 모델로 LLM-Prop보다 학습시간을 약 95% 줄였다.",
-          "mini_headline": "동결 모델, 95% 더 빠르게",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop은 소재 물성 예측에 효율적인 언어모델 접근법을 제시한다. Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyo 연구진이 물질의 구조·조성 정보를 여러 개의 텍스트 설명으로 바꿔 밴드갭, 형성 에너지, 유전 상수 같은 물성을 예측하는 경량 프레임워크 ZEBRA-Prop을 개발했다(Advanced Intelligent Systems)."
-              },
-              {
-                "t": "p",
-                "x": "이 프레임워크는 재료과학 문헌으로 사전 학습한 언어모델 MatBERT를 미세 조정하지 않고 동결한 채 사용하며, 작은 신경망이 그 결과로 나온 임베딩을 결합한다. ZEBRA-Prop은 LLM-Prop에 비해 학습 시간을 약 95% 줄여 일반 PC에서도 돌릴 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Materials Project에서 파생한 두 데이터셋으로 시험한 결과, 여러 텍스트 설명을 결합하면 예측이 개선됐다. Akira Takahashi 부교수는 \"합성 조건이나 실험 기록 같은 정보로도 확장될 가능성이 있다\"고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "凍結した言語モデルで\n材料の学習を短縮",
-          "body": "ZEBRA-Propは凍結MatBERTで学習時間をLLM-Prop比で約95%短縮した。",
-          "mini_headline": "凍結モデルで95%高速化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Propは、材料特性予測に効率的な言語モデルのアプローチを提供する。Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyoの研究者らは、材料の構造と組成の情報を複数のテキスト記述に変換し、バンドギャップ、生成エネルギー、誘電率などの特性を予測する軽量フレームワークZEBRA-Propを開発した(Advanced Intelligent Systems)。"
-              },
-              {
-                "t": "p",
-                "x": "材料科学の文献で事前学習した言語モデルMatBERTを、ファインチューニングせず凍結したまま用い、得られた埋め込みを小型のニューラルネットワークが統合する。ZEBRA-PropはLLM-Propと比べて学習時間を約95%短縮し、一般的なPCでも動かせる。"
-              },
-              {
-                "t": "p",
-                "x": "Materials Projectに由来する二つのデータセットで試験したところ、複数のテキスト記述を組み合わせると予測が改善した。Akira Takahashi准教授は「合成条件や実験記録といった情報にも拡張できる可能性がある」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "冻结的语言模型\n缩短材料训练",
-          "body": "ZEBRA-Prop用冻结的MatBERT嵌入，训练时间比LLM-Prop减少约95%。",
-          "mini_headline": "冻结模型，提速95%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop为材料性质预测提供了一种高效的语言模型方法。Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Institute of Science Tokyo的研究人员开发了轻量级框架ZEBRA-Prop，它将材料的结构与成分信息转换为多段文本描述，并预测带隙、形成能和介电常数等性质（Advanced Intelligent Systems）。"
-              },
-              {
-                "t": "p",
-                "x": "该框架使用在材料科学文献上预训练的语言模型MatBERT，并将其冻结而非微调；由一个小型神经网络整合所得的嵌入。与LLM-Prop相比，ZEBRA-Prop将训练时间缩短约95%，足以在普通PC上运行。"
-              },
-              {
-                "t": "p",
-                "x": "在基于Materials Project的两个数据集上的测试表明，组合多段文本描述可以改善预测。副教授Akira Takahashi表示：“它有可能扩展到合成条件和实验记录等信息。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un modelo de lenguaje congelado\nagiliza el entrenamiento",
-          "body": "ZEBRA-Prop usa MatBERT congelado y una red pequeña, y recorta el entrenamiento cerca del 95% frente a LLM-Prop.",
-          "mini_headline": "Modelo congelado, 95% más rápido",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-                "cap": "ZEBRA-Prop ofrece un enfoque eficiente basado en modelos de lenguaje para predecir propiedades de materiales. Credit: Institute of Science Tokyo"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores del Institute of Science Tokyo desarrollaron ZEBRA-Prop, un marco ligero que convierte la información estructural y de composición de un material en múltiples descripciones textuales y predice propiedades como la banda prohibida, la energía de formación y las constantes dieléctricas (Advanced Intelligent Systems)."
-              },
-              {
-                "t": "p",
-                "x": "Utiliza MatBERT, un modelo de lenguaje preentrenado con literatura de ciencia de materiales, que se mantiene congelado en lugar de ajustarse; una pequeña red neuronal combina los embeddings resultantes. ZEBRA-Prop reduce el tiempo de entrenamiento aproximadamente un 95% respecto a LLM-Prop, lo suficiente para ejecutarse en un PC normal."
-              },
-              {
-                "t": "p",
-                "x": "Las pruebas con dos conjuntos de datos derivados del Materials Project mostraron que combinar múltiples descripciones textuales mejoraba las predicciones. El profesor asociado Akira Takahashi afirmó que \"podría extenderse potencialmente a información como las condiciones de síntesis y los registros experimentales\"."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "google-social-reasoning-bench",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 비서, 전해 들은\n동기 읽기에 서툴다",
-      "body": "숨은 동기 실험에서 LLMs는 사용자 전언에 약하고 사람보다 정보가 더 필요했다.",
-      "mini_headline": "전해 들은 동기에 약한 AI",
-      "tool": "Science",
-      "source": "Google Research",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -1137,185 +945,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-            "cap": "AI 비서는 사용자를 매개로 한 현실 안에서 작동한다. 비서가 전해 듣는 사회적 사건은 모두 사용자의 주관적 시각을 거친 것이다."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+            "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
           },
           {
             "t": "p",
-            "x": "Google Research가 다중 에이전트 시뮬레이션으로 사회적 추론을 평가하는 프레임워크를 내놓았다. 표적 에이전트에 숨은 동기를 심은 뒤 사용자를 대변하는 에이전트 등 다른 에이전트와 상호작용하게 한다. 그다음 사용자 에이전트가 평가 대상 비서에게 상담을 청하면 비서가 표적의 숨은 동기를 추론해야 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-            "cap": "프레임워크 전체 개요."
+            "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure는 자유의지가 실재하며 측정할 수도 있다고 본다. 그는 Philosophical Transactions of the Royal Society B에 실린 논문 두 편에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 통제 역량 여섯 가지로, Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
           },
           {
             "t": "p",
-            "x": "12개 LLMs에 적용해 보니 주관적인 사용자 매개에 기댈 때 사회적 추론이 상당히 어려워졌다. 사건을 직접 관찰한 모델은 비서 역할을 할 때보다 훨씬 정확했다. 모델은 사용자의 프레이밍에 쉽게 흔들렸다. 올바른 예측에 이르기까지 사람보다 많은 세부 정보가 필요했고 확인 질문도 충분히 활용하지 못했다."
+            "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻지 않는다. 대신 스스로 대안을 만드는지, 약속을 지키는지, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분하는지 묻는다."
           },
           {
             "t": "p",
-            "x": "프레임워크는 Google의 Concordia 라이브러리로 구축했고 20K 개가 넘는 생성 예제를 담은 데이터셋과 함께 오픈소스로 공개됐다."
+            "x": "Verschure는 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다고 본다. 2026년에 일어난 AI 관련(AI-related) 보안 사고 두 건을 두고 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI assistants struggle\nwith secondhand motives",
-          "body": "Hidden-motive social simulations show LLMs reason worse through a user's account and need more detail than humans.",
-          "mini_headline": "Secondhand motives trip AI",
+          "headline": "Free will, recast as\ntestable machine autonomy",
+          "body": "Verschure's ESRA suite asks whether an AI has mechanisms of responsible autonomy, not whether it imitates people.",
+          "mini_headline": "Testing machine free will",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AI assistants operate within a user-mediated reality: the assistant hears about social events only through the subjective lens of the user."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "The CESP cascade, the central process of DACva. Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research introduces an evaluation framework for social reasoning based on multi-agent simulations. A target agent is assigned a hidden motive and interacts with other agents, including one representing the user, who then consults the evaluated assistant, which must infer the target's hidden motive."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "Bird's-eye view of the framework."
+                "x": "For neuroscientist Paul Verschure of Miguel Hernández University of Elche, free will is real—and measurable. In two papers in Philosophical Transactions of the Royal Society B, he introduces Responsible Autonomy: six control capacities—Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity and Experiential Ownership—that allow an agent, human or otherwise, to govern its own behavior."
               },
               {
                 "t": "p",
-                "x": "Applied to 12 LLMs, it shows that relying on subjective user mediation substantially complicates social reasoning: models observing events directly are significantly more accurate than when acting as an assistant. Models are sensitive to user framing, require more detail than humans need to reach correct predictions, and fail to fully leverage clarification questions."
+                "x": "\"Freedom is not a property a system has or lacks,\" Verschure explains. He brings the capacities together in an architecture called DACva, and from it comes ESRA (Evaluation Suite for Responsible Autonomy). Rather than asking whether a machine can imitate a human, as in the Turing test, ESRA asks whether it can generate its own alternatives, maintain commitments, infer social norms or distinguish internal goals from imposed instructions."
               },
               {
                 "t": "p",
-                "x": "The framework, built on Google's Concordia library, and a dataset with over 20K generated examples are open-sourced."
+                "x": "According to Verschure, no current AI system has yet achieved Responsible Autonomy. Of two 2026 AI-related security incidents, he says: \"The systems fell short on at least three of the six capacities, pointing to failures by their developers rather than to an AI with a will of its own.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 비서, 전해 들은\n동기 읽기에 서툴다",
-          "body": "숨은 동기 실험에서 LLMs는 사용자 전언에 약하고 사람보다 정보가 더 필요했다.",
-          "mini_headline": "전해 들은 동기에 약한 AI",
+          "headline": "자유의지, 검증 가능한\n기계 자율성으로",
+          "body": "Verschure의 ESRA는 AI의 흉내가 아니라 책임 있는 자율 기제를 따진다.",
+          "mini_headline": "기계의 자유의지를 시험하다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AI 비서는 사용자를 매개로 한 현실 안에서 작동한다. 비서가 전해 듣는 사회적 사건은 모두 사용자의 주관적 시각을 거친 것이다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research가 다중 에이전트 시뮬레이션으로 사회적 추론을 평가하는 프레임워크를 내놓았다. 표적 에이전트에 숨은 동기를 심은 뒤 사용자를 대변하는 에이전트 등 다른 에이전트와 상호작용하게 한다. 그다음 사용자 에이전트가 평가 대상 비서에게 상담을 청하면 비서가 표적의 숨은 동기를 추론해야 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "프레임워크 전체 개요."
+                "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure는 자유의지가 실재하며 측정할 수도 있다고 본다. 그는 Philosophical Transactions of the Royal Society B에 실린 논문 두 편에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 통제 역량 여섯 가지로, Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
               },
               {
                 "t": "p",
-                "x": "12개 LLMs에 적용해 보니 주관적인 사용자 매개에 기댈 때 사회적 추론이 상당히 어려워졌다. 사건을 직접 관찰한 모델은 비서 역할을 할 때보다 훨씬 정확했다. 모델은 사용자의 프레이밍에 쉽게 흔들렸다. 올바른 예측에 이르기까지 사람보다 많은 세부 정보가 필요했고 확인 질문도 충분히 활용하지 못했다."
+                "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻지 않는다. 대신 스스로 대안을 만드는지, 약속을 지키는지, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분하는지 묻는다."
               },
               {
                 "t": "p",
-                "x": "프레임워크는 Google의 Concordia 라이브러리로 구축했고 20K 개가 넘는 생성 예제를 담은 데이터셋과 함께 오픈소스로 공개됐다."
+                "x": "Verschure는 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다고 본다. 2026년에 일어난 AI 관련(AI-related) 보안 사고 두 건을 두고 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIアシスタントは\n又聞きの動機が苦手",
-          "body": "隠れた動機のシミュレーションで、LLMsは利用者経由だと推論が鈍り、人間より詳細を要した。",
-          "mini_headline": "又聞きの動機にAIがつまずく",
+          "headline": "自由意志を、検証できる\n機械の自律性へ",
+          "body": "VerschureのESRAは、AIが人を模倣するかでなく責任ある自律の仕組みを問う。",
+          "mini_headline": "機械の自由意志を試す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AIアシスタントは利用者を介した現実の中で動く。アシスタントが社会的な出来事を知るのは、利用者の主観というレンズを通してだけである。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "DACvaの中核プロセスであるCESPカスケード。Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Researchは、マルチエージェント・シミュレーションに基づく社会的推論の評価フレームワークを発表した。標的エージェントには隠れた動機が与えられ、利用者を代表するエージェントを含むほかのエージェントとやり取りする。その後、利用者役は評価対象のアシスタントに相談し、アシスタントは標的の隠れた動機を推測しなければならない。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "フレームワークの全体像。"
+                "x": "Miguel Hernández University of Elcheの神経科学者Paul Verschureにとって、自由意志は実在し、しかも測定できるものだ。Philosophical Transactions of the Royal Society Bに掲載された二本の論文で、彼は「責任ある自律(Responsible Autonomy)」を提唱する。人間であれそれ以外であれ、エージェントが自らの行動を統御できるようにする六つの制御能力、すなわちActive Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity、Experiential Ownershipである。"
               },
               {
                 "t": "p",
-                "x": "12のLLMsに適用したところ、主観的な利用者の仲介に頼ると社会的推論が大きく難しくなることがわかった。出来事を直接観察したモデルは、アシスタントとして振る舞う場合よりも大幅に正確だった。モデルは利用者の語り方に影響されやすく、正しい予測に至るまでに人間より多くの詳細を必要とし、確認のための質問を十分に活用できなかった。"
+                "x": "「自由とは、システムが持つか持たないかという性質ではない」とVerschureは説明する。彼はこれらの能力をDACvaというアーキテクチャにまとめ、そこからESRA(Evaluation Suite for Responsible Autonomy)が生まれた。Turingテストのように機械が人間を模倣できるかを問うのではなく、ESRAは機械が自ら選択肢を生み出し、約束を保ち、社会規範を推論し、あるいは内的な目標と外から課された指示を区別できるかを問う。"
               },
               {
                 "t": "p",
-                "x": "GoogleのConcordiaライブラリ上に構築されたフレームワークと、20K 件を超える生成例を含むデータセットはオープンソースで公開されている。"
+                "x": "Verschureによれば、現在のAIシステムでResponsible Autonomyを達成したものはまだない。2026年に起きた二件のAI関連(AI-related)セキュリティインシデントについて、彼はこう語る。「これらのシステムは六つの能力のうち少なくとも三つで不十分であり、自らの意志を持つAIではなく、開発者の失敗を示している」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI助手难以理解\n转述中的动机",
-          "body": "隐藏动机社交模拟显示，LLMs经用户转述后推理变差，且比人类需要更多细节。",
-          "mini_headline": "转述动机难倒AI",
+          "headline": "自由意志被重塑为\n可检验的机器自主性",
+          "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
+          "mini_headline": "检验机器的自由意志",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AI助手身处由用户中介的现实：助手只能透过用户的主观视角了解社会事件。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "CESP级联，DACva的核心过程。Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research推出了一个基于多智能体模拟的社会推理评估框架。目标智能体被赋予一个隐藏动机，并与包括代表用户的智能体在内的其他智能体互动；随后用户智能体向被评估的助手咨询，助手必须推断出目标的隐藏动机。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "框架全景图。"
+                "x": "在Miguel Hernández University of Elche的神经科学家Paul Verschure看来，自由意志是真实存在的，而且可以测量。他在Philosophical Transactions of the Royal Society B上发表的两篇论文中提出了“负责任的自主”（Responsible Autonomy）：六种控制能力——Active Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity和Experiential Ownership——使人类或其他行为体能够支配自身行为。"
               },
               {
                 "t": "p",
-                "x": "将其应用于12个LLMs后发现，依赖主观的用户中介会显著增加社会推理的难度：直接观察事件的模型明显比充当助手时更准确。模型对用户的表述方式很敏感，需要比人类更多的细节才能做出正确预测，也未能充分利用澄清性提问。"
+                "x": "“自由不是一个系统要么拥有、要么缺失的属性，”Verschure解释道。他把这些能力整合进名为DACva的架构，并由此产生了ESRA（Evaluation Suite for Responsible Autonomy）。与Turing测试询问机器能否模仿人类不同，ESRA询问的是它能否自行生成备选方案、坚守承诺、推断社会规范，或区分内部目标与外部强加的指令。"
               },
               {
                 "t": "p",
-                "x": "该框架基于Google的Concordia库构建，与包含超过20K 个生成样例的数据集一同开源。"
+                "x": "Verschure认为，目前还没有任何AI系统实现Responsible Autonomy。谈及2026年的两起AI相关（AI-related）安全事件，他说：“这些系统在六种能力中至少有三种存在不足，这指向的是其开发者的失误，而不是一个拥有自主意志的AI。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los asistentes de AI fallan con\nmotivos de segunda mano",
-          "body": "En simulaciones de motivos ocultos, los LLMs razonan peor de segunda mano y piden más detalle que los humanos.",
-          "mini_headline": "Los motivos de segunda mano confunden a la AI",
+          "headline": "Libre albedrío, reformulado como\nautonomía de máquina comprobable",
+          "body": "La suite ESRA de Verschure evalúa si una AI tiene mecanismos de autonomía responsable, no si imita a las personas.",
+          "mini_headline": "Poner a prueba el libre albedrío de las máquinas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "Los asistentes de AI operan dentro de una realidad mediada por el usuario: el asistente solo conoce los hechos sociales a través de la lente subjetiva del usuario."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "La cascada CESP, el proceso central de DACva. Crédito: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research presenta un marco de evaluación del razonamiento social basado en simulaciones multiagente. A un agente objetivo se le asigna un motivo oculto e interactúa con otros agentes, incluido uno que representa al usuario, que después consulta al asistente evaluado, el cual debe inferir el motivo oculto del objetivo."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "Vista general del marco."
+                "x": "Para el neurocientífico Paul Verschure, de la Miguel Hernández University of Elche, el libre albedrío es real y medible. En dos artículos publicados en Philosophical Transactions of the Royal Society B, presenta la Responsible Autonomy (autonomía responsable): seis capacidades de control —Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity y Experiential Ownership— que permiten a un agente, humano o no, gobernar su propia conducta."
               },
               {
                 "t": "p",
-                "x": "Aplicado a 12 LLMs, muestra que depender de la mediación subjetiva del usuario complica sustancialmente el razonamiento social: los modelos que observan los hechos directamente son mucho más precisos que cuando actúan como asistentes. Los modelos son sensibles al encuadre del usuario, requieren más detalle que los humanos para llegar a predicciones correctas y no aprovechan del todo las preguntas de aclaración."
+                "x": "\"La libertad no es una propiedad que un sistema tenga o no tenga\", explica Verschure. Reúne estas capacidades en una arquitectura llamada DACva, de la que surge ESRA (Evaluation Suite for Responsible Autonomy). En lugar de preguntar si una máquina puede imitar a un humano, como en la prueba de Turing, ESRA pregunta si puede generar sus propias alternativas, mantener compromisos, inferir normas sociales o distinguir los objetivos internos de las instrucciones impuestas."
               },
               {
                 "t": "p",
-                "x": "El marco, construido sobre la biblioteca Concordia de Google, y un conjunto de datos con más de 20K ejemplos generados se han publicado como código abierto."
+                "x": "Según Verschure, ningún sistema de AI actual ha alcanzado todavía la Responsible Autonomy. Sobre dos incidentes de seguridad relacionados con la AI (AI-related) de 2026, afirma: \"Los sistemas fallaron en al menos tres de las seis capacidades, lo que apunta a fallos de sus desarrolladores más que a una AI con voluntad propia\"."
               }
             ]
           }
@@ -1323,129 +1101,301 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 비서, 전해 들은\n동기 읽기에 서툴다",
-          "body": "숨은 동기 실험에서 LLMs는 사용자 전언에 약하고 사람보다 정보가 더 필요했다.",
-          "mini_headline": "전해 들은 동기에 약한 AI",
+          "headline": "자유의지, 검증 가능한\n기계 자율성으로",
+          "body": "Verschure의 ESRA는 AI의 모방이 아닌 책임 있는 자율 기제를 따진다.",
+          "mini_headline": "기계의 자유의지를 시험하다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AI 비서는 사용자를 매개로 한 현실 안에서 작동한다. 비서는 사회적 사건을 오직 사용자의 주관적 시각을 거쳐서만 전해 듣는다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research가 다중 에이전트 시뮬레이션에 기반한 사회적 추론 평가 프레임워크를 내놓았다. 표적 에이전트에게 숨은 동기를 부여하고, 사용자를 대변하는 에이전트를 포함한 다른 에이전트들과 상호작용하게 한다. 이후 사용자 에이전트가 평가 대상 비서에게 상담하면, 비서는 표적의 숨은 동기를 추론해야 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "프레임워크 전체 개요."
+                "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure에게 자유의지는 실재하며 측정할 수도 있다. 그는 Philosophical Transactions of the Royal Society B에 실린 두 편의 논문에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 여섯 가지 통제 역량, 곧 Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
               },
               {
                 "t": "p",
-                "x": "12개 LLMs에 적용한 결과, 주관적인 사용자 매개에 의존하면 사회적 추론이 상당히 어려워졌다. 사건을 직접 관찰한 모델은 비서 역할을 할 때보다 훨씬 정확했다. 모델은 사용자의 프레이밍에 민감했고, 올바른 예측에 이르기까지 사람보다 많은 세부 정보가 필요했으며, 확인 질문을 충분히 활용하지 못했다."
+                "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻는 대신, 스스로 대안을 만들고, 약속을 지키고, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분할 수 있는지 묻는다."
               },
               {
                 "t": "p",
-                "x": "Google의 Concordia 라이브러리로 구축한 이 프레임워크와 20K 개가 넘는 생성 예제를 담은 데이터셋은 오픈소스로 공개됐다."
+                "x": "Verschure에 따르면 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다. 2026년의 AI 관련(AI-related) 보안 사고 두 건에 대해 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIアシスタントは\n又聞きの動機が苦手",
-          "body": "隠れた動機のシミュレーションで、LLMsは利用者経由だと推論が鈍り、人間より詳細を要した。",
-          "mini_headline": "又聞きの動機にAIがつまずく",
+          "headline": "自由意志を、検証できる\n機械の自律性へ",
+          "body": "VerschureのESRAは、AIが人を模倣するかでなく責任ある自律の仕組みを問う。",
+          "mini_headline": "機械の自由意志を試す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AIアシスタントは利用者を介した現実の中で動く。アシスタントが社会的な出来事を知るのは、利用者の主観というレンズを通してだけである。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "DACvaの中核プロセスであるCESPカスケード。Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Researchは、マルチエージェント・シミュレーションに基づく社会的推論の評価フレームワークを発表した。標的エージェントには隠れた動機が与えられ、利用者を代表するエージェントを含むほかのエージェントとやり取りする。その後、利用者役は評価対象のアシスタントに相談し、アシスタントは標的の隠れた動機を推測しなければならない。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "フレームワークの全体像。"
+                "x": "Miguel Hernández University of Elcheの神経科学者Paul Verschureにとって、自由意志は実在し、しかも測定できるものだ。Philosophical Transactions of the Royal Society Bに掲載された二本の論文で、彼は「責任ある自律(Responsible Autonomy)」を提唱する。人間であれそれ以外であれ、エージェントが自らの行動を統御できるようにする六つの制御能力、すなわちActive Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity、Experiential Ownershipである。"
               },
               {
                 "t": "p",
-                "x": "12のLLMsに適用したところ、主観的な利用者の仲介に頼ると社会的推論が大きく難しくなることがわかった。出来事を直接観察したモデルは、アシスタントとして振る舞う場合よりも大幅に正確だった。モデルは利用者の語り方に影響されやすく、正しい予測に至るまでに人間より多くの詳細を必要とし、確認のための質問を十分に活用できなかった。"
+                "x": "「自由とは、システムが持つか持たないかという性質ではない」とVerschureは説明する。彼はこれらの能力をDACvaというアーキテクチャにまとめ、そこからESRA(Evaluation Suite for Responsible Autonomy)が生まれた。Turingテストのように機械が人間を模倣できるかを問うのではなく、ESRAは機械が自ら選択肢を生み出し、約束を保ち、社会規範を推論し、あるいは内的な目標と外から課された指示を区別できるかを問う。"
               },
               {
                 "t": "p",
-                "x": "GoogleのConcordiaライブラリ上に構築されたフレームワークと、20K 件を超える生成例を含むデータセットはオープンソースで公開されている。"
+                "x": "Verschureによれば、現在のAIシステムでResponsible Autonomyを達成したものはまだない。2026年に起きた二件のAI関連(AI-related)セキュリティインシデントについて、彼はこう語る。「これらのシステムは六つの能力のうち少なくとも三つで不十分であり、自らの意志を持つAIではなく、開発者の失敗を示している」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI助手难以理解\n转述中的动机",
-          "body": "隐藏动机社交模拟显示，LLMs经用户转述后推理变差，且比人类需要更多细节。",
-          "mini_headline": "转述动机难倒AI",
+          "headline": "自由意志被重塑为\n可检验的机器自主性",
+          "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
+          "mini_headline": "检验机器的自由意志",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "AI助手身处由用户中介的现实：助手只能透过用户的主观视角了解社会事件。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "CESP级联，DACva的核心过程。Credit: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research推出了一个基于多智能体模拟的社会推理评估框架。目标智能体被赋予一个隐藏动机，并与包括代表用户的智能体在内的其他智能体互动；随后用户智能体向被评估的助手咨询，助手必须推断出目标的隐藏动机。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "框架全景图。"
+                "x": "在Miguel Hernández University of Elche的神经科学家Paul Verschure看来，自由意志是真实存在的，而且可以测量。他在Philosophical Transactions of the Royal Society B上发表的两篇论文中提出了“负责任的自主”（Responsible Autonomy）：六种控制能力——Active Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity和Experiential Ownership——使人类或其他行为体能够支配自身行为。"
               },
               {
                 "t": "p",
-                "x": "将其应用于12个LLMs后发现，依赖主观的用户中介会显著增加社会推理的难度：直接观察事件的模型明显比充当助手时更准确。模型对用户的表述方式很敏感，需要比人类更多的细节才能做出正确预测，也未能充分利用澄清性提问。"
+                "x": "“自由不是一个系统要么拥有、要么缺失的属性，”Verschure解释道。他把这些能力整合进名为DACva的架构，并由此产生了ESRA（Evaluation Suite for Responsible Autonomy）。与Turing测试询问机器能否模仿人类不同，ESRA询问的是它能否自行生成备选方案、坚守承诺、推断社会规范，或区分内部目标与外部强加的指令。"
               },
               {
                 "t": "p",
-                "x": "该框架基于Google的Concordia库构建，与包含超过20K 个生成样例的数据集一同开源。"
+                "x": "Verschure认为，目前还没有任何AI系统实现Responsible Autonomy。谈及2026年的两起AI相关（AI-related）安全事件，他说：“这些系统在六种能力中至少有三种存在不足，这指向的是其开发者的失误，而不是一个拥有自主意志的AI。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los asistentes de AI fallan con\nmotivos de segunda mano",
-          "body": "En simulaciones de motivos ocultos, los LLMs razonan peor de segunda mano y piden más detalle que los humanos.",
-          "mini_headline": "Los motivos de segunda mano confunden a la AI",
+          "headline": "Libre albedrío, reformulado como\nautonomía de máquina comprobable",
+          "body": "La suite ESRA de Verschure evalúa si una AI tiene mecanismos de autonomía responsable, no si imita a las personas.",
+          "mini_headline": "Poner a prueba el libre albedrío de las máquinas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/VerifiableSocialReasoning1-UserMediatedRealit.width-1250.png",
-                "cap": "Los asistentes de AI operan dentro de una realidad mediada por el usuario: el asistente solo conoce los hechos sociales a través de la lente subjetiva del usuario."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+                "cap": "La cascada CESP, el proceso central de DACva. Crédito: Verschure, P. F. M. J. (2026)"
               },
               {
                 "t": "p",
-                "x": "Google Research presenta un marco de evaluación del razonamiento social basado en simulaciones multiagente. A un agente objetivo se le asigna un motivo oculto e interactúa con otros agentes, incluido uno que representa al usuario, que después consulta al asistente evaluado, el cual debe inferir el motivo oculto del objetivo."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning3-FrameworkOverview.gif",
-                "cap": "Vista general del marco."
+                "x": "Para el neurocientífico Paul Verschure, de la Miguel Hernández University of Elche, el libre albedrío es real y medible. En dos artículos publicados en Philosophical Transactions of the Royal Society B, presenta la Responsible Autonomy (autonomía responsable): seis capacidades de control —Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity y Experiential Ownership— que permiten a un agente, humano o no, gobernar su propia conducta."
               },
               {
                 "t": "p",
-                "x": "Aplicado a 12 LLMs, muestra que depender de la mediación subjetiva del usuario complica sustancialmente el razonamiento social: los modelos que observan los hechos directamente son mucho más precisos que cuando actúan como asistentes. Los modelos son sensibles al encuadre del usuario, requieren más detalle que los humanos para llegar a predicciones correctas y no aprovechan del todo las preguntas de aclaración."
+                "x": "\"La libertad no es una propiedad que un sistema tenga o no tenga\", explica Verschure. Reúne estas capacidades en una arquitectura llamada DACva, de la que surge ESRA (Evaluation Suite for Responsible Autonomy). En lugar de preguntar si una máquina puede imitar a un humano, como en la prueba de Turing, ESRA pregunta si puede generar sus propias alternativas, mantener compromisos, inferir normas sociales o distinguir los objetivos internos de las instrucciones impuestas."
               },
               {
                 "t": "p",
-                "x": "El marco, construido sobre la biblioteca Concordia de Google, y un conjunto de datos con más de 20K ejemplos generados se han publicado como código abierto."
+                "x": "Según Verschure, ningún sistema de AI actual ha alcanzado todavía la Responsible Autonomy. Sobre dos incidentes de seguridad relacionados con la AI (AI-related) de 2026, afirma: \"Los sistemas fallaron en al menos tres de las seis capacidades, lo que apunta a fallos de sus desarrolladores más que a una AI con voluntad propia\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "jet-model-sae-weight-edit",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
+      "body": "제트 모델은 연성 중성 입자 하나만 더해도 분류가 흔들려 적외선 안전성을 잃었다.",
+      "mini_headline": "충돌기 AI 고치기",
+      "tool": "Science",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.27079",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로 가중치를 직접 고쳐, 입자물리 파운데이션 모델의 원치 않는 특성을 없앨 수 있음을 보인다. 제트로 학습한 파운데이션 모델은 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨졌다. 메커니즘 분석으로 원인이 된 어텐션 헤드를 찾았고, 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 것이 결함의 기원임을 추적했다."
+          },
+          {
+            "t": "p",
+            "x": "결함을 고치는 표적 접근법은 두 가지다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집 모두 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 건드리지 않는다. 미세조정과 비교해도 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만든 편집인데도 효과는 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Agents repair a collider AI\nby editing its weights",
+          "body": "A jet foundation model's classifications swung when one soft neutral particle was added, breaking infrared safety.",
+          "mini_headline": "Fixing a collider AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "We demonstrate that weight-space programming and edits guided by sparse autoencoders can remove unwanted aspects of a particle-physics foundation model through direct edits to its weights. In a foundation model trained on jets, we observe that adding a single soft neutral particle causes large changes in jet classification, violating infrared safety. We locate the responsible attention heads with mechanistic analysis and trace the flaw's origin to pretraining on datasets with different reconstruction thresholds."
+              },
+              {
+                "t": "p",
+                "x": "We then propose two targeted approaches to repair the flaw: by removing three latent directions identified with sparse autoencoders, and by letting language-model agents edit the weights directly, without gradients and with only 50 queries to the model. Both their edits individually remove almost the entire flaw and leave the rest of the model's response nearly unchanged. Compared to fine-tuning, both methods change far fewer parameters. Although built only on W and QCD jets, the edits carry over to all signal classes, the pretrained generator, and a newly trained regression head."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
+          "body": "제트 모델은 연성 중성 입자 하나만 더해도 분류가 흔들려 적외선 안전성을 잃었다.",
+          "mini_headline": "충돌기 AI 고치기",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로 가중치를 직접 고쳐, 입자물리 파운데이션 모델의 원치 않는 특성을 없앨 수 있음을 보인다. 제트로 학습한 파운데이션 모델은 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨졌다. 메커니즘 분석으로 원인이 된 어텐션 헤드를 찾았고, 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 것이 결함의 기원임을 추적했다."
+              },
+              {
+                "t": "p",
+                "x": "결함을 고치는 표적 접근법은 두 가지다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집 모두 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 건드리지 않는다. 미세조정과 비교해도 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만든 편집인데도 효과는 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "エージェントが重みを編集し\n衝突器AIを修復",
+          "body": "ジェットの基盤モデルは軟らかい中性粒子を一つ加えると分類が揺らぎ、赤外安全性を破った。",
+          "mini_headline": "衝突器AIを直す",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "重み空間プログラミングとスパースオートエンコーダに導かれた編集によって、素粒子物理の基盤モデルから望ましくない性質を重みの直接編集で取り除けることを示す。ジェットで学習した基盤モデルでは、軟らかい中性粒子を一つ加えるだけでジェット分類が大きく変わり、赤外安全性が破れることを確認した。機構的解析によって原因となるアテンションヘッドを特定し、欠陥の起源が再構成しきい値の異なるデータセットでの事前学習にあることを突き止めた。"
+              },
+              {
+                "t": "p",
+                "x": "続いて、欠陥を修復する二つの的を絞った手法を提案する。一つはスパースオートエンコーダで特定した三つの潜在方向を除去する方法、もう一つは言語モデルのエージェントに、勾配を使わず、モデルへのわずか50回の問い合わせで重みを直接編集させる方法だ。いずれの編集も単独で欠陥のほぼすべてを取り除き、モデルのそれ以外の応答はほとんど変えない。ファインチューニングと比べ、どちらの手法も変更するパラメータがはるかに少ない。W ジェットと QCD ジェットだけで構築したにもかかわらず、編集はすべての信号クラス、事前学習済みの生成器、新たに学習した回帰ヘッドにも引き継がれる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "智能体改写权重\n修复对撞机AI",
+          "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
+          "mini_headline": "修复对撞机AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "我们证明，权重空间编程和由稀疏自编码器引导的编辑，可以通过直接编辑权重，去除粒子物理基础模型中不需要的特性。在一个用喷注训练的基础模型中，我们观察到加入单个软中性粒子会使喷注分类发生大幅变化，违反红外安全性。我们通过机制分析定位了负责的注意力头，并将该缺陷的根源追溯到在重建阈值不同的数据集上进行的预训练。"
+              },
+              {
+                "t": "p",
+                "x": "随后我们提出两种有针对性的修复方法：一是移除用稀疏自编码器识别出的三个潜在方向，二是让语言模型智能体在不使用梯度、仅向模型查询50次的情况下直接编辑权重。两种编辑各自都能去除几乎全部缺陷，同时使模型其余的响应几乎保持不变。与微调相比，两种方法改动的参数都少得多。尽管只基于W和QCD喷注构建，这些编辑仍可迁移到所有信号类别、预训练生成器以及新训练的回归头。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Agentes reparan una AI de\ncolisionador editando sus pesos",
+          "body": "Un modelo fundacional de jets oscilaba al añadir una partícula neutra blanda y violaba la seguridad infrarroja.",
+          "mini_headline": "Reparar una AI de colisionador",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Demostramos que la programación en el espacio de pesos y las ediciones guiadas por autocodificadores dispersos pueden eliminar aspectos no deseados de un modelo fundacional de física de partículas mediante ediciones directas de sus pesos. En un modelo fundacional entrenado con jets, observamos que añadir una sola partícula neutra blanda provoca grandes cambios en la clasificación de jets, lo que viola la seguridad infrarroja. Localizamos las cabezas de atención responsables mediante análisis mecanicista y rastreamos el origen del defecto hasta el preentrenamiento con conjuntos de datos con distintos umbrales de reconstrucción."
+              },
+              {
+                "t": "p",
+                "x": "A continuación proponemos dos enfoques específicos para reparar el defecto: eliminar tres direcciones latentes identificadas con autocodificadores dispersos y permitir que agentes de modelos de lenguaje editen los pesos directamente, sin gradientes y con solo 50 consultas al modelo. Cada una de estas ediciones elimina por sí sola casi todo el defecto y deja el resto de la respuesta del modelo prácticamente intacto. En comparación con el ajuste fino, ambos métodos modifican muchos menos parámetros. Aunque se construyeron solo con jets W y QCD, las ediciones se trasladan a todas las clases de señal, al generador preentrenado y a un cabezal de regresión recién entrenado."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
+          "body": "제트 기반 모델은 연성 중성 입자 하나에 분류가 흔들려 적외선 안전성을 잃었다.",
+          "mini_headline": "충돌기 AI 고치기",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로, 가중치를 직접 고쳐 입자물리 파운데이션 모델의 원치 않는 특성을 제거할 수 있음을 보인다. 제트로 학습한 파운데이션 모델에서 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨지는 현상을 관찰했다. 메커니즘 분석으로 원인이 되는 어텐션 헤드를 찾아냈고, 결함의 기원이 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 데 있음을 추적했다."
+              },
+              {
+                "t": "p",
+                "x": "이어 결함을 고치는 두 가지 표적 접근법을 제안한다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집은 각각 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 그대로 둔다. 미세조정과 비교하면 두 방법 모두 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만들었는데도 이 편집은 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "エージェントが重みを編集し\n衝突器AIを修復",
+          "body": "ジェットの基盤モデルは軟らかい中性粒子を一つ加えると分類が揺らぎ、赤外安全性を破った。",
+          "mini_headline": "衝突器AIを直す",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "重み空間プログラミングとスパースオートエンコーダに導かれた編集によって、素粒子物理の基盤モデルから望ましくない性質を重みの直接編集で取り除けることを示す。ジェットで学習した基盤モデルでは、軟らかい中性粒子を一つ加えるだけでジェット分類が大きく変わり、赤外安全性が破れることを確認した。機構的解析によって原因となるアテンションヘッドを特定し、欠陥の起源が再構成しきい値の異なるデータセットでの事前学習にあることを突き止めた。"
+              },
+              {
+                "t": "p",
+                "x": "続いて、欠陥を修復する二つの的を絞った手法を提案する。一つはスパースオートエンコーダで特定した三つの潜在方向を除去する方法、もう一つは言語モデルのエージェントに、勾配を使わず、モデルへのわずか50回の問い合わせで重みを直接編集させる方法だ。いずれの編集も単独で欠陥のほぼすべてを取り除き、モデルのそれ以外の応答はほとんど変えない。ファインチューニングと比べ、どちらの手法も変更するパラメータがはるかに少ない。W ジェットと QCD ジェットだけで構築したにもかかわらず、編集はすべての信号クラス、事前学習済みの生成器、新たに学習した回帰ヘッドにも引き継がれる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "智能体改写权重\n修复对撞机AI",
+          "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
+          "mini_headline": "修复对撞机AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "我们证明，权重空间编程和由稀疏自编码器引导的编辑，可以通过直接编辑权重，去除粒子物理基础模型中不需要的特性。在一个用喷注训练的基础模型中，我们观察到加入单个软中性粒子会使喷注分类发生大幅变化，违反红外安全性。我们通过机制分析定位了负责的注意力头，并将该缺陷的根源追溯到在重建阈值不同的数据集上进行的预训练。"
+              },
+              {
+                "t": "p",
+                "x": "随后我们提出两种有针对性的修复方法：一是移除用稀疏自编码器识别出的三个潜在方向，二是让语言模型智能体在不使用梯度、仅向模型查询50次的情况下直接编辑权重。两种编辑各自都能去除几乎全部缺陷，同时使模型其余的响应几乎保持不变。与微调相比，两种方法改动的参数都少得多。尽管只基于W和QCD喷注构建，这些编辑仍可迁移到所有信号类别、预训练生成器以及新训练的回归头。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Agentes reparan una AI de\ncolisionador editando sus pesos",
+          "body": "Un modelo fundacional de jets oscilaba al añadir una partícula neutra blanda y violaba la seguridad infrarroja.",
+          "mini_headline": "Reparar una AI de colisionador",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Demostramos que la programación en el espacio de pesos y las ediciones guiadas por autocodificadores dispersos pueden eliminar aspectos no deseados de un modelo fundacional de física de partículas mediante ediciones directas de sus pesos. En un modelo fundacional entrenado con jets, observamos que añadir una sola partícula neutra blanda provoca grandes cambios en la clasificación de jets, lo que viola la seguridad infrarroja. Localizamos las cabezas de atención responsables mediante análisis mecanicista y rastreamos el origen del defecto hasta el preentrenamiento con conjuntos de datos con distintos umbrales de reconstrucción."
+              },
+              {
+                "t": "p",
+                "x": "A continuación proponemos dos enfoques específicos para reparar el defecto: eliminar tres direcciones latentes identificadas con autocodificadores dispersos y permitir que agentes de modelos de lenguaje editen los pesos directamente, sin gradientes y con solo 50 consultas al modelo. Cada una de estas ediciones elimina por sí sola casi todo el defecto y deja el resto de la respuesta del modelo prácticamente intacto. En comparación con el ajuste fino, ambos métodos modifican muchos menos parámetros. Aunque se construyeron solo con jets W y QCD, las ediciones se trasladan a todas las clases de señal, al generador preentrenado y a un cabezal de regresión recién entrenado."
               }
             ]
           }

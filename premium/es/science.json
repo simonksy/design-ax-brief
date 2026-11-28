@@ -12738,6 +12738,110 @@
           "x": "El artículo es teórico, no presenta ninguna prueba experimental y no ha pasado revisión por pares."
         }
       ]
+    },
+    "science/bluequbit-bluesv-simulator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+        },
+        {
+          "t": "p",
+          "x": "BlueQubit ha presentado bluesv, un simulador cuántico exacto de vector de estado desarrollado por completo mediante flujos de trabajo automatizados de programación agéntica para sustituir directamente la biblioteca cuStateVec de NVIDIA. Construida en semanas, en lugar del habitual ciclo de desarrollo de varios trimestres, con Claude Code de Anthropic verificado frente a oráculos numéricos deterministas, la biblioteca ofrece compatibilidad directa de API con Qiskit, Cirq y PennyLane en precisión de coma flotante simple y doble, sin que el usuario tenga que cambiar su código."
+        },
+        {
+          "t": "p",
+          "x": "En pruebas de rendimiento frente a qsim en una GPU NVIDIA A100, con circuitos generados aleatoriamente de 22 a 30 cúbits y profundidades de 10 a 100, bluesv superó a cuStateVec en todos los puntos medidos y logró una aceleración de más de 1.4× en los circuitos más grandes y profundos. En un procesador Intel Xeon de 10 núcleos, bluesv superó al backend de CPU de qsim en todos los tamaños probados, con aceleraciones de 1.5× a 1.6× a profundidad 10 y de aproximadamente 1.8× a profundidad 30 en circuitos de 26 cúbits o más, y reprodujo las salidas de referencia con precisión de máquina."
+        },
+        {
+          "t": "p",
+          "x": "Empaquetado como un binario autónomo para eliminar la sobrecarga de configuración en lotes de alto rendimiento de circuitos pequeños, bluesv ya funciona en producción e impulsa el SDK de BlueQubit y su plataforma alojada en la nube. BlueQubit afirmó que bluesv se publicará como software de código abierto y que es el primero de varios componentes centrales del SDK que la empresa planea crear mediante ingeniería agéntica guiada por especificaciones."
+        }
+      ]
+    },
+    "science/cornell-oneshot-zero-one-law": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+          "cap": "Conjunto de nivel cero de una función analítica 3D. Crédito: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Algunos experimentos ofrecen una sola oportunidad para recopilar datos, pero ese único intento puede bastar para que los científicos conozcan las ecuaciones que rigen un sistema físico, según han descubierto investigadores de Cornell. Junto con colaboradores del Imperial College London y del Courant Institute de NYU, demostraron en PNAS una ley de cero-uno (zero-one law): para una amplia clase de modelos de aprendizaje automático, si algún experimento individual puede identificar el modelo, casi cualquier experimento aleatorio lo conseguirá."
+        },
+        {
+          "t": "p",
+          "x": "\"No necesitamos encontrar el experimento perfecto; podemos elegir cualquiera al azar\", dijo el coautor Alex Townsend. \"No había nada intermedio\", dijo Samuel Otto. \"Era 100% o 0%\"."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+          "cap": "Identificabilidad en sistemas analíticos. Crédito: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "El resultado podría aplicarse a experimentos costosos, destructivos o difíciles de repetir, desde el desplazamiento de un puente al paso de un tren hasta la química de reacción-difusión; el artículo lo demuestra con simulaciones de flujo de fluidos y movimiento caótico. Solo se aplica a modelos lineales en sus parámetros, no a redes neuronales, y únicamente en un entorno sin ruido; el trabajo sobre el caso con ruido está en curso."
+        }
+      ]
+    },
+    "science/verschure-esra-free-will": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+          "cap": "La cascada CESP, el proceso central de DACva. Crédito: Verschure, P. F. M. J. (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Para el neurocientífico Paul Verschure, de la Miguel Hernández University of Elche, el libre albedrío es real y medible. En dos artículos publicados en Philosophical Transactions of the Royal Society B, presenta la Responsible Autonomy (autonomía responsable): seis capacidades de control —Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity y Experiential Ownership— que permiten a un agente, humano o no, gobernar su propia conducta."
+        },
+        {
+          "t": "p",
+          "x": "\"La libertad no es una propiedad que un sistema tenga o no tenga\", explica Verschure. Reúne estas capacidades en una arquitectura llamada DACva, de la que surge ESRA (Evaluation Suite for Responsible Autonomy). En lugar de preguntar si una máquina puede imitar a un humano, como en la prueba de Turing, ESRA pregunta si puede generar sus propias alternativas, mantener compromisos, inferir normas sociales o distinguir los objetivos internos de las instrucciones impuestas."
+        },
+        {
+          "t": "p",
+          "x": "Según Verschure, ningún sistema de AI actual ha alcanzado todavía la Responsible Autonomy. Sobre dos incidentes de seguridad relacionados con la AI (AI-related) de 2026, afirma: \"Los sistemas fallaron en al menos tres de las seis capacidades, lo que apunta a fallos de sus desarrolladores más que a una AI con voluntad propia\"."
+        }
+      ]
+    },
+    "science/jet-model-sae-weight-edit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Demostramos que la programación en el espacio de pesos y las ediciones guiadas por autocodificadores dispersos pueden eliminar aspectos no deseados de un modelo fundacional de física de partículas mediante ediciones directas de sus pesos. En un modelo fundacional entrenado con jets, observamos que añadir una sola partícula neutra blanda provoca grandes cambios en la clasificación de jets, lo que viola la seguridad infrarroja. Localizamos las cabezas de atención responsables mediante análisis mecanicista y rastreamos el origen del defecto hasta el preentrenamiento con conjuntos de datos con distintos umbrales de reconstrucción."
+        },
+        {
+          "t": "p",
+          "x": "A continuación proponemos dos enfoques específicos para reparar el defecto: eliminar tres direcciones latentes identificadas con autocodificadores dispersos y permitir que agentes de modelos de lenguaje editen los pesos directamente, sin gradientes y con solo 50 consultas al modelo. Cada una de estas ediciones elimina por sí sola casi todo el defecto y deja el resto de la respuesta del modelo prácticamente intacto. En comparación con el ajuste fino, ambos métodos modifican muchos menos parámetros. Aunque se construyeron solo con jets W y QCD, las ediciones se trasladan a todas las clases de señal, al generador preentrenado y a un cabezal de regresión recién entrenado."
+        }
+      ]
+    },
+    "science/birmingham-cage-catalysts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
+          "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de las universidades de Birmingham, Edimburgo y Oxford combinaron el aprendizaje automático con un método de cribado rápido para estudiar jaulas moleculares basadas en paladio que actúan como catalizadores artificiales similares a enzimas (Journal of the American Chemical Society)."
+        },
+        {
+          "t": "p",
+          "x": "\"Tradicionalmente, descubrir mejores catalizadores de jaula ha dependido en gran medida de una laboriosa experimentación de ensayo y error\", afirmó el autor principal, el Dr. Jamie Lewis. En lugar de preparar y probar cada jaula por separado, el grupo del Prof. Paul Lusby en Edimburgo ensambló y evaluó las jaulas directamente en solución y analizó 30 estructuras; las mejores fueron más de 10,000 veces más activas que la menos eficaz."
+        },
+        {
+          "t": "p",
+          "x": "El grupo de la Prof. Fernanda Duarte en Oxford analizó los datos de velocidad de reacción con aprendizaje automático y describió las jaulas mediante rasgos que capturan su forma, tamaño, volumen y electrostática. \"El aprendizaje automático puede correlacionar esos rasgos con la reactividad, lo que da lugar a un modelo de notable precisión\", dijo Tomasz Piskorz."
+        },
+        {
+          "t": "p",
+          "x": "Las jaulas compactas y rígidas fueron las de mejor rendimiento; la disposición precisa de los átomos metálicos importó más que el tamaño de la cavidad, el entorno eléctrico interno favoreció la reacción y ciertos ángulos sutiles dentro de la jaula figuraron entre los predictores más fuertes de la actividad. El equipo afirma que el enfoque podría ayudar a diseñar catalizadores que reduzcan el consumo de energía y los residuos."
+        }
+      ]
     }
   }
 }

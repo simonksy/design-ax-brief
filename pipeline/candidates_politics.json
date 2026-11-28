@@ -1,208 +1,169 @@
 {
-  "section": "politics",
-  "now_iso": "2026-11-27T22:01:07Z",
-  "window_hours": 72,
-  "items": [
-    {
-      "title": "UK government rejects national consultation on AI datacenters",
-      "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-      "source": "The Register",
-      "published_iso": "2026-11-27T12:38:00Z",
-      "excerpt": "The UK government rejected calls for a UK-wide public consultation on the environmental impact of AI datacenters, even though a petition passed 39,000 signatures. Ministers pointed to environmental checks done project by project instead.",
-      "og_image": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-      "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-      "source": "The Register",
-      "published_iso": "2026-11-26T19:04:00Z",
-      "excerpt": "Microsoft threat intelligence says state-linked actors in China and North Korea are using ARTEX, an agentic offensive AI framework that automates familiar attack techniques. Weak defenses can be breached in minutes.",
-      "og_image": "https://image.theregister.com/5310524.jpg?imageId=5310524&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "India's government ponders cradle to grave AI oversight",
-      "url": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
-      "source": "The Register",
-      "published_iso": "2026-11-26T03:42:56Z",
-      "excerpt": "Uttar Pradesh, India's most populous state, issued a 178-page tender for a government 'AI Stack'. It would link agency data through each household's Family ID to power a dozen AI use cases, from social-media complaint monitoring to police case lookups.",
-      "og_image": "https://image.theregister.com/5312280.jpg?imageId=5312280&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users' chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge",
-      "published_iso": "2026-11-26T09:54:40Z",
-      "excerpt": "A bipartisan coalition of 42 state attorneys general filed objections to block the sale of Character.AI users' chat logs, including minors' data, in the company's bankruptcy auction. DUP-RISK: politics already published ctnewsjunkie CT challenge on 2026-11-25; keep only if this is a distinct multistate filing.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "We'd be 'stupid' not to: Poland defends $300M military AI deal with Palantir",
-      "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
-      "source": "POLITICO Europe",
-      "published_iso": "2026-11-27T14:41:55Z",
-      "excerpt": "Poland's defense minister defended a $300 million procurement of Palantir's military AI system, saying it would be 'wrong' not to use the software despite concerns about reliance on American technology.",
-      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg",
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "AI is straining America's open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review",
-      "published_iso": "2026-11-25T10:00:00Z",
-      "excerpt": "Startups are mining public records for AI products and citizens are using chatbots to file far more requests, which is overwhelming US freedom-of-information offices and pushing agencies to rethink public-records rules.",
-      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-      "source": "Innovation, Science and Economic Development Canada",
-      "published_iso": "2026-11-26T16:57:42Z",
-      "excerpt": "AI Minister Evan Solomon added C$700M to the AI Compute Access Fund under Canada's Sovereign AI Compute Strategy, bringing it to C$1B. A health and life sciences call for proposals is open, there are added incentives for Canadian-owned compute, and C$52M goes to 45 more companies. Off-list primary document.",
-      "og_image": null,
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "Parliamentary inquiry pushes for ban on election AI deepfakes",
-      "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
-      "source": "ABC (Australia)",
-      "published_iso": "2026-11-25T20:10:00Z",
-      "excerpt": "A bipartisan Australian parliamentary inquiry called for a committee to examine changes to electoral law that would outlaw deepfakes in election material and political ads. Off-list outlet.",
-      "og_image": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "'경남지사 선거 딥페이크 의혹' 12명 송치…박완수 지사 불송치",
-      "url": "https://www.yna.co.kr/view/AKR20261127026700052",
-      "source": "연합뉴스",
-      "published_iso": "2026-11-27T08:49:22+09:00",
-      "excerpt": "경찰이 6·3 지방선거 당시 경남지사 후보 캠프에서 불거진 딥페이크 영상·관권선거 의혹 수사를 마치고 캠프 관계자와 공무원 등 12명을 송치했고, 박완수 지사는 불송치했다. 외부 매체(off-list).",
-      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "안철수, '중국발 AI 봇 폭주 방지법' 발의",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2023649",
-      "source": "매일일보",
-      "published_iso": "2026-11-26T09:50:22+09:00",
-      "excerpt": "안철수 의원이 중국발 AI 봇처럼 운영 주체를 알기 어려운 자동화 프로그램이 국내 인터넷 서비스에 대량 접속하는 문제에 대응하는 법안을 대표발의했다. 정부의 정기 실태조사와 대응 체계 마련이 핵심이다. 외부 매체(off-list).",
-      "og_image": "https://cdn.m-i.kr/news/photo/202611/2023649_2024488_3145.jpg",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "행안부, 공공 AI 가이드라인 29개 기준 배포",
-      "url": "https://www.dginclusion.com/news/1370",
-      "source": "디지털포용뉴스",
-      "published_iso": "2026-11-25T08:45:30+09:00",
-      "excerpt": "행정안전부가 11월 25일 중앙행정기관·지방정부·공공기관에 「공공 AI 서비스 UI/UX 가이드라인」을 배포했다. AI임을 먼저 밝히고 중요한 선택은 이용자가 직접 하도록 하는 29개 설계 기준을 담았다. 외부 매체(off-list). 원문 보도자료는 mois.go.kr.",
-      "og_image": "https://www.dginclusion.com/og/news/1370.png?v=1795563899.3",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "House Lawmakers Introduce Bill Requiring Reports on AI-Built Models",
-      "url": "https://www.tokenpost.com/news/regulation/62603",
-      "source": "TokenPost",
-      "published_iso": "2026-11-26T04:45:06Z",
-      "excerpt": "Reps. Josh Gottheimer and Nathaniel Moran introduced the bipartisan Recursive Self-Improvement Safety Act on Nov 24. Developers above a compute threshold who spent $100M+ on training would file quarterly reports on AI involvement and human oversight in R&D with a new Commerce office, with civil penalties up to $10M. Off-list; primary not located.",
-      "og_image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "Indonesia prepares 3 measures to address US AI chip export controls",
-      "url": "https://en.antaranews.com/news/445911/indonesia-prepares-3-measures-to-address-us-ai-chip-export-controls",
-      "source": "ANTARA News",
-      "published_iso": "2026-11-27T21:45:23+07:00",
-      "excerpt": "Indonesian Communication and Digital Affairs Minister Meutya Hafid said the government has prepared three measures in response to tighter US export controls on advanced AI chips, after reports that Nvidia halted server shipments to four Southeast Asian countries. Off-list outlet.",
-      "og_image": "https://cdn.antaranews.com/cache/1200x800/2026/11/27/IMG-20261127-WA0529.jpg",
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "Singapore says it is 'engaging' with firms on exports",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868514",
-      "source": "Taipei Times",
-      "published_iso": "2026-11-28T00:00:00+08:00",
-      "excerpt": "Singapore said it is 'engaging' with local businesses over tightened US export controls on Nvidia's advanced AI chips, but could not confirm reports that Nvidia halted server shipments to four Southeast Asian countries. Off-list outlet; same running story as the Indonesia item.",
-      "og_image": null,
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "Taiwan election: Is China behind a wave of AI fakes and disinformation?",
-      "url": "https://www.bbc.co.uk/news/articles/cv702rw7dzx5o",
-      "source": "BBC Verify",
-      "published_iso": "2026-11-24T23:05:11Z",
-      "excerpt": "BBC Verify found a China-linked network repeatedly targeting Taiwan's ruling DPP, including President Lai and mayoral candidate Shen, with AI videos spreading false claims ahead of the Nov 28 local elections. Off-list outlet.",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/73d1/live/fd148350-e825-11f1-99a1-253766e7ad8b.jpg",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "Fact check: Deepfakes and 'US abandons Taiwan' claims spread ahead of vote",
-      "url": "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834",
-      "source": "DW",
-      "published_iso": "2026-11-25T10:35:55Z",
-      "excerpt": "DW fact-checks deepfakes and 'US abandons Taiwan' narratives circulating before Taiwan's Nov 28 local elections. Off-list outlet; same story as the BBC Verify item, so pick one.",
-      "og_image": "https://static.dw.com/image/80033774_6.jpg",
-      "axis": "elections_public_opinion",
-      "category": "politics"
-    },
-    {
-      "title": "Enforce AI nudifier ban, MEPs warn",
-      "url": "https://www.rapporteur.com/news/enforce-ai-nudifier-ban-meps-warn/",
-      "source": "Rapporteur (Euractiv)",
-      "published_iso": "2026-11-25T14:11:29+01:00",
-      "excerpt": "81 MEPs demanded that the EU AI Act's ban on AI 'nudifier' apps be enforced from day one when it takes effect next week. Euractiv's EU-affairs feed now publishes under rapporteur.com. Date verified via the reader proxy; the body is behind Cloudflare.",
-      "og_image": null,
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "러시아 소버린 AI 지원 계획...자국 모델 지원 4대 요건 제시",
-      "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
-      "source": "중국통신",
-      "published_iso": "2026-11-27T15:49:12+09:00",
-      "excerpt": "푸틴 러시아 대통령이 26일 '2036년까지의 러시아 AI 국가전략' 갱신과 국가 행동계획 승인을 지시하고, 자국 AI 모델 지원 요건 4가지를 제시했다. 국내 모바일 운영체제에 AI 모델·에이전트 선택 화면을 의무화하는 방안도 포함됐다. 외부 매체(off-list).",
-      "og_image": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-      "axis": "geopolitics",
-      "category": "politics"
-    },
-    {
-      "title": "靑 AI수석 \"시험에 AI 불법활용시 기업에도 법적책임 생길 수도\"",
-      "url": "https://www.yna.co.kr/view/AKR20261127063000001",
-      "source": "연합뉴스",
-      "published_iso": "2026-11-27T11:10:43+09:00",
-      "excerpt": "이해민 청와대 AI미래기획수석이 AI를 활용한 시험 부정행위 대책과 관련해 국제 공조를 점검하고 있다고 밝혔다. AI 서비스가 불법 전송에 쓰이면 기업도 법적 책임을 질 수 있다는 점을 명시하는 방안을 언급했다. 외부 매체(off-list).",
-      "og_image": "https://img6.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090105130001300_P4.jpg",
-      "axis": "policy_regulation",
-      "category": "politics"
-    },
-    {
-      "title": "What Happened to the China-US AI Talks?",
-      "url": "https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/",
-      "source": "The Diplomat",
-      "published_iso": "2026-11-25T22:41:00Z",
-      "excerpt": "Analysis of the stalled US-China intergovernmental AI dialogue. This is commentary, not a new decision, so it is low priority. Date verified via the reader proxy; the body is behind Cloudflare.",
-      "og_image": null,
-      "axis": "geopolitics",
-      "category": "politics"
-    }
-  ],
-  "_notes": "Thanksgiving week: thin US on-list output; axios/diplomat/rapporteur/apnews/thehill Cloudflare-blocked. Off-list items included where on-list outlets had no coverage (precedent: yna/federalregister/bbc in prior politics runs)."
+ "section": "politics",
+ "now_iso": "2026-11-28T22:00:47Z",
+ "window_hours": 72,
+ "items": [
+  {
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source": "The Decoder",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T13:42:00+00:00",
+   "excerpt": "Commons Business, Innovation, Science and Trade Committee chair Liam Byrne wrote to Anthropic (letter dated Nov 27) demanding the full, unredacted METR report on AI R&D acceleration by Dec 4, plus an explanation of the redactions.",
+   "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
+  },
+  {
+   "title": "Japan to revise AI law to introduce penalties",
+   "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+   "source": "The Japan Times",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T10:03:46+09:00",
+   "excerpt": "Japan's government AI strategy panel outlined a draft bill amending the AI Promotion Act to strengthen state authority and add penalties, obliging advanced AI providers to take measures against cyberattack misuse; the government aims to submit it to parliament early.",
+   "og_image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576422.jpg"
+  },
+  {
+   "title": "日방위성, 새 조직 만들어 AI 활용 확대…데이터 일원화해 관리",
+   "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+   "source": "연합뉴스",
+   "category": "geopolitics",
+   "published_iso": "2026-11-28T11:49:13+09:00",
+   "excerpt": "일본 방위성이 AI 데이터를 일원 관리할 조직 신설을 골자로 한 '디펜스 AI 비전'을 발표했다. 레이더·위성 정보를 AI로 가시화해 지휘 결심을 돕되, 최종 판단과 책임은 인간이 지도록 했다.",
+   "og_image": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg"
+  },
+  {
+   "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
+   "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+   "source": "The Decoder",
+   "category": "geopolitics",
+   "published_iso": "2026-11-27T18:27:02+00:00",
+   "excerpt": "Per a Bloomberg investigation, two Chinese companies installed export-controlled Nvidia Blackwell chips at a Shanghai data center linked to Alice Huang; a serial-number trail points to diversion despite US export controls.",
+   "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china-1200x670.png"
+  },
+  {
+   "title": "中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파",
+   "url": "https://zdnet.co.kr/view/?no=20261128113257",
+   "source": "지디넷코리아",
+   "category": "geopolitics",
+   "published_iso": "2026-11-28T12:11:31+09:00",
+   "excerpt": "미국 정부와 엔비디아가 대중국 첨단 AI 반도체 우회 반입·원격 연산 차단에 나서면서 중국 암시장에서 엔비디아 B300 서버 가격이 미국 현지가의 5배 이상으로 치솟았다.",
+   "og_image": "https://image.zdnet.co.kr/2026/11/28/5af1fcf7a9ee08a2a71a31b8bc144cdb.png"
+  },
+  {
+   "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457",
+   "source": "Taipei Times",
+   "category": "geopolitics",
+   "published_iso": "2026-11-27T00:00:00+08:00",
+   "excerpt": "Z.AI has fallen behind on its next flagship model and Moonshot AI expects release intervals to double if it loses overseas compute, as OpenAI/Anthropic anti-distillation measures and Washington's latest chip restrictions bite.",
+   "og_image": "https://img.taipeitimes.com/images/2026/11/27/P09-261127-326.jpg"
+  },
+  {
+   "title": "We'd be 'stupid' not to: Poland defends $300M military AI deal with Palantir",
+   "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
+   "source": "POLITICO Europe",
+   "category": "geopolitics",
+   "published_iso": "2026-11-27T14:41:55+00:00",
+   "excerpt": "Poland signed a five-year, $300M purchase of Palantir's Maven military AI software; the defense minister defended it despite concerns over reliance on American technology and remote-shutoff risk.",
+   "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+  },
+  {
+   "title": "India's government ponders cradle to grave AI oversight",
+   "url": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
+   "source": "The Register",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-26T03:42:56Z",
+   "excerpt": "Indian politicians including PM Modi have proposed AI taking a major role in citizens' lives across public services, partly through pervasive surveillance, raising oversight questions.",
+   "og_image": "https://image.theregister.com/5312280.jpg?imageId=5312280&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+   "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
+   "source": "The Register",
+   "category": "geopolitics",
+   "published_iso": "2026-11-26T19:04:00Z",
+   "excerpt": "Microsoft says Chinese and North Korean state-sponsored crews are among groups using ARTEX, an open-source AI-powered pentesting framework, to automate reconnaissance, credential attacks and exploitation against cloud and financial targets.",
+   "og_image": "https://image.theregister.com/5310524.jpg?imageId=5310524&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "source": "The Decoder",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T18:46:09+00:00",
+   "excerpt": "The UK AI Security Institute questions whether simulated sabotage tests for AI monitors prove anything, in a new study on how labs evaluate agent-control safeguards.",
+   "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png"
+  },
+  {
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+   "source": "BBC News",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T11:35:34Z",
+   "excerpt": "OpenAI filed a countersuit in California federal court accusing Apple of stealing trade secrets through a former employee and pressuring shared suppliers to shun OpenAI's devices, responding to Apple's July suit.",
+   "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
+  },
+  {
+   "title": "Conservative MP Mims Davies says her likeness used in deepfake AI porn",
+   "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+   "source": "BBC News",
+   "category": "elections_public_opinion",
+   "published_iso": "2026-11-26T11:43:52Z",
+   "excerpt": "UK MP Mims Davies says her likeness was used in AI deepfake pornography and warns it will put women off careers in public life.",
+   "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51dd/live/02d08c20-e985-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "AI로 목소리 흉내, 3억5000만원 가로채...미국서 징역 47개월",
+   "url": "https://zdnet.co.kr/view/?no=20261128162644",
+   "source": "지디넷코리아",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T16:26:44+09:00",
+   "excerpt": "AI로 인기 스트리머의 목소리를 흉내 내 26만 달러 상당 가상자산을 가로챈 미국 남성이 징역 47개월을 선고받았다. AI 음성 녹음과 위조 계약서로 밈코인 운영진을 속였다.",
+   "og_image": "https://image.zdnet.co.kr/2026/11/28/1d02dac6c3993b9b589f1e0f5fd6c029.jpg"
+  },
+  {
+   "title": "AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽",
+   "url": "https://www.etnews.com/20261128000032",
+   "source": "전자신문",
+   "category": "geopolitics",
+   "published_iso": "2026-11-28T17:10:58+09:00",
+   "excerpt": "과기정통부는 정부 메가프로젝트 첫 GW급 AI 데이터센터인 동해 GS AIDC(1.2GW) 착공식을 열고, 인허가 일괄처리·제도 기반 마련·전후방 산업 육성 등 AIDC 지원 계획을 밝혔다.",
+   "og_image": "https://img.etnews.com/news/article/2026/11/28/news-p.v1.20261128.5c398fdc1e85490da7bb9d1d9300f110_P1.png"
+  },
+  {
+   "title": "감독관 부족에 금속탐지기 전수검사…기말고사 앞둔 학교 혼란",
+   "url": "https://www.yna.co.kr/view/AKR20261128034900530",
+   "source": "연합뉴스",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-29T06:01:01+09:00",
+   "excerpt": "교육부가 AI 활용 부정행위를 막기 위해 중·고교 내신시험 감독을 수능 수준으로 강화(11-24 국무회의 보고, 전자기기 반입 차단·금속탐지기 전수검사)했고, 스마트안경 부정행위 전수조사에서 4건이 적발됐다.",
+   "og_image": "https://img3.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128034900530_02_i_P4.jpg"
+  },
+  {
+   "title": "학교서 AI 써도 될까…구글·美교육당국, AI 기능 두고 갈등",
+   "url": "https://www.yna.co.kr/view/AKR20261128023900075",
+   "source": "연합뉴스",
+   "category": "policy_regulation",
+   "published_iso": "2026-11-28T10:21:55+09:00",
+   "excerpt": "AP에 따르면 LA 통합교육구(LAUSD)가 학생용 기기에서 구글 AI 요약 기능을 비활성화했고 구글 제품 계약 중단도 검토 중이다. 생성형 AI 사용 1년 중단 정책의 연장선이다.",
+   "og_image": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg"
+  },
+  {
+   "title": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real",
+   "url": "https://www.eldiario.es/tecnologia/ia-ia-campana-desata-avalancha-memes-silencia-impacto-real_1_13695902.html",
+   "source": "elDiario.es",
+   "category": "elections_public_opinion",
+   "published_iso": "2026-11-27T23:26:51+01:00",
+   "excerpt": "Spain's 29-N campaign was dominated by synthetic AI memes from parties, flooding debate with generative propaganda while sidestepping substantive AI policy issues.",
+   "og_image": "https://static.eldiario.es/clip/f5d730e6-1c66-443a-ab62-b6f9b7ce1b82_facebook-aspect-ratio-1200-675_default_0.jpg"
+  },
+  {
+   "title": "Dutch lawmakers condemn US technology curbs",
+   "url": "https://www.semafor.com/article/11/26/2026/dutch-lawmakers-condemn-us-legislation-curbing-chip-exports",
+   "source": "Semafor",
+   "category": "geopolitics",
+   "published_iso": "2026-11-26T11:08:29Z",
+   "excerpt": "Dutch lawmakers condemned US legislation curbing chip-equipment exports, which would hit ASML, the sole maker of cutting-edge chipmaking machines and 2.2% of Dutch GDP. (off-list: no on-list outlet carried it)",
+   "og_image": "https://img.semafor.com/d8341e705e9a27fde360cf70707495dd0cc01b98-5152x3440.jpg?rect=0,368,5152,2705&w=1200&h=630&q=75&auto=format"
+  }
+ ]
 }

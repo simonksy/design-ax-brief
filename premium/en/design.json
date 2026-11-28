@@ -13988,6 +13988,128 @@
           "x": "The model is released under the MIT License."
         }
       ]
+    },
+    "design/fundacad-mcp-cad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "FundaCAD, an open-source CAD application (CAD-Anwendung) aimed at users in 3D printing (3D-Druck), has appeared on GitHub. The program works parametrically, runs on Windows, macOS and Linux, and exports parts as STEP, STL or 3MF. Behind the project is the GitHub user (GitHub-Nutzer) Paraxdev; FundaCAD began as a fork of SindriCAD and is licensed under AGPL-3.0."
+        },
+        {
+          "t": "p",
+          "x": "Each part stores how it was built as a timeline of individual steps that can be changed afterwards. The geometry is computed by the Open CASCADE kernel (Open-CASCADE-Kern), which is driven by the Funda Engine written in Rust; the interface is based on Tauri, Vue and three.js."
+        },
+        {
+          "t": "p",
+          "x": "A built-in MCP server (MCP-Server) lets AI assistants (KI-Assistenten) such as Claude Code or Claude Desktop connect to the program. They can then create, edit, measure and view models. According to the project page, code and tests are created mostly or entirely with AI tools (KI-Werkzeugen). Users should therefore not expect enterprise readiness, but the approach allows very fast iterations."
+        },
+        {
+          "t": "p",
+          "x": "The alpha version (Alpha-Version) uses the new Funda Engine; the beta version (Beta-Version) is based on the older code."
+        }
+      ]
+    },
+    "design/codesignflo-figma-sync": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "0GuADEBqbYA"
+        },
+        {
+          "t": "p",
+          "x": "“I ship most of our UI with Claude Code.” The slow part became the loop with the designer: reviews from Slack screenshots because the Figma file was a week behind the app, and fixes like “make this 8px tighter” translated back into prompts."
+        },
+        {
+          "t": "p",
+          "x": "Code → Figma: a CLI renders each Storybook story in headless Chromium and compiles what the browser drew into Figma layers — stories become components with variants, flex and grid become auto layout, design tokens become Figma variables. A Figma plugin draws the result on a page called “Live”, updated on every commit, with the browser screenshot kept alongside."
+        },
+        {
+          "t": "p",
+          "x": "Figma → code: when a designer edits their copy and clicks Ready for dev, CoDesignFlo diffs it against the original and sends only the changes — properties, layers, text, colours as tokens — to the developer's coding agent over MCP. Each sync rebuilds Live and the proposal closes only when the code matches. “It works like pull requests for design.”"
+        },
+        {
+          "t": "p",
+          "x": "It needs Storybook and the Figma desktop app, and has been the team's daily tool for 1 week. The plugin, CLI/MCP server and core engine are open source (MIT); the hosted service is free for developers."
+        }
+      ]
+    },
+    "design/photoshop-beta-text-layers": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "X3Ez51hs8sM"
+        },
+        {
+          "t": "p",
+          "x": "Learn how to convert text in a flat image into editable text layers in Adobe Photoshop Beta! In this Photoshop tutorial, I'll show you how to use this new feature to automatically detect text in an image and turn it into individual, fully editable text layers."
+        },
+        {
+          "t": "p",
+          "x": "With this new Photoshop feature, you can: automatically detect and extract text from flat images; convert detected text into individual editable Photoshop text layers; remove the original text while preserving the background; organize all converted text layers into a new layer group; edit, replace, and customize text without recreating the entire design."
+        },
+        {
+          "t": "p",
+          "x": "This feature makes it much easier to edit existing posters, flyers, advertisements, graphics, and other designs containing flattened text."
+        },
+        {
+          "t": "p",
+          "x": "This new feature is available in the latest release of Adobe Photoshop Beta for desktop, November 2026 Update (Version 28.1)."
+        }
+      ]
+    },
+    "design/adobe-robinson-creator-protection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+          "cap": "Adobe MAX 2026 (Image credit: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Creative Bloq sat down with Karen Robinson, Senior Vice President and Deputy General Counsel, Intellectual Property and Litigation at Adobe, to discuss how Adobe is protecting its creatives and the importance of open discussion about AI."
+        },
+        {
+          "t": "p",
+          "x": "Robinson says US courts are deciding the input (training) side, so Adobe leans in on output. Content Credentials, an open-source standard Adobe helped create, is used by 5,000 companies and lets creatives mark work as “do not train”; she says governments could make that mandatory, since platforms can currently strip it out."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+          "cap": "Adobe MAX 2026 (Image credit: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "“We think of AI as a tool in the hands of artists, not as a thing in and of itself.” On ArtCraft and other open-source offerings, she points to security issues and says Adobe responds by continuing to innovate."
+        },
+        {
+          "t": "p",
+          "x": "“Firstly, a universe in which AI replaces folks? I just don't see it. Art is fundamentally tied to humanity in a way that we just can't separate.” She urges skeptics to engage, and to talk to regulators and legislators."
+        }
+      ]
+    },
+    "design/tencent-hy3d-36-highpoly": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tencent Hunyuan released Hy3D 3.6 on November 27, 2026, a 3D generation model aimed at professional high-polygon geometry and physically based rendering (PBR) texture maps. Official materials position the release as native 3D assets for retopology, baking, figurines and 3D printing, and film and television pipelines, not only lookalike previews. This is an API and product-access release. It should not be described as already open-sourced, and it is not an update of Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, or HY-Motion 1.0."
+        },
+        {
+          "t": "p",
+          "x": "According to IT Home and QbitAI, Hy3D 3.6 uses a variational autoencoder (VAE) to compress geometry and texture into a unified sparse latent, then a diffusion transformer (DiT) generates geometry and textures consistent with the reference. Post-training uses multi-expert preference candidates, supervised fine-tuning (SFT) and direct preference optimization (DPO)."
+        },
+        {
+          "t": "p",
+          "x": "The model is now on Tencent Cloud Token Hub as an API, and is also available in Tencent's AI creative agent Miora, the Tencent Games asset platform LAP, and the professional film and television AI platform WorkRally. IT Home says the Hunyuan 3D creation engine offers five free experiences a day, and that new cloud API users can receive 100 experience credits after opening the service."
+        },
+        {
+          "t": "p",
+          "x": "QbitAI also relays a company-organized blind test with hundreds of professional 3D artists and modelers, and says community downloads of the Hunyuan 3D series have passed 6.53 million. Those are company figures, not independent review conclusions."
+        }
+      ]
     }
   }
 }

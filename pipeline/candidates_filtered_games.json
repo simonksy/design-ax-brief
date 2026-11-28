@@ -1,57 +1,64 @@
 {
   "section": "games",
-  "now_iso": "2026-11-27T22:01:07Z",
+  "now_iso": "2026-11-28T22:00:47Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
-      "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
-      "source": "NVIDIA Technical Blog",
+      "title": "Ubisoft Says Generative AI Isn't Mandatory for Developers",
+      "url": "https://80.lv/articles/ubisoft-says-generative-ai-isn-t-mandatory-for-developers",
+      "source": "80 Level",
       "category": "games",
-      "published_iso": "2026-11-24T14:00:00Z",
-      "excerpt": "Everstone Studio explains how it integrated DLSS 5 neural rendering into the wuxia open world Where Winds Meet to push more realistic lighting and materials across landscapes and characters.",
-      "og_image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image4-11.webp",
+      "published_iso": "2026-11-27T10:12:00+00:00",
+      "excerpt": "Ubisoft issued a formal statement after Vertical Slice reported pitches must explain genAI use: it 'encourages teams to explore where AI can be useful' but 'this doesn't mean that projects are required to use generative AI'; teams decide whether and how it fits the game. (Formal-statement follow-up to the 11-26 pitch-policy card.)",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51209/images/6b09578131e3f/contain_1200x630.jpg",
       "history_match": {
-        "score": 0.159,
-        "date": "2026-11-13",
-        "url": "https://wccftech.com/apex-neural-rendering-challenges-nvidia-dlss-with-up-to-2-4x-faster-frame-generation-62-lower-vram-usage-and-broad-gpu-support/",
-        "title": "Apex Neural Rendering Challenges NVIDIA DLSS With Up To 2.4X Faster Frame Generation, 62% Lower VRAM Usage, And Broad GPU Support",
+        "score": 0.343,
+        "date": "2026-11-26",
+        "url": "https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims",
+        "title": "Ubisoft staff must justify not using generative AI in pitches, report claims",
         "band": "related"
       }
     },
     {
-      "title": "NVIDIA DLSS 5 Costs Red Dead Redemption 2 31% of Its 4K Performance, Yet It Almost Turns the Game Into A Movie With Natural Lighting",
-      "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
+      "title": "Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default",
+      "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
       "source": "Wccftech",
       "category": "games",
-      "published_iso": "2026-11-27T11:42:14Z",
-      "excerpt": "A comparison of RDR2 with DLSS 5 neural rendering shows a single pass beats a double pass for lighting and character fidelity, at a 31% 4K frame-rate cost on an RTX 5080.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-DLSS-5-Red-Dead-Redemption-2-1920x1080.jpg",
+      "published_iso": "2026-11-22T16:16:43+00:00",
+      "excerpt": "UE 5.9 Preview 2 enables the AllToolsets plugin by default so connected AI agents get Blueprint editing, asset management, scene manipulation, debugging and profiling tools without setup; Epic also improved MCP integration, added safeguards for AI Blueprint editing, and the experimental Unreal Canvas mixes content creation with AI generation. New build after the 11-11 Preview 1 card.",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg",
       "history_match": {
-        "score": 0.153,
-        "date": "2026-11-12",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/amdlss5-gets-nvidias-neural-rendering-running-on-amd-graphics-cards-and-claims-64-percent-better-performance-than-other-mods/",
-        "title": "This mod to get DLSS 5 running on AMD RX 9000-series GPUs promises better performance than others",
+        "score": 0.32,
+        "date": "2026-11-11",
+        "url": "https://80.lv/articles/unreal-engine-5-9-preview-is-out-it-was-built-with-ai/",
+        "title": "Unreal Engine 5.9 Preview Is Out & It Was Built With AI",
         "band": "related"
       }
     },
     {
-      "title": "KRAFTON Officially Launches In-House LLM 'Raon-1 mini'",
-      "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
-      "source": "Inven Global",
+      "title": "Access Asset Store and AI Generators using the Unity CLI",
+      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "source": "Unity Blog",
       "category": "games",
-      "published_iso": "2026-11-25T05:09:20Z",
-      "excerpt": "KRAFTON released the full version of Raon-1 mini, its self-developed 30B-parameter MoE language model (about 4B active), free on Hugging Face with adjustable reasoning levels.",
-      "og_image": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg"
+      "published_iso": "2026-11-23T00:00:00Z",
+      "excerpt": "The Unity CLI now connects coding agents (Claude Code, Codex, Grok Build, Google Antigravity) to the Unity Asset Store and 60+ AI asset generators, so an agent can search, pull a single prefab out of a pack, or generate a missing asset straight into a project. New feature after the 11-17 Unity CLI 1.0 card.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.283,
+        "date": "2026-11-17",
+        "url": "https://unity.com/the-unity-cli-1.0-is-here",
+        "title": "Unity CLI 1.0 is here",
+        "band": "related"
+      }
     },
     {
-      "title": "시프트업, 국제 기계번역 대회 WMT 2026에서 최상위 그룹 선정",
-      "url": "https://www.inews24.com/view/2030133",
-      "source": "아이뉴스24",
+      "title": "韓国最大級ゲームショウのメインスポンサーはAIキャラチャットの「Crack」。日本版「キャラぷ」の日本法人代表に聞く［G-STAR 2026］",
+      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+      "source": "4Gamer.net",
       "category": "games",
-      "published_iso": "2026-11-25T10:24:45+09:00",
-      "excerpt": "시프트업의 자체 개발 AI 번역 시스템이 WMT 2026 기계번역 대회에서 최상위 그룹에 선정됐다. 게임 현지화용 번역 기술이다.",
-      "og_image": "https://image.inews24.com/v1/996edb739c7200.jpg"
+      "published_iso": "2026-11-27T07:00:00+09:00",
+      "excerpt": "AI character-chat service Crack was the first non-game company to headline-sponsor G-STAR 2026; 4Gamer interviews the head of its Japanese arm (Charapu) on creator revenue sharing and an operating policy of not reading conversation content. Note: Wrtn/Crack webtoon-IP angle appeared in books 11-20 — this is the game-show/Japan angle.",
+      "og_image": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg"
     },
     {
       "title": "AI 시대, 중요성 커진 창의력…넥슨은 어떻게 창작 역량 쌓을까",
@@ -59,81 +66,38 @@
       "source": "아이뉴스24",
       "category": "games",
       "published_iso": "2026-11-27T17:06:26+09:00",
-      "excerpt": "넥슨이 사내 창의 프로그램 '크리에이티브 어택'을 열고 사내 AX 경진대회 '넥커톤' 본선 피칭데이에서 AI로 만든 결과물을 선보였다.",
+      "excerpt": "Nexon ran its in-house 'Creative Attack' program Nov 24-26 in Pangyo, capped by the finals of 'Nexathon', an internal AX contest where staff build ideas with AI: 189 entries on the theme 'new creative experiences in the AX era', 20 teams pitched AI-built results in the final.",
       "og_image": "https://image.inews24.com/v1/d08673f364cb07.jpg"
     },
     {
-      "title": "Resident Evil Creator Wishes AI Would 'Vanish Entirely,' Fearing Mass Job Losses",
-      "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397",
-      "source": "Kotaku",
+      "title": "Introducing Voice Isolator",
+      "url": "https://inworld.ai/blog/introducing-voice-isolator",
+      "source": "Inworld AI",
       "category": "games",
-      "published_iso": "2026-11-23T11:45:49Z",
-      "excerpt": "At a G-CON 2026 panel, Shinji Mikami and Stellar Blade's Kim Hyung-tae laid out opposing views on AI in game development, with Mikami fearing mass job losses.",
-      "og_image": "https://kotaku.com/app/uploads/2026/11/Resident-Evil-2005-original-art-Capcom.jpg"
-    },
-    {
-      "title": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
-      "url": "https://www.eurogamer.net/games-without-ai-steam-event",
-      "source": "Eurogamer",
-      "category": "games",
-      "published_iso": "2026-11-26T12:22:30Z",
-      "excerpt": "After Steam Next Fest drew criticism for AI slop, a third-party 'Games Without AI' Steam event showcases 96 indie titles whose developers attest they were made without generative AI.",
-      "og_image": "https://assetsio.gnwcdn.com/games-without-AI.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "We are already in a world where gen-AI is pushing people to promote games as human-made, Citizen Sleeper creator says",
-      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
-      "source": "Eurogamer",
-      "category": "games",
-      "published_iso": "2026-11-26T14:18:20Z",
-      "excerpt": "Citizen Sleeper creator Gareth Damian Martin says gen-AI adoption is spreading so widely that 'human-made' is becoming a marketing position for games.",
-      "og_image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "Unity Asset Store and CLI: Let Your AI Agent Find and Add Assets",
-      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
-      "source": "Unity",
-      "category": "games",
-      "published_iso": "2026-11-23T00:00:00Z",
-      "excerpt": "The Unity CLI and Asset Store let coding agents search the store, pull single prefabs from packs, and generate missing assets with 60+ AI models.",
-      "og_image": null,
+      "published_iso": "2026-11-18T00:00:00Z",
+      "excerpt": "Inworld's first open-source model: Voice Isolator removes background chatter, music and transients while keeping timbre, laughs and breaths; two 48 kHz checkpoints (offline and realtime streaming with 20 ms look-ahead), code and weights under Apache 2.0 on GitHub/Hugging Face. Separate product from the SAVA card of 11-19.",
+      "og_image": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg",
       "history_match": {
-        "score": 0.259,
-        "date": "2026-11-17",
-        "url": "https://unity.com/the-unity-cli-1.0-is-here",
-        "title": "Unity CLI 1.0 is here",
+        "score": 0.362,
+        "date": "2026-11-19",
+        "url": "https://inworld.ai/blog/introducing-sava",
+        "title": "Introducing SAVA",
         "band": "related"
       }
     },
     {
       "title": "Unity and AI: What to vibe code and where to rely on infrastructure",
       "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-      "source": "Unity",
+      "source": "Unity Blog",
       "category": "games",
       "published_iso": "2026-11-23T00:00:00Z",
-      "excerpt": "Unity outlines where AI-assisted development with the Unity CLI helps on prototypes and UI, and where teams should rely on managed infrastructure for CAD, security and scale.",
+      "excerpt": "Unity Industry post on where AI-assisted 'vibe coding' with the Unity CLI helps (prototypes, UI) and where teams should rely on managed Unity infrastructure for CAD, security and scale. Weaker/vendor-guidance item; same outlet as the Asset Store CLI post.",
       "og_image": null,
       "history_match": {
-        "score": 0.18,
+        "score": 0.198,
         "date": "2026-11-17",
         "url": "https://unity.com/the-unity-cli-1.0-is-here",
         "title": "Unity CLI 1.0 is here",
-        "band": "related"
-      }
-    },
-    {
-      "title": "韓国最大級ゲームショウのメインスポンサーはAIキャラチャットの「Crack」。日本版「キャラぷ」の日本法人代表に話を聞く［G-STAR 2026］",
-      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
-      "source": "4Gamer.net",
-      "category": "games",
-      "published_iso": "2026-11-27T07:00:00+09:00",
-      "excerpt": "G-STAR 2026で非ゲーム企業として初めてメインスポンサーを務めたAIキャラクターチャット「Crack」。日本版「キャラぷ」の代表にクリエイター還元や運営方針を聞いた。",
-      "og_image": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-      "history_match": {
-        "score": 0.153,
-        "date": "2026-11-25",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
-        "title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
         "band": "related"
       }
     },
@@ -143,8 +107,17 @@
       "source": "Dexerto",
       "category": "games",
       "published_iso": "2026-11-27T10:35:41Z",
-      "excerpt": "GTA 6's Lucia has inspired a wave of AI-generated girlfriend characters, with some creators claiming they make tens of thousands of dollars a month.",
+      "excerpt": "After GTA 6's Nov 19 launch, creators are selling AI-generated 'virtual influencer' girlfriends modeled on protagonist Lucia Caminos, with paid chat/date role-play; some claim tens of thousands of dollars a month (via New York Post). Character-IP / AI companion angle; weak design hook.",
       "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/27/AI-girlfriends-based-on-Lucia-from-GTA-6-are-making-creators-thousands.jpg"
+    },
+    {
+      "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
+      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+      "source": "Eurogamer",
+      "category": "games",
+      "published_iso": "2026-11-26T14:18:20+00:00",
+      "excerpt": "Gareth Damian Martin (Jump Over the Age) says gen-AI saturation means publishers like Fellow Traveller already want to counter-market games as human-made; Martin is doing the art personally on new game Signet City. Opinion piece, touches the deprioritized 'made without AI' label theme.",
+      "og_image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
       "title": "Rogue Duck Interactive's Dora Özsoy on AI, Steam discoverability, and the future of indie games",
@@ -152,129 +125,22 @@
       "source": "Mobidictum",
       "category": "games",
       "published_iso": "2026-11-27T13:00:32+03:00",
-      "excerpt": "Following its Mobidictum Conference 2026 Indie Awards win, Rogue Duck Interactive's founder discusses how the studio uses AI and how it affects Steam discoverability for indies.",
+      "excerpt": "Interview with Rogue Duck Interactive founder Dora Özsoy, after the studio's Mobidictum Conference 2026 Indie Awards win, on how the studio uses AI, Steam discoverability and where indie games go next. Interview/opinion; low priority.",
       "og_image": "https://mobidictum.com/wp-content/uploads/2026/11/dora_ozsoy_rogue_duck_interactive-1.png"
-    },
-    {
-      "title": "Reports of AI psychosis at Ubisoft are good news to Epic CEO Tim Sweeney, who says \"the future of French game development is at stake\"",
-      "url": "https://www.gamesradar.com/games/reports-of-ai-psychosis-at-ubisoft-are-good-news-to-epic-ceo-tim-sweeney-who-says-the-future-of-french-game-development-is-at-stake-as-if-clair-obscur-expedition-33-never-happened/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-11-27T18:40:08Z",
-      "excerpt": "Tim Sweeney backs Ubisoft's reported AI-first push, arguing gen AI productivity gains would let games hit a higher quality bar faster; French indie studios push back.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/925L6o9Ro3uNx7HgBCZWyn-1920-80.jpg",
-      "history_match": {
-        "score": 0.198,
-        "date": "2026-11-09",
-        "url": "https://www.pcgamer.com/software/ai/the-ai-posting-war-is-heating-up-please-leave-me-behind-says-artist-who-got-into-it-with-epic-ceo-tim-sweeney-on-x/",
-        "title": "The AI posting war is heating up: 'Please, leave me behind,' says artist who got into it with Epic CEO Tim Sweeney on X",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting: \"It made me smile\"",
-      "url": "https://www.gamesradar.com/games/former-nintendo-of-america-boss-apologizes-to-the-haters-of-his-ai-slop-posting-it-made-me-smile/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-11-27T14:09:53Z",
-      "excerpt": "Doug Bowser deleted an AI-generated Thanksgiving image of himself with Bowser and Donkey Kong after backlash, then apologized to the 'haters'.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/C6xxAQ3TbD2Sdn5d4rQSdB-1920-80.jpg"
-    },
-    {
-      "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
-      "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
-      "source": "GamesIndustry.biz",
-      "category": "games",
-      "published_iso": "2026-11-27T14:43:20Z",
-      "excerpt": "Take-Two can play whack-a-mole on GitHub, but ubiquitous AI coding tools mean recompiled games are a genie that won't go back in the bottle.",
-      "og_image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "history_match": {
-        "score": 0.153,
-        "date": "2026-11-25",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
-        "title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
-        "band": "related"
-      }
-    },
-    {
-      "title": "\"Game feel is impossible to copy\": CEO of Probably Stolen publisher tinyBuild says devs \"shouldn't be afraid\" of AI clones",
-      "url": "https://www.rockpapershotgun.com/game-feel-is-impossible-to-copy-ceo-of-probably-stolen-publisher-tinybuild-says-devs-shouldnt-be-afraid-of-ai-clones",
-      "source": "Rock Paper Shotgun",
-      "category": "games",
-      "published_iso": "2026-11-24T15:03:50Z",
-      "excerpt": "tinyBuild's CEO argues AI-made clones can copy a game's look but not its game feel, so developers shouldn't fear them.",
-      "og_image": "https://assetsio.gnwcdn.com/Probably-Stolen-(Tinybuild).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "history_match": {
-        "score": 0.186,
-        "date": "2026-11-24",
-        "url": "https://www.gamesindustry.biz/one-way-to-stave-off-ai-clones-minimise-the-gap-between-announcement-and-launch",
-        "title": "One way to stave off AI clones? Minimise the gap between announcement and launch",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Letter from the Editor(s) #21: That game everyone is and isn't playing, and how we report on AI",
-      "url": "https://www.rockpapershotgun.com/letter-from-the-editors-21-that-game-everyone-is-and-isnt-playing-and-how-we-report-on-ai",
-      "source": "Rock Paper Shotgun",
-      "category": "games",
-      "published_iso": "2026-11-25T14:41:50Z",
-      "excerpt": "RPS's editors set out how the site will report on generative AI in games going forward.",
-      "og_image": "https://assetsio.gnwcdn.com/Mahoney-Oliver-Twist.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "Unreal MCP Terminal Plugin: Use Your AI Agent Without Leaving Unreal",
-      "url": "https://www.youtube.com/watch?v=QxXNoHfTLcY",
-      "source": "Unreal Engine",
-      "category": "games",
-      "published_iso": "2026-11-19T11:00:39-08:00",
-      "excerpt": "Epic shows how to enable the Terminal plugin and run an AI coding agent with Unreal MCP inside the editor, keeping agent and project in one workflow.",
-      "og_image": "https://i.ytimg.com/vi/QxXNoHfTLcY/maxresdefault.jpg",
-      "history_match": {
-        "score": 0.33,
-        "date": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=OjffwpbcQsQ",
-        "title": "Getting Started with Unreal MCP | Turn AI into Action in UE 5.8",
-        "band": "related"
-      }
     }
   ],
   "dedup": {
-    "dropped": 3,
-    "kept": 19,
+    "dropped": 0,
+    "kept": 10,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 9,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-29",
-      "title": "Valve Knows Steam Has An AI Slop Problem And Has A 'Significant Number Of People' Working On It",
-      "url": "https://kotaku.com/valve-steam-ai-clone-rip-offs-next-fest-slop-developers-demos-2000750496"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Epic Games further doubles down on gen-AI tools for Fortnite, Unreal Engine 6 and more: \"Our engineers are no longer writing the bulk of the code\"",
-      "url": "https://www.eurogamer.net/epic-genai-fortnite-unreal-engine-6-no-longer-writing-code"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Roblox confirms no adult content used in AI training after scraping Open3DLab data",
-      "url": "https://www.gamedeveloper.com/business/roblox-confirms-no-adult-content-used-in-ai-training-after-scraping-open3dlab-data"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "\"네가 한 일을 알고 있다\"...넥슨, 이용자 행동 기억하는 'AI NPC' 개발",
-      "url": "https://www.inews24.com/view/2019597"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "라인게임즈, Games on AWS 2026서 AI 퍼블리싱 자동화 노하우 공개",
-      "url": "https://www.thisisgame.com/articles/431458?newsId=400004&categoryId=0"
-    },
     {
       "date": "2026-10-30",
       "title": "Virtue And A Sledgehammer declares war on AI",
@@ -944,6 +810,31 @@
       "date": "2026-11-27",
       "title": "Instead of just describing where things go, you can annotate (draw, select, point) in the scene - Unity Spark Annotate",
       "url": "https://www.youtube.com/watch?v=QmX2VKa1_24"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Resident Evil Creator Wishes AI Would 'Vanish Entirely,' Fearing Mass Job Losses",
+      "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "NVIDIA DLSS 5 Costs Red Dead Redemption 2 31% of Its 4K Performance, Yet It Almost Turns the Game Into A Movie With Natural Lighting",
+      "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
+      "url": "https://www.eurogamer.net/games-without-ai-steam-event"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "시프트업, 국제 기계번역 대회 WMT 2026에서 최상위 그룹 선정",
+      "url": "https://www.inews24.com/view/2030133"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "KRAFTON Officially Launches In-House LLM 'Raon-1 mini'",
+      "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini"
     }
   ]
 }

@@ -12988,6 +12988,110 @@
           "x": "The paper is theoretical, presents no experimental test, and has not been peer reviewed."
         }
       ]
+    },
+    "science/bluequbit-bluesv-simulator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+        },
+        {
+          "t": "p",
+          "x": "BlueQubit has introduced bluesv, an exact quantum state-vector simulator engineered entirely through automated agentic coding workflows to serve as a drop-in replacement for NVIDIA's cuStateVec library. Built in weeks rather than a typical multi-quarter development cycle using Anthropic's Claude Code verified against deterministic numerical oracles, the library provides direct API compatibility with Qiskit, Cirq, and PennyLane across single and double floating-point precision without requiring user code changes."
+        },
+        {
+          "t": "p",
+          "x": "In benchmark tests against qsim on an NVIDIA A100 GPU across randomly generated circuits spanning 22 to 30 qubits and depths from 10 to 100, bluesv outperformed cuStateVec at every measured point and achieved more than a 1.4× speedup on the largest, deepest circuits. On a 10-core Intel Xeon processor, bluesv outpaced qsim's CPU backend across all tested sizes, delivering 1.5× to 1.6× speedups at depth 10 and roughly 1.8× speedups at depth 30 for circuits of 26 qubits or more while matching reference outputs to machine precision."
+        },
+        {
+          "t": "p",
+          "x": "Packaged as a self-contained binary to eliminate setup overhead for high-throughput batches of smaller circuits, bluesv is now live in production powering the BlueQubit SDK and hosted cloud platform. BlueQubit stated that bluesv will be released as open-source software and represents the first of several core SDK components the company plans to build through specification-driven agentic engineering."
+        }
+      ]
+    },
+    "science/cornell-oneshot-zero-one-law": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+          "cap": "Zero level set of a 3D analytic function. Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Some experiments provide only one chance to gather data, but that one shot can be enough for scientists to learn the equations governing a physical system, Cornell researchers have found. With collaborators at Imperial College London and NYU's Courant Institute, they proved a zero-one law in PNAS: for a broad class of machine learning models, if any single experiment can identify the model, then almost any randomized experiment will succeed."
+        },
+        {
+          "t": "p",
+          "x": "\"We don't need to find the perfect experiment; instead, we can pick any old one at random,\" said coauthor Alex Townsend. \"There was nothing in between,\" said Samuel Otto. \"It was 100% or 0%.\""
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+          "cap": "Identifiability across analytic systems. Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "The result could apply to costly, destructive or hard-to-repeat experiments, from bridge displacement under a train to reaction-diffusion chemistry; the paper demonstrates it with simulations of fluid flow and chaotic motion. It applies only to models linear in their parameters, not neural networks, and only in a noiseless setting; work on the noisy case is in progress."
+        }
+      ]
+    },
+    "science/verschure-esra-free-will": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+          "cap": "The CESP cascade, the central process of DACva. Credit: Verschure, P. F. M. J. (2026)"
+        },
+        {
+          "t": "p",
+          "x": "For neuroscientist Paul Verschure of Miguel Hernández University of Elche, free will is real—and measurable. In two papers in Philosophical Transactions of the Royal Society B, he introduces Responsible Autonomy: six control capacities—Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity and Experiential Ownership—that allow an agent, human or otherwise, to govern its own behavior."
+        },
+        {
+          "t": "p",
+          "x": "\"Freedom is not a property a system has or lacks,\" Verschure explains. He brings the capacities together in an architecture called DACva, and from it comes ESRA (Evaluation Suite for Responsible Autonomy). Rather than asking whether a machine can imitate a human, as in the Turing test, ESRA asks whether it can generate its own alternatives, maintain commitments, infer social norms or distinguish internal goals from imposed instructions."
+        },
+        {
+          "t": "p",
+          "x": "According to Verschure, no current AI system has yet achieved Responsible Autonomy. Of two 2026 AI-related security incidents, he says: \"The systems fell short on at least three of the six capacities, pointing to failures by their developers rather than to an AI with a will of its own.\""
+        }
+      ]
+    },
+    "science/jet-model-sae-weight-edit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We demonstrate that weight-space programming and edits guided by sparse autoencoders can remove unwanted aspects of a particle-physics foundation model through direct edits to its weights. In a foundation model trained on jets, we observe that adding a single soft neutral particle causes large changes in jet classification, violating infrared safety. We locate the responsible attention heads with mechanistic analysis and trace the flaw's origin to pretraining on datasets with different reconstruction thresholds."
+        },
+        {
+          "t": "p",
+          "x": "We then propose two targeted approaches to repair the flaw: by removing three latent directions identified with sparse autoencoders, and by letting language-model agents edit the weights directly, without gradients and with only 50 queries to the model. Both their edits individually remove almost the entire flaw and leave the rest of the model's response nearly unchanged. Compared to fine-tuning, both methods change far fewer parameters. Although built only on W and QCD jets, the edits carry over to all signal classes, the pretrained generator, and a newly trained regression head."
+        }
+      ]
+    },
+    "science/birmingham-cage-catalysts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
+          "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+        },
+        {
+          "t": "p",
+          "x": "Researchers from the universities of Birmingham, Edinburgh and Oxford combined machine learning with a rapid screening method to study palladium-based molecular cages that act as artificial, enzyme-like catalysts (Journal of the American Chemical Society)."
+        },
+        {
+          "t": "p",
+          "x": "\"Traditionally, discovering better cage catalysts has relied heavily on laborious trial-and-error experimentation,\" said lead author Dr. Jamie Lewis. Instead of preparing and testing each cage separately, Prof. Paul Lusby's group in Edinburgh assembled and assessed cages directly in solution, evaluating 30 structures; the best were more than 10,000 times more active than the least effective."
+        },
+        {
+          "t": "p",
+          "x": "Prof. Fernanda Duarte's group in Oxford analysed the reaction-rate data with machine learning, describing the cages by features that capture their shape, size, volume and electrostatics. \"Machine learning can correlate such features with reactivity, leading to a model with remarkable accuracy,\" said Tomasz Piskorz."
+        },
+        {
+          "t": "p",
+          "x": "Compact, rigid cages performed best; the precise arrangement of metal atoms mattered more than cavity size, the internal electrical environment helped the reaction, and subtle angles within the cage were among the strongest predictors of activity. The team says the approach could help design catalysts that cut energy use and waste."
+        }
+      ]
     }
   }
 }

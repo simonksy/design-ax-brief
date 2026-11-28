@@ -8116,6 +8116,124 @@
           "x": "The Secretary of Commerce, in consultation with the Secretaries of State, War, and Energy and the OSTP Director, will make designation decisions based on the national interest, and intends to issue a decision within 60 calendar days. There is no numerical cap on designations. The notice also provides for re-designation and de-designation of packages, and says Pre-Set Consortia applications may be accepted again at a later date."
         }
       ]
+    },
+    "politics/politics-japan-defense-ai-vision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+          "cap": "[AP=Yonhap News file photo]"
+        },
+        {
+          "t": "p",
+          "x": "(Tokyo=Yonhap News) Correspondent Lee Do-yeon = Japan's Ministry of Defense said it will set up a new organization to manage artificial intelligence (AI) data in an integrated way, and plans to use AI in Self-Defense Forces missions."
+        },
+        {
+          "t": "p",
+          "x": "According to the Nihon Keizai Shimbun (Nikkei), the ministry on the previous day announced its 'Defense AI Vision,' centered on creating an organization within the ministry to manage the data AI needs in a unified way."
+        },
+        {
+          "t": "p",
+          "x": "The new organization will sit under the director general of the Defense Buildup Planning Bureau, who serves as chief digital officer, and will handle data management for the ministry and the Self-Defense Forces. The aim is to use data across organizational boundaries between the Ground, Maritime and Air Self-Defense Forces and internal departments."
+        },
+        {
+          "t": "p",
+          "x": "For example, the idea is to use AI to visualize information gathered by radar or satellites so that Self-Defense Force officers commanding units can make decisions quickly. Combining it with unmanned aircraft (drones) and similar systems to reduce how often personnel must enter dangerous places in person was also mentioned."
+        },
+        {
+          "t": "p",
+          "x": "However, the ministry said that because AI can contain a certain level of error, final judgment and responsibility will rest with humans. The ministry plans to decide on specific project approaches after revising Japan's 3 key security documents, scheduled for within the year."
+        }
+      ]
+    },
+    "politics/politics-poland-palantir-maven": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Poland signed a five-year deal worth around $300 million with U.S. tech giant Palantir on Friday to expand the use of artificial intelligence across its armed forces, adopting the Maven system already used by Ukraine and NATO."
+        },
+        {
+          "t": "p",
+          "x": "\"It would be stupid and wrong not to use it,\" Polish Defense Minister Władysław Kosiniak-Kamysz told reporters, crediting Palantir's technology with helping Ukraine withstand more than four years of fighting Russia. Maven uses AI to analyze military data, supporting everything from logistics to the identification of battlefield targets."
+        },
+        {
+          "t": "p",
+          "x": "Palantir, which has drawn criticism for its work with U.S. immigration authorities and the Israeli military, faced protests in Warsaw earlier this month over concerns about data security and technological independence. \"All the keys, servers and information are — and will remain — exclusively in the possession of the Polish Armed Forces,\" Kosiniak-Kamysz said."
+        },
+        {
+          "t": "p",
+          "x": "The Dutch military wants a European alternative by 2028, while France and Germany agreed in July to explore their own defense software. Kosiniak-Kamysz said he would have chosen a Polish supplier with comparable capabilities; the ministry is developing two domestic systems, AIRON and NEFRYT, that could eventually replace Palantir's tools."
+        }
+      ]
+    },
+    "politics/politics-aisi-monitor-sabotage": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+        },
+        {
+          "t": "p",
+          "x": "Automated safety systems known as monitors are built to stop dangerous behavior by AI agents, and AI companies including OpenAI and Anthropic test them with simulated sabotage attempts. A new study from the UK AI Security Institute calls into question what those tests actually prove."
+        },
+        {
+          "t": "p",
+          "x": "As a case study, the researchers examined a GPT-5.4-based monitor OpenAI previously used in production. Against standard attacks, it missed just 0.2 to 0.5 percent of harmful actions. Optimized prompting raised that to 1.3 and then 6.4 percent; reinforcement learning to 5.1 percent after about 5,500 training runs and 20.8 percent after nearly 22,000; post-hoc log editing by GPT-5.6 Sol to nearly 23 percent after 100 steps. No attack was optimized directly against GPT-5.4."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Simulated attacks also leave telltale traces, such as agents mentioning a \"side task\" in their chain of thought. Simulated attack tests alone can't show that an AI monitor will hold up in live use, and the industry hasn't made a solid case yet that such tests reflect real-world safety, the study concludes."
+        }
+      ]
+    },
+    "politics/politics-mims-davies-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Conservative MP Mims Davies says her likeness used in deepfake AI porn. Mims Davies MP says women will be put off careers in public life."
+        }
+      ]
+    },
+    "politics/politics-rsi-safety-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
+          "cap": "Empty hearing room prepared for debate over artificial intelligence oversight / TokenPost.ai"
+        },
+        {
+          "t": "p",
+          "x": "Reps. Josh Gottheimer, D-N.J., and Nathaniel Moran, R-Texas, introduced a bipartisan bill that would require qualifying artificial intelligence developers to report how AI contributes to building newer systems and how much human oversight remains involved."
+        },
+        {
+          "t": "p",
+          "x": "The Recursive Self-Improvement Safety Act, introduced Nov. 24, 2026, would require covered developers to file quarterly reports with a proposed Office of Frontier Artificial Intelligence Research within the U.S. Department of Commerce. The reports would cover AI involvement and human oversight across data and training inputs, algorithmic design, experimentation and safety evaluation."
+        },
+        {
+          "t": "p",
+          "x": "The reporting requirements would apply to developers training models above a defined computing-power threshold and spending at least $100 million on training during the previous year. Smaller startups that operate chatbots would generally fall outside the rules."
+        },
+        {
+          "t": "p",
+          "x": "False or incomplete reports could result in civil penalties of up to $10 million. The proposal would also protect whistleblowers who disclose potential reporting violations."
+        },
+        {
+          "t": "p",
+          "x": "The bill would not ban or cap recursive self-improvement. The legislation must still move through committee and both chambers of Congress before any reporting requirements could take effect."
+        }
+      ]
     }
   }
 }

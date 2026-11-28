@@ -5981,6 +5981,131 @@
           "x": "Infantile retinal diseases are a leading cause of childhood blindness, and vascular findings that guide screening and management are often poorly visible in color fundus photography (CFP). Fundus fluorescein angiography (FFA) provides angiographic visualization of retinal vascular abnormalities, but its invasive nature and reliance on fluorescein dye limit routine use in vulnerable infants. Generative synthesis may provide non-invasive angiographic approximations. However, infant imaging often relies on manually operated handheld contact fundus cameras, with variations in probe angle, contact pressure, and field of view between separate CFP and FFA acquisitions contributing to weak spatial correspondence between modalities. In this paper, we present InfantAngio, a diffusion-based framework that reformulates CFP-to-FFA synthesis as a deterministic latent transport trajectory. Developed and evaluated using 83,950 registration-derived image-pair records from 259 infants, InfantAngio showed favorable performance across quantitative image-quality benchmarks, while ophthalmologists distinguished real from synthesized FFA images with near-chance accuracy of 49.8% in blinded assessment. Adding synthesized FFA to CFP improved both downstream classifier performance and overall diagnostic accuracy in a retrospective ophthalmologist reader study. These results support synthesized FFA as a potentially useful non-invasive adjunct for screening high-risk infants, with the possibility of reducing reliance on dye-based procedures in real-world clinical scenarios."
         }
       ]
+    },
+    "medicine/simonmed-fracture-worklist-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AI-based worklist prioritization cut report turnaround times for musculoskeletal (MSK) radiographs with positive fracture findings by more than 80% across a nationwide outpatient imaging network, according to this scientific presentation."
+        },
+        {
+          "t": "p",
+          "x": "In a prospective multicenter study, presenter Sean Raj, MD, PhD, of SimonMed, and colleagues analyzed more than 510,000 MSK radiographs acquired at more than 200 outpatient centers during three periods: before AI (first half of 2022), partial deployment (first half of 2023), and full integration (first half of 2025). Fracture status was determined using natural language processing of finalized reports."
+        },
+        {
+          "t": "p",
+          "x": "For fracture-positive exams, mean turnaround time fell from about 48 hours in 2022 to under eight hours in 2025, and the 95th percentile dropped from about 176 hours to 23 hours. Fracture-negative exams also saw faster turnaround, from 48 to about 42 hours, suggesting system-wide efficiency gains. The improvements held across age and sex subgroups."
+        },
+        {
+          "t": "p",
+          "x": "“The integration of AI-driven worklist prioritization into a high-volume outpatient workflow resulted in a drastic and sustained reduction in reporting [turnaround time] for fractures,” Raj wrote. “These gains were achieved without penalizing routine workflow, as evidenced by improved [turnaround time] for fracture-negative studies.”"
+        },
+        {
+          "t": "p",
+          "x": "Wednesday, December 2 | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+        }
+      ]
+    },
+    "medicine/mayo-gracie-ehr-summary": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "An AI tool that summarizes patients’ clinical history may save radiologists about 40 minutes a day, according to this scientific presentation."
+        },
+        {
+          "t": "p",
+          "x": "Synthesizing complex clinical histories from fragmented electronic health record (EHR) data is time-consuming and adds to radiologists’ cognitive burden, noted presenter Abraham Baez Suarez, PhD, of the Mayo Clinic, and colleagues. To help, the group developed GRACIE, a large language model (LLM)-based multi-agent system that presents a structured, time-ordered patient summary at the time of interpretation."
+        },
+        {
+          "t": "p",
+          "x": "In March and April 2026, the researchers surveyed staff radiologists, fellows, and residents at their institution about adoption, usage frequency, time savings, and workflow impact."
+        },
+        {
+          "t": "p",
+          "x": "Nearly 93% of respondents actively used GRACIE, and 70% of users relied on it often or always. Users reported median time savings of five minutes per case. Nearly all said it saves time and reduces chart-search burden, and about three-quarters said it uncovers facts they might otherwise have missed. Each summary drew on a median of 109 EHR entries per patient, including lab results, clinical notes, and prior radiology reports."
+        },
+        {
+          "t": "p",
+          "x": "“Automated, citation-enabled EHR summarization at image interpretation (or procedure) may reduce radiologist cognitive burden, allowing greater focus on primary image analysis,” the researchers wrote."
+        },
+        {
+          "t": "p",
+          "x": "Tuesday, December 1 | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+        }
+      ]
+    },
+    "medicine/taiwan-ai-bp-coach-rct": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+        },
+        {
+          "t": "p",
+          "x": "This pilot randomized controlled trial (August–December 2024) evaluated an incentive-based digital hypertension management platform integrating AI-assisted education compared with human case management. A total of 1957 participants were randomly assigned 1:1 to the AI Health Education Assistant or human case manager group."
+        },
+        {
+          "t": "p",
+          "x": "Adherence to Taiwan’s 7-2-2 home blood pressure (BP) monitoring protocol was comparable between groups (50.9% vs. 50.5%; P = 0.876), meeting the criterion for non-inferiority against an exploratory, post hoc −5-percentage-point margin. Baseline-adjusted differences were −0.49 mmHg for systolic BP and 0.40 mmHg for diastolic BP, though this interim complete-case analysis (n = 292) was not powered for a confirmatory non-inferiority conclusion."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+        },
+        {
+          "t": "p",
+          "x": "Participants with elevated baseline BP (n = 67) showed significant reductions in systolic BP (−3.0 mmHg) and diastolic BP (−2.3 mmHg). The findings support the feasibility of AI-assisted hypertension self-management. Trial Registration: NCT07147413."
+        }
+      ]
+    },
+    "medicine/philips-advanced-image-insights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Royal Philips announced Philips Advanced Image Insights on HealthSuite, a cloud-based solution combining Philips advanced visualization applications with centralized management and orchestration of third-party AI applications for imaging. Connected to Philips HealthSuite Imaging, it delivers analysis results into existing radiology workflows, and results can be incorporated into structured multimedia reports using Philips Interactive Reporting Assistant."
+        },
+        {
+          "t": "p",
+          "x": "“The opportunity in radiology isn't simply to add more AI applications, but to make intelligence work better across the diagnostic journey,” said Madhuri Sebastian, Business Leader Imaging Informatics at Philips."
+        },
+        {
+          "t": "p",
+          "x": "For example, during a lung CT workflow, AI applications can analyze images in the background for signs of incidental pulmonary embolism, while other applications can support quantitative lung nodule assessment. Radiologists remain responsible for reviewing images and AI outputs and making the final interpretation."
+        },
+        {
+          "t": "p",
+          "x": "Delivered as a managed software-as-a-service offering on Philips HealthSuite, powered by Amazon Web Services (AWS), it will be showcased at RSNA 2026 in Chicago."
+        }
+      ]
+    },
+    "medicine/npj-clinical-llm-safety-divergence": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Clinical large language models (LLMs) are commonly scaled by increasing model size, context length, retrieval complexity, or inference-time compute, on the assumption that higher accuracy implies safer behavior. In medicine, where a few confident or evidence-contradicting errors can outweigh average performance, this assumption may be incomplete."
+        },
+        {
+          "t": "p",
+          "x": "The authors introduce Safety-Focused Evaluation of Scaling (SaFE-Scale) and instantiate it on RadSaFE-200, a 200-question text-based radiology multiple-choice benchmark with clinician-defined clean evidence, conflict evidence, and option-level labels for high-risk error, unsafe answer, and evidence contradiction. Thirty-four local LLMs were evaluated across six deployment conditions spanning closed-book, evidence-grounded, standard and agentic retrieval-augmented generation (RAG), and max-context prompting."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png",
+          "cap": "Fig. 1: Overview of the SaFE-Scale evaluation framework."
+        },
+        {
+          "t": "p",
+          "x": "Clean clinician-written evidence, used as an upper-bound, produced the strongest joint gain, raising mean accuracy from 73.5% to 94.1% and reducing high-risk error from 12.0% to 2.6% and dangerous overconfidence from 8.0% to 1.6%. Standard and agentic RAG, max-context prompting, and inference-time compute improved selected metrics but did not reproduce this safety profile."
+        },
+        {
+          "t": "p",
+          "x": "Clinically consequential errors concentrated in a small subset of questions, and variance decomposition placed deployment condition above model family on every safety metric. Within this evaluation, clinical LLM safety did not track accuracy scaling but emerged as a deployment-level property."
+        }
+      ]
     }
   }
 }

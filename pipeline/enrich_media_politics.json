@@ -1,7 +1,19 @@
 {
-  "politics-rsi-safety-act": {"lead_image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp", "video": "", "yt": ""},
-  "politics-uk-datacenter-petition": {"lead_image": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683", "video": "", "yt": ""},
-  "politics-au-deepfake-inquiry": {"lead_image": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=205&width=862&height=485", "video": "", "yt": ""},
-  "politics-gyeongnam-deepfake-referral": {"lead_image": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg", "video": "", "yt": ""},
-  "politics-russia-ai-strategy-2036": {"lead_image": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg", "video": "", "yt": ""}
+  "politics-commons-metr-letter": {
+    "lead_image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
+  },
+  "politics-japan-defense-ai-vision": {
+    "lead_image": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg"
+  },
+  "politics-poland-palantir-maven": {
+    "lead_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+  },
+  "politics-aisi-monitor-sabotage": {
+    "lead_image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png"
+  },
+  "politics-mims-davies-deepfake": {
+    "lead_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51dd/live/02d08c20-e985-11f1-99a1-253766e7ad8b.jpg",
+    "video": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+    "note": "BBC-hosted 1m17s video (no YouTube id/mp4); thumbnail https://ichef.bbci.co.uk/ace/standard/1920/galileo/p0pq0bwv.jpg"
+  }
 }

@@ -12299,6 +12299,110 @@
           "x": "该论文为理论研究，未提出实验检验，也尚未经过同行评审。"
         }
       ]
+    },
+    "science/bluequbit-bluesv-simulator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+        },
+        {
+          "t": "p",
+          "x": "BlueQubit推出了bluesv，这是一款精确的量子态矢量模拟器，完全通过自动化的智能体编程工作流开发，可直接替代NVIDIA的cuStateVec库。该库借助Anthropic的Claude Code构建，并以确定性数值预言机进行验证，仅用数周便完成，而非通常需要数个季度的开发周期。它在API层面直接兼容Qiskit、Cirq和PennyLane，支持单精度与双精度浮点，用户无需修改代码。"
+        },
+        {
+          "t": "p",
+          "x": "在NVIDIA A100 GPU上，以22至30 个量子比特、深度10至100的随机生成电路与qsim进行的基准测试中，bluesv在每个测量点都超过了cuStateVec，并在规模最大、深度最深的电路上实现了超过1.4× 的加速。在10-core Intel Xeon处理器上，bluesv在所有测试规模下都快于qsim的CPU后端：对于26 个量子比特及以上的电路，深度10时加速1.5× 至1.6× ，深度30时加速约1.8× ，同时输出在机器精度内与参考结果一致。"
+        },
+        {
+          "t": "p",
+          "x": "bluesv被打包为独立的二进制文件，以消除高通量批量运行小型电路时的配置开销，目前已投入生产，为BlueQubit SDK及其托管云平台提供支持。BlueQubit表示，bluesv将以开源软件形式发布，它是该公司计划通过规范驱动的智能体工程打造的多个核心SDK组件中的第一个。"
+        }
+      ]
+    },
+    "science/cornell-oneshot-zero-one-law": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+          "cap": "3D 解析函数的零水平集。Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "有些实验只提供一次收集数据的机会，但Cornell研究人员发现，这一次可能就足以让科学家掌握支配某个物理系统的方程。他们与Imperial College London和NYU的Courant Institute的合作者一道，在PNAS上证明了一条零一律（zero-one law）：对于一大类机器学习模型，只要有任何单个实验能够识别该模型，那么几乎任何随机实验都会成功。"
+        },
+        {
+          "t": "p",
+          "x": "“我们不需要寻找完美的实验，而是可以随便随机挑一个，”合著者Alex Townsend说。“中间状态根本不存在，”Samuel Otto说，“要么100%，要么0%。”"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
+          "cap": "解析系统中的可识别性。Credit: Proceedings of the National Academy of Sciences (2026)"
+        },
+        {
+          "t": "p",
+          "x": "这一结果可适用于成本高昂、具有破坏性或难以重复的实验，从火车驶过时桥梁的位移到反应扩散化学；论文用流体流动和混沌运动的模拟进行了演示。它仅适用于参数呈线性的模型，不适用于神经网络，且只在无噪声的条件下成立；针对有噪声情形的研究正在进行中。"
+        }
+      ]
+    },
+    "science/verschure-esra-free-will": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+          "cap": "CESP级联，DACva的核心过程。Credit: Verschure, P. F. M. J. (2026)"
+        },
+        {
+          "t": "p",
+          "x": "在Miguel Hernández University of Elche的神经科学家Paul Verschure看来，自由意志是真实存在的，而且可以测量。他在Philosophical Transactions of the Royal Society B上发表的两篇论文中提出了“负责任的自主”（Responsible Autonomy）：六种控制能力——Active Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity和Experiential Ownership——使人类或其他行为体能够支配自身行为。"
+        },
+        {
+          "t": "p",
+          "x": "“自由不是一个系统要么拥有、要么缺失的属性，”Verschure解释道。他把这些能力整合进名为DACva的架构，并由此产生了ESRA（Evaluation Suite for Responsible Autonomy）。与Turing测试询问机器能否模仿人类不同，ESRA询问的是它能否自行生成备选方案、坚守承诺、推断社会规范，或区分内部目标与外部强加的指令。"
+        },
+        {
+          "t": "p",
+          "x": "Verschure认为，目前还没有任何AI系统实现Responsible Autonomy。谈及2026年的两起AI相关（AI-related）安全事件，他说：“这些系统在六种能力中至少有三种存在不足，这指向的是其开发者的失误，而不是一个拥有自主意志的AI。”"
+        }
+      ]
+    },
+    "science/jet-model-sae-weight-edit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "我们证明，权重空间编程和由稀疏自编码器引导的编辑，可以通过直接编辑权重，去除粒子物理基础模型中不需要的特性。在一个用喷注训练的基础模型中，我们观察到加入单个软中性粒子会使喷注分类发生大幅变化，违反红外安全性。我们通过机制分析定位了负责的注意力头，并将该缺陷的根源追溯到在重建阈值不同的数据集上进行的预训练。"
+        },
+        {
+          "t": "p",
+          "x": "随后我们提出两种有针对性的修复方法：一是移除用稀疏自编码器识别出的三个潜在方向，二是让语言模型智能体在不使用梯度、仅向模型查询50次的情况下直接编辑权重。两种编辑各自都能去除几乎全部缺陷，同时使模型其余的响应几乎保持不变。与微调相比，两种方法改动的参数都少得多。尽管只基于W和QCD喷注构建，这些编辑仍可迁移到所有信号类别、预训练生成器以及新训练的回归头。"
+        }
+      ]
+    },
+    "science/birmingham-cage-catalysts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
+          "cap": "Credit: Journal of the American Chemical Society (2026). DOI: 10.1021/jacs.6c11940"
+        },
+        {
+          "t": "p",
+          "x": "来自伯明翰大学、爱丁堡大学和牛津大学的研究人员将机器学习与快速筛选方法相结合，研究了可充当人工类酶催化剂的钯基分子笼（Journal of the American Chemical Society）。"
+        },
+        {
+          "t": "p",
+          "x": "第一作者Dr. Jamie Lewis表示：“传统上，寻找更好的笼状催化剂在很大程度上依赖费力的试错实验。”爱丁堡Prof. Paul Lusby的团队没有逐一制备和测试每个笼，而是直接在溶液中组装并评估，共考察了30种结构；表现最好的笼活性比效果最差的高出10,000倍以上。"
+        },
+        {
+          "t": "p",
+          "x": "牛津Prof. Fernanda Duarte的团队用机器学习分析反应速率数据，并以刻画形状、尺寸、体积和静电特性的特征来描述这些笼。Tomasz Piskorz说：“机器学习可以把这些特征与反应性关联起来，得到精度非凡的模型。”"
+        },
+        {
+          "t": "p",
+          "x": "紧凑、刚性的笼表现最好；金属原子的精确排布比空腔大小更重要，内部电环境有助于反应，而笼内细微的角度是活性最强的预测因素之一。团队表示，这一方法有望帮助设计降低能耗和减少废物的催化剂。"
+        }
+      ]
     }
   }
 }

@@ -6644,6 +6644,110 @@
           "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
         }
       ]
+    },
+    "marketing/creatoriq-creativex-ai-grading": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
+        },
+        {
+          "t": "p",
+          "x": "소셜미디어 트렌드는 브랜드가 따라잡기 버거울 만큼 빨리 바뀐다. 이제 브랜드들은 오가닉 소셜에서 생긴 관심을 평가하고, 돈을 붙여 키울 대상으로 바꾸는 반복 가능한 체계를 찾는다. General Mills는 지난 한 해 공유, 좋아요, 댓글, 저장을 따져 자사 브랜드가 유료 광고로 사는 관심보다 크리에이터에게서 얻는 관심이 더 큰지 가늠하는 '화제성 점수(talkability score)'를 만들어 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Billion Dollar Boy는 마케터가 \"크리에이터 투자의 위험을 줄이도록(de-risk creator investments)\" 돕는 재무 모델링 도구 Creator Investment Planner를 내놓았다. CreatorIQ와 CreativeX도 4월에 도구를 하나 함께 출시했다. CreatorIQ 플랫폼의 크리에이터 콘텐츠를 API로 CreativeX에 보내 채점하면, CreativeX의 AI 기반(AI-powered) 시스템이 검토하고 브랜드 캠페인 매니저가 최적화하는 방식이다. 미디어 바이어가 지갑을 열기 전에 광고로 성과를 낼 크리에이터 게시물을 골라내는 게 목표다. 첫 계약 브랜드는 Nestlé다."
+        },
+        {
+          "t": "p",
+          "x": "Viral Nation의 Culture Quotient는 AI로 대화와 콘텐츠를 분석해 소비자 정서가 어떻게 바뀌는지 추적한다. Madison & Wall은 크리에이터 지출이 2030년까지 해마다 12%씩 늘 것으로 내다봤다. Trevant의 Kristina Coughlin은 \"업계 전체가 프레임워크를 운영에 녹이고 측정을 체계화하는 일을 계속 따라잡으려 하지만 아직 거기까지 가지 못했다\"고 말했다."
+        }
+      ]
+    },
+    "marketing/truelayer-papajohns-agent-paybybank": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Pay by Bank 네트워크 TrueLayer와 피자 업체 Papa Johns가 시범 운영을 마쳤다고 TrueLayer가 금요일(11월 27일) 보도자료에서 밝혔다. 인공지능(AI) 에이전트가 소매업체에 Pay by Bank 결제를 끝까지 해낼 수 있음을 보여 준 시범이다. 카드 외 결제 수단이 에이전틱 커머스에서 결제 수용 경쟁을 지키는 데 보탬이 되고, 카드 정보를 공유할 필요가 없어 이 분야에 더 잘 맞는다는 점도 드러났다."
+        },
+        {
+          "t": "p",
+          "x": "시범에서 Papa Johns AI는 고객의 주문을 도운 다음, 고객이 Papa Johns 계정에 연결해 둔 은행 계좌로 결제했다. 고객은 AI 에이전트가 넘지 못하는 지출 한도를 은행에서 정할 수 있었다. 승인도 이용자의 은행 앱 안에서 이뤄져 인증 정보나 비밀번호를 에이전트에 넘기지 않았다. Lloyd's와 NatWest의 가변 반복 결제 APIs를 썼고, 진행은 UK 금융행위감독청(Financial Conduct Authority)의 Supercharged Sandbox에서 했다."
+        },
+        {
+          "t": "p",
+          "x": "TrueLayer CEO Francesco Simoneschi는 \"그것이 Pay by Bank다. 즉시 이뤄지고 안전하며, 고객이 자신의 은행과 정한 지출 한도가 담긴 디지털 위임으로 관리된다\"며 \"오늘은 피자다. 내일은 그 밖의 모든 것이다\"라고 말했다."
+        }
+      ]
+    },
+    "marketing/pickle-ai-agent-platforms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
+        },
+        {
+          "t": "p",
+          "x": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 '피클(Pickle)'이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 피클은 지난달 국내에서 출시한 지 한 달 만에 월간활성이용자(MAU) 약 40만명 수준에 이르렀다. 식당에 전화해 예약하거나 고객센터에 대신 문의해 주기도 한다."
+        },
+        {
+          "t": "p",
+          "x": "피클은 AI가 가상 브라우저를 띄워 사람처럼 화면을 보고 클릭하는 컴퓨터 유즈 에이전트(CUA) 방식으로 구동된다. 외부 웹사이트에 AI 에이전트임을 별도로 밝히지 않고 이용자 계정으로 로그인해 업무를 수행하는 것으로 알려져, 기업들은 사람과 AI 에이전트를 구분하기 어려워하고 있다. 계정 정보를 맡겨야 하는 만큼 보안 우려도 나온다."
+        },
+        {
+          "t": "p",
+          "x": "통신 3사와 네이버 등은 피클 등 AI 에이전트의 전화에 대응하지 않기로 했다. 정부도 AI 에이전트에 대한 법적 정의와 규율 방안 검토에 나섰다. 피클 측은 \"다수 사업자와 MCP·API 기반의 공식 연동 및 제휴를 논의 중\"이라고 밝혔다. 해외에서는 아마존과 메타가 AI 에이전트 '뮤즈(Muse)'를 아마존 쇼핑몰에 연동하는 방안을 논의하고 있다."
+        }
+      ]
+    },
+    "marketing/criteo-ai-chat-placement-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Criteo가 스스로 커머스 인텔리전스라 부르는 개념을 풀어 쓴 긴 가이드를 냈다. Criteo 설명으로는 광고가 거의 없거나 아예 없는 AI 비서에서 \"브랜드가 돈만으로 상위에 오를 수는 없다. 노출이라도 되려면 정확하고 시의적절하며 기계가 읽을 수 있는 상품 데이터와 강한 관련성 신호가 필요하다.\""
+        },
+        {
+          "t": "p",
+          "x": "\"The Ultimate Guide to Commerce Intelligence\"는 \"커머스 인텔리전스는 대규모 커머스 데이터와 AI 의사결정을 결합해 기업에는 성과를, 쇼핑객에게는 관련성을 제공한다\"고 설명한다. 마케터, 리테일러, AI 플랫폼, 퍼블리셔, 쇼핑객에 걸쳐 27가지 활용 사례를 들고 \"AI 비서가 커머스의 새로운 진입점이 되고 있다\"고 주장한다. AI 플랫폼을 향해서는 \"구조화된 최신 커머스 데이터에 기반한 상품 추천\"과 \"더 나은 검색 입력으로 환각과 부정확한 상품 제안 줄이기\"를 내세운다."
+        },
+        {
+          "t": "p",
+          "x": "Criteo는 2026년 3월 2일 OpenAI의 ChatGPT 광고 시범 사업에서 첫 광고 기술 파트너가 됐다. 6월 22일까지 Criteo를 거쳐 ChatGPT에 광고를 집행한 브랜드는 2,000개가 넘는다. 광고가 붙는 비서에서는 광고 지면을 팔고, 가이드에서는 광고 없는 비서용 순위 데이터를 내세우는 셈이다. 정작 가이드에는 수치도 제품명도 없고, \"비즈니스 성과(business outcomes)\"에 따른 순위를 어떻게 공개할지도 빠져 있다."
+        }
+      ]
+    },
+    "marketing/ico-adtech-agent-accountability": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+        },
+        {
+          "t": "p",
+          "x": "UK 정보위원회(Information Commissioner's Office)는 2026년 11월 13일 자 51쪽 보고서에서 대규모 언어 모델과 AI 에이전트가 \"온라인 광고에 새로운 데이터 보호 요건을 만들지 않는다\"고 결론지었다. 기업은 \"에이전틱 AI 시스템에 캠페인 운영이나 최적화를 맡긴다고 해서 책임을 넘길 수 없다\"는 점도 못 박았다."
+        },
+        {
+          "t": "p",
+          "x": "보고서 \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI\"(LLMs와 에이전틱 AI 시대의 온라인 광고)가 새 법적 요건을 만들지는 않는다. 다루는 범위는 챗봇 광고, AI 쇼핑 어시스턴트, 월드 가든의 \"감독형 자율성(supervised autonomy)\", AdCP·Agentic Real Time Framework 같은 에이전트 프로토콜까지다. 보고서는 \"캠페인 성과를 모니터링하는 것만으로는 의미 있는 감독이 되지 않는다\"고 짚었다."
+        },
+        {
+          "t": "p",
+          "x": "쿠키 동의 규칙은 챗봇 안에서도 똑같이 적용된다. 사용자가 털어놓은 증상으로 챗봇이 건강 상태를 추정해 광고에 쓴다면 \"그 처리는 특수 범주 데이터를 포함하는\" 것이라 명시적 동의를 받아야 한다. \"AI-powered\"나 \"privacy-preserving\" 같은 라벨만으로는 증거가 되지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "이번 결과는 곧 나올 에이전틱 AI·자동화된 의사결정 지침과, 준비 중인 실무 규약(code of practice)에 담긴다."
+        }
+      ]
     }
   }
 }

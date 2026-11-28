@@ -13405,6 +13405,126 @@
           "x": "除硬件外，XPeng还看好来自软件订阅、升级、培训和服务的持续性收入。"
         }
       ]
+    },
+    "gadgets/invisispeech-tongue-silent-speech": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "InvisiSpeech出自Aarhus博士生Yijing Jiang以及横跨ETH Zürich和Penn State的团队之手，号称是“首个通过口内设备、为真正隐形交互而设计的无声语音接口”。在一项15人参与的早期研究中，“细微的舌头动作”就足以帮助Siri识别50条基本指令，例如“股市怎么样？”"
+        },
+        {
+          "t": "video",
+          "yt": "AvEWl3u6c7g"
+        }
+      ]
+    },
+    "gadgets/chatgpt-android-agent-teardown": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "据Android Authority报道，对ChatGPT Android应用1.2026.328版本的APK拆解发现了尚未发布的权限提示，涉及拨打电话、读取和发送短信、控制音乐以及查看屏幕等操作。"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT或许能够读取最近通话记录、搜索联系人、按要求拨打电话，以及读取或发送消息。它还可能通过Android的通知访问权限控制音乐，实现暂停、继续播放或切换曲目。与Gemini的“Ask about screen”功能类似，在开启“Use screen and app data”选项后，它或许还能读取屏幕上的内容。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "ChatGPT Dots"
+        },
+        {
+          "t": "p",
+          "x": "拆解还显示了一种新方式，可通过专用的Dot卡片将OpenAI在九月推出的常驻AI智能体Dots与Android连接。代码中的“allowedWhileLocked”和“useDotAsAssistant”暗示，Dot可在手机锁定时访问，并可用作默认数字助理。"
+        },
+        {
+          "t": "p",
+          "x": "这些功能在实际中究竟如何运作、何时推出，目前尚不清楚。"
+        }
+      ]
+    },
+    "gadgets/lenovo-chatgpt-preload-windows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI发布了一篇帮助中心文章，详细介绍面向预装ChatGPT桌面应用的合格Lenovo Windows PCs的ChatGPT Business促销活动。文章未列出符合条件的机型或地区，Lenovo也未置评。该应用也可能出现在Lenovo Now或Lenovo Vantage中。"
+        },
+        {
+          "t": "p",
+          "x": "每个工作区只能获得两项优惠中的一项。通过预装应用登录的现有ChatGPT Business工作区总共可获得$100。通过预装应用新建的工作区，在前90天内每购买一个符合条件的席位可获得$100。"
+        },
+        {
+          "t": "p",
+          "x": "促销额度须在到账后60天内使用。它们不能抵扣订阅费用，也不提供API额度。两项优惠均要求ChatGPT桌面应用版本为26.1117.31558或更高，在Lenovo设备上自行安装ChatGPT并不能获得资格。OpenAI未透露有多少台Lenovo PCs预装ChatGPT出货。"
+        }
+      ]
+    },
+    "gadgets/coloros17-ai-subscription-oneplus": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OnePlus近日确认，将开始对ColorOS 17中的部分AI功能设置使用上限：免费额度用完后，用户可付费购买更多，或等待额度重置。根据X用户Ashok Mor发布的帖子，OPPO已开始在印度为ColorOS 17提供订阅制AI套餐：Basic每月Rs. 289（~$3），含20,000积分；Pro每月Rs. 579（~$6），含50,000积分；Ultra每月Rs. 959（~$10），含100,000积分。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+          "cap": "@_techibee / X"
+        },
+        {
+          "t": "p",
+          "x": "据报道，积分在Live Translation、AI Photo Agent和Transcription之间共享。Basic大约可使用Photo Agent 50次或翻译100分钟，Pro为125次或250分钟，Ultra约为250次或500分钟。充值包起价Rs. 189（~$2），含10,000积分，有效期一年；另有限时优惠，一年内每月赠送10,000免费积分。"
+        },
+        {
+          "t": "p",
+          "x": "ColorOS 17的其他AI功能可能仍将免费，至少目前如此。OnePlus和OPPO均未正式宣布推出计划，也未确认其他地区的定价。"
+        }
+      ]
+    },
+    "gadgets/sharp-simple-smartphone8": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
+          "cap": "Sharp Simple Smartphone 8具备针对可疑来电的AI-powered防护功能"
+        },
+        {
+          "t": "p",
+          "x": "Sharp发布了面向老年人和首次使用智能手机用户的新款Android智能手机Simple Smartphone 8。它接替Simple Smartphone 7，屏幕更大，防范诈骗电话的能力也有所提升。"
+        },
+        {
+          "t": "p",
+          "x": "屏幕下方有三个实体按键，分别用于拨打电话、返回主屏幕和查看邮件。可自定义的侧键默认用于启动语音控制。该机搭载MediaTek Dimensity 6300处理器，配备4GB RAM和64GB存储空间。"
+        },
+        {
+          "t": "p",
+          "x": "新的文档拍摄模式在拍摄收据、菜单等文档时，会用AI去除阴影并校正透视畸变。"
+        },
+        {
+          "t": "p",
+          "x": "开启AI-powered诈骗电话检测功能后，它会在通话中分析对话内容，一旦发现可能的诈骗，就通过屏幕警告、声音和振动提醒用户。另一项功能会在用户接听前向陌生来电者播放一段消息，录下对方的回应并以文字显示。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
+          "cap": "香槟金、蓝色和红色的Sharp Simple Smartphone 8。"
+        },
+        {
+          "t": "p",
+          "x": "Sharp Simple Smartphone 8将于2026年12月4日通过SoftBank在日本发售，含税价格为JPY 69,840（约$439）。日本以外地区的上市计划尚未公布。"
+        }
+      ]
     }
   }
 }

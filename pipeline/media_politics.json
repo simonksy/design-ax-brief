@@ -1,31 +1,7 @@
-{
-  "date": "2026-11-28",
-  "section": "politics",
-  "media": [
-    {
-      "id": "politics-rsi-safety-act",
-      "type": "image",
-      "src": "pipeline/media/politics-rsi-safety-act.jpg"
-    },
-    {
-      "id": "politics-uk-datacenter-petition",
-      "type": "image",
-      "src": "pipeline/media/politics-uk-datacenter-petition.jpg"
-    },
-    {
-      "id": "politics-au-deepfake-inquiry",
-      "type": "image",
-      "src": "pipeline/media/politics-au-deepfake-inquiry.jpg"
-    },
-    {
-      "id": "politics-gyeongnam-deepfake-referral",
-      "type": "image",
-      "src": "pipeline/media/politics-gyeongnam-deepfake-referral.jpg"
-    },
-    {
-      "id": "politics-russia-ai-strategy-2036",
-      "type": "image",
-      "src": "pipeline/media/politics-russia-ai-strategy-2036.jpg"
-    }
-  ]
-}
+{"date":"2026-11-29","section":"politics","media":[
+{"id":"politics-commons-metr-letter","type":"image","src":"pipeline/media/politics-commons-metr-letter.png"},
+{"id":"politics-japan-defense-ai-vision","type":"image","src":"pipeline/media/politics-japan-defense-ai-vision.jpg"},
+{"id":"politics-poland-palantir-maven","type":"image","src":"pipeline/media/politics-poland-palantir-maven.jpg"},
+{"id":"politics-aisi-monitor-sabotage","type":"image","src":"pipeline/media/politics-aisi-monitor-sabotage.png"},
+{"id":"politics-mims-davies-deepfake","type":"video","src":"pipeline/media/politics-mims-davies-deepfake.mp4","poster":"pipeline/media/politics-mims-davies-deepfake.jpg"}
+]}

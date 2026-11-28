@@ -1,7 +1,31 @@
-{"date":"2026-11-28","section":"science","media":[
-{"id":"birmingham-cage-catalysts","type":"image","src":"pipeline/media/birmingham-cage-catalysts.jpg"},
-{"id":"princeton-qubit-loss-decoder","type":"svg"},
-{"id":"snu-gaia-dark-matter-map","type":"image","src":"pipeline/media/snu-gaia-dark-matter-map.png"},
-{"id":"zebra-prop-matbert","type":"image","src":"pipeline/media/zebra-prop-matbert.jpg"},
-{"id":"google-social-reasoning-bench","type":"image","src":"pipeline/media/google-social-reasoning-bench.jpg"}
-]}
+{
+ "date": "2026-11-29",
+ "section": "science",
+ "media": [
+  {
+   "id": "tuwien-electron-hop-ai",
+   "type": "image",
+   "src": "pipeline/media/tuwien-electron-hop-ai.jpg"
+  },
+  {
+   "id": "bluequbit-bluesv-simulator",
+   "type": "image",
+   "src": "pipeline/media/bluequbit-bluesv-simulator.png"
+  },
+  {
+   "id": "cornell-oneshot-zero-one-law",
+   "type": "image",
+   "src": "pipeline/media/cornell-oneshot-zero-one-law.jpg"
+  },
+  {
+   "id": "verschure-esra-free-will",
+   "type": "image",
+   "src": "pipeline/media/verschure-esra-free-will.jpg"
+  },
+  {
+   "id": "jet-model-sae-weight-edit",
+   "type": "image",
+   "src": "pipeline/media/jet-model-sae-weight-edit.png"
+  }
+ ]
+}

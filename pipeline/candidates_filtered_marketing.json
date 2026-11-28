@@ -1,252 +1,114 @@
 {
   "section": "marketing",
-  "now_iso": "2026-11-27T22:01:07Z",
+  "now_iso": "2026-11-28T22:00:47Z",
   "window_hours": 72,
-  "generated_by": "librarian",
   "items": [
     {
-      "title": "Bing AI Mode Ads Getting Harder To See",
-      "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
-      "source": "Search Engine Roundtable",
-      "category": "marketing",
-      "published_iso": "2026-11-27T07:51:00-05:00",
-      "excerpt": "Microsoft Advertising's ads inside Bing AI Mode results now blend more closely with organic answers, with near-invisible sponsored labels, making paid placements in the AI answer surface harder for users to distinguish.",
-      "og_image": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-      "history_match": {
-        "score": 0.276,
-        "date": "2026-11-21",
-        "url": "https://www.seroundtable.com/bing-ads-made-with-ai-label-42579.html",
-        "title": "Bing & Microsoft Ads With Made With AI Label",
-        "band": "related"
-      }
-    },
-    {
-      "title": "OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports",
-      "url": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-11-26T04:15:54+00:00",
-      "excerpt": "ChatGPT ads match to queries OpenAI's own system writes; advertisers can't see those prompts, and OpenAI now says prompt-level reporting isn't planned. SEJ explains what that means for buyers.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/chatgpt-ads-openai-featured.jpg",
-      "note": "Follow-up to 11-24/11-27 ChatGPT Ads cards: the new fact is OpenAI's on-record 'no plans' for prompt-level reports.",
-      "history_match": {
-        "score": 0.303,
-        "date": "2026-11-24",
-        "url": "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "title": "ChatGPT's Agent Writes Its Own Queries to Serve Ads. Advertisers Don't Get to See Them",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit",
-      "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-11-27T15:00:17+00:00",
-      "excerpt": "Paid search may be booking sales that AI assistants created. The column applies the IAB's AI-era attribution blueprint's standard of evidence with four steps to test it inside Google Ads.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-blueprint-135.png",
-      "note": "IAB blueprint itself covered 11-14; this is an applied how-to column.",
-      "history_match": {
-        "score": 0.325,
-        "date": "2026-11-14",
-        "url": "https://www.iab.com/news/iab-releases-ai-era-attribution-blueprint/",
-        "title": "IAB Releases AI-Era Attribution Blueprint, Giving the Industry a Shared Way to Account for AI’s Role in Purchases",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Google Adds Shopping Campaigns To Promotion Mode Eligibility",
-      "url": "https://www.searchenginejournal.com/google-adds-shopping-campaigns-to-promotion-mode-eligibility/599279/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-11-27T19:57:15+00:00",
-      "excerpt": "Standard Shopping campaigns can now use the Promotion Mode beta to temporarily lower Target ROAS and add daily budget for 3-14 day sales; Smart Bidding Exploration is forced on while it runs.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-shopping-promotion-mode-featured.jpg",
-      "note": "AI angle = Smart Bidding automation only; may fail the 'delete AI from headline' test.",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-05",
-        "url": "https://www.seroundtable.com/google-ai-mode-four-ads-42443.html",
-        "title": "Google AI Mode Now With Up To Four Ads",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Advertisers stay responsible when AI agents run campaigns, UK's ICO says",
-      "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+      "title": "Criteo says brands can't simply buy the top spot in ad-free AI chats",
+      "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
       "source": "PPC Land",
+      "published_iso": "2026-11-28T15:55:00+01:00",
+      "excerpt": "Criteo's 'Ultimate Guide to Commerce Intelligence' (commerce data plus AI decisioning, 27 uses) argues shopping is moving into AI assistants where placement can't be bought and depends on machine-readable product data; Criteo also sells ads inside ChatGPT.",
+      "og_image": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg",
       "category": "marketing",
-      "published_iso": "2026-11-27T18:28:53+01:00",
-      "excerpt": "A 51-page ICO adtech report says advertisers remain accountable when AI agents run their campaigns, and health inferences drawn from chatbot prompts count as sensitive data needing explicit consent.",
-      "og_image": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg",
-      "note": "ppc.land article is Cloudflare-gated; time and excerpt from its RSS item."
-    },
-    {
-      "title": "Businesses stay liable for what their AI agents tell shoppers, ACCC says",
-      "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
-      "source": "PPC Land",
-      "category": "marketing",
-      "published_iso": "2026-11-27T18:30:32+01:00",
-      "excerpt": "Australia's ACCC told Black Friday shoppers businesses remain liable for what their AI shopping agents say, naming Meta Muse, ChatGPT dots and Google Tasks; a full ACCC report on AI shopping agents is due within months.",
-      "og_image": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg",
-      "note": "RSS-sourced (article Cloudflare-gated)."
-    },
-    {
-      "title": "Kenya's privacy regulator says AI agents need human approval before paying",
-      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/",
-      "source": "PPC Land",
-      "category": "marketing",
-      "published_iso": "2026-11-27T18:26:01+01:00",
-      "excerpt": "Kenya's ODPC final AI guidance (56 pages) requires human approval before AI agents make payments and says recommendation feeds should offer a non-personalised option where feasible.",
-      "og_image": "https://ppc.land/content/images/2026/11/kenya-odpc-ai-guidance-agents-human-approval-before-payment-butler-teller-grille-cheque.jpg",
-      "note": "RSS-sourced; weaker ad/sales hook (privacy guidance)."
-    },
-    {
-      "title": "'사이드팩' 프롬프트팩토리, 뷰티 광고 소재 제작 서비스 '코스메샷' 출시",
-      "url": "https://www.mt.co.kr/industry/2026/11/27/2026112714465984410",
-      "source": "머니투데이",
-      "category": "marketing",
-      "published_iso": "2026-11-27T16:56:00+09:00",
-      "excerpt": "AI 광고 프로덕션 사이드팩의 프롬프트팩토리가 뷰티 브랜드 전용 AI 광고 소재 서비스 코스메샷을 냈다. AI 숏폼 광고, 브랜드 전속 AI 휴먼(UGC형 후기 포함), 브랜드필름·OOH를 평균 10일에 납품한다.",
-      "og_image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=673,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112714465984410_1.jpg",
-      "note": "Vendor launch; check for promo tone."
-    },
-    {
-      "title": "공정위, 아이폰16 AI 기능 '애플 인텔리전스' 광고 심의 개시",
-      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141212",
-      "source": "뉴스락",
-      "category": "marketing",
-      "published_iso": "2026-11-27T16:37:21+09:00",
-      "excerpt": "공정위 심사관이 애플이 아이폰16 광고에서 애플 인텔리전스 9개 기능의 제공 시기를 축소·누락했다며 기만광고로 보고 과징금 의견을 냈다. 관련 매출 약 3조3527억원, 4개 기능은 광고대로 제공되지 않았다.",
-      "og_image": "https://cdn.newslock.co.kr/news/thumbnail/202611/141212_128217_1546_v150.jpg",
-      "note": "AI-feature advertising claims regulation (deceptive ads); check gadgets/politics for cross-section dup."
-    },
-    {
-      "title": "Black Friday will put AI shopping agents to the test. Consumers aren't buying it yet",
-      "url": "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
-      "source": "Fortune",
-      "category": "marketing",
-      "published_iso": "2026-11-27T08:00:00+00:00",
-      "excerpt": "Retailers spent the year wiring their sites for AI agents, but the holiday season looks more like a dress rehearsal than a debut, as consumer trust in agents buying on their behalf lags.",
-      "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2247033876-e1795688813723.jpg",
-      "note": "Off-list outlet; paywalled; trend piece.",
       "history_match": {
-        "score": 0.283,
-        "date": "2026-11-23",
-        "url": "https://www.businessinsider.com/ai-agents-holiday-shopping-not-yet-trusted-consumers-retailers",
-        "title": "The first agentic AI Black Friday is off to a rocky start",
+        "score": 0.188,
+        "date": "2026-11-11",
+        "url": "https://digiday.com/marketing/openais-new-business-agents-give-brands-a-free-way-into-the-conversation-its-also-selling-as-an-ad/",
+        "title": "OpenAI's new business agents give brands a free way into the conversation it's also selling as an ad",
         "band": "related"
       }
     },
     {
-      "title": "Agentic shopping falls short as AI recommends out-of-stock products",
-      "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
-      "source": "InternetRetailing",
-      "category": "marketing",
-      "published_iso": "2026-11-27T10:12:46+00:00",
-      "excerpt": "ob.session sent ChatGPT, Gemini and Claude shopping for a fictional UK shopper; across 400+ links only 35% were in stock. ChatGPT delivered a usable item 45% of the time, Gemini 33%, Claude 21%.",
-      "og_image": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-      "note": "Off-list outlet; vendor study (ob.session is a Shopify recommendation engine)."
+      "title": "Wawa, Speedway and 4 other gas chains face suit over shared AI pricing tool",
+      "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
+      "source": "PPC Land",
+      "published_iso": "2026-11-28T22:03:59+01:00",
+      "excerpt": "A Nov 25 class action in E.D. Pa. accuses Kalibrate and six fuel retailers of using 'one artificial intelligence system' fed with pooled data to keep pump prices high; Kalibrate's ML models recommend fuel prices and it denies sharing data.",
+      "og_image": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg",
+      "category": "marketing"
     },
     {
-      "title": "'If the bot gets it wrong, who's liable?' Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
-      "source": "The Guardian",
-      "category": "marketing",
-      "published_iso": "2026-11-27T07:00:56+00:00",
-      "excerpt": "Meta's Muse launched in the UK this week with M&S, Sainsbury's, JD Sports and Currys as partners; retailers like AO.com weigh how to get recommended by AI agents while protecting their own channels.",
-      "og_image": "https://i.guim.co.uk/img/media/6f2565c6e19d408239de48a577129c3eeaf392b4/0_0_4708_3767/master/4708.jpg?width=445&dpr=1&s=none&crop=none",
-      "note": "Off-list outlet; Muse UK launch was covered in politics 11-25/11-27 from the regulator angle—retailer angle here. og_image is the inline photo (og tag not retrievable).",
-      "history_match": {
-        "score": 0.181,
-        "date": "2026-11-07",
-        "url": "https://ppc.land/bot-protection-blocks-blends-ai-shopping-agent-at-29-of-200-retailers/",
-        "title": "Bot protection blocks Blend's AI shopping agent at 29 of 200 retailers",
-        "band": "related"
-      }
+      "title": "IAB wants video ads planned around goals, not adults 25 to 54",
+      "url": "https://ppc.land/iab-wants-video-ads-planned-around-goals-not-adults-25-to-54/",
+      "source": "PPC Land",
+      "published_iso": "2026-11-28T21:16:37+01:00",
+      "excerpt": "IAB's guide 'AI-Powered Video Outcomes: Agentic Audience Discovery for Video' has AI audience agents review seller offers and return a ranked shortlist for human planners; it needs smart-TV viewing data and household ID graphs. Note: the IAB guide itself was posted Nov 9.",
+      "og_image": "https://ppc.land/content/images/2026/11/iab-agentic-audience-discovery-video-goals-not-demographics-planner-robot-assistant.jpg",
+      "category": "marketing"
     },
     {
-      "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
-      "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
+      "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
+      "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
       "source": "PYMNTS",
+      "published_iso": "2026-11-27T22:54:20+00:00",
+      "excerpt": "Pay by Bank network TrueLayer and pizza retailer Papa Johns completed a pilot that showed that an artificial intelligence (AI) agent could complete a Pay",
+      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg",
+      "category": "marketing"
+    },
+    {
+      "title": "한 달 새 40만명 쓴 AI 에이전트 '피클'…고민 깊어지는 플랫폼 기업들",
+      "url": "https://byline.network/2026/11/27_2918273/",
+      "source": "바이라인네트워크",
+      "published_iso": "2026-11-28T08:52:30+09:00",
+      "excerpt": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 ‘피클(Pickle)’이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 그간 사람이 직접 서비스를 이용하는 것을 전제로 사업을 해 온 플랫폼 기업들은 새로운 이용 방식에 대응해야 하는 상황에 놓였다. 피클 외에도 X의 그록봇, 해시드벤처스의 부이(Vooy) 등이 국내에서 유사한 서비스를 제공하고",
+      "og_image": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "깜빡 잊고 새벽배송 주문 못 했는데…\"제가 했어요\" 일상이 된 AI 에이전트",
+      "url": "https://www.mk.co.kr/news/it/12220737",
+      "source": "매일경제",
+      "published_iso": "2026-11-28T17:50:19+09:00",
+      "excerpt": "인공지능(AI) 에이전트 ‘피클(Pickle)’의 국내 인기가 이어지면서 이용자를 대신해 식당을 예약하고 상품을 검색하는 개인형 인공지능(AI) 에이전트가 한국인의 일상에 빠르게 침투하고 있다. 새로운 기술에 대한 호기심으로 서비스를 설치하는 것을 넘어 이용자들의 사용 빈도까지 높아지고 있는 것으로 나타났다. 쇼핑과 배달, 금융 등 일상의 상당 부분을 스마 (same Pickle story as byline — pick one)",
+      "og_image": "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261127.3a738bc885e04f63800d85c78aa87eb5_R.png",
+      "category": "marketing"
+    },
+    {
+      "title": "Brands race to systematize how to know what makes creator content worth paying for",
+      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
+      "source": "Digiday",
+      "published_iso": "2026-11-26T05:01:00+00:00",
+      "excerpt": "Brands score creator posts for shareability before paid amplification; CreatorIQ sends creator content via API to CreativeX's AI-powered grading system to flag posts likely to perform as ads before any media buy.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png",
       "category": "marketing",
-      "published_iso": "2026-11-27T19:30:32+00:00",
-      "excerpt": "Shopify now gives merchants more evidence for chargebacks on orders placed by AI agents, per a Nov. 25 changelog entry, ahead of Black Friday-Cyber Monday agentic orders.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg",
-      "note": "Off-list; body gated; payments-side of agentic commerce.",
       "history_match": {
-        "score": 0.173,
-        "date": "2026-11-05",
-        "url": "https://ppc.land/tiktok-shop-ai-estimates-extra-orders-per-listing-fix-ahead-of-black-friday/",
-        "title": "TikTok Shop AI estimates extra orders per listing fix ahead of Black Friday",
+        "score": 0.197,
+        "date": "2026-11-13",
+        "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+        "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
         "band": "related"
       }
     },
     {
-      "title": "앱러빈, 쇼핑 광고 시장 공략…AI 앞세워 수익원 다변화",
-      "url": "http://www.jemin.com/news/articleView.html?idxno=848698",
-      "source": "제민일보",
+      "title": "Google Ads Search Insights",
+      "url": "https://www.seroundtable.com/google-ads-search-insights-42626.html",
+      "source": "Search Engine Roundtable",
+      "published_iso": "2026-11-27T07:21:00-05:00",
+      "excerpt": "Google Ads has a search ads insights tool showing emerging/declining trends for a category; Google describes it as AI-powered reporting. Author notes it is not super new but first coverage.",
+      "og_image": "https://images.seroundtable.com/google-ads-search-insights-menu-zC2vIpEb.png",
       "category": "marketing",
-      "published_iso": "2026-11-28T00:31:55+09:00",
-      "excerpt": "AppLovin이 AI 광고 엔진 AXON을 앞세워 모바일 게임을 넘어 전자상거래 광고주 확보에 나서고 있다는 해설.",
-      "og_image": "https://cdn.jemin.com/news/thumbnail/202611/848698_436246_3135_v150.jpg",
-      "note": "Weak: explainer, no new action.",
       "history_match": {
-        "score": 0.154,
-        "date": "2026-11-09",
-        "url": "https://www.techsuda.com/moloco-molocon-26-cara-ai-advertising/",
-        "title": "몰로코, '몰로콘 26' 개최…AI 광고 시스템 카라로 앱·CTV·커머스 공략",
+        "score": 0.171,
+        "date": "2026-11-11",
+        "url": "https://www.searchenginejournal.com/google-ads-tests-asset-activity-page-with-weekly-ai-insights/596442/",
+        "title": "Google Ads Tests A Weekly AI Report Card For Your Ad Creative",
         "band": "related"
       }
-    },
-    {
-      "title": "[TBWA 디지털 마케팅] 구글 AI 모드 광고 확대, 대화형 검색이 바꾼 탐색 경험",
-      "url": "https://www.mobiinside.co.kr/2026/11/27/google-ai-mode-conversational-search-ads/",
-      "source": "모비인사이드 (MOBIINSIDE)",
-      "category": "marketing",
-      "published_iso": "2026-11-27T00:00:00+00:00",
-      "excerpt": "TBWA 디지털 마케팅 칼럼: 구글 AI 모드 광고 확대가 대화형 검색 속 광고 노출과 탐색 경험을 어떻게 바꾸는지 정리.",
-      "og_image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/11/25080034/autodraft-20261127-r2796-1.png",
-      "note": "Column recapping already-covered AI Mode ads news."
     }
   ],
   "dedup": {
-    "dropped": 5,
-    "kept": 15,
+    "dropped": 3,
+    "kept": 8,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 8,
+    "review": 3,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-29",
-      "title": "Ads in AI Mode expand to new markets.",
-      "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "AI was involved in 52% of ad fraud schemes ADEX flagged in 2026",
-      "url": "https://ppc.land/ai-was-involved-in-52-of-ad-fraud-schemes-adex-flagged-in-2026/"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "StackAdapt lets advertisers retarget ChatGPT ad viewers on CTV and display",
-      "url": "https://ppc.land/stackadapt-lets-advertisers-retarget-chatgpt-ad-viewers-on-ctv-and-display/"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Meta Has A New Ad Ranking System Built On LLMs, Plus Upgrades To Andromeda And GEM",
-      "url": "https://www.adexchanger.com/ai/meta-has-a-new-ad-ranking-system-built-on-llms-plus-upgrades-to-andromeda-and-gem/"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Why Clorox shifted from creating brand campaigns to systems of relevance",
-      "url": "https://www.marketingdive.com/news/why-clorox-shifted-from-creating-brand-campaigns-to-systems-of-relevance/838232/"
-    },
     {
       "date": "2026-10-30",
       "title": "Triton Digital's seller agent books Otrium audio campaign in minutes",
@@ -921,6 +783,31 @@
       "date": "2026-11-27",
       "title": "ChatGPT Ads New Call-To-Actions, Business Agents Expand, More Audience Metrics & More",
       "url": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Agentic shopping falls short as AI recommends out-of-stock products",
+      "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Advertisers stay responsible when AI agents run campaigns, UK's ICO says",
+      "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Businesses stay liable for what their AI agents tell shoppers, ACCC says",
+      "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Microsoft Advertising ads in Bing AI Mode getting harder to see",
+      "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html"
     }
   ]
 }

@@ -13122,6 +13122,141 @@
           "yt": "6GYU5as78CQ"
         }
       ]
+    },
+    "games/unity-cli-assetstore-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "Unity CLI conecta ahora agentes de programación como Claude Code, Codex, Grok Build y Google Antigravity con Unity Asset Store y con 60+ generadores de assets con AI, de modo que un agente puede buscar, descargar o generar assets directamente en un proyecto de Unity. Si se le pide bloquear un claro en el bosque, un agente puede buscar en Asset Store, encontrar un pino del estilo adecuado y descargar solo ese modelo (no el paquete de entorno de 2 GB en el que venía)."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo plugin Asset Library se combina con Unity CLI para descomponer el antiguo formato .unitypackage, de modo que los prefabs individuales aparecen cuando se necesitan: un barril de madera, no un paquete de objetos medievales de 650 MB. También muestra datos como el número de triángulos y el rigging de animación."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "Cuando un asset no existe, el agente puede usar generadores de AI a través de la CLI: sprites, modelos 3D, efectos de sonido y más, además de eliminación de fondos y escalado. Los presupuestos son gratuitos, y cada archivo generado registra su modelo, su prompt y su coste. Un solo Unity ID cubre la tienda y los 60+ modelos."
+        },
+        {
+          "t": "p",
+          "x": "Ambos están en beta abierta. El acceso de Asset Store CLI a los assets gratuitos está disponible para cualquiera; los AI Generators se incluyen en todos los planes de pago de Unity y consumen la asignación de créditos del plan."
+        }
+      ]
+    },
+    "games/inworld-voice-isolator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Hoy publicamos nuestro primer modelo de código abierto: Voice Isolator. Conserva la voz tal como se grabó, con su timbre, sus respiraciones y su nivel, y elimina las conversaciones de fondo, la música y los transitorios. Funciona a 48 kHz y se distribuye en dos checkpoints: un modelo offline para obtener la mejor calidad en grabaciones existentes y un modelo en tiempo real que procesa en streaming con 20 ms de anticipación para aplicaciones en directo."
+        },
+        {
+          "t": "p",
+          "x": "La mayoría de los eliminadores de ruido tratan una risa, una respiración o un suspiro como ruido y los quitan. Voice Isolator está entrenado para conservarlos. En una conversación en directo, esos sonidos le dicen mucho a un agente de voz, y conservarlos le ayuda a decidir cuándo responder."
+        },
+        {
+          "t": "p",
+          "x": "Inworld creó VIBE (Voice Isolation Benchmark and Evals), un conjunto multilingüe y multicondición de enunciados reales, para evaluar modelos de código abierto; sus modelos obtuvieron los mejores resultados entre los eliminadores de ruido de código abierto que probó. Por ahora, VIBE es un benchmark privado. Los pesos se descargan desde Hugging Face, y el modelo funciona en CUDA, Apple silicon y CPUs."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora, Voice Isolator solo elimina ruido, para no introducir sesgos en el entrenamiento posterior ni en la transcripción speech-to-text en tiempo real. Está disponible bajo Apache 2.0 en GitHub y Hugging Face."
+        }
+      ]
+    },
+    "games/nexon-nexathon-ax": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nexon celebró del 24 al 26 en su sede de Pangyo 'Creative Attack', un programa de creatividad para sus empleados. Con el lema 'Un mundo que se recordará por mucho tiempo', la edición de este año combinó conversaciones con creadores de distintos ámbitos con la jornada de presentaciones de la fase principal de 'Nexathon', el concurso interno de AX, en la que se mostraron trabajos hechos con AI."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+          "cap": "Una sesión de conversación de 'Creative Attack' de Nexon. [Foto=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "Los días 1 y 2 hubo cuatro conversaciones: el dibujante de cómics Lee Jong-beom y el escritor Lee Nak-jun, el físico Kim Sang-wook y la escritora Kim Kyeoul, el neurocientífico Jang Dong-seon y el escritor Cho Seung-yeon, y el arquitecto Yoo Hyun-joon y el PD Kim Tae-ho."
+        },
+        {
+          "t": "p",
+          "x": "En la jornada de presentaciones de la fase principal de Nexathon, celebrada el 26 en la sala 1994 de la sede de Pangyo, los equipos que superaron la fase previa presentaron en persona lo que habían construido con AI. Con el lema 'Nuevas experiencias creativas en la era de la AX', este año se recibieron 189 propuestas y 20 equipos llegaron a la fase principal. Los prototipos de juego que incorporan AI al contenido para ofrecer experiencias de juego distintas a las habituales fueron la categoría más numerosa. Los 5 equipos seleccionados en la fase principal se disputarán los premios en la final de diciembre, y Nexon estudiará aplicar las mejores propuestas al desarrollo real de juegos y al trabajo diario."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
+          "cap": "La jornada de presentaciones de la fase principal de 'Nexathon'. [Foto=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "Hwang Jae-ho, director ejecutivo de Mintrocket y miembro del jurado, afirmó: \"Fue refrescante ver cómo cada equipo resolvía con AI los problemas que había detectado, y muchas propuestas tenían un acabado suficiente para usarse de inmediato en el trabajo real\". Lee Eun-wook, jefe de departamento del equipo de Crecimiento de Talento de Nexon, dijo: \"Creo que, precisamente en una época en la que la AI da las respuestas, es importante la experiencia de preguntarse qué se quiere crear y hacerlo uno mismo\"."
+        }
+      ]
+    },
+    "games/citizen-sleeper-human-made": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Gareth Damian Martin, creador de Citizen Sleeper y conocido también por el nombre de su estudio, Jump Over the Age, cree que estamos llegando a un punto de saturación de la gen-AI en el que los desarrolladores empiezan a contrarrestarla promocionando los juegos como human-made."
+        },
+        {
+          "t": "p",
+          "x": "\"Ya lo estamos. Sí, sí, sí. Al 100 por ciento\", dijo Damian Martin al hablar de su nuevo juego, Signet City. \"Eso ya era algo que mi editora [Fellow Traveller] decía que quería hacer más con mis juegos, sobre todo porque esta vez también me encargo yo del arte\"."
+        },
+        {
+          "t": "video",
+          "yt": "jtqxt6-tUEE"
+        },
+        {
+          "t": "p",
+          "x": "El arte de los juegos de Citizen Sleeper se encargó a terceros, pero el de Signet City lo hace Damian Martin, sin usar gen-AI. \"Si la AI hace que nos fijemos más en eso\", dijo, \"creo que es estupendo... si da valor a lo human-made, de una forma que quizá habíamos olvidado, eso es lo único bueno que puede salir de ese proceso\"."
+        },
+        {
+          "t": "p",
+          "x": "\"Pero hay una amenaza real\", añadió, porque quienes trabajan en juegos para grandes compañías \"reciben un trato muy malo... Así que ¿por qué no iban a ser sustituidos por máquinas si quienes les pagan el sueldo ni siquiera respetan su naturaleza humana?\". Signet City no tiene fecha de lanzamiento, pero cuando se anunció este verano se dijo que estaba a mitad de desarrollo."
+        }
+      ]
+    },
+    "games/games-krafton-raon1-mini-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON, Inc. lanzó oficialmente la versión completa de Raon-1 mini, su modelo de lenguaje grande (LLM) de desarrollo propio con 30-billion (30B) parámetros. Tras la versión preliminar presentada en octubre, esta entrega mejora el razonamiento y la ejecución de tareas de agente, y añade seis modos de respuesta seleccionables."
+        },
+        {
+          "t": "p",
+          "x": "Raon-1 mini obtuvo 64.9 puntos en MultiChallenge, 5.9 puntos más que el modelo preliminar, y superó a seis modelos extranjeros comparables de escala similar. Registró 72.3 puntos en GDPVal y 55.9 puntos en BrowseComp Plus, la cifra más alta entre los modelos base Mixture of Experts (MoE) comparables."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo control de la longitud del razonamiento ofrece cinco niveles (low, medium, high, xhigh, max), además de un modo de respuesta estándar (none) que contesta directamente sin razonar."
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON diseñó y entrenó el modelo desde cero por su cuenta, combinando una arquitectura MoE que activa solo 4B de aproximadamente 30B parámetros con su propia Linear Attention. La licencia sigue siendo Apache 2.0; el modelo está en Hugging Face para uso académico y comercial, con un entorno de pruebas y APIs. KRAFTON prevé sumar el Raon-1 de mayor tamaño y un modelo de voz full-duplex en tiempo real."
+        },
+        {
+          "t": "p",
+          "x": "“Raon-1 mini refleja la capacidad tecnológica que KRAFTON ha construido al encargarse directamente de cada etapa, del diseño del modelo al entrenamiento”, dijo Kangwook Lee, CAIO de KRAFTON."
+        }
+      ]
     }
   }
 }
