@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "gadgets",
   "cards": [
     {
-      "id": "sharp-simple-smartphone8",
+      "id": "protector-led-pin-deepfake",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Sharp 시니어폰\nAI로 사기 전화 경고",
-      "body": "Sharp Simple Smartphone 8은 통화 중 사기를 감지해 경고한다.",
-      "mini_headline": "Sharp 폰, 사기 전화 경고",
+      "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
+      "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 진짜 영상임을 알린다.",
+      "mini_headline": "LED 핀이 진짜 영상 표시",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,233 +19,227 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-            "cap": "Sharp Simple Smartphone 8은 수상한 전화를 걸러 내는 AI-powered 보호 기능을 갖췄다"
+            "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "Sharp가 시니어와 스마트폰 초보 사용자를 위한 새 Android 스마트폰 Simple Smartphone 8을 내놨다. Simple Smartphone 7의 뒤를 잇는 모델로, 화면이 커졌고 사기 전화 차단 기능도 강화됐다."
+            "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
+          },
+          {
+            "t": "video",
+            "yt": "UbEV-jBgPRQ"
           },
           {
             "t": "p",
-            "x": "화면 아래에는 전화 걸기, 홈 화면 복귀, 이메일 확인용 물리 버튼 세 개가 있다. 측면 버튼은 사용자가 기능을 지정할 수 있고 기본값은 음성 제어다. 프로세서는 MediaTek Dimensity 6300이고, 4GB RAM과 64GB 저장공간을 갖췄다."
-          },
-          {
-            "t": "p",
-            "x": "새 문서 촬영 모드로 영수증이나 메뉴판을 찍으면 AI가 그림자를 지우고 원근 왜곡을 바로잡아 준다."
-          },
-          {
-            "t": "p",
-            "x": "AI-powered 사기 전화 탐지 기능을 켜 두면 통화 내용을 분석하다가 사기 가능성이 보일 때 화면 경고와 소리, 진동으로 알린다. 모르는 번호로 전화가 오면 받기 전에 안내 메시지를 먼저 들려주고, 상대의 답을 녹음해 텍스트로 보여 주는 기능도 있다."
+            "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-            "cap": "샴페인 골드, 블루, 레드 색상의 Sharp Simple Smartphone 8."
+            "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+            "cap": "The Protector"
           },
           {
             "t": "p",
-            "x": "Sharp Simple Smartphone 8은 2026년 12월 4일 일본 SoftBank에서 세금 포함 JPY 69,840(약 $439)에 나온다. 일본 외 출시 여부는 아직 발표되지 않았다."
+            "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+          },
+          {
+            "t": "p",
+            "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Sharp senior phone flags\nscam calls with AI",
-          "body": "Sharp's Simple Smartphone 8 analyzes calls as they happen and warns of scams on screen, by sound and by vibration.",
-          "mini_headline": "Sharp phone flags scam calls",
+          "headline": "A $120 LED pin that marks\nreal video against deepfakes",
+          "body": "The Protector pin flashes secret time-synced light codes each second to mark real video of its wearer.",
+          "mini_headline": "LED pin marks real video",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "The Sharp Simple Smartphone 8 features AI-powered protection against suspicious phone calls"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp has announced the Simple Smartphone 8, a new Android smartphone aimed at seniors and first-time smartphone users. It succeeds the Simple Smartphone 7 with a larger display and improved protection against fraudulent calls."
+                "x": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a \"watermark for humans\" who regularly appear in video recordings. \"It flashes a light pattern every second that's generated from a secret key and the time, so nobody without the pin can fake it,\" explained hardware researcher David Kramer. Deepfake checkers can upload a suspicious video to iamnotfake.com to verify whether it is genuine."
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "Below the display are three physical buttons for phone calls, returning to the home screen and accessing emails. A customizable side button launches voice control by default. The phone uses a MediaTek Dimensity 6300 processor, 4GB of RAM and 64GB of storage."
-              },
-              {
-                "t": "p",
-                "x": "A new document photography mode uses AI to remove shadows and correct perspective distortion when photographing receipts, menus and other documents."
-              },
-              {
-                "t": "p",
-                "x": "Once enabled, the AI-powered scam call detection feature analyzes conversations during calls and alerts users through on-screen warnings, sound and vibration if it detects a potential scam. Another feature plays a message to unknown callers before the user answers, records their responses and displays them as text."
+                "x": "The Protector contains a secret private key and a precise clock; its ESP32-S3 microcontroller generates what is claimed to be a unique and unpredictable sequence of flashing color lights. iamnotfake.com checks if the light patterns in the uploaded video match the ones generated by the device at the time of the recording. The pin is not connected to the internet except briefly when charging, to keep its clock accurate."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "Sharp Simple Smartphone 8 in champagne gold, blue and red."
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "The Sharp Simple Smartphone 8 will go on sale through SoftBank in Japan on December 4, 2026, at JPY 69,840 (approximately $439), including tax. Availability outside Japan has yet to be announced."
+                "x": "There seem to be obvious ways a determined deepfaker could circumvent it, such as editing the pin out of the video. Kramer also made a humorous physical NFT minting device, so it isn't easy to be sure whether The Protector is a genuine anti-deepfake product or a comment on the AI arms race."
+              },
+              {
+                "t": "p",
+                "x": "The Protector can be pre-ordered for $120, with delivery promised to U.S. residents by December 18. Buyers are limited to five units per order."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Sharp 시니어폰\nAI로 사기 전화 경고",
-          "body": "Sharp Simple Smartphone 8은 통화 중 사기를 감지해 경고한다.",
-          "mini_headline": "Sharp 폰, 사기 전화 경고",
+          "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
+          "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 진짜 영상임을 알린다.",
+          "mini_headline": "LED 핀이 진짜 영상 표시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8은 수상한 전화를 걸러 내는 AI-powered 보호 기능을 갖췄다"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp가 시니어와 스마트폰 초보 사용자를 위한 새 Android 스마트폰 Simple Smartphone 8을 내놨다. Simple Smartphone 7의 뒤를 잇는 모델로, 화면이 커졌고 사기 전화 차단 기능도 강화됐다."
+                "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "화면 아래에는 전화 걸기, 홈 화면 복귀, 이메일 확인용 물리 버튼 세 개가 있다. 측면 버튼은 사용자가 기능을 지정할 수 있고 기본값은 음성 제어다. 프로세서는 MediaTek Dimensity 6300이고, 4GB RAM과 64GB 저장공간을 갖췄다."
-              },
-              {
-                "t": "p",
-                "x": "새 문서 촬영 모드로 영수증이나 메뉴판을 찍으면 AI가 그림자를 지우고 원근 왜곡을 바로잡아 준다."
-              },
-              {
-                "t": "p",
-                "x": "AI-powered 사기 전화 탐지 기능을 켜 두면 통화 내용을 분석하다가 사기 가능성이 보일 때 화면 경고와 소리, 진동으로 알린다. 모르는 번호로 전화가 오면 받기 전에 안내 메시지를 먼저 들려주고, 상대의 답을 녹음해 텍스트로 보여 주는 기능도 있다."
+                "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "샴페인 골드, 블루, 레드 색상의 Sharp Simple Smartphone 8."
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8은 2026년 12월 4일 일본 SoftBank에서 세금 포함 JPY 69,840(약 $439)에 나온다. 일본 외 출시 여부는 아직 발표되지 않았다."
+                "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+              },
+              {
+                "t": "p",
+                "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Sharpのシニア向けスマホ\nAIで詐欺電話を警告",
-          "body": "SharpのSimple Smartphone 8は詐欺電話を画面・音・振動で警告する。",
-          "mini_headline": "Sharp製スマホが詐欺電話を警告",
+          "headline": "$120のLEDピンが\n本物の映像を証明する",
+          "body": "The Protectorは毎秒時刻と連動した秘密の光コードを点滅させ、本物の映像を示す。",
+          "mini_headline": "LEDピンが本物の映像を証明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8は不審な電話から利用者を守るAI-poweredの保護機能を備える"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharpは、シニアや初めてスマートフォンを使う人に向けた新しいAndroidスマートフォン「Simple Smartphone 8」を発表した。Simple Smartphone 7の後継機で、ディスプレイが大きくなり、詐欺電話への対策も強化された。"
+                "x": "The Protectorは、LEDマトリクスを搭載したESP32-S3-poweredのウェアラブルピンで、動画に頻繁に登場する人のための「人間用の透かし」として設計された。ハードウェア研究者のDavid Kramerは「秘密鍵と時刻から生成した光のパターンを毎秒点滅させるので、ピンを持たない者には偽造できない」と説明する。ディープフェイクを確認したい人は、疑わしい動画をiamnotfake.comにアップロードして本物かどうかを検証できる。"
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "ディスプレイの下には、電話、ホーム画面への復帰、メールの確認に使う三つの物理ボタンがある。カスタマイズできるサイドボタンは、初期設定では音声操作を起動する。プロセッサはMediaTek Dimensity 6300で、4GBのRAMと64GBのストレージを搭載する。"
-              },
-              {
-                "t": "p",
-                "x": "新しい文書撮影モードは、レシートやメニューなどの文書を撮影する際、AIで影を取り除き、遠近のゆがみを補正する。"
-              },
-              {
-                "t": "p",
-                "x": "AI-poweredの詐欺電話検知機能を有効にすると、通話中の会話を分析し、詐欺の可能性を検知すると画面上の警告、音、振動で知らせる。別の機能は、利用者が応答する前に知らない発信者へメッセージを流し、その返答を録音してテキストで表示する。"
+                "x": "The Protectorには秘密の非公開鍵と正確な時計が内蔵されており、ESP32-S3マイクロコントローラーが、固有で予測不能だとされる色付きの光の点滅シーケンスを生成する。iamnotfake.comは、アップロードされた動画の光のパターンが、録画時点でデバイスが生成したパターンと一致するかを確認する。ピンは時計の精度を保つため、充電中に短時間つながる以外はインターネットに接続しない。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "シャンパンゴールド、ブルー、レッドのSharp Simple Smartphone 8。"
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8は2026年12月4日、日本でSoftBankを通じて税込みJPY 69,840（約$439）で発売される。日本以外での販売はまだ発表されていない。"
+                "x": "意志の固いディープフェイク作成者なら、動画からピンを編集で消すなど、明らかな回避策がありそうだ。Kramerはユーモラスな物理NFTミント装置も作っており、The Protectorが本物のディープフェイク対策製品なのか、AI軍拡競争への風刺なのかは判断しにくい。"
+              },
+              {
+                "t": "p",
+                "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Sharp老年手机\n用AI识别诈骗电话",
-          "body": "Sharp Simple Smartphone 8可实时识别诈骗电话并发出警告。",
-          "mini_headline": "Sharp手机可预警诈骗电话",
+          "headline": "$120的LED胸针\n为真视频打上防伪标记",
+          "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
+          "mini_headline": "LED胸针标记真实视频",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8具备针对可疑来电的AI-powered防护功能"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp发布了面向老年人和首次使用智能手机用户的新款Android智能手机Simple Smartphone 8。它接替Simple Smartphone 7，屏幕更大，防范诈骗电话的能力也有所提升。"
+                "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "屏幕下方有三个实体按键，分别用于拨打电话、返回主屏幕和查看邮件。可自定义的侧键默认用于启动语音控制。该机搭载MediaTek Dimensity 6300处理器，配备4GB RAM和64GB存储空间。"
-              },
-              {
-                "t": "p",
-                "x": "新的文档拍摄模式在拍摄收据、菜单等文档时，会用AI去除阴影并校正透视畸变。"
-              },
-              {
-                "t": "p",
-                "x": "开启AI-powered诈骗电话检测功能后，它会在通话中分析对话内容，一旦发现可能的诈骗，就通过屏幕警告、声音和振动提醒用户。另一项功能会在用户接听前向陌生来电者播放一段消息，录下对方的回应并以文字显示。"
+                "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "香槟金、蓝色和红色的Sharp Simple Smartphone 8。"
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8将于2026年12月4日通过SoftBank在日本发售，含税价格为JPY 69,840（约$439）。日本以外地区的上市计划尚未公布。"
+                "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+              },
+              {
+                "t": "p",
+                "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Móvil de Sharp para mayores\ndetecta estafas con AI",
-          "body": "El Simple Smartphone 8 de Sharp analiza llamadas en tiempo real y avisa de estafas por pantalla, sonido y vibración.",
-          "mini_headline": "Un móvil de Sharp alerta de estafas",
+          "headline": "Un pin LED de $120 que marca\nel video real frente a deepfakes",
+          "body": "El pin The Protector emite cada segundo códigos de luz secretos sincronizados para marcar el video real de su portador.",
+          "mini_headline": "Un pin LED marca el video real",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "El Sharp Simple Smartphone 8 incluye protección AI-powered frente a llamadas sospechosas"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp ha anunciado el Simple Smartphone 8, un nuevo smartphone Android dirigido a personas mayores y a quienes usan un smartphone por primera vez. Sucede al Simple Smartphone 7 con una pantalla más grande y una mejor protección frente a llamadas fraudulentas."
+                "x": "The Protector, un pin ponible ESP32-S3-powered con una matriz LED, está pensado como una \"marca de agua para humanos\" que aparecen con frecuencia en grabaciones de video. \"Emite cada segundo un patrón de luz generado a partir de una clave secreta y la hora, así que nadie sin el pin puede falsificarlo\", explicó el investigador de hardware David Kramer. Quienes verifican deepfakes pueden subir un video sospechoso a iamnotfake.com para comprobar si es auténtico."
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "Debajo de la pantalla hay tres botones físicos para llamar, volver a la pantalla de inicio y consultar el correo electrónico. Un botón lateral personalizable activa por defecto el control por voz. El teléfono usa un procesador MediaTek Dimensity 6300, 4GB de RAM y 64GB de almacenamiento."
-              },
-              {
-                "t": "p",
-                "x": "Un nuevo modo de fotografía de documentos usa AI para eliminar sombras y corregir la distorsión de perspectiva al fotografiar recibos, menús y otros documentos."
-              },
-              {
-                "t": "p",
-                "x": "Una vez activada, la función de detección de llamadas fraudulentas AI-powered analiza las conversaciones durante las llamadas y avisa con advertencias en pantalla, sonido y vibración si detecta una posible estafa. Otra función reproduce un mensaje a quienes llaman desde números desconocidos antes de que el usuario conteste, graba sus respuestas y las muestra como texto."
+                "x": "The Protector contiene una clave privada secreta y un reloj preciso; su microcontrolador ESP32-S3 genera lo que se afirma es una secuencia única e impredecible de luces de colores intermitentes. iamnotfake.com comprueba si los patrones de luz del video subido coinciden con los que generó el dispositivo en el momento de la grabación. El pin no se conecta a internet salvo brevemente durante la carga, para mantener la precisión de su reloj."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "Sharp Simple Smartphone 8 en dorado champán, azul y rojo."
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "El Sharp Simple Smartphone 8 saldrá a la venta a través de SoftBank en Japón el 4 de diciembre de 2026, por JPY 69,840 (unos $439), impuestos incluidos. Aún no se ha anunciado su disponibilidad fuera de Japón."
+                "x": "Parece haber formas obvias en que un creador de deepfakes decidido podría eludirlo, como eliminar el pin del video mediante edición. Kramer también creó un humorístico dispositivo físico para acuñar NFT, así que no es fácil saber si The Protector es un producto genuino contra los deepfakes o un comentario sobre la carrera armamentista de la AI."
+              },
+              {
+                "t": "p",
+                "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
               }
             ]
           }
@@ -253,161 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Sharp 시니어폰,\nAI로 사기 전화 경고",
-          "body": "Sharp Simple Smartphone 8은 통화 중 사기를 감지해 경고한다.",
-          "mini_headline": "Sharp 폰, 사기 전화 경고",
+          "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
+          "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 실제 영상을 표시한다.",
+          "mini_headline": "LED 핀이 진짜 영상 표시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8은 수상한 전화를 막는 AI-powered 보호 기능을 갖췄다"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp가 시니어와 스마트폰을 처음 쓰는 사용자를 겨냥한 새 Android 스마트폰 Simple Smartphone 8을 발표했다. Simple Smartphone 7의 후속 모델로, 화면이 더 커지고 사기 전화 차단 기능이 강화됐다."
+                "x": "The Protector는 LED 매트릭스를 담은 ESP32-S3-powered 웨어러블 핀으로, 영상에 자주 등장하는 사람을 위한 \"인간용 워터마크\"를 표방한다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 딥페이크를 확인하려는 사람은 의심스러운 영상을 iamnotfake.com에 올려 진위를 검증할 수 있다."
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "화면 아래에는 전화 걸기, 홈 화면 복귀, 이메일 확인용 물리 버튼 세 개가 있다. 사용자가 설정할 수 있는 측면 버튼은 기본적으로 음성 제어를 실행한다. 프로세서는 MediaTek Dimensity 6300이며 4GB RAM과 64GB 저장공간을 갖췄다."
-              },
-              {
-                "t": "p",
-                "x": "새 문서 촬영 모드는 영수증, 메뉴판 같은 문서를 찍을 때 AI로 그림자를 지우고 원근 왜곡을 바로잡는다."
-              },
-              {
-                "t": "p",
-                "x": "AI-powered 사기 전화 탐지 기능을 켜면 통화 중 대화를 분석하고, 사기 가능성을 감지하면 화면 경고와 소리, 진동으로 알린다. 또 다른 기능은 사용자가 전화를 받기 전에 모르는 발신자에게 안내 메시지를 들려주고, 그 응답을 녹음해 텍스트로 보여준다."
+                "x": "The Protector에는 비밀 개인 키와 정밀한 시계가 들어 있으며, ESP32-S3 마이크로컨트롤러가 고유하고 예측할 수 없다고 하는 컬러 빛 깜박임 시퀀스를 생성한다. iamnotfake.com은 업로드된 영상 속 빛 패턴이 녹화 시점에 기기가 생성한 패턴과 일치하는지 확인한다. 핀은 시계를 정확하게 유지하려고 충전할 때 잠깐 연결되는 것 말고는 인터넷에 연결되지 않는다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "샴페인 골드, 블루, 레드 색상의 Sharp Simple Smartphone 8."
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8은 2026년 12월 4일 일본에서 SoftBank를 통해 세금 포함 JPY 69,840(약 $439)에 출시된다. 일본 외 지역 출시는 아직 발표되지 않았다."
+                "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지우는 식으로 이를 우회할 뻔한 방법이 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기도 만든 적이 있어, The Protector가 진짜 딥페이크 대응 제품인지 AI 군비 경쟁을 꼬집는 작품인지 단정하기 쉽지 않다."
+              },
+              {
+                "t": "p",
+                "x": "The Protector는 $120에 사전 주문할 수 있으며, U.S.(미국) 거주자에게 12월 18일까지 배송을 약속한다. 주문당 구매 수량은 다섯 개로 제한된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Sharpのシニア向けスマホ\nAIで詐欺電話を警告",
-          "body": "SharpのSimple Smartphone 8は詐欺電話を画面・音・振動で警告する。",
-          "mini_headline": "Sharp製スマホが詐欺電話を警告",
+          "headline": "$120のLEDピンが\n本物の映像を証明する",
+          "body": "The Protectorは毎秒時刻と連動した秘密の光コードを点滅させ、本物の映像を示す。",
+          "mini_headline": "LEDピンが本物の映像を証明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8は不審な電話から利用者を守るAI-poweredの保護機能を備える"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharpは、シニアや初めてスマートフォンを使う人に向けた新しいAndroidスマートフォン「Simple Smartphone 8」を発表した。Simple Smartphone 7の後継機で、ディスプレイが大きくなり、詐欺電話への対策も強化された。"
+                "x": "The Protectorは、LEDマトリクスを搭載したESP32-S3-poweredのウェアラブルピンで、動画に頻繁に登場する人のための「人間用の透かし」として設計された。ハードウェア研究者のDavid Kramerは「秘密鍵と時刻から生成した光のパターンを毎秒点滅させるので、ピンを持たない者には偽造できない」と説明する。ディープフェイクを確認したい人は、疑わしい動画をiamnotfake.comにアップロードして本物かどうかを検証できる。"
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "ディスプレイの下には、電話、ホーム画面への復帰、メールの確認に使う三つの物理ボタンがある。カスタマイズできるサイドボタンは、初期設定では音声操作を起動する。プロセッサはMediaTek Dimensity 6300で、4GBのRAMと64GBのストレージを搭載する。"
-              },
-              {
-                "t": "p",
-                "x": "新しい文書撮影モードは、レシートやメニューなどの文書を撮影する際、AIで影を取り除き、遠近のゆがみを補正する。"
-              },
-              {
-                "t": "p",
-                "x": "AI-poweredの詐欺電話検知機能を有効にすると、通話中の会話を分析し、詐欺の可能性を検知すると画面上の警告、音、振動で知らせる。別の機能は、利用者が応答する前に知らない発信者へメッセージを流し、その返答を録音してテキストで表示する。"
+                "x": "The Protectorには秘密の非公開鍵と正確な時計が内蔵されており、ESP32-S3マイクロコントローラーが、固有で予測不能だとされる色付きの光の点滅シーケンスを生成する。iamnotfake.comは、アップロードされた動画の光のパターンが、録画時点でデバイスが生成したパターンと一致するかを確認する。ピンは時計の精度を保つため、充電中に短時間つながる以外はインターネットに接続しない。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "シャンパンゴールド、ブルー、レッドのSharp Simple Smartphone 8。"
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8は2026年12月4日、日本でSoftBankを通じて税込みJPY 69,840（約$439）で発売される。日本以外での販売はまだ発表されていない。"
+                "x": "意志の固いディープフェイク作成者なら、動画からピンを編集で消すなど、明らかな回避策がありそうだ。Kramerはユーモラスな物理NFTミント装置も作っており、The Protectorが本物のディープフェイク対策製品なのか、AI軍拡競争への風刺なのかは判断しにくい。"
+              },
+              {
+                "t": "p",
+                "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Sharp老年手机\n用AI识别诈骗电话",
-          "body": "Sharp Simple Smartphone 8可实时识别诈骗电话并发出警告。",
-          "mini_headline": "Sharp手机可预警诈骗电话",
+          "headline": "$120的LED胸针\n为真视频打上防伪标记",
+          "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
+          "mini_headline": "LED胸针标记真实视频",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "Sharp Simple Smartphone 8具备针对可疑来电的AI-powered防护功能"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp发布了面向老年人和首次使用智能手机用户的新款Android智能手机Simple Smartphone 8。它接替Simple Smartphone 7，屏幕更大，防范诈骗电话的能力也有所提升。"
+                "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "屏幕下方有三个实体按键，分别用于拨打电话、返回主屏幕和查看邮件。可自定义的侧键默认用于启动语音控制。该机搭载MediaTek Dimensity 6300处理器，配备4GB RAM和64GB存储空间。"
-              },
-              {
-                "t": "p",
-                "x": "新的文档拍摄模式在拍摄收据、菜单等文档时，会用AI去除阴影并校正透视畸变。"
-              },
-              {
-                "t": "p",
-                "x": "开启AI-powered诈骗电话检测功能后，它会在通话中分析对话内容，一旦发现可能的诈骗，就通过屏幕警告、声音和振动提醒用户。另一项功能会在用户接听前向陌生来电者播放一段消息，录下对方的回应并以文字显示。"
+                "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "香槟金、蓝色和红色的Sharp Simple Smartphone 8。"
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "Sharp Simple Smartphone 8将于2026年12月4日通过SoftBank在日本发售，含税价格为JPY 69,840（约$439）。日本以外地区的上市计划尚未公布。"
+                "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+              },
+              {
+                "t": "p",
+                "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Móvil de Sharp para mayores\ndetecta estafas con AI",
-          "body": "El Simple Smartphone 8 de Sharp analiza llamadas en tiempo real y avisa de estafas por pantalla, sonido y vibración.",
-          "mini_headline": "Un móvil de Sharp alerta de estafas",
+          "headline": "Un pin LED de $120 que marca\nel video real frente a deepfakes",
+          "body": "El pin The Protector emite cada segundo códigos de luz secretos sincronizados para marcar el video real de su portador.",
+          "mini_headline": "Un pin LED marca el video real",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
-                "cap": "El Sharp Simple Smartphone 8 incluye protección AI-powered frente a llamadas sospechosas"
+                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sharp ha anunciado el Simple Smartphone 8, un nuevo smartphone Android dirigido a personas mayores y a quienes usan un smartphone por primera vez. Sucede al Simple Smartphone 7 con una pantalla más grande y una mejor protección frente a llamadas fraudulentas."
+                "x": "The Protector, un pin ponible ESP32-S3-powered con una matriz LED, está pensado como una \"marca de agua para humanos\" que aparecen con frecuencia en grabaciones de video. \"Emite cada segundo un patrón de luz generado a partir de una clave secreta y la hora, así que nadie sin el pin puede falsificarlo\", explicó el investigador de hardware David Kramer. Quienes verifican deepfakes pueden subir un video sospechoso a iamnotfake.com para comprobar si es auténtico."
+              },
+              {
+                "t": "video",
+                "yt": "UbEV-jBgPRQ"
               },
               {
                 "t": "p",
-                "x": "Debajo de la pantalla hay tres botones físicos para llamar, volver a la pantalla de inicio y consultar el correo electrónico. Un botón lateral personalizable activa por defecto el control por voz. El teléfono usa un procesador MediaTek Dimensity 6300, 4GB de RAM y 64GB de almacenamiento."
-              },
-              {
-                "t": "p",
-                "x": "Un nuevo modo de fotografía de documentos usa AI para eliminar sombras y corregir la distorsión de perspectiva al fotografiar recibos, menús y otros documentos."
-              },
-              {
-                "t": "p",
-                "x": "Una vez activada, la función de detección de llamadas fraudulentas AI-powered analiza las conversaciones durante las llamadas y avisa con advertencias en pantalla, sonido y vibración si detecta una posible estafa. Otra función reproduce un mensaje a quienes llaman desde números desconocidos antes de que el usuario conteste, graba sus respuestas y las muestra como texto."
+                "x": "The Protector contiene una clave privada secreta y un reloj preciso; su microcontrolador ESP32-S3 genera lo que se afirma es una secuencia única e impredecible de luces de colores intermitentes. iamnotfake.com comprueba si los patrones de luz del video subido coinciden con los que generó el dispositivo en el momento de la grabación. El pin no se conecta a internet salvo brevemente durante la carga, para mantener la precisión de su reloj."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
-                "cap": "Sharp Simple Smartphone 8 en dorado champán, azul y rojo."
+                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+                "cap": "The Protector"
               },
               {
                 "t": "p",
-                "x": "El Sharp Simple Smartphone 8 saldrá a la venta a través de SoftBank en Japón el 4 de diciembre de 2026, por JPY 69,840 (unos $439), impuestos incluidos. Aún no se ha anunciado su disponibilidad fuera de Japón."
+                "x": "Parece haber formas obvias en que un creador de deepfakes decidido podría eludirlo, como eliminar el pin del video mediante edición. Kramer también creó un humorístico dispositivo físico para acuñar NFT, así que no es fácil saber si The Protector es un producto genuino contra los deepfakes o un comentario sobre la carrera armamentista de la AI."
+              },
+              {
+                "t": "p",
+                "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
               }
             ]
           }
@@ -415,225 +405,411 @@
       }
     },
     {
-      "id": "xda-esp32-agent-test",
+      "id": "invisispeech-tongue-silent-speech",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 셋이 짠 ESP32\n한 번에 된 건 하나",
-      "body": "XDA가 AI 에이전트 셋에 ESP32 펌웨어를 맡기자 한 번에 된 건 하나였다.",
-      "mini_headline": "AI 에이전트 하나만 첫 플래싱 성공",
+      "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
+      "body": "입속 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽어낸다.",
+      "mini_headline": "AI용 무음 혀 입력",
       "tool": "Gadgets",
-      "source": "XDA Developers",
-      "url": "https://www.xda-developers.com/claude-code-codex-google-antigravity-write-same-esp32-firmware-only-one-worked-first-flash/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
       "accent": "#0070f3",
+      "motif": "headset",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀이 만들었다. 연구팀은 이를 “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서 Siri는 “미세한 혀 움직임”만으로 “주식 시장은 어때?” 같은 기본 명령 50개를 알아들었다."
+          },
+          {
+            "t": "video",
+            "yt": "AvEWl3u6c7g"
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "A mouth-worn device for\nsilent talk with AI",
+          "body": "InvisiSpeech, a research device worn inside the mouth, reads tongue movements as silent speech for AI assistants.",
+          "mini_headline": "Silent tongue input for AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "The InvisiSpeech is the work of Aarhus doctoral student Yijing Jiang and a team spanning ETH Zürich and Penn State; it claims to be “the first silent speech interface that is designed for truly invisible interaction through an intraoral device.” In an early 15-person study, “subtle tongue movements” were enough to help Siri recognize 50 basic commands like “How’s the stock market doing?”"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
+          "body": "입속 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽어낸다.",
+          "mini_headline": "AI용 무음 혀 입력",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀이 만들었다. 연구팀은 이를 “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서 Siri는 “미세한 혀 움직임”만으로 “주식 시장은 어때?” 같은 기본 명령 50개를 알아들었다."
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "口に装着する機器で\nAIと無言で会話",
+          "body": "InvisiSpeechは口内装着型の研究機器で、舌の動きをAI向け無声発話として読む。",
+          "mini_headline": "舌で無声入力するAI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeechは、Aarhusの博士課程学生Yijing Jiangと、ETH ZürichおよびPenn Stateにまたがるチームによる成果で、「口腔内デバイスによる真に見えないインタラクションのために設計された初のサイレントスピーチインターフェース」をうたう。15人を対象とした初期の研究では、「舌のわずかな動き」だけで、Siriが「株式市場の調子はどう?」のような基本コマンド50種を認識するのに十分だった。"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "戴在嘴里的设备\n与AI无声对话",
+          "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
+          "mini_headline": "用舌头向AI无声输入",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech出自Aarhus博士生Yijing Jiang以及横跨ETH Zürich和Penn State的团队之手，号称是“首个通过口内设备、为真正隐形交互而设计的无声语音接口”。在一项15人参与的早期研究中，“细微的舌头动作”就足以帮助Siri识别50条基本指令，例如“股市怎么样？”"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un dispositivo bucal para\nhablar en silencio con la AI",
+          "body": "InvisiSpeech, un dispositivo colocado en la boca, lee los movimientos de la lengua como habla silenciosa para la AI.",
+          "mini_headline": "Entrada silenciosa con la lengua para AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech es obra de Yijing Jiang, estudiante de doctorado en Aarhus, y de un equipo que abarca ETH Zürich y Penn State; afirma ser “la primera interfaz de habla silenciosa diseñada para una interacción verdaderamente invisible mediante un dispositivo intraoral”. En un estudio inicial con 15 personas, “movimientos sutiles de la lengua” bastaron para ayudar a Siri a reconocer 50 comandos básicos como “¿Cómo va la bolsa?”"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
+          "body": "구강 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽는다.",
+          "mini_headline": "AI용 무음 혀 입력",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀의 작업으로, “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서는 “미세한 혀 움직임”만으로 Siri가 “주식 시장은 어때?” 같은 기본 명령 50개를 인식하기에 충분했다."
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "口に装着する機器で\nAIと無言で会話",
+          "body": "InvisiSpeechは口内装着型の研究機器で、舌の動きをAI向け無声発話として読む。",
+          "mini_headline": "舌で無声入力するAI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeechは、Aarhusの博士課程学生Yijing Jiangと、ETH ZürichおよびPenn Stateにまたがるチームによる成果で、「口腔内デバイスによる真に見えないインタラクションのために設計された初のサイレントスピーチインターフェース」をうたう。15人を対象とした初期の研究では、「舌のわずかな動き」だけで、Siriが「株式市場の調子はどう?」のような基本コマンド50種を認識するのに十分だった。"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "戴在嘴里的设备\n与AI无声对话",
+          "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
+          "mini_headline": "用舌头向AI无声输入",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech出自Aarhus博士生Yijing Jiang以及横跨ETH Zürich和Penn State的团队之手，号称是“首个通过口内设备、为真正隐形交互而设计的无声语音接口”。在一项15人参与的早期研究中，“细微的舌头动作”就足以帮助Siri识别50条基本指令，例如“股市怎么样？”"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un dispositivo bucal para\nhablar en silencio con la AI",
+          "body": "InvisiSpeech, un dispositivo colocado en la boca, lee los movimientos de la lengua como habla silenciosa para la AI.",
+          "mini_headline": "Entrada silenciosa con la lengua para AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "InvisiSpeech es obra de Yijing Jiang, estudiante de doctorado en Aarhus, y de un equipo que abarca ETH Zürich y Penn State; afirma ser “la primera interfaz de habla silenciosa diseñada para una interacción verdaderamente invisible mediante un dispositivo intraoral”. En un estudio inicial con 15 personas, “movimientos sutiles de la lengua” bastaron para ayudar a Siri a reconocer 50 comandos básicos como “¿Cómo va la bolsa?”"
+              },
+              {
+                "t": "video",
+                "yt": "AvEWl3u6c7g"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "chatgpt-android-agent-teardown",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
+      "body": "Android ChatGPT 코드에서 Gemini급 통화·문자·화면 기능이 나왔다.",
+      "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
+      "tool": "Gadgets",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "accent": "#7928ca",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-            "cap": "Claude Code 화면을 배경으로 놓인 Esp32 보드"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
           },
           {
             "t": "p",
-            "x": "XDA는 Claude Code, OpenAI Codex, Google의 Antigravity에 같은 과제를 냈다. Wi-Fi로 WS2812B RGB LED 스트립을 제어하는 ESP32 펌웨어를 짜되, 로컬 웹 대시보드와 색상·밝기 조절, 몇 가지 조명 효과를 넣고 재시작해도 설정이 남게 하라는 주문이었다. 첫 플래싱에서 모든 기능이 제대로 돌아간 에이전트는 하나뿐이었다."
+            "x": "Android Authority가 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해해 보니 전화 걸기, 문자 읽기·보내기, 음악 제어, 화면 보기 같은 동작의 권한을 요청하는 미공개 문구가 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "ChatGPT는 최근 통화 기록을 읽고 연락처를 검색하며, 요청을 받으면 전화를 걸고 메시지를 읽거나 보내게 될 전망이다. Android 알림 접근 권한으로 음악을 일시 정지하거나 다시 틀고 곡을 넘기는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면 속 내용도 읽을 것으로 보인다."
           },
           {
             "t": "img",
-            "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-            "cap": "손에 든 ESP32 센서"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+            "cap": "ChatGPT Dots"
           },
           {
             "t": "p",
-            "x": "가장 좋은 결과를 낸 쪽은 Claude Code였다. 첫 플래싱에서 펌웨어가 작동한 것도 Claude Code뿐이다. 손대지 않아도 컴파일됐고, 애니메이션이 도는 중에도 대시보드를 쓸 수 있었다. \"Claude Code에는 후속 프롬프트를 단 한 번도 보낼 필요가 없었다.\""
+            "x": "OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 잇는 새 방식도 함께 드러났다. 코드에 있는 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현을 보면 휴대폰이 잠겨 있어도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있을 듯하다."
           },
           {
             "t": "p",
-            "x": "Codex는 거의 다 왔다. 펌웨어는 컴파일됐고 대시보드도 열렸지만, 대시보드가 펌웨어에 설정된 것과 다른 엔드포인트로 명령을 보내는 바람에 LEDs 색이 바뀌지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "Google Antigravity는 애니메이션 효과를 켜면 대시보드가 먹통이 됐다. 애니메이션 코드가 ESP32를 너무 오래 붙잡고 있어서다. Codex와 Antigravity는 둘 다 한 번 더 고쳐야 했고, 승자는 분명 Claude Code였다."
+            "x": "실제로 어떻게 작동할지, 언제 나올지는 아직 알 수 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Three AI agents wrote ESP32\nfirmware, one flashed clean",
-          "body": "XDA had Claude Code, Codex and Google Antigravity write the same ESP32 firmware, and only one worked first time.",
-          "mini_headline": "One AI agent flashed first time",
+          "headline": "ChatGPT on Android may soon\ncall, text and read your screen",
+          "body": "Unreleased code in ChatGPT for Android points to calls, texts, music control and screen reading, rivaling Gemini.",
+          "mini_headline": "ChatGPT Android eyes agent tools",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Esp32 board with Claude Code in the background"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA gave Claude Code, OpenAI Codex, and Google's Antigravity the exact same task: write firmware for an ESP32 to control a WS2812B RGB LED strip over Wi-Fi, with a local web dashboard, color and brightness controls, a few lighting effects, and settings that survived a restart. Only one agent managed to get everything working on the first flash."
+                "x": "According to Android Authority, an APK teardown of ChatGPT’s Android app version 1.2026.328 has revealed unreleased permission prompts covering actions like placing calls, reading and sending texts, controlling music, and looking at your screen."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT may be able to read recent calls, search contacts, place a call when you ask, and read or send messages. It could control music through Android’s notification access, with the ability to pause, resume, or change tracks. Like Gemini’s “Ask about screen” feature, it might also read what’s on your screen once the “Use screen and app data” option is turned on."
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "ESP32 sensor in hand"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "Claude Code did the best of the three, and it was the only one whose firmware worked on the first flash. It compiled without changes, and an animation could keep running while the dashboard stayed usable. \"I didn't need to send Claude Code a single follow-up prompt.\""
+                "x": "The teardown also suggests a new way to connect Dots, OpenAI’s always-on AI agents introduced in September, with Android through a dedicated Dot card. Code references “allowedWhileLocked” and “useDotAsAssistant” hint that a Dot could be accessed while the phone is locked and used as a default digital assistant."
               },
               {
                 "t": "p",
-                "x": "Codex came pretty close: its firmware compiled and the dashboard opened, but the LEDs didn't change color because the dashboard was sending commands to a different endpoint from the one configured in the firmware."
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravity's dashboard stopped responding when an animated effect ran, because its animation code kept the ESP32 busy for too long. Both Codex and Antigravity needed another round of fixes; Claude Code was the clear winner."
+                "x": "It is unclear exactly how these functions will work in practice and when they will arrive."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 셋이 짠 ESP32\n한 번에 된 건 하나",
-          "body": "XDA가 AI 에이전트 셋에 ESP32 펌웨어를 맡기자 한 번에 된 건 하나였다.",
-          "mini_headline": "AI 에이전트 하나만 첫 플래싱 성공",
+          "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
+          "body": "Android ChatGPT 코드에서 Gemini급 통화·문자·화면 기능이 나왔다.",
+          "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Claude Code 화면을 배경으로 놓인 Esp32 보드"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA는 Claude Code, OpenAI Codex, Google의 Antigravity에 같은 과제를 냈다. Wi-Fi로 WS2812B RGB LED 스트립을 제어하는 ESP32 펌웨어를 짜되, 로컬 웹 대시보드와 색상·밝기 조절, 몇 가지 조명 효과를 넣고 재시작해도 설정이 남게 하라는 주문이었다. 첫 플래싱에서 모든 기능이 제대로 돌아간 에이전트는 하나뿐이었다."
+                "x": "Android Authority가 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해해 보니 전화 걸기, 문자 읽기·보내기, 음악 제어, 화면 보기 같은 동작의 권한을 요청하는 미공개 문구가 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT는 최근 통화 기록을 읽고 연락처를 검색하며, 요청을 받으면 전화를 걸고 메시지를 읽거나 보내게 될 전망이다. Android 알림 접근 권한으로 음악을 일시 정지하거나 다시 틀고 곡을 넘기는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면 속 내용도 읽을 것으로 보인다."
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "손에 든 ESP32 센서"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "가장 좋은 결과를 낸 쪽은 Claude Code였다. 첫 플래싱에서 펌웨어가 작동한 것도 Claude Code뿐이다. 손대지 않아도 컴파일됐고, 애니메이션이 도는 중에도 대시보드를 쓸 수 있었다. \"Claude Code에는 후속 프롬프트를 단 한 번도 보낼 필요가 없었다.\""
+                "x": "OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 잇는 새 방식도 함께 드러났다. 코드에 있는 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현을 보면 휴대폰이 잠겨 있어도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있을 듯하다."
               },
               {
                 "t": "p",
-                "x": "Codex는 거의 다 왔다. 펌웨어는 컴파일됐고 대시보드도 열렸지만, 대시보드가 펌웨어에 설정된 것과 다른 엔드포인트로 명령을 보내는 바람에 LEDs 색이 바뀌지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravity는 애니메이션 효과를 켜면 대시보드가 먹통이 됐다. 애니메이션 코드가 ESP32를 너무 오래 붙잡고 있어서다. Codex와 Antigravity는 둘 다 한 번 더 고쳐야 했고, 승자는 분명 Claude Code였다."
+                "x": "실제로 어떻게 작동할지, 언제 나올지는 아직 알 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "三つのAIがESP32開発\n一発で動いたのは一つ",
-          "body": "XDAが三つのAIにESP32ファームウェアを書かせ、一発で動いたのは一つだった。",
-          "mini_headline": "一発で動いたAIエージェントは一つ",
+          "headline": "ChatGPTが近く\nAndroidで通話・画面も",
+          "body": "Android版ChatGPTの未公開コードにGemini対抗の通話・画面読取機能がある。",
+          "mini_headline": "ChatGPT Android版にエージェント機能の兆し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Claude Codeを背景にしたEsp32ボード"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDAはClaude Code、OpenAI Codex、GoogleのAntigravityにまったく同じ課題を与えた。Wi-Fi経由でWS2812B RGB LEDストリップを制御するESP32用ファームウェアを書くというもので、ローカルのウェブダッシュボード、色と明るさの調整、いくつかの照明エフェクト、再起動後も保持される設定を求めた。最初の書き込みですべてを動作させたエージェントは一つだけだった。"
+                "x": "Android Authorityによると、ChatGPTのAndroidアプリ、バージョン1.2026.328のAPKを解析したところ、電話の発信、メッセージの読み取りと送信、音楽の操作、画面の閲覧といった動作に関する未公開の権限プロンプトが見つかった。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPTは最近の通話履歴の読み取り、連絡先の検索、依頼に応じた電話の発信、メッセージの読み取りや送信ができるようになる可能性がある。Androidの通知へのアクセスを通じて音楽を操作し、一時停止、再開、曲の切り替えもできるかもしれない。Geminiの「Ask about screen」機能のように、「Use screen and app data」オプションをオンにすれば画面に表示された内容を読み取ることもできそうだ。"
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "手に持ったESP32センサー"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "三つの中で最も優れていたのはClaude Codeで、最初の書き込みでファームウェアが動いたのもClaude Codeだけだった。修正なしでコンパイルでき、アニメーションを動かしたままでもダッシュボードは操作できた。「Claude Codeには追加のプロンプトを一度も送る必要がなかった」"
+                "x": "解析からは、OpenAIが9月に発表した常時稼働型AIエージェントDotsを、専用のDotカードを通じてAndroidと連携させる新たな方法も示唆されている。コード内の「allowedWhileLocked」と「useDotAsAssistant」という記述は、スマートフォンのロック中でもDotにアクセスでき、Dotを標準のデジタルアシスタントとして使えることをうかがわせる。"
               },
               {
                 "t": "p",
-                "x": "Codexはかなり惜しかった。ファームウェアはコンパイルでき、ダッシュボードも開いたが、ダッシュボードがファームウェアで設定されたものとは別のエンドポイントにコマンドを送っていたため、LEDsの色が変わらなかった。"
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravityは、アニメーション効果を実行するとダッシュボードが応答しなくなった。アニメーションのコードがESP32を長く占有しすぎたためだ。CodexとAntigravityはどちらももう一度修正が必要で、明確な勝者はClaude Codeだった。"
+                "x": "これらの機能が実際にどう動作し、いつ提供されるのかは明らかではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "三个AI写ESP32固件\n仅一个首次刷写即成功",
-          "body": "XDA让三个AI智能体编写同一ESP32固件，仅一个首次即成功运行。",
-          "mini_headline": "仅一个AI智能体首次刷写成功",
+          "headline": "ChatGPT或将在\nAndroid上打电话读屏",
+          "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
+          "mini_headline": "ChatGPT Android版瞄准智能体功能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "以Claude Code为背景的Esp32开发板"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA给Claude Code、OpenAI Codex和Google的Antigravity布置了完全相同的任务：为ESP32编写固件，通过Wi-Fi控制WS2812B RGB LED灯带，并提供本地网页仪表盘、颜色和亮度控制、几种灯光效果，以及重启后仍能保留的设置。只有一个智能体在首次刷写时就让所有功能正常运行。"
+                "x": "据Android Authority报道，对ChatGPT Android应用1.2026.328版本的APK拆解发现了尚未发布的权限提示，涉及拨打电话、读取和发送短信、控制音乐以及查看屏幕等操作。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT或许能够读取最近通话记录、搜索联系人、按要求拨打电话，以及读取或发送消息。它还可能通过Android的通知访问权限控制音乐，实现暂停、继续播放或切换曲目。与Gemini的“Ask about screen”功能类似，在开启“Use screen and app data”选项后，它或许还能读取屏幕上的内容。"
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "手中的ESP32传感器"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "Claude Code在三者中表现最好，也是唯一一个固件在首次刷写时就能运行的。它无需修改即可编译，动画运行时仪表盘依然可用。“我一次后续提示都不需要发给Claude Code。”"
+                "x": "拆解还显示了一种新方式，可通过专用的Dot卡片将OpenAI在九月推出的常驻AI智能体Dots与Android连接。代码中的“allowedWhileLocked”和“useDotAsAssistant”暗示，Dot可在手机锁定时访问，并可用作默认数字助理。"
               },
               {
                 "t": "p",
-                "x": "Codex相当接近：固件能够编译，仪表盘也能打开，但由于仪表盘发送命令的端点与固件中配置的不同，LEDs没有变色。"
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravity在运行动画效果时仪表盘停止响应，原因是其动画代码让ESP32忙碌太久。Codex和Antigravity都需要再修一轮；Claude Code是明显的赢家。"
+                "x": "这些功能在实际中究竟如何运作、何时推出，目前尚不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tres agentes de AI escriben\nfirmware ESP32: uno funcionó",
-          "body": "XDA pidió a Claude Code, Codex y Google Antigravity el mismo firmware para ESP32, y solo uno funcionó a la primera.",
-          "mini_headline": "Solo un agente de AI acertó a la primera",
+          "headline": "ChatGPT podría llamar, escribir\ny leer tu pantalla en Android",
+          "body": "El código inédito de ChatGPT para Android apunta a llamadas, mensajes, música y lectura de pantalla, frente a Gemini.",
+          "mini_headline": "ChatGPT para Android apunta a funciones de agente",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Placa Esp32 con Claude Code de fondo"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA dio a Claude Code, OpenAI Codex y Antigravity de Google exactamente la misma tarea: escribir firmware para un ESP32 que controlara una tira LED RGB WS2812B por Wi-Fi, con un panel web local, controles de color y brillo, algunos efectos de iluminación y ajustes que se conservaran tras un reinicio. Solo un agente logró que todo funcionara en el primer flasheo."
+                "x": "Según Android Authority, un análisis del APK de la versión 1.2026.328 de la app de ChatGPT para Android ha revelado solicitudes de permisos no publicadas para acciones como hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver tu pantalla."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT podría leer las llamadas recientes, buscar contactos, hacer una llamada cuando se lo pidas y leer o enviar mensajes. Podría controlar la música mediante el acceso a notificaciones de Android, con la posibilidad de pausar, reanudar o cambiar de pista. Al igual que la función “Ask about screen” de Gemini, también podría leer lo que aparece en tu pantalla una vez activada la opción “Use screen and app data”."
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "Sensor ESP32 en la mano"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "Claude Code fue el mejor de los tres y el único cuyo firmware funcionó en el primer flasheo. Compiló sin cambios, y una animación podía seguir ejecutándose mientras el panel seguía siendo utilizable. \"No tuve que enviar a Claude Code ni un solo prompt de seguimiento.\""
+                "x": "El análisis también sugiere una nueva forma de conectar Dots, los agentes de AI siempre activos que OpenAI presentó en septiembre, con Android mediante una tarjeta Dot dedicada. Las referencias en el código “allowedWhileLocked” y “useDotAsAssistant” indican que se podría acceder a un Dot con el teléfono bloqueado y usarlo como asistente digital predeterminado."
               },
               {
                 "t": "p",
-                "x": "Codex estuvo bastante cerca: su firmware compiló y el panel se abrió, pero los LEDs no cambiaban de color porque el panel enviaba comandos a un endpoint distinto del configurado en el firmware."
-              },
-              {
-                "t": "p",
-                "x": "El panel de Google Antigravity dejó de responder al ejecutar un efecto animado, porque su código de animación mantenía ocupado el ESP32 demasiado tiempo. Tanto Codex como Antigravity necesitaron otra ronda de correcciones; Claude Code fue el claro ganador."
+                "x": "No está claro cómo funcionarán exactamente estas funciones en la práctica ni cuándo llegarán."
               }
             ]
           }
@@ -641,145 +817,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 셋이 짠 ESP32\n한 번에 된 건 하나",
-          "body": "XDA가 AI 에이전트 셋에 ESP32 펌웨어를 맡기자 한 번에 된 건 하나였다.",
-          "mini_headline": "AI 에이전트 하나만 첫 플래싱 성공",
+          "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
+          "body": "Android ChatGPT 코드에 Gemini급 통화·문자·화면 기능이 있다.",
+          "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Claude Code 화면을 배경으로 놓인 Esp32 보드"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA는 Claude Code, OpenAI Codex, Google의 Antigravity에 똑같은 과제를 줬다. Wi-Fi로 WS2812B RGB LED 스트립을 제어하는 ESP32 펌웨어를 작성하되, 로컬 웹 대시보드와 색상·밝기 조절, 몇 가지 조명 효과, 재시작 후에도 유지되는 설정을 갖추라는 과제였다. 첫 플래싱에서 모든 기능을 제대로 작동시킨 에이전트는 하나뿐이었다."
+                "x": "Android Authority에 따르면 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해 분석한 결과, 전화 걸기, 문자 읽기와 보내기, 음악 제어, 화면 보기 같은 동작에 대한 미공개 권한 요청 문구가 발견됐다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT는 최근 통화 기록을 읽고, 연락처를 검색하고, 요청하면 전화를 걸고, 메시지를 읽거나 보낼 수 있게 될 전망이다. Android의 알림 접근 권한을 통해 음악을 일시 정지하거나 다시 재생하고 곡을 바꾸는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면에 표시된 내용도 읽을 수 있을 것으로 보인다."
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "손에 든 ESP32 센서"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "셋 중 가장 좋은 결과를 낸 것은 Claude Code였고, 첫 플래싱에서 펌웨어가 작동한 것도 Claude Code뿐이었다. 수정 없이 컴파일됐고, 애니메이션이 도는 동안에도 대시보드를 쓸 수 있었다. \"Claude Code에는 후속 프롬프트를 단 한 번도 보낼 필요가 없었다.\""
+                "x": "분해 분석에서는 OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 연결하는 새 방식도 드러났다. 코드 속 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현은 휴대폰이 잠긴 상태에서도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있음을 시사한다."
               },
               {
                 "t": "p",
-                "x": "Codex는 꽤 근접했다. 펌웨어는 컴파일됐고 대시보드도 열렸지만, 대시보드가 펌웨어에 설정된 것과 다른 엔드포인트로 명령을 보내는 바람에 LEDs의 색이 바뀌지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravity는 애니메이션 효과를 실행하면 대시보드가 응답하지 않았다. 애니메이션 코드가 ESP32를 너무 오래 붙잡고 있었기 때문이다. Codex와 Antigravity는 모두 한 차례 더 수정이 필요했고, 승자는 분명히 Claude Code였다."
+                "x": "이 기능들이 실제로 어떻게 작동할지, 언제 나올지는 아직 분명하지 않다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "三つのAIがESP32開発\n一発で動いたのは一つ",
-          "body": "XDAが三つのAIにESP32ファームウェアを書かせ、一発で動いたのは一つだった。",
-          "mini_headline": "一発で動いたAIエージェントは一つ",
+          "headline": "ChatGPTが近く\nAndroidで通話・画面も",
+          "body": "Android版ChatGPTの未公開コードにGemini対抗の通話・画面読取機能がある。",
+          "mini_headline": "ChatGPT Android版にエージェント機能の兆し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Claude Codeを背景にしたEsp32ボード"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDAはClaude Code、OpenAI Codex、GoogleのAntigravityにまったく同じ課題を与えた。Wi-Fi経由でWS2812B RGB LEDストリップを制御するESP32用ファームウェアを書くというもので、ローカルのウェブダッシュボード、色と明るさの調整、いくつかの照明エフェクト、再起動後も保持される設定を求めた。最初の書き込みですべてを動作させたエージェントは一つだけだった。"
+                "x": "Android Authorityによると、ChatGPTのAndroidアプリ、バージョン1.2026.328のAPKを解析したところ、電話の発信、メッセージの読み取りと送信、音楽の操作、画面の閲覧といった動作に関する未公開の権限プロンプトが見つかった。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPTは最近の通話履歴の読み取り、連絡先の検索、依頼に応じた電話の発信、メッセージの読み取りや送信ができるようになる可能性がある。Androidの通知へのアクセスを通じて音楽を操作し、一時停止、再開、曲の切り替えもできるかもしれない。Geminiの「Ask about screen」機能のように、「Use screen and app data」オプションをオンにすれば画面に表示された内容を読み取ることもできそうだ。"
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "手に持ったESP32センサー"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "三つの中で最も優れていたのはClaude Codeで、最初の書き込みでファームウェアが動いたのもClaude Codeだけだった。修正なしでコンパイルでき、アニメーションを動かしたままでもダッシュボードは操作できた。「Claude Codeには追加のプロンプトを一度も送る必要がなかった」"
+                "x": "解析からは、OpenAIが9月に発表した常時稼働型AIエージェントDotsを、専用のDotカードを通じてAndroidと連携させる新たな方法も示唆されている。コード内の「allowedWhileLocked」と「useDotAsAssistant」という記述は、スマートフォンのロック中でもDotにアクセスでき、Dotを標準のデジタルアシスタントとして使えることをうかがわせる。"
               },
               {
                 "t": "p",
-                "x": "Codexはかなり惜しかった。ファームウェアはコンパイルでき、ダッシュボードも開いたが、ダッシュボードがファームウェアで設定されたものとは別のエンドポイントにコマンドを送っていたため、LEDsの色が変わらなかった。"
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravityは、アニメーション効果を実行するとダッシュボードが応答しなくなった。アニメーションのコードがESP32を長く占有しすぎたためだ。CodexとAntigravityはどちらももう一度修正が必要で、明確な勝者はClaude Codeだった。"
+                "x": "これらの機能が実際にどう動作し、いつ提供されるのかは明らかではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "三个AI写ESP32固件\n仅一个首次刷写即成功",
-          "body": "XDA让三个AI智能体编写同一ESP32固件，仅一个首次即成功运行。",
-          "mini_headline": "仅一个AI智能体首次刷写成功",
+          "headline": "ChatGPT或将在\nAndroid上打电话读屏",
+          "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
+          "mini_headline": "ChatGPT Android版瞄准智能体功能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "以Claude Code为背景的Esp32开发板"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA给Claude Code、OpenAI Codex和Google的Antigravity布置了完全相同的任务：为ESP32编写固件，通过Wi-Fi控制WS2812B RGB LED灯带，并提供本地网页仪表盘、颜色和亮度控制、几种灯光效果，以及重启后仍能保留的设置。只有一个智能体在首次刷写时就让所有功能正常运行。"
+                "x": "据Android Authority报道，对ChatGPT Android应用1.2026.328版本的APK拆解发现了尚未发布的权限提示，涉及拨打电话、读取和发送短信、控制音乐以及查看屏幕等操作。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT或许能够读取最近通话记录、搜索联系人、按要求拨打电话，以及读取或发送消息。它还可能通过Android的通知访问权限控制音乐，实现暂停、继续播放或切换曲目。与Gemini的“Ask about screen”功能类似，在开启“Use screen and app data”选项后，它或许还能读取屏幕上的内容。"
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "手中的ESP32传感器"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "Claude Code在三者中表现最好，也是唯一一个固件在首次刷写时就能运行的。它无需修改即可编译，动画运行时仪表盘依然可用。“我一次后续提示都不需要发给Claude Code。”"
+                "x": "拆解还显示了一种新方式，可通过专用的Dot卡片将OpenAI在九月推出的常驻AI智能体Dots与Android连接。代码中的“allowedWhileLocked”和“useDotAsAssistant”暗示，Dot可在手机锁定时访问，并可用作默认数字助理。"
               },
               {
                 "t": "p",
-                "x": "Codex相当接近：固件能够编译，仪表盘也能打开，但由于仪表盘发送命令的端点与固件中配置的不同，LEDs没有变色。"
-              },
-              {
-                "t": "p",
-                "x": "Google Antigravity在运行动画效果时仪表盘停止响应，原因是其动画代码让ESP32忙碌太久。Codex和Antigravity都需要再修一轮；Claude Code是明显的赢家。"
+                "x": "这些功能在实际中究竟如何运作、何时推出，目前尚不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tres agentes de AI escriben\nfirmware ESP32: uno funcionó",
-          "body": "XDA pidió a Claude Code, Codex y Google Antigravity el mismo firmware para ESP32, y solo uno funcionó a la primera.",
-          "mini_headline": "Solo un agente de AI acertó a la primera",
+          "headline": "ChatGPT podría llamar, escribir\ny leer tu pantalla en Android",
+          "body": "El código inédito de ChatGPT para Android apunta a llamadas, mensajes, música y lectura de pantalla, frente a Gemini.",
+          "mini_headline": "ChatGPT para Android apunta a funciones de agente",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-claude-code.jpg?&fit=crop&w=1600&h=900",
-                "cap": "Placa Esp32 con Claude Code de fondo"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "XDA dio a Claude Code, OpenAI Codex y Antigravity de Google exactamente la misma tarea: escribir firmware para un ESP32 que controlara una tira LED RGB WS2812B por Wi-Fi, con un panel web local, controles de color y brillo, algunos efectos de iluminación y ajustes que se conservaran tras un reinicio. Solo un agente logró que todo funcionara en el primer flasheo."
+                "x": "Según Android Authority, un análisis del APK de la versión 1.2026.328 de la app de ChatGPT para Android ha revelado solicitudes de permisos no publicadas para acciones como hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver tu pantalla."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT podría leer las llamadas recientes, buscar contactos, hacer una llamada cuando se lo pidas y leer o enviar mensajes. Podría controlar la música mediante el acceso a notificaciones de Android, con la posibilidad de pausar, reanudar o cambiar de pista. Al igual que la función “Ask about screen” de Gemini, también podría leer lo que aparece en tu pantalla una vez activada la opción “Use screen and app data”."
               },
               {
                 "t": "img",
-                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-new.jpg?q=49&fit=crop&w=825&dpr=2",
-                "cap": "Sensor ESP32 en la mano"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "ChatGPT Dots"
               },
               {
                 "t": "p",
-                "x": "Claude Code fue el mejor de los tres y el único cuyo firmware funcionó en el primer flasheo. Compiló sin cambios, y una animación podía seguir ejecutándose mientras el panel seguía siendo utilizable. \"No tuve que enviar a Claude Code ni un solo prompt de seguimiento.\""
+                "x": "El análisis también sugiere una nueva forma de conectar Dots, los agentes de AI siempre activos que OpenAI presentó en septiembre, con Android mediante una tarjeta Dot dedicada. Las referencias en el código “allowedWhileLocked” y “useDotAsAssistant” indican que se podría acceder a un Dot con el teléfono bloqueado y usarlo como asistente digital predeterminado."
               },
               {
                 "t": "p",
-                "x": "Codex estuvo bastante cerca: su firmware compiló y el panel se abrió, pero los LEDs no cambiaban de color porque el panel enviaba comandos a un endpoint distinto del configurado en el firmware."
-              },
-              {
-                "t": "p",
-                "x": "El panel de Google Antigravity dejó de responder al ejecutar un efecto animado, porque su código de animación mantenía ocupado el ESP32 demasiado tiempo. Tanto Codex como Antigravity necesitaron otra ronda de correcciones; Claude Code fue el claro ganador."
+                "x": "No está claro cómo funcionarán exactamente estas funciones en la práctica ni cuándo llegarán."
               }
             ]
           }
@@ -787,337 +959,15 @@
       }
     },
     {
-      "id": "moe-smartglasses-detect",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "교육부, 스마트안경 탐지\n내년 수능 대비 상용화",
-      "body": "교육부는 수능 부정행위를 막는 스마트안경 탐지 기술을 상용화 단계에 올렸다.",
-      "mini_headline": "스마트안경 탐지 상용화",
-      "tool": "Gadgets",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261127000325",
-      "accent": "#7928ca",
-      "motif": "headset",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-            "cap": "최은옥 교육부 장관 직무대행이 27일 국회에서 열린 교육위원회 전체회의에서 위원 질의에 답하고 있다. (사진=연합뉴스)"
-          },
-          {
-            "t": "p",
-            "x": "정부가 대학수학능력시험(수능) 부정행위 방지를 위한 스마트안경 탐지 기술 개발을 마치고 상용화를 추진한다. 인터넷 연결 없이 기기 자체에서 인공지능(AI)을 구동하는 온디바이스 AI에 대한 탐지 기술도 개발할 방침이다. 최은옥 교육부 장관 직무대행은 27일 국회 교육위원회 전체회의에서 “스마트안경을 탐지하는 기술은 개발됐고 상용화하는 단계에 들어가 있다”며 “내년 수능을 염두에 두고 기술 개발 일정을 역산해 준비하고 있다”고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "국무총리 주재 범정부 태스크포스(TF)에서 교육부는 수능 부정행위 대응을, 과학기술정보통신부는 관련 기술 개발을 담당한다. 온디바이스 AI 탐지 방안도 양 부처가 협의 중이다. 교육부는 전국 교육청과 교육지원청에 부정행위 방지 탐지 장비를 구비하는 데 약 400억원의 추가 예산이 필요할 것으로 추산했다. 다만 실제 예산 반영 여부는 확정되지 않았다. 대학별고사에서도 부정행위 방지를 위한 긴급 대응체계를 가동하고 있다."
-          },
-          {
-            "t": "p",
-            "x": "수능 이후 대학별고사를 실시한 14개교에서는 스마트기기를 활용한 부정행위 적발 사례가 없는 것으로 나타났다. 교육부는 각 대학에 대학별고사 시험지와 답안지를 전수 보관하고 합격 예정자 전원의 시험지와 답안지를 재검토하도록 안내했다. 지난해 수능 시험지를 폐기한 학교는 237개교로 파악됐다. 지난 25일 교육부가 발표한 233개교보다 4개교 늘었다. 고교 내신시험 부정행위 방지 대책과 관련해서는 교원 부담을 줄이기 위한 기술 개발을 추진한다."
-          },
-          {
-            "t": "p",
-            "x": "교육부는 지난 24일 금속탐지기를 활용한 응시생 전수검사와 필기구 일괄 지급 등을 골자로 한 대책을 발표했다. 최 대행은 “앞으로는 감독관의 부담을 늘리지 않으면서 기술 개발 등을 통해 학교 시험을 잘 감독할 방안을 마련하겠다”며 “근본적으로 시험·평가를 어떤 방식으로, 어떤 내용으로 할 것인가도 장기적으로 논의해야 할 과제”라고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "교육부, 스마트안경 탐지\n내년 수능 대비 상용화",
-          "body": "교육부는 수능 부정행위를 막는 스마트안경 탐지 기술을 상용화 단계에 올렸다.",
-          "mini_headline": "스마트안경 탐지 상용화",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "최은옥 교육부 장관 직무대행이 27일 국회에서 열린 교육위원회 전체회의에서 위원 질의에 답하고 있다. (사진=연합뉴스)"
-              },
-              {
-                "t": "p",
-                "x": "정부가 대학수학능력시험(수능) 부정행위 방지를 위한 스마트안경 탐지 기술 개발을 마치고 상용화를 추진한다. 인터넷 연결 없이 기기 자체에서 인공지능(AI)을 구동하는 온디바이스 AI에 대한 탐지 기술도 개발할 방침이다. 최은옥 교육부 장관 직무대행은 27일 국회 교육위원회 전체회의에서 “스마트안경을 탐지하는 기술은 개발됐고 상용화하는 단계에 들어가 있다”며 “내년 수능을 염두에 두고 기술 개발 일정을 역산해 준비하고 있다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "국무총리 주재 범정부 태스크포스(TF)에서 교육부는 수능 부정행위 대응을, 과학기술정보통신부는 관련 기술 개발을 담당한다. 온디바이스 AI 탐지 방안도 양 부처가 협의 중이다. 교육부는 전국 교육청과 교육지원청에 부정행위 방지 탐지 장비를 구비하는 데 약 400억원의 추가 예산이 필요할 것으로 추산했다. 다만 실제 예산 반영 여부는 확정되지 않았다. 대학별고사에서도 부정행위 방지를 위한 긴급 대응체계를 가동하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "수능 이후 대학별고사를 실시한 14개교에서는 스마트기기를 활용한 부정행위 적발 사례가 없는 것으로 나타났다. 교육부는 각 대학에 대학별고사 시험지와 답안지를 전수 보관하고 합격 예정자 전원의 시험지와 답안지를 재검토하도록 안내했다. 지난해 수능 시험지를 폐기한 학교는 237개교로 파악됐다. 지난 25일 교육부가 발표한 233개교보다 4개교 늘었다. 고교 내신시험 부정행위 방지 대책과 관련해서는 교원 부담을 줄이기 위한 기술 개발을 추진한다."
-              },
-              {
-                "t": "p",
-                "x": "교육부는 지난 24일 금속탐지기를 활용한 응시생 전수검사와 필기구 일괄 지급 등을 골자로 한 대책을 발표했다. 최 대행은 “앞으로는 감독관의 부담을 늘리지 않으면서 기술 개발 등을 통해 학교 시험을 잘 감독할 방안을 마련하겠다”며 “근본적으로 시험·평가를 어떤 방식으로, 어떤 내용으로 할 것인가도 장기적으로 논의해야 할 과제”라고 말했다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Ministry readies smart glasses\ndetector for next year's exam",
-          "body": "The Education Ministry says its smart glasses detector for stopping exam cheating has reached commercialization.",
-          "mini_headline": "Smart glasses detection nears rollout",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "Choi Eun-ok, acting minister of education, answers lawmakers' questions at a plenary meeting of the Education Committee held at the National Assembly on the 27th. (Photo=Yonhap News)"
-              },
-              {
-                "t": "p",
-                "x": "The government has finished developing technology to detect smart glasses used to cheat on the College Scholastic Ability Test (Suneung) and is moving to commercialize it. It also plans to develop technology to detect on-device AI, which runs artificial intelligence (AI) on the device itself without an internet connection. At a plenary meeting of the National Assembly's Education Committee on the 27th, acting Education Minister Choi Eun-ok said, “Technology to detect smart glasses has been developed and has entered the commercialization stage,” adding, “With next year's Suneung in mind, we are preparing by working the technology development schedule backward.”"
-              },
-              {
-                "t": "p",
-                "x": "In a pan-government task force (TF) chaired by the prime minister, the Education Ministry handles the response to Suneung cheating, while the science and ICT ministry handles related technology development. The two ministries are also discussing ways to detect on-device AI. The Education Ministry estimated that about 400억원 in additional budget would be needed to equip education offices and local education support offices nationwide with detection equipment to prevent cheating. Whether the money will actually be budgeted has not been decided. An emergency response system to prevent cheating is also running for university-administered exams."
-              },
-              {
-                "t": "p",
-                "x": "No cases of cheating with smart devices were found at the 14 universities that held their own exams after the Suneung. The Education Ministry told each university to keep all of its exam papers and answer sheets and to re-examine those of every prospective admittee. The number of schools that discarded last year's Suneung test papers was put at 237, 4 more than the 233 the ministry announced on the 25th. For measures against cheating on high school internal exams, it will pursue technology development to reduce the burden on teachers."
-              },
-              {
-                "t": "p",
-                "x": "On the 24th, the Education Ministry announced measures centered on screening every test-taker with metal detectors and handing out writing instruments to all of them. Choi said, “Going forward, we will find ways to supervise school exams well through technology development and other means without adding to the burden on proctors,” adding, “Fundamentally, how and with what content tests and assessments should be conducted is also a task to be discussed over the long term.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "教育部、スマートグラス検知\n来年の修能に向け実用化",
-          "body": "教育部は修能の不正行為を防ぐスマートグラス検知技術を実用化段階に進めた。",
-          "mini_headline": "スマートグラス検知を実用化へ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "27日、国会で開かれた教育委員会全体会議で委員の質問に答える崔恩玉（チェ・ウノク）教育部長官職務代行。（写真=聯合ニュース）"
-              },
-              {
-                "t": "p",
-                "x": "政府は大学修学能力試験（修能）での不正行為を防ぐためのスマートグラス検知技術の開発を終え、実用化を進める。インターネットに接続せず機器自体で人工知能（AI）を動かすオンデバイスAIを検知する技術も開発する方針だ。崔恩玉教育部長官職務代行は27日の国会教育委員会全体会議で「スマートグラスを検知する技術は開発され、実用化の段階に入っている」とし、「来年の修能を念頭に、技術開発の日程を逆算して準備している」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "首相が主宰する汎政府タスクフォース（TF）で、教育部は修能の不正行為への対応を、科学技術情報通信部は関連技術の開発を担う。オンデバイスAIの検知策についても両省が協議中だ。教育部は、全国の教育庁と教育支援庁に不正防止のための検知機器を備えるには約400억원の追加予算が必要になると見積もった。ただし実際に予算に反映されるかは決まっていない。大学別の試験でも不正防止に向けた緊急対応体制を稼働している。"
-              },
-              {
-                "t": "p",
-                "x": "修能後に大学別試験を実施した14校では、スマート機器を使った不正行為の摘発事例はなかった。教育部は各大学に対し、大学別試験の試験用紙と答案用紙をすべて保管し、合格予定者全員の試験用紙と答案用紙を再検討するよう案内した。昨年の修能の試験用紙を廃棄した学校は237校と把握された。25日に教育部が発表した233校より4校増えた。高校の内申試験の不正防止策については、教員の負担を減らすための技術開発を進める。"
-              },
-              {
-                "t": "p",
-                "x": "教育部は24日、金属探知機を使った受験生の全数検査や筆記用具の一括支給などを柱とする対策を発表した。崔代行は「今後は監督官の負担を増やさずに、技術開発などを通じて学校の試験をしっかり監督する方策を設ける」とし、「根本的には、試験・評価をどのような方法で、どのような内容で行うかも長期的に議論すべき課題だ」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "教育部智能眼镜检测\n为明年修能推进商用",
-          "body": "教育部已将用于防范修能作弊的智能眼镜检测技术推进至商用化阶段。",
-          "mini_headline": "智能眼镜检测走向商用",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "27日，代理教育部长官崔恩玉在国会召开的教育委员会全体会议上回答委员提问。（图片=韩联社）"
-              },
-              {
-                "t": "p",
-                "x": "政府已完成用于防范大学修学能力考试（修能）作弊的智能眼镜检测技术开发，并将推进商用。政府还计划开发针对端侧AI的检测技术，端侧AI无需联网即可在设备本身运行人工智能（AI）。代理教育部长官崔恩玉27日在国会教育委员会全体会议上表示：“智能眼镜检测技术已经开发完成，正处于商用化阶段。”并称：“我们以明年修能为目标，倒推技术开发日程进行准备。”"
-              },
-              {
-                "t": "p",
-                "x": "在国务总理主持的泛政府工作组（TF）中，教育部负责应对修能作弊，科学技术信息通信部负责相关技术开发。两个部门也在协商端侧AI的检测方案。教育部估算，为全国各教育厅和教育支援厅配备防作弊检测设备，约需400억원的追加预算。但实际能否纳入预算尚未确定。各大学自主考试也已启动防范作弊的紧急应对体系。"
-              },
-              {
-                "t": "p",
-                "x": "修能之后举行大学自主考试的14所学校中，未发现利用智能设备作弊的案例。教育部要求各大学全部保存自主考试的试卷和答卷，并重新审查所有拟录取者的试卷和答卷。经统计，销毁去年修能试卷的学校为237所，比教育部25日公布的233所多出4所。针对高中校内考试的防作弊对策，教育部将推进减轻教师负担的技术开发。"
-              },
-              {
-                "t": "p",
-                "x": "教育部24日公布了以使用金属探测器对考生进行全员检查、统一发放书写工具等为核心的对策。崔代理部长表示：“今后将在不增加监考人员负担的前提下，通过技术开发等方式拿出妥善监督学校考试的办法。”并称：“从根本上说，以何种方式、何种内容进行考试和评价，也是需要长期讨论的课题。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Detector de gafas inteligentes\nlisto para el próximo examen",
-          "body": "El Ministerio de Educación llevó a fase comercial su detector de gafas inteligentes contra el fraude en el examen.",
-          "mini_headline": "Detección de gafas inteligentes, lista",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "Choi Eun-ok, a cargo interinamente del Ministerio de Educación, responde a preguntas de los legisladores en la sesión plenaria del Comité de Educación celebrada el 27 en la Asamblea Nacional. (Foto=Yonhap News)"
-              },
-              {
-                "t": "p",
-                "x": "El Gobierno terminó de desarrollar una tecnología para detectar gafas inteligentes con el fin de evitar fraudes en el examen de acceso a la universidad (suneung) y avanza hacia su comercialización. También prevé desarrollar tecnología para detectar la AI en el dispositivo, que ejecuta la inteligencia artificial (AI) en el propio equipo sin conexión a internet. En la sesión plenaria del Comité de Educación de la Asamblea Nacional celebrada el 27, Choi Eun-ok, a cargo interinamente del Ministerio de Educación, afirmó: “La tecnología para detectar gafas inteligentes ya se ha desarrollado y ha entrado en fase de comercialización”, y añadió: “Nos preparamos calculando hacia atrás el calendario de desarrollo tecnológico con la vista puesta en el suneung del próximo año”."
-              },
-              {
-                "t": "p",
-                "x": "En el grupo de trabajo (TF) interministerial que preside el primer ministro, el Ministerio de Educación se encarga de la respuesta al fraude en el suneung, y el Ministerio de Ciencia y TIC, del desarrollo de la tecnología correspondiente. Ambos ministerios también estudian cómo detectar la AI en el dispositivo. El Ministerio de Educación calcula que se necesitarán unos 400억원 de presupuesto adicional para dotar de equipos de detección antifraude a las oficinas de educación y a las oficinas de apoyo educativo de todo el país. Sin embargo, aún no se ha decidido si esa partida se incluirá realmente en el presupuesto. También se ha activado un sistema de respuesta de emergencia para evitar fraudes en los exámenes propios de las universidades."
-              },
-              {
-                "t": "p",
-                "x": "En las 14 universidades que celebraron sus propios exámenes después del suneung no se detectó ningún caso de fraude con dispositivos inteligentes. El Ministerio pidió a cada universidad que conserve todos los cuadernillos y hojas de respuesta de sus exámenes y que vuelva a revisar los de todos los futuros admitidos. Se constató que 237 centros desecharon los cuadernillos del suneung del año pasado, 4 más que los 233 que el Ministerio anunció el 25. En cuanto a las medidas contra el fraude en los exámenes internos de secundaria, impulsará el desarrollo de tecnología para reducir la carga de los docentes."
-              },
-              {
-                "t": "p",
-                "x": "El 24, el Ministerio de Educación anunció medidas centradas en la revisión de todos los examinados con detectores de metales y en la entrega unificada de material de escritura. Choi afirmó: “En adelante, buscaremos la manera de supervisar bien los exámenes escolares mediante el desarrollo tecnológico, entre otras vías, sin aumentar la carga de los supervisores”, y añadió: “En el fondo, de qué forma y con qué contenido deben hacerse los exámenes y evaluaciones también es una cuestión que hay que debatir a largo plazo”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Ministry readies smart glasses\ndetector for next year's exam",
-          "body": "The Education Ministry says its smart glasses detector for stopping exam cheating has reached commercialization.",
-          "mini_headline": "Smart glasses detection nears rollout",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "Choi Eun-ok, acting minister of education, answers lawmakers' questions at a plenary meeting of the Education Committee held at the National Assembly on the 27th. (Photo=Yonhap News)"
-              },
-              {
-                "t": "p",
-                "x": "The government has finished developing technology to detect smart glasses used to cheat on the College Scholastic Ability Test (Suneung) and is moving to commercialize it. It also plans to develop technology to detect on-device AI, which runs artificial intelligence (AI) on the device itself without an internet connection. At a plenary meeting of the National Assembly's Education Committee on the 27th, acting Education Minister Choi Eun-ok said, “Technology to detect smart glasses has been developed and has entered the commercialization stage,” adding, “With next year's Suneung in mind, we are preparing by working the technology development schedule backward.”"
-              },
-              {
-                "t": "p",
-                "x": "In a pan-government task force (TF) chaired by the prime minister, the Education Ministry handles the response to Suneung cheating, while the science and ICT ministry handles related technology development. The two ministries are also discussing ways to detect on-device AI. The Education Ministry estimated that about 400억원 in additional budget would be needed to equip education offices and local education support offices nationwide with detection equipment to prevent cheating. Whether the money will actually be budgeted has not been decided. An emergency response system to prevent cheating is also running for university-administered exams."
-              },
-              {
-                "t": "p",
-                "x": "No cases of cheating with smart devices were found at the 14 universities that held their own exams after the Suneung. The Education Ministry told each university to keep all of its exam papers and answer sheets and to re-examine those of every prospective admittee. The number of schools that discarded last year's Suneung test papers was put at 237, 4 more than the 233 the ministry announced on the 25th. For measures against cheating on high school internal exams, it will pursue technology development to reduce the burden on teachers."
-              },
-              {
-                "t": "p",
-                "x": "On the 24th, the Education Ministry announced measures centered on screening every test-taker with metal detectors and handing out writing instruments to all of them. Choi said, “Going forward, we will find ways to supervise school exams well through technology development and other means without adding to the burden on proctors,” adding, “Fundamentally, how and with what content tests and assessments should be conducted is also a task to be discussed over the long term.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "教育部、スマートグラス検知\n来年の修能に向け実用化",
-          "body": "教育部は修能の不正行為を防ぐスマートグラス検知技術を実用化段階に進めた。",
-          "mini_headline": "スマートグラス検知を実用化へ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "27日、国会で開かれた教育委員会全体会議で委員の質問に答える崔恩玉（チェ・ウノク）教育部長官職務代行。（写真=聯合ニュース）"
-              },
-              {
-                "t": "p",
-                "x": "政府は大学修学能力試験（修能）での不正行為を防ぐためのスマートグラス検知技術の開発を終え、実用化を進める。インターネットに接続せず機器自体で人工知能（AI）を動かすオンデバイスAIを検知する技術も開発する方針だ。崔恩玉教育部長官職務代行は27日の国会教育委員会全体会議で「スマートグラスを検知する技術は開発され、実用化の段階に入っている」とし、「来年の修能を念頭に、技術開発の日程を逆算して準備している」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "首相が主宰する汎政府タスクフォース（TF）で、教育部は修能の不正行為への対応を、科学技術情報通信部は関連技術の開発を担う。オンデバイスAIの検知策についても両省が協議中だ。教育部は、全国の教育庁と教育支援庁に不正防止のための検知機器を備えるには約400억원の追加予算が必要になると見積もった。ただし実際に予算に反映されるかは決まっていない。大学別の試験でも不正防止に向けた緊急対応体制を稼働している。"
-              },
-              {
-                "t": "p",
-                "x": "修能後に大学別試験を実施した14校では、スマート機器を使った不正行為の摘発事例はなかった。教育部は各大学に対し、大学別試験の試験用紙と答案用紙をすべて保管し、合格予定者全員の試験用紙と答案用紙を再検討するよう案内した。昨年の修能の試験用紙を廃棄した学校は237校と把握された。25日に教育部が発表した233校より4校増えた。高校の内申試験の不正防止策については、教員の負担を減らすための技術開発を進める。"
-              },
-              {
-                "t": "p",
-                "x": "教育部は24日、金属探知機を使った受験生の全数検査や筆記用具の一括支給などを柱とする対策を発表した。崔代行は「今後は監督官の負担を増やさずに、技術開発などを通じて学校の試験をしっかり監督する方策を設ける」とし、「根本的には、試験・評価をどのような方法で、どのような内容で行うかも長期的に議論すべき課題だ」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "教育部智能眼镜检测\n为明年修能推进商用",
-          "body": "教育部已将用于防范修能作弊的智能眼镜检测技术推进至商用化阶段。",
-          "mini_headline": "智能眼镜检测走向商用",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "27日，代理教育部长官崔恩玉在国会召开的教育委员会全体会议上回答委员提问。（图片=韩联社）"
-              },
-              {
-                "t": "p",
-                "x": "政府已完成用于防范大学修学能力考试（修能）作弊的智能眼镜检测技术开发，并将推进商用。政府还计划开发针对端侧AI的检测技术，端侧AI无需联网即可在设备本身运行人工智能（AI）。代理教育部长官崔恩玉27日在国会教育委员会全体会议上表示：“智能眼镜检测技术已经开发完成，正处于商用化阶段。”并称：“我们以明年修能为目标，倒推技术开发日程进行准备。”"
-              },
-              {
-                "t": "p",
-                "x": "在国务总理主持的泛政府工作组（TF）中，教育部负责应对修能作弊，科学技术信息通信部负责相关技术开发。两个部门也在协商端侧AI的检测方案。教育部估算，为全国各教育厅和教育支援厅配备防作弊检测设备，约需400억원的追加预算。但实际能否纳入预算尚未确定。各大学自主考试也已启动防范作弊的紧急应对体系。"
-              },
-              {
-                "t": "p",
-                "x": "修能之后举行大学自主考试的14所学校中，未发现利用智能设备作弊的案例。教育部要求各大学全部保存自主考试的试卷和答卷，并重新审查所有拟录取者的试卷和答卷。经统计，销毁去年修能试卷的学校为237所，比教育部25日公布的233所多出4所。针对高中校内考试的防作弊对策，教育部将推进减轻教师负担的技术开发。"
-              },
-              {
-                "t": "p",
-                "x": "教育部24日公布了以使用金属探测器对考生进行全员检查、统一发放书写工具等为核心的对策。崔代理部长表示：“今后将在不增加监考人员负担的前提下，通过技术开发等方式拿出妥善监督学校考试的办法。”并称：“从根本上说，以何种方式、何种内容进行考试和评价，也是需要长期讨论的课题。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Detector de gafas inteligentes\nlisto para el próximo examen",
-          "body": "El Ministerio de Educación llevó a fase comercial su detector de gafas inteligentes contra el fraude en el examen.",
-          "mini_headline": "Detección de gafas inteligentes, lista",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/11/27/rcv.YNA.20261127.PYH2026112706610001300_P1.jpg",
-                "cap": "Choi Eun-ok, a cargo interinamente del Ministerio de Educación, responde a preguntas de los legisladores en la sesión plenaria del Comité de Educación celebrada el 27 en la Asamblea Nacional. (Foto=Yonhap News)"
-              },
-              {
-                "t": "p",
-                "x": "El Gobierno terminó de desarrollar una tecnología para detectar gafas inteligentes con el fin de evitar fraudes en el examen de acceso a la universidad (suneung) y avanza hacia su comercialización. También prevé desarrollar tecnología para detectar la AI en el dispositivo, que ejecuta la inteligencia artificial (AI) en el propio equipo sin conexión a internet. En la sesión plenaria del Comité de Educación de la Asamblea Nacional celebrada el 27, Choi Eun-ok, a cargo interinamente del Ministerio de Educación, afirmó: “La tecnología para detectar gafas inteligentes ya se ha desarrollado y ha entrado en fase de comercialización”, y añadió: “Nos preparamos calculando hacia atrás el calendario de desarrollo tecnológico con la vista puesta en el suneung del próximo año”."
-              },
-              {
-                "t": "p",
-                "x": "En el grupo de trabajo (TF) interministerial que preside el primer ministro, el Ministerio de Educación se encarga de la respuesta al fraude en el suneung, y el Ministerio de Ciencia y TIC, del desarrollo de la tecnología correspondiente. Ambos ministerios también estudian cómo detectar la AI en el dispositivo. El Ministerio de Educación calcula que se necesitarán unos 400억원 de presupuesto adicional para dotar de equipos de detección antifraude a las oficinas de educación y a las oficinas de apoyo educativo de todo el país. Sin embargo, aún no se ha decidido si esa partida se incluirá realmente en el presupuesto. También se ha activado un sistema de respuesta de emergencia para evitar fraudes en los exámenes propios de las universidades."
-              },
-              {
-                "t": "p",
-                "x": "En las 14 universidades que celebraron sus propios exámenes después del suneung no se detectó ningún caso de fraude con dispositivos inteligentes. El Ministerio pidió a cada universidad que conserve todos los cuadernillos y hojas de respuesta de sus exámenes y que vuelva a revisar los de todos los futuros admitidos. Se constató que 237 centros desecharon los cuadernillos del suneung del año pasado, 4 más que los 233 que el Ministerio anunció el 25. En cuanto a las medidas contra el fraude en los exámenes internos de secundaria, impulsará el desarrollo de tecnología para reducir la carga de los docentes."
-              },
-              {
-                "t": "p",
-                "x": "El 24, el Ministerio de Educación anunció medidas centradas en la revisión de todos los examinados con detectores de metales y en la entrega unificada de material de escritura. Choi afirmó: “En adelante, buscaremos la manera de supervisar bien los exámenes escolares mediante el desarrollo tecnológico, entre otras vías, sin aumentar la carga de los supervisores”, y añadió: “En el fondo, de qué forma y con qué contenido deben hacerse los exámenes y evaluaciones también es una cuestión que hay que debatir a largo plazo”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "sheiko-gpsfree-autopilot",
+      "id": "lenovo-chatgpt-preload-windows",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "우크라 학생의 AI 조종\nGPS 없이 드론 비행",
-      "body": "Yaroslav Sheiko가 GPS 없이 나는 드론용 AI 오토파일럿을 만들었다.",
-      "mini_headline": "청소년의 GPS-free 드론 오토파일럿",
+      "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
+      "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 따라온다.",
+      "mini_headline": "Lenovo, ChatGPT 기본 탑재",
       "tool": "Gadgets",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1125,155 +975,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-            "cap": "드론"
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
           },
           {
             "t": "p",
-            "x": "11학년 학생이 여러 기술 성과를 인정받아 볼로디미르 젤렌스키(Volodymyr Zelenskyy) 대통령에게서 “The Future of Ukraine” 상을 받았다. Poltava Wave에 따르면 키이우(Kyiv)에서 서쪽으로 약 190마일 떨어진 폴타바(Poltava)의 학생 Yaroslav Sheiko는 무인항공기(UAVs)가 GPS 신호 없이도 목적지까지 날아가게 하는 AI-powered 드론 오토파일럿 시스템과 광전자 안정화 시스템을 개발했다."
+            "x": "OpenAI가 고객센터 문서를 올려 ChatGPT Business 프로모션을 소개했다. ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs용이다. 어떤 모델과 지역이 해당하는지는 문서에 없고, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에 나타날 수도 있다."
           },
           {
             "t": "p",
-            "x": "그는 이미 대통령 장학금을 두 번 받았다. 우크라이나 Junior Academy of Sciences가 주최한 전국 대회에서도 두 차례 최고상을 탔고, INOVA 2025 국제발명전시회 금메달과 2025 Hackathon 은메달도 땄다."
+            "x": "혜택은 두 가지이며 워크스페이스당 하나만 받을 수 있다. 기존 ChatGPT Business 워크스페이스가 사전 설치 앱으로 로그인하면 총 $100를 받는다. 사전 설치 앱에서 새로 만든 워크스페이스는 처음 90일 동안 산 대상 좌석마다 $100씩 받는다."
           },
           {
             "t": "p",
-            "x": "우크라이나는 드론 역량을 키우려고 자체 기술도 개발 중이다. 운용이 멈춘 U.S.-made(미국산) Puma 정찰 드론에 국산 재밍 방지 시스템을 달거나, “날아다니는 모뎀” 네트워크로 Starlink에 기대지 않고 공격 드론의 작전 거리를 늘리는 식이다."
+            "x": "프로모션 크레딧은 지급 후 60일 안에 써야 한다. 구독료를 깎는 데는 쓸 수 없고 API 크레딧도 주지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하다. Lenovo 기기에 ChatGPT를 직접 깔아서는 자격이 생기지 않는다. ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 OpenAI는 밝히지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Ukrainian teen's AI autopilot\nflies drones without GPS",
-          "body": "Eleventh-grader Yaroslav Sheiko built an AI autopilot that lets drones navigate without GPS or under jamming.",
-          "mini_headline": "Teen's GPS-free drone autopilot",
+          "headline": "Lenovo PCs now ship\nwith ChatGPT preinstalled",
+          "body": "Select Lenovo Windows 11 PCs ship with ChatGPT, and OpenAI adds $100 in Business credits per workspace or new seat.",
+          "mini_headline": "Lenovo preloads ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "Drone"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "An 11th-grade student has received “The Future of Ukraine” from President Volodymyr Zelenskyy for multiple technical achievements. According to Poltava Wave, Yaroslav Sheiko, a student from Poltava, located about 190 miles to the west of Kyiv, built an AI-powered drone autopilot system, allowing uncrewed aerial vehicles (UAVs) to reach their destination without relying on GPS signals, and an optical-electronic stabilization system."
+                "x": "OpenAI has published a help center article detailing a ChatGPT Business promotion for eligible Lenovo Windows PCs that come with the ChatGPT desktop app preinstalled. The article does not list eligible models or regions, and Lenovo has not commented. The app may also appear in Lenovo Now or Lenovo Vantage."
               },
               {
                 "t": "p",
-                "x": "The 11th-grader has already received two presidential scholarships, won the top award twice in nationwide competitions held by Ukraine’s Junior Academy of Sciences, and took a gold medal at the INOVA 2025 International Inventions Show and a silver medal in the 2025 Hackathon."
+                "x": "A workspace can receive only one of two offers. Existing ChatGPT Business workspaces that sign in through the preinstalled app get $100 in total. New workspaces created from the preinstalled app can receive $100 for each qualifying seat purchased during the first 90 days."
               },
               {
                 "t": "p",
-                "x": "Ukraine is also working on homegrown technologies to improve its drone capabilities, such as equipping its grounded fleet of U.S.-made Puma reconnaissance drones with domestic anti-jamming systems and using a network of “flying modems” to extend the range of its attack drones without relying on Starlink."
+                "x": "Promotional credits must be used within 60 days of being added. They do not reduce subscription fees and do not provide API credits. Both offers require ChatGPT desktop app version 26.1117.31558 or later, and installing ChatGPT yourself on a Lenovo device does not establish eligibility. OpenAI has not said how many Lenovo PCs ship with ChatGPT preinstalled."
               }
             ]
           }
         },
         "ko": {
-          "headline": "우크라 학생의 AI 조종\nGPS 없이 드론 비행",
-          "body": "Yaroslav Sheiko가 GPS 없이 나는 드론용 AI 오토파일럿을 만들었다.",
-          "mini_headline": "청소년의 GPS-free 드론 오토파일럿",
+          "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
+          "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 따라온다.",
+          "mini_headline": "Lenovo, ChatGPT 기본 탑재",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "드론"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "11학년 학생이 여러 기술 성과를 인정받아 볼로디미르 젤렌스키(Volodymyr Zelenskyy) 대통령에게서 “The Future of Ukraine” 상을 받았다. Poltava Wave에 따르면 키이우(Kyiv)에서 서쪽으로 약 190마일 떨어진 폴타바(Poltava)의 학생 Yaroslav Sheiko는 무인항공기(UAVs)가 GPS 신호 없이도 목적지까지 날아가게 하는 AI-powered 드론 오토파일럿 시스템과 광전자 안정화 시스템을 개발했다."
+                "x": "OpenAI가 고객센터 문서를 올려 ChatGPT Business 프로모션을 소개했다. ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs용이다. 어떤 모델과 지역이 해당하는지는 문서에 없고, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에 나타날 수도 있다."
               },
               {
                 "t": "p",
-                "x": "그는 이미 대통령 장학금을 두 번 받았다. 우크라이나 Junior Academy of Sciences가 주최한 전국 대회에서도 두 차례 최고상을 탔고, INOVA 2025 국제발명전시회 금메달과 2025 Hackathon 은메달도 땄다."
+                "x": "혜택은 두 가지이며 워크스페이스당 하나만 받을 수 있다. 기존 ChatGPT Business 워크스페이스가 사전 설치 앱으로 로그인하면 총 $100를 받는다. 사전 설치 앱에서 새로 만든 워크스페이스는 처음 90일 동안 산 대상 좌석마다 $100씩 받는다."
               },
               {
                 "t": "p",
-                "x": "우크라이나는 드론 역량을 키우려고 자체 기술도 개발 중이다. 운용이 멈춘 U.S.-made(미국산) Puma 정찰 드론에 국산 재밍 방지 시스템을 달거나, “날아다니는 모뎀” 네트워크로 Starlink에 기대지 않고 공격 드론의 작전 거리를 늘리는 식이다."
+                "x": "프로모션 크레딧은 지급 후 60일 안에 써야 한다. 구독료를 깎는 데는 쓸 수 없고 API 크레딧도 주지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하다. Lenovo 기기에 ChatGPT를 직접 깔아서는 자격이 생기지 않는다. ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 OpenAI는 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ウクライナの高校生のAI\nGPSなしでドローン飛行",
-          "body": "高校生のYaroslav SheikoがGPS不要のドローン用AI自動操縦を開発した。",
-          "mini_headline": "高校生のGPS-freeドローン自動操縦",
+          "headline": "Lenovo PCsに\nChatGPTを標準搭載",
+          "body": "Lenovo Windows 11 PCsにChatGPT搭載、$100特典も付く。",
+          "mini_headline": "Lenovo、ChatGPTをプリインストール",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "ドローン"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "11年生の生徒が、複数の技術的成果によりVolodymyr Zelenskyy大統領から「The Future of Ukraine」賞を受けた。Poltava Waveによると、キーウ（Kyiv）の西約190マイルに位置するポルタワ（Poltava）の生徒Yaroslav Sheikoは、無人航空機（UAVs）がGPS信号に頼らず目的地に到達できるAI-poweredのドローン自動操縦システムと、光学電子式の安定化システムを開発した。"
+                "x": "OpenAIは、ChatGPTデスクトップアプリがプリインストールされた対象のLenovo Windows PCs向けChatGPT Businessプロモーションを説明するヘルプセンター記事を公開した。記事には対象モデルや地域が記載されておらず、Lenovoはコメントしていない。アプリはLenovo NowやLenovo Vantageに表示される場合もある。"
               },
               {
                 "t": "p",
-                "x": "この11年生はすでに大統領奨学金を二度受け、ウクライナのJunior Academy of Sciencesが主催する全国大会で最高賞を二度獲得し、INOVA 2025 国際発明展で金メダル、2025 Hackathonで銀メダルを獲得した。"
+                "x": "一つのワークスペースが受けられるのは、二つの特典のうち一つだけだ。既存のChatGPT Businessワークスペースがプリインストールアプリからサインインすると、合計$100が付与される。プリインストールアプリから新規作成したワークスペースは、最初の90日間に購入した対象シートごとに$100を受け取れる。"
               },
               {
                 "t": "p",
-                "x": "ウクライナはドローン能力を高めるための国産技術にも取り組んでいる。運用停止中のU.S.-made（米国製）Puma偵察ドローンに国産の妨害対策システムを搭載したり、「空飛ぶモデム」のネットワークを使ってStarlinkに頼らずに攻撃ドローンの航続距離を延ばしたりしている。"
+                "x": "プロモーションクレジットは付与から60日以内に使う必要がある。サブスクリプション料金の割引には使えず、APIクレジットも提供されない。いずれの特典もChatGPTデスクトップアプリのバージョン26.1117.31558以降が必要で、Lenovoデバイスに自分でChatGPTをインストールしても対象にはならない。OpenAIは、ChatGPTがプリインストールされて出荷されるLenovo PCsの台数を明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "乌克兰少年的AI自驾系统\n让无人机无需GPS飞行",
-          "body": "十一年级生Yaroslav Sheiko打造AI自动驾驶仪，让无人机无需GPS也能导航。",
-          "mini_headline": "少年的GPS-free无人机自驾系统",
+          "headline": "Lenovo PCs开始\n预装ChatGPT出货",
+          "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
+          "mini_headline": "Lenovo预装ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "无人机"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "一名11年级学生凭借多项技术成果，获得Volodymyr Zelenskyy总统颁发的“The Future of Ukraine”奖。据Poltava Wave报道，来自基辅（Kyiv）以西约190英里的波尔塔瓦（Poltava）的学生Yaroslav Sheiko打造了一套AI-powered无人机自动驾驶系统，使无人驾驶飞行器（UAVs）无需依赖GPS信号即可抵达目的地，他还开发了一套光电稳定系统。"
+                "x": "OpenAI发布了一篇帮助中心文章，详细介绍面向预装ChatGPT桌面应用的合格Lenovo Windows PCs的ChatGPT Business促销活动。文章未列出符合条件的机型或地区，Lenovo也未置评。该应用也可能出现在Lenovo Now或Lenovo Vantage中。"
               },
               {
                 "t": "p",
-                "x": "这名11年级学生已两次获得总统奖学金，两次在乌克兰Junior Academy of Sciences举办的全国竞赛中获得最高奖，并在INOVA 2025 国际发明展上获得金牌，在2025 Hackathon中获得银牌。"
+                "x": "每个工作区只能获得两项优惠中的一项。通过预装应用登录的现有ChatGPT Business工作区总共可获得$100。通过预装应用新建的工作区，在前90天内每购买一个符合条件的席位可获得$100。"
               },
               {
                 "t": "p",
-                "x": "乌克兰也在研发本土技术以提升无人机能力，例如为停飞的U.S.-made（美制）Puma侦察无人机配备国产抗干扰系统，以及利用“飞行调制解调器”网络，在不依赖Starlink的情况下扩大攻击无人机的航程。"
+                "x": "促销额度须在到账后60天内使用。它们不能抵扣订阅费用，也不提供API额度。两项优惠均要求ChatGPT桌面应用版本为26.1117.31558或更高，在Lenovo设备上自行安装ChatGPT并不能获得资格。OpenAI未透露有多少台Lenovo PCs预装ChatGPT出货。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Autopiloto AI de un adolescente\nucraniano vuela drones sin GPS",
-          "body": "El alumno de undécimo grado Yaroslav Sheiko creó un autopiloto con AI que guía drones sin GPS o bajo interferencias.",
-          "mini_headline": "Autopiloto GPS-free de un adolescente",
+          "headline": "Los PCs de Lenovo ya vienen\ncon ChatGPT preinstalado",
+          "body": "Unos PCs Lenovo Windows 11 traen ChatGPT y OpenAI da $100 en créditos Business por espacio de trabajo o puesto nuevo.",
+          "mini_headline": "Lenovo preinstala ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "Dron"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "Un estudiante de 11.º grado ha recibido el premio “The Future of Ukraine” de manos del presidente Volodymyr Zelenskyy por varios logros técnicos. Según Poltava Wave, Yaroslav Sheiko, estudiante de Poltava, ciudad situada a unas 190 millas al oeste de Kyiv, construyó un sistema de piloto automático AI-powered para drones que permite a los vehículos aéreos no tripulados (UAVs) llegar a su destino sin depender de señales GPS, además de un sistema de estabilización optoelectrónica."
+                "x": "OpenAI ha publicado un artículo en su centro de ayuda que detalla una promoción de ChatGPT Business para PCs Lenovo con Windows elegibles que traen preinstalada la app de escritorio de ChatGPT. El artículo no indica qué modelos ni regiones son elegibles, y Lenovo no ha hecho comentarios. La app también puede aparecer en Lenovo Now o Lenovo Vantage."
               },
               {
                 "t": "p",
-                "x": "Este alumno de 11.º grado ya ha recibido dos becas presidenciales, ha ganado dos veces el máximo galardón en concursos nacionales organizados por la Junior Academy of Sciences de Ucrania y obtuvo una medalla de oro en el INOVA 2025 International Inventions Show y una de plata en el 2025 Hackathon."
+                "x": "Un espacio de trabajo solo puede recibir una de dos ofertas. Los espacios de trabajo de ChatGPT Business existentes que inicien sesión a través de la app preinstalada reciben $100 en total. Los nuevos espacios de trabajo creados desde la app preinstalada pueden recibir $100 por cada puesto elegible comprado durante los primeros 90 días."
               },
               {
                 "t": "p",
-                "x": "Ucrania también trabaja en tecnologías propias para mejorar sus capacidades con drones, como equipar su flota inmovilizada de drones de reconocimiento Puma U.S.-made con sistemas antiinterferencias nacionales y usar una red de “módems voladores” para ampliar el alcance de sus drones de ataque sin depender de Starlink."
+                "x": "Los créditos promocionales deben usarse dentro de los 60 días posteriores a su abono. No reducen las cuotas de suscripción ni otorgan créditos de API. Ambas ofertas requieren la versión 26.1117.31558 o posterior de la app de escritorio de ChatGPT, e instalar ChatGPT por cuenta propia en un dispositivo Lenovo no otorga elegibilidad. OpenAI no ha dicho cuántos PCs Lenovo se venden con ChatGPT preinstalado."
               }
             ]
           }
@@ -1281,109 +1125,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "우크라 학생의 AI 조종\nGPS 없이 드론 비행",
-          "body": "Yaroslav Sheiko가 GPS 없이 나는 드론용 AI 오토파일럿을 만들었다.",
-          "mini_headline": "청소년의 GPS-free 드론 오토파일럿",
+          "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
+          "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 붙는다.",
+          "mini_headline": "Lenovo, ChatGPT 기본 탑재",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "드론"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "11학년 학생이 여러 기술적 성과를 인정받아 볼로디미르 젤렌스키(Volodymyr Zelenskyy) 대통령에게서 “The Future of Ukraine” 상을 받았다. Poltava Wave에 따르면 키이우(Kyiv)에서 서쪽으로 약 190마일 떨어진 폴타바(Poltava)의 학생 Yaroslav Sheiko는 무인항공기(UAVs)가 GPS 신호에 의존하지 않고 목적지에 도달하게 하는 AI-powered 드론 오토파일럿 시스템과 광전자 안정화 시스템을 만들었다."
+                "x": "OpenAI는 ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs를 위한 ChatGPT Business 프로모션을 소개하는 고객센터 문서를 게시했다. 문서에는 대상 모델이나 지역이 나와 있지 않으며, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에도 표시될 수 있다."
               },
               {
                 "t": "p",
-                "x": "이 11학년 학생은 이미 대통령 장학금을 두 번 받았고, 우크라이나 Junior Academy of Sciences가 주최한 전국 대회에서 최고상을 두 차례 받았으며, INOVA 2025 국제발명전시회에서 금메달, 2025 Hackathon에서 은메달을 땄다."
+                "x": "워크스페이스 하나는 두 가지 혜택 중 하나만 받을 수 있다. 사전 설치된 앱으로 로그인하는 기존 ChatGPT Business 워크스페이스는 총 $100를 받는다. 사전 설치된 앱에서 새로 만든 워크스페이스는 처음 90일 동안 구매한 대상 좌석마다 $100를 받을 수 있다."
               },
               {
                 "t": "p",
-                "x": "우크라이나는 드론 역량을 높이기 위한 자체 기술 개발도 진행하고 있다. 운용이 멈춘 U.S.-made(미국산) Puma 정찰 드론에 국산 재밍 방지 시스템을 장착하고, “날아다니는 모뎀” 네트워크를 활용해 Starlink에 의존하지 않고 공격 드론의 작전 거리를 늘리는 방식 등이다."
+                "x": "프로모션 크레딧은 지급 후 60일 이내에 사용해야 한다. 크레딧으로 구독료를 낮출 수는 없고 API 크레딧도 제공되지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하며, Lenovo 기기에 ChatGPT를 직접 설치해서는 자격이 생기지 않는다. OpenAI는 ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ウクライナの高校生のAI\nGPSなしでドローン飛行",
-          "body": "高校生のYaroslav SheikoがGPS不要のドローン用AI自動操縦を開発した。",
-          "mini_headline": "高校生のGPS-freeドローン自動操縦",
+          "headline": "Lenovo PCsに\nChatGPTを標準搭載",
+          "body": "Lenovo Windows 11 PCsにChatGPT搭載、$100特典も付く。",
+          "mini_headline": "Lenovo、ChatGPTをプリインストール",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "ドローン"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "11年生の生徒が、複数の技術的成果によりVolodymyr Zelenskyy大統領から「The Future of Ukraine」賞を受けた。Poltava Waveによると、キーウ（Kyiv）の西約190マイルに位置するポルタワ（Poltava）の生徒Yaroslav Sheikoは、無人航空機（UAVs）がGPS信号に頼らず目的地に到達できるAI-poweredのドローン自動操縦システムと、光学電子式の安定化システムを開発した。"
+                "x": "OpenAIは、ChatGPTデスクトップアプリがプリインストールされた対象のLenovo Windows PCs向けChatGPT Businessプロモーションを説明するヘルプセンター記事を公開した。記事には対象モデルや地域が記載されておらず、Lenovoはコメントしていない。アプリはLenovo NowやLenovo Vantageに表示される場合もある。"
               },
               {
                 "t": "p",
-                "x": "この11年生はすでに大統領奨学金を二度受け、ウクライナのJunior Academy of Sciencesが主催する全国大会で最高賞を二度獲得し、INOVA 2025 国際発明展で金メダル、2025 Hackathonで銀メダルを獲得した。"
+                "x": "一つのワークスペースが受けられるのは、二つの特典のうち一つだけだ。既存のChatGPT Businessワークスペースがプリインストールアプリからサインインすると、合計$100が付与される。プリインストールアプリから新規作成したワークスペースは、最初の90日間に購入した対象シートごとに$100を受け取れる。"
               },
               {
                 "t": "p",
-                "x": "ウクライナはドローン能力を高めるための国産技術にも取り組んでいる。運用停止中のU.S.-made（米国製）Puma偵察ドローンに国産の妨害対策システムを搭載したり、「空飛ぶモデム」のネットワークを使ってStarlinkに頼らずに攻撃ドローンの航続距離を延ばしたりしている。"
+                "x": "プロモーションクレジットは付与から60日以内に使う必要がある。サブスクリプション料金の割引には使えず、APIクレジットも提供されない。いずれの特典もChatGPTデスクトップアプリのバージョン26.1117.31558以降が必要で、Lenovoデバイスに自分でChatGPTをインストールしても対象にはならない。OpenAIは、ChatGPTがプリインストールされて出荷されるLenovo PCsの台数を明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "乌克兰少年的AI自驾系统\n让无人机无需GPS飞行",
-          "body": "十一年级生Yaroslav Sheiko打造AI自动驾驶仪，让无人机无需GPS也能导航。",
-          "mini_headline": "少年的GPS-free无人机自驾系统",
+          "headline": "Lenovo PCs开始\n预装ChatGPT出货",
+          "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
+          "mini_headline": "Lenovo预装ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "无人机"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "一名11年级学生凭借多项技术成果，获得Volodymyr Zelenskyy总统颁发的“The Future of Ukraine”奖。据Poltava Wave报道，来自基辅（Kyiv）以西约190英里的波尔塔瓦（Poltava）的学生Yaroslav Sheiko打造了一套AI-powered无人机自动驾驶系统，使无人驾驶飞行器（UAVs）无需依赖GPS信号即可抵达目的地，他还开发了一套光电稳定系统。"
+                "x": "OpenAI发布了一篇帮助中心文章，详细介绍面向预装ChatGPT桌面应用的合格Lenovo Windows PCs的ChatGPT Business促销活动。文章未列出符合条件的机型或地区，Lenovo也未置评。该应用也可能出现在Lenovo Now或Lenovo Vantage中。"
               },
               {
                 "t": "p",
-                "x": "这名11年级学生已两次获得总统奖学金，两次在乌克兰Junior Academy of Sciences举办的全国竞赛中获得最高奖，并在INOVA 2025 国际发明展上获得金牌，在2025 Hackathon中获得银牌。"
+                "x": "每个工作区只能获得两项优惠中的一项。通过预装应用登录的现有ChatGPT Business工作区总共可获得$100。通过预装应用新建的工作区，在前90天内每购买一个符合条件的席位可获得$100。"
               },
               {
                 "t": "p",
-                "x": "乌克兰也在研发本土技术以提升无人机能力，例如为停飞的U.S.-made（美制）Puma侦察无人机配备国产抗干扰系统，以及利用“飞行调制解调器”网络，在不依赖Starlink的情况下扩大攻击无人机的航程。"
+                "x": "促销额度须在到账后60天内使用。它们不能抵扣订阅费用，也不提供API额度。两项优惠均要求ChatGPT桌面应用版本为26.1117.31558或更高，在Lenovo设备上自行安装ChatGPT并不能获得资格。OpenAI未透露有多少台Lenovo PCs预装ChatGPT出货。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Autopiloto AI de un adolescente\nucraniano vuela drones sin GPS",
-          "body": "El alumno de undécimo grado Yaroslav Sheiko creó un autopiloto con AI que guía drones sin GPS o bajo interferencias.",
-          "mini_headline": "Autopiloto GPS-free de un adolescente",
+          "headline": "Los PCs de Lenovo ya vienen\ncon ChatGPT preinstalado",
+          "body": "Unos PCs Lenovo Windows 11 traen ChatGPT y OpenAI da $100 en créditos Business por espacio de trabajo o puesto nuevo.",
+          "mini_headline": "Lenovo preinstala ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU.jpg",
-                "cap": "Dron"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
               },
               {
                 "t": "p",
-                "x": "Un estudiante de 11.º grado ha recibido el premio “The Future of Ukraine” de manos del presidente Volodymyr Zelenskyy por varios logros técnicos. Según Poltava Wave, Yaroslav Sheiko, estudiante de Poltava, ciudad situada a unas 190 millas al oeste de Kyiv, construyó un sistema de piloto automático AI-powered para drones que permite a los vehículos aéreos no tripulados (UAVs) llegar a su destino sin depender de señales GPS, además de un sistema de estabilización optoelectrónica."
+                "x": "OpenAI ha publicado un artículo en su centro de ayuda que detalla una promoción de ChatGPT Business para PCs Lenovo con Windows elegibles que traen preinstalada la app de escritorio de ChatGPT. El artículo no indica qué modelos ni regiones son elegibles, y Lenovo no ha hecho comentarios. La app también puede aparecer en Lenovo Now o Lenovo Vantage."
               },
               {
                 "t": "p",
-                "x": "Este alumno de 11.º grado ya ha recibido dos becas presidenciales, ha ganado dos veces el máximo galardón en concursos nacionales organizados por la Junior Academy of Sciences de Ucrania y obtuvo una medalla de oro en el INOVA 2025 International Inventions Show y una de plata en el 2025 Hackathon."
+                "x": "Un espacio de trabajo solo puede recibir una de dos ofertas. Los espacios de trabajo de ChatGPT Business existentes que inicien sesión a través de la app preinstalada reciben $100 en total. Los nuevos espacios de trabajo creados desde la app preinstalada pueden recibir $100 por cada puesto elegible comprado durante los primeros 90 días."
               },
               {
                 "t": "p",
-                "x": "Ucrania también trabaja en tecnologías propias para mejorar sus capacidades con drones, como equipar su flota inmovilizada de drones de reconocimiento Puma U.S.-made con sistemas antiinterferencias nacionales y usar una red de “módems voladores” para ampliar el alcance de sus drones de ataque sin depender de Starlink."
+                "x": "Los créditos promocionales deben usarse dentro de los 60 días posteriores a su abono. No reducen las cuotas de suscripción ni otorgan créditos de API. Ambas ofertas requieren la versión 26.1117.31558 o posterior de la app de escritorio de ChatGPT, e instalar ChatGPT por cuenta propia en un dispositivo Lenovo no otorga elegibilidad. OpenAI no ha dicho cuántos PCs Lenovo se venden con ChatGPT preinstalado."
               }
             ]
           }
@@ -1391,231 +1231,195 @@
       }
     },
     {
-      "id": "s27-oneui95-ai-teardown",
+      "id": "coloros17-ai-subscription-oneplus",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "One UI 9.5 코드에\nS27용 AI 기능 30+",
-      "body": "One UI 9.5 APK에서 S27용 AI 기능 30개 이상이 나왔다.",
-      "mini_headline": "S27용으로 묶인 AI 기능 30+",
+      "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
+      "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
+      "mini_headline": "ColorOS 17 AI 유료화 가능성",
       "tool": "Gadgets",
       "source": "Android Authority",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
-      "accent": "#eb367f",
+      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "accent": "#f5a623",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-            "cap": "One UI 9.5 환영 화면을 띄운 S26을 손에 든 모습"
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
           },
           {
             "t": "p",
-            "x": "One UI 9.5 Beta 1 코드는 새 Galaxy AI 기능 상당수를 “Galaxy AI version 20271”에 묶어 뒀다. Samsung 자체 코드에서 이 버전은 S27의 AI 버전으로 표기된다. Voice Recorder에서도 20261은 S26 버전, 20271은 S27 버전으로 나온다. 개발 중인 코드를 근거로 한 보도라 해당 기능이 실제로는 출시되지 않을 수도 있다."
+            "x": "OnePlus는 최근 ColorOS 17 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량이 바닥나면 돈을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물을 보면 OPPO가 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
           },
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-            "cap": "One UI 9.5 Beta 1의 Galaxy AI 버전"
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+            "cap": "@_techibee / X"
           },
           {
             "t": "p",
-            "x": "잠긴 기능으로는 AI로 사진의 카메라 각도를 바꾸는 Gallery의 Recompose, 새 Camera ProScan과 Log LUT 도구, 표 전체를 잡아내는 AI select, Scam Detection 지원 언어 확대, 통화용 Audio eraser 등이 있다. S26 Ultra에 20271을 강제로 적용하자 AI select가 83행짜리 표 전체를 인식해 Copy table 칩을 띄웠다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-            "cap": "One UI 9.5 Beta 1을 실행 중인 Galaxy S26 Ultra에서 Copy table 칩을 띄운 AI select"
+            "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 함께 쓰인다고 한다. Basic으로는 Photo Agent 약 50회 또는 번역 100분, Pro로는 125회 또는 250분, Ultra로는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하고 유효기간은 일 년이다. 기간 한정으로 일 년간 매달 10,000 크레딧도 무료로 준다."
           },
           {
             "t": "p",
-            "x": "Gen Video 크레딧, Samsung Browser의 Ask anything, Now Brief의 Bixby 액션 카드 같은 20271 기능 일부는 유료 Galaxy AI Premium 등급과 묶인 것으로 보인다. 다만 Samsung은 올해 S26 기능 여러 개를 구형 폰에도 풀었다. 이 기능들이 끝까지 Galaxy S27 전용(S27-exclusive)으로 남지는 않을 수도 있다."
+            "x": "ColorOS 17의 나머지 AI 기능은 적어도 당분간 무료일 수 있다. OnePlus와 OPPO 어느 쪽도 출시를 공식 발표하거나 다른 지역 요금을 확인해 주지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "One UI 9.5 code hints at 30+\nAI features saved for S27",
-          "body": "An APK teardown of One UI 9.5 lists over 30 Galaxy AI features that seem reserved for the Galaxy S27 launch.",
-          "mini_headline": "30+ AI features held for S27",
+          "headline": "OnePlus may start charging\nfor ColorOS 17 AI features",
+          "body": "An X post outlines credit-based Oppo ColorOS 17 AI tiers at about Rs 289 to Rs 959 a month in India.",
+          "mini_headline": "ColorOS 17 AI may go paid",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "S26 in hand showing One UI 9.5 welcome screen"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "Code in One UI 9.5 Beta 1 ties a long list of new Galaxy AI features to “Galaxy AI version 20271,” which Samsung’s own code labels as the S27’s AI version. Voice Recorder labels 20261 as the S26’s version and 20271 as the S27’s. This reporting is based on work-in-progress code; these features may not ship."
+                "x": "OnePlus recently confirmed that it will start imposing usage limits on some AI features in ColorOS 17, with a free allowance after which users can pay for more or wait for a reset. According to a post on X by user Ashok Mor, OPPO has started offering subscription-based AI plans for ColorOS 17 in India: Basic at Rs. 289/month (~$3) for 20,000 credits, Pro at Rs. 579/month (~$6) for 50,000 credits, and Ultra at Rs. 959/month (~$10) for 100,000 credits."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1 Galaxy AI version"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "Gated features span Gallery’s Recompose, which changes a photo’s camera angle with AI, new Camera ProScan and Log LUT tools, full-table AI select, expanded Scam Detection languages, and an Audio eraser for calls. Forcing 20271 on an S26 Ultra, AI select recognized an entire 83-row table and offered a Copy table chip."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "AI select offering a Copy table chip on a Galaxy S26 Ultra running One UI 9.5 Beta 1"
+                "x": "Credits are reportedly shared across Live Translation, AI Photo Agent, and Transcription. Basic gets roughly 50 Photo Agent uses or 100 minutes of translation, Pro 125 uses or 250 minutes, and Ultra around 250 uses or 500 minutes. Top-up packs start at Rs. 189 (~$2) for 10,000 credits, valid for one year, and a limited-time offer gives 10,000 free credits per month for one year."
               },
               {
                 "t": "p",
-                "x": "Several 20271 features, including Gen Video credits, Samsung Browser’s Ask anything, and Now Brief’s Bixby action card, appear tied to a paid Galaxy AI Premium tier. Samsung brought several S26 features to older phones this year, so not all of these may stay Galaxy S27-exclusive forever."
+                "x": "Other ColorOS 17 AI features could remain free, at least for now. Neither OnePlus nor OPPO has officially announced a rollout or confirmed pricing for other regions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "One UI 9.5 코드에\nS27용 AI 기능 30+",
-          "body": "One UI 9.5 APK에서 S27용 AI 기능 30개 이상이 나왔다.",
-          "mini_headline": "S27용으로 묶인 AI 기능 30+",
+          "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
+          "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
+          "mini_headline": "ColorOS 17 AI 유료화 가능성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "One UI 9.5 환영 화면을 띄운 S26을 손에 든 모습"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1 코드는 새 Galaxy AI 기능 상당수를 “Galaxy AI version 20271”에 묶어 뒀다. Samsung 자체 코드에서 이 버전은 S27의 AI 버전으로 표기된다. Voice Recorder에서도 20261은 S26 버전, 20271은 S27 버전으로 나온다. 개발 중인 코드를 근거로 한 보도라 해당 기능이 실제로는 출시되지 않을 수도 있다."
+                "x": "OnePlus는 최근 ColorOS 17 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량이 바닥나면 돈을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물을 보면 OPPO가 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1의 Galaxy AI 버전"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "잠긴 기능으로는 AI로 사진의 카메라 각도를 바꾸는 Gallery의 Recompose, 새 Camera ProScan과 Log LUT 도구, 표 전체를 잡아내는 AI select, Scam Detection 지원 언어 확대, 통화용 Audio eraser 등이 있다. S26 Ultra에 20271을 강제로 적용하자 AI select가 83행짜리 표 전체를 인식해 Copy table 칩을 띄웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "One UI 9.5 Beta 1을 실행 중인 Galaxy S26 Ultra에서 Copy table 칩을 띄운 AI select"
+                "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 함께 쓰인다고 한다. Basic으로는 Photo Agent 약 50회 또는 번역 100분, Pro로는 125회 또는 250분, Ultra로는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하고 유효기간은 일 년이다. 기간 한정으로 일 년간 매달 10,000 크레딧도 무료로 준다."
               },
               {
                 "t": "p",
-                "x": "Gen Video 크레딧, Samsung Browser의 Ask anything, Now Brief의 Bixby 액션 카드 같은 20271 기능 일부는 유료 Galaxy AI Premium 등급과 묶인 것으로 보인다. 다만 Samsung은 올해 S26 기능 여러 개를 구형 폰에도 풀었다. 이 기능들이 끝까지 Galaxy S27 전용(S27-exclusive)으로 남지는 않을 수도 있다."
+                "x": "ColorOS 17의 나머지 AI 기능은 적어도 당분간 무료일 수 있다. OnePlus와 OPPO 어느 쪽도 출시를 공식 발표하거나 다른 지역 요금을 확인해 주지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "One UI 9.5に\nS27向けAI機能30超",
-          "body": "One UI 9.5のAPKから、S27向けGalaxy AI機能が30以上見つかった。",
-          "mini_headline": "S27向けに温存されたAI機能30+",
+          "headline": "ColorOS 17のAI\nOnePlusが有料化か",
+          "body": "X投稿ではOppoのColorOS 17 AIはインドで月約Rs 289〜Rs 959だ。",
+          "mini_headline": "ColorOS 17のAIが有料化か",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "One UI 9.5のウェルカム画面を表示したS26を手に持つ様子"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1のコードは、新しいGalaxy AI機能の長いリストを「Galaxy AI version 20271」に結び付けており、Samsung自身のコードはこれをS27のAIバージョンと表記している。Voice Recorderは20261をS26のバージョン、20271をS27のバージョンとしている。この報道は開発中のコードに基づくもので、これらの機能は提供されない可能性もある。"
+                "x": "OnePlusは最近、ColorOS 17の一部AI機能に利用上限を設けると認めた。無料枠を使い切った後は、追加料金を払うかリセットを待つことになる。XユーザーのAshok Morの投稿によると、OPPOはインドでColorOS 17向けのサブスクリプション型AIプランの提供を始めた。Basicは月Rs. 289(~$3)で20,000クレジット、Proは月Rs. 579(~$6)で50,000クレジット、Ultraは月Rs. 959(~$10)で100,000クレジットだ。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1のGalaxy AIバージョン"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "制限された機能には、AIで写真のカメラアングルを変えるGalleryのRecompose、新しいCamera ProScanとLog LUTツール、表全体に対応したAI select、Scam Detectionの対応言語拡大、通話向けのAudio eraserなどがある。S26 Ultraで20271を強制適用すると、AI selectは83行の表全体を認識し、Copy tableチップを表示した。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "One UI 9.5 Beta 1を搭載したGalaxy S26 UltraでCopy tableチップを表示するAI select"
+                "x": "クレジットはLive Translation、AI Photo Agent、Transcriptionで共有されるという。BasicではPhoto Agentを約50回または翻訳を100分、Proでは125回または250分、Ultraでは約250回または500分使える。追加パックは10,000クレジットでRs. 189(~$2)からで、有効期間は一年だ。期間限定で、一年間にわたり毎月10,000クレジットが無料で付与される。"
               },
               {
                 "t": "p",
-                "x": "Gen Videoクレジット、Samsung BrowserのAsk anything、Now BriefのBixbyアクションカードなど、20271の機能のいくつかは有料のGalaxy AI Premiumプランに結び付いているようだ。Samsungは今年、S26の機能のいくつかを旧機種にも提供したため、これらすべてがずっとGalaxy S27専用（S27-exclusive）のままとは限らない。"
+                "x": "ColorOS 17のその他のAI機能は、少なくとも当面は無料のままとなる可能性がある。OnePlusもOPPOも提供開始を正式に発表しておらず、他地域の価格も明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "One UI 9.5代码暗示\nS27预留逾30项AI功能",
-          "body": "One UI 9.5的APK拆解显示，逾30项Galaxy AI功能似为S27预留。",
-          "mini_headline": "30+项AI功能留给S27",
+          "headline": "ColorOS 17 AI\nOnePlus或将收费",
+          "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
+          "mini_headline": "ColorOS 17 AI或将收费",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "手持S26，屏幕显示One UI 9.5欢迎界面"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1中的代码将一长串新的Galaxy AI功能与“Galaxy AI version 20271”绑定，而Samsung自己的代码将其标注为S27的AI版本。Voice Recorder将20261标为S26的版本，将20271标为S27的版本。本报道基于开发中的代码，这些功能可能不会推出。"
+                "x": "OnePlus近日确认，将开始对ColorOS 17中的部分AI功能设置使用上限：免费额度用完后，用户可付费购买更多，或等待额度重置。根据X用户Ashok Mor发布的帖子，OPPO已开始在印度为ColorOS 17提供订阅制AI套餐：Basic每月Rs. 289（~$3），含20,000积分；Pro每月Rs. 579（~$6），含50,000积分；Ultra每月Rs. 959（~$10），含100,000积分。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1的Galaxy AI版本"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "受限功能包括Gallery中可用AI改变照片拍摄角度的Recompose、新的Camera ProScan和Log LUT工具、整表AI select、Scam Detection支持语言扩展，以及通话用的Audio eraser。在S26 Ultra上强制启用20271后，AI select识别出了一整张83行的表格，并给出Copy table快捷按钮。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "运行One UI 9.5 Beta 1的Galaxy S26 Ultra上，AI select给出Copy table快捷按钮"
+                "x": "据报道，积分在Live Translation、AI Photo Agent和Transcription之间共享。Basic大约可使用Photo Agent 50次或翻译100分钟，Pro为125次或250分钟，Ultra约为250次或500分钟。充值包起价Rs. 189（~$2），含10,000积分，有效期一年；另有限时优惠，一年内每月赠送10,000免费积分。"
               },
               {
                 "t": "p",
-                "x": "包括Gen Video点数、Samsung Browser的Ask anything以及Now Brief的Bixby操作卡片在内的多项20271功能，似乎与付费的Galaxy AI Premium等级挂钩。Samsung今年已将多项S26功能下放到旧机型，因此这些功能未必都会永远是Galaxy S27独占（S27-exclusive）。"
+                "x": "ColorOS 17的其他AI功能可能仍将免费，至少目前如此。OnePlus和OPPO均未正式宣布推出计划，也未确认其他地区的定价。"
               }
             ]
           }
         },
         "es": {
-          "headline": "One UI 9.5 guarda 30+ funciones\nde AI para el S27",
-          "body": "Un análisis del APK de One UI 9.5 revela más de 30 funciones de Galaxy AI que parecen reservadas para el Galaxy S27.",
-          "mini_headline": "30+ funciones de AI reservadas para el S27",
+          "headline": "OnePlus podría empezar a cobrar\npor la AI de ColorOS 17",
+          "body": "Una publicación en X detalla planes de AI por créditos de Oppo ColorOS 17 en India, de unas Rs 289 a Rs 959 al mes.",
+          "mini_headline": "La AI de ColorOS 17 podría ser de pago",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "Un S26 en la mano con la pantalla de bienvenida de One UI 9.5"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "El código de One UI 9.5 Beta 1 vincula una larga lista de nuevas funciones de Galaxy AI a la “Galaxy AI version 20271”, que el propio código de Samsung identifica como la versión de AI del S27. Voice Recorder identifica 20261 como la versión del S26 y 20271 como la del S27. Esta información se basa en código en desarrollo; es posible que estas funciones no lleguen a lanzarse."
+                "x": "OnePlus confirmó recientemente que empezará a imponer límites de uso a algunas funciones de AI en ColorOS 17, con una cuota gratuita tras la cual los usuarios podrán pagar por más o esperar a que se reinicie. Según una publicación en X del usuario Ashok Mor, OPPO ha empezado a ofrecer en India planes de AI por suscripción para ColorOS 17: Basic a Rs. 289/mes (~$3) por 20,000 créditos, Pro a Rs. 579/mes (~$6) por 50,000 créditos y Ultra a Rs. 959/mes (~$10) por 100,000 créditos."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "Versión de Galaxy AI en One UI 9.5 Beta 1"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "Las funciones bloqueadas abarcan Recompose de Gallery, que cambia con AI el ángulo de cámara de una foto; las nuevas herramientas Camera ProScan y Log LUT; AI select para tablas completas; más idiomas en Scam Detection, y un Audio eraser para llamadas. Al forzar 20271 en un S26 Ultra, AI select reconoció una tabla entera de 83 filas y ofreció un chip Copy table."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "AI select ofrece un chip Copy table en un Galaxy S26 Ultra con One UI 9.5 Beta 1"
+                "x": "Según se informa, los créditos se comparten entre Live Translation, AI Photo Agent y Transcription. Basic ofrece unos 50 usos de Photo Agent o 100 minutos de traducción; Pro, 125 usos o 250 minutos, y Ultra, alrededor de 250 usos o 500 minutos. Los paquetes de recarga parten de Rs. 189 (~$2) por 10,000 créditos, válidos durante un año, y una oferta por tiempo limitado regala 10,000 créditos gratuitos al mes durante un año."
               },
               {
                 "t": "p",
-                "x": "Varias funciones de 20271, como los créditos de Gen Video, Ask anything de Samsung Browser y la tarjeta de acción de Bixby en Now Brief, parecen ligadas a un nivel de pago Galaxy AI Premium. Samsung llevó este año varias funciones del S26 a teléfonos más antiguos, así que puede que no todas sigan siendo S27-exclusive (exclusivas del Galaxy S27) para siempre."
+                "x": "Otras funciones de AI de ColorOS 17 podrían seguir siendo gratuitas, al menos por ahora. Ni OnePlus ni OPPO han anunciado oficialmente un despliegue ni confirmado precios para otras regiones."
               }
             ]
           }
@@ -1623,149 +1427,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "One UI 9.5 코드에\nS27용 AI 기능 30+",
-          "body": "One UI 9.5 APK에서 S27용 AI 기능 30개 이상이 나왔다.",
-          "mini_headline": "S27용으로 묶인 AI 기능 30+",
+          "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
+          "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
+          "mini_headline": "ColorOS 17 AI 유료화 가능성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "One UI 9.5 환영 화면을 띄운 S26을 손에 든 모습"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1의 코드는 새 Galaxy AI 기능 다수를 “Galaxy AI version 20271”에 묶어 두었는데, Samsung 자체 코드는 이를 S27의 AI 버전으로 표기한다. Voice Recorder는 20261을 S26 버전으로, 20271을 S27 버전으로 표기한다. 이 보도는 개발 중인 코드를 바탕으로 하며, 해당 기능이 실제로 출시되지 않을 수도 있다."
+                "x": "OnePlus는 최근 ColorOS 17의 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량을 다 쓰면 비용을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물에 따르면 OPPO는 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1의 Galaxy AI 버전"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "잠긴 기능에는 AI로 사진의 카메라 각도를 바꾸는 Gallery의 Recompose, 새 Camera ProScan과 Log LUT 도구, 표 전체를 다루는 AI select, Scam Detection 지원 언어 확대, 통화용 Audio eraser 등이 있다. S26 Ultra에서 20271을 강제로 적용하자 AI select가 83행짜리 표 전체를 인식하고 Copy table 칩을 띄웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "One UI 9.5 Beta 1을 실행 중인 Galaxy S26 Ultra에서 Copy table 칩을 띄운 AI select"
+                "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 공통으로 쓰이는 것으로 알려졌다. Basic은 Photo Agent 약 50회 또는 번역 100분, Pro는 125회 또는 250분, Ultra는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하며 유효기간은 일 년이다. 기간 한정 혜택으로 일 년 동안 매달 10,000 크레딧을 무료로 준다."
               },
               {
                 "t": "p",
-                "x": "Gen Video 크레딧, Samsung Browser의 Ask anything, Now Brief의 Bixby 액션 카드 등 20271 기능 일부는 유료 Galaxy AI Premium 등급과 연결된 것으로 보인다. Samsung은 올해 S26 기능 여러 가지를 구형 폰에도 제공했기 때문에, 이 기능들이 모두 영원히 Galaxy S27 전용(S27-exclusive)으로 남지는 않을 수 있다."
+                "x": "ColorOS 17의 다른 AI 기능은 적어도 당분간 무료로 남을 수 있다. OnePlus와 OPPO 모두 출시를 공식 발표하거나 다른 지역 요금을 확인하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "One UI 9.5に\nS27向けAI機能30超",
-          "body": "One UI 9.5のAPKから、S27向けGalaxy AI機能が30以上見つかった。",
-          "mini_headline": "S27向けに温存されたAI機能30+",
+          "headline": "ColorOS 17のAI\nOnePlusが有料化か",
+          "body": "X投稿ではOppoのColorOS 17 AIはインドで月約Rs 289〜Rs 959だ。",
+          "mini_headline": "ColorOS 17のAIが有料化か",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "One UI 9.5のウェルカム画面を表示したS26を手に持つ様子"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1のコードは、新しいGalaxy AI機能の長いリストを「Galaxy AI version 20271」に結び付けており、Samsung自身のコードはこれをS27のAIバージョンと表記している。Voice Recorderは20261をS26のバージョン、20271をS27のバージョンとしている。この報道は開発中のコードに基づくもので、これらの機能は提供されない可能性もある。"
+                "x": "OnePlusは最近、ColorOS 17の一部AI機能に利用上限を設けると認めた。無料枠を使い切った後は、追加料金を払うかリセットを待つことになる。XユーザーのAshok Morの投稿によると、OPPOはインドでColorOS 17向けのサブスクリプション型AIプランの提供を始めた。Basicは月Rs. 289(~$3)で20,000クレジット、Proは月Rs. 579(~$6)で50,000クレジット、Ultraは月Rs. 959(~$10)で100,000クレジットだ。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1のGalaxy AIバージョン"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "制限された機能には、AIで写真のカメラアングルを変えるGalleryのRecompose、新しいCamera ProScanとLog LUTツール、表全体に対応したAI select、Scam Detectionの対応言語拡大、通話向けのAudio eraserなどがある。S26 Ultraで20271を強制適用すると、AI selectは83行の表全体を認識し、Copy tableチップを表示した。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "One UI 9.5 Beta 1を搭載したGalaxy S26 UltraでCopy tableチップを表示するAI select"
+                "x": "クレジットはLive Translation、AI Photo Agent、Transcriptionで共有されるという。BasicではPhoto Agentを約50回または翻訳を100分、Proでは125回または250分、Ultraでは約250回または500分使える。追加パックは10,000クレジットでRs. 189(~$2)からで、有効期間は一年だ。期間限定で、一年間にわたり毎月10,000クレジットが無料で付与される。"
               },
               {
                 "t": "p",
-                "x": "Gen Videoクレジット、Samsung BrowserのAsk anything、Now BriefのBixbyアクションカードなど、20271の機能のいくつかは有料のGalaxy AI Premiumプランに結び付いているようだ。Samsungは今年、S26の機能のいくつかを旧機種にも提供したため、これらすべてがずっとGalaxy S27専用（S27-exclusive）のままとは限らない。"
+                "x": "ColorOS 17のその他のAI機能は、少なくとも当面は無料のままとなる可能性がある。OnePlusもOPPOも提供開始を正式に発表しておらず、他地域の価格も明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "One UI 9.5代码暗示\nS27预留逾30项AI功能",
-          "body": "One UI 9.5的APK拆解显示，逾30项Galaxy AI功能似为S27预留。",
-          "mini_headline": "30+项AI功能留给S27",
+          "headline": "ColorOS 17 AI\nOnePlus或将收费",
+          "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
+          "mini_headline": "ColorOS 17 AI或将收费",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "手持S26，屏幕显示One UI 9.5欢迎界面"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "One UI 9.5 Beta 1中的代码将一长串新的Galaxy AI功能与“Galaxy AI version 20271”绑定，而Samsung自己的代码将其标注为S27的AI版本。Voice Recorder将20261标为S26的版本，将20271标为S27的版本。本报道基于开发中的代码，这些功能可能不会推出。"
+                "x": "OnePlus近日确认，将开始对ColorOS 17中的部分AI功能设置使用上限：免费额度用完后，用户可付费购买更多，或等待额度重置。根据X用户Ashok Mor发布的帖子，OPPO已开始在印度为ColorOS 17提供订阅制AI套餐：Basic每月Rs. 289（~$3），含20,000积分；Pro每月Rs. 579（~$6），含50,000积分；Ultra每月Rs. 959（~$10），含100,000积分。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "One UI 9.5 Beta 1的Galaxy AI版本"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "受限功能包括Gallery中可用AI改变照片拍摄角度的Recompose、新的Camera ProScan和Log LUT工具、整表AI select、Scam Detection支持语言扩展，以及通话用的Audio eraser。在S26 Ultra上强制启用20271后，AI select识别出了一整张83行的表格，并给出Copy table快捷按钮。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "运行One UI 9.5 Beta 1的Galaxy S26 Ultra上，AI select给出Copy table快捷按钮"
+                "x": "据报道，积分在Live Translation、AI Photo Agent和Transcription之间共享。Basic大约可使用Photo Agent 50次或翻译100分钟，Pro为125次或250分钟，Ultra约为250次或500分钟。充值包起价Rs. 189（~$2），含10,000积分，有效期一年；另有限时优惠，一年内每月赠送10,000免费积分。"
               },
               {
                 "t": "p",
-                "x": "包括Gen Video点数、Samsung Browser的Ask anything以及Now Brief的Bixby操作卡片在内的多项20271功能，似乎与付费的Galaxy AI Premium等级挂钩。Samsung今年已将多项S26功能下放到旧机型，因此这些功能未必都会永远是Galaxy S27独占（S27-exclusive）。"
+                "x": "ColorOS 17的其他AI功能可能仍将免费，至少目前如此。OnePlus和OPPO均未正式宣布推出计划，也未确认其他地区的定价。"
               }
             ]
           }
         },
         "es": {
-          "headline": "One UI 9.5 guarda 30+ funciones\nde AI para el S27",
-          "body": "Un análisis del APK de One UI 9.5 revela más de 30 funciones de Galaxy AI que parecen reservadas para el Galaxy S27.",
-          "mini_headline": "30+ funciones de AI reservadas para el S27",
+          "headline": "OnePlus podría empezar a cobrar\npor la AI de ColorOS 17",
+          "body": "Una publicación en X detalla planes de AI por créditos de Oppo ColorOS 17 en India, de unas Rs 289 a Rs 959 al mes.",
+          "mini_headline": "La AI de ColorOS 17 podría ser de pago",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg",
-                "cap": "Un S26 en la mano con la pantalla de bienvenida de One UI 9.5"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
               },
               {
                 "t": "p",
-                "x": "El código de One UI 9.5 Beta 1 vincula una larga lista de nuevas funciones de Galaxy AI a la “Galaxy AI version 20271”, que el propio código de Samsung identifica como la versión de AI del S27. Voice Recorder identifica 20261 como la versión del S26 y 20271 como la del S27. Esta información se basa en código en desarrollo; es posible que estas funciones no lleguen a lanzarse."
+                "x": "OnePlus confirmó recientemente que empezará a imponer límites de uso a algunas funciones de AI en ColorOS 17, con una cuota gratuita tras la cual los usuarios podrán pagar por más o esperar a que se reinicie. Según una publicación en X del usuario Ashok Mor, OPPO ha empezado a ofrecer en India planes de AI por suscripción para ColorOS 17: Basic a Rs. 289/mes (~$3) por 20,000 créditos, Pro a Rs. 579/mes (~$6) por 50,000 créditos y Ultra a Rs. 959/mes (~$10) por 100,000 créditos."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Beta-1-Galaxy-AI-version_1.jpg",
-                "cap": "Versión de Galaxy AI en One UI 9.5 Beta 1"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+                "cap": "@_techibee / X"
               },
               {
                 "t": "p",
-                "x": "Las funciones bloqueadas abarcan Recompose de Gallery, que cambia con AI el ángulo de cámara de una foto; las nuevas herramientas Camera ProScan y Log LUT; AI select para tablas completas; más idiomas en Scam Detection, y un Audio eraser para llamadas. Al forzar 20271 en un S26 Ultra, AI select reconoció una tabla entera de 83 filas y ofreció un chip Copy table."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Beta-1-AI-select-Copy-Table_2-scaled.jpg",
-                "cap": "AI select ofrece un chip Copy table en un Galaxy S26 Ultra con One UI 9.5 Beta 1"
+                "x": "Según se informa, los créditos se comparten entre Live Translation, AI Photo Agent y Transcription. Basic ofrece unos 50 usos de Photo Agent o 100 minutos de traducción; Pro, 125 usos o 250 minutos, y Ultra, alrededor de 250 usos o 500 minutos. Los paquetes de recarga parten de Rs. 189 (~$2) por 10,000 créditos, válidos durante un año, y una oferta por tiempo limitado regala 10,000 créditos gratuitos al mes durante un año."
               },
               {
                 "t": "p",
-                "x": "Varias funciones de 20271, como los créditos de Gen Video, Ask anything de Samsung Browser y la tarjeta de acción de Bixby en Now Brief, parecen ligadas a un nivel de pago Galaxy AI Premium. Samsung llevó este año varias funciones del S26 a teléfonos más antiguos, así que puede que no todas sigan siendo S27-exclusive (exclusivas del Galaxy S27) para siempre."
+                "x": "Otras funciones de AI de ColorOS 17 podrían seguir siendo gratuitas, al menos por ahora. Ni OnePlus ni OPPO han anunciado oficialmente un despliegue ni confirmado precios para otras regiones."
               }
             ]
           }

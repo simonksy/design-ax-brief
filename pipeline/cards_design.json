@@ -1,635 +1,323 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "design",
   "cards": [
     {
-      "id": "tencent-hy3d-36-highpoly",
+      "id": "willison-svg-illustration",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Tencent Hy3D\n3.6 하이폴리 3D 출시",
-      "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
-      "mini_headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
+      "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
+      "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
+      "mini_headline": "코드가 이미지 모델을 앞선다",
       "tool": "KeyShot",
-      "source": "Pandaily",
-      "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+      "source": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기가 아니라 리토폴로지와 베이킹, 피규어·3D 프린팅, 영화·TV 파이프라인에 바로 쓰는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며 오픈소스 공개는 아니다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
-          },
-          {
-            "t": "p",
-            "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간에 압축하고 디퓨전 트랜스포머(DiT)로 레퍼런스에 맞는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보와 지도 미세조정(SFT), 직접 선호 최적화(DPO)가 쓰였다."
-          },
-          {
-            "t": "p",
-            "x": "모델은 지금 Tencent Cloud Token Hub에서 API로 쓸 수 있다. Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 영화·TV 전문 AI 플랫폼 WorkRally에도 들어갔다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료로 체험할 수 있고 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받는다."
-          },
-          {
-            "t": "p",
-            "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했고 Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 전했다. 모두 회사 측 수치로, 독립 평가를 거친 결론은 아니다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Tencent ships Hy3D 3.6 for\nproduction high-poly 3D",
-          "body": "Hy3D 3.6 generates high-poly meshes with PBR textures for retopology, baking, printing and film work.",
-          "mini_headline": "Hy3D 3.6 targets high-poly 3D",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan released Hy3D 3.6 on November 27, 2026, a 3D generation model aimed at professional high-polygon geometry and physically based rendering (PBR) texture maps. Official materials position the release as native 3D assets for retopology, baking, figurines and 3D printing, and film and television pipelines, not only lookalike previews. This is an API and product-access release. It should not be described as already open-sourced, and it is not an update of Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, or HY-Motion 1.0."
-              },
-              {
-                "t": "p",
-                "x": "According to IT Home and QbitAI, Hy3D 3.6 uses a variational autoencoder (VAE) to compress geometry and texture into a unified sparse latent, then a diffusion transformer (DiT) generates geometry and textures consistent with the reference. Post-training uses multi-expert preference candidates, supervised fine-tuning (SFT) and direct preference optimization (DPO)."
-              },
-              {
-                "t": "p",
-                "x": "The model is now on Tencent Cloud Token Hub as an API, and is also available in Tencent's AI creative agent Miora, the Tencent Games asset platform LAP, and the professional film and television AI platform WorkRally. IT Home says the Hunyuan 3D creation engine offers five free experiences a day, and that new cloud API users can receive 100 experience credits after opening the service."
-              },
-              {
-                "t": "p",
-                "x": "QbitAI also relays a company-organized blind test with hundreds of professional 3D artists and modelers, and says community downloads of the Hunyuan 3D series have passed 6.53 million. Those are company figures, not independent review conclusions."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Tencent Hy3D\n3.6 하이폴리 3D 출시",
-          "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
-          "mini_headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기가 아니라 리토폴로지와 베이킹, 피규어·3D 프린팅, 영화·TV 파이프라인에 바로 쓰는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며 오픈소스 공개는 아니다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
-              },
-              {
-                "t": "p",
-                "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간에 압축하고 디퓨전 트랜스포머(DiT)로 레퍼런스에 맞는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보와 지도 미세조정(SFT), 직접 선호 최적화(DPO)가 쓰였다."
-              },
-              {
-                "t": "p",
-                "x": "모델은 지금 Tencent Cloud Token Hub에서 API로 쓸 수 있다. Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 영화·TV 전문 AI 플랫폼 WorkRally에도 들어갔다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료로 체험할 수 있고 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받는다."
-              },
-              {
-                "t": "p",
-                "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했고 Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 전했다. 모두 회사 측 수치로, 독립 평가를 거친 결론은 아니다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "TencentがHy3D\n3.6でハイポリ3D制作",
-          "body": "Hy3D 3.6はリトポ・ベイク・印刷・映像向けにPBR対応ハイポリメッシュを生成する。",
-          "mini_headline": "Hy3D 3.6、ハイポリ3Dへ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuanは2026年11月27日、Hy3D 3.6を公開した。プロ向けの高ポリゴン形状と物理ベースレンダリング(PBR)テクスチャマップを狙った3D生成モデルである。公式資料は、見た目が似ているだけのプレビューにとどまらず、リトポロジー、ベイク、フィギュアや3Dプリント、映画・テレビのパイプラインに使えるネイティブ3Dアセットとして位置づけている。今回はAPIと製品アクセスによる提供であり、すでにオープンソース化されたと説明すべきではない。またHunyuan 3D 3.0、Hunyuan 3D World Model 2.0、HY-Motion 1.0のアップデートでもない。"
-              },
-              {
-                "t": "p",
-                "x": "IT HomeとQbitAIによると、Hy3D 3.6は変分オートエンコーダー(VAE)で形状とテクスチャを統一されたスパース潜在表現に圧縮し、拡散トランスフォーマー(DiT)が参照と整合する形状とテクスチャを生成する。事後学習には、複数エキスパートによる選好候補、教師ありファインチューニング(SFT)、直接選好最適化(DPO)を用いる。"
-              },
-              {
-                "t": "p",
-                "x": "モデルはTencent Cloud Token HubでAPIとして提供されており、TencentのAIクリエイティブエージェントMiora、Tencent GamesのアセットプラットフォームLAP、映画・テレビ向けのプロ用AIプラットフォームWorkRallyでも利用できる。IT Homeによると、Hunyuan 3D制作エンジンは一日五回の無料体験を提供し、クラウドAPIの新規ユーザーはサービス開通後に体験クレジット100件を受け取れる。"
-              },
-              {
-                "t": "p",
-                "x": "QbitAIはまた、同社が実施した数百人のプロ3Dアーティストやモデラーによるブラインドテストを紹介し、Hunyuan 3Dシリーズのコミュニティでのダウンロード数が653万を超えたと伝えている。いずれも同社の数字であり、独立した評価の結論ではない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tencent发布Hy3D\n3.6 高面数3D模型",
-          "body": "Hy3D 3.6可生成带PBR纹理的高面数网格，用于重拓扑、烘焙、打印和影视制作。",
-          "mini_headline": "Hy3D 3.6瞄准高面数3D",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan于2026年11月27日发布Hy3D 3.6，这是一款面向专业高多边形几何与基于物理的渲染(PBR)纹理贴图的3D生成模型。官方材料将其定位为可用于重拓扑、烘焙、手办与3D打印以及影视管线的原生3D资产，而不只是外观相似的预览。此次是API与产品接入层面的发布，不应描述为已经开源，也不是Hunyuan 3D 3.0、Hunyuan 3D World Model 2.0或HY-Motion 1.0的更新。"
-              },
-              {
-                "t": "p",
-                "x": "据IT Home和QbitAI报道，Hy3D 3.6使用变分自编码器(VAE)将几何与纹理压缩到统一的稀疏潜空间，再由扩散变换器(DiT)生成与参考一致的几何和纹理。后训练采用多专家偏好候选、监督微调(SFT)和直接偏好优化(DPO)。"
-              },
-              {
-                "t": "p",
-                "x": "该模型现已作为API上线Tencent Cloud Token Hub，也可在Tencent的AI创作智能体Miora、Tencent Games资产平台LAP以及专业影视AI平台WorkRally中使用。IT Home称，Hunyuan 3D创作引擎每天提供五次免费体验，新的云API用户开通服务后可领取100次体验额度。"
-              },
-              {
-                "t": "p",
-                "x": "QbitAI还转述了一项由公司组织、数百名专业3D美术师和建模师参与的盲测，并称Hunyuan 3D系列的社区下载量已突破653万。这些都是公司数据，并非独立评测结论。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tencent lanza Hy3D 3.6\npara producción 3D high-poly",
-          "body": "Hy3D 3.6 genera mallas high-poly con texturas PBR para retopología, horneado, impresión y cine.",
-          "mini_headline": "Hy3D 3.6 apunta al 3D high-poly",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan lanzó Hy3D 3.6 el 27 de noviembre de 2026, un modelo de generación 3D orientado a geometría profesional de alta poligonización y mapas de texturas de renderizado basado en física (PBR). Los materiales oficiales presentan el lanzamiento como activos 3D nativos para retopología, horneado, figuras e impresión 3D, y flujos de cine y televisión, no solo como vistas previas de aspecto similar. Es un lanzamiento de acceso por API y producto. No debe describirse como ya publicado en código abierto, y no es una actualización de Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0 ni HY-Motion 1.0."
-              },
-              {
-                "t": "p",
-                "x": "Según IT Home y QbitAI, Hy3D 3.6 usa un autocodificador variacional (VAE) para comprimir geometría y textura en un espacio latente disperso unificado; después, un transformador de difusión (DiT) genera geometría y texturas coherentes con la referencia. El postentrenamiento usa candidatos de preferencia de múltiples expertos, ajuste fino supervisado (SFT) y optimización directa de preferencias (DPO)."
-              },
-              {
-                "t": "p",
-                "x": "El modelo ya está disponible como API en Tencent Cloud Token Hub y también en Miora, el agente creativo de AI de Tencent; en LAP, la plataforma de recursos de Tencent Games, y en WorkRally, la plataforma profesional de AI para cine y televisión. IT Home indica que el motor de creación Hunyuan 3D ofrece cinco usos gratuitos al día y que los nuevos usuarios de la API en la nube pueden recibir 100 créditos de prueba tras activar el servicio."
-              },
-              {
-                "t": "p",
-                "x": "QbitAI también recoge una prueba a ciegas organizada por la empresa con cientos de artistas y modeladores 3D profesionales, y afirma que las descargas comunitarias de la serie Hunyuan 3D superan los 6.53 millones. Son cifras de la empresa, no conclusiones de una evaluación independiente."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Tencent Hy3D\n3.6 하이폴리 3D 출시",
-          "body": "Hy3D 3.6은 리토폴로지·베이킹·인쇄·영상용 PBR 하이폴리 메시를 만든다.",
-          "mini_headline": "Hy3D 3.6, 하이폴리 3D 겨냥",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기에 그치지 않고 리토폴로지, 베이킹, 피규어와 3D 프린팅, 영화·TV 파이프라인에 쓸 수 있는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며, 이미 오픈소스로 공개됐다고 설명해서는 안 된다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
-              },
-              {
-                "t": "p",
-                "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간으로 압축한 뒤, 디퓨전 트랜스포머(DiT)로 레퍼런스와 일치하는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보, 지도 미세조정(SFT), 직접 선호 최적화(DPO)를 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "모델은 현재 Tencent Cloud Token Hub에서 API로 제공되며, Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 전문 영화·TV AI 플랫폼 WorkRally에서도 쓸 수 있다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료 체험을 제공하고, 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했다고 전하며, Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 밝혔다. 이는 회사 측 수치이며 독립적인 평가 결론이 아니다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "TencentがHy3D\n3.6でハイポリ3D制作",
-          "body": "Hy3D 3.6はリトポ・ベイク・印刷・映像向けにPBR対応ハイポリメッシュを生成する。",
-          "mini_headline": "Hy3D 3.6、ハイポリ3Dへ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuanは2026年11月27日、Hy3D 3.6を公開した。プロ向けの高ポリゴン形状と物理ベースレンダリング(PBR)テクスチャマップを狙った3D生成モデルである。公式資料は、見た目が似ているだけのプレビューにとどまらず、リトポロジー、ベイク、フィギュアや3Dプリント、映画・テレビのパイプラインに使えるネイティブ3Dアセットとして位置づけている。今回はAPIと製品アクセスによる提供であり、すでにオープンソース化されたと説明すべきではない。またHunyuan 3D 3.0、Hunyuan 3D World Model 2.0、HY-Motion 1.0のアップデートでもない。"
-              },
-              {
-                "t": "p",
-                "x": "IT HomeとQbitAIによると、Hy3D 3.6は変分オートエンコーダー(VAE)で形状とテクスチャを統一されたスパース潜在表現に圧縮し、拡散トランスフォーマー(DiT)が参照と整合する形状とテクスチャを生成する。事後学習には、複数エキスパートによる選好候補、教師ありファインチューニング(SFT)、直接選好最適化(DPO)を用いる。"
-              },
-              {
-                "t": "p",
-                "x": "モデルはTencent Cloud Token HubでAPIとして提供されており、TencentのAIクリエイティブエージェントMiora、Tencent GamesのアセットプラットフォームLAP、映画・テレビ向けのプロ用AIプラットフォームWorkRallyでも利用できる。IT Homeによると、Hunyuan 3D制作エンジンは一日五回の無料体験を提供し、クラウドAPIの新規ユーザーはサービス開通後に体験クレジット100件を受け取れる。"
-              },
-              {
-                "t": "p",
-                "x": "QbitAIはまた、同社が実施した数百人のプロ3Dアーティストやモデラーによるブラインドテストを紹介し、Hunyuan 3Dシリーズのコミュニティでのダウンロード数が653万を超えたと伝えている。いずれも同社の数字であり、独立した評価の結論ではない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tencent发布Hy3D\n3.6 高面数3D模型",
-          "body": "Hy3D 3.6可生成带PBR纹理的高面数网格，用于重拓扑、烘焙、打印和影视制作。",
-          "mini_headline": "Hy3D 3.6瞄准高面数3D",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan于2026年11月27日发布Hy3D 3.6，这是一款面向专业高多边形几何与基于物理的渲染(PBR)纹理贴图的3D生成模型。官方材料将其定位为可用于重拓扑、烘焙、手办与3D打印以及影视管线的原生3D资产，而不只是外观相似的预览。此次是API与产品接入层面的发布，不应描述为已经开源，也不是Hunyuan 3D 3.0、Hunyuan 3D World Model 2.0或HY-Motion 1.0的更新。"
-              },
-              {
-                "t": "p",
-                "x": "据IT Home和QbitAI报道，Hy3D 3.6使用变分自编码器(VAE)将几何与纹理压缩到统一的稀疏潜空间，再由扩散变换器(DiT)生成与参考一致的几何和纹理。后训练采用多专家偏好候选、监督微调(SFT)和直接偏好优化(DPO)。"
-              },
-              {
-                "t": "p",
-                "x": "该模型现已作为API上线Tencent Cloud Token Hub，也可在Tencent的AI创作智能体Miora、Tencent Games资产平台LAP以及专业影视AI平台WorkRally中使用。IT Home称，Hunyuan 3D创作引擎每天提供五次免费体验，新的云API用户开通服务后可领取100次体验额度。"
-              },
-              {
-                "t": "p",
-                "x": "QbitAI还转述了一项由公司组织、数百名专业3D美术师和建模师参与的盲测，并称Hunyuan 3D系列的社区下载量已突破653万。这些都是公司数据，并非独立评测结论。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tencent lanza Hy3D 3.6\npara producción 3D high-poly",
-          "body": "Hy3D 3.6 genera mallas high-poly con texturas PBR para retopología, horneado, impresión y cine.",
-          "mini_headline": "Hy3D 3.6 apunta al 3D high-poly",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tencent Hunyuan lanzó Hy3D 3.6 el 27 de noviembre de 2026, un modelo de generación 3D orientado a geometría profesional de alta poligonización y mapas de texturas de renderizado basado en física (PBR). Los materiales oficiales presentan el lanzamiento como activos 3D nativos para retopología, horneado, figuras e impresión 3D, y flujos de cine y televisión, no solo como vistas previas de aspecto similar. Es un lanzamiento de acceso por API y producto. No debe describirse como ya publicado en código abierto, y no es una actualización de Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0 ni HY-Motion 1.0."
-              },
-              {
-                "t": "p",
-                "x": "Según IT Home y QbitAI, Hy3D 3.6 usa un autocodificador variacional (VAE) para comprimir geometría y textura en un espacio latente disperso unificado; después, un transformador de difusión (DiT) genera geometría y texturas coherentes con la referencia. El postentrenamiento usa candidatos de preferencia de múltiples expertos, ajuste fino supervisado (SFT) y optimización directa de preferencias (DPO)."
-              },
-              {
-                "t": "p",
-                "x": "El modelo ya está disponible como API en Tencent Cloud Token Hub y también en Miora, el agente creativo de AI de Tencent; en LAP, la plataforma de recursos de Tencent Games, y en WorkRally, la plataforma profesional de AI para cine y televisión. IT Home indica que el motor de creación Hunyuan 3D ofrece cinco usos gratuitos al día y que los nuevos usuarios de la API en la nube pueden recibir 100 créditos de prueba tras activar el servicio."
-              },
-              {
-                "t": "p",
-                "x": "QbitAI también recoge una prueba a ciegas organizada por la empresa con cientos de artistas y modeladores 3D profesionales, y afirma que las descargas comunitarias de la serie Hunyuan 3D superan los 6.53 millones. Son cifras de la empresa, no conclusiones de una evaluación independiente."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "cascadeur-20263-metahuman",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Cascadeur에\nMetaHuman 얼굴",
-      "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
-      "mini_headline": "Cascadeur 2026.3, MetaHuman 추가",
-      "tool": "KeyShot",
-      "source": "Animation World Network",
-      "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
-      "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
+          },
+          {
             "t": "img",
-            "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-            "cap": ""
+            "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+            "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
           },
           {
             "t": "p",
-            "x": "Nekki가 Cascadeur 2026.3을 내놨다. AI와 물리 연산으로 작업을 돕는 3D 캐릭터 애니메이션 소프트웨어로, 이번에 MetaHuman 얼굴 애니메이션이 Alpha 단계로 들어왔다. 꼬리·촉수·거미 다리를 리깅하는 IK Chains와 모션 캡처 데이터 자동 정리 도구도 생겼다."
-          },
-          {
-            "t": "video",
-            "yt": "jp6aI4KMWOY"
+            "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
           },
           {
             "t": "p",
-            "x": "MetaHuman DNA 지원 범위가 넓어져 애니메이터가 MetaHuman을 불러와 리깅한 뒤 고유한 얼굴 컨트롤로 움직이거나 기존 얼굴 애니메이션을 가져올 수 있다. Unreal Engine Live Link는 몸과 얼굴, 카메라를 한 번에 전송한다."
-          },
-          {
-            "t": "p",
-            "x": "Mocap Cleaning은 애니메이션을 분석해 떨림, 미끄러짐, 어긋난 팔다리 같은 흔한 캡처 문제를 줄인다. 외부 도구나 서버에 연결하지 않고 로컬에서 돈다. 초기 버전인 AI Cloud는 텍스트-모션 변환, 영상 모캡, 메시 생성, 리그 생성 같은 서버 기반 도구를 더했다. 테스트 기간에는 크레딧으로 운영된다."
-          },
-          {
-            "t": "p",
-            "x": "MCP(Model Context Protocol)와 Cascadeur의 Python API 덕분에 Claude Code 같은 외부 AI 어시스턴트가 장면을 다루며 자연어 지시로 애니메이션을 만들거나 고친다. 애니메이터는 그 결과를 Cascadeur 자체 도구로 다듬는다. Animation Layers는 Additive와 Override 두 유형으로 나뉜다."
+            "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Cascadeur adds MetaHuman\nfaces and tentacle rigs",
-          "body": "Nekki's update cleans mocap jitter automatically and lets outside AI assistants like Claude Code edit scenes.",
-          "mini_headline": "Cascadeur 2026.3 adds MetaHuman",
+          "headline": "Code beats image models\nfor AI illustration",
+          "body": "Simon Willison argues SVG code from frontier text LLMs beats image-model output because it stays editable.",
+          "mini_headline": "Code beats image models",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. Because their images are defined using code, you (or the model) can make further edits without the weirdness of iterating with a text-input, image-output model."
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison tried Gemini 4 Neon in AI Studio with the prompt: “Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design.” It took some iteration, partly because AI Studio doesn’t render SVGs."
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "The Kākāpō recovery poster generated as SVG by Gemini 4 Neon"
               },
               {
                 "t": "p",
-                "x": "Nekki has released Cascadeur 2026.3, bringing MetaHuman facial animation, in Alpha, to its AI- and physics-assisted 3D character animation software. The update also adds IK Chains for rigging tails, tentacles, and spider legs, plus a tool that cleans up motion-capture data automatically."
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "The key thing is that everything is editable: you can edit the text in the SVG directly, or open it in Inkscape, Adobe Illustrator or Boxy SVG. A model hooked up to a coding agent can also target HTML and CSS, Canvas, Blender scripts, WebGPU shaders or PDF."
               },
               {
                 "t": "p",
-                "x": "Extended support for MetaHuman DNA lets animators import and rig a MetaHuman, then animate it with its own facial controls or bring in existing facial animation. Unreal Engine Live Link now carries body, face, and camera at the same time."
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning analyzes an animation to reduce jitter, sliding, misplaced limbs, and other common capture problems. It runs locally, with no connection to outside tools or servers. An early version of AI Cloud adds server-based tools for text-to-motion, video mocap, mesh generation, and rig generation, running on credits in a test phase."
-              },
-              {
-                "t": "p",
-                "x": "Through MCP (Model Context Protocol) and Cascadeur's Python API, outside AI assistants such as Claude Code can now work with scenes and create or edit animation from natural-language instructions, which animators then refine with Cascadeur's own tools. Animation Layers now come in Additive and Override types."
+                "x": "Image models such as Nano Banana and ChatGPT Images still produce glitches, render text without font-based consistency and are inherently flat. For explanatory diagrams, editable posters, UI components, visualizations and game assets, code-driven images feel like a better bet; photorealism remains the place for dedicated image models. Willison calls it another variant of the bitter lesson."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Cascadeur에\nMetaHuman 얼굴",
-          "body": "Nekki가 모캡 자동 정리와 Claude Code 등 AI 장면 편집을 더했다.",
-          "mini_headline": "Cascadeur 2026.3, MetaHuman 추가",
+          "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
+          "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
+          "mini_headline": "코드가 이미지 모델을 앞선다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
               },
               {
                 "t": "p",
-                "x": "Nekki가 Cascadeur 2026.3을 내놨다. AI와 물리 연산으로 작업을 돕는 3D 캐릭터 애니메이션 소프트웨어로, 이번에 MetaHuman 얼굴 애니메이션이 Alpha 단계로 들어왔다. 꼬리·촉수·거미 다리를 리깅하는 IK Chains와 모션 캡처 데이터 자동 정리 도구도 생겼다."
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
               },
               {
                 "t": "p",
-                "x": "MetaHuman DNA 지원 범위가 넓어져 애니메이터가 MetaHuman을 불러와 리깅한 뒤 고유한 얼굴 컨트롤로 움직이거나 기존 얼굴 애니메이션을 가져올 수 있다. Unreal Engine Live Link는 몸과 얼굴, 카메라를 한 번에 전송한다."
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning은 애니메이션을 분석해 떨림, 미끄러짐, 어긋난 팔다리 같은 흔한 캡처 문제를 줄인다. 외부 도구나 서버에 연결하지 않고 로컬에서 돈다. 초기 버전인 AI Cloud는 텍스트-모션 변환, 영상 모캡, 메시 생성, 리그 생성 같은 서버 기반 도구를 더했다. 테스트 기간에는 크레딧으로 운영된다."
-              },
-              {
-                "t": "p",
-                "x": "MCP(Model Context Protocol)와 Cascadeur의 Python API 덕분에 Claude Code 같은 외부 AI 어시스턴트가 장면을 다루며 자연어 지시로 애니메이션을 만들거나 고친다. 애니메이터는 그 결과를 Cascadeur 자체 도구로 다듬는다. Animation Layers는 Additive와 Override 두 유형으로 나뉜다."
+                "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cascadeurに触手リグ\nMetaHumanの顔も",
-          "body": "Nekkiの更新で揺れが自動補正され、Claude Code等のAIがシーンを編集できる。",
-          "mini_headline": "Cascadeur 2026.3がMetaHumanに対応",
+          "headline": "AIイラストは\nコードが画像モデルに勝る",
+          "body": "Simon WillisonはLLMsのSVGコードは編集できる点で画像モデルに勝ると説く。",
+          "mini_headline": "コードが画像モデルに勝る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年下半期に登場したフロンティアLLMsの興味深い傾向は、前の世代より視覚的推論と創造的な「デザイン」がはるかに得意になっている点だ。画像がコードで定義されるため、ユーザー(あるいはモデル)はテキスト入力・画像出力モデルで反復するときの違和感なしに、さらに編集を加えられる。"
+              },
+              {
+                "t": "p",
+                "x": "Simon WillisonはAI StudioでGemini 4 Neonに次のプロンプトを与えた。「Kakapo保護プロジェクトを宣伝するSVGポスターを作って。まず詳細を調べ、ポスターをとにかくかっこよくして、1970sのグラフィックデザインにして」。AI StudioがSVGsを描画しないこともあり、何度か反復が必要だった。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 NeonがSVGで生成したKākāpō保護ポスター"
               },
               {
                 "t": "p",
-                "x": "NekkiはCascadeur 2026.3をリリースし、AIと物理演算が支援する3Dキャラクターアニメーションソフトに、MetaHumanのフェイシャルアニメーションをAlpha版として導入した。尻尾や触手、クモの脚をリギングするIK Chainsと、モーションキャプチャーデータを自動でクリーンアップするツールも加わった。"
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "肝心なのは、すべてが編集できることだ。SVG内のテキストを直接書き換えてもいいし、Inkscape、Adobe Illustrator、Boxy SVGで開いてもいい。コーディングエージェントにつないだモデルなら、HTMLとCSS、Canvas、Blenderスクリプト、WebGPUシェーダー、PDFも出力先にできる。"
               },
               {
                 "t": "p",
-                "x": "MetaHuman DNAのサポート拡張により、アニメーターはMetaHumanを読み込んでリギングし、専用のフェイシャルコントロールで動かすか、既存のフェイシャルアニメーションを取り込める。Unreal Engine Live Linkは体、顔、カメラを同時に送れるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaningはアニメーションを解析し、揺れや滑り、手足の位置ずれといったキャプチャーでよくある問題を軽減する。外部ツールやサーバーに接続せず、ローカルで動作する。AI Cloudの初期版は、テキストからのモーション生成、動画モーキャプ、メッシュ生成、リグ生成といったサーバーベースのツールを追加し、テスト段階ではクレジット制で運用される。"
-              },
-              {
-                "t": "p",
-                "x": "MCP（Model Context Protocol）とCascadeurのPython APIを通じて、Claude Codeなど外部のAIアシスタントがシーンを扱い、自然言語の指示からアニメーションを作成・編集できるようになった。アニメーターはそれをCascadeur自身のツールで仕上げる。Animation LayersにはAdditiveとOverrideの2種類が用意された。"
+                "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cascadeur支持\nMetaHuman面部与触手",
-          "body": "Nekki此次更新可自动消除动捕抖动，并让Claude Code等外部AI助手编辑场景。",
-          "mini_headline": "Cascadeur 2026.3 新增 MetaHuman",
+          "headline": "AI插画领域\n代码胜过图像模型",
+          "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
+          "mini_headline": "代码胜过图像模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
               },
               {
                 "t": "p",
-                "x": "Nekki 发布了 Cascadeur 2026.3，为这款借助 AI 和物理辅助的 3D 角色动画软件带来 Alpha 阶段的 MetaHuman 面部动画。此次更新还加入了用于绑定尾巴、触手和蜘蛛腿的 IK Chains，以及一款自动清理动作捕捉数据的工具。"
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
               },
               {
                 "t": "p",
-                "x": "对 MetaHuman DNA 的扩展支持让动画师可以导入并绑定 MetaHuman，再用其自带的面部控制器制作动画，或导入已有的面部动画。Unreal Engine Live Link 现在可同时传输身体、面部和摄像机数据。"
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning 会分析动画，减少抖动、滑步、肢体错位等常见捕捉问题。它在本地运行，不连接任何外部工具或服务器。AI Cloud 的早期版本加入了基于服务器的文本生成动作、视频动捕、网格生成和绑定生成工具，测试阶段按积分使用。"
-              },
-              {
-                "t": "p",
-                "x": "借助 MCP（Model Context Protocol）和 Cascadeur 的 Python API，Claude Code 等外部 AI 助手现在可以处理场景，并根据自然语言指令创建或编辑动画，再由动画师用 Cascadeur 自带工具进一步调整。Animation Layers 现分为 Additive 和 Override 两种类型。"
+                "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cascadeur suma caras MetaHuman\ny rigs para tentáculos",
-          "body": "La versión de Nekki limpia sola el temblor del mocap y deja que asistentes AI externos como Claude Code editen escenas.",
-          "mini_headline": "Cascadeur 2026.3 suma MetaHuman",
+          "headline": "El código supera a los modelos\nde imagen en ilustración con AI",
+          "body": "Simon Willison sostiene que el código SVG de los LLMs de frontera supera a los modelos de imagen porque es editable.",
+          "mini_headline": "El código supera a los modelos de imagen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Una tendencia interesante en los LLMs de frontera lanzados en la segunda mitad de 2026 es que suelen ser mucho mejores en razonamiento visual y en “diseño” creativo que sus predecesores. Como sus imágenes se definen con código, usted (o el modelo) puede seguir editándolas sin las rarezas de iterar con un modelo de entrada de texto y salida de imagen."
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison probó Gemini 4 Neon en AI Studio con la indicación: “Crea un póster en SVG que promocione el proyecto de recuperación del Kakapo, investiga primero los detalles, haz que el póster se vea realmente genial y dale un diseño gráfico de los 1970s.” Hizo falta iterar, en parte porque AI Studio no renderiza SVGs."
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "El póster de recuperación del Kākāpō generado como SVG por Gemini 4 Neon"
               },
               {
                 "t": "p",
-                "x": "Nekki ha lanzado Cascadeur 2026.3, que lleva la animación facial de MetaHuman, en fase Alpha, a su software de animación 3D de personajes asistido por AI y física. La actualización también añade IK Chains para rigging de colas, tentáculos y patas de araña, además de una herramienta que limpia automáticamente los datos de captura de movimiento."
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "Lo clave es que todo es editable: se puede editar el texto del SVG directamente o abrirlo en Inkscape, Adobe Illustrator o Boxy SVG. Un modelo conectado a un agente de programación también puede generar HTML y CSS, Canvas, scripts de Blender, shaders de WebGPU o PDF."
               },
               {
                 "t": "p",
-                "x": "El soporte ampliado para MetaHuman DNA permite a los animadores importar y riggear un MetaHuman, y luego animarlo con sus propios controles faciales o incorporar animación facial existente. Unreal Engine Live Link ahora transmite cuerpo, rostro y cámara al mismo tiempo."
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning analiza una animación para reducir el temblor, los deslizamientos, las extremidades mal colocadas y otros problemas habituales de captura. Funciona en local, sin conexión con herramientas ni servidores externos. Una versión temprana de AI Cloud añade herramientas en servidor de texto a movimiento, mocap desde video, generación de mallas y generación de rigs, que funcionan con créditos durante una fase de prueba."
-              },
-              {
-                "t": "p",
-                "x": "Gracias a MCP (Model Context Protocol) y la Python API de Cascadeur, asistentes de AI externos como Claude Code ya pueden trabajar con escenas y crear o editar animación a partir de instrucciones en lenguaje natural, que los animadores luego refinan con las herramientas propias de Cascadeur. Animation Layers ahora se ofrece en los tipos Additive y Override."
+                "x": "Los modelos de imagen como Nano Banana y ChatGPT Images todavía producen fallos, renderizan texto sin la coherencia que da una fuente tipográfica y son planos por naturaleza. Para diagramas explicativos, pósteres editables, componentes de UI, visualizaciones y recursos para juegos, las imágenes generadas con código parecen una mejor apuesta; el fotorrealismo sigue siendo terreno de los modelos de imagen dedicados. Willison lo llama otra variante de la “bitter lesson” (la lección amarga)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Cascadeur suma caras MetaHuman\ny rigs para tentáculos",
-          "body": "La versión de Nekki limpia sola el temblor del mocap y deja que asistentes AI externos como Claude Code editen escenas.",
-          "mini_headline": "Cascadeur 2026.3 suma MetaHuman",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Nekki ha lanzado Cascadeur 2026.3, que lleva la animación facial de MetaHuman, en fase Alpha, a su software de animación 3D de personajes asistido por AI y física. La actualización también añade IK Chains para rigging de colas, tentáculos y patas de araña, además de una herramienta que limpia automáticamente los datos de captura de movimiento."
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
-              },
-              {
-                "t": "p",
-                "x": "El soporte ampliado para MetaHuman DNA permite a los animadores importar y riggear un MetaHuman, y luego animarlo con sus propios controles faciales o incorporar animación facial existente. Unreal Engine Live Link ahora transmite cuerpo, rostro y cámara al mismo tiempo."
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning analiza una animación para reducir el temblor, los deslizamientos, las extremidades mal colocadas y otros problemas habituales de captura. Funciona en local, sin conexión con herramientas ni servidores externos. Una versión temprana de AI Cloud añade herramientas en servidor de texto a movimiento, mocap desde video, generación de mallas y generación de rigs, que funcionan con créditos durante una fase de prueba."
-              },
-              {
-                "t": "p",
-                "x": "Gracias a MCP (Model Context Protocol) y la Python API de Cascadeur, asistentes de AI externos como Claude Code ya pueden trabajar con escenas y crear o editar animación a partir de instrucciones en lenguaje natural, que los animadores luego refinan con las herramientas propias de Cascadeur. Animation Layers ahora se ofrece en los tipos Additive y Override."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Cascadeur에\nMetaHuman 얼굴",
-          "body": "Nekki는 모캡 자동 정리와 Claude Code 등 AI의 장면 편집을 더했다.",
-          "mini_headline": "Cascadeur 2026.3, MetaHuman 추가",
+          "headline": "AI 일러스트는\n코드가 이미지 모델 앞선다",
+          "body": "Simon Willison은 LLMs의 SVG가 편집돼 이미지보다 낫다고 본다.",
+          "mini_headline": "코드가 이미지 모델을 앞선다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026년 하반기에 나온 프런티어 LLMs의 흥미로운 경향은 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능하다는 점이다. 이미지가 코드로 정의되므로, 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 편집할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 다음 프롬프트를 넣어 봤다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 차례 반복이 필요했다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
               },
               {
                 "t": "p",
-                "x": "Nekki가 Cascadeur 2026.3을 출시했다. AI와 물리 연산의 도움을 받는 이 3D 캐릭터 애니메이션 소프트웨어에 MetaHuman 얼굴 애니메이션이 Alpha 단계로 들어왔다. 꼬리, 촉수, 거미 다리를 리깅하는 IK Chains와 모션 캡처 데이터를 자동으로 정리하는 도구도 추가됐다."
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "핵심은 모든 요소를 편집할 수 있다는 점이다. SVG 안의 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG에서 열면 된다. 코딩 에이전트와 연결한 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF도 출력할 수 있다."
               },
               {
                 "t": "p",
-                "x": "MetaHuman DNA 지원이 넓어지면서 애니메이터는 MetaHuman을 불러와 리깅한 뒤 고유한 얼굴 컨트롤로 움직이거나 기존 얼굴 애니메이션을 가져올 수 있다. Unreal Engine Live Link는 이제 몸, 얼굴, 카메라를 동시에 전송한다."
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaning은 애니메이션을 분석해 떨림, 미끄러짐, 어긋난 팔다리 등 흔한 캡처 문제를 줄인다. 외부 도구나 서버와 연결하지 않고 로컬에서 실행된다. AI Cloud 초기 버전은 텍스트-모션 변환, 영상 모캡, 메시 생성, 리그 생성 등 서버 기반 도구를 더하며, 테스트 단계에서 크레딧으로 운영된다."
-              },
-              {
-                "t": "p",
-                "x": "MCP(Model Context Protocol)와 Cascadeur의 Python API를 통해 Claude Code 같은 외부 AI 어시스턴트가 이제 장면을 다루고 자연어 지시로 애니메이션을 만들거나 고칠 수 있으며, 애니메이터는 이를 Cascadeur 자체 도구로 다듬는다. Animation Layers는 이제 Additive와 Override 두 가지 유형으로 제공된다."
+                "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 여전히 결함을 만들고, 폰트 기반의 일관성 없이 텍스트를 그리며, 본질적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋에는 코드 기반 이미지가 더 나은 선택으로 보인다. 사실적인 사진 표현은 여전히 전용 이미지 모델의 영역이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cascadeurに触手リグ\nMetaHumanの顔も",
-          "body": "Nekkiの更新で揺れが自動補正され、Claude Code等のAIがシーンを編集できる。",
-          "mini_headline": "Cascadeur 2026.3がMetaHumanに対応",
+          "headline": "AIイラストは\nコードが画像モデルに勝る",
+          "body": "Simon WillisonはLLMsのSVGコードは編集できる点で画像モデルに勝ると説く。",
+          "mini_headline": "コードが画像モデルに勝る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年下半期に登場したフロンティアLLMsの興味深い傾向は、前の世代より視覚的推論と創造的な「デザイン」がはるかに得意になっている点だ。画像がコードで定義されるため、ユーザー(あるいはモデル)はテキスト入力・画像出力モデルで反復するときの違和感なしに、さらに編集を加えられる。"
+              },
+              {
+                "t": "p",
+                "x": "Simon WillisonはAI StudioでGemini 4 Neonに次のプロンプトを与えた。「Kakapo保護プロジェクトを宣伝するSVGポスターを作って。まず詳細を調べ、ポスターをとにかくかっこよくして、1970sのグラフィックデザインにして」。AI StudioがSVGsを描画しないこともあり、何度か反復が必要だった。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 NeonがSVGで生成したKākāpō保護ポスター"
               },
               {
                 "t": "p",
-                "x": "NekkiはCascadeur 2026.3をリリースし、AIと物理演算が支援する3Dキャラクターアニメーションソフトに、MetaHumanのフェイシャルアニメーションをAlpha版として導入した。尻尾や触手、クモの脚をリギングするIK Chainsと、モーションキャプチャーデータを自動でクリーンアップするツールも加わった。"
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "肝心なのは、すべてが編集できることだ。SVG内のテキストを直接書き換えてもいいし、Inkscape、Adobe Illustrator、Boxy SVGで開いてもいい。コーディングエージェントにつないだモデルなら、HTMLとCSS、Canvas、Blenderスクリプト、WebGPUシェーダー、PDFも出力先にできる。"
               },
               {
                 "t": "p",
-                "x": "MetaHuman DNAのサポート拡張により、アニメーターはMetaHumanを読み込んでリギングし、専用のフェイシャルコントロールで動かすか、既存のフェイシャルアニメーションを取り込める。Unreal Engine Live Linkは体、顔、カメラを同時に送れるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "Mocap Cleaningはアニメーションを解析し、揺れや滑り、手足の位置ずれといったキャプチャーでよくある問題を軽減する。外部ツールやサーバーに接続せず、ローカルで動作する。AI Cloudの初期版は、テキストからのモーション生成、動画モーキャプ、メッシュ生成、リグ生成といったサーバーベースのツールを追加し、テスト段階ではクレジット制で運用される。"
-              },
-              {
-                "t": "p",
-                "x": "MCP（Model Context Protocol）とCascadeurのPython APIを通じて、Claude Codeなど外部のAIアシスタントがシーンを扱い、自然言語の指示からアニメーションを作成・編集できるようになった。アニメーターはそれをCascadeur自身のツールで仕上げる。Animation LayersにはAdditiveとOverrideの2種類が用意された。"
+                "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cascadeur支持\nMetaHuman面部与触手",
-          "body": "Nekki此次更新可自动消除动捕抖动，并让Claude Code等外部AI助手编辑场景。",
-          "mini_headline": "Cascadeur 2026.3 新增 MetaHuman",
+          "headline": "AI插画领域\n代码胜过图像模型",
+          "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
+          "mini_headline": "代码胜过图像模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
+              },
+              {
+                "t": "p",
+                "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081930-cascadeur1.jpg",
-                "cap": ""
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
               },
               {
                 "t": "p",
-                "x": "Nekki 发布了 Cascadeur 2026.3，为这款借助 AI 和物理辅助的 3D 角色动画软件带来 Alpha 阶段的 MetaHuman 面部动画。此次更新还加入了用于绑定尾巴、触手和蜘蛛腿的 IK Chains，以及一款自动清理动作捕捉数据的工具。"
-              },
-              {
-                "t": "video",
-                "yt": "jp6aI4KMWOY"
+                "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
               },
               {
                 "t": "p",
-                "x": "对 MetaHuman DNA 的扩展支持让动画师可以导入并绑定 MetaHuman，再用其自带的面部控制器制作动画，或导入已有的面部动画。Unreal Engine Live Link 现在可同时传输身体、面部和摄像机数据。"
+                "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El código supera a los modelos\nde imagen en ilustración con AI",
+          "body": "Simon Willison sostiene que el código SVG de los LLMs de frontera supera a los modelos de imagen porque es editable.",
+          "mini_headline": "El código supera a los modelos de imagen",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Una tendencia interesante en los LLMs de frontera lanzados en la segunda mitad de 2026 es que suelen ser mucho mejores en razonamiento visual y en “diseño” creativo que sus predecesores. Como sus imágenes se definen con código, usted (o el modelo) puede seguir editándolas sin las rarezas de iterar con un modelo de entrada de texto y salida de imagen."
               },
               {
                 "t": "p",
-                "x": "Mocap Cleaning 会分析动画，减少抖动、滑步、肢体错位等常见捕捉问题。它在本地运行，不连接任何外部工具或服务器。AI Cloud 的早期版本加入了基于服务器的文本生成动作、视频动捕、网格生成和绑定生成工具，测试阶段按积分使用。"
+                "x": "Simon Willison probó Gemini 4 Neon en AI Studio con la indicación: “Crea un póster en SVG que promocione el proyecto de recuperación del Kakapo, investiga primero los detalles, haz que el póster se vea realmente genial y dale un diseño gráfico de los 1970s.” Hizo falta iterar, en parte porque AI Studio no renderiza SVGs."
+              },
+              {
+                "t": "img",
+                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+                "cap": "El póster de recuperación del Kākāpō generado como SVG por Gemini 4 Neon"
               },
               {
                 "t": "p",
-                "x": "借助 MCP（Model Context Protocol）和 Cascadeur 的 Python API，Claude Code 等外部 AI 助手现在可以处理场景，并根据自然语言指令创建或编辑动画，再由动画师用 Cascadeur 自带工具进一步调整。Animation Layers 现分为 Additive 和 Override 两种类型。"
+                "x": "Lo clave es que todo es editable: se puede editar el texto del SVG directamente o abrirlo en Inkscape, Adobe Illustrator o Boxy SVG. Un modelo conectado a un agente de programación también puede generar HTML y CSS, Canvas, scripts de Blender, shaders de WebGPU o PDF."
+              },
+              {
+                "t": "p",
+                "x": "Los modelos de imagen como Nano Banana y ChatGPT Images todavía producen fallos, renderizan texto sin la coherencia que da una fuente tipográfica y son planos por naturaleza. Para diagramas explicativos, pósteres editables, componentes de UI, visualizaciones y recursos para juegos, las imágenes generadas con código parecen una mejor apuesta; el fotorrealismo sigue siendo terreno de los modelos de imagen dedicados. Willison lo llama otra variante de la “bitter lesson” (la lección amarga)."
               }
             ]
           }
@@ -637,15 +325,15 @@
       }
     },
     {
-      "id": "theia-drawing-to-cad",
-      "source_lang": "en",
+      "id": "fundacad-mcp-cad",
+      "source_lang": "de",
       "eyebrow": "AI NEWS",
-      "headline": "THEIA, 도면을\nCAD-ready 3D로",
-      "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
-      "mini_headline": "THEIA, 도면을 3D로",
+      "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
+      "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
+      "mini_headline": "MCP 갖춘 FundaCAD",
       "tool": "Text-to-CAD",
-      "source": "DEVELOP3D",
-      "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+      "source": "3Druck.com",
+      "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -653,355 +341,356 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-            "cap": ""
+            "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
           },
           {
             "t": "p",
-            "x": "딥테크 기업 Spare Parts 3D(SP3D)는 THEIA가 이제 시장의 주요 엔지니어링 소프트웨어와 호환되는 3D 모델을 내놓는다고 발표했다. THEIA는 2D 산업용 부품 도면을 3D로 재구성하는 작업을 자동화하는 AI다."
+            "x": "3D 프린팅(3D-Druck) 사용자를 위한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 올라왔다. 파라메트릭 방식이고 Windows, macOS, Linux에서 돌아가며 부품은 STEP, STL, 3MF로 내보낸다. GitHub 사용자(GitHub-Nutzer) Paraxdev가 이끄는 프로젝트로, FundaCAD는 SindriCAD의 포크(Fork)에서 출발했고 AGPL-3.0 라이선스를 따른다."
           },
           {
             "t": "p",
-            "x": "스캔했거나 손으로 그린 2D 도면에서도 부품을 3D로 재구성한다. 모델은 SolidWorks와 Siemens NX를 비롯한(이에 한정되지 않는) 네이티브 형식으로 나온다."
+            "x": "부품마다 만들어진 과정을 작업 단계별 타임라인으로 저장하고 각 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이, 이를 제어하는 일은 Rust로 짠 Funda Engine이 맡는다. 인터페이스는 Tauri, Vue, three.js로 만들었다."
           },
           {
             "t": "p",
-            "x": "“고정된 3D 모델은 PDF와 같습니다. 볼 수는 있지만 바꿀 수는 없습니다. THEIA는 이제 Word 문서에 해당하는 것, 즉 엔지니어가 평소 쓰는 소프트웨어에서 직접 검토하고 수정하고 승인하는 3D 모델을 제공합니다. 통제권은 엔지니어에게 있습니다.” SP3D의 CPO Paul Guillaumot의 말이다."
-          },
-          {
-            "t": "img",
-            "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-            "cap": ""
+            "x": "내장 MCP 서버(MCP-Server)로 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 붙일 수 있다. 연결된 어시스턴트는 모델을 만들고 편집하고 측정하고 살펴본다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만든다. 기업용 수준은 기대하기 어렵지만 그 덕에 반복이 매우 빠르다는 설명이다."
           },
           {
             "t": "p",
-            "x": "모든 모델은 원본 도면과 대조해 검증한다. THEIA가 결과를 장담할 수 없으면 이를 표시해 두고 해당 부품을 엔지니어에게 넘긴다. 첫 재구성에서 치수 검증을 모두 통과하는 모델이 70% 가까이다. 전체 물량의 90% 이상인 표준 복잡도 부품에서는 엔지니어링 시간이 삼분의 일로 준다."
+            "x": "Alpha-Version(알파 버전)은 새 Funda Engine을, Beta-Version(베타 버전)은 이전 코드를 쓴다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "THEIA update turns drawings\ninto CAD-ready 3D models",
-          "body": "Spare Parts 3D's THEIA AI, which rebuilds 3D parts from 2D drawings, now delivers editable models in native CAD formats.",
-          "mini_headline": "THEIA turns drawings into 3D",
+        "_src": {
+          "headline": "FundaCAD: freies CAD\nmit MCP für Claude",
+          "body": "Die freie CAD-Software für den 3D-Druck bringt einen MCP-Server mit, über den Claude Modelle erstellt und vermisst.",
+          "mini_headline": "FundaCAD mit MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "Deep tech company Spare Parts 3D (SP3D) announced that THEIA, its AI that automates the reconstruction of 2D industrial part drawings into 3D, now delivers 3D models compatible with the leading engineering software on the market."
+                "x": "Mit FundaCAD ist auf GitHub eine quelloffene CAD-Anwendung erschienen, die sich an Anwender im 3D-Druck richtet. Das Programm arbeitet parametrisch, läuft unter Windows, macOS und Linux und exportiert Bauteile als STEP, STL oder 3MF. Hinter dem Projekt steht der GitHub-Nutzer Paraxdev; FundaCAD begann als Fork von SindriCAD und steht unter der Lizenz AGPL-3.0."
               },
               {
                 "t": "p",
-                "x": "THEIA can reconstruct a part in 3D from a 2D drawing when it’s scanned or hand-drawn, and the models can be delivered in native formats including but not limited to SolidWorks and Siemens NX."
+                "x": "Jedes Bauteil speichert seine Entstehung als Zeitleiste einzelner Arbeitsschritte, die sich nachträglich ändern lassen. Die Geometrie berechnet der Open-CASCADE-Kern, den die in Rust geschriebene Funda Engine ansteuert; die Oberfläche basiert auf Tauri, Vue und three.js."
               },
               {
                 "t": "p",
-                "x": "“A frozen 3D model is like a PDF: you can look at it, but you can’t change it. THEIA now delivers the equivalent of a Word document: a 3D model that engineers review, correct and approve directly in their usual software. They stay in control,” said CPO of SP3D Paul Guillaumot."
+                "x": "Über einen eingebauten MCP-Server lassen sich KI-Assistenten wie Claude Code oder Claude Desktop an das Programm anbinden. Sie können dann Modelle erstellen, bearbeiten, vermessen und ansehen. Code und Tests entstehen laut Projektseite überwiegend oder ausschließlich mit KI-Werkzeugen. Unternehmenstauglichkeit solle man daher nicht erwarten, dafür erlaube der Ansatz sehr schnelle Iterationen."
               },
+              {
+                "t": "p",
+                "x": "Die Alpha-Version nutzt die neue Funda Engine, die Beta-Version basiert auf dem älteren Code."
+              }
+            ]
+          },
+          "lang": "de"
+        },
+        "en": {
+          "headline": "FundaCAD: free CAD software\nwith MCP for Claude",
+          "body": "Free CAD-Software for 3D printing ships an MCP-Server that lets Claude create and measure models.",
+          "mini_headline": "FundaCAD with MCP",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "Every model is checked against the original drawing, and if THEIA cannot guarantee the result, it flags it and the part is handed over to an engineer. Nearly 70% of models pass the check on all their dimensions from the very first reconstruction, and on parts of standard complexity, which account for more than 90% of the volume, engineering time is divided by three."
+                "x": "FundaCAD, an open-source CAD application (CAD-Anwendung) aimed at users in 3D printing (3D-Druck), has appeared on GitHub. The program works parametrically, runs on Windows, macOS and Linux, and exports parts as STEP, STL or 3MF. Behind the project is the GitHub user (GitHub-Nutzer) Paraxdev; FundaCAD began as a fork of SindriCAD and is licensed under AGPL-3.0."
+              },
+              {
+                "t": "p",
+                "x": "Each part stores how it was built as a timeline of individual steps that can be changed afterwards. The geometry is computed by the Open CASCADE kernel (Open-CASCADE-Kern), which is driven by the Funda Engine written in Rust; the interface is based on Tauri, Vue and three.js."
+              },
+              {
+                "t": "p",
+                "x": "A built-in MCP server (MCP-Server) lets AI assistants (KI-Assistenten) such as Claude Code or Claude Desktop connect to the program. They can then create, edit, measure and view models. According to the project page, code and tests are created mostly or entirely with AI tools (KI-Werkzeugen). Users should therefore not expect enterprise readiness, but the approach allows very fast iterations."
+              },
+              {
+                "t": "p",
+                "x": "The alpha version (Alpha-Version) uses the new Funda Engine; the beta version (Beta-Version) is based on the older code."
               }
             ]
           }
         },
         "ko": {
-          "headline": "THEIA, 도면을\nCAD-ready 3D로",
-          "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 바꾼다.",
-          "mini_headline": "THEIA, 도면을 3D로",
+          "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
+          "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
+          "mini_headline": "MCP 갖춘 FundaCAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "딥테크 기업 Spare Parts 3D(SP3D)는 THEIA가 이제 시장의 주요 엔지니어링 소프트웨어와 호환되는 3D 모델을 내놓는다고 발표했다. THEIA는 2D 산업용 부품 도면을 3D로 재구성하는 작업을 자동화하는 AI다."
+                "x": "3D 프린팅(3D-Druck) 사용자를 위한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 올라왔다. 파라메트릭 방식이고 Windows, macOS, Linux에서 돌아가며 부품은 STEP, STL, 3MF로 내보낸다. GitHub 사용자(GitHub-Nutzer) Paraxdev가 이끄는 프로젝트로, FundaCAD는 SindriCAD의 포크(Fork)에서 출발했고 AGPL-3.0 라이선스를 따른다."
               },
               {
                 "t": "p",
-                "x": "스캔했거나 손으로 그린 2D 도면에서도 부품을 3D로 재구성한다. 모델은 SolidWorks와 Siemens NX를 비롯한(이에 한정되지 않는) 네이티브 형식으로 나온다."
+                "x": "부품마다 만들어진 과정을 작업 단계별 타임라인으로 저장하고 각 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이, 이를 제어하는 일은 Rust로 짠 Funda Engine이 맡는다. 인터페이스는 Tauri, Vue, three.js로 만들었다."
               },
               {
                 "t": "p",
-                "x": "“고정된 3D 모델은 PDF와 같습니다. 볼 수는 있지만 바꿀 수는 없습니다. THEIA는 이제 Word 문서에 해당하는 것, 즉 엔지니어가 평소 쓰는 소프트웨어에서 직접 검토하고 수정하고 승인하는 3D 모델을 제공합니다. 통제권은 엔지니어에게 있습니다.” SP3D의 CPO Paul Guillaumot의 말이다."
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "내장 MCP 서버(MCP-Server)로 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 붙일 수 있다. 연결된 어시스턴트는 모델을 만들고 편집하고 측정하고 살펴본다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만든다. 기업용 수준은 기대하기 어렵지만 그 덕에 반복이 매우 빠르다는 설명이다."
               },
               {
                 "t": "p",
-                "x": "모든 모델은 원본 도면과 대조해 검증한다. THEIA가 결과를 장담할 수 없으면 이를 표시해 두고 해당 부품을 엔지니어에게 넘긴다. 첫 재구성에서 치수 검증을 모두 통과하는 모델이 70% 가까이다. 전체 물량의 90% 이상인 표준 복잡도 부품에서는 엔지니어링 시간이 삼분의 일로 준다."
+                "x": "Alpha-Version(알파 버전)은 새 Funda Engine을, Beta-Version(베타 버전)은 이전 코드를 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "THEIAが図面を\nCAD-readyな3Dに",
-          "body": "Spare Parts 3DのTHEIA AIは2D図面を編集可能なCAD形式で出力する。",
-          "mini_headline": "THEIA、図面を3Dに",
+          "headline": "無料CAD FundaCAD\nClaude向けMCP搭載",
+          "body": "3Dプリント向け無料CADのMCPサーバーで、Claudeがモデルを作成・計測する。",
+          "mini_headline": "MCP搭載のFundaCAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "ディープテック企業のSpare Parts 3D(SP3D)は、2Dの産業用部品図面から3Dへの再構築を自動化するAI「THEIA」が、市場の主要なエンジニアリングソフトと互換性のある3Dモデルを出力できるようになったと発表した。"
+                "x": "3Dプリント（3D-Druck）のユーザーを対象としたオープンソースのCADアプリケーション（CAD-Anwendung、CAD-Software）FundaCADがGitHubで公開された。パラメトリック方式で動作し、Windows、macOS、Linuxで動き、部品をSTEP、STL、3MFで書き出せる。プロジェクトを手がけるのはGitHubユーザー（GitHub-Nutzer）のParaxdevで、FundaCADはSindriCADのフォーク（Fork）として始まり、AGPL-3.0ライセンスで提供されている。"
               },
               {
                 "t": "p",
-                "x": "THEIAはスキャンした図面や手描きの2D図面からも部品を3Dで再構築でき、モデルはSolidWorksやSiemens NXをはじめとするネイティブ形式で提供できる。"
+                "x": "各部品は作成過程を個々の作業ステップのタイムラインとして保存し、後から変更できる。形状の計算はOpen CASCADEカーネル（Open-CASCADE-Kern）が担い、Rustで書かれたFunda Engineがこれを制御する。インターフェースはTauri、Vue、three.jsを基盤とする。"
               },
               {
                 "t": "p",
-                "x": "「固定された3DモデルはPDFのようなものだ。見ることはできても変更はできない。THEIAはいま、Word文書に相当するもの、つまりエンジニアが普段使うソフトで直接確認し、修正し、承認できる3Dモデルを提供する。主導権はエンジニアにある」と、SP3DのCPOであるPaul Guillaumot氏は述べた。"
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "内蔵のMCPサーバー（MCP-Server）を通じて、Claude CodeやClaude DesktopといったAIアシスタント（KI-Assistenten）をプログラムに接続できる。接続したアシスタントはモデルの作成、編集、計測、表示ができる。プロジェクトページによると、コードとテストは大部分または全面的にAIツール（KI-Werkzeugen）で作られている。そのため企業向けの品質は期待すべきではないが、その代わりに非常に速い反復が可能だという。"
               },
               {
                 "t": "p",
-                "x": "すべてのモデルは元の図面と照合され、THEIAが結果を保証できない場合はフラグを立て、部品をエンジニアに引き渡す。約70%のモデルが最初の再構築で全寸法のチェックを通過し、全体量の90%超を占める標準的な複雑さの部品では、エンジニアリング時間が三分の一になる。"
+                "x": "Alpha-Version（アルファ版）は新しいFunda Engineを使い、Beta-Version（ベータ版）は旧来のコードに基づく。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "THEIA更新：图纸\n转成CAD-ready 3D",
-          "body": "Spare Parts 3D的THEIA AI可将2D图纸转为可编辑的CAD格式3D模型。",
-          "mini_headline": "THEIA将图纸转为3D",
+          "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
+          "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
+          "mini_headline": "FundaCAD内置MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "深科技公司Spare Parts 3D(SP3D)宣布，其将2D工业零件图纸自动重建为3D的AI工具THEIA，现在可输出与市面主流工程软件兼容的3D模型。"
+                "x": "FundaCAD是一款面向3D打印（3D-Druck）用户的开源CAD应用（CAD-Anwendung，CAD-Software），已在GitHub上发布。该程序采用参数化方式工作，可在Windows、macOS和Linux上运行，并能将零件导出为STEP、STL或3MF格式。项目背后是GitHub用户（GitHub-Nutzer）Paraxdev；FundaCAD最初是SindriCAD的分支（Fork），采用AGPL-3.0许可证。"
               },
               {
                 "t": "p",
-                "x": "无论2D图纸是扫描件还是手绘稿，THEIA都能据此将零件重建为3D，模型可以SolidWorks、Siemens NX等原生格式交付，但不限于这些格式。"
+                "x": "每个零件都会把自身的生成过程保存为由单个操作步骤组成的时间线，这些步骤可在事后修改。几何计算由Open CASCADE内核（Open-CASCADE-Kern）完成，并由用Rust编写的Funda Engine驱动；界面基于Tauri、Vue和three.js。"
               },
               {
                 "t": "p",
-                "x": "“冻结的3D模型就像一份PDF：你可以查看，却无法修改。THEIA现在交付的相当于一份Word文档：工程师可以在常用软件中直接审阅、修改并批准的3D模型。主导权仍在他们手中，”SP3D首席产品官(CPO)Paul Guillaumot表示。"
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "通过内置的MCP服务器（MCP-Server），可将Claude Code或Claude Desktop等AI助手（KI-Assistenten）接入该程序。之后它们可以创建、编辑、测量和查看模型。据项目页面介绍，代码和测试主要或完全借助AI工具（KI-Werkzeugen）完成。因此不应期待其达到企业级水准，但这种做法可以实现非常快速的迭代。"
               },
               {
                 "t": "p",
-                "x": "每个模型都会与原始图纸核对；若THEIA无法保证结果，就会标记出来，并将该零件交给工程师处理。近70%的模型在首次重建时即可通过全部尺寸检查；在占总量90%以上的标准复杂度零件上，工程时间缩短为原来的三分之一。"
+                "x": "Alpha-Version（Alpha版）使用新的Funda Engine，Beta-Version（Beta版）则基于较旧的代码。"
               }
             ]
           }
         },
         "es": {
-          "headline": "THEIA convierte planos en\nmodelos 3D CAD-ready",
-          "body": "THEIA AI, de Spare Parts 3D, pasa planos 2D a piezas 3D y ya entrega modelos editables en formatos CAD nativos.",
-          "mini_headline": "THEIA convierte planos en 3D",
+          "headline": "FundaCAD: CAD libre\ncon MCP para Claude",
+          "body": "Este CAD-Software libre para impresión 3D incluye un MCP-Server con el que Claude crea y mide modelos.",
+          "mini_headline": "FundaCAD con MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "La empresa deep tech Spare Parts 3D (SP3D) anunció que THEIA, su AI que automatiza la reconstrucción en 3D de planos 2D de piezas industriales, ahora entrega modelos 3D compatibles con los principales programas de ingeniería del mercado."
+                "x": "FundaCAD, una aplicación CAD de código abierto (CAD-Anwendung) dirigida a usuarios de impresión 3D (3D-Druck), ha aparecido en GitHub. El programa trabaja de forma paramétrica, funciona en Windows, macOS y Linux y exporta piezas como STEP, STL o 3MF. Detrás del proyecto está el usuario de GitHub (GitHub-Nutzer) Paraxdev; FundaCAD comenzó como un fork de SindriCAD y se distribuye bajo la licencia AGPL-3.0."
               },
               {
                 "t": "p",
-                "x": "THEIA puede reconstruir una pieza en 3D a partir de un plano 2D escaneado o dibujado a mano, y los modelos pueden entregarse en formatos nativos como SolidWorks y Siemens NX, entre otros."
+                "x": "Cada pieza guarda su proceso de creación como una línea de tiempo de pasos individuales que pueden modificarse después. La geometría la calcula el núcleo Open CASCADE (Open-CASCADE-Kern), controlado por Funda Engine, escrito en Rust; la interfaz se basa en Tauri, Vue y three.js."
               },
               {
                 "t": "p",
-                "x": "“Un modelo 3D congelado es como un PDF: puedes mirarlo, pero no puedes cambiarlo. THEIA ahora entrega el equivalente a un documento de Word: un modelo 3D que los ingenieros revisan, corrigen y aprueban directamente en su software habitual. Ellos mantienen el control”, dijo Paul Guillaumot, CPO de SP3D."
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "Mediante un servidor MCP integrado (MCP-Server) se pueden conectar al programa asistentes de IA (KI-Assistenten) como Claude Code o Claude Desktop. Así pueden crear, editar, medir y visualizar modelos. Según la página del proyecto, el código y las pruebas se generan principalmente o exclusivamente con herramientas de IA (KI-Werkzeugen). Por ello no cabe esperar aptitud para uso empresarial, aunque el enfoque permite iteraciones muy rápidas."
               },
               {
                 "t": "p",
-                "x": "Cada modelo se coteja con el plano original y, si THEIA no puede garantizar el resultado, lo señala y la pieza pasa a un ingeniero. Casi el 70% de los modelos supera la verificación de todas sus dimensiones desde la primera reconstrucción, y en piezas de complejidad estándar, que suponen más del 90% del volumen, el tiempo de ingeniería se divide por tres."
+                "x": "La versión alfa (Alpha-Version) usa la nueva Funda Engine; la versión beta (Beta-Version) se basa en el código anterior."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "THEIA, 도면을\nCAD-ready 3D로",
-          "body": "Spare Parts 3D의 THEIA AI가 2D 도면을 편집형 CAD로 낸다.",
-          "mini_headline": "THEIA, 도면을 3D로",
+        "en": {
+          "headline": "FundaCAD: free CAD software\nwith MCP for Claude",
+          "body": "Free CAD-Software for 3D printing ships an MCP-Server that lets Claude create and measure models.",
+          "mini_headline": "FundaCAD with MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "딥테크 기업 Spare Parts 3D(SP3D)는 2D 산업용 부품 도면을 3D로 재구성하는 작업을 자동화하는 AI인 THEIA가 이제 시장의 주요 엔지니어링 소프트웨어와 호환되는 3D 모델을 제공한다고 발표했다."
+                "x": "FundaCAD, an open-source CAD application (CAD-Anwendung) aimed at users in 3D printing (3D-Druck), has appeared on GitHub. The program works parametrically, runs on Windows, macOS and Linux, and exports parts as STEP, STL or 3MF. Behind the project is the GitHub user (GitHub-Nutzer) Paraxdev; FundaCAD began as a fork of SindriCAD and is licensed under AGPL-3.0."
               },
               {
                 "t": "p",
-                "x": "THEIA는 스캔했거나 손으로 그린 2D 도면에서도 부품을 3D로 재구성할 수 있으며, 모델은 SolidWorks와 Siemens NX를 비롯한(이에 한정되지 않는) 네이티브 형식으로 제공된다."
+                "x": "Each part stores how it was built as a timeline of individual steps that can be changed afterwards. The geometry is computed by the Open CASCADE kernel (Open-CASCADE-Kern), which is driven by the Funda Engine written in Rust; the interface is based on Tauri, Vue and three.js."
               },
               {
                 "t": "p",
-                "x": "“고정된 3D 모델은 PDF와 같습니다. 볼 수는 있지만 바꿀 수는 없습니다. THEIA는 이제 Word 문서에 해당하는 것, 즉 엔지니어가 평소 쓰는 소프트웨어에서 직접 검토하고 수정하고 승인하는 3D 모델을 제공합니다. 통제권은 엔지니어에게 있습니다.” SP3D의 CPO Paul Guillaumot의 말이다."
+                "x": "A built-in MCP server (MCP-Server) lets AI assistants (KI-Assistenten) such as Claude Code or Claude Desktop connect to the program. They can then create, edit, measure and view models. According to the project page, code and tests are created mostly or entirely with AI tools (KI-Werkzeugen). Users should therefore not expect enterprise readiness, but the approach allows very fast iterations."
               },
+              {
+                "t": "p",
+                "x": "The alpha version (Alpha-Version) uses the new Funda Engine; the beta version (Beta-Version) is based on the older code."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
+          "body": "무료 3D 프린팅 CAD의 MCP 서버로 Claude가 모델을 만들고 잰다.",
+          "mini_headline": "MCP 갖춘 FundaCAD",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "모든 모델은 원본 도면과 대조해 검증하며, THEIA가 결과를 보장할 수 없으면 이를 표시하고 해당 부품을 엔지니어에게 넘긴다. 첫 재구성에서 모든 치수 검증을 통과하는 모델이 70% 가까이 되며, 전체 물량의 90% 이상을 차지하는 표준 복잡도 부품에서는 엔지니어링 시간이 삼분의 일로 줄어든다."
+                "x": "3D 프린팅(3D-Druck) 사용자를 겨냥한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 공개됐다. 파라메트릭 방식으로 작동하고 Windows, macOS, Linux에서 실행되며 부품을 STEP, STL, 3MF로 내보낸다. 프로젝트는 GitHub 사용자(GitHub-Nutzer) Paraxdev가 맡고 있으며, FundaCAD는 SindriCAD의 포크(Fork)로 출발했고 AGPL-3.0 라이선스를 따른다."
+              },
+              {
+                "t": "p",
+                "x": "각 부품은 만들어진 과정을 개별 작업 단계의 타임라인으로 저장하며, 이 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이 맡고, Rust로 작성된 Funda Engine이 이를 제어한다. 인터페이스는 Tauri, Vue, three.js를 기반으로 한다."
+              },
+              {
+                "t": "p",
+                "x": "내장 MCP 서버(MCP-Server)를 통해 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 연결할 수 있다. 연결된 어시스턴트는 모델을 만들고, 편집하고, 측정하고, 살펴볼 수 있다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만들어진다. 그래서 기업용 수준을 기대해서는 안 되지만, 대신 이 방식은 매우 빠른 반복을 가능하게 한다고 한다."
+              },
+              {
+                "t": "p",
+                "x": "Alpha-Version(알파 버전)은 새 Funda Engine을 쓰고, Beta-Version(베타 버전)은 이전 코드를 기반으로 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "THEIAが図面を\nCAD-readyな3Dに",
-          "body": "Spare Parts 3DのTHEIA AIは2D図面を編集可能なCAD形式で出力する。",
-          "mini_headline": "THEIA、図面を3Dに",
+          "headline": "無料CAD FundaCAD\nClaude向けMCP搭載",
+          "body": "3Dプリント向け無料CADのMCPサーバーで、Claudeがモデルを作成・計測する。",
+          "mini_headline": "MCP搭載のFundaCAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "ディープテック企業のSpare Parts 3D(SP3D)は、2Dの産業用部品図面から3Dへの再構築を自動化するAI「THEIA」が、市場の主要なエンジニアリングソフトと互換性のある3Dモデルを出力できるようになったと発表した。"
+                "x": "3Dプリント（3D-Druck）のユーザーを対象としたオープンソースのCADアプリケーション（CAD-Anwendung、CAD-Software）FundaCADがGitHubで公開された。パラメトリック方式で動作し、Windows、macOS、Linuxで動き、部品をSTEP、STL、3MFで書き出せる。プロジェクトを手がけるのはGitHubユーザー（GitHub-Nutzer）のParaxdevで、FundaCADはSindriCADのフォーク（Fork）として始まり、AGPL-3.0ライセンスで提供されている。"
               },
               {
                 "t": "p",
-                "x": "THEIAはスキャンした図面や手描きの2D図面からも部品を3Dで再構築でき、モデルはSolidWorksやSiemens NXをはじめとするネイティブ形式で提供できる。"
+                "x": "各部品は作成過程を個々の作業ステップのタイムラインとして保存し、後から変更できる。形状の計算はOpen CASCADEカーネル（Open-CASCADE-Kern）が担い、Rustで書かれたFunda Engineがこれを制御する。インターフェースはTauri、Vue、three.jsを基盤とする。"
               },
               {
                 "t": "p",
-                "x": "「固定された3DモデルはPDFのようなものだ。見ることはできても変更はできない。THEIAはいま、Word文書に相当するもの、つまりエンジニアが普段使うソフトで直接確認し、修正し、承認できる3Dモデルを提供する。主導権はエンジニアにある」と、SP3DのCPOであるPaul Guillaumot氏は述べた。"
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "内蔵のMCPサーバー（MCP-Server）を通じて、Claude CodeやClaude DesktopといったAIアシスタント（KI-Assistenten）をプログラムに接続できる。接続したアシスタントはモデルの作成、編集、計測、表示ができる。プロジェクトページによると、コードとテストは大部分または全面的にAIツール（KI-Werkzeugen）で作られている。そのため企業向けの品質は期待すべきではないが、その代わりに非常に速い反復が可能だという。"
               },
               {
                 "t": "p",
-                "x": "すべてのモデルは元の図面と照合され、THEIAが結果を保証できない場合はフラグを立て、部品をエンジニアに引き渡す。約70%のモデルが最初の再構築で全寸法のチェックを通過し、全体量の90%超を占める標準的な複雑さの部品では、エンジニアリング時間が三分の一になる。"
+                "x": "Alpha-Version（アルファ版）は新しいFunda Engineを使い、Beta-Version（ベータ版）は旧来のコードに基づく。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "THEIA更新：图纸\n转成CAD-ready 3D",
-          "body": "Spare Parts 3D的THEIA AI可将2D图纸转为可编辑的CAD格式3D模型。",
-          "mini_headline": "THEIA将图纸转为3D",
+          "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
+          "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
+          "mini_headline": "FundaCAD内置MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "深科技公司Spare Parts 3D(SP3D)宣布，其将2D工业零件图纸自动重建为3D的AI工具THEIA，现在可输出与市面主流工程软件兼容的3D模型。"
+                "x": "FundaCAD是一款面向3D打印（3D-Druck）用户的开源CAD应用（CAD-Anwendung，CAD-Software），已在GitHub上发布。该程序采用参数化方式工作，可在Windows、macOS和Linux上运行，并能将零件导出为STEP、STL或3MF格式。项目背后是GitHub用户（GitHub-Nutzer）Paraxdev；FundaCAD最初是SindriCAD的分支（Fork），采用AGPL-3.0许可证。"
               },
               {
                 "t": "p",
-                "x": "无论2D图纸是扫描件还是手绘稿，THEIA都能据此将零件重建为3D，模型可以SolidWorks、Siemens NX等原生格式交付，但不限于这些格式。"
+                "x": "每个零件都会把自身的生成过程保存为由单个操作步骤组成的时间线，这些步骤可在事后修改。几何计算由Open CASCADE内核（Open-CASCADE-Kern）完成，并由用Rust编写的Funda Engine驱动；界面基于Tauri、Vue和three.js。"
               },
               {
                 "t": "p",
-                "x": "“冻结的3D模型就像一份PDF：你可以查看，却无法修改。THEIA现在交付的相当于一份Word文档：工程师可以在常用软件中直接审阅、修改并批准的3D模型。主导权仍在他们手中，”SP3D首席产品官(CPO)Paul Guillaumot表示。"
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "通过内置的MCP服务器（MCP-Server），可将Claude Code或Claude Desktop等AI助手（KI-Assistenten）接入该程序。之后它们可以创建、编辑、测量和查看模型。据项目页面介绍，代码和测试主要或完全借助AI工具（KI-Werkzeugen）完成。因此不应期待其达到企业级水准，但这种做法可以实现非常快速的迭代。"
               },
               {
                 "t": "p",
-                "x": "每个模型都会与原始图纸核对；若THEIA无法保证结果，就会标记出来，并将该零件交给工程师处理。近70%的模型在首次重建时即可通过全部尺寸检查；在占总量90%以上的标准复杂度零件上，工程时间缩短为原来的三分之一。"
+                "x": "Alpha-Version（Alpha版）使用新的Funda Engine，Beta-Version（Beta版）则基于较旧的代码。"
               }
             ]
           }
         },
         "es": {
-          "headline": "THEIA convierte planos en\nmodelos 3D CAD-ready",
-          "body": "THEIA AI, de Spare Parts 3D, pasa planos 2D a piezas 3D y ya entrega modelos editables en formatos CAD nativos.",
-          "mini_headline": "THEIA convierte planos en 3D",
+          "headline": "FundaCAD: CAD libre\ncon MCP para Claude",
+          "body": "Este CAD-Software libre para impresión 3D incluye un MCP-Server con el que Claude crea y mide modelos.",
+          "mini_headline": "FundaCAD con MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/THEIA-AI-1024x576.png",
-                "cap": ""
+                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
               },
               {
                 "t": "p",
-                "x": "La empresa deep tech Spare Parts 3D (SP3D) anunció que THEIA, su AI que automatiza la reconstrucción en 3D de planos 2D de piezas industriales, ahora entrega modelos 3D compatibles con los principales programas de ingeniería del mercado."
+                "x": "FundaCAD, una aplicación CAD de código abierto (CAD-Anwendung) dirigida a usuarios de impresión 3D (3D-Druck), ha aparecido en GitHub. El programa trabaja de forma paramétrica, funciona en Windows, macOS y Linux y exporta piezas como STEP, STL o 3MF. Detrás del proyecto está el usuario de GitHub (GitHub-Nutzer) Paraxdev; FundaCAD comenzó como un fork de SindriCAD y se distribuye bajo la licencia AGPL-3.0."
               },
               {
                 "t": "p",
-                "x": "THEIA puede reconstruir una pieza en 3D a partir de un plano 2D escaneado o dibujado a mano, y los modelos pueden entregarse en formatos nativos como SolidWorks y Siemens NX, entre otros."
+                "x": "Cada pieza guarda su proceso de creación como una línea de tiempo de pasos individuales que pueden modificarse después. La geometría la calcula el núcleo Open CASCADE (Open-CASCADE-Kern), controlado por Funda Engine, escrito en Rust; la interfaz se basa en Tauri, Vue y three.js."
               },
               {
                 "t": "p",
-                "x": "“Un modelo 3D congelado es como un PDF: puedes mirarlo, pero no puedes cambiarlo. THEIA ahora entrega el equivalente a un documento de Word: un modelo 3D que los ingenieros revisan, corrigen y aprueban directamente en su software habitual. Ellos mantienen el control”, dijo Paul Guillaumot, CPO de SP3D."
-              },
-              {
-                "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/11/theia-drawing-to-solidworks.png",
-                "cap": ""
+                "x": "Mediante un servidor MCP integrado (MCP-Server) se pueden conectar al programa asistentes de IA (KI-Assistenten) como Claude Code o Claude Desktop. Así pueden crear, editar, medir y visualizar modelos. Según la página del proyecto, el código y las pruebas se generan principalmente o exclusivamente con herramientas de IA (KI-Werkzeugen). Por ello no cabe esperar aptitud para uso empresarial, aunque el enfoque permite iteraciones muy rápidas."
               },
               {
                 "t": "p",
-                "x": "Cada modelo se coteja con el plano original y, si THEIA no puede garantizar el resultado, lo señala y la pieza pasa a un ingeniero. Casi el 70% de los modelos supera la verificación de todas sus dimensiones desde la primera reconstrucción, y en piezas de complejidad estándar, que suponen más del 90% del volumen, el tiempo de ingeniería se divide por tres."
+                "x": "La versión alfa (Alpha-Version) usa la nueva Funda Engine; la versión beta (Beta-Version) se basa en el código anterior."
               }
             ]
           }
@@ -1009,637 +698,189 @@
       }
     },
     {
-      "id": "uxc-solo-designer-ai-workflows",
+      "id": "codesignflo-figma-sync",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "디자이너 혼자 회사 전체\n살아남은 AI 워크플로",
-      "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
-      "mini_headline": "혼자 일하는 디자이너의 AI 워크플로",
-      "tool": "AI Workflow",
-      "source": "UX Collective",
-      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "30명이 넘는 디자인 팀에서 여섯 해를 보낸 필자는 1월 B2B 이커머스 스케일업의 유일한 UXer가 됐다. 혼자가 된 뒤 AI 도구를 다시 들여다보며 효과가 있었던 것과 다소 실패한 것을 가렸다."
-          },
-          {
-            "t": "p",
-            "x": "Claude Code로 하는 프로토타이핑은 “위험할 정도로 잘” 통한다. 종이와 Figma에 그린 스케치가 로컬에서 돌아가는 프로토타입, 대개 단일 .html 파일이 된다. 이를 Figma Make를 거쳐 비공개 허브에 올린다. 제대로 작동하는 프로토타입 덕에 참가자가 여러 경로를 시도할 수 있어 사용성 테스트도 나아졌다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-            "cap": "Excel의 드래그 채우기를 넣는 데 몇 분과 프롬프트 두어 개면 충분했다."
-          },
-          {
-            "t": "p",
-            "x": "리서치 종합에서는 Gemini가 개별 인터뷰를 요약하지만 주제 도출은 필자가 직접 한다. AI가 통째로 만든(AI-made) 인사이트는 뉘앙스를 놓쳤다. 그래서 AI는 “슈퍼 텍스트 에디터”로 다룬다."
-          },
-          {
-            "t": "p",
-            "x": "Figma Make, Figma 안의 Claude Code, Claude Design, Google Stitch가 내놓은 새 시각 방향은 “그저 그랬다”. 새 방향으로 밀고 나갈 만큼 탄탄한 결과는 없었다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-            "cap": "여러 결과물에서 모은 흥미로운 조각들."
-          },
-          {
-            "t": "p",
-            "x": "비즈니스와 가이드라인, 사용자 페인 포인트를 아는 저장소 안 UX 피드백 스킬은 잘 작동해 시범 운영 중이다. Atlassian의 Rovo 에이전트는 맥락 수집을 거든다. 결론은 “전반적으로 유용하지만, 추가 디자이너는 분명 아니다. 적어도 아직은.”이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "One designer, a whole company:\nthe AI workflows that held up",
-          "body": "A designer gone solo after a 30+ person team shares which AI workflows worked at a B2B scale-up and which failed.",
-          "mini_headline": "AI workflows for a solo designer",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "After six years in a 30+ strong design team, the author became the only UXer at a B2B e-comm scale-up in January and revisited AI tools, rating what worked and what kind of failed."
-              },
-              {
-                "t": "p",
-                "x": "Prototyping with Claude Code works “dangerously well”: ideas sketched on paper and in Figma become a local working prototype, usually a single .html file, published in a private hub via Figma Make. Fully working prototypes also improved usability testing, letting participants try different pathways."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Adding the Excel drag to fill took a few minutes and a couple of prompts."
-              },
-              {
-                "t": "p",
-                "x": "For research synthesis, Gemini summarises individual interviews, but the author forms themes manually, treating AI as “a super text editor,” since fully AI-made insights lost nuance."
-              },
-              {
-                "t": "p",
-                "x": "New visual directions from Figma Make, Claude Code in Figma, Claude Design and Google Stitch were “meh”: nothing solid enough to chase a new direction."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "Interestin bits and pieces that I collected across the outputs."
-              },
-              {
-                "t": "p",
-                "x": "A UX feedback skill in the repo, aware of business, guidelines and user pain points, works well and is in trial; Atlassian’s Rovo agents help gather context. Conclusion: “Useful overall, definitely not an extra designer, at least not yet.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "디자이너 혼자 회사 전체\n살아남은 AI 워크플로",
-          "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
-          "mini_headline": "혼자 일하는 디자이너의 AI 워크플로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "30명이 넘는 디자인 팀에서 여섯 해를 보낸 필자는 1월 B2B 이커머스 스케일업의 유일한 UXer가 됐다. 혼자가 된 뒤 AI 도구를 다시 들여다보며 효과가 있었던 것과 다소 실패한 것을 가렸다."
-              },
-              {
-                "t": "p",
-                "x": "Claude Code로 하는 프로토타이핑은 “위험할 정도로 잘” 통한다. 종이와 Figma에 그린 스케치가 로컬에서 돌아가는 프로토타입, 대개 단일 .html 파일이 된다. 이를 Figma Make를 거쳐 비공개 허브에 올린다. 제대로 작동하는 프로토타입 덕에 참가자가 여러 경로를 시도할 수 있어 사용성 테스트도 나아졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Excel의 드래그 채우기를 넣는 데 몇 분과 프롬프트 두어 개면 충분했다."
-              },
-              {
-                "t": "p",
-                "x": "리서치 종합에서는 Gemini가 개별 인터뷰를 요약하지만 주제 도출은 필자가 직접 한다. AI가 통째로 만든(AI-made) 인사이트는 뉘앙스를 놓쳤다. 그래서 AI는 “슈퍼 텍스트 에디터”로 다룬다."
-              },
-              {
-                "t": "p",
-                "x": "Figma Make, Figma 안의 Claude Code, Claude Design, Google Stitch가 내놓은 새 시각 방향은 “그저 그랬다”. 새 방향으로 밀고 나갈 만큼 탄탄한 결과는 없었다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "여러 결과물에서 모은 흥미로운 조각들."
-              },
-              {
-                "t": "p",
-                "x": "비즈니스와 가이드라인, 사용자 페인 포인트를 아는 저장소 안 UX 피드백 스킬은 잘 작동해 시범 운영 중이다. Atlassian의 Rovo 에이전트는 맥락 수집을 거든다. 결론은 “전반적으로 유용하지만, 추가 디자이너는 분명 아니다. 적어도 아직은.”이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "一人で全社を担うデザイナー\n残ったAIワークフロー",
-          "body": "30人超のチームから一人になったデザイナーが、B2B成長企業で効いたAI活用と失敗を語る。",
-          "mini_headline": "ひとりデザイナーのAIワークフロー",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "30人超のデザインチームで六年を過ごした筆者は、1月にB2B電子商取引のスケールアップ企業で唯一のUXerとなり、AIツールを見直して、うまくいったものと、いまひとつだったものを評価した。"
-              },
-              {
-                "t": "p",
-                "x": "Claude Codeによるプロトタイピングは「危ういほどうまく」機能する。紙やFigmaでスケッチしたアイデアが、ローカルで動くプロトタイプ(たいていは単一の.htmlファイル)になり、Figma Make経由で非公開のハブに公開される。完全に動くプロトタイプは、参加者がさまざまな経路を試せるため、ユーザビリティテストも改善した。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Excelのドラッグによるフィルを加えるのに、数分と数回のプロンプトで済んだ。"
-              },
-              {
-                "t": "p",
-                "x": "リサーチの統合では、Geminiが個々のインタビューを要約するが、テーマ化は筆者が手作業で行う。完全にAIが作った(AI-made)インサイトはニュアンスを失ったため、AIは「超高性能なテキストエディター」として扱っている。"
-              },
-              {
-                "t": "p",
-                "x": "Figma Make、Figma内のClaude Code、Claude Design、Google Stitchによる新しいビジュアルの方向性は「いまいち」だった。新たな方向を追うに足る確かなものはなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "出力のあちこちから集めた興味深い断片。"
-              },
-              {
-                "t": "p",
-                "x": "ビジネス、ガイドライン、ユーザーのペインポイントを踏まえたリポジトリ内のUXフィードバック用スキルはよく機能し、試行中だ。AtlassianのRovoエージェントは文脈の収集を助ける。結論は「全体としては有用。ただし追加のデザイナーでは決してない。少なくとも今はまだ」。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "一名设计师撑起整个公司\n经得住考验的AI工作流",
-          "body": "从30多人团队转为独自一人的设计师，分享在B2B成长型公司里哪些AI工作流有效、哪些失败。",
-          "mini_headline": "独立设计师的AI工作流",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "在30多人的设计团队工作六年后，作者于1月成为一家B2B电商成长型公司唯一的UXer，并重新审视AI工具，评估哪些有效、哪些多少算是失败。"
-              },
-              {
-                "t": "p",
-                "x": "用Claude Code做原型“好用得危险”：在纸上和Figma里勾勒的想法会变成本地可运行的原型，通常是单个.html文件，再通过Figma Make发布到私有中心。完全可运行的原型也改进了可用性测试，让参与者能尝试不同路径。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "加入Excel式拖动填充只花了几分钟和几条提示词。"
-              },
-              {
-                "t": "p",
-                "x": "在研究综合方面，Gemini负责总结单场访谈，但主题由作者手动归纳，把AI当作“超级文本编辑器”，因为完全由AI生成(AI-made)的洞察会丢失细微差别。"
-              },
-              {
-                "t": "p",
-                "x": "Figma Make、Figma中的Claude Code、Claude Design和Google Stitch给出的新视觉方向都“一般般”：没有哪个扎实到值得去追一个新方向。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "我从各个输出中收集到的有趣片段。"
-              },
-              {
-                "t": "p",
-                "x": "仓库中一个了解业务、规范和用户痛点的UX反馈技能效果不错，正在试用；Atlassian的Rovo智能体帮助收集上下文。结论：“总体有用，但绝对不是多了一位设计师，至少现在还不是。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un diseñador, toda una empresa:\nlos flujos AI que resistieron",
-          "body": "Un diseñador en solitario tras un equipo de 30+ cuenta qué flujos de AI funcionaron en una scale-up B2B y cuáles no.",
-          "mini_headline": "Flujos de AI para un diseñador en solitario",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tras seis años en un equipo de diseño de más de 30 personas, el autor pasó en enero a ser el único UXer de una scale-up B2B de comercio electrónico y revisó las herramientas de AI, valorando qué funcionó y qué más o menos falló."
-              },
-              {
-                "t": "p",
-                "x": "Prototipar con Claude Code funciona “peligrosamente bien”: las ideas esbozadas en papel y en Figma se convierten en un prototipo local funcional, normalmente un único archivo .html, publicado en un hub privado mediante Figma Make. Los prototipos totalmente funcionales también mejoraron las pruebas de usabilidad, al permitir a los participantes probar distintos recorridos."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Añadir el arrastre para rellenar de Excel llevó unos minutos y un par de prompts."
-              },
-              {
-                "t": "p",
-                "x": "Para la síntesis de investigación, Gemini resume entrevistas individuales, pero el autor define los temas a mano y trata la AI como “un supereditor de texto”, ya que los hallazgos hechos por completo con AI (AI-made) perdían matices."
-              },
-              {
-                "t": "p",
-                "x": "Las nuevas direcciones visuales de Figma Make, Claude Code en Figma, Claude Design y Google Stitch fueron “meh”: nada lo bastante sólido como para perseguir una nueva dirección."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "Fragmentos interesantes que reuní de los distintos resultados."
-              },
-              {
-                "t": "p",
-                "x": "Una skill de feedback UX en el repositorio, que conoce el negocio, las guías y los puntos de dolor de los usuarios, funciona bien y está en prueba; los agentes Rovo de Atlassian ayudan a reunir contexto. Conclusión: “Útil en general, definitivamente no es un diseñador extra, al menos todavía no”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "디자이너 혼자 회사 전체\n살아남은 AI 워크플로",
-          "body": "30명 넘는 팀을 떠나 홀로 선 디자이너가 B2B 스케일업의 AI 성패를 전한다.",
-          "mini_headline": "혼자 일하는 디자이너의 AI 워크플로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "30명이 넘는 디자인 팀에서 여섯 해를 보낸 필자는 1월 B2B 이커머스 스케일업의 유일한 UXer가 됐고, AI 도구를 다시 살펴보며 효과가 있었던 것과 다소 실패한 것을 평가했다."
-              },
-              {
-                "t": "p",
-                "x": "Claude Code로 하는 프로토타이핑은 “위험할 정도로 잘” 통한다. 종이와 Figma에 스케치한 아이디어가 로컬에서 작동하는 프로토타입, 대개 단일 .html 파일이 되고, Figma Make를 거쳐 비공개 허브에 게시된다. 완전히 작동하는 프로토타입은 참가자가 여러 경로를 시도할 수 있게 해 사용성 테스트도 개선했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Excel의 드래그 채우기를 넣는 데 몇 분과 프롬프트 두어 개면 충분했다."
-              },
-              {
-                "t": "p",
-                "x": "리서치 종합에서는 Gemini가 개별 인터뷰를 요약하지만 주제 도출은 필자가 직접 한다. AI가 통째로 만든(AI-made) 인사이트는 뉘앙스를 잃었기 때문에, AI를 “슈퍼 텍스트 에디터”로 다룬다."
-              },
-              {
-                "t": "p",
-                "x": "Figma Make, Figma 안의 Claude Code, Claude Design, Google Stitch가 내놓은 새로운 시각적 방향은 “그저 그랬다”. 새 방향을 좇을 만큼 탄탄한 결과는 없었다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "여러 결과물에서 모은 흥미로운 조각들."
-              },
-              {
-                "t": "p",
-                "x": "비즈니스, 가이드라인, 사용자 페인 포인트를 아는 저장소 안의 UX 피드백 스킬은 잘 작동해 시범 운영 중이며, Atlassian의 Rovo 에이전트는 맥락 수집을 돕는다. 결론은 “전반적으로 유용하지만, 추가 디자이너는 분명 아니다. 적어도 아직은.”이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "一人で全社を担うデザイナー\n残ったAIワークフロー",
-          "body": "30人超のチームから一人になったデザイナーが、B2B成長企業で効いたAI活用と失敗を語る。",
-          "mini_headline": "ひとりデザイナーのAIワークフロー",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "30人超のデザインチームで六年を過ごした筆者は、1月にB2B電子商取引のスケールアップ企業で唯一のUXerとなり、AIツールを見直して、うまくいったものと、いまひとつだったものを評価した。"
-              },
-              {
-                "t": "p",
-                "x": "Claude Codeによるプロトタイピングは「危ういほどうまく」機能する。紙やFigmaでスケッチしたアイデアが、ローカルで動くプロトタイプ(たいていは単一の.htmlファイル)になり、Figma Make経由で非公開のハブに公開される。完全に動くプロトタイプは、参加者がさまざまな経路を試せるため、ユーザビリティテストも改善した。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Excelのドラッグによるフィルを加えるのに、数分と数回のプロンプトで済んだ。"
-              },
-              {
-                "t": "p",
-                "x": "リサーチの統合では、Geminiが個々のインタビューを要約するが、テーマ化は筆者が手作業で行う。完全にAIが作った(AI-made)インサイトはニュアンスを失ったため、AIは「超高性能なテキストエディター」として扱っている。"
-              },
-              {
-                "t": "p",
-                "x": "Figma Make、Figma内のClaude Code、Claude Design、Google Stitchによる新しいビジュアルの方向性は「いまいち」だった。新たな方向を追うに足る確かなものはなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "出力のあちこちから集めた興味深い断片。"
-              },
-              {
-                "t": "p",
-                "x": "ビジネス、ガイドライン、ユーザーのペインポイントを踏まえたリポジトリ内のUXフィードバック用スキルはよく機能し、試行中だ。AtlassianのRovoエージェントは文脈の収集を助ける。結論は「全体としては有用。ただし追加のデザイナーでは決してない。少なくとも今はまだ」。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "一名设计师撑起整个公司\n经得住考验的AI工作流",
-          "body": "从30多人团队转为独自一人的设计师，分享在B2B成长型公司里哪些AI工作流有效、哪些失败。",
-          "mini_headline": "独立设计师的AI工作流",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "在30多人的设计团队工作六年后，作者于1月成为一家B2B电商成长型公司唯一的UXer，并重新审视AI工具，评估哪些有效、哪些多少算是失败。"
-              },
-              {
-                "t": "p",
-                "x": "用Claude Code做原型“好用得危险”：在纸上和Figma里勾勒的想法会变成本地可运行的原型，通常是单个.html文件，再通过Figma Make发布到私有中心。完全可运行的原型也改进了可用性测试，让参与者能尝试不同路径。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "加入Excel式拖动填充只花了几分钟和几条提示词。"
-              },
-              {
-                "t": "p",
-                "x": "在研究综合方面，Gemini负责总结单场访谈，但主题由作者手动归纳，把AI当作“超级文本编辑器”，因为完全由AI生成(AI-made)的洞察会丢失细微差别。"
-              },
-              {
-                "t": "p",
-                "x": "Figma Make、Figma中的Claude Code、Claude Design和Google Stitch给出的新视觉方向都“一般般”：没有哪个扎实到值得去追一个新方向。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "我从各个输出中收集到的有趣片段。"
-              },
-              {
-                "t": "p",
-                "x": "仓库中一个了解业务、规范和用户痛点的UX反馈技能效果不错，正在试用；Atlassian的Rovo智能体帮助收集上下文。结论：“总体有用，但绝对不是多了一位设计师，至少现在还不是。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un diseñador, toda una empresa:\nlos flujos AI que resistieron",
-          "body": "Un diseñador en solitario tras un equipo de 30+ cuenta qué flujos de AI funcionaron en una scale-up B2B y cuáles no.",
-          "mini_headline": "Flujos de AI para un diseñador en solitario",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Tras seis años en un equipo de diseño de más de 30 personas, el autor pasó en enero a ser el único UXer de una scale-up B2B de comercio electrónico y revisó las herramientas de AI, valorando qué funcionó y qué más o menos falló."
-              },
-              {
-                "t": "p",
-                "x": "Prototipar con Claude Code funciona “peligrosamente bien”: las ideas esbozadas en papel y en Figma se convierten en un prototipo local funcional, normalmente un único archivo .html, publicado en un hub privado mediante Figma Make. Los prototipos totalmente funcionales también mejoraron las pruebas de usabilidad, al permitir a los participantes probar distintos recorridos."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/800/1*wujFFPB20nNCbwAxtiKZYQ.gif",
-                "cap": "Añadir el arrastre para rellenar de Excel llevó unos minutos y un par de prompts."
-              },
-              {
-                "t": "p",
-                "x": "Para la síntesis de investigación, Gemini resume entrevistas individuales, pero el autor define los temas a mano y trata la AI como “un supereditor de texto”, ya que los hallazgos hechos por completo con AI (AI-made) perdían matices."
-              },
-              {
-                "t": "p",
-                "x": "Las nuevas direcciones visuales de Figma Make, Claude Code en Figma, Claude Design y Google Stitch fueron “meh”: nada lo bastante sólido como para perseguir una nueva dirección."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*kNhua2PJDyU8D5Qw7pdWNg.png",
-                "cap": "Fragmentos interesantes que reuní de los distintos resultados."
-              },
-              {
-                "t": "p",
-                "x": "Una skill de feedback UX en el repositorio, que conoce el negocio, las guías y los puntos de dolor de los usuarios, funciona bien y está en prueba; los agentes Rovo de Atlassian ayudan a reunir contexto. Conclusión: “Útil en general, definitivamente no es un diseñador extra, al menos todavía no”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "devto-agent-real-components",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "코딩 에이전트에 뻔한 UI\n말고 진짜 컴포넌트를",
-      "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
-      "mini_headline": "에이전트에 진짜 컴포넌트를",
+      "headline": "CoDesignFlo,\n코드로 Figma 최신화",
+      "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
+      "mini_headline": "코드로 Figma 최신화",
       "tool": "Design Tokens",
       "source": "DEV Community",
-      "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
+      "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "코딩 에이전트에게 가격 섹션을 시키면 남들이 받는 것과 똑같은 가격 섹션이 나온다. 카드 세 장, 강조된 가운데 카드, 어딘가 들어간 그라디언트. 에이전트는 기억에 기대 UI를 쓰는데, 그 기억은 평균으로 수렴하다 템플릿이 된다."
+            "t": "video",
+            "yt": "0GuADEBqbYA"
           },
           {
             "t": "p",
-            "x": "좋은 UI 코드는 이미 shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI, shadcn 스타일 레지스트리에 있다. 글쓴이들이 만든 Clay UI는 MIT 라이선스(MIT-licensed) CLI와 에이전트 스킬로 이뤄졌다. 에이전트가 컴포넌트를 요청하면 실제로 일치하는 항목 중에서 골라 소스를 내려받고 프로젝트에 맞게 다시 쓴다."
-          },
-          {
-            "t": "img",
-            "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-            "cap": "Clay UI의 작동 방식"
+            "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 건 디자이너와 주고받는 과정이었다. Figma 파일은 앱보다 일주일 늦었고 리뷰는 Slack 스크린숏으로 오갔다. “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨 적어야 했다."
           },
           {
             "t": "p",
-            "x": "`npx @behavio1/clayui init`을 실행하면 Claude Code, Codex, Cursor 등 여러 에이전트용 스킬이 깔리고 로컬 인덱스가 만들어진다. Clay UI 자체는 프로젝트에 컴포넌트나 의존성을 설치하지 않는다."
-          },
-          {
-            "t": "img",
-            "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-            "cap": "다섯 화면의 전후 비교"
+            "x": "코드 → Figma: CLI가 Storybook 스토리를 하나씩 headless Chromium에서 렌더링해 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트로, flex와 grid는 오토 레이아웃으로, 디자인 토큰은 Figma 변수로 바뀐다. Figma 플러그인은 결과를 “Live”라는 페이지에 그려 커밋마다 갱신하고 브라우저 스크린숏도 옆에 둔다."
           },
           {
             "t": "p",
-            "x": "인덱싱 대상은 라이선스가 재배포를 허용하는 라이브러리뿐이다. 검색은 기본적으로 키 없이 로컬에서 돌고, 원하면 Gemini 의미 검색을 붙일 수 있다. 밝혀 두자면 이 글은 Clay UI를 만드는 팀이 썼다."
+            "x": "Figma → 코드: 디자이너가 자기 사본을 고친 뒤 Ready for dev를 누르면 CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 골라 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화마다 Live가 새로 만들어지고 제안은 코드가 맞아야만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+          },
+          {
+            "t": "p",
+            "x": "Storybook과 Figma 데스크톱 앱이 있어야 한다. 팀은 1주째 이 도구를 매일 쓰고 있다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고 호스팅 서비스는 개발자에게 무료다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Give coding agents real\ncomponents, not generic UI",
-          "body": "Agents default to the same generic pricing block, so Clay UI lets them find and adapt real open-source components.",
-          "mini_headline": "Feed agents real components",
+          "headline": "CoDesignFlo lets code\nkeep Figma current",
+          "body": "CoDesignFlo renders Storybook components into a live Figma page and returns designer edits to coding agents via MCP.",
+          "mini_headline": "Code keeps Figma current",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Ask a coding agent for a pricing section and you get the same pricing section everyone else gets: three cards, the middle one highlighted, a gradient somewhere. Agents write UI from memory, and their memory averages out to a template."
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "Good UI code is already out there in shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI and shadcn-style registries. The authors built Clay UI, an MIT-licensed CLI plus an agent skill: your agent asks it for a component, picks from real matches, downloads the source and then rewrites it to fit your project."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "How Clay UI works"
+                "x": "“I ship most of our UI with Claude Code.” The slow part became the loop with the designer: reviews from Slack screenshots because the Figma file was a week behind the app, and fixes like “make this 8px tighter” translated back into prompts."
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init` installs a skill for Claude Code, Codex, Cursor and other agents and builds a local index. Clay UI never installs a component or a dependency into your project."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "Five screens before and after"
+                "x": "Code → Figma: a CLI renders each Storybook story in headless Chromium and compiles what the browser drew into Figma layers — stories become components with variants, flex and grid become auto layout, design tokens become Figma variables. A Figma plugin draws the result on a page called “Live”, updated on every commit, with the browser screenshot kept alongside."
               },
               {
                 "t": "p",
-                "x": "Libraries are indexed only if their license allows redistribution; search is local and keyless by default, with optional Gemini semantic search. Disclosure: the article is by the team that builds Clay UI."
+                "x": "Figma → code: when a designer edits their copy and clicks Ready for dev, CoDesignFlo diffs it against the original and sends only the changes — properties, layers, text, colours as tokens — to the developer's coding agent over MCP. Each sync rebuilds Live and the proposal closes only when the code matches. “It works like pull requests for design.”"
+              },
+              {
+                "t": "p",
+                "x": "It needs Storybook and the Figma desktop app, and has been the team's daily tool for 1 week. The plugin, CLI/MCP server and core engine are open source (MIT); the hosted service is free for developers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "코딩 에이전트에 뻔한 UI\n말고 진짜 컴포넌트를",
-          "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
-          "mini_headline": "에이전트에 진짜 컴포넌트를",
+          "headline": "CoDesignFlo,\n코드로 Figma 최신화",
+          "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
+          "mini_headline": "코드로 Figma 최신화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "코딩 에이전트에게 가격 섹션을 시키면 남들이 받는 것과 똑같은 가격 섹션이 나온다. 카드 세 장, 강조된 가운데 카드, 어딘가 들어간 그라디언트. 에이전트는 기억에 기대 UI를 쓰는데, 그 기억은 평균으로 수렴하다 템플릿이 된다."
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "좋은 UI 코드는 이미 shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI, shadcn 스타일 레지스트리에 있다. 글쓴이들이 만든 Clay UI는 MIT 라이선스(MIT-licensed) CLI와 에이전트 스킬로 이뤄졌다. 에이전트가 컴포넌트를 요청하면 실제로 일치하는 항목 중에서 골라 소스를 내려받고 프로젝트에 맞게 다시 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UI의 작동 방식"
+                "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 건 디자이너와 주고받는 과정이었다. Figma 파일은 앱보다 일주일 늦었고 리뷰는 Slack 스크린숏으로 오갔다. “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨 적어야 했다."
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`을 실행하면 Claude Code, Codex, Cursor 등 여러 에이전트용 스킬이 깔리고 로컬 인덱스가 만들어진다. Clay UI 자체는 프로젝트에 컴포넌트나 의존성을 설치하지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "다섯 화면의 전후 비교"
+                "x": "코드 → Figma: CLI가 Storybook 스토리를 하나씩 headless Chromium에서 렌더링해 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트로, flex와 grid는 오토 레이아웃으로, 디자인 토큰은 Figma 변수로 바뀐다. Figma 플러그인은 결과를 “Live”라는 페이지에 그려 커밋마다 갱신하고 브라우저 스크린숏도 옆에 둔다."
               },
               {
                 "t": "p",
-                "x": "인덱싱 대상은 라이선스가 재배포를 허용하는 라이브러리뿐이다. 검색은 기본적으로 키 없이 로컬에서 돌고, 원하면 Gemini 의미 검색을 붙일 수 있다. 밝혀 두자면 이 글은 Clay UI를 만드는 팀이 썼다."
+                "x": "Figma → 코드: 디자이너가 자기 사본을 고친 뒤 Ready for dev를 누르면 CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 골라 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화마다 Live가 새로 만들어지고 제안은 코드가 맞아야만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Storybook과 Figma 데스크톱 앱이 있어야 한다. 팀은 1주째 이 도구를 매일 쓰고 있다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고 호스팅 서비스는 개발자에게 무료다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コーディング用エージェントに\n汎用UIでなく本物の部品を",
-          "body": "汎用の料金欄に偏るエージェントにClay UIは実在のオープンソース部品を探して直させる。",
-          "mini_headline": "エージェントに本物の部品を",
+          "headline": "CoDesignFloで\nコードがFigmaを最新に",
+          "body": "CoDesignFloはStorybookをFigmaに描き、修正はMCPで返す。",
+          "mini_headline": "コードでFigmaを最新に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "コーディングエージェントに料金セクションを頼むと、誰もが受け取るのと同じ料金セクションが出てくる。カードが三枚、真ん中が強調され、どこかにグラデーション。エージェントは記憶からUIを書き、その記憶は平均化されてテンプレートになる。"
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "良いUIコードはすでにshadcn/ui、Radix、Base UI、Magic UI、Kokonut UI、Aceternity UI、そしてshadcn系のレジストリにある。著者らは、MITライセンス(MIT-licensed)のCLIとエージェントスキルからなるClay UIを作った。エージェントがコンポーネントを求めると、実在する候補から選び、ソースをダウンロードしてプロジェクトに合わせて書き直す。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UIの仕組み"
+                "x": "「UIの大半はClaude Codeで出荷している」。遅くなったのはデザイナーとのやり取りだった。Figmaファイルがアプリより一週間遅れていたためレビューはSlackのスクリーンショットで行われ、「ここを8px詰めて」といった修正はプロンプトに置き換え直す必要があった。"
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`はClaude Code、Codex、Cursorなどのエージェント向けにスキルをインストールし、ローカルのインデックスを構築する。Clay UIがプロジェクトにコンポーネントや依存関係をインストールすることはない。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "五つの画面のビフォーアフター"
+                "x": "コード → Figma：CLIが各Storybookストーリーをheadless Chromiumでレンダリングし、ブラウザーが描いたものをFigmaレイヤーにコンパイルする。ストーリーはバリアント付きのコンポーネントに、flexとgridはオートレイアウトに、デザイントークンはFigma変数になる。Figmaプラグインがその結果を「Live」というページに描き、コミットのたびに更新し、ブラウザーのスクリーンショットも横に残す。"
               },
               {
                 "t": "p",
-                "x": "ライセンスが再配布を認めるライブラリのみをインデックス化する。検索は標準でローカルかつキー不要で、オプションでGeminiのセマンティック検索も使える。開示：この記事はClay UIを開発するチームによるものだ。"
+                "x": "Figma → コード：デザイナーが自分のコピーを編集してReady for devを押すと、CoDesignFloが原本との差分を取り、プロパティ、レイヤー、テキスト、トークンとしての色といった変更点だけをMCP経由で開発者のコーディングエージェントに送る。同期のたびにLiveが再構築され、提案はコードが一致して初めて閉じる。「デザインのためのpull requestのように機能する」。"
+              },
+              {
+                "t": "p",
+                "x": "StorybookとFigmaデスクトップアプリが必要で、チームは1週間前から日常的に使っている。プラグイン、CLI/MCPサーバー、コアエンジンはオープンソース(MIT)で、ホスト型サービスは開発者なら無料だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "给编程智能体真组件\n而非千篇一律的UI",
-          "body": "智能体总给出同一种通用定价模块，Clay UI让它们查找并改写真实的开源组件。",
-          "mini_headline": "给智能体喂真实组件",
+          "headline": "CoDesignFlo\n让代码保持Figma最新",
+          "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
+          "mini_headline": "代码让Figma保持最新",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "让编程智能体做一个定价区块，你得到的和其他人得到的一模一样：三张卡片，中间那张高亮，某处加个渐变。智能体凭记忆写UI，而它们的记忆平均下来就是一个模板。"
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "好的UI代码早已存在于shadcn/ui、Radix、Base UI、Magic UI、Kokonut UI、Aceternity UI以及shadcn风格的注册表中。作者们打造了Clay UI，一个采用MIT许可(MIT-licensed)的CLI加一项智能体技能：智能体向它请求组件，从真实匹配中挑选，下载源码，再改写以适配你的项目。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UI的工作方式"
+                "x": "“我们的大部分UI都用Claude Code交付。”慢下来的环节变成了与设计师的往返：Figma文件比应用落后一周，评审只能看Slack截图；像“这里再收紧8px”这样的修改，还得重新转写成提示词。"
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`会为Claude Code、Codex、Cursor等智能体安装技能并建立本地索引。Clay UI从不向你的项目安装任何组件或依赖。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "五个界面的前后对比"
+                "x": "代码 → Figma：一个CLI在headless Chromium中渲染每个Storybook故事，并把浏览器绘制的内容编译成Figma图层——故事变成带变体的组件，flex和grid变成自动布局，设计令牌变成Figma变量。Figma插件把结果绘制在名为“Live”的页面上，每次提交都会更新，浏览器截图也一并保留。"
               },
               {
                 "t": "p",
-                "x": "只有许可证允许再分发的库才会被索引；搜索默认在本地进行且无需密钥，也可选用Gemini语义搜索。声明：本文由Clay UI的开发团队撰写。"
+                "x": "Figma → 代码：设计师修改自己的副本并点击Ready for dev后，CoDesignFlo会与原稿比对，只把改动——属性、图层、文字、以令牌表示的颜色——通过MCP发送给开发者的编码智能体。每次同步都会重建Live，只有代码一致时提案才会关闭。“它就像设计领域的pull request。”"
+              },
+              {
+                "t": "p",
+                "x": "它需要Storybook和Figma桌面应用，已作为团队日常工具使用了1周。插件、CLI/MCP服务器和核心引擎均开源（MIT）；托管服务对开发者免费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dar a los agentes componentes\nreales, no UI genérica",
-          "body": "Los agentes repiten el mismo bloque de precios; Clay UI les deja buscar y adaptar componentes reales de código abierto.",
-          "mini_headline": "Componentes reales para agentes",
+          "headline": "CoDesignFlo mantiene Figma\nal día desde el código",
+          "body": "CoDesignFlo lleva componentes de Storybook a una página viva de Figma y devuelve los cambios del diseñador vía MCP.",
+          "mini_headline": "El código mantiene Figma al día",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Pide a un agente de programación una sección de precios y obtendrás la misma sección de precios que recibe todo el mundo: tres tarjetas, la del medio destacada y un degradado en algún lugar. Los agentes escriben UI de memoria, y su memoria se promedia hasta convertirse en una plantilla."
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "El buen código de UI ya existe en shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI y registros al estilo de shadcn. Los autores crearon Clay UI, una CLI MIT-licensed (con licencia MIT) más una skill para agentes: tu agente le pide un componente, elige entre coincidencias reales, descarga el código fuente y luego lo reescribe para adaptarlo a tu proyecto."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Cómo funciona Clay UI"
+                "x": "“Lanzo la mayor parte de nuestra UI con Claude Code.” Lo lento pasó a ser el ciclo con el diseñador: revisiones a partir de capturas de Slack porque el archivo de Figma iba una semana por detrás de la app, y correcciones como “haz esto 8px más ajustado” que había que volver a traducir en prompts."
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init` instala una skill para Claude Code, Codex, Cursor y otros agentes, y crea un índice local. Clay UI nunca instala un componente ni una dependencia en tu proyecto."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "Cinco pantallas, antes y después"
+                "x": "Código → Figma: una CLI renderiza cada story de Storybook en Chromium headless y compila lo que dibujó el navegador en capas de Figma: las stories se convierten en componentes con variantes, flex y grid en auto layout, y los tokens de diseño en variables de Figma. Un plugin de Figma dibuja el resultado en una página llamada “Live”, que se actualiza con cada commit y conserva al lado la captura del navegador."
               },
               {
                 "t": "p",
-                "x": "Solo se indexan bibliotecas cuya licencia permite la redistribución; la búsqueda es local y sin clave por defecto, con búsqueda semántica opcional mediante Gemini. Aviso: el artículo es del equipo que desarrolla Clay UI."
+                "x": "Figma → código: cuando un diseñador edita su copia y pulsa Ready for dev, CoDesignFlo la compara con el original y envía solo los cambios —propiedades, capas, texto, colores como tokens— al agente de programación del desarrollador mediante MCP. Cada sincronización reconstruye Live y la propuesta solo se cierra cuando el código coincide. “Funciona como pull requests para el diseño.”"
+              },
+              {
+                "t": "p",
+                "x": "Requiere Storybook y la app de escritorio de Figma, y lleva 1 semana siendo la herramienta diaria del equipo. El plugin, el servidor CLI/MCP y el motor principal son de código abierto (MIT); el servicio alojado es gratuito para desarrolladores."
               }
             ]
           }
@@ -1647,145 +888,805 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "코딩 에이전트에 뻔한 UI\n말고 진짜 컴포넌트를",
-          "body": "뻔한 가격 블록 대신 Clay UI로 에이전트가 오픈소스 컴포넌트를 찾아 고친다.",
-          "mini_headline": "에이전트에 진짜 컴포넌트를",
+          "headline": "CoDesignFlo,\n코드로 Figma 최신화",
+          "body": "CoDesignFlo는 Storybook을 Figma에, 수정은 MCP로 보낸다.",
+          "mini_headline": "코드로 Figma 최신화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "코딩 에이전트에게 가격 섹션을 요청하면 다른 모두가 받는 것과 똑같은 가격 섹션이 나온다. 카드 세 장, 강조된 가운데 카드, 어딘가에 들어간 그라디언트. 에이전트는 기억에 의존해 UI를 쓰고, 그 기억은 평균으로 수렴해 템플릿이 된다."
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "좋은 UI 코드는 이미 shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI, shadcn 스타일 레지스트리에 있다. 글쓴이들은 MIT 라이선스(MIT-licensed) CLI와 에이전트 스킬로 이뤄진 Clay UI를 만들었다. 에이전트가 컴포넌트를 요청하면 실제 일치 항목 중에서 고르고, 소스를 내려받은 뒤 프로젝트에 맞게 다시 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UI의 작동 방식"
+                "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 쪽은 디자이너와 주고받는 과정이었다. Figma 파일이 앱보다 일주일 뒤처져 있어 리뷰는 Slack 스크린숏으로 이뤄졌고, “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨야 했다."
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`은 Claude Code, Codex, Cursor 등 여러 에이전트용 스킬을 설치하고 로컬 인덱스를 만든다. Clay UI는 프로젝트에 컴포넌트나 의존성을 설치하지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "다섯 화면의 전후 비교"
+                "x": "코드 → Figma: CLI가 각 Storybook 스토리를 headless Chromium에서 렌더링하고, 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트가 되고, flex와 grid는 오토 레이아웃이, 디자인 토큰은 Figma 변수가 된다. Figma 플러그인은 그 결과를 “Live”라는 페이지에 그리고, 커밋할 때마다 갱신하며 브라우저 스크린숏도 곁에 둔다."
               },
               {
                 "t": "p",
-                "x": "라이선스가 재배포를 허용하는 라이브러리만 인덱싱한다. 검색은 기본적으로 로컬에서 키 없이 이뤄지며, 선택적으로 Gemini 의미 검색을 쓸 수 있다. 밝혀둘 점: 이 글은 Clay UI를 만드는 팀이 썼다."
+                "x": "Figma → 코드: 디자이너가 자신의 사본을 고치고 Ready for dev를 누르면, CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화할 때마다 Live가 다시 만들어지고, 제안은 코드가 일치할 때에만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Storybook과 Figma 데스크톱 앱이 필요하며, 팀이 1주째 매일 쓰는 도구다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고, 호스팅 서비스는 개발자에게 무료다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コーディング用エージェントに\n汎用UIでなく本物の部品を",
-          "body": "汎用の料金欄に偏るエージェントにClay UIは実在のオープンソース部品を探して直させる。",
-          "mini_headline": "エージェントに本物の部品を",
+          "headline": "CoDesignFloで\nコードがFigmaを最新に",
+          "body": "CoDesignFloはStorybookをFigmaに描き、修正はMCPで返す。",
+          "mini_headline": "コードでFigmaを最新に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "コーディングエージェントに料金セクションを頼むと、誰もが受け取るのと同じ料金セクションが出てくる。カードが三枚、真ん中が強調され、どこかにグラデーション。エージェントは記憶からUIを書き、その記憶は平均化されてテンプレートになる。"
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "良いUIコードはすでにshadcn/ui、Radix、Base UI、Magic UI、Kokonut UI、Aceternity UI、そしてshadcn系のレジストリにある。著者らは、MITライセンス(MIT-licensed)のCLIとエージェントスキルからなるClay UIを作った。エージェントがコンポーネントを求めると、実在する候補から選び、ソースをダウンロードしてプロジェクトに合わせて書き直す。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UIの仕組み"
+                "x": "「UIの大半はClaude Codeで出荷している」。遅くなったのはデザイナーとのやり取りだった。Figmaファイルがアプリより一週間遅れていたためレビューはSlackのスクリーンショットで行われ、「ここを8px詰めて」といった修正はプロンプトに置き換え直す必要があった。"
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`はClaude Code、Codex、Cursorなどのエージェント向けにスキルをインストールし、ローカルのインデックスを構築する。Clay UIがプロジェクトにコンポーネントや依存関係をインストールすることはない。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "五つの画面のビフォーアフター"
+                "x": "コード → Figma：CLIが各Storybookストーリーをheadless Chromiumでレンダリングし、ブラウザーが描いたものをFigmaレイヤーにコンパイルする。ストーリーはバリアント付きのコンポーネントに、flexとgridはオートレイアウトに、デザイントークンはFigma変数になる。Figmaプラグインがその結果を「Live」というページに描き、コミットのたびに更新し、ブラウザーのスクリーンショットも横に残す。"
               },
               {
                 "t": "p",
-                "x": "ライセンスが再配布を認めるライブラリのみをインデックス化する。検索は標準でローカルかつキー不要で、オプションでGeminiのセマンティック検索も使える。開示：この記事はClay UIを開発するチームによるものだ。"
+                "x": "Figma → コード：デザイナーが自分のコピーを編集してReady for devを押すと、CoDesignFloが原本との差分を取り、プロパティ、レイヤー、テキスト、トークンとしての色といった変更点だけをMCP経由で開発者のコーディングエージェントに送る。同期のたびにLiveが再構築され、提案はコードが一致して初めて閉じる。「デザインのためのpull requestのように機能する」。"
+              },
+              {
+                "t": "p",
+                "x": "StorybookとFigmaデスクトップアプリが必要で、チームは1週間前から日常的に使っている。プラグイン、CLI/MCPサーバー、コアエンジンはオープンソース(MIT)で、ホスト型サービスは開発者なら無料だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "给编程智能体真组件\n而非千篇一律的UI",
-          "body": "智能体总给出同一种通用定价模块，Clay UI让它们查找并改写真实的开源组件。",
-          "mini_headline": "给智能体喂真实组件",
+          "headline": "CoDesignFlo\n让代码保持Figma最新",
+          "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
+          "mini_headline": "代码让Figma保持最新",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "让编程智能体做一个定价区块，你得到的和其他人得到的一模一样：三张卡片，中间那张高亮，某处加个渐变。智能体凭记忆写UI，而它们的记忆平均下来就是一个模板。"
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "好的UI代码早已存在于shadcn/ui、Radix、Base UI、Magic UI、Kokonut UI、Aceternity UI以及shadcn风格的注册表中。作者们打造了Clay UI，一个采用MIT许可(MIT-licensed)的CLI加一项智能体技能：智能体向它请求组件，从真实匹配中挑选，下载源码，再改写以适配你的项目。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Clay UI的工作方式"
+                "x": "“我们的大部分UI都用Claude Code交付。”慢下来的环节变成了与设计师的往返：Figma文件比应用落后一周，评审只能看Slack截图；像“这里再收紧8px”这样的修改，还得重新转写成提示词。"
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init`会为Claude Code、Codex、Cursor等智能体安装技能并建立本地索引。Clay UI从不向你的项目安装任何组件或依赖。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "五个界面的前后对比"
+                "x": "代码 → Figma：一个CLI在headless Chromium中渲染每个Storybook故事，并把浏览器绘制的内容编译成Figma图层——故事变成带变体的组件，flex和grid变成自动布局，设计令牌变成Figma变量。Figma插件把结果绘制在名为“Live”的页面上，每次提交都会更新，浏览器截图也一并保留。"
               },
               {
                 "t": "p",
-                "x": "只有许可证允许再分发的库才会被索引；搜索默认在本地进行且无需密钥，也可选用Gemini语义搜索。声明：本文由Clay UI的开发团队撰写。"
+                "x": "Figma → 代码：设计师修改自己的副本并点击Ready for dev后，CoDesignFlo会与原稿比对，只把改动——属性、图层、文字、以令牌表示的颜色——通过MCP发送给开发者的编码智能体。每次同步都会重建Live，只有代码一致时提案才会关闭。“它就像设计领域的pull request。”"
+              },
+              {
+                "t": "p",
+                "x": "它需要Storybook和Figma桌面应用，已作为团队日常工具使用了1周。插件、CLI/MCP服务器和核心引擎均开源（MIT）；托管服务对开发者免费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dar a los agentes componentes\nreales, no UI genérica",
-          "body": "Los agentes repiten el mismo bloque de precios; Clay UI les deja buscar y adaptar componentes reales de código abierto.",
-          "mini_headline": "Componentes reales para agentes",
+          "headline": "CoDesignFlo mantiene Figma\nal día desde el código",
+          "body": "CoDesignFlo lleva componentes de Storybook a una página viva de Figma y devuelve los cambios del diseñador vía MCP.",
+          "mini_headline": "El código mantiene Figma al día",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Pide a un agente de programación una sección de precios y obtendrás la misma sección de precios que recibe todo el mundo: tres tarjetas, la del medio destacada y un degradado en algún lugar. Los agentes escriben UI de memoria, y su memoria se promedia hasta convertirse en una plantilla."
+                "t": "video",
+                "yt": "0GuADEBqbYA"
               },
               {
                 "t": "p",
-                "x": "El buen código de UI ya existe en shadcn/ui, Radix, Base UI, Magic UI, Kokonut UI, Aceternity UI y registros al estilo de shadcn. Los autores crearon Clay UI, una CLI MIT-licensed (con licencia MIT) más una skill para agentes: tu agente le pide un componente, elige entre coincidencias reales, descarga el código fuente y luego lo reescribe para adaptarlo a tu proyecto."
+                "x": "“Lanzo la mayor parte de nuestra UI con Claude Code.” Lo lento pasó a ser el ciclo con el diseñador: revisiones a partir de capturas de Slack porque el archivo de Figma iba una semana por detrás de la app, y correcciones como “haz esto 8px más ajustado” que había que volver a traducir en prompts."
+              },
+              {
+                "t": "p",
+                "x": "Código → Figma: una CLI renderiza cada story de Storybook en Chromium headless y compila lo que dibujó el navegador en capas de Figma: las stories se convierten en componentes con variantes, flex y grid en auto layout, y los tokens de diseño en variables de Figma. Un plugin de Figma dibuja el resultado en una página llamada “Live”, que se actualiza con cada commit y conserva al lado la captura del navegador."
+              },
+              {
+                "t": "p",
+                "x": "Figma → código: cuando un diseñador edita su copia y pulsa Ready for dev, CoDesignFlo la compara con el original y envía solo los cambios —propiedades, capas, texto, colores como tokens— al agente de programación del desarrollador mediante MCP. Cada sincronización reconstruye Live y la propuesta solo se cierra cuando el código coincide. “Funciona como pull requests para el diseño.”"
+              },
+              {
+                "t": "p",
+                "x": "Requiere Storybook y la app de escritorio de Figma, y lleva 1 semana siendo la herramienta diaria del equipo. El plugin, el servidor CLI/MCP y el motor principal son de código abierto (MIT); el servicio alojado es gratuito para desarrolladores."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "photoshop-beta-text-layers",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
+      "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
+      "mini_headline": "Photoshop 평면 글자 편집",
+      "tool": "Social",
+      "source": "Kim de Been (YouTube)",
+      "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
+      "accent": "#ff2d55",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "video",
+            "yt": "X3Ez51hs8sM"
+          },
+          {
+            "t": "p",
+            "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법이다. 이 Photoshop 튜토리얼은 새 기능이 이미지 속 텍스트를 자동으로 찾아 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 과정을 보여 준다."
+          },
+          {
+            "t": "p",
+            "x": "새 Photoshop 기능은 평면 이미지에서 텍스트를 자동으로 찾아 뽑아낸 뒤 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트만 지우며 변환한 텍스트 레이어는 모두 새 레이어 그룹에 모은다. 디자인 전체를 다시 만들 필요 없이 텍스트를 편집·교체·수정하면 된다."
+          },
+          {
+            "t": "p",
+            "x": "평면화된 텍스트가 든 기존 포스터, 전단, 광고, 그래픽 같은 디자인을 훨씬 쉽게 고칠 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Photoshop beta turns flat\ntext into editable layers",
+          "body": "A new Photoshop Beta feature detects text in a flattened image and converts it into individual, editable text layers.",
+          "mini_headline": "Photoshop: editable flat text",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Learn how to convert text in a flat image into editable text layers in Adobe Photoshop Beta! In this Photoshop tutorial, I'll show you how to use this new feature to automatically detect text in an image and turn it into individual, fully editable text layers."
+              },
+              {
+                "t": "p",
+                "x": "With this new Photoshop feature, you can: automatically detect and extract text from flat images; convert detected text into individual editable Photoshop text layers; remove the original text while preserving the background; organize all converted text layers into a new layer group; edit, replace, and customize text without recreating the entire design."
+              },
+              {
+                "t": "p",
+                "x": "This feature makes it much easier to edit existing posters, flyers, advertisements, graphics, and other designs containing flattened text."
+              },
+              {
+                "t": "p",
+                "x": "This new feature is available in the latest release of Adobe Photoshop Beta for desktop, November 2026 Update (Version 28.1)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
+          "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
+          "mini_headline": "Photoshop 평면 글자 편집",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법이다. 이 Photoshop 튜토리얼은 새 기능이 이미지 속 텍스트를 자동으로 찾아 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 과정을 보여 준다."
+              },
+              {
+                "t": "p",
+                "x": "새 Photoshop 기능은 평면 이미지에서 텍스트를 자동으로 찾아 뽑아낸 뒤 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트만 지우며 변환한 텍스트 레이어는 모두 새 레이어 그룹에 모은다. 디자인 전체를 다시 만들 필요 없이 텍스트를 편집·교체·수정하면 된다."
+              },
+              {
+                "t": "p",
+                "x": "평면화된 텍스트가 든 기존 포스터, 전단, 광고, 그래픽 같은 디자인을 훨씬 쉽게 고칠 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Photoshopベータ版\n平面の文字を編集レイヤーに",
+          "body": "Photoshop Betaの新機能は画像内の文字を編集可能なテキストレイヤーに変換する。",
+          "mini_headline": "Photoshop：平面テキストを編集可能に",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Adobe Photoshop Betaで、平面画像内のテキストを編集可能なテキストレイヤーに変換する方法を紹介する。このPhotoshopチュートリアルでは、新機能を使って画像内のテキストを自動検出し、個別の完全に編集可能なテキストレイヤーに変える手順を示す。"
+              },
+              {
+                "t": "p",
+                "x": "この新しいPhotoshop機能では、次のことができる。平面画像からテキストを自動検出・抽出する。検出したテキストを個別の編集可能なPhotoshopテキストレイヤーに変換する。背景を保ったまま元のテキストを消す。変換したテキストレイヤーをすべて新しいレイヤーグループにまとめる。デザイン全体を作り直さずにテキストを編集・置換・調整する。"
+              },
+              {
+                "t": "p",
+                "x": "この機能により、統合されたテキストを含む既存のポスター、チラシ、広告、グラフィックなどのデザインがはるかに編集しやすくなる。"
+              },
+              {
+                "t": "p",
+                "x": "この新機能は、デスクトップ版Adobe Photoshop Betaの最新リリース、2026年11月アップデート(バージョン28.1)で利用できる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
+          "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
+          "mini_headline": "Photoshop：扁平文字可编辑",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "了解如何在Adobe Photoshop Beta中把扁平图像里的文字转换为可编辑的文字图层！在这篇Photoshop教程中，我将演示如何用这项新功能自动识别图像中的文字，并将其转为单独、完全可编辑的文字图层。"
+              },
+              {
+                "t": "p",
+                "x": "借助这项Photoshop新功能，你可以：自动识别并提取扁平图像中的文字；将识别出的文字转为单独可编辑的Photoshop文字图层；在保留背景的同时去除原有文字；把所有转换后的文字图层归入一个新的图层组；无需重做整个设计即可编辑、替换和自定义文字。"
+              },
+              {
+                "t": "p",
+                "x": "这项功能让编辑含有扁平化文字的现有海报、传单、广告、图形等设计变得容易得多。"
+              },
+              {
+                "t": "p",
+                "x": "这项新功能已在桌面版Adobe Photoshop Beta的最新版本——2026年11月更新（版本28.1）中提供。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Photoshop beta convierte texto\nplano en capas editables",
+          "body": "Una nueva función de Photoshop Beta detecta texto en una imagen acoplada y lo convierte en capas de texto editables.",
+          "mini_headline": "Photoshop: texto plano editable",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Aprenda a convertir el texto de una imagen plana en capas de texto editables en Adobe Photoshop Beta. En este tutorial de Photoshop le muestro cómo usar esta nueva función para detectar automáticamente el texto de una imagen y convertirlo en capas de texto individuales y totalmente editables."
+              },
+              {
+                "t": "p",
+                "x": "Con esta nueva función de Photoshop puede: detectar y extraer automáticamente texto de imágenes planas; convertir el texto detectado en capas de texto de Photoshop individuales y editables; eliminar el texto original conservando el fondo; organizar todas las capas de texto convertidas en un nuevo grupo de capas; editar, reemplazar y personalizar el texto sin rehacer todo el diseño."
+              },
+              {
+                "t": "p",
+                "x": "Esta función facilita mucho la edición de pósteres, folletos, anuncios, gráficos y otros diseños existentes que contienen texto acoplado."
+              },
+              {
+                "t": "p",
+                "x": "La nueva función está disponible en la última versión de Adobe Photoshop Beta para escritorio, actualización de noviembre de 2026 (versión 28.1)."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
+          "body": "Photoshop Beta 새 기능은 평면 이미지의 글자를 편집 레이어로 바꾼다.",
+          "mini_headline": "Photoshop: 평면 글자 편집",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법을 알아본다. 이 Photoshop 튜토리얼에서는 새 기능으로 이미지 속 텍스트를 자동 감지해 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 법을 보여 준다."
+              },
+              {
+                "t": "p",
+                "x": "이 새 Photoshop 기능으로 할 수 있는 일은 다음과 같다. 평면 이미지에서 텍스트를 자동으로 감지·추출한다. 감지한 텍스트를 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트를 지운다. 변환한 텍스트 레이어를 모두 새 레이어 그룹으로 정리한다. 디자인 전체를 다시 만들지 않고 텍스트를 편집·교체·수정한다."
+              },
+              {
+                "t": "p",
+                "x": "이 기능을 쓰면 평면화된 텍스트가 담긴 기존 포스터, 전단, 광고, 그래픽 등의 디자인을 훨씬 쉽게 고칠 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이 새 기능은 데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Photoshopベータ版\n平面の文字を編集レイヤーに",
+          "body": "Photoshop Betaの新機能は画像内の文字を編集可能なテキストレイヤーに変換する。",
+          "mini_headline": "Photoshop：平面テキストを編集可能に",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Adobe Photoshop Betaで、平面画像内のテキストを編集可能なテキストレイヤーに変換する方法を紹介する。このPhotoshopチュートリアルでは、新機能を使って画像内のテキストを自動検出し、個別の完全に編集可能なテキストレイヤーに変える手順を示す。"
+              },
+              {
+                "t": "p",
+                "x": "この新しいPhotoshop機能では、次のことができる。平面画像からテキストを自動検出・抽出する。検出したテキストを個別の編集可能なPhotoshopテキストレイヤーに変換する。背景を保ったまま元のテキストを消す。変換したテキストレイヤーをすべて新しいレイヤーグループにまとめる。デザイン全体を作り直さずにテキストを編集・置換・調整する。"
+              },
+              {
+                "t": "p",
+                "x": "この機能により、統合されたテキストを含む既存のポスター、チラシ、広告、グラフィックなどのデザインがはるかに編集しやすくなる。"
+              },
+              {
+                "t": "p",
+                "x": "この新機能は、デスクトップ版Adobe Photoshop Betaの最新リリース、2026年11月アップデート(バージョン28.1)で利用できる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
+          "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
+          "mini_headline": "Photoshop：扁平文字可编辑",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "了解如何在Adobe Photoshop Beta中把扁平图像里的文字转换为可编辑的文字图层！在这篇Photoshop教程中，我将演示如何用这项新功能自动识别图像中的文字，并将其转为单独、完全可编辑的文字图层。"
+              },
+              {
+                "t": "p",
+                "x": "借助这项Photoshop新功能，你可以：自动识别并提取扁平图像中的文字；将识别出的文字转为单独可编辑的Photoshop文字图层；在保留背景的同时去除原有文字；把所有转换后的文字图层归入一个新的图层组；无需重做整个设计即可编辑、替换和自定义文字。"
+              },
+              {
+                "t": "p",
+                "x": "这项功能让编辑含有扁平化文字的现有海报、传单、广告、图形等设计变得容易得多。"
+              },
+              {
+                "t": "p",
+                "x": "这项新功能已在桌面版Adobe Photoshop Beta的最新版本——2026年11月更新（版本28.1）中提供。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Photoshop beta convierte texto\nplano en capas editables",
+          "body": "Una nueva función de Photoshop Beta detecta texto en una imagen acoplada y lo convierte en capas de texto editables.",
+          "mini_headline": "Photoshop: texto plano editable",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "X3Ez51hs8sM"
+              },
+              {
+                "t": "p",
+                "x": "Aprenda a convertir el texto de una imagen plana en capas de texto editables en Adobe Photoshop Beta. En este tutorial de Photoshop le muestro cómo usar esta nueva función para detectar automáticamente el texto de una imagen y convertirlo en capas de texto individuales y totalmente editables."
+              },
+              {
+                "t": "p",
+                "x": "Con esta nueva función de Photoshop puede: detectar y extraer automáticamente texto de imágenes planas; convertir el texto detectado en capas de texto de Photoshop individuales y editables; eliminar el texto original conservando el fondo; organizar todas las capas de texto convertidas en un nuevo grupo de capas; editar, reemplazar y personalizar el texto sin rehacer todo el diseño."
+              },
+              {
+                "t": "p",
+                "x": "Esta función facilita mucho la edición de pósteres, folletos, anuncios, gráficos y otros diseños existentes que contienen texto acoplado."
+              },
+              {
+                "t": "p",
+                "x": "La nueva función está disponible en la última versión de Adobe Photoshop Beta para escritorio, actualización de noviembre de 2026 (versión 28.1)."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "adobe-robinson-creator-protection",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
+      "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
+      "mini_headline": "Adobe의 창작자 보호론",
+      "tool": "AI Workflow",
+      "source": "Creative Bloq",
+      "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+            "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+          },
+          {
+            "t": "p",
+            "x": "Creative Bloq은 Adobe 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나 Adobe가 창작자를 어떻게 보호하는지, AI를 두고 열린 논의가 왜 중요한지 물었다."
+          },
+          {
+            "t": "p",
+            "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하는 중이라 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자는 작품에 “학습 금지(do not train)” 표시를 달 수 있다. 지금은 플랫폼이 이 표시를 지울 수 있어 정부가 이를 의무화할 수도 있다는 게 그의 말이다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+            "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+          },
+          {
+            "t": "p",
+            "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft 같은 오픈소스 서비스에는 보안 문제를 짚으며 Adobe는 혁신을 이어 가는 것으로 맞선다고 했다."
+          },
+          {
+            "t": "p",
+            "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 사람들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내 달라고 당부한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Adobe on protecting\ncreatives from AI theft",
+          "body": "Adobe SVP Karen Robinson argues AI won't replace creatives and calls for open conversation about how AI is used.",
+          "mini_headline": "Adobe on creator protection",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026 (Image credit: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq sat down with Karen Robinson, Senior Vice President and Deputy General Counsel, Intellectual Property and Litigation at Adobe, to discuss how Adobe is protecting its creatives and the importance of open discussion about AI."
+              },
+              {
+                "t": "p",
+                "x": "Robinson says US courts are deciding the input (training) side, so Adobe leans in on output. Content Credentials, an open-source standard Adobe helped create, is used by 5,000 companies and lets creatives mark work as “do not train”; she says governments could make that mandatory, since platforms can currently strip it out."
               },
               {
                 "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/how-clay-ui-works.jpg",
-                "cap": "Cómo funciona Clay UI"
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026 (Image credit: Adobe)"
               },
               {
                 "t": "p",
-                "x": "`npx @behavio1/clayui init` instala una skill para Claude Code, Codex, Cursor y otros agentes, y crea un índice local. Clay UI nunca instala un componente ni una dependencia en tu proyecto."
+                "x": "“We think of AI as a tool in the hands of artists, not as a thing in and of itself.” On ArtCraft and other open-source offerings, she points to security issues and says Adobe responds by continuing to innovate."
+              },
+              {
+                "t": "p",
+                "x": "“Firstly, a universe in which AI replaces folks? I just don't see it. Art is fundamentally tied to humanity in a way that we just can't separate.” She urges skeptics to engage, and to talk to regulators and legislators."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
+          "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
+          "mini_headline": "Adobe의 창작자 보호론",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq은 Adobe 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나 Adobe가 창작자를 어떻게 보호하는지, AI를 두고 열린 논의가 왜 중요한지 물었다."
+              },
+              {
+                "t": "p",
+                "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하는 중이라 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자는 작품에 “학습 금지(do not train)” 표시를 달 수 있다. 지금은 플랫폼이 이 표시를 지울 수 있어 정부가 이를 의무화할 수도 있다는 게 그의 말이다."
               },
               {
                 "t": "img",
-                "src": "https://raw.githubusercontent.com/behavio1/clay-ui/main/docs/images/before-after.jpg",
-                "cap": "Cinco pantallas, antes y después"
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
               },
               {
                 "t": "p",
-                "x": "Solo se indexan bibliotecas cuya licencia permite la redistribución; la búsqueda es local y sin clave por defecto, con búsqueda semántica opcional mediante Gemini. Aviso: el artículo es del equipo que desarrolla Clay UI."
+                "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft 같은 오픈소스 서비스에는 보안 문제를 짚으며 Adobe는 혁신을 이어 가는 것으로 맞선다고 했다."
+              },
+              {
+                "t": "p",
+                "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 사람들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내 달라고 당부한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Adobeが語る\nAI盗用からの創作者保護",
+          "body": "Adobe SVPのKaren Robinsonは、AIが創作者に代わることはないと語る。",
+          "mini_headline": "Adobeが語る創作者保護",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloqは、Adobeの知的財産・訴訟担当シニアバイスプレジデント兼副法務責任者Karen Robinsonに話を聞き、Adobeがクリエイターをどう守っているのか、そしてAIについて開かれた議論がなぜ重要なのかを語り合った。"
+              },
+              {
+                "t": "p",
+                "x": "Robinsonによれば、入力(学習)側はUS(米国)の裁判所が判断している最中なので、Adobeは出力側に注力している。Adobeが策定に関わったオープンソース標準Content Credentialsは5,000社が使い、クリエイターが作品に「学習禁止(do not train)」と示せる。現状ではプラットフォームがそれを除去できるため、政府が義務化することもありうると彼女は言う。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "「私たちはAIを、それ自体で独立したものではなく、アーティストの手にある道具だと考えている」。ArtCraftなどのオープンソースの選択肢についてはセキュリティ上の問題を指摘し、Adobeは革新を続けることで応えると語る。"
+              },
+              {
+                "t": "p",
+                "x": "「まず、AIが人に取って代わる世界? 私にはまったく想像できない。アートは切り離せない形で人間性と根本的に結びついている」。彼女は懐疑的な人々にも議論に加わり、規制当局や議員と話すよう促す。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
+          "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
+          "mini_headline": "Adobe谈创作者保护",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq与Adobe高级副总裁、知识产权与诉讼副总法律顾问Karen Robinson进行了交谈，讨论Adobe如何保护创作者，以及围绕AI开展公开讨论的重要性。"
+              },
+              {
+                "t": "p",
+                "x": "Robinson表示，输入（训练）端正由US（美国）法院裁决，因此Adobe把重心放在输出端。Adobe参与创建的开源标准Content Credentials已有5,000家公司使用，可让创作者把作品标记为“禁止训练（do not train）”；她说，由于平台目前可以去除这一标记，政府可以将其定为强制要求。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+              },
+              {
+                "t": "p",
+                "x": "“我们把AI视为艺术家手中的工具，而不是一个独立存在的东西。”谈到ArtCraft等开源产品，她指出其存在安全问题，并表示Adobe的回应是持续创新。"
+              },
+              {
+                "t": "p",
+                "x": "“首先，一个AI取代人的世界？我实在看不到。艺术与人性有着根本的联系，我们根本无法将其分开。”她敦促持怀疑态度的人参与进来，并与监管者和立法者沟通。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Adobe, sobre cómo proteger\na los creativos del robo de AI",
+          "body": "Karen Robinson, SVP de Adobe, afirma que la AI no reemplazará a los creativos y pide un diálogo abierto sobre su uso.",
+          "mini_headline": "Adobe y la protección de creativos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq conversó con Karen Robinson, vicepresidenta sénior y asesora jurídica general adjunta de Propiedad Intelectual y Litigios de Adobe, sobre cómo Adobe protege a sus creativos y la importancia de un debate abierto sobre la AI."
+              },
+              {
+                "t": "p",
+                "x": "Robinson afirma que los tribunales de US (EE. UU.) están decidiendo la parte de entrada (entrenamiento), por lo que Adobe se centra en la salida. Content Credentials, un estándar de código abierto que Adobe ayudó a crear, lo usan 5,000 empresas y permite a los creativos marcar sus obras como “do not train” (no entrenar); según ella, los gobiernos podrían hacerlo obligatorio, ya que hoy las plataformas pueden eliminarlo."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "“Pensamos en la AI como una herramienta en manos de los artistas, no como algo en sí mismo.” Sobre ArtCraft y otras ofertas de código abierto, señala problemas de seguridad y dice que Adobe responde con innovación constante."
+              },
+              {
+                "t": "p",
+                "x": "“Para empezar, ¿un universo en el que la AI reemplace a la gente? Simplemente no lo veo. El arte está ligado fundamentalmente a la humanidad de una forma que no podemos separar.” Insta a los escépticos a participar y a hablar con reguladores y legisladores."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
+          "body": "Adobe SVP Karen Robinson은 AI의 창작자 대체를 부정한다.",
+          "mini_headline": "Adobe의 창작자 보호론",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq은 Adobe의 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나, Adobe가 창작자를 어떻게 보호하고 있는지와 AI에 관한 열린 논의가 왜 중요한지 이야기를 나눴다."
+              },
+              {
+                "t": "p",
+                "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하고 있어 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자가 작품에 “학습 금지(do not train)” 표시를 할 수 있게 한다. 현재는 플랫폼이 이 표시를 지울 수 있으므로 정부가 이를 의무화할 수 있다고 그는 말한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft를 비롯한 오픈소스 서비스에 대해서는 보안 문제를 지적하며, Adobe는 계속 혁신하는 것으로 대응한다고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 이들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내라고 당부한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Adobeが語る\nAI盗用からの創作者保護",
+          "body": "Adobe SVPのKaren Robinsonは、AIが創作者に代わることはないと語る。",
+          "mini_headline": "Adobeが語る創作者保護",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloqは、Adobeの知的財産・訴訟担当シニアバイスプレジデント兼副法務責任者Karen Robinsonに話を聞き、Adobeがクリエイターをどう守っているのか、そしてAIについて開かれた議論がなぜ重要なのかを語り合った。"
+              },
+              {
+                "t": "p",
+                "x": "Robinsonによれば、入力(学習)側はUS(米国)の裁判所が判断している最中なので、Adobeは出力側に注力している。Adobeが策定に関わったオープンソース標準Content Credentialsは5,000社が使い、クリエイターが作品に「学習禁止(do not train)」と示せる。現状ではプラットフォームがそれを除去できるため、政府が義務化することもありうると彼女は言う。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "「私たちはAIを、それ自体で独立したものではなく、アーティストの手にある道具だと考えている」。ArtCraftなどのオープンソースの選択肢についてはセキュリティ上の問題を指摘し、Adobeは革新を続けることで応えると語る。"
+              },
+              {
+                "t": "p",
+                "x": "「まず、AIが人に取って代わる世界? 私にはまったく想像できない。アートは切り離せない形で人間性と根本的に結びついている」。彼女は懐疑的な人々にも議論に加わり、規制当局や議員と話すよう促す。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
+          "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
+          "mini_headline": "Adobe谈创作者保护",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq与Adobe高级副总裁、知识产权与诉讼副总法律顾问Karen Robinson进行了交谈，讨论Adobe如何保护创作者，以及围绕AI开展公开讨论的重要性。"
+              },
+              {
+                "t": "p",
+                "x": "Robinson表示，输入（训练）端正由US（美国）法院裁决，因此Adobe把重心放在输出端。Adobe参与创建的开源标准Content Credentials已有5,000家公司使用，可让创作者把作品标记为“禁止训练（do not train）”；她说，由于平台目前可以去除这一标记，政府可以将其定为强制要求。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+              },
+              {
+                "t": "p",
+                "x": "“我们把AI视为艺术家手中的工具，而不是一个独立存在的东西。”谈到ArtCraft等开源产品，她指出其存在安全问题，并表示Adobe的回应是持续创新。"
+              },
+              {
+                "t": "p",
+                "x": "“首先，一个AI取代人的世界？我实在看不到。艺术与人性有着根本的联系，我们根本无法将其分开。”她敦促持怀疑态度的人参与进来，并与监管者和立法者沟通。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Adobe, sobre cómo proteger\na los creativos del robo de AI",
+          "body": "Karen Robinson, SVP de Adobe, afirma que la AI no reemplazará a los creativos y pide un diálogo abierto sobre su uso.",
+          "mini_headline": "Adobe y la protección de creativos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Creative Bloq conversó con Karen Robinson, vicepresidenta sénior y asesora jurídica general adjunta de Propiedad Intelectual y Litigios de Adobe, sobre cómo Adobe protege a sus creativos y la importancia de un debate abierto sobre la AI."
+              },
+              {
+                "t": "p",
+                "x": "Robinson afirma que los tribunales de US (EE. UU.) están decidiendo la parte de entrada (entrenamiento), por lo que Adobe se centra en la salida. Content Credentials, un estándar de código abierto que Adobe ayudó a crear, lo usan 5,000 empresas y permite a los creativos marcar sus obras como “do not train” (no entrenar); según ella, los gobiernos podrían hacerlo obligatorio, ya que hoy las plataformas pueden eliminarlo."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "“Pensamos en la AI como una herramienta en manos de los artistas, no como algo en sí mismo.” Sobre ArtCraft y otras ofertas de código abierto, señala problemas de seguridad y dice que Adobe responde con innovación constante."
+              },
+              {
+                "t": "p",
+                "x": "“Para empezar, ¿un universo en el que la AI reemplace a la gente? Simplemente no lo veo. El arte está ligado fundamentalmente a la humanidad de una forma que no podemos separar.” Insta a los escépticos a participar y a hablar con reguladores y legisladores."
               }
             ]
           }

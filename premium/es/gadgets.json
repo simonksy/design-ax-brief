@@ -14193,6 +14193,126 @@
           "x": "XPeng también prevé ingresos recurrentes más allá del hardware, procedentes de suscripciones de software, actualizaciones, formación y servicios."
         }
       ]
+    },
+    "gadgets/invisispeech-tongue-silent-speech": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "InvisiSpeech es obra de Yijing Jiang, estudiante de doctorado en Aarhus, y de un equipo que abarca ETH Zürich y Penn State; afirma ser “la primera interfaz de habla silenciosa diseñada para una interacción verdaderamente invisible mediante un dispositivo intraoral”. En un estudio inicial con 15 personas, “movimientos sutiles de la lengua” bastaron para ayudar a Siri a reconocer 50 comandos básicos como “¿Cómo va la bolsa?”"
+        },
+        {
+          "t": "video",
+          "yt": "AvEWl3u6c7g"
+        }
+      ]
+    },
+    "gadgets/chatgpt-android-agent-teardown": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Según Android Authority, un análisis del APK de la versión 1.2026.328 de la app de ChatGPT para Android ha revelado solicitudes de permisos no publicadas para acciones como hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver tu pantalla."
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT podría leer las llamadas recientes, buscar contactos, hacer una llamada cuando se lo pidas y leer o enviar mensajes. Podría controlar la música mediante el acceso a notificaciones de Android, con la posibilidad de pausar, reanudar o cambiar de pista. Al igual que la función “Ask about screen” de Gemini, también podría leer lo que aparece en tu pantalla una vez activada la opción “Use screen and app data”."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "ChatGPT Dots"
+        },
+        {
+          "t": "p",
+          "x": "El análisis también sugiere una nueva forma de conectar Dots, los agentes de AI siempre activos que OpenAI presentó en septiembre, con Android mediante una tarjeta Dot dedicada. Las referencias en el código “allowedWhileLocked” y “useDotAsAssistant” indican que se podría acceder a un Dot con el teléfono bloqueado y usarlo como asistente digital predeterminado."
+        },
+        {
+          "t": "p",
+          "x": "No está claro cómo funcionarán exactamente estas funciones en la práctica ni cuándo llegarán."
+        }
+      ]
+    },
+    "gadgets/lenovo-chatgpt-preload-windows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI ha publicado un artículo en su centro de ayuda que detalla una promoción de ChatGPT Business para PCs Lenovo con Windows elegibles que traen preinstalada la app de escritorio de ChatGPT. El artículo no indica qué modelos ni regiones son elegibles, y Lenovo no ha hecho comentarios. La app también puede aparecer en Lenovo Now o Lenovo Vantage."
+        },
+        {
+          "t": "p",
+          "x": "Un espacio de trabajo solo puede recibir una de dos ofertas. Los espacios de trabajo de ChatGPT Business existentes que inicien sesión a través de la app preinstalada reciben $100 en total. Los nuevos espacios de trabajo creados desde la app preinstalada pueden recibir $100 por cada puesto elegible comprado durante los primeros 90 días."
+        },
+        {
+          "t": "p",
+          "x": "Los créditos promocionales deben usarse dentro de los 60 días posteriores a su abono. No reducen las cuotas de suscripción ni otorgan créditos de API. Ambas ofertas requieren la versión 26.1117.31558 o posterior de la app de escritorio de ChatGPT, e instalar ChatGPT por cuenta propia en un dispositivo Lenovo no otorga elegibilidad. OpenAI no ha dicho cuántos PCs Lenovo se venden con ChatGPT preinstalado."
+        }
+      ]
+    },
+    "gadgets/coloros17-ai-subscription-oneplus": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OnePlus confirmó recientemente que empezará a imponer límites de uso a algunas funciones de AI en ColorOS 17, con una cuota gratuita tras la cual los usuarios podrán pagar por más o esperar a que se reinicie. Según una publicación en X del usuario Ashok Mor, OPPO ha empezado a ofrecer en India planes de AI por suscripción para ColorOS 17: Basic a Rs. 289/mes (~$3) por 20,000 créditos, Pro a Rs. 579/mes (~$6) por 50,000 créditos y Ultra a Rs. 959/mes (~$10) por 100,000 créditos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+          "cap": "@_techibee / X"
+        },
+        {
+          "t": "p",
+          "x": "Según se informa, los créditos se comparten entre Live Translation, AI Photo Agent y Transcription. Basic ofrece unos 50 usos de Photo Agent o 100 minutos de traducción; Pro, 125 usos o 250 minutos, y Ultra, alrededor de 250 usos o 500 minutos. Los paquetes de recarga parten de Rs. 189 (~$2) por 10,000 créditos, válidos durante un año, y una oferta por tiempo limitado regala 10,000 créditos gratuitos al mes durante un año."
+        },
+        {
+          "t": "p",
+          "x": "Otras funciones de AI de ColorOS 17 podrían seguir siendo gratuitas, al menos por ahora. Ni OnePlus ni OPPO han anunciado oficialmente un despliegue ni confirmado precios para otras regiones."
+        }
+      ]
+    },
+    "gadgets/sharp-simple-smartphone8": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
+          "cap": "El Sharp Simple Smartphone 8 incluye protección AI-powered frente a llamadas sospechosas"
+        },
+        {
+          "t": "p",
+          "x": "Sharp ha anunciado el Simple Smartphone 8, un nuevo smartphone Android dirigido a personas mayores y a quienes usan un smartphone por primera vez. Sucede al Simple Smartphone 7 con una pantalla más grande y una mejor protección frente a llamadas fraudulentas."
+        },
+        {
+          "t": "p",
+          "x": "Debajo de la pantalla hay tres botones físicos para llamar, volver a la pantalla de inicio y consultar el correo electrónico. Un botón lateral personalizable activa por defecto el control por voz. El teléfono usa un procesador MediaTek Dimensity 6300, 4GB de RAM y 64GB de almacenamiento."
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo modo de fotografía de documentos usa AI para eliminar sombras y corregir la distorsión de perspectiva al fotografiar recibos, menús y otros documentos."
+        },
+        {
+          "t": "p",
+          "x": "Una vez activada, la función de detección de llamadas fraudulentas AI-powered analiza las conversaciones durante las llamadas y avisa con advertencias en pantalla, sonido y vibración si detecta una posible estafa. Otra función reproduce un mensaje a quienes llaman desde números desconocidos antes de que el usuario conteste, graba sus respuestas y las muestra como texto."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
+          "cap": "Sharp Simple Smartphone 8 en dorado champán, azul y rojo."
+        },
+        {
+          "t": "p",
+          "x": "El Sharp Simple Smartphone 8 saldrá a la venta a través de SoftBank en Japón el 4 de diciembre de 2026, por JPY 69,840 (unos $439), impuestos incluidos. Aún no se ha anunciado su disponibilidad fuera de Japón."
+        }
+      ]
     }
   }
 }

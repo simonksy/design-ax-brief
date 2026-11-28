@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "marketing",
   "cards": [
     {
-      "id": "ico-adtech-agent-accountability",
+      "id": "kalibrate-fuel-pricing-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 에이전트 광고도\nUK 당국 \"광고주 책임\"",
-      "body": "ICO는 51쪽 보고서에서 AI 에이전트 캠페인도 광고주가 책임진다고 했다.",
-      "mini_headline": "ICO: 에이전트 광고도 광고주 몫",
+      "headline": "AI 가격 도구 공유\n주유소 체인 피소",
+      "body": "Kalibrate와 주유업체 여섯 곳이 AI로 기름값을 올렸다며 집단소송을 당했다.",
+      "mini_headline": "주유소 체인, AI 가격 소송",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+      "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
@@ -19,173 +19,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+            "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
           },
           {
             "t": "p",
-            "x": "UK 정보위원회(Information Commissioner's Office)는 2026년 11월 13일 자 51쪽 보고서에서 대규모 언어 모델과 AI 에이전트가 \"온라인 광고에 새로운 데이터 보호 요건을 만들지 않는다\"고 결론지었다. 기업은 \"에이전틱 AI 시스템에 캠페인 운영이나 최적화를 맡긴다고 해서 책임을 넘길 수 없다\"는 점도 못 박았다."
+            "x": "운전자 두 명이 2026년 11월 25일 US 펜실베이니아 동부 연방지방법원에 집단소송을 냈다. 가격 책정 소프트웨어 기업 Kalibrate Pricing Inc.와 Wawa, Speedway 등 연료 소매업체 여섯 곳이 인공지능 시스템 하나로 휘발유 가격을 실제 경쟁에서 정해졌을 수준보다 높게 묶어 뒀다는 주장이다. 소장(Willis v. Kalibrate Pricing Inc.)에는 Kwik Trip, EG America, Murphy Oil USA, QuickChek도 이름을 올렸다. 원고 측은 이를 Sherman Act Section 1 위반인 '허브 앤 스포크 공모(hub-and-spoke conspiracy)'로 본다."
           },
           {
             "t": "p",
-            "x": "보고서 \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI\"(LLMs와 에이전틱 AI 시대의 온라인 광고)가 새 법적 요건을 만들지는 않는다. 다루는 범위는 챗봇 광고, AI 쇼핑 어시스턴트, 월드 가든의 \"감독형 자율성(supervised autonomy)\", AdCP·Agentic Real Time Framework 같은 에이전트 프로토콜까지다. 보고서는 \"캠페인 성과를 모니터링하는 것만으로는 의미 있는 감독이 되지 않는다\"고 짚었다."
+            "x": "원고들 말대로라면 소매업체들은 주유 가격과 기밀 판매 데이터를 같은 소프트웨어인 Kalibrate Fuel Pricing에 넘겼고, 이 소프트웨어는 서로 값을 내릴 이유가 사라지도록 경쟁 주유소들의 가격을 정했다. Kalibrate는 \"Kalibrate의 특허받은 머신러닝 모델이 최적의 연료 가격을 추천한다\"고 홍보한다. 소장에 실린 도표를 보면 가격의 약 80%가 \"Auto-Implemented\"로 주유기와 가격 표지판에 곧바로 반영된다."
           },
           {
             "t": "p",
-            "x": "쿠키 동의 규칙은 챗봇 안에서도 똑같이 적용된다. 사용자가 털어놓은 증상으로 챗봇이 건강 상태를 추정해 광고에 쓴다면 \"그 처리는 특수 범주 데이터를 포함하는\" 것이라 명시적 동의를 받아야 한다. \"AI-powered\"나 \"privacy-preserving\" 같은 라벨만으로는 증거가 되지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "이번 결과는 곧 나올 에이전틱 AI·자동화된 의사결정 지침과, 준비 중인 실무 규약(code of practice)에 담긴다."
+            "x": "소송 대상은 2022년 11월 23일 이후 캘리포니아 밖에서 산 휘발유다. 소장은 값이 한 센트 오를 때마다 운전자들이 해마다 $1.2bn 이상을 더 낸다고 주장하지만, 이 과다 청구액은 US 주유소에서 직접 잰 값이 아니라 독일 연구를 토대로 추정한 수치다. 어떤 주장도 아직 법정에서 검증되지 않았고 피고 측 답변 기한도 남아 있다. Kalibrate는 고객끼리 데이터를 공유하지 않는다고 공개적으로 밝혀 왔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UK regulator keeps advertisers\naccountable for AI agents",
-          "body": "The ICO's 51-page adtech report keeps advertisers accountable when AI agents run their campaigns.",
-          "mini_headline": "ICO: advertisers own agent-run ads",
+          "headline": "Gas chains sued over\nshared AI pricing tool",
+          "body": "A class action claims Kalibrate and six fuel retailers used one AI system fed pooled data to keep pump prices high.",
+          "mini_headline": "Gas chains sued\nover AI pricing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "In a 51-page report dated November 13, 2026, the UK Information Commissioner's Office concluded that large language models and AI agents \"don't create a new set of data protection requirements for online advertising\" - and that a company \"can't transfer its responsibility by having an agentic AI system handle campaign activities or optimisation.\""
+                "x": "Two drivers filed a proposed class action in the US District Court for the Eastern District of Pennsylvania on November 25, 2026, accusing pricing software company Kalibrate Pricing Inc. and six fuel retailers, among them Wawa and Speedway, of using one artificial intelligence system to keep gasoline prices above the level that street-corner competition would produce. The complaint, Willis v. Kalibrate Pricing Inc., also names Kwik Trip, EG America, Murphy Oil USA and QuickChek, and calls it a \"hub-and-spoke conspiracy\" under Section 1 of the Sherman Act."
               },
               {
                 "t": "p",
-                "x": "The report, \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI,\" creates no new legal requirements. It covers chatbot ads, AI shopping assistants, walled-garden \"supervised autonomy\" and agent protocols such as AdCP and the Agentic Real Time Framework. \"Simply monitoring campaign performance won't provide meaningful oversight,\" it says."
+                "x": "The plaintiffs say the retailers handed their pump prices and confidential sales data to the same software, Kalibrate Fuel Pricing, which then priced rival stations in ways that removed the incentive to undercut one another. Kalibrate says \"Kalibrate's patented machine learning models recommend optimal fuel prices,\" and a diagram in the complaint shows about 80% of prices flowing straight to pumps and signs as \"Auto-Implemented.\""
               },
               {
                 "t": "p",
-                "x": "Cookie consent rules still apply inside chatbots. If a chatbot infers a likely health condition from described symptoms and uses it to shape ads, \"the processing therefore involves special category data,\" which needs explicit consent. Labels such as \"AI-powered\" or \"privacy-preserving\" are not evidence."
-              },
-              {
-                "t": "p",
-                "x": "The findings will feed into forthcoming guidance on agentic AI and automated decision-making and a planned code of practice."
+                "x": "The case covers gas bought since November 23, 2022 outside California, and the suit says each extra cent costs drivers over $1.2bn a year. The overcharge figures are extrapolated from a German study rather than measured at US stations. None of the allegations has been tested in court, the defendants' responses are not yet due, and Kalibrate has said publicly that it does not share data between customers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 에이전트 광고도\nUK 당국 \"광고주 책임\"",
-          "body": "ICO는 51쪽 보고서에서 AI 에이전트 캠페인도 광고주가 책임진다고 했다.",
-          "mini_headline": "ICO: 에이전트 광고도 광고주 몫",
+          "headline": "AI 가격 도구 공유\n주유소 체인 피소",
+          "body": "Kalibrate와 주유업체 여섯 곳이 AI로 기름값을 올렸다며 집단소송을 당했다.",
+          "mini_headline": "주유소 체인, AI 가격 소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "UK 정보위원회(Information Commissioner's Office)는 2026년 11월 13일 자 51쪽 보고서에서 대규모 언어 모델과 AI 에이전트가 \"온라인 광고에 새로운 데이터 보호 요건을 만들지 않는다\"고 결론지었다. 기업은 \"에이전틱 AI 시스템에 캠페인 운영이나 최적화를 맡긴다고 해서 책임을 넘길 수 없다\"는 점도 못 박았다."
+                "x": "운전자 두 명이 2026년 11월 25일 US 펜실베이니아 동부 연방지방법원에 집단소송을 냈다. 가격 책정 소프트웨어 기업 Kalibrate Pricing Inc.와 Wawa, Speedway 등 연료 소매업체 여섯 곳이 인공지능 시스템 하나로 휘발유 가격을 실제 경쟁에서 정해졌을 수준보다 높게 묶어 뒀다는 주장이다. 소장(Willis v. Kalibrate Pricing Inc.)에는 Kwik Trip, EG America, Murphy Oil USA, QuickChek도 이름을 올렸다. 원고 측은 이를 Sherman Act Section 1 위반인 '허브 앤 스포크 공모(hub-and-spoke conspiracy)'로 본다."
               },
               {
                 "t": "p",
-                "x": "보고서 \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI\"(LLMs와 에이전틱 AI 시대의 온라인 광고)가 새 법적 요건을 만들지는 않는다. 다루는 범위는 챗봇 광고, AI 쇼핑 어시스턴트, 월드 가든의 \"감독형 자율성(supervised autonomy)\", AdCP·Agentic Real Time Framework 같은 에이전트 프로토콜까지다. 보고서는 \"캠페인 성과를 모니터링하는 것만으로는 의미 있는 감독이 되지 않는다\"고 짚었다."
+                "x": "원고들 말대로라면 소매업체들은 주유 가격과 기밀 판매 데이터를 같은 소프트웨어인 Kalibrate Fuel Pricing에 넘겼고, 이 소프트웨어는 서로 값을 내릴 이유가 사라지도록 경쟁 주유소들의 가격을 정했다. Kalibrate는 \"Kalibrate의 특허받은 머신러닝 모델이 최적의 연료 가격을 추천한다\"고 홍보한다. 소장에 실린 도표를 보면 가격의 약 80%가 \"Auto-Implemented\"로 주유기와 가격 표지판에 곧바로 반영된다."
               },
               {
                 "t": "p",
-                "x": "쿠키 동의 규칙은 챗봇 안에서도 똑같이 적용된다. 사용자가 털어놓은 증상으로 챗봇이 건강 상태를 추정해 광고에 쓴다면 \"그 처리는 특수 범주 데이터를 포함하는\" 것이라 명시적 동의를 받아야 한다. \"AI-powered\"나 \"privacy-preserving\" 같은 라벨만으로는 증거가 되지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "이번 결과는 곧 나올 에이전틱 AI·자동화된 의사결정 지침과, 준비 중인 실무 규약(code of practice)에 담긴다."
+                "x": "소송 대상은 2022년 11월 23일 이후 캘리포니아 밖에서 산 휘발유다. 소장은 값이 한 센트 오를 때마다 운전자들이 해마다 $1.2bn 이상을 더 낸다고 주장하지만, 이 과다 청구액은 US 주유소에서 직접 잰 값이 아니라 독일 연구를 토대로 추정한 수치다. 어떤 주장도 아직 법정에서 검증되지 않았고 피고 측 답변 기한도 남아 있다. Kalibrate는 고객끼리 데이터를 공유하지 않는다고 공개적으로 밝혀 왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント広告も\n広告主の責任 UK当局",
-          "body": "ICOは51ページの報告書で、AIエージェントが運用しても広告主の責任だとした。",
-          "mini_headline": "ICO：エージェント広告も広告主の責任",
+          "headline": "AI価格ツール共有で\n給油チェーン提訴",
+          "body": "Kalibrateと燃料小売六社がAIで給油価格を高止まりさせたとする集団訴訟だ。",
+          "mini_headline": "AI価格でガソリン各社提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年11月13日付の51ページの報告書で、UK情報コミッショナー事務局（Information Commissioner's Office）は、大規模言語モデルとAIエージェントは「オンライン広告に新たなデータ保護要件を生み出すものではない」と結論づけた。さらに企業は「エージェント型AIシステムにキャンペーン運用や最適化を任せても、その責任を移すことはできない」とした。"
+                "x": "運転者二人が2026年11月25日、ペンシルベニア東部地区のUS連邦地方裁判所に集団訴訟を起こした。価格設定ソフトウェア企業Kalibrate Pricing Inc.と、WawaやSpeedwayを含む燃料小売六社が、一つの人工知能システムを使い、ガソリン価格を街角の競争で決まる水準より高く保ったと訴えている。訴状(Willis v. Kalibrate Pricing Inc.)はKwik Trip、EG America、Murphy Oil USA、QuickChekも被告に挙げ、これをSherman Act Section 1に基づく「ハブ・アンド・スポーク型の共謀(hub-and-spoke conspiracy)」と位置づけている。"
               },
               {
                 "t": "p",
-                "x": "報告書「AdTech 3.0: Online advertising in the age of LLMs and agentic AI」（LLMsとエージェント型AIの時代のオンライン広告）は、新たな法的要件を設けるものではない。チャットボット広告、AIショッピングアシスタント、ウォールドガーデンの「監督付き自律（supervised autonomy）」、AdCPやAgentic Real Time Frameworkといったエージェントプロトコルを扱う。「キャンペーンの成果を監視するだけでは、意味のある監督にはならない」と報告書は述べる。"
+                "x": "原告側によると、小売各社は給油価格と機密の販売データを同じソフトウェアであるKalibrate Fuel Pricingに渡し、同ソフトは互いに値下げする動機がなくなるように競合店の価格を設定したという。Kalibrateは「Kalibrateの特許取得済み機械学習モデルが最適な燃料価格を推奨する」としており、訴状の図では価格の約80%が「Auto-Implemented」として給油機と看板にそのまま反映される流れが示されている。"
               },
               {
                 "t": "p",
-                "x": "クッキー同意のルールはチャットボット内でも引き続き適用される。チャットボットが利用者の説明した症状から健康状態を推測し、それを広告に使う場合、「その処理は特別カテゴリーのデータを含む」ため、明示的な同意が必要になる。「AI-powered」や「privacy-preserving」といったラベルは証拠にならない。"
-              },
-              {
-                "t": "p",
-                "x": "今回の知見は、今後公表されるエージェント型AIと自動化された意思決定に関するガイダンス、そして策定予定の行動規範（code of practice）に反映される。"
+                "x": "対象は2022年11月23日以降にカリフォルニア州以外で購入されたガソリンで、訴状は上乗せされるセントごとに運転者の負担が年間$1.2bn 超に上ると主張する。過大請求の推計はUSの給油所で測定したものではなく、ドイツの研究から外挿したものだ。いずれの主張も法廷で検証されておらず、被告側の答弁期限もまだ来ていない。Kalibrateは顧客間でデータを共有していないと公に述べている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK监管机构：AI智能体\n广告仍由广告主负责",
-          "body": "ICO发布51页广告技术报告，明确AI智能体运营广告活动时，广告主仍须担责。",
-          "mini_headline": "ICO：智能体投放广告由广告主负责",
+          "headline": "共用AI定价工具\n加油站连锁遭起诉",
+          "body": "集体诉讼称Kalibrate与六家燃油零售商用同一套AI系统汇集数据，维持高油价。",
+          "mini_headline": "加油站连锁因AI定价被诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "在一份日期为2026年11月13日、长达51页的报告中，UK信息专员办公室（Information Commissioner's Office）得出结论：大语言模型和AI智能体“不会为在线广告带来一套新的数据保护要求”，企业也“不能通过让智能体AI系统处理广告活动或优化来转移自身责任”。"
+                "x": "两名司机于2026年11月25日向US宾夕法尼亚东区联邦地区法院提起拟议集体诉讼，指控定价软件公司Kalibrate Pricing Inc.和包括Wawa、Speedway在内的六家燃油零售商使用同一套人工智能系统，使汽油价格高于街头竞争本应形成的水平。诉状（Willis v. Kalibrate Pricing Inc.）还将Kwik Trip、EG America、Murphy Oil USA和QuickChek列为被告，并称这是Sherman Act Section 1所指的\"中心辐射式共谋\"（hub-and-spoke conspiracy）。"
               },
               {
                 "t": "p",
-                "x": "这份题为“AdTech 3.0: Online advertising in the age of LLMs and agentic AI”（LLMs与智能体AI时代的在线广告）的报告并未设立新的法律要求。报告涵盖聊天机器人广告、AI购物助手、围墙花园的“监督式自主”（supervised autonomy），以及AdCP和Agentic Real Time Framework等智能体协议。报告指出：“仅仅监测广告活动表现，无法构成有意义的监督。”"
+                "x": "原告称，这些零售商把油价和机密销售数据交给同一款软件Kalibrate Fuel Pricing，该软件为相互竞争的加油站定价，消除了彼此降价的动力。Kalibrate称\"Kalibrate的专利机器学习模型会推荐最优燃油价格\"，诉状中的一张图显示，约80%的价格以\"Auto-Implemented\"方式直接传到加油机和价格牌上。"
               },
               {
                 "t": "p",
-                "x": "Cookie同意规则在聊天机器人中依然适用。如果聊天机器人根据用户描述的症状推断其可能的健康状况，并据此调整广告，“该处理因此涉及特殊类别数据”，需要获得明确同意。“AI-powered”或“privacy-preserving”之类的标签并不能作为证据。"
-              },
-              {
-                "t": "p",
-                "x": "这些结论将纳入即将发布的智能体AI与自动化决策指南，以及一份拟议中的行为准则（code of practice）。"
+                "x": "此案涵盖2022年11月23日以来在加州以外购买的汽油，诉状称每多一美分，司机每年就要多付$1.2bn 以上。多收费用的数字是根据一项德国研究推算的，并非在US加油站实测所得。所有指控均未经法庭检验，被告尚未到答辩期限，Kalibrate已公开表示不会在客户之间共享数据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Regulador de UK: el anunciante\nresponde por sus agentes de AI",
-          "body": "El informe adtech de 51 páginas del ICO responsabiliza a los anunciantes cuando agentes de AI llevan sus campañas.",
-          "mini_headline": "ICO: el anunciante responde por sus agentes",
+          "headline": "Demandan a gasolineras por\nusar una AI de precios común",
+          "body": "Una demanda colectiva acusa a Kalibrate y seis gasolineras de usar una AI con datos comunes para inflar precios.",
+          "mini_headline": "Demanda a gasolineras por AI de precios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "En un informe de 51 páginas fechado el 13 de noviembre de 2026, la Information Commissioner's Office del UK concluyó que los modelos de lenguaje de gran tamaño y los agentes de AI «no crean un nuevo conjunto de requisitos de protección de datos para la publicidad online», y que una empresa «no puede transferir su responsabilidad haciendo que un sistema de AI agéntica gestione las actividades o la optimización de las campañas»."
+                "x": "Dos conductores presentaron el 25 de noviembre de 2026 una propuesta de demanda colectiva ante el US District Court for the Eastern District of Pennsylvania, en la que acusan a la empresa de software de precios Kalibrate Pricing Inc. y a seis minoristas de combustible, entre ellos Wawa y Speedway, de usar un único sistema de inteligencia artificial para mantener los precios de la gasolina por encima del nivel que produciría la competencia entre estaciones vecinas. La demanda, Willis v. Kalibrate Pricing Inc., también señala a Kwik Trip, EG America, Murphy Oil USA y QuickChek, y lo califica de \"conspiración de tipo hub-and-spoke\" conforme a la Section 1 de la Sherman Act."
               },
               {
                 "t": "p",
-                "x": "El informe, «AdTech 3.0: Online advertising in the age of LLMs and agentic AI», no crea nuevos requisitos legales. Aborda los anuncios en chatbots, los asistentes de compra con AI, la «autonomía supervisada» (supervised autonomy) de los jardines vallados y protocolos de agentes como AdCP y el Agentic Real Time Framework. «Limitarse a monitorizar el rendimiento de la campaña no proporcionará una supervisión significativa», señala."
+                "x": "Los demandantes sostienen que los minoristas entregaron sus precios en surtidor y datos de ventas confidenciales al mismo software, Kalibrate Fuel Pricing, que luego fijó los precios de estaciones rivales de forma que desaparecía el incentivo para rebajarse unas a otras. Kalibrate afirma que \"los modelos patentados de machine learning de Kalibrate recomiendan precios óptimos de combustible\", y un diagrama de la demanda muestra que alrededor del 80% de los precios pasa directamente a surtidores y carteles como \"Auto-Implemented\"."
               },
               {
                 "t": "p",
-                "x": "Las normas de consentimiento de cookies siguen aplicándose dentro de los chatbots. Si un chatbot infiere una probable condición de salud a partir de los síntomas descritos y la usa para orientar los anuncios, «el tratamiento implica, por tanto, datos de categoría especial», lo que exige consentimiento explícito. Etiquetas como «AI-powered» o «privacy-preserving» no constituyen prueba."
-              },
-              {
-                "t": "p",
-                "x": "Las conclusiones alimentarán una próxima guía sobre AI agéntica y toma de decisiones automatizada, así como un código de prácticas previsto."
+                "x": "El caso abarca la gasolina comprada desde el 23 de noviembre de 2022 fuera de California, y la demanda afirma que cada centavo adicional cuesta a los conductores más de $1.2bn al año. Las cifras de sobreprecio se extrapolan de un estudio alemán y no se midieron en estaciones de US. Ninguna de las acusaciones se ha examinado en un tribunal, aún no vence el plazo para que respondan los demandados y Kalibrate ha dicho públicamente que no comparte datos entre clientes."
               }
             ]
           }
@@ -193,121 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 에이전트 광고도\nUK 당국 \"광고주 책임\"",
-          "body": "ICO는 51쪽 보고서에서 AI 에이전트 캠페인도 광고주 책임이라고 밝혔다.",
-          "mini_headline": "ICO: 에이전트 광고도 광고주 몫",
+          "headline": "AI 가격 도구 공유\n주유소 체인 피소",
+          "body": "Kalibrate와 주유업체 여섯 곳이 AI로 기름값을 높였다는 집단소송이다.",
+          "mini_headline": "주유소 체인, AI 가격 소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "2026년 11월 13일 자 51쪽 보고서에서 UK 정보위원회(Information Commissioner's Office)는 대규모 언어 모델과 AI 에이전트가 \"온라인 광고에 새로운 데이터 보호 요건을 만들지 않는다\"고 결론 내렸다. 또 기업은 \"에이전틱 AI 시스템에 캠페인 운영이나 최적화를 맡긴다고 해서 책임을 넘길 수 없다\"고 밝혔다."
+                "x": "운전자 두 명이 2026년 11월 25일 US 펜실베이니아 동부 연방지방법원에 집단소송을 제기했다. 가격 책정 소프트웨어 기업 Kalibrate Pricing Inc.와 Wawa, Speedway 등 연료 소매업체 여섯 곳이 하나의 인공지능 시스템으로 휘발유 가격을 길거리 경쟁에서 형성될 수준보다 높게 유지했다는 주장이다. 소장(Willis v. Kalibrate Pricing Inc.)에는 Kwik Trip, EG America, Murphy Oil USA, QuickChek도 이름을 올렸고, 원고 측은 이를 Sherman Act Section 1에 따른 '허브 앤 스포크 공모(hub-and-spoke conspiracy)'로 규정했다."
               },
               {
                 "t": "p",
-                "x": "보고서 \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI\"(LLMs와 에이전틱 AI 시대의 온라인 광고)는 새로운 법적 요건을 만들지 않는다. 챗봇 광고, AI 쇼핑 어시스턴트, 월드 가든의 \"감독형 자율성(supervised autonomy)\", 그리고 AdCP와 Agentic Real Time Framework 같은 에이전트 프로토콜을 다룬다. 보고서는 \"캠페인 성과를 모니터링하는 것만으로는 의미 있는 감독이 되지 않는다\"고 지적한다."
+                "x": "원고들은 소매업체들이 주유 가격과 기밀 판매 데이터를 같은 소프트웨어인 Kalibrate Fuel Pricing에 넘겼고, 이 소프트웨어가 서로 값을 내릴 유인이 사라지는 방식으로 경쟁 주유소의 가격을 정했다고 주장한다. Kalibrate는 \"Kalibrate의 특허받은 머신러닝 모델이 최적의 연료 가격을 추천한다\"고 밝히고 있으며, 소장에 실린 도표에는 가격의 약 80%가 \"Auto-Implemented\"로 주유기와 가격 표지판에 곧바로 반영되는 흐름이 나온다."
               },
               {
                 "t": "p",
-                "x": "쿠키 동의 규칙은 챗봇 안에서도 그대로 적용된다. 챗봇이 사용자가 설명한 증상에서 건강 상태를 추정해 광고에 활용한다면 \"그 처리는 특수 범주 데이터를 포함하는\" 것이어서 명시적 동의가 필요하다. \"AI-powered\"나 \"privacy-preserving\" 같은 라벨은 증거가 되지 못한다."
-              },
-              {
-                "t": "p",
-                "x": "이번 결과는 앞으로 나올 에이전틱 AI·자동화된 의사결정 지침과 계획 중인 실무 규약(code of practice)에 반영된다."
+                "x": "소송 대상은 2022년 11월 23일 이후 캘리포니아 밖에서 구매한 휘발유이며, 소장은 추가되는 센트마다 운전자들이 연간 $1.2bn 이상을 더 부담한다고 주장한다. 과다 청구액 수치는 US 주유소에서 직접 잰 값이 아니라 독일 연구를 바탕으로 추정한 것이다. 어떤 주장도 아직 법정에서 검증되지 않았고 피고 측 답변 기한도 오지 않았으며, Kalibrate는 고객 간에 데이터를 공유하지 않는다고 공개적으로 밝힌 바 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント広告も\n広告主の責任 UK当局",
-          "body": "ICOは51ページの報告書で、AIエージェントが運用しても広告主の責任だとした。",
-          "mini_headline": "ICO：エージェント広告も広告主の責任",
+          "headline": "AI価格ツール共有で\n給油チェーン提訴",
+          "body": "Kalibrateと燃料小売六社がAIで給油価格を高止まりさせたとする集団訴訟だ。",
+          "mini_headline": "AI価格でガソリン各社提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年11月13日付の51ページの報告書で、UK情報コミッショナー事務局（Information Commissioner's Office）は、大規模言語モデルとAIエージェントは「オンライン広告に新たなデータ保護要件を生み出すものではない」と結論づけた。さらに企業は「エージェント型AIシステムにキャンペーン運用や最適化を任せても、その責任を移すことはできない」とした。"
+                "x": "運転者二人が2026年11月25日、ペンシルベニア東部地区のUS連邦地方裁判所に集団訴訟を起こした。価格設定ソフトウェア企業Kalibrate Pricing Inc.と、WawaやSpeedwayを含む燃料小売六社が、一つの人工知能システムを使い、ガソリン価格を街角の競争で決まる水準より高く保ったと訴えている。訴状(Willis v. Kalibrate Pricing Inc.)はKwik Trip、EG America、Murphy Oil USA、QuickChekも被告に挙げ、これをSherman Act Section 1に基づく「ハブ・アンド・スポーク型の共謀(hub-and-spoke conspiracy)」と位置づけている。"
               },
               {
                 "t": "p",
-                "x": "報告書「AdTech 3.0: Online advertising in the age of LLMs and agentic AI」（LLMsとエージェント型AIの時代のオンライン広告）は、新たな法的要件を設けるものではない。チャットボット広告、AIショッピングアシスタント、ウォールドガーデンの「監督付き自律（supervised autonomy）」、AdCPやAgentic Real Time Frameworkといったエージェントプロトコルを扱う。「キャンペーンの成果を監視するだけでは、意味のある監督にはならない」と報告書は述べる。"
+                "x": "原告側によると、小売各社は給油価格と機密の販売データを同じソフトウェアであるKalibrate Fuel Pricingに渡し、同ソフトは互いに値下げする動機がなくなるように競合店の価格を設定したという。Kalibrateは「Kalibrateの特許取得済み機械学習モデルが最適な燃料価格を推奨する」としており、訴状の図では価格の約80%が「Auto-Implemented」として給油機と看板にそのまま反映される流れが示されている。"
               },
               {
                 "t": "p",
-                "x": "クッキー同意のルールはチャットボット内でも引き続き適用される。チャットボットが利用者の説明した症状から健康状態を推測し、それを広告に使う場合、「その処理は特別カテゴリーのデータを含む」ため、明示的な同意が必要になる。「AI-powered」や「privacy-preserving」といったラベルは証拠にならない。"
-              },
-              {
-                "t": "p",
-                "x": "今回の知見は、今後公表されるエージェント型AIと自動化された意思決定に関するガイダンス、そして策定予定の行動規範（code of practice）に反映される。"
+                "x": "対象は2022年11月23日以降にカリフォルニア州以外で購入されたガソリンで、訴状は上乗せされるセントごとに運転者の負担が年間$1.2bn 超に上ると主張する。過大請求の推計はUSの給油所で測定したものではなく、ドイツの研究から外挿したものだ。いずれの主張も法廷で検証されておらず、被告側の答弁期限もまだ来ていない。Kalibrateは顧客間でデータを共有していないと公に述べている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK监管机构：AI智能体\n广告仍由广告主负责",
-          "body": "ICO发布51页广告技术报告，明确AI智能体运营广告活动时，广告主仍须担责。",
-          "mini_headline": "ICO：智能体投放广告由广告主负责",
+          "headline": "共用AI定价工具\n加油站连锁遭起诉",
+          "body": "集体诉讼称Kalibrate与六家燃油零售商用同一套AI系统汇集数据，维持高油价。",
+          "mini_headline": "加油站连锁因AI定价被诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "在一份日期为2026年11月13日、长达51页的报告中，UK信息专员办公室（Information Commissioner's Office）得出结论：大语言模型和AI智能体“不会为在线广告带来一套新的数据保护要求”，企业也“不能通过让智能体AI系统处理广告活动或优化来转移自身责任”。"
+                "x": "两名司机于2026年11月25日向US宾夕法尼亚东区联邦地区法院提起拟议集体诉讼，指控定价软件公司Kalibrate Pricing Inc.和包括Wawa、Speedway在内的六家燃油零售商使用同一套人工智能系统，使汽油价格高于街头竞争本应形成的水平。诉状（Willis v. Kalibrate Pricing Inc.）还将Kwik Trip、EG America、Murphy Oil USA和QuickChek列为被告，并称这是Sherman Act Section 1所指的\"中心辐射式共谋\"（hub-and-spoke conspiracy）。"
               },
               {
                 "t": "p",
-                "x": "这份题为“AdTech 3.0: Online advertising in the age of LLMs and agentic AI”（LLMs与智能体AI时代的在线广告）的报告并未设立新的法律要求。报告涵盖聊天机器人广告、AI购物助手、围墙花园的“监督式自主”（supervised autonomy），以及AdCP和Agentic Real Time Framework等智能体协议。报告指出：“仅仅监测广告活动表现，无法构成有意义的监督。”"
+                "x": "原告称，这些零售商把油价和机密销售数据交给同一款软件Kalibrate Fuel Pricing，该软件为相互竞争的加油站定价，消除了彼此降价的动力。Kalibrate称\"Kalibrate的专利机器学习模型会推荐最优燃油价格\"，诉状中的一张图显示，约80%的价格以\"Auto-Implemented\"方式直接传到加油机和价格牌上。"
               },
               {
                 "t": "p",
-                "x": "Cookie同意规则在聊天机器人中依然适用。如果聊天机器人根据用户描述的症状推断其可能的健康状况，并据此调整广告，“该处理因此涉及特殊类别数据”，需要获得明确同意。“AI-powered”或“privacy-preserving”之类的标签并不能作为证据。"
-              },
-              {
-                "t": "p",
-                "x": "这些结论将纳入即将发布的智能体AI与自动化决策指南，以及一份拟议中的行为准则（code of practice）。"
+                "x": "此案涵盖2022年11月23日以来在加州以外购买的汽油，诉状称每多一美分，司机每年就要多付$1.2bn 以上。多收费用的数字是根据一项德国研究推算的，并非在US加油站实测所得。所有指控均未经法庭检验，被告尚未到答辩期限，Kalibrate已公开表示不会在客户之间共享数据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Regulador de UK: el anunciante\nresponde por sus agentes de AI",
-          "body": "El informe adtech de 51 páginas del ICO responsabiliza a los anunciantes cuando agentes de AI llevan sus campañas.",
-          "mini_headline": "ICO: el anunciante responde por sus agentes",
+          "headline": "Demandan a gasolineras por\nusar una AI de precios común",
+          "body": "Una demanda colectiva acusa a Kalibrate y seis gasolineras de usar una AI con datos comunes para inflar precios.",
+          "mini_headline": "Demanda a gasolineras por AI de precios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+                "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
               },
               {
                 "t": "p",
-                "x": "En un informe de 51 páginas fechado el 13 de noviembre de 2026, la Information Commissioner's Office del UK concluyó que los modelos de lenguaje de gran tamaño y los agentes de AI «no crean un nuevo conjunto de requisitos de protección de datos para la publicidad online», y que una empresa «no puede transferir su responsabilidad haciendo que un sistema de AI agéntica gestione las actividades o la optimización de las campañas»."
+                "x": "Dos conductores presentaron el 25 de noviembre de 2026 una propuesta de demanda colectiva ante el US District Court for the Eastern District of Pennsylvania, en la que acusan a la empresa de software de precios Kalibrate Pricing Inc. y a seis minoristas de combustible, entre ellos Wawa y Speedway, de usar un único sistema de inteligencia artificial para mantener los precios de la gasolina por encima del nivel que produciría la competencia entre estaciones vecinas. La demanda, Willis v. Kalibrate Pricing Inc., también señala a Kwik Trip, EG America, Murphy Oil USA y QuickChek, y lo califica de \"conspiración de tipo hub-and-spoke\" conforme a la Section 1 de la Sherman Act."
               },
               {
                 "t": "p",
-                "x": "El informe, «AdTech 3.0: Online advertising in the age of LLMs and agentic AI», no crea nuevos requisitos legales. Aborda los anuncios en chatbots, los asistentes de compra con AI, la «autonomía supervisada» (supervised autonomy) de los jardines vallados y protocolos de agentes como AdCP y el Agentic Real Time Framework. «Limitarse a monitorizar el rendimiento de la campaña no proporcionará una supervisión significativa», señala."
+                "x": "Los demandantes sostienen que los minoristas entregaron sus precios en surtidor y datos de ventas confidenciales al mismo software, Kalibrate Fuel Pricing, que luego fijó los precios de estaciones rivales de forma que desaparecía el incentivo para rebajarse unas a otras. Kalibrate afirma que \"los modelos patentados de machine learning de Kalibrate recomiendan precios óptimos de combustible\", y un diagrama de la demanda muestra que alrededor del 80% de los precios pasa directamente a surtidores y carteles como \"Auto-Implemented\"."
               },
               {
                 "t": "p",
-                "x": "Las normas de consentimiento de cookies siguen aplicándose dentro de los chatbots. Si un chatbot infiere una probable condición de salud a partir de los síntomas descritos y la usa para orientar los anuncios, «el tratamiento implica, por tanto, datos de categoría especial», lo que exige consentimiento explícito. Etiquetas como «AI-powered» o «privacy-preserving» no constituyen prueba."
-              },
-              {
-                "t": "p",
-                "x": "Las conclusiones alimentarán una próxima guía sobre AI agéntica y toma de decisiones automatizada, así como un código de prácticas previsto."
+                "x": "El caso abarca la gasolina comprada desde el 23 de noviembre de 2022 fuera de California, y la demanda afirma que cada centavo adicional cuesta a los conductores más de $1.2bn al año. Las cifras de sobreprecio se extrapolan de un estudio alemán y no se midieron en estaciones de US. Ninguna de las acusaciones se ha examinado en un tribunal, aún no vence el plazo para que respondan los demandados y Kalibrate ha dicho públicamente que no comparte datos entre clientes."
               }
             ]
           }
@@ -315,273 +275,165 @@
       }
     },
     {
-      "id": "bing-aimode-ads-labels",
+      "id": "creatoriq-creativex-ai-grading",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Bing AI Mode\n광고, 일반 답변과 섞인다",
-      "body": "Microsoft의 Bing AI Mode 광고가 테두리 없이 답변 속에 섞였다.",
-      "mini_headline": "Bing AI Mode 광고, 답변에 섞여",
+      "headline": "브랜드, 광고비 쓰기 전\nAI로 크리에이터 글 채점",
+      "body": "CreatorIQ는 게시물을 API로 CreativeX AI에 보내 채점을 맡긴다.",
+      "mini_headline": "광고 집행 전 AI가 크리에이터 글 채점",
       "tool": "Marketing",
-      "source": "Search Engine Roundtable",
-      "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+      "source": "Digiday",
+      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
           },
           {
             "t": "p",
-            "x": "Microsoft Advertising이 Bing AI Mode 결과에서 광고와 오가닉 결과를 점점 더 구분하기 어렵게 만든다. 검색 결과에서 광고와 오가닉 목록의 경계를 흐려 온 Microsoft의 이력은 아주 길다. AI Mode와 Copilot Search에서도 같은 방식이 이어지리라 예상하는 게 자연스럽다."
+            "x": "소셜미디어 트렌드는 브랜드가 따라잡기 버거울 만큼 빨리 바뀐다. 이제 브랜드들은 오가닉 소셜에서 생긴 관심을 평가하고, 돈을 붙여 키울 대상으로 바꾸는 반복 가능한 체계를 찾는다. General Mills는 지난 한 해 공유, 좋아요, 댓글, 저장을 따져 자사 브랜드가 유료 광고로 사는 관심보다 크리에이터에게서 얻는 관심이 더 큰지 가늠하는 '화제성 점수(talkability score)'를 만들어 왔다."
           },
           {
             "t": "p",
-            "x": "Khushal Bherwani가 SEW에 올린 예시를 보면, Bing AI Mode 결과 속 광고에서 테두리가 사라졌고 오가닉 응답에 한층 더 녹아들었다."
-          },
-          {
-            "t": "img",
-            "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-            "cap": "AI Overview 속 새 형식의 Bing 광고"
+            "x": "Billion Dollar Boy는 마케터가 \"크리에이터 투자의 위험을 줄이도록(de-risk creator investments)\" 돕는 재무 모델링 도구 Creator Investment Planner를 내놓았다. CreatorIQ와 CreativeX도 4월에 도구를 하나 함께 출시했다. CreatorIQ 플랫폼의 크리에이터 콘텐츠를 API로 CreativeX에 보내 채점하면, CreativeX의 AI 기반(AI-powered) 시스템이 검토하고 브랜드 캠페인 매니저가 최적화하는 방식이다. 미디어 바이어가 지갑을 열기 전에 광고로 성과를 낼 크리에이터 게시물을 골라내는 게 목표다. 첫 계약 브랜드는 Nestlé다."
           },
           {
             "t": "p",
-            "x": "이전 모습은 이랬다."
-          },
-          {
-            "t": "img",
-            "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-            "cap": "AI Overview에서 평소 보던 모습"
-          },
-          {
-            "t": "p",
-            "x": "올해 초 Bing에서는 거의 투명한 스폰서 라벨도 보였다. 거의 보이지 않는 광고 라벨, 알아보기 무척 어려운 광고 라벨을 앞서 다뤘을 때 Microsoft는 이처럼 눈에 띄지 않는 라벨을 두고 답을 내놓은 적이 있다."
-          },
-          {
-            "t": "p",
-            "x": "이런 행태는 바뀔 것 같지 않다..."
+            "x": "Viral Nation의 Culture Quotient는 AI로 대화와 콘텐츠를 분석해 소비자 정서가 어떻게 바뀌는지 추적한다. Madison & Wall은 크리에이터 지출이 2030년까지 해마다 12%씩 늘 것으로 내다봤다. Trevant의 Kristina Coughlin은 \"업계 전체가 프레임워크를 운영에 녹이고 측정을 체계화하는 일을 계속 따라잡으려 하지만 아직 거기까지 가지 못했다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Bing AI Mode ads now blend\ninto the organic answers",
-          "body": "Microsoft Advertising's ads in Bing AI Mode are no longer outlined and now blend into the organic response.",
-          "mini_headline": "Bing AI Mode ads blend in",
+          "headline": "Brands grade creator posts\nwith AI before paying",
+          "body": "CreatorIQ sends creator posts by API to CreativeX's AI grading system to flag likely ad performers before a media buy.",
+          "mini_headline": "AI grades creator\nposts before ad buys",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising is making it harder to distinguish ads in Bing AI Mode results from organic results. Microsoft has a very long history of making it hard to understand what is an advertisement versus what is an organic listing in its search results, so you can expect them to continue to do this within AI Mode and Copilot Search."
+                "x": "Social media trends move faster than brands can keep up with. Now, they're trying to create repeatable systems to turn organic social attention into something they can evaluate, fund and ultimately scale. General Mills has spent the past year building a \"talkability score\" that weighs shares, likes, comments and saves to judge whether its brands earn more attention from creators than they buy with paid ads."
               },
               {
                 "t": "p",
-                "x": "If you look at the examples posted by Khushal Bherwani on SEW you will see the ads in the Bing AI Mode results are no longer outlined and look more blended into the organic response."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "New Format Bing Ads In Ai Overview"
+                "x": "Billion Dollar Boy rolled out its Creator Investment Planner, a financial modeling tool to help marketers \"de-risk creator investments.\" And in April, CreatorIQ and CreativeX launched a tool that sends creator content via API from CreatorIQ's platform to CreativeX to be graded, reviewed by CreativeX's AI-powered system and optimized by a brand campaign manager. It aims to identify creator posts with potential to do well as an ad before any media buyers open their wallets. Nestlé was the first brand to sign on."
               },
               {
                 "t": "p",
-                "x": "Previously, it looked like this:"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "Usual What We See In Ai Overview"
-              },
-              {
-                "t": "p",
-                "x": "Earlier this year, we saw almost transparent sponsored labels from Bing, Microsoft responded to these invisible ad labels before when we previously coverered almost invisibile ad labels and the incredibly hard to see ad labels."
-              },
-              {
-                "t": "p",
-                "x": "I don't expect this behavior to change..."
+                "x": "Viral Nation's Culture Quotient uses AI to analyze conversations and content and track shifts in consumer sentiment. Creator spend is expected to increase 12% every year until 2030, according to Madison & Wall. \"As an industry, we're continuing to try to catch up on operationalizing frameworks and systematizing measurement and still not there yet,\" said Trevant's Kristina Coughlin."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Bing AI Mode\n광고, 일반 답변과 섞인다",
-          "body": "Microsoft의 Bing AI Mode 광고가 테두리 없이 답변 속에 섞였다.",
-          "mini_headline": "Bing AI Mode 광고, 답변에 섞여",
+          "headline": "브랜드, 광고비 쓰기 전\nAI로 크리에이터 글 채점",
+          "body": "CreatorIQ는 게시물을 API로 CreativeX AI에 보내 채점을 맡긴다.",
+          "mini_headline": "광고 집행 전 AI가 크리에이터 글 채점",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising이 Bing AI Mode 결과에서 광고와 오가닉 결과를 점점 더 구분하기 어렵게 만든다. 검색 결과에서 광고와 오가닉 목록의 경계를 흐려 온 Microsoft의 이력은 아주 길다. AI Mode와 Copilot Search에서도 같은 방식이 이어지리라 예상하는 게 자연스럽다."
+                "x": "소셜미디어 트렌드는 브랜드가 따라잡기 버거울 만큼 빨리 바뀐다. 이제 브랜드들은 오가닉 소셜에서 생긴 관심을 평가하고, 돈을 붙여 키울 대상으로 바꾸는 반복 가능한 체계를 찾는다. General Mills는 지난 한 해 공유, 좋아요, 댓글, 저장을 따져 자사 브랜드가 유료 광고로 사는 관심보다 크리에이터에게서 얻는 관심이 더 큰지 가늠하는 '화제성 점수(talkability score)'를 만들어 왔다."
               },
               {
                 "t": "p",
-                "x": "Khushal Bherwani가 SEW에 올린 예시를 보면, Bing AI Mode 결과 속 광고에서 테두리가 사라졌고 오가닉 응답에 한층 더 녹아들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overview 속 새 형식의 Bing 광고"
+                "x": "Billion Dollar Boy는 마케터가 \"크리에이터 투자의 위험을 줄이도록(de-risk creator investments)\" 돕는 재무 모델링 도구 Creator Investment Planner를 내놓았다. CreatorIQ와 CreativeX도 4월에 도구를 하나 함께 출시했다. CreatorIQ 플랫폼의 크리에이터 콘텐츠를 API로 CreativeX에 보내 채점하면, CreativeX의 AI 기반(AI-powered) 시스템이 검토하고 브랜드 캠페인 매니저가 최적화하는 방식이다. 미디어 바이어가 지갑을 열기 전에 광고로 성과를 낼 크리에이터 게시물을 골라내는 게 목표다. 첫 계약 브랜드는 Nestlé다."
               },
               {
                 "t": "p",
-                "x": "이전 모습은 이랬다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overview에서 평소 보던 모습"
-              },
-              {
-                "t": "p",
-                "x": "올해 초 Bing에서는 거의 투명한 스폰서 라벨도 보였다. 거의 보이지 않는 광고 라벨, 알아보기 무척 어려운 광고 라벨을 앞서 다뤘을 때 Microsoft는 이처럼 눈에 띄지 않는 라벨을 두고 답을 내놓은 적이 있다."
-              },
-              {
-                "t": "p",
-                "x": "이런 행태는 바뀔 것 같지 않다..."
+                "x": "Viral Nation의 Culture Quotient는 AI로 대화와 콘텐츠를 분석해 소비자 정서가 어떻게 바뀌는지 추적한다. Madison & Wall은 크리에이터 지출이 2030년까지 해마다 12%씩 늘 것으로 내다봤다. Trevant의 Kristina Coughlin은 \"업계 전체가 프레임워크를 운영에 녹이고 측정을 체계화하는 일을 계속 따라잡으려 하지만 아직 거기까지 가지 못했다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bing AI Mode広告\nオーガニック回答に溶け込む",
-          "body": "MicrosoftのBing AI Mode広告から枠線が消え、回答に溶け込んだ。",
-          "mini_headline": "Bing AI Mode広告が回答に同化",
+          "headline": "ブランド、支払う前に\nAIでクリエイター投稿を採点",
+          "body": "CreatorIQは投稿をAPIでCreativeXのAIに送り事前に採点する。",
+          "mini_headline": "広告購入前にAIがクリエイター投稿を採点",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertisingは、Bing AI Modeの結果で広告とオーガニック結果の見分けをさらに難しくしている。Microsoftには検索結果で何が広告で何がオーガニックの掲載かを分かりにくくしてきた非常に長い歴史があり、AI ModeやCopilot Searchでも同じことを続けると予想できる。"
+                "x": "ソーシャルメディアのトレンドは、ブランドが追いつけないほど速く動く。そこでブランドは、オーガニックなソーシャル上の関心を評価し、資金を投じ、最終的に拡大できるものに変える再現可能な仕組みづくりを進めている。General Millsはこの一年、シェア、いいね、コメント、保存を重み付けし、自社ブランドが有料広告で買う以上の関心をクリエイターから得ているかを判断する「話題性スコア(talkability score)」を構築してきた。"
               },
               {
                 "t": "p",
-                "x": "Khushal BherwaniがSEWに投稿した例を見ると、Bing AI Modeの結果に出る広告にはもう枠線がなく、オーガニックな回答により溶け込んで見える。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overviewに表示されるBing広告の新形式"
+                "x": "Billion Dollar Boyは、マーケターが「クリエイター投資のリスクを下げる(de-risk creator investments)」ための財務モデリングツールCreator Investment Plannerを公開した。また4月には、CreatorIQとCreativeXが、クリエイターのコンテンツをCreatorIQのプラットフォームからAPI経由でCreativeXに送り、CreativeXのAI-powered(AI搭載)システムで採点・審査したうえでブランドのキャンペーン担当者が最適化するツールを発表した。メディアバイヤーが財布を開く前に、広告として成果を上げそうなクリエイター投稿を見つけ出すのが狙いだ。最初に契約したブランドはNestléだった。"
               },
               {
                 "t": "p",
-                "x": "以前はこう見えていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overviewでいつも見ていた表示"
-              },
-              {
-                "t": "p",
-                "x": "今年初めには、Bingのほぼ透明なスポンサーラベルも見られた。以前、ほとんど見えない広告ラベルや非常に見づらい広告ラベルを取り上げた際にも、Microsoftはこうした見えない広告ラベルについて回答している。"
-              },
-              {
-                "t": "p",
-                "x": "この振る舞いが変わるとは思わない…"
+                "x": "Viral NationのCulture QuotientはAIで会話やコンテンツを分析し、消費者感情の変化を追跡する。Madison & Wallによると、クリエイター向け支出は2030年まで毎年12%増える見通しだ。TrevantのKristina Coughlinは「業界として、フレームワークの運用化と測定の体系化に追いつこうとし続けているが、まだそこには至っていない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bing AI Mode广告\n融入自然搜索回答",
-          "body": "Microsoft的Bing AI Mode广告不再加框，已融入自然回答之中。",
-          "mini_headline": "Bing AI Mode广告融入回答",
+          "headline": "品牌付费之前\n先用AI给达人帖子打分",
+          "body": "CreatorIQ在投放前通过API把达人帖子交给CreativeX的AI评分。",
+          "mini_headline": "AI在广告投放前给达人帖子打分",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising正让Bing AI Mode结果中的广告更难与自然结果区分。Microsoft长期以来一直让人难以分辨其搜索结果中哪些是广告、哪些是自然列表，因此可以预期它会在AI Mode和Copilot Search中延续这种做法。"
+                "x": "社交媒体趋势的变化速度超出品牌的跟进能力。如今，品牌正尝试建立可复制的体系，把自然社交关注转化为可以评估、投入资金并最终规模化的东西。General Mills过去一年一直在打造\"话题度评分\"（talkability score），综合分享、点赞、评论和收藏，判断旗下品牌从达人那里赢得的关注是否多于通过付费广告买来的关注。"
               },
               {
                 "t": "p",
-                "x": "从Khushal Bherwani在SEW上发布的示例可以看到，Bing AI Mode结果中的广告不再加框，看起来更融入自然回答。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overview中的Bing广告新样式"
+                "x": "Billion Dollar Boy推出了财务建模工具Creator Investment Planner，帮助营销人员\"降低达人投资风险\"（de-risk creator investments）。4月，CreatorIQ和CreativeX推出一款工具，通过API把达人内容从CreatorIQ平台发送到CreativeX，由CreativeX的AI-powered系统评分和审核，再由品牌活动经理优化。其目的是在媒介采购方掏钱之前，找出有望成为优质广告的达人帖子。Nestlé是首个签约的品牌。"
               },
               {
                 "t": "p",
-                "x": "此前的样子是这样的："
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overview中通常看到的样子"
-              },
-              {
-                "t": "p",
-                "x": "今年早些时候，我们曾看到Bing几乎透明的赞助标签。此前我们报道几乎看不见的广告标签和极难辨认的广告标签时，Microsoft曾对这些隐形广告标签作出回应。"
-              },
-              {
-                "t": "p",
-                "x": "我不认为这种做法会改变……"
+                "x": "Viral Nation的Culture Quotient利用AI分析对话和内容，追踪消费者情绪的变化。据Madison & Wall预测，到2030年，达人营销支出每年将增长12%。Trevant的Kristina Coughlin表示：\"作为一个行业，我们仍在努力追赶，把框架落到实操、把衡量体系化，但还没有做到。\""
               }
             ]
           }
         },
         "es": {
-          "headline": "Los anuncios de Bing AI Mode\nse mezclan con lo orgánico",
-          "body": "Los anuncios de Microsoft Advertising en Bing AI Mode ya no tienen contorno y se mezclan con la respuesta orgánica.",
-          "mini_headline": "Los anuncios de Bing AI Mode se camuflan",
+          "headline": "Marcas evalúan con AI posts\nde creadores antes de pagar",
+          "body": "CreatorIQ envía por API los posts de creadores al sistema de AI de CreativeX para detectar anuncios prometedores.",
+          "mini_headline": "AI califica posts de creadores antes de la compra",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising está haciendo más difícil distinguir los anuncios de los resultados orgánicos en Bing AI Mode. Microsoft tiene una larguísima trayectoria de dificultar que se entienda qué es un anuncio y qué es un resultado orgánico en sus búsquedas, así que cabe esperar que siga haciéndolo en AI Mode y Copilot Search."
+                "x": "Las tendencias en redes sociales avanzan más rápido de lo que las marcas pueden seguir. Ahora intentan crear sistemas repetibles para convertir la atención social orgánica en algo que puedan evaluar, financiar y, en última instancia, escalar. General Mills ha pasado el último año construyendo una \"puntuación de conversación\" (talkability score) que pondera compartidos, me gusta, comentarios y guardados para determinar si sus marcas obtienen más atención de los creadores de la que compran con anuncios pagados."
               },
               {
                 "t": "p",
-                "x": "En los ejemplos que Khushal Bherwani publicó en SEW se ve que los anuncios en los resultados de Bing AI Mode ya no tienen contorno y parecen más integrados en la respuesta orgánica."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "Nuevo formato de anuncios de Bing en AI Overview"
+                "x": "Billion Dollar Boy lanzó su Creator Investment Planner, una herramienta de modelado financiero para ayudar a los profesionales de marketing a \"reducir el riesgo de las inversiones en creadores\" (de-risk creator investments). Y en abril, CreatorIQ y CreativeX lanzaron una herramienta que envía contenido de creadores vía API desde la plataforma de CreatorIQ a CreativeX para que sea calificado, revisado por el sistema AI-powered de CreativeX y optimizado por un responsable de campañas de la marca. El objetivo es identificar publicaciones de creadores con potencial para funcionar bien como anuncio antes de que los compradores de medios abran la cartera. Nestlé fue la primera marca en sumarse."
               },
               {
                 "t": "p",
-                "x": "Antes se veía así:"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "Lo que solemos ver en AI Overview"
-              },
-              {
-                "t": "p",
-                "x": "A principios de este año vimos etiquetas de patrocinio casi transparentes en Bing. Microsoft ya respondió sobre estas etiquetas invisibles cuando cubrimos antes las etiquetas de anuncios casi invisibles y las etiquetas increíblemente difíciles de ver."
-              },
-              {
-                "t": "p",
-                "x": "No espero que este comportamiento cambie..."
+                "x": "Culture Quotient, de Viral Nation, usa AI para analizar conversaciones y contenidos y seguir los cambios en el sentimiento del consumidor. Según Madison & Wall, se prevé que el gasto en creadores crezca un 12% cada año hasta 2030. \"Como industria, seguimos intentando ponernos al día en la puesta en práctica de marcos y la sistematización de la medición, y todavía no lo hemos logrado\", dijo Kristina Coughlin, de Trevant."
               }
             ]
           }
@@ -589,177 +441,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Bing AI Mode\n광고, 일반 답변과 섞인다",
-          "body": "Microsoft의 Bing AI Mode 광고가 테두리 없이 답변에 섞였다.",
-          "mini_headline": "Bing AI Mode 광고, 답변에 섞여",
+          "headline": "브랜드, 광고비 집행 전\nAI로 크리에이터 글 채점",
+          "body": "CreatorIQ가 API로 게시물을 CreativeX AI에 보내 채점한다.",
+          "mini_headline": "광고 집행 전 AI가 크리에이터 글 채점",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising은 Bing AI Mode 결과에서 광고와 오가닉 결과를 구분하기 더 어렵게 만들고 있다. Microsoft는 검색 결과에서 무엇이 광고이고 무엇이 오가닉 목록인지 알기 어렵게 만들어 온 역사가 매우 길다. 그러니 AI Mode와 Copilot Search에서도 이런 방식을 이어갈 것으로 예상할 수 있다."
+                "x": "소셜미디어 트렌드는 브랜드가 따라잡기 어려울 만큼 빠르게 움직인다. 이제 브랜드들은 오가닉 소셜 관심을 평가하고 자금을 투입해 궁극적으로 확대할 수 있는 대상으로 바꾸는 반복 가능한 체계를 만들려 한다. General Mills는 지난 한 해 동안 공유, 좋아요, 댓글, 저장을 따져 자사 브랜드가 유료 광고로 사는 관심보다 크리에이터에게서 얻는 관심이 더 큰지 판단하는 '화제성 점수(talkability score)'를 만들어 왔다."
               },
               {
                 "t": "p",
-                "x": "Khushal Bherwani가 SEW에 올린 예시를 보면 Bing AI Mode 결과의 광고에는 더는 테두리가 없고, 오가닉 응답에 더 녹아든 모습이다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overview 속 새 형식의 Bing 광고"
+                "x": "Billion Dollar Boy는 마케터가 \"크리에이터 투자의 위험을 줄이도록(de-risk creator investments)\" 돕는 재무 모델링 도구 Creator Investment Planner를 내놓았다. 4월에는 CreatorIQ와 CreativeX가 CreatorIQ 플랫폼의 크리에이터 콘텐츠를 API로 CreativeX에 보내 채점하고, CreativeX의 AI 기반(AI-powered) 시스템이 검토한 뒤 브랜드 캠페인 매니저가 최적화하는 도구를 출시했다. 미디어 바이어가 지갑을 열기 전에 광고로 성과를 낼 만한 크리에이터 게시물을 찾아내는 것이 목표다. 처음 계약한 브랜드는 Nestlé다."
               },
               {
                 "t": "p",
-                "x": "이전에는 이런 모습이었다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overview에서 평소 보던 모습"
-              },
-              {
-                "t": "p",
-                "x": "올해 초에는 Bing에서 거의 투명한 스폰서 라벨이 보이기도 했다. 앞서 거의 보이지 않는 광고 라벨과 알아보기 무척 어려운 광고 라벨을 다뤘을 때 Microsoft가 이런 눈에 안 띄는 광고 라벨에 대해 답한 적이 있다."
-              },
-              {
-                "t": "p",
-                "x": "이런 행태가 바뀔 것 같지는 않다..."
+                "x": "Viral Nation의 Culture Quotient는 AI로 대화와 콘텐츠를 분석해 소비자 정서 변화를 추적한다. Madison & Wall에 따르면 크리에이터 지출은 2030년까지 매년 12%씩 늘어날 전망이다. Trevant의 Kristina Coughlin은 \"업계 전체가 프레임워크를 운영에 녹이고 측정을 체계화하는 일을 계속 따라잡으려 하지만 아직 거기까지 가지 못했다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bing AI Mode広告\nオーガニック回答に溶け込む",
-          "body": "MicrosoftのBing AI Mode広告から枠線が消え、回答に溶け込んだ。",
-          "mini_headline": "Bing AI Mode広告が回答に同化",
+          "headline": "ブランド、支払う前に\nAIでクリエイター投稿を採点",
+          "body": "CreatorIQは投稿をAPIでCreativeXのAIに送り事前に採点する。",
+          "mini_headline": "広告購入前にAIがクリエイター投稿を採点",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertisingは、Bing AI Modeの結果で広告とオーガニック結果の見分けをさらに難しくしている。Microsoftには検索結果で何が広告で何がオーガニックの掲載かを分かりにくくしてきた非常に長い歴史があり、AI ModeやCopilot Searchでも同じことを続けると予想できる。"
+                "x": "ソーシャルメディアのトレンドは、ブランドが追いつけないほど速く動く。そこでブランドは、オーガニックなソーシャル上の関心を評価し、資金を投じ、最終的に拡大できるものに変える再現可能な仕組みづくりを進めている。General Millsはこの一年、シェア、いいね、コメント、保存を重み付けし、自社ブランドが有料広告で買う以上の関心をクリエイターから得ているかを判断する「話題性スコア(talkability score)」を構築してきた。"
               },
               {
                 "t": "p",
-                "x": "Khushal BherwaniがSEWに投稿した例を見ると、Bing AI Modeの結果に出る広告にはもう枠線がなく、オーガニックな回答により溶け込んで見える。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overviewに表示されるBing広告の新形式"
+                "x": "Billion Dollar Boyは、マーケターが「クリエイター投資のリスクを下げる(de-risk creator investments)」ための財務モデリングツールCreator Investment Plannerを公開した。また4月には、CreatorIQとCreativeXが、クリエイターのコンテンツをCreatorIQのプラットフォームからAPI経由でCreativeXに送り、CreativeXのAI-powered(AI搭載)システムで採点・審査したうえでブランドのキャンペーン担当者が最適化するツールを発表した。メディアバイヤーが財布を開く前に、広告として成果を上げそうなクリエイター投稿を見つけ出すのが狙いだ。最初に契約したブランドはNestléだった。"
               },
               {
                 "t": "p",
-                "x": "以前はこう見えていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overviewでいつも見ていた表示"
-              },
-              {
-                "t": "p",
-                "x": "今年初めには、Bingのほぼ透明なスポンサーラベルも見られた。以前、ほとんど見えない広告ラベルや非常に見づらい広告ラベルを取り上げた際にも、Microsoftはこうした見えない広告ラベルについて回答している。"
-              },
-              {
-                "t": "p",
-                "x": "この振る舞いが変わるとは思わない…"
+                "x": "Viral NationのCulture QuotientはAIで会話やコンテンツを分析し、消費者感情の変化を追跡する。Madison & Wallによると、クリエイター向け支出は2030年まで毎年12%増える見通しだ。TrevantのKristina Coughlinは「業界として、フレームワークの運用化と測定の体系化に追いつこうとし続けているが、まだそこには至っていない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bing AI Mode广告\n融入自然搜索回答",
-          "body": "Microsoft的Bing AI Mode广告不再加框，已融入自然回答之中。",
-          "mini_headline": "Bing AI Mode广告融入回答",
+          "headline": "品牌付费之前\n先用AI给达人帖子打分",
+          "body": "CreatorIQ在投放前通过API把达人帖子交给CreativeX的AI评分。",
+          "mini_headline": "AI在广告投放前给达人帖子打分",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising正让Bing AI Mode结果中的广告更难与自然结果区分。Microsoft长期以来一直让人难以分辨其搜索结果中哪些是广告、哪些是自然列表，因此可以预期它会在AI Mode和Copilot Search中延续这种做法。"
+                "x": "社交媒体趋势的变化速度超出品牌的跟进能力。如今，品牌正尝试建立可复制的体系，把自然社交关注转化为可以评估、投入资金并最终规模化的东西。General Mills过去一年一直在打造\"话题度评分\"（talkability score），综合分享、点赞、评论和收藏，判断旗下品牌从达人那里赢得的关注是否多于通过付费广告买来的关注。"
               },
               {
                 "t": "p",
-                "x": "从Khushal Bherwani在SEW上发布的示例可以看到，Bing AI Mode结果中的广告不再加框，看起来更融入自然回答。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "AI Overview中的Bing广告新样式"
+                "x": "Billion Dollar Boy推出了财务建模工具Creator Investment Planner，帮助营销人员\"降低达人投资风险\"（de-risk creator investments）。4月，CreatorIQ和CreativeX推出一款工具，通过API把达人内容从CreatorIQ平台发送到CreativeX，由CreativeX的AI-powered系统评分和审核，再由品牌活动经理优化。其目的是在媒介采购方掏钱之前，找出有望成为优质广告的达人帖子。Nestlé是首个签约的品牌。"
               },
               {
                 "t": "p",
-                "x": "此前的样子是这样的："
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "AI Overview中通常看到的样子"
-              },
-              {
-                "t": "p",
-                "x": "今年早些时候，我们曾看到Bing几乎透明的赞助标签。此前我们报道几乎看不见的广告标签和极难辨认的广告标签时，Microsoft曾对这些隐形广告标签作出回应。"
-              },
-              {
-                "t": "p",
-                "x": "我不认为这种做法会改变……"
+                "x": "Viral Nation的Culture Quotient利用AI分析对话和内容，追踪消费者情绪的变化。据Madison & Wall预测，到2030年，达人营销支出每年将增长12%。Trevant的Kristina Coughlin表示：\"作为一个行业，我们仍在努力追赶，把框架落到实操、把衡量体系化，但还没有做到。\""
               }
             ]
           }
         },
         "es": {
-          "headline": "Los anuncios de Bing AI Mode\nse mezclan con lo orgánico",
-          "body": "Los anuncios de Microsoft Advertising en Bing AI Mode ya no tienen contorno y se mezclan con la respuesta orgánica.",
-          "mini_headline": "Los anuncios de Bing AI Mode se camuflan",
+          "headline": "Marcas evalúan con AI posts\nde creadores antes de pagar",
+          "body": "CreatorIQ envía por API los posts de creadores al sistema de AI de CreativeX para detectar anuncios prometedores.",
+          "mini_headline": "AI califica posts de creadores antes de la compra",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/bing-ai-chat-boxes-q16E8dDy.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
               },
               {
                 "t": "p",
-                "x": "Microsoft Advertising está haciendo más difícil distinguir los anuncios de los resultados orgánicos en Bing AI Mode. Microsoft tiene una larguísima trayectoria de dificultar que se entienda qué es un anuncio y qué es un resultado orgánico en sus búsquedas, así que cabe esperar que siga haciéndolo en AI Mode y Copilot Search."
+                "x": "Las tendencias en redes sociales avanzan más rápido de lo que las marcas pueden seguir. Ahora intentan crear sistemas repetibles para convertir la atención social orgánica en algo que puedan evaluar, financiar y, en última instancia, escalar. General Mills ha pasado el último año construyendo una \"puntuación de conversación\" (talkability score) que pondera compartidos, me gusta, comentarios y guardados para determinar si sus marcas obtienen más atención de los creadores de la que compran con anuncios pagados."
               },
               {
                 "t": "p",
-                "x": "En los ejemplos que Khushal Bherwani publicó en SEW se ve que los anuncios en los resultados de Bing AI Mode ya no tienen contorno y parecen más integrados en la respuesta orgánica."
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/new-format-bing-ads-in-ai-overview-EO0PEESB.webp",
-                "cap": "Nuevo formato de anuncios de Bing en AI Overview"
+                "x": "Billion Dollar Boy lanzó su Creator Investment Planner, una herramienta de modelado financiero para ayudar a los profesionales de marketing a \"reducir el riesgo de las inversiones en creadores\" (de-risk creator investments). Y en abril, CreatorIQ y CreativeX lanzaron una herramienta que envía contenido de creadores vía API desde la plataforma de CreatorIQ a CreativeX para que sea calificado, revisado por el sistema AI-powered de CreativeX y optimizado por un responsable de campañas de la marca. El objetivo es identificar publicaciones de creadores con potencial para funcionar bien como anuncio antes de que los compradores de medios abran la cartera. Nestlé fue la primera marca en sumarse."
               },
               {
                 "t": "p",
-                "x": "Antes se veía así:"
-              },
-              {
-                "t": "img",
-                "src": "https://images.seroundtable.com/usual-what-we-see-in-ai-overview-ah4e9WiH.webp",
-                "cap": "Lo que solemos ver en AI Overview"
-              },
-              {
-                "t": "p",
-                "x": "A principios de este año vimos etiquetas de patrocinio casi transparentes en Bing. Microsoft ya respondió sobre estas etiquetas invisibles cuando cubrimos antes las etiquetas de anuncios casi invisibles y las etiquetas increíblemente difíciles de ver."
-              },
-              {
-                "t": "p",
-                "x": "No espero que este comportamiento cambie..."
+                "x": "Culture Quotient, de Viral Nation, usa AI para analizar conversaciones y contenidos y seguir los cambios en el sentimiento del consumidor. Según Madison & Wall, se prevé que el gasto en creadores crezca un 12% cada año hasta 2030. \"Como industria, seguimos intentando ponernos al día en la puesta en práctica de marcos y la sistematización de la medición, y todavía no lo hemos logrado\", dijo Kristina Coughlin, de Trevant."
               }
             ]
           }
@@ -767,15 +547,15 @@
       }
     },
     {
-      "id": "accc-ai-shopping-agent-liability",
+      "id": "truelayer-papajohns-agent-paybybank",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "호주 ACCC 판매자에\nAI 에이전트 책임 물어",
-      "body": "ACCC는 Black Friday에 AI 챗봇·에이전트 말도 기업 책임이라 했다.",
-      "mini_headline": "ACCC: 에이전트 발언도 판매자 책임",
+      "headline": "Papa Johns 시범\nAI 에이전트 계좌 결제",
+      "body": "Papa Johns에서 AI가 TrueLayer Pay by Bank로 결제했다.",
+      "mini_headline": "Papa Johns에서 AI가 계좌 결제",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -783,173 +563,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+            "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
           },
           {
             "t": "p",
-            "x": "Black Friday 세일이 시작되자 호주 경쟁소비자위원회(Australian Competition and Consumer Commission)는 쇼핑객에게 AI 도구가 내놓는 정보를 믿을 만한 출처와 대조하고, AI 에이전트에게 구매를 맡기기 전 한도를 분명히 정하라고 당부했다. 위원회가 이미 호주 시장에 나온 에이전트로 꼽은 것은 Meta의 Muse, OpenAI의 ChatGPT dots, Google Tasks 세 가지다."
+            "x": "Pay by Bank 네트워크 TrueLayer와 피자 업체 Papa Johns가 시범 운영을 마쳤다고 TrueLayer가 금요일(11월 27일) 보도자료에서 밝혔다. 인공지능(AI) 에이전트가 소매업체에 Pay by Bank 결제를 끝까지 해낼 수 있음을 보여 준 시범이다. 카드 외 결제 수단이 에이전틱 커머스에서 결제 수용 경쟁을 지키는 데 보탬이 되고, 카드 정보를 공유할 필요가 없어 이 분야에 더 잘 맞는다는 점도 드러났다."
           },
           {
             "t": "p",
-            "x": "ACCC의 Gina Cass-Gottlieb 위원장은 \"AI 결과는 틀릴 수 있다\"며 \"소비자는 확인하고, 에이전트가 자신의 승인을 받아야 하는 지점을 정해야 한다\"고 말했다. 규제당국은 AI 에이전트가 \"사기임을 정확히 알아채지 못할 수도 있다\"고도 경고했다."
+            "x": "시범에서 Papa Johns AI는 고객의 주문을 도운 다음, 고객이 Papa Johns 계정에 연결해 둔 은행 계좌로 결제했다. 고객은 AI 에이전트가 넘지 못하는 지출 한도를 은행에서 정할 수 있었다. 승인도 이용자의 은행 앱 안에서 이뤄져 인증 정보나 비밀번호를 에이전트에 넘기지 않았다. Lloyd's와 NatWest의 가변 반복 결제 APIs를 썼고, 진행은 UK 금융행위감독청(Financial Conduct Authority)의 Supercharged Sandbox에서 했다."
           },
           {
             "t": "p",
-            "x": "보도자료에 따르면 \"기업은 자사 AI 챗봇과 에이전트가 하는 행동에 책임이 있다\". AI를 써도 소비자 보장 권리는 그대로이고, 오해를 부르는 정보라면 \"직원이 했든, 서면으로 했든, AI 도구를 통했든\" 기업이 책임진다. AI 에이전트 공급업체 역시 에이전트 성능을 두고 고객을 오도해서는 안 된다."
-          },
-          {
-            "t": "p",
-            "x": "ACCC는 에이전틱 AI와 에이전틱 커머스를 중심으로 한 AI Industry Snapshot 업데이트를 \"앞으로 몇 달 안에\" 내놓을 계획이다."
+            "x": "TrueLayer CEO Francesco Simoneschi는 \"그것이 Pay by Bank다. 즉시 이뤄지고 안전하며, 고객이 자신의 은행과 정한 지출 한도가 담긴 디지털 위임으로 관리된다\"며 \"오늘은 피자다. 내일은 그 밖의 모든 것이다\"라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Australia's ACCC holds sellers\nliable for AI agent claims",
-          "body": "The ACCC told Black Friday shoppers that businesses remain liable for what their AI chatbots and agents say.",
-          "mini_headline": "ACCC: sellers own agent claims",
+          "headline": "Papa Johns pilot lets an\nAI agent pay by bank",
+          "body": "TrueLayer and Papa Johns completed a pilot showing an AI agent could make a Pay by Bank payment without card details.",
+          "mini_headline": "AI agent pays\nby bank at Papa Johns",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "As Black Friday sales got under way, the Australian Competition and Consumer Commission urged shoppers to check what AI tools tell them against reliable sources and to set firm limits before letting an AI agent buy anything. It named three agents already on the Australian market - Meta's Muse, OpenAI's ChatGPT dots and Google Tasks."
+                "x": "Pay by Bank network TrueLayer and pizza retailer Papa Johns completed a pilot that showed that an artificial intelligence (AI) agent could complete a Pay by Bank payment to a retailer, TrueLayer said in a Friday (Nov. 27) press release. The pilot demonstrated that non-card payments can help maintain competition in payment acceptance in agentic commerce, and that they are better suited to it because they eliminate the need to share card details."
               },
               {
                 "t": "p",
-                "x": "\"AI results can be wrong,\" said ACCC Chair Gina Cass-Gottlieb. \"Consumers should check and set the points at which they want the agent to get their approval.\" The regulator warned that AI agents \"may also not accurately identify something is a scam.\""
+                "x": "In the pilot, the Papa Johns AI helped the customer with their order and then paid from the bank account the customer had linked to their Papa Johns account. The customer could set a spending limit with their bank that cannot be exceeded by an AI agent, and authorization happened within the user's bank app, so no credentials or passwords were shared with the agent. The pilot used Lloyd's and NatWest's variable recurring payment APIs and was conducted through the UK Financial Conduct Authority's Supercharged Sandbox."
               },
               {
                 "t": "p",
-                "x": "\"Businesses are responsible for the actions their AI chatbots and agents take,\" according to the release. Consumer guarantee rights do not change when AI is used, and businesses are liable for misleading information \"whether that is done by employees, in writing or through AI tools.\" Suppliers of AI agents must not mislead customers about their capabilities."
-              },
-              {
-                "t": "p",
-                "x": "The ACCC says it will release an update to its AI Industry Snapshot focusing on agentic AI and agentic commerce \"in coming months.\""
+                "x": "\"That's Pay by Bank: instant, secure and governed by a digital mandate, with spending limits the customer sets with their own bank,\" said TrueLayer CEO Francesco Simoneschi. \"Today, it's pizza. Tomorrow, it's everything else.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "호주 ACCC 판매자에\nAI 에이전트 책임 물어",
-          "body": "ACCC는 Black Friday에 AI 챗봇·에이전트 말도 기업 책임이라 했다.",
-          "mini_headline": "ACCC: 에이전트 발언도 판매자 책임",
+          "headline": "Papa Johns 시범\nAI 에이전트 계좌 결제",
+          "body": "Papa Johns에서 AI가 TrueLayer Pay by Bank로 결제했다.",
+          "mini_headline": "Papa Johns에서 AI가 계좌 결제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Black Friday 세일이 시작되자 호주 경쟁소비자위원회(Australian Competition and Consumer Commission)는 쇼핑객에게 AI 도구가 내놓는 정보를 믿을 만한 출처와 대조하고, AI 에이전트에게 구매를 맡기기 전 한도를 분명히 정하라고 당부했다. 위원회가 이미 호주 시장에 나온 에이전트로 꼽은 것은 Meta의 Muse, OpenAI의 ChatGPT dots, Google Tasks 세 가지다."
+                "x": "Pay by Bank 네트워크 TrueLayer와 피자 업체 Papa Johns가 시범 운영을 마쳤다고 TrueLayer가 금요일(11월 27일) 보도자료에서 밝혔다. 인공지능(AI) 에이전트가 소매업체에 Pay by Bank 결제를 끝까지 해낼 수 있음을 보여 준 시범이다. 카드 외 결제 수단이 에이전틱 커머스에서 결제 수용 경쟁을 지키는 데 보탬이 되고, 카드 정보를 공유할 필요가 없어 이 분야에 더 잘 맞는다는 점도 드러났다."
               },
               {
                 "t": "p",
-                "x": "ACCC의 Gina Cass-Gottlieb 위원장은 \"AI 결과는 틀릴 수 있다\"며 \"소비자는 확인하고, 에이전트가 자신의 승인을 받아야 하는 지점을 정해야 한다\"고 말했다. 규제당국은 AI 에이전트가 \"사기임을 정확히 알아채지 못할 수도 있다\"고도 경고했다."
+                "x": "시범에서 Papa Johns AI는 고객의 주문을 도운 다음, 고객이 Papa Johns 계정에 연결해 둔 은행 계좌로 결제했다. 고객은 AI 에이전트가 넘지 못하는 지출 한도를 은행에서 정할 수 있었다. 승인도 이용자의 은행 앱 안에서 이뤄져 인증 정보나 비밀번호를 에이전트에 넘기지 않았다. Lloyd's와 NatWest의 가변 반복 결제 APIs를 썼고, 진행은 UK 금융행위감독청(Financial Conduct Authority)의 Supercharged Sandbox에서 했다."
               },
               {
                 "t": "p",
-                "x": "보도자료에 따르면 \"기업은 자사 AI 챗봇과 에이전트가 하는 행동에 책임이 있다\". AI를 써도 소비자 보장 권리는 그대로이고, 오해를 부르는 정보라면 \"직원이 했든, 서면으로 했든, AI 도구를 통했든\" 기업이 책임진다. AI 에이전트 공급업체 역시 에이전트 성능을 두고 고객을 오도해서는 안 된다."
-              },
-              {
-                "t": "p",
-                "x": "ACCC는 에이전틱 AI와 에이전틱 커머스를 중심으로 한 AI Industry Snapshot 업데이트를 \"앞으로 몇 달 안에\" 내놓을 계획이다."
+                "x": "TrueLayer CEO Francesco Simoneschi는 \"그것이 Pay by Bank다. 즉시 이뤄지고 안전하며, 고객이 자신의 은행과 정한 지출 한도가 담긴 디지털 위임으로 관리된다\"며 \"오늘은 피자다. 내일은 그 밖의 모든 것이다\"라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントの発言も\n販売者の責任と豪ACCC",
-          "body": "ACCCはBlack Fridayを前に、AIエージェントの発言も企業の責任だとした。",
-          "mini_headline": "ACCC：エージェントの発言も販売者の責任",
+          "headline": "Papa Johns試験で\nAIエージェントが口座決済",
+          "body": "TrueLayerとPapa JohnsはAIがPay by Bankで払う試験を終えた。",
+          "mini_headline": "Papa JohnsでAIが銀行口座決済",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Black Fridayのセールが始まるなか、オーストラリア競争・消費者委員会（Australian Competition and Consumer Commission）は買い物客に対し、AIツールが示す情報を信頼できる情報源と照らし合わせ、AIエージェントに何かを買わせる前に明確な上限を設けるよう呼びかけた。すでにオーストラリア市場に出ている三つのエージェントとして、MetaのMuse、OpenAIのChatGPT dots、Google Tasksを挙げた。"
+                "x": "Pay by BankネットワークのTrueLayerとピザチェーンのPapa Johnsは、人工知能(AI)エージェントが小売店へのPay by Bank決済を完了できることを示す試験運用を終えた。TrueLayerが金曜日(11月27日)のプレスリリースで明らかにした。この試験は、カード以外の決済手段がエージェンティックコマースにおける決済受け入れの競争維持に役立ち、カード情報を共有する必要がないため、より適していることを示した。"
               },
               {
                 "t": "p",
-                "x": "ACCCのGina Cass-Gottlieb委員長は「AIの結果は間違うことがある」と述べ、「消費者は確認したうえで、エージェントが自分の承認を得るべきポイントを設定すべきだ」と語った。同委員会は、AIエージェントが「詐欺であることを正確に見抜けない可能性もある」と警告した。"
+                "x": "試験では、Papa JohnsのAIが顧客の注文を手伝い、顧客がPapa Johnsのアカウントにひも付けた銀行口座から支払った。顧客はAIエージェントが超えられない利用上限を自分の銀行で設定でき、承認は利用者の銀行アプリ内で行われるため、認証情報やパスワードがエージェントに渡ることはなかった。試験にはLloyd'sとNatWestの可変定期決済APIsが使われ、UK金融行動監視機構(Financial Conduct Authority)のSupercharged Sandboxを通じて実施された。"
               },
               {
                 "t": "p",
-                "x": "発表文によると「企業は自社のAIチャットボットやエージェントがとる行動に責任を負う」。AIを使っても消費者保証の権利は変わらず、誤解を招く情報については「従業員によるものでも、書面でも、AIツールを通じたものでも」企業が責任を負う。AIエージェントの提供者は、その能力について顧客を誤認させてはならない。"
-              },
-              {
-                "t": "p",
-                "x": "ACCCは、エージェント型AIとエージェンティック・コマースに焦点を当てたAI Industry Snapshotの更新版を「今後数か月のうちに」公表するとしている。"
+                "x": "TrueLayerのCEO、Francesco Simoneschi氏は「それがPay by Bankだ。即時で安全、そして顧客が自分の銀行で設定する利用上限を伴うデジタルマンデートによって管理される」と述べ、「今日はピザ。明日はそれ以外のすべてだ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳大利亚ACCC：AI智能体\n所言由商家担责",
-          "body": "ACCC在Black Friday提醒消费者，企业仍须为AI聊天机器人和智能体言论负责。",
-          "mini_headline": "ACCC：智能体言论由商家负责",
+          "headline": "Papa Johns试点\nAI代理用银行支付",
+          "body": "TrueLayer与Papa Johns完成试点，AI代理用Pay by Bank付款。",
+          "mini_headline": "AI代理在Papa Johns用银行支付",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "随着Black Friday促销开启，澳大利亚竞争与消费者委员会（Australian Competition and Consumer Commission）敦促消费者将AI工具提供的信息与可靠来源核对，并在让AI智能体购买任何东西之前设定严格限制。它点名了三款已在澳大利亚市场上线的智能体——Meta的Muse、OpenAI的ChatGPT dots和Google Tasks。"
+                "x": "Pay by Bank网络TrueLayer在周五（11月27日）的新闻稿中表示，它与披萨零售商Papa Johns完成了一项试点，证明人工智能（AI）代理能够向零售商完成一笔Pay by Bank付款。试点表明，非卡支付有助于在智能体商务中维持支付受理环节的竞争，而且由于无需共享卡信息，它们更适合这一场景。"
               },
               {
                 "t": "p",
-                "x": "ACCC主席Gina Cass-Gottlieb表示：“AI的结果可能出错。”“消费者应当核实，并设定希望智能体征得其批准的节点。”该监管机构警告称，AI智能体“也可能无法准确识别某件事是骗局”。"
+                "x": "在试点中，Papa Johns的AI先帮助顾客下单，然后从顾客关联到其Papa Johns账户的银行账户付款。顾客可以在自己的银行设定AI代理无法突破的消费上限，授权在用户的银行应用内完成，因此没有任何凭证或密码被分享给代理。试点使用了Lloyd's和NatWest的可变定期支付APIs，并通过UK金融行为监管局（Financial Conduct Authority）的Supercharged Sandbox进行。"
               },
               {
                 "t": "p",
-                "x": "新闻稿称：“企业要为其AI聊天机器人和智能体采取的行动负责。”使用AI时，消费者保障权利不变；对于误导性信息，企业须承担责任，“无论是由员工、以书面形式还是通过AI工具做出的”。AI智能体供应商不得就其能力误导客户。"
-              },
-              {
-                "t": "p",
-                "x": "ACCC表示，将“在未来几个月内”发布其AI Industry Snapshot的更新，重点关注智能体AI与智能体商务。"
+                "x": "TrueLayer CEO Francesco Simoneschi表示：\"这就是Pay by Bank：即时、安全，并受数字授权约束，消费上限由顾客在自己的银行设定。\"他说：\"今天是披萨，明天就是其他一切。\""
               }
             ]
           }
         },
         "es": {
-          "headline": "ACCC de Australia: el vendedor\nresponde por sus agentes de AI",
-          "body": "La ACCC recordó en Black Friday que las empresas responden por lo que dicen sus chatbots y agentes de AI.",
-          "mini_headline": "ACCC: el vendedor responde por sus agentes",
+          "headline": "Un piloto de Papa Johns deja a\nun agente de AI pagar por banco",
+          "body": "TrueLayer y Papa Johns completaron un piloto en el que un agente de AI pagó con Pay by Bank sin datos de tarjeta.",
+          "mini_headline": "Un agente de AI paga por banco en Papa Johns",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Con el arranque de las rebajas de Black Friday, la Australian Competition and Consumer Commission pidió a los compradores contrastar lo que les dicen las herramientas de AI con fuentes fiables y fijar límites firmes antes de dejar que un agente de AI compre algo. Mencionó tres agentes ya presentes en el mercado australiano: Muse de Meta, ChatGPT dots de OpenAI y Google Tasks."
+                "x": "La red de Pay by Bank TrueLayer y la cadena de pizzerías Papa Johns completaron un piloto que demostró que un agente de inteligencia artificial (AI) podía completar un pago Pay by Bank a un minorista, según informó TrueLayer en un comunicado de prensa el viernes (27 de noviembre). El piloto demostró que los pagos sin tarjeta pueden ayudar a mantener la competencia en la aceptación de pagos en el comercio agéntico, y que se adaptan mejor a él porque eliminan la necesidad de compartir los datos de la tarjeta."
               },
               {
                 "t": "p",
-                "x": "«Los resultados de la AI pueden estar equivocados», dijo la presidenta de la ACCC, Gina Cass-Gottlieb. «Los consumidores deben comprobarlos y fijar los puntos en los que quieren que el agente obtenga su aprobación». El regulador advirtió que puede que los agentes de AI «tampoco identifiquen con precisión que algo es una estafa»."
+                "x": "En el piloto, la AI de Papa Johns ayudó al cliente con su pedido y luego pagó desde la cuenta bancaria que el cliente había vinculado a su cuenta de Papa Johns. El cliente podía fijar con su banco un límite de gasto que un agente de AI no puede superar, y la autorización se realizaba dentro de la app bancaria del usuario, por lo que no se compartieron credenciales ni contraseñas con el agente. El piloto usó las APIs de pagos recurrentes variables de Lloyd's y NatWest y se llevó a cabo a través del Supercharged Sandbox de la Financial Conduct Authority del UK."
               },
               {
                 "t": "p",
-                "x": "«Las empresas son responsables de las acciones que realizan sus chatbots y agentes de AI», según el comunicado. Los derechos de garantía del consumidor no cambian cuando se usa AI, y las empresas responden por la información engañosa «ya la den empleados, por escrito o mediante herramientas de AI». Los proveedores de agentes de AI no deben engañar a los clientes sobre sus capacidades."
-              },
-              {
-                "t": "p",
-                "x": "La ACCC afirma que publicará «en los próximos meses» una actualización de su AI Industry Snapshot centrada en la AI agéntica y el comercio agéntico."
+                "x": "\"Eso es Pay by Bank: instantáneo, seguro y regido por un mandato digital, con límites de gasto que el cliente fija con su propio banco\", dijo el CEO de TrueLayer, Francesco Simoneschi. \"Hoy es pizza. Mañana, todo lo demás\"."
               }
             ]
           }
@@ -957,121 +713,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "호주 ACCC 판매자에\nAI 에이전트 책임 물어",
-          "body": "ACCC는 Black Friday에 AI 챗봇·에이전트 말도 기업 책임이라 했다.",
-          "mini_headline": "ACCC: 에이전트 발언도 판매자 책임",
+          "headline": "Papa Johns 시범\nAI 에이전트 계좌 결제",
+          "body": "Papa Johns에서 AI가 TrueLayer Pay by Bank로 결제했다.",
+          "mini_headline": "Papa Johns에서 AI가 계좌 결제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Black Friday 세일이 시작되자 호주 경쟁소비자위원회(Australian Competition and Consumer Commission)는 쇼핑객들에게 AI 도구가 알려주는 내용을 믿을 만한 출처와 대조해 확인하고, AI 에이전트에게 구매를 맡기기 전에 확실한 한도를 정하라고 당부했다. 위원회는 이미 호주 시장에 나온 에이전트 세 가지로 Meta의 Muse, OpenAI의 ChatGPT dots, Google Tasks를 꼽았다."
+                "x": "Pay by Bank 네트워크 TrueLayer와 피자 업체 Papa Johns가 인공지능(AI) 에이전트가 소매업체에 Pay by Bank 결제를 완료할 수 있음을 보여 준 시범 운영을 마쳤다고 TrueLayer가 금요일(11월 27일) 보도자료에서 밝혔다. 이번 시범은 카드 외 결제 수단이 에이전틱 커머스에서 결제 수용 경쟁을 유지하는 데 도움이 되며, 카드 정보를 공유할 필요가 없어 이 분야에 더 적합하다는 점을 보여 줬다."
               },
               {
                 "t": "p",
-                "x": "ACCC의 Gina Cass-Gottlieb 위원장은 \"AI 결과는 틀릴 수 있다\"며 \"소비자는 확인하고, 에이전트가 자신의 승인을 받아야 하는 지점을 정해야 한다\"고 말했다. 규제당국은 AI 에이전트가 \"사기임을 정확히 알아채지 못할 수도 있다\"고 경고했다."
+                "x": "시범에서 Papa Johns AI는 고객의 주문을 도운 뒤, 고객이 Papa Johns 계정에 연결해 둔 은행 계좌에서 결제했다. 고객은 AI 에이전트가 넘을 수 없는 지출 한도를 은행에서 정할 수 있었고, 승인은 이용자의 은행 앱 안에서 이뤄져 인증 정보나 비밀번호가 에이전트에 공유되지 않았다. 시범에는 Lloyd's와 NatWest의 가변 반복 결제 APIs가 쓰였고, UK 금융행위감독청(Financial Conduct Authority)의 Supercharged Sandbox를 통해 진행됐다."
               },
               {
                 "t": "p",
-                "x": "보도자료는 \"기업은 자사 AI 챗봇과 에이전트가 하는 행동에 책임이 있다\"고 밝혔다. AI를 쓰더라도 소비자 보장 권리는 달라지지 않으며, 기업은 오해를 부르는 정보에 대해 \"직원이 했든, 서면으로 했든, AI 도구를 통했든\" 책임을 진다. AI 에이전트 공급업체는 그 성능에 대해 고객을 오도해서는 안 된다."
-              },
-              {
-                "t": "p",
-                "x": "ACCC는 에이전틱 AI와 에이전틱 커머스에 초점을 맞춘 AI Industry Snapshot 업데이트를 \"앞으로 몇 달 안에\" 내놓겠다고 밝혔다."
+                "x": "TrueLayer CEO Francesco Simoneschi는 \"그것이 Pay by Bank다. 즉시 이뤄지고 안전하며, 고객이 자신의 은행과 정한 지출 한도가 담긴 디지털 위임으로 관리된다\"며 \"오늘은 피자다. 내일은 그 밖의 모든 것이다\"라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントの発言も\n販売者の責任と豪ACCC",
-          "body": "ACCCはBlack Fridayを前に、AIエージェントの発言も企業の責任だとした。",
-          "mini_headline": "ACCC：エージェントの発言も販売者の責任",
+          "headline": "Papa Johns試験で\nAIエージェントが口座決済",
+          "body": "TrueLayerとPapa JohnsはAIがPay by Bankで払う試験を終えた。",
+          "mini_headline": "Papa JohnsでAIが銀行口座決済",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Black Fridayのセールが始まるなか、オーストラリア競争・消費者委員会（Australian Competition and Consumer Commission）は買い物客に対し、AIツールが示す情報を信頼できる情報源と照らし合わせ、AIエージェントに何かを買わせる前に明確な上限を設けるよう呼びかけた。すでにオーストラリア市場に出ている三つのエージェントとして、MetaのMuse、OpenAIのChatGPT dots、Google Tasksを挙げた。"
+                "x": "Pay by BankネットワークのTrueLayerとピザチェーンのPapa Johnsは、人工知能(AI)エージェントが小売店へのPay by Bank決済を完了できることを示す試験運用を終えた。TrueLayerが金曜日(11月27日)のプレスリリースで明らかにした。この試験は、カード以外の決済手段がエージェンティックコマースにおける決済受け入れの競争維持に役立ち、カード情報を共有する必要がないため、より適していることを示した。"
               },
               {
                 "t": "p",
-                "x": "ACCCのGina Cass-Gottlieb委員長は「AIの結果は間違うことがある」と述べ、「消費者は確認したうえで、エージェントが自分の承認を得るべきポイントを設定すべきだ」と語った。同委員会は、AIエージェントが「詐欺であることを正確に見抜けない可能性もある」と警告した。"
+                "x": "試験では、Papa JohnsのAIが顧客の注文を手伝い、顧客がPapa Johnsのアカウントにひも付けた銀行口座から支払った。顧客はAIエージェントが超えられない利用上限を自分の銀行で設定でき、承認は利用者の銀行アプリ内で行われるため、認証情報やパスワードがエージェントに渡ることはなかった。試験にはLloyd'sとNatWestの可変定期決済APIsが使われ、UK金融行動監視機構(Financial Conduct Authority)のSupercharged Sandboxを通じて実施された。"
               },
               {
                 "t": "p",
-                "x": "発表文によると「企業は自社のAIチャットボットやエージェントがとる行動に責任を負う」。AIを使っても消費者保証の権利は変わらず、誤解を招く情報については「従業員によるものでも、書面でも、AIツールを通じたものでも」企業が責任を負う。AIエージェントの提供者は、その能力について顧客を誤認させてはならない。"
-              },
-              {
-                "t": "p",
-                "x": "ACCCは、エージェント型AIとエージェンティック・コマースに焦点を当てたAI Industry Snapshotの更新版を「今後数か月のうちに」公表するとしている。"
+                "x": "TrueLayerのCEO、Francesco Simoneschi氏は「それがPay by Bankだ。即時で安全、そして顧客が自分の銀行で設定する利用上限を伴うデジタルマンデートによって管理される」と述べ、「今日はピザ。明日はそれ以外のすべてだ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳大利亚ACCC：AI智能体\n所言由商家担责",
-          "body": "ACCC在Black Friday提醒消费者，企业仍须为AI聊天机器人和智能体言论负责。",
-          "mini_headline": "ACCC：智能体言论由商家负责",
+          "headline": "Papa Johns试点\nAI代理用银行支付",
+          "body": "TrueLayer与Papa Johns完成试点，AI代理用Pay by Bank付款。",
+          "mini_headline": "AI代理在Papa Johns用银行支付",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "随着Black Friday促销开启，澳大利亚竞争与消费者委员会（Australian Competition and Consumer Commission）敦促消费者将AI工具提供的信息与可靠来源核对，并在让AI智能体购买任何东西之前设定严格限制。它点名了三款已在澳大利亚市场上线的智能体——Meta的Muse、OpenAI的ChatGPT dots和Google Tasks。"
+                "x": "Pay by Bank网络TrueLayer在周五（11月27日）的新闻稿中表示，它与披萨零售商Papa Johns完成了一项试点，证明人工智能（AI）代理能够向零售商完成一笔Pay by Bank付款。试点表明，非卡支付有助于在智能体商务中维持支付受理环节的竞争，而且由于无需共享卡信息，它们更适合这一场景。"
               },
               {
                 "t": "p",
-                "x": "ACCC主席Gina Cass-Gottlieb表示：“AI的结果可能出错。”“消费者应当核实，并设定希望智能体征得其批准的节点。”该监管机构警告称，AI智能体“也可能无法准确识别某件事是骗局”。"
+                "x": "在试点中，Papa Johns的AI先帮助顾客下单，然后从顾客关联到其Papa Johns账户的银行账户付款。顾客可以在自己的银行设定AI代理无法突破的消费上限，授权在用户的银行应用内完成，因此没有任何凭证或密码被分享给代理。试点使用了Lloyd's和NatWest的可变定期支付APIs，并通过UK金融行为监管局（Financial Conduct Authority）的Supercharged Sandbox进行。"
               },
               {
                 "t": "p",
-                "x": "新闻稿称：“企业要为其AI聊天机器人和智能体采取的行动负责。”使用AI时，消费者保障权利不变；对于误导性信息，企业须承担责任，“无论是由员工、以书面形式还是通过AI工具做出的”。AI智能体供应商不得就其能力误导客户。"
-              },
-              {
-                "t": "p",
-                "x": "ACCC表示，将“在未来几个月内”发布其AI Industry Snapshot的更新，重点关注智能体AI与智能体商务。"
+                "x": "TrueLayer CEO Francesco Simoneschi表示：\"这就是Pay by Bank：即时、安全，并受数字授权约束，消费上限由顾客在自己的银行设定。\"他说：\"今天是披萨，明天就是其他一切。\""
               }
             ]
           }
         },
         "es": {
-          "headline": "ACCC de Australia: el vendedor\nresponde por sus agentes de AI",
-          "body": "La ACCC recordó en Black Friday que las empresas responden por lo que dicen sus chatbots y agentes de AI.",
-          "mini_headline": "ACCC: el vendedor responde por sus agentes",
+          "headline": "Un piloto de Papa Johns deja a\nun agente de AI pagar por banco",
+          "body": "TrueLayer y Papa Johns completaron un piloto en el que un agente de AI pagó con Pay by Bank sin datos de tarjeta.",
+          "mini_headline": "Un agente de AI paga por banco en Papa Johns",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/11/accc-ai-shopping-agents-businesses-liable-black-friday-ventriloquist-dummy-shop-counter.jpg"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
               },
               {
                 "t": "p",
-                "x": "Con el arranque de las rebajas de Black Friday, la Australian Competition and Consumer Commission pidió a los compradores contrastar lo que les dicen las herramientas de AI con fuentes fiables y fijar límites firmes antes de dejar que un agente de AI compre algo. Mencionó tres agentes ya presentes en el mercado australiano: Muse de Meta, ChatGPT dots de OpenAI y Google Tasks."
+                "x": "La red de Pay by Bank TrueLayer y la cadena de pizzerías Papa Johns completaron un piloto que demostró que un agente de inteligencia artificial (AI) podía completar un pago Pay by Bank a un minorista, según informó TrueLayer en un comunicado de prensa el viernes (27 de noviembre). El piloto demostró que los pagos sin tarjeta pueden ayudar a mantener la competencia en la aceptación de pagos en el comercio agéntico, y que se adaptan mejor a él porque eliminan la necesidad de compartir los datos de la tarjeta."
               },
               {
                 "t": "p",
-                "x": "«Los resultados de la AI pueden estar equivocados», dijo la presidenta de la ACCC, Gina Cass-Gottlieb. «Los consumidores deben comprobarlos y fijar los puntos en los que quieren que el agente obtenga su aprobación». El regulador advirtió que puede que los agentes de AI «tampoco identifiquen con precisión que algo es una estafa»."
+                "x": "En el piloto, la AI de Papa Johns ayudó al cliente con su pedido y luego pagó desde la cuenta bancaria que el cliente había vinculado a su cuenta de Papa Johns. El cliente podía fijar con su banco un límite de gasto que un agente de AI no puede superar, y la autorización se realizaba dentro de la app bancaria del usuario, por lo que no se compartieron credenciales ni contraseñas con el agente. El piloto usó las APIs de pagos recurrentes variables de Lloyd's y NatWest y se llevó a cabo a través del Supercharged Sandbox de la Financial Conduct Authority del UK."
               },
               {
                 "t": "p",
-                "x": "«Las empresas son responsables de las acciones que realizan sus chatbots y agentes de AI», según el comunicado. Los derechos de garantía del consumidor no cambian cuando se usa AI, y las empresas responden por la información engañosa «ya la den empleados, por escrito o mediante herramientas de AI». Los proveedores de agentes de AI no deben engañar a los clientes sobre sus capacidades."
-              },
-              {
-                "t": "p",
-                "x": "La ACCC afirma que publicará «en los próximos meses» una actualización de su AI Industry Snapshot centrada en la AI agéntica y el comercio agéntico."
+                "x": "\"Eso es Pay by Bank: instantáneo, seguro y regido por un mandato digital, con límites de gasto que el cliente fija con su propio banco\", dijo el CEO de TrueLayer, Francesco Simoneschi. \"Hoy es pizza. Mañana, todo lo demás\"."
               }
             ]
           }
@@ -1079,15 +819,15 @@
       }
     },
     {
-      "id": "obsession-agent-instock-test",
-      "source_lang": "en",
+      "id": "pickle-ai-agent-platforms",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI 쇼핑 에이전트,\n품절 상품을 계속 추천",
-      "body": "ob.session 시험서 400개 넘는 추천 링크 중 재고는 35%뿐이었다.",
-      "mini_headline": "AI 에이전트, 품절 상품 추천",
+      "headline": "AI 비서 피클 돌풍\n플랫폼 기업들 고민",
+      "body": "AI가 이용자 대신 플랫폼에 접속하는 피클이 한 달 새 40만 명을 모았다.",
+      "mini_headline": "피클 돌풍\n플랫폼 고민",
       "tool": "Marketing",
-      "source": "InternetRetailing",
-      "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
+      "source": "바이라인네트워크",
+      "url": "https://byline.network/2026/11/27_2918273/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1095,265 +835,255 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-            "cap": "이미지 © ob.session"
+            "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
           },
           {
             "t": "p",
-            "x": "Shopify 스토어용 실시간 상품 추천 엔진 ob.session이 ChatGPT, Gemini, Claude에게 가상의 고객 Laura 대신 쇼핑을 시켰다. UK 사이즈 10을 입는 Laura의 거주지는 프랑스, UK, 키프로스로 바꿔 가며 설정했다. 추천된 상품 링크는 하나하나 사이즈와 쇼핑 요청, 위치에 맞는지 확인했다."
+            "x": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 '피클(Pickle)'이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 피클은 지난달 국내에서 출시한 지 한 달 만에 월간활성이용자(MAU) 약 40만명 수준에 이르렀다. 식당에 전화해 예약하거나 고객센터에 대신 문의해 주기도 한다."
           },
           {
             "t": "p",
-            "x": "테스트한 상품 링크 400개 이상 가운데 LLMs가 추천한 상품에 재고가 있던 경우는 35%뿐이었다. Laura가 고른 상품을 맞는 사이즈와 위치로 내놓은 비율은 ChatGPT 45%, Gemini 33%, Claude 21%였다. 29%는 판매처에서 Laura 사이즈가 이미 품절이었다."
+            "x": "피클은 AI가 가상 브라우저를 띄워 사람처럼 화면을 보고 클릭하는 컴퓨터 유즈 에이전트(CUA) 방식으로 구동된다. 외부 웹사이트에 AI 에이전트임을 별도로 밝히지 않고 이용자 계정으로 로그인해 업무를 수행하는 것으로 알려져, 기업들은 사람과 AI 에이전트를 구분하기 어려워하고 있다. 계정 정보를 맡겨야 하는 만큼 보안 우려도 나온다."
           },
           {
             "t": "p",
-            "x": "ob.session 공동창업자이자 CCO인 Ksenia Sukhova는 \"추천하는 상품 대부분을 구할 수 없다면 사용자는 추천을 더는 믿지 않는다\"고 말했다. 리테일러에게는 사이트의 기계 판독용 버전에 사이즈별 재고를 넣고, 쇼핑객이 필터로 쓰는 속성을 모두 그 구조화된 버전에 노출하라고 권한다."
+            "x": "통신 3사와 네이버 등은 피클 등 AI 에이전트의 전화에 대응하지 않기로 했다. 정부도 AI 에이전트에 대한 법적 정의와 규율 방안 검토에 나섰다. 피클 측은 \"다수 사업자와 MCP·API 기반의 공식 연동 및 제휴를 논의 중\"이라고 밝혔다. 해외에서는 아마존과 메타가 AI 에이전트 '뮤즈(Muse)'를 아마존 쇼핑몰에 연동하는 방안을 논의하고 있다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI shopping agents keep\nrecommending sold-out items",
-          "body": "In an ob.session test of ChatGPT, Gemini and Claude, only 35% of over 400 recommended links were in stock.",
-          "mini_headline": "AI agents pick sold-out goods",
+        "ko": {
+          "headline": "AI 비서 피클 돌풍\n플랫폼 기업들 고민",
+          "body": "AI가 이용자 대신 플랫폼에 접속하는 피클이 한 달 새 40만 명을 모았다.",
+          "mini_headline": "피클 돌풍\n플랫폼 고민",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "Image © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "ob.session, a real-time product recommendation engine for Shopify stores, sent ChatGPT, Gemini and Claude shopping on behalf of a fictional customer, Laura, a UK size 10 shopper based variously in France, the UK and Cyprus. Every product link recommended was checked against her size, shopping brief and location."
+                "x": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 '피클(Pickle)'이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 피클은 지난달 국내에서 출시한 지 한 달 만에 월간활성이용자(MAU) 약 40만명 수준에 이르렀다. 식당에 전화해 예약하거나 고객센터에 대신 문의해 주기도 한다."
               },
               {
                 "t": "p",
-                "x": "Across more than 400 product links tested, the LLMs' recommendations were only in stock 35% of the time. ChatGPT delivered Laura's chosen item in the correct size and location 45% of the time, Gemini 33% and Claude 21%. In 29% of cases, the retailer had sold out of Laura's size."
+                "x": "피클은 AI가 가상 브라우저를 띄워 사람처럼 화면을 보고 클릭하는 컴퓨터 유즈 에이전트(CUA) 방식으로 구동된다. 외부 웹사이트에 AI 에이전트임을 별도로 밝히지 않고 이용자 계정으로 로그인해 업무를 수행하는 것으로 알려져, 기업들은 사람과 AI 에이전트를 구분하기 어려워하고 있다. 계정 정보를 맡겨야 하는 만큼 보안 우려도 나온다."
               },
               {
                 "t": "p",
-                "x": "\"If most of the products they recommend aren't available, users stop believing the recommendations,\" said Ksenia Sukhova, co-founder and CCO of ob.session. She recommends retailers put size-level stock availability into the machine-readable version of the site and expose every attribute shoppers filter by in that structured version."
+                "x": "통신 3사와 네이버 등은 피클 등 AI 에이전트의 전화에 대응하지 않기로 했다. 정부도 AI 에이전트에 대한 법적 정의와 규율 방안 검토에 나섰다. 피클 측은 \"다수 사업자와 MCP·API 기반의 공식 연동 및 제휴를 논의 중\"이라고 밝혔다. 해외에서는 아마존과 메타가 AI 에이전트 '뮤즈(Muse)'를 아마존 쇼핑몰에 연동하는 방안을 논의하고 있다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 쇼핑 에이전트,\n품절 상품을 계속 추천",
-          "body": "ob.session 시험서 400개 넘는 추천 링크 중 재고는 35%뿐이었다.",
-          "mini_headline": "AI 에이전트, 품절 상품 추천",
+        "en": {
+          "headline": "AI assistant Pickle takes off,\nleaving platforms uneasy",
+          "body": "Pickle, whose AI accesses platforms on users' behalf, gathered 400,000 users in one month.",
+          "mini_headline": "Pickle surge worries platforms",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "이미지 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify 스토어용 실시간 상품 추천 엔진 ob.session이 ChatGPT, Gemini, Claude에게 가상의 고객 Laura 대신 쇼핑을 시켰다. UK 사이즈 10을 입는 Laura의 거주지는 프랑스, UK, 키프로스로 바꿔 가며 설정했다. 추천된 상품 링크는 하나하나 사이즈와 쇼핑 요청, 위치에 맞는지 확인했다."
+                "x": "The AI assistant Pickle, launched by artificial intelligence (AI) startup Pickle AI, is taking off in Korea, and platform companies are growing more concerned. The reason is that AI, rather than people, has begun accessing platforms and using various services on users' behalf. Within a month of its domestic launch last month, Pickle reached around 400,000 monthly active users (MAU). It also calls restaurants to make reservations and contacts customer service centers on users' behalf."
               },
               {
                 "t": "p",
-                "x": "테스트한 상품 링크 400개 이상 가운데 LLMs가 추천한 상품에 재고가 있던 경우는 35%뿐이었다. Laura가 고른 상품을 맞는 사이즈와 위치로 내놓은 비율은 ChatGPT 45%, Gemini 33%, Claude 21%였다. 29%는 판매처에서 Laura 사이즈가 이미 품절이었다."
+                "x": "Pickle runs as a computer use agent (CUA): the AI opens a virtual browser and looks at and clicks the screen as a person would. It reportedly logs in with users' accounts and carries out tasks without separately telling outside websites that it is an AI agent, which makes it hard for companies to tell people from AI agents. Because users must hand over their account information, security concerns are also being raised."
               },
               {
                 "t": "p",
-                "x": "ob.session 공동창업자이자 CCO인 Ksenia Sukhova는 \"추천하는 상품 대부분을 구할 수 없다면 사용자는 추천을 더는 믿지 않는다\"고 말했다. 리테일러에게는 사이트의 기계 판독용 버전에 사이즈별 재고를 넣고, 쇼핑객이 필터로 쓰는 속성을 모두 그 구조화된 버전에 노출하라고 권한다."
+                "x": "The 3 major telecom carriers and Naver, among others, have decided not to respond to calls from AI agents such as Pickle. The government has also begun reviewing a legal definition of AI agents and ways to regulate them. Pickle said it is \"discussing official integrations and partnerships based on MCP and API with a number of businesses.\" Overseas, Amazon and Meta are discussing integrating the AI agent Muse into Amazon's shopping mall."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI買い物エージェントが\n売り切れ品を推し続ける",
-          "body": "ob.sessionの検証で、400超の推奨リンクのうち在庫ありは35%だけだった。",
-          "mini_headline": "AIエージェントが品切れ品を推奨",
+          "headline": "AI秘書Pickleが旋風\n悩むプラットフォーム",
+          "body": "AIが利用者に代わってプラットフォームに接続するPickleがひと月で40万人を集めた。",
+          "mini_headline": "Pickle旋風、プラットフォームに悩み",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "画像 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopifyストア向けのリアルタイム商品レコメンドエンジンであるob.sessionは、ChatGPT、Gemini、Claudeに架空の顧客Lauraの代わりに買い物をさせた。LauraはUKサイズ10の買い物客で、拠点をフランス、UK、キプロスと切り替えて設定した。推奨された商品リンクはすべて、彼女のサイズ、買い物の要望、所在地と照合した。"
+                "x": "人工知能(AI)スタートアップのPickle AIが手がけるAI秘書「Pickle」が国内で旋風を巻き起こし、プラットフォーム企業の悩みも深まっている。人ではなくAIが利用者に代わってプラットフォームに接続し、各種サービスを利用し始めたためだ。Pickleは先月国内で発売されてからひと月で、月間アクティブユーザー(MAU)約40万人規模に達した。飲食店に電話して予約したり、カスタマーセンターに代わりに問い合わせたりもする。"
               },
               {
                 "t": "p",
-                "x": "テストした400件を超える商品リンク全体で、LLMsの推奨が在庫ありだったのは35%にとどまった。Lauraが選んだ商品を正しいサイズと所在地で届けられた割合は、ChatGPTが45%、Geminiが33%、Claudeが21%だった。29%のケースでは、販売店でLauraのサイズが売り切れていた。"
+                "x": "PickleはAIが仮想ブラウザを立ち上げ、人のように画面を見てクリックするコンピューター・ユース・エージェント(CUA)方式で動く。外部のウェブサイトにAIエージェントであることを特に明かさず、利用者のアカウントでログインして作業を行うとされ、企業は人とAIエージェントを見分けにくくなっている。アカウント情報を預ける必要があるため、セキュリティ面の懸念も出ている。"
               },
               {
                 "t": "p",
-                "x": "ob.sessionの共同創業者兼CCOのKsenia Sukhovaは「推奨する商品の大半が手に入らなければ、ユーザーは推奨を信じなくなる」と述べた。同氏は小売業者に対し、サイトの機械可読版にサイズ別の在庫状況を載せ、買い物客が絞り込みに使うあらゆる属性をその構造化版で公開するよう勧めている。"
+                "x": "通信3社やNaverなどは、PickleなどAIエージェントからの電話には対応しないことを決めた。政府もAIエージェントの法的定義と規律のあり方の検討に乗り出した。Pickle側は「多数の事業者とMCP・APIベースの公式連携や提携を協議中だ」と明らかにした。海外ではAmazonとMetaが、AIエージェント「Muse」をAmazonのショッピングモールに連携させる案を協議している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI购物智能体\n频频推荐售罄商品",
-          "body": "ob.session测试发现，AI推荐的400多个商品链接中仅35%有货。",
-          "mini_headline": "AI智能体爱推售罄商品",
+          "headline": "AI助手Pickle走红\n平台企业陷入苦恼",
+          "body": "代替用户登录平台的AI助手Pickle，一个月内就吸引了40万用户。",
+          "mini_headline": "Pickle走红，平台犯愁",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "图片 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "面向Shopify店铺的实时商品推荐引擎ob.session，让ChatGPT、Gemini和Claude代表一位虚构顾客Laura购物。Laura穿UK 10码，所在地分别设定为法国、UK和塞浦路斯。每个被推荐的商品链接都按她的尺码、购物需求和所在地进行了核对。"
+                "x": "人工智能（AI）初创公司Pickle AI推出的AI助手\"Pickle\"在国内走红，平台企业的苦恼也随之加深。原因是，开始代替用户访问平台、使用各类服务的已不是人，而是AI。Pickle上月在国内上线，一个月内月活跃用户（MAU）就达到约40万。它还能代替用户给餐厅打电话订位，或向客服中心咨询。"
               },
               {
                 "t": "p",
-                "x": "在测试的400多个商品链接中，LLMs的推荐只有35%有货。ChatGPT以正确尺码和所在地交付Laura所选商品的比例为45%，Gemini为33%，Claude为21%。在29%的情况下，零售商的Laura尺码已售罄。"
+                "x": "Pickle采用计算机使用代理（CUA）方式运行：AI打开虚拟浏览器，像人一样看屏幕、点击。据悉，它不会另行向外部网站表明自己是AI代理，而是用用户账号登录来执行任务，企业因此难以区分真人与AI代理。由于需要交出账号信息，安全方面的担忧也随之出现。"
               },
               {
                 "t": "p",
-                "x": "ob.session联合创始人兼CCO Ksenia Sukhova表示：“如果它们推荐的大多数商品都买不到，用户就不再相信这些推荐。”她建议零售商将按尺码区分的库存信息放进网站的机器可读版本，并在该结构化版本中公开购物者用于筛选的每一项属性。"
+                "x": "3家电信运营商和Naver等决定不接听Pickle等AI代理打来的电话。政府也已着手研究AI代理的法律定义和监管方案。Pickle方面表示：\"正在与多家企业商讨基于MCP·API的正式对接与合作。\"在海外，Amazon和Meta正在商讨把AI代理\"Muse\"接入Amazon购物平台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los agentes de compra con AI\nrecomiendan productos agotados",
-          "body": "En una prueba de ob.session con ChatGPT, Gemini y Claude, solo el 35% de más de 400 enlaces recomendados tenía stock.",
-          "mini_headline": "Los agentes de AI eligen productos agotados",
+          "headline": "El asistente de AI Pickle crece\ny preocupa a las plataformas",
+          "body": "Pickle, una AI que accede a plataformas en nombre del usuario, reunió 400,000 usuarios en un mes.",
+          "mini_headline": "Pickle crece y preocupa a las plataformas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "Imagen © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "ob.session, un motor de recomendación de productos en tiempo real para tiendas de Shopify, puso a ChatGPT, Gemini y Claude a comprar en nombre de una clienta ficticia, Laura, que usa la talla 10 del UK y se ubicaba alternativamente en Francia, el UK y Chipre. Cada enlace de producto recomendado se comprobó según su talla, su encargo de compra y su ubicación."
+                "x": "El asistente de AI \"Pickle\", lanzado por la startup de inteligencia artificial (AI) Pickle AI, causa furor en el país y aumenta la preocupación de las empresas de plataformas. El motivo es que ya no son personas, sino una AI, quien accede a las plataformas y usa diversos servicios en nombre de los usuarios. Un mes después de su lanzamiento en el país el mes pasado, Pickle alcanzó alrededor de 400,000 usuarios activos mensuales (MAU). También llama a restaurantes para hacer reservas o consulta a los centros de atención al cliente en lugar del usuario."
               },
               {
                 "t": "p",
-                "x": "En más de 400 enlaces de producto probados, las recomendaciones de los LLMs solo tenían stock el 35% de las veces. ChatGPT entregó el artículo elegido por Laura en la talla y ubicación correctas el 45% de las veces, Gemini el 33% y Claude el 21%. En el 29% de los casos, el minorista había agotado la talla de Laura."
+                "x": "Pickle funciona como un agente de uso de computadora (CUA): la AI abre un navegador virtual y mira la pantalla y hace clic como una persona. Según se informa, inicia sesión con la cuenta del usuario y realiza tareas sin indicar por separado a los sitios web externos que es un agente de AI, por lo que a las empresas les cuesta distinguir entre personas y agentes de AI. Como hay que confiarle los datos de la cuenta, también surgen preocupaciones de seguridad."
               },
               {
                 "t": "p",
-                "x": "«Si la mayoría de los productos que recomiendan no están disponibles, los usuarios dejan de creer en las recomendaciones», dijo Ksenia Sukhova, cofundadora y CCO de ob.session. Recomienda a los minoristas incluir la disponibilidad de stock por talla en la versión legible por máquina del sitio y exponer en esa versión estructurada todos los atributos por los que filtran los compradores."
+                "x": "Las 3 grandes operadoras de telecomunicaciones y Naver, entre otras, decidieron no atender las llamadas de agentes de AI como Pickle. El gobierno también comenzó a estudiar una definición legal de los agentes de AI y cómo regularlos. Pickle afirmó que está \"en conversaciones con numerosas empresas para integraciones y alianzas oficiales basadas en MCP y API\". En el extranjero, Amazon y Meta discuten integrar el agente de AI \"Muse\" en la tienda en línea de Amazon."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 쇼핑 에이전트,\n품절 상품을 계속 추천",
-          "body": "ob.session 시험서 400개 넘는 추천 링크 중 35%만 재고가 있었다.",
-          "mini_headline": "AI 에이전트, 품절 상품 추천",
+        "en": {
+          "headline": "AI assistant Pickle takes off,\nleaving platforms uneasy",
+          "body": "Pickle, whose AI accesses platforms on users' behalf, gathered 400,000 users in one month.",
+          "mini_headline": "Pickle surge worries platforms",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "이미지 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify 스토어용 실시간 상품 추천 엔진 ob.session은 ChatGPT, Gemini, Claude에게 가상의 고객 Laura를 대신해 쇼핑을 맡겼다. Laura는 UK 사이즈 10을 입는 쇼핑객으로, 거주지를 프랑스, UK, 키프로스로 바꿔 가며 설정했다. 추천된 모든 상품 링크는 그의 사이즈와 쇼핑 요청, 위치에 맞는지 확인했다."
+                "x": "The AI assistant Pickle, launched by artificial intelligence (AI) startup Pickle AI, is taking off in Korea, and platform companies are growing more concerned. The reason is that AI, rather than people, has begun accessing platforms and using various services on users' behalf. Within a month of its domestic launch last month, Pickle reached around 400,000 monthly active users (MAU). It also calls restaurants to make reservations and contacts customer service centers on users' behalf."
               },
               {
                 "t": "p",
-                "x": "테스트한 상품 링크 400개 이상에서 LLMs의 추천에 재고가 있던 경우는 35%에 그쳤다. Laura가 고른 상품을 맞는 사이즈와 위치로 내놓은 비율은 ChatGPT 45%, Gemini 33%, Claude 21%였다. 29%는 판매처에서 Laura의 사이즈가 이미 품절된 경우였다."
+                "x": "Pickle runs as a computer use agent (CUA): the AI opens a virtual browser and looks at and clicks the screen as a person would. It reportedly logs in with users' accounts and carries out tasks without separately telling outside websites that it is an AI agent, which makes it hard for companies to tell people from AI agents. Because users must hand over their account information, security concerns are also being raised."
               },
               {
                 "t": "p",
-                "x": "ob.session의 공동창업자이자 CCO인 Ksenia Sukhova는 \"추천하는 상품 대부분을 구할 수 없다면 사용자는 추천을 더는 믿지 않는다\"고 말했다. 그는 리테일러들이 사이트의 기계 판독용 버전에 사이즈별 재고 정보를 넣고, 쇼핑객이 필터로 쓰는 모든 속성을 그 구조화된 버전에 노출하라고 권한다."
+                "x": "The 3 major telecom carriers and Naver, among others, have decided not to respond to calls from AI agents such as Pickle. The government has also begun reviewing a legal definition of AI agents and ways to regulate them. Pickle said it is \"discussing official integrations and partnerships based on MCP and API with a number of businesses.\" Overseas, Amazon and Meta are discussing integrating the AI agent Muse into Amazon's shopping mall."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI買い物エージェントが\n売り切れ品を推し続ける",
-          "body": "ob.sessionの検証で、400超の推奨リンクのうち在庫ありは35%だけだった。",
-          "mini_headline": "AIエージェントが品切れ品を推奨",
+          "headline": "AI秘書Pickleが旋風\n悩むプラットフォーム",
+          "body": "AIが利用者に代わってプラットフォームに接続するPickleがひと月で40万人を集めた。",
+          "mini_headline": "Pickle旋風、プラットフォームに悩み",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "画像 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopifyストア向けのリアルタイム商品レコメンドエンジンであるob.sessionは、ChatGPT、Gemini、Claudeに架空の顧客Lauraの代わりに買い物をさせた。LauraはUKサイズ10の買い物客で、拠点をフランス、UK、キプロスと切り替えて設定した。推奨された商品リンクはすべて、彼女のサイズ、買い物の要望、所在地と照合した。"
+                "x": "人工知能(AI)スタートアップのPickle AIが手がけるAI秘書「Pickle」が国内で旋風を巻き起こし、プラットフォーム企業の悩みも深まっている。人ではなくAIが利用者に代わってプラットフォームに接続し、各種サービスを利用し始めたためだ。Pickleは先月国内で発売されてからひと月で、月間アクティブユーザー(MAU)約40万人規模に達した。飲食店に電話して予約したり、カスタマーセンターに代わりに問い合わせたりもする。"
               },
               {
                 "t": "p",
-                "x": "テストした400件を超える商品リンク全体で、LLMsの推奨が在庫ありだったのは35%にとどまった。Lauraが選んだ商品を正しいサイズと所在地で届けられた割合は、ChatGPTが45%、Geminiが33%、Claudeが21%だった。29%のケースでは、販売店でLauraのサイズが売り切れていた。"
+                "x": "PickleはAIが仮想ブラウザを立ち上げ、人のように画面を見てクリックするコンピューター・ユース・エージェント(CUA)方式で動く。外部のウェブサイトにAIエージェントであることを特に明かさず、利用者のアカウントでログインして作業を行うとされ、企業は人とAIエージェントを見分けにくくなっている。アカウント情報を預ける必要があるため、セキュリティ面の懸念も出ている。"
               },
               {
                 "t": "p",
-                "x": "ob.sessionの共同創業者兼CCOのKsenia Sukhovaは「推奨する商品の大半が手に入らなければ、ユーザーは推奨を信じなくなる」と述べた。同氏は小売業者に対し、サイトの機械可読版にサイズ別の在庫状況を載せ、買い物客が絞り込みに使うあらゆる属性をその構造化版で公開するよう勧めている。"
+                "x": "通信3社やNaverなどは、PickleなどAIエージェントからの電話には対応しないことを決めた。政府もAIエージェントの法的定義と規律のあり方の検討に乗り出した。Pickle側は「多数の事業者とMCP・APIベースの公式連携や提携を協議中だ」と明らかにした。海外ではAmazonとMetaが、AIエージェント「Muse」をAmazonのショッピングモールに連携させる案を協議している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI购物智能体\n频频推荐售罄商品",
-          "body": "ob.session测试发现，AI推荐的400多个商品链接中仅35%有货。",
-          "mini_headline": "AI智能体爱推售罄商品",
+          "headline": "AI助手Pickle走红\n平台企业陷入苦恼",
+          "body": "代替用户登录平台的AI助手Pickle，一个月内就吸引了40万用户。",
+          "mini_headline": "Pickle走红，平台犯愁",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "图片 © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "面向Shopify店铺的实时商品推荐引擎ob.session，让ChatGPT、Gemini和Claude代表一位虚构顾客Laura购物。Laura穿UK 10码，所在地分别设定为法国、UK和塞浦路斯。每个被推荐的商品链接都按她的尺码、购物需求和所在地进行了核对。"
+                "x": "人工智能（AI）初创公司Pickle AI推出的AI助手\"Pickle\"在国内走红，平台企业的苦恼也随之加深。原因是，开始代替用户访问平台、使用各类服务的已不是人，而是AI。Pickle上月在国内上线，一个月内月活跃用户（MAU）就达到约40万。它还能代替用户给餐厅打电话订位，或向客服中心咨询。"
               },
               {
                 "t": "p",
-                "x": "在测试的400多个商品链接中，LLMs的推荐只有35%有货。ChatGPT以正确尺码和所在地交付Laura所选商品的比例为45%，Gemini为33%，Claude为21%。在29%的情况下，零售商的Laura尺码已售罄。"
+                "x": "Pickle采用计算机使用代理（CUA）方式运行：AI打开虚拟浏览器，像人一样看屏幕、点击。据悉，它不会另行向外部网站表明自己是AI代理，而是用用户账号登录来执行任务，企业因此难以区分真人与AI代理。由于需要交出账号信息，安全方面的担忧也随之出现。"
               },
               {
                 "t": "p",
-                "x": "ob.session联合创始人兼CCO Ksenia Sukhova表示：“如果它们推荐的大多数商品都买不到，用户就不再相信这些推荐。”她建议零售商将按尺码区分的库存信息放进网站的机器可读版本，并在该结构化版本中公开购物者用于筛选的每一项属性。"
+                "x": "3家电信运营商和Naver等决定不接听Pickle等AI代理打来的电话。政府也已着手研究AI代理的法律定义和监管方案。Pickle方面表示：\"正在与多家企业商讨基于MCP·API的正式对接与合作。\"在海外，Amazon和Meta正在商讨把AI代理\"Muse\"接入Amazon购物平台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los agentes de compra con AI\nrecomiendan productos agotados",
-          "body": "En una prueba de ob.session con ChatGPT, Gemini y Claude, solo el 35% de más de 400 enlaces recomendados tenía stock.",
-          "mini_headline": "Los agentes de AI eligen productos agotados",
+          "headline": "El asistente de AI Pickle crece\ny preocupa a las plataformas",
+          "body": "Pickle, una AI que accede a plataformas en nombre del usuario, reunió 400,000 usuarios en un mes.",
+          "mini_headline": "Pickle crece y preocupa a las plataformas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://internetretailing.net/wp-content/uploads/2026/11/ob.session_report_01-1.png",
-                "cap": "Imagen © ob.session"
+                "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
               },
               {
                 "t": "p",
-                "x": "ob.session, un motor de recomendación de productos en tiempo real para tiendas de Shopify, puso a ChatGPT, Gemini y Claude a comprar en nombre de una clienta ficticia, Laura, que usa la talla 10 del UK y se ubicaba alternativamente en Francia, el UK y Chipre. Cada enlace de producto recomendado se comprobó según su talla, su encargo de compra y su ubicación."
+                "x": "El asistente de AI \"Pickle\", lanzado por la startup de inteligencia artificial (AI) Pickle AI, causa furor en el país y aumenta la preocupación de las empresas de plataformas. El motivo es que ya no son personas, sino una AI, quien accede a las plataformas y usa diversos servicios en nombre de los usuarios. Un mes después de su lanzamiento en el país el mes pasado, Pickle alcanzó alrededor de 400,000 usuarios activos mensuales (MAU). También llama a restaurantes para hacer reservas o consulta a los centros de atención al cliente en lugar del usuario."
               },
               {
                 "t": "p",
-                "x": "En más de 400 enlaces de producto probados, las recomendaciones de los LLMs solo tenían stock el 35% de las veces. ChatGPT entregó el artículo elegido por Laura en la talla y ubicación correctas el 45% de las veces, Gemini el 33% y Claude el 21%. En el 29% de los casos, el minorista había agotado la talla de Laura."
+                "x": "Pickle funciona como un agente de uso de computadora (CUA): la AI abre un navegador virtual y mira la pantalla y hace clic como una persona. Según se informa, inicia sesión con la cuenta del usuario y realiza tareas sin indicar por separado a los sitios web externos que es un agente de AI, por lo que a las empresas les cuesta distinguir entre personas y agentes de AI. Como hay que confiarle los datos de la cuenta, también surgen preocupaciones de seguridad."
               },
               {
                 "t": "p",
-                "x": "«Si la mayoría de los productos que recomiendan no están disponibles, los usuarios dejan de creer en las recomendaciones», dijo Ksenia Sukhova, cofundadora y CCO de ob.session. Recomienda a los minoristas incluir la disponibilidad de stock por talla en la versión legible por máquina del sitio y exponer en esa versión estructurada todos los atributos por los que filtran los compradores."
+                "x": "Las 3 grandes operadoras de telecomunicaciones y Naver, entre otras, decidieron no atender las llamadas de agentes de AI como Pickle. El gobierno también comenzó a estudiar una definición legal de los agentes de AI y cómo regularlos. Pickle afirmó que está \"en conversaciones con numerosas empresas para integraciones y alianzas oficiales basadas en MCP y API\". En el extranjero, Amazon y Meta discuten integrar el agente de AI \"Muse\" en la tienda en línea de Amazon."
               }
             ]
           }
@@ -1361,15 +1091,15 @@
       }
     },
     {
-      "id": "shopify-agentic-chargeback-proof",
+      "id": "criteo-ai-chat-placement-guide",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Shopify, 판매자용\nAI 주문 차지백 대비책",
-      "body": "Shopify가 11월 25일 AI 에이전트 주문의 차지백 대응 증거를 늘렸다.",
-      "mini_headline": "Shopify, 에이전트 차지백 대응",
+      "headline": "Criteo: 광고 없는\nAI 채팅 상단은 못 산다",
+      "body": "Criteo는 광고 없는 AI 비서에선 상품 데이터가 노출을 좌우한다고 본다.",
+      "mini_headline": "광고 없는 AI, 상위 노출은 못 산다",
       "tool": "Marketing",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1377,149 +1107,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+            "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
           },
           {
             "t": "p",
-            "x": "Shopify는 수요일(11월 25일) 변경 로그에서 판매자가 에이전틱 주문의 차지백(지불 거절)에 쓸 수 있는 증거를 늘렸다고 밝혔다. AI 쇼핑 어시스턴트가 주문을 넣은 뒤 고객이 결제를 승인한 적 없다고 주장하는데, 판매자 기록으로는 고객이 무엇을 설정했는지 보여줄 수 없던 경우를 겨냥한 변경이다."
+            "x": "Criteo가 스스로 커머스 인텔리전스라 부르는 개념을 풀어 쓴 긴 가이드를 냈다. Criteo 설명으로는 광고가 거의 없거나 아예 없는 AI 비서에서 \"브랜드가 돈만으로 상위에 오를 수는 없다. 노출이라도 되려면 정확하고 시의적절하며 기계가 읽을 수 있는 상품 데이터와 강한 관련성 신호가 필요하다.\""
           },
           {
             "t": "p",
-            "x": "Shopify는 \"응답에는 고객이 어시스턴트에 설정한 지출 한도, 결제 시점에 기록된 결제 승인, 그리고 알려진 경우 어시스턴트의 이름이 담긴 결제 승인 기록(Payment authorization record)이 포함된다\"며 \"자동으로 추가되므로 따로 할 일은 없다\"고 설명했다."
+            "x": "\"The Ultimate Guide to Commerce Intelligence\"는 \"커머스 인텔리전스는 대규모 커머스 데이터와 AI 의사결정을 결합해 기업에는 성과를, 쇼핑객에게는 관련성을 제공한다\"고 설명한다. 마케터, 리테일러, AI 플랫폼, 퍼블리셔, 쇼핑객에 걸쳐 27가지 활용 사례를 들고 \"AI 비서가 커머스의 새로운 진입점이 되고 있다\"고 주장한다. AI 플랫폼을 향해서는 \"구조화된 최신 커머스 데이터에 기반한 상품 추천\"과 \"더 나은 검색 입력으로 환각과 부정확한 상품 제안 줄이기\"를 내세운다."
           },
           {
             "t": "p",
-            "x": "모든 차지백 사유에 대한 AI-written(AI가 작성한) 응답, 무단 구매 차지백용 결제 인증 증빙, 차지백 알림을 받을 직원을 고르는 기능도 새로 들어갔다."
+            "x": "Criteo는 2026년 3월 2일 OpenAI의 ChatGPT 광고 시범 사업에서 첫 광고 기술 파트너가 됐다. 6월 22일까지 Criteo를 거쳐 ChatGPT에 광고를 집행한 브랜드는 2,000개가 넘는다. 광고가 붙는 비서에서는 광고 지면을 팔고, 가이드에서는 광고 없는 비서용 순위 데이터를 내세우는 셈이다. 정작 가이드에는 수치도 제품명도 없고, \"비즈니스 성과(business outcomes)\"에 따른 순위를 어떻게 공개할지도 빠져 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Shopify arms merchants against\nAI agent order chargebacks",
-          "body": "A Nov. 25 Shopify changelog gives merchants more evidence to dispute chargebacks on orders placed by AI agents.",
-          "mini_headline": "Shopify fights agent chargebacks",
+          "headline": "Criteo: top spot in ad-free\nAI chats can't be bought",
+          "body": "Criteo's guide argues that in ad-free AI assistants, placement depends on machine-readable product data.",
+          "mini_headline": "Ad-free AI top spot\ncan't be bought",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify now provides its merchants with more evidence for chargebacks on agentic orders, the company said in a Wednesday (Nov. 25) entry on its changelog. The change addresses cases where an AI shopping assistant placed an order, the customer later said they didn't authorize the payment and the merchant's records couldn't show what the customer set up."
+                "x": "Criteo has published a long guide explaining what it means by commerce intelligence. In AI assistants that carry few or no ads, according to Criteo, \"Brands can't simply buy their way to the top - they need accurate, timely, machine-readable product data and strong relevance signals to be surfaced at all.\""
               },
               {
                 "t": "p",
-                "x": "\"The response includes a Payment authorization record with the spending limit that the customer set for the assistant, the payment approval that was recorded at checkout and the assistant's name when it's known,\" Shopify said. \"It's added automatically, so you don't need to do anything.\""
+                "x": "\"The Ultimate Guide to Commerce Intelligence\" says \"Commerce intelligence combines commerce data at scale with AI decisioning to drive outcomes for businesses and relevance for shoppers.\" It lists 27 uses across marketers, retailers, AI platforms, publishers and shoppers, and argues that \"AI assistants are becoming new entry points to commerce.\" For AI platforms, it pitches \"grounding product recommendations in structured, up-to-date commerce data\" and \"reducing hallucinations and inaccurate product suggestions with better retrieval inputs.\""
               },
               {
                 "t": "p",
-                "x": "Shopify also added AI-written responses for every chargeback reason, payment verification proof for unauthorized-purchase chargebacks and staff selection for chargeback notifications."
+                "x": "Criteo became the first ad technology partner in OpenAI's ChatGPT advertising pilot on March 2, 2026, and by June 22 more than 2,000 brands were advertising on ChatGPT through Criteo. It sells placements in an assistant that carries ads, and its guide pitches ranking data for assistants that do not. The guide gives no figures, names no products, and does not say how ranking by \"business outcomes\" would be disclosed."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Shopify, 판매자용\nAI 주문 차지백 대비책",
-          "body": "Shopify가 11월 25일 AI 에이전트 주문의 차지백 대응 증거를 늘렸다.",
-          "mini_headline": "Shopify, 에이전트 차지백 대응",
+          "headline": "Criteo: 광고 없는\nAI 채팅 상단은 못 산다",
+          "body": "Criteo는 광고 없는 AI 비서에선 상품 데이터가 노출을 좌우한다고 본다.",
+          "mini_headline": "광고 없는 AI, 상위 노출은 못 산다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify는 수요일(11월 25일) 변경 로그에서 판매자가 에이전틱 주문의 차지백(지불 거절)에 쓸 수 있는 증거를 늘렸다고 밝혔다. AI 쇼핑 어시스턴트가 주문을 넣은 뒤 고객이 결제를 승인한 적 없다고 주장하는데, 판매자 기록으로는 고객이 무엇을 설정했는지 보여줄 수 없던 경우를 겨냥한 변경이다."
+                "x": "Criteo가 스스로 커머스 인텔리전스라 부르는 개념을 풀어 쓴 긴 가이드를 냈다. Criteo 설명으로는 광고가 거의 없거나 아예 없는 AI 비서에서 \"브랜드가 돈만으로 상위에 오를 수는 없다. 노출이라도 되려면 정확하고 시의적절하며 기계가 읽을 수 있는 상품 데이터와 강한 관련성 신호가 필요하다.\""
               },
               {
                 "t": "p",
-                "x": "Shopify는 \"응답에는 고객이 어시스턴트에 설정한 지출 한도, 결제 시점에 기록된 결제 승인, 그리고 알려진 경우 어시스턴트의 이름이 담긴 결제 승인 기록(Payment authorization record)이 포함된다\"며 \"자동으로 추가되므로 따로 할 일은 없다\"고 설명했다."
+                "x": "\"The Ultimate Guide to Commerce Intelligence\"는 \"커머스 인텔리전스는 대규모 커머스 데이터와 AI 의사결정을 결합해 기업에는 성과를, 쇼핑객에게는 관련성을 제공한다\"고 설명한다. 마케터, 리테일러, AI 플랫폼, 퍼블리셔, 쇼핑객에 걸쳐 27가지 활용 사례를 들고 \"AI 비서가 커머스의 새로운 진입점이 되고 있다\"고 주장한다. AI 플랫폼을 향해서는 \"구조화된 최신 커머스 데이터에 기반한 상품 추천\"과 \"더 나은 검색 입력으로 환각과 부정확한 상품 제안 줄이기\"를 내세운다."
               },
               {
                 "t": "p",
-                "x": "모든 차지백 사유에 대한 AI-written(AI가 작성한) 응답, 무단 구매 차지백용 결제 인증 증빙, 차지백 알림을 받을 직원을 고르는 기능도 새로 들어갔다."
+                "x": "Criteo는 2026년 3월 2일 OpenAI의 ChatGPT 광고 시범 사업에서 첫 광고 기술 파트너가 됐다. 6월 22일까지 Criteo를 거쳐 ChatGPT에 광고를 집행한 브랜드는 2,000개가 넘는다. 광고가 붙는 비서에서는 광고 지면을 팔고, 가이드에서는 광고 없는 비서용 순위 데이터를 내세우는 셈이다. 정작 가이드에는 수치도 제품명도 없고, \"비즈니스 성과(business outcomes)\"에 따른 순위를 어떻게 공개할지도 빠져 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Shopify、AI注文の\nチャージバック対策を強化",
-          "body": "Shopifyは11月25日、AIエージェント注文のチャージバック反証材料を増やした。",
-          "mini_headline": "Shopify、エージェント注文のチャージバック対策",
+          "headline": "Criteo「広告なしAI、\n上位は金で買えない」",
+          "body": "Criteoのガイドは広告のないAIアシスタントでは商品データが掲載順位を左右すると説く。",
+          "mini_headline": "広告なしAIの上位は買えない",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopifyは水曜日（11月25日）の変更履歴で、エージェント経由の注文に対するチャージバックについて、販売者により多くの証拠を提供するようになったと明らかにした。AIショッピングアシスタントが注文し、後に顧客が支払いを承認していないと主張し、販売者の記録では顧客が何を設定したのか示せなかったケースに対応する。"
+                "x": "Criteoは、同社が言うコマース・インテリジェンスとは何かを説明する長文のガイドを公開した。Criteoによると、広告がほとんど、あるいはまったくないAIアシスタントでは「ブランドは単にお金で上位を買うことはできない。そもそも表示されるには、正確でタイムリーな機械可読の商品データと強い関連性シグナルが必要だ」という。"
               },
               {
                 "t": "p",
-                "x": "Shopifyは「回答には、顧客がアシスタントに設定した支出上限、チェックアウト時に記録された支払い承認、判明している場合はアシスタントの名前を含むPayment authorization record（支払い承認記録）が含まれる」とし、「自動で追加されるため、何もする必要はない」と述べた。"
+                "x": "「The Ultimate Guide to Commerce Intelligence」は「コマース・インテリジェンスは、大規模なコマースデータとAIによる意思決定を組み合わせ、企業には成果を、買い物客には関連性をもたらす」と述べる。マーケター、小売業者、AIプラットフォーム、パブリッシャー、買い物客にわたる27の用途を挙げ、「AIアシスタントはコマースの新たな入り口になりつつある」と主張する。AIプラットフォーム向けには「構造化された最新のコマースデータに基づく商品推薦」と「より良い検索入力によるハルシネーションや不正確な商品提案の削減」を売り込んでいる。"
               },
               {
                 "t": "p",
-                "x": "Shopifyはさらに、あらゆるチャージバック理由に対するAI-written（AIが作成した）回答、不正購入のチャージバック向けの支払い認証の証明、チャージバック通知を受け取るスタッフの選択機能も追加した。"
+                "x": "Criteoは2026年3月2日にOpenAIのChatGPT広告パイロットで最初のアドテクパートナーとなり、6月22日までに2,000超のブランドがCriteo経由でChatGPTに広告を出していた。同社は広告のあるアシスタントで広告枠を売る一方、ガイドでは広告のないアシスタント向けのランキングデータを売り込んでいる。ガイドには数値も製品名もなく、「ビジネス成果(business outcomes)」によるランキングをどう開示するかも示されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Shopify助商家应对\nAI智能体订单拒付",
-          "body": "Shopify在11月25日的更新日志中，为商家提供更多证据以申诉AI智能体订单的拒付。",
-          "mini_headline": "Shopify助商家应对智能体拒付",
+          "headline": "Criteo：无广告AI聊天\n首位花钱买不到",
+          "body": "Criteo的指南称，在无广告的AI助手中，排位取决于机器可读的商品数据。",
+          "mini_headline": "无广告AI的首位买不到",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify在周三（11月25日）的更新日志中表示，现在会为商家提供更多针对智能体订单拒付的证据。此次调整针对的情形是：AI购物助手下了订单，顾客事后称未授权付款，而商家的记录无法证明顾客当初做了哪些设置。"
+                "x": "Criteo发布了一份长篇指南，解释它所说的\"商务智能\"（commerce intelligence）是什么。Criteo称，在广告很少或没有广告的AI助手中，\"品牌无法简单地花钱登顶——它们需要准确、及时、机器可读的商品数据和强相关性信号，才能被展示出来。\""
               },
               {
                 "t": "p",
-                "x": "Shopify表示：“回复中包含一份Payment authorization record（付款授权记录），其中有顾客为助手设定的消费上限、结账时记录的付款批准，以及已知情况下助手的名称。”“它会自动添加，您无需进行任何操作。”"
+                "x": "《The Ultimate Guide to Commerce Intelligence》写道：\"商务智能将大规模商务数据与AI决策相结合，为企业带来成果，为购物者带来相关性。\"指南列出了涵盖营销人员、零售商、AI平台、出版商和购物者的27种用途，并认为\"AI助手正成为商务的新入口\"。对于AI平台，指南推介\"以结构化、最新的商务数据为商品推荐提供依据\"，以及\"通过更好的检索输入减少幻觉和不准确的商品建议\"。"
               },
               {
                 "t": "p",
-                "x": "Shopify还为每种拒付原因新增了AI-written（AI撰写）回复，为未授权购买类拒付提供付款验证证明，并支持选择接收拒付通知的员工。"
+                "x": "2026年3月2日，Criteo成为OpenAI旗下ChatGPT广告试点的首个广告技术合作伙伴；截至6月22日，已有超过2,000个品牌通过Criteo在ChatGPT上投放广告。它在有广告的助手中出售广告位，而其指南推介的却是面向无广告助手的排名数据。指南没有给出任何数字，没有点名任何产品，也没有说明按\"商业成果\"（business outcomes）排名将如何披露。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Shopify ayuda a los comercios\nante contracargos de agentes AI",
-          "body": "El 25 de noviembre, Shopify dio a los comercios más pruebas frente a contracargos de pedidos hechos por agentes de AI.",
-          "mini_headline": "Shopify combate los contracargos de agentes",
+          "headline": "Criteo: el primer puesto en una\nAI sin anuncios no se compra",
+          "body": "Según una guía de Criteo, en asistentes de AI sin anuncios la posición depende de datos legibles por máquinas.",
+          "mini_headline": "En una AI sin anuncios, el primer puesto no se compra",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify ofrece ahora a sus comercios más pruebas ante contracargos en pedidos agénticos, según indicó la compañía el miércoles (25 de noviembre) en su registro de cambios. El cambio aborda los casos en que un asistente de compra con AI hizo un pedido, el cliente dijo después que no había autorizado el pago y los registros del comercio no podían mostrar lo que el cliente había configurado."
+                "x": "Criteo ha publicado una extensa guía en la que explica qué entiende por inteligencia comercial (commerce intelligence). En los asistentes de AI con pocos anuncios o ninguno, según Criteo, \"las marcas no pueden simplemente pagar para llegar a la cima: necesitan datos de producto precisos, oportunos y legibles por máquinas, y señales de relevancia sólidas para aparecer siquiera\"."
               },
               {
                 "t": "p",
-                "x": "«La respuesta incluye un Payment authorization record con el límite de gasto que el cliente fijó para el asistente, la aprobación del pago registrada en el checkout y el nombre del asistente cuando se conoce», dijo Shopify. «Se añade automáticamente, así que no necesitas hacer nada»."
+                "x": "\"The Ultimate Guide to Commerce Intelligence\" afirma que \"la inteligencia comercial combina datos de comercio a gran escala con la toma de decisiones mediante AI para generar resultados para las empresas y relevancia para los compradores\". Enumera 27 usos para profesionales de marketing, minoristas, plataformas de AI, editores y compradores, y sostiene que \"los asistentes de AI se están convirtiendo en nuevas puertas de entrada al comercio\". Para las plataformas de AI, propone \"basar las recomendaciones de productos en datos de comercio estructurados y actualizados\" y \"reducir las alucinaciones y las sugerencias de productos inexactas con mejores datos de recuperación\"."
               },
               {
                 "t": "p",
-                "x": "Shopify también añadió respuestas AI-written para cada motivo de contracargo, pruebas de verificación de pago para contracargos por compras no autorizadas y la selección del personal que recibe las notificaciones de contracargos."
+                "x": "Criteo se convirtió el 2 de marzo de 2026 en el primer socio de tecnología publicitaria del piloto de publicidad en ChatGPT de OpenAI, y para el 22 de junio más de 2,000 marcas anunciaban en ChatGPT a través de Criteo. Vende espacios en un asistente que tiene anuncios, y su guía promociona datos de clasificación para asistentes que no los tienen. La guía no ofrece cifras, no menciona productos y no explica cómo se divulgaría la clasificación por \"resultados de negocio\" (business outcomes)."
               }
             ]
           }
@@ -1527,105 +1257,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Shopify, 판매자용\nAI 주문 차지백 대비책",
-          "body": "Shopify는 11월 25일 AI 에이전트 주문 차지백 대응 증거를 늘렸다.",
-          "mini_headline": "Shopify, 에이전트 차지백 대응",
+          "headline": "Criteo: 광고 없는\nAI 채팅 상단은 못 산다",
+          "body": "Criteo는 광고 없는 AI 비서에선 상품 데이터가 노출을 좌우한다고 본다.",
+          "mini_headline": "광고 없는 AI, 상위 노출은 못 산다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify는 수요일(11월 25일) 변경 로그를 통해 이제 판매자에게 에이전틱 주문의 차지백(지불 거절)에 쓸 증거를 더 많이 제공한다고 밝혔다. 이번 변경은 AI 쇼핑 어시스턴트가 주문을 넣은 뒤 고객이 결제를 승인하지 않았다고 주장하고, 판매자 기록으로는 고객이 무엇을 설정했는지 보여줄 수 없던 사례를 겨냥한다."
+                "x": "Criteo가 자사가 말하는 커머스 인텔리전스가 무엇인지 설명하는 긴 가이드를 냈다. Criteo에 따르면 광고가 거의 없거나 아예 없는 AI 비서에서는 \"브랜드가 돈만으로 상위에 오를 수는 없다. 노출이라도 되려면 정확하고 시의적절하며 기계가 읽을 수 있는 상품 데이터와 강한 관련성 신호가 필요하다.\""
               },
               {
                 "t": "p",
-                "x": "Shopify는 \"응답에는 고객이 어시스턴트에 설정한 지출 한도, 결제 시점에 기록된 결제 승인, 그리고 알려진 경우 어시스턴트의 이름이 담긴 결제 승인 기록(Payment authorization record)이 포함된다\"며 \"자동으로 추가되므로 따로 할 일은 없다\"고 설명했다."
+                "x": "\"The Ultimate Guide to Commerce Intelligence\"는 \"커머스 인텔리전스는 대규모 커머스 데이터와 AI 의사결정을 결합해 기업에는 성과를, 쇼핑객에게는 관련성을 제공한다\"고 설명한다. 가이드는 마케터, 리테일러, AI 플랫폼, 퍼블리셔, 쇼핑객에 걸친 27가지 활용 사례를 제시하며 \"AI 비서가 커머스의 새로운 진입점이 되고 있다\"고 주장한다. AI 플랫폼에는 \"구조화된 최신 커머스 데이터에 기반한 상품 추천\"과 \"더 나은 검색 입력으로 환각과 부정확한 상품 제안 줄이기\"를 내세운다."
               },
               {
                 "t": "p",
-                "x": "Shopify는 모든 차지백 사유에 대한 AI-written(AI가 작성한) 응답, 무단 구매 차지백용 결제 인증 증빙, 차지백 알림을 받을 직원 선택 기능도 추가했다."
+                "x": "Criteo는 2026년 3월 2일 OpenAI의 ChatGPT 광고 시범 사업에서 첫 광고 기술 파트너가 됐고, 6월 22일까지 2,000개가 넘는 브랜드가 Criteo를 통해 ChatGPT에 광고를 집행했다. 광고가 붙는 비서에서는 광고 지면을 팔면서, 가이드에서는 광고가 없는 비서를 위한 순위 데이터를 내세우는 셈이다. 가이드에는 수치도 제품명도 없고, \"비즈니스 성과(business outcomes)\"에 따른 순위를 어떻게 공개할지도 나와 있지 않다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Shopify、AI注文の\nチャージバック対策を強化",
-          "body": "Shopifyは11月25日、AIエージェント注文のチャージバック反証材料を増やした。",
-          "mini_headline": "Shopify、エージェント注文のチャージバック対策",
+          "headline": "Criteo「広告なしAI、\n上位は金で買えない」",
+          "body": "Criteoのガイドは広告のないAIアシスタントでは商品データが掲載順位を左右すると説く。",
+          "mini_headline": "広告なしAIの上位は買えない",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopifyは水曜日（11月25日）の変更履歴で、エージェント経由の注文に対するチャージバックについて、販売者により多くの証拠を提供するようになったと明らかにした。AIショッピングアシスタントが注文し、後に顧客が支払いを承認していないと主張し、販売者の記録では顧客が何を設定したのか示せなかったケースに対応する。"
+                "x": "Criteoは、同社が言うコマース・インテリジェンスとは何かを説明する長文のガイドを公開した。Criteoによると、広告がほとんど、あるいはまったくないAIアシスタントでは「ブランドは単にお金で上位を買うことはできない。そもそも表示されるには、正確でタイムリーな機械可読の商品データと強い関連性シグナルが必要だ」という。"
               },
               {
                 "t": "p",
-                "x": "Shopifyは「回答には、顧客がアシスタントに設定した支出上限、チェックアウト時に記録された支払い承認、判明している場合はアシスタントの名前を含むPayment authorization record（支払い承認記録）が含まれる」とし、「自動で追加されるため、何もする必要はない」と述べた。"
+                "x": "「The Ultimate Guide to Commerce Intelligence」は「コマース・インテリジェンスは、大規模なコマースデータとAIによる意思決定を組み合わせ、企業には成果を、買い物客には関連性をもたらす」と述べる。マーケター、小売業者、AIプラットフォーム、パブリッシャー、買い物客にわたる27の用途を挙げ、「AIアシスタントはコマースの新たな入り口になりつつある」と主張する。AIプラットフォーム向けには「構造化された最新のコマースデータに基づく商品推薦」と「より良い検索入力によるハルシネーションや不正確な商品提案の削減」を売り込んでいる。"
               },
               {
                 "t": "p",
-                "x": "Shopifyはさらに、あらゆるチャージバック理由に対するAI-written（AIが作成した）回答、不正購入のチャージバック向けの支払い認証の証明、チャージバック通知を受け取るスタッフの選択機能も追加した。"
+                "x": "Criteoは2026年3月2日にOpenAIのChatGPT広告パイロットで最初のアドテクパートナーとなり、6月22日までに2,000超のブランドがCriteo経由でChatGPTに広告を出していた。同社は広告のあるアシスタントで広告枠を売る一方、ガイドでは広告のないアシスタント向けのランキングデータを売り込んでいる。ガイドには数値も製品名もなく、「ビジネス成果(business outcomes)」によるランキングをどう開示するかも示されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Shopify助商家应对\nAI智能体订单拒付",
-          "body": "Shopify在11月25日的更新日志中，为商家提供更多证据以申诉AI智能体订单的拒付。",
-          "mini_headline": "Shopify助商家应对智能体拒付",
+          "headline": "Criteo：无广告AI聊天\n首位花钱买不到",
+          "body": "Criteo的指南称，在无广告的AI助手中，排位取决于机器可读的商品数据。",
+          "mini_headline": "无广告AI的首位买不到",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify在周三（11月25日）的更新日志中表示，现在会为商家提供更多针对智能体订单拒付的证据。此次调整针对的情形是：AI购物助手下了订单，顾客事后称未授权付款，而商家的记录无法证明顾客当初做了哪些设置。"
+                "x": "Criteo发布了一份长篇指南，解释它所说的\"商务智能\"（commerce intelligence）是什么。Criteo称，在广告很少或没有广告的AI助手中，\"品牌无法简单地花钱登顶——它们需要准确、及时、机器可读的商品数据和强相关性信号，才能被展示出来。\""
               },
               {
                 "t": "p",
-                "x": "Shopify表示：“回复中包含一份Payment authorization record（付款授权记录），其中有顾客为助手设定的消费上限、结账时记录的付款批准，以及已知情况下助手的名称。”“它会自动添加，您无需进行任何操作。”"
+                "x": "《The Ultimate Guide to Commerce Intelligence》写道：\"商务智能将大规模商务数据与AI决策相结合，为企业带来成果，为购物者带来相关性。\"指南列出了涵盖营销人员、零售商、AI平台、出版商和购物者的27种用途，并认为\"AI助手正成为商务的新入口\"。对于AI平台，指南推介\"以结构化、最新的商务数据为商品推荐提供依据\"，以及\"通过更好的检索输入减少幻觉和不准确的商品建议\"。"
               },
               {
                 "t": "p",
-                "x": "Shopify还为每种拒付原因新增了AI-written（AI撰写）回复，为未授权购买类拒付提供付款验证证明，并支持选择接收拒付通知的员工。"
+                "x": "2026年3月2日，Criteo成为OpenAI旗下ChatGPT广告试点的首个广告技术合作伙伴；截至6月22日，已有超过2,000个品牌通过Criteo在ChatGPT上投放广告。它在有广告的助手中出售广告位，而其指南推介的却是面向无广告助手的排名数据。指南没有给出任何数字，没有点名任何产品，也没有说明按\"商业成果\"（business outcomes）排名将如何披露。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Shopify ayuda a los comercios\nante contracargos de agentes AI",
-          "body": "El 25 de noviembre, Shopify dio a los comercios más pruebas frente a contracargos de pedidos hechos por agentes de AI.",
-          "mini_headline": "Shopify combate los contracargos de agentes",
+          "headline": "Criteo: el primer puesto en una\nAI sin anuncios no se compra",
+          "body": "Según una guía de Criteo, en asistentes de AI sin anuncios la posición depende de datos legibles por máquinas.",
+          "mini_headline": "En una AI sin anuncios, el primer puesto no se compra",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Shopify.jpeg"
+                "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
               },
               {
                 "t": "p",
-                "x": "Shopify ofrece ahora a sus comercios más pruebas ante contracargos en pedidos agénticos, según indicó la compañía el miércoles (25 de noviembre) en su registro de cambios. El cambio aborda los casos en que un asistente de compra con AI hizo un pedido, el cliente dijo después que no había autorizado el pago y los registros del comercio no podían mostrar lo que el cliente había configurado."
+                "x": "Criteo ha publicado una extensa guía en la que explica qué entiende por inteligencia comercial (commerce intelligence). En los asistentes de AI con pocos anuncios o ninguno, según Criteo, \"las marcas no pueden simplemente pagar para llegar a la cima: necesitan datos de producto precisos, oportunos y legibles por máquinas, y señales de relevancia sólidas para aparecer siquiera\"."
               },
               {
                 "t": "p",
-                "x": "«La respuesta incluye un Payment authorization record con el límite de gasto que el cliente fijó para el asistente, la aprobación del pago registrada en el checkout y el nombre del asistente cuando se conoce», dijo Shopify. «Se añade automáticamente, así que no necesitas hacer nada»."
+                "x": "\"The Ultimate Guide to Commerce Intelligence\" afirma que \"la inteligencia comercial combina datos de comercio a gran escala con la toma de decisiones mediante AI para generar resultados para las empresas y relevancia para los compradores\". Enumera 27 usos para profesionales de marketing, minoristas, plataformas de AI, editores y compradores, y sostiene que \"los asistentes de AI se están convirtiendo en nuevas puertas de entrada al comercio\". Para las plataformas de AI, propone \"basar las recomendaciones de productos en datos de comercio estructurados y actualizados\" y \"reducir las alucinaciones y las sugerencias de productos inexactas con mejores datos de recuperación\"."
               },
               {
                 "t": "p",
-                "x": "Shopify también añadió respuestas AI-written para cada motivo de contracargo, pruebas de verificación de pago para contracargos por compras no autorizadas y la selección del personal que recibe las notificaciones de contracargos."
+                "x": "Criteo se convirtió el 2 de marzo de 2026 en el primer socio de tecnología publicitaria del piloto de publicidad en ChatGPT de OpenAI, y para el 22 de junio más de 2,000 marcas anunciaban en ChatGPT a través de Criteo. Vende espacios en un asistente que tiene anuncios, y su guía promociona datos de clasificación para asistentes que no los tienen. La guía no ofrece cifras, no menciona productos y no explica cómo se divulgaría la clasificación por \"resultados de negocio\" (business outcomes)."
               }
             ]
           }

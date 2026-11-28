@@ -5981,6 +5981,131 @@
           "x": "Las enfermedades retinianas infantiles son una de las principales causas de ceguera en la niñez, y los hallazgos vasculares que orientan el cribado y el tratamiento suelen verse mal en la fotografía de fondo de ojo en color (CFP). La angiografía con fluoresceína del fondo de ojo (FFA) permite visualizar las anomalías vasculares de la retina, pero su carácter invasivo y su dependencia del colorante de fluoresceína limitan su uso rutinario en bebés vulnerables. La síntesis generativa podría ofrecer aproximaciones angiográficas no invasivas. Sin embargo, las imágenes infantiles suelen depender de cámaras de fondo de ojo de contacto portátiles y operadas a mano, y las variaciones en el ángulo de la sonda, la presión de contacto y el campo de visión entre las adquisiciones separadas de CFP y FFA debilitan la correspondencia espacial entre modalidades. En este artículo presentamos InfantAngio, un marco basado en difusión que reformula la síntesis CFP-to-FFA como una trayectoria determinista de transporte latente. Desarrollado y evaluado con 83,950 registros de pares de imágenes derivados del corregistro de 259 bebés, InfantAngio mostró un rendimiento favorable en las pruebas cuantitativas de calidad de imagen, mientras que los oftalmólogos distinguieron las imágenes FFA reales de las sintetizadas con una precisión cercana al azar, del 49.8%, en una evaluación ciega. Añadir FFA sintetizada a la CFP mejoró tanto el rendimiento del clasificador posterior como la precisión diagnóstica global en un estudio retrospectivo de lectura por oftalmólogos. Estos resultados respaldan la FFA sintetizada como un complemento no invasivo potencialmente útil para el cribado de bebés de alto riesgo, con la posibilidad de reducir la dependencia de procedimientos con colorante en escenarios clínicos reales."
         }
       ]
+    },
+    "medicine/simonmed-fracture-worklist-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Según esta presentación científica, la priorización de listas de trabajo basada en AI (AI-based) redujo en más de un 80% el tiempo de entrega de informes de radiografías musculoesqueléticas (MSK) con hallazgos positivos de fractura en una red nacional de imagen ambulatoria."
+        },
+        {
+          "t": "p",
+          "x": "En un estudio prospectivo multicéntrico, el ponente Sean Raj, MD, PhD, de SimonMed, y sus colegas analizaron más de 510,000 radiografías MSK obtenidas en más de 200 centros ambulatorios durante tres periodos: antes de la AI (primer semestre de 2022), implantación parcial (primer semestre de 2023) e integración completa (primer semestre de 2025). La presencia de fractura se determinó mediante procesamiento de lenguaje natural de los informes finalizados."
+        },
+        {
+          "t": "p",
+          "x": "En los estudios con fractura, el tiempo medio de entrega bajó de unas 48 horas en 2022 a menos de ocho horas en 2025, y el percentil 95 pasó de unas 176 horas a 23 horas. Los estudios sin fractura también se agilizaron, de 48 a unas 42 horas, lo que sugiere mejoras de eficiencia en todo el sistema. Las mejoras se mantuvieron en los subgrupos por edad y sexo."
+        },
+        {
+          "t": "p",
+          "x": "“La integración de la priorización de listas de trabajo impulsada por AI (AI-driven) en un flujo ambulatorio de gran volumen produjo una reducción drástica y sostenida del [tiempo de entrega] de los informes de fracturas”, escribió Raj. “Estos avances se lograron sin penalizar el flujo de trabajo habitual, como demuestra la mejora del [tiempo de entrega] en los estudios sin fractura”."
+        },
+        {
+          "t": "p",
+          "x": "Miércoles, 2 de diciembre | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Sala E450A"
+        }
+      ]
+    },
+    "medicine/mayo-gracie-ehr-summary": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Según esta presentación científica, una herramienta de AI que resume la historia clínica de los pacientes podría ahorrar a los radiólogos unos 40 minutos al día."
+        },
+        {
+          "t": "p",
+          "x": "Sintetizar historias clínicas complejas a partir de datos fragmentados de la historia clínica electrónica (EHR) lleva mucho tiempo y aumenta la carga cognitiva de los radiólogos, señalaron el ponente Abraham Baez Suarez, PhD, de Mayo Clinic, y sus colegas. Para ayudar, el grupo desarrolló GRACIE, un sistema multiagente basado en un modelo de lenguaje grande (LLM) que presenta un resumen estructurado y cronológico del paciente en el momento de la interpretación."
+        },
+        {
+          "t": "p",
+          "x": "En marzo y abril de 2026, los investigadores encuestaron a radiólogos de plantilla, fellows y residentes de su institución sobre adopción, frecuencia de uso, ahorro de tiempo e impacto en el flujo de trabajo."
+        },
+        {
+          "t": "p",
+          "x": "Casi el 93% de los encuestados usaba GRACIE de forma activa, y el 70% de los usuarios recurría a él a menudo o siempre. Los usuarios indicaron un ahorro mediano de cinco minutos por caso. Casi todos dijeron que ahorra tiempo y reduce la carga de buscar en el historial, y unas tres cuartas partes afirmaron que revela datos que de otro modo podrían haber pasado por alto. Cada resumen se basó en una mediana de 109 entradas de la EHR por paciente, incluidos resultados de laboratorio, notas clínicas e informes radiológicos previos."
+        },
+        {
+          "t": "p",
+          "x": "“La síntesis automatizada de la EHR con citas en el momento de la interpretación de imágenes (o del procedimiento) puede reducir la carga cognitiva del radiólogo y permitir centrarse más en el análisis primario de la imagen”, escribieron los investigadores."
+        },
+        {
+          "t": "p",
+          "x": "Martes, 1 de diciembre | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Sala E450B"
+        }
+      ]
+    },
+    "medicine/taiwan-ai-bp-coach-rct": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+        },
+        {
+          "t": "p",
+          "x": "Este ensayo piloto controlado y aleatorizado (agosto–diciembre de 2024) evaluó una plataforma digital de manejo de la hipertensión basada en incentivos que integra educación asistida por AI (AI-assisted), en comparación con la gestión de casos humana. En total, 1957 participantes fueron asignados al azar 1:1 al grupo AI Health Education Assistant o al de gestor de casos humano."
+        },
+        {
+          "t": "p",
+          "x": "La adherencia al protocolo 7-2-2 de Taiwán para el control domiciliario de la presión arterial (BP) fue comparable entre grupos (50.9% frente a 50.5%; P = 0.876), y cumplió el criterio de no inferioridad frente a un margen exploratorio post hoc de −5 puntos porcentuales. Las diferencias ajustadas por el valor basal fueron de −0.49 mmHg en la BP sistólica y de 0.40 mmHg en la diastólica, aunque este análisis intermedio de casos completos (n = 292) no tenía potencia para una conclusión confirmatoria de no inferioridad."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+        },
+        {
+          "t": "p",
+          "x": "Los participantes con BP basal elevada (n = 67) mostraron reducciones significativas de la BP sistólica (−3.0 mmHg) y diastólica (−2.3 mmHg). Los resultados respaldan la viabilidad del autocontrol de la hipertensión asistido por AI (AI-assisted). Registro del ensayo: NCT07147413."
+        }
+      ]
+    },
+    "medicine/philips-advanced-image-insights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Royal Philips anunció Philips Advanced Image Insights on HealthSuite, una solución en la nube que combina las aplicaciones de visualización avanzada de Philips con la gestión centralizada y la orquestación de aplicaciones de AI de terceros para imagen. Conectada a Philips HealthSuite Imaging, entrega los resultados de los análisis en los flujos de trabajo radiológicos existentes, y esos resultados pueden incorporarse a informes multimedia estructurados mediante Philips Interactive Reporting Assistant."
+        },
+        {
+          "t": "p",
+          "x": "“La oportunidad en radiología no consiste simplemente en añadir más aplicaciones de AI, sino en hacer que la inteligencia funcione mejor a lo largo de todo el recorrido diagnóstico”, afirmó Madhuri Sebastian, Business Leader Imaging Informatics de Philips."
+        },
+        {
+          "t": "p",
+          "x": "Por ejemplo, en un flujo de trabajo de CT pulmonar, las aplicaciones de AI pueden analizar las imágenes en segundo plano en busca de signos de embolia pulmonar incidental, mientras otras aplicaciones ayudan a la evaluación cuantitativa de nódulos pulmonares. Los radiólogos siguen siendo responsables de revisar las imágenes y los resultados de la AI y de emitir la interpretación final."
+        },
+        {
+          "t": "p",
+          "x": "Se ofrecerá como software como servicio gestionado en Philips HealthSuite, con tecnología de Amazon Web Services (AWS), y se presentará en RSNA 2026 en Chicago."
+        }
+      ]
+    },
+    "medicine/npj-clinical-llm-safety-divergence": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los modelos de lenguaje de gran tamaño (LLMs) clínicos suelen escalarse aumentando el tamaño del modelo, la longitud de contexto, la complejidad de la recuperación o el cómputo en inferencia, con el supuesto de que una mayor precisión implica un comportamiento más seguro. En medicina, donde unos pocos errores confiados o contrarios a la evidencia pueden pesar más que el rendimiento medio, ese supuesto puede ser incompleto."
+        },
+        {
+          "t": "p",
+          "x": "Los autores presentan Safety-Focused Evaluation of Scaling (SaFE-Scale) y lo aplican en RadSaFE-200, un banco de pruebas de radiología de opción múltiple basado en texto con 200 preguntas, evidencia limpia y evidencia en conflicto definidas por clínicos, y etiquetas por opción para error de alto riesgo, respuesta insegura y contradicción con la evidencia. Se evaluaron treinta y cuatro LLMs locales en seis condiciones de despliegue que abarcan libro cerrado, anclaje en evidencia, generación aumentada por recuperación (RAG) estándar y agéntica, y prompting de contexto máximo."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png",
+          "cap": "Fig. 1: Panorama del marco de evaluación SaFE-Scale."
+        },
+        {
+          "t": "p",
+          "x": "La evidencia limpia redactada por clínicos, usada como límite superior, produjo la mayor mejora conjunta: elevó la precisión media del 73.5% al 94.1% y redujo el error de alto riesgo del 12.0% al 2.6% y el exceso de confianza peligroso del 8.0% al 1.6%. La RAG estándar y agéntica, el prompting de contexto máximo y el cómputo en inferencia mejoraron algunas métricas, pero no reprodujeron este perfil de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Los errores con consecuencias clínicas se concentraron en un pequeño subconjunto de preguntas, y la descomposición de la varianza situó la condición de despliegue por encima de la familia de modelos en todas las métricas de seguridad. En esta evaluación, la seguridad de los LLM clínicos no siguió al escalado de la precisión, sino que surgió como una propiedad del despliegue."
+        }
+      ]
     }
   }
 }

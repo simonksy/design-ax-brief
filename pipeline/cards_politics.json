@@ -1,221 +1,167 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-rsi-safety-act",
+      "id": "politics-commons-metr-letter",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-driven R&D\n보고 요구하는 초당적 법안",
-      "body": "초당적 하원 법안이 대형 개발사에 R&D 속 AI 역할을 분기마다 보고하게 한다.",
-      "mini_headline": "AI R&D 보고 법안",
+      "headline": "하원, Anthropic에\nMETR 보고서 전문 요구",
+      "body": "Byrne 위원장은 12월 4일까지 METR 전문을 Anthropic에 요구했다.",
+      "mini_headline": "하원, METR 전문 요구",
       "tool": "Politics",
-      "source": "TokenPost",
-      "url": "https://www.tokenpost.com/news/regulation/62603",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-            "cap": "인공지능 감독 논의를 앞두고 준비된 빈 청문회장 / TokenPost.ai"
+            "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
           },
           {
             "t": "p",
-            "x": "조시 고트하이머(Josh Gottheimer, D-N.J.) 하원의원과 너새니얼 모런(Nathaniel Moran, R-Texas) 하원의원이 초당적 법안을 냈다. 일정 요건을 갖춘 인공지능 개발사가 새 시스템 개발에 AI가 어떻게 기여하는지, 사람의 감독은 얼마나 남아 있는지 보고하게 하는 법안이다."
+            "x": "영국(UK) 의회가 Anthropic에 AI 안전 보고서 원본을 가림 없이 넘기라고 요구했다. 하원 기업·혁신·과학·통상위원회 Liam Byrne 위원장은 11월 27일 자 서한을 Anthropic의 영국·아일랜드 총괄 Pip White에게 보냈다. Byrne이 받으려는 것은 10월 Anthropic의 AI 연구개발이 얼마나 빨라졌는지 다룬 METR의 11월 5일 보고서로, 가린 곳 없는 완전한 사본이다."
           },
           {
             "t": "p",
-            "x": "2026년 11월 24일 발의된 '재귀적 자기개선 안전법(Recursive Self-Improvement Safety Act)'에 따르면 대상 개발사는 U.S. 상무부(Department of Commerce) 산하에 새로 두자는 프런티어 인공지능 연구국(Office of Frontier Artificial Intelligence Research)에 분기마다 보고서를 내야 한다. 보고서에는 데이터와 학습 입력, 알고리즘 설계, 실험, 안전성 평가 전반에서 AI가 얼마나 관여했고 사람이 어떻게 감독했는지가 담긴다."
+            "x": "AI 안전 기관 METR은 Anthropic이 공개 전에 보고서 주요 부분을 잘라냈다고 공개적으로 밝혔다. 잘린 부분에는 METR이 \"가장 유익하다\"고 본 증거 상당수가 들어 있었다. AI 안전을 축으로 조사를 이끄는 Byrne은 가려진 내용과 함께 왜 가렸는지 설명하라며 12월 4일을 시한으로 못 박았다."
           },
           {
             "t": "p",
-            "x": "보고 의무 대상은 정해진 연산 능력 기준을 넘는 모델을 학습시키고, 직전 연도 학습에 최소 $100 million 을 쓴 개발사다. 챗봇을 운영하는 소규모 스타트업은 대부분 빠진다."
-          },
-          {
-            "t": "p",
-            "x": "보고가 허위이거나 불완전하면 최대 $10 million 의 민사 제재금을 물 수 있다. 보고 위반 가능성을 알리는 내부고발자를 보호하는 조항도 들어 있다."
-          },
-          {
-            "t": "p",
-            "x": "재귀적 자기개선 자체를 금지하거나 상한을 두지는 않는다. 보고 의무가 시행되려면 먼저 위원회와 의회 상하 양원을 통과해야 한다."
+            "x": "METR 보고서는 Anthropic의 AI 개발 속도가 1.3배에서 3배까지 빨라질 위험이 상당하다고 적었다. 뚜렷한 병목은 찾지 못했다. METR은 Anthropic이 증거 대부분을 가리는 바람에 대중이 바람직한 수준보다 평가자 판단에 더 기댈 수밖에 없다고 지적한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Bipartisan bill seeks reports\non AI-driven model R&D",
-          "body": "A bipartisan House bill would make large frontier developers file quarterly reports on AI's role in their own R&D.",
-          "mini_headline": "Bill seeks AI R&D reports",
+          "headline": "Commons committee demands\nAnthropic's full METR report",
+          "body": "Committee chair Liam Byrne gave Anthropic until Dec 4 to hand over the full METR report and explain the redactions.",
+          "mini_headline": "Commons demands\nfull METR report",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "Empty hearing room prepared for debate over artificial intelligence oversight / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "Reps. Josh Gottheimer, D-N.J., and Nathaniel Moran, R-Texas, introduced a bipartisan bill that would require qualifying artificial intelligence developers to report how AI contributes to building newer systems and how much human oversight remains involved."
+                "x": "The UK Parliament wants Anthropic to hand over the unredacted version of an AI safety report. Liam Byrne, who chairs the House of Commons Business, Innovation, Science and Trade Committee, made the request in a letter dated November 27. It went to Pip White, Anthropic's head of UK and Ireland. Byrne wants a complete, unredacted copy of METR's November 5 report on how fast AI research and development at Anthropic was accelerating in October."
               },
               {
                 "t": "p",
-                "x": "The Recursive Self-Improvement Safety Act, introduced Nov. 24, 2026, would require covered developers to file quarterly reports with a proposed Office of Frontier Artificial Intelligence Research within the U.S. Department of Commerce. The reports would cover AI involvement and human oversight across data and training inputs, algorithmic design, experimentation and safety evaluation."
+                "x": "METR, an AI safety organization, has said publicly that Anthropic cut major parts of the report before publication, including much of the evidence the group called \"most informative.\" Byrne, whose inquiry centers on AI safety, wants the redacted material by December 4, along with an explanation of why it was redacted."
               },
               {
                 "t": "p",
-                "x": "The reporting requirements would apply to developers training models above a defined computing-power threshold and spending at least $100 million on training during the previous year. Smaller startups that operate chatbots would generally fall outside the rules."
-              },
-              {
-                "t": "p",
-                "x": "False or incomplete reports could result in civil penalties of up to $10 million. The proposal would also protect whistleblowers who disclose potential reporting violations."
-              },
-              {
-                "t": "p",
-                "x": "The bill would not ban or cap recursive self-improvement. The legislation must still move through committee and both chambers of Congress before any reporting requirements could take effect."
+                "x": "METR's report described a substantial risk that AI development at Anthropic could speed up further by a factor of 1.3 to 3, and the group found no clear bottlenecks. METR says the public has to rely on the evaluators' judgment more than would be ideal because Anthropic redacted most of the evidence."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-driven R&D\n보고 요구하는 초당적 법안",
-          "body": "초당적 하원 법안이 대형 개발사에 R&D 속 AI 역할을 분기마다 보고하게 한다.",
-          "mini_headline": "AI R&D 보고 법안",
+          "headline": "하원, Anthropic에\nMETR 보고서 전문 요구",
+          "body": "Byrne 위원장은 12월 4일까지 METR 전문을 Anthropic에 요구했다.",
+          "mini_headline": "하원, METR 전문 요구",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "인공지능 감독 논의를 앞두고 준비된 빈 청문회장 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "조시 고트하이머(Josh Gottheimer, D-N.J.) 하원의원과 너새니얼 모런(Nathaniel Moran, R-Texas) 하원의원이 초당적 법안을 냈다. 일정 요건을 갖춘 인공지능 개발사가 새 시스템 개발에 AI가 어떻게 기여하는지, 사람의 감독은 얼마나 남아 있는지 보고하게 하는 법안이다."
+                "x": "영국(UK) 의회가 Anthropic에 AI 안전 보고서 원본을 가림 없이 넘기라고 요구했다. 하원 기업·혁신·과학·통상위원회 Liam Byrne 위원장은 11월 27일 자 서한을 Anthropic의 영국·아일랜드 총괄 Pip White에게 보냈다. Byrne이 받으려는 것은 10월 Anthropic의 AI 연구개발이 얼마나 빨라졌는지 다룬 METR의 11월 5일 보고서로, 가린 곳 없는 완전한 사본이다."
               },
               {
                 "t": "p",
-                "x": "2026년 11월 24일 발의된 '재귀적 자기개선 안전법(Recursive Self-Improvement Safety Act)'에 따르면 대상 개발사는 U.S. 상무부(Department of Commerce) 산하에 새로 두자는 프런티어 인공지능 연구국(Office of Frontier Artificial Intelligence Research)에 분기마다 보고서를 내야 한다. 보고서에는 데이터와 학습 입력, 알고리즘 설계, 실험, 안전성 평가 전반에서 AI가 얼마나 관여했고 사람이 어떻게 감독했는지가 담긴다."
+                "x": "AI 안전 기관 METR은 Anthropic이 공개 전에 보고서 주요 부분을 잘라냈다고 공개적으로 밝혔다. 잘린 부분에는 METR이 \"가장 유익하다\"고 본 증거 상당수가 들어 있었다. AI 안전을 축으로 조사를 이끄는 Byrne은 가려진 내용과 함께 왜 가렸는지 설명하라며 12월 4일을 시한으로 못 박았다."
               },
               {
                 "t": "p",
-                "x": "보고 의무 대상은 정해진 연산 능력 기준을 넘는 모델을 학습시키고, 직전 연도 학습에 최소 $100 million 을 쓴 개발사다. 챗봇을 운영하는 소규모 스타트업은 대부분 빠진다."
-              },
-              {
-                "t": "p",
-                "x": "보고가 허위이거나 불완전하면 최대 $10 million 의 민사 제재금을 물 수 있다. 보고 위반 가능성을 알리는 내부고발자를 보호하는 조항도 들어 있다."
-              },
-              {
-                "t": "p",
-                "x": "재귀적 자기개선 자체를 금지하거나 상한을 두지는 않는다. 보고 의무가 시행되려면 먼저 위원회와 의회 상하 양원을 통과해야 한다."
+                "x": "METR 보고서는 Anthropic의 AI 개발 속도가 1.3배에서 3배까지 빨라질 위험이 상당하다고 적었다. 뚜렷한 병목은 찾지 못했다. METR은 Anthropic이 증거 대부분을 가리는 바람에 대중이 바람직한 수준보다 평가자 판단에 더 기댈 수밖에 없다고 지적한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-driven R&D\n報告を求める超党派法案",
-          "body": "超党派の下院法案は、大手開発企業に自社R&DでのAIの役割の四半期報告を求める。",
-          "mini_headline": "AI R&D報告法案",
+          "headline": "英下院、Anthropicに\nMETR報告書の全文要求",
+          "body": "Byrne委員長はAnthropicに12月4日までのMETR報告書全文の提出を求めた。",
+          "mini_headline": "英下院がMETR全文を要求",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "人工知能の監督をめぐる議論に備えた無人の公聴会場 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "ジョシュ・ゴットハイマー(Josh Gottheimer、D-N.J.)下院議員とナサニエル・モラン(Nathaniel Moran、R-Texas)下院議員が超党派法案を提出した。要件を満たす人工知能開発企業に対し、AIが新しいシステムの構築にどう寄与しているか、人間の監督がどの程度残っているかの報告を義務づける内容だ。"
+                "x": "英国(UK)議会は、AI安全性報告書の黒塗りのない版を提出するようAnthropicに求めている。下院のビジネス・イノベーション・科学・貿易委員会の委員長を務めるLiam Byrneが、11月27日付の書簡で要請した。宛先はAnthropicの英国・アイルランド責任者Pip Whiteである。Byrneは、10月にAnthropicでAIの研究開発がどれほど速く加速していたかを扱ったMETRの11月5日付報告書について、黒塗りのない完全な写しを求めている。"
               },
               {
                 "t": "p",
-                "x": "2026年11月24日に提出された「再帰的自己改善安全法(Recursive Self-Improvement Safety Act)」は、対象企業に対し、U.S. 商務省内に新設が提案されている「フロンティア人工知能研究局(Office of Frontier Artificial Intelligence Research)」へ四半期ごとに報告書を提出するよう求める。報告はデータと学習入力、アルゴリズム設計、実験、安全性評価の各段階におけるAIの関与と人間の監督を対象とする。"
+                "x": "AI安全性団体のMETRは、Anthropicが公表前に報告書の主要部分を削除し、その中には同団体が「最も有益」と呼んだ証拠の多くが含まれていたと公に述べている。AI安全性を軸に調査を進めるByrneは、12月4日までに削除部分の提出と、削除理由の説明を求めている。"
               },
               {
                 "t": "p",
-                "x": "報告義務は、定められた計算能力の基準を超えるモデルを学習させ、前年に学習へ少なくとも$100 million を投じた開発企業に適用される。チャットボットを運営する小規模スタートアップは、おおむね対象外となる。"
-              },
-              {
-                "t": "p",
-                "x": "虚偽または不完全な報告には、最大$10 million の民事制裁金が科される可能性がある。法案は、報告義務違反の疑いを告発する内部告発者も保護する。"
-              },
-              {
-                "t": "p",
-                "x": "法案は再帰的自己改善を禁止したり上限を設けたりするものではない。報告義務が発効するには、委員会と議会の上下両院を通過する必要がある。"
+                "x": "METRの報告書は、AnthropicのAI開発がさらに1.3〜3倍加速しうる相当なリスクがあるとし、明確なボトルネックは見当たらないとした。METRによれば、Anthropicが証拠の大半を黒塗りにしたため、一般の人々は本来望ましい以上に評価者の判断に頼らざるを得ない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-driven R&D\n两党法案要求提交报告",
-          "body": "一项两党众议院法案要求大型前沿开发商按季度报告AI在自身R&D中的作用。",
-          "mini_headline": "AI R&D报告法案",
+          "headline": "英下院要求Anthropic\n提交METR报告全文",
+          "body": "Byrne要求Anthropic于12月4日前交出METR报告全文并说明删节。",
+          "mini_headline": "英下院要求METR报告全文",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "为人工智能监管辩论准备的空荡听证室 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "众议员乔希·戈特海默(Josh Gottheimer,D-N.J.)与纳撒尼尔·莫兰(Nathaniel Moran,R-Texas)提出一项两党法案,要求符合条件的人工智能开发商报告AI如何参与构建更新的系统,以及其中仍保留多少人类监督。"
+                "x": "英国(UK)议会要求Anthropic交出一份AI安全报告的未删节版本。下议院商业、创新、科学与贸易委员会主席Liam Byrne在11月27日的信中提出了这一要求，信件寄给了Anthropic英国及爱尔兰业务负责人Pip White。Byrne要求获得METR于11月5日发布的报告的完整未删节副本，该报告关注Anthropic的AI研发在10月加速的速度。"
               },
               {
                 "t": "p",
-                "x": "《递归自我改进安全法》(Recursive Self-Improvement Safety Act)于2026年11月24日提出,要求受管辖的开发商按季度向拟在U.S. 商务部内设立的前沿人工智能研究办公室(Office of Frontier Artificial Intelligence Research)提交报告。报告内容涵盖数据与训练输入、算法设计、实验及安全评估各环节中AI的参与程度和人类监督情况。"
+                "x": "AI安全机构METR曾公开表示，Anthropic在发布前删去了报告的主要部分，其中包括该机构称为“最具信息量”的大部分证据。Byrne的调查以AI安全为核心，他要求在12月4日前收到被删内容，并说明删节原因。"
               },
               {
                 "t": "p",
-                "x": "报告要求适用于训练模型超过既定算力门槛、且上一年度训练支出至少$100 million 的开发商。运营聊天机器人的小型初创公司一般不在规定范围内。"
-              },
-              {
-                "t": "p",
-                "x": "虚假或不完整的报告可能面临最高$10 million 的民事罚款。该提案还将保护举报潜在报告违规行为的吹哨人。"
-              },
-              {
-                "t": "p",
-                "x": "该法案并不禁止或限制递归自我改进。立法仍须经过委员会审议并获国会两院通过,报告要求才能生效。"
+                "x": "METR的报告指出，Anthropic的AI开发存在进一步加速1.3至3倍的重大风险，且未发现明显瓶颈。METR表示，由于Anthropic删去了大部分证据，公众不得不比理想状态更多地依赖评估者的判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto bipartidista pide\ninformes sobre R&D AI-driven",
-          "body": "Un proyecto bipartidista obligaría a grandes desarrolladores a informar cada trimestre del papel de la AI en su R&D.",
-          "mini_headline": "Proyecto pide informes de AI R&D",
+          "headline": "Los Comunes exigen a Anthropic\nel informe íntegro de METR",
+          "body": "Liam Byrne dio a Anthropic hasta el 4 de diciembre para entregar el informe íntegro de METR y explicar los cortes.",
+          "mini_headline": "Los Comunes exigen el informe de METR",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "Sala de audiencias vacía preparada para el debate sobre la supervisión de la inteligencia artificial / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "Los representantes Josh Gottheimer, D-N.J., y Nathaniel Moran, R-Texas, presentaron un proyecto de ley bipartidista que obligaría a los desarrolladores de inteligencia artificial que cumplan los requisitos a informar de cómo contribuye la AI a crear sistemas más nuevos y de cuánta supervisión humana sigue implicada."
+                "x": "El Parlamento del Reino Unido (UK) quiere que Anthropic entregue la versión sin censurar de un informe de seguridad de IA. Liam Byrne, presidente del Comité de Empresa, Innovación, Ciencia y Comercio de la Cámara de los Comunes, hizo la petición en una carta fechada el 27 de noviembre, dirigida a Pip White, responsable de Anthropic para el Reino Unido e Irlanda. Byrne quiere una copia completa y sin censurar del informe de METR del 5 de noviembre sobre la rapidez con que se aceleraba en octubre la investigación y el desarrollo de IA en Anthropic."
               },
               {
                 "t": "p",
-                "x": "La Recursive Self-Improvement Safety Act, presentada el 24 de noviembre de 2026, obligaría a los desarrolladores cubiertos a presentar informes trimestrales ante una propuesta Office of Frontier Artificial Intelligence Research dentro del U.S. Department of Commerce. Los informes abarcarían la participación de la AI y la supervisión humana en los datos y las entradas de entrenamiento, el diseño algorítmico, la experimentación y la evaluación de seguridad."
+                "x": "METR, una organización de seguridad de la IA, ha afirmado públicamente que Anthropic eliminó partes importantes del informe antes de su publicación, incluida buena parte de las pruebas que el grupo calificó de \"las más informativas\". Byrne, cuya investigación se centra en la seguridad de la IA, quiere el material censurado antes del 4 de diciembre, junto con una explicación de por qué se censuró."
               },
               {
                 "t": "p",
-                "x": "Los requisitos de información se aplicarían a los desarrolladores que entrenen modelos por encima de un umbral definido de potencia de cómputo y que hayan gastado al menos 100 millones de dólares en entrenamiento el año anterior. Las startups más pequeñas que operan chatbots quedarían, en general, fuera de las normas."
-              },
-              {
-                "t": "p",
-                "x": "Los informes falsos o incompletos podrían acarrear sanciones civiles de hasta 10 millones de dólares. La propuesta también protegería a los denunciantes que revelen posibles infracciones en los informes."
-              },
-              {
-                "t": "p",
-                "x": "El proyecto no prohibiría ni limitaría la automejora recursiva. La legislación aún debe pasar por comisión y por ambas cámaras del Congreso antes de que cualquier requisito de información pueda entrar en vigor."
+                "x": "El informe de METR describía un riesgo considerable de que el desarrollo de IA en Anthropic se acelerara aún más, por un factor de 1.3 a 3, y el grupo no encontró cuellos de botella claros. METR afirma que el público debe fiarse del criterio de los evaluadores más de lo deseable porque Anthropic censuró la mayor parte de las pruebas."
               }
             ]
           }
@@ -223,141 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI-driven R&D\n보고 요구하는 초당적 법안",
-          "body": "초당적 하원 법안이 대형 개발사에 R&D 속 AI 역할의 분기 보고를 요구한다.",
-          "mini_headline": "AI R&D 보고 법안",
+          "headline": "하원, Anthropic에\nMETR 보고서 전문 요구",
+          "body": "Byrne 위원장이 Anthropic에 12월 4일까지 METR 전문을 요구했다.",
+          "mini_headline": "하원, METR 전문 요구",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "인공지능 감독 논의를 앞두고 준비된 빈 청문회장 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "조시 고트하이머(Josh Gottheimer, D-N.J.) 하원의원과 너새니얼 모런(Nathaniel Moran, R-Texas) 하원의원이 초당적 법안을 발의했다. 요건을 충족하는 인공지능 개발사가 AI가 새 시스템 개발에 어떻게 기여하는지, 사람의 감독이 얼마나 남아 있는지를 보고하도록 하는 내용이다."
+                "x": "영국(UK) 의회가 Anthropic에 AI 안전 보고서의 가림 없는 원본을 넘기라고 요구했다. 하원 기업·혁신·과학·통상위원회 위원장 Liam Byrne은 11월 27일 자 서한으로 이를 요청했다. 서한은 Anthropic의 영국·아일랜드 총괄 Pip White에게 전달됐다. Byrne은 10월 Anthropic의 AI 연구개발이 얼마나 빠르게 가속했는지를 다룬 METR의 11월 5일 보고서를 가림 없는 완전한 사본으로 받기를 원한다."
               },
               {
                 "t": "p",
-                "x": "2026년 11월 24일 발의된 '재귀적 자기개선 안전법(Recursive Self-Improvement Safety Act)'은 대상 개발사가 U.S. 상무부(Department of Commerce) 산하에 신설이 제안된 프런티어 인공지능 연구국(Office of Frontier Artificial Intelligence Research)에 분기별 보고서를 내도록 한다. 보고서는 데이터와 학습 입력, 알고리즘 설계, 실험, 안전성 평가 전반에서 AI의 관여와 사람의 감독을 다룬다."
+                "x": "AI 안전 기관 METR은 Anthropic이 공개 전에 보고서의 주요 부분을 잘라냈고, 그 가운데에는 METR이 \"가장 유익하다\"고 평가한 증거 상당수가 들어 있었다고 공개적으로 밝혔다. AI 안전을 중심으로 조사를 이끄는 Byrne은 12월 4일까지 가려진 내용과 함께 가린 이유에 대한 설명을 요구했다."
               },
               {
                 "t": "p",
-                "x": "보고 의무는 정해진 연산 능력 기준을 넘는 모델을 학습시키고 직전 연도 학습에 최소 $100 million 을 쓴 개발사에 적용된다. 챗봇을 운영하는 소규모 스타트업은 대체로 규정 대상에서 빠진다."
-              },
-              {
-                "t": "p",
-                "x": "허위 또는 불완전한 보고에는 최대 $10 million 의 민사 제재금이 부과될 수 있다. 법안은 보고 위반 가능성을 제보하는 내부고발자도 보호한다."
-              },
-              {
-                "t": "p",
-                "x": "법안은 재귀적 자기개선을 금지하거나 상한을 두지 않는다. 보고 의무가 시행되려면 먼저 위원회와 의회 상하 양원을 통과해야 한다."
+                "x": "METR 보고서는 Anthropic의 AI 개발 속도가 1.3배에서 3배까지 더 빨라질 수 있는 상당한 위험이 있다고 기술했고, 뚜렷한 병목도 찾지 못했다. METR은 Anthropic이 증거 대부분을 가린 탓에 대중이 바람직한 수준 이상으로 평가자의 판단에 기댈 수밖에 없다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-driven R&D\n報告を求める超党派法案",
-          "body": "超党派の下院法案は、大手開発企業に自社R&DでのAIの役割の四半期報告を求める。",
-          "mini_headline": "AI R&D報告法案",
+          "headline": "英下院、Anthropicに\nMETR報告書の全文要求",
+          "body": "Byrne委員長はAnthropicに12月4日までのMETR報告書全文の提出を求めた。",
+          "mini_headline": "英下院がMETR全文を要求",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "人工知能の監督をめぐる議論に備えた無人の公聴会場 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "ジョシュ・ゴットハイマー(Josh Gottheimer、D-N.J.)下院議員とナサニエル・モラン(Nathaniel Moran、R-Texas)下院議員が超党派法案を提出した。要件を満たす人工知能開発企業に対し、AIが新しいシステムの構築にどう寄与しているか、人間の監督がどの程度残っているかの報告を義務づける内容だ。"
+                "x": "英国(UK)議会は、AI安全性報告書の黒塗りのない版を提出するようAnthropicに求めている。下院のビジネス・イノベーション・科学・貿易委員会の委員長を務めるLiam Byrneが、11月27日付の書簡で要請した。宛先はAnthropicの英国・アイルランド責任者Pip Whiteである。Byrneは、10月にAnthropicでAIの研究開発がどれほど速く加速していたかを扱ったMETRの11月5日付報告書について、黒塗りのない完全な写しを求めている。"
               },
               {
                 "t": "p",
-                "x": "2026年11月24日に提出された「再帰的自己改善安全法(Recursive Self-Improvement Safety Act)」は、対象企業に対し、U.S. 商務省内に新設が提案されている「フロンティア人工知能研究局(Office of Frontier Artificial Intelligence Research)」へ四半期ごとに報告書を提出するよう求める。報告はデータと学習入力、アルゴリズム設計、実験、安全性評価の各段階におけるAIの関与と人間の監督を対象とする。"
+                "x": "AI安全性団体のMETRは、Anthropicが公表前に報告書の主要部分を削除し、その中には同団体が「最も有益」と呼んだ証拠の多くが含まれていたと公に述べている。AI安全性を軸に調査を進めるByrneは、12月4日までに削除部分の提出と、削除理由の説明を求めている。"
               },
               {
                 "t": "p",
-                "x": "報告義務は、定められた計算能力の基準を超えるモデルを学習させ、前年に学習へ少なくとも$100 million を投じた開発企業に適用される。チャットボットを運営する小規模スタートアップは、おおむね対象外となる。"
-              },
-              {
-                "t": "p",
-                "x": "虚偽または不完全な報告には、最大$10 million の民事制裁金が科される可能性がある。法案は、報告義務違反の疑いを告発する内部告発者も保護する。"
-              },
-              {
-                "t": "p",
-                "x": "法案は再帰的自己改善を禁止したり上限を設けたりするものではない。報告義務が発効するには、委員会と議会の上下両院を通過する必要がある。"
+                "x": "METRの報告書は、AnthropicのAI開発がさらに1.3〜3倍加速しうる相当なリスクがあるとし、明確なボトルネックは見当たらないとした。METRによれば、Anthropicが証拠の大半を黒塗りにしたため、一般の人々は本来望ましい以上に評価者の判断に頼らざるを得ない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-driven R&D\n两党法案要求提交报告",
-          "body": "一项两党众议院法案要求大型前沿开发商按季度报告AI在自身R&D中的作用。",
-          "mini_headline": "AI R&D报告法案",
+          "headline": "英下院要求Anthropic\n提交METR报告全文",
+          "body": "Byrne要求Anthropic于12月4日前交出METR报告全文并说明删节。",
+          "mini_headline": "英下院要求METR报告全文",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "为人工智能监管辩论准备的空荡听证室 / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "众议员乔希·戈特海默(Josh Gottheimer,D-N.J.)与纳撒尼尔·莫兰(Nathaniel Moran,R-Texas)提出一项两党法案,要求符合条件的人工智能开发商报告AI如何参与构建更新的系统,以及其中仍保留多少人类监督。"
+                "x": "英国(UK)议会要求Anthropic交出一份AI安全报告的未删节版本。下议院商业、创新、科学与贸易委员会主席Liam Byrne在11月27日的信中提出了这一要求，信件寄给了Anthropic英国及爱尔兰业务负责人Pip White。Byrne要求获得METR于11月5日发布的报告的完整未删节副本，该报告关注Anthropic的AI研发在10月加速的速度。"
               },
               {
                 "t": "p",
-                "x": "《递归自我改进安全法》(Recursive Self-Improvement Safety Act)于2026年11月24日提出,要求受管辖的开发商按季度向拟在U.S. 商务部内设立的前沿人工智能研究办公室(Office of Frontier Artificial Intelligence Research)提交报告。报告内容涵盖数据与训练输入、算法设计、实验及安全评估各环节中AI的参与程度和人类监督情况。"
+                "x": "AI安全机构METR曾公开表示，Anthropic在发布前删去了报告的主要部分，其中包括该机构称为“最具信息量”的大部分证据。Byrne的调查以AI安全为核心，他要求在12月4日前收到被删内容，并说明删节原因。"
               },
               {
                 "t": "p",
-                "x": "报告要求适用于训练模型超过既定算力门槛、且上一年度训练支出至少$100 million 的开发商。运营聊天机器人的小型初创公司一般不在规定范围内。"
-              },
-              {
-                "t": "p",
-                "x": "虚假或不完整的报告可能面临最高$10 million 的民事罚款。该提案还将保护举报潜在报告违规行为的吹哨人。"
-              },
-              {
-                "t": "p",
-                "x": "该法案并不禁止或限制递归自我改进。立法仍须经过委员会审议并获国会两院通过,报告要求才能生效。"
+                "x": "METR的报告指出，Anthropic的AI开发存在进一步加速1.3至3倍的重大风险，且未发现明显瓶颈。METR表示，由于Anthropic删去了大部分证据，公众不得不比理想状态更多地依赖评估者的判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto bipartidista pide\ninformes sobre R&D AI-driven",
-          "body": "Un proyecto bipartidista obligaría a grandes desarrolladores a informar cada trimestre del papel de la AI en su R&D.",
-          "mini_headline": "Proyecto pide informes de AI R&D",
+          "headline": "Los Comunes exigen a Anthropic\nel informe íntegro de METR",
+          "body": "Liam Byrne dio a Anthropic hasta el 4 de diciembre para entregar el informe íntegro de METR y explicar los cortes.",
+          "mini_headline": "Los Comunes exigen el informe de METR",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
-                "cap": "Sala de audiencias vacía preparada para el debate sobre la supervisión de la inteligencia artificial / TokenPost.ai"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
               },
               {
                 "t": "p",
-                "x": "Los representantes Josh Gottheimer, D-N.J., y Nathaniel Moran, R-Texas, presentaron un proyecto de ley bipartidista que obligaría a los desarrolladores de inteligencia artificial que cumplan los requisitos a informar de cómo contribuye la AI a crear sistemas más nuevos y de cuánta supervisión humana sigue implicada."
+                "x": "El Parlamento del Reino Unido (UK) quiere que Anthropic entregue la versión sin censurar de un informe de seguridad de IA. Liam Byrne, presidente del Comité de Empresa, Innovación, Ciencia y Comercio de la Cámara de los Comunes, hizo la petición en una carta fechada el 27 de noviembre, dirigida a Pip White, responsable de Anthropic para el Reino Unido e Irlanda. Byrne quiere una copia completa y sin censurar del informe de METR del 5 de noviembre sobre la rapidez con que se aceleraba en octubre la investigación y el desarrollo de IA en Anthropic."
               },
               {
                 "t": "p",
-                "x": "La Recursive Self-Improvement Safety Act, presentada el 24 de noviembre de 2026, obligaría a los desarrolladores cubiertos a presentar informes trimestrales ante una propuesta Office of Frontier Artificial Intelligence Research dentro del U.S. Department of Commerce. Los informes abarcarían la participación de la AI y la supervisión humana en los datos y las entradas de entrenamiento, el diseño algorítmico, la experimentación y la evaluación de seguridad."
+                "x": "METR, una organización de seguridad de la IA, ha afirmado públicamente que Anthropic eliminó partes importantes del informe antes de su publicación, incluida buena parte de las pruebas que el grupo calificó de \"las más informativas\". Byrne, cuya investigación se centra en la seguridad de la IA, quiere el material censurado antes del 4 de diciembre, junto con una explicación de por qué se censuró."
               },
               {
                 "t": "p",
-                "x": "Los requisitos de información se aplicarían a los desarrolladores que entrenen modelos por encima de un umbral definido de potencia de cómputo y que hayan gastado al menos 100 millones de dólares en entrenamiento el año anterior. Las startups más pequeñas que operan chatbots quedarían, en general, fuera de las normas."
-              },
-              {
-                "t": "p",
-                "x": "Los informes falsos o incompletos podrían acarrear sanciones civiles de hasta 10 millones de dólares. La propuesta también protegería a los denunciantes que revelen posibles infracciones en los informes."
-              },
-              {
-                "t": "p",
-                "x": "El proyecto no prohibiría ni limitaría la automejora recursiva. La legislación aún debe pasar por comisión y por ambas cámaras del Congreso antes de que cualquier requisito de información pueda entrar en vigor."
+                "x": "El informe de METR describía un riesgo considerable de que el desarrollo de IA en Anthropic se acelerara aún más, por un factor de 1.3 a 3, y el grupo no encontró cuellos de botella claros. METR afirma que el público debe fiarse del criterio de los evaluadores más de lo deseable porque Anthropic censuró la mayor parte de las pruebas."
               }
             ]
           }
@@ -365,351 +275,361 @@
       }
     },
     {
-      "id": "politics-uk-datacenter-petition",
-      "source_lang": "en",
+      "id": "politics-japan-defense-ai-vision",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "UK, AI 데이터센터\n전국 협의 거부",
-      "body": "39,000명 청원에도 UK 정부는 데이터센터 환경 검토를 사업마다 하겠다고 했다.",
-      "mini_headline": "UK, 데이터센터 협의 거부",
+      "headline": "日 방위성, AI 데이터\n일원 관리 조직 신설",
+      "body": "일본 방위성은 AI 데이터 조직을 신설하되 최종 판단과 책임은 인간에게 뒀다.",
+      "mini_headline": "日 방위성\nAI 조직 신설",
       "tool": "Politics",
-      "source": "The Register",
-      "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261128029000073",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+            "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+            "cap": "[AP=연합뉴스 자료사진]"
           },
           {
             "t": "p",
-            "x": "39,000명 넘게 서명한 청원에도 UK 정부가 AI 데이터센터의 환경 영향을 다룰 UK 전역(UK-wide) 공개 협의 요구를 받아들이지 않았다. 청원은 캠페인 단체 Protect the Wild가 지난달 시작했다."
+            "x": "(도쿄=연합뉴스) 이도연 특파원 = 일본 방위성이 인공지능(AI) 데이터를 통합 관리할 새 조직을 신설해 자위대의 임무에 AI를 활용할 계획을 밝혔다."
           },
           {
             "t": "p",
-            "x": "정부는 11월 23일 낸 답변에서 UK 전역 환경 협의는 하지 않겠다며, 개별 사업의 영향은 계획 허가 절차에서 따져야 한다고 했다. 그 대신 2027년 1월 8일까지 진행하는 데이터센터 계획 정책 초안 협의를 따로 제시했다."
+            "x": "니혼게이자이신문(닛케이)에 따르면 전날 방위성은 AI에 필요한 데이터를 일원적으로 관리할 조직을 부처 내에 신설하는 내용 등을 골자로 하는 '디펜스 AI 비전'을 발표했다."
           },
           {
             "t": "p",
-            "x": "\"데이터센터는 UK 디지털 경제에 필수적이다. … AI를 개발하고 활용하는 데 필요한 인프라도 제공한다\"고 기업·혁신·과학·통상부(Department for Business, Innovation, Science and Trade, BIST)는 밝혔다. 부처는 환경 영향이 실제로 있고 이를 파악해 줄여야 한다면서, Data Centre Covenant 심사 기준을 만든 이유 중 하나도 여기에 있다고 덧붙였다."
+            "x": "새 조직은 디지털 총괄 책임자인 정비계획국장 산하에 설치돼 방위성·자위대의 데이터 관리를 담당한다. 이를 통해 육상·해상·항공자위대나 내부 부서의 조직간 경계를 넘어 데이터를 활용하는 것을 목표로 한다."
           },
           {
             "t": "p",
-            "x": "Protect the Wild는 Covenant가 \"야생동물, 서식지, 생물다양성을 거의 다루지 않는다\"고 지적한다. 환경 문제를 사업별로 처리하면 국가 차원의 온실가스 배출 대응이 크게 막힌다는 주장이다."
+            "x": "예를 들어 레이더나 인공위성을 통해 얻은 정보를 AI를 통해 가시화해 부대를 지휘하는 자위관이 신속하게 의사결정을 내리도록 한다는 구상이다. 무인기(드론) 등과 결합해 위험한 장소에 자위관이 직접 진입하는 것을 줄이는 방법도 언급됐다."
           },
           {
             "t": "p",
-            "x": "별도 보고서를 보면 정부는 2024년 7월부터 2026년 6월까지 데이터센터 문제로 137개 기업을 만났다. 같은 기간 지역 공동체 단체나 환경 단체와는 한 곳도 만나지 않았다."
+            "x": "다만 AI에는 일정한 오류가 포함될 수 있으므로 최종 판단과 책임은 인간이 지는 것으로 한다고 방위성은 밝혔다. 방위성은 연내 예정된 3대 안보 문서의 개정 후 구체적인 사업 방식을 정할 예정이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "UK rejects national AI\ndatacenter consultation",
-          "body": "Despite a 39,000-signature petition, the UK government says datacenter environmental checks stay project by project.",
-          "mini_headline": "UK rejects datacenter consultation",
+        "ko": {
+          "headline": "日 방위성, AI 데이터\n일원 관리 조직 신설",
+          "body": "일본 방위성은 AI 데이터 조직을 신설하되 최종 판단과 책임은 인간에게 뒀다.",
+          "mini_headline": "日 방위성\nAI 조직 신설",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=연합뉴스 자료사진]"
               },
               {
                 "t": "p",
-                "x": "The UK government has rejected calls for a UK-wide public consultation on the environmental impacts of AI datacenters, despite a petition attracting more than 39,000 signatures. Campaign group Protect the Wild launched the petition last month."
+                "x": "(도쿄=연합뉴스) 이도연 특파원 = 일본 방위성이 인공지능(AI) 데이터를 통합 관리할 새 조직을 신설해 자위대의 임무에 AI를 활용할 계획을 밝혔다."
               },
               {
                 "t": "p",
-                "x": "In its response, published on November 23, the government ruled out the requested UK-wide environmental consultation, saying individual projects' impacts should be addressed through the planning process. It pointed instead to a separate consultation on its draft datacenter planning policy, open until January 8, 2027."
+                "x": "니혼게이자이신문(닛케이)에 따르면 전날 방위성은 AI에 필요한 데이터를 일원적으로 관리할 조직을 부처 내에 신설하는 내용 등을 골자로 하는 '디펜스 AI 비전'을 발표했다."
               },
               {
                 "t": "p",
-                "x": "\"Datacenters are vital to the UK's digital economy. … They also provide the infrastructure needed to develop and use AI,\" the Department for Business, Innovation, Science and Trade (BIST) says. It adds that the environmental impacts are real and must be understood and mitigated, one reason it established the Data Centre Covenant tests."
+                "x": "새 조직은 디지털 총괄 책임자인 정비계획국장 산하에 설치돼 방위성·자위대의 데이터 관리를 담당한다. 이를 통해 육상·해상·항공자위대나 내부 부서의 조직간 경계를 넘어 데이터를 활용하는 것을 목표로 한다."
               },
               {
                 "t": "p",
-                "x": "Protect the Wild notes that the Covenant \"barely acknowledges wildlife, habitats or biodiversity,\" and contends that handling environmental concerns project by project is a major barrier to tackling greenhouse gas emissions at a national level."
+                "x": "예를 들어 레이더나 인공위성을 통해 얻은 정보를 AI를 통해 가시화해 부대를 지휘하는 자위관이 신속하게 의사결정을 내리도록 한다는 구상이다. 무인기(드론) 등과 결합해 위험한 장소에 자위관이 직접 진입하는 것을 줄이는 방법도 언급됐다."
               },
               {
                 "t": "p",
-                "x": "A separate report found that the government met with 137 different businesses to discuss datacenters between July 2024 and June 2026, but did not meet a single community group or environmental organization during the same period."
+                "x": "다만 AI에는 일정한 오류가 포함될 수 있으므로 최종 판단과 책임은 인간이 지는 것으로 한다고 방위성은 밝혔다. 방위성은 연내 예정된 3대 안보 문서의 개정 후 구체적인 사업 방식을 정할 예정이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "UK, AI 데이터센터\n전국 협의 거부",
-          "body": "39,000명 청원에도 UK 정부는 데이터센터 환경 검토를 사업마다 하겠다고 했다.",
-          "mini_headline": "UK, 데이터센터 협의 거부",
+        "en": {
+          "headline": "Japan defense ministry creates\nunit for unified AI data",
+          "body": "Japan's defense ministry is creating an AI data unit but says humans keep the final judgment and responsibility.",
+          "mini_headline": "Japan sets up defense AI unit",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=Yonhap News file photo]"
               },
               {
                 "t": "p",
-                "x": "39,000명 넘게 서명한 청원에도 UK 정부가 AI 데이터센터의 환경 영향을 다룰 UK 전역(UK-wide) 공개 협의 요구를 받아들이지 않았다. 청원은 캠페인 단체 Protect the Wild가 지난달 시작했다."
+                "x": "(Tokyo=Yonhap News) Correspondent Lee Do-yeon = Japan's Ministry of Defense said it will set up a new organization to manage artificial intelligence (AI) data in an integrated way, and plans to use AI in Self-Defense Forces missions."
               },
               {
                 "t": "p",
-                "x": "정부는 11월 23일 낸 답변에서 UK 전역 환경 협의는 하지 않겠다며, 개별 사업의 영향은 계획 허가 절차에서 따져야 한다고 했다. 그 대신 2027년 1월 8일까지 진행하는 데이터센터 계획 정책 초안 협의를 따로 제시했다."
+                "x": "According to the Nihon Keizai Shimbun (Nikkei), the ministry on the previous day announced its 'Defense AI Vision,' centered on creating an organization within the ministry to manage the data AI needs in a unified way."
               },
               {
                 "t": "p",
-                "x": "\"데이터센터는 UK 디지털 경제에 필수적이다. … AI를 개발하고 활용하는 데 필요한 인프라도 제공한다\"고 기업·혁신·과학·통상부(Department for Business, Innovation, Science and Trade, BIST)는 밝혔다. 부처는 환경 영향이 실제로 있고 이를 파악해 줄여야 한다면서, Data Centre Covenant 심사 기준을 만든 이유 중 하나도 여기에 있다고 덧붙였다."
+                "x": "The new organization will sit under the director general of the Defense Buildup Planning Bureau, who serves as chief digital officer, and will handle data management for the ministry and the Self-Defense Forces. The aim is to use data across organizational boundaries between the Ground, Maritime and Air Self-Defense Forces and internal departments."
               },
               {
                 "t": "p",
-                "x": "Protect the Wild는 Covenant가 \"야생동물, 서식지, 생물다양성을 거의 다루지 않는다\"고 지적한다. 환경 문제를 사업별로 처리하면 국가 차원의 온실가스 배출 대응이 크게 막힌다는 주장이다."
+                "x": "For example, the idea is to use AI to visualize information gathered by radar or satellites so that Self-Defense Force officers commanding units can make decisions quickly. Combining it with unmanned aircraft (drones) and similar systems to reduce how often personnel must enter dangerous places in person was also mentioned."
               },
               {
                 "t": "p",
-                "x": "별도 보고서를 보면 정부는 2024년 7월부터 2026년 6월까지 데이터센터 문제로 137개 기업을 만났다. 같은 기간 지역 공동체 단체나 환경 단체와는 한 곳도 만나지 않았다."
+                "x": "However, the ministry said that because AI can contain a certain level of error, final judgment and responsibility will rest with humans. The ministry plans to decide on specific project approaches after revising Japan's 3 key security documents, scheduled for within the year."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK、AIデータセンター\n全国協議を拒否",
-          "body": "39,000人の請願を受けても、UK政府はデータセンターの環境審査を事業ごとに行う方針だ。",
-          "mini_headline": "UK、データセンター協議を拒否",
+          "headline": "防衛省、AIデータを\n一元管理する組織新設",
+          "body": "日本の防衛省はAIデータ組織を新設するが、最終判断と責任は人間が負うとした。",
+          "mini_headline": "防衛省がAI組織を新設",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=聯合ニュース資料写真]"
               },
               {
                 "t": "p",
-                "x": "UK政府は、39,000人を超える署名を集めた請願にもかかわらず、AIデータセンターの環境影響に関するUK全域(UK-wide)での公開協議の要求を退けた。請願は運動団体Protect the Wildが先月立ち上げたものだ。"
+                "x": "(東京=聯合ニュース) イ・ドヨン特派員 = 日本の防衛省が、人工知能(AI)のデータを統合管理する新組織を設け、自衛隊の任務にAIを活用する計画を明らかにした。"
               },
               {
                 "t": "p",
-                "x": "政府は11月23日に公表した回答で、求められたUK全域での環境協議を否定し、個々の事業の影響は計画許可の手続きで対処すべきだとした。代わりに、2027年1月8日まで受け付けているデータセンター計画政策案に関する別の協議を挙げた。"
+                "x": "日本経済新聞(日経)によると、防衛省は前日、AIに必要なデータを一元的に管理する組織を省内に新設することなどを柱とする「防衛AIビジョン」を発表した。"
               },
               {
                 "t": "p",
-                "x": "「データセンターはUKのデジタル経済に不可欠だ。…AIの開発と利用に必要なインフラも提供している」とビジネス・イノベーション・科学・貿易省(Department for Business, Innovation, Science and Trade、BIST)は述べる。同省は、環境影響は現実のものであり、理解し緩和しなければならないとも付け加え、それがData Centre Covenantの審査基準を設けた理由の一つだという。"
+                "x": "新組織はデジタル統括責任者である整備計画局長の下に置かれ、防衛省・自衛隊のデータ管理を担う。これにより、陸上・海上・航空自衛隊や内部部局といった組織間の垣根を越えてデータを活用することを目指す。"
               },
               {
                 "t": "p",
-                "x": "Protect the Wildは、Covenantが「野生生物、生息地、生物多様性にほとんど触れていない」と指摘し、環境問題を事業ごとに扱うことは国レベルで温室効果ガス排出に取り組むうえで大きな障壁だと主張する。"
+                "x": "例えば、レーダーや人工衛星で得た情報をAIで可視化し、部隊を指揮する自衛官が迅速に意思決定できるようにする構想だ。無人機(ドローン)などと組み合わせ、危険な場所に自衛官が直接立ち入る機会を減らす方法にも触れた。"
               },
               {
                 "t": "p",
-                "x": "別の報告によると、政府は2024年7月から2026年6月までにデータセンターをめぐって137の企業と面会したが、同じ期間に地域団体や環境団体とは一つも面会しなかった。"
+                "x": "ただし、AIには一定の誤りが含まれうるため、最終的な判断と責任は人間が負うと防衛省は説明した。防衛省は年内に予定する安保3文書の改定後、具体的な事業の進め方を決める予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK拒绝就AI数据中心\n开展全国咨询",
-          "body": "尽管请愿获39,000人签名,UK政府仍坚持逐个项目审查数据中心环境影响。",
-          "mini_headline": "UK拒绝数据中心咨询",
+          "headline": "日本防卫省设立\nAI数据统一管理机构",
+          "body": "日本防卫省将新设AI数据机构，但最终判断与责任仍由人类承担。",
+          "mini_headline": "日本防卫省新设AI机构",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=韩联社资料图]"
               },
               {
                 "t": "p",
-                "x": "尽管一份请愿征集到逾39,000个签名,UK政府仍拒绝了就AI数据中心环境影响开展UK范围(UK-wide)公众咨询的呼吁。该请愿由倡导团体Protect the Wild于上月发起。"
+                "x": "(东京=韩联社) 特派记者李到妍 = 日本防卫省宣布将新设一个统一管理人工智能(AI)数据的组织，并计划在自卫队任务中运用AI。"
               },
               {
                 "t": "p",
-                "x": "政府在11月23日发布的回应中排除了请愿所要求的UK范围环境咨询,称各项目的影响应通过规划程序处理。政府转而提及另一项针对数据中心规划政策草案的咨询,该咨询开放至2027年1月8日。"
+                "x": "据《日本经济新闻》(日经)报道，防卫省前一天发布了“防卫AI愿景”，其核心内容包括在省内新设一个统一管理AI所需数据的组织。"
               },
               {
                 "t": "p",
-                "x": "商业、创新、科学和贸易部(Department for Business, Innovation, Science and Trade,BIST)表示:“数据中心对UK数字经济至关重要。……它们也提供开发和使用AI所需的基础设施。”该部门补充说,环境影响真实存在,必须加以了解和缓解,这也是其设立Data Centre Covenant测试的原因之一。"
+                "x": "新组织将设在担任数字化总负责人的整备计划局局长之下，负责防卫省和自卫队的数据管理。其目标是跨越陆上、海上、航空自卫队以及内部部门之间的组织界限来利用数据。"
               },
               {
                 "t": "p",
-                "x": "Protect the Wild指出,Covenant“几乎没有提及野生动物、栖息地或生物多样性”,并认为逐个项目处理环境问题,是在国家层面应对温室气体排放的一大障碍。"
+                "x": "例如，构想通过AI将雷达或人造卫星获取的信息可视化，使指挥部队的自卫官能够迅速作出决策。防卫省还提到，可与无人机等结合，减少自卫官亲自进入危险场所的情况。"
               },
               {
                 "t": "p",
-                "x": "另一份报告发现,2024年7月至2026年6月期间,政府就数据中心问题会见了137家不同企业,但同期没有会见任何一个社区团体或环保组织。"
+                "x": "不过，防卫省表示，由于AI可能存在一定错误，最终判断和责任将由人类承担。防卫省计划在年内预定的3份安全保障文件修订后，再确定具体的实施方式。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK rechaza una consulta nacional\nsobre centros de datos de AI",
-          "body": "Pese a 39,000 firmas, el Gobierno de UK evaluará el impacto ambiental de cada centro de datos por separado.",
-          "mini_headline": "UK rechaza consulta sobre centros de datos",
+          "headline": "El Ministerio de Defensa nipón\ncrea una unidad de datos de IA",
+          "body": "Defensa de Japón crea un órgano de datos de IA, pero el juicio final y la responsabilidad serán humanos.",
+          "mini_headline": "Japón crea un órgano de IA en Defensa",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=Yonhap, foto de archivo]"
               },
               {
                 "t": "p",
-                "x": "El Gobierno de UK ha rechazado los llamamientos a una consulta pública UK-wide sobre el impacto ambiental de los centros de datos de AI, pese a que una petición reunió más de 39,000 firmas. El grupo de campaña Protect the Wild lanzó la petición el mes pasado."
+                "x": "(Tokio=Yonhap) Lee Do-yeon, corresponsal = El Ministerio de Defensa de Japón anunció que creará un nuevo órgano para gestionar de forma integrada los datos de inteligencia artificial (IA) y que prevé usar la IA en las misiones de las Fuerzas de Autodefensa."
               },
               {
                 "t": "p",
-                "x": "En su respuesta, publicada el 23 de noviembre, el Gobierno descartó la consulta ambiental en todo UK que se solicitaba y afirmó que el impacto de cada proyecto debe abordarse mediante el proceso de planificación. En su lugar, remitió a una consulta distinta sobre su borrador de política de planificación de centros de datos, abierta hasta el 8 de enero de 2027."
+                "x": "Según el Nihon Keizai Shimbun (Nikkei), el ministerio presentó el día anterior su 'Visión de IA para la Defensa', cuyo eje es la creación dentro del ministerio de un órgano que gestione de forma unificada los datos que necesita la IA."
               },
               {
                 "t": "p",
-                "x": "\"Los centros de datos son vitales para la economía digital de UK. … También proporcionan la infraestructura necesaria para desarrollar y usar la AI\", afirma el Department for Business, Innovation, Science and Trade (BIST). Añade que el impacto ambiental es real y debe entenderse y mitigarse, una de las razones por las que estableció las pruebas del Data Centre Covenant."
+                "x": "El nuevo órgano dependerá del director de la Oficina de Planificación de Fortalecimiento de la Defensa, responsable digital general, y se encargará de la gestión de datos del ministerio y de las Fuerzas de Autodefensa. El objetivo es aprovechar los datos más allá de las fronteras entre las Fuerzas de Autodefensa Terrestres, Marítimas y Aéreas y los departamentos internos."
               },
               {
                 "t": "p",
-                "x": "Protect the Wild señala que el Covenant \"apenas reconoce la fauna, los hábitats o la biodiversidad\" y sostiene que tratar las preocupaciones ambientales proyecto por proyecto es un obstáculo importante para abordar las emisiones de gases de efecto invernadero a escala nacional."
+                "x": "Por ejemplo, se plantea visualizar con IA la información obtenida por radares o satélites para que los oficiales que dirigen unidades tomen decisiones con rapidez. También se mencionó combinarla con aeronaves no tripuladas (drones) para reducir las ocasiones en que el personal entra directamente en lugares peligrosos."
               },
               {
                 "t": "p",
-                "x": "Un informe distinto reveló que el Gobierno se reunió con 137 empresas diferentes para hablar de centros de datos entre julio de 2024 y junio de 2026, pero no se reunió con ningún grupo comunitario ni organización ambiental en el mismo periodo."
+                "x": "No obstante, el ministerio indicó que, como la IA puede contener cierto margen de error, el juicio final y la responsabilidad recaerán en las personas. El ministerio decidirá cómo ejecutar los proyectos concretos tras la revisión de los 3 documentos de seguridad prevista para este año."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "UK, AI 데이터센터\n전국 협의 거부",
-          "body": "39,000명 청원에도 UK 정부는 데이터센터 환경 검토를 사업별로 한다고 했다.",
-          "mini_headline": "UK, 데이터센터 협의 거부",
+        "en": {
+          "headline": "Japan defense ministry creates\nunit for unified AI data",
+          "body": "Japan's defense ministry is creating an AI data unit but says humans keep the final judgment and responsibility.",
+          "mini_headline": "Japan sets up defense AI unit",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=Yonhap News file photo]"
               },
               {
                 "t": "p",
-                "x": "UK 정부가 39,000명 넘는 서명을 모은 청원에도 AI 데이터센터의 환경 영향에 관한 UK 전역(UK-wide) 공개 협의 요구를 거부했다. 캠페인 단체 Protect the Wild가 지난달 이 청원을 시작했다."
+                "x": "(Tokyo=Yonhap News) Correspondent Lee Do-yeon = Japan's Ministry of Defense said it will set up a new organization to manage artificial intelligence (AI) data in an integrated way, and plans to use AI in Self-Defense Forces missions."
               },
               {
                 "t": "p",
-                "x": "정부는 11월 23일 발표한 답변에서 요청받은 UK 전역 환경 협의를 하지 않겠다고 밝히며, 개별 사업의 영향은 계획 허가 절차에서 다뤄야 한다고 했다. 대신 2027년 1월 8일까지 진행되는 데이터센터 계획 정책 초안에 관한 별도 협의를 제시했다."
+                "x": "According to the Nihon Keizai Shimbun (Nikkei), the ministry on the previous day announced its 'Defense AI Vision,' centered on creating an organization within the ministry to manage the data AI needs in a unified way."
               },
               {
                 "t": "p",
-                "x": "\"데이터센터는 UK 디지털 경제에 필수적이다. … AI를 개발하고 활용하는 데 필요한 인프라도 제공한다\"고 기업·혁신·과학·통상부(Department for Business, Innovation, Science and Trade, BIST)는 밝혔다. 부처는 환경 영향이 실재하며 이를 파악하고 완화해야 한다고 덧붙였고, 이것이 Data Centre Covenant 심사 기준을 만든 이유 가운데 하나라고 했다."
+                "x": "The new organization will sit under the director general of the Defense Buildup Planning Bureau, who serves as chief digital officer, and will handle data management for the ministry and the Self-Defense Forces. The aim is to use data across organizational boundaries between the Ground, Maritime and Air Self-Defense Forces and internal departments."
               },
               {
                 "t": "p",
-                "x": "Protect the Wild는 Covenant가 \"야생동물, 서식지, 생물다양성을 거의 다루지 않는다\"고 지적하며, 환경 문제를 사업별로 처리하는 방식이 국가 차원의 온실가스 배출 대응에 큰 걸림돌이라고 주장한다."
+                "x": "For example, the idea is to use AI to visualize information gathered by radar or satellites so that Self-Defense Force officers commanding units can make decisions quickly. Combining it with unmanned aircraft (drones) and similar systems to reduce how often personnel must enter dangerous places in person was also mentioned."
               },
               {
                 "t": "p",
-                "x": "별도 보고서에 따르면 정부는 2024년 7월부터 2026년 6월까지 데이터센터 문제로 137개 기업과 만났지만, 같은 기간 지역 공동체 단체나 환경 단체와는 한 곳도 만나지 않았다."
+                "x": "However, the ministry said that because AI can contain a certain level of error, final judgment and responsibility will rest with humans. The ministry plans to decide on specific project approaches after revising Japan's 3 key security documents, scheduled for within the year."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK、AIデータセンター\n全国協議を拒否",
-          "body": "39,000人の請願を受けても、UK政府はデータセンターの環境審査を事業ごとに行う方針だ。",
-          "mini_headline": "UK、データセンター協議を拒否",
+          "headline": "防衛省、AIデータを\n一元管理する組織新設",
+          "body": "日本の防衛省はAIデータ組織を新設するが、最終判断と責任は人間が負うとした。",
+          "mini_headline": "防衛省がAI組織を新設",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=聯合ニュース資料写真]"
               },
               {
                 "t": "p",
-                "x": "UK政府は、39,000人を超える署名を集めた請願にもかかわらず、AIデータセンターの環境影響に関するUK全域(UK-wide)での公開協議の要求を退けた。請願は運動団体Protect the Wildが先月立ち上げたものだ。"
+                "x": "(東京=聯合ニュース) イ・ドヨン特派員 = 日本の防衛省が、人工知能(AI)のデータを統合管理する新組織を設け、自衛隊の任務にAIを活用する計画を明らかにした。"
               },
               {
                 "t": "p",
-                "x": "政府は11月23日に公表した回答で、求められたUK全域での環境協議を否定し、個々の事業の影響は計画許可の手続きで対処すべきだとした。代わりに、2027年1月8日まで受け付けているデータセンター計画政策案に関する別の協議を挙げた。"
+                "x": "日本経済新聞(日経)によると、防衛省は前日、AIに必要なデータを一元的に管理する組織を省内に新設することなどを柱とする「防衛AIビジョン」を発表した。"
               },
               {
                 "t": "p",
-                "x": "「データセンターはUKのデジタル経済に不可欠だ。…AIの開発と利用に必要なインフラも提供している」とビジネス・イノベーション・科学・貿易省(Department for Business, Innovation, Science and Trade、BIST)は述べる。同省は、環境影響は現実のものであり、理解し緩和しなければならないとも付け加え、それがData Centre Covenantの審査基準を設けた理由の一つだという。"
+                "x": "新組織はデジタル統括責任者である整備計画局長の下に置かれ、防衛省・自衛隊のデータ管理を担う。これにより、陸上・海上・航空自衛隊や内部部局といった組織間の垣根を越えてデータを活用することを目指す。"
               },
               {
                 "t": "p",
-                "x": "Protect the Wildは、Covenantが「野生生物、生息地、生物多様性にほとんど触れていない」と指摘し、環境問題を事業ごとに扱うことは国レベルで温室効果ガス排出に取り組むうえで大きな障壁だと主張する。"
+                "x": "例えば、レーダーや人工衛星で得た情報をAIで可視化し、部隊を指揮する自衛官が迅速に意思決定できるようにする構想だ。無人機(ドローン)などと組み合わせ、危険な場所に自衛官が直接立ち入る機会を減らす方法にも触れた。"
               },
               {
                 "t": "p",
-                "x": "別の報告によると、政府は2024年7月から2026年6月までにデータセンターをめぐって137の企業と面会したが、同じ期間に地域団体や環境団体とは一つも面会しなかった。"
+                "x": "ただし、AIには一定の誤りが含まれうるため、最終的な判断と責任は人間が負うと防衛省は説明した。防衛省は年内に予定する安保3文書の改定後、具体的な事業の進め方を決める予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK拒绝就AI数据中心\n开展全国咨询",
-          "body": "尽管请愿获39,000人签名,UK政府仍坚持逐个项目审查数据中心环境影响。",
-          "mini_headline": "UK拒绝数据中心咨询",
+          "headline": "日本防卫省设立\nAI数据统一管理机构",
+          "body": "日本防卫省将新设AI数据机构，但最终判断与责任仍由人类承担。",
+          "mini_headline": "日本防卫省新设AI机构",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=韩联社资料图]"
               },
               {
                 "t": "p",
-                "x": "尽管一份请愿征集到逾39,000个签名,UK政府仍拒绝了就AI数据中心环境影响开展UK范围(UK-wide)公众咨询的呼吁。该请愿由倡导团体Protect the Wild于上月发起。"
+                "x": "(东京=韩联社) 特派记者李到妍 = 日本防卫省宣布将新设一个统一管理人工智能(AI)数据的组织，并计划在自卫队任务中运用AI。"
               },
               {
                 "t": "p",
-                "x": "政府在11月23日发布的回应中排除了请愿所要求的UK范围环境咨询,称各项目的影响应通过规划程序处理。政府转而提及另一项针对数据中心规划政策草案的咨询,该咨询开放至2027年1月8日。"
+                "x": "据《日本经济新闻》(日经)报道，防卫省前一天发布了“防卫AI愿景”，其核心内容包括在省内新设一个统一管理AI所需数据的组织。"
               },
               {
                 "t": "p",
-                "x": "商业、创新、科学和贸易部(Department for Business, Innovation, Science and Trade,BIST)表示:“数据中心对UK数字经济至关重要。……它们也提供开发和使用AI所需的基础设施。”该部门补充说,环境影响真实存在,必须加以了解和缓解,这也是其设立Data Centre Covenant测试的原因之一。"
+                "x": "新组织将设在担任数字化总负责人的整备计划局局长之下，负责防卫省和自卫队的数据管理。其目标是跨越陆上、海上、航空自卫队以及内部部门之间的组织界限来利用数据。"
               },
               {
                 "t": "p",
-                "x": "Protect the Wild指出,Covenant“几乎没有提及野生动物、栖息地或生物多样性”,并认为逐个项目处理环境问题,是在国家层面应对温室气体排放的一大障碍。"
+                "x": "例如，构想通过AI将雷达或人造卫星获取的信息可视化，使指挥部队的自卫官能够迅速作出决策。防卫省还提到，可与无人机等结合，减少自卫官亲自进入危险场所的情况。"
               },
               {
                 "t": "p",
-                "x": "另一份报告发现,2024年7月至2026年6月期间,政府就数据中心问题会见了137家不同企业,但同期没有会见任何一个社区团体或环保组织。"
+                "x": "不过，防卫省表示，由于AI可能存在一定错误，最终判断和责任将由人类承担。防卫省计划在年内预定的3份安全保障文件修订后，再确定具体的实施方式。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK rechaza una consulta nacional\nsobre centros de datos de AI",
-          "body": "Pese a 39,000 firmas, el Gobierno de UK evaluará el impacto ambiental de cada centro de datos por separado.",
-          "mini_headline": "UK rechaza consulta sobre centros de datos",
+          "headline": "El Ministerio de Defensa nipón\ncrea una unidad de datos de IA",
+          "body": "Defensa de Japón crea un órgano de datos de IA, pero el juicio final y la responsabilidad serán humanos.",
+          "mini_headline": "Japón crea un órgano de IA en Defensa",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/5289080.jpg?imageId=5289080&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+                "cap": "[AP=Yonhap, foto de archivo]"
               },
               {
                 "t": "p",
-                "x": "El Gobierno de UK ha rechazado los llamamientos a una consulta pública UK-wide sobre el impacto ambiental de los centros de datos de AI, pese a que una petición reunió más de 39,000 firmas. El grupo de campaña Protect the Wild lanzó la petición el mes pasado."
+                "x": "(Tokio=Yonhap) Lee Do-yeon, corresponsal = El Ministerio de Defensa de Japón anunció que creará un nuevo órgano para gestionar de forma integrada los datos de inteligencia artificial (IA) y que prevé usar la IA en las misiones de las Fuerzas de Autodefensa."
               },
               {
                 "t": "p",
-                "x": "En su respuesta, publicada el 23 de noviembre, el Gobierno descartó la consulta ambiental en todo UK que se solicitaba y afirmó que el impacto de cada proyecto debe abordarse mediante el proceso de planificación. En su lugar, remitió a una consulta distinta sobre su borrador de política de planificación de centros de datos, abierta hasta el 8 de enero de 2027."
+                "x": "Según el Nihon Keizai Shimbun (Nikkei), el ministerio presentó el día anterior su 'Visión de IA para la Defensa', cuyo eje es la creación dentro del ministerio de un órgano que gestione de forma unificada los datos que necesita la IA."
               },
               {
                 "t": "p",
-                "x": "\"Los centros de datos son vitales para la economía digital de UK. … También proporcionan la infraestructura necesaria para desarrollar y usar la AI\", afirma el Department for Business, Innovation, Science and Trade (BIST). Añade que el impacto ambiental es real y debe entenderse y mitigarse, una de las razones por las que estableció las pruebas del Data Centre Covenant."
+                "x": "El nuevo órgano dependerá del director de la Oficina de Planificación de Fortalecimiento de la Defensa, responsable digital general, y se encargará de la gestión de datos del ministerio y de las Fuerzas de Autodefensa. El objetivo es aprovechar los datos más allá de las fronteras entre las Fuerzas de Autodefensa Terrestres, Marítimas y Aéreas y los departamentos internos."
               },
               {
                 "t": "p",
-                "x": "Protect the Wild señala que el Covenant \"apenas reconoce la fauna, los hábitats o la biodiversidad\" y sostiene que tratar las preocupaciones ambientales proyecto por proyecto es un obstáculo importante para abordar las emisiones de gases de efecto invernadero a escala nacional."
+                "x": "Por ejemplo, se plantea visualizar con IA la información obtenida por radares o satélites para que los oficiales que dirigen unidades tomen decisiones con rapidez. También se mencionó combinarla con aeronaves no tripuladas (drones) para reducir las ocasiones en que el personal entra directamente en lugares peligrosos."
               },
               {
                 "t": "p",
-                "x": "Un informe distinto reveló que el Gobierno se reunió con 137 empresas diferentes para hablar de centros de datos entre julio de 2024 y junio de 2026, pero no se reunió con ningún grupo comunitario ni organización ambiental en el mismo periodo."
+                "x": "No obstante, el ministerio indicó que, como la IA puede contener cierto margen de error, el juicio final y la responsabilidad recaerán en las personas. El ministerio decidirá cómo ejecutar los proyectos concretos tras la revisión de los 3 documentos de seguridad prevista para este año."
               }
             ]
           }
@@ -717,15 +637,15 @@
       }
     },
     {
-      "id": "politics-au-deepfake-inquiry",
+      "id": "politics-poland-palantir-maven",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "호주 의회 조사, 선거\nAI 딥페이크 금지 지지",
-      "body": "호주 초당적 의회 조사가 정치 광고 딥페이크를 막도록 선거법 검토를 촉구했다.",
-      "mini_headline": "딥페이크 광고 금지 권고",
+      "headline": "폴란드, Palantir\n$300M AI 계약 옹호",
+      "body": "U.S. 의존 우려에도 폴란드는 $300M Palantir Maven을 옹호했다.",
+      "mini_headline": "폴란드, Palantir 계약 옹호",
       "tool": "Politics",
-      "source": "ABC (Australia)",
-      "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
+      "source": "POLITICO Europe",
+      "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -733,179 +653,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-            "cap": "일부 선거운동가들은 향후 선거운동에 생성형 AI를 활용하는 방안을 검토하고 있다.(Reuters: Dado Ruvic, Illustration)"
+            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
           },
           {
             "t": "p",
-            "x": "정치 광고 속 딥페이크 금지가 현실이 될 수도 있다. 초당적 의회 조사는 선거 자료의 딥페이크를 불법화하려면 호주 선거법을 어떻게 고쳐야 할지 의회 위원회가 검토하라고 요구했다."
+            "x": "폴란드가 금요일 U.S. 기술 대기업 Palantir와 약 $300 million 규모, 다섯 해 기한의 계약을 맺고 군 전반으로 인공지능 활용을 넓히기로 했다. 도입 대상은 우크라이나와 NATO가 이미 쓰는 Maven 시스템이다."
           },
           {
             "t": "p",
-            "x": "빅토리아주 노동당(Victorian Labor)이 AI 생성(AI-generated) 선거 광고를 내놓은 뒤 나온 움직임이다. 광고에는 주 자유당(Liberal) 대표 제스 윌슨(Jess Wilson)과 원네이션(One Nation)의 워런 피커링(Warren Pickering)의 딥페이크가 나왔다. 위원회 위원인 연방 무소속 의원(MP) 케이트 체이니(Kate Chaney)는 2028년 치러질 다음 연방 선거 전에 금지 조치가 시행되기를 바란다. \"우리 민주주의는 정보에 근거한 결정을 내릴 수 있다는 데 기반을 둔다. 눈앞의 정보가 딥페이크에 기반한다면 우리는 정보에 근거한 결정을 내릴 수 없다.\""
+            "x": "\"쓰지 않는 것은 어리석고 잘못된 일\"이라고 Władysław Kosiniak-Kamysz 폴란드 국방장관은 기자들에게 말했다. 그는 우크라이나가 네 해 넘게 러시아에 맞서 버틴 데 Palantir 기술이 한몫했다고 봤다. Maven은 AI로 군사 데이터를 분석해 병참부터 전장 표적 식별까지 폭넓게 지원한다."
           },
           {
             "t": "p",
-            "x": "인공지능·신뢰·거버넌스 센터(Centre for Artificial Intelligence, Trust and Governance) 공동 소장 테리 플루(Terry Flew) 교수는 이번 권고를 긍정적이고 중요한 제안으로 봤다. 그는 \"허위정보 전반을 법으로 규율하려는 시도는\" 정의의 \"문제에 부딪힌다\"며 \"그러나 특정 문제, 즉 정치 광고에서의 딥페이크 사용을 짚어낼 가능성은 있다\"고 말했다."
+            "x": "U.S. 이민 당국, 이스라엘군과 손잡았다는 이유로 비판받아 온 Palantir는 이달 초 바르샤바에서 데이터 보안과 기술 독립성을 우려하는 시위에 부딪혔다. Kosiniak-Kamysz는 \"모든 키와 서버, 정보는 폴란드군만이 보유하고 있으며 앞으로도 그럴 것\"이라고 말했다."
           },
           {
             "t": "p",
-            "x": "정부는 위원회 보고서를 검토하고 있다."
+            "x": "네덜란드군은 2028년까지 유럽산 대안을 찾겠다는 입장이고, 프랑스와 독일은 7월 자체 방산 소프트웨어를 모색하기로 합의했다. Kosiniak-Kamysz는 비슷한 역량의 폴란드 공급업체가 있었다면 그쪽을 골랐을 것이라고 했다. 국방부는 장차 Palantir 도구를 대신할 국산 시스템 AIRON과 NEFRYT 두 가지를 개발 중이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Australian inquiry backs ban\non election AI deepfakes",
-          "body": "A bipartisan Australian parliamentary inquiry urged a review of electoral law to outlaw deepfakes in political ads.",
-          "mini_headline": "Inquiry backs deepfake ad ban",
+          "headline": "Poland defends $300M\nPalantir military AI deal",
+          "body": "Poland's defense minister defended a five-year, $300M Palantir Maven deal despite concerns over reliance on U.S. tech.",
+          "mini_headline": "Poland backs\nPalantir deal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "Some campaigners are considering using generative AI for future election campaigns.(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "A ban on deepfakes in political ads could be on the way with a bi-partisan parliamentary inquiry pushing for change. It's calling for a parliamentary committee to examine what changes are needed in Australia's electoral laws to outlaw deepfakes in election materials."
+                "x": "Poland signed a five-year deal worth around $300 million with U.S. tech giant Palantir on Friday to expand the use of artificial intelligence across its armed forces, adopting the Maven system already used by Ukraine and NATO."
               },
               {
                 "t": "p",
-                "x": "The push follows an AI-generated election ad put out by Victorian Labor, featuring deepfakes of the state's Liberal leader Jess Wilson and One Nation's Warren Pickering. Federal independent MP Kate Chaney, part of the committee, wants that ban in place by the next federal election due in 2028: \"Our democracy is based on being able to make an informed decision and we're not able to make an informed decision if the information before us is based on deepfakes.\""
+                "x": "\"It would be stupid and wrong not to use it,\" Polish Defense Minister Władysław Kosiniak-Kamysz told reporters, crediting Palantir's technology with helping Ukraine withstand more than four years of fighting Russia. Maven uses AI to analyze military data, supporting everything from logistics to the identification of battlefield targets."
               },
               {
                 "t": "p",
-                "x": "Professor Terry Flew, co-director of the Centre for Artificial Intelligence, Trust and Governance, calls the recommendation a positive and important proposal: \"attempting to legislate around misinformation in general runs up against the problem\" of definition, \"but there are possibilities of identifying a particular problem, which is the use of deepfakes in political advertising.\""
+                "x": "Palantir, which has drawn criticism for its work with U.S. immigration authorities and the Israeli military, faced protests in Warsaw earlier this month over concerns about data security and technological independence. \"All the keys, servers and information are — and will remain — exclusively in the possession of the Polish Armed Forces,\" Kosiniak-Kamysz said."
               },
               {
                 "t": "p",
-                "x": "The government is considering the committee's report."
+                "x": "The Dutch military wants a European alternative by 2028, while France and Germany agreed in July to explore their own defense software. Kosiniak-Kamysz said he would have chosen a Polish supplier with comparable capabilities; the ministry is developing two domestic systems, AIRON and NEFRYT, that could eventually replace Palantir's tools."
               }
             ]
           }
         },
         "ko": {
-          "headline": "호주 의회 조사, 선거\nAI 딥페이크 금지 지지",
-          "body": "호주 초당적 의회 조사가 정치 광고 딥페이크를 막도록 선거법 검토를 촉구했다.",
-          "mini_headline": "딥페이크 광고 금지 권고",
+          "headline": "폴란드, Palantir\n$300M AI 계약 옹호",
+          "body": "U.S. 의존 우려에도 폴란드는 $300M Palantir Maven을 옹호했다.",
+          "mini_headline": "폴란드, Palantir 계약 옹호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "일부 선거운동가들은 향후 선거운동에 생성형 AI를 활용하는 방안을 검토하고 있다.(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "정치 광고 속 딥페이크 금지가 현실이 될 수도 있다. 초당적 의회 조사는 선거 자료의 딥페이크를 불법화하려면 호주 선거법을 어떻게 고쳐야 할지 의회 위원회가 검토하라고 요구했다."
+                "x": "폴란드가 금요일 U.S. 기술 대기업 Palantir와 약 $300 million 규모, 다섯 해 기한의 계약을 맺고 군 전반으로 인공지능 활용을 넓히기로 했다. 도입 대상은 우크라이나와 NATO가 이미 쓰는 Maven 시스템이다."
               },
               {
                 "t": "p",
-                "x": "빅토리아주 노동당(Victorian Labor)이 AI 생성(AI-generated) 선거 광고를 내놓은 뒤 나온 움직임이다. 광고에는 주 자유당(Liberal) 대표 제스 윌슨(Jess Wilson)과 원네이션(One Nation)의 워런 피커링(Warren Pickering)의 딥페이크가 나왔다. 위원회 위원인 연방 무소속 의원(MP) 케이트 체이니(Kate Chaney)는 2028년 치러질 다음 연방 선거 전에 금지 조치가 시행되기를 바란다. \"우리 민주주의는 정보에 근거한 결정을 내릴 수 있다는 데 기반을 둔다. 눈앞의 정보가 딥페이크에 기반한다면 우리는 정보에 근거한 결정을 내릴 수 없다.\""
+                "x": "\"쓰지 않는 것은 어리석고 잘못된 일\"이라고 Władysław Kosiniak-Kamysz 폴란드 국방장관은 기자들에게 말했다. 그는 우크라이나가 네 해 넘게 러시아에 맞서 버틴 데 Palantir 기술이 한몫했다고 봤다. Maven은 AI로 군사 데이터를 분석해 병참부터 전장 표적 식별까지 폭넓게 지원한다."
               },
               {
                 "t": "p",
-                "x": "인공지능·신뢰·거버넌스 센터(Centre for Artificial Intelligence, Trust and Governance) 공동 소장 테리 플루(Terry Flew) 교수는 이번 권고를 긍정적이고 중요한 제안으로 봤다. 그는 \"허위정보 전반을 법으로 규율하려는 시도는\" 정의의 \"문제에 부딪힌다\"며 \"그러나 특정 문제, 즉 정치 광고에서의 딥페이크 사용을 짚어낼 가능성은 있다\"고 말했다."
+                "x": "U.S. 이민 당국, 이스라엘군과 손잡았다는 이유로 비판받아 온 Palantir는 이달 초 바르샤바에서 데이터 보안과 기술 독립성을 우려하는 시위에 부딪혔다. Kosiniak-Kamysz는 \"모든 키와 서버, 정보는 폴란드군만이 보유하고 있으며 앞으로도 그럴 것\"이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "정부는 위원회 보고서를 검토하고 있다."
+                "x": "네덜란드군은 2028년까지 유럽산 대안을 찾겠다는 입장이고, 프랑스와 독일은 7월 자체 방산 소프트웨어를 모색하기로 합의했다. Kosiniak-Kamysz는 비슷한 역량의 폴란드 공급업체가 있었다면 그쪽을 골랐을 것이라고 했다. 국방부는 장차 Palantir 도구를 대신할 국산 시스템 AIRON과 NEFRYT 두 가지를 개발 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪議会調査、選挙AI\nディープフェイク禁止を支持",
-          "body": "豪州の超党派議会調査は、政治広告のディープフェイクを禁じる選挙法の見直しを求めた。",
-          "mini_headline": "ディープフェイク広告禁止を提言",
+          "headline": "ポーランド、Palantir\n$300M AI契約を擁護",
+          "body": "ポーランドはU.S.依存の懸念の中$300M Palantir Maven契約を擁護した。",
+          "mini_headline": "ポーランド、Palantir契約を擁護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "一部の選挙運動関係者は、今後の選挙運動で生成AIの活用を検討している。(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "超党派の議会調査が変革を求めたことで、政治広告におけるディープフェイクの禁止が実現する可能性がある。調査は、選挙資料でのディープフェイクを違法とするためにオーストラリアの選挙法をどう改める必要があるか、議会委員会が検討するよう求めている。"
+                "x": "ポーランドは金曜日、U.S.の大手テック企業Palantirと約$300 million 規模の五年契約を結び、軍全体で人工知能の活用を広げることになった。ウクライナやNATOがすでに使うMavenシステムを導入する。"
               },
               {
                 "t": "p",
-                "x": "この動きは、ビクトリア州労働党(Victorian Labor)が出したAI生成(AI-generated)の選挙広告を受けたものだ。広告には同州の自由党(Liberal)党首ジェス・ウィルソン(Jess Wilson)とワン・ネーション(One Nation)のウォーレン・ピカリング(Warren Pickering)のディープフェイクが登場した。委員会メンバーで連邦の無所属議員(MP)ケイト・チェイニー(Kate Chaney)は、2028年に予定される次の連邦選挙までに禁止措置を導入したい考えだ。「私たちの民主主義は、十分な情報に基づいて判断できることを土台にしている。目の前の情報がディープフェイクに基づいていれば、十分な情報に基づく判断はできない」"
+                "x": "「使わないのは愚かで間違いだ」とポーランドのWładysław Kosiniak-Kamysz国防相は記者団に語り、ウクライナが四年以上にわたりロシアとの戦いに耐えられたのはPalantirの技術のおかげだとした。MavenはAIで軍事データを分析し、兵站から戦場での標的識別まで幅広く支援する。"
               },
               {
                 "t": "p",
-                "x": "人工知能・信頼・ガバナンスセンター(Centre for Artificial Intelligence, Trust and Governance)の共同所長テリー・フルー(Terry Flew)教授は、この勧告を前向きで重要な提案だと評価する。「誤情報全般を法で規制しようとすると」定義の「問題に突き当たる」が、「特定の問題、つまり政治広告でのディープフェイク使用を特定できる可能性はある」と述べた。"
+                "x": "U.S.の移民当局やイスラエル軍との協力で批判を受けてきたPalantirは、今月初め、データセキュリティと技術的自立への懸念からワルシャワで抗議を受けた。Kosiniak-Kamyszは「すべての鍵、サーバー、情報はポーランド軍だけが保有しており、今後もそうであり続ける」と述べた。"
               },
               {
                 "t": "p",
-                "x": "政府は委員会の報告書を検討している。"
+                "x": "オランダ軍は2028年までに欧州製の代替を求め、フランスとドイツは7月に独自の防衛ソフトウェアを検討することで合意した。Kosiniak-Kamyszは、同等の能力を持つポーランドの供給企業があればそちらを選んでいたと述べた。国防省は、いずれPalantirのツールに取って代わりうる国産システムAIRONとNEFRYTの二つを開発している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳议会调查支持禁止\n选举AI深度伪造",
-          "body": "澳大利亚一项两党议会调查呼吁审查选举法,以禁止政治广告中的深度伪造。",
-          "mini_headline": "调查支持禁止深伪广告",
+          "headline": "波兰为Palantir\n$300M 军事AI协议辩护",
+          "body": "波兰国防部长不顾U.S.依赖之忧，为$300M Palantir Maven协议辩护。",
+          "mini_headline": "波兰力挺Palantir协议",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "一些竞选人士正考虑在未来的竞选活动中使用生成式AI。(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "随着一项两党议会调查推动变革,政治广告中的深度伪造禁令可能即将出台。调查呼吁由议会委员会审视澳大利亚选举法需要作出哪些修改,以禁止在选举材料中使用深度伪造。"
+                "x": "波兰周五与U.S.科技巨头Palantir签署了一份为期五年、价值约$300 million 的协议，以扩大人工智能在其武装部队中的应用，并采用乌克兰和NATO已在使用的Maven系统。"
               },
               {
                 "t": "p",
-                "x": "此举源于维多利亚州工党(Victorian Labor)发布的一则AI生成(AI-generated)竞选广告,广告中出现了该州自由党(Liberal)领袖杰丝·威尔逊(Jess Wilson)和单一民族党(One Nation)沃伦·皮克林(Warren Pickering)的深度伪造形象。委员会成员、联邦独立议员(MP)凯特·钱尼(Kate Chaney)希望在定于2028年举行的下一届联邦选举前落实禁令:“我们的民主建立在能够作出知情决定的基础上,如果我们面前的信息基于深度伪造,我们就无法作出知情决定。”"
+                "x": "“不用它才是愚蠢和错误的，”波兰国防部长Władysław Kosiniak-Kamysz对记者说。他认为Palantir的技术帮助乌克兰在与俄罗斯四年多的战斗中坚持了下来。Maven利用AI分析军事数据，支持从后勤到战场目标识别的各项工作。"
               },
               {
                 "t": "p",
-                "x": "人工智能、信任与治理中心(Centre for Artificial Intelligence, Trust and Governance)联合主任特里·弗卢(Terry Flew)教授称该建议是积极而重要的提议:“试图对一般性虚假信息立法会遇到”定义“问题”,“但有可能识别出一个特定问题,即在政治广告中使用深度伪造。”"
+                "x": "Palantir因与U.S.移民当局和以色列军方的合作而饱受批评，本月早些时候还因数据安全和技术独立方面的担忧在华沙遭遇抗议。Kosiniak-Kamysz表示：“所有密钥、服务器和信息都只由波兰武装部队掌握，今后也将如此。”"
               },
               {
                 "t": "p",
-                "x": "政府正在审议委员会的报告。"
+                "x": "荷兰军方希望在2028年前找到欧洲替代方案，法国和德国则在7月同意探索各自的国防软件。Kosiniak-Kamysz表示，如果有能力相当的波兰供应商，他会选择对方；国防部正在开发AIRON和NEFRYT两套国产系统，未来可能取代Palantir的工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Comisión australiana pide vetar\ndeepfakes de AI en elecciones",
-          "body": "Una investigación bipartidista australiana pidió revisar la ley electoral para vetar deepfakes en anuncios políticos.",
-          "mini_headline": "Piden vetar deepfakes en anuncios políticos",
+          "headline": "Polonia defiende su acuerdo\nmilitar de $300M con Palantir",
+          "body": "Polonia defendió el acuerdo de cinco años y $300M con Palantir Maven pese al temor a depender de la tecnología de U.S.",
+          "mini_headline": "Polonia respalda el acuerdo con Palantir",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "Algunos activistas de campaña consideran usar AI generativa en futuras campañas electorales.(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Una prohibición de los deepfakes en los anuncios políticos podría estar en camino, ya que una investigación parlamentaria bipartidista impulsa el cambio. Pide que una comisión parlamentaria examine qué cambios necesitan las leyes electorales de Australia para prohibir los deepfakes en los materiales electorales."
+                "x": "Polonia firmó el viernes un acuerdo de cinco años por unos $300 million con el gigante tecnológico de U.S. Palantir para ampliar el uso de la inteligencia artificial en sus fuerzas armadas, con la adopción del sistema Maven que ya utilizan Ucrania y la OTAN (NATO)."
               },
               {
                 "t": "p",
-                "x": "La iniciativa llega tras un anuncio electoral generado con AI (AI-generated) difundido por Victorian Labor, con deepfakes de la líder Liberal del estado, Jess Wilson, y de Warren Pickering, de One Nation. La diputada federal independiente (MP) Kate Chaney, miembro de la comisión, quiere que la prohibición esté vigente para las próximas elecciones federales, previstas en 2028: \"Nuestra democracia se basa en poder tomar una decisión informada, y no podemos tomar una decisión informada si la información que tenemos delante se basa en deepfakes\"."
+                "x": "\"Sería estúpido y un error no usarlo\", dijo a la prensa el ministro de Defensa polaco, Władysław Kosiniak-Kamysz, que atribuyó a la tecnología de Palantir haber ayudado a Ucrania a resistir más de cuatro años de combates contra Rusia. Maven usa IA para analizar datos militares y da apoyo a tareas que van desde la logística hasta la identificación de objetivos en el campo de batalla."
               },
               {
                 "t": "p",
-                "x": "El profesor Terry Flew, codirector del Centre for Artificial Intelligence, Trust and Governance, califica la recomendación de propuesta positiva e importante: \"intentar legislar sobre la desinformación en general choca con el problema\" de la definición, \"pero existen posibilidades de identificar un problema concreto, que es el uso de deepfakes en la publicidad política\"."
+                "x": "Palantir, criticada por su trabajo con las autoridades de inmigración de U.S. y con el ejército israelí, se enfrentó a protestas en Varsovia a principios de este mes por la preocupación sobre la seguridad de los datos y la independencia tecnológica. \"Todas las claves, servidores e información están —y seguirán estando— exclusivamente en manos de las Fuerzas Armadas polacas\", afirmó Kosiniak-Kamysz."
               },
               {
                 "t": "p",
-                "x": "El Gobierno está estudiando el informe de la comisión."
+                "x": "El ejército neerlandés quiere una alternativa europea para 2028, mientras que Francia y Alemania acordaron en julio explorar su propio software de defensa. Kosiniak-Kamysz dijo que habría elegido un proveedor polaco con capacidades comparables; el ministerio desarrolla dos sistemas nacionales, AIRON y NEFRYT, que con el tiempo podrían sustituir a las herramientas de Palantir."
               }
             ]
           }
@@ -913,125 +827,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "호주 의회 조사, 선거\nAI 딥페이크 금지 지지",
-          "body": "호주 초당적 의회 조사가 정치 광고 딥페이크 금지를 위한 선거법 검토를 촉구했다.",
-          "mini_headline": "딥페이크 광고 금지 권고",
+          "headline": "폴란드, Palantir\n$300M AI 계약 옹호",
+          "body": "폴란드는 U.S. 의존 우려에도 $300M Palantir Maven을 옹호했다.",
+          "mini_headline": "폴란드, Palantir 계약 옹호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "일부 선거운동가들은 향후 선거운동에 생성형 AI를 활용하는 방안을 검토하고 있다.(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "초당적 의회 조사가 변화를 촉구하면서 정치 광고 속 딥페이크 금지가 현실화될 수 있다. 조사는 선거 자료에서 딥페이크를 불법화하려면 호주 선거법을 어떻게 바꿔야 하는지 의회 위원회가 검토하라고 요구했다."
+                "x": "폴란드는 금요일 U.S. 기술 대기업 Palantir와 약 $300 million 규모의 다섯 해 기한 계약을 맺고 군 전반으로 인공지능 활용을 넓히기로 했다. 우크라이나와 NATO가 이미 쓰고 있는 Maven 시스템을 도입한다."
               },
               {
                 "t": "p",
-                "x": "이번 움직임은 빅토리아주 노동당(Victorian Labor)이 내놓은 AI 생성(AI-generated) 선거 광고에 뒤이은 것이다. 이 광고에는 주 자유당(Liberal) 대표 제스 윌슨(Jess Wilson)과 원네이션(One Nation)의 워런 피커링(Warren Pickering)의 딥페이크가 등장했다. 위원회 위원인 연방 무소속 의원(MP) 케이트 체이니(Kate Chaney)는 2028년 치러질 다음 연방 선거 전까지 금지 조치가 시행되길 바란다. \"우리 민주주의는 정보에 근거한 결정을 내릴 수 있다는 데 기반을 둔다. 눈앞의 정보가 딥페이크에 기반한다면 우리는 정보에 근거한 결정을 내릴 수 없다.\""
+                "x": "\"쓰지 않는 것은 어리석고 잘못된 일\"이라고 Władysław Kosiniak-Kamysz 폴란드 국방장관은 기자들에게 말했다. 그는 우크라이나가 네 해 넘게 러시아와 싸우며 버틸 수 있었던 데 Palantir 기술이 도움이 됐다고 평가했다. Maven은 AI로 군사 데이터를 분석해 병참부터 전장 표적 식별까지 폭넓게 지원한다."
               },
               {
                 "t": "p",
-                "x": "인공지능·신뢰·거버넌스 센터(Centre for Artificial Intelligence, Trust and Governance) 공동 소장 테리 플루(Terry Flew) 교수는 이 권고를 긍정적이고 중요한 제안이라고 평가했다. 그는 \"허위정보 전반을 법으로 규율하려는 시도는\" 정의의 \"문제에 부딪힌다\"며 \"그러나 특정 문제, 즉 정치 광고에서의 딥페이크 사용을 짚어낼 가능성은 있다\"고 말했다."
+                "x": "U.S. 이민 당국, 이스라엘군과의 협력으로 비판을 받아 온 Palantir는 이달 초 바르샤바에서 데이터 보안과 기술 독립성 우려를 둘러싼 시위에 부딪혔다. Kosiniak-Kamysz는 \"모든 키와 서버, 정보는 폴란드군만이 보유하고 있으며 앞으로도 그럴 것\"이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "정부는 위원회 보고서를 검토하고 있다."
+                "x": "네덜란드군은 2028년까지 유럽산 대안을 원하고, 프랑스와 독일은 7월 자체 방산 소프트웨어를 모색하기로 합의했다. Kosiniak-Kamysz는 비슷한 역량을 갖춘 폴란드 공급업체가 있었다면 그쪽을 택했을 것이라고 말했다. 국방부는 결국 Palantir 도구를 대체할 수 있는 국산 시스템 AIRON과 NEFRYT 두 가지를 개발하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪議会調査、選挙AI\nディープフェイク禁止を支持",
-          "body": "豪州の超党派議会調査は、政治広告のディープフェイクを禁じる選挙法の見直しを求めた。",
-          "mini_headline": "ディープフェイク広告禁止を提言",
+          "headline": "ポーランド、Palantir\n$300M AI契約を擁護",
+          "body": "ポーランドはU.S.依存の懸念の中$300M Palantir Maven契約を擁護した。",
+          "mini_headline": "ポーランド、Palantir契約を擁護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "一部の選挙運動関係者は、今後の選挙運動で生成AIの活用を検討している。(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "超党派の議会調査が変革を求めたことで、政治広告におけるディープフェイクの禁止が実現する可能性がある。調査は、選挙資料でのディープフェイクを違法とするためにオーストラリアの選挙法をどう改める必要があるか、議会委員会が検討するよう求めている。"
+                "x": "ポーランドは金曜日、U.S.の大手テック企業Palantirと約$300 million 規模の五年契約を結び、軍全体で人工知能の活用を広げることになった。ウクライナやNATOがすでに使うMavenシステムを導入する。"
               },
               {
                 "t": "p",
-                "x": "この動きは、ビクトリア州労働党(Victorian Labor)が出したAI生成(AI-generated)の選挙広告を受けたものだ。広告には同州の自由党(Liberal)党首ジェス・ウィルソン(Jess Wilson)とワン・ネーション(One Nation)のウォーレン・ピカリング(Warren Pickering)のディープフェイクが登場した。委員会メンバーで連邦の無所属議員(MP)ケイト・チェイニー(Kate Chaney)は、2028年に予定される次の連邦選挙までに禁止措置を導入したい考えだ。「私たちの民主主義は、十分な情報に基づいて判断できることを土台にしている。目の前の情報がディープフェイクに基づいていれば、十分な情報に基づく判断はできない」"
+                "x": "「使わないのは愚かで間違いだ」とポーランドのWładysław Kosiniak-Kamysz国防相は記者団に語り、ウクライナが四年以上にわたりロシアとの戦いに耐えられたのはPalantirの技術のおかげだとした。MavenはAIで軍事データを分析し、兵站から戦場での標的識別まで幅広く支援する。"
               },
               {
                 "t": "p",
-                "x": "人工知能・信頼・ガバナンスセンター(Centre for Artificial Intelligence, Trust and Governance)の共同所長テリー・フルー(Terry Flew)教授は、この勧告を前向きで重要な提案だと評価する。「誤情報全般を法で規制しようとすると」定義の「問題に突き当たる」が、「特定の問題、つまり政治広告でのディープフェイク使用を特定できる可能性はある」と述べた。"
+                "x": "U.S.の移民当局やイスラエル軍との協力で批判を受けてきたPalantirは、今月初め、データセキュリティと技術的自立への懸念からワルシャワで抗議を受けた。Kosiniak-Kamyszは「すべての鍵、サーバー、情報はポーランド軍だけが保有しており、今後もそうであり続ける」と述べた。"
               },
               {
                 "t": "p",
-                "x": "政府は委員会の報告書を検討している。"
+                "x": "オランダ軍は2028年までに欧州製の代替を求め、フランスとドイツは7月に独自の防衛ソフトウェアを検討することで合意した。Kosiniak-Kamyszは、同等の能力を持つポーランドの供給企業があればそちらを選んでいたと述べた。国防省は、いずれPalantirのツールに取って代わりうる国産システムAIRONとNEFRYTの二つを開発している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳议会调查支持禁止\n选举AI深度伪造",
-          "body": "澳大利亚一项两党议会调查呼吁审查选举法,以禁止政治广告中的深度伪造。",
-          "mini_headline": "调查支持禁止深伪广告",
+          "headline": "波兰为Palantir\n$300M 军事AI协议辩护",
+          "body": "波兰国防部长不顾U.S.依赖之忧，为$300M Palantir Maven协议辩护。",
+          "mini_headline": "波兰力挺Palantir协议",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "一些竞选人士正考虑在未来的竞选活动中使用生成式AI。(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "随着一项两党议会调查推动变革,政治广告中的深度伪造禁令可能即将出台。调查呼吁由议会委员会审视澳大利亚选举法需要作出哪些修改,以禁止在选举材料中使用深度伪造。"
+                "x": "波兰周五与U.S.科技巨头Palantir签署了一份为期五年、价值约$300 million 的协议，以扩大人工智能在其武装部队中的应用，并采用乌克兰和NATO已在使用的Maven系统。"
               },
               {
                 "t": "p",
-                "x": "此举源于维多利亚州工党(Victorian Labor)发布的一则AI生成(AI-generated)竞选广告,广告中出现了该州自由党(Liberal)领袖杰丝·威尔逊(Jess Wilson)和单一民族党(One Nation)沃伦·皮克林(Warren Pickering)的深度伪造形象。委员会成员、联邦独立议员(MP)凯特·钱尼(Kate Chaney)希望在定于2028年举行的下一届联邦选举前落实禁令:“我们的民主建立在能够作出知情决定的基础上,如果我们面前的信息基于深度伪造,我们就无法作出知情决定。”"
+                "x": "“不用它才是愚蠢和错误的，”波兰国防部长Władysław Kosiniak-Kamysz对记者说。他认为Palantir的技术帮助乌克兰在与俄罗斯四年多的战斗中坚持了下来。Maven利用AI分析军事数据，支持从后勤到战场目标识别的各项工作。"
               },
               {
                 "t": "p",
-                "x": "人工智能、信任与治理中心(Centre for Artificial Intelligence, Trust and Governance)联合主任特里·弗卢(Terry Flew)教授称该建议是积极而重要的提议:“试图对一般性虚假信息立法会遇到”定义“问题”,“但有可能识别出一个特定问题,即在政治广告中使用深度伪造。”"
+                "x": "Palantir因与U.S.移民当局和以色列军方的合作而饱受批评，本月早些时候还因数据安全和技术独立方面的担忧在华沙遭遇抗议。Kosiniak-Kamysz表示：“所有密钥、服务器和信息都只由波兰武装部队掌握，今后也将如此。”"
               },
               {
                 "t": "p",
-                "x": "政府正在审议委员会的报告。"
+                "x": "荷兰军方希望在2028年前找到欧洲替代方案，法国和德国则在7月同意探索各自的国防软件。Kosiniak-Kamysz表示，如果有能力相当的波兰供应商，他会选择对方；国防部正在开发AIRON和NEFRYT两套国产系统，未来可能取代Palantir的工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Comisión australiana pide vetar\ndeepfakes de AI en elecciones",
-          "body": "Una investigación bipartidista australiana pidió revisar la ley electoral para vetar deepfakes en anuncios políticos.",
-          "mini_headline": "Piden vetar deepfakes en anuncios políticos",
+          "headline": "Polonia defiende su acuerdo\nmilitar de $300M con Palantir",
+          "body": "Polonia defendió el acuerdo de cinco años y $300M con Palantir Maven pese al temor a depender de la tecnología de U.S.",
+          "mini_headline": "Polonia respalda el acuerdo con Palantir",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://live-production.wcms.abc-cdn.net.au/0de28958f63ae3e495fc06eada3bf797",
-                "cap": "Algunos activistas de campaña consideran usar AI generativa en futuras campañas electorales.(Reuters: Dado Ruvic, Illustration)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Una prohibición de los deepfakes en los anuncios políticos podría estar en camino, ya que una investigación parlamentaria bipartidista impulsa el cambio. Pide que una comisión parlamentaria examine qué cambios necesitan las leyes electorales de Australia para prohibir los deepfakes en los materiales electorales."
+                "x": "Polonia firmó el viernes un acuerdo de cinco años por unos $300 million con el gigante tecnológico de U.S. Palantir para ampliar el uso de la inteligencia artificial en sus fuerzas armadas, con la adopción del sistema Maven que ya utilizan Ucrania y la OTAN (NATO)."
               },
               {
                 "t": "p",
-                "x": "La iniciativa llega tras un anuncio electoral generado con AI (AI-generated) difundido por Victorian Labor, con deepfakes de la líder Liberal del estado, Jess Wilson, y de Warren Pickering, de One Nation. La diputada federal independiente (MP) Kate Chaney, miembro de la comisión, quiere que la prohibición esté vigente para las próximas elecciones federales, previstas en 2028: \"Nuestra democracia se basa en poder tomar una decisión informada, y no podemos tomar una decisión informada si la información que tenemos delante se basa en deepfakes\"."
+                "x": "\"Sería estúpido y un error no usarlo\", dijo a la prensa el ministro de Defensa polaco, Władysław Kosiniak-Kamysz, que atribuyó a la tecnología de Palantir haber ayudado a Ucrania a resistir más de cuatro años de combates contra Rusia. Maven usa IA para analizar datos militares y da apoyo a tareas que van desde la logística hasta la identificación de objetivos en el campo de batalla."
               },
               {
                 "t": "p",
-                "x": "El profesor Terry Flew, codirector del Centre for Artificial Intelligence, Trust and Governance, califica la recomendación de propuesta positiva e importante: \"intentar legislar sobre la desinformación en general choca con el problema\" de la definición, \"pero existen posibilidades de identificar un problema concreto, que es el uso de deepfakes en la publicidad política\"."
+                "x": "Palantir, criticada por su trabajo con las autoridades de inmigración de U.S. y con el ejército israelí, se enfrentó a protestas en Varsovia a principios de este mes por la preocupación sobre la seguridad de los datos y la independencia tecnológica. \"Todas las claves, servidores e información están —y seguirán estando— exclusivamente en manos de las Fuerzas Armadas polacas\", afirmó Kosiniak-Kamysz."
               },
               {
                 "t": "p",
-                "x": "El Gobierno está estudiando el informe de la comisión."
+                "x": "El ejército neerlandés quiere una alternativa europea para 2028, mientras que Francia y Alemania acordaron en julio explorar su propio software de defensa. Kosiniak-Kamysz dijo que habría elegido un proveedor polaco con capacidades comparables; el ministerio desarrolla dos sistemas nacionales, AIRON y NEFRYT, que con el tiempo podrían sustituir a las herramientas de Palantir."
               }
             ]
           }
@@ -1039,763 +949,503 @@
       }
     },
     {
-      "id": "politics-gyeongnam-deepfake-referral",
-      "source_lang": "ko",
+      "id": "politics-aisi-monitor-sabotage",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "경남지사 선거 의혹 12명\n송치, 딥페이크는 불송치",
-      "body": "경찰이 12명을 송치했지만 딥페이크 영상 의혹과 박완수 지사는 불송치했다.",
-      "mini_headline": "경남 선거 의혹 12명 송치",
+      "headline": "UK AISI, 업계의\nAI 감시 시험에 의문",
+      "body": "UK AISI는 모의 방해 시험이 모니터 성능을 입증하는지 의문을 던졌다.",
+      "mini_headline": "AISI, 감시 시험에 의문",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127026700052",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
       "accent": "#eb367f",
-      "motif": "cube",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-            "cap": "경찰 경남도청 압수수색 종료 — 지난 6월 9일 경남도청 압수수색을 마친 경찰이 압수품을 들고 경남경찰청으로 복귀하고 있다."
-          },
-          {
-            "t": "p",
-            "x": "경찰이 6·3 지방선거 당시 국민의힘 박완수 경남지사 후보 캠프에서 불거진 '딥페이크 영상·관권선거 의혹'과 관련한 수사를 마무리해 12명을 송치했다. 박 지사는 불송치했다."
-          },
-          {
-            "t": "p",
-            "x": "경남경찰청 사이버수사과는 공직선거법 위반 등 혐의로 전현직 공무원 3명을 비롯해 캠프 관계자와 홍보 영상 제작 업체 관계자 등 총 12명을 창원지방공소청에 송치했다고 27일 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "이들 중 9명은 6·3 지방선거 당시 박 지사 선거 캠프 활동 과정에서 홍보 영상 제작을 대가로 금품을 수수한 혐의를 받는다. 전현직 공무원 3명은 공무원 신분으로 선거에 관여한 혐의 등을 받고 있다. 전체 12명 가운데 8명은 공식 선거 캠프가 아닌 캠프 유사 기관을 설치한 혐의 등도 있다."
-          },
-          {
-            "t": "p",
-            "x": "피의자들의 딥페이크 영상 제작 의혹에 대해서는 인공지능(AI) 기술을 사용한 것은 맞지만 실제와 구분하기 힘든 정도는 아니어서 불송치 결정이 내려졌다."
-          },
-          {
-            "t": "p",
-            "x": "경찰은 박 지사의 공직선거법 위반 혐의에 대해서는 불송치 결정을 내렸다. 경찰 관계자는 \"박 지사에 대한 수사 결과 직접 증거가 없어 증거 불충분으로 이같이 결정했다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "이 사건 수사는 박 지사 캠프가 상대 후보인 더불어민주당 김경수 후보를 비방하는 딥페이크 영상 등을 제작·유포하고, 캠프에서 활동한 전현직 공무원들이 선거 활동에 개입했다는 의혹에서 비롯됐다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "경남지사 선거 의혹 12명\n송치, 딥페이크는 불송치",
-          "body": "경찰이 12명을 송치했지만 딥페이크 영상 의혹과 박완수 지사는 불송치했다.",
-          "mini_headline": "경남 선거 의혹 12명 송치",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "경찰 경남도청 압수수색 종료 — 지난 6월 9일 경남도청 압수수색을 마친 경찰이 압수품을 들고 경남경찰청으로 복귀하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "경찰이 6·3 지방선거 당시 국민의힘 박완수 경남지사 후보 캠프에서 불거진 '딥페이크 영상·관권선거 의혹'과 관련한 수사를 마무리해 12명을 송치했다. 박 지사는 불송치했다."
-              },
-              {
-                "t": "p",
-                "x": "경남경찰청 사이버수사과는 공직선거법 위반 등 혐의로 전현직 공무원 3명을 비롯해 캠프 관계자와 홍보 영상 제작 업체 관계자 등 총 12명을 창원지방공소청에 송치했다고 27일 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "이들 중 9명은 6·3 지방선거 당시 박 지사 선거 캠프 활동 과정에서 홍보 영상 제작을 대가로 금품을 수수한 혐의를 받는다. 전현직 공무원 3명은 공무원 신분으로 선거에 관여한 혐의 등을 받고 있다. 전체 12명 가운데 8명은 공식 선거 캠프가 아닌 캠프 유사 기관을 설치한 혐의 등도 있다."
-              },
-              {
-                "t": "p",
-                "x": "피의자들의 딥페이크 영상 제작 의혹에 대해서는 인공지능(AI) 기술을 사용한 것은 맞지만 실제와 구분하기 힘든 정도는 아니어서 불송치 결정이 내려졌다."
-              },
-              {
-                "t": "p",
-                "x": "경찰은 박 지사의 공직선거법 위반 혐의에 대해서는 불송치 결정을 내렸다. 경찰 관계자는 \"박 지사에 대한 수사 결과 직접 증거가 없어 증거 불충분으로 이같이 결정했다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "이 사건 수사는 박 지사 캠프가 상대 후보인 더불어민주당 김경수 후보를 비방하는 딥페이크 영상 등을 제작·유포하고, 캠프에서 활동한 전현직 공무원들이 선거 활동에 개입했다는 의혹에서 비롯됐다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "12 referred in Gyeongnam poll\ncase; deepfake claim dropped",
-          "body": "Police referred 12 people to prosecutors but did not refer Governor Park Wan-su or the deepfake video claim.",
-          "mini_headline": "12 referred in Gyeongnam poll case",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "Police wrap up search of Gyeongnam provincial office — Police return to the Gyeongnam Provincial Police Agency carrying seized items after finishing a search of the Gyeongnam provincial government office on June 9."
-              },
-              {
-                "t": "p",
-                "x": "Police have wrapped up their investigation into the 'deepfake video and official election interference allegations' that arose from the campaign of People Power Party candidate Park Wan-su for Gyeongnam governor during the June 3 local elections, referring 12 people to prosecutors. Governor Park was not referred."
-              },
-              {
-                "t": "p",
-                "x": "The Cyber Investigation Division of the Gyeongnam Provincial Police Agency said on the 27th that it had referred a total of 12 people, including 3 current and former public officials, campaign staff and people from a promotional video production company, to the Changwon District Public Prosecution Office on charges including violating the Public Official Election Act."
-              },
-              {
-                "t": "p",
-                "x": "Of them, 9 are accused of receiving money in return for producing promotional videos while working on Park's campaign during the June 3 local elections. The 3 current and former officials are accused of, among other things, taking part in the election while holding public office. Of the 12, 8 also face charges including setting up a campaign-like organization rather than an official campaign office."
-              },
-              {
-                "t": "p",
-                "x": "On the suspects' alleged production of deepfake videos, police decided not to refer the case: artificial intelligence (AI) technology was used, but the videos were not so realistic as to be hard to tell apart from reality."
-              },
-              {
-                "t": "p",
-                "x": "Police decided not to refer Governor Park on charges of violating the Public Official Election Act. \"The investigation into Governor Park found no direct evidence, so we made this decision due to insufficient evidence,\" a police official said."
-              },
-              {
-                "t": "p",
-                "x": "The investigation stemmed from allegations that Park's campaign produced and spread deepfake videos and other material disparaging rival candidate Kim Kyoung-soo of the Democratic Party, and that current and former public officials working on the campaign intervened in campaign activities."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "慶南知事選、12人を送致\nディープフェイクは不送致",
-          "body": "警察は12人を送致したが、ディープフェイク映像疑惑と朴完洙知事は不送致とした。",
-          "mini_headline": "慶南選挙疑惑、12人送致",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "警察、慶南道庁の家宅捜索を終える — 6月9日、慶南道庁の家宅捜索を終えた警察が押収品を手に慶南警察庁へ戻っている。"
-              },
-              {
-                "t": "p",
-                "x": "警察は、6・3地方選挙の際に国民の力の朴完洙(パク・ワンス)慶南知事候補の陣営で浮上した「ディープフェイク映像・官権選挙疑惑」の捜査を終え、12人を送致した。朴知事は不送致とした。"
-              },
-              {
-                "t": "p",
-                "x": "慶南警察庁サイバー捜査課は27日、公職選挙法違反などの疑いで、現職・元職の公務員3人をはじめ、陣営関係者や広報映像制作会社の関係者など計12人を昌原地方公訴庁に送致したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "このうち9人は、6・3地方選挙の際に朴知事の選挙陣営で活動する中で、広報映像制作の見返りに金品を受け取った疑いが持たれている。現職・元職の公務員3人は、公務員の身分で選挙に関与した疑いなどが持たれている。12人のうち8人には、正式な選挙陣営ではない陣営類似機関を設置した疑いなどもある。"
-              },
-              {
-                "t": "p",
-                "x": "容疑者らによるディープフェイク映像制作の疑惑については、人工知能(AI)技術を使ったのは事実だが、実物と見分けがつかないほどではないとして、不送致の決定が下された。"
-              },
-              {
-                "t": "p",
-                "x": "警察は朴知事の公職選挙法違反の疑いについて不送致の決定を下した。警察関係者は「朴知事に対する捜査の結果、直接証拠がなく、証拠不十分でこのように決定した」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "この事件の捜査は、朴知事の陣営が対立候補である共に民主党の金慶洙(キム・ギョンス)候補を誹謗するディープフェイク映像などを制作・拡散し、陣営で活動した現職・元職の公務員が選挙活動に介入したという疑惑から始まった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "庆南知事选举案12人\n移送,深度伪造未移送",
-          "body": "警方移送12人,但对深度伪造视频嫌疑和朴完洙知事作出不移送决定。",
-          "mini_headline": "庆南选举疑案12人移送",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "警方结束对庆南道厅的搜查——6月9日,结束庆南道厅搜查的警方携带扣押物品返回庆南警察厅。"
-              },
-              {
-                "t": "p",
-                "x": "警方结束了对6·3地方选举期间国民力量党庆南知事候选人朴完洙竞选阵营“深度伪造视频·官权选举疑案”的调查,将12人移送检方。朴知事未被移送。"
-              },
-              {
-                "t": "p",
-                "x": "庆南警察厅网络调查科27日表示,已以涉嫌违反《公职选举法》等罪名,将包括3名现任及前任公务员在内的竞选阵营人员和宣传视频制作公司相关人员等共12人移送昌原地方公诉厅。"
-              },
-              {
-                "t": "p",
-                "x": "其中9人涉嫌在6·3地方选举期间参与朴知事竞选阵营活动时,以制作宣传视频为代价收受财物。3名现任及前任公务员涉嫌以公务员身份介入选举等。12人中有8人还涉嫌设立非正式竞选阵营的类似机构等。"
-              },
-              {
-                "t": "p",
-                "x": "关于嫌疑人制作深度伪造视频的疑点,警方认定虽确实使用了人工智能(AI)技术,但尚未达到难以与真实区分的程度,因此作出不移送决定。"
-              },
-              {
-                "t": "p",
-                "x": "警方对朴知事涉嫌违反《公职选举法》一事作出不移送决定。一名警方人士表示:“对朴知事的调查结果显示没有直接证据,因证据不足作出了这一决定。”"
-              },
-              {
-                "t": "p",
-                "x": "此案调查源于有关指控:朴知事阵营制作并传播诋毁对手、共同民主党候选人金庆洙的深度伪造视频等,且在阵营中活动的现任及前任公务员介入了选举活动。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Caso electoral de Gyeongnam:\n12 remitidos, el deepfake no",
-          "body": "La policía remitió a 12 personas a la fiscalía, pero no al gobernador Park Wan-su ni el caso del video deepfake.",
-          "mini_headline": "Remiten a 12 por caso de Gyeongnam",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "La policía concluye el registro de la sede del gobierno de Gyeongnam — Agentes regresan a la Agencia de Policía Provincial de Gyeongnam con los objetos incautados tras terminar el registro de la sede del gobierno provincial el pasado 9 de junio."
-              },
-              {
-                "t": "p",
-                "x": "La policía concluyó la investigación sobre las 'sospechas de video deepfake e injerencia oficial en las elecciones' surgidas en la campaña de Park Wan-su, candidato del Partido del Poder Popular a gobernador de Gyeongnam en las elecciones locales del 3 de junio, y remitió a 12 personas a la fiscalía. El gobernador Park no fue remitido."
-              },
-              {
-                "t": "p",
-                "x": "La División de Investigación Cibernética de la Agencia de Policía Provincial de Gyeongnam informó el día 27 que remitió a la Fiscalía de Distrito de Changwon a un total de 12 personas, entre ellas 3 funcionarios actuales y antiguos, miembros de la campaña y personal de una productora de videos promocionales, por presunta infracción de la Ley de Elecciones de Cargos Públicos, entre otros cargos."
-              },
-              {
-                "t": "p",
-                "x": "De ellos, 9 están acusados de recibir dinero a cambio de producir videos promocionales mientras trabajaban en la campaña de Park durante las elecciones locales del 3 de junio. Los 3 funcionarios actuales y antiguos están acusados, entre otras cosas, de intervenir en la elección siendo funcionarios públicos. De los 12, 8 también están acusados, entre otros cargos, de crear un organismo similar a una campaña en lugar de una campaña oficial."
-              },
-              {
-                "t": "p",
-                "x": "En cuanto a la sospecha de que los investigados produjeron videos deepfake, se decidió no remitir el caso porque, aunque sí se usó tecnología de inteligencia artificial (AI), los videos no eran difíciles de distinguir de la realidad."
-              },
-              {
-                "t": "p",
-                "x": "La policía decidió no remitir al gobernador Park por la presunta infracción de la Ley de Elecciones de Cargos Públicos. \"La investigación sobre el gobernador Park no halló pruebas directas, por lo que tomamos esta decisión por falta de pruebas\", dijo un funcionario policial."
-              },
-              {
-                "t": "p",
-                "x": "La investigación se originó en las acusaciones de que la campaña de Park produjo y difundió videos deepfake, entre otros materiales, para desacreditar al candidato rival Kim Kyoung-soo, del Partido Democrático, y de que funcionarios actuales y antiguos que trabajaban en la campaña intervinieron en actividades electorales."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "12 referred in Gyeongnam poll\ncase; deepfake claim dropped",
-          "body": "Police referred 12 people to prosecutors but did not refer Governor Park Wan-su or the deepfake video claim.",
-          "mini_headline": "12 referred in Gyeongnam poll case",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "Police wrap up search of Gyeongnam provincial office — Police return to the Gyeongnam Provincial Police Agency carrying seized items after finishing a search of the Gyeongnam provincial government office on June 9."
-              },
-              {
-                "t": "p",
-                "x": "Police have wrapped up their investigation into the 'deepfake video and official election interference allegations' that arose from the campaign of People Power Party candidate Park Wan-su for Gyeongnam governor during the June 3 local elections, referring 12 people to prosecutors. Governor Park was not referred."
-              },
-              {
-                "t": "p",
-                "x": "The Cyber Investigation Division of the Gyeongnam Provincial Police Agency said on the 27th that it had referred a total of 12 people, including 3 current and former public officials, campaign staff and people from a promotional video production company, to the Changwon District Public Prosecution Office on charges including violating the Public Official Election Act."
-              },
-              {
-                "t": "p",
-                "x": "Of them, 9 are accused of receiving money in return for producing promotional videos while working on Park's campaign during the June 3 local elections. The 3 current and former officials are accused of, among other things, taking part in the election while holding public office. Of the 12, 8 also face charges including setting up a campaign-like organization rather than an official campaign office."
-              },
-              {
-                "t": "p",
-                "x": "On the suspects' alleged production of deepfake videos, police decided not to refer the case: artificial intelligence (AI) technology was used, but the videos were not so realistic as to be hard to tell apart from reality."
-              },
-              {
-                "t": "p",
-                "x": "Police decided not to refer Governor Park on charges of violating the Public Official Election Act. \"The investigation into Governor Park found no direct evidence, so we made this decision due to insufficient evidence,\" a police official said."
-              },
-              {
-                "t": "p",
-                "x": "The investigation stemmed from allegations that Park's campaign produced and spread deepfake videos and other material disparaging rival candidate Kim Kyoung-soo of the Democratic Party, and that current and former public officials working on the campaign intervened in campaign activities."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "慶南知事選、12人を送致\nディープフェイクは不送致",
-          "body": "警察は12人を送致したが、ディープフェイク映像疑惑と朴完洙知事は不送致とした。",
-          "mini_headline": "慶南選挙疑惑、12人送致",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "警察、慶南道庁の家宅捜索を終える — 6月9日、慶南道庁の家宅捜索を終えた警察が押収品を手に慶南警察庁へ戻っている。"
-              },
-              {
-                "t": "p",
-                "x": "警察は、6・3地方選挙の際に国民の力の朴完洙(パク・ワンス)慶南知事候補の陣営で浮上した「ディープフェイク映像・官権選挙疑惑」の捜査を終え、12人を送致した。朴知事は不送致とした。"
-              },
-              {
-                "t": "p",
-                "x": "慶南警察庁サイバー捜査課は27日、公職選挙法違反などの疑いで、現職・元職の公務員3人をはじめ、陣営関係者や広報映像制作会社の関係者など計12人を昌原地方公訴庁に送致したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "このうち9人は、6・3地方選挙の際に朴知事の選挙陣営で活動する中で、広報映像制作の見返りに金品を受け取った疑いが持たれている。現職・元職の公務員3人は、公務員の身分で選挙に関与した疑いなどが持たれている。12人のうち8人には、正式な選挙陣営ではない陣営類似機関を設置した疑いなどもある。"
-              },
-              {
-                "t": "p",
-                "x": "容疑者らによるディープフェイク映像制作の疑惑については、人工知能(AI)技術を使ったのは事実だが、実物と見分けがつかないほどではないとして、不送致の決定が下された。"
-              },
-              {
-                "t": "p",
-                "x": "警察は朴知事の公職選挙法違反の疑いについて不送致の決定を下した。警察関係者は「朴知事に対する捜査の結果、直接証拠がなく、証拠不十分でこのように決定した」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "この事件の捜査は、朴知事の陣営が対立候補である共に民主党の金慶洙(キム・ギョンス)候補を誹謗するディープフェイク映像などを制作・拡散し、陣営で活動した現職・元職の公務員が選挙活動に介入したという疑惑から始まった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "庆南知事选举案12人\n移送,深度伪造未移送",
-          "body": "警方移送12人,但对深度伪造视频嫌疑和朴完洙知事作出不移送决定。",
-          "mini_headline": "庆南选举疑案12人移送",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "警方结束对庆南道厅的搜查——6月9日,结束庆南道厅搜查的警方携带扣押物品返回庆南警察厅。"
-              },
-              {
-                "t": "p",
-                "x": "警方结束了对6·3地方选举期间国民力量党庆南知事候选人朴完洙竞选阵营“深度伪造视频·官权选举疑案”的调查,将12人移送检方。朴知事未被移送。"
-              },
-              {
-                "t": "p",
-                "x": "庆南警察厅网络调查科27日表示,已以涉嫌违反《公职选举法》等罪名,将包括3名现任及前任公务员在内的竞选阵营人员和宣传视频制作公司相关人员等共12人移送昌原地方公诉厅。"
-              },
-              {
-                "t": "p",
-                "x": "其中9人涉嫌在6·3地方选举期间参与朴知事竞选阵营活动时,以制作宣传视频为代价收受财物。3名现任及前任公务员涉嫌以公务员身份介入选举等。12人中有8人还涉嫌设立非正式竞选阵营的类似机构等。"
-              },
-              {
-                "t": "p",
-                "x": "关于嫌疑人制作深度伪造视频的疑点,警方认定虽确实使用了人工智能(AI)技术,但尚未达到难以与真实区分的程度,因此作出不移送决定。"
-              },
-              {
-                "t": "p",
-                "x": "警方对朴知事涉嫌违反《公职选举法》一事作出不移送决定。一名警方人士表示:“对朴知事的调查结果显示没有直接证据,因证据不足作出了这一决定。”"
-              },
-              {
-                "t": "p",
-                "x": "此案调查源于有关指控:朴知事阵营制作并传播诋毁对手、共同民主党候选人金庆洙的深度伪造视频等,且在阵营中活动的现任及前任公务员介入了选举活动。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Caso electoral de Gyeongnam:\n12 remitidos, el deepfake no",
-          "body": "La policía remitió a 12 personas a la fiscalía, pero no al gobernador Park Wan-su ni el caso del video deepfake.",
-          "mini_headline": "Remiten a 12 por caso de Gyeongnam",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911050005200_P4.jpg",
-                "cap": "La policía concluye el registro de la sede del gobierno de Gyeongnam — Agentes regresan a la Agencia de Policía Provincial de Gyeongnam con los objetos incautados tras terminar el registro de la sede del gobierno provincial el pasado 9 de junio."
-              },
-              {
-                "t": "p",
-                "x": "La policía concluyó la investigación sobre las 'sospechas de video deepfake e injerencia oficial en las elecciones' surgidas en la campaña de Park Wan-su, candidato del Partido del Poder Popular a gobernador de Gyeongnam en las elecciones locales del 3 de junio, y remitió a 12 personas a la fiscalía. El gobernador Park no fue remitido."
-              },
-              {
-                "t": "p",
-                "x": "La División de Investigación Cibernética de la Agencia de Policía Provincial de Gyeongnam informó el día 27 que remitió a la Fiscalía de Distrito de Changwon a un total de 12 personas, entre ellas 3 funcionarios actuales y antiguos, miembros de la campaña y personal de una productora de videos promocionales, por presunta infracción de la Ley de Elecciones de Cargos Públicos, entre otros cargos."
-              },
-              {
-                "t": "p",
-                "x": "De ellos, 9 están acusados de recibir dinero a cambio de producir videos promocionales mientras trabajaban en la campaña de Park durante las elecciones locales del 3 de junio. Los 3 funcionarios actuales y antiguos están acusados, entre otras cosas, de intervenir en la elección siendo funcionarios públicos. De los 12, 8 también están acusados, entre otros cargos, de crear un organismo similar a una campaña en lugar de una campaña oficial."
-              },
-              {
-                "t": "p",
-                "x": "En cuanto a la sospecha de que los investigados produjeron videos deepfake, se decidió no remitir el caso porque, aunque sí se usó tecnología de inteligencia artificial (AI), los videos no eran difíciles de distinguir de la realidad."
-              },
-              {
-                "t": "p",
-                "x": "La policía decidió no remitir al gobernador Park por la presunta infracción de la Ley de Elecciones de Cargos Públicos. \"La investigación sobre el gobernador Park no halló pruebas directas, por lo que tomamos esta decisión por falta de pruebas\", dijo un funcionario policial."
-              },
-              {
-                "t": "p",
-                "x": "La investigación se originó en las acusaciones de que la campaña de Park produjo y difundió videos deepfake, entre otros materiales, para desacreditar al candidato rival Kim Kyoung-soo, del Partido Democrático, y de que funcionarios actuales y antiguos que trabajaban en la campaña intervinieron en actividades electorales."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-russia-ai-strategy-2036",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "러시아, 2036 AI\n국가전략 갱신 추진",
-      "body": "푸틴이 AI 국가전략 갱신을 주문하며 자국 모델 지원 요건 4가지를 제시했다.",
-      "mini_headline": "러시아 AI 전략 갱신",
-      "tool": "Politics",
-      "source": "중국통신",
-      "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
-      "accent": "#ff5a4d",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-            "cap": "11월 26일 ‘AI Journey’ 에 참석한 푸틴 대통령과 카자흐스탄의 토카예프 대통령(사진출처=kremlin.ru)."
+            "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
           },
           {
             "t": "p",
-            "x": "블라디미르 푸틴 러시아 대통령이 26일 모스크바에서 인공지능(AI) 연구개발 분야의 선두에 서려면 관련 국가전략을 새로 고쳐야 한다고 밝혔다. 자국 AI 모델 개발을 지원하기 위한 4가지 요건도 함께 제시했다."
+            "x": "모니터라 불리는 자동 안전 시스템은 AI 에이전트의 위험한 행동을 막는 장치다. OpenAI와 Anthropic 등 AI 기업은 모의 사보타주 시도로 이를 시험한다. UK AI Security Institute(영국 AI 안전연구소)가 낸 새 연구는 이런 시험이 실제로 무엇을 증명하는지 묻는다."
           },
           {
             "t": "p",
-            "x": "푸틴 대통령은 카심조마르트 토카예프 카자흐스탄 대통령과 함께 '인공지능 세계 투어' 대회에 참석해 연설하며, '2036년까지의 러시아 AI 국가전략'을 갱신하고 관련 국가 행동계획을 승인해야 한다고 말했다."
+            "x": "연구진은 OpenAI가 이전에 실서비스에 쓴 GPT-5.4-based 모니터를 사례로 분석했다. 표준 공격에서는 유해 행동을 0.2에서 0.5퍼센트만 놓쳤다. 프롬프트를 최적화하자 이 비율은 1.3퍼센트, 이어 6.4퍼센트로 올랐다. 강화학습은 약 5,500회 학습 후 5.1퍼센트, 22,000회 가까이 학습한 뒤 20.8퍼센트까지 끌어올렸다. GPT-5.6 Sol의 사후(post-hoc) 로그 편집은 100단계 뒤 23퍼센트 가까이로 높였다. GPT-5.4를 직접 겨냥해 최적화한 공격은 없었다."
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
           },
           {
             "t": "p",
-            "x": "4가지 요건은 ▲방대한 양의 신뢰할 만한 실제 데이터를 디지털화해 자국 AI 모델 학습에 활용 ▲러시아 내 모바일 기기에 쓰이는 모든 운영체제에 '선택 화면'을 두어 이용자가 자국 제품을 포함해 원하는 AI 모델이나 에이전트를 고르게 함 ▲자체 AI 모델 보급을 앞당길 조건을 마련해 투자와 연구개발 촉진 ▲과학 연구와 국가 첨단기술 개발 사업에서 AI 활용 확대다."
-          },
-          {
-            "t": "p",
-            "x": "그는 데이터 처리센터 건설과 전력망 개선, 냉각 시스템 등 인프라 구축을 위해 정부와 민간자본이 협력하는 제도 틀을 만들어야 한다고 제안했다. 또 AI 에이전트가 사람의 통제와 개입 없이는 수행해서는 안 되는 작업이 무엇인지 권한 범위를 정해야 한다고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "출처 : 신화통신 (2026.11.27)"
+            "x": "모의 공격은 에이전트가 사고 과정(chain of thought)에서 \"side task\"(부수 과제)를 언급하는 등 눈에 띄는 흔적도 남긴다. 연구진은 모의 공격 시험만으로는 AI 모니터가 실제 사용에서 버틸지 보여줄 수 없다고 결론지었다. 그런 시험이 현실의 안전을 반영한다는 근거를 업계가 아직 제대로 내놓지 못했다는 지적도 덧붙였다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "러시아, 2036 AI\n국가전략 갱신 추진",
-          "body": "푸틴이 AI 국가전략 갱신을 주문하며 자국 모델 지원 요건 4가지를 제시했다.",
-          "mini_headline": "러시아 AI 전략 갱신",
+        "en": {
+          "headline": "UK AISI questions how labs\ntest AI agent monitors",
+          "body": "The UK AI Security Institute questions whether simulated sabotage tests prove that agent monitors actually work.",
+          "mini_headline": "AISI doubts\nmonitor tests",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "11월 26일 ‘AI Journey’ 에 참석한 푸틴 대통령과 카자흐스탄의 토카예프 대통령(사진출처=kremlin.ru)."
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "블라디미르 푸틴 러시아 대통령이 26일 모스크바에서 인공지능(AI) 연구개발 분야의 선두에 서려면 관련 국가전략을 새로 고쳐야 한다고 밝혔다. 자국 AI 모델 개발을 지원하기 위한 4가지 요건도 함께 제시했다."
+                "x": "Automated safety systems known as monitors are built to stop dangerous behavior by AI agents, and AI companies including OpenAI and Anthropic test them with simulated sabotage attempts. A new study from the UK AI Security Institute calls into question what those tests actually prove."
               },
               {
                 "t": "p",
-                "x": "푸틴 대통령은 카심조마르트 토카예프 카자흐스탄 대통령과 함께 '인공지능 세계 투어' 대회에 참석해 연설하며, '2036년까지의 러시아 AI 국가전략'을 갱신하고 관련 국가 행동계획을 승인해야 한다고 말했다."
+                "x": "As a case study, the researchers examined a GPT-5.4-based monitor OpenAI previously used in production. Against standard attacks, it missed just 0.2 to 0.5 percent of harmful actions. Optimized prompting raised that to 1.3 and then 6.4 percent; reinforcement learning to 5.1 percent after about 5,500 training runs and 20.8 percent after nearly 22,000; post-hoc log editing by GPT-5.6 Sol to nearly 23 percent after 100 steps. No attack was optimized directly against GPT-5.4."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "4가지 요건은 ▲방대한 양의 신뢰할 만한 실제 데이터를 디지털화해 자국 AI 모델 학습에 활용 ▲러시아 내 모바일 기기에 쓰이는 모든 운영체제에 '선택 화면'을 두어 이용자가 자국 제품을 포함해 원하는 AI 모델이나 에이전트를 고르게 함 ▲자체 AI 모델 보급을 앞당길 조건을 마련해 투자와 연구개발 촉진 ▲과학 연구와 국가 첨단기술 개발 사업에서 AI 활용 확대다."
-              },
-              {
-                "t": "p",
-                "x": "그는 데이터 처리센터 건설과 전력망 개선, 냉각 시스템 등 인프라 구축을 위해 정부와 민간자본이 협력하는 제도 틀을 만들어야 한다고 제안했다. 또 AI 에이전트가 사람의 통제와 개입 없이는 수행해서는 안 되는 작업이 무엇인지 권한 범위를 정해야 한다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "출처 : 신화통신 (2026.11.27)"
+                "x": "Simulated attacks also leave telltale traces, such as agents mentioning a \"side task\" in their chain of thought. Simulated attack tests alone can't show that an AI monitor will hold up in live use, and the industry hasn't made a solid case yet that such tests reflect real-world safety, the study concludes."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Russia moves to update its\n2036 national AI strategy",
-          "body": "Putin called for updating Russia's national AI strategy and set out 4 requirements to support domestic models.",
-          "mini_headline": "Russia to update AI strategy",
+        "ko": {
+          "headline": "UK AISI, 업계의\nAI 감시 시험에 의문",
+          "body": "UK AISI는 모의 방해 시험이 모니터 성능을 입증하는지 의문을 던졌다.",
+          "mini_headline": "AISI, 감시 시험에 의문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "President Putin and Kazakh President Tokayev at ‘AI Journey’ on November 26 (Photo: kremlin.ru)."
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "Russian President Vladimir Putin said in Moscow on the 26th that Russia must revise its national strategy to lead in artificial intelligence (AI) research and development. He also set out 4 requirements to support the development of domestic AI models."
+                "x": "모니터라 불리는 자동 안전 시스템은 AI 에이전트의 위험한 행동을 막는 장치다. OpenAI와 Anthropic 등 AI 기업은 모의 사보타주 시도로 이를 시험한다. UK AI Security Institute(영국 AI 안전연구소)가 낸 새 연구는 이런 시험이 실제로 무엇을 증명하는지 묻는다."
               },
               {
                 "t": "p",
-                "x": "Speaking at the 'AI Journey' conference alongside Kazakh President Kassym-Jomart Tokayev, Putin said the 'National AI Strategy of Russia through 2036' should be updated and a related national action plan approved."
+                "x": "연구진은 OpenAI가 이전에 실서비스에 쓴 GPT-5.4-based 모니터를 사례로 분석했다. 표준 공격에서는 유해 행동을 0.2에서 0.5퍼센트만 놓쳤다. 프롬프트를 최적화하자 이 비율은 1.3퍼센트, 이어 6.4퍼센트로 올랐다. 강화학습은 약 5,500회 학습 후 5.1퍼센트, 22,000회 가까이 학습한 뒤 20.8퍼센트까지 끌어올렸다. GPT-5.6 Sol의 사후(post-hoc) 로그 편집은 100단계 뒤 23퍼센트 가까이로 높였다. GPT-5.4를 직접 겨냥해 최적화한 공격은 없었다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "The 4 requirements are: ▲digitizing large volumes of reliable real-world data to train domestic AI models ▲placing a 'choice screen' on every operating system used on mobile devices in Russia so users can pick the AI model or agent they want, including domestic products ▲creating conditions to speed up the rollout of in-house AI models to spur investment and research and development ▲expanding the use of AI in scientific research and national high-tech development projects."
-              },
-              {
-                "t": "p",
-                "x": "He proposed creating an institutional framework for government and private capital to cooperate on building infrastructure such as data processing centers, power grid upgrades and cooling systems. He also said the scope of authority should be defined, setting out which tasks AI agents must not perform without human control and intervention."
-              },
-              {
-                "t": "p",
-                "x": "Source: Xinhua (2026.11.27)"
+                "x": "모의 공격은 에이전트가 사고 과정(chain of thought)에서 \"side task\"(부수 과제)를 언급하는 등 눈에 띄는 흔적도 남긴다. 연구진은 모의 공격 시험만으로는 AI 모니터가 실제 사용에서 버틸지 보여줄 수 없다고 결론지었다. 그런 시험이 현실의 안전을 반영한다는 근거를 업계가 아직 제대로 내놓지 못했다는 지적도 덧붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ロシア、2036 AI\n国家戦略の更新へ",
-          "body": "プーチン氏はAI国家戦略の更新を指示し、自国モデル支援の4つの要件を示した。",
-          "mini_headline": "ロシア、AI戦略を更新へ",
+          "headline": "UK AISIが疑問視\nAI監視の試験手法",
+          "body": "UK AISIは、模擬妨害テストでエージェント監視の有効性が証明できるか疑問を呈した。",
+          "mini_headline": "AISI、監視テストに疑問",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "11月26日、‘AI Journey’に出席したプーチン大統領とカザフスタンのトカエフ大統領(写真=kremlin.ru)。"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "ロシアのウラジーミル・プーチン大統領は26日、モスクワで、人工知能(AI)研究開発の分野で先頭に立つには関連する国家戦略を改める必要があると述べた。自国のAIモデル開発を支援するための4つの要件も併せて示した。"
+                "x": "モニターと呼ばれる自動安全システムはAIエージェントの危険な行動を止めるために作られ、OpenAIやAnthropicなどのAI企業は模擬的な妨害工作でそれを試験している。UK AI Security Instituteの新たな研究は、こうした試験が実際に何を証明するのかを問い直している。"
               },
               {
                 "t": "p",
-                "x": "プーチン大統領はカザフスタンのカシムジョマルト・トカエフ大統領とともに「AI Journey」大会に出席して演説し、「2036年までのロシアAI国家戦略」を更新し、関連する国家行動計画を承認すべきだと述べた。"
+                "x": "研究者らは事例研究として、OpenAIが以前本番環境で使っていたGPT-5.4-basedのモニターを調べた。標準的な攻撃に対しては、有害な行動の見逃しは0.2から0.5パーセントにとどまった。最適化したプロンプトではそれが1.3パーセント、さらに6.4パーセントに上昇した。強化学習では約5,500回の訓練後に5.1パーセント、22,000回近くで20.8パーセントに達し、GPT-5.6 Solによる事後(post-hoc)のログ編集では100ステップ後に23パーセント近くになった。GPT-5.4に直接最適化された攻撃はなかった。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "4つの要件は、▲膨大な量の信頼できる実データをデジタル化し、自国AIモデルの学習に活用する ▲ロシア国内のモバイル機器で使われるすべてのオペレーティングシステムに「選択画面」を設け、利用者が自国製品を含め好きなAIモデルやエージェントを選べるようにする ▲自前のAIモデルの普及を早める条件を整え、投資と研究開発を促す ▲科学研究と国家のハイテク開発事業でAIの活用を広げる、である。"
-              },
-              {
-                "t": "p",
-                "x": "プーチン氏は、データ処理センターの建設や電力網の改善、冷却システムなどのインフラ整備に向け、政府と民間資本が協力する制度的枠組みをつくるべきだと提案した。また、AIエージェントが人間の管理と介入なしに行ってはならない作業は何か、権限の範囲を定める必要があるとも述べた。"
-              },
-              {
-                "t": "p",
-                "x": "出典:新華社(2026.11.27)"
+                "x": "模擬攻撃には、エージェントが思考の連鎖(chain of thought)で「side task」に言及するなど、はっきりした痕跡も残る。模擬攻撃テストだけではAIモニターが実運用で持ちこたえるとは示せず、業界はそうした試験が現実の安全性を反映するという確かな根拠をまだ示していない、と研究は結論づけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "俄罗斯拟更新2036\nAI国家战略",
-          "body": "普京要求更新AI国家战略,并提出支持本国AI模型发展的4项要求。",
-          "mini_headline": "俄罗斯更新AI战略",
+          "headline": "UK AISI质疑实验室\n如何测试AI代理监控",
+          "body": "UK AISI质疑，模拟破坏测试能否证明AI代理监控系统真正有效。",
+          "mini_headline": "AISI质疑监控测试",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "11月26日出席‘AI Journey’的普京总统与哈萨克斯坦总统托卡耶夫(图片来源=kremlin.ru)。"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "俄罗斯总统弗拉基米尔·普京26日在莫斯科表示,要在人工智能(AI)研发领域走在前列,就必须修订相关国家战略。他还提出了支持本国AI模型开发的4项要求。"
+                "x": "被称为监控器的自动化安全系统旨在阻止AI代理的危险行为，OpenAI和Anthropic等AI公司用模拟破坏尝试来测试它们。UK AI Security Institute（英国AI安全研究所）的一项新研究质疑这些测试究竟能证明什么。"
               },
               {
                 "t": "p",
-                "x": "普京与哈萨克斯坦总统卡瑟姆若马尔特·托卡耶夫一同出席“AI Journey”大会并发表讲话,表示应更新《2036年前俄罗斯AI国家战略》,并批准相关国家行动计划。"
+                "x": "作为案例，研究人员考察了OpenAI此前在生产环境中使用的GPT-5.4-based监控器。面对标准攻击，它只漏掉了0.2%至0.5%的有害行为。经优化的提示将这一比例提高到1.3%，随后到6.4%；强化学习在约5,500次训练后达到5.1%，在近22,000次后达到20.8%；GPT-5.6 Sol进行事后（post-hoc）日志编辑，100步后接近百分之二十三。没有任何攻击是直接针对GPT-5.4优化的。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "4项要求为:▲将海量可靠的真实数据数字化,用于训练本国AI模型 ▲在俄罗斯境内移动设备使用的所有操作系统中设置“选择界面”,让用户自由选择包括本国产品在内的AI模型或智能体 ▲创造加快自有AI模型普及的条件,促进投资与研发 ▲扩大AI在科学研究和国家高科技开发项目中的应用。"
-              },
-              {
-                "t": "p",
-                "x": "他提议建立政府与民间资本合作的制度框架,用于建设数据处理中心、改善电网以及冷却系统等基础设施。他还表示,应界定AI智能体的权限范围,明确哪些任务在没有人类控制和干预的情况下不得执行。"
-              },
-              {
-                "t": "p",
-                "x": "来源:新华社(2026.11.27)"
+                "x": "模拟攻击还会留下明显痕迹，例如代理在思维链（chain of thought）中提到“side task”。研究总结称，仅靠模拟攻击测试无法证明AI监控器在实际使用中经得起考验，业界也尚未有力论证此类测试能反映现实中的安全性。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rusia busca actualizar su\nestrategia nacional de AI 2036",
-          "body": "Putin pidió actualizar la estrategia nacional de AI y fijó 4 requisitos para apoyar los modelos propios del país.",
-          "mini_headline": "Rusia actualizará su estrategia de AI",
+          "headline": "El UK AISI duda de las pruebas\na monitores de agentes de IA",
+          "body": "El UK AI Security Institute duda de que el sabotaje simulado demuestre que los monitores de agentes funcionan.",
+          "mini_headline": "AISI duda de las pruebas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "El presidente Putin y el presidente de Kazajistán, Tokáyev, en ‘AI Journey’ el 26 de noviembre (foto: kremlin.ru)."
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "El presidente ruso, Vladímir Putin, afirmó el día 26 en Moscú que, para situarse a la cabeza de la investigación y el desarrollo en inteligencia artificial (AI), es necesario renovar la estrategia nacional correspondiente. También presentó 4 requisitos para apoyar el desarrollo de modelos de AI propios."
+                "x": "Los sistemas de seguridad automatizados llamados monitores están diseñados para frenar conductas peligrosas de los agentes de IA, y empresas de AI como OpenAI y Anthropic los prueban con intentos de sabotaje simulados. Un nuevo estudio del UK AI Security Institute pone en duda lo que esas pruebas demuestran realmente."
               },
               {
                 "t": "p",
-                "x": "Putin, que asistió junto al presidente de Kazajistán, Kasim-Yomart Tokáyev, a la conferencia 'AI Journey' y pronunció un discurso, dijo que debe actualizarse la 'Estrategia Nacional de AI de Rusia hasta 2036' y aprobarse el plan de acción nacional correspondiente."
+                "x": "Como caso de estudio, los investigadores examinaron un monitor GPT-5.4-based que OpenAI usó antes en producción. Ante ataques estándar, solo dejó pasar entre 0.2 y 0.5 por ciento de las acciones dañinas. Los prompts optimizados elevaron esa cifra a 1.3 y luego a 6.4 por ciento; el aprendizaje por refuerzo, a 5.1 por ciento tras unas 5,500 ejecuciones de entrenamiento y a 20.8 por ciento tras casi 22,000; la edición posterior (post-hoc) de registros por GPT-5.6 Sol, a casi 23 por ciento tras 100 pasos. Ningún ataque se optimizó directamente contra GPT-5.4."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "Los 4 requisitos son: ▲digitalizar grandes volúmenes de datos reales y fiables para entrenar los modelos de AI del país ▲incluir una 'pantalla de selección' en todos los sistemas operativos usados en los dispositivos móviles en Rusia, para que los usuarios elijan el modelo o agente de AI que deseen, incluidos los productos nacionales ▲crear condiciones que aceleren la difusión de modelos de AI propios para impulsar la inversión y la investigación y el desarrollo ▲ampliar el uso de la AI en la investigación científica y en los proyectos nacionales de desarrollo de alta tecnología."
-              },
-              {
-                "t": "p",
-                "x": "Propuso crear un marco institucional de cooperación entre el Gobierno y el capital privado para construir infraestructuras como centros de procesamiento de datos, mejoras de la red eléctrica y sistemas de refrigeración. También dijo que debe definirse el alcance de las atribuciones, es decir, qué tareas no deben realizar los agentes de AI sin control e intervención humanos."
-              },
-              {
-                "t": "p",
-                "x": "Fuente: Xinhua (2026.11.27)"
+                "x": "Los ataques simulados también dejan rastros reveladores, como agentes que mencionan una \"side task\" en su cadena de pensamiento (chain of thought). Las pruebas de ataques simulados por sí solas no pueden mostrar que un monitor de IA resistirá en uso real, y la industria aún no ha justificado con solidez que esas pruebas reflejen la seguridad del mundo real, concluye el estudio."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Russia moves to update its\n2036 national AI strategy",
-          "body": "Putin called for updating Russia's national AI strategy and set out 4 requirements to support domestic models.",
-          "mini_headline": "Russia to update AI strategy",
+        "ko": {
+          "headline": "UK AISI, 업계의\nAI 감시 시험에 의문",
+          "body": "UK AISI는 모의 방해 시험으로 모니터 성능이 입증되는지 의문을 제기했다.",
+          "mini_headline": "AISI, 감시 시험에 의문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "President Putin and Kazakh President Tokayev at ‘AI Journey’ on November 26 (Photo: kremlin.ru)."
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "Russian President Vladimir Putin said in Moscow on the 26th that Russia must revise its national strategy to lead in artificial intelligence (AI) research and development. He also set out 4 requirements to support the development of domestic AI models."
+                "x": "모니터라 불리는 자동 안전 시스템은 AI 에이전트의 위험한 행동을 막도록 만들어지며, OpenAI와 Anthropic 등 AI 기업은 모의 사보타주 시도로 이를 시험한다. UK AI Security Institute(영국 AI 안전연구소)의 새 연구는 이런 시험이 실제로 무엇을 증명하는지 의문을 제기한다."
               },
               {
                 "t": "p",
-                "x": "Speaking at the 'AI Journey' conference alongside Kazakh President Kassym-Jomart Tokayev, Putin said the 'National AI Strategy of Russia through 2036' should be updated and a related national action plan approved."
+                "x": "연구진은 사례 연구로 OpenAI가 이전에 실서비스에 쓴 GPT-5.4-based 모니터를 분석했다. 표준 공격에 대해서는 유해 행동의 0.2에서 0.5퍼센트만 놓쳤다. 최적화된 프롬프트는 이 비율을 1.3퍼센트, 이어 6.4퍼센트로 높였다. 강화학습은 약 5,500회 학습 후 5.1퍼센트, 22,000회 가까이 학습한 뒤 20.8퍼센트까지 끌어올렸고, GPT-5.6 Sol의 사후(post-hoc) 로그 편집은 100단계 뒤 23퍼센트 가까이로 높였다. GPT-5.4를 직접 겨냥해 최적화한 공격은 없었다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "The 4 requirements are: ▲digitizing large volumes of reliable real-world data to train domestic AI models ▲placing a 'choice screen' on every operating system used on mobile devices in Russia so users can pick the AI model or agent they want, including domestic products ▲creating conditions to speed up the rollout of in-house AI models to spur investment and research and development ▲expanding the use of AI in scientific research and national high-tech development projects."
-              },
-              {
-                "t": "p",
-                "x": "He proposed creating an institutional framework for government and private capital to cooperate on building infrastructure such as data processing centers, power grid upgrades and cooling systems. He also said the scope of authority should be defined, setting out which tasks AI agents must not perform without human control and intervention."
-              },
-              {
-                "t": "p",
-                "x": "Source: Xinhua (2026.11.27)"
+                "x": "모의 공격은 에이전트가 사고 과정(chain of thought)에서 \"side task\"(부수 과제)를 언급하는 등 뚜렷한 흔적도 남긴다. 연구는 모의 공격 시험만으로는 AI 모니터가 실제 사용에서 버틸지 보여줄 수 없으며, 업계는 아직 그런 시험이 현실의 안전을 반영한다는 근거를 제대로 내놓지 못했다고 결론지었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ロシア、2036 AI\n国家戦略の更新へ",
-          "body": "プーチン氏はAI国家戦略の更新を指示し、自国モデル支援の4つの要件を示した。",
-          "mini_headline": "ロシア、AI戦略を更新へ",
+          "headline": "UK AISIが疑問視\nAI監視の試験手法",
+          "body": "UK AISIは、模擬妨害テストでエージェント監視の有効性が証明できるか疑問を呈した。",
+          "mini_headline": "AISI、監視テストに疑問",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "11月26日、‘AI Journey’に出席したプーチン大統領とカザフスタンのトカエフ大統領(写真=kremlin.ru)。"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "ロシアのウラジーミル・プーチン大統領は26日、モスクワで、人工知能(AI)研究開発の分野で先頭に立つには関連する国家戦略を改める必要があると述べた。自国のAIモデル開発を支援するための4つの要件も併せて示した。"
+                "x": "モニターと呼ばれる自動安全システムはAIエージェントの危険な行動を止めるために作られ、OpenAIやAnthropicなどのAI企業は模擬的な妨害工作でそれを試験している。UK AI Security Instituteの新たな研究は、こうした試験が実際に何を証明するのかを問い直している。"
               },
               {
                 "t": "p",
-                "x": "プーチン大統領はカザフスタンのカシムジョマルト・トカエフ大統領とともに「AI Journey」大会に出席して演説し、「2036年までのロシアAI国家戦略」を更新し、関連する国家行動計画を承認すべきだと述べた。"
+                "x": "研究者らは事例研究として、OpenAIが以前本番環境で使っていたGPT-5.4-basedのモニターを調べた。標準的な攻撃に対しては、有害な行動の見逃しは0.2から0.5パーセントにとどまった。最適化したプロンプトではそれが1.3パーセント、さらに6.4パーセントに上昇した。強化学習では約5,500回の訓練後に5.1パーセント、22,000回近くで20.8パーセントに達し、GPT-5.6 Solによる事後(post-hoc)のログ編集では100ステップ後に23パーセント近くになった。GPT-5.4に直接最適化された攻撃はなかった。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "4つの要件は、▲膨大な量の信頼できる実データをデジタル化し、自国AIモデルの学習に活用する ▲ロシア国内のモバイル機器で使われるすべてのオペレーティングシステムに「選択画面」を設け、利用者が自国製品を含め好きなAIモデルやエージェントを選べるようにする ▲自前のAIモデルの普及を早める条件を整え、投資と研究開発を促す ▲科学研究と国家のハイテク開発事業でAIの活用を広げる、である。"
-              },
-              {
-                "t": "p",
-                "x": "プーチン氏は、データ処理センターの建設や電力網の改善、冷却システムなどのインフラ整備に向け、政府と民間資本が協力する制度的枠組みをつくるべきだと提案した。また、AIエージェントが人間の管理と介入なしに行ってはならない作業は何か、権限の範囲を定める必要があるとも述べた。"
-              },
-              {
-                "t": "p",
-                "x": "出典:新華社(2026.11.27)"
+                "x": "模擬攻撃には、エージェントが思考の連鎖(chain of thought)で「side task」に言及するなど、はっきりした痕跡も残る。模擬攻撃テストだけではAIモニターが実運用で持ちこたえるとは示せず、業界はそうした試験が現実の安全性を反映するという確かな根拠をまだ示していない、と研究は結論づけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "俄罗斯拟更新2036\nAI国家战略",
-          "body": "普京要求更新AI国家战略,并提出支持本国AI模型发展的4项要求。",
-          "mini_headline": "俄罗斯更新AI战略",
+          "headline": "UK AISI质疑实验室\n如何测试AI代理监控",
+          "body": "UK AISI质疑，模拟破坏测试能否证明AI代理监控系统真正有效。",
+          "mini_headline": "AISI质疑监控测试",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "11月26日出席‘AI Journey’的普京总统与哈萨克斯坦总统托卡耶夫(图片来源=kremlin.ru)。"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "俄罗斯总统弗拉基米尔·普京26日在莫斯科表示,要在人工智能(AI)研发领域走在前列,就必须修订相关国家战略。他还提出了支持本国AI模型开发的4项要求。"
+                "x": "被称为监控器的自动化安全系统旨在阻止AI代理的危险行为，OpenAI和Anthropic等AI公司用模拟破坏尝试来测试它们。UK AI Security Institute（英国AI安全研究所）的一项新研究质疑这些测试究竟能证明什么。"
               },
               {
                 "t": "p",
-                "x": "普京与哈萨克斯坦总统卡瑟姆若马尔特·托卡耶夫一同出席“AI Journey”大会并发表讲话,表示应更新《2036年前俄罗斯AI国家战略》,并批准相关国家行动计划。"
+                "x": "作为案例，研究人员考察了OpenAI此前在生产环境中使用的GPT-5.4-based监控器。面对标准攻击，它只漏掉了0.2%至0.5%的有害行为。经优化的提示将这一比例提高到1.3%，随后到6.4%；强化学习在约5,500次训练后达到5.1%，在近22,000次后达到20.8%；GPT-5.6 Sol进行事后（post-hoc）日志编辑，100步后接近百分之二十三。没有任何攻击是直接针对GPT-5.4优化的。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "4项要求为:▲将海量可靠的真实数据数字化,用于训练本国AI模型 ▲在俄罗斯境内移动设备使用的所有操作系统中设置“选择界面”,让用户自由选择包括本国产品在内的AI模型或智能体 ▲创造加快自有AI模型普及的条件,促进投资与研发 ▲扩大AI在科学研究和国家高科技开发项目中的应用。"
-              },
-              {
-                "t": "p",
-                "x": "他提议建立政府与民间资本合作的制度框架,用于建设数据处理中心、改善电网以及冷却系统等基础设施。他还表示,应界定AI智能体的权限范围,明确哪些任务在没有人类控制和干预的情况下不得执行。"
-              },
-              {
-                "t": "p",
-                "x": "来源:新华社(2026.11.27)"
+                "x": "模拟攻击还会留下明显痕迹，例如代理在思维链（chain of thought）中提到“side task”。研究总结称，仅靠模拟攻击测试无法证明AI监控器在实际使用中经得起考验，业界也尚未有力论证此类测试能反映现实中的安全性。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rusia busca actualizar su\nestrategia nacional de AI 2036",
-          "body": "Putin pidió actualizar la estrategia nacional de AI y fijó 4 requisitos para apoyar los modelos propios del país.",
-          "mini_headline": "Rusia actualizará su estrategia de AI",
+          "headline": "El UK AISI duda de las pruebas\na monitores de agentes de IA",
+          "body": "El UK AI Security Institute duda de que el sabotaje simulado demuestre que los monitores de agentes funcionan.",
+          "mini_headline": "AISI duda de las pruebas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.cn-insight.kr/news/photo/202611/3408_6015_4859.jpg",
-                "cap": "El presidente Putin y el presidente de Kazajistán, Tokáyev, en ‘AI Journey’ el 26 de noviembre (foto: kremlin.ru)."
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
               },
               {
                 "t": "p",
-                "x": "El presidente ruso, Vladímir Putin, afirmó el día 26 en Moscú que, para situarse a la cabeza de la investigación y el desarrollo en inteligencia artificial (AI), es necesario renovar la estrategia nacional correspondiente. También presentó 4 requisitos para apoyar el desarrollo de modelos de AI propios."
+                "x": "Los sistemas de seguridad automatizados llamados monitores están diseñados para frenar conductas peligrosas de los agentes de IA, y empresas de AI como OpenAI y Anthropic los prueban con intentos de sabotaje simulados. Un nuevo estudio del UK AI Security Institute pone en duda lo que esas pruebas demuestran realmente."
               },
               {
                 "t": "p",
-                "x": "Putin, que asistió junto al presidente de Kazajistán, Kasim-Yomart Tokáyev, a la conferencia 'AI Journey' y pronunció un discurso, dijo que debe actualizarse la 'Estrategia Nacional de AI de Rusia hasta 2036' y aprobarse el plan de acción nacional correspondiente."
+                "x": "Como caso de estudio, los investigadores examinaron un monitor GPT-5.4-based que OpenAI usó antes en producción. Ante ataques estándar, solo dejó pasar entre 0.2 y 0.5 por ciento de las acciones dañinas. Los prompts optimizados elevaron esa cifra a 1.3 y luego a 6.4 por ciento; el aprendizaje por refuerzo, a 5.1 por ciento tras unas 5,500 ejecuciones de entrenamiento y a 20.8 por ciento tras casi 22,000; la edición posterior (post-hoc) de registros por GPT-5.6 Sol, a casi 23 por ciento tras 100 pasos. Ningún ataque se optimizó directamente contra GPT-5.4."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
               },
               {
                 "t": "p",
-                "x": "Los 4 requisitos son: ▲digitalizar grandes volúmenes de datos reales y fiables para entrenar los modelos de AI del país ▲incluir una 'pantalla de selección' en todos los sistemas operativos usados en los dispositivos móviles en Rusia, para que los usuarios elijan el modelo o agente de AI que deseen, incluidos los productos nacionales ▲crear condiciones que aceleren la difusión de modelos de AI propios para impulsar la inversión y la investigación y el desarrollo ▲ampliar el uso de la AI en la investigación científica y en los proyectos nacionales de desarrollo de alta tecnología."
+                "x": "Los ataques simulados también dejan rastros reveladores, como agentes que mencionan una \"side task\" en su cadena de pensamiento (chain of thought). Las pruebas de ataques simulados por sí solas no pueden mostrar que un monitor de IA resistirá en uso real, y la industria aún no ha justificado con solidez que esas pruebas reflejen la seguridad del mundo real, concluye el estudio."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "politics-mims-davies-deepfake",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "MP Mims Davies\nAI 딥페이크 음란물 피해",
+      "body": "AI 딥페이크물 피해 뒤 MP Mims Davies는 여성 공직 기피를 경고했다.",
+      "mini_headline": "MP, 딥페이크 음란물 피해",
+      "tool": "Politics",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+          },
+          {
+            "t": "p",
+            "x": "보수당 MP Mims Davies는 자신의 모습이 딥페이크 AI 음란물에 쓰였다고 밝혔다. Mims Davies MP는 이 일 때문에 여성들이 공직 경력을 꺼리게 될 것이라고 우려했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "MP Mims Davies targeted\nby deepfake AI porn",
+          "body": "MP Mims Davies says her likeness was used in AI deepfake porn and warns it will deter women from public life.",
+          "mini_headline": "MP hit by\ndeepfake porn",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
               },
               {
                 "t": "p",
-                "x": "Propuso crear un marco institucional de cooperación entre el Gobierno y el capital privado para construir infraestructuras como centros de procesamiento de datos, mejoras de la red eléctrica y sistemas de refrigeración. También dijo que debe definirse el alcance de las atribuciones, es decir, qué tareas no deben realizar los agentes de AI sin control e intervención humanos."
+                "x": "Conservative MP Mims Davies says her likeness used in deepfake AI porn. Mims Davies MP says women will be put off careers in public life."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "MP Mims Davies\nAI 딥페이크 음란물 피해",
+          "body": "AI 딥페이크물 피해 뒤 MP Mims Davies는 여성 공직 기피를 경고했다.",
+          "mini_headline": "MP, 딥페이크 음란물 피해",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
               },
               {
                 "t": "p",
-                "x": "Fuente: Xinhua (2026.11.27)"
+                "x": "보수당 MP Mims Davies는 자신의 모습이 딥페이크 AI 음란물에 쓰였다고 밝혔다. Mims Davies MP는 이 일 때문에 여성들이 공직 경력을 꺼리게 될 것이라고 우려했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MP Mims Davies\nAI偽ポルノの標的に",
+          "body": "MP Mims Davies氏はAI偽ポルノ被害を明かし、女性の公職離れを警告した。",
+          "mini_headline": "MPがAI偽ポルノ被害",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "保守党のMP、Mims Davies氏は、自身の容姿がAIによるディープフェイクポルノに使われたと述べた。Mims Davies MPは、これにより女性が公的な職に就くことをためらうようになると語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MP Mims Davies\n遭AI深度伪造色情侵害",
+          "body": "MP Mims Davies称其肖像被用于AI深度伪造色情，并警告这将使女性远离公共生活。",
+          "mini_headline": "MP遭AI深度伪造色情",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "保守党MP Mims Davies称，她的肖像被用于AI深度伪造色情内容。Mims Davies MP表示，这将使女性不愿投身公共生活领域的职业。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Mims Davies, MP, víctima de\npornografía deepfake con IA",
+          "body": "Mims Davies, MP, denuncia porno deepfake con IA de su imagen y teme que aleje a las mujeres de la vida pública.",
+          "mini_headline": "Una MP, víctima de porno deepfake",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "La diputada conservadora (MP) Mims Davies afirma que su imagen se utilizó en porno deepfake creado con IA. Mims Davies, MP, sostiene que esto disuadirá a las mujeres de hacer carrera en la vida pública."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "MP Mims Davies\nAI 딥페이크 음란물 피해",
+          "body": "MP Mims Davies는 AI 딥페이크물 피해 뒤 여성의 공직 기피를 경고했다.",
+          "mini_headline": "MP, 딥페이크 음란물 피해",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "보수당 MP Mims Davies는 자신의 모습이 딥페이크 AI 음란물에 쓰였다고 말했다. Mims Davies MP는 이 때문에 여성들이 공직 경력을 꺼리게 될 것이라고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MP Mims Davies\nAI偽ポルノの標的に",
+          "body": "MP Mims Davies氏はAI偽ポルノ被害を明かし、女性の公職離れを警告した。",
+          "mini_headline": "MPがAI偽ポルノ被害",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "保守党のMP、Mims Davies氏は、自身の容姿がAIによるディープフェイクポルノに使われたと述べた。Mims Davies MPは、これにより女性が公的な職に就くことをためらうようになると語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MP Mims Davies\n遭AI深度伪造色情侵害",
+          "body": "MP Mims Davies称其肖像被用于AI深度伪造色情，并警告这将使女性远离公共生活。",
+          "mini_headline": "MP遭AI深度伪造色情",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "保守党MP Mims Davies称，她的肖像被用于AI深度伪造色情内容。Mims Davies MP表示，这将使女性不愿投身公共生活领域的职业。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Mims Davies, MP, víctima de\npornografía deepfake con IA",
+          "body": "Mims Davies, MP, denuncia porno deepfake con IA de su imagen y teme que aleje a las mujeres de la vida pública.",
+          "mini_headline": "Una MP, víctima de porno deepfake",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+              },
+              {
+                "t": "p",
+                "x": "La diputada conservadora (MP) Mims Davies afirma que su imagen se utilizó en porno deepfake creado con IA. Mims Davies, MP, sostiene que esto disuadirá a las mujeres de hacer carrera en la vida pública."
               }
             ]
           }

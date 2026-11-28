@@ -13825,6 +13825,128 @@
           "x": "El modelo se publica bajo la MIT License."
         }
       ]
+    },
+    "design/fundacad-mcp-cad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "FundaCAD, una aplicación CAD de código abierto (CAD-Anwendung) dirigida a usuarios de impresión 3D (3D-Druck), ha aparecido en GitHub. El programa trabaja de forma paramétrica, funciona en Windows, macOS y Linux y exporta piezas como STEP, STL o 3MF. Detrás del proyecto está el usuario de GitHub (GitHub-Nutzer) Paraxdev; FundaCAD comenzó como un fork de SindriCAD y se distribuye bajo la licencia AGPL-3.0."
+        },
+        {
+          "t": "p",
+          "x": "Cada pieza guarda su proceso de creación como una línea de tiempo de pasos individuales que pueden modificarse después. La geometría la calcula el núcleo Open CASCADE (Open-CASCADE-Kern), controlado por Funda Engine, escrito en Rust; la interfaz se basa en Tauri, Vue y three.js."
+        },
+        {
+          "t": "p",
+          "x": "Mediante un servidor MCP integrado (MCP-Server) se pueden conectar al programa asistentes de IA (KI-Assistenten) como Claude Code o Claude Desktop. Así pueden crear, editar, medir y visualizar modelos. Según la página del proyecto, el código y las pruebas se generan principalmente o exclusivamente con herramientas de IA (KI-Werkzeugen). Por ello no cabe esperar aptitud para uso empresarial, aunque el enfoque permite iteraciones muy rápidas."
+        },
+        {
+          "t": "p",
+          "x": "La versión alfa (Alpha-Version) usa la nueva Funda Engine; la versión beta (Beta-Version) se basa en el código anterior."
+        }
+      ]
+    },
+    "design/codesignflo-figma-sync": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "0GuADEBqbYA"
+        },
+        {
+          "t": "p",
+          "x": "“Lanzo la mayor parte de nuestra UI con Claude Code.” Lo lento pasó a ser el ciclo con el diseñador: revisiones a partir de capturas de Slack porque el archivo de Figma iba una semana por detrás de la app, y correcciones como “haz esto 8px más ajustado” que había que volver a traducir en prompts."
+        },
+        {
+          "t": "p",
+          "x": "Código → Figma: una CLI renderiza cada story de Storybook en Chromium headless y compila lo que dibujó el navegador en capas de Figma: las stories se convierten en componentes con variantes, flex y grid en auto layout, y los tokens de diseño en variables de Figma. Un plugin de Figma dibuja el resultado en una página llamada “Live”, que se actualiza con cada commit y conserva al lado la captura del navegador."
+        },
+        {
+          "t": "p",
+          "x": "Figma → código: cuando un diseñador edita su copia y pulsa Ready for dev, CoDesignFlo la compara con el original y envía solo los cambios —propiedades, capas, texto, colores como tokens— al agente de programación del desarrollador mediante MCP. Cada sincronización reconstruye Live y la propuesta solo se cierra cuando el código coincide. “Funciona como pull requests para el diseño.”"
+        },
+        {
+          "t": "p",
+          "x": "Requiere Storybook y la app de escritorio de Figma, y lleva 1 semana siendo la herramienta diaria del equipo. El plugin, el servidor CLI/MCP y el motor principal son de código abierto (MIT); el servicio alojado es gratuito para desarrolladores."
+        }
+      ]
+    },
+    "design/photoshop-beta-text-layers": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "X3Ez51hs8sM"
+        },
+        {
+          "t": "p",
+          "x": "Aprenda a convertir el texto de una imagen plana en capas de texto editables en Adobe Photoshop Beta. En este tutorial de Photoshop le muestro cómo usar esta nueva función para detectar automáticamente el texto de una imagen y convertirlo en capas de texto individuales y totalmente editables."
+        },
+        {
+          "t": "p",
+          "x": "Con esta nueva función de Photoshop puede: detectar y extraer automáticamente texto de imágenes planas; convertir el texto detectado en capas de texto de Photoshop individuales y editables; eliminar el texto original conservando el fondo; organizar todas las capas de texto convertidas en un nuevo grupo de capas; editar, reemplazar y personalizar el texto sin rehacer todo el diseño."
+        },
+        {
+          "t": "p",
+          "x": "Esta función facilita mucho la edición de pósteres, folletos, anuncios, gráficos y otros diseños existentes que contienen texto acoplado."
+        },
+        {
+          "t": "p",
+          "x": "La nueva función está disponible en la última versión de Adobe Photoshop Beta para escritorio, actualización de noviembre de 2026 (versión 28.1)."
+        }
+      ]
+    },
+    "design/adobe-robinson-creator-protection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+          "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Creative Bloq conversó con Karen Robinson, vicepresidenta sénior y asesora jurídica general adjunta de Propiedad Intelectual y Litigios de Adobe, sobre cómo Adobe protege a sus creativos y la importancia de un debate abierto sobre la AI."
+        },
+        {
+          "t": "p",
+          "x": "Robinson afirma que los tribunales de US (EE. UU.) están decidiendo la parte de entrada (entrenamiento), por lo que Adobe se centra en la salida. Content Credentials, un estándar de código abierto que Adobe ayudó a crear, lo usan 5,000 empresas y permite a los creativos marcar sus obras como “do not train” (no entrenar); según ella, los gobiernos podrían hacerlo obligatorio, ya que hoy las plataformas pueden eliminarlo."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+          "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "“Pensamos en la AI como una herramienta en manos de los artistas, no como algo en sí mismo.” Sobre ArtCraft y otras ofertas de código abierto, señala problemas de seguridad y dice que Adobe responde con innovación constante."
+        },
+        {
+          "t": "p",
+          "x": "“Para empezar, ¿un universo en el que la AI reemplace a la gente? Simplemente no lo veo. El arte está ligado fundamentalmente a la humanidad de una forma que no podemos separar.” Insta a los escépticos a participar y a hablar con reguladores y legisladores."
+        }
+      ]
+    },
+    "design/tencent-hy3d-36-highpoly": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tencent Hunyuan lanzó Hy3D 3.6 el 27 de noviembre de 2026, un modelo de generación 3D orientado a geometría profesional de alta poligonización y mapas de texturas de renderizado basado en física (PBR). Los materiales oficiales presentan el lanzamiento como activos 3D nativos para retopología, horneado, figuras e impresión 3D, y flujos de cine y televisión, no solo como vistas previas de aspecto similar. Es un lanzamiento de acceso por API y producto. No debe describirse como ya publicado en código abierto, y no es una actualización de Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0 ni HY-Motion 1.0."
+        },
+        {
+          "t": "p",
+          "x": "Según IT Home y QbitAI, Hy3D 3.6 usa un autocodificador variacional (VAE) para comprimir geometría y textura en un espacio latente disperso unificado; después, un transformador de difusión (DiT) genera geometría y texturas coherentes con la referencia. El postentrenamiento usa candidatos de preferencia de múltiples expertos, ajuste fino supervisado (SFT) y optimización directa de preferencias (DPO)."
+        },
+        {
+          "t": "p",
+          "x": "El modelo ya está disponible como API en Tencent Cloud Token Hub y también en Miora, el agente creativo de AI de Tencent; en LAP, la plataforma de recursos de Tencent Games, y en WorkRally, la plataforma profesional de AI para cine y televisión. IT Home indica que el motor de creación Hunyuan 3D ofrece cinco usos gratuitos al día y que los nuevos usuarios de la API en la nube pueden recibir 100 créditos de prueba tras activar el servicio."
+        },
+        {
+          "t": "p",
+          "x": "QbitAI también recoge una prueba a ciegas organizada por la empresa con cientos de artistas y modeladores 3D profesionales, y afirma que las descargas comunitarias de la serie Hunyuan 3D superan los 6.53 millones. Son cifras de la empresa, no conclusiones de una evaluación independiente."
+        }
+      ]
     }
   }
 }

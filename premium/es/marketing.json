@@ -6644,6 +6644,110 @@
           "cap": "Correo de OpenAI sobre la actualización de ChatGPT Ads"
         }
       ]
+    },
+    "marketing/creatoriq-creativex-ai-grading": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
+        },
+        {
+          "t": "p",
+          "x": "Las tendencias en redes sociales avanzan más rápido de lo que las marcas pueden seguir. Ahora intentan crear sistemas repetibles para convertir la atención social orgánica en algo que puedan evaluar, financiar y, en última instancia, escalar. General Mills ha pasado el último año construyendo una \"puntuación de conversación\" (talkability score) que pondera compartidos, me gusta, comentarios y guardados para determinar si sus marcas obtienen más atención de los creadores de la que compran con anuncios pagados."
+        },
+        {
+          "t": "p",
+          "x": "Billion Dollar Boy lanzó su Creator Investment Planner, una herramienta de modelado financiero para ayudar a los profesionales de marketing a \"reducir el riesgo de las inversiones en creadores\" (de-risk creator investments). Y en abril, CreatorIQ y CreativeX lanzaron una herramienta que envía contenido de creadores vía API desde la plataforma de CreatorIQ a CreativeX para que sea calificado, revisado por el sistema AI-powered de CreativeX y optimizado por un responsable de campañas de la marca. El objetivo es identificar publicaciones de creadores con potencial para funcionar bien como anuncio antes de que los compradores de medios abran la cartera. Nestlé fue la primera marca en sumarse."
+        },
+        {
+          "t": "p",
+          "x": "Culture Quotient, de Viral Nation, usa AI para analizar conversaciones y contenidos y seguir los cambios en el sentimiento del consumidor. Según Madison & Wall, se prevé que el gasto en creadores crezca un 12% cada año hasta 2030. \"Como industria, seguimos intentando ponernos al día en la puesta en práctica de marcos y la sistematización de la medición, y todavía no lo hemos logrado\", dijo Kristina Coughlin, de Trevant."
+        }
+      ]
+    },
+    "marketing/truelayer-papajohns-agent-paybybank": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "La red de Pay by Bank TrueLayer y la cadena de pizzerías Papa Johns completaron un piloto que demostró que un agente de inteligencia artificial (AI) podía completar un pago Pay by Bank a un minorista, según informó TrueLayer en un comunicado de prensa el viernes (27 de noviembre). El piloto demostró que los pagos sin tarjeta pueden ayudar a mantener la competencia en la aceptación de pagos en el comercio agéntico, y que se adaptan mejor a él porque eliminan la necesidad de compartir los datos de la tarjeta."
+        },
+        {
+          "t": "p",
+          "x": "En el piloto, la AI de Papa Johns ayudó al cliente con su pedido y luego pagó desde la cuenta bancaria que el cliente había vinculado a su cuenta de Papa Johns. El cliente podía fijar con su banco un límite de gasto que un agente de AI no puede superar, y la autorización se realizaba dentro de la app bancaria del usuario, por lo que no se compartieron credenciales ni contraseñas con el agente. El piloto usó las APIs de pagos recurrentes variables de Lloyd's y NatWest y se llevó a cabo a través del Supercharged Sandbox de la Financial Conduct Authority del UK."
+        },
+        {
+          "t": "p",
+          "x": "\"Eso es Pay by Bank: instantáneo, seguro y regido por un mandato digital, con límites de gasto que el cliente fija con su propio banco\", dijo el CEO de TrueLayer, Francesco Simoneschi. \"Hoy es pizza. Mañana, todo lo demás\"."
+        }
+      ]
+    },
+    "marketing/pickle-ai-agent-platforms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El asistente de AI \"Pickle\", lanzado por la startup de inteligencia artificial (AI) Pickle AI, causa furor en el país y aumenta la preocupación de las empresas de plataformas. El motivo es que ya no son personas, sino una AI, quien accede a las plataformas y usa diversos servicios en nombre de los usuarios. Un mes después de su lanzamiento en el país el mes pasado, Pickle alcanzó alrededor de 400,000 usuarios activos mensuales (MAU). También llama a restaurantes para hacer reservas o consulta a los centros de atención al cliente en lugar del usuario."
+        },
+        {
+          "t": "p",
+          "x": "Pickle funciona como un agente de uso de computadora (CUA): la AI abre un navegador virtual y mira la pantalla y hace clic como una persona. Según se informa, inicia sesión con la cuenta del usuario y realiza tareas sin indicar por separado a los sitios web externos que es un agente de AI, por lo que a las empresas les cuesta distinguir entre personas y agentes de AI. Como hay que confiarle los datos de la cuenta, también surgen preocupaciones de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Las 3 grandes operadoras de telecomunicaciones y Naver, entre otras, decidieron no atender las llamadas de agentes de AI como Pickle. El gobierno también comenzó a estudiar una definición legal de los agentes de AI y cómo regularlos. Pickle afirmó que está \"en conversaciones con numerosas empresas para integraciones y alianzas oficiales basadas en MCP y API\". En el extranjero, Amazon y Meta discuten integrar el agente de AI \"Muse\" en la tienda en línea de Amazon."
+        }
+      ]
+    },
+    "marketing/criteo-ai-chat-placement-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Criteo ha publicado una extensa guía en la que explica qué entiende por inteligencia comercial (commerce intelligence). En los asistentes de AI con pocos anuncios o ninguno, según Criteo, \"las marcas no pueden simplemente pagar para llegar a la cima: necesitan datos de producto precisos, oportunos y legibles por máquinas, y señales de relevancia sólidas para aparecer siquiera\"."
+        },
+        {
+          "t": "p",
+          "x": "\"The Ultimate Guide to Commerce Intelligence\" afirma que \"la inteligencia comercial combina datos de comercio a gran escala con la toma de decisiones mediante AI para generar resultados para las empresas y relevancia para los compradores\". Enumera 27 usos para profesionales de marketing, minoristas, plataformas de AI, editores y compradores, y sostiene que \"los asistentes de AI se están convirtiendo en nuevas puertas de entrada al comercio\". Para las plataformas de AI, propone \"basar las recomendaciones de productos en datos de comercio estructurados y actualizados\" y \"reducir las alucinaciones y las sugerencias de productos inexactas con mejores datos de recuperación\"."
+        },
+        {
+          "t": "p",
+          "x": "Criteo se convirtió el 2 de marzo de 2026 en el primer socio de tecnología publicitaria del piloto de publicidad en ChatGPT de OpenAI, y para el 22 de junio más de 2,000 marcas anunciaban en ChatGPT a través de Criteo. Vende espacios en un asistente que tiene anuncios, y su guía promociona datos de clasificación para asistentes que no los tienen. La guía no ofrece cifras, no menciona productos y no explica cómo se divulgaría la clasificación por \"resultados de negocio\" (business outcomes)."
+        }
+      ]
+    },
+    "marketing/ico-adtech-agent-accountability": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En un informe de 51 páginas fechado el 13 de noviembre de 2026, la Information Commissioner's Office del UK concluyó que los modelos de lenguaje de gran tamaño y los agentes de AI «no crean un nuevo conjunto de requisitos de protección de datos para la publicidad online», y que una empresa «no puede transferir su responsabilidad haciendo que un sistema de AI agéntica gestione las actividades o la optimización de las campañas»."
+        },
+        {
+          "t": "p",
+          "x": "El informe, «AdTech 3.0: Online advertising in the age of LLMs and agentic AI», no crea nuevos requisitos legales. Aborda los anuncios en chatbots, los asistentes de compra con AI, la «autonomía supervisada» (supervised autonomy) de los jardines vallados y protocolos de agentes como AdCP y el Agentic Real Time Framework. «Limitarse a monitorizar el rendimiento de la campaña no proporcionará una supervisión significativa», señala."
+        },
+        {
+          "t": "p",
+          "x": "Las normas de consentimiento de cookies siguen aplicándose dentro de los chatbots. Si un chatbot infiere una probable condición de salud a partir de los síntomas descritos y la usa para orientar los anuncios, «el tratamiento implica, por tanto, datos de categoría especial», lo que exige consentimiento explícito. Etiquetas como «AI-powered» o «privacy-preserving» no constituyen prueba."
+        },
+        {
+          "t": "p",
+          "x": "Las conclusiones alimentarán una próxima guía sobre AI agéntica y toma de decisiones automatizada, así como un código de prácticas previsto."
+        }
+      ]
     }
   }
 }

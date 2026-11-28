@@ -1,143 +1,137 @@
 {
   "section": "music",
-  "now_iso": "2026-11-27T22:01:07Z",
+  "now_iso": "2026-11-28T22:00:47Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "BumaStemra Officially Takes Legal Action Against YourNeuroTune",
-      "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
-      "source": "Digital Music News",
+      "title": "Ableton Live 13 arrives in early 2027, a major update without AI?",
+      "url": "https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/",
+      "source": "Bedroom Producers Blog",
       "category": "music",
-      "published_iso": "2026-11-27T19:37:32+00:00",
-      "excerpt": "BumaStemra has taken legal action against YourNeuroTune for allegedly providing businesses with royalty-free music generated via Suno. Follow-up to the 11-25 ultimatum card: the threat is now an actual legal action.",
-      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague.jpg",
+      "published_iso": "2026-11-28T09:23:33+00:00",
+      "excerpt": "Preview of Ableton Live 13 (early 2027): contextual browsing, native ARA 2, Capture Automation, Performance Mixer, Drum Synth and a step sequencer. BPB notes Live 13 advertises no AI features while rival DAWs add generative AI and assistants. (Published time from the site's own RSS; the page shows a Nov 28 byline only.)",
+      "og_image": "https://bedroomproducersblog.com/wp-content/uploads/2026/11/ableton-cover.jpg"
+    },
+    {
+      "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
+      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
+      "source": "The Verge",
+      "category": "music",
+      "published_iso": "2026-11-27T20:48:04+00:00",
+      "excerpt": "MPC Sample 1.4 officially opens Akai's cheapest MPC to modders. It adds a Developer Mode that runs scripts from microSD and exposes the internal filesystem over USB, aimed at the modders vibe-coding custom firmware and effects. This is the shipped update, a follow-on to the 11-28 firmware-mod feature.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+      "source": "The Verge",
+      "category": "music",
+      "published_iso": "2026-11-22T17:25:20+00:00",
+      "excerpt": "Edmund McMillen says he 'had no idea' AI-generated music was used in the new Binding of Isaac content. The tracks were removed in an update after Steam reviews collapsed, and the developer is investigating where the music came from.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "title": "문체부, 'AI 학습용 저작물 이용허락 표준계약서(안)' 공개…26일 공청회 개최",
+      "url": "https://mixing.co.kr/44783",
+      "source": "월간 믹싱",
+      "category": "music",
+      "published_iso": "2026-11-25T14:12:44+09:00",
+      "excerpt": "문체부가 'AI 학습을 위한 저작물 이용허락 표준계약서'와 '저작권 양도 표준계약서' 2종 제정안을 공개했다. 이용허락안에는 AI 학습에 쓰이는 저작물 범위, 허용 기간, 이용료 산정·지급 방식 기준이 담겼다(법무법인 세종 연구용역). 11-24 카드는 공청회 예고였고, 이 기사는 계약서 조항 내용을 다룬다.",
+      "og_image": "https://mmagimg.speedgabia.com/2026/09/img-1789615910838-e0a1de6186847fae.jpg",
       "history_match": {
-        "score": 0.414,
-        "date": "2026-11-25",
-        "url": "https://www.musicbusinessworldwide.com/dutch-collecting-society-bumastemra-threatens-legal-action-against-ai-background-music-supplier-yourneurotune-alleging-it-uses-suno/",
-        "title": "Dutch collecting society BumaStemra threatens legal action against AI background music supplier YourNeuroTune, alleging it uses Suno",
+        "score": 0.422,
+        "date": "2026-11-24",
+        "url": "https://www.newsis.com/view/NISX20261123_0003878775",
+        "title": "정부, AI 학습용 저작물 거래 기준 만든다…26일 공청회",
         "band": "likely-repeat"
       }
     },
     {
-      "title": "Guitarist George Lynch on his 'very strange' session for an AI track",
-      "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
-      "source": "MusicRadar",
+      "title": "ARIA Pushes Back on AI Committee Recommendations",
+      "url": "https://themusicnetwork.com/news/joint-select-committee-ai-report-response",
+      "source": "The Music Network",
       "category": "music",
-      "published_iso": "2026-11-27T12:17:06+00:00",
-      "excerpt": "Ex-Dokken guitarist George Lynch says he unwittingly played a session on an AI-generated progressive track with never-repeating changes, calling it impressive and strange and asking why they wanted a human at all.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg"
-    },
-    {
-      "title": "Tips on how to use Meta Muse for an artist's social media strategy",
-      "url": "https://musically.com/2026/11/27/tips-on-how-to-use-meta-muse-for-an-artists-social-media-strategy/",
-      "source": "Music Ally",
-      "category": "music",
-      "published_iso": "2026-11-27T10:00:00+00:00",
-      "excerpt": "Meta's Muse AI agent arrived in the UK this week after its US launch; Instagram's Adam Mosseri outlines three jobs for social-account runners (ideation, reviewing past posts by performance, spotting cross-platform trends) and admits audience analysis is still weak.",
-      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/09/news-stories-images-4x3-2026-09-10T111410.492.png?fit=2000%2C1500&ssl=1"
-    },
-    {
-      "title": "Mooer GTRS Wing 1000: Intelligent Headless Guitar with NAM!",
-      "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/",
-      "source": "Gearnews",
-      "category": "music",
-      "published_iso": "2026-11-27T09:30:13+01:00",
-      "excerpt": "Mooer's new headless 'intelligent' guitar adds support for A1 and A2 Neural Amp Model captures, imported via GTRS Studio, alongside its onboard G200 SmartBox effects, wireless and USB-C DAW recording. (NAM-adjacent: Mooer Future Flex 11-22 and TONE3000 11-26 already carded.)",
-      "og_image": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg",
+      "published_iso": "2026-11-24T05:23:24+00:00",
+      "excerpt": "ARIA rejected the basis of the copyright recommendations in the Australian parliament's Joint Select Committee on AI report, calling them 'detached from the strong and repeated evidence of rightsholders'. This is distinct from the 11-20 and 11-23 Australia cards (music exemption, electorate poll).",
+      "og_image": "https://images-r2-1.thebrag.com/tmn/uploads/2026/11/computer-cassidy-cloupet.jpg?v=1795497652258",
       "history_match": {
-        "score": 0.321,
-        "date": "2026-11-22",
-        "url": "https://www.guitarworld.com/gear/amp-modeler-pedals/mooer-future-flex",
-        "title": "Mooer debuts Future Flex, a next-gen amp modeler with a built-in speaker, AI and NAM A2",
+        "score": 0.159,
+        "date": "2026-11-17",
+        "url": "https://www.ausleisure.com.au/news/australian-creative-sector-launches-campaign-against-unauthorised-ai-use-of-copyright-material",
+        "title": "ARIA and PPCA launch 'Not AI's to Take' campaign for permission-first AI copyright rules in Australia",
         "band": "related"
       }
     },
     {
-      "title": "AI Companies Want Independent Music. This Time, They're Asking Permission.",
-      "url": "https://www.hypebot.com/ai-companies-want-independent-music-this-time-theyre-asking-permission/",
-      "source": "Hypebot",
+      "title": "Aussie MPs' new AI proposals \"disguise\" pro-big tech copyright reforms as \"a favour to creators\", says ARIA boss",
+      "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
+      "source": "CMU",
       "category": "music",
-      "published_iso": "2026-11-26T12:03:00+00:00",
-      "excerpt": "Analysis of AI music startup Sonilo's opt-in training-licence deal with distributor Symphonic (announced Nov 18): 80/20 revenue split, account-wide opt-in, licences that survive termination, plus five questions artists should ask before licensing music to AI.",
-      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/11/11-25-sonilo.jpg",
+      "published_iso": "2026-11-24T15:22:22+00:00",
+      "excerpt": "The Australian MPs' AI report talks about protecting creators but also proposes copyright reforms to give AI companies 'the certainty necessary'. The music industry says no such reforms are needed and accuses the MPs of 'gaslighting'. Same event as the TMN item; pick one.",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/11/aussie-ai.png",
       "history_match": {
-        "score": 0.321,
-        "date": "2026-11-19",
-        "url": "https://www.musicbusinessworldwide.com/11m-backed-ai-startup-sonilo-founded-by-tiktok-veterans-inks-licensing-deal-with-symphonic-to-train-its-model-on-opted-in-indie-recordings/",
-        "title": "$11M-backed AI startup Sonilo, founded by TikTok veterans, inks licensing deal with Symphonic to train its model on opted-in indie recordings",
+        "score": 0.179,
+        "date": "2026-11-20",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/20/australian-music-industry-rejects-proposal-to-give-musicians-exemption-ai-scraping",
+        "title": "Australian music industry rejects 'divide and conquer' proposal to give musicians exemption from AI scraping",
         "band": "related"
       }
     },
     {
-      "title": "Musixmatch launches enhanced Musixmatch Pro For Artists platform",
-      "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
-      "source": "Music Week",
+      "title": "신촌블루스 엄인호 \"AI 시대 좌절감도…그럴수록 나만의 음악을\"",
+      "url": "https://www.yna.co.kr/view/AKR20261127117100005",
+      "source": "연합뉴스",
       "category": "music",
-      "published_iso": "2026-11-26T06:38:00+00:00",
-      "excerpt": "Musixmatch Pro for Artists expands beyond lyric distribution with enhanced AI-powered lyric transcription and time-sync tools, fan engagement analytics and lyric merch sales; MBW reports optional AI licensing is coming soon. (Published time from Google News index; page shows November 26th 2026.)",
-      "og_image": "https://www.musicweek.com/cimages/cd9976b23ea19f4cb5ffb31ea4639ec4.jpg"
+      "published_iso": "2026-11-28T08:00:03+09:00",
+      "excerpt": "신촌블루스 엄인호가 인터뷰에서 AI로 음악이 쉽게 만들어지는 시대에 창작자로서 좌절감을 느낀다면서도, 그럴수록 자기 음악을 끝까지 써야 한다고 말했다. 인터뷰·의견 기사라 약한 후보다.",
+      "og_image": "https://img7.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112713080001300_P4.jpg"
     },
     {
-      "title": "'머무르' 다음은 AI 아이돌…K팝의 새 얼굴",
-      "url": "https://www.yna.co.kr/view/MYH20261126003100038",
-      "source": "연합뉴스TV",
+      "title": "DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal",
+      "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+      "source": "Billboard",
       "category": "music",
-      "published_iso": "2026-11-26T06:54:45+09:00",
-      "excerpt": "AI 음원이 차트 1위에 오른 데 이어 AI 아이돌 그룹이 잇따라 등장: 서리아(이미지 5천 장, 4개월 제작), 리아, 히어러스 등. 비주얼 일관성과 저작권이 과제. (서리아는 11-25 카드 — 롤업 성격, 중복 주의)",
-      "og_image": null
-    },
-    {
-      "title": "The AI revolution is coming for your electronic instruments",
-      "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market",
-      "source": "MusicRadar",
-      "category": "music",
-      "published_iso": "2026-11-25T12:45:09+00:00",
-      "excerpt": "A new era of AI-assisted modding has arrived; MusicRadar talks to Elektron and Akai about the opportunities and challenges for hardware instrument makers when users can rewrite firmware with AI coding tools like Claude. (Date and image from MusicRadar RSS; page 403s to curl.)",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg",
+      "published_iso": "2026-11-18T00:49:19+00:00",
+      "excerpt": "After first refusing, DistroKid handed AI-upload data to UMG and Sony for their copyright suit against Suno once the labels put legal pressure on the DIY distributor. Older (11-18) but not in the music archive.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2025/06/distrokid-logo-2025-billboard-1548.jpg?w=1024",
       "history_match": {
-        "score": 0.155,
-        "date": "2026-10-29",
-        "url": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
-        "title": "Akai is embracing vibe-coded mods with an open-source MPC",
+        "score": 0.157,
+        "date": "2026-11-18",
+        "url": "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/",
+        "title": "Universal and Sony fight Suno's bid to freeze second lawsuit, warning its latest AI models could escape scrutiny until 2028",
         "band": "related"
       }
     },
     {
-      "title": "Beat This! Live - Online Beat and Downbeat Tracking by Predicting the Future",
-      "url": "https://arxiv.org/abs/2611.34277",
+      "title": "ARRANGE: Agentic Skills for Layering Vocals",
+      "url": "https://arxiv.org/abs/2611.29283",
       "source": "arXiv",
       "category": "music",
-      "published_iso": "2026-11-25T12:35:23+00:00",
-      "excerpt": "Adapts the offline Beat This model into a causal, low-latency variant for real-time beat and downbeat tracking (relevant to live performance/DJ tools), trained with temporally shifted labels so it predicts beats slightly ahead.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.182,
-        "date": "2026-11-15",
-        "url": "https://arxiv.org/abs/2611.14971",
-        "title": "Can Music Generation Models Tap Along? Evaluating Generative Approaches to Beat Tracking",
-        "band": "related"
-      }
+      "published_iso": "2026-11-22T07:11:03+00:00",
+      "excerpt": "An agent-skill architecture for adding a singing voice to an existing piano recording. An LLM turns plain-English instructions, keyboard notes and vocal references into local edits, with composer approval checkpoints and an editable Score Canvas. Typed edits reached 0.83-0.98 exact-change correctness, against 0.33-0.69 for whole-plan rewriting.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "title": "Music Similarity Estimation from Jukebox Embeddings",
-      "url": "https://arxiv.org/abs/2611.34346",
+      "title": "IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW",
+      "url": "https://arxiv.org/abs/2611.29225",
       "source": "arXiv",
       "category": "music",
-      "published_iso": "2026-11-25T13:17:43+00:00",
-      "excerpt": "JukeSim estimates content-based music similarity from embeddings of the generative model Jukebox, matching a learned baseline and beating hand-designed approaches; aimed at cold-start recommendation.",
-      "og_image": null
+      "published_iso": "2026-11-22T04:57:00+00:00",
+      "excerpt": "A web DAW where an LLM edits a persistent multi-track project through natural-language instructions. Requests map to MCP-exposed editing primitives at global, track, section and bar/note scope, in a generate-audition-edit-refine loop with real-time undo/redo.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
-      "url": "https://arxiv.org/abs/2611.33247",
+      "title": "Who Plays What: Same-Instrument Music Separation from Video",
+      "url": "https://arxiv.org/abs/2611.29411",
       "source": "arXiv",
       "category": "music",
-      "published_iso": "2026-11-24T16:02:05+00:00",
-      "excerpt": "Introduces ColorCoded-SD, a benchmark of 43 K-pop songs (1,740 lines, 3-8 singers) for grouping lyric lines by singer, where commercial speech diarizers find only one or two speakers.",
-      "og_image": null
+      "published_iso": "2026-11-22T11:29:23+00:00",
+      "excerpt": "Click one musician in an ensemble video and get that player's audio alone, even when others play the same instrument. A pretrained separator attends to the player's motion keypoints. Median SDR is 5.3 dB on real URMP ensembles, against 0.3 dB or less for four released separators.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     }
   ],
+  "_librarian_note": "Thin Thanksgiving-weekend pool. Only 5 items date from 11-27 onward (BPB Ableton 13, Verge MPC 1.4, Wavefinder free, yna 엄인호; Verge MPC may overlap the 11-28 firmware-mod card). The other 7 are 11-18..11-25 items not in the music archive. All pass the 14d gate. Dropped as saturated, already carded, or off-topic: Tidal, Isbell/Chicks, Lynch, Sonilo (Hypebot opinion), Deezer 72%, Spotify misattribution, Kraftwerk military AI, Mixmag Grimes (stale), EyeHear AutoMix (no AI in body), Peter Gabriel opinion (off-list), Ja Rule AI album (Complex URL unresolvable), plus Korean 사운드리퍼블리카 and 가든라이크 stories (off-list outlets, Google News links rate-limited 429).",
   "dedup": {
     "dropped": 0,
     "kept": 12,
@@ -150,42 +144,17 @@
         "url": "https://mixing.co.kr/en/44851",
         "title": "Sampleson Releases Free Version of Local AI Audio Search Tool Wavefinder",
         "match": {
-          "score": 0.551,
+          "score": 0.509,
           "date": "2026-11-08",
           "url": "https://www.synthtopia.com/content/2026/11/07/sampleson-wavefinder-uses-local-ai-to-search-audio-libraries-by-sound/",
           "title": "Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound"
         }
       }
     ],
-    "review": 5,
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-29",
-      "title": "SMEBench: Benchmarking Neural Music Editing with Synthetized MIDI Edits",
-      "url": "https://arxiv.org/abs/2610.36715"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Russia's media regulator blocks viral AI-generated song 'You're My Scumbag' on streaming services",
-      "url": "https://meduza.io/en/news/2026/10/28/russia-s-media-regulator-blocks-viral-ai-generated-song-you-re-my-scumbag-on-streaming-services"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Behringer Kick is a sampler with vibe-coded firmware at its core: Is this really the future we want?",
-      "url": "https://www.musicradar.com/music-tech/behringer-kick-is-an-mpc-inspired-sampler-designed-with-vibe-coded-firmware-at-its-core-is-this-really-the-future-we-want-for-music-tech-hardware"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Akai is embracing vibe-coded mods with an open-source MPC",
-      "url": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "AI takes the stage with BSO musicians in Tod Machover's wild world premiere",
-      "url": "https://www.wbur.org/news/2026/10/22/tod-machover-mit-media-lab-bso-ai"
-    },
     {
       "date": "2026-10-30",
       "title": "Avenged Sevenfold's Zacky Vengeance Defends AI Art, Calls Majority of Designers He's Worked With 'Lazy'",
@@ -860,6 +829,31 @@
       "date": "2026-11-27",
       "title": "UA Universe: A New Developer Platform and Community for LUNA",
       "url": "https://www.gearnews.com/ua-universe-studio/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "BumaStemra Officially Takes Legal Action Against YourNeuroTune",
+      "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Mooer GTRS Wing 1000: Intelligent Headless Guitar with NAM!",
+      "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Guitarist George Lynch on his 'very strange' session for an AI track",
+      "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "The AI revolution is coming for your electronic instruments",
+      "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Musixmatch launches enhanced Musixmatch Pro For Artists platform",
+      "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588"
     }
   ]
 }

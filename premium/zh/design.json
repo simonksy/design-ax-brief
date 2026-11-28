@@ -13729,6 +13729,128 @@
           "x": "该模型以 MIT License 发布。"
         }
       ]
+    },
+    "design/fundacad-mcp-cad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "FundaCAD是一款面向3D打印（3D-Druck）用户的开源CAD应用（CAD-Anwendung，CAD-Software），已在GitHub上发布。该程序采用参数化方式工作，可在Windows、macOS和Linux上运行，并能将零件导出为STEP、STL或3MF格式。项目背后是GitHub用户（GitHub-Nutzer）Paraxdev；FundaCAD最初是SindriCAD的分支（Fork），采用AGPL-3.0许可证。"
+        },
+        {
+          "t": "p",
+          "x": "每个零件都会把自身的生成过程保存为由单个操作步骤组成的时间线，这些步骤可在事后修改。几何计算由Open CASCADE内核（Open-CASCADE-Kern）完成，并由用Rust编写的Funda Engine驱动；界面基于Tauri、Vue和three.js。"
+        },
+        {
+          "t": "p",
+          "x": "通过内置的MCP服务器（MCP-Server），可将Claude Code或Claude Desktop等AI助手（KI-Assistenten）接入该程序。之后它们可以创建、编辑、测量和查看模型。据项目页面介绍，代码和测试主要或完全借助AI工具（KI-Werkzeugen）完成。因此不应期待其达到企业级水准，但这种做法可以实现非常快速的迭代。"
+        },
+        {
+          "t": "p",
+          "x": "Alpha-Version（Alpha版）使用新的Funda Engine，Beta-Version（Beta版）则基于较旧的代码。"
+        }
+      ]
+    },
+    "design/codesignflo-figma-sync": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "0GuADEBqbYA"
+        },
+        {
+          "t": "p",
+          "x": "“我们的大部分UI都用Claude Code交付。”慢下来的环节变成了与设计师的往返：Figma文件比应用落后一周，评审只能看Slack截图；像“这里再收紧8px”这样的修改，还得重新转写成提示词。"
+        },
+        {
+          "t": "p",
+          "x": "代码 → Figma：一个CLI在headless Chromium中渲染每个Storybook故事，并把浏览器绘制的内容编译成Figma图层——故事变成带变体的组件，flex和grid变成自动布局，设计令牌变成Figma变量。Figma插件把结果绘制在名为“Live”的页面上，每次提交都会更新，浏览器截图也一并保留。"
+        },
+        {
+          "t": "p",
+          "x": "Figma → 代码：设计师修改自己的副本并点击Ready for dev后，CoDesignFlo会与原稿比对，只把改动——属性、图层、文字、以令牌表示的颜色——通过MCP发送给开发者的编码智能体。每次同步都会重建Live，只有代码一致时提案才会关闭。“它就像设计领域的pull request。”"
+        },
+        {
+          "t": "p",
+          "x": "它需要Storybook和Figma桌面应用，已作为团队日常工具使用了1周。插件、CLI/MCP服务器和核心引擎均开源（MIT）；托管服务对开发者免费。"
+        }
+      ]
+    },
+    "design/photoshop-beta-text-layers": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "X3Ez51hs8sM"
+        },
+        {
+          "t": "p",
+          "x": "了解如何在Adobe Photoshop Beta中把扁平图像里的文字转换为可编辑的文字图层！在这篇Photoshop教程中，我将演示如何用这项新功能自动识别图像中的文字，并将其转为单独、完全可编辑的文字图层。"
+        },
+        {
+          "t": "p",
+          "x": "借助这项Photoshop新功能，你可以：自动识别并提取扁平图像中的文字；将识别出的文字转为单独可编辑的Photoshop文字图层；在保留背景的同时去除原有文字；把所有转换后的文字图层归入一个新的图层组；无需重做整个设计即可编辑、替换和自定义文字。"
+        },
+        {
+          "t": "p",
+          "x": "这项功能让编辑含有扁平化文字的现有海报、传单、广告、图形等设计变得容易得多。"
+        },
+        {
+          "t": "p",
+          "x": "这项新功能已在桌面版Adobe Photoshop Beta的最新版本——2026年11月更新（版本28.1）中提供。"
+        }
+      ]
+    },
+    "design/adobe-robinson-creator-protection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+          "cap": "Adobe MAX 2026（图片来源：Adobe）"
+        },
+        {
+          "t": "p",
+          "x": "Creative Bloq与Adobe高级副总裁、知识产权与诉讼副总法律顾问Karen Robinson进行了交谈，讨论Adobe如何保护创作者，以及围绕AI开展公开讨论的重要性。"
+        },
+        {
+          "t": "p",
+          "x": "Robinson表示，输入（训练）端正由US（美国）法院裁决，因此Adobe把重心放在输出端。Adobe参与创建的开源标准Content Credentials已有5,000家公司使用，可让创作者把作品标记为“禁止训练（do not train）”；她说，由于平台目前可以去除这一标记，政府可以将其定为强制要求。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+          "cap": "Adobe MAX 2026（图片来源：Adobe）"
+        },
+        {
+          "t": "p",
+          "x": "“我们把AI视为艺术家手中的工具，而不是一个独立存在的东西。”谈到ArtCraft等开源产品，她指出其存在安全问题，并表示Adobe的回应是持续创新。"
+        },
+        {
+          "t": "p",
+          "x": "“首先，一个AI取代人的世界？我实在看不到。艺术与人性有着根本的联系，我们根本无法将其分开。”她敦促持怀疑态度的人参与进来，并与监管者和立法者沟通。"
+        }
+      ]
+    },
+    "design/tencent-hy3d-36-highpoly": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tencent Hunyuan于2026年11月27日发布Hy3D 3.6，这是一款面向专业高多边形几何与基于物理的渲染(PBR)纹理贴图的3D生成模型。官方材料将其定位为可用于重拓扑、烘焙、手办与3D打印以及影视管线的原生3D资产，而不只是外观相似的预览。此次是API与产品接入层面的发布，不应描述为已经开源，也不是Hunyuan 3D 3.0、Hunyuan 3D World Model 2.0或HY-Motion 1.0的更新。"
+        },
+        {
+          "t": "p",
+          "x": "据IT Home和QbitAI报道，Hy3D 3.6使用变分自编码器(VAE)将几何与纹理压缩到统一的稀疏潜空间，再由扩散变换器(DiT)生成与参考一致的几何和纹理。后训练采用多专家偏好候选、监督微调(SFT)和直接偏好优化(DPO)。"
+        },
+        {
+          "t": "p",
+          "x": "该模型现已作为API上线Tencent Cloud Token Hub，也可在Tencent的AI创作智能体Miora、Tencent Games资产平台LAP以及专业影视AI平台WorkRally中使用。IT Home称，Hunyuan 3D创作引擎每天提供五次免费体验，新的云API用户开通服务后可领取100次体验额度。"
+        },
+        {
+          "t": "p",
+          "x": "QbitAI还转述了一项由公司组织、数百名专业3D美术师和建模师参与的盲测，并称Hunyuan 3D系列的社区下载量已突破653万。这些都是公司数据，并非独立评测结论。"
+        }
+      ]
     }
   }
 }

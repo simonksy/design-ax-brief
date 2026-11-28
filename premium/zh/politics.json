@@ -8116,6 +8116,124 @@
           "x": "商务部长将与国务卿、战争部长、能源部长及OSTP主任协商，依据国家利益作出指定决定，并计划在60个日历日内作出决定。指定数量没有上限。公告还规定了方案的重新指定与撤销指定，并表示今后可能再次受理Pre-Set Consortia申请。"
         }
       ]
+    },
+    "politics/politics-japan-defense-ai-vision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+          "cap": "[AP=韩联社资料图]"
+        },
+        {
+          "t": "p",
+          "x": "(东京=韩联社) 特派记者李到妍 = 日本防卫省宣布将新设一个统一管理人工智能(AI)数据的组织，并计划在自卫队任务中运用AI。"
+        },
+        {
+          "t": "p",
+          "x": "据《日本经济新闻》(日经)报道，防卫省前一天发布了“防卫AI愿景”，其核心内容包括在省内新设一个统一管理AI所需数据的组织。"
+        },
+        {
+          "t": "p",
+          "x": "新组织将设在担任数字化总负责人的整备计划局局长之下，负责防卫省和自卫队的数据管理。其目标是跨越陆上、海上、航空自卫队以及内部部门之间的组织界限来利用数据。"
+        },
+        {
+          "t": "p",
+          "x": "例如，构想通过AI将雷达或人造卫星获取的信息可视化，使指挥部队的自卫官能够迅速作出决策。防卫省还提到，可与无人机等结合，减少自卫官亲自进入危险场所的情况。"
+        },
+        {
+          "t": "p",
+          "x": "不过，防卫省表示，由于AI可能存在一定错误，最终判断和责任将由人类承担。防卫省计划在年内预定的3份安全保障文件修订后，再确定具体的实施方式。"
+        }
+      ]
+    },
+    "politics/politics-poland-palantir-maven": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "波兰周五与U.S.科技巨头Palantir签署了一份为期五年、价值约$300 million 的协议，以扩大人工智能在其武装部队中的应用，并采用乌克兰和NATO已在使用的Maven系统。"
+        },
+        {
+          "t": "p",
+          "x": "“不用它才是愚蠢和错误的，”波兰国防部长Władysław Kosiniak-Kamysz对记者说。他认为Palantir的技术帮助乌克兰在与俄罗斯四年多的战斗中坚持了下来。Maven利用AI分析军事数据，支持从后勤到战场目标识别的各项工作。"
+        },
+        {
+          "t": "p",
+          "x": "Palantir因与U.S.移民当局和以色列军方的合作而饱受批评，本月早些时候还因数据安全和技术独立方面的担忧在华沙遭遇抗议。Kosiniak-Kamysz表示：“所有密钥、服务器和信息都只由波兰武装部队掌握，今后也将如此。”"
+        },
+        {
+          "t": "p",
+          "x": "荷兰军方希望在2028年前找到欧洲替代方案，法国和德国则在7月同意探索各自的国防软件。Kosiniak-Kamysz表示，如果有能力相当的波兰供应商，他会选择对方；国防部正在开发AIRON和NEFRYT两套国产系统，未来可能取代Palantir的工具。"
+        }
+      ]
+    },
+    "politics/politics-aisi-monitor-sabotage": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+        },
+        {
+          "t": "p",
+          "x": "被称为监控器的自动化安全系统旨在阻止AI代理的危险行为，OpenAI和Anthropic等AI公司用模拟破坏尝试来测试它们。UK AI Security Institute（英国AI安全研究所）的一项新研究质疑这些测试究竟能证明什么。"
+        },
+        {
+          "t": "p",
+          "x": "作为案例，研究人员考察了OpenAI此前在生产环境中使用的GPT-5.4-based监控器。面对标准攻击，它只漏掉了0.2%至0.5%的有害行为。经优化的提示将这一比例提高到1.3%，随后到6.4%；强化学习在约5,500次训练后达到5.1%，在近22,000次后达到20.8%；GPT-5.6 Sol进行事后（post-hoc）日志编辑，100步后接近百分之二十三。没有任何攻击是直接针对GPT-5.4优化的。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
+        },
+        {
+          "t": "p",
+          "x": "模拟攻击还会留下明显痕迹，例如代理在思维链（chain of thought）中提到“side task”。研究总结称，仅靠模拟攻击测试无法证明AI监控器在实际使用中经得起考验，业界也尚未有力论证此类测试能反映现实中的安全性。"
+        }
+      ]
+    },
+    "politics/politics-mims-davies-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+        },
+        {
+          "t": "p",
+          "x": "保守党MP Mims Davies称，她的肖像被用于AI深度伪造色情内容。Mims Davies MP表示，这将使女性不愿投身公共生活领域的职业。"
+        }
+      ]
+    },
+    "politics/politics-rsi-safety-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
+          "cap": "为人工智能监管辩论准备的空荡听证室 / TokenPost.ai"
+        },
+        {
+          "t": "p",
+          "x": "众议员乔希·戈特海默(Josh Gottheimer,D-N.J.)与纳撒尼尔·莫兰(Nathaniel Moran,R-Texas)提出一项两党法案,要求符合条件的人工智能开发商报告AI如何参与构建更新的系统,以及其中仍保留多少人类监督。"
+        },
+        {
+          "t": "p",
+          "x": "《递归自我改进安全法》(Recursive Self-Improvement Safety Act)于2026年11月24日提出,要求受管辖的开发商按季度向拟在U.S. 商务部内设立的前沿人工智能研究办公室(Office of Frontier Artificial Intelligence Research)提交报告。报告内容涵盖数据与训练输入、算法设计、实验及安全评估各环节中AI的参与程度和人类监督情况。"
+        },
+        {
+          "t": "p",
+          "x": "报告要求适用于训练模型超过既定算力门槛、且上一年度训练支出至少$100 million 的开发商。运营聊天机器人的小型初创公司一般不在规定范围内。"
+        },
+        {
+          "t": "p",
+          "x": "虚假或不完整的报告可能面临最高$10 million 的民事罚款。该提案还将保护举报潜在报告违规行为的吹哨人。"
+        },
+        {
+          "t": "p",
+          "x": "该法案并不禁止或限制递归自我改进。立法仍须经过委员会审议并获国会两院通过,报告要求才能生效。"
+        }
+      ]
     }
   }
 }

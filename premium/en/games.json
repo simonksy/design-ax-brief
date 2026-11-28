@@ -13521,6 +13521,141 @@
           "yt": "6GYU5as78CQ"
         }
       ]
+    },
+    "games/unity-cli-assetstore-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "The Unity CLI now connects coding agents like Claude Code, Codex, Grok Build, and Google Antigravity to the Unity Asset Store and 60+ AI asset generators, so an agent can find, download, or generate assets directly into a Unity project. Asked to block out a forest clearing, an agent can search the Asset Store, find a pine tree in the right style and download that single model (not the 2 GB environment pack it came in)."
+        },
+        {
+          "t": "p",
+          "x": "The new Asset Library plugin combines with the Unity CLI to break up the old .unitypackage format, so individual prefabs show up when you need them: one wooden barrel, not a 650 MB medieval props pack. It also shows data like triangle count and animation rigging."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "When an asset doesn't exist, the agent can use AI generators through the CLI: sprites, 3D models, sound effects and more, plus background removal and upscaling. Quotes are free, and every generated file records its model, its prompt, and its cost. One Unity ID covers the store and all 60+ models."
+        },
+        {
+          "t": "p",
+          "x": "Both are in open beta. Asset Store CLI access to free assets is available to anyone; the AI Generators are included on all Unity paid plans and use the plan's credit allocation."
+        }
+      ]
+    },
+    "games/inworld-voice-isolator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Today we're releasing our first open-source model: Voice Isolator. It keeps the voice as it was recorded, with its timbre, breaths and level, and removes background chatter, music and transients. It works at 48 kHz and ships as two checkpoints: an offline model for the best quality on existing recordings, and a realtime model that streams with 20 ms of look-ahead for live applications."
+        },
+        {
+          "t": "p",
+          "x": "Most denoisers treat a laugh, a breath or a sigh as noise and take it out. Voice Isolator is trained to keep them. In a live conversation, those sounds tell a voice agent a lot, and keeping them helps the agent decide when to respond."
+        },
+        {
+          "t": "p",
+          "x": "Inworld built VIBE (Voice Isolation Benchmark and Evals), a multilingual, multi-condition set of real utterances, to score open-source models; its models performed best among the open-source denoisers it tested. VIBE is a private benchmark for now. The weights download from Hugging Face, and the model runs on CUDA, Apple silicon and CPUs."
+        },
+        {
+          "t": "p",
+          "x": "Voice Isolator currently only does denoising, so that it introduces no bias into downstream training or realtime speech-to-text. It is available under Apache 2.0 on GitHub and Hugging Face."
+        }
+      ]
+    },
+    "games/nexon-nexathon-ax": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nexon ran 'Creative Attack,' a creativity program for its employees, at its Pangyo headquarters from the 24th to the 26th. Under the theme 'A World to Be Remembered,' this year's event paired talks with creators from various fields with the main-round pitching day of 'Nexathon,' its in-house AX competition, showcasing work made with AI."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+          "cap": "A talk session at Nexon's 'Creative Attack.' [Photo=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "Over days 1 and 2, four talks followed: cartoonist Lee Jong-beom and writer Lee Nak-jun, physicist Kim Sang-wook and writer Kim Kyeoul, neuroscientist Jang Dong-seon and writer Cho Seung-yeon, and architect Yoo Hyun-joon and PD Kim Tae-ho."
+        },
+        {
+          "t": "p",
+          "x": "At the Nexathon main-round pitching day, held on the 26th in Hall 1994 at the Pangyo headquarters, teams that passed the preliminaries presented what they had built with AI. Under this year's theme, 'New Creative Experiences in the AX Era,' 189 entries were submitted and 20 teams reached the main round. Game prototypes that bring AI into content to create play experiences unlike existing ones made up the largest share. The 5 teams selected through the main round will compete for the final awards in the December finals, and Nexon plans to review applying top entries to actual game development and work."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
+          "cap": "The 'Nexathon' main-round pitching day. [Photo=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "Mintrocket CEO Hwang Jae-ho, who served as a judge, said, \"The process of each team solving the problems they found with AI was fresh, and many entries were polished enough to use right away in actual work.\" Lee Eun-wook, a department head on Nexon's Talent Growth Team, said, \"The more AI hands us answers, the more important I think it is to ask what we want to make and to try making it ourselves.\""
+        }
+      ]
+    },
+    "games/citizen-sleeper-human-made": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Citizen Sleeper creator Gareth Damian Martin - also known by their studio name Jump Over the Age - believes we're reaching a point of gen-AI saturation whereby game-makers are starting to counter-promote games as being human-made."
+        },
+        {
+          "t": "p",
+          "x": "\"We already are. Yeah, yeah, yeah. 100 percent,\" Damian Martin said, discussing their new game Signet City. \"That was already something that my publisher [Fellow Traveller] was saying they want to do with my games more, especially with me doing the art this time as well.\""
+        },
+        {
+          "t": "video",
+          "yt": "jtqxt6-tUEE"
+        },
+        {
+          "t": "p",
+          "x": "The art in the Citizen Sleeper games was commissioned, but the art in Signet City is done by them, and they are not using gen-AI in making it. \"If AI makes us notice that more,\" they said, \"then I think that's great... if it gives value to human-made things, in a way that perhaps we'd been forgetting, then that's the only good thing that can come from that process.\""
+        },
+        {
+          "t": "p",
+          "x": "\"But there is a real threat,\" they added, because people who work on games for big companies \"are treated very poorly... So why would they not be replaced by machines if the people who pay their wages do not even respect their human nature?\" Signet City has no release date but was said to be halfway through development when announced this summer."
+        }
+      ]
+    },
+    "games/games-krafton-raon1-mini-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON, Inc. has officially released the full version of Raon-1 mini, its self-developed 30-billion (30B) parameter large language model (LLM). Following the preview introduced in October, this release improves reasoning and agent task execution performance, and adds six selectable response modes."
+        },
+        {
+          "t": "p",
+          "x": "Raon-1 mini scored 64.9 points on MultiChallenge, a 5.9-point increase over the preview model, outscoring six comparable foreign models of similar scale. It recorded 72.3 points on GDPVal and 55.9 points on BrowseComp Plus, the highest among comparable Mixture of Experts (MoE) baseline models."
+        },
+        {
+          "t": "p",
+          "x": "The new reasoning length control offers five reasoning levels (low, medium, high, xhigh, max) plus a standard response mode (none) that answers directly without reasoning."
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON designed and trained the model from scratch in-house, combining an MoE architecture that activates only 4B of approximately 30B parameters with proprietary Linear Attention. The license remains Apache 2.0; the model is on Hugging Face for research and commercial use, with a playground and APIs. KRAFTON plans to add the larger Raon-1 and a real-time full-duplex speech model."
+        },
+        {
+          "t": "p",
+          "x": "\"Raon-1 mini reflects the technological capabilities KRAFTON has built by directly handling every stage from model design to training,\" said Kangwook Lee, CAIO of KRAFTON."
+        }
+      ]
     }
   }
 }

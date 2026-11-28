@@ -19950,6 +19950,128 @@
           "x": "모델은 MIT License로 풀렸다."
         }
       ]
+    },
+    "design/fundacad-mcp-cad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "3D 프린팅(3D-Druck) 사용자를 위한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 올라왔다. 파라메트릭 방식이고 Windows, macOS, Linux에서 돌아가며 부품은 STEP, STL, 3MF로 내보낸다. GitHub 사용자(GitHub-Nutzer) Paraxdev가 이끄는 프로젝트로, FundaCAD는 SindriCAD의 포크(Fork)에서 출발했고 AGPL-3.0 라이선스를 따른다."
+        },
+        {
+          "t": "p",
+          "x": "부품마다 만들어진 과정을 작업 단계별 타임라인으로 저장하고 각 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이, 이를 제어하는 일은 Rust로 짠 Funda Engine이 맡는다. 인터페이스는 Tauri, Vue, three.js로 만들었다."
+        },
+        {
+          "t": "p",
+          "x": "내장 MCP 서버(MCP-Server)로 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 붙일 수 있다. 연결된 어시스턴트는 모델을 만들고 편집하고 측정하고 살펴본다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만든다. 기업용 수준은 기대하기 어렵지만 그 덕에 반복이 매우 빠르다는 설명이다."
+        },
+        {
+          "t": "p",
+          "x": "Alpha-Version(알파 버전)은 새 Funda Engine을, Beta-Version(베타 버전)은 이전 코드를 쓴다."
+        }
+      ]
+    },
+    "design/codesignflo-figma-sync": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "0GuADEBqbYA"
+        },
+        {
+          "t": "p",
+          "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 건 디자이너와 주고받는 과정이었다. Figma 파일은 앱보다 일주일 늦었고 리뷰는 Slack 스크린숏으로 오갔다. “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨 적어야 했다."
+        },
+        {
+          "t": "p",
+          "x": "코드 → Figma: CLI가 Storybook 스토리를 하나씩 headless Chromium에서 렌더링해 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트로, flex와 grid는 오토 레이아웃으로, 디자인 토큰은 Figma 변수로 바뀐다. Figma 플러그인은 결과를 “Live”라는 페이지에 그려 커밋마다 갱신하고 브라우저 스크린숏도 옆에 둔다."
+        },
+        {
+          "t": "p",
+          "x": "Figma → 코드: 디자이너가 자기 사본을 고친 뒤 Ready for dev를 누르면 CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 골라 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화마다 Live가 새로 만들어지고 제안은 코드가 맞아야만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+        },
+        {
+          "t": "p",
+          "x": "Storybook과 Figma 데스크톱 앱이 있어야 한다. 팀은 1주째 이 도구를 매일 쓰고 있다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고 호스팅 서비스는 개발자에게 무료다."
+        }
+      ]
+    },
+    "design/photoshop-beta-text-layers": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "X3Ez51hs8sM"
+        },
+        {
+          "t": "p",
+          "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법이다. 이 Photoshop 튜토리얼은 새 기능이 이미지 속 텍스트를 자동으로 찾아 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 과정을 보여 준다."
+        },
+        {
+          "t": "p",
+          "x": "새 Photoshop 기능은 평면 이미지에서 텍스트를 자동으로 찾아 뽑아낸 뒤 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트만 지우며 변환한 텍스트 레이어는 모두 새 레이어 그룹에 모은다. 디자인 전체를 다시 만들 필요 없이 텍스트를 편집·교체·수정하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "평면화된 텍스트가 든 기존 포스터, 전단, 광고, 그래픽 같은 디자인을 훨씬 쉽게 고칠 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
+        }
+      ]
+    },
+    "design/adobe-robinson-creator-protection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
+          "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Creative Bloq은 Adobe 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나 Adobe가 창작자를 어떻게 보호하는지, AI를 두고 열린 논의가 왜 중요한지 물었다."
+        },
+        {
+          "t": "p",
+          "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하는 중이라 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자는 작품에 “학습 금지(do not train)” 표시를 달 수 있다. 지금은 플랫폼이 이 표시를 지울 수 있어 정부가 이를 의무화할 수도 있다는 게 그의 말이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
+          "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft 같은 오픈소스 서비스에는 보안 문제를 짚으며 Adobe는 혁신을 이어 가는 것으로 맞선다고 했다."
+        },
+        {
+          "t": "p",
+          "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 사람들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내 달라고 당부한다."
+        }
+      ]
+    },
+    "design/tencent-hy3d-36-highpoly": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tencent Hunyuan은 2026년 11월 27일 Hy3D 3.6을 공개했다. 전문가용 하이폴리곤 지오메트리와 물리 기반 렌더링(PBR) 텍스처 맵을 겨냥한 3D 생성 모델이다. 공식 자료는 이번 릴리스를 겉모습만 닮은 미리보기가 아니라 리토폴로지와 베이킹, 피규어·3D 프린팅, 영화·TV 파이프라인에 바로 쓰는 네이티브 3D 에셋으로 소개한다. API와 제품 접근 형태의 출시이며 오픈소스 공개는 아니다. Hunyuan 3D 3.0, Hunyuan 3D World Model 2.0, HY-Motion 1.0의 업데이트도 아니다."
+        },
+        {
+          "t": "p",
+          "x": "IT Home과 QbitAI에 따르면 Hy3D 3.6은 변분 오토인코더(VAE)로 지오메트리와 텍스처를 하나의 희소 잠재 공간에 압축하고 디퓨전 트랜스포머(DiT)로 레퍼런스에 맞는 지오메트리와 텍스처를 생성한다. 사후 학습에는 다중 전문가 선호 후보와 지도 미세조정(SFT), 직접 선호 최적화(DPO)가 쓰였다."
+        },
+        {
+          "t": "p",
+          "x": "모델은 지금 Tencent Cloud Token Hub에서 API로 쓸 수 있다. Tencent의 AI 크리에이티브 에이전트 Miora, Tencent Games 에셋 플랫폼 LAP, 영화·TV 전문 AI 플랫폼 WorkRally에도 들어갔다. IT Home에 따르면 Hunyuan 3D 제작 엔진은 하루 다섯 번 무료로 체험할 수 있고 클라우드 API 신규 사용자는 서비스를 개통하면 체험 크레딧 100개를 받는다."
+        },
+        {
+          "t": "p",
+          "x": "QbitAI는 회사가 진행한 블라인드 테스트에 전문 3D 아티스트와 모델러 수백 명이 참여했고 Hunyuan 3D 시리즈의 커뮤니티 다운로드가 653만 건을 넘었다고 전했다. 모두 회사 측 수치로, 독립 평가를 거친 결론은 아니다."
+        }
+      ]
     }
   }
 }

@@ -1,175 +1,157 @@
 {
   "section": "medicine",
-  "now_iso": "2026-11-27T22:01:07Z",
+  "now_iso": "2026-11-28T22:00:47Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
-      "url": "https://www.dailypharm.com/user/news/345117",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-11-27T12:03:44+09:00",
-      "excerpt": "식약처의 의약품 허가·심사 AI 보조시스템이 '심비(SIMBI)'라는 이름으로 12월 2일 정식 출범한다. 내부 검증 강화로 공개가 한 달 늦어졌다. (11-09 'mfds-ai-review-assist' 후속 — 명칭·실체 공개)",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png"
-    },
-    {
-      "title": "식약처, AI·멀티오믹스로 의약품 부작용 예측한다",
-      "url": "https://www.dailypharm.com/user/news/345127",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-11-27T13:58:56+09:00",
-      "excerpt": "식약처 식품의약품안전평가원이 12월 4일 의약품 부작용·약물 반응성 예측 연구를 지원하는 AI·멀티오믹스 통합 데이터 플랫폼 'K-PREDICT' 시범운영에 들어가고, 2027년 7월 본격 운영한다.",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/65420b6c-6ebb-4410-a925-7941b4c18aba.jpg"
-    },
-    {
-      "title": "DKI may improve care in mild newborn HIE cases",
-      "url": "https://www.auntminnie.com/clinical-news/mri/article/16543044/dki-may-improve-care-in-mild-newborn-hie-cases",
+      "title": "Worklist prioritization speeds up fracture detection on radiographs",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
       "source": "AuntMinnie",
       "category": "medicine",
-      "published_iso": "2026-11-25T12:35:57-06:00",
-      "excerpt": "A machine-learning model combining diffusion kurtosis MRI with clinical data predicted 24-month neurodevelopmental outcomes in 740 newborns with mild HIE (external AUC 0.92) in a prospective four-hospital study published Nov 24 in Radiology. (Pediatric MRI; date from outlet RSS — article page Cloudflare-blocked.)",
+      "published_iso": "2026-11-19T12:00:00Z",
+      "excerpt": "RSNA 2026 prospective multicenter study (SimonMed): AI-based worklist prioritization cut report turnaround for MSK radiographs with positive fracture findings by more than 80% across 510,000+ radiographs at 200+ outpatient centers, comparing pre-AI, partial and full deployment periods.",
       "og_image": null
     },
     {
-      "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
-      "url": "https://www.nature.com/articles/s41586-026-11338-1",
-      "source": "Nature",
+      "title": "AI predicts survival in metastatic prostate cancer",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/molecular-imaging-preview/article/16541870/ai-predicts-survival-in-metastatic-prostate-cancer",
+      "source": "AuntMinnie",
       "category": "medicine",
-      "published_iso": "2026-11-25T00:00:00Z",
-      "excerpt": "Tencent's AI platform ORIDTP designed dual-target therapeutic peptides from scratch, producing anti-obesity, antidiabetic and anticancer candidates with strong in vivo efficacy — widely reported as beating Wegovy in animals at one-tenth the dose. (Preclinical, disease-specified → medicine per _note.)",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11338-1/MediaObjects/41586_2026_11338_Fig1_HTML.png"
-    },
-    {
-      "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
-      "url": "https://www.nature.com/articles/s41746-026-03455-y",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "Scaling clinical LLMs by size, context, retrieval or inference compute raises accuracy but does not guarantee safety: the study finds confident, evidence-contradicting errors diverge from average accuracy across deployment conditions.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png"
-    },
-    {
-      "title": "AI-assisted chest CT scan analysis of body composition at ICU admission and 6-month mortality",
-      "url": "https://www.nature.com/articles/s41746-026-03509-1",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-11-24T00:00:00Z",
-      "excerpt": "In a secondary analysis of a prospective cohort of 509 ICU patients, AI-automated chest CT body-composition measurement at admission was associated with 6-month mortality — a measure rarely taken in practice because manual CT analysis is labor-intensive.",
+      "published_iso": "2026-11-18T12:00:00Z",
+      "excerpt": "RSNA 2026 presentation (Yale): deep-learning imaging biomarkers derived from PSMA-PET scans, developed and externally validated, predicted survival in metastatic prostate cancer better than existing risk tools.",
       "og_image": null,
       "history_match": {
-        "score": 0.161,
-        "date": "2026-11-18",
-        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/ct-preview/article/16541666/deeplearning-adds-pcctlike-chest-imaging-quality-to-existing-scanners",
-        "title": "Deep-learning adds PCCT-like chest imaging quality to existing scanners",
+        "score": 0.317,
+        "date": "2026-11-19",
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/molecular-imaging-preview/article/16541880/can-an-ai-model-predict-pluvicto-treatment-response",
+        "title": "Can an AI model predict Pluvicto treatment response?",
         "band": "related"
       }
     },
     {
-      "title": "Multimodal AI-enabled repurposing and prioritization of ferroptosis-targeting drug combinations in pancreatic ductal adenocarcinoma",
-      "url": "https://www.nature.com/articles/s41746-026-03476-7",
-      "source": "npj Digital Medicine",
+      "title": "AI patient summary tool yields significant time savings",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
+      "source": "AuntMinnie",
       "category": "medicine",
-      "published_iso": "2026-11-24T00:00:00Z",
-      "excerpt": "FeNetDP, a multimodal AI framework integrating transcriptomic, proteomic, single-cell, spatial and clinical survival data, prioritizes repurposable ferroptosis-targeting drug combinations for pancreatic cancer. (Pancreatic — note 11-22 pancreatic CT card, different angle: drug repurposing.)",
+      "published_iso": "2026-11-19T12:00:00Z",
+      "excerpt": "Mayo Clinic's GRACIE, an LLM-based multi-agent system that builds a structured, time-ordered patient history from fragmented EHR data at the point of interpretation, may save radiologists about 40 minutes a day, per an RSNA 2026 scientific presentation.",
       "og_image": null
     },
     {
-      "title": "FDA-Authorized AI/ML Tool for Sepsis Prediction: Development and Validation",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIx2601439",
+      "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
+      "url": "https://www.nature.com/articles/s41440-026-02876-2",
+      "source": "Hypertension Research (Nature)",
+      "category": "medicine",
+      "published_iso": "2026-11-27T11:46:55Z",
+      "excerpt": "Pilot RCT of 1,957 Taiwanese patients: an AI Health Education Assistant matched human case managers on adherence to 7-2-2 home blood-pressure monitoring (50.9% vs 50.5%, non-inferior on a post hoc margin), with no meaningful difference in systolic BP.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+    },
+    {
+      "title": "Explainable rule-based artificial intelligence for restricted antimicrobial stewardship in a second-level Ecuadorian hospital: a 13-month implementation evaluation of IA-PROA",
+      "url": "https://www.nature.com/articles/s41598-026-79553-4",
+      "source": "Scientific Reports (Nature)",
+      "category": "medicine",
+      "published_iso": "2026-11-28T00:00:00Z",
+      "excerpt": "Implementation study of IA-PROA, a deterministic, explainable rule-based (symbolic, non-ML) AI decision-support system for restricted-antibiotic authorization with mandated 72-hour reassessment, over its first 13 months of routine use at a public hospital in Riobamba, Ecuador (389 authorizations; antibiotic DDD tracked per 100 patient-days).",
+      "og_image": null
+    },
+    {
+      "title": "Development and clinical validation of a multimodal AI framework to predict persistent fever during antibiotic therapy in hospitalized patients with cancer",
+      "url": "https://www.nature.com/articles/s41467-026-79499-1",
+      "source": "Nature Communications",
+      "category": "medicine",
+      "published_iso": "2026-11-26T10:25:00Z",
+      "excerpt": "University Hospital Essen team: a multimodal TabPFN model predicts whether fever will persist 48-72 h after starting IV antibiotics in hospitalized cancer patients (AUC 0.84 CV, 0.82 holdout, 0.78 MIMIC-IV); chest radiographs added nothing, and a clinician validation study was included.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79499-1/MediaObjects/41467_2026_79499_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.429,
+        "date": "2026-11-13",
+        "url": "https://www.nature.com/articles/s41746-026-03449-w",
+        "title": "Predicting persistent fever in patients with cancer receiving antibiotics: a machine learning approach",
+        "band": "likely-repeat"
+      }
+    },
+    {
+      "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning",
+      "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
       "source": "NEJM AI",
       "category": "medicine",
-      "published_iso": "2026-11-19T15:00:16Z",
-      "excerpt": "NEJM AI reports the development and validation of an FDA-authorized AI/ML sepsis prediction tool. (Date from Crossref created; sepsis rule: prospective outcomes only — curator to check body.)",
+      "published_iso": "2026-11-16T15:00:14Z",
+      "excerpt": "Seoul National University Hospital-led study: a deep-learning survival model on routine chest X-rays, externally validated in 85,284 patients, predicted major osteoporotic fracture with a C-index of 0.843 vs 0.779 for FRAX with BMD, with the largest gain in osteopenia (10-yr AUROC 0.779 vs 0.659).",
       "og_image": null,
       "history_match": {
-        "score": 0.161,
-        "date": "2026-11-02",
-        "url": "https://www.nature.com/articles/s44220-026-00753-y",
-        "title": "Development, validation and AI chatbot evaluation of the Adolescent Mental Health AI Response Tool",
+        "score": 0.216,
+        "date": "2026-11-17",
+        "url": "https://orthotw.com/2026/11/naitive-receives-fda-510-k-clearance-for-osteosight-spine-extending-ai-enabled-opportunistic-bone-health-assessment-to-spine-and-chest-x-rays",
+        "title": "Naitive Receives FDA 510(k) Clearance for OsteoSight Spine, Extending AI-Enabled Opportunistic Bone Health Assessment to Spine and Chest X-rays",
         "band": "related"
       }
     },
     {
-      "title": "Innovaccer integrates Grok Voice into Gravity Voice AI agents",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/innovaccer-integrates-grok-voice-gravity-voice-ai-agents",
-      "source": "Fierce Healthcare",
+      "title": "Subtle Medical Advances Vision for Multi-Modality Enterprise AI Solution Across MRI, PET and CT at RSNA 2026",
+      "url": "https://www.prnewswire.com/news-releases/subtle-medical-advances-vision-for-multi-modality-enterprise-ai-solution-across-mri-pet-and-ct-at-rsna-2026-302950785.html",
+      "source": "PR Newswire (Subtle Medical)",
       "category": "medicine",
-      "published_iso": "2026-11-23T13:00:00-05:00",
-      "excerpt": "Innovaccer is integrating xAI's Grok Voice into its Gravity Voice AI agents for autonomous patient-access tasks such as scheduling and outreach.",
-      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2232514171.jpg?VersionId=VwvVk9PfSFHEStjWC3XS9.q9WGuNS0P1"
+      "published_iso": "2026-11-25T19:06:00Z",
+      "excerpt": "Subtle Medical will show its SubtleHD portfolio at RSNA 2026: three FDA-cleared AI enhancement and acceleration products spanning MRI, PET and CT, pitched as one vendor-neutral, enterprise-wide way to get faster scans and more capacity from existing scanners without new hardware.",
+      "og_image": "https://mmx.prnewswire.com/media/MS1675961/Large-primary-subtle-medical-logo-2-Logo.jpg?id=OA3101119&p=facebook"
     },
     {
-      "title": "Zimmer submits Monogram robot to FDA",
-      "url": "https://www.medtechdive.com/news/zimmer-submits-monogram-robot-to-fda/875347/",
-      "source": "MedTech Dive",
+      "title": "Philips introduces Advanced Image Insights for advanced visualization and AI orchestration",
+      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
+      "source": "Philips",
       "category": "medicine",
-      "published_iso": "2026-11-20T11:46:43-05:00",
-      "excerpt": "Zimmer Biomet has submitted its autonomous Monogram orthopedic surgical robot to the FDA, targeting clearance next year. (medtechdive is off-list sibling of healthcaredive/biopharmadive.)",
-      "og_image": "https://imgproxy.divecdn.com/9tqaNUotGigV5bfEStWQwXdmHE8F2sVpm9bWb31Wyhg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdXJnaWNhbF9UaGVhdGVyX19TcGxpdF80LnBuZw==.webp"
+      "published_iso": "2026-11-19T15:00:00+01:00",
+      "excerpt": "Ahead of RSNA 2026, Philips launched Advanced Image Insights on HealthSuite, a cloud-based multi-vendor, multi-modality solution that brings advanced visualization tools and AI-app orchestration into radiology workflows and links image analysis with interactive reporting.",
+      "og_image": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
     },
     {
-      "title": "AI technology helping local cancer patients access treatment faster",
-      "url": "https://www.sath.nhs.uk/news/ai-technology-helping-local-cancer-patients-access-treatment-faster/",
-      "source": "Shrewsbury and Telford Hospital NHS Trust",
+      "title": "GE HealthCare introduces new Imaging 360 features to simplify protocol management and support radiology workflows",
+      "url": "https://www.gehealthcare.com/content/gehealthcare/us/en/about/newsroom/press-releases/ge-healthcare-introduces-new-imaging-360-features-to-simplify-protocol-management-and-support-radiology-workflows.html",
+      "source": "GE HealthCare",
       "category": "medicine",
-      "published_iso": "2026-11-24T15:10:30+00:00",
-      "excerpt": "SaTH now uses the Limbus AI auto-contouring system for all radiotherapy treatment sites, saving about 10 hours of contouring per week and cutting the wait between referral and the start of radiotherapy. (Off-list NHS trust primary source; radiotherapy deployment emphasis — no on-list outlet covered it.)",
-      "og_image": "https://www.sath.nhs.uk/wp-content/uploads/2026/11/Adam-Williams-and-Claire-Puzey-from-SaTHs-Radiotherapy-Team-using-the-Limbus-AI-tool.png"
-    },
-    {
-      "title": "West Midlands SDE to lead national project monitoring AI performance across the NHS",
-      "url": "https://htn.co.uk/2026/11/25/west-midlands-sde-to-lead-national-project-monitoring-ai-performance-across-the-nhs/",
-      "source": "HTN Health Tech News",
-      "category": "medicine",
-      "published_iso": "2026-11-25T12:11:30+00:00",
-      "excerpt": "SENTINEL-AI, led by the West Midlands secure data environment with UHB, NHS Greater Glasgow and Clyde, Cambridge, CERSI-AI and Newton's Tree, will build a national framework to monitor deployed NHS AI performance without moving patient data, starting with chest X-ray and lung cancer tools. (Off-list; related to but distinct from the 11-15 RCR £200k monitoring card — curator check overlap.)",
+      "published_iso": "2026-11-20T14:00:00Z",
+      "excerpt": "GE HealthCare added an Imaging 360 AI assistant and embedded AI-assisted protocoling for CT and MR orders, targeting the estimated 1.3 hours a day radiologists spend on protocoling.",
       "og_image": null,
       "history_match": {
-        "score": 0.297,
-        "date": "2026-11-15",
-        "url": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/",
-        "title": "NHS launches £200k project to shape how safety and performance of AI diagnostic tools are monitored",
+        "score": 0.192,
+        "date": "2026-11-11",
+        "url": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
+        "title": "Large language models show potential in MRI protocoling",
         "band": "related"
       }
+    },
+    {
+      "title": "Artificial intelligence literacy among health-care professionals: a systematic review of reported competency needs",
+      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00131-7/fulltext",
+      "source": "The Lancet Digital Health",
+      "category": "medicine",
+      "published_iso": "2026-11-24T20:06:00Z",
+      "excerpt": "Systematic review of studies through Feb 12, 2026, mapping which AI competencies health-care professionals are reported to need. It finds that calls for clinician AI literacy have outpaced evidence on what should actually be taught and prioritised.",
+      "og_image": null
+    },
+    {
+      "title": "Bias and equity in large language model-based applications for health care: a scoping review",
+      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00135-4/fulltext",
+      "source": "The Lancet Digital Health",
+      "category": "medicine",
+      "published_iso": "2026-11-18T20:26:00Z",
+      "excerpt": "Scoping review that systematically maps how bias and health-equity risks have been measured in LLM-based health-care applications, where concerns about perpetuating disparities are widely discussed but poorly characterised.",
+      "og_image": null
     }
   ],
   "dedup": {
-    "dropped": 5,
+    "dropped": 1,
     "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 3,
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-29",
-      "title": "SIIM-CAIMI: LLM pipeline tracks critical results in pediatric patients",
-      "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15975424/siimcaimi-llm-pipeline-tracks-critical-results-in-pediatric-patients"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "대웅제약, 아주대병원 씽크 공급…최대 1100병상 확대 검토",
-      "url": "https://www.dailypharm.com/user/news/343797"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "UT Austin unveils UT Dell Medicine as it bets big on new AI-native hospital",
-      "url": "https://www.fiercehealthcare.com/health-tech/university-texas-austin-unveils-new-academic-health-system-it-builds-ai-native-hospital"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Zocdoc invites AI agents to book appointments on behalf of patients",
-      "url": "https://www.healthcaredive.com/news/zocdoc-invites-ai-agents-to-book-appointments-on-behalf-of-patients/873035/"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Radiographer fracture detection with and without AI assistance in prospective emergency department use",
-      "url": "https://www.nature.com/articles/s41746-026-03313-x"
-    },
     {
       "date": "2026-10-30",
       "title": "Changes in Service Use Following the Introduction of AI-Enabled Prior Authorization in Medicare",
@@ -844,6 +826,31 @@
       "date": "2026-11-27",
       "title": "Multimodal AI for bacterial vs viral upper respiratory tract infection multicentre development and internal validation",
       "url": "https://www.nature.com/articles/s41746-026-03492-7"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "DKI may improve care in mild newborn HIE cases",
+      "url": "https://www.auntminnie.com/clinical-news/mri/article/16543044/dki-may-improve-care-in-mild-newborn-hie-cases"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "식약처, AI·멀티오믹스로 의약품 부작용 예측한다",
+      "url": "https://www.dailypharm.com/user/news/345127"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
+      "url": "https://www.nature.com/articles/s41746-026-03455-y"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "AI-assisted chest CT scan analysis of body composition at ICU admission and 6-month mortality",
+      "url": "https://www.nature.com/articles/s41746-026-03509-1"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "AI technology helping local cancer patients access treatment faster",
+      "url": "https://www.sath.nhs.uk/news/ai-technology-helping-local-cancer-patients-access-treatment-faster/"
     }
   ]
 }

@@ -1,101 +1,158 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "books",
-  "items": [
+  "picks": [
     {
-      "rank": 1,
-      "title": "Sarah Wynn-Williams warns 'AI witch hunts' are unsustainable in publishing",
-      "url": "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing",
-      "source": "The Bookseller",
-      "published_iso": "2026-11-27T16:00:00Z",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/660/Untitled_design_91_Main.jpg",
-      "excerpt": "Careless People (Pan Macmillan) author Sarah Wynn-Williams has warned that what she described as “Pangram witch hunts” are unsustainable, calling for greater dialogue between authors, publishers, governments and the technology industry over the use of artificial intelligence.",
+      "title": "원스토어 '원스토리', AI 자동 번역으로 K웹툰 최대 170개 언어권 공략",
+      "url": "https://www.xportsnews.com/article/2224114",
+      "source": "엑스포츠뉴스",
       "tool": "Books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "A high-profile author publicly pushes back on Pangram-driven AI accusations. It is a new statement, and authors facing detector scrutiny can act on it."
+      "rationale": "New product rollout: from December, ONEstory adds LLM auto-translation of webtoons and web novels into up to 170 languages, using the panel images and the surrounding episodes as context. Concrete and published today.",
+      "published_iso": "2026-11-29T07:00:02+09:00",
+      "og_image": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
+      "excerpt": "원스토어의 웹툰·웹소설 플랫폼 원스토리가 12월부터 영어·일본어·중국어를 시작으로 최대 170개 언어 AI 자동 번역을 도입한다. LLM이 컷 이미지와 앞뒤 회차 맥락을 읽어 장면 분위기와 인물 관계를 살린다."
     },
     {
-      "rank": 2,
-      "title": "Meta accusé d’avoir utilisé des dizaines de livres autochtones pour entraîner son IA",
-      "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
-      "source": "ActuaLitté",
-      "published_iso": "2026-11-27T11:07:00+01:00",
-      "og_image": "https://actualitte.com/uploads/images/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia-6b09528f152a8581745199.jpg",
-      "excerpt": "Au moins 37 ouvrages publiés par Magabala Books auraient été exploités sans autorisation par Meta pour entraîner ses systèmes d’intelligence artificielle. Le 17 novembre, la directrice de cette maison australienne a exposé l’affaire auprès d’un rapporteur spécial des Nations unies. Elle réclame une évolution du droit d’auteur qui reconnaisse également aux peuples autochtones la maîtrise de leurs œuvres.",
+      "title": "Local books pulled from schools over AI pics",
+      "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
+      "source": "Cayman News Service",
       "tool": "Books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "New training-data case: an Indigenous Australian publisher's 37 titles allegedly went into Meta's training data, and the publisher has taken it to a UN special rapporteur. It adds a cultural-rights angle to copyright."
+      "rationale": "A concrete government action: Cayman's Ministry of Education pulled locally written heritage books from schools and libraries after complaints that their AI-generated images misrepresent the National Heroes.",
+      "published_iso": "2026-11-26T15:41:33Z",
+      "og_image": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg",
+      "excerpt": "Cayman's Ministry of Education removed locally written heritage books from government schools and libraries after complaints that their AI-generated images misrepresent the National Heroes."
     },
     {
-      "rank": 3,
-      "title": "Minister for AI opens Winter Hay Festival with keynote on government's approach",
-      "url": "https://www.thebookseller.com/news/minister-for-ai-opens-winter-hay-festival-with-keynote-on-governments-approach",
+      "title": "'Keep it human': James McAvoy describes using AI for audio as 'food without calories'",
+      "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
       "source": "The Bookseller",
-      "published_iso": "2026-11-27T16:00:00Z",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe7.jpg",
-      "excerpt": "The government’s Minister for Artificial Intelligence (AI) Kanishka Narayan laid out his approach and current perspective on AI in his keynote speech, opening Hay Festival’s Winter Weekend on Thursday 26th November 2026.",
       "tool": "Books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "The UK AI minister set out the government's position at a literary festival, which matters for UK publishers waiting on copyright and AI policy."
+      "rationale": "A new event: McAvoy won the British Audio Award for narration and used his acceptance speech to urge the audio industry to reject AI narration. It is a fresh audiobook angle from a high-profile voice.",
+      "published_iso": "2026-11-25T12:00:00Z",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
+      "excerpt": "James McAvoy, winner of the 2026 British Audio Award for Best Performance: Narrator for JD Kirk's Recall (Audible Originals), used his Speakies win to call on the audio industry to reject AI narration and 'keep it human'."
     },
     {
-      "rank": 4,
-      "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
-      "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-      "source": "ActuaLitté",
-      "published_iso": "2026-11-23T15:09:00+01:00",
-      "og_image": "https://actualitte.com/uploads/images/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur-6b04401d11d52457974346.jpg",
-      "excerpt": "2500 manuscrits en attente, 80 nouveaux chaque semaine, et des textes générés par intelligence artificielle qui viennent grossir la pile. Aux Forges de Vulcain, la boîte déborde. David Meulemans a donc tranché : à partir du 1er décembre, les manuscrits ne seront plus acceptés pendant quatre mois.",
+      "title": "출판계 갉아먹는 AI… 편집자들 막막하다[소소한 복도통신]",
+      "url": "https://www.munhwa.com/article/11634527",
+      "source": "문화일보",
       "tool": "Books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "A concrete submission policy change: Aux Forges de Vulcain stops taking manuscripts for four months from Dec 1, partly because of AI-generated submissions. Writers planning to submit need to know this."
+      "rationale": "Korean publishing labour story: 76.1% of 188 publishers surveyed use generative AI, and small presses without guidelines are discussing cuts to editor and designer staff. The topic differs from the 11-16 column in the same series, which was about the spring literary contest (신춘문예).",
+      "published_iso": "2026-11-27T09:37:47+09:00",
+      "og_image": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_R.jpg",
+      "excerpt": "한국출판인회의 7월 조사에서 출판사 188곳 중 76.1%가 생성형 AI를 콘텐츠 제작에 활용한다고 답한 가운데, 가이드라인 없이 AI를 쓰는 중소 출판사에서 편집자·디자이너 인력 조정이 논의되고 있다."
     },
     {
-      "rank": 5,
-      "title": "KI in Verlagen – Umfrage des Börsenvereins",
-      "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
-      "source": "Börsenblatt",
-      "published_iso": "2026-11-27T08:42:09+01:00",
-      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-11/ki_verstehen_studie_c_boersenverein.png?h=8893360f&itok=ArCwiA9d",
-      "excerpt": "Mit einer Umfrage zum Einsatz von KI in Verlagen möchte der Börsenverein besser verstehen, wie Verlage generative KI nutzen, welche Regeln sie dafür festlegen und welchen Nutzen sie darin sehen.",
+      "title": "À Montreuil, les artistes-auteurs font entendre leurs revendications pour l'élection présidentielle",
+      "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
+      "source": "Livres Hebdo",
       "tool": "Books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "The German book trade association has opened a survey on how publishers use and govern generative AI. Publishers can take part now, and it adds a fourth outlet."
+      "rationale": "A new event: at the Montreuil children's book fair (SLPJ), French author organisations set out their presidential-election demands, including AI regulation. This gives the section a French and policy angle. The consultation details overlap the 11-26 ActuaLitté card, so the writer must lead with the demands.",
+      "published_iso": "2026-11-26T20:16:05+01:00",
+      "og_image": null,
+      "excerpt": "At the Montreuil children's book fair (SLPJ), author organisations set out presidential-election demands on pay, status, contracts and AI regulation; SNE, Sofia and CFC detailed how the citizen consultation on AI will run."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing": {
+      "https://www.xportsnews.com/article/2224114": {
         "verdict": "new",
-        "nearest": "https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram",
+        "nearest": "https://platum.kr/archives/298652",
         "new_action": ""
       },
-      "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia": {
+      "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/": {
         "verdict": "new",
-        "nearest": "https://www.vitallaw.com/news/copyright-news-anthropic-and-meta-self-helped-themselves-to-ai-training-materials-new-lawsuit-asserts/ipm01eea3882904794aa786ea89a4f8e8a780",
+        "nearest": "https://www.globaltimes.cn/page/202610/1373304.shtml",
         "new_action": ""
       },
-      "https://www.thebookseller.com/news/minister-for-ai-opens-winter-hay-festival-with-keynote-on-governments-approach": {
+      "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.voiceoverherald.com/rnib-poll-ai-narrated-audiobooks-talking-books-90-narrators/",
         "new_action": ""
       },
-      "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur": {
+      "https://www.munhwa.com/article/11634527": {
         "verdict": "new",
-        "nearest": "https://www.ajunews.com/view/20261116102705654",
+        "nearest": "https://www.munhwa.com/article/11631030",
         "new_action": ""
       },
-      "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903": {
+      "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection": {
         "verdict": "new",
-        "nearest": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101719-salary-and-jobs-report-2026.html",
+        "nearest": "https://actualitte.com/article/135412/usages-numeriques/les-industries-culturelles-ouvrent-une-consultation-citoyenne-sur-l-ia",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: Jane Friedman 'early drafts prove little' = commentary on the 11-27 Bookseller dropped-by-agent card; PW ALTA translators' amicus brief = the OpenAI amicus-brief story carded 11-13 (Publishing Perspectives); 주간동아 6,000 used-books inquiry = the AI-training book-buying story (11-08 UK, 11-15 Taiwan, 11-27 eanews 166 tons); Getbackers PR-video apology (ANN) = running story from the 11-20 card, dropped again for the same reason as yesterday. Not picked: McAvoy 'keep it human' speech (would be a third Bookseller card; award-speech commentary), ActuaLitté translation op-ed (tribune), Scholarly Kitchen just-in-time synthesis (analysis), 경향 academic-journal AI misuse (scholarly journals rather than books; judged the same way yesterday). Cross-section: I could not grep published_urls.json across sections because this agent has no shell; none of the picks match the brief's cross-section list. Outlets: Bookseller x2, ActuaLitté x2, Börsenblatt x1. All five are category books, each with its own palette accent."
-  }
+    "note": "Dropped as duplicates or follow-ups with no new action: Scholarly Kitchen ROSS analysis (the ROSS ruling was already carded 10-06 via the PW 'AAP, Authors Guild applaud decision in ROSS' story; this is analysis only); Radio-Canada Salon du livre de Montreal (feature on the Orelien AI-novel affair, carded 10-22 via CBC; no new event); Jane Friedman 'early drafts prove little' (commentary on the Mertens case carded 11-27); Donga 헌책 6000권 inquiry (same running bulk-buying story carded 10-12, 11-08, 11-15 and 11-27; an unconfirmed inquiry, not a new action); ANN Getbackers apology (follow-up to the 11-20 card; the apology is a reaction, not a new release). Lower-ranked and not picked: IPG x LBF AI training event (small event notice; would be a second Bookseller pick), Publishing Ireland conference (dated 11-16, a roundup), ActuaLitte manga/fan art reportage (feature), LitHub Blake essay (evergreen). Cross-section: checked the books block of published_urls.json; the picks' URLs are not in it. Other sections' blocks were not fully scanned, so the orchestrator should run its archive key-term scan (ONEstory/원스토리, Cayman, McAvoy)."
+  },
+  "items": [
+    {
+      "title": "원스토어 '원스토리', AI 자동 번역으로 K웹툰 최대 170개 언어권 공략",
+      "url": "https://www.xportsnews.com/article/2224114",
+      "source": "엑스포츠뉴스",
+      "tool": "Books",
+      "accent": "#f5a623",
+      "motif": "swatch",
+      "rationale": "New product rollout: from December, ONEstory adds LLM auto-translation of webtoons and web novels into up to 170 languages, using the panel images and the surrounding episodes as context. Concrete and published today.",
+      "published_iso": "2026-11-29T07:00:02+09:00",
+      "og_image": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
+      "excerpt": "원스토어의 웹툰·웹소설 플랫폼 원스토리가 12월부터 영어·일본어·중국어를 시작으로 최대 170개 언어 AI 자동 번역을 도입한다. LLM이 컷 이미지와 앞뒤 회차 맥락을 읽어 장면 분위기와 인물 관계를 살린다."
+    },
+    {
+      "title": "Local books pulled from schools over AI pics",
+      "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
+      "source": "Cayman News Service",
+      "tool": "Books",
+      "accent": "#0070f3",
+      "motif": "swatch",
+      "rationale": "A concrete government action: Cayman's Ministry of Education pulled locally written heritage books from schools and libraries after complaints that their AI-generated images misrepresent the National Heroes.",
+      "published_iso": "2026-11-26T15:41:33Z",
+      "og_image": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg",
+      "excerpt": "Cayman's Ministry of Education removed locally written heritage books from government schools and libraries after complaints that their AI-generated images misrepresent the National Heroes."
+    },
+    {
+      "title": "'Keep it human': James McAvoy describes using AI for audio as 'food without calories'",
+      "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
+      "source": "The Bookseller",
+      "tool": "Books",
+      "accent": "#7928ca",
+      "motif": "swatch",
+      "rationale": "A new event: McAvoy won the British Audio Award for narration and used his acceptance speech to urge the audio industry to reject AI narration. It is a fresh audiobook angle from a high-profile voice.",
+      "published_iso": "2026-11-25T12:00:00Z",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
+      "excerpt": "James McAvoy, winner of the 2026 British Audio Award for Best Performance: Narrator for JD Kirk's Recall (Audible Originals), used his Speakies win to call on the audio industry to reject AI narration and 'keep it human'."
+    },
+    {
+      "title": "출판계 갉아먹는 AI… 편집자들 막막하다[소소한 복도통신]",
+      "url": "https://www.munhwa.com/article/11634527",
+      "source": "문화일보",
+      "tool": "Books",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "rationale": "Korean publishing labour story: 76.1% of 188 publishers surveyed use generative AI, and small presses without guidelines are discussing cuts to editor and designer staff. The topic differs from the 11-16 column in the same series, which was about the spring literary contest (신춘문예).",
+      "published_iso": "2026-11-27T09:37:47+09:00",
+      "og_image": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_R.jpg",
+      "excerpt": "한국출판인회의 7월 조사에서 출판사 188곳 중 76.1%가 생성형 AI를 콘텐츠 제작에 활용한다고 답한 가운데, 가이드라인 없이 AI를 쓰는 중소 출판사에서 편집자·디자이너 인력 조정이 논의되고 있다."
+    },
+    {
+      "title": "À Montreuil, les artistes-auteurs font entendre leurs revendications pour l'élection présidentielle",
+      "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
+      "source": "Livres Hebdo",
+      "tool": "Books",
+      "accent": "#eb367f",
+      "motif": "swatch",
+      "rationale": "A new event: at the Montreuil children's book fair (SLPJ), French author organisations set out their presidential-election demands, including AI regulation. This gives the section a French and policy angle. The consultation details overlap the 11-26 ActuaLitté card, so the writer must lead with the demands.",
+      "published_iso": "2026-11-26T20:16:05+01:00",
+      "og_image": null,
+      "excerpt": "At the Montreuil children's book fair (SLPJ), author organisations set out presidential-election demands on pay, status, contracts and AI regulation; SNE, Sofia and CFC detailed how the citizen consultation on AI will run."
+    }
+  ]
 }

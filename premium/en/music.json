@@ -12817,6 +12817,113 @@
           "x": "Suno will continue to fight the lawsuit, arguing it misrepresents how its technology works and questioning whether state publicity rights protect artist names in the ways claimed."
         }
       ]
+    },
+    "music/arrange-vocal-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Adding a singing voice to an existing piano recording requires decisions about melody, syllable placement, pronunciation, timing, and vocal register. ARRANGE organizes this work as a sequence of agent skills with readable intermediate artifacts and composer approval checkpoints."
+        },
+        {
+          "t": "p",
+          "x": "An LLM translates instructions in plain English, notes played on a keyboard, and vocal references into local edits; deterministic scripts validate and apply those edits before open audio models render the result. The Score Canvas makes note, syllable, and pronunciation decisions inspectable and editable."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+          "cap": "Schematic score example from the ARRANGE project page. Notes share syllable labels, display indices, and per-note sounds."
+        },
+        {
+          "t": "p",
+          "x": "In a benchmark of 16 revision requests, three draws per request, and five LLMs, typed edits achieved exact-change correctness of 0.83-0.98, compared with 0.33-0.69 for whole-plan rewriting without ARRANGE instructions. Author listening evaluations include 185 listening presentations across eight copied voices."
+        },
+        {
+          "t": "p",
+          "x": "The contribution is an interaction architecture for retaining musical decisions through inspectable intermediate representations, rather than a new singing model or evidence of general usability."
+        }
+      ]
+    },
+    "music/whoplays-video-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When two musicians in an ensemble play the same instrument, they sound alike and their instruments look alike. Audio-only separators, and audio-visual separators that rely on appearance, cannot tell them apart. What still differs is how each player moves, and when."
+        },
+        {
+          "t": "p",
+          "x": "A user clicks one musician in a video and receives that musician's sound alone. The model follows the clicked player and describes them with high level video features and the velocities of body and hand keypoints. A pretrained music separator attends to these tokens through cross-attention."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+          "cap": "Method overview. A click selects the target player. Tracked crops provide video features and keypoint velocities, which condition a pretrained music separator through cross-attention."
+        },
+        {
+          "t": "p",
+          "x": "On 58 players in URMP, each sharing an instrument with at least one other player in the piece, the model reaches a median SDR of 5.3 dB, while four released separators, audio-only and audio-visual, stay at or below 0.3 dB."
+        },
+        {
+          "t": "p",
+          "x": "Tests show that the gain comes from movement: replacing the video with a still frame removes it, and so does shifting the video by a fraction of a second against the audio."
+        }
+      ]
+    },
+    "music/distrokid-suno-data-handover": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Amid legal pressure from Universal Music Group (UMG) and Sony Music, DistroKid has provided data about the prevalence of AI-generated music moving through its pipes."
+        },
+        {
+          "t": "p",
+          "x": "A Monday (Nov. 16) court filing says DistroKid has complied with the third-party subpoena served by UMG and Sony as part of their copyright infringement lawsuit against AI music service Suno. The subpoena sought numbers regarding how much of the music that passes through the distributor is thought to be made with Suno and other AI generators."
+        },
+        {
+          "t": "p",
+          "x": "UMG and Sony say this data is key to proving that Suno-generated music is eating into their market share and royalty distributions — a key part of the “fair use” inquiry. DistroKid is not a party to the Suno suit."
+        },
+        {
+          "t": "p",
+          "x": "DistroKid initially refused, leading the labels to initiate a legal action last month seeking to force compliance. The distributor has since produced responsive documents, and the subpoena petition was withdrawn."
+        },
+        {
+          "t": "p",
+          "x": "UMG still has an ongoing lawsuit, filed in September, that alleges DistroKid is to blame for a surge in AI music on streaming services like Spotify."
+        }
+      ]
+    },
+    "music/bumastemra-yourneurotune-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
+          "cap": "The Hague, Netherlands. Photo Credit: Alireza Parpaei"
+        },
+        {
+          "t": "p",
+          "x": "Days after threatening legal action against YourNeuroTune, BumaStemra is taking the AI background music provider to court."
+        },
+        {
+          "t": "p",
+          "x": "BumaStemra confirmed the lawsuit in an email to Digital Music News on Thursday (November 26th). According to filings reviewed by DMN, the action is now proceeding in earnest in The Netherlands, with longtime IP attorney (and professor) Dirk Visser spearheading the legal strategy."
+        },
+        {
+          "t": "p",
+          "x": "On Tuesday the Dutch collecting society had presented YourNeuroTune with an ultimatum: shut down by noon the following day or face litigation. Per its website, YourNeuroTune offers a library of “premium” royalty-free music, “refreshed with new tracks every week,” for gyms, grocery stores, and other commercial establishments."
+        },
+        {
+          "t": "p",
+          "x": "YourNeuroTune allegedly used (and perhaps still uses) Suno to pump out the audio. DMN identified one generation plugged on YourNeuroTune’s homepage and attributed to the entity’s co-founder on Suno."
+        },
+        {
+          "t": "p",
+          "x": "Summary proceedings are scheduled for February 19th in a court in The Hague. YourNeuroTune seemingly released its App Store and Play Store apps in the States this past September."
+        },
+        {
+          "t": "p",
+          "x": "BumaStemra v. YourNeuroTune could be a harbinger of things to come: different AI audio companies, multiple also based in Europe, claim they can help customers save by putting public performance licenses in the rearview."
+        }
+      ]
     }
   }
 }

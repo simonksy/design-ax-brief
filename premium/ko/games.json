@@ -17815,6 +17815,141 @@
           "yt": "6GYU5as78CQ"
         }
       ]
+    },
+    "games/unity-cli-assetstore-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "이제 Unity CLI로 Claude Code, Codex, Grok Build, Google Antigravity 같은 코딩 에이전트를 Unity Asset Store와 60+ AI 에셋 생성기에 연결할 수 있다. 에이전트가 에셋을 찾아 내려받거나 생성해서 Unity 프로젝트에 곧바로 넣는다. 숲속 공터 블록아웃을 맡기면 Asset Store에서 스타일에 맞는 소나무를 찾아 그 모델 하나만 받아 온다. 소나무가 들어 있던 2 GB 환경 팩을 통째로 받지는 않는다."
+        },
+        {
+          "t": "p",
+          "x": "새 Asset Library 플러그인은 Unity CLI와 맞물려 기존 .unitypackage 형식을 쪼개고, 필요할 때 프리팹을 하나씩 보여 준다. 650 MB짜리 중세 소품 팩 대신 나무통 하나만 가져오는 식이다. 삼각형 수나 애니메이션 리깅 같은 정보도 같이 뜬다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "원하는 에셋이 없으면 에이전트가 CLI로 AI 생성기를 돌린다. 스프라이트, 3D 모델, 효과음 등을 만들고 배경 제거와 업스케일링까지 한다. 견적은 무료다. 생성된 파일마다 어떤 모델과 프롬프트를 썼고 비용이 얼마였는지 기록된다. Unity ID 하나면 스토어와 60+ 모델을 모두 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "두 기능 모두 오픈 베타다. 무료 에셋은 누구나 Asset Store CLI로 받을 수 있다. AI Generators는 Unity 유료 플랜 전체에 포함되며 플랜의 크레딧 할당량에서 차감된다."
+        }
+      ]
+    },
+    "games/inworld-voice-isolator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Inworld가 첫 오픈소스 모델 Voice Isolator를 공개했다. 녹음된 목소리의 음색과 숨소리, 레벨은 그대로 두고 배경 잡담과 음악, 과도음만 걷어 내는 모델이다. 48 kHz에서 작동하고 체크포인트는 두 가지다. 기존 녹음에서 최고 품질을 내는 오프라인 모델과, 20 ms 룩어헤드로 스트리밍하는 라이브 애플리케이션용 실시간 모델이다."
+        },
+        {
+          "t": "p",
+          "x": "디노이저 대부분은 웃음과 숨소리, 한숨을 잡음으로 여겨 지운다. Voice Isolator는 이 소리를 남기도록 학습했다. 실시간 대화에서 이런 소리는 음성 에이전트에게 많은 신호를 주고, 에이전트가 언제 말을 받을지 가늠하는 데도 쓰인다."
+        },
+        {
+          "t": "p",
+          "x": "Inworld는 오픈소스 모델을 평가하려고 여러 언어와 조건의 실제 발화를 모아 VIBE(Voice Isolation Benchmark and Evals)를 만들었다. 시험한 오픈소스 디노이저 중에서는 자사 모델이 가장 좋은 성능을 냈다. VIBE는 당분간 공개하지 않는다. 가중치는 Hugging Face에서 받을 수 있고 모델은 CUDA, Apple 실리콘, CPUs에서 돈다."
+        },
+        {
+          "t": "p",
+          "x": "Voice Isolator는 지금은 디노이징만 한다. 후속 학습이나 실시간 speech-to-text에 편향이 끼어들지 않게 하려는 선택이다. 라이선스는 Apache 2.0이며 GitHub와 Hugging Face에서 받을 수 있다."
+        }
+      ]
+    },
+    "games/nexon-nexathon-ax": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "넥슨은 지난 24일부터 26일까지 판교 사옥에서 임직원 대상 창의 프로그램 '크리에이티브 어택(Creative Attack)'을 진행했다. 올해 행사는 '오래 기억될 세계'를 주제로, 분야별 창작자와의 대담과 함께 사내 AX 경진대회인 '넥커톤' 본선 피칭데이를 편성해 AI로 만든 결과물을 선보였다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+          "cap": "넥슨의 '크리에이티브 어택' 대담 세션 전경. [사진=넥슨]"
+        },
+        {
+          "t": "p",
+          "x": "1, 2일차에는 이종범 만화가와 이낙준 작가, 김상욱 물리학자와 김겨울 작가, 장동선 뇌과학자와 조승연 작가, 유현준 건축가와 김태호 PD가 네 차례 대담을 이어갔다."
+        },
+        {
+          "t": "p",
+          "x": "26일 판교 사옥 1994홀에서 열린 넥커톤 본선 피칭데이에서는 예선을 통과한 팀들이 AI로 구현한 결과물을 직접 소개했다. 올해는 'AX 시대의 새로운 창작 경험'을 주제로 189건이 출품돼 20개팀이 본선에 올랐다. 콘텐츠에 AI를 접목해 기존과 다른 플레이 경험을 구현한 게임 프로토타입이 제일 큰 비중을 차지했다. 본선을 거쳐 선정된 5개팀은 12월 결선에서 최종 수상작을 가리며, 넥슨은 우수 출품작의 실제 게임 개발·업무 적용을 검토할 계획이다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
+          "cap": "'넥커톤' 본선 피칭데이 전경. [사진=넥슨]"
+        },
+        {
+          "t": "p",
+          "x": "심사에 참여한 황재호 민트로켓 대표는 \"각자 발견한 문제를 AI로 풀어가는 과정이 신선했고 상당수는 현업에서 바로 쓸 수 있을 만큼 완성도가 높았다\"고 평가했다. 넥슨 인재성장팀 이은욱 부장은 \"AI가 답을 내놓는 시대일수록 무엇을 만들고 싶은지 묻고 직접 만들어보는 경험이 중요하다고 생각한다\"고 말했다."
+        }
+      ]
+    },
+    "games/citizen-sleeper-human-made": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Citizen Sleeper를 만든 Gareth Damian Martin(스튜디오명 Jump Over the Age로도 알려져 있다)은 gen-AI가 넘쳐나면서 게임 제작자들이 거꾸로 human-made라는 점을 앞세워 홍보하는 때가 오고 있다고 본다."
+        },
+        {
+          "t": "p",
+          "x": "“이미 그렇게 하고 있다. 맞다, 맞다, 맞다. 100퍼센트다.” Damian Martin은 신작 Signet City를 이야기하며 이렇게 말했다. “제 퍼블리셔 [Fellow Traveller]도 제 게임에서 그런 걸 더 하고 싶다고 이미 말하고 있었다. 특히 이번에는 제가 아트까지 맡고 있기 때문이다.”"
+        },
+        {
+          "t": "video",
+          "yt": "jtqxt6-tUEE"
+        },
+        {
+          "t": "p",
+          "x": "Citizen Sleeper 시리즈는 아트를 외부에 맡겼지만 Signet City는 Damian Martin이 직접 그리고, 제작에 gen-AI를 쓰지 않는다. “AI 때문에 우리가 그 점을 더 알아차리게 된다면 좋은 일이라고 생각한다... 우리가 어쩌면 잊고 있던 방식으로 human-made의 가치를 높여 준다면, 그것이 그 과정에서 나올 수 있는 유일한 좋은 점이다.”"
+        },
+        {
+          "t": "p",
+          "x": "“하지만 실제 위협이 있다.” Damian Martin은 이렇게 덧붙였다. 대기업에서 게임을 만드는 사람들이 “매우 형편없는 대우를 받고 있다... 임금을 주는 사람들조차 그들의 인간성을 존중하지 않는데, 그들이 기계로 대체되지 않을 이유가 있겠나?”라는 지적이다. Signet City는 아직 출시일이 없다. 올여름 발표 때 개발이 절반쯤 진행됐다고 알려졌다."
+        }
+      ]
+    },
+    "games/games-krafton-raon1-mini-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON, Inc.가 자체 개발한 30-billion (30B) 파라미터 대규모 언어 모델(LLM) Raon-1 mini의 정식 버전을 공개했다. 10월 프리뷰에 이은 이번 버전은 추론과 에이전트 작업 성능을 끌어올렸고, 응답 모드 여섯 가지를 새로 골라 쓸 수 있게 했다."
+        },
+        {
+          "t": "p",
+          "x": "Raon-1 mini는 MultiChallenge에서 64.9점으로 프리뷰보다 5.9점 올랐고, 비슷한 규모의 해외 비교 모델 여섯 개를 앞섰다. GDPVal 72.3점, BrowseComp Plus 55.9점은 비교 대상 Mixture of Experts (MoE) 기반 모델 가운데 가장 높다."
+        },
+        {
+          "t": "p",
+          "x": "새 추론 길이 조절 기능은 추론 수준 다섯 단계(low, medium, high, xhigh, max)에, 추론 없이 곧바로 답하는 표준 응답 모드(none)를 더했다."
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON은 모델을 처음부터 직접 설계하고 학습시켰다. 약 30B 파라미터 가운데 4B 파라미터만 활성화하는 MoE 구조에 자체 Linear Attention을 얹었다. 라이선스는 이전처럼 Apache 2.0이다. 연구·상업용으로 Hugging Face에 올라 있고 플레이그라운드와 APIs도 열려 있다. KRAFTON은 더 큰 Raon-1과 실시간 full-duplex 음성 모델도 내놓을 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON의 CAIO Kangwook Lee는 “Raon-1 mini는 모델 설계부터 학습까지 모든 단계를 직접 다루며 KRAFTON이 쌓아 온 기술력을 보여 준다”고 말했다."
+        }
+      ]
     }
   }
 }

@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "design",
   "seeds": [],
-  "rotation_note": "Unattended override run (planner_brief 2026-11-28): ALL of sections.design core + the ENTIRE pool (tools_creative, tools_design_code, models_labs, concepts, people, frontier_broad, social) are working keywords; no rotating subset. No WebSearch used in planning. Day-of-year 332 decides ORDER/emphasis only: each pool list is rotated to start at index (332 mod len). tools_creative 332%12=8 -> Krea/Stable Diffusion/Flux/Higgsfield/Kling/Runway lead (Midjourney deprioritized: Niji V8 carded 11-27; Higgsfield only beyond MAGI-2). tools_design_code 332%12=8 -> Generative UI/Design-to-code/Vibe coding/MCP lead, then Figma/Claude Design/Claude Code/v0 (module.build carded 11-27, so another standalone design+code editor needs a clear new angle; Figma/Framer/Canva still cooling). models_labs 332%10=2 -> Anthropic/Gemini/Meta/Ollama/Llama/Mistral lead. concepts 332%6=2 -> Physical AI/Embodied AI/World models/Multimodal AI lead. people 332%9=8 -> Jensen Huang/LeCun/Karpathy/Amodei lead. frontier_broad 332%20=12 -> ElevenLabs/Hugging Face/open-source AI/AI safety lead, with XR terms (Vision Pro/Quest/Spatial/Ray-Ban) still pulled forward because vr has been empty all week. social 332%11=2 -> The AI Advantage/Fireship/DesignCourse/tutorials lead. YouTube channel offset (332*5) mod 13 = 9 -> Jesse Showalter, AI Jason, Two Minute Papers, Theo - t3.gg lead. IG offset 332 mod 7 = 3 -> midjourney (skip: Niji covered), so runway + designspiration. Category state after 11-27 (Ming-Image 0.2 RGBA layers + Midjourney Niji V8 = render x2; Modusolution Gstar3D = cad; module.build = figma; Carlo Ratti AI-curated Seoul Biennale = workflow): vr -> empty for a week, TOP priority (visionOS/Android XR/Galaxy XR/Quest/Ray-Ban Display/Snap Specs/World Labs); tokens -> empty 11-27, want a real design-system/token release (zeroheight, Tokens Studio, Storybook, Material/Fluent/Carbon/Polaris/Penpot), not MCP plumbing; render -> two image models carded 11-27, so only a clearly NEW video/3D model or rendering-tool release (Krea/FLUX/Stability/Kling/Runway/Veo/Luma/Pika/Firefly/Blender/Houdini), not another open image model; cad -> only a new product-design/text-to-CAD release (Onshape/SolidWorks/Fusion/Zoo/Leo/Vizcom/Shapr3D/nTop), not another Korean expo booth; figma -> Lovable/Bolt/Cursor/v0/Builder.io/generative-UI launches; workflow -> design-team AX case study with numbers or a lab multimodal/agent feature, not curator/biennale appointments. Today is Sat 11-28, Thanksgiving weekend: US vendor blogs are quiet, lean on Korean, Japanese, Chinese and European outlets and on 11-26/11-27 posts not yet carded; fresh window roughly 11-26 through 11-28. Ignore Black Friday / Cyber Monday deal posts (not news). Per memory: prefer outlet RSS/sitemap_news for recency over evergreen site: results; reject non-AI advertorials; check republished-date traps (dateFirstPublished); check cross-section dups with gadgets (XR/Ray-Ban/humanoids/smart glasses), movies (Runway/Kling/Veo/Luma/Sora), music (Suno/Udio/ElevenLabs), marketing (Canva/Adobe GenStudio/Firefly ads), games (world models, Genie, Unreal), science (simulation/physics AI) and politics (AI labeling/C2PA, copyright) before picking.",
+  "rotation_note": "Unattended override run (planner_brief 2026-11-29): ALL of sections.design core + the ENTIRE pool (tools_creative, tools_design_code, models_labs, concepts, people, frontier_broad, social) are working keywords; no rotating subset. No WebSearch used in planning. Brief cites day-of-year 332, but 2026-11-29 is actually day 333 (332 was used 11-28), so 333 is used to keep emphasis moving: each pool list is rotated to start at index (333 mod len). tools_creative 333%12=9 -> Krea/Stable Diffusion/Flux lead, then Higgsfield/Kling/Runway/Sora (Midjourney cooling: Niji V8 carded 11-27). tools_design_code 333%12=9 -> Design-to-code/Vibe coding/MCP lead, then Figma/Claude Design/Claude Code (Clay UI agent-component skill carded 11-28, module.build 11-27: need a distinct launch). models_labs 333%10=3 -> Gemini/Meta/Ollama/Llama/Mistral/Grok lead. concepts 333%6=3 -> Embodied AI/World models/Multimodal AI lead. people 333%9=0 -> LeCun/Karpathy/Amodei/Altman lead. frontier_broad 333%20=13 -> Hugging Face/open-source AI/AI safety/AI regulation/Enterprise agents/Nvidia lead, with XR terms (Vision Pro/Quest/Spatial/Ray-Ban) pulled forward because vr has had no card for 8+ days. social 333%11=3 -> The AI Advantage/Fireship/DesignCourse lead. YouTube channel offset (333*5) mod 13 = 1 -> Vercel, Adobe, Microsoft Design, Google Design lead. IG offset 333 mod 7 = 4 -> runway, designspiration. Category state after 11-28 (Tencent Hy3D 3.6 + Cascadeur 2026.3 = render x2; THEIA drawing-to-CAD = cad; UX Collective solo-designer AI workflows = workflow; Clay UI real-components agent skill = figma/tokens): vr -> TOP priority (visionOS/Android XR/Galaxy XR/Quest/Ray-Ban Display/Snap Specs/World Labs); tokens -> want a real design-system/token release (zeroheight, Tokens Studio, Storybook, Material/Fluent/Carbon/Polaris/Penpot), not another agent-component skill; render -> cooling after 3D x2 two days running, only a clearly NEW video/image-editing model or rendering-tool release (Krea/FLUX/Stability/Kling/Runway/Veo/Luma/Pika/Firefly/Blender), not another 3D-gen model; cad -> third CAD pick in a row would be heavy, only a major vendor (Onshape/SolidWorks/Fusion/Creo/Zoo/Vizcom) release; figma -> Lovable/Bolt/Cursor/v0/Builder.io/generative-UI launches; workflow -> design-team AX case study with numbers or a lab multimodal/agent feature, not another personal-essay workflow post. Today is Sun 11-29, end of Thanksgiving weekend: US vendor blogs quiet, lean on Korean, Japanese, Chinese and European outlets and on 11-27/11-28 posts not yet carded; fresh window roughly 11-27 through 11-29. Ignore Black Friday / Cyber Monday deal posts. Per memory: prefer outlet RSS/sitemap_news over evergreen site: results; reject non-AI advertorials; check republished-date traps (dateFirstPublished); check cross-section dups with gadgets (XR/Ray-Ban/humanoids/smart glasses), movies (Runway/Kling/Veo/Luma/Sora, Cascadeur-style animation tools), music (Suno/Udio/ElevenLabs), marketing (Canva/Adobe GenStudio/Firefly ads), games (world models, Genie, Unreal/MetaHuman, Hunyuan 3D), science (simulation/physics AI) and politics (AI labeling/C2PA, copyright) before picking.",
   "recently_covered_deprioritized": [
-    "inclusionAI Ming-Image-0.2-Design open 6B model, RGBA layer decomposition down to characters (Hugging Face, 2026-11-27)",
-    "Modusolution Gstar3D cloud 3D CAD from natural language / drawing images at SMATEC 2026 (etnews, 2026-11-27)",
-    "module.build design+code editor by Bohdan Matviyev, BYO Claude/Codex/Kimi, closed alpha (dev.ua, 2026-11-27)",
-    "Midjourney Niji V8 anime model, character reference editing (ASCII.jp, 2026-11-27)",
-    "Carlo Ratti named Seoul Biennale 2027 curator with AI assistant curator, theme on Dec 8 (Dezeen, 2026-11-27) -- follow-up only on Dec 8 reveal",
-    "Nomic AI agents draft editable CAD drawings DWG/DXF (AEC Magazine, 2026-11-26)",
-    "Canva MCP server GA + REST APIs/CLI for agents, Anthropic partnership (Dataconomy, 2026-11-26)",
-    "NVIDIA Nemotron-Labs-Image-30B-A3B 'Pixel as Code' open weights (Hugging Face, 2026-11-26)",
-    "Sand AI MAGI-2 joint video+sound model on Higgsfield (Higgsfield, 2026-11-26)",
-    "Claude Skills over MCP public beta; MCP Tasks + Elicitation GA (Claude, 2026-11-26)",
-    "Figma agent GA in FigJam and Figma Slides; Framer Automations/Connectors/Slack Agent; NYT vs Photoshop 2027 C2PA; Cognitive Design 2.3; Claude Artifacts desktop apps (2026-11-25)",
-    "Maxon Plus AI generators; Motif BIM 2.0 BHoM; LexisNexis AI-verify UX; coding-agent spacing scale (2026-11-24)",
-    "SK Ecoplant AXen; Gemini for Mac Computer Use; Siemens/AGIBOT MCP; Comsol 2027 MCP; Claude prototype + Webflow MCP (2026-11-23)",
-    "Figma Specs -> coding-agent plan; NN/g synthesized findings; Envato AI report; Canva gen-AI toggle; Supernova AGENTS.md; NVIDIA Omniverse/SimReady (2026-11-20..22)"
+    "Tencent Hunyuan Hy3D 3.6 high-poly PBR 3D generation, API on Tencent Cloud (Pandaily, 2026-11-28) -- no other Hunyuan 3D pick unless open-weights release",
+    "Nekki Cascadeur 2026.3 MetaHuman faces, IK Chains, Mocap Cleaning, AI Cloud, MCP/Claude Code scene editing (AWN, 2026-11-28)",
+    "Spare Parts 3D THEIA drawing-to-CAD native SolidWorks/NX models (DEVELOP3D, 2026-11-28)",
+    "UX Collective: How do I use AI as a solo designer (Claude Code prototypes, Figma Make, Gemini synthesis, Rovo) (2026-11-28)",
+    "Clay UI MIT CLI + agent skill pulling real shadcn/Radix/Base UI components into coding agents (2026-11-28)",
+    "inclusionAI Ming-Image-0.2-Design RGBA layer decomposition (Hugging Face, 2026-11-27)",
+    "Modusolution Gstar3D cloud 3D CAD at SMATEC 2026 (etnews, 2026-11-27)",
+    "module.build design+code editor closed alpha (dev.ua, 2026-11-27)",
+    "Midjourney Niji V8 anime model (ASCII.jp, 2026-11-27)",
+    "Carlo Ratti Seoul Biennale 2027 curator with AI assistant curator (Dezeen, 2026-11-27) -- follow-up only on Dec 8 theme reveal",
+    "Nomic AI agents draft DWG/DXF; Canva MCP GA + Anthropic; NVIDIA Nemotron-Labs-Image 'Pixel as Code'; Sand AI MAGI-2 on Higgsfield; Claude Skills over MCP beta (2026-11-26)",
+    "Figma agent GA in FigJam/Slides; Framer Automations/Connectors; NYT vs Photoshop 2027 C2PA; Cognitive Design 2.3; Claude Artifacts desktop apps (2026-11-25)",
+    "Maxon Plus AI generators; Motif BIM 2.0; LexisNexis AI-verify UX; coding-agent spacing scale (2026-11-24)",
+    "SK Ecoplant AXen; Gemini for Mac Computer Use; Siemens/AGIBOT MCP; Comsol 2027 MCP; Webflow MCP (2026-11-23)"
   ],
   "working_keywords": {
     "core": [
-      {"keyword": "AI Design Tool", "expansions": ["AI design tool launch end of November 2026", "AI UI generator new release", "AI 디자인 툴 출시", "AIデザインツール 新機能"]},
+      {"keyword": "AI Design Tool", "expansions": ["AI design tool launch late November 2026", "AI UI generator new release", "AI 디자인 툴 출시", "AIデザインツール 新機能"]},
       {"keyword": "Design AX", "expansions": ["design team AI transformation case study with metrics", "디자인 AX 사례", "디자인 조직 AI 전환", "in-house design org AI agent rollout"]},
       {"keyword": "AI Workflow", "expansions": ["designer agentic workflow launch", "AI 워크플로우 디자이너", "creative ops AI pipeline", "design handoff AI agent"]}
     ],
     "pool": {
       "tools_creative": [
         {"keyword": "Krea", "expansions": ["Krea realtime video", "Krea new model", "Krea nodes / 3D"]},
-        {"keyword": "Stable Diffusion", "expansions": ["Stability AI new model", "ComfyUI release (not Comfy Cloud builds)", "Stable Virtual Camera / 3D"]},
+        {"keyword": "Stable Diffusion", "expansions": ["Stability AI new model", "ComfyUI release", "Stable Virtual Camera"]},
         {"keyword": "Flux", "expansions": ["Black Forest Labs FLUX new model", "FLUX Kontext editing", "BFL API update"]},
         {"keyword": "Higgsfield", "expansions": ["Higgsfield new tool (not MAGI-2)", "Higgsfield Soul / Popcorn", "힉스필드"]},
-        {"keyword": "Kling", "expansions": ["Kling AI new model", "Kuaishou Kling 3 update", "可灵 AI"]},
+        {"keyword": "Kling", "expansions": ["Kling AI new model", "Kuaishou Kling update", "可灵 AI"]},
         {"keyword": "Runway", "expansions": ["Runway Aleph / Gen-4.5", "Runway GWM world model", "런웨이 AI"]},
         {"keyword": "Sora", "expansions": ["Sora app update", "OpenAI video model", "소라 영상"]},
         {"keyword": "Midjourney", "expansions": ["Midjourney V8 / video (not Niji V8)", "Midjourney style creator", "미드저니"]},
@@ -41,22 +41,21 @@
         {"keyword": "Pika", "expansions": ["Pika Labs new model", "Pika app update"]}
       ],
       "tools_design_code": [
-        {"keyword": "Generative UI", "expansions": ["AG-UI protocol", "CopilotKit generative UI", "생성형 UI (not Stitch/A2UI)"]},
         {"keyword": "Design-to-code", "expansions": ["Builder.io Fusion", "Anima / Locofy AI", "디자인 투 코드"]},
         {"keyword": "Vibe coding", "expansions": ["vibe coding designers", "바이브 코딩", "prompt-to-app"]},
-        {"keyword": "Model Context Protocol", "expansions": ["new design-tool MCP server (not Canva/Figma/Silo/Webflow/Comsol)", "MCP Apps UI"]},
+        {"keyword": "Model Context Protocol", "expansions": ["new design-tool MCP server (not Canva/Figma/Webflow/Comsol/Cascadeur)", "MCP Apps UI"]},
         {"keyword": "Figma", "expansions": ["Figma new product beyond agent/Specs", "Figma Weave", "피그마 AI"]},
         {"keyword": "Claude Design", "expansions": ["Claude design feature (not Artifacts desktop/Skills over MCP)", "Claude for designers"]},
-        {"keyword": "Claude Code", "expansions": ["Claude Code frontend design skill", "Claude Code designer plugins"]},
-        {"keyword": "v0 Vercel", "expansions": ["v0.app new feature (not Astryx)", "Vercel AI SDK UI"]},
+        {"keyword": "Claude Code", "expansions": ["Claude Code frontend design skill (not Clay UI)", "Claude Code designer plugins"]},
+        {"keyword": "v0 Vercel", "expansions": ["v0.app new feature", "Vercel AI SDK UI"]},
         {"keyword": "Framer AI", "expansions": ["Framer Workshop", "프레이머 AI"]},
         {"keyword": "Cursor", "expansions": ["Cursor visual editor / design mode", "Cursor browser agent"]},
-        {"keyword": "Lovable", "expansions": ["Lovable new feature (not Drafts)", "러버블"]},
-        {"keyword": "Bolt", "expansions": ["Bolt.new update", "StackBlitz Bolt design system import"]}
+        {"keyword": "Lovable", "expansions": ["Lovable new feature", "러버블"]},
+        {"keyword": "Bolt", "expansions": ["Bolt.new update", "Bolt design system import"]},
+        {"keyword": "Generative UI", "expansions": ["AG-UI protocol", "CopilotKit generative UI", "생성형 UI"]}
       ],
       "models_labs": [
-        {"keyword": "Anthropic", "expansions": ["Claude model release", "Claude for Chrome", "Anthropic design partnership (not Canva)"]},
-        {"keyword": "Gemini", "expansions": ["Gemini design feature (not Mac Computer Use/Stitch)", "Google Mixboard", "제미나이 디자인"]},
+        {"keyword": "Gemini", "expansions": ["Gemini design feature (not Mac Computer Use)", "Google Mixboard / Stitch update", "제미나이 디자인"]},
         {"keyword": "Meta", "expansions": ["Meta SAM 3D", "Meta Vibes", "Meta AI image editing"]},
         {"keyword": "Ollama", "expansions": ["Ollama local vision models", "local LLM designers"]},
         {"keyword": "Llama", "expansions": ["Llama model release", "Meta open weights"]},
@@ -64,18 +63,18 @@
         {"keyword": "Grok xAI", "expansions": ["Grok Imagine", "xAI image video model"]},
         {"keyword": "DeepSeek", "expansions": ["DeepSeek new model", "DeepSeek multimodal"]},
         {"keyword": "OpenAI", "expansions": ["GPT Image new version", "OpenAI Apps SDK", "Codex frontend design"]},
-        {"keyword": "ChatGPT", "expansions": ["ChatGPT apps / canvas", "ChatGPT Atlas agent", "ChatGPT image editing"]}
+        {"keyword": "ChatGPT", "expansions": ["ChatGPT apps / canvas", "ChatGPT Atlas agent", "ChatGPT image editing"]},
+        {"keyword": "Anthropic", "expansions": ["Claude model release", "Claude for Chrome", "Anthropic design partnership (not Canva)"]}
       ],
       "concepts": [
-        {"keyword": "Physical AI", "expansions": ["Nvidia Cosmos", "physical AI product design", "피지컬 AI"]},
         {"keyword": "Embodied AI", "expansions": ["robot foundation model", "embodied AI industrial design", "체화 AI"]},
         {"keyword": "World models", "expansions": ["Genie 3", "World Labs Marble", "3D world generation", "월드 모델"]},
-        {"keyword": "Multimodal AI", "expansions": ["native image generation", "image editing model (not Ming/Nemotron/MAI)", "멀티모달 AI"]},
+        {"keyword": "Multimodal AI", "expansions": ["native image generation", "image editing model (not Ming/Nemotron)", "멀티모달 AI"]},
         {"keyword": "AI Agent", "expansions": ["AI agent for designers", "computer-use agent creative apps", "AI 에이전트 디자인"]},
-        {"keyword": "Agentic AI", "expansions": ["agentic UX launch", "designing for agents", "에이전틱 AI"]}
+        {"keyword": "Agentic AI", "expansions": ["agentic UX launch", "designing for agents", "에이전틱 AI"]},
+        {"keyword": "Physical AI", "expansions": ["Nvidia Cosmos", "physical AI product design", "피지컬 AI"]}
       ],
       "people": [
-        {"keyword": "Jensen Huang", "expansions": ["Nvidia physical AI", "RTX AI"]},
         {"keyword": "Yann LeCun", "expansions": ["LeCun world model startup AMI", "JEPA"]},
         {"keyword": "Andrej Karpathy", "expansions": ["Karpathy vibe coding", "Eureka Labs"]},
         {"keyword": "Dario Amodei", "expansions": ["Anthropic CEO interview"]},
@@ -83,12 +82,12 @@
         {"keyword": "Demis Hassabis", "expansions": ["DeepMind Genie", "Hassabis world models"]},
         {"keyword": "Fei-Fei Li", "expansions": ["World Labs", "spatial intelligence"]},
         {"keyword": "Ilya Sutskever", "expansions": ["Safe Superintelligence SSI"]},
-        {"keyword": "Mira Murati", "expansions": ["Thinking Machines Lab", "Tinker"]}
+        {"keyword": "Mira Murati", "expansions": ["Thinking Machines Lab", "Tinker"]},
+        {"keyword": "Jensen Huang", "expansions": ["Nvidia physical AI", "RTX AI"]}
       ],
       "frontier_broad": [
-        {"keyword": "ElevenLabs", "expansions": ["ElevenLabs image video", "voice UI design"]},
-        {"keyword": "Hugging Face", "expansions": ["Hugging Face trending video/3D model (not Ming/Nemotron)", "HF Spaces design"]},
-        {"keyword": "open-source AI", "expansions": ["open-weights video/3D model", "오픈소스 AI"]},
+        {"keyword": "Hugging Face", "expansions": ["Hugging Face trending video/image-edit model", "HF Spaces design"]},
+        {"keyword": "open-source AI", "expansions": ["open-weights video model", "오픈소스 AI"]},
         {"keyword": "AGI", "expansions": ["AGI timeline debate"]},
         {"keyword": "superintelligence", "expansions": ["superintelligence lab", "초지능"]},
         {"keyword": "AI safety", "expansions": ["C2PA content credentials design tools (not NYT Photoshop)", "AI image labeling"]},
@@ -105,13 +104,14 @@
         {"keyword": "Spatial computing", "expansions": ["Android XR", "Galaxy XR", "spatial UI design", "공간 컴퓨팅"]},
         {"keyword": "Meta Ray-Ban", "expansions": ["Meta Ray-Ban Display", "smart glasses UI design", "Snap Specs"]},
         {"keyword": "Suno", "expansions": ["Suno Studio", "Suno new model"]},
-        {"keyword": "Udio", "expansions": ["Udio licensing / relaunch"]}
+        {"keyword": "Udio", "expansions": ["Udio licensing / relaunch"]},
+        {"keyword": "ElevenLabs", "expansions": ["ElevenLabs image video", "voice UI design"]}
       ],
       "social": [
         {"keyword": "The AI Advantage", "expansions": ["site:youtube.com The AI Advantage November 2026"]},
         {"keyword": "Fireship AI", "expansions": ["site:youtube.com Fireship AI November 2026"]},
         {"keyword": "DesignCourse", "expansions": ["site:youtube.com DesignCourse AI 2026"]},
-        {"keyword": "AI design tutorial YouTube", "expansions": ["site:youtube.com Jesse Showalter AI design 2026", "site:youtube.com AI Jason design agent 2026", "site:youtube.com Two Minute Papers November 2026", "site:youtube.com Theo t3.gg AI design 2026"]},
+        {"keyword": "AI design tutorial YouTube", "expansions": ["site:youtube.com Adobe AI design November 2026", "site:youtube.com Microsoft Design AI 2026", "site:youtube.com Google Design AI 2026"]},
         {"keyword": "Midjourney Instagram", "expansions": ["site:instagram.com midjourney (skip unless beyond Niji V8)"]},
         {"keyword": "Runway Instagram", "expansions": ["site:instagram.com runwayapp"]},
         {"keyword": "Awwwards", "expansions": ["Awwwards AI website"]},
@@ -123,49 +123,49 @@
     }
   },
   "categories": [
-    {"category": "figma", "allowed_domains": ["figma.com", "vercel.com", "builder.io", "logrocket.com", "uxdesign.cc", "dev.to", "creativebloq.com", "lovable.dev", "bolt.new", "stackblitz.com", "anima-app.com", "locofy.ai", "cursor.com", "v0.app", "anthropic.com", "claude.com", "framer.com", "copilotkit.ai"], "queries": [
-      "generative UI AG-UI CopilotKit prompt-to-UI launch late November 2026 -Stitch -A2UI -module.build",
-      "Builder.io Fusion Anima Locofy v0 Cursor design-to-code new feature November 2026 -Webflow -Specs -Framer -Astryx",
-      "Lovable Bolt.new Claude Code frontend design vibe coding designers update November 2026 -Drafts -Canva",
-      "바이브 코딩 디자이너 AI 툴 디자인 투 코드 출시 2026년 11월"
-    ]},
-    {"category": "render", "allowed_domains": ["cgchannel.com", "keyshot.com", "80.lv", "fxguide.com", "nvidia.com", "engadget.com", "the-decoder.com", "creativebloq.com", "krea.ai", "bfl.ai", "stability.ai", "higgsfield.ai", "klingai.com", "runwayml.com", "lumalabs.ai", "pika.art", "openai.com", "adobe.com", "blog.google", "deepmind.google", "x.ai", "huggingface.co", "blender.org", "sidefx.com"], "queries": [
-      "Krea FLUX Stability AI Kling Runway new video model designers November 2026 -MAGI -Niji -Ming -Nemotron",
-      "Adobe Firefly Google Veo Nano Banana Luma Pika Grok Imagine update November 2026 -NYT -\"Photoshop 2027\"",
-      "text-to-3D asset generation neural rendering Blender Houdini AI tool release November 2026 -Omniverse -Maxon -KeyShot -Nemotron"
-    ]},
-    {"category": "cad", "allowed_domains": ["engineering.com", "getleo.ai", "autodesk.com", "all3dp.com", "develop3d.com", "onshape.com", "solidworks.com", "3ds.com", "ptc.com", "zoo.dev", "ntop.com", "shapr3d.com", "vizcom.ai", "voxelmatters.com"], "queries": [
-      "Onshape SolidWorks Autodesk Fusion PTC Creo AI assistant product design new feature November 2026 -Nomic -Gstar3D -Comsol -\"Cognitive Design\"",
-      "text-to-CAD Zoo Leo AI Vizcom Shapr3D nTop industrial design AI launch November 2026",
-      "Figure 1X Optimus Boston Dynamics humanoid industrial design physical AI Cosmos November 2026 -AGIBOT"
+    {"category": "vr", "allowed_domains": ["sgwdesignworks.com", "boston-engineering.com", "roadtovr.com", "uploadvr.com", "apple.com", "developer.apple.com", "meta.com", "android-developers.googleblog.com", "worldlabs.ai", "deepmind.google", "snap.com", "mixed-news.com"], "queries": [
+      "Android XR Galaxy XR visionOS spatial computing AI design prototyping late November 2026",
+      "Meta Ray-Ban Display Quest Horizon OS Snap Specs AI creation tool update November 2026",
+      "World Labs Marble Genie world model 3D scene generation designers November 2026 -Hunyuan",
+      "공간 컴퓨팅 XR 스마트 글라스 AI 디자인 2026년 11월"
     ]},
     {"category": "tokens", "allowed_domains": ["parallelhq.com", "mindstudio.ai", "smashingmagazine.com", "css-tricks.com", "dev.to", "uxdesign.cc", "zeroheight.com", "tokens.studio", "storybook.js.org", "m3.material.io", "fluent2.microsoft.design", "carbondesignsystem.com", "polaris.shopify.com", "supernova.io", "penpot.app"], "queries": [
-      "design system tokens AI release zeroheight Tokens Studio Storybook Penpot November 2026 -AGENTS.md -\"Skills over MCP\" -Canva",
+      "design system tokens AI release zeroheight Tokens Studio Storybook Penpot November 2026 -AGENTS.md -\"Clay UI\" -Canva",
       "Material Fluent Carbon Polaris design system agent-readable components update November 2026",
       "디자인 시스템 AI 에이전트 디자인 토큰 자동화 출시 2026년 11월"
     ]},
-    {"category": "vr", "allowed_domains": ["sgwdesignworks.com", "boston-engineering.com", "roadtovr.com", "uploadvr.com", "apple.com", "developer.apple.com", "meta.com", "android-developers.googleblog.com", "worldlabs.ai", "deepmind.google", "snap.com", "mixed-news.com"], "queries": [
-      "Android XR Galaxy XR visionOS spatial computing AI design prototyping November 2026",
-      "Meta Ray-Ban Display Quest Horizon OS Snap Specs AI creation tool update November 2026",
-      "World Labs Marble Genie world model 3D scene generation designers November 2026",
-      "공간 컴퓨팅 XR 스마트 글라스 AI 디자인 2026년 11월"
+    {"category": "figma", "allowed_domains": ["figma.com", "vercel.com", "builder.io", "logrocket.com", "uxdesign.cc", "dev.to", "creativebloq.com", "lovable.dev", "bolt.new", "stackblitz.com", "anima-app.com", "locofy.ai", "cursor.com", "v0.app", "anthropic.com", "claude.com", "framer.com", "copilotkit.ai"], "queries": [
+      "Builder.io Fusion Anima Locofy design-to-code new feature November 2026 -Webflow -Specs -\"Clay UI\" -module.build",
+      "vibe coding designers Lovable Bolt.new Cursor v0 update late November 2026 -Canva",
+      "generative UI AG-UI CopilotKit MCP Apps prompt-to-UI launch November 2026",
+      "바이브 코딩 디자이너 AI 툴 디자인 투 코드 출시 2026년 11월"
+    ]},
+    {"category": "render", "allowed_domains": ["cgchannel.com", "keyshot.com", "80.lv", "fxguide.com", "nvidia.com", "engadget.com", "the-decoder.com", "creativebloq.com", "krea.ai", "bfl.ai", "stability.ai", "higgsfield.ai", "klingai.com", "runwayml.com", "lumalabs.ai", "pika.art", "openai.com", "adobe.com", "blog.google", "deepmind.google", "x.ai", "huggingface.co", "blender.org", "sidefx.com"], "queries": [
+      "Krea FLUX Stability AI ComfyUI new image editing or video model November 2026 -MAGI -Niji -Ming -Nemotron -Hunyuan",
+      "Kling Runway Sora Veo Luma Pika Grok Imagine Firefly update designers November 2026 -NYT",
+      "Blender Houdini neural rendering AI add-on release November 2026 -Cascadeur -Maxon -Omniverse"
+    ]},
+    {"category": "cad", "allowed_domains": ["engineering.com", "getleo.ai", "autodesk.com", "all3dp.com", "develop3d.com", "onshape.com", "solidworks.com", "3ds.com", "ptc.com", "zoo.dev", "ntop.com", "shapr3d.com", "vizcom.ai", "voxelmatters.com"], "queries": [
+      "Onshape SolidWorks Autodesk Fusion PTC Creo AI assistant product design feature November 2026 -THEIA -Nomic -Gstar3D -Comsol",
+      "text-to-CAD Zoo Leo AI Vizcom Shapr3D nTop industrial design AI launch November 2026",
+      "Figure 1X Optimus humanoid embodied AI industrial design Nvidia Cosmos November 2026 -AGIBOT"
     ]},
     {"category": "workflow", "allowed_domains": ["orq.ai", "fastcompany.com", "cio.com", "eleken.co", "palettt.com", "theverge.com", "venturebeat.com", "techcrunch.com", "the-decoder.com", "openai.com", "anthropic.com", "x.ai", "deepseek.com", "mistral.ai", "huggingface.co", "ai.meta.com", "microsoft.com", "adobe.com", "dezeen.com", "zdnet.co.kr", "etnews.com", "aitimes.com"], "queries": [
-      "design team agentic AI workflow rollout case study results November 2026 -survey -Ratti -Biennale -Canva",
-      "Anthropic Gemini Meta Mistral DeepSeek ChatGPT new multimodal agent feature designers November 2026 -Artifacts -\"Skills over MCP\"",
-      "Microsoft Copilot Salesforce Adobe enterprise AI agents creative teams launch November 2026 -Canva -NYT",
+      "design team agentic AI workflow rollout case study results November 2026 -survey -Ratti -\"solo designer\"",
+      "Gemini Meta Mistral Grok DeepSeek ChatGPT new multimodal agent feature for designers November 2026 -Artifacts",
+      "Microsoft Copilot Salesforce Adobe enterprise AI agents creative teams launch November 2026 -Canva",
       "AI 디자인 워크플로우 도입 사례 디자인 AX 2026년 11월 -AXen",
-      "Jensen Huang LeCun Karpathy Amodei Hassabis design AI announcement November 2026"
+      "LeCun Karpathy Amodei Altman Jony Ive io design AI announcement November 2026"
     ]},
     {"category": "social", "allowed_domains": ["youtube.com", "youtu.be", "instagram.com"], "queries": [
-      "site:youtube.com Jesse Showalter AI design 2026",
-      "site:youtube.com AI Jason design agent November 2026",
-      "site:youtube.com Two Minute Papers November 2026",
-      "site:youtube.com Theo t3.gg AI design November 2026",
+      "site:youtube.com Vercel v0 November 2026",
+      "site:youtube.com Adobe Firefly AI design November 2026",
+      "site:youtube.com Microsoft Design AI 2026",
+      "site:youtube.com Google Design AI 2026",
       "site:youtube.com The AI Advantage November 2026",
       "site:instagram.com runwayapp",
       "site:instagram.com designspiration AI"
     ]}
   ],
-  "wildcard": "new AI design tool launch this weekend Krea OR FLUX OR \"Android XR\" OR zeroheight OR \"Tokens Studio\" OR Vizcom OR CopilotKit -Figma -Framer -Canva -Nomic -Nemotron -MAGI -Niji -Ming -Gstar3D -module.build -Ratti -\"Skills over MCP\" -Photoshop -Artifacts -\"Black Friday\" -\"Cyber Monday\""
+  "wildcard": "new AI design tool launch this weekend Krea OR FLUX OR \"Android XR\" OR \"Galaxy XR\" OR zeroheight OR \"Tokens Studio\" OR Builder.io OR CopilotKit -Figma -Framer -Canva -Hunyuan -Cascadeur -THEIA -\"Clay UI\" -Nemotron -MAGI -Niji -Ming -Gstar3D -module.build -Ratti -\"Black Friday\" -\"Cyber Monday\""
 }

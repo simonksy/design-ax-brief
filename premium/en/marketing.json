@@ -6644,6 +6644,110 @@
           "cap": "OpenAI's ChatGPT Ads update email"
         }
       ]
+    },
+    "marketing/creatoriq-creativex-ai-grading": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
+        },
+        {
+          "t": "p",
+          "x": "Social media trends move faster than brands can keep up with. Now, they're trying to create repeatable systems to turn organic social attention into something they can evaluate, fund and ultimately scale. General Mills has spent the past year building a \"talkability score\" that weighs shares, likes, comments and saves to judge whether its brands earn more attention from creators than they buy with paid ads."
+        },
+        {
+          "t": "p",
+          "x": "Billion Dollar Boy rolled out its Creator Investment Planner, a financial modeling tool to help marketers \"de-risk creator investments.\" And in April, CreatorIQ and CreativeX launched a tool that sends creator content via API from CreatorIQ's platform to CreativeX to be graded, reviewed by CreativeX's AI-powered system and optimized by a brand campaign manager. It aims to identify creator posts with potential to do well as an ad before any media buyers open their wallets. Nestlé was the first brand to sign on."
+        },
+        {
+          "t": "p",
+          "x": "Viral Nation's Culture Quotient uses AI to analyze conversations and content and track shifts in consumer sentiment. Creator spend is expected to increase 12% every year until 2030, according to Madison & Wall. \"As an industry, we're continuing to try to catch up on operationalizing frameworks and systematizing measurement and still not there yet,\" said Trevant's Kristina Coughlin."
+        }
+      ]
+    },
+    "marketing/truelayer-papajohns-agent-paybybank": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Pay by Bank network TrueLayer and pizza retailer Papa Johns completed a pilot that showed that an artificial intelligence (AI) agent could complete a Pay by Bank payment to a retailer, TrueLayer said in a Friday (Nov. 27) press release. The pilot demonstrated that non-card payments can help maintain competition in payment acceptance in agentic commerce, and that they are better suited to it because they eliminate the need to share card details."
+        },
+        {
+          "t": "p",
+          "x": "In the pilot, the Papa Johns AI helped the customer with their order and then paid from the bank account the customer had linked to their Papa Johns account. The customer could set a spending limit with their bank that cannot be exceeded by an AI agent, and authorization happened within the user's bank app, so no credentials or passwords were shared with the agent. The pilot used Lloyd's and NatWest's variable recurring payment APIs and was conducted through the UK Financial Conduct Authority's Supercharged Sandbox."
+        },
+        {
+          "t": "p",
+          "x": "\"That's Pay by Bank: instant, secure and governed by a digital mandate, with spending limits the customer sets with their own bank,\" said TrueLayer CEO Francesco Simoneschi. \"Today, it's pizza. Tomorrow, it's everything else.\""
+        }
+      ]
+    },
+    "marketing/pickle-ai-agent-platforms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The AI assistant Pickle, launched by artificial intelligence (AI) startup Pickle AI, is taking off in Korea, and platform companies are growing more concerned. The reason is that AI, rather than people, has begun accessing platforms and using various services on users' behalf. Within a month of its domestic launch last month, Pickle reached around 400,000 monthly active users (MAU). It also calls restaurants to make reservations and contacts customer service centers on users' behalf."
+        },
+        {
+          "t": "p",
+          "x": "Pickle runs as a computer use agent (CUA): the AI opens a virtual browser and looks at and clicks the screen as a person would. It reportedly logs in with users' accounts and carries out tasks without separately telling outside websites that it is an AI agent, which makes it hard for companies to tell people from AI agents. Because users must hand over their account information, security concerns are also being raised."
+        },
+        {
+          "t": "p",
+          "x": "The 3 major telecom carriers and Naver, among others, have decided not to respond to calls from AI agents such as Pickle. The government has also begun reviewing a legal definition of AI agents and ways to regulate them. Pickle said it is \"discussing official integrations and partnerships based on MCP and API with a number of businesses.\" Overseas, Amazon and Meta are discussing integrating the AI agent Muse into Amazon's shopping mall."
+        }
+      ]
+    },
+    "marketing/criteo-ai-chat-placement-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Criteo has published a long guide explaining what it means by commerce intelligence. In AI assistants that carry few or no ads, according to Criteo, \"Brands can't simply buy their way to the top - they need accurate, timely, machine-readable product data and strong relevance signals to be surfaced at all.\""
+        },
+        {
+          "t": "p",
+          "x": "\"The Ultimate Guide to Commerce Intelligence\" says \"Commerce intelligence combines commerce data at scale with AI decisioning to drive outcomes for businesses and relevance for shoppers.\" It lists 27 uses across marketers, retailers, AI platforms, publishers and shoppers, and argues that \"AI assistants are becoming new entry points to commerce.\" For AI platforms, it pitches \"grounding product recommendations in structured, up-to-date commerce data\" and \"reducing hallucinations and inaccurate product suggestions with better retrieval inputs.\""
+        },
+        {
+          "t": "p",
+          "x": "Criteo became the first ad technology partner in OpenAI's ChatGPT advertising pilot on March 2, 2026, and by June 22 more than 2,000 brands were advertising on ChatGPT through Criteo. It sells placements in an assistant that carries ads, and its guide pitches ranking data for assistants that do not. The guide gives no figures, names no products, and does not say how ranking by \"business outcomes\" would be disclosed."
+        }
+      ]
+    },
+    "marketing/ico-adtech-agent-accountability": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In a 51-page report dated November 13, 2026, the UK Information Commissioner's Office concluded that large language models and AI agents \"don't create a new set of data protection requirements for online advertising\" - and that a company \"can't transfer its responsibility by having an agentic AI system handle campaign activities or optimisation.\""
+        },
+        {
+          "t": "p",
+          "x": "The report, \"AdTech 3.0: Online advertising in the age of LLMs and agentic AI,\" creates no new legal requirements. It covers chatbot ads, AI shopping assistants, walled-garden \"supervised autonomy\" and agent protocols such as AdCP and the Agentic Real Time Framework. \"Simply monitoring campaign performance won't provide meaningful oversight,\" it says."
+        },
+        {
+          "t": "p",
+          "x": "Cookie consent rules still apply inside chatbots. If a chatbot infers a likely health condition from described symptoms and uses it to shape ads, \"the processing therefore involves special category data,\" which needs explicit consent. Labels such as \"AI-powered\" or \"privacy-preserving\" are not evidence."
+        },
+        {
+          "t": "p",
+          "x": "The findings will feed into forthcoming guidance on agentic AI and automated decision-making and a planned code of practice."
+        }
+      ]
     }
   }
 }

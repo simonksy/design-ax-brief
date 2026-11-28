@@ -1,31 +1,6 @@
-{
- "date": "2026-11-28",
- "section": "music",
- "media": [
-  {
-   "id": "bumastemra-yourneurotune-lawsuit",
-   "type": "image",
-   "src": "pipeline/media/bumastemra-yourneurotune-lawsuit.jpg"
-  },
-  {
-   "id": "musixmatch-pro-artists-ai",
-   "type": "image",
-   "src": "pipeline/media/musixmatch-pro-artists-ai.jpg"
-  },
-  {
-   "id": "mooer-gtrs-wing1000-nam",
-   "type": "image",
-   "src": "pipeline/media/mooer-gtrs-wing1000-nam.jpg"
-  },
-  {
-   "id": "musicradar-ai-firmware-mods",
-   "type": "image",
-   "src": "pipeline/media/musicradar-ai-firmware-mods.jpg"
-  },
-  {
-   "id": "george-lynch-ai-session",
-   "type": "image",
-   "src": "pipeline/media/george-lynch-ai-session.jpg"
-  }
- ]
-}
+{"date":"2026-11-29","section":"music","media":[
+{"id":"akai-mpc-sample-devmode","type":"video","src":"pipeline/media/akai-mpc-sample-devmode.mp4","poster":"pipeline/media/akai-mpc-sample-devmode.jpg"},
+{"id":"arrange-vocal-agent","type":"image","src":"pipeline/media/arrange-vocal-agent.jpg"},
+{"id":"whoplays-video-separation","type":"image","src":"pipeline/media/whoplays-video-separation.png"},
+{"id":"distrokid-suno-data-handover","type":"image","src":"pipeline/media/distrokid-suno-data-handover.jpg"}
+]}

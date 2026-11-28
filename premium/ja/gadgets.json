@@ -13744,6 +13744,126 @@
           "x": "XPengはハードウェア以外にも、ソフトウェアのサブスクリプション、アップグレード、トレーニング、サービスによる継続収益を見込んでいる。"
         }
       ]
+    },
+    "gadgets/invisispeech-tongue-silent-speech": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "InvisiSpeechは、Aarhusの博士課程学生Yijing Jiangと、ETH ZürichおよびPenn Stateにまたがるチームによる成果で、「口腔内デバイスによる真に見えないインタラクションのために設計された初のサイレントスピーチインターフェース」をうたう。15人を対象とした初期の研究では、「舌のわずかな動き」だけで、Siriが「株式市場の調子はどう?」のような基本コマンド50種を認識するのに十分だった。"
+        },
+        {
+          "t": "video",
+          "yt": "AvEWl3u6c7g"
+        }
+      ]
+    },
+    "gadgets/chatgpt-android-agent-teardown": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Android Authorityによると、ChatGPTのAndroidアプリ、バージョン1.2026.328のAPKを解析したところ、電話の発信、メッセージの読み取りと送信、音楽の操作、画面の閲覧といった動作に関する未公開の権限プロンプトが見つかった。"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPTは最近の通話履歴の読み取り、連絡先の検索、依頼に応じた電話の発信、メッセージの読み取りや送信ができるようになる可能性がある。Androidの通知へのアクセスを通じて音楽を操作し、一時停止、再開、曲の切り替えもできるかもしれない。Geminiの「Ask about screen」機能のように、「Use screen and app data」オプションをオンにすれば画面に表示された内容を読み取ることもできそうだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "ChatGPT Dots"
+        },
+        {
+          "t": "p",
+          "x": "解析からは、OpenAIが9月に発表した常時稼働型AIエージェントDotsを、専用のDotカードを通じてAndroidと連携させる新たな方法も示唆されている。コード内の「allowedWhileLocked」と「useDotAsAssistant」という記述は、スマートフォンのロック中でもDotにアクセスでき、Dotを標準のデジタルアシスタントとして使えることをうかがわせる。"
+        },
+        {
+          "t": "p",
+          "x": "これらの機能が実際にどう動作し、いつ提供されるのかは明らかではない。"
+        }
+      ]
+    },
+    "gadgets/lenovo-chatgpt-preload-windows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIは、ChatGPTデスクトップアプリがプリインストールされた対象のLenovo Windows PCs向けChatGPT Businessプロモーションを説明するヘルプセンター記事を公開した。記事には対象モデルや地域が記載されておらず、Lenovoはコメントしていない。アプリはLenovo NowやLenovo Vantageに表示される場合もある。"
+        },
+        {
+          "t": "p",
+          "x": "一つのワークスペースが受けられるのは、二つの特典のうち一つだけだ。既存のChatGPT Businessワークスペースがプリインストールアプリからサインインすると、合計$100が付与される。プリインストールアプリから新規作成したワークスペースは、最初の90日間に購入した対象シートごとに$100を受け取れる。"
+        },
+        {
+          "t": "p",
+          "x": "プロモーションクレジットは付与から60日以内に使う必要がある。サブスクリプション料金の割引には使えず、APIクレジットも提供されない。いずれの特典もChatGPTデスクトップアプリのバージョン26.1117.31558以降が必要で、Lenovoデバイスに自分でChatGPTをインストールしても対象にはならない。OpenAIは、ChatGPTがプリインストールされて出荷されるLenovo PCsの台数を明らかにしていない。"
+        }
+      ]
+    },
+    "gadgets/coloros17-ai-subscription-oneplus": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OnePlusは最近、ColorOS 17の一部AI機能に利用上限を設けると認めた。無料枠を使い切った後は、追加料金を払うかリセットを待つことになる。XユーザーのAshok Morの投稿によると、OPPOはインドでColorOS 17向けのサブスクリプション型AIプランの提供を始めた。Basicは月Rs. 289(~$3)で20,000クレジット、Proは月Rs. 579(~$6)で50,000クレジット、Ultraは月Rs. 959(~$10)で100,000クレジットだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
+          "cap": "@_techibee / X"
+        },
+        {
+          "t": "p",
+          "x": "クレジットはLive Translation、AI Photo Agent、Transcriptionで共有されるという。BasicではPhoto Agentを約50回または翻訳を100分、Proでは125回または250分、Ultraでは約250回または500分使える。追加パックは10,000クレジットでRs. 189(~$2)からで、有効期間は一年だ。期間限定で、一年間にわたり毎月10,000クレジットが無料で付与される。"
+        },
+        {
+          "t": "p",
+          "x": "ColorOS 17のその他のAI機能は、少なくとも当面は無料のままとなる可能性がある。OnePlusもOPPOも提供開始を正式に発表しておらず、他地域の価格も明らかにしていない。"
+        }
+      ]
+    },
+    "gadgets/sharp-simple-smartphone8": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/9/csm_sharp-simple-smartphone-8_284a5cc947.jpg",
+          "cap": "Sharp Simple Smartphone 8は不審な電話から利用者を守るAI-poweredの保護機能を備える"
+        },
+        {
+          "t": "p",
+          "x": "Sharpは、シニアや初めてスマートフォンを使う人に向けた新しいAndroidスマートフォン「Simple Smartphone 8」を発表した。Simple Smartphone 7の後継機で、ディスプレイが大きくなり、詐欺電話への対策も強化された。"
+        },
+        {
+          "t": "p",
+          "x": "ディスプレイの下には、電話、ホーム画面への復帰、メールの確認に使う三つの物理ボタンがある。カスタマイズできるサイドボタンは、初期設定では音声操作を起動する。プロセッサはMediaTek Dimensity 6300で、4GBのRAMと64GBのストレージを搭載する。"
+        },
+        {
+          "t": "p",
+          "x": "新しい文書撮影モードは、レシートやメニューなどの文書を撮影する際、AIで影を取り除き、遠近のゆがみを補正する。"
+        },
+        {
+          "t": "p",
+          "x": "AI-poweredの詐欺電話検知機能を有効にすると、通話中の会話を分析し、詐欺の可能性を検知すると画面上の警告、音、振動で知らせる。別の機能は、利用者が応答する前に知らない発信者へメッセージを流し、その返答を録音してテキストで表示する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/c/csm_sharp-simple-smartphone-8-color-options_fb8f0c8903.jpg",
+          "cap": "シャンパンゴールド、ブルー、レッドのSharp Simple Smartphone 8。"
+        },
+        {
+          "t": "p",
+          "x": "Sharp Simple Smartphone 8は2026年12月4日、日本でSoftBankを通じて税込みJPY 69,840（約$439）で発売される。日本以外での販売はまだ発表されていない。"
+        }
+      ]
     }
   }
 }

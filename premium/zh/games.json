@@ -12995,6 +12995,141 @@
           "yt": "6GYU5as78CQ"
         }
       ]
+    },
+    "games/unity-cli-assetstore-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "Unity CLI现已把Claude Code、Codex、Grok Build和Google Antigravity等编程智能体接入Unity Asset Store及60+款AI资源生成器，智能体可以直接在Unity项目中查找、下载或生成资源。比如让它搭建一片林间空地的白模，智能体可以搜索Asset Store，找到风格合适的松树，并只下载这一个模型（而不是它所在的2 GB环境资源包）。"
+        },
+        {
+          "t": "p",
+          "x": "新的Asset Library插件与Unity CLI配合，拆开旧的.unitypackage格式，让单个预制件在需要时出现：一只木桶，而不是一整套650 MB的中世纪道具包。它还会显示三角面数和动画绑定等数据。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+        },
+        {
+          "t": "p",
+          "x": "当某个资源不存在时，智能体可以通过CLI调用AI生成器：精灵图、3D模型、音效等，还能去除背景和放大画质。报价免费，每个生成文件都会记录所用模型、提示词和费用。一个Unity ID即可通用商店和全部60+款模型。"
+        },
+        {
+          "t": "p",
+          "x": "两项功能均处于公开测试阶段。任何人都可通过Asset Store CLI获取免费资源；AI Generators包含在所有Unity付费方案中，并消耗方案的积分额度。"
+        }
+      ]
+    },
+    "games/inworld-voice-isolator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "今天，我们发布首个开源模型：Voice Isolator。它按原样保留录制下来的人声，包括音色、呼吸声和电平，同时去除背景闲聊、音乐和瞬态音。模型以48 kHz运行，提供两个检查点：一个是针对已有录音、追求最佳音质的离线模型，另一个是面向直播类应用、以20 ms前瞻进行流式处理的实时模型。"
+        },
+        {
+          "t": "p",
+          "x": "大多数降噪工具会把笑声、呼吸声或叹息当作噪声去掉，而Voice Isolator经过训练会保留它们。在实时对话中，这些声音能向语音智能体传递大量信息，保留它们有助于智能体判断何时回应。"
+        },
+        {
+          "t": "p",
+          "x": "Inworld构建了VIBE（Voice Isolation Benchmark and Evals），这是一套多语言、多条件的真实语音数据集，用于给开源模型打分；在其测试的开源降噪模型中，Inworld的模型表现最好。VIBE目前仍是非公开基准。模型权重可从Hugging Face下载，并可在CUDA、Apple芯片和CPUs上运行。"
+        },
+        {
+          "t": "p",
+          "x": "Voice Isolator目前只做降噪，以免给下游训练或实时speech-to-text带来偏差。它以Apache 2.0许可在GitHub和Hugging Face上提供。"
+        }
+      ]
+    },
+    "games/nexon-nexathon-ax": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nexon于24日至26日在板桥总部为员工举办了创意项目“Creative Attack”。今年的活动以“长久留存于记忆的世界”为主题，除了安排与各领域创作者的对谈外，还举行了公司内部AX竞赛“Nexathon”的正赛路演日，展示了用AI打造的成果。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
+          "cap": "Nexon“Creative Attack”对谈环节现场。[图片=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "第1、2天，漫画家Lee Jong-beom与作家Lee Nak-jun、物理学家Kim Sang-wook与作家Kim Kyeoul、脑科学家Jang Dong-seon与作家Cho Seung-yeon、建筑师Yoo Hyun-joon与Kim Tae-ho PD先后进行了四场对谈。"
+        },
+        {
+          "t": "p",
+          "x": "26日在板桥总部1994厅举行的Nexathon正赛路演日上，通过预赛的团队亲自介绍了用AI实现的成果。今年以“AX时代的全新创作体验”为主题，共收到189件作品，20支队伍晋级正赛。其中占比最大的是将AI融入内容、带来不同以往游戏体验的游戏原型。经正赛选出的5支队伍将在12月的决赛中角逐最终奖项，Nexon计划研究将优秀作品实际应用于游戏开发和业务中。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
+          "cap": "“Nexathon”正赛路演日现场。[图片=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "担任评委的Mintrocket代表Hwang Jae-ho评价称：“各团队用AI解决自己发现的问题，这一过程令人耳目一新，相当多的作品完成度高到可以直接用于实际工作。”Nexon人才成长组部长Lee Eun-wook表示：“越是AI给出答案的时代，我认为追问自己想做什么、并亲手做出来的经验就越重要。”"
+        }
+      ]
+    },
+    "games/citizen-sleeper-human-made": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Citizen Sleeper开发者Gareth Damian Martin（其工作室名为Jump Over the Age）认为，gen-AI正趋于饱和，游戏开发者开始反向宣传，强调游戏是human-made的。"
+        },
+        {
+          "t": "p",
+          "x": "“我们已经在这么做了。是的，是的，是的。100%。”Damian Martin在谈到新作Signet City时说，“我的发行商[Fellow Traveller]早就说过，想在我的游戏上更多地这样做，尤其是这次美术也由我亲自操刀。”"
+        },
+        {
+          "t": "video",
+          "yt": "jtqxt6-tUEE"
+        },
+        {
+          "t": "p",
+          "x": "Citizen Sleeper系列的美术是委托他人制作的，而Signet City的美术由Damian Martin本人完成，制作中没有使用gen-AI。“如果AI让我们更多地注意到这一点，”Damian Martin表示，“那我觉得很好……如果它能以一种我们或许已经遗忘的方式，赋予human-made的东西价值，那就是这一过程唯一可能带来的好处。”"
+        },
+        {
+          "t": "p",
+          "x": "“但确实存在真正的威胁，”Damian Martin补充说，因为在大公司做游戏的人“受到的待遇非常差……既然付他们工资的人连他们作为人的本性都不尊重，他们凭什么不会被机器取代？”Signet City尚无发售日期，但今年夏天公布时据称开发已完成一半。"
+        }
+      ]
+    },
+    "games/games-krafton-raon1-mini-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/11/25/i1795583465990676.jpeg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON, Inc.正式发布了Raon-1 mini完整版，这是其自主研发的30-billion (30B) 参数大语言模型（LLM）。继10月推出预览版之后，此次版本提升了推理和智能体任务执行性能，并新增六种可选的回答模式。"
+        },
+        {
+          "t": "p",
+          "x": "Raon-1 mini在MultiChallenge上得到64.9分，比预览版提高5.9分，超过六款规模相近的海外同类模型。它在GDPVal上取得72.3分，在BrowseComp Plus上取得55.9分，在同类Mixture of Experts (MoE) 基线模型中最高。"
+        },
+        {
+          "t": "p",
+          "x": "新的推理长度控制提供五个推理等级（low、medium、high、xhigh、max），另有一个不经推理、直接作答的标准回答模式（none）。"
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON从零开始自主设计并训练了该模型，将约30B 参数中仅激活4B 参数的MoE架构与自研的Linear Attention相结合。许可证仍为Apache 2.0；模型已在Hugging Face上开放，可用于研究和商业用途，并提供体验平台和APIs。KRAFTON计划再推出更大的Raon-1和一款实时full-duplex语音模型。"
+        },
+        {
+          "t": "p",
+          "x": "KRAFTON的CAIO Kangwook Lee表示：“Raon-1 mini体现了KRAFTON从模型设计到训练亲自掌控每个环节所积累的技术能力。”"
+        }
+      ]
     }
   }
 }

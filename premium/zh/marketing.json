@@ -6644,6 +6644,110 @@
           "cap": "OpenAI的ChatGPT Ads更新邮件"
         }
       ]
+    },
+    "marketing/creatoriq-creativex-ai-grading": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png"
+        },
+        {
+          "t": "p",
+          "x": "社交媒体趋势的变化速度超出品牌的跟进能力。如今，品牌正尝试建立可复制的体系，把自然社交关注转化为可以评估、投入资金并最终规模化的东西。General Mills过去一年一直在打造\"话题度评分\"（talkability score），综合分享、点赞、评论和收藏，判断旗下品牌从达人那里赢得的关注是否多于通过付费广告买来的关注。"
+        },
+        {
+          "t": "p",
+          "x": "Billion Dollar Boy推出了财务建模工具Creator Investment Planner，帮助营销人员\"降低达人投资风险\"（de-risk creator investments）。4月，CreatorIQ和CreativeX推出一款工具，通过API把达人内容从CreatorIQ平台发送到CreativeX，由CreativeX的AI-powered系统评分和审核，再由品牌活动经理优化。其目的是在媒介采购方掏钱之前，找出有望成为优质广告的达人帖子。Nestlé是首个签约的品牌。"
+        },
+        {
+          "t": "p",
+          "x": "Viral Nation的Culture Quotient利用AI分析对话和内容，追踪消费者情绪的变化。据Madison & Wall预测，到2030年，达人营销支出每年将增长12%。Trevant的Kristina Coughlin表示：\"作为一个行业，我们仍在努力追赶，把框架落到实操、把衡量体系化，但还没有做到。\""
+        }
+      ]
+    },
+    "marketing/truelayer-papajohns-agent-paybybank": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Pay by Bank网络TrueLayer在周五（11月27日）的新闻稿中表示，它与披萨零售商Papa Johns完成了一项试点，证明人工智能（AI）代理能够向零售商完成一笔Pay by Bank付款。试点表明，非卡支付有助于在智能体商务中维持支付受理环节的竞争，而且由于无需共享卡信息，它们更适合这一场景。"
+        },
+        {
+          "t": "p",
+          "x": "在试点中，Papa Johns的AI先帮助顾客下单，然后从顾客关联到其Papa Johns账户的银行账户付款。顾客可以在自己的银行设定AI代理无法突破的消费上限，授权在用户的银行应用内完成，因此没有任何凭证或密码被分享给代理。试点使用了Lloyd's和NatWest的可变定期支付APIs，并通过UK金融行为监管局（Financial Conduct Authority）的Supercharged Sandbox进行。"
+        },
+        {
+          "t": "p",
+          "x": "TrueLayer CEO Francesco Simoneschi表示：\"这就是Pay by Bank：即时、安全，并受数字授权约束，消费上限由顾客在自己的银行设定。\"他说：\"今天是披萨，明天就是其他一切。\""
+        }
+      ]
+    },
+    "marketing/pickle-ai-agent-platforms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg"
+        },
+        {
+          "t": "p",
+          "x": "人工智能（AI）初创公司Pickle AI推出的AI助手\"Pickle\"在国内走红，平台企业的苦恼也随之加深。原因是，开始代替用户访问平台、使用各类服务的已不是人，而是AI。Pickle上月在国内上线，一个月内月活跃用户（MAU）就达到约40万。它还能代替用户给餐厅打电话订位，或向客服中心咨询。"
+        },
+        {
+          "t": "p",
+          "x": "Pickle采用计算机使用代理（CUA）方式运行：AI打开虚拟浏览器，像人一样看屏幕、点击。据悉，它不会另行向外部网站表明自己是AI代理，而是用用户账号登录来执行任务，企业因此难以区分真人与AI代理。由于需要交出账号信息，安全方面的担忧也随之出现。"
+        },
+        {
+          "t": "p",
+          "x": "3家电信运营商和Naver等决定不接听Pickle等AI代理打来的电话。政府也已着手研究AI代理的法律定义和监管方案。Pickle方面表示：\"正在与多家企业商讨基于MCP·API的正式对接与合作。\"在海外，Amazon和Meta正在商讨把AI代理\"Muse\"接入Amazon购物平台。"
+        }
+      ]
+    },
+    "marketing/criteo-ai-chat-placement-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Criteo发布了一份长篇指南，解释它所说的\"商务智能\"（commerce intelligence）是什么。Criteo称，在广告很少或没有广告的AI助手中，\"品牌无法简单地花钱登顶——它们需要准确、及时、机器可读的商品数据和强相关性信号，才能被展示出来。\""
+        },
+        {
+          "t": "p",
+          "x": "《The Ultimate Guide to Commerce Intelligence》写道：\"商务智能将大规模商务数据与AI决策相结合，为企业带来成果，为购物者带来相关性。\"指南列出了涵盖营销人员、零售商、AI平台、出版商和购物者的27种用途，并认为\"AI助手正成为商务的新入口\"。对于AI平台，指南推介\"以结构化、最新的商务数据为商品推荐提供依据\"，以及\"通过更好的检索输入减少幻觉和不准确的商品建议\"。"
+        },
+        {
+          "t": "p",
+          "x": "2026年3月2日，Criteo成为OpenAI旗下ChatGPT广告试点的首个广告技术合作伙伴；截至6月22日，已有超过2,000个品牌通过Criteo在ChatGPT上投放广告。它在有广告的助手中出售广告位，而其指南推介的却是面向无广告助手的排名数据。指南没有给出任何数字，没有点名任何产品，也没有说明按\"商业成果\"（business outcomes）排名将如何披露。"
+        }
+      ]
+    },
+    "marketing/ico-adtech-agent-accountability": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/11/uk-ico-adtech-3-0-advertisers-responsible-ai-agents-boardroom-leash-executive-wrist.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在一份日期为2026年11月13日、长达51页的报告中，UK信息专员办公室（Information Commissioner's Office）得出结论：大语言模型和AI智能体“不会为在线广告带来一套新的数据保护要求”，企业也“不能通过让智能体AI系统处理广告活动或优化来转移自身责任”。"
+        },
+        {
+          "t": "p",
+          "x": "这份题为“AdTech 3.0: Online advertising in the age of LLMs and agentic AI”（LLMs与智能体AI时代的在线广告）的报告并未设立新的法律要求。报告涵盖聊天机器人广告、AI购物助手、围墙花园的“监督式自主”（supervised autonomy），以及AdCP和Agentic Real Time Framework等智能体协议。报告指出：“仅仅监测广告活动表现，无法构成有意义的监督。”"
+        },
+        {
+          "t": "p",
+          "x": "Cookie同意规则在聊天机器人中依然适用。如果聊天机器人根据用户描述的症状推断其可能的健康状况，并据此调整广告，“该处理因此涉及特殊类别数据”，需要获得明确同意。“AI-powered”或“privacy-preserving”之类的标签并不能作为证据。"
+        },
+        {
+          "t": "p",
+          "x": "这些结论将纳入即将发布的智能体AI与自动化决策指南，以及一份拟议中的行为准则（code of practice）。"
+        }
+      ]
     }
   }
 }

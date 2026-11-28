@@ -1,419 +1,17 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "music",
   "cards": [
     {
-      "id": "bumastemra-yourneurotune-lawsuit",
+      "id": "akai-mpc-sample-devmode",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "YourNeuroTune에\nBumaStemra 소송",
-      "body": "BumaStemra가 Suno 음원 의혹으로 YourNeuroTune을 제소했다.",
-      "mini_headline": "BumaStemra vs YourNeuroTune 소송",
+      "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
+      "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
+      "mini_headline": "MPC Sample, 개조에 문 열다",
       "tool": "Music",
-      "source": "Digital Music News",
-      "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
-      "accent": "#ff2d55",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-            "cap": "네덜란드 헤이그(The Hague, Netherlands). Photo Credit: Alireza Parpaei"
-          },
-          {
-            "t": "p",
-            "x": "BumaStemra가 YourNeuroTune에 법적 조치를 경고한 지 며칠 만에 이 AI 배경음악 업체를 법정에 세운다."
-          },
-          {
-            "t": "p",
-            "x": "BumaStemra는 목요일(11월 26일) Digital Music News에 보낸 이메일에서 소송 사실을 확인했다. DMN이 검토한 소송 서류를 보면 소송은 네덜란드(The Netherlands)에서 이미 본격 진행 중이고, 법률 전략은 오랜 경력의 IP 변호사이자 교수인 Dirk Visser가 맡았다."
-          },
-          {
-            "t": "p",
-            "x": "이 네덜란드 저작권 관리 단체는 화요일 YourNeuroTune에 다음 날 정오까지 서비스를 닫지 않으면 소송을 내겠다고 최후통첩을 보냈다. 웹사이트 소개를 보면 YourNeuroTune은 헬스장, 식료품점 같은 상업 시설에 “매주 새 트랙으로 갱신되는” “프리미엄” 로열티 프리 음악 라이브러리를 제공한다."
-          },
-          {
-            "t": "p",
-            "x": "YourNeuroTune은 Suno로 음원을 대량으로 찍어 냈다는(어쩌면 지금도 찍어 낸다는) 의혹을 받는다. DMN이 YourNeuroTune 홈페이지에 소개된 생성곡 하나를 찾아보니, Suno에 이 업체 공동 창업자 명의로 올라간 곡이었다."
-          },
-          {
-            "t": "p",
-            "x": "약식 심리는 2월 19일 헤이그(The Hague) 법원에서 열린다. YourNeuroTune은 지난 9월 미국에서 App Store와 Play Store 앱을 내놓은 것으로 보인다."
-          },
-          {
-            "t": "p",
-            "x": "BumaStemra v. YourNeuroTune은 앞으로 벌어질 일의 전조일지도 모른다. 유럽에 기반을 둔 곳을 포함해 여러 AI 오디오 업체가 공연권 라이선스를 과거의 일로 만들어 고객 비용을 줄여 주겠다고 내세운다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "BumaStemra takes legal action\nagainst YourNeuroTune",
-          "body": "BumaStemra has taken legal action against YourNeuroTune over royalty-free business music allegedly made with Suno.",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "The Hague, Netherlands. Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "Days after threatening legal action against YourNeuroTune, BumaStemra is taking the AI background music provider to court."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra confirmed the lawsuit in an email to Digital Music News on Thursday (November 26th). According to filings reviewed by DMN, the action is now proceeding in earnest in The Netherlands, with longtime IP attorney (and professor) Dirk Visser spearheading the legal strategy."
-              },
-              {
-                "t": "p",
-                "x": "On Tuesday the Dutch collecting society had presented YourNeuroTune with an ultimatum: shut down by noon the following day or face litigation. Per its website, YourNeuroTune offers a library of “premium” royalty-free music, “refreshed with new tracks every week,” for gyms, grocery stores, and other commercial establishments."
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune allegedly used (and perhaps still uses) Suno to pump out the audio. DMN identified one generation plugged on YourNeuroTune’s homepage and attributed to the entity’s co-founder on Suno."
-              },
-              {
-                "t": "p",
-                "x": "Summary proceedings are scheduled for February 19th in a court in The Hague. YourNeuroTune seemingly released its App Store and Play Store apps in the States this past September."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune could be a harbinger of things to come: different AI audio companies, multiple also based in Europe, claim they can help customers save by putting public performance licenses in the rearview."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "YourNeuroTune에\nBumaStemra 소송",
-          "body": "BumaStemra가 Suno 음원 의혹으로 YourNeuroTune을 제소했다.",
-          "mini_headline": "BumaStemra vs YourNeuroTune 소송",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "네덜란드 헤이그(The Hague, Netherlands). Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra가 YourNeuroTune에 법적 조치를 경고한 지 며칠 만에 이 AI 배경음악 업체를 법정에 세운다."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra는 목요일(11월 26일) Digital Music News에 보낸 이메일에서 소송 사실을 확인했다. DMN이 검토한 소송 서류를 보면 소송은 네덜란드(The Netherlands)에서 이미 본격 진행 중이고, 법률 전략은 오랜 경력의 IP 변호사이자 교수인 Dirk Visser가 맡았다."
-              },
-              {
-                "t": "p",
-                "x": "이 네덜란드 저작권 관리 단체는 화요일 YourNeuroTune에 다음 날 정오까지 서비스를 닫지 않으면 소송을 내겠다고 최후통첩을 보냈다. 웹사이트 소개를 보면 YourNeuroTune은 헬스장, 식료품점 같은 상업 시설에 “매주 새 트랙으로 갱신되는” “프리미엄” 로열티 프리 음악 라이브러리를 제공한다."
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune은 Suno로 음원을 대량으로 찍어 냈다는(어쩌면 지금도 찍어 낸다는) 의혹을 받는다. DMN이 YourNeuroTune 홈페이지에 소개된 생성곡 하나를 찾아보니, Suno에 이 업체 공동 창업자 명의로 올라간 곡이었다."
-              },
-              {
-                "t": "p",
-                "x": "약식 심리는 2월 19일 헤이그(The Hague) 법원에서 열린다. YourNeuroTune은 지난 9월 미국에서 App Store와 Play Store 앱을 내놓은 것으로 보인다."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune은 앞으로 벌어질 일의 전조일지도 모른다. 유럽에 기반을 둔 곳을 포함해 여러 AI 오디오 업체가 공연권 라이선스를 과거의 일로 만들어 고객 비용을 줄여 주겠다고 내세운다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "YourNeuroTuneを\nBumaStemraが提訴",
-          "body": "BumaStemraがSuno製とされる音楽を巡りYourNeuroTuneを提訴した。",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "オランダ・ハーグ(The Hague, Netherlands)。Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTuneに法的措置を警告してから数日、BumaStemraはこのAI背景音楽事業者を提訴する。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemraは木曜日(11月26日)、Digital Music Newsへのメールで提訴を認めた。DMNが確認した訴訟書類によると、手続きはオランダ(The Netherlands)で本格的に進んでおり、IP分野のベテラン弁護士で教授でもあるDirk Visserが法廷戦略を率いている。"
-              },
-              {
-                "t": "p",
-                "x": "このオランダの著作権管理団体は火曜日、YourNeuroTuneに対し、翌日正午までにサービスを停止しなければ訴訟に踏み切るとの最後通告を突きつけていた。同社のウェブサイトによれば、YourNeuroTuneはジムや食料品店などの商業施設向けに、「毎週新曲で更新される」「プレミアム」なロイヤリティフリー音楽のライブラリを提供している。"
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTuneはSunoを使って音源を量産していた(もしかすると今も続けている)とされる。DMNは、YourNeuroTuneのホームページで紹介され、Suno上で同社の共同創業者の名義になっている生成曲を一つ特定した。"
-              },
-              {
-                "t": "p",
-                "x": "略式審理は2月19日、ハーグ(The Hague)の裁判所で予定されている。YourNeuroTuneはこの9月、米国でApp StoreとPlay Storeのアプリを公開したとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTuneは今後の展開の前触れになりうる。欧州を拠点とする複数の企業を含むさまざまなAIオーディオ企業が、公演権ライセンスを過去のものにして顧客のコストを削減できると主張している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BumaStemra起诉\nYourNeuroTune",
-          "body": "BumaStemra就涉嫌用Suno生成的免版税商用音乐起诉YourNeuroTune。",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "荷兰海牙（The Hague, Netherlands）。Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "在威胁对YourNeuroTune采取法律行动几天后，BumaStemra正将这家AI背景音乐提供商告上法庭。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra于周四（11月26日）在给Digital Music News的电子邮件中证实了这起诉讼。据DMN查阅的诉讼文件，诉讼已在荷兰（The Netherlands）正式推进，由资深IP律师（兼教授）Dirk Visser主导法律策略。"
-              },
-              {
-                "t": "p",
-                "x": "这家荷兰版权集体管理组织周二向YourNeuroTune发出最后通牒：在次日中午前关闭，否则将面临诉讼。根据其网站，YourNeuroTune为健身房、超市等商业场所提供“高级”免版税音乐库，“每周更新新曲目”。"
-              },
-              {
-                "t": "p",
-                "x": "据称YourNeuroTune曾使用（或许至今仍在使用）Suno批量生成音频。DMN找到了一首在YourNeuroTune主页上推介、并在Suno上署名为该公司联合创始人的生成作品。"
-              },
-              {
-                "t": "p",
-                "x": "简易程序定于2月19日在海牙（The Hague）的一家法院进行。YourNeuroTune似乎已于今年9月在美国上线App Store和Play Store应用。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune或许预示着未来的走向：多家AI音频公司（其中不少同样位于欧洲）声称，可以让客户摆脱公开表演许可，从而节省开支。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "BumaStemra emprende acciones\nlegales contra YourNeuroTune",
-          "body": "BumaStemra emprende acciones legales contra YourNeuroTune por música sin regalías supuestamente hecha con Suno.",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "La Haya, Países Bajos (The Hague, Netherlands). Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "Días después de amenazar con acciones legales a YourNeuroTune, BumaStemra lleva a los tribunales a este proveedor de música de fondo con AI."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra confirmó la demanda en un correo electrónico a Digital Music News el jueves (26 de noviembre). Según los documentos revisados por DMN, el proceso ya avanza en firme en los Países Bajos (The Netherlands), con el veterano abogado de IP (y profesor) Dirk Visser al frente de la estrategia legal."
-              },
-              {
-                "t": "p",
-                "x": "El martes, la sociedad de gestión neerlandesa había dado a YourNeuroTune un ultimátum: cerrar antes del mediodía del día siguiente o enfrentarse a un litigio. Según su sitio web, YourNeuroTune ofrece un catálogo de música «premium» libre de regalías, «renovado con nuevas pistas cada semana», para gimnasios, supermercados y otros establecimientos comerciales."
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune presuntamente utilizó (y quizá aún utiliza) Suno para producir el audio en masa. DMN identificó una generación promocionada en la página de inicio de YourNeuroTune y atribuida en Suno al cofundador de la empresa."
-              },
-              {
-                "t": "p",
-                "x": "El procedimiento sumario está programado para el 19 de febrero en un tribunal de La Haya (The Hague). Al parecer, YourNeuroTune lanzó sus aplicaciones en App Store y Play Store en Estados Unidos el pasado septiembre."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune podría anticipar lo que está por venir: distintas empresas de audio con AI, varias de ellas también con sede en Europa, aseguran que pueden ayudar a sus clientes a ahorrar dejando atrás las licencias de comunicación pública."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "YourNeuroTune에\nBumaStemra 소송",
-          "body": "BumaStemra가 Suno 음원 의혹으로 YourNeuroTune을 제소했다.",
-          "mini_headline": "BumaStemra vs YourNeuroTune 소송",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "네덜란드 헤이그(The Hague, Netherlands). Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune에 법적 조치를 경고한 지 며칠 만에 BumaStemra가 이 AI 배경음악 업체를 법정에 세운다."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra는 목요일(11월 26일) Digital Music News에 보낸 이메일에서 소송 사실을 확인했다. DMN이 검토한 소송 서류에 따르면 소송은 네덜란드(The Netherlands)에서 본격적으로 진행 중이며, 오랜 경력의 IP 변호사이자 교수인 Dirk Visser가 법률 전략을 이끈다."
-              },
-              {
-                "t": "p",
-                "x": "이 네덜란드 저작권 관리 단체는 화요일 YourNeuroTune에 다음 날 정오까지 서비스를 닫지 않으면 소송을 제기하겠다는 최후통첩을 보냈다. 웹사이트에 따르면 YourNeuroTune은 헬스장, 식료품점 등 상업 시설을 위해 “매주 새 트랙으로 갱신되는” “프리미엄” 로열티 프리 음악 라이브러리를 제공한다."
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune은 Suno로 음원을 대량으로 찍어 냈다는(어쩌면 지금도 그렇다는) 의혹을 받는다. DMN은 YourNeuroTune 홈페이지에 소개된 생성곡 하나를 찾아냈는데, Suno에서 이 업체의 공동 창업자 명의로 올라간 곡이었다."
-              },
-              {
-                "t": "p",
-                "x": "약식 심리는 2월 19일 헤이그(The Hague)의 법원에서 열린다. YourNeuroTune은 지난 9월 미국에서 App Store와 Play Store 앱을 출시한 것으로 보인다."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune은 앞으로 벌어질 일의 전조가 될 수 있다. 유럽에 기반을 둔 곳을 포함한 여러 AI 오디오 업체가 공연권 라이선스를 과거의 일로 만들어 고객 비용을 줄여 주겠다고 내세우고 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "YourNeuroTuneを\nBumaStemraが提訴",
-          "body": "BumaStemraがSuno製とされる音楽を巡りYourNeuroTuneを提訴した。",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "オランダ・ハーグ(The Hague, Netherlands)。Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTuneに法的措置を警告してから数日、BumaStemraはこのAI背景音楽事業者を提訴する。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemraは木曜日(11月26日)、Digital Music Newsへのメールで提訴を認めた。DMNが確認した訴訟書類によると、手続きはオランダ(The Netherlands)で本格的に進んでおり、IP分野のベテラン弁護士で教授でもあるDirk Visserが法廷戦略を率いている。"
-              },
-              {
-                "t": "p",
-                "x": "このオランダの著作権管理団体は火曜日、YourNeuroTuneに対し、翌日正午までにサービスを停止しなければ訴訟に踏み切るとの最後通告を突きつけていた。同社のウェブサイトによれば、YourNeuroTuneはジムや食料品店などの商業施設向けに、「毎週新曲で更新される」「プレミアム」なロイヤリティフリー音楽のライブラリを提供している。"
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTuneはSunoを使って音源を量産していた(もしかすると今も続けている)とされる。DMNは、YourNeuroTuneのホームページで紹介され、Suno上で同社の共同創業者の名義になっている生成曲を一つ特定した。"
-              },
-              {
-                "t": "p",
-                "x": "略式審理は2月19日、ハーグ(The Hague)の裁判所で予定されている。YourNeuroTuneはこの9月、米国でApp StoreとPlay Storeのアプリを公開したとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTuneは今後の展開の前触れになりうる。欧州を拠点とする複数の企業を含むさまざまなAIオーディオ企業が、公演権ライセンスを過去のものにして顧客のコストを削減できると主張している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BumaStemra起诉\nYourNeuroTune",
-          "body": "BumaStemra就涉嫌用Suno生成的免版税商用音乐起诉YourNeuroTune。",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "荷兰海牙（The Hague, Netherlands）。Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "在威胁对YourNeuroTune采取法律行动几天后，BumaStemra正将这家AI背景音乐提供商告上法庭。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra于周四（11月26日）在给Digital Music News的电子邮件中证实了这起诉讼。据DMN查阅的诉讼文件，诉讼已在荷兰（The Netherlands）正式推进，由资深IP律师（兼教授）Dirk Visser主导法律策略。"
-              },
-              {
-                "t": "p",
-                "x": "这家荷兰版权集体管理组织周二向YourNeuroTune发出最后通牒：在次日中午前关闭，否则将面临诉讼。根据其网站，YourNeuroTune为健身房、超市等商业场所提供“高级”免版税音乐库，“每周更新新曲目”。"
-              },
-              {
-                "t": "p",
-                "x": "据称YourNeuroTune曾使用（或许至今仍在使用）Suno批量生成音频。DMN找到了一首在YourNeuroTune主页上推介、并在Suno上署名为该公司联合创始人的生成作品。"
-              },
-              {
-                "t": "p",
-                "x": "简易程序定于2月19日在海牙（The Hague）的一家法院进行。YourNeuroTune似乎已于今年9月在美国上线App Store和Play Store应用。"
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune或许预示着未来的走向：多家AI音频公司（其中不少同样位于欧洲）声称，可以让客户摆脱公开表演许可，从而节省开支。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "BumaStemra emprende acciones\nlegales contra YourNeuroTune",
-          "body": "BumaStemra emprende acciones legales contra YourNeuroTune por música sin regalías supuestamente hecha con Suno.",
-          "mini_headline": "BumaStemra vs YourNeuroTune",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
-                "cap": "La Haya, Países Bajos (The Hague, Netherlands). Photo Credit: Alireza Parpaei"
-              },
-              {
-                "t": "p",
-                "x": "Días después de amenazar con acciones legales a YourNeuroTune, BumaStemra lleva a los tribunales a este proveedor de música de fondo con AI."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra confirmó la demanda en un correo electrónico a Digital Music News el jueves (26 de noviembre). Según los documentos revisados por DMN, el proceso ya avanza en firme en los Países Bajos (The Netherlands), con el veterano abogado de IP (y profesor) Dirk Visser al frente de la estrategia legal."
-              },
-              {
-                "t": "p",
-                "x": "El martes, la sociedad de gestión neerlandesa había dado a YourNeuroTune un ultimátum: cerrar antes del mediodía del día siguiente o enfrentarse a un litigio. Según su sitio web, YourNeuroTune ofrece un catálogo de música «premium» libre de regalías, «renovado con nuevas pistas cada semana», para gimnasios, supermercados y otros establecimientos comerciales."
-              },
-              {
-                "t": "p",
-                "x": "YourNeuroTune presuntamente utilizó (y quizá aún utiliza) Suno para producir el audio en masa. DMN identificó una generación promocionada en la página de inicio de YourNeuroTune y atribuida en Suno al cofundador de la empresa."
-              },
-              {
-                "t": "p",
-                "x": "El procedimiento sumario está programado para el 19 de febrero en un tribunal de La Haya (The Hague). Al parecer, YourNeuroTune lanzó sus aplicaciones en App Store y Play Store en Estados Unidos el pasado septiembre."
-              },
-              {
-                "t": "p",
-                "x": "BumaStemra v. YourNeuroTune podría anticipar lo que está por venir: distintas empresas de audio con AI, varias de ellas también con sede en Europa, aseguran que pueden ayudar a sus clientes a ahorrar dejando atrás las licencias de comunicación pública."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "musixmatch-pro-artists-ai",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Musixmatch Pro\nAI 가사 도구 추가",
-      "body": "Musixmatch가 AI 가사 전사·time-sync와 Wallet을 더했다.",
-      "mini_headline": "Musixmatch Pro, AI 가사 기능 추가",
-      "tool": "Music",
-      "source": "Music Week",
-      "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -421,623 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-            "cap": "Marco Paglia, Musixmatch"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "cap": "MPC Sample은 작고 저렴한데 날로 강력해진다. Image: Terrence O’Brien / The Verge"
           },
           {
             "t": "p",
-            "x": "2021년 처음 나온 Musixmatch Pro For Artists는 아티스트와 매니저가 가사를 전사하고 타임 싱크를 맞춰 주요 스트리밍·소셜 플랫폼으로 전 세계에 배포하게 돕는 통합 가사 플랫폼이다."
+            "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 열어 간다. 필자가 가장 아끼는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조가 활발한 무대가 됐다. 회사는 이를 막는 대신 개조 커뮤니티를 받아들였다. 이번 업데이트엔 새 SDK, 커스텀 Knob Effects 플러그인 지원 등 개발자 기능이 여럿 들어갔다."
           },
           {
             "t": "p",
-            "x": "플랫폼은 이제 가사 배포 너머로 영역을 넓힌다. 새 기능으로 한층 개선된 AI-powered 가사 전사와 타임 싱크 도구가 들어가, 배포용 가사를 준비하는 시간과 수고를 크게 줄여 준다."
-          },
-          {
-            "t": "p",
-            "x": "팬 참여를 더 깊이 들여다보는 통합 분석 대시보드, 가사 굿즈 판매·추천 수익을 관리하는 새 Wallet도 들였다."
-          },
-          {
-            "t": "p",
-            "x": "“가사는 사람들이 음악과 연결되는 가장 강력한 방법 중 하나로, 청취자가 아티스트를 발견하고 오래가는 팬이 되도록 돕는다”고 Musixmatch 공동 사장 Marco Paglia는 말했다. “아티스트는 늘 그 연결을 느껴 왔다. 이제 우리는 그것을 볼 수 있는 도구를 그들에게 건넨다."
-          },
-          {
-            "t": "p",
-            "x": "“한층 강화된 Musixmatch Pro for Artists 플랫폼으로, 팬이 아티스트의 가사에 어떻게, 어디서 반응하는지 보여 주는 새 분석과 그 반응에서 직접 수익을 얻도록 돕는 완전히 새로운 Wallet을 제공한다. 세계 최대 레이블을 위해 만든 것과 같은 도구를 이제 독립 아티스트의 손에 쥐여 주는 것이다.”"
-          },
-          {
-            "t": "p",
-            "x": "글로벌 음악 데이터·기술·서비스 기업인 이 회사는 Musixmatch Pro For Artists를 쓰는 아티스트가 이미 1.5백만 명을 넘었다고 밝혔다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Musixmatch Pro for Artists\nadds AI lyric tools",
-          "body": "Musixmatch's revamped artist platform adds AI lyric transcription and time-sync, fan analytics and a lyric merch Wallet.",
-          "mini_headline": "Musixmatch Pro adds AI lyrics",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "First launched in 2021, Musixmatch Pro For Artists is a centralised lyrics platform that helps artists and managers transcribe, time sync, and distribute their lyrics globally across major streaming and social platforms."
-              },
-              {
-                "t": "p",
-                "x": "The platform is expanding beyond lyric distribution, with new features including enhanced AI-powered lyric transcription and time synchronisation tools to significantly reduce the time and effort required to prepare lyrics for distribution."
-              },
-              {
-                "t": "p",
-                "x": "It has also introcuded a unified analytics dashboard offering deeper insights into fan engagement, and a new Wallet to manage earnings from lyrics merchandise sales and referrals."
-              },
-              {
-                "t": "p",
-                "x": "\"Lyrics are one of the most powerful ways people connect with music, helping listeners discover artists and become lasting fans,\" said Marco Paglia, co-president at Musixmatch. \"Artists have always felt that connection. Now we're giving them the tools to see it."
-              },
-              {
-                "t": "p",
-                "x": "\"With the enhanced Musixmatch Pro for Artists platform, we’re providing new analytics to show artists how and where fans are engaging with their lyrics, and a brand new Wallet to help them earn from that engagement directly. These are the same tools we have built for the world's biggest labels, which we’re now putting in the hands of independent artists.”"
-              },
-              {
-                "t": "p",
-                "x": "More than 1.5 million artists are already using Musixmatch Pro For Artists, according to the global music data, technology and services company."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Musixmatch Pro\nAI 가사 도구 추가",
-          "body": "Musixmatch가 AI 가사 전사·time-sync와 Wallet을 더했다.",
-          "mini_headline": "Musixmatch Pro, AI 가사 기능 추가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "2021년 처음 나온 Musixmatch Pro For Artists는 아티스트와 매니저가 가사를 전사하고 타임 싱크를 맞춰 주요 스트리밍·소셜 플랫폼으로 전 세계에 배포하게 돕는 통합 가사 플랫폼이다."
-              },
-              {
-                "t": "p",
-                "x": "플랫폼은 이제 가사 배포 너머로 영역을 넓힌다. 새 기능으로 한층 개선된 AI-powered 가사 전사와 타임 싱크 도구가 들어가, 배포용 가사를 준비하는 시간과 수고를 크게 줄여 준다."
-              },
-              {
-                "t": "p",
-                "x": "팬 참여를 더 깊이 들여다보는 통합 분석 대시보드, 가사 굿즈 판매·추천 수익을 관리하는 새 Wallet도 들였다."
-              },
-              {
-                "t": "p",
-                "x": "“가사는 사람들이 음악과 연결되는 가장 강력한 방법 중 하나로, 청취자가 아티스트를 발견하고 오래가는 팬이 되도록 돕는다”고 Musixmatch 공동 사장 Marco Paglia는 말했다. “아티스트는 늘 그 연결을 느껴 왔다. 이제 우리는 그것을 볼 수 있는 도구를 그들에게 건넨다."
-              },
-              {
-                "t": "p",
-                "x": "“한층 강화된 Musixmatch Pro for Artists 플랫폼으로, 팬이 아티스트의 가사에 어떻게, 어디서 반응하는지 보여 주는 새 분석과 그 반응에서 직접 수익을 얻도록 돕는 완전히 새로운 Wallet을 제공한다. 세계 최대 레이블을 위해 만든 것과 같은 도구를 이제 독립 아티스트의 손에 쥐여 주는 것이다.”"
-              },
-              {
-                "t": "p",
-                "x": "글로벌 음악 데이터·기술·서비스 기업인 이 회사는 Musixmatch Pro For Artists를 쓰는 아티스트가 이미 1.5백만 명을 넘었다고 밝혔다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Musixmatch Pro\nAI歌詞ツールを追加",
-          "body": "MusixmatchがAI歌詞書き起こしとtime-sync、Walletを追加した。",
-          "mini_headline": "Musixmatch Pro、AI歌詞機能を追加",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "2021年に始まったMusixmatch Pro For Artistsは、アーティストやマネージャーが歌詞を書き起こし、タイムシンクし、主要なストリーミング・ソーシャルプラットフォームを通じて世界に配信するのを支援する一元的な歌詞プラットフォームだ。"
-              },
-              {
-                "t": "p",
-                "x": "同プラットフォームは歌詞配信の枠を超えて拡大している。新機能には強化されたAI-poweredの歌詞書き起こしとタイムシンク機能が含まれ、配信用の歌詞を準備する時間と手間を大幅に減らす。"
-              },
-              {
-                "t": "p",
-                "x": "ファンのエンゲージメントをより深く分析できる統合ダッシュボードと、歌詞グッズの販売や紹介による収益を管理する新しいWalletも導入した。"
-              },
-              {
-                "t": "p",
-                "x": "「歌詞は人々が音楽とつながる最も強力な手段の一つであり、リスナーがアーティストを発見し、長く続くファンになる手助けをする」と、Musixmatchの共同社長Marco Pagliaは語る。「アーティストは常にそのつながりを感じてきた。今、私たちはそれを目に見える形にするツールを提供する。"
-              },
-              {
-                "t": "p",
-                "x": "「強化されたMusixmatch Pro for Artistsプラットフォームでは、ファンがどのように、どこで歌詞に反応しているかを示す新たな分析と、その反応から直接収益を得られるまったく新しいWalletを提供する。世界最大級のレーベル向けに作ってきたのと同じツールを、今度はインディーアーティストの手に届けるのだ」"
-              },
-              {
-                "t": "p",
-                "x": "世界的な音楽データ・技術・サービス企業である同社によると、すでに1.5百万人を超えるアーティストがMusixmatch Pro For Artistsを利用している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Musixmatch Pro\n新增AI歌词工具",
-          "body": "Musixmatch艺人平台新增AI歌词转写与time-sync、粉丝分析及Wallet。",
-          "mini_headline": "Musixmatch Pro新增AI歌词功能",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "Musixmatch Pro For Artists于2021年首次推出，是一个集中式歌词平台，帮助艺人和经纪人转写歌词、进行时间同步，并通过主要流媒体和社交平台在全球分发歌词。"
-              },
-              {
-                "t": "p",
-                "x": "该平台正拓展至歌词分发之外，新功能包括增强的AI-powered歌词转写和时间同步工具，可大幅减少准备分发歌词所需的时间和精力。"
-              },
-              {
-                "t": "p",
-                "x": "平台还推出了统一的分析仪表盘，可更深入洞察粉丝互动；以及新的Wallet，用于管理歌词周边销售和推荐带来的收入。"
-              },
-              {
-                "t": "p",
-                "x": "“歌词是人们与音乐建立联系最有力的方式之一，帮助听众发现艺人并成为长久的粉丝，”Musixmatch联席总裁Marco Paglia表示，“艺人一直感受得到这种联系。现在我们为他们提供看见它的工具。"
-              },
-              {
-                "t": "p",
-                "x": "“借助增强版Musixmatch Pro for Artists平台，我们提供新的分析功能，向艺人展示粉丝如何、在何处与其歌词互动，并推出全新的Wallet，帮助他们直接从这种互动中获得收入。这些正是我们为全球最大唱片公司打造的工具，如今我们把它们交到独立艺人手中。”"
-              },
-              {
-                "t": "p",
-                "x": "据这家全球音乐数据、技术与服务公司称，已有超过1.5百万名艺人在使用Musixmatch Pro For Artists。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Musixmatch Pro for Artists\nañade herramientas AI de letras",
-          "body": "La plataforma renovada de Musixmatch añade transcripción y time-sync de letras con AI, analítica de fans y un Wallet.",
-          "mini_headline": "Musixmatch Pro suma letras con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "Lanzada en 2021, Musixmatch Pro For Artists es una plataforma centralizada de letras que ayuda a artistas y mánagers a transcribir, sincronizar y distribuir sus letras en todo el mundo a través de las principales plataformas de streaming y redes sociales."
-              },
-              {
-                "t": "p",
-                "x": "La plataforma se expande más allá de la distribución de letras con nuevas funciones, entre ellas herramientas mejoradas de transcripción y sincronización de letras AI-powered, que reducen de forma notable el tiempo y el esfuerzo necesarios para preparar las letras para su distribución."
-              },
-              {
-                "t": "p",
-                "x": "También ha incorporado un panel de análisis unificado que ofrece una visión más profunda de la interacción de los fans, y un nuevo Wallet para gestionar los ingresos por la venta de merchandising de letras y las recomendaciones."
-              },
-              {
-                "t": "p",
-                "x": "«Las letras son una de las formas más poderosas en que las personas conectan con la música, ya que ayudan a los oyentes a descubrir artistas y a convertirse en fans duraderos», dijo Marco Paglia, copresidente de Musixmatch. «Los artistas siempre han sentido esa conexión. Ahora les damos las herramientas para verla."
-              },
-              {
-                "t": "p",
-                "x": "«Con la plataforma mejorada Musixmatch Pro for Artists, ofrecemos nuevos análisis para mostrar a los artistas cómo y dónde interactúan los fans con sus letras, y un Wallet totalmente nuevo para ayudarles a ganar dinero directamente con esa interacción. Son las mismas herramientas que hemos creado para los mayores sellos del mundo y que ahora ponemos en manos de los artistas independientes»."
-              },
-              {
-                "t": "p",
-                "x": "Más de 1.5 millones de artistas ya usan Musixmatch Pro For Artists, según la compañía global de datos, tecnología y servicios musicales."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Musixmatch Pro\nAI 가사 도구 추가",
-          "body": "Musixmatch가 AI 가사 전사·time-sync와 Wallet을 더했다.",
-          "mini_headline": "Musixmatch Pro, AI 가사 기능 추가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "2021년 처음 출시된 Musixmatch Pro For Artists는 아티스트와 매니저가 가사를 전사하고 타임 싱크를 맞춰 주요 스트리밍·소셜 플랫폼을 통해 전 세계에 배포하도록 돕는 통합 가사 플랫폼이다."
-              },
-              {
-                "t": "p",
-                "x": "이 플랫폼은 가사 배포를 넘어 영역을 넓히고 있다. 새 기능에는 한층 개선된 AI-powered 가사 전사와 타임 싱크 도구가 포함되며, 배포용 가사를 준비하는 데 드는 시간과 수고를 크게 줄여 준다."
-              },
-              {
-                "t": "p",
-                "x": "팬 참여를 더 깊이 들여다보는 통합 분석 대시보드와, 가사 굿즈 판매·추천 수익을 관리하는 새 Wallet도 도입했다."
-              },
-              {
-                "t": "p",
-                "x": "“가사는 사람들이 음악과 연결되는 가장 강력한 방법 중 하나로, 청취자가 아티스트를 발견하고 오래가는 팬이 되도록 돕는다”고 Musixmatch 공동 사장 Marco Paglia는 말했다. “아티스트는 늘 그 연결을 느껴 왔다. 이제 우리는 그것을 볼 수 있는 도구를 그들에게 건넨다."
-              },
-              {
-                "t": "p",
-                "x": "“한층 강화된 Musixmatch Pro for Artists 플랫폼으로, 팬이 아티스트의 가사에 어떻게, 어디서 반응하는지 보여 주는 새 분석과 그 반응에서 직접 수익을 얻도록 돕는 완전히 새로운 Wallet을 제공한다. 세계 최대 레이블을 위해 만든 것과 같은 도구를 이제 독립 아티스트의 손에 쥐여 주는 것이다.”"
-              },
-              {
-                "t": "p",
-                "x": "글로벌 음악 데이터·기술·서비스 기업인 이 회사에 따르면 이미 1.5백만 명이 넘는 아티스트가 Musixmatch Pro For Artists를 쓰고 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Musixmatch Pro\nAI歌詞ツールを追加",
-          "body": "MusixmatchがAI歌詞書き起こしとtime-sync、Walletを追加した。",
-          "mini_headline": "Musixmatch Pro、AI歌詞機能を追加",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "2021年に始まったMusixmatch Pro For Artistsは、アーティストやマネージャーが歌詞を書き起こし、タイムシンクし、主要なストリーミング・ソーシャルプラットフォームを通じて世界に配信するのを支援する一元的な歌詞プラットフォームだ。"
-              },
-              {
-                "t": "p",
-                "x": "同プラットフォームは歌詞配信の枠を超えて拡大している。新機能には強化されたAI-poweredの歌詞書き起こしとタイムシンク機能が含まれ、配信用の歌詞を準備する時間と手間を大幅に減らす。"
-              },
-              {
-                "t": "p",
-                "x": "ファンのエンゲージメントをより深く分析できる統合ダッシュボードと、歌詞グッズの販売や紹介による収益を管理する新しいWalletも導入した。"
-              },
-              {
-                "t": "p",
-                "x": "「歌詞は人々が音楽とつながる最も強力な手段の一つであり、リスナーがアーティストを発見し、長く続くファンになる手助けをする」と、Musixmatchの共同社長Marco Pagliaは語る。「アーティストは常にそのつながりを感じてきた。今、私たちはそれを目に見える形にするツールを提供する。"
-              },
-              {
-                "t": "p",
-                "x": "「強化されたMusixmatch Pro for Artistsプラットフォームでは、ファンがどのように、どこで歌詞に反応しているかを示す新たな分析と、その反応から直接収益を得られるまったく新しいWalletを提供する。世界最大級のレーベル向けに作ってきたのと同じツールを、今度はインディーアーティストの手に届けるのだ」"
-              },
-              {
-                "t": "p",
-                "x": "世界的な音楽データ・技術・サービス企業である同社によると、すでに1.5百万人を超えるアーティストがMusixmatch Pro For Artistsを利用している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Musixmatch Pro\n新增AI歌词工具",
-          "body": "Musixmatch艺人平台新增AI歌词转写与time-sync、粉丝分析及Wallet。",
-          "mini_headline": "Musixmatch Pro新增AI歌词功能",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "Musixmatch Pro For Artists于2021年首次推出，是一个集中式歌词平台，帮助艺人和经纪人转写歌词、进行时间同步，并通过主要流媒体和社交平台在全球分发歌词。"
-              },
-              {
-                "t": "p",
-                "x": "该平台正拓展至歌词分发之外，新功能包括增强的AI-powered歌词转写和时间同步工具，可大幅减少准备分发歌词所需的时间和精力。"
-              },
-              {
-                "t": "p",
-                "x": "平台还推出了统一的分析仪表盘，可更深入洞察粉丝互动；以及新的Wallet，用于管理歌词周边销售和推荐带来的收入。"
-              },
-              {
-                "t": "p",
-                "x": "“歌词是人们与音乐建立联系最有力的方式之一，帮助听众发现艺人并成为长久的粉丝，”Musixmatch联席总裁Marco Paglia表示，“艺人一直感受得到这种联系。现在我们为他们提供看见它的工具。"
-              },
-              {
-                "t": "p",
-                "x": "“借助增强版Musixmatch Pro for Artists平台，我们提供新的分析功能，向艺人展示粉丝如何、在何处与其歌词互动，并推出全新的Wallet，帮助他们直接从这种互动中获得收入。这些正是我们为全球最大唱片公司打造的工具，如今我们把它们交到独立艺人手中。”"
-              },
-              {
-                "t": "p",
-                "x": "据这家全球音乐数据、技术与服务公司称，已有超过1.5百万名艺人在使用Musixmatch Pro For Artists。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Musixmatch Pro for Artists\nañade herramientas AI de letras",
-          "body": "La plataforma renovada de Musixmatch añade transcripción y time-sync de letras con AI, analítica de fans y un Wallet.",
-          "mini_headline": "Musixmatch Pro suma letras con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/d6750af0b2f101ffd3cc30db853ca2be.jpg",
-                "cap": "Marco Paglia, Musixmatch"
-              },
-              {
-                "t": "p",
-                "x": "Lanzada en 2021, Musixmatch Pro For Artists es una plataforma centralizada de letras que ayuda a artistas y mánagers a transcribir, sincronizar y distribuir sus letras en todo el mundo a través de las principales plataformas de streaming y redes sociales."
-              },
-              {
-                "t": "p",
-                "x": "La plataforma se expande más allá de la distribución de letras con nuevas funciones, entre ellas herramientas mejoradas de transcripción y sincronización de letras AI-powered, que reducen de forma notable el tiempo y el esfuerzo necesarios para preparar las letras para su distribución."
-              },
-              {
-                "t": "p",
-                "x": "También ha incorporado un panel de análisis unificado que ofrece una visión más profunda de la interacción de los fans, y un nuevo Wallet para gestionar los ingresos por la venta de merchandising de letras y las recomendaciones."
-              },
-              {
-                "t": "p",
-                "x": "«Las letras son una de las formas más poderosas en que las personas conectan con la música, ya que ayudan a los oyentes a descubrir artistas y a convertirse en fans duraderos», dijo Marco Paglia, copresidente de Musixmatch. «Los artistas siempre han sentido esa conexión. Ahora les damos las herramientas para verla."
-              },
-              {
-                "t": "p",
-                "x": "«Con la plataforma mejorada Musixmatch Pro for Artists, ofrecemos nuevos análisis para mostrar a los artistas cómo y dónde interactúan los fans con sus letras, y un Wallet totalmente nuevo para ayudarles a ganar dinero directamente con esa interacción. Son las mismas herramientas que hemos creado para los mayores sellos del mundo y que ahora ponemos en manos de los artistas independientes»."
-              },
-              {
-                "t": "p",
-                "x": "Más de 1.5 millones de artistas ya usan Musixmatch Pro For Artists, según la compañía global de datos, tecnología y servicios musicales."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "mooer-gtrs-wing1000-nam",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Mooer 헤드리스 기타\n뉴럴 앰프 캡처 지원",
-      "body": "Mooer GTRS Wing 1000이 Neural Amp Model을 불러온다.",
-      "mini_headline": "Mooer 기타, NAM 캡처 지원",
-      "tool": "Music",
-      "source": "Gearnews",
-      "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
-          },
-          {
-            "t": "p",
-            "x": "새로 나온 헤드리스 모델 Mooer GTRS Wing 1000 Intelligent Guitar는 NAM 프로파일, 무선 연결, USB-C DAW 녹음을 지원한다. 눈길을 끄는 Blue Sparkle Burst 마감에 아메리칸 앨더 바디를 쓰고, 스테인리스 스틸 팬드 프렛 24개를 박은 25.1-inch 스케일 bolt-on 넥을 달았다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
-          },
-          {
-            "t": "p",
-            "x": "‘두뇌’는 픽가드 아래 숨은 G200 SmartBox다. 이펙트 슬롯 12개, 이펙트 모델 229개, 기타 시뮬레이션 20개가 들어 있다. 내장 6-axis IMU로 움직임을 파라미터에 할당할 수 있고, 4000 mAh 배터리는 10시간을 버티며, USB-C 포트로 DAW에 바로 녹음한다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Neural Amp Models는 A1과 A2 두 포맷을 모두 지원한다. Mooer 데스크톱 소프트웨어 GTRS Studio에서 USB로 불러온 뒤, 휴대폰 GTRS 앱에서 꺼내 직접 짠 시그널 체인에 넣으면 된다. 캡처·IR 로드 슬롯은 온보드 이펙트와 별도로 모두 40개다."
+            "x": "microSD 카드의 지정 폴더에 플러그인을 넣으면 이제 자동으로 인식돼 Knob Effects 메뉴 목록 맨 아래에 뜬다. Developer Mode도 새로 생겼다. microSD 카드의 스크립트를 실행하거나 USB로 샘플러 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자에게 쓸모가 크다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 띄우는 원격 화면 기능도 더해졌다."
           },
           {
             "t": "video",
-            "yt": "ETEfnJwZcNk"
+            "yt": "o71y_569CtE"
+          },
+          {
+            "t": "p",
+            "x": "반가운 업데이트는 이 밖에도 있다. 개별 패드에 이펙트를 입히는 리샘플링을 빠르게 해 주는 flatten pad, 루퍼처럼 쓰게 해 주는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개 반음계 음에 묶일 필요 없이 E minor 펜타토닉이나 B major, 또는 트랙의 어떤 키로든 멜로디 원샷을 연주한다."
+          },
+          {
+            "t": "p",
+            "x": "MPC Sample용으로 이미 나온 커스텀 펌웨어와 이펙트, 그 밖의 개조가 궁금하다면 Loopop의 이 영상을 보면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mooer's headless guitar\nloads neural amp captures",
-          "body": "Mooer's GTRS Wing 1000 headless guitar imports Neural Amp Model captures via GTRS Studio alongside onboard effects.",
-          "mini_headline": "Mooer guitar runs NAM captures",
+          "headline": "Akai opens the MPC Sample\nto vibe-coded firmware",
+          "body": "MPC Sample firmware 1.4 adds a Developer Mode that runs scripts from microSD and exposes the filesystem over USB.",
+          "mini_headline": "MPC Sample opens to modders",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "The MPC Sample is tiny, affordable, and getting more powerful every day. Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "The new Mooer GTRS Wing 1000 Intelligent Guitar is a headless model and now supports NAM profiles, wireless connectivity, and USB-C DAW recording! It comes in an eye-catching Blue Sparkle Burst finish, with an American alder body and a 25.1-inch scale bolt-on neck with 24 stainless steel fanned frets."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai is continuing to open up its various music-making platforms with the MPC Sample 1.4 firmware. My favorite (and the most affordable) of the MPC samplers has become a popular home for vibe-coded custom firmwares and mods. The company has decided, rather than fight it, to embrace the modding community. The latest update adds several new developer features, including support for the new SDK and custom Knob Effects plugins."
               },
               {
                 "t": "p",
-                "x": "The main ‘brain’ is the G200 SmartBox, concealed under the pickguard, with 12 effect slots, 229 effect models, and 20 guitar simulations. A built-in 6-axis IMU lets you assign movement to parameters, the 4000 mAh battery gives 10 hours of use, and the USB-C port provides direct recording output to a DAW."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "It now supports Neural Amp Models, both A1 and A2 formats. You can import them using Mooer’s desktop GTRS Studio software via USB; they can then be accessed via the GTRS app on your phone and dropped into your own custom signal chains. In total, there are 40 capture and IR load slots, plus the onboard effects."
+                "x": "Plugins added to the appropriate folder on your microSD card are now automatically recognized and will appear at the bottom of the list in the Knob Effects menu. There’s also a Developer Mode, which lets you run scripts from the microSD card or access the sampler’s internal filesystem over USB, which will be handy for all those modders vibe-coding their own add-ons for the MPC. There’s also remote screen access for mirroring the display on an external monitor through the MPC Remote Screen Viewer app."
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "There are a few other nice updates, including flatten pad, which speeds up the resampling process for baking in effects on individual pads, and sequence record autoplay, which adds a looper-like experience. Akai also added a scale option to the 16-levels pad mode, so you’re not limited to 16 chromatic notes, and can instead play melodic one-shots in E minor pentatonic, B major, or whatever key your track happens to be in."
+              },
+              {
+                "t": "p",
+                "x": "For a look at some of the custom firmwares, effects, and other mods already available for the MPC Sample, check out this video from Loopop."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mooer 헤드리스 기타\n뉴럴 앰프 캡처 지원",
-          "body": "Mooer GTRS Wing 1000이 Neural Amp Model을 불러온다.",
-          "mini_headline": "Mooer 기타, NAM 캡처 지원",
+          "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
+          "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
+          "mini_headline": "MPC Sample, 개조에 문 열다",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sample은 작고 저렴한데 날로 강력해진다. Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "새로 나온 헤드리스 모델 Mooer GTRS Wing 1000 Intelligent Guitar는 NAM 프로파일, 무선 연결, USB-C DAW 녹음을 지원한다. 눈길을 끄는 Blue Sparkle Burst 마감에 아메리칸 앨더 바디를 쓰고, 스테인리스 스틸 팬드 프렛 24개를 박은 25.1-inch 스케일 bolt-on 넥을 달았다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 열어 간다. 필자가 가장 아끼는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조가 활발한 무대가 됐다. 회사는 이를 막는 대신 개조 커뮤니티를 받아들였다. 이번 업데이트엔 새 SDK, 커스텀 Knob Effects 플러그인 지원 등 개발자 기능이 여럿 들어갔다."
               },
               {
                 "t": "p",
-                "x": "‘두뇌’는 픽가드 아래 숨은 G200 SmartBox다. 이펙트 슬롯 12개, 이펙트 모델 229개, 기타 시뮬레이션 20개가 들어 있다. 내장 6-axis IMU로 움직임을 파라미터에 할당할 수 있고, 4000 mAh 배터리는 10시간을 버티며, USB-C 포트로 DAW에 바로 녹음한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Neural Amp Models는 A1과 A2 두 포맷을 모두 지원한다. Mooer 데스크톱 소프트웨어 GTRS Studio에서 USB로 불러온 뒤, 휴대폰 GTRS 앱에서 꺼내 직접 짠 시그널 체인에 넣으면 된다. 캡처·IR 로드 슬롯은 온보드 이펙트와 별도로 모두 40개다."
+                "x": "microSD 카드의 지정 폴더에 플러그인을 넣으면 이제 자동으로 인식돼 Knob Effects 메뉴 목록 맨 아래에 뜬다. Developer Mode도 새로 생겼다. microSD 카드의 스크립트를 실행하거나 USB로 샘플러 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자에게 쓸모가 크다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 띄우는 원격 화면 기능도 더해졌다."
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "반가운 업데이트는 이 밖에도 있다. 개별 패드에 이펙트를 입히는 리샘플링을 빠르게 해 주는 flatten pad, 루퍼처럼 쓰게 해 주는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개 반음계 음에 묶일 필요 없이 E minor 펜타토닉이나 B major, 또는 트랙의 어떤 키로든 멜로디 원샷을 연주한다."
+              },
+              {
+                "t": "p",
+                "x": "MPC Sample용으로 이미 나온 커스텀 펌웨어와 이펙트, 그 밖의 개조가 궁금하다면 Loopop의 이 영상을 보면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mooerのヘッドレスギター\nニューラルアンプ対応",
-          "body": "Mooer GTRS Wing 1000はNeural Amp Modelを読み込める。",
-          "mini_headline": "Mooerギター、NAMキャプチャ対応",
+          "headline": "Akai、改造勢を公認\nMPC Sampleを開放",
+          "body": "MPC Sample 1.4はDeveloper ModeでmicroSDとUSBを開く。",
+          "mini_headline": "MPC Sampleが改造に門戸",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sampleは小さく手頃で、日に日に強力になっている。Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "新しいMooer GTRS Wing 1000 Intelligent Guitarはヘッドレスモデルで、NAMプロファイル、ワイヤレス接続、USB-CによるDAW録音に対応した。目を引くBlue Sparkle Burst仕上げで、アメリカン・アルダーのボディに、ステンレス製ファンフレット24本を備えた25.1-inchスケールのbolt-onネックを組み合わせる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "AkaiはMPC Sample 1.4ファームウェアで、自社の音楽制作プラットフォームの開放を続けている。筆者が最も気に入っている（そして最も手頃な）MPCサンプラーであるこの機種は、バイブコーディングで作られたカスタムファームウェアや改造の人気の舞台となった。同社はこれと戦うのではなく、改造コミュニティを受け入れることにした。最新アップデートでは、新しいSDKやカスタムKnob Effectsプラグインへの対応など、開発者向け機能がいくつも加わった。"
               },
               {
                 "t": "p",
-                "x": "中枢の「頭脳」はピックガード下に隠れたG200 SmartBoxで、12のエフェクトスロット、229のエフェクトモデル、20のギターシミュレーションを備える。内蔵の6-axis IMUで動きをパラメーターに割り当てられ、4000 mAhバッテリーで10時間使え、USB-CポートからDAWへ直接録音出力できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "A1とA2の両フォーマットのNeural Amp Modelsにも対応した。MooerのデスクトップソフトGTRS StudioでUSB経由で取り込み、スマートフォンのGTRSアプリから呼び出して、自作のシグナルチェーンに組み込める。オンボードエフェクトに加え、キャプチャとIRのロードスロットは計40ある。"
+                "x": "microSDカードの所定フォルダに入れたプラグインは自動で認識され、Knob Effectsメニューのリスト最下部に表示されるようになった。Developer Modeも追加された。microSDカードからスクリプトを実行したり、USB経由でサンプラー内部のファイルシステムにアクセスしたりでき、MPC向けアドオンをバイブコーディングで作る改造ユーザーには便利だ。MPC Remote Screen Viewerアプリで外部モニターに画面をミラーリングするリモート画面アクセスも用意された。"
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "ほかにも嬉しい更新がいくつかある。個々のパッドにエフェクトを焼き込むリサンプリング作業を速めるflatten padや、ルーパーのような体験を加えるsequence record autoplayだ。Akaiは16-levelsパッドモードにスケールオプションも追加した。16の半音階の音に縛られず、E minorペンタトニックやB major、あるいはトラックのどのキーでもメロディックなワンショットを演奏できる。"
+              },
+              {
+                "t": "p",
+                "x": "MPC Sample向けにすでに公開されているカスタムファームウェアやエフェクト、その他の改造を見るなら、Loopopのこの動画を参照してほしい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mooer无头吉他\n可载入神经放大器捕捉",
-          "body": "Mooer GTRS Wing 1000可导入Neural Amp Model捕捉文件。",
-          "mini_headline": "Mooer吉他支持NAM捕捉",
+          "headline": "Akai向氛围编程固件\n开放MPC Sample",
+          "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
+          "mini_headline": "MPC Sample向改装者开放",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "全新Mooer GTRS Wing 1000 Intelligent Guitar是一款无头吉他，现已支持NAM配置、无线连接和USB-C DAW录音！它采用醒目的Blue Sparkle Burst涂装，配美国桤木琴身和25.1-inch 弦长的bolt-on琴颈，琴颈装有24根不锈钢扇形品丝。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
               },
               {
                 "t": "p",
-                "x": "核心“大脑”是隐藏在护板下的G200 SmartBox，拥有12个效果槽、229种效果模型和20种吉他模拟。内置6-axis IMU可将动作映射到参数，4000 mAh 电池可使用10小时，USB-C接口可直接向DAW输出录音。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "它现在支持A1和A2两种格式的Neural Amp Models。可通过USB用Mooer桌面软件GTRS Studio导入，再在手机上的GTRS应用中调用，放入自定义信号链。除板载效果外，共有40个捕捉与IR加载槽位。"
+                "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
+              },
+              {
+                "t": "p",
+                "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La guitarra headless de Mooer\ncarga capturas de ampli neural",
-          "body": "La guitarra headless GTRS Wing 1000 de Mooer importa capturas Neural Amp Model vía GTRS Studio junto a sus efectos.",
-          "mini_headline": "La guitarra de Mooer admite NAM",
+          "headline": "Akai abre el MPC Sample\nal firmware con vibe coding",
+          "body": "El firmware 1.4 del MPC Sample añade un Developer Mode que lee scripts de microSD y expone sus archivos por USB.",
+          "mini_headline": "El MPC Sample se abre a los modders",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "El MPC Sample es pequeño, asequible y cada día más potente. Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "La nueva Mooer GTRS Wing 1000 Intelligent Guitar es un modelo headless y ahora admite perfiles NAM, conectividad inalámbrica y grabación en DAW por USB-C. Llega con un llamativo acabado Blue Sparkle Burst, cuerpo de aliso americano y mástil bolt-on de escala 25.1-inch con 24 trastes en abanico de acero inoxidable."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai sigue abriendo sus distintas plataformas de creación musical con el firmware 1.4 del MPC Sample. Mi favorito (y el más asequible) de los samplers MPC se ha convertido en un refugio popular para firmwares personalizados y mods hechos con vibe coding. En lugar de combatirlo, la empresa ha decidido acoger a la comunidad de modders. La última actualización añade varias funciones nuevas para desarrolladores, entre ellas compatibilidad con el nuevo SDK y con plugins personalizados de Knob Effects."
               },
               {
                 "t": "p",
-                "x": "El ‘cerebro’ principal es el G200 SmartBox, oculto bajo el golpeador, con 12 ranuras de efectos, 229 modelos de efectos y 20 simulaciones de guitarra. Una IMU 6-axis integrada permite asignar el movimiento a parámetros, la batería de 4000 mAh ofrece 10 horas de uso y el puerto USB-C proporciona salida de grabación directa a una DAW."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Ahora admite Neural Amp Models en los formatos A1 y A2. Se pueden importar con el software de escritorio GTRS Studio de Mooer vía USB y, después, acceder a ellos desde la app GTRS del teléfono para insertarlos en cadenas de señal personalizadas. En total hay 40 ranuras de carga para capturas e IR, además de los efectos integrados."
+                "x": "Los plugins que se colocan en la carpeta correspondiente de la tarjeta microSD ahora se reconocen automáticamente y aparecen al final de la lista del menú Knob Effects. También hay un Developer Mode, que permite ejecutar scripts desde la tarjeta microSD o acceder al sistema de archivos interno del sampler por USB, algo útil para todos los modders que crean con vibe coding sus propios complementos para el MPC. Además, hay acceso remoto a la pantalla para replicarla en un monitor externo mediante la app MPC Remote Screen Viewer."
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "Hay otras mejoras interesantes, como flatten pad, que agiliza el remuestreo para fijar efectos en pads individuales, y sequence record autoplay, que añade una experiencia similar a un looper. Akai también incorporó una opción de escala al modo de pads 16-levels, de modo que ya no se limita a 16 notas cromáticas y se pueden tocar one-shots melódicos en E minor pentatónica, B major o la tonalidad que tenga la pista."
+              },
+              {
+                "t": "p",
+                "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
               }
             ]
           }
@@ -1045,153 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mooer 헤드리스 기타\n뉴럴 앰프 캡처 지원",
-          "body": "Mooer GTRS Wing 1000이 Neural Amp Model을 불러온다.",
-          "mini_headline": "Mooer 기타, NAM 캡처 지원",
+          "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
+          "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
+          "mini_headline": "MPC Sample, 개조에 문 열다",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sample은 작고 저렴하며 날마다 더 강력해지고 있다. Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "새로 나온 Mooer GTRS Wing 1000 Intelligent Guitar는 헤드리스 모델로, 이제 NAM 프로파일, 무선 연결, USB-C DAW 녹음을 지원한다. 눈길을 끄는 Blue Sparkle Burst 마감에 아메리칸 앨더 바디, 스테인리스 스틸 팬드 프렛 24개를 얹은 25.1-inch 스케일 bolt-on 넥을 갖췄다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 개방하고 있다. 필자가 가장 좋아하는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조의 인기 있는 무대가 됐다. 회사는 이를 막기보다 개조 커뮤니티를 받아들이기로 했다. 이번 업데이트에는 새 SDK와 커스텀 Knob Effects 플러그인 지원을 비롯한 여러 개발자 기능이 들어갔다."
               },
               {
                 "t": "p",
-                "x": "핵심 ‘두뇌’는 픽가드 아래 숨은 G200 SmartBox로, 이펙트 슬롯 12개, 이펙트 모델 229개, 기타 시뮬레이션 20개를 담았다. 내장 6-axis IMU로 움직임을 파라미터에 할당할 수 있고, 4000 mAh 배터리로 10시간 쓸 수 있으며, USB-C 포트는 DAW로 바로 녹음 신호를 보낸다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "이제 A1과 A2 두 포맷의 Neural Amp Models를 모두 지원한다. Mooer의 데스크톱 소프트웨어 GTRS Studio로 USB를 통해 불러온 뒤, 휴대폰의 GTRS 앱에서 꺼내 직접 만든 시그널 체인에 넣을 수 있다. 온보드 이펙트와 별도로 캡처·IR 로드 슬롯이 총 40개다."
+                "x": "microSD 카드의 지정 폴더에 넣은 플러그인은 이제 자동으로 인식되며 Knob Effects 메뉴 목록 맨 아래에 나타난다. Developer Mode도 생겼다. microSD 카드에서 스크립트를 실행하거나 USB로 샘플러의 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자들에게 요긴하다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 미러링하는 원격 화면 접근 기능도 추가됐다."
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "그 밖에도 반가운 업데이트가 몇 가지 있다. 개별 패드에 이펙트를 입히는 리샘플링 과정을 빠르게 해 주는 flatten pad, 루퍼 같은 경험을 더하는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개의 반음계 음에 묶이지 않고 E minor 펜타토닉이나 B major, 혹은 트랙의 어떤 키로든 멜로디 원샷을 연주할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "MPC Sample용으로 이미 나와 있는 커스텀 펌웨어와 이펙트, 그 밖의 개조를 살펴보려면 Loopop의 이 영상을 보면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mooerのヘッドレスギター\nニューラルアンプ対応",
-          "body": "Mooer GTRS Wing 1000はNeural Amp Modelを読み込める。",
-          "mini_headline": "Mooerギター、NAMキャプチャ対応",
+          "headline": "Akai、改造勢を公認\nMPC Sampleを開放",
+          "body": "MPC Sample 1.4はDeveloper ModeでmicroSDとUSBを開く。",
+          "mini_headline": "MPC Sampleが改造に門戸",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sampleは小さく手頃で、日に日に強力になっている。Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "新しいMooer GTRS Wing 1000 Intelligent Guitarはヘッドレスモデルで、NAMプロファイル、ワイヤレス接続、USB-CによるDAW録音に対応した。目を引くBlue Sparkle Burst仕上げで、アメリカン・アルダーのボディに、ステンレス製ファンフレット24本を備えた25.1-inchスケールのbolt-onネックを組み合わせる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "AkaiはMPC Sample 1.4ファームウェアで、自社の音楽制作プラットフォームの開放を続けている。筆者が最も気に入っている（そして最も手頃な）MPCサンプラーであるこの機種は、バイブコーディングで作られたカスタムファームウェアや改造の人気の舞台となった。同社はこれと戦うのではなく、改造コミュニティを受け入れることにした。最新アップデートでは、新しいSDKやカスタムKnob Effectsプラグインへの対応など、開発者向け機能がいくつも加わった。"
               },
               {
                 "t": "p",
-                "x": "中枢の「頭脳」はピックガード下に隠れたG200 SmartBoxで、12のエフェクトスロット、229のエフェクトモデル、20のギターシミュレーションを備える。内蔵の6-axis IMUで動きをパラメーターに割り当てられ、4000 mAhバッテリーで10時間使え、USB-CポートからDAWへ直接録音出力できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "A1とA2の両フォーマットのNeural Amp Modelsにも対応した。MooerのデスクトップソフトGTRS StudioでUSB経由で取り込み、スマートフォンのGTRSアプリから呼び出して、自作のシグナルチェーンに組み込める。オンボードエフェクトに加え、キャプチャとIRのロードスロットは計40ある。"
+                "x": "microSDカードの所定フォルダに入れたプラグインは自動で認識され、Knob Effectsメニューのリスト最下部に表示されるようになった。Developer Modeも追加された。microSDカードからスクリプトを実行したり、USB経由でサンプラー内部のファイルシステムにアクセスしたりでき、MPC向けアドオンをバイブコーディングで作る改造ユーザーには便利だ。MPC Remote Screen Viewerアプリで外部モニターに画面をミラーリングするリモート画面アクセスも用意された。"
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "ほかにも嬉しい更新がいくつかある。個々のパッドにエフェクトを焼き込むリサンプリング作業を速めるflatten padや、ルーパーのような体験を加えるsequence record autoplayだ。Akaiは16-levelsパッドモードにスケールオプションも追加した。16の半音階の音に縛られず、E minorペンタトニックやB major、あるいはトラックのどのキーでもメロディックなワンショットを演奏できる。"
+              },
+              {
+                "t": "p",
+                "x": "MPC Sample向けにすでに公開されているカスタムファームウェアやエフェクト、その他の改造を見るなら、Loopopのこの動画を参照してほしい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mooer无头吉他\n可载入神经放大器捕捉",
-          "body": "Mooer GTRS Wing 1000可导入Neural Amp Model捕捉文件。",
-          "mini_headline": "Mooer吉他支持NAM捕捉",
+          "headline": "Akai向氛围编程固件\n开放MPC Sample",
+          "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
+          "mini_headline": "MPC Sample向改装者开放",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "全新Mooer GTRS Wing 1000 Intelligent Guitar是一款无头吉他，现已支持NAM配置、无线连接和USB-C DAW录音！它采用醒目的Blue Sparkle Burst涂装，配美国桤木琴身和25.1-inch 弦长的bolt-on琴颈，琴颈装有24根不锈钢扇形品丝。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
               },
               {
                 "t": "p",
-                "x": "核心“大脑”是隐藏在护板下的G200 SmartBox，拥有12个效果槽、229种效果模型和20种吉他模拟。内置6-axis IMU可将动作映射到参数，4000 mAh 电池可使用10小时，USB-C接口可直接向DAW输出录音。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "它现在支持A1和A2两种格式的Neural Amp Models。可通过USB用Mooer桌面软件GTRS Studio导入，再在手机上的GTRS应用中调用，放入自定义信号链。除板载效果外，共有40个捕捉与IR加载槽位。"
+                "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
+              },
+              {
+                "t": "p",
+                "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La guitarra headless de Mooer\ncarga capturas de ampli neural",
-          "body": "La guitarra headless GTRS Wing 1000 de Mooer importa capturas Neural Amp Model vía GTRS Studio junto a sus efectos.",
-          "mini_headline": "La guitarra de Mooer admite NAM",
+          "headline": "Akai abre el MPC Sample\nal firmware con vibe coding",
+          "body": "El firmware 1.4 del MPC Sample añade un Developer Mode que lee scripts de microSD y expone sus archivos por USB.",
+          "mini_headline": "El MPC Sample se abre a los modders",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Intelligent-Headless-Guitar-with-NAM.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "cap": "El MPC Sample es pequeño, asequible y cada día más potente. Image: Terrence O’Brien / The Verge"
               },
               {
                 "t": "p",
-                "x": "La nueva Mooer GTRS Wing 1000 Intelligent Guitar es un modelo headless y ahora admite perfiles NAM, conectividad inalámbrica y grabación en DAW por USB-C. Llega con un llamativo acabado Blue Sparkle Burst, cuerpo de aliso americano y mástil bolt-on de escala 25.1-inch con 24 trastes en abanico de acero inoxidable."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-Headless-Intelligent-Guitar-in-Blue-Sparkle-Burst-side.jpg"
+                "x": "Akai sigue abriendo sus distintas plataformas de creación musical con el firmware 1.4 del MPC Sample. Mi favorito (y el más asequible) de los samplers MPC se ha convertido en un refugio popular para firmwares personalizados y mods hechos con vibe coding. En lugar de combatirlo, la empresa ha decidido acoger a la comunidad de modders. La última actualización añade varias funciones nuevas para desarrolladores, entre ellas compatibilidad con el nuevo SDK y con plugins personalizados de Knob Effects."
               },
               {
                 "t": "p",
-                "x": "El ‘cerebro’ principal es el G200 SmartBox, oculto bajo el golpeador, con 12 ranuras de efectos, 229 modelos de efectos y 20 simulaciones de guitarra. Una IMU 6-axis integrada permite asignar el movimiento a parámetros, la batería de 4000 mAh ofrece 10 horas de uso y el puerto USB-C proporciona salida de grabación directa a una DAW."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.gearnews.com/wp-content/uploads/2026/11/Mooer-GTRS-W1000-main.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Ahora admite Neural Amp Models en los formatos A1 y A2. Se pueden importar con el software de escritorio GTRS Studio de Mooer vía USB y, después, acceder a ellos desde la app GTRS del teléfono para insertarlos en cadenas de señal personalizadas. En total hay 40 ranuras de carga para capturas e IR, además de los efectos integrados."
+                "x": "Los plugins que se colocan en la carpeta correspondiente de la tarjeta microSD ahora se reconocen automáticamente y aparecen al final de la lista del menú Knob Effects. También hay un Developer Mode, que permite ejecutar scripts desde la tarjeta microSD o acceder al sistema de archivos interno del sampler por USB, algo útil para todos los modders que crean con vibe coding sus propios complementos para el MPC. Además, hay acceso remoto a la pantalla para replicarla en un monitor externo mediante la app MPC Remote Screen Viewer."
               },
               {
                 "t": "video",
-                "yt": "ETEfnJwZcNk"
+                "yt": "o71y_569CtE"
+              },
+              {
+                "t": "p",
+                "x": "Hay otras mejoras interesantes, como flatten pad, que agiliza el remuestreo para fijar efectos en pads individuales, y sequence record autoplay, que añade una experiencia similar a un looper. Akai también incorporó una opción de escala al modo de pads 16-levels, de modo que ya no se limita a 16 notas cromáticas y se pueden tocar one-shots melódicos en E minor pentatónica, B major o la tonalidad que tenga la pista."
+              },
+              {
+                "t": "p",
+                "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
               }
             ]
           }
@@ -1199,219 +365,195 @@
       }
     },
     {
-      "id": "musicradar-ai-firmware-mods",
+      "id": "arrange-vocal-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 코딩 도구로\n신스 펌웨어가 사용자 손에",
-      "body": "Elektron과 Akai가 AI-assisted 모딩의 의미를 짚는다.",
-      "mini_headline": "AI 모딩과 신스 제조사",
+      "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
+      "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
+      "mini_headline": "보컬 레이어용 에이전트 스킬",
       "tool": "Music",
-      "source": "MusicRadar",
-      "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.29283",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+            "t": "p",
+            "x": "기존 피아노 녹음에 노래하는 목소리를 입히려면 멜로디, 음절 배치, 발음, 타이밍, 성역을 하나하나 정해야 한다. ARRANGE는 이 작업을 일련의 에이전트 스킬로 짜고, 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 둔다."
           },
           {
             "t": "p",
-            "x": "AI ‘vibe coding’ 도구가 폭발적으로 늘면서 펌웨어 모딩에 새 시대가 열렸고, 특정 디지털 악기만 해킹하는 커뮤니티가 통째로 생겨났다. Elektron CTO Jimmy Myhrman은 “여섯 달 전으로 돌아가면 이런 대화를 하고 있지 않았을 것”이라고 말한다."
-          },
-          {
-            "t": "p",
-            "x": "Elektron은 저작권 문제와 사용자 하드웨어 손상 우려를 이유로 공식 포럼 Elektronauts에서 모드 공유를 막았다. 다만 Myhrman은 “그 정책이 영원히 유지될 거라고 말하지는 않겠다”며 여지를 남긴다."
-          },
-          {
-            "t": "p",
-            "x": "Akai Professional은 모딩을 받아들여 최신 MPC, MPC Sample, Force용 SDKs를 공개했다. inMusic CEO Jack O’Donnell은 “고객이 제품을 사서 소유하면 그것으로 무엇을 할지 정할 권리가 있다”고 말한다. Akai는 Claude Code로 통째로 vibe-coded한 운영체제들을 돌리는 Sample Key도 예고했다."
+            "x": "LLM은 평이한 영어(English) 지시, 키보드로 친 음, 보컬 레퍼런스를 국소 편집으로 옮긴다. 결정론적 스크립트가 편집을 검증해 적용하면 공개 오디오 모델이 결과를 렌더링한다. Score Canvas에서는 음, 음절, 발음 결정을 들여다보고 고칠 수 있다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-            "cap": "(Image credit: Akai Pro)"
+            "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+            "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
           },
           {
             "t": "p",
-            "x": "Modwerk 공동 창시자 Zach Louden은 이렇게 말한다. “Claude를 쓰는 너드 300명이 시장의 어떤 신스 제조사보다 앞서 나갈 것이다.”"
+            "x": "수정 요청 16건에 요청당 추출 세 번, LLMs 다섯 개로 돌린 벤치마크에서 타입 지정 편집의 정확한 변경 정확도는 0.83-0.98이었다. ARRANGE 지시 없이 계획 전체를 다시 쓰게 하면 0.33-0.69에 그쳤다. 저자 청취 평가에는 복제한 목소리 여덟 개, 청취 제시 185회가 들어갔다."
+          },
+          {
+            "t": "p",
+            "x": "이 연구가 내놓는 것은 새 가창 모델도, 일반 사용성의 증거도 아니다. 음악적 결정을 들여다볼 수 있는 중간 표현으로 붙잡아 두는 상호작용 아키텍처다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI coding tools put synth\nfirmware in users' hands",
-          "body": "Elektron and Akai weigh what AI-assisted modding means for instrument makers once users can rewrite their firmware.",
-          "mini_headline": "AI modding meets synth makers",
+          "headline": "An AI agent layers vocals\nonto piano, edit by edit",
+          "body": "ARRANGE's local typed edits hit 0.83-0.98 exact-change correctness, versus 0.33-0.69 for rewriting the whole plan.",
+          "mini_headline": "Agent skills for vocal layers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "Adding a singing voice to an existing piano recording requires decisions about melody, syllable placement, pronunciation, timing, and vocal register. ARRANGE organizes this work as a sequence of agent skills with readable intermediate artifacts and composer approval checkpoints."
               },
               {
                 "t": "p",
-                "x": "The explosion of AI 'vibe coding' tools has ushered in a new era for firmware modding, and entire communities have sprung up around hacking specific digital instruments. “I think if we go back six months we would not be having this chat,” says Jimmy Myhrman, CTO at Elektron."
-              },
-              {
-                "t": "p",
-                "x": "Citing potential copyright issues and the possibility of damage to user hardware, Elektron banned the sharing of mods on Elektronauts, its official forum. “I'm not going to say that that policy will be there forever,” Myhrman concedes."
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional has embraced modding and released SDKs for the latest MPC, MPC Sample and Force. “When customers buy and own a product, they have a right to decide what they want to do with it,” says inMusic CEO Jack O’Donnell. Akai teased its Sample Key hosting operating systems all vibe-coded using Claude Code."
+                "x": "An LLM translates instructions in plain English, notes played on a keyboard, and vocal references into local edits; deterministic scripts validate and apply those edits before open audio models render the result. The Score Canvas makes note, syllable, and pronunciation decisions inspectable and editable."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "Schematic score example from the ARRANGE project page. Notes share syllable labels, display indices, and per-note sounds."
               },
               {
                 "t": "p",
-                "x": "As Modwerk co-originator Zach Louden puts it: “300 nerds with Claude are going to outcompete any synth manufacturer on the market.”"
+                "x": "In a benchmark of 16 revision requests, three draws per request, and five LLMs, typed edits achieved exact-change correctness of 0.83-0.98, compared with 0.33-0.69 for whole-plan rewriting without ARRANGE instructions. Author listening evaluations include 185 listening presentations across eight copied voices."
+              },
+              {
+                "t": "p",
+                "x": "The contribution is an interaction architecture for retaining musical decisions through inspectable intermediate representations, rather than a new singing model or evidence of general usability."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 코딩 도구로\n신스 펌웨어가 사용자 손에",
-          "body": "Elektron과 Akai가 AI-assisted 모딩의 의미를 짚는다.",
-          "mini_headline": "AI 모딩과 신스 제조사",
+          "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
+          "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
+          "mini_headline": "보컬 레이어용 에이전트 스킬",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "기존 피아노 녹음에 노래하는 목소리를 입히려면 멜로디, 음절 배치, 발음, 타이밍, 성역을 하나하나 정해야 한다. ARRANGE는 이 작업을 일련의 에이전트 스킬로 짜고, 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 둔다."
               },
               {
                 "t": "p",
-                "x": "AI ‘vibe coding’ 도구가 폭발적으로 늘면서 펌웨어 모딩에 새 시대가 열렸고, 특정 디지털 악기만 해킹하는 커뮤니티가 통째로 생겨났다. Elektron CTO Jimmy Myhrman은 “여섯 달 전으로 돌아가면 이런 대화를 하고 있지 않았을 것”이라고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "Elektron은 저작권 문제와 사용자 하드웨어 손상 우려를 이유로 공식 포럼 Elektronauts에서 모드 공유를 막았다. 다만 Myhrman은 “그 정책이 영원히 유지될 거라고 말하지는 않겠다”며 여지를 남긴다."
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional은 모딩을 받아들여 최신 MPC, MPC Sample, Force용 SDKs를 공개했다. inMusic CEO Jack O’Donnell은 “고객이 제품을 사서 소유하면 그것으로 무엇을 할지 정할 권리가 있다”고 말한다. Akai는 Claude Code로 통째로 vibe-coded한 운영체제들을 돌리는 Sample Key도 예고했다."
+                "x": "LLM은 평이한 영어(English) 지시, 키보드로 친 음, 보컬 레퍼런스를 국소 편집으로 옮긴다. 결정론적 스크립트가 편집을 검증해 적용하면 공개 오디오 모델이 결과를 렌더링한다. Score Canvas에서는 음, 음절, 발음 결정을 들여다보고 고칠 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
               },
               {
                 "t": "p",
-                "x": "Modwerk 공동 창시자 Zach Louden은 이렇게 말한다. “Claude를 쓰는 너드 300명이 시장의 어떤 신스 제조사보다 앞서 나갈 것이다.”"
+                "x": "수정 요청 16건에 요청당 추출 세 번, LLMs 다섯 개로 돌린 벤치마크에서 타입 지정 편집의 정확한 변경 정확도는 0.83-0.98이었다. ARRANGE 지시 없이 계획 전체를 다시 쓰게 하면 0.33-0.69에 그쳤다. 저자 청취 평가에는 복제한 목소리 여덟 개, 청취 제시 185회가 들어갔다."
+              },
+              {
+                "t": "p",
+                "x": "이 연구가 내놓는 것은 새 가창 모델도, 일반 사용성의 증거도 아니다. 음악적 결정을 들여다볼 수 있는 중간 표현으로 붙잡아 두는 상호작용 아키텍처다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIコーディングでシンセの\nファームウェアが利用者の手に",
-          "body": "ElektronとAkaiが、AI-assistedな改造が楽器メーカーに持つ意味を語る。",
-          "mini_headline": "AIモディングとシンセメーカー",
+          "headline": "AIエージェントが一手ずつ\nピアノに歌声を重ねる",
+          "body": "ARRANGEの局所編集は正確度0.83-0.98、全体書き直しは0.33-0.69だ。",
+          "mini_headline": "歌声を重ねるエージェントスキル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "既存のピアノ録音に歌声を加えるには、メロディ、音節の配置、発音、タイミング、声域について判断が要る。ARRANGEはこの作業を、読める中間成果物と作曲者による承認チェックポイントを備えた一連のエージェントスキルとして組み立てる。"
               },
               {
                 "t": "p",
-                "x": "AIの「vibe coding」ツールの急増でファームウェア改造は新時代に入り、特定のデジタル楽器のハックを中心にコミュニティが次々と生まれている。「六カ月前に戻れば、こんな話はしていなかっただろう」とElektronのCTO、Jimmy Myhrmanは言う。"
-              },
-              {
-                "t": "p",
-                "x": "Elektronは著作権上の問題やユーザーのハードウェアを損傷する恐れを理由に、公式フォーラムElektronautsでの改造データの共有を禁止した。「その方針が永遠に続くとは言わない」とMyhrmanは認める。"
-              },
-              {
-                "t": "p",
-                "x": "Akai Professionalは改造を歓迎し、最新のMPC、MPC Sample、Force向けにSDKsを公開した。「顧客が製品を買って所有したなら、それで何をするかを決める権利がある」とinMusicのCEO、Jack O’Donnellは語る。AkaiはClaude Codeですべてvibe-codedされたオペレーティングシステムを動かすSample Keyを予告した。"
+                "x": "LLMが平易な英語（English）の指示、キーボードで弾いた音、ボーカルのリファレンスを局所的な編集に変換する。決定的なスクリプトがその編集を検証・適用し、そのうえでオープンな音声モデルが結果をレンダリングする。Score Canvasは音符、音節、発音に関する判断を確認・編集できるようにする。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGEプロジェクトページにある楽譜例の模式図。音符は音節ラベル、表示インデックス、音符ごとの音を共有する。"
               },
               {
                 "t": "p",
-                "x": "Modwerkの共同発案者Zach Loudenはこう言う。「Claudeを使う300人のオタクが、市場のどのシンセメーカーにも競り勝つだろう」"
+                "x": "16件の修正依頼、依頼ごとに三回の生成、五つのLLMsによるベンチマークで、型付き編集は厳密な変更の正確度0.83-0.98を達成した。ARRANGEの指示なしで計画全体を書き直した場合は0.33-0.69だった。著者による聴取評価には、複製した八つの声にわたる185回の聴取提示が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "この研究の貢献は、新しい歌声モデルや一般的な使いやすさの証拠ではなく、確認可能な中間表現を通じて音楽的判断を保持する対話アーキテクチャにある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI编程工具让合成器\n固件交到用户手中",
-          "body": "Elektron与Akai探讨AI-assisted固件改装对乐器厂商意味着什么。",
-          "mini_headline": "AI改装与合成器厂商",
+          "headline": "AI智能体逐步编辑\n为钢琴叠加人声",
+          "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
+          "mini_headline": "叠加人声的智能体技能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "为现有钢琴录音加入歌声，需要在旋律、音节位置、发音、时值和声区上做出决定。ARRANGE把这项工作组织为一系列智能体技能，配有可读的中间产物和作曲者审批检查点。"
               },
               {
                 "t": "p",
-                "x": "AI“vibe coding”工具的爆发为固件改装开启了新时代，围绕破解特定数字乐器的整个社区纷纷涌现。“如果回到六个月前，我们不会有这场对话，”Elektron的CTO Jimmy Myhrman说。"
-              },
-              {
-                "t": "p",
-                "x": "Elektron以潜在版权问题和可能损坏用户硬件为由，禁止在其官方论坛Elektronauts分享改装。“我不会说这项政策会永远存在，”Myhrman承认。"
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional则拥抱改装，为最新的MPC、MPC Sample和Force发布了SDKs。“客户购买并拥有一件产品后，就有权决定如何使用它，”inMusic CEO Jack O’Donnell说。Akai还预告了Sample Key，可运行全部借助Claude Code以vibe-coded方式开发的操作系统。"
+                "x": "LLM把平实英语（English）指令、键盘弹奏的音符和人声参考转化为局部编辑；确定性脚本先验证并应用这些编辑，再由开放音频模型渲染结果。Score Canvas让有关音符、音节和发音的决定可以查看和编辑。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGE项目页面上的乐谱示意图。音符共享音节标签、显示索引和逐音符的声音。"
               },
               {
                 "t": "p",
-                "x": "正如Modwerk联合发起人Zach Louden所说：“300个用Claude的极客将胜过市场上任何一家合成器厂商。”"
+                "x": "在包含16个修改请求、每个请求三次抽样、五个LLMs的基准测试中，类型化编辑的精确修改正确率达到0.83-0.98，而不使用ARRANGE指令的整体计划重写为0.33-0.69。作者的听感评估包括覆盖八种复制声音的185次聆听呈现。"
+              },
+              {
+                "t": "p",
+                "x": "这项工作的贡献是一种借助可检查的中间表示来保留音乐决策的交互架构，而不是新的歌唱模型，也不是普遍可用性的证据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con AI, el firmware de sintes\nqueda en manos del usuario",
-          "body": "Elektron y Akai analizan qué supone el modding AI-assisted para los fabricantes si el usuario reescribe su firmware.",
-          "mini_headline": "El modding con AI y los fabricantes",
+          "headline": "Un agente AI añade voces\nal piano, edición a edición",
+          "body": "Las ediciones locales tipadas de ARRANGE logran 0.83-0.98 de exactitud, frente a 0.33-0.69 al reescribir todo el plan.",
+          "mini_headline": "Habilidades de agente para capas vocales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "Añadir una voz cantada a una grabación de piano existente exige decisiones sobre melodía, colocación de sílabas, pronunciación, ritmo y registro vocal. ARRANGE organiza este trabajo como una secuencia de habilidades de agente con artefactos intermedios legibles y puntos de aprobación del compositor."
               },
               {
                 "t": "p",
-                "x": "La explosión de las herramientas AI de 'vibe coding' ha abierto una nueva era para el modding de firmware, y han surgido comunidades enteras dedicadas a hackear instrumentos digitales concretos. «Creo que si retrocedemos seis meses no estaríamos teniendo esta conversación», dice Jimmy Myhrman, CTO de Elektron."
-              },
-              {
-                "t": "p",
-                "x": "Alegando posibles problemas de derechos de autor y el riesgo de dañar el hardware de los usuarios, Elektron prohibió compartir mods en Elektronauts, su foro oficial. «No voy a decir que esa política vaya a estar ahí para siempre», admite Myhrman."
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional ha abrazado el modding y ha publicado SDKs para los últimos MPC, MPC Sample y Force. «Cuando los clientes compran y poseen un producto, tienen derecho a decidir qué quieren hacer con él», afirma Jack O’Donnell, CEO de inMusic. Akai adelantó su Sample Key, capaz de alojar sistemas operativos vibe-coded por completo con Claude Code."
+                "x": "Un LLM traduce instrucciones en inglés llano (English), notas tocadas en un teclado y referencias vocales en ediciones locales; scripts deterministas validan y aplican esas ediciones antes de que modelos de audio abiertos rendericen el resultado. El Score Canvas permite inspeccionar y editar las decisiones sobre notas, sílabas y pronunciación."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "Ejemplo esquemático de partitura de la página del proyecto ARRANGE. Las notas comparten etiquetas de sílaba, índices de visualización y sonidos por nota."
               },
               {
                 "t": "p",
-                "x": "Como dice Zach Louden, cocreador de Modwerk: «300 nerds con Claude van a superar a cualquier fabricante de sintetizadores del mercado»."
+                "x": "En una prueba con 16 solicitudes de revisión, tres generaciones por solicitud y cinco LLMs, las ediciones tipadas lograron una exactitud de cambio de 0.83-0.98, frente a 0.33-0.69 al reescribir el plan completo sin las instrucciones de ARRANGE. Las evaluaciones de escucha de los autores incluyen 185 presentaciones de escucha con ocho voces copiadas."
+              },
+              {
+                "t": "p",
+                "x": "La aportación es una arquitectura de interacción para conservar decisiones musicales mediante representaciones intermedias inspeccionables, no un nuevo modelo de canto ni una prueba de usabilidad general."
               }
             ]
           }
@@ -1419,141 +561,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 코딩 도구로\n신스 펌웨어가 사용자 손에",
-          "body": "Elektron과 Akai가 AI-assisted 모딩의 의미를 짚는다.",
-          "mini_headline": "AI 모딩과 신스 제조사",
+          "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
+          "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
+          "mini_headline": "보컬 레이어용 에이전트 스킬",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "기존 피아노 녹음에 노래하는 목소리를 더하려면 멜로디, 음절 배치, 발음, 타이밍, 성역에 관한 결정이 필요하다. ARRANGE는 이 작업을 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 갖춘 일련의 에이전트 스킬로 구성한다."
               },
               {
                 "t": "p",
-                "x": "AI ‘vibe coding’ 도구가 폭발적으로 늘며 펌웨어 모딩에 새 시대가 열렸고, 특정 디지털 악기를 해킹하는 커뮤니티가 통째로 생겨났다. Elektron의 CTO Jimmy Myhrman은 “여섯 달 전으로 돌아가면 이런 대화를 하고 있지 않았을 것”이라고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "Elektron은 저작권 문제 가능성과 사용자 하드웨어 손상 우려를 들어 공식 포럼 Elektronauts에서 모드 공유를 금지했다. Myhrman은 “그 정책이 영원히 유지될 거라고 말하지는 않겠다”며 여지를 남긴다."
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional은 모딩을 받아들여 최신 MPC, MPC Sample, Force용 SDKs를 공개했다. inMusic CEO Jack O’Donnell은 “고객이 제품을 사서 소유하면 그것으로 무엇을 할지 정할 권리가 있다”고 말한다. Akai는 Claude Code로 전부 vibe-coded한 운영체제들을 구동하는 Sample Key를 예고했다."
+                "x": "LLM이 평이한 영어(English) 지시, 키보드로 연주한 음, 보컬 레퍼런스를 국소 편집으로 바꾼다. 결정론적 스크립트가 이 편집을 검증하고 적용한 뒤 공개 오디오 모델이 결과를 렌더링한다. Score Canvas는 음, 음절, 발음에 관한 결정을 들여다보고 고칠 수 있게 한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
               },
               {
                 "t": "p",
-                "x": "Modwerk 공동 창시자 Zach Louden의 말대로다. “Claude를 쓰는 너드 300명이 시장의 어떤 신스 제조사보다 앞서 나갈 것이다.”"
+                "x": "수정 요청 16건, 요청당 세 번의 추출, LLMs 다섯 개로 진행한 벤치마크에서 타입 지정 편집은 정확한 변경 정확도 0.83-0.98을 기록했다. ARRANGE 지시 없이 계획 전체를 다시 쓴 경우는 0.33-0.69였다. 저자 청취 평가에는 복제한 목소리 여덟 개에 걸친 185회의 청취 제시가 포함됐다."
+              },
+              {
+                "t": "p",
+                "x": "이 연구의 기여는 새로운 가창 모델이나 일반적 사용성의 증거가 아니라, 들여다볼 수 있는 중간 표현으로 음악적 결정을 유지하는 상호작용 아키텍처에 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIコーディングでシンセの\nファームウェアが利用者の手に",
-          "body": "ElektronとAkaiが、AI-assistedな改造が楽器メーカーに持つ意味を語る。",
-          "mini_headline": "AIモディングとシンセメーカー",
+          "headline": "AIエージェントが一手ずつ\nピアノに歌声を重ねる",
+          "body": "ARRANGEの局所編集は正確度0.83-0.98、全体書き直しは0.33-0.69だ。",
+          "mini_headline": "歌声を重ねるエージェントスキル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "既存のピアノ録音に歌声を加えるには、メロディ、音節の配置、発音、タイミング、声域について判断が要る。ARRANGEはこの作業を、読める中間成果物と作曲者による承認チェックポイントを備えた一連のエージェントスキルとして組み立てる。"
               },
               {
                 "t": "p",
-                "x": "AIの「vibe coding」ツールの急増でファームウェア改造は新時代に入り、特定のデジタル楽器のハックを中心にコミュニティが次々と生まれている。「六カ月前に戻れば、こんな話はしていなかっただろう」とElektronのCTO、Jimmy Myhrmanは言う。"
-              },
-              {
-                "t": "p",
-                "x": "Elektronは著作権上の問題やユーザーのハードウェアを損傷する恐れを理由に、公式フォーラムElektronautsでの改造データの共有を禁止した。「その方針が永遠に続くとは言わない」とMyhrmanは認める。"
-              },
-              {
-                "t": "p",
-                "x": "Akai Professionalは改造を歓迎し、最新のMPC、MPC Sample、Force向けにSDKsを公開した。「顧客が製品を買って所有したなら、それで何をするかを決める権利がある」とinMusicのCEO、Jack O’Donnellは語る。AkaiはClaude Codeですべてvibe-codedされたオペレーティングシステムを動かすSample Keyを予告した。"
+                "x": "LLMが平易な英語（English）の指示、キーボードで弾いた音、ボーカルのリファレンスを局所的な編集に変換する。決定的なスクリプトがその編集を検証・適用し、そのうえでオープンな音声モデルが結果をレンダリングする。Score Canvasは音符、音節、発音に関する判断を確認・編集できるようにする。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGEプロジェクトページにある楽譜例の模式図。音符は音節ラベル、表示インデックス、音符ごとの音を共有する。"
               },
               {
                 "t": "p",
-                "x": "Modwerkの共同発案者Zach Loudenはこう言う。「Claudeを使う300人のオタクが、市場のどのシンセメーカーにも競り勝つだろう」"
+                "x": "16件の修正依頼、依頼ごとに三回の生成、五つのLLMsによるベンチマークで、型付き編集は厳密な変更の正確度0.83-0.98を達成した。ARRANGEの指示なしで計画全体を書き直した場合は0.33-0.69だった。著者による聴取評価には、複製した八つの声にわたる185回の聴取提示が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "この研究の貢献は、新しい歌声モデルや一般的な使いやすさの証拠ではなく、確認可能な中間表現を通じて音楽的判断を保持する対話アーキテクチャにある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI编程工具让合成器\n固件交到用户手中",
-          "body": "Elektron与Akai探讨AI-assisted固件改装对乐器厂商意味着什么。",
-          "mini_headline": "AI改装与合成器厂商",
+          "headline": "AI智能体逐步编辑\n为钢琴叠加人声",
+          "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
+          "mini_headline": "叠加人声的智能体技能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "为现有钢琴录音加入歌声，需要在旋律、音节位置、发音、时值和声区上做出决定。ARRANGE把这项工作组织为一系列智能体技能，配有可读的中间产物和作曲者审批检查点。"
               },
               {
                 "t": "p",
-                "x": "AI“vibe coding”工具的爆发为固件改装开启了新时代，围绕破解特定数字乐器的整个社区纷纷涌现。“如果回到六个月前，我们不会有这场对话，”Elektron的CTO Jimmy Myhrman说。"
-              },
-              {
-                "t": "p",
-                "x": "Elektron以潜在版权问题和可能损坏用户硬件为由，禁止在其官方论坛Elektronauts分享改装。“我不会说这项政策会永远存在，”Myhrman承认。"
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional则拥抱改装，为最新的MPC、MPC Sample和Force发布了SDKs。“客户购买并拥有一件产品后，就有权决定如何使用它，”inMusic CEO Jack O’Donnell说。Akai还预告了Sample Key，可运行全部借助Claude Code以vibe-coded方式开发的操作系统。"
+                "x": "LLM把平实英语（English）指令、键盘弹奏的音符和人声参考转化为局部编辑；确定性脚本先验证并应用这些编辑，再由开放音频模型渲染结果。Score Canvas让有关音符、音节和发音的决定可以查看和编辑。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "ARRANGE项目页面上的乐谱示意图。音符共享音节标签、显示索引和逐音符的声音。"
               },
               {
                 "t": "p",
-                "x": "正如Modwerk联合发起人Zach Louden所说：“300个用Claude的极客将胜过市场上任何一家合成器厂商。”"
+                "x": "在包含16个修改请求、每个请求三次抽样、五个LLMs的基准测试中，类型化编辑的精确修改正确率达到0.83-0.98，而不使用ARRANGE指令的整体计划重写为0.33-0.69。作者的听感评估包括覆盖八种复制声音的185次聆听呈现。"
+              },
+              {
+                "t": "p",
+                "x": "这项工作的贡献是一种借助可检查的中间表示来保留音乐决策的交互架构，而不是新的歌唱模型，也不是普遍可用性的证据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con AI, el firmware de sintes\nqueda en manos del usuario",
-          "body": "Elektron y Akai analizan qué supone el modding AI-assisted para los fabricantes si el usuario reescribe su firmware.",
-          "mini_headline": "El modding con AI y los fabricantes",
+          "headline": "Un agente AI añade voces\nal piano, edición a edición",
+          "body": "Las ediciones locales tipadas de ARRANGE logran 0.83-0.98 de exactitud, frente a 0.33-0.69 al reescribir todo el plan.",
+          "mini_headline": "Habilidades de agente para capas vocales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/m2BWDNwisxvW63imPTCJq4-1920-80.jpg"
+                "t": "p",
+                "x": "Añadir una voz cantada a una grabación de piano existente exige decisiones sobre melodía, colocación de sílabas, pronunciación, ritmo y registro vocal. ARRANGE organiza este trabajo como una secuencia de habilidades de agente con artefactos intermedios legibles y puntos de aprobación del compositor."
               },
               {
                 "t": "p",
-                "x": "La explosión de las herramientas AI de 'vibe coding' ha abierto una nueva era para el modding de firmware, y han surgido comunidades enteras dedicadas a hackear instrumentos digitales concretos. «Creo que si retrocedemos seis meses no estaríamos teniendo esta conversación», dice Jimmy Myhrman, CTO de Elektron."
-              },
-              {
-                "t": "p",
-                "x": "Alegando posibles problemas de derechos de autor y el riesgo de dañar el hardware de los usuarios, Elektron prohibió compartir mods en Elektronauts, su foro oficial. «No voy a decir que esa política vaya a estar ahí para siempre», admite Myhrman."
-              },
-              {
-                "t": "p",
-                "x": "Akai Professional ha abrazado el modding y ha publicado SDKs para los últimos MPC, MPC Sample y Force. «Cuando los clientes compran y poseen un producto, tienen derecho a decidir qué quieren hacer con él», afirma Jack O’Donnell, CEO de inMusic. Akai adelantó su Sample Key, capaz de alojar sistemas operativos vibe-coded por completo con Claude Code."
+                "x": "Un LLM traduce instrucciones en inglés llano (English), notas tocadas en un teclado y referencias vocales en ediciones locales; scripts deterministas validan y aplican esas ediciones antes de que modelos de audio abiertos rendericen el resultado. El Score Canvas permite inspeccionar y editar las decisiones sobre notas, sílabas y pronunciación."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/yiHYKV3d9js2BZekG3W85e-1920-80.jpg",
-                "cap": "(Image credit: Akai Pro)"
+                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+                "cap": "Ejemplo esquemático de partitura de la página del proyecto ARRANGE. Las notas comparten etiquetas de sílaba, índices de visualización y sonidos por nota."
               },
               {
                 "t": "p",
-                "x": "Como dice Zach Louden, cocreador de Modwerk: «300 nerds con Claude van a superar a cualquier fabricante de sintetizadores del mercado»."
+                "x": "En una prueba con 16 solicitudes de revisión, tres generaciones por solicitud y cinco LLMs, las ediciones tipadas lograron una exactitud de cambio de 0.83-0.98, frente a 0.33-0.69 al reescribir el plan completo sin las instrucciones de ARRANGE. Las evaluaciones de escucha de los autores incluyen 185 presentaciones de escucha con ocho voces copiadas."
+              },
+              {
+                "t": "p",
+                "x": "La aportación es una arquitectura de interacción para conservar decisiones musicales mediante representaciones intermedias inspeccionables, no un nuevo modelo de canto ni una prueba de usabilidad general."
               }
             ]
           }
@@ -1561,219 +687,195 @@
       }
     },
     {
-      "id": "george-lynch-ai-session",
+      "id": "whoplays-video-separation",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "George Lynch,\nAI-generated 곡",
-      "body": "Ex-Dokken의 George Lynch가 모르고 AI-made 곡을 연주했다.",
-      "mini_headline": "Lynch의 기묘한 AI 세션",
+      "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
+      "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
+      "mini_headline": "같은 악기 연주자 분리",
       "tool": "Music",
-      "source": "MusicRadar",
-      "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
-      "accent": "#2ec5c5",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.29411",
+      "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 악기 모양도 비슷하다. 오디오만 쓰는 분리기든 겉모습에 기대는 시청각 분리기든 둘을 가려내지 못한다. 그래도 차이는 있다. 각 연주자가 어떻게, 언제 움직이느냐다."
+          },
+          {
+            "t": "p",
+            "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭된 연주자를 추적하면서 고수준 영상 특징과 몸·손 키포인트 속도로 그 연주자를 나타낸다. 사전 학습된 음악 분리기는 크로스 어텐션으로 이 토큰들을 참조한다."
+          },
+          {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-            "cap": "2011년 Lynch Mob과 함께한 George Lynch"
+            "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+            "cap": "방법 개요. 클릭으로 대상 연주자를 고르고, 추적한 크롭에서 영상 특징과 키포인트 속도를 뽑아 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
           },
           {
             "t": "p",
-            "x": "Ex-Dokken, Lynch Mob 출신 기타리스트 George Lynch는 멕시코 팟캐스트 Frontera Rock에서 최근 자기도 모르게 AI 곡을 연주했다고 털어놨다."
+            "x": "곡 안에서 다른 연주자 최소 한 명과 악기가 겹치는 URMP 연주자 58명에게서 모델은 SDR 중앙값 5.3 dB를 냈다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하였다."
           },
           {
             "t": "p",
-            "x": "“[그건] 정말이지 아주 인상적이면서도 아주 이상했다. 프로그레시브한 곡이었다. 한 번도 반복되지 않는 전개가 줄줄이 이어졌다. 굉장히 정교하고 복잡한 곡이었다. 그리고 완벽하게 연주돼 있었다.”"
-          },
-          {
-            "t": "video",
-            "yt": "kKTMGtizwgE"
-          },
-          {
-            "t": "p",
-            "x": "“그래서 엔지니어에게 ‘특정 부분을 들을 수 있게 몇 가지를 뮤트해 줄 수 있나?’라고 물었다. ... 그랬더니 ‘그건 안 된다. 통짜 덩어리다’라고 하더라. 내가 ‘뭐라고?’ 하니까 ‘네, 이건 AI가 만든 거다’라고 했다.”"
-          },
-          {
-            "t": "p",
-            "x": "“아주 이상했고, 전에는 겪어 본 적 없는 일이었다”고 그는 말한다. “‘왜 나를 원하지? 나는 그냥 인간일 뿐인데. 기계가 훨씬 더 잘하잖아’ 하는 심정이었다. 결과는 좋게 나왔다.”"
+            "x": "성능 향상은 움직임에서 나왔다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "George Lynch played a session\non an AI-generated track",
-          "body": "Ex-Dokken guitarist George Lynch says he unknowingly played on an AI-made track and asked why it needed a human at all.",
-          "mini_headline": "Lynch's strange AI session",
+          "headline": "Click a player in video,\nhear only their part",
+          "body": "Guided by motion keypoints, a separator isolates one player among same-instrument musicians at 5.3 dB median SDR.",
+          "mini_headline": "Splitting same-instrument players",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "When two musicians in an ensemble play the same instrument, they sound alike and their instruments look alike. Audio-only separators, and audio-visual separators that rely on appearance, cannot tell them apart. What still differs is how each player moves, and when."
+              },
+              {
+                "t": "p",
+                "x": "A user clicks one musician in a video and receives that musician's sound alone. The model follows the clicked player and describes them with high level video features and the velocities of body and hand keypoints. A pretrained music separator attends to these tokens through cross-attention."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "George Lynch with the Lynch Mob in 2011"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "Method overview. A click selects the target player. Tracked crops provide video features and keypoint velocities, which condition a pretrained music separator through cross-attention."
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken and Lynch Mob guitarist George Lynch recently found himself unwittingly playing on an AI track, he told the Mexican podcast Frontera Rock."
+                "x": "On 58 players in URMP, each sharing an instrument with at least one other player in the piece, the model reaches a median SDR of 5.3 dB, while four released separators, audio-only and audio-visual, stay at or below 0.3 dB."
               },
               {
                 "t": "p",
-                "x": "“[It's] really actually very impressive and very strange. It was this progressive song. They had all these changes that would never repeat. It was this very highly involved, complex song. And it was played perfectly.”"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "“Then I asked the engineer, 'Can you mute certain things so I can hear certain things?' ... And he goes, 'It can't do that. It's a monolithic block.' I go, 'What?' He goes, 'Yeah, this was created by AI.'”"
-              },
-              {
-                "t": "p",
-                "x": "“It was very strange, and I'd never experienced that before,” he says. “I was, like, 'Why do they want me? I mean, I'm just a human being. Machines do it way better.' It ended up coming out good.”"
+                "x": "Tests show that the gain comes from movement: replacing the video with a still frame removes it, and so does shifting the video by a fraction of a second against the audio."
               }
             ]
           }
         },
         "ko": {
-          "headline": "George Lynch,\nAI-generated 곡",
-          "body": "Ex-Dokken의 George Lynch가 모르고 AI-made 곡을 연주했다.",
-          "mini_headline": "Lynch의 기묘한 AI 세션",
+          "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
+          "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
+          "mini_headline": "같은 악기 연주자 분리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 악기 모양도 비슷하다. 오디오만 쓰는 분리기든 겉모습에 기대는 시청각 분리기든 둘을 가려내지 못한다. 그래도 차이는 있다. 각 연주자가 어떻게, 언제 움직이느냐다."
+              },
+              {
+                "t": "p",
+                "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭된 연주자를 추적하면서 고수준 영상 특징과 몸·손 키포인트 속도로 그 연주자를 나타낸다. 사전 학습된 음악 분리기는 크로스 어텐션으로 이 토큰들을 참조한다."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011년 Lynch Mob과 함께한 George Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "방법 개요. 클릭으로 대상 연주자를 고르고, 추적한 크롭에서 영상 특징과 키포인트 속도를 뽑아 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken, Lynch Mob 출신 기타리스트 George Lynch는 멕시코 팟캐스트 Frontera Rock에서 최근 자기도 모르게 AI 곡을 연주했다고 털어놨다."
+                "x": "곡 안에서 다른 연주자 최소 한 명과 악기가 겹치는 URMP 연주자 58명에게서 모델은 SDR 중앙값 5.3 dB를 냈다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하였다."
               },
               {
                 "t": "p",
-                "x": "“[그건] 정말이지 아주 인상적이면서도 아주 이상했다. 프로그레시브한 곡이었다. 한 번도 반복되지 않는 전개가 줄줄이 이어졌다. 굉장히 정교하고 복잡한 곡이었다. 그리고 완벽하게 연주돼 있었다.”"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "“그래서 엔지니어에게 ‘특정 부분을 들을 수 있게 몇 가지를 뮤트해 줄 수 있나?’라고 물었다. ... 그랬더니 ‘그건 안 된다. 통짜 덩어리다’라고 하더라. 내가 ‘뭐라고?’ 하니까 ‘네, 이건 AI가 만든 거다’라고 했다.”"
-              },
-              {
-                "t": "p",
-                "x": "“아주 이상했고, 전에는 겪어 본 적 없는 일이었다”고 그는 말한다. “‘왜 나를 원하지? 나는 그냥 인간일 뿐인데. 기계가 훨씬 더 잘하잖아’ 하는 심정이었다. 결과는 좋게 나왔다.”"
+                "x": "성능 향상은 움직임에서 나왔다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-generated曲に\nGeorge Lynch参加",
-          "body": "Ex-DokkenのGeorge Lynchが、知らずにAI-made曲を弾いたと語った。",
-          "mini_headline": "Lynchの奇妙なAIセッション",
+          "headline": "映像の奏者をクリックで\nそのパートだけ聞こえる",
+          "body": "動きのキーポイントで同じ楽器の奏者一人を中央値SDR 5.3 dBで分離する。",
+          "mini_headline": "同じ楽器の奏者を分離",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "アンサンブルで二人の奏者が同じ楽器を弾くと、音も楽器の見た目も似通う。音声だけの分離器も、外見に頼る視聴覚分離器も、二人を区別できない。それでも違うのは、各奏者がどう動き、いつ動くかだ。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーが映像の奏者一人をクリックすると、その奏者の音だけが得られる。モデルはクリックされた奏者を追跡し、高レベルの映像特徴と体や手のキーポイントの速度でその奏者を表現する。事前学習済みの音楽分離器がクロスアテンションでこれらのトークンを参照する。"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011年、Lynch Mobと共演するGeorge Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "手法の概要。クリックで対象の奏者を選ぶ。追跡したクロップから映像特徴とキーポイント速度を得て、クロスアテンションで事前学習済みの音楽分離器を条件付けする。"
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken、Lynch MobのギタリストだったGeorge Lynchは、最近知らないうちにAIの曲で演奏していたと、メキシコのポッドキャストFrontera Rockで明かした。"
+                "x": "曲中で少なくとも一人の他の奏者と楽器が重なるURMPの奏者58人で、モデルはSDRの中央値5.3 dBに達した。公開済みの分離器四つは、音声のみでも視聴覚でも0.3 dB以下にとどまった。"
               },
               {
                 "t": "p",
-                "x": "「[それは]本当に、実に見事で、とても奇妙だった。プログレッシブな曲で、決して繰り返さない展開がいくつもあった。非常に入り組んだ複雑な曲だった。そして完璧に演奏されていた」"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "「それでエンジニアに『特定の音が聴けるように、いくつかミュートしてくれないか』と頼んだんだ。...すると彼は『それはできない。一つの塊なんだ』と言う。『何だって?』と聞くと、『ええ、これはAIが作ったものです』と」"
-              },
-              {
-                "t": "p",
-                "x": "「とても奇妙で、それまで経験したことがなかった」と彼は言う。「『なぜ僕が必要なんだ? 僕はただの人間だ。機械のほうがずっとうまくやる』という感じだった。結果的にはいい仕上がりになった」"
+                "x": "実験によれば、向上は動きから生まれている。映像を静止フレームに置き換えると向上は消え、映像を音声に対して一秒に満たないほどずらしても同様だった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "George Lynch弹奏\nAI-generated歌曲",
-          "body": "Ex-Dokken吉他手George Lynch称曾在不知情时为AI-made曲目演奏。",
-          "mini_headline": "Lynch的奇特AI录音",
+          "headline": "点击视频中的演奏者\n只听其声部",
+          "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
+          "mini_headline": "分离同乐器演奏者",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "合奏中两位乐手演奏同一种乐器时，声音相近，乐器外观也相似。仅用音频的分离器，以及依赖外观的视听分离器，都无法区分他们。仍然不同的，是每位演奏者如何动作、何时动作。"
+              },
+              {
+                "t": "p",
+                "x": "用户在视频中点击一位乐手，即可只得到这位乐手的声音。模型跟踪被点击的演奏者，用高层视频特征以及身体和手部关键点的速度来描述他。预训练的音乐分离器通过交叉注意力关注这些token。"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011年与Lynch Mob在一起的George Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "方法概览。点击选定目标演奏者。跟踪裁剪提供视频特征和关键点速度，并通过交叉注意力为预训练音乐分离器提供条件。"
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken及Lynch Mob吉他手George Lynch在接受墨西哥播客Frontera Rock采访时表示，他最近在不知情的情况下为一首AI歌曲演奏。"
+                "x": "在URMP中的58位演奏者上（每人在曲中至少与另一位演奏者使用同一乐器），该模型的SDR中位数达到5.3 dB，而四个已发布的分离器，无论仅音频还是视听，都停留在0.3 dB或以下。"
               },
               {
                 "t": "p",
-                "x": "“[它]真的非常令人惊叹，也非常奇怪。那是一首前卫歌曲，有许多从不重复的变化。那是一首非常繁复、复杂的歌，而且演奏得完美无瑕。”"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "“然后我问录音师：‘你能把某些部分静音，让我听清某些东西吗？’……他说：‘做不到，这是一整块。’我说：‘什么？’他说：‘对，这是AI生成的。’”"
-              },
-              {
-                "t": "p",
-                "x": "“这非常奇怪，我以前从没经历过，”他说，“我当时就想：‘他们为什么要找我？我只是个人类，机器做得好得多。’最后效果还不错。”"
+                "x": "测试表明，提升来自动作：把视频换成静止画面，提升就消失；把视频相对音频错开不到一秒，同样如此。"
               }
             ]
           }
         },
         "es": {
-          "headline": "George Lynch tocó en una sesión\nde un tema AI-generated",
-          "body": "El guitarrista Ex-Dokken George Lynch tocó sin saberlo en un tema AI-made y preguntó por qué hacía falta un humano.",
-          "mini_headline": "La extraña sesión AI de Lynch",
+          "headline": "Haz clic en un músico del video\ny escucha solo su parte",
+          "body": "Con puntos clave de movimiento, un separador aísla a un músico entre colegas de instrumento con 5.3 dB de SDR mediana.",
+          "mini_headline": "Separar músicos del mismo instrumento",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Cuando dos músicos de un conjunto tocan el mismo instrumento, suenan parecido y sus instrumentos se ven parecidos. Los separadores solo de audio, y los audiovisuales que dependen de la apariencia, no logran distinguirlos. Lo que sigue siendo distinto es cómo se mueve cada intérprete, y cuándo."
+              },
+              {
+                "t": "p",
+                "x": "El usuario hace clic en un músico del video y recibe solo el sonido de ese músico. El modelo sigue al intérprete seleccionado y lo describe con rasgos de video de alto nivel y las velocidades de los puntos clave del cuerpo y las manos. Un separador musical preentrenado atiende a estos tokens mediante atención cruzada."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "George Lynch con Lynch Mob en 2011"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "Resumen del método. Un clic selecciona al intérprete objetivo. Los recortes rastreados aportan rasgos de video y velocidades de puntos clave, que condicionan un separador musical preentrenado mediante atención cruzada."
               },
               {
                 "t": "p",
-                "x": "George Lynch, guitarrista Ex-Dokken y de Lynch Mob, se encontró hace poco tocando sin saberlo en un tema de AI, según contó al pódcast mexicano Frontera Rock."
+                "x": "Con 58 intérpretes de URMP, cada uno de los cuales comparte instrumento con al menos otro intérprete de la pieza, el modelo alcanza una SDR mediana de 5.3 dB, mientras que cuatro separadores publicados, solo de audio y audiovisuales, se quedan en 0.3 dB o menos."
               },
               {
                 "t": "p",
-                "x": "«[Es] realmente muy impresionante y muy extraño. Era una canción progresiva. Tenía todos esos cambios que nunca se repetían. Era una canción muy elaborada y compleja. Y estaba tocada a la perfección»."
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "«Entonces le pregunté al ingeniero: '¿Puedes silenciar ciertas cosas para que pueda oír otras?' ... Y él dice: 'No se puede. Es un bloque monolítico'. Yo digo: '¿Qué?'. Y él: 'Sí, esto lo creó una AI'»."
-              },
-              {
-                "t": "p",
-                "x": "«Fue muy extraño, nunca había vivido algo así», dice. «Pensaba: '¿Por qué me quieren a mí? Solo soy un ser humano. Las máquinas lo hacen mucho mejor'. Al final quedó bien»."
+                "x": "Las pruebas muestran que la mejora proviene del movimiento: sustituir el video por un fotograma fijo la elimina, y lo mismo ocurre al desfasar el video una fracción de segundo respecto del audio."
               }
             ]
           }
@@ -1781,141 +883,437 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "George Lynch,\nAI-generated 곡",
-          "body": "Ex-Dokken의 George Lynch가 모르고 AI-made 곡을 연주했다.",
-          "mini_headline": "Lynch의 기묘한 AI 세션",
+          "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
+          "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
+          "mini_headline": "같은 악기 연주자 분리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 비슷하고 악기 모양도 비슷하다. 오디오만 쓰는 분리기도, 겉모습에 의존하는 시청각 분리기도 둘을 구별하지 못한다. 그래도 다른 점은 각 연주자가 어떻게, 언제 움직이느냐다."
+              },
+              {
+                "t": "p",
+                "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭한 연주자를 추적하고, 고수준 영상 특징과 몸·손 키포인트의 속도로 그를 묘사한다. 사전 학습된 음악 분리기가 크로스 어텐션으로 이 토큰들을 참조한다."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011년 Lynch Mob과 함께한 George Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "방법 개요. 클릭으로 대상 연주자를 고른다. 추적한 크롭에서 영상 특징과 키포인트 속도를 얻고, 이것이 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken, Lynch Mob 출신 기타리스트 George Lynch는 최근 자신도 모르게 AI 곡을 연주하게 됐다고 멕시코 팟캐스트 Frontera Rock에 밝혔다."
+                "x": "곡 안에서 최소 한 명의 다른 연주자와 악기가 겹치는 URMP 연주자 58명을 대상으로, 모델은 SDR 중앙값 5.3 dB를 기록했다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하에 머물렀다."
               },
               {
                 "t": "p",
-                "x": "“[그건] 정말이지 아주 인상적이면서도 아주 이상했다. 프로그레시브한 곡이었다. 한 번도 반복되지 않는 전개가 줄줄이 이어졌다. 굉장히 정교하고 복잡한 곡이었다. 그리고 완벽하게 연주돼 있었다.”"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "“그래서 엔지니어에게 ‘특정 부분을 들을 수 있게 몇 가지를 뮤트해 줄 수 있나?’라고 물었다. ... 그랬더니 ‘그건 안 된다. 통짜 덩어리다’라고 하더라. 내가 ‘뭐라고?’ 하니까 ‘네, 이건 AI가 만든 거다’라고 했다.”"
-              },
-              {
-                "t": "p",
-                "x": "“아주 이상했고, 전에는 겪어 본 적 없는 일이었다”고 그는 말한다. “‘왜 나를 원하지? 나는 그냥 인간일 뿐인데. 기계가 훨씬 더 잘하잖아’ 하는 심정이었다. 결과는 좋게 나왔다.”"
+                "x": "실험 결과 성능 향상은 움직임에서 나온다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-generated曲に\nGeorge Lynch参加",
-          "body": "Ex-DokkenのGeorge Lynchが、知らずにAI-made曲を弾いたと語った。",
-          "mini_headline": "Lynchの奇妙なAIセッション",
+          "headline": "映像の奏者をクリックで\nそのパートだけ聞こえる",
+          "body": "動きのキーポイントで同じ楽器の奏者一人を中央値SDR 5.3 dBで分離する。",
+          "mini_headline": "同じ楽器の奏者を分離",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "アンサンブルで二人の奏者が同じ楽器を弾くと、音も楽器の見た目も似通う。音声だけの分離器も、外見に頼る視聴覚分離器も、二人を区別できない。それでも違うのは、各奏者がどう動き、いつ動くかだ。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーが映像の奏者一人をクリックすると、その奏者の音だけが得られる。モデルはクリックされた奏者を追跡し、高レベルの映像特徴と体や手のキーポイントの速度でその奏者を表現する。事前学習済みの音楽分離器がクロスアテンションでこれらのトークンを参照する。"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011年、Lynch Mobと共演するGeorge Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "手法の概要。クリックで対象の奏者を選ぶ。追跡したクロップから映像特徴とキーポイント速度を得て、クロスアテンションで事前学習済みの音楽分離器を条件付けする。"
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken、Lynch MobのギタリストだったGeorge Lynchは、最近知らないうちにAIの曲で演奏していたと、メキシコのポッドキャストFrontera Rockで明かした。"
+                "x": "曲中で少なくとも一人の他の奏者と楽器が重なるURMPの奏者58人で、モデルはSDRの中央値5.3 dBに達した。公開済みの分離器四つは、音声のみでも視聴覚でも0.3 dB以下にとどまった。"
               },
               {
                 "t": "p",
-                "x": "「[それは]本当に、実に見事で、とても奇妙だった。プログレッシブな曲で、決して繰り返さない展開がいくつもあった。非常に入り組んだ複雑な曲だった。そして完璧に演奏されていた」"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "「それでエンジニアに『特定の音が聴けるように、いくつかミュートしてくれないか』と頼んだんだ。...すると彼は『それはできない。一つの塊なんだ』と言う。『何だって?』と聞くと、『ええ、これはAIが作ったものです』と」"
-              },
-              {
-                "t": "p",
-                "x": "「とても奇妙で、それまで経験したことがなかった」と彼は言う。「『なぜ僕が必要なんだ? 僕はただの人間だ。機械のほうがずっとうまくやる』という感じだった。結果的にはいい仕上がりになった」"
+                "x": "実験によれば、向上は動きから生まれている。映像を静止フレームに置き換えると向上は消え、映像を音声に対して一秒に満たないほどずらしても同様だった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "George Lynch弹奏\nAI-generated歌曲",
-          "body": "Ex-Dokken吉他手George Lynch称曾在不知情时为AI-made曲目演奏。",
-          "mini_headline": "Lynch的奇特AI录音",
+          "headline": "点击视频中的演奏者\n只听其声部",
+          "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
+          "mini_headline": "分离同乐器演奏者",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "合奏中两位乐手演奏同一种乐器时，声音相近，乐器外观也相似。仅用音频的分离器，以及依赖外观的视听分离器，都无法区分他们。仍然不同的，是每位演奏者如何动作、何时动作。"
+              },
+              {
+                "t": "p",
+                "x": "用户在视频中点击一位乐手，即可只得到这位乐手的声音。模型跟踪被点击的演奏者，用高层视频特征以及身体和手部关键点的速度来描述他。预训练的音乐分离器通过交叉注意力关注这些token。"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "2011年与Lynch Mob在一起的George Lynch"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "方法概览。点击选定目标演奏者。跟踪裁剪提供视频特征和关键点速度，并通过交叉注意力为预训练音乐分离器提供条件。"
               },
               {
                 "t": "p",
-                "x": "Ex-Dokken及Lynch Mob吉他手George Lynch在接受墨西哥播客Frontera Rock采访时表示，他最近在不知情的情况下为一首AI歌曲演奏。"
+                "x": "在URMP中的58位演奏者上（每人在曲中至少与另一位演奏者使用同一乐器），该模型的SDR中位数达到5.3 dB，而四个已发布的分离器，无论仅音频还是视听，都停留在0.3 dB或以下。"
               },
               {
                 "t": "p",
-                "x": "“[它]真的非常令人惊叹，也非常奇怪。那是一首前卫歌曲，有许多从不重复的变化。那是一首非常繁复、复杂的歌，而且演奏得完美无瑕。”"
-              },
-              {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
-              },
-              {
-                "t": "p",
-                "x": "“然后我问录音师：‘你能把某些部分静音，让我听清某些东西吗？’……他说：‘做不到，这是一整块。’我说：‘什么？’他说：‘对，这是AI生成的。’”"
-              },
-              {
-                "t": "p",
-                "x": "“这非常奇怪，我以前从没经历过，”他说，“我当时就想：‘他们为什么要找我？我只是个人类，机器做得好得多。’最后效果还不错。”"
+                "x": "测试表明，提升来自动作：把视频换成静止画面，提升就消失；把视频相对音频错开不到一秒，同样如此。"
               }
             ]
           }
         },
         "es": {
-          "headline": "George Lynch tocó en una sesión\nde un tema AI-generated",
-          "body": "El guitarrista Ex-Dokken George Lynch tocó sin saberlo en un tema AI-made y preguntó por qué hacía falta un humano.",
-          "mini_headline": "La extraña sesión AI de Lynch",
+          "headline": "Haz clic en un músico del video\ny escucha solo su parte",
+          "body": "Con puntos clave de movimiento, un separador aísla a un músico entre colegas de instrumento con 5.3 dB de SDR mediana.",
+          "mini_headline": "Separar músicos del mismo instrumento",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Cuando dos músicos de un conjunto tocan el mismo instrumento, suenan parecido y sus instrumentos se ven parecidos. Los separadores solo de audio, y los audiovisuales que dependen de la apariencia, no logran distinguirlos. Lo que sigue siendo distinto es cómo se mueve cada intérprete, y cuándo."
+              },
+              {
+                "t": "p",
+                "x": "El usuario hace clic en un músico del video y recibe solo el sonido de ese músico. El modelo sigue al intérprete seleccionado y lo describe con rasgos de video de alto nivel y las velocidades de los puntos clave del cuerpo y las manos. Un separador musical preentrenado atiende a estos tokens mediante atención cruzada."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Hpx3fqfTtN8vzF5LbLymZH-2000-80.jpg",
-                "cap": "George Lynch con Lynch Mob en 2011"
+                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+                "cap": "Resumen del método. Un clic selecciona al intérprete objetivo. Los recortes rastreados aportan rasgos de video y velocidades de puntos clave, que condicionan un separador musical preentrenado mediante atención cruzada."
               },
               {
                 "t": "p",
-                "x": "George Lynch, guitarrista Ex-Dokken y de Lynch Mob, se encontró hace poco tocando sin saberlo en un tema de AI, según contó al pódcast mexicano Frontera Rock."
+                "x": "Con 58 intérpretes de URMP, cada uno de los cuales comparte instrumento con al menos otro intérprete de la pieza, el modelo alcanza una SDR mediana de 5.3 dB, mientras que cuatro separadores publicados, solo de audio y audiovisuales, se quedan en 0.3 dB o menos."
               },
               {
                 "t": "p",
-                "x": "«[Es] realmente muy impresionante y muy extraño. Era una canción progresiva. Tenía todos esos cambios que nunca se repetían. Era una canción muy elaborada y compleja. Y estaba tocada a la perfección»."
-              },
+                "x": "Las pruebas muestran que la mejora proviene del movimiento: sustituir el video por un fotograma fijo la elimina, y lo mismo ocurre al desfasar el video una fracción de segundo respecto del audio."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "distrokid-suno-data-handover",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
+      "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
+      "mini_headline": "DistroKid, AI 자료 제출",
+      "tool": "Music",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박에 DistroKid가 자사 유통망으로 나가는 AI-generated 음악 비중 데이터를 내놓았다."
+          },
+          {
+            "t": "p",
+            "x": "월요일(Nov. 16) 제출된 법원 문서를 보면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송에서 발부된 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 중 Suno와 기타 AI 생성기로 만든 것으로 보이는 물량이 얼마인지 수치를 요구했다."
+          },
+          {
+            "t": "p",
+            "x": "UMG와 Sony는 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 사실을 입증하려면 이 데이터가 핵심이라고 말한다. 이 대목은 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송 당사자가 아니다."
+          },
+          {
+            "t": "p",
+            "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 문서를 제출하면서 소환장 관련 청원은 철회됐다."
+          },
+          {
+            "t": "p",
+            "x": "UMG가 September에 낸 별도 소송은 아직 진행 중이다. Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다는 주장이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "DistroKid gives AI upload\ndata to UMG and Sony",
+          "body": "After first refusing, DistroKid gave UMG and Sony its AI-upload data for their copyright lawsuit against Suno.",
+          "mini_headline": "DistroKid hands over AI data",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
-                "t": "video",
-                "yt": "kKTMGtizwgE"
+                "t": "p",
+                "x": "Amid legal pressure from Universal Music Group (UMG) and Sony Music, DistroKid has provided data about the prevalence of AI-generated music moving through its pipes."
               },
               {
                 "t": "p",
-                "x": "«Entonces le pregunté al ingeniero: '¿Puedes silenciar ciertas cosas para que pueda oír otras?' ... Y él dice: 'No se puede. Es un bloque monolítico'. Yo digo: '¿Qué?'. Y él: 'Sí, esto lo creó una AI'»."
+                "x": "A Monday (Nov. 16) court filing says DistroKid has complied with the third-party subpoena served by UMG and Sony as part of their copyright infringement lawsuit against AI music service Suno. The subpoena sought numbers regarding how much of the music that passes through the distributor is thought to be made with Suno and other AI generators."
               },
               {
                 "t": "p",
-                "x": "«Fue muy extraño, nunca había vivido algo así», dice. «Pensaba: '¿Por qué me quieren a mí? Solo soy un ser humano. Las máquinas lo hacen mucho mejor'. Al final quedó bien»."
+                "x": "UMG and Sony say this data is key to proving that Suno-generated music is eating into their market share and royalty distributions — a key part of the “fair use” inquiry. DistroKid is not a party to the Suno suit."
+              },
+              {
+                "t": "p",
+                "x": "DistroKid initially refused, leading the labels to initiate a legal action last month seeking to force compliance. The distributor has since produced responsive documents, and the subpoena petition was withdrawn."
+              },
+              {
+                "t": "p",
+                "x": "UMG still has an ongoing lawsuit, filed in September, that alleges DistroKid is to blame for a surge in AI music on streaming services like Spotify."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
+          "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
+          "mini_headline": "DistroKid, AI 자료 제출",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박에 DistroKid가 자사 유통망으로 나가는 AI-generated 음악 비중 데이터를 내놓았다."
+              },
+              {
+                "t": "p",
+                "x": "월요일(Nov. 16) 제출된 법원 문서를 보면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송에서 발부된 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 중 Suno와 기타 AI 생성기로 만든 것으로 보이는 물량이 얼마인지 수치를 요구했다."
+              },
+              {
+                "t": "p",
+                "x": "UMG와 Sony는 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 사실을 입증하려면 이 데이터가 핵심이라고 말한다. 이 대목은 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송 당사자가 아니다."
+              },
+              {
+                "t": "p",
+                "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 문서를 제출하면서 소환장 관련 청원은 철회됐다."
+              },
+              {
+                "t": "p",
+                "x": "UMG가 September에 낸 별도 소송은 아직 진행 중이다. Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다는 주장이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "DistroKid、AI投稿\nデータをUMGとSonyへ",
+          "body": "DistroKidは結局Suno訴訟用AI-uploadデータをUMGとSonyに渡した。",
+          "mini_headline": "DistroKidがAIデータ提出",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Universal Music Group（UMG）とSony Musicからの法的圧力を受け、DistroKidは自社の配信網を流れるAI-generated音楽の割合に関するデータを提供した。"
+              },
+              {
+                "t": "p",
+                "x": "月曜（Nov. 16）の裁判所提出書類によると、DistroKidは、UMGとSonyがAI音楽サービスSunoを相手取った著作権侵害訴訟の一環として出した第三者召喚令状に応じた。令状は、このディストリビューターを通る音楽のうちSunoやその他のAI生成ツールで作られたと見られるものがどれほどあるかの数値を求めていた。"
+              },
+              {
+                "t": "p",
+                "x": "UMGとSonyは、このデータがSuno生成の音楽が自社の市場シェアとロイヤリティ分配を侵食していることを証明する鍵であり、「フェアユース（fair use）」の審理の重要な部分だとしている。DistroKidはSuno訴訟の当事者ではない。"
+              },
+              {
+                "t": "p",
+                "x": "DistroKidが当初拒否したため、レーベル側は先月、履行を強制する法的措置を起こした。その後ディストリビューターは該当文書を提出し、召喚令状に関する申し立ては取り下げられた。"
+              },
+              {
+                "t": "p",
+                "x": "UMGはSeptemberに起こした別の訴訟を今も続けている。この訴訟は、Spotifyなどのストリーミングサービスで AI音楽が急増した責任はDistroKidにあると主張している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "DistroKid交出AI\n上传数据给UMG和Sony",
+          "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
+          "mini_headline": "DistroKid交出AI数据",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "在Universal Music Group（UMG）和Sony Music的法律压力下，DistroKid提供了其渠道中AI-generated音乐占比的数据。"
+              },
+              {
+                "t": "p",
+                "x": "周一（Nov. 16）的一份法庭文件显示，DistroKid已遵从UMG和Sony发出的第三方传票，这是两家公司起诉AI音乐服务Suno侵犯版权案的一部分。传票要求提供数据，说明经这家发行商流转的音乐中，有多少被认为是用Suno及其他AI生成工具制作的。"
+              },
+              {
+                "t": "p",
+                "x": "UMG和Sony表示，这些数据是证明Suno生成的音乐正在蚕食其市场份额和版税分配的关键，而这正是“合理使用（fair use）”审查的核心部分。DistroKid并非Suno案的当事方。"
+              },
+              {
+                "t": "p",
+                "x": "DistroKid起初拒绝，唱片公司随即在上个月提起法律行动，要求强制其配合。此后这家发行商提交了相关文件，传票申请也已撤回。"
+              },
+              {
+                "t": "p",
+                "x": "UMG于September提起的另一起诉讼仍在进行，该诉讼指控DistroKid应为Spotify等流媒体服务上AI音乐激增负责。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "DistroKid da a UMG y Sony\nsus datos de subidas con AI",
+          "body": "Tras negarse al principio, DistroKid entregó a UMG y Sony sus datos de AI-upload para su demanda contra Suno.",
+          "mini_headline": "DistroKid entrega datos de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Bajo la presión legal de Universal Music Group (UMG) y Sony Music, DistroKid ha entregado datos sobre la prevalencia de la música AI-generated que circula por sus canales."
+              },
+              {
+                "t": "p",
+                "x": "Un escrito judicial del lunes (Nov. 16) indica que DistroKid ha cumplido con la citación a terceros que UMG y Sony le enviaron en el marco de su demanda por infracción de derechos de autor contra el servicio de música con AI Suno. La citación pedía cifras sobre cuánta de la música que pasa por la distribuidora se cree que está hecha con Suno y otros generadores de AI."
+              },
+              {
+                "t": "p",
+                "x": "UMG y Sony afirman que estos datos son clave para demostrar que la música generada con Suno está mermando su cuota de mercado y sus repartos de regalías, un elemento central del análisis de “fair use”. DistroKid no es parte en la demanda contra Suno."
+              },
+              {
+                "t": "p",
+                "x": "DistroKid se negó en un principio, lo que llevó a los sellos a iniciar el mes pasado una acción legal para obligarla a cumplir. Desde entonces, la distribuidora ha presentado los documentos solicitados y la petición sobre la citación fue retirada."
+              },
+              {
+                "t": "p",
+                "x": "UMG mantiene una demanda en curso, presentada en septiembre (September), que acusa a DistroKid de ser responsable del aumento de música con AI en servicios de streaming como Spotify."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
+          "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
+          "mini_headline": "DistroKid, AI 자료 제출",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박 속에 DistroKid가 자사 유통망을 거치는 AI-generated 음악의 비중에 관한 데이터를 제공했다."
+              },
+              {
+                "t": "p",
+                "x": "월요일(Nov. 16) 제출된 법원 문서에 따르면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송의 일환으로 발부한 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 가운데 Suno와 기타 AI 생성기로 만든 것으로 보이는 양이 얼마인지에 관한 수치를 요구했다."
+              },
+              {
+                "t": "p",
+                "x": "UMG와 Sony는 이 데이터가 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 점을 입증하는 핵심이라고 말한다. 이는 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송의 당사자가 아니다."
+              },
+              {
+                "t": "p",
+                "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 해당 문서를 제출했고, 소환장 관련 청원은 철회됐다."
+              },
+              {
+                "t": "p",
+                "x": "UMG는 September에 제기한 별도 소송을 여전히 진행 중이다. 이 소송은 Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다고 주장한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "DistroKid、AI投稿\nデータをUMGとSonyへ",
+          "body": "DistroKidは結局Suno訴訟用AI-uploadデータをUMGとSonyに渡した。",
+          "mini_headline": "DistroKidがAIデータ提出",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Universal Music Group（UMG）とSony Musicからの法的圧力を受け、DistroKidは自社の配信網を流れるAI-generated音楽の割合に関するデータを提供した。"
+              },
+              {
+                "t": "p",
+                "x": "月曜（Nov. 16）の裁判所提出書類によると、DistroKidは、UMGとSonyがAI音楽サービスSunoを相手取った著作権侵害訴訟の一環として出した第三者召喚令状に応じた。令状は、このディストリビューターを通る音楽のうちSunoやその他のAI生成ツールで作られたと見られるものがどれほどあるかの数値を求めていた。"
+              },
+              {
+                "t": "p",
+                "x": "UMGとSonyは、このデータがSuno生成の音楽が自社の市場シェアとロイヤリティ分配を侵食していることを証明する鍵であり、「フェアユース（fair use）」の審理の重要な部分だとしている。DistroKidはSuno訴訟の当事者ではない。"
+              },
+              {
+                "t": "p",
+                "x": "DistroKidが当初拒否したため、レーベル側は先月、履行を強制する法的措置を起こした。その後ディストリビューターは該当文書を提出し、召喚令状に関する申し立ては取り下げられた。"
+              },
+              {
+                "t": "p",
+                "x": "UMGはSeptemberに起こした別の訴訟を今も続けている。この訴訟は、Spotifyなどのストリーミングサービスで AI音楽が急増した責任はDistroKidにあると主張している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "DistroKid交出AI\n上传数据给UMG和Sony",
+          "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
+          "mini_headline": "DistroKid交出AI数据",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "在Universal Music Group（UMG）和Sony Music的法律压力下，DistroKid提供了其渠道中AI-generated音乐占比的数据。"
+              },
+              {
+                "t": "p",
+                "x": "周一（Nov. 16）的一份法庭文件显示，DistroKid已遵从UMG和Sony发出的第三方传票，这是两家公司起诉AI音乐服务Suno侵犯版权案的一部分。传票要求提供数据，说明经这家发行商流转的音乐中，有多少被认为是用Suno及其他AI生成工具制作的。"
+              },
+              {
+                "t": "p",
+                "x": "UMG和Sony表示，这些数据是证明Suno生成的音乐正在蚕食其市场份额和版税分配的关键，而这正是“合理使用（fair use）”审查的核心部分。DistroKid并非Suno案的当事方。"
+              },
+              {
+                "t": "p",
+                "x": "DistroKid起初拒绝，唱片公司随即在上个月提起法律行动，要求强制其配合。此后这家发行商提交了相关文件，传票申请也已撤回。"
+              },
+              {
+                "t": "p",
+                "x": "UMG于September提起的另一起诉讼仍在进行，该诉讼指控DistroKid应为Spotify等流媒体服务上AI音乐激增负责。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "DistroKid da a UMG y Sony\nsus datos de subidas con AI",
+          "body": "Tras negarse al principio, DistroKid entregó a UMG y Sony sus datos de AI-upload para su demanda contra Suno.",
+          "mini_headline": "DistroKid entrega datos de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Bajo la presión legal de Universal Music Group (UMG) y Sony Music, DistroKid ha entregado datos sobre la prevalencia de la música AI-generated que circula por sus canales."
+              },
+              {
+                "t": "p",
+                "x": "Un escrito judicial del lunes (Nov. 16) indica que DistroKid ha cumplido con la citación a terceros que UMG y Sony le enviaron en el marco de su demanda por infracción de derechos de autor contra el servicio de música con AI Suno. La citación pedía cifras sobre cuánta de la música que pasa por la distribuidora se cree que está hecha con Suno y otros generadores de AI."
+              },
+              {
+                "t": "p",
+                "x": "UMG y Sony afirman que estos datos son clave para demostrar que la música generada con Suno está mermando su cuota de mercado y sus repartos de regalías, un elemento central del análisis de “fair use”. DistroKid no es parte en la demanda contra Suno."
+              },
+              {
+                "t": "p",
+                "x": "DistroKid se negó en un principio, lo que llevó a los sellos a iniciar el mes pasado una acción legal para obligarla a cumplir. Desde entonces, la distribuidora ha presentado los documentos solicitados y la petición sobre la citación fue retirada."
+              },
+              {
+                "t": "p",
+                "x": "UMG mantiene una demanda en curso, presentada en septiembre (September), que acusa a DistroKid de ser responsable del aumento de música con AI en servicios de streaming como Spotify."
               }
             ]
           }

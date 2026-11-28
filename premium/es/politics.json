@@ -8116,6 +8116,124 @@
           "x": "El secretario de Comercio, en consulta con los secretarios de Estado, Guerra y Energía y el director de la OSTP, tomará las decisiones de designación con base en el interés nacional, y prevé emitir una decisión en un plazo de 60 días naturales. No hay un tope numérico de designaciones. El aviso también contempla la redesignación y la retirada de la designación de paquetes, y señala que las solicitudes de Pre-Set Consortia podrían volver a aceptarse más adelante."
         }
       ]
+    },
+    "politics/politics-japan-defense-ai-vision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/ap/2026/11/19/PAP20261119199701009_P4.jpg",
+          "cap": "[AP=Yonhap, foto de archivo]"
+        },
+        {
+          "t": "p",
+          "x": "(Tokio=Yonhap) Lee Do-yeon, corresponsal = El Ministerio de Defensa de Japón anunció que creará un nuevo órgano para gestionar de forma integrada los datos de inteligencia artificial (IA) y que prevé usar la IA en las misiones de las Fuerzas de Autodefensa."
+        },
+        {
+          "t": "p",
+          "x": "Según el Nihon Keizai Shimbun (Nikkei), el ministerio presentó el día anterior su 'Visión de IA para la Defensa', cuyo eje es la creación dentro del ministerio de un órgano que gestione de forma unificada los datos que necesita la IA."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo órgano dependerá del director de la Oficina de Planificación de Fortalecimiento de la Defensa, responsable digital general, y se encargará de la gestión de datos del ministerio y de las Fuerzas de Autodefensa. El objetivo es aprovechar los datos más allá de las fronteras entre las Fuerzas de Autodefensa Terrestres, Marítimas y Aéreas y los departamentos internos."
+        },
+        {
+          "t": "p",
+          "x": "Por ejemplo, se plantea visualizar con IA la información obtenida por radares o satélites para que los oficiales que dirigen unidades tomen decisiones con rapidez. También se mencionó combinarla con aeronaves no tripuladas (drones) para reducir las ocasiones en que el personal entra directamente en lugares peligrosos."
+        },
+        {
+          "t": "p",
+          "x": "No obstante, el ministerio indicó que, como la IA puede contener cierto margen de error, el juicio final y la responsabilidad recaerán en las personas. El ministerio decidirá cómo ejecutar los proyectos concretos tras la revisión de los 3 documentos de seguridad prevista para este año."
+        }
+      ]
+    },
+    "politics/politics-poland-palantir-maven": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=772,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/27/GettyImages-1240824101-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Polonia firmó el viernes un acuerdo de cinco años por unos $300 million con el gigante tecnológico de U.S. Palantir para ampliar el uso de la inteligencia artificial en sus fuerzas armadas, con la adopción del sistema Maven que ya utilizan Ucrania y la OTAN (NATO)."
+        },
+        {
+          "t": "p",
+          "x": "\"Sería estúpido y un error no usarlo\", dijo a la prensa el ministro de Defensa polaco, Władysław Kosiniak-Kamysz, que atribuyó a la tecnología de Palantir haber ayudado a Ucrania a resistir más de cuatro años de combates contra Rusia. Maven usa IA para analizar datos militares y da apoyo a tareas que van desde la logística hasta la identificación de objetivos en el campo de batalla."
+        },
+        {
+          "t": "p",
+          "x": "Palantir, criticada por su trabajo con las autoridades de inmigración de U.S. y con el ejército israelí, se enfrentó a protestas en Varsovia a principios de este mes por la preocupación sobre la seguridad de los datos y la independencia tecnológica. \"Todas las claves, servidores e información están —y seguirán estando— exclusivamente en manos de las Fuerzas Armadas polacas\", afirmó Kosiniak-Kamysz."
+        },
+        {
+          "t": "p",
+          "x": "El ejército neerlandés quiere una alternativa europea para 2028, mientras que Francia y Alemania acordaron en julio explorar su propio software de defensa. Kosiniak-Kamysz dijo que habría elegido un proveedor polaco con capacidades comparables; el ministerio desarrolla dos sistemas nacionales, AIRON y NEFRYT, que con el tiempo podrían sustituir a las herramientas de Palantir."
+        }
+      ]
+    },
+    "politics/politics-aisi-monitor-sabotage": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+        },
+        {
+          "t": "p",
+          "x": "Los sistemas de seguridad automatizados llamados monitores están diseñados para frenar conductas peligrosas de los agentes de IA, y empresas de AI como OpenAI y Anthropic los prueban con intentos de sabotaje simulados. Un nuevo estudio del UK AI Security Institute pone en duda lo que esas pruebas demuestran realmente."
+        },
+        {
+          "t": "p",
+          "x": "Como caso de estudio, los investigadores examinaron un monitor GPT-5.4-based que OpenAI usó antes en producción. Ante ataques estándar, solo dejó pasar entre 0.2 y 0.5 por ciento de las acciones dañinas. Los prompts optimizados elevaron esa cifra a 1.3 y luego a 6.4 por ciento; el aprendizaje por refuerzo, a 5.1 por ciento tras unas 5,500 ejecuciones de entrenamiento y a 20.8 por ciento tras casi 22,000; la edición posterior (post-hoc) de registros por GPT-5.6 Sol, a casi 23 por ciento tras 100 pasos. Ningún ataque se optimizó directamente contra GPT-5.4."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/AISI-figure_attack_policy-1-scaled-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Los ataques simulados también dejan rastros reveladores, como agentes que mencionan una \"side task\" en su cadena de pensamiento (chain of thought). Las pruebas de ataques simulados por sí solas no pueden mostrar que un monitor de IA resistirá en uso real, y la industria aún no ha justificado con solidez que esas pruebas reflejen la seguridad del mundo real, concluye el estudio."
+        }
+      ]
+    },
+    "politics/politics-mims-davies-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1248/galileo/p0pq0bwv.jpg"
+        },
+        {
+          "t": "p",
+          "x": "La diputada conservadora (MP) Mims Davies afirma que su imagen se utilizó en porno deepfake creado con IA. Mims Davies, MP, sostiene que esto disuadirá a las mujeres de hacer carrera en la vida pública."
+        }
+      ]
+    },
+    "politics/politics-rsi-safety-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/b3d2f03709cf865ed17f50d0d9ccdcf62352951b14f2809f921ab1194064389b.webp",
+          "cap": "Sala de audiencias vacía preparada para el debate sobre la supervisión de la inteligencia artificial / TokenPost.ai"
+        },
+        {
+          "t": "p",
+          "x": "Los representantes Josh Gottheimer, D-N.J., y Nathaniel Moran, R-Texas, presentaron un proyecto de ley bipartidista que obligaría a los desarrolladores de inteligencia artificial que cumplan los requisitos a informar de cómo contribuye la AI a crear sistemas más nuevos y de cuánta supervisión humana sigue implicada."
+        },
+        {
+          "t": "p",
+          "x": "La Recursive Self-Improvement Safety Act, presentada el 24 de noviembre de 2026, obligaría a los desarrolladores cubiertos a presentar informes trimestrales ante una propuesta Office of Frontier Artificial Intelligence Research dentro del U.S. Department of Commerce. Los informes abarcarían la participación de la AI y la supervisión humana en los datos y las entradas de entrenamiento, el diseño algorítmico, la experimentación y la evaluación de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Los requisitos de información se aplicarían a los desarrolladores que entrenen modelos por encima de un umbral definido de potencia de cómputo y que hayan gastado al menos 100 millones de dólares en entrenamiento el año anterior. Las startups más pequeñas que operan chatbots quedarían, en general, fuera de las normas."
+        },
+        {
+          "t": "p",
+          "x": "Los informes falsos o incompletos podrían acarrear sanciones civiles de hasta 10 millones de dólares. La propuesta también protegería a los denunciantes que revelen posibles infracciones en los informes."
+        },
+        {
+          "t": "p",
+          "x": "El proyecto no prohibiría ni limitaría la automejora recursiva. La legislación aún debe pasar por comisión y por ambas cámaras del Congreso antes de que cualquier requisito de información pueda entrar en vigor."
+        }
+      ]
     }
   }
 }

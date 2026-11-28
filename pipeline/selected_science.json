@@ -1,101 +1,158 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "section": "science",
-  "items": [
+  "picks": [
     {
+      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
+      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+      "source": "Phys.org",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "AI helps chemists design the next generation of artificial enzymes (molecular cage catalysts)",
-      "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
-      "source": "Phys.org (University of Birmingham)",
-      "category": "life_science",
-      "published_iso": "2026-11-26T12:00:00-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-helps-chemists-desi-1.jpg",
-      "excerpt": "Oxford researchers trained machine learning on reaction-rate data, using cage shape, size, volume and electrostatics to predict the catalytic activity of enzyme-like molecular cages (JACS). Edinburgh researchers then assembled and tested 30 palladium cages in a rapid in-solution screen, and their activity varied by more than 10,000-fold.",
-      "rationale": "A concrete loop from ML prediction to lab screen in catalysis chemistry (JACS). This is a different study from the 11-02 enzyme-design card."
+      "published_iso": "2026-11-27T23:40:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+      "excerpt": "TU Wien pairs atomic-force calculations with two neural networks, one predicting when an electron leaves its atom and one predicting where it gets trapped next. The combination tracks electron movement over times more than a thousand times longer than conventional quantum calculations allow (ACS Nano).",
+      "rationale": "Freshest physics item: concrete method (two-network electron-hop predictor) with a hard 1000x simulation-time gain, peer-reviewed in ACS Nano."
     },
     {
+      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
+      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+      "source": "Quantum Computing Report",
       "tool": "Science",
-      "accent": "#0070f3",
+      "accent": "#3b6bff",
       "motif": "sphere",
-      "title": "Neural Network Decoders For Qubit Loss",
-      "url": "https://arxiv.org/abs/2611.34891",
-      "source": "arXiv (Princeton, Jeff D. Thompson group)",
-      "category": "quantum",
-      "published_iso": "2026-11-25T18:47:12Z",
-      "og_image": null,
-      "excerpt": "Qubit loss is a major error source on neutral-atom and other platforms, and loss-resolving measurements can cut fault-tolerance overhead. Staples, Fu, Dong and Thompson train neural-network decoders that use loss information for the surface code, getting around the cost of simulating and decoding loss outside the stabilizer framework.",
-      "rationale": "A primary paper from a leading neutral-atom group. It decodes qubit loss, which the 11-03 Chalmers and 10-30 Yonsei decoders did not address. Chosen over the Duet decoder so the section runs one decoder story."
+      "published_iso": "2026-11-28T04:44:48Z",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png",
+      "excerpt": "BlueQubit's bluesv, an exact quantum state-vector simulator built in weeks through agentic coding with Claude Code and verified against deterministic numerical oracles, beats NVIDIA's cuStateVec and Google's qsim in benchmarks. It is API-compatible with Qiskit and Cirq.",
+      "rationale": "New quantum tool release, usable now (Qiskit/Cirq-compatible), showing agent-built scientific software verified against oracles beating incumbent simulators."
     },
     {
+      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
+      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
+      "source": "Phys.org",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia DR3 and deep learning",
-      "url": "https://arxiv.org/abs/2611.33660",
-      "source": "arXiv (accepted MNRAS)",
-      "category": "astronomy",
-      "published_iso": "2026-11-25T02:25:35Z",
-      "og_image": null,
-      "excerpt": "Kim, Hwang, Hong, Jeong and colleagues (Seoul National University and others) train VNet-type deep networks on FIRE-2 Milky Way-like simulations to map stellar 3D kinematics to the dark matter density field. They then apply the model to real Gaia DR3 stars to infer the local dark matter distribution. Accepted in MNRAS on Nov 24.",
-      "rationale": "Observational astronomy from a Seoul National University team, accepted by MNRAS. A deep-learning model is applied to real Gaia DR3 data to map dark matter."
+      "published_iso": "2026-11-23T12:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+      "excerpt": "Cornell, Imperial College London and NYU Courant proved a zero-one law for one-shot system identification: for a broad class of models linear in their parameters, if any single experiment can pin down a system's governing equations, then almost any randomized experiment will too (PNAS). The result holds in the noiseless setting for now.",
+      "rationale": "Math/learning-theory result (PNAS) with a practical takeaway for data-driven discovery of governing equations: a random experiment is almost always enough."
     },
     {
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "title": "Frozen language model helps predict materials properties with roughly 95% less training time",
-      "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
-      "source": "Tech Xplore (Institute of Science Tokyo)",
-      "category": "materials",
-      "published_iso": "2026-11-27T13:40:02-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/zebra-prop-a-lightweig.jpg",
-      "excerpt": "ZEBRA-Prop converts material structure and composition into text, embeds it with a frozen MatBERT, and feeds the embeddings to a small network that predicts band gap and formation energy. It cuts training time by about 95% compared with LLM-Prop (Advanced Intelligent Systems).",
-      "rationale": "The freshest item in the pool, with a cheap, reusable recipe for predicting materials properties. It is a distinct method from the 11-25 extrapolation card and the 11-17 less-data card."
-    },
-    {
+      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
+      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
+      "source": "Tech Xplore",
       "tool": "Science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "source": "Google Research",
-      "category": "cognition",
-      "published_iso": "2026-11-25T17:10:27+00:00",
-      "og_image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "excerpt": "Google Research uses multi-agent social simulations with fixed hidden motives to test whether LLM assistants can infer a character's motive from a user's subjective account. Social reasoning gets much harder when it is mediated through the user, and models need more detail than humans to reach the right answer.",
-      "rationale": "A primary-source cognition benchmark with a verifiable ground-truth design. It adds a fifth outlet and a fifth category."
+      "published_iso": "2026-11-27T15:20:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+      "excerpt": "Paul Verschure (Miguel Hernandez University of Elche) frames free will as six measurable capacities of responsible autonomy and proposes ESRA, an evaluation suite that asks whether an AI has the underlying mechanisms rather than whether it imitates people. Applied to two 2026 AI security incidents, current systems fall short on at least three capacities (Phil. Trans. R. Soc. B).",
+      "rationale": "Cognition slot: a testable evaluation suite (ESRA) for machine autonomy, applied to real 2026 incidents — more concrete than the consciousness essays in the pool."
+    },
+    {
+      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
+      "url": "https://arxiv.org/abs/2611.27079",
+      "source": "arXiv",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-11-20T03:46:32Z",
+      "og_image": null,
+      "excerpt": "A jet foundation model used in collider physics broke infrared safety: adding one soft neutral particle flipped its classifications. The team traced the flaw to mismatched pretraining thresholds and repaired it by deleting three sparse-autoencoder directions and letting language-model agents edit the weights directly.",
+      "rationale": "Interpretability applied to real physics: diagnoses and repairs a collider foundation model's infrared-safety bug via SAE directions and agent weight edits."
     }
   ],
   "dedup": {
     "checks": {
-      "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html": {
+      "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-10-chemists-ai-tool-human-ingenuity.html",
+        "nearest": "https://phys.org/news/2026-10-machine-track-semiconductor-defects-realistic.html",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.34891": {
+      "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/": {
         "verdict": "new",
-        "nearest": "https://quantumcomputingreport.com/gothenburg-and-chalmers-researchers-develop-modular-graph-neural-decoder-for-surface-code-memory-and-lattice-surgery",
+        "nearest": "https://thequantuminsider.com/2026/11/24/researchers-fit-quantum-circuits-into-a-30-billion-parameter-ai-model/",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.33660": {
-        "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-milky-simulation-resolution-supercomputers.html",
-        "new_action": ""
-      },
-      "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html": {
-        "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-unknown-robust-approach-ai-extrapolate.html",
-        "new_action": ""
-      },
-      "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/": {
+      "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://arxiv.org/abs/2611.27079": {
+        "verdict": "new",
+        "nearest": "https://phys.org/news/2026-11-ai-particle-jets-background-noise.html",
+        "new_action": ""
       }
     },
-    "note": "Dropped as a duplicate: DeepMind 'Finding faster quantum algorithms with agents and formal verification' (#7). It is very likely the same Google AI + formal-proof quantum-cost work published 11-11 (thequantuminsider 2026/11/10); arXiv 2611.09822 dates to ~Nov 10 and no new release is evident. Dropped within the pool: Duet neural decoder (#9), the same decoder theme as the Qubit-loss pick; one per section. Excluded per the curator brief (classifier risk): Nature GPT/Claude biology skills (#1), EVA RNA design (#2), Live Science AI-designed insulin-receptor protein (#6, also medicine-boundary). Also skipped: DomainSeeker (#3) and CAS vesicle cryo-EM (#5), both protein-structure items that name viral spike/hemagglutinin targets, so lower priority and some classifier risk; Disliking AI (#13), too close to the 11-23 arXiv AI-vs-human advice card and the 11-27 psypost AI-label card; Sync NI solar magnetism (#11), off-list domain, with astronomy already covered by the Gaia pick. Cross-section: the published_urls.json exact-grep was not possible with Read-only tools (the file is too large to scan in full). None of the picks name a product or event likely to appear in other sections, but the orchestrator should confirm with its archive scan."
-  }
+    "note": "Dropped as duplicates of published science stories: #6 DeepMind quantum algorithms w/ Lean (same work as 11-11 Quantum Insider 'Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements'); #7 GPT-6 Astra weight-reading (same as 11-14 Nature 'AI mechanic peer inside black box'); #8 AI 'stroke' language circuits (same as 11-20 Tech Xplore LLM injuries); #18 Riemann bittersweet and #19 mathocalypse (commentary on 11-21 Riemann proof, no new action). Skipped per brief (classifier risk): #1 #2 #3 #9 #10 #14 #15 (protein/RNA/CRISPR/biology design). Not chosen on merit: #12 MIT TR Nagel (newsletter commentary), #13 ScienceDaily consciousness review (AI incidental). Cross-section check of published_urls.json was not grep-able from this agent (Read-only tools); picks are niche physics/quantum/cognition items unlikely to appear elsewhere — orchestrator should confirm via archive scan."
+  },
+  "items": [
+    {
+      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
+      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+      "source": "Phys.org",
+      "tool": "Science",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "published_iso": "2026-11-27T23:40:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+      "excerpt": "TU Wien pairs atomic-force calculations with two neural networks, one predicting when an electron leaves its atom and one predicting where it gets trapped next. The combination tracks electron movement over times more than a thousand times longer than conventional quantum calculations allow (ACS Nano).",
+      "rationale": "Freshest physics item: concrete method (two-network electron-hop predictor) with a hard 1000x simulation-time gain, peer-reviewed in ACS Nano."
+    },
+    {
+      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
+      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+      "source": "Quantum Computing Report",
+      "tool": "Science",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "published_iso": "2026-11-28T04:44:48Z",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png",
+      "excerpt": "BlueQubit's bluesv, an exact quantum state-vector simulator built in weeks through agentic coding with Claude Code and verified against deterministic numerical oracles, beats NVIDIA's cuStateVec and Google's qsim in benchmarks. It is API-compatible with Qiskit and Cirq.",
+      "rationale": "New quantum tool release, usable now (Qiskit/Cirq-compatible), showing agent-built scientific software verified against oracles beating incumbent simulators."
+    },
+    {
+      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
+      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
+      "source": "Phys.org",
+      "tool": "Science",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "published_iso": "2026-11-23T12:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
+      "excerpt": "Cornell, Imperial College London and NYU Courant proved a zero-one law for one-shot system identification: for a broad class of models linear in their parameters, if any single experiment can pin down a system's governing equations, then almost any randomized experiment will too (PNAS). The result holds in the noiseless setting for now.",
+      "rationale": "Math/learning-theory result (PNAS) with a practical takeaway for data-driven discovery of governing equations: a random experiment is almost always enough."
+    },
+    {
+      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
+      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
+      "source": "Tech Xplore",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "published_iso": "2026-11-27T15:20:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
+      "excerpt": "Paul Verschure (Miguel Hernandez University of Elche) frames free will as six measurable capacities of responsible autonomy and proposes ESRA, an evaluation suite that asks whether an AI has the underlying mechanisms rather than whether it imitates people. Applied to two 2026 AI security incidents, current systems fall short on at least three capacities (Phil. Trans. R. Soc. B).",
+      "rationale": "Cognition slot: a testable evaluation suite (ESRA) for machine autonomy, applied to real 2026 incidents — more concrete than the consciousness essays in the pool."
+    },
+    {
+      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
+      "url": "https://arxiv.org/abs/2611.27079",
+      "source": "arXiv",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-11-20T03:46:32Z",
+      "og_image": null,
+      "excerpt": "A jet foundation model used in collider physics broke infrared safety: adding one soft neutral particle flipped its classifications. The team traced the flaw to mismatched pretraining thresholds and repaired it by deleting three sparse-autoencoder directions and letting language-model agents edit the weights directly.",
+      "rationale": "Interpretability applied to real physics: diagnoses and repairs a collider foundation model's infrared-safety bug via SAE directions and agent weight edits."
+    }
+  ]
 }

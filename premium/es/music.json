@@ -12204,6 +12204,113 @@
           "x": "Suno seguirá combatiendo la demanda: sostiene que tergiversa el funcionamiento de su tecnología y cuestiona que los derechos de imagen estatales protejan los nombres de los artistas de la forma que se alega."
         }
       ]
+    },
+    "music/arrange-vocal-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Añadir una voz cantada a una grabación de piano existente exige decisiones sobre melodía, colocación de sílabas, pronunciación, ritmo y registro vocal. ARRANGE organiza este trabajo como una secuencia de habilidades de agente con artefactos intermedios legibles y puntos de aprobación del compositor."
+        },
+        {
+          "t": "p",
+          "x": "Un LLM traduce instrucciones en inglés llano (English), notas tocadas en un teclado y referencias vocales en ediciones locales; scripts deterministas validan y aplican esas ediciones antes de que modelos de audio abiertos rendericen el resultado. El Score Canvas permite inspeccionar y editar las decisiones sobre notas, sílabas y pronunciación."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
+          "cap": "Ejemplo esquemático de partitura de la página del proyecto ARRANGE. Las notas comparten etiquetas de sílaba, índices de visualización y sonidos por nota."
+        },
+        {
+          "t": "p",
+          "x": "En una prueba con 16 solicitudes de revisión, tres generaciones por solicitud y cinco LLMs, las ediciones tipadas lograron una exactitud de cambio de 0.83-0.98, frente a 0.33-0.69 al reescribir el plan completo sin las instrucciones de ARRANGE. Las evaluaciones de escucha de los autores incluyen 185 presentaciones de escucha con ocho voces copiadas."
+        },
+        {
+          "t": "p",
+          "x": "La aportación es una arquitectura de interacción para conservar decisiones musicales mediante representaciones intermedias inspeccionables, no un nuevo modelo de canto ni una prueba de usabilidad general."
+        }
+      ]
+    },
+    "music/whoplays-video-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Cuando dos músicos de un conjunto tocan el mismo instrumento, suenan parecido y sus instrumentos se ven parecidos. Los separadores solo de audio, y los audiovisuales que dependen de la apariencia, no logran distinguirlos. Lo que sigue siendo distinto es cómo se mueve cada intérprete, y cuándo."
+        },
+        {
+          "t": "p",
+          "x": "El usuario hace clic en un músico del video y recibe solo el sonido de ese músico. El modelo sigue al intérprete seleccionado y lo describe con rasgos de video de alto nivel y las velocidades de los puntos clave del cuerpo y las manos. Un separador musical preentrenado atiende a estos tokens mediante atención cruzada."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
+          "cap": "Resumen del método. Un clic selecciona al intérprete objetivo. Los recortes rastreados aportan rasgos de video y velocidades de puntos clave, que condicionan un separador musical preentrenado mediante atención cruzada."
+        },
+        {
+          "t": "p",
+          "x": "Con 58 intérpretes de URMP, cada uno de los cuales comparte instrumento con al menos otro intérprete de la pieza, el modelo alcanza una SDR mediana de 5.3 dB, mientras que cuatro separadores publicados, solo de audio y audiovisuales, se quedan en 0.3 dB o menos."
+        },
+        {
+          "t": "p",
+          "x": "Las pruebas muestran que la mejora proviene del movimiento: sustituir el video por un fotograma fijo la elimina, y lo mismo ocurre al desfasar el video una fracción de segundo respecto del audio."
+        }
+      ]
+    },
+    "music/distrokid-suno-data-handover": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Bajo la presión legal de Universal Music Group (UMG) y Sony Music, DistroKid ha entregado datos sobre la prevalencia de la música AI-generated que circula por sus canales."
+        },
+        {
+          "t": "p",
+          "x": "Un escrito judicial del lunes (Nov. 16) indica que DistroKid ha cumplido con la citación a terceros que UMG y Sony le enviaron en el marco de su demanda por infracción de derechos de autor contra el servicio de música con AI Suno. La citación pedía cifras sobre cuánta de la música que pasa por la distribuidora se cree que está hecha con Suno y otros generadores de AI."
+        },
+        {
+          "t": "p",
+          "x": "UMG y Sony afirman que estos datos son clave para demostrar que la música generada con Suno está mermando su cuota de mercado y sus repartos de regalías, un elemento central del análisis de “fair use”. DistroKid no es parte en la demanda contra Suno."
+        },
+        {
+          "t": "p",
+          "x": "DistroKid se negó en un principio, lo que llevó a los sellos a iniciar el mes pasado una acción legal para obligarla a cumplir. Desde entonces, la distribuidora ha presentado los documentos solicitados y la petición sobre la citación fue retirada."
+        },
+        {
+          "t": "p",
+          "x": "UMG mantiene una demanda en curso, presentada en septiembre (September), que acusa a DistroKid de ser responsable del aumento de música con AI en servicios de streaming como Spotify."
+        }
+      ]
+    },
+    "music/bumastemra-yourneurotune-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/11/The-Hague-1024x546.jpg",
+          "cap": "La Haya, Países Bajos (The Hague, Netherlands). Photo Credit: Alireza Parpaei"
+        },
+        {
+          "t": "p",
+          "x": "Días después de amenazar con acciones legales a YourNeuroTune, BumaStemra lleva a los tribunales a este proveedor de música de fondo con AI."
+        },
+        {
+          "t": "p",
+          "x": "BumaStemra confirmó la demanda en un correo electrónico a Digital Music News el jueves (26 de noviembre). Según los documentos revisados por DMN, el proceso ya avanza en firme en los Países Bajos (The Netherlands), con el veterano abogado de IP (y profesor) Dirk Visser al frente de la estrategia legal."
+        },
+        {
+          "t": "p",
+          "x": "El martes, la sociedad de gestión neerlandesa había dado a YourNeuroTune un ultimátum: cerrar antes del mediodía del día siguiente o enfrentarse a un litigio. Según su sitio web, YourNeuroTune ofrece un catálogo de música «premium» libre de regalías, «renovado con nuevas pistas cada semana», para gimnasios, supermercados y otros establecimientos comerciales."
+        },
+        {
+          "t": "p",
+          "x": "YourNeuroTune presuntamente utilizó (y quizá aún utiliza) Suno para producir el audio en masa. DMN identificó una generación promocionada en la página de inicio de YourNeuroTune y atribuida en Suno al cofundador de la empresa."
+        },
+        {
+          "t": "p",
+          "x": "El procedimiento sumario está programado para el 19 de febrero en un tribunal de La Haya (The Hague). Al parecer, YourNeuroTune lanzó sus aplicaciones en App Store y Play Store en Estados Unidos el pasado septiembre."
+        },
+        {
+          "t": "p",
+          "x": "BumaStemra v. YourNeuroTune podría anticipar lo que está por venir: distintas empresas de audio con AI, varias de ellas también con sede en Europa, aseguran que pueden ayudar a sus clientes a ahorrar dejando atrás las licencias de comunicación pública."
+        }
+      ]
     }
   }
 }
