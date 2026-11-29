@@ -1,70 +1,46 @@
 {
  "section": "music",
- "now_iso": "2026-11-28T22:00:47Z",
+ "now_iso": "2026-11-29T22:01:05Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "Ableton Live 13 arrives in early 2027, a major update without AI?",
-   "url": "https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/",
-   "source": "Bedroom Producers Blog",
+   "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
+   "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+   "source": "Newsis",
    "category": "music",
-   "published_iso": "2026-11-28T09:23:33+00:00",
-   "excerpt": "Preview of Ableton Live 13 (early 2027): contextual browsing, native ARA 2, Capture Automation, Performance Mixer, Drum Synth and a step sequencer. BPB notes Live 13 advertises no AI features while rival DAWs add generative AI and assistants. (Published time from the site's own RSS; the page shows a Nov 28 byline only.)",
-   "og_image": "https://bedroomproducersblog.com/wp-content/uploads/2026/11/ableton-cover.jpg"
+   "published_iso": "2026-11-30T05:50:47+09:00",
+   "excerpt": "생성형 AI로 제작한 머무르(MEOMURU)의 '꿈꾸던 어른이 되었나요?'가 11월 29일 SBS '인기가요'에서 총점 4997점으로 1위에 올라, AI 활용곡이 지상파 음악 순위 프로그램 정상에 오른 첫 사례가 됐다. 무대에 설 가수가 없어 앙코르도 없었다.",
+   "og_image": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+   "note": "New milestone (first terrestrial music-show #1); Melon #1 was carded 11-14 (yna) — this is the follow-on event"
   },
   {
-   "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
-   "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-   "source": "The Verge",
+   "title": "'꿈꾸던 어른이 되었나요'…음원 1위, 누적수익은?",
+   "url": "https://www.newsis.com/view/NISX20261127_0003885547",
+   "source": "Newsis",
    "category": "music",
-   "published_iso": "2026-11-27T20:48:04+00:00",
-   "excerpt": "MPC Sample 1.4 officially opens Akai's cheapest MPC to modders. It adds a Developer Mode that runs scripts from microSD and exposes the internal filesystem over USB, aimed at the modders vibe-coding custom firmware and effects. This is the shipped update, a follow-on to the 11-28 firmware-mod feature.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+   "published_iso": "2026-11-30T00:00:00+09:00",
+   "excerpt": "AI를 활용해 멜론 1위에 오른 '꿈꾸던 어른이 되었나요?'의 누적 수익이 약 2억원으로 추산됐다. 10년 경력 발라드 작사·작곡가 팀 머무르가 사람이 쓴 곡에 AI 보컬을 입힌 구조와 저작권료 배분 문제를 다룬다.",
+   "og_image": "https://img1.newsis.com/2026/11/27/NISI20261127_0002303958_web.jpg",
+   "note": "Same MEOMURU story as above — alternate angle (revenue); pick one"
   },
   {
-   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-   "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-   "source": "The Verge",
+   "title": "AnalogX Unveils Neural Network-Based Program Equalizer 'AX-H2 Program Equaliser'",
+   "url": "https://mixing.co.kr/en/44857",
+   "source": "MIXING (mixing.co.kr)",
    "category": "music",
-   "published_iso": "2026-11-22T17:25:20+00:00",
-   "excerpt": "Edmund McMillen says he 'had no idea' AI-generated music was used in the new Binding of Isaac content. The tracks were removed in an update after Steam reviews collapsed, and the developer is investigating where the music came from.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+   "published_iso": "2026-11-29T09:35:53+09:00",
+   "excerpt": "AnalogX has unveiled the AX-H2 Program Equaliser, a program EQ whose analog behaviour is modelled with a neural network rather than conventional circuit emulation.",
+   "og_image": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp"
   },
   {
-   "title": "Sampleson Releases Free Version of Local AI Audio Search Tool Wavefinder",
-   "url": "https://mixing.co.kr/en/44851",
-   "source": "Monthly Mixing (월간 믹싱)",
+   "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=42938",
+   "source": "인공지능신문 (aitimes.kr)",
    "category": "music",
-   "published_iso": "2026-11-27T15:11:35+09:00",
-   "excerpt": "Sampleson released a free version of Wavefinder, a local AI tool that searches the audio on your computer by its sound rather than its filename. You can describe a sound in text or load a reference file and get matches ranked by similarity. Follow-up to the 11-08 Synthtopia launch card; the free tier is what's new.",
-   "og_image": "https://mmagimg.speedgabia.com/2026/11/img-1795759207356-54a8f01955d05bf5.webp"
-  },
-  {
-   "title": "문체부, 'AI 학습용 저작물 이용허락 표준계약서(안)' 공개…26일 공청회 개최",
-   "url": "https://mixing.co.kr/44783",
-   "source": "월간 믹싱",
-   "category": "music",
-   "published_iso": "2026-11-25T14:12:44+09:00",
-   "excerpt": "문체부가 'AI 학습을 위한 저작물 이용허락 표준계약서'와 '저작권 양도 표준계약서' 2종 제정안을 공개했다. 이용허락안에는 AI 학습에 쓰이는 저작물 범위, 허용 기간, 이용료 산정·지급 방식 기준이 담겼다(법무법인 세종 연구용역). 11-24 카드는 공청회 예고였고, 이 기사는 계약서 조항 내용을 다룬다.",
-   "og_image": "https://mmagimg.speedgabia.com/2026/09/img-1789615910838-e0a1de6186847fae.jpg"
-  },
-  {
-   "title": "ARIA Pushes Back on AI Committee Recommendations",
-   "url": "https://themusicnetwork.com/news/joint-select-committee-ai-report-response",
-   "source": "The Music Network",
-   "category": "music",
-   "published_iso": "2026-11-24T05:23:24+00:00",
-   "excerpt": "ARIA rejected the basis of the copyright recommendations in the Australian parliament's Joint Select Committee on AI report, calling them 'detached from the strong and repeated evidence of rightsholders'. This is distinct from the 11-20 and 11-23 Australia cards (music exemption, electorate poll).",
-   "og_image": "https://images-r2-1.thebrag.com/tmn/uploads/2026/11/computer-cassidy-cloupet.jpg?v=1795497652258"
-  },
-  {
-   "title": "Aussie MPs' new AI proposals \"disguise\" pro-big tech copyright reforms as \"a favour to creators\", says ARIA boss",
-   "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
-   "source": "CMU",
-   "category": "music",
-   "published_iso": "2026-11-24T15:22:22+00:00",
-   "excerpt": "The Australian MPs' AI report talks about protecting creators but also proposes copyright reforms to give AI companies 'the certainty necessary'. The music industry says no such reforms are needed and accuses the MPs of 'gaslighting'. Same event as the TMN item; pick one.",
-   "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/11/aussie-ai.png"
+   "published_iso": "2026-11-29T11:10:20+09:00",
+   "excerpt": "GIST 안창욱 교수팀과 AI 음악 기업 큐리스틱이 래퍼 김하온의 초기 음색과 랩 플로우를 AI로 구현해 SBS 다큐 '나의 이방인'의 휴머노이드 로봇 아티스트 '노아' 공연 음원 4곡을 만들었고, '스케이트보드' 관련 영상은 SNS 조회 700만회를 넘겼다.",
+   "og_image": "https://cdn.aitimes.kr/news/thumbnail/202611/42938_64462_101_v150.jpg",
+   "note": "OFF-LIST (aitimes.kr) — no allowed outlet carried it. CAUTION: NOAH/김하온 rap battle was carded 2026-11-22 (newsis NISX20261120_0003877136); this is a follow-up (GIST method + 7M views) — likely saturated"
   },
   {
    "title": "신촌블루스 엄인호 \"AI 시대 좌절감도…그럴수록 나만의 음악을\"",
@@ -72,45 +48,68 @@
    "source": "연합뉴스",
    "category": "music",
    "published_iso": "2026-11-28T08:00:03+09:00",
-   "excerpt": "신촌블루스 엄인호가 인터뷰에서 AI로 음악이 쉽게 만들어지는 시대에 창작자로서 좌절감을 느낀다면서도, 그럴수록 자기 음악을 끝까지 써야 한다고 말했다. 인터뷰·의견 기사라 약한 후보다.",
-   "og_image": "https://img7.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112713080001300_P4.jpg"
+   "excerpt": "신촌블루스 엄인호가 인터뷰에서 AI로 음악이 쉽게 만들어지는 시대에 창작자로서 느끼는 좌절감과, 그럴수록 자기 음악을 끝까지 써야 한다는 소신을 밝혔다.",
+   "og_image": null,
+   "note": "Weak: musician opinion interview"
   },
   {
-   "title": "DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal",
-   "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-   "source": "Billboard",
+   "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+   "url": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+   "source": "Consequence",
    "category": "music",
-   "published_iso": "2026-11-18T00:49:19+00:00",
-   "excerpt": "After first refusing, DistroKid handed AI-upload data to UMG and Sony for their copyright suit against Suno once the labels put legal pressure on the DIY distributor. Older (11-18) but not in the music archive.",
-   "og_image": "https://www.billboard.com/wp-content/uploads/2025/06/distrokid-logo-2025-billboard-1548.jpg?w=1024"
+   "published_iso": "2026-11-28T10:37:47-05:00",
+   "excerpt": "Ginuwine stars in My Ride: The Ginuwine Story Game, an AI-made video game in which the R&B singer goes on a mission to reclaim his master tapes from Sony Music.",
+   "og_image": "https://consequence.net/wp-content/uploads/2026/11/My-Ride-The-Ginuwine-Story-Game-scaled.jpg",
+   "note": "Moderate: artist uses AI-built game as promo; check body for how AI was used"
   },
   {
-   "title": "ARRANGE: Agentic Skills for Layering Vocals",
-   "url": "https://arxiv.org/abs/2611.29283",
+   "title": "Aussie MPs' new AI proposals \"disguise\" pro-big tech copyright reforms as \"a favour to creators\", says ARIA boss",
+   "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
+   "source": "CMU",
+   "category": "music",
+   "published_iso": "2026-11-24T15:22:22Z",
+   "excerpt": "Australia's Joint Select Committee on AI published a report that talks of protecting creators but proposes copyright reforms to give AI companies 'certainty'; ARIA's boss accuses MPs of 'gaslighting' and says no reform is needed.",
+   "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/11/aussie-ai.png",
+   "note": "Outside planner's 11-28+ recency preference. Australia AI-copyright thread carded 11-09/11-17/11-20/11-23; the committee report itself is new"
+  },
+  {
+   "title": "Australia's AI and copyright debate heats up after new report",
+   "url": "https://musically.com/2026/11/25/australias-ai-and-copyright-debate-heats-up-after-new-report/",
+   "source": "Music Ally",
+   "category": "music",
+   "published_iso": "2026-11-25T12:30:00Z",
+   "excerpt": "The Australian parliament's Joint Select Committee on Artificial Intelligence published a report with recommendations on balancing AI and copyright, sharpening tensions with the music industry.",
+   "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/11/news-stories-images-4x3-66.png?fit=2000%2C1500&ssl=1",
+   "note": "Same story as CMU item — alternate source"
+  },
+  {
+   "title": "Beat This! Live - Online Beat and Downbeat Tracking by Predicting the Future",
+   "url": "https://arxiv.org/abs/2611.34277",
    "source": "arXiv",
    "category": "music",
-   "published_iso": "2026-11-22T07:11:03+00:00",
-   "excerpt": "An agent-skill architecture for adding a singing voice to an existing piano recording. An LLM turns plain-English instructions, keyboard notes and vocal references into local edits, with composer approval checkpoints and an editable Score Canvas. Typed edits reached 0.83-0.98 exact-change correctness, against 0.33-0.69 for whole-plan rewriting.",
-   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+   "published_iso": "2026-11-25T12:35:23Z",
+   "excerpt": "Adapts the offline Beat This model into a causal, low-latency variant for real-time beat and downbeat tracking, aimed at live performance and DJ use.",
+   "og_image": null
+  },
+  {
+   "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
+   "url": "https://arxiv.org/abs/2611.33247",
+   "source": "arXiv",
+   "category": "music",
+   "published_iso": "2026-11-24T16:02:05Z",
+   "excerpt": "Commercial diarizers find only one or two speakers in songs by 4-8 member groups; this work builds a benchmark and a lead-vocal-isolation pipeline that assigns each lyric line of a K-pop-style song to the member who sings it.",
+   "og_image": null
   },
   {
    "title": "IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW",
    "url": "https://arxiv.org/abs/2611.29225",
    "source": "arXiv",
    "category": "music",
-   "published_iso": "2026-11-22T04:57:00+00:00",
-   "excerpt": "A web DAW where an LLM edits a persistent multi-track project through natural-language instructions. Requests map to MCP-exposed editing primitives at global, track, section and bar/note scope, in a generate-audition-edit-refine loop with real-time undo/redo.",
-   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-  },
-  {
-   "title": "Who Plays What: Same-Instrument Music Separation from Video",
-   "url": "https://arxiv.org/abs/2611.29411",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-11-22T11:29:23+00:00",
-   "excerpt": "Click one musician in an ensemble video and get that player's audio alone, even when others play the same instrument. A pretrained separator attends to the player's motion keypoints. Median SDR is 5.3 dB on real URMP ensembles, against 0.3 dB or less for four released separators.",
-   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+   "published_iso": "2026-11-22T04:57:00Z",
+   "excerpt": "A web DAW where an LLM supports a generate-audition-edit-refine loop for symbolic music, instead of one-shot generation of isolated outputs.",
+   "og_image": null,
+   "note": "ARRANGE/same-instrument separation papers were carded 11-29; this is a different paper"
   }
  ],
- "_librarian_note": "Thin Thanksgiving-weekend pool. Only 5 items date from 11-27 onward (BPB Ableton 13, Verge MPC 1.4, Wavefinder free, yna 엄인호; Verge MPC may overlap the 11-28 firmware-mod card). The other 7 are 11-18..11-25 items not in the music archive. All pass the 14d gate. Dropped as saturated, already carded, or off-topic: Tidal, Isbell/Chicks, Lynch, Sonilo (Hypebot opinion), Deezer 72%, Spotify misattribution, Kraftwerk military AI, Mixmag Grimes (stale), EyeHear AutoMix (no AI in body), Peter Gabriel opinion (off-list), Ja Rule AI album (Complex URL unresolvable), plus Korean 사운드리퍼블리카 and 가든라이크 stories (off-list outlets, Google News links rate-limited 429)."
+ "notes": "Thin post-Thanksgiving weekend: Western music-tech feeds are dominated by Black Friday/Cyber Monday deals and already-carded stories (Tidal ban, Chicks/Isbell v Suno, George Lynch, MPC SDK). KOMCA trust-criteria hearing is today 11-30 KST; no report existed yet at harvest time (07:01 KST). Dropped: Ableton Live 13 (story is the absence of AI), Sotto Sampler (no AI in body), Sonilo x Symphonic (carded 11-19), Elvis v Suno amendment (filed 11-13), Hypebot Berlin venue military AI (not music AI), Meta Muse UK, Gary Vee avatar, Binding of Isaac AI music (games section, off-list only)."
 }

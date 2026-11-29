@@ -12073,6 +12073,101 @@
           "x": "BumaStemra v. YourNeuroTune或许预示着未来的走向：多家AI音频公司（其中不少同样位于欧洲）声称，可以让客户摆脱公开表演许可，从而节省开支。"
         }
       ]
+    },
+    "music/analogx-ax-h2-neural-eq": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+          "cap": "AX-H2 Program Equaliser"
+        },
+        {
+          "t": "p",
+          "x": "AnalogX发布了基于神经网络的程序均衡器“AX-H2 Program Equaliser”。"
+        },
+        {
+          "t": "p",
+          "x": "AX-H2是一款插件，灵感来自1950s经典被动式均衡器设计。"
+        },
+        {
+          "t": "p",
+          "x": "AnalogX使用自家最新的HQ 2神经网络技术对该插件进行建模。该公司表示，目标是呈现自然的高频空气感和低频厚重感。该插件设计为支持GPU加速。"
+        },
+        {
+          "t": "p",
+          "x": "制造商的产品页面目前列出了AX-H2 Program Equaliser beta v1.0.10，提供VST3和AU格式，另有14天免费试用版。"
+        },
+        {
+          "t": "p",
+          "x": "更多详情请访问AnalogX网站。"
+        }
+      ]
+    },
+    "music/kpop-singer-diarization-bench": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "多人流行团体的粉丝会逐行标注歌曲中每一句由哪位成员演唱，但语音说话人日志技术无法直接迁移：一款商用说话人日志工具在四到八人团体的歌曲中只能找出一两个说话人。论文研究的是行级歌手日志——给定一首歌及其歌词逐行时间，在不了解该团体的前提下按歌手将各行分组。"
+        },
+        {
+          "t": "p",
+          "x": "论文发布了基准ColorCoded-SD，由43 K-pop歌曲构成（1,740行，每首3-8位歌手），基于经独立标注者核验的众包标注建成；并为IdolSongsJp语料库生成了行标签，用于在未见过的歌手上评估。"
+        },
+        {
+          "t": "p",
+          "x": "将借助卡拉OK分离器的主唱分离、适配歌唱的说话人嵌入，以及两种无需训练的歌曲级解码器（沿行顺序的sticky Viterbi过程，以及对同一团体歌曲的无监督关联）结合后，B-cubed F1较标准流程在ColorCoded-SD上提高+0.058（p=0.001），在IdolSongsJp上提高+0.066（p=0.003）。分离主唱是影响最大的单一因素（+0.04至+0.06）；剩余错误集中在音频过少、不足以提取声纹的短句上。"
+        }
+      ]
+    },
+    "music/iterasong-llm-web-daw": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "XZaHHms5Kl0"
+        },
+        {
+          "t": "p",
+          "x": "音乐创作本质上是反复迭代的过程，但许多符号音乐生成系统仍以生成或重新生成孤立的输出为中心。我们推出IteraSong，一款用于LLM-guided迭代式符号音乐创作的交互式网页数字音频工作站（Digital Audio Workstation，DAW）。与一次性生成系统不同，IteraSong在持久的多轨项目上支持“生成-试听-编辑-打磨”循环。"
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+          "cap": "Figure 1：IteraSong在Web DAW中进行初稿生成与迭代式歌曲编辑的整体架构。"
+        },
+        {
+          "t": "p",
+          "x": "用户先初始化一份完整标注的流行歌曲草稿，再通过自然语言指令逐步打磨。LLM将请求映射到由Model Context Protocol（MCP）工具提供的编辑原语所构成的分层动作空间，涵盖全局、音轨、段落以及小节/音符等范围。演示让参与者能够用自然语言编辑多轨作品，应用确定性和生成式编辑，并实时撤销/重做更改。"
+        }
+      ]
+    },
+    "music/akai-mpc-sample-devmode": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
+        },
+        {
+          "t": "p",
+          "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
+        },
+        {
+          "t": "p",
+          "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
+        },
+        {
+          "t": "video",
+          "yt": "o71y_569CtE"
+        },
+        {
+          "t": "p",
+          "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
+        },
+        {
+          "t": "p",
+          "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
+        }
+      ]
     }
   }
 }

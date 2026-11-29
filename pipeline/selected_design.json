@@ -1,168 +1,102 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "design",
-  "picks": [
+  "selected_by": "curator (user deferred)",
+  "items": [
     {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison's Weblog",
-      "category": "render",
-      "tool": "KeyShot",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "rationale": "Hands-on case (Gemini 4 Neon iterating an SVG poster) that SVG/code output from text LLMs stays editable and beats image models; changes how designers ask AI for illustration tomorrow.",
-      "published_iso": "2026-11-28T17:45:40+00:00",
-      "og_image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
-      "excerpt": "Simon Willison argues 2026's frontier text LLMs are now strong at visual design, and SVG/code output beats image models because it stays editable; demonstrates Gemini 4 Neon in AI Studio iterating a 1970s-style SVG poster for the Kakapo recovery project."
-    },
-    {
-      "title": "FundaCAD: Freie parametrische CAD-Software für den 3D-Druck mit Rust-Engine und MCP-Schnittstelle",
-      "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-      "source": "3Druck.com",
-      "category": "cad",
-      "tool": "Text-to-CAD",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "rationale": "New free AGPL parametric CAD app with a built-in MCP server so Claude can create, edit and measure models; a concrete new release designers can install today.",
-      "published_iso": "2026-11-28T09:40:54+00:00",
-      "og_image": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg",
-      "excerpt": "FundaCAD, a free AGPL-3.0 parametric CAD app for 3D printing (Rust engine, Win/macOS/Linux, STEP/STL/3MF export), ships a built-in MCP server so Claude Code/Claude Desktop can create, edit, measure and view models; the developer reportedly wrote most of the code with AI tools."
-    },
-    {
-      "title": "Our coding agents outran our designer. So we made the code update Figma.",
-      "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
+      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
       "source": "DEV Community",
       "category": "tokens",
       "tool": "Design Tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "New open-source CoDesignFlo syncs Storybook components into a live Figma page and returns designer token/prop edits to the coding agent over MCP; a reverse handoff loop teams can try now (self-promotional, numbers thin).",
-      "published_iso": "2026-11-28T16:43:30Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uxknm8fxh18qmfymyvh.png",
-      "excerpt": "A team shipping UI with Claude Code built CoDesignFlo (MIT repo + free hosted service): it renders Storybook components in headless Chromium into an always-current Live page in Figma, then sends only designer-changed props/layers/text/tokens back to the coding agent over MCP. Product-promotion post; numbers limited (one week of daily use)."
+      "published_iso": "2026-11-29T14:35:37Z",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png",
+      "excerpt": "A design-system practice note for coding agents: when generating a dropdown, point them at the repo's Select primitive so they don't restyle a native select or hand-roll a listbox that breaks keyboard and ARIA behaviour. Part of a series on agent component reuse.",
+      "rationale": "Directly actionable design-system rule for agent-generated UI (accessibility of selects); new topic in the series, distinct from the 11-24 spacing-scale post."
     },
     {
-      "title": "Convert text in flat images into editable text layers | Photoshop Beta Update",
-      "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-      "source": "Kim de Been (YouTube)",
-      "category": "social",
-      "tool": "Social",
-      "accent": "#ff2d55",
-      "motif": "frame",
-      "rationale": "Demo of a new Photoshop Beta feature that detects text in flattened images and turns it into editable type layers; directly useful for production designers.",
-      "published_iso": "2026-11-27T01:13:28-08:00",
-      "og_image": "https://i.ytimg.com/vi/X3Ez51hs8sM/maxresdefault.jpg",
-      "excerpt": "Tutorial on a new Photoshop Beta feature that automatically detects text in a flattened image and converts it into individual, fully editable text layers."
-    },
-    {
-      "title": "How Adobe is protecting its creatives from AI theft",
-      "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
-      "source": "Creative Bloq",
+      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "source": "designboom",
       "category": "workflow",
       "tool": "AI Workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "rationale": "Adobe SVP Karen Robinson on how Adobe handles creator protection and AI use, landing days after the NYT Photoshop warning; fills the workflow/policy slot from an on-whitelist outlet.",
-      "published_iso": "2026-11-28T12:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/uuAGGWst5eFVLY3Lmk8zKT-1920-80.jpg",
-      "excerpt": "Interview feature with Adobe SVP Karen Robinson on how Adobe approaches AI and creator protection, arguing AI won't replace creatives and stressing open conversation about AI use."
+      "published_iso": "2026-11-28T08:45:43Z",
+      "og_image": "https://www.designboom.com/twitterimages/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-1200-1-1.jpg",
+      "excerpt": "A Harvard GSD team (Lilith Yu, Jiayue Chloe Ni, Yanchen Shen) built a 3D-printed, radio-style shared household device with tactile dials and an e-ink display. Agents write its scripts with Claude's SDK, ElevenLabs voices the hosts and Deepgram transcribes call-ins.",
+      "rationale": "Working industrial/interaction design prototype for screenless agentic AI; the only physical-product design story in the pool and a fresh outlet."
+    },
+    {
+      "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+      "source": "UX Collective",
+      "category": "workflow",
+      "tool": "AI Workflow",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "published_iso": "2026-11-28T11:46:43Z",
+      "og_image": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png",
+      "excerpt": "A product designer sets out a human-led design process that cut Claude's generated code per section by up to 16x (97%) and, by their account, improved design quality. A first-person workflow case.",
+      "rationale": "Concrete, measurable designer-led process for working with Claude Code; a workflow case with numbers, not an essay."
+    },
+    {
+      "title": "Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)",
+      "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+      "source": "DEV Community",
+      "category": "figma",
+      "tool": "Figma",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "published_iso": "2026-11-29T14:51:07Z",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png",
+      "excerpt": "An indie developer explains that vision models misread spacing, tracking and colours from UI screenshots, and built a 64KB Shadow-DOM inspector that extracts clean utility classes to hand to Cursor, Claude Code and v0 instead. Partly promotes the author's own tool.",
+      "rationale": "Practical handoff insight (structured DOM beats screenshots as agent reference); writer should frame the tool as the author's own."
+    },
+    {
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face",
+      "category": "render",
+      "tool": "KeyShot",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-11-27T00:00:00Z",
+      "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+      "excerpt": "Hugging Face runs Lightricks' open LTX-2.5 audio-video model through diffusers on AWS Trainium3, producing a 10-second 2048x1024 clip with sound in about 22 seconds. It chains shots by first and last frames so short films stay consistent, though clips cap at 20 seconds.",
+      "rationale": "Primary-source technical guide to an open audio-video model pipeline with a reusable shot-chaining technique; covers the render category."
     }
   ],
   "dedup": {
     "checks": {
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+      "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h": {
         "verdict": "new",
-        "nearest": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "nearest": "https://dev.to/sherotree/pin-agent-spacing-to-the-existing-spacing-scale-no-magic-margin-or-padding-values-2je7",
         "new_action": ""
       },
-      "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/": {
+      "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261126000198",
+        "nearest": "",
         "new_action": ""
       },
-      "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np": {
+      "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=3EbdkzGwL7c",
+        "nearest": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
         "new_action": ""
       },
-      "https://www.youtube.com/watch?v=X3Ez51hs8sM": {
+      "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh": {
         "verdict": "new",
-        "nearest": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+        "nearest": "https://dev.to/heynstudio/i-ran-the-same-claude-design-request-4-times-only-the-reference-hand-off-changed-4fnb",
         "new_action": ""
       },
-      "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives": {
+      "https://huggingface.co/blog/video-trainium3": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+        "nearest": "https://higgsfield.ai/blog/higgsfield-magi-2",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates / per orchestrator cross-section scan: SBS Gestalt (follow-up of design 11-21 kingy.ai Gestalt benchmark, no new action - developer still unrevealed), ZDNet Tripo at G-STAR (= games 11-22), Verge Samsung Recompose (= gadgets 11-28), TechNode Xiaomi AI glasses 2 (rumor, gadgets). Dropped off-topic: The Decoder JEPA world models (AI research, not design). Not picked on score/diversity: three UX Collective essays (opinion; pages Cloudflare-blocked for enrichment), PRINT Eric Snowden interview (second Adobe interview, 11-25 borderline freshness), Gansam BIM award (second cad item), Seoul Top News COEX design week report (off-whitelist event recap). published_urls.json is URL-keyed only so cross-section key-term grep was not possible with Read-only tools; no candidate URL was in the design 30-day digest — orchestrator should run its archive key-term scan for FundaCAD, CoDesignFlo, Photoshop text-layer beta."
-  },
-  "items": [
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison's Weblog",
-      "category": "render",
-      "tool": "KeyShot",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "rationale": "Hands-on case (Gemini 4 Neon iterating an SVG poster) that SVG/code output from text LLMs stays editable and beats image models; changes how designers ask AI for illustration tomorrow.",
-      "published_iso": "2026-11-28T17:45:40+00:00",
-      "og_image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
-      "excerpt": "Simon Willison argues 2026's frontier text LLMs are now strong at visual design, and SVG/code output beats image models because it stays editable; demonstrates Gemini 4 Neon in AI Studio iterating a 1970s-style SVG poster for the Kakapo recovery project."
-    },
-    {
-      "title": "FundaCAD: Freie parametrische CAD-Software für den 3D-Druck mit Rust-Engine und MCP-Schnittstelle",
-      "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-      "source": "3Druck.com",
-      "category": "cad",
-      "tool": "Text-to-CAD",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "rationale": "New free AGPL parametric CAD app with a built-in MCP server so Claude can create, edit and measure models; a concrete new release designers can install today.",
-      "published_iso": "2026-11-28T09:40:54+00:00",
-      "og_image": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg",
-      "excerpt": "FundaCAD, a free AGPL-3.0 parametric CAD app for 3D printing (Rust engine, Win/macOS/Linux, STEP/STL/3MF export), ships a built-in MCP server so Claude Code/Claude Desktop can create, edit, measure and view models; the developer reportedly wrote most of the code with AI tools."
-    },
-    {
-      "title": "Our coding agents outran our designer. So we made the code update Figma.",
-      "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-      "source": "DEV Community",
-      "category": "tokens",
-      "tool": "Design Tokens",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "rationale": "New open-source CoDesignFlo syncs Storybook components into a live Figma page and returns designer token/prop edits to the coding agent over MCP; a reverse handoff loop teams can try now (self-promotional, numbers thin).",
-      "published_iso": "2026-11-28T16:43:30Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uxknm8fxh18qmfymyvh.png",
-      "excerpt": "A team shipping UI with Claude Code built CoDesignFlo (MIT repo + free hosted service): it renders Storybook components in headless Chromium into an always-current Live page in Figma, then sends only designer-changed props/layers/text/tokens back to the coding agent over MCP. Product-promotion post; numbers limited (one week of daily use)."
-    },
-    {
-      "title": "Convert text in flat images into editable text layers | Photoshop Beta Update",
-      "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-      "source": "Kim de Been (YouTube)",
-      "category": "social",
-      "tool": "Social",
-      "accent": "#ff2d55",
-      "motif": "frame",
-      "rationale": "Demo of a new Photoshop Beta feature that detects text in flattened images and turns it into editable type layers; directly useful for production designers.",
-      "published_iso": "2026-11-27T01:13:28-08:00",
-      "og_image": "https://i.ytimg.com/vi/X3Ez51hs8sM/maxresdefault.jpg",
-      "excerpt": "Tutorial on a new Photoshop Beta feature that automatically detects text in a flattened image and converts it into individual, fully editable text layers."
-    },
-    {
-      "title": "How Adobe is protecting its creatives from AI theft",
-      "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
-      "source": "Creative Bloq",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "rationale": "Adobe SVP Karen Robinson on how Adobe handles creator protection and AI use, landing days after the NYT Photoshop warning; fills the workflow/policy slot from an on-whitelist outlet.",
-      "published_iso": "2026-11-28T12:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/uuAGGWst5eFVLY3Lmk8zKT-1920-80.jpg",
-      "excerpt": "Interview feature with Adobe SVP Karen Robinson on how Adobe approaches AI and creator protection, arguing AI won't replace creatives and stressing open conversation about AI use."
-    }
-  ]
+    "note": "Dropped per binding curator brief: #1 Android Create My Widget (= gadgets 09-26), #2 Samsung Recompose (assigned elsewhere), #3 JEPA world models (AI research, not design), #15 Tripo AI G-STAR (Tripo ran many times). Skipped on quality/relevance: #5 and #6 UX Collective essays (opinion; also outlet cap), #8 DEV '8 tools' listicle (related to 11-28 behavio1 agent-UI story, and DEV cap of 2), #12 Watchland (unreleased, off-list), #13 Karpathy Claude Code map (weak design angle), #14 Papercraft skill (aggregator source), #16 Android Police vibe-coded tasks app (consumer prompt-to-app, weak design angle). Outlets: DEV x2, designboom, UX Collective, Hugging Face. Could not exact-grep published_urls.json across sections (Read-only tools); orchestrator should confirm 'LTX-2.5' and 'radio ga ga' are not in another section's archive."
+  }
 }

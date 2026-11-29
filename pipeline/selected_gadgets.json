@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "gadgets",
   "items": [
     {
@@ -7,162 +7,95 @@
       "accent": "#ff5a4d",
       "motif": "headset",
       "category": "gadgets",
-      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-11-28T14:30:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg",
-      "excerpt": "The Protector, a $120 wearable ESP32-S3 pin with an LED matrix, flashes secret time-synced light codes every second so genuine video of its wearer can be told apart from AI deepfakes.",
-      "rationale": "New hardware approach to deepfake provenance: a wearable that marks real footage, not a detector."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#0070f3",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "Will future generations shove earbuds into their mouths to avoid the embarrassment of visibly talking to AI?",
-      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-      "source": "The Verge",
-      "published_iso": "2026-11-27T19:14:55+00:00",
-      "og_image": null,
-      "excerpt": "InvisiSpeech, from researchers at Aarhus, ETH Zurich and Penn State, is an intraoral device that reads subtle tongue movements as silent speech, so users can talk to AI assistants without being seen.",
-      "rationale": "New silent-speech input research (intraoral tongue sensing) for AI assistants; a distinct device from the Subvocal glasses card."
+      "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
+      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-11-29T12:21:00Z",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-lecoo-ai-smart-display-featured.jpg",
+      "excerpt": "Lenovo's Lecoo sub-brand launched the AI Portable Smart Display in China (CNY 1,799, ~$269): a 24.5-inch battery-powered screen with a digital-avatar assistant, AI search that finds shows by plot description or dialogue and understands regional dialects.",
+      "rationale": "Fresh product launch with concrete AI features (plot/dialogue search, avatar assistant) and pricing; new form factor between smart display and portable monitor."
     },
     {
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
       "category": "gadgets",
-      "title": "ChatGPT on Android looks ready to move from chatting to doing things for you",
-      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
-      "source": "Digital Trends",
-      "published_iso": "2026-11-28T08:31:52-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "An APK teardown suggests ChatGPT for Android could soon place calls, read and send texts, control music and read the screen, putting it up against Gemini as a phone-level agent. The code is unreleased.",
-      "rationale": "Teardown shows ChatGPT gaining phone-level agent powers (calls, texts, screen reading) on Android; a new feature set unlike the 11-03 health teardown."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#2ec5c5",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
-      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
+      "title": "BodyPark Atom review: AI camera tracks your reps and analyzes lifting form",
+      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
       "source": "Notebookcheck",
-      "published_iso": "2026-11-28T15:59:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg",
-      "excerpt": "Select Lenovo Windows 11 PCs now ship with ChatGPT preinstalled, and OpenAI adds ChatGPT Business credits: $100 per existing workspace or $100 per seat for new workspaces.",
-      "rationale": "First major OEM preload of ChatGPT on Windows PCs, with concrete Business-credit terms for buyers."
+      "published_iso": "2026-11-29T08:30:00Z",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/BodyParkAtom005.jpg",
+      "excerpt": "Hands-on review of the BodyPark Atom, a magnetic-mount AI workout camera that counts reps, analyzes form and motion paths across 772 AI-tracked exercises and generates training plans via a language model; live feedback is its weak spot.",
+      "rationale": "Hands-on verdict on a not-yet-carded AI fitness camera with specific numbers (772 exercises) and an honest weakness; adds a fitness category to the spread."
     },
     {
       "tool": "Gadgets",
       "accent": "#f5a623",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Here's how much OnePlus could charge you for using ColorOS 17's AI features",
-      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
-      "source": "Android Authority",
-      "published_iso": "2026-11-27T08:26:05+00:00",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg",
-      "excerpt": "OnePlus/Oppo may start charging for ColorOS 17 AI features; a leaked post outlines credit-based AI subscription tiers, reportedly about Rs 289 to Rs 959 a month in India.",
-      "rationale": "Leaked credit-based subscription tiers for on-phone AI at OnePlus/Oppo, a different brand from the 11-14 Samsung paywall card."
+      "title": "How do AI note-taking earbuds work?",
+      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+      "source": "Engadget",
+      "published_iso": "2026-11-29T21:00:00Z",
+      "og_image": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg",
+      "excerpt": "Explainer on earbud-shaped AI recorders from Plaud and Anker: Anker's Soundcore Liberty 5 Pro Max puts an AI Note-Taker mic in the charging case, and some models produce transcripts without a smartphone.",
+      "rationale": "Practical explainer on a growing gadget category (earbud-form AI recorders, case-mounted mic, phone-free transcription); distinct from the 11-13 Anker Typeless dictation update."
+    },
+    {
+      "tool": "Gadgets",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "category": "gadgets",
+      "title": "Is the Mac mini a good pick for local AI?",
+      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+      "source": "Engadget",
+      "published_iso": "2026-11-29T19:45:00Z",
+      "og_image": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg",
+      "excerpt": "Engadget weighs the Mac mini as a local-LLM box: 16-64GB unified memory configurations can hold larger models than typical desktop GPUs, trading peak speed for bang-for-buck on-device AI.",
+      "rationale": "Actionable buying guidance for running local models (unified memory vs GPU VRAM trade-off); different from the 11-11 Apple local-model app report."
+    },
+    {
+      "tool": "Gadgets",
+      "accent": "#2ec5c5",
+      "motif": "headset",
+      "category": "gadgets",
+      "title": "Cyberboard AI: A keyboard inspired by Tesla's Cybertruck with voice input and AI features",
+      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-11-28T11:05:00Z",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Cyberboard-Teaser.jpg",
+      "excerpt": "Angry Miao's Cyberboard AI adds built-in mics, speakers and AI to its LED keyboard: voice transcription and voice commands that change keyboard and PC settings. Available only via Kickstarter for now (crowdfunding).",
+      "rationale": "New product announcement: a keyboard with built-in mics and speakers for voice transcription and AI commands; a different product from the 11-23 SecondBrain VoicePad. Crowdfunding-only, so the copy must say so."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second": {
+      "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai": {
+      "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html": {
         "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/computing/subvocals-glasses-promise-to-let-you-talk-to-your-computer-in-complete-silence/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/": {
+      "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/": {
         "verdict": "new",
-        "nearest": "https://www.androidauthority.com/chatgpt-health-google-health-integration-apk-teardown-3730462/",
+        "nearest": "https://www.digitaltrends.com/computing/anker-soundcore-work-typeless-ai-dictation/",
         "new_action": ""
       },
-      "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html": {
+      "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/": {
         "verdict": "new",
-        "nearest": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+        "nearest": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
         "new_action": ""
       },
-      "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/": {
+      "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html": {
         "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/phones/samsungs-free-galaxy-ai-ride-might-be-ending-get-ready-to-pay-5-for-it/",
+        "nearest": "https://www.notebookcheck.net/SecondBrain-VoicePad-Compact-AI-controls-and-dictation-for-your-desk.1456759.0.html",
         "new_action": ""
       }
     },
-    "note": "Dropped: #8 Android Create My Widget (Verge), a duplicate of gadgets 09-26/11-06 and the 11-11 Pixel Drop (orchestrator rule). #10 Gemini screen automation hands-on (AA), a hands-on of the feature already carded 11-14 (sammobile Gemini task automation), with no new release. #6 OpenAI counterclaims vs Apple (Notebookcheck): left out as legal/business news rather than a device story, I could not confirm it against prior Apple-v-OpenAI cards, and it would have been a second Notebookcheck pick. Politics must not pick it either. Not picked on score/diversity, but fresh and usable as backfill: #1-3 hobbyist local-AI builds (Tom's Hardware mining rig, 24KB assembly OS) and the XDA phone cluster, which overlap each other as 'local LLM on odd hardware' and repeat earlier Tom's homelab cards; #4 Banana Pi BPI-M2C (AI only an NPU spec); #12 restaurant AI-agent calls (a trend piece next to the Meta Muse cards)."
-  },
-  "picks": [
-    {
-      "tool": "Gadgets",
-      "accent": "#ff5a4d",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-11-28T14:30:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg",
-      "excerpt": "The Protector, a $120 wearable ESP32-S3 pin with an LED matrix, flashes secret time-synced light codes every second so genuine video of its wearer can be told apart from AI deepfakes.",
-      "rationale": "New hardware approach to deepfake provenance: a wearable that marks real footage, not a detector."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#0070f3",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "Will future generations shove earbuds into their mouths to avoid the embarrassment of visibly talking to AI?",
-      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-      "source": "The Verge",
-      "published_iso": "2026-11-27T19:14:55+00:00",
-      "og_image": null,
-      "excerpt": "InvisiSpeech, from researchers at Aarhus, ETH Zurich and Penn State, is an intraoral device that reads subtle tongue movements as silent speech, so users can talk to AI assistants without being seen.",
-      "rationale": "New silent-speech input research (intraoral tongue sensing) for AI assistants; a distinct device from the Subvocal glasses card."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#7928ca",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "ChatGPT on Android looks ready to move from chatting to doing things for you",
-      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
-      "source": "Digital Trends",
-      "published_iso": "2026-11-28T08:31:52-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "An APK teardown suggests ChatGPT for Android could soon place calls, read and send texts, control music and read the screen, putting it up against Gemini as a phone-level agent. The code is unreleased.",
-      "rationale": "Teardown shows ChatGPT gaining phone-level agent powers (calls, texts, screen reading) on Android; a new feature set unlike the 11-03 health teardown."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#2ec5c5",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
-      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-11-28T15:59:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg",
-      "excerpt": "Select Lenovo Windows 11 PCs now ship with ChatGPT preinstalled, and OpenAI adds ChatGPT Business credits: $100 per existing workspace or $100 per seat for new workspaces.",
-      "rationale": "First major OEM preload of ChatGPT on Windows PCs, with concrete Business-credit terms for buyers."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#f5a623",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "Here's how much OnePlus could charge you for using ColorOS 17's AI features",
-      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
-      "source": "Android Authority",
-      "published_iso": "2026-11-27T08:26:05+00:00",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg",
-      "excerpt": "OnePlus/Oppo may start charging for ColorOS 17 AI features; a leaked post outlines credit-based AI subscription tiers, reportedly about Rs 289 to Rs 959 a month in India.",
-      "rationale": "Leaked credit-based subscription tiers for on-phone AI at OnePlus/Oppo, a different brand from the 11-14 Samsung paywall card."
-    }
-  ]
+    "note": "Pool was 8. Removed the MacRumors KFTC/Apple Intelligence ad review: a cross-section duplicate, since politics ran the same KFTC review on 2026-11-27 (apple-siri-kftc-ad-probe, etnews 20261126000303). Replaced it with Notebookcheck's Cyberboard AI. OUTLET CAP RELAXED to 3 for Notebookcheck because the pool was thin, on the coordinator's authorisation; the final 5 come from only 2 outlets (Notebookcheck 3, Engadget 2), under the usual aim of 3 or more. Cyberboard has no history_match; its nearest card is the 11-23 SecondBrain VoicePad, a different product. Also dropped as duplicates: the 9to5Mac HomeView opinion (fifth HomeView piece after 10-14/10-20/11-07/11-13, no new release) and the Android Authority Roborock Saros 20 Flow review (Saros 20 carded 07-15; a review of an already-carded product). Engadget earbuds explainer (tagged related to 11-13 Anker Typeless) covers the whole category, not the Typeless update, so it is new. Mac mini (tagged related to 11-11 Apple local-model app) is buying advice, not the app report, so it is new."
+  }
 }

@@ -1,158 +1,158 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "medicine",
   "items": [
     {
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
-      "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning",
-      "source": "NEJM AI",
+      "url": "https://www.medigatenews.com/news/2483378747",
+      "title": "의사국시도 'AI 치팅' 의심…복지부, 시험장 내 전파탐지기·전신 가리개 도입",
+      "source": "메디게이트뉴스",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-16T15:00:14Z",
-      "og_image": null,
-      "excerpt": "Seoul National University Hospital-led study: a deep-learning survival model on routine chest X-rays, externally validated in 85,284 patients, predicted major osteoporotic fracture with a C-index of 0.843 vs 0.779 for FRAX with BMD, with the largest gain in osteopenia (10-yr AUROC 0.779 vs 0.659).",
-      "rationale": "Peer-reviewed NEJM AI study with large external validation showing routine chest X-rays beat FRAX+BMD for fracture risk; a distinct paper from the 11-17 Naitive FDA clearance card."
+      "published_iso": "2026-11-30T05:41:00+09:00",
+      "og_image": "https://medigatenews.com/file/news/547046",
+      "excerpt": "의사국시 법규 과목 만점자가 20명에서 137명으로 늘며 AI 부정행위 의혹이 커지자, 보건복지부가 11월 28일 국가시험부터 전파탐지기·전자기기 완전 수거·가운형 전신 가리개를 도입하고 내년 초 의사·간호사 국시 결과 정밀 분석을 지시했다.",
+      "rationale": "Freshest item and a concrete regulator action: the health ministry changed how Korea's medical licensing exams are run after a surge in perfect scores raised suspicions of AI-assisted cheating."
     },
     {
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
-      "title": "Worklist prioritization speeds up fracture detection on radiographs",
-      "source": "AuntMinnie",
+      "url": "https://www.medigatenews.com/news/1756037983",
+      "title": "서울대병원, 심박출량 추정 AI 'NiCONet' 제조인증 획득",
+      "source": "메디게이트뉴스",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-11-19T12:00:00Z",
-      "og_image": null,
-      "excerpt": "RSNA 2026 prospective multicenter study (SimonMed): AI-based worklist prioritization cut report turnaround for MSK radiographs with positive fracture findings by more than 80% across 510,000+ radiographs at 200+ outpatient centers, comparing pre-AI, partial and full deployment periods.",
-      "rationale": "Prospective real-world deployment at 200+ centers with an 80% turnaround cut for positive fracture reads; concrete operational outcome."
+      "published_iso": "2026-11-29T12:38:00+09:00",
+      "og_image": "https://medigatenews.com/file/news/546988",
+      "excerpt": "서울대병원 전주기의료기기연구센터의 AI 소프트웨어 NiCONet이 식약처 2등급 디지털 의료기기 제조인증을 받았다. 심전도와 광용적맥파만으로 일회박출량·심박출량을 비침습적으로 추정하며, 국내 유통과 진료 현장 사용이 가능해졌다.",
+      "rationale": "MFDS class-2 certification clears a non-invasive AI that estimates cardiac output from ECG and PPG for clinical use, a new device approval."
     },
     {
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
-      "title": "AI patient summary tool yields significant time savings",
-      "source": "AuntMinnie",
+      "url": "https://www.dailypharm.com/user/news/345117",
+      "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
+      "source": "데일리팜",
+      "tool": "Medicine",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-11-27T12:03:44+09:00",
+      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+      "excerpt": "식약처의 의약품 허가·심사 지원 AI 심사 보조시스템이 '심비(SIMBI)'라는 이름으로 12월 2일 오송에서 정식 출범한다. 당초 11월 초 공개 예정이었으나 내부 검증 강화로 한 달가량 늦어졌다.",
+      "rationale": "Follow-up to the 11-09 preview card, now with an official regulator release: the system has a name (SIMBI) and a fixed Dec 2 launch date, after a month's delay for internal validation."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "title": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
+      "source": "PR Newswire (RADPAIR)",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-11-19T12:00:00Z",
-      "og_image": null,
-      "excerpt": "Mayo Clinic's GRACIE, an LLM-based multi-agent system that builds a structured, time-ordered patient history from fragmented EHR data at the point of interpretation, may save radiologists about 40 minutes a day, per an RSNA 2026 scientific presentation.",
-      "rationale": "Mayo Clinic's multi-agent LLM EHR summarizer saving radiologists ~40 min/day; clinician-facing documentation workflow, new tool."
+      "published_iso": "2026-11-29T15:00:00Z",
+      "og_image": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=facebook",
+      "excerpt": "At RSNA 2026, RADPAIR said Fujifilm Healthcare Americas will embed its RADPAIR Genesis agentic AI reporting platform natively in Synapse PACS, so radiologists get AI-drafted, voice-driven reports inside the viewer.",
+      "rationale": "A new partnership announcement that puts agentic AI report drafting inside a major PACS used by radiologists. The 11-25 STAT card was a general feature on draft reports, not this deal. Picked over DeepHealth (only one of the two)."
     },
     {
-      "url": "https://www.nature.com/articles/s41440-026-02876-2",
-      "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
-      "source": "Hypertension Research (Nature)",
+      "url": "https://www.nature.com/articles/s41598-026-79553-4",
+      "title": "Explainable rule-based artificial intelligence for restricted antimicrobial stewardship in a second-level Ecuadorian hospital: a 13-month implementation evaluation of IA-PROA",
+      "source": "Scientific Reports (Nature)",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-27T11:46:55Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png",
-      "excerpt": "Pilot RCT of 1,957 Taiwanese patients: an AI Health Education Assistant matched human case managers on adherence to 7-2-2 home blood-pressure monitoring (50.9% vs 50.5%, non-inferior on a post hoc margin), with no meaningful difference in systolic BP.",
-      "rationale": "Freshest item in the pool: randomized trial of ~2,000 patients showing an AI assistant matching human case managers for home BP monitoring adherence."
-    },
-    {
-      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
-      "title": "Philips introduces Advanced Image Insights for advanced visualization and AI orchestration",
-      "source": "Philips",
-      "tool": "Medicine",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "published_iso": "2026-11-19T15:00:00+01:00",
-      "og_image": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg",
-      "excerpt": "Ahead of RSNA 2026, Philips launched Advanced Image Insights on HealthSuite, a cloud-based multi-vendor, multi-modality solution that brings advanced visualization tools and AI-app orchestration into radiology workflows and links image analysis with interactive reporting.",
-      "rationale": "Primary-source product launch (cloud multi-vendor AI orchestration for radiology); adds a fourth outlet and a product-release card alongside the studies."
+      "published_iso": "2026-11-28T00:00:00Z",
+      "og_image": null,
+      "excerpt": "A 13-month real-world evaluation of IA-PROA, an explainable rule-based AI for restricted-antibiotic stewardship, at an Ecuadorian hospital without continuous infectious-disease coverage or integrated e-prescribing.",
+      "rationale": "Peer-reviewed 13-month real-world deployment of an explainable AI for antibiotic stewardship at a resource-limited hospital. Patient-safety work in clinical use, from a fourth outlet."
     }
   ],
   "picks": [
     {
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
-      "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning",
-      "source": "NEJM AI",
+      "url": "https://www.medigatenews.com/news/2483378747",
+      "title": "의사국시도 'AI 치팅' 의심…복지부, 시험장 내 전파탐지기·전신 가리개 도입",
+      "source": "메디게이트뉴스",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-16T15:00:14Z",
-      "og_image": null,
-      "excerpt": "Seoul National University Hospital-led study: a deep-learning survival model on routine chest X-rays, externally validated in 85,284 patients, predicted major osteoporotic fracture with a C-index of 0.843 vs 0.779 for FRAX with BMD, with the largest gain in osteopenia (10-yr AUROC 0.779 vs 0.659).",
-      "rationale": "Peer-reviewed NEJM AI study with large external validation showing routine chest X-rays beat FRAX+BMD for fracture risk; a distinct paper from the 11-17 Naitive FDA clearance card."
+      "published_iso": "2026-11-30T05:41:00+09:00",
+      "og_image": "https://medigatenews.com/file/news/547046",
+      "excerpt": "의사국시 법규 과목 만점자가 20명에서 137명으로 늘며 AI 부정행위 의혹이 커지자, 보건복지부가 11월 28일 국가시험부터 전파탐지기·전자기기 완전 수거·가운형 전신 가리개를 도입하고 내년 초 의사·간호사 국시 결과 정밀 분석을 지시했다.",
+      "rationale": "Freshest item and a concrete regulator action: the health ministry changed how Korea's medical licensing exams are run after a surge in perfect scores raised suspicions of AI-assisted cheating."
     },
     {
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
-      "title": "Worklist prioritization speeds up fracture detection on radiographs",
-      "source": "AuntMinnie",
+      "url": "https://www.medigatenews.com/news/1756037983",
+      "title": "서울대병원, 심박출량 추정 AI 'NiCONet' 제조인증 획득",
+      "source": "메디게이트뉴스",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-11-19T12:00:00Z",
-      "og_image": null,
-      "excerpt": "RSNA 2026 prospective multicenter study (SimonMed): AI-based worklist prioritization cut report turnaround for MSK radiographs with positive fracture findings by more than 80% across 510,000+ radiographs at 200+ outpatient centers, comparing pre-AI, partial and full deployment periods.",
-      "rationale": "Prospective real-world deployment at 200+ centers with an 80% turnaround cut for positive fracture reads; concrete operational outcome."
+      "published_iso": "2026-11-29T12:38:00+09:00",
+      "og_image": "https://medigatenews.com/file/news/546988",
+      "excerpt": "서울대병원 전주기의료기기연구센터의 AI 소프트웨어 NiCONet이 식약처 2등급 디지털 의료기기 제조인증을 받았다. 심전도와 광용적맥파만으로 일회박출량·심박출량을 비침습적으로 추정하며, 국내 유통과 진료 현장 사용이 가능해졌다.",
+      "rationale": "MFDS class-2 certification clears a non-invasive AI that estimates cardiac output from ECG and PPG for clinical use, a new device approval."
     },
     {
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
-      "title": "AI patient summary tool yields significant time savings",
-      "source": "AuntMinnie",
+      "url": "https://www.dailypharm.com/user/news/345117",
+      "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
+      "source": "데일리팜",
+      "tool": "Medicine",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-11-27T12:03:44+09:00",
+      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+      "excerpt": "식약처의 의약품 허가·심사 지원 AI 심사 보조시스템이 '심비(SIMBI)'라는 이름으로 12월 2일 오송에서 정식 출범한다. 당초 11월 초 공개 예정이었으나 내부 검증 강화로 한 달가량 늦어졌다.",
+      "rationale": "Follow-up to the 11-09 preview card, now with an official regulator release: the system has a name (SIMBI) and a fixed Dec 2 launch date, after a month's delay for internal validation."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "title": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
+      "source": "PR Newswire (RADPAIR)",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-11-19T12:00:00Z",
-      "og_image": null,
-      "excerpt": "Mayo Clinic's GRACIE, an LLM-based multi-agent system that builds a structured, time-ordered patient history from fragmented EHR data at the point of interpretation, may save radiologists about 40 minutes a day, per an RSNA 2026 scientific presentation.",
-      "rationale": "Mayo Clinic's multi-agent LLM EHR summarizer saving radiologists ~40 min/day; clinician-facing documentation workflow, new tool."
+      "published_iso": "2026-11-29T15:00:00Z",
+      "og_image": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=facebook",
+      "excerpt": "At RSNA 2026, RADPAIR said Fujifilm Healthcare Americas will embed its RADPAIR Genesis agentic AI reporting platform natively in Synapse PACS, so radiologists get AI-drafted, voice-driven reports inside the viewer.",
+      "rationale": "A new partnership announcement that puts agentic AI report drafting inside a major PACS used by radiologists. The 11-25 STAT card was a general feature on draft reports, not this deal. Picked over DeepHealth (only one of the two)."
     },
     {
-      "url": "https://www.nature.com/articles/s41440-026-02876-2",
-      "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
-      "source": "Hypertension Research (Nature)",
+      "url": "https://www.nature.com/articles/s41598-026-79553-4",
+      "title": "Explainable rule-based artificial intelligence for restricted antimicrobial stewardship in a second-level Ecuadorian hospital: a 13-month implementation evaluation of IA-PROA",
+      "source": "Scientific Reports (Nature)",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-27T11:46:55Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png",
-      "excerpt": "Pilot RCT of 1,957 Taiwanese patients: an AI Health Education Assistant matched human case managers on adherence to 7-2-2 home blood-pressure monitoring (50.9% vs 50.5%, non-inferior on a post hoc margin), with no meaningful difference in systolic BP.",
-      "rationale": "Freshest item in the pool: randomized trial of ~2,000 patients showing an AI assistant matching human case managers for home BP monitoring adherence."
-    },
-    {
-      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
-      "title": "Philips introduces Advanced Image Insights for advanced visualization and AI orchestration",
-      "source": "Philips",
-      "tool": "Medicine",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "published_iso": "2026-11-19T15:00:00+01:00",
-      "og_image": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg",
-      "excerpt": "Ahead of RSNA 2026, Philips launched Advanced Image Insights on HealthSuite, a cloud-based multi-vendor, multi-modality solution that brings advanced visualization tools and AI-app orchestration into radiology workflows and links image analysis with interactive reporting.",
-      "rationale": "Primary-source product launch (cloud multi-vendor AI orchestration for radiology); adds a fourth outlet and a product-release card alongside the studies."
+      "published_iso": "2026-11-28T00:00:00Z",
+      "og_image": null,
+      "excerpt": "A 13-month real-world evaluation of IA-PROA, an explainable rule-based AI for restricted-antibiotic stewardship, at an Ecuadorian hospital without continuous infectious-disease coverage or integrated e-prescribing.",
+      "rationale": "Peer-reviewed 13-month real-world deployment of an explainable AI for antibiotic stewardship at a resource-limited hospital. Patient-safety work in clinical use, from a fourth outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ai.nejm.org/doi/full/10.1056/AIoa2600590": {
+      "https://www.medigatenews.com/news/2483378747": {
         "verdict": "new",
-        "nearest": "https://orthotw.com/2026/11/naitive-receives-fda-510-k-clearance-for-osteosight-spine-extending-ai-enabled-opportunistic-bone-health-assessment-to-spine-and-chest-x-rays",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs": {
+      "https://www.medigatenews.com/news/1756037983": {
         "verdict": "new",
-        "nearest": "https://www.auntminnie.com/resources/conference/rsna/2026/artificial-intelligence-preview/article/16425184/ai-triage-algorithms-yield-varied-results-in-realworld-use",
+        "nearest": "https://medigatenews.com/news/1981314083",
         "new_action": ""
       },
-      "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings": {
+      "https://www.dailypharm.com/user/news/345117": {
+        "verdict": "follow-up",
+        "nearest": "https://www.dailypharm.com/user/news/344134",
+        "new_action": "MFDS officially names its AI drug-review assistant 'SIMBI' and sets the formal launch for Dec 2 in Osong, about a month later than planned because of extra internal validation. The 11-09 card was only a preview saying it would be unveiled in December."
+      },
+      "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html": {
         "verdict": "new",
-        "nearest": "https://www.fiercehealthcare.com/health-tech/hlth-2026-elsevier-upgrades-clinicalkey-ai-full-patient-ehr-context",
+        "nearest": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41440-026-02876-2": {
+      "https://www.nature.com/articles/s41598-026-79553-4": {
         "verdict": "new",
-        "nearest": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early",
-        "new_action": ""
-      },
-      "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html": {
-        "verdict": "new",
-        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16542651/ge-healthcare-gehc-adds-ai-layer-to-inteleorchestrator",
+        "nearest": "https://informatics.bmj.com/lookup/doi/10.1136/bmjhci-2026-102418",
         "new_action": ""
       }
     },
-    "note": "Pool of 12. Dropped as duplicates: Nature Communications persistent-fever TabPFN model (likely-repeat of the 11-13 npj Digital Medicine card s41746-026-03449-w, the same cancer-patient persistent-fever-on-antibiotics prediction); Subtle Medical RSNA PR (follow-up of the 11-23 Subtle card with no new clearance or release, just a showcase of existing FDA-cleared products). Passed over, not duplicates: Yale PSMA-PET survival (same RSNA molecular-imaging preview series as the 11-19 Pluvicto-response card, likely the same group, too close to call new), GE Imaging 360 (GE already ran 11-04/11-19/11-25, and it overlaps the 11-11 protocoling story), IA-PROA Ecuador stewardship (rule-based and small; would have been a 2nd nature.com pick), two Lancet Digital Health literature reviews (brief says lower priority). All 5 picked URLs are absent from published_urls.json in every section. On the osteoporosis pick: its DOI AIoa2600590 is not in the ledger, and it is a distinct peer-reviewed paper (SNUH, 85,284-patient external validation vs FRAX). I could not exact-grep the archive to confirm the 10-18 osteoporosis card's study, so the orchestrator should check archive.json for 'osteoporo'/'골다공증' around 2026-10-18 and swap in IA-PROA (s41598-026-79553-4) if it turns out to be the same SNUH study. Outlets: NEJM AI 1, AuntMinnie 2, Nature 1, Philips 1."
+    "note": "Pool of 15. Skipped per the binding brief: ORIDTP peptides (peptide design, classifier risk and closer to science); the AI fake doctor/pharmacist ad ban (ran in marketing 11-10/11-20/11-25); Subtle Medical RSNA PR (follow-up of the 11-23 gadolinium card with no new clearance or release). Passed over, not duplicates: DeepHealth RSNA demo (only one of RADPAIR/DeepHealth allowed, and RADPAIR is a concrete new partnership); KaiHealth Vita Embryo hospital rollout (would have been a 3rd Medigate pick, over the per-outlet cap of 2); Yale PSMA-PET survival (same RSNA molecular-imaging preview series as the 11-19 Pluvicto card, too close to call new); SENTINEL-AI NHS monitoring (may be the same programme as the 11-15 £200k NHS monitoring card); Innovaccer + Grok Voice (vendor integration); npj perspective on agent oversight (commentary); Recursion REC-4881 (off-list outlet, Phase 3 design agreement only). Outlets: Medigate 2, Dailypharm 1, PR Newswire 1, Nature 1. Cross-section: no binding assignment touches these picks. I could not exact-grep published_urls.json (no grep tool, file too large to read in full), so the orchestrator should grep it for the 5 URLs and for '국시', 'NiCONet', '심비/SIMBI', 'RADPAIR' and 'IA-PROA' before roll. The medical-exam AI-cheating story is the most likely to have also run in politics."
   }
 }

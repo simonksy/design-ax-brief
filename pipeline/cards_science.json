@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "science",
   "cards": [
     {
-      "id": "tuwien-electron-hop-ai",
-      "source_lang": "en",
+      "id": "gpt6-astra-physics-49of50",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI가 전자 도약을\n천 배 더 오래 쫓는다",
-      "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
-      "mini_headline": "AI가 쫓는 전자 도약",
+      "headline": "AI, 이론물리 문제\n50개 중 49개 풀었다",
+      "body": "GPT-6-아스트라가 전문가가 낸 이론물리 문제 50개 중 49개를 풀었다.",
+      "mini_headline": "AI, 물리 문제 49개 해결",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+      "source": "동아사이언스 (DongA Science)",
+      "url": "https://www.dongascience.com/news/81122",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,305 +19,385 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-            "cap": "인공지능으로 물질 속 전자의 움직임을 시뮬레이션한다. Credit: Vienna University of Technology"
+            "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+            "cap": "이론물리학 전문가도 상당한 시간을 들여야 하는 문제를 인공지능(AI)이 잇달아 풀어냈다. 게티이미지뱅크 제공"
           },
           {
             "t": "p",
-            "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 추적할 수는 있지만 계산 부담이 매우 크다."
+            "x": "28일(현지시간) 미국 뉴욕타임스(NYT)에 따르면 수브라트 라주 인도 국제이론과학센터(ICTS) 교수와 프라니트 네트라팔리 구글 딥마인드 연구원 등이 오픈AI의 AI모델 'GPT-6-아스트라'를 이용해 고난도 이론물리학 문제 50개 중 49개를 해결한 연구결과를 10월 논문 사전공개 사이트 '아카이브(arXiv)'에 공개했다."
           },
           {
             "t": "p",
-            "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐다. 그래서 힘을 믿을 만하게 예측하지 못했다."
+            "x": "연구팀은 고전물리학과 양자장론, 통계역학, 중력·우주론 등에서 전문가들이 제공한 문제를 모았다. 최고 전문가가 대체로 하루 이내에 풀 수 있지만 인접 분야 연구자에게는 훨씬 긴 시간이 필요한 수준이다. 새로운 물리 법칙을 발견해야 하는 미해결 난제는 포함하지 않았다."
           },
           {
             "t": "p",
-            "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두 개다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
+            "x": "AI에는 사람의 풀이 힌트를 주지 않고 문헌 검색과 계산용 코드 작성을 허용했다. 이 조건에서 아스트라의 정답률은 98%였고 앤트로픽의 '오퍼스 5.5'는 92%를 기록했다. 아스트라의 문제당 평균 이용 비용은 3달러 미만이었다."
           },
           {
             "t": "p",
-            "x": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게 잃지 않고 천 배 넘게 더 오래 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
+            "x": "연구팀은 당초 아스트라가 여러 문제에서 틀렸다고 판단했지만 출제 전문가들과 다시 검토한 결과 원래 정답에 미묘한 계산 오류가 있음을 발견했다. 전문가들이 답을 수정하자 AI의 결과가 맞는 것으로 확인됐다."
+          },
+          {
+            "t": "p",
+            "x": "크리스토퍼 헤르초그 영국 킹스칼리지런던 교수는 챗GPT와 클로드에 이론 고에너지물리학 주제를 골라 논문을 쓰도록 했고, 두 AI는 몇 시간 만에 초안을 완성했다. 다만 계산을 확인하고 글을 다듬는 데는 약 2주가 걸렸다."
+          },
+          {
+            "t": "p",
+            "x": "라주 교수는 NYT에 AI가 세부 계산과 기술적인 문제에 집착하는 경향이 있으며 중요한 연구 방향을 제시하는 수준에는 아직 이르지 못했다고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI tracks electron hops\na thousand times longer",
-          "body": "TU Wien pairs two neural networks to predict when an electron leaves its atom and where it gets trapped next.",
-          "mini_headline": "AI follows electron hops",
+        "ko": {
+          "headline": "AI, 이론물리 문제\n50개 중 49개 풀었다",
+          "body": "GPT-6-아스트라가 전문가가 낸 이론물리 문제 50개 중 49개를 풀었다.",
+          "mini_headline": "AI, 물리 문제 49개 해결",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "Artificial intelligence helps simulate the movement of electrons through materials. Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "이론물리학 전문가도 상당한 시간을 들여야 하는 문제를 인공지능(AI)이 잇달아 풀어냈다. 게티이미지뱅크 제공"
               },
               {
                 "t": "p",
-                "x": "Even if all the atoms stay where they are, electrons can jump from one atom to another, changing the forces between atoms and the material's chemical reactivity. Quantum-mechanical calculations can track this, but they are extremely computationally demanding."
+                "x": "28일(현지시간) 미국 뉴욕타임스(NYT)에 따르면 수브라트 라주 인도 국제이론과학센터(ICTS) 교수와 프라니트 네트라팔리 구글 딥마인드 연구원 등이 오픈AI의 AI모델 'GPT-6-아스트라'를 이용해 고난도 이론물리학 문제 50개 중 49개를 해결한 연구결과를 10월 논문 사전공개 사이트 '아카이브(arXiv)'에 공개했다."
               },
               {
                 "t": "p",
-                "x": "\"Previous AI methods quickly reach their limits, especially when it comes to the movement of electrons within a material,\" says Michele Reticcioli of TU Wien. Earlier models knew the positions of all the atoms, but not which atoms were hosting additional, localized electrons, so they could not reliably predict the forces."
+                "x": "연구팀은 고전물리학과 양자장론, 통계역학, 중력·우주론 등에서 전문가들이 제공한 문제를 모았다. 최고 전문가가 대체로 하루 이내에 풀 수 있지만 인접 분야 연구자에게는 훨씬 긴 시간이 필요한 수준이다. 새로운 물리 법칙을 발견해야 하는 미해결 난제는 포함하지 않았다."
               },
               {
                 "t": "p",
-                "x": "The new method, published in ACS Nano, explicitly distinguishes between atoms that host additional electrons and those that do not. Two neural networks were developed: one predicts when an electron might leave its current position, the other determines where the electron is likely to become trapped next."
+                "x": "AI에는 사람의 풀이 힌트를 주지 않고 문헌 검색과 계산용 코드 작성을 허용했다. 이 조건에서 아스트라의 정답률은 98%였고 앤트로픽의 '오퍼스 5.5'는 92%를 기록했다. 아스트라의 문제당 평균 이용 비용은 3달러 미만이었다."
               },
               {
                 "t": "p",
-                "x": "While conventional quantum-mechanical simulations follow the material only for very short periods, the method tracks how electrons move between atoms over a thousand times longer, with no significant loss of accuracy. \"Phenomena on the surface of titanium oxide that we could previously only observe can now be explained for the first time,\" says Reticcioli."
+                "x": "연구팀은 당초 아스트라가 여러 문제에서 틀렸다고 판단했지만 출제 전문가들과 다시 검토한 결과 원래 정답에 미묘한 계산 오류가 있음을 발견했다. 전문가들이 답을 수정하자 AI의 결과가 맞는 것으로 확인됐다."
+              },
+              {
+                "t": "p",
+                "x": "크리스토퍼 헤르초그 영국 킹스칼리지런던 교수는 챗GPT와 클로드에 이론 고에너지물리학 주제를 골라 논문을 쓰도록 했고, 두 AI는 몇 시간 만에 초안을 완성했다. 다만 계산을 확인하고 글을 다듬는 데는 약 2주가 걸렸다."
+              },
+              {
+                "t": "p",
+                "x": "라주 교수는 NYT에 AI가 세부 계산과 기술적인 문제에 집착하는 경향이 있으며 중요한 연구 방향을 제시하는 수준에는 아직 이르지 못했다고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI가 전자 도약을\n천 배 더 오래 쫓는다",
-          "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
-          "mini_headline": "AI가 쫓는 전자 도약",
+        "en": {
+          "headline": "AI solves 49 of 50 expert\ntheoretical physics problems",
+          "body": "GPT-6-Astra solved 49 of 50 theoretical physics problems set by domain experts.",
+          "mini_headline": "AI solves 49 physics problems",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "인공지능으로 물질 속 전자의 움직임을 시뮬레이션한다. Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "Artificial intelligence (AI) has solved one problem after another that take even theoretical physics experts considerable time. Courtesy of Getty Images Bank"
               },
               {
                 "t": "p",
-                "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 추적할 수는 있지만 계산 부담이 매우 크다."
+                "x": "The American newspaper The New York Times (NYT) reported on the 28th (local time) that Professor Suvrat Raju of the International Centre for Theoretical Sciences (ICTS) in India, Google DeepMind researcher Praneeth Netrapalli and colleagues used OpenAI's AI model 'GPT-6-Astra' to solve 49 of 50 difficult theoretical physics problems, and posted the results in October on the preprint site arXiv."
               },
               {
                 "t": "p",
-                "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐다. 그래서 힘을 믿을 만하게 예측하지 못했다."
+                "x": "The team gathered problems contributed by experts in classical physics, quantum field theory, statistical mechanics, gravity and cosmology, and other fields. Top experts can usually solve them within a day, but researchers in adjacent fields would need much longer. Open problems that require discovering new physical laws were not included."
               },
               {
                 "t": "p",
-                "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두 개다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
+                "x": "The AI was given no hints from human solutions but was allowed to search the literature and write code for calculations. Under these conditions, Astra scored 98% and Anthropic's 'Opus 5.5' scored 92%. Astra's average cost per problem was under $3."
               },
               {
                 "t": "p",
-                "x": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게 잃지 않고 천 배 넘게 더 오래 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
+                "x": "The team initially judged that Astra had got several problems wrong, but on reviewing them again with the experts who set them, it found subtle calculation errors in the original answers. Once the experts corrected the answers, the AI's results were confirmed to be correct."
+              },
+              {
+                "t": "p",
+                "x": "Professor Christopher Herzog of King's College London asked ChatGPT and Claude to pick a topic in theoretical high-energy physics and write a paper, and both AIs finished drafts within a few hours. Checking the calculations and polishing the text, however, took about 2 weeks."
+              },
+              {
+                "t": "p",
+                "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが電子の跳躍を\n千倍長く追跡",
-          "body": "TU Wienは二つのニューラルネットで、電子が原子を離れる時と次に捕まる場所を予測する。",
-          "mini_headline": "AIが電子の跳躍を追う",
+          "headline": "AI、理論物理の難問\n50問中49問を解く",
+          "body": "GPT-6-Astraが専門家の出した理論物理の問題50問中49問を解いた。",
+          "mini_headline": "AI、物理の問題49問を解く",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "人工知能が物質中の電子の動きのシミュレーションを助ける。Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "理論物理学の専門家でも相当な時間を要する問題を、人工知能(AI)が次々と解いた。ゲッティイメージバンク提供"
               },
               {
                 "t": "p",
-                "x": "すべての原子がその場にとどまっていても、電子はある原子から別の原子へ飛び移ることがあり、原子間の力や物質の化学反応性を変える。量子力学計算でこれを追跡できるが、計算負荷は極めて大きい。"
+                "x": "米ニューヨーク・タイムズ(NYT)の28日(現地時間)の報道によると、インド国際理論科学センター(ICTS)のスブラト・ラジュ教授とGoogle DeepMindのプラニート・ネトラパッリ研究員らは、OpenAIのAIモデル「GPT-6-Astra」を使って高難度の理論物理学の問題50問中49問を解いた研究結果を、10月に論文プレプリントサイト「arXiv」で公開した。"
               },
               {
                 "t": "p",
-                "x": "「従来のAI手法は、特に物質内の電子の動きに関してすぐに限界に達する」とTU WienのMichele Reticcioliは言う。以前のモデルはすべての原子の位置を把握していたが、どの原子が追加の局在電子を抱えているかは分からず、力を確実に予測できなかった。"
+                "x": "研究チームは古典物理学、場の量子論、統計力学、重力・宇宙論などの分野で専門家が提供した問題を集めた。トップクラスの専門家ならおおむね一日以内に解けるが、隣接分野の研究者にははるかに長い時間が必要な水準だ。新たな物理法則の発見を要する未解決問題は含めなかった。"
               },
               {
                 "t": "p",
-                "x": "ACS Nanoに発表された新手法は、追加の電子を抱える原子とそうでない原子を明示的に区別する。二つのニューラルネットワークが開発された。一つは電子が現在の位置を離れる時期を予測し、もう一つは電子が次に捕まる可能性の高い場所を割り出す。"
+                "x": "AIには人間の解答のヒントを与えず、文献検索と計算用コードの作成を認めた。この条件でAstraの正答率は98%、Anthropicの「Opus 5.5」は92%だった。Astraの一問あたりの平均利用コストは3ドル未満だった。"
               },
               {
                 "t": "p",
-                "x": "従来の量子力学シミュレーションは物質をごく短い時間しか追えないが、この手法は電子が原子間を移動する様子を千倍以上長く、精度を大きく損なうことなく追跡する。「これまで観察するしかなかった酸化チタン表面の現象を、初めて説明できるようになった」とReticcioliは語る。"
+                "x": "研究チームは当初、Astraがいくつかの問題で誤答したと判断したが、出題した専門家と再検討した結果、元の正解に微妙な計算ミスがあることが分かった。専門家が答えを修正すると、AIの結果が正しいことが確認された。"
+              },
+              {
+                "t": "p",
+                "x": "英キングス・カレッジ・ロンドンのクリストファー・ハーツォグ教授がChatGPTとClaudeに理論高エネルギー物理学のテーマを選んで論文を書かせたところ、両AIは数時間で草稿を仕上げた。ただし計算の確認と文章の推敲には約2週間かかった。"
+              },
+              {
+                "t": "p",
+                "x": "ラジュ教授はNYTに対し、AIは細かな計算や技術的な問題にこだわる傾向があり、重要な研究の方向性を示す段階にはまだ達していないと語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI追踪电子跃迁\n时长延长一千倍",
-          "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
-          "mini_headline": "AI追踪电子跃迁",
+          "headline": "AI攻克理论物理难题\n50道题解出49道",
+          "body": "GPT-6-Astra解出了专家出的50道理论物理题中的49道。",
+          "mini_headline": "AI解出49道物理题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "人工智能帮助模拟电子在材料中的运动。Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "人工智能(AI)接连解出了连理论物理学专家也要花相当长时间才能解决的问题。盖蒂图片库提供"
               },
               {
                 "t": "p",
-                "x": "即使所有原子都停留在原位，电子也能从一个原子跳到另一个原子，从而改变原子间的作用力和材料的化学反应活性。量子力学计算可以追踪这一过程，但计算量极大。"
+                "x": "据美国《纽约时报》(NYT)28日(当地时间)报道,印度国际理论科学中心(ICTS)教授苏夫拉特·拉朱和Google DeepMind研究员普拉尼思·内特拉帕利等人利用OpenAI的AI模型“GPT-6-Astra”解出了50道高难度理论物理题中的49道,并于10月在论文预印本网站arXiv上公开了这一研究结果。"
               },
               {
                 "t": "p",
-                "x": "“以往的AI方法很快就会碰到极限，尤其是在材料内部电子运动方面，”TU Wien的Michele Reticcioli说。早期模型知道所有原子的位置，却不知道哪些原子承载着额外的局域电子，因此无法可靠地预测作用力。"
+                "x": "研究团队收集了专家在经典物理学、量子场论、统计力学、引力与宇宙学等领域提供的问题。顶尖专家通常一天之内就能解出,但相邻领域的研究者需要长得多的时间。需要发现新物理定律的未解难题没有纳入。"
               },
               {
                 "t": "p",
-                "x": "这项发表在ACS Nano上的新方法明确区分了承载额外电子的原子和不承载的原子。研究人员开发了两个神经网络：一个预测电子何时可能离开当前位置，另一个判断电子接下来最可能被困在哪里。"
+                "x": "研究人员没有向AI提供人类的解题提示,但允许其检索文献并编写计算代码。在此条件下,Astra的正确率为98%,Anthropic的“Opus 5.5”为92%。Astra每道题的平均使用成本不到3美元。"
               },
               {
                 "t": "p",
-                "x": "传统量子力学模拟只能在极短时间内跟踪材料，而该方法追踪电子在原子间移动的时长延长了一千多倍，且精度没有明显损失。“以前我们只能观察到的氧化钛表面现象，如今首次得到了解释，”Reticcioli说。"
+                "x": "研究团队起初判定Astra答错了多道题,但与出题专家重新核查后发现,原标准答案存在细微的计算错误。专家修正答案后,AI的结果被确认是正确的。"
+              },
+              {
+                "t": "p",
+                "x": "英国伦敦国王学院教授克里斯托弗·赫尔佐格让ChatGPT和Claude选择理论高能物理学课题撰写论文,两个AI在几小时内就完成了初稿。不过,核对计算和润色文字花了约2周时间。"
+              },
+              {
+                "t": "p",
+                "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI sigue saltos de electrones\nmil veces más tiempo",
-          "body": "TU Wien combina dos redes neuronales para predecir cuándo un electrón deja su átomo y dónde queda atrapado después.",
-          "mini_headline": "La AI sigue los saltos de electrones",
+          "headline": "Una AI resuelve 49 de 50\nproblemas de física teórica",
+          "body": "GPT-6-Astra resolvió 49 de 50 problemas de física teórica planteados por expertos.",
+          "mini_headline": "Una AI resuelve 49 problemas de física",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "La inteligencia artificial ayuda a simular el movimiento de los electrones en los materiales. Crédito: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "La inteligencia artificial (AI) ha resuelto uno tras otro problemas que incluso a los expertos en física teórica les llevan mucho tiempo. Cortesía de Getty Images Bank"
               },
               {
                 "t": "p",
-                "x": "Aunque todos los átomos permanezcan en su sitio, los electrones pueden saltar de un átomo a otro, lo que cambia las fuerzas entre los átomos y la reactividad química del material. Los cálculos de mecánica cuántica pueden seguir este proceso, pero exigen un enorme esfuerzo computacional."
+                "x": "Según informó el diario estadounidense The New York Times (NYT) el día 28 (hora local), el profesor Suvrat Raju, del Centro Internacional de Ciencias Teóricas (ICTS) de la India, el investigador de Google DeepMind Praneeth Netrapalli y otros colegas publicaron en octubre en el repositorio de preprints arXiv un estudio en el que resolvieron 49 de 50 problemas difíciles de física teórica con el modelo de AI 'GPT-6-Astra' de OpenAI."
               },
               {
                 "t": "p",
-                "x": "\"Los métodos de AI anteriores llegan rápidamente a sus límites, sobre todo en lo que respecta al movimiento de los electrones dentro de un material\", afirma Michele Reticcioli, de TU Wien. Los modelos previos conocían la posición de todos los átomos, pero no qué átomos albergaban electrones adicionales localizados, por lo que no podían predecir las fuerzas de forma fiable."
+                "x": "El equipo reunió problemas aportados por expertos en física clásica, teoría cuántica de campos, mecánica estadística, gravedad y cosmología, entre otras áreas. Los mejores expertos suelen resolverlos en menos de un día, pero a los investigadores de campos cercanos les llevaría mucho más tiempo. No se incluyeron problemas abiertos que exigieran descubrir nuevas leyes físicas."
               },
               {
                 "t": "p",
-                "x": "El nuevo método, publicado en ACS Nano, distingue explícitamente entre los átomos que albergan electrones adicionales y los que no. Se desarrollaron dos redes neuronales: una predice cuándo un electrón podría abandonar su posición actual y la otra determina dónde es probable que quede atrapado a continuación."
+                "x": "A la AI no se le dieron pistas de soluciones humanas, pero se le permitió buscar en la literatura y escribir código para los cálculos. En estas condiciones, Astra acertó el 98% y 'Opus 5.5' de Anthropic, el 92%. El coste medio de uso de Astra por problema fue inferior a 3 dólares."
               },
               {
                 "t": "p",
-                "x": "Mientras que las simulaciones cuánticas convencionales siguen el material solo durante periodos muy cortos, el método rastrea cómo se mueven los electrones entre átomos durante más de mil veces más tiempo, sin una pérdida significativa de precisión. \"Fenómenos en la superficie del óxido de titanio que antes solo podíamos observar pueden explicarse ahora por primera vez\", dice Reticcioli."
+                "x": "Al principio, el equipo creyó que Astra había fallado varios problemas, pero al revisarlos de nuevo con los expertos que los plantearon descubrió sutiles errores de cálculo en las respuestas originales. Cuando los expertos corrigieron las respuestas, se confirmó que los resultados de la AI eran correctos."
+              },
+              {
+                "t": "p",
+                "x": "Christopher Herzog, profesor del King's College London, en el Reino Unido, pidió a ChatGPT y Claude que eligieran un tema de física teórica de altas energías y escribieran un artículo, y ambas AI completaron un borrador en pocas horas. Sin embargo, comprobar los cálculos y pulir el texto llevó unas 2 semanas."
+              },
+              {
+                "t": "p",
+                "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI, 전자 도약을\n천 배 더 오래 추적",
-          "body": "TU Wien은 두 신경망으로 전자가 원자를 떠날 때와 다음 갇힐 곳을 예측한다.",
-          "mini_headline": "AI가 쫓는 전자 도약",
+        "en": {
+          "headline": "AI solves 49 of 50 expert\ntheoretical physics problems",
+          "body": "GPT-6-Astra solved 49 of 50 theoretical physics problems set by domain experts.",
+          "mini_headline": "AI solves 49 physics problems",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "인공지능이 물질 속 전자의 움직임을 시뮬레이션하는 데 도움을 준다. Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "Artificial intelligence (AI) has solved one problem after another that take even theoretical physics experts considerable time. Courtesy of Getty Images Bank"
               },
               {
                 "t": "p",
-                "x": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있고, 그러면 원자 사이의 힘과 물질의 화학 반응성이 달라진다. 양자역학 계산으로 이를 추적할 수 있지만 계산 부담이 매우 크다."
+                "x": "The American newspaper The New York Times (NYT) reported on the 28th (local time) that Professor Suvrat Raju of the International Centre for Theoretical Sciences (ICTS) in India, Google DeepMind researcher Praneeth Netrapalli and colleagues used OpenAI's AI model 'GPT-6-Astra' to solve 49 of 50 difficult theoretical physics problems, and posted the results in October on the preprint site arXiv."
               },
               {
                 "t": "p",
-                "x": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는 말한다. 이전 모델은 모든 원자의 위치는 알았지만 어느 원자에 추가로 국소화된 전자가 있는지는 몰랐기에 힘을 믿을 만하게 예측하지 못했다."
+                "x": "The team gathered problems contributed by experts in classical physics, quantum field theory, statistical mechanics, gravity and cosmology, and other fields. Top experts can usually solve them within a day, but researchers in adjacent fields would need much longer. Open problems that require discovering new physical laws were not included."
               },
               {
                 "t": "p",
-                "x": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진은 두 개의 신경망을 개발했다. 하나는 전자가 현재 위치를 언제 떠날지 예측하고, 다른 하나는 전자가 다음에 어디에 갇힐지 판단한다."
+                "x": "The AI was given no hints from human solutions but was allowed to search the literature and write code for calculations. Under these conditions, Astra scored 98% and Anthropic's 'Opus 5.5' scored 92%. Astra's average cost per problem was under $3."
               },
               {
                 "t": "p",
-                "x": "기존 양자역학 시뮬레이션은 물질을 아주 짧은 시간 동안만 따라가지만, 이 방법은 전자가 원자 사이를 오가는 과정을 천 배 넘게 더 오래, 정확도의 큰 손실 없이 추적한다. \"이전에는 관찰만 할 수 있던 산화티타늄 표면의 현상을 이제 처음으로 설명할 수 있다\"고 Reticcioli는 말한다."
+                "x": "The team initially judged that Astra had got several problems wrong, but on reviewing them again with the experts who set them, it found subtle calculation errors in the original answers. Once the experts corrected the answers, the AI's results were confirmed to be correct."
+              },
+              {
+                "t": "p",
+                "x": "Professor Christopher Herzog of King's College London asked ChatGPT and Claude to pick a topic in theoretical high-energy physics and write a paper, and both AIs finished drafts within a few hours. Checking the calculations and polishing the text, however, took about 2 weeks."
+              },
+              {
+                "t": "p",
+                "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが電子の跳躍を\n千倍長く追跡",
-          "body": "TU Wienは二つのニューラルネットで、電子が原子を離れる時と次に捕まる場所を予測する。",
-          "mini_headline": "AIが電子の跳躍を追う",
+          "headline": "AI、理論物理の難問\n50問中49問を解く",
+          "body": "GPT-6-Astraが専門家の出した理論物理の問題50問中49問を解いた。",
+          "mini_headline": "AI、物理の問題49問を解く",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "人工知能が物質中の電子の動きのシミュレーションを助ける。Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "理論物理学の専門家でも相当な時間を要する問題を、人工知能(AI)が次々と解いた。ゲッティイメージバンク提供"
               },
               {
                 "t": "p",
-                "x": "すべての原子がその場にとどまっていても、電子はある原子から別の原子へ飛び移ることがあり、原子間の力や物質の化学反応性を変える。量子力学計算でこれを追跡できるが、計算負荷は極めて大きい。"
+                "x": "米ニューヨーク・タイムズ(NYT)の28日(現地時間)の報道によると、インド国際理論科学センター(ICTS)のスブラト・ラジュ教授とGoogle DeepMindのプラニート・ネトラパッリ研究員らは、OpenAIのAIモデル「GPT-6-Astra」を使って高難度の理論物理学の問題50問中49問を解いた研究結果を、10月に論文プレプリントサイト「arXiv」で公開した。"
               },
               {
                 "t": "p",
-                "x": "「従来のAI手法は、特に物質内の電子の動きに関してすぐに限界に達する」とTU WienのMichele Reticcioliは言う。以前のモデルはすべての原子の位置を把握していたが、どの原子が追加の局在電子を抱えているかは分からず、力を確実に予測できなかった。"
+                "x": "研究チームは古典物理学、場の量子論、統計力学、重力・宇宙論などの分野で専門家が提供した問題を集めた。トップクラスの専門家ならおおむね一日以内に解けるが、隣接分野の研究者にははるかに長い時間が必要な水準だ。新たな物理法則の発見を要する未解決問題は含めなかった。"
               },
               {
                 "t": "p",
-                "x": "ACS Nanoに発表された新手法は、追加の電子を抱える原子とそうでない原子を明示的に区別する。二つのニューラルネットワークが開発された。一つは電子が現在の位置を離れる時期を予測し、もう一つは電子が次に捕まる可能性の高い場所を割り出す。"
+                "x": "AIには人間の解答のヒントを与えず、文献検索と計算用コードの作成を認めた。この条件でAstraの正答率は98%、Anthropicの「Opus 5.5」は92%だった。Astraの一問あたりの平均利用コストは3ドル未満だった。"
               },
               {
                 "t": "p",
-                "x": "従来の量子力学シミュレーションは物質をごく短い時間しか追えないが、この手法は電子が原子間を移動する様子を千倍以上長く、精度を大きく損なうことなく追跡する。「これまで観察するしかなかった酸化チタン表面の現象を、初めて説明できるようになった」とReticcioliは語る。"
+                "x": "研究チームは当初、Astraがいくつかの問題で誤答したと判断したが、出題した専門家と再検討した結果、元の正解に微妙な計算ミスがあることが分かった。専門家が答えを修正すると、AIの結果が正しいことが確認された。"
+              },
+              {
+                "t": "p",
+                "x": "英キングス・カレッジ・ロンドンのクリストファー・ハーツォグ教授がChatGPTとClaudeに理論高エネルギー物理学のテーマを選んで論文を書かせたところ、両AIは数時間で草稿を仕上げた。ただし計算の確認と文章の推敲には約2週間かかった。"
+              },
+              {
+                "t": "p",
+                "x": "ラジュ教授はNYTに対し、AIは細かな計算や技術的な問題にこだわる傾向があり、重要な研究の方向性を示す段階にはまだ達していないと語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI追踪电子跃迁\n时长延长一千倍",
-          "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
-          "mini_headline": "AI追踪电子跃迁",
+          "headline": "AI攻克理论物理难题\n50道题解出49道",
+          "body": "GPT-6-Astra解出了专家出的50道理论物理题中的49道。",
+          "mini_headline": "AI解出49道物理题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "人工智能帮助模拟电子在材料中的运动。Credit: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "人工智能(AI)接连解出了连理论物理学专家也要花相当长时间才能解决的问题。盖蒂图片库提供"
               },
               {
                 "t": "p",
-                "x": "即使所有原子都停留在原位，电子也能从一个原子跳到另一个原子，从而改变原子间的作用力和材料的化学反应活性。量子力学计算可以追踪这一过程，但计算量极大。"
+                "x": "据美国《纽约时报》(NYT)28日(当地时间)报道,印度国际理论科学中心(ICTS)教授苏夫拉特·拉朱和Google DeepMind研究员普拉尼思·内特拉帕利等人利用OpenAI的AI模型“GPT-6-Astra”解出了50道高难度理论物理题中的49道,并于10月在论文预印本网站arXiv上公开了这一研究结果。"
               },
               {
                 "t": "p",
-                "x": "“以往的AI方法很快就会碰到极限，尤其是在材料内部电子运动方面，”TU Wien的Michele Reticcioli说。早期模型知道所有原子的位置，却不知道哪些原子承载着额外的局域电子，因此无法可靠地预测作用力。"
+                "x": "研究团队收集了专家在经典物理学、量子场论、统计力学、引力与宇宙学等领域提供的问题。顶尖专家通常一天之内就能解出,但相邻领域的研究者需要长得多的时间。需要发现新物理定律的未解难题没有纳入。"
               },
               {
                 "t": "p",
-                "x": "这项发表在ACS Nano上的新方法明确区分了承载额外电子的原子和不承载的原子。研究人员开发了两个神经网络：一个预测电子何时可能离开当前位置，另一个判断电子接下来最可能被困在哪里。"
+                "x": "研究人员没有向AI提供人类的解题提示,但允许其检索文献并编写计算代码。在此条件下,Astra的正确率为98%,Anthropic的“Opus 5.5”为92%。Astra每道题的平均使用成本不到3美元。"
               },
               {
                 "t": "p",
-                "x": "传统量子力学模拟只能在极短时间内跟踪材料，而该方法追踪电子在原子间移动的时长延长了一千多倍，且精度没有明显损失。“以前我们只能观察到的氧化钛表面现象，如今首次得到了解释，”Reticcioli说。"
+                "x": "研究团队起初判定Astra答错了多道题,但与出题专家重新核查后发现,原标准答案存在细微的计算错误。专家修正答案后,AI的结果被确认是正确的。"
+              },
+              {
+                "t": "p",
+                "x": "英国伦敦国王学院教授克里斯托弗·赫尔佐格让ChatGPT和Claude选择理论高能物理学课题撰写论文,两个AI在几小时内就完成了初稿。不过,核对计算和润色文字花了约2周时间。"
+              },
+              {
+                "t": "p",
+                "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI sigue saltos de electrones\nmil veces más tiempo",
-          "body": "TU Wien combina dos redes neuronales para predecir cuándo un electrón deja su átomo y dónde queda atrapado después.",
-          "mini_headline": "La AI sigue los saltos de electrones",
+          "headline": "Una AI resuelve 49 de 50\nproblemas de física teórica",
+          "body": "GPT-6-Astra resolvió 49 de 50 problemas de física teórica planteados por expertos.",
+          "mini_headline": "Una AI resuelve 49 problemas de física",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-                "cap": "La inteligencia artificial ayuda a simular el movimiento de los electrones en los materiales. Crédito: Vienna University of Technology"
+                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+                "cap": "La inteligencia artificial (AI) ha resuelto uno tras otro problemas que incluso a los expertos en física teórica les llevan mucho tiempo. Cortesía de Getty Images Bank"
               },
               {
                 "t": "p",
-                "x": "Aunque todos los átomos permanezcan en su sitio, los electrones pueden saltar de un átomo a otro, lo que cambia las fuerzas entre los átomos y la reactividad química del material. Los cálculos de mecánica cuántica pueden seguir este proceso, pero exigen un enorme esfuerzo computacional."
+                "x": "Según informó el diario estadounidense The New York Times (NYT) el día 28 (hora local), el profesor Suvrat Raju, del Centro Internacional de Ciencias Teóricas (ICTS) de la India, el investigador de Google DeepMind Praneeth Netrapalli y otros colegas publicaron en octubre en el repositorio de preprints arXiv un estudio en el que resolvieron 49 de 50 problemas difíciles de física teórica con el modelo de AI 'GPT-6-Astra' de OpenAI."
               },
               {
                 "t": "p",
-                "x": "\"Los métodos de AI anteriores llegan rápidamente a sus límites, sobre todo en lo que respecta al movimiento de los electrones dentro de un material\", afirma Michele Reticcioli, de TU Wien. Los modelos previos conocían la posición de todos los átomos, pero no qué átomos albergaban electrones adicionales localizados, por lo que no podían predecir las fuerzas de forma fiable."
+                "x": "El equipo reunió problemas aportados por expertos en física clásica, teoría cuántica de campos, mecánica estadística, gravedad y cosmología, entre otras áreas. Los mejores expertos suelen resolverlos en menos de un día, pero a los investigadores de campos cercanos les llevaría mucho más tiempo. No se incluyeron problemas abiertos que exigieran descubrir nuevas leyes físicas."
               },
               {
                 "t": "p",
-                "x": "El nuevo método, publicado en ACS Nano, distingue explícitamente entre los átomos que albergan electrones adicionales y los que no. Se desarrollaron dos redes neuronales: una predice cuándo un electrón podría abandonar su posición actual y la otra determina dónde es probable que quede atrapado a continuación."
+                "x": "A la AI no se le dieron pistas de soluciones humanas, pero se le permitió buscar en la literatura y escribir código para los cálculos. En estas condiciones, Astra acertó el 98% y 'Opus 5.5' de Anthropic, el 92%. El coste medio de uso de Astra por problema fue inferior a 3 dólares."
               },
               {
                 "t": "p",
-                "x": "Mientras que las simulaciones cuánticas convencionales siguen el material solo durante periodos muy cortos, el método rastrea cómo se mueven los electrones entre átomos durante más de mil veces más tiempo, sin una pérdida significativa de precisión. \"Fenómenos en la superficie del óxido de titanio que antes solo podíamos observar pueden explicarse ahora por primera vez\", dice Reticcioli."
+                "x": "Al principio, el equipo creyó que Astra había fallado varios problemas, pero al revisarlos de nuevo con los expertos que los plantearon descubrió sutiles errores de cálculo en las respuestas originales. Cuando los expertos corrigieron las respuestas, se confirmó que los resultados de la AI eran correctos."
+              },
+              {
+                "t": "p",
+                "x": "Christopher Herzog, profesor del King's College London, en el Reino Unido, pidió a ChatGPT y Claude que eligieran un tema de física teórica de altas energías y escribieran un artículo, y ambas AI completaron un borrador en pocas horas. Sin embargo, comprobar los cálculos y pulir el texto llevó unas 2 semanas."
+              },
+              {
+                "t": "p",
+                "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
               }
             ]
           }
@@ -325,271 +405,351 @@
       }
     },
     {
-      "id": "bluequbit-bluesv-simulator",
+      "id": "sunrise3-quiet-sun-magnetism-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "에이전트가 짠 시뮬레이터\nNVIDIA 도구 앞질러",
-      "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
-      "mini_headline": "에이전트가 만든 시뮬레이터가 이겼다",
+      "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
+      "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 찾았다.",
+      "mini_headline": "AI가 찾은 숨은 태양 자기장",
       "tool": "Science",
-      "source": "Quantum Computing Report",
-      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+      "source": "Sync NI (Queen's University Belfast)",
+      "url": "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism",
       "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+            "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
           },
           {
             "t": "p",
-            "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체하는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계는 처음부터 끝까지 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증해, 보통 여러 분기가 걸리는 개발을 몇 주 만에 끝냈다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원하므로 사용자가 코드를 고칠 필요가 없다."
+            "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새 실마리가 될 결과다."
           },
           {
             "t": "p",
-            "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크 결과, bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰다. 가장 크고 깊은 회로에서는 1.4× 이상 빨랐다. 10-core Intel Xeon 프로세서에서도 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+            "x": "AI 분석을 보면 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장은 태양 표면을 뚫고 드나드는 방향이 아니라 대부분 표면을 따라 누워 있었다. 기존 방법으로 따로 한 분석도 같은 결과를 냈다."
           },
           {
             "t": "p",
-            "x": "작은 회로를 대량으로 돌릴 때 설정 부담이 없도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰인다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이다. 사양 기반 에이전트 엔지니어링으로 만들 핵심 SDK 구성 요소 여러 개 가운데 첫 번째라는 설명이다."
+            "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 얻었다. 이 관측소는 July 2024에 비행했다."
+          },
+          {
+            "t": "p",
+            "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 배운다. 이번에는 비슷한 방식으로 서로 다른 색의 햇빛 사이 연결을 익혔다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 돌리면 몇 시간에서 며칠이 걸린다."
+          },
+          {
+            "t": "p",
+            "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Agent-coded simulator\noutpaces NVIDIA's library",
-          "body": "BlueQubit's bluesv, an exact state-vector simulator verified against numerical oracles, works with Qiskit and Cirq.",
-          "mini_headline": "Agent-built simulator wins",
+          "headline": "AI trained on a simulated Sun\nreads real solar magnetism",
+          "body": "An AI read Sunrise III telescope data in about four seconds and found quiet-Sun fields mostly run along the surface.",
+          "mini_headline": "AI reveals hidden solar magnetism",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubit has introduced bluesv, an exact quantum state-vector simulator engineered entirely through automated agentic coding workflows to serve as a drop-in replacement for NVIDIA's cuStateVec library. Built in weeks rather than a typical multi-quarter development cycle using Anthropic's Claude Code verified against deterministic numerical oracles, the library provides direct API compatibility with Qiskit, Cirq, and PennyLane across single and double floating-point precision without requiring user code changes."
+                "x": "A Queen’s University Belfast researcher has trained artificial intelligence (AI) on a simulated Sun to uncover hidden magnetic patterns in real telescope observations, shedding new light on a long-running scientific debate."
               },
               {
                 "t": "p",
-                "x": "In benchmark tests against qsim on an NVIDIA A100 GPU across randomly generated circuits spanning 22 to 30 qubits and depths from 10 to 100, bluesv outperformed cuStateVec at every measured point and achieved more than a 1.4× speedup on the largest, deepest circuits. On a 10-core Intel Xeon processor, bluesv outpaced qsim's CPU backend across all tested sizes, delivering 1.5× to 1.6× speedups at depth 10 and roughly 1.8× speedups at depth 30 for circuits of 26 qubits or more while matching reference outputs to machine precision."
+                "x": "The AI revealed that weak magnetic fields in an apparently quiet region lay predominantly along the Sun’s surface, rather than pointing into or out of it. A separate analysis using an established method supported the finding."
               },
               {
                 "t": "p",
-                "x": "Packaged as a self-contained binary to eliminate setup overhead for high-throughput batches of smaller circuits, bluesv is now live in production powering the BlueQubit SDK and hosted cloud platform. BlueQubit stated that bluesv will be released as open-source software and represents the first of several core SDK components the company plans to build through specification-driven agentic engineering."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Simulador creado con Claude Code\nsupera a cuStateVec de NVIDIA",
-          "body": "El simulador exacto bluesv de BlueQubit, verificado con oráculos numéricos, funciona con Qiskit y Cirq.",
-          "mini_headline": "Gana un simulador Agent-built",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "x": "Dr Ryan J. Campbell, a Lecturer in the School of Mathematics and Physics at Queen’s, led the work, published in Astronomy & Astrophysics. The observations came from Sunrise III, a balloon-borne solar observatory led by the Max Planck Institute for Solar System Research, which flew in July 2024."
               },
               {
                 "t": "p",
-                "x": "BlueQubit ha presentado bluesv, un simulador cuántico exacto de vector de estado desarrollado por completo mediante flujos de trabajo automatizados de programación agéntica para sustituir directamente la biblioteca cuStateVec de NVIDIA. Construida en semanas, en lugar del habitual ciclo de desarrollo de varios trimestres, con Claude Code de Anthropic verificado frente a oráculos numéricos deterministas, la biblioteca ofrece compatibilidad directa de API con Qiskit, Cirq y PennyLane en precisión de coma flotante simple y doble, sin que el usuario tenga que cambiar su código."
+                "x": "The technology underpinning AI systems such as ChatGPT learns connections between words; here a similar approach learned connections between different colours of sunlight. Once trained, the AI analysed the entire dataset in around four seconds on a gaming PC - a task that would take hours or days using an established method on a supercomputer."
               },
               {
                 "t": "p",
-                "x": "En pruebas de rendimiento frente a qsim en una GPU NVIDIA A100, con circuitos generados aleatoriamente de 22 a 30 cúbits y profundidades de 10 a 100, bluesv superó a cuStateVec en todos los puntos medidos y logró una aceleración de más de 1.4× en los circuitos más grandes y profundos. En un procesador Intel Xeon de 10 núcleos, bluesv superó al backend de CPU de qsim en todos los tamaños probados, con aceleraciones de 1.5× a 1.6× a profundidad 10 y de aproximadamente 1.8× a profundidad 30 en circuitos de 26 cúbits o más, y reprodujo las salidas de referencia con precisión de máquina."
-              },
-              {
-                "t": "p",
-                "x": "Empaquetado como un binario autónomo para eliminar la sobrecarga de configuración en lotes de alto rendimiento de circuitos pequeños, bluesv ya funciona en producción e impulsa el SDK de BlueQubit y su plataforma alojada en la nube. BlueQubit afirmó que bluesv se publicará como software de código abierto y que es el primero de varios componentes centrales del SDK que la empresa planea crear mediante ingeniería agéntica guiada por especificaciones."
+                "x": "“There is more work to do to make these methods trustworthy,” Dr Campbell says. “We also need to understand when the AI gets things wrong and how well it works on observations unlike the examples it learned from.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "에이전트가 짠 시뮬레이터\nNVIDIA 도구 앞질러",
-          "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
-          "mini_headline": "에이전트가 만든 시뮬레이터가 이겼다",
+          "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
+          "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 찾았다.",
+          "mini_headline": "AI가 찾은 숨은 태양 자기장",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체하는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계는 처음부터 끝까지 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증해, 보통 여러 분기가 걸리는 개발을 몇 주 만에 끝냈다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원하므로 사용자가 코드를 고칠 필요가 없다."
+                "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새 실마리가 될 결과다."
               },
               {
                 "t": "p",
-                "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크 결과, bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰다. 가장 크고 깊은 회로에서는 1.4× 이상 빨랐다. 10-core Intel Xeon 프로세서에서도 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+                "x": "AI 분석을 보면 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장은 태양 표면을 뚫고 드나드는 방향이 아니라 대부분 표면을 따라 누워 있었다. 기존 방법으로 따로 한 분석도 같은 결과를 냈다."
               },
               {
                 "t": "p",
-                "x": "작은 회로를 대량으로 돌릴 때 설정 부담이 없도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰인다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이다. 사양 기반 에이전트 엔지니어링으로 만들 핵심 SDK 구성 요소 여러 개 가운데 첫 번째라는 설명이다."
+                "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 얻었다. 이 관측소는 July 2024에 비행했다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 배운다. 이번에는 비슷한 방식으로 서로 다른 색의 햇빛 사이 연결을 익혔다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 돌리면 몇 시간에서 며칠이 걸린다."
+              },
+              {
+                "t": "p",
+                "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "エージェント製シミュレータ\nNVIDIA製ライブラリ超え",
-          "body": "BlueQubitのbluesvはQiskitとCirqに対応する検証済みシミュレータだ。",
-          "mini_headline": "エージェント製シミュレータが勝利",
+          "headline": "模擬太陽で学んだAIが\n実際の太陽磁場を読む",
+          "body": "AIがSunrise IIIを約四秒で解析、quiet-Sun磁場は主に表面沿いと判明した。",
+          "mini_headline": "AIが隠れた太陽磁場を明らかに",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubitは、NVIDIAのcuStateVecライブラリをそのまま置き換えられる厳密な量子状態ベクトルシミュレータ「bluesv」を発表した。開発はすべて自動化されたエージェント型コーディングのワークフローで行われた。AnthropicのClaude Codeを使い、決定論的な数値オラクルで検証しながら、通常なら数四半期かかる開発を数週間で仕上げた。このライブラリはQiskit、Cirq、PennyLaneとAPIレベルで直接互換があり、単精度と倍精度の浮動小数点に対応し、ユーザー側のコード変更は不要である。"
+                "x": "Queen’s University Belfastの研究者が、模擬太陽で人工知能（AI）を学習させ、実際の望遠鏡観測に隠れた磁気パターンを明らかにした。長年続く科学論争に新たな光を当てる成果である。"
               },
               {
                 "t": "p",
-                "x": "NVIDIA A100 GPU上で、22〜30 量子ビット、深さ10〜100のランダム生成回路を用いてqsimと比較したベンチマークでは、bluesvは測定したすべての点でcuStateVecを上回り、最も大きく深い回路では1.4× を超える高速化を達成した。10-core のIntel Xeonプロセッサでは、試したすべての規模でqsimのCPUバックエンドを上回った。26 量子ビット以上の回路では、深さ10で1.5× 〜1.6× 、深さ30で約1.8× の高速化を示し、出力はマシン精度で参照値と一致した。"
+                "x": "AIは、一見静かな領域（quiet-Sun）の弱い磁場が、太陽表面に出入りする向きではなく、主に表面に沿って横たわっていることを示した。確立された手法による別の解析もこの結果を支持した。"
               },
               {
                 "t": "p",
-                "x": "小規模回路を大量に処理する際のセットアップ負荷をなくすため自己完結型バイナリとしてパッケージ化されたbluesvは、すでに本番環境で稼働し、BlueQubit SDKとホスト型クラウドプラットフォームを支えている。BlueQubitは、bluesvをオープンソースとして公開する予定で、仕様駆動のエージェント型エンジニアリングで構築する複数の中核SDKコンポーネントの第一弾になると述べた。"
+                "x": "研究を率いたのはQueen’sの数学・物理学部講師Dr Ryan J. Campbellで、成果はAstronomy & Astrophysicsに掲載された。観測データは、Max Planck Institute for Solar System Researchが主導する気球搭載型太陽観測装置Sunrise IIIによるもので、同装置は2024年七月に飛行した。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPTなどのAIシステムを支える技術は単語同士のつながりを学習する。今回は同様の手法が、異なる色の太陽光同士のつながりを学習した。学習を終えたAIは、ゲーミングPC上でデータセット全体を約四秒で解析した。スーパーコンピューター上で確立された手法を使えば数時間から数日かかる作業である。"
+              },
+              {
+                "t": "p",
+                "x": "「これらの手法を信頼できるものにするには、まだやるべきことがある」とDr Campbellは言う。「AIがどんなときに誤るのか、学習した例と異なる観測でどれほどうまく機能するのかも理解する必要がある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "智能体编写的模拟器\n超越NVIDIA函数库",
-          "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
-          "mini_headline": "智能体打造的模拟器胜出",
+          "headline": "在模拟太阳上训练的AI\n读懂真实太阳磁场",
+          "body": "AI约四秒读完Sunrise III望远镜数据，发现quiet-Sun磁场主要沿表面分布。",
+          "mini_headline": "AI揭示隐藏的太阳磁场",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubit推出了bluesv，这是一款精确的量子态矢量模拟器，完全通过自动化的智能体编程工作流开发，可直接替代NVIDIA的cuStateVec库。该库借助Anthropic的Claude Code构建，并以确定性数值预言机进行验证，仅用数周便完成，而非通常需要数个季度的开发周期。它在API层面直接兼容Qiskit、Cirq和PennyLane，支持单精度与双精度浮点，用户无需修改代码。"
+                "x": "Queen’s University Belfast的一名研究人员用模拟太阳训练人工智能（AI），揭示了真实望远镜观测中隐藏的磁场模式，为一场长期存在的科学争论带来新的线索。"
               },
               {
                 "t": "p",
-                "x": "在NVIDIA A100 GPU上，以22至30 个量子比特、深度10至100的随机生成电路与qsim进行的基准测试中，bluesv在每个测量点都超过了cuStateVec，并在规模最大、深度最深的电路上实现了超过1.4× 的加速。在10-core Intel Xeon处理器上，bluesv在所有测试规模下都快于qsim的CPU后端：对于26 个量子比特及以上的电路，深度10时加速1.5× 至1.6× ，深度30时加速约1.8× ，同时输出在机器精度内与参考结果一致。"
+                "x": "AI显示，一个看似宁静的区域（quiet-Sun）中的弱磁场主要沿太阳表面分布，而不是指向表面内部或外部。另一项采用成熟方法的独立分析也支持这一发现。"
               },
               {
                 "t": "p",
-                "x": "bluesv被打包为独立的二进制文件，以消除高通量批量运行小型电路时的配置开销，目前已投入生产，为BlueQubit SDK及其托管云平台提供支持。BlueQubit表示，bluesv将以开源软件形式发布，它是该公司计划通过规范驱动的智能体工程打造的多个核心SDK组件中的第一个。"
+                "x": "这项研究由Queen’s数学与物理学院讲师Dr Ryan J. Campbell主导，发表于Astronomy & Astrophysics。观测数据来自由Max Planck Institute for Solar System Research牵头的球载太阳观测台Sunrise III，该观测台于2024年七月升空。"
+              },
+              {
+                "t": "p",
+                "x": "支撑ChatGPT等AI系统的技术学习的是词语之间的联系；这里，类似的方法学习的是不同颜色阳光之间的联系。训练完成后，这一AI在一台游戏PC上约四秒就分析完整个数据集，而在超级计算机上用成熟方法完成同样的任务需要数小时乃至数天。"
+              },
+              {
+                "t": "p",
+                "x": "“要让这些方法值得信赖，还有更多工作要做，”Dr Campbell说。“我们还需要了解AI何时会出错，以及它在与训练样例不同的观测上表现如何。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "IA entrenada con un Sol simulado\nlee el magnetismo solar real",
+          "body": "Una IA leyó datos de Sunrise III en unos cuatro segundos y halló campos quiet-Sun mayormente paralelos a la superficie.",
+          "mini_headline": "La IA revela el magnetismo solar oculto",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+              },
+              {
+                "t": "p",
+                "x": "Un investigador de Queen’s University Belfast entrenó inteligencia artificial (AI) con un Sol simulado para descubrir patrones magnéticos ocultos en observaciones reales de telescopio, lo que arroja nueva luz sobre un largo debate científico."
+              },
+              {
+                "t": "p",
+                "x": "La IA reveló que los campos magnéticos débiles de una región aparentemente tranquila (quiet-Sun) se extendían sobre todo a lo largo de la superficie del Sol, en lugar de apuntar hacia dentro o hacia fuera de ella. Un análisis independiente con un método establecido respaldó el hallazgo."
+              },
+              {
+                "t": "p",
+                "x": "Dr Ryan J. Campbell, profesor de la School of Mathematics and Physics de Queen’s, dirigió el trabajo, publicado en Astronomy & Astrophysics. Las observaciones procedían de Sunrise III, un observatorio solar transportado en globo y dirigido por el Max Planck Institute for Solar System Research, que voló en julio de 2024."
+              },
+              {
+                "t": "p",
+                "x": "La tecnología que sustenta sistemas de IA como ChatGPT aprende conexiones entre palabras; aquí, un enfoque similar aprendió conexiones entre distintos colores de la luz solar. Una vez entrenada, la IA analizó todo el conjunto de datos en unos cuatro segundos en un PC para videojuegos, una tarea que llevaría horas o días con un método establecido en un superordenador."
+              },
+              {
+                "t": "p",
+                "x": "“Queda más trabajo por hacer para que estos métodos sean fiables”, dice Dr Campbell. “También necesitamos entender cuándo se equivoca la IA y qué tan bien funciona con observaciones distintas de los ejemplos con los que aprendió”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Simulador creado con Claude Code\nsupera a cuStateVec de NVIDIA",
-          "body": "El simulador exacto bluesv de BlueQubit, verificado con oráculos numéricos, funciona con Qiskit y Cirq.",
-          "mini_headline": "Gana un simulador Agent-built",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
-              },
-              {
-                "t": "p",
-                "x": "BlueQubit ha presentado bluesv, un simulador cuántico exacto de vector de estado desarrollado por completo mediante flujos de trabajo automatizados de programación agéntica para sustituir directamente la biblioteca cuStateVec de NVIDIA. Construida en semanas, en lugar del habitual ciclo de desarrollo de varios trimestres, con Claude Code de Anthropic verificado frente a oráculos numéricos deterministas, la biblioteca ofrece compatibilidad directa de API con Qiskit, Cirq y PennyLane en precisión de coma flotante simple y doble, sin que el usuario tenga que cambiar su código."
-              },
-              {
-                "t": "p",
-                "x": "En pruebas de rendimiento frente a qsim en una GPU NVIDIA A100, con circuitos generados aleatoriamente de 22 a 30 cúbits y profundidades de 10 a 100, bluesv superó a cuStateVec en todos los puntos medidos y logró una aceleración de más de 1.4× en los circuitos más grandes y profundos. En un procesador Intel Xeon de 10 núcleos, bluesv superó al backend de CPU de qsim en todos los tamaños probados, con aceleraciones de 1.5× a 1.6× a profundidad 10 y de aproximadamente 1.8× a profundidad 30 en circuitos de 26 cúbits o más, y reprodujo las salidas de referencia con precisión de máquina."
-              },
-              {
-                "t": "p",
-                "x": "Empaquetado como un binario autónomo para eliminar la sobrecarga de configuración en lotes de alto rendimiento de circuitos pequeños, bluesv ya funciona en producción e impulsa el SDK de BlueQubit y su plataforma alojada en la nube. BlueQubit afirmó que bluesv se publicará como software de código abierto y que es el primero de varios componentes centrales del SDK que la empresa planea crear mediante ingeniería agéntica guiada por especificaciones."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "에이전트 코딩 시뮬레이터\nNVIDIA 도구 앞질러",
-          "body": "BlueQubit bluesv는 Qiskit·Cirq용 검증된 시뮬레이터다.",
-          "mini_headline": "에이전트가 만든 시뮬레이터의 승리",
+          "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
+          "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 밝혔다.",
+          "mini_headline": "AI, 숨은 태양 자기장을 드러내다",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubit이 NVIDIA의 cuStateVec 라이브러리를 그대로 대체할 수 있는 정확한 양자 상태벡터 시뮬레이터 bluesv를 공개했다. 설계 전 과정은 자동화된 에이전트 코딩 워크플로로 진행했다. Anthropic의 Claude Code로 만들고 결정론적 수치 오라클로 검증했으며, 보통 여러 분기가 걸리는 개발 주기 대신 몇 주 만에 완성했다. 이 라이브러리는 Qiskit, Cirq, PennyLane과 API 수준에서 바로 호환되고 단정밀도와 배정밀도 부동소수점을 모두 지원해, 사용자가 코드를 고칠 필요가 없다."
+                "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새로운 실마리를 던지는 결과다."
               },
               {
                 "t": "p",
-                "x": "NVIDIA A100 GPU에서 22~30 큐비트, 깊이 10~100의 무작위 회로로 qsim과 비교한 벤치마크에서 bluesv는 측정한 모든 지점에서 cuStateVec을 앞섰고, 가장 크고 깊은 회로에서는 1.4× 이상의 속도 향상을 기록했다. 10-core Intel Xeon 프로세서에서는 시험한 모든 크기에서 qsim의 CPU 백엔드를 앞질렀다. 26 큐비트 이상 회로에서 깊이 10일 때 1.5× ~ 1.6× , 깊이 30일 때 약 1.8× 빨랐고, 출력은 기계 정밀도 수준에서 기준값과 일치했다."
+                "x": "AI는 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장이 태양 표면을 뚫고 들어가거나 나오는 방향이 아니라 주로 표면을 따라 놓여 있음을 보여 줬다. 기존 방법을 쓴 별도 분석도 이 결과를 뒷받침했다."
               },
               {
                 "t": "p",
-                "x": "작은 회로를 대량으로 돌릴 때 설정 부담을 없애도록 독립 실행형 바이너리로 묶은 bluesv는 현재 BlueQubit SDK와 호스팅 클라우드 플랫폼을 구동하며 실서비스에 쓰이고 있다. BlueQubit은 bluesv를 오픈소스로 공개할 예정이며, 이것이 사양 기반 에이전트 엔지니어링으로 만들 여러 핵심 SDK 구성 요소 가운데 첫 번째라고 밝혔다."
+                "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 나왔으며, 이 관측소는 July 2024에 비행했다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 학습한다. 여기서는 비슷한 방식이 서로 다른 색의 햇빛 사이의 연결을 학습했다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 하면 몇 시간에서 며칠이 걸리는 작업이다."
+              },
+              {
+                "t": "p",
+                "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "エージェント製シミュレータ\nNVIDIA製ライブラリ超え",
-          "body": "BlueQubitのbluesvはQiskitとCirqに対応する検証済みシミュレータだ。",
-          "mini_headline": "エージェント製シミュレータが勝利",
+          "headline": "模擬太陽で学んだAIが\n実際の太陽磁場を読む",
+          "body": "AIがSunrise IIIを約四秒で解析、quiet-Sun磁場は主に表面沿いと判明した。",
+          "mini_headline": "AIが隠れた太陽磁場を明らかに",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubitは、NVIDIAのcuStateVecライブラリをそのまま置き換えられる厳密な量子状態ベクトルシミュレータ「bluesv」を発表した。開発はすべて自動化されたエージェント型コーディングのワークフローで行われた。AnthropicのClaude Codeを使い、決定論的な数値オラクルで検証しながら、通常なら数四半期かかる開発を数週間で仕上げた。このライブラリはQiskit、Cirq、PennyLaneとAPIレベルで直接互換があり、単精度と倍精度の浮動小数点に対応し、ユーザー側のコード変更は不要である。"
+                "x": "Queen’s University Belfastの研究者が、模擬太陽で人工知能（AI）を学習させ、実際の望遠鏡観測に隠れた磁気パターンを明らかにした。長年続く科学論争に新たな光を当てる成果である。"
               },
               {
                 "t": "p",
-                "x": "NVIDIA A100 GPU上で、22〜30 量子ビット、深さ10〜100のランダム生成回路を用いてqsimと比較したベンチマークでは、bluesvは測定したすべての点でcuStateVecを上回り、最も大きく深い回路では1.4× を超える高速化を達成した。10-core のIntel Xeonプロセッサでは、試したすべての規模でqsimのCPUバックエンドを上回った。26 量子ビット以上の回路では、深さ10で1.5× 〜1.6× 、深さ30で約1.8× の高速化を示し、出力はマシン精度で参照値と一致した。"
+                "x": "AIは、一見静かな領域（quiet-Sun）の弱い磁場が、太陽表面に出入りする向きではなく、主に表面に沿って横たわっていることを示した。確立された手法による別の解析もこの結果を支持した。"
               },
               {
                 "t": "p",
-                "x": "小規模回路を大量に処理する際のセットアップ負荷をなくすため自己完結型バイナリとしてパッケージ化されたbluesvは、すでに本番環境で稼働し、BlueQubit SDKとホスト型クラウドプラットフォームを支えている。BlueQubitは、bluesvをオープンソースとして公開する予定で、仕様駆動のエージェント型エンジニアリングで構築する複数の中核SDKコンポーネントの第一弾になると述べた。"
+                "x": "研究を率いたのはQueen’sの数学・物理学部講師Dr Ryan J. Campbellで、成果はAstronomy & Astrophysicsに掲載された。観測データは、Max Planck Institute for Solar System Researchが主導する気球搭載型太陽観測装置Sunrise IIIによるもので、同装置は2024年七月に飛行した。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPTなどのAIシステムを支える技術は単語同士のつながりを学習する。今回は同様の手法が、異なる色の太陽光同士のつながりを学習した。学習を終えたAIは、ゲーミングPC上でデータセット全体を約四秒で解析した。スーパーコンピューター上で確立された手法を使えば数時間から数日かかる作業である。"
+              },
+              {
+                "t": "p",
+                "x": "「これらの手法を信頼できるものにするには、まだやるべきことがある」とDr Campbellは言う。「AIがどんなときに誤るのか、学習した例と異なる観測でどれほどうまく機能するのかも理解する必要がある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "智能体编写的模拟器\n超越NVIDIA函数库",
-          "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
-          "mini_headline": "智能体打造的模拟器胜出",
+          "headline": "在模拟太阳上训练的AI\n读懂真实太阳磁场",
+          "body": "AI约四秒读完Sunrise III望远镜数据，发现quiet-Sun磁场主要沿表面分布。",
+          "mini_headline": "AI揭示隐藏的太阳磁场",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
               },
               {
                 "t": "p",
-                "x": "BlueQubit推出了bluesv，这是一款精确的量子态矢量模拟器，完全通过自动化的智能体编程工作流开发，可直接替代NVIDIA的cuStateVec库。该库借助Anthropic的Claude Code构建，并以确定性数值预言机进行验证，仅用数周便完成，而非通常需要数个季度的开发周期。它在API层面直接兼容Qiskit、Cirq和PennyLane，支持单精度与双精度浮点，用户无需修改代码。"
+                "x": "Queen’s University Belfast的一名研究人员用模拟太阳训练人工智能（AI），揭示了真实望远镜观测中隐藏的磁场模式，为一场长期存在的科学争论带来新的线索。"
               },
               {
                 "t": "p",
-                "x": "在NVIDIA A100 GPU上，以22至30 个量子比特、深度10至100的随机生成电路与qsim进行的基准测试中，bluesv在每个测量点都超过了cuStateVec，并在规模最大、深度最深的电路上实现了超过1.4× 的加速。在10-core Intel Xeon处理器上，bluesv在所有测试规模下都快于qsim的CPU后端：对于26 个量子比特及以上的电路，深度10时加速1.5× 至1.6× ，深度30时加速约1.8× ，同时输出在机器精度内与参考结果一致。"
+                "x": "AI显示，一个看似宁静的区域（quiet-Sun）中的弱磁场主要沿太阳表面分布，而不是指向表面内部或外部。另一项采用成熟方法的独立分析也支持这一发现。"
               },
               {
                 "t": "p",
-                "x": "bluesv被打包为独立的二进制文件，以消除高通量批量运行小型电路时的配置开销，目前已投入生产，为BlueQubit SDK及其托管云平台提供支持。BlueQubit表示，bluesv将以开源软件形式发布，它是该公司计划通过规范驱动的智能体工程打造的多个核心SDK组件中的第一个。"
+                "x": "这项研究由Queen’s数学与物理学院讲师Dr Ryan J. Campbell主导，发表于Astronomy & Astrophysics。观测数据来自由Max Planck Institute for Solar System Research牵头的球载太阳观测台Sunrise III，该观测台于2024年七月升空。"
+              },
+              {
+                "t": "p",
+                "x": "支撑ChatGPT等AI系统的技术学习的是词语之间的联系；这里，类似的方法学习的是不同颜色阳光之间的联系。训练完成后，这一AI在一台游戏PC上约四秒就分析完整个数据集，而在超级计算机上用成熟方法完成同样的任务需要数小时乃至数天。"
+              },
+              {
+                "t": "p",
+                "x": "“要让这些方法值得信赖，还有更多工作要做，”Dr Campbell说。“我们还需要了解AI何时会出错，以及它在与训练样例不同的观测上表现如何。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "IA entrenada con un Sol simulado\nlee el magnetismo solar real",
+          "body": "Una IA leyó datos de Sunrise III en unos cuatro segundos y halló campos quiet-Sun mayormente paralelos a la superficie.",
+          "mini_headline": "La IA revela el magnetismo solar oculto",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+              },
+              {
+                "t": "p",
+                "x": "Un investigador de Queen’s University Belfast entrenó inteligencia artificial (AI) con un Sol simulado para descubrir patrones magnéticos ocultos en observaciones reales de telescopio, lo que arroja nueva luz sobre un largo debate científico."
+              },
+              {
+                "t": "p",
+                "x": "La IA reveló que los campos magnéticos débiles de una región aparentemente tranquila (quiet-Sun) se extendían sobre todo a lo largo de la superficie del Sol, en lugar de apuntar hacia dentro o hacia fuera de ella. Un análisis independiente con un método establecido respaldó el hallazgo."
+              },
+              {
+                "t": "p",
+                "x": "Dr Ryan J. Campbell, profesor de la School of Mathematics and Physics de Queen’s, dirigió el trabajo, publicado en Astronomy & Astrophysics. Las observaciones procedían de Sunrise III, un observatorio solar transportado en globo y dirigido por el Max Planck Institute for Solar System Research, que voló en julio de 2024."
+              },
+              {
+                "t": "p",
+                "x": "La tecnología que sustenta sistemas de IA como ChatGPT aprende conexiones entre palabras; aquí, un enfoque similar aprendió conexiones entre distintos colores de la luz solar. Una vez entrenada, la IA analizó todo el conjunto de datos en unos cuatro segundos en un PC para videojuegos, una tarea que llevaría horas o días con un método establecido en un superordenador."
+              },
+              {
+                "t": "p",
+                "x": "“Queda más trabajo por hacer para que estos métodos sean fiables”, dice Dr Campbell. “También necesitamos entender cuándo se equivoca la IA y qué tan bien funciona con observaciones distintas de los ejemplos con los que aprendió”."
               }
             ]
           }
@@ -597,15 +757,417 @@
       }
     },
     {
-      "id": "cornell-oneshot-zero-one-law",
+      "id": "cambridge-khanmigo-tutor-rct",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "고난도 수학 학습지도\n인간 교사가 AI 앞서",
+      "body": "인간 교사에게 배운 학생은 AI 튜터 이용자보다 문제를 덜 어렵게 느꼈다.",
+      "mini_headline": "수학 지도, 인간 교사가 AI 앞서",
+      "tool": "Science",
+      "source": "동아사이언스 (DongA Science)",
+      "url": "https://www.dongascience.com/news/81125",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+            "cap": "고난도 수학 문제를 공부하는 학생이 느끼는 어려움을 덜어주는 데는 인간 교사가 인공지능(AI) 튜터보다 강점을 보인다는 연구결과가 나왔다. 게티이미지뱅크 제공"
+          },
+          {
+            "t": "p",
+            "x": "영국 BBC는 28일(현지시간) 영국 케임브리지대 교육학부 연구팀의 연구결과를 소개했다. 논문은 11월 13일(현지시간) '영국 교육공학 저널'에 공개됐다."
+          },
+          {
+            "t": "p",
+            "x": "연구팀은 16~18세 학생 160명을 인간 교사, 생성형 AI 튜터, 인터넷 검색의 도움을 받는 세 집단으로 무작위 배정하고, 자료가 불완전한 학생을 제외한 149명의 결과를 분석했다. 학생들은 20분씩 두 차례에 걸쳐 에이레벨(A-level) 범위를 넘는 수학 문제 8개를 풀었다."
+          },
+          {
+            "t": "p",
+            "x": "AI 튜터로는 칸아카데미의 '칸미고 라이트(Khanmigo Lite)'를 사용했다. 인터넷 검색 집단은 AI 보조 기능을 끈 검색엔진 '덕덕고'를 이용했다."
+          },
+          {
+            "t": "p",
+            "x": "인간 교사 집단은 두 차례 모두 평균 문제 풀이 시도 횟수가 가장 많고 체감 난도는 가장 낮았다. 체감 난도는 5점 척도에서 2.06점에서 1.67점으로 낮아졌다. 두 번째 단계에서 AI 집단은 더 많은 노력을 기울였다고 응답하면서도 문제를 더 어렵게 느꼈다."
+          },
+          {
+            "t": "p",
+            "x": "스트레스를 느꼈다는 비율은 인간 교사 집단이 5.8%로 가장 낮았고 AI 집단은 19.2%, 인터넷 검색 집단은 32%였다. 다만 연구팀은 이 차이의 통계적 유의성을 별도로 검증하지 않았다."
+          },
+          {
+            "t": "p",
+            "x": "이번 연구는 정답률이나 성적 향상을 측정하지 않았고, 실험에 사용한 AI는 2024년 11월부터 2025년 7월 사이의 버전이다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "고난도 수학 학습지도\n인간 교사가 AI 앞서",
+          "body": "인간 교사에게 배운 학생은 AI 튜터 이용자보다 문제를 덜 어렵게 느꼈다.",
+          "mini_headline": "수학 지도, 인간 교사가 AI 앞서",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "고난도 수학 문제를 공부하는 학생이 느끼는 어려움을 덜어주는 데는 인간 교사가 인공지능(AI) 튜터보다 강점을 보인다는 연구결과가 나왔다. 게티이미지뱅크 제공"
+              },
+              {
+                "t": "p",
+                "x": "영국 BBC는 28일(현지시간) 영국 케임브리지대 교육학부 연구팀의 연구결과를 소개했다. 논문은 11월 13일(현지시간) '영국 교육공학 저널'에 공개됐다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 16~18세 학생 160명을 인간 교사, 생성형 AI 튜터, 인터넷 검색의 도움을 받는 세 집단으로 무작위 배정하고, 자료가 불완전한 학생을 제외한 149명의 결과를 분석했다. 학생들은 20분씩 두 차례에 걸쳐 에이레벨(A-level) 범위를 넘는 수학 문제 8개를 풀었다."
+              },
+              {
+                "t": "p",
+                "x": "AI 튜터로는 칸아카데미의 '칸미고 라이트(Khanmigo Lite)'를 사용했다. 인터넷 검색 집단은 AI 보조 기능을 끈 검색엔진 '덕덕고'를 이용했다."
+              },
+              {
+                "t": "p",
+                "x": "인간 교사 집단은 두 차례 모두 평균 문제 풀이 시도 횟수가 가장 많고 체감 난도는 가장 낮았다. 체감 난도는 5점 척도에서 2.06점에서 1.67점으로 낮아졌다. 두 번째 단계에서 AI 집단은 더 많은 노력을 기울였다고 응답하면서도 문제를 더 어렵게 느꼈다."
+              },
+              {
+                "t": "p",
+                "x": "스트레스를 느꼈다는 비율은 인간 교사 집단이 5.8%로 가장 낮았고 AI 집단은 19.2%, 인터넷 검색 집단은 32%였다. 다만 연구팀은 이 차이의 통계적 유의성을 별도로 검증하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "이번 연구는 정답률이나 성적 향상을 측정하지 않았고, 실험에 사용한 AI는 2024년 11월부터 2025년 7월 사이의 버전이다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Human teachers outdo AI\nin coaching advanced math",
+          "body": "Students taught by human teachers found the problems less difficult than those who used an AI tutor.",
+          "mini_headline": "Human teachers outdo AI in math tutoring",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "A study has found that human teachers have an edge over artificial intelligence (AI) tutors in easing the difficulty students feel when studying advanced math problems. Courtesy of Getty Images Bank"
+              },
+              {
+                "t": "p",
+                "x": "The UK's BBC on the 28th (local time) reported on a study by a research team at the University of Cambridge's Faculty of Education. The paper was published on November 13 (local time) in the British Journal of Educational Technology."
+              },
+              {
+                "t": "p",
+                "x": "The team randomly assigned 160 students aged 16 to 18 to three groups helped by a human teacher, a generative AI tutor or internet search, and analyzed results from 149 students after excluding those with incomplete data. The students solved 8 math problems beyond the A-level syllabus over two 20-minute sessions."
+              },
+              {
+                "t": "p",
+                "x": "For the AI tutor, the team used Khan Academy's 'Khanmigo Lite'. The internet search group used the search engine DuckDuckGo with its AI assistant features turned off."
+              },
+              {
+                "t": "p",
+                "x": "In both sessions, the human teacher group made the most attempts at the problems on average and reported the lowest perceived difficulty, which fell from 2.06 to 1.67 on a 5-point scale. In the second session, the AI group said it had put in more effort yet found the problems harder."
+              },
+              {
+                "t": "p",
+                "x": "The share of students who said they felt stressed was lowest in the human teacher group at 5.8%, compared with 19.2% in the AI group and 32% in the internet search group. The team did not separately test whether these differences were statistically significant."
+              },
+              {
+                "t": "p",
+                "x": "The study did not measure accuracy or improvement in grades, and the AI used in the experiment was the version from between November 2024 and July 2025."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "難しい数学の学習指導\n人間の教師がAIに勝る",
+          "body": "人間の教師に学んだ生徒は、AIチューターの利用者より問題を難しく感じなかった。",
+          "mini_headline": "数学指導、人間の教師がAIに勝る",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "難しい数学の問題に取り組む生徒が感じる難しさを和らげる点では、人間の教師が人工知能(AI)チューターより優れているとの研究結果が出た。ゲッティイメージバンク提供"
+              },
+              {
+                "t": "p",
+                "x": "英BBCは28日(現地時間)、英ケンブリッジ大学教育学部の研究チームによる研究結果を紹介した。論文は11月13日(現地時間)、『英国教育工学ジャーナル(British Journal of Educational Technology)』に掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは16〜18歳の生徒160人を、人間の教師、生成AIチューター、インターネット検索の助けを受ける三つのグループに無作為に割り当て、データが不完全な生徒を除く149人の結果を分析した。生徒は20分ずつ二回にわたり、A-levelの範囲を超える数学の問題8問を解いた。"
+              },
+              {
+                "t": "p",
+                "x": "AIチューターにはカーン・アカデミーの「Khanmigo Lite」を使った。インターネット検索グループは、AIアシスタント機能をオフにした検索エンジン「DuckDuckGo」を利用した。"
+              },
+              {
+                "t": "p",
+                "x": "人間の教師グループは二回とも平均の解答試行回数が最も多く、体感難度は最も低かった。体感難度は5点満点の尺度で2.06点から1.67点に下がった。二回目の段階では、AIグループはより多くの努力をしたと答えながらも、問題をより難しく感じていた。"
+              },
+              {
+                "t": "p",
+                "x": "ストレスを感じたと答えた割合は人間の教師グループが5.8%と最も低く、AIグループは19.2%、インターネット検索グループは32%だった。ただし研究チームは、この差の統計的有意性を別途検証していない。"
+              },
+              {
+                "t": "p",
+                "x": "今回の研究は正答率や成績の向上を測定しておらず、実験に使ったAIは2024年11月から2025年7月の間のバージョンだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "高难度数学辅导\n人类教师胜过AI",
+          "body": "接受人类教师辅导的学生比使用AI辅导工具的学生觉得题目没那么难。",
+          "mini_headline": "数学辅导,人类教师胜过AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "研究发现,在缓解学生学习高难度数学题时感受到的困难方面,人类教师比人工智能(AI)辅导工具更具优势。盖蒂图片库提供"
+              },
+              {
+                "t": "p",
+                "x": "英国BBC 28日(当地时间)介绍了英国剑桥大学教育学院研究团队的研究成果。论文于11月13日(当地时间)发表在《英国教育技术杂志》上。"
+              },
+              {
+                "t": "p",
+                "x": "研究团队将160名16~18岁的学生随机分为分别借助人类教师、生成式AI辅导工具和互联网搜索的三组,排除数据不完整的学生后分析了149人的结果。学生们分两次、每次20分钟,解答了8道超出A-level范围的数学题。"
+              },
+              {
+                "t": "p",
+                "x": "AI辅导工具采用的是可汗学院的“Khanmigo Lite”。互联网搜索组使用的是关闭了AI辅助功能的搜索引擎“DuckDuckGo”。"
+              },
+              {
+                "t": "p",
+                "x": "人类教师组在两轮中的平均解题尝试次数都最多,体感难度都最低。在5分制量表上,体感难度从2.06分降至1.67分。在第二阶段,AI组表示付出了更多努力,却觉得题目更难。"
+              },
+              {
+                "t": "p",
+                "x": "表示感到压力的比例,人类教师组最低,为5.8%,AI组为19.2%,互联网搜索组为32%。不过,研究团队没有另行检验这些差异的统计显著性。"
+              },
+              {
+                "t": "p",
+                "x": "该研究没有测量正确率或成绩提升,实验所用AI为2024年11月至2025年7月期间的版本。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Docentes humanos superan a\nla AI en matemáticas avanzadas",
+          "body": "Los alumnos guiados por docentes humanos encontraron los problemas menos difíciles que quienes usaron un tutor de AI.",
+          "mini_headline": "Docentes humanos superan a la AI en matemáticas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "Un estudio concluye que los docentes humanos superan a los tutores de inteligencia artificial (AI) a la hora de aliviar la dificultad que sienten los alumnos al estudiar problemas de matemáticas avanzadas. Cortesía de Getty Images Bank"
+              },
+              {
+                "t": "p",
+                "x": "La BBC británica presentó el día 28 (hora local) los resultados de un estudio de un equipo de la Facultad de Educación de la Universidad de Cambridge. El artículo se publicó el 13 de noviembre (hora local) en el British Journal of Educational Technology."
+              },
+              {
+                "t": "p",
+                "x": "El equipo asignó al azar a 160 estudiantes de 16 a 18 años a tres grupos que recibían ayuda de un docente humano, de un tutor de AI generativa o de búsquedas en internet, y analizó los resultados de 149 tras excluir a quienes tenían datos incompletos. Los estudiantes resolvieron 8 problemas de matemáticas que superaban el temario de A-level en dos sesiones de 20 minutos."
+              },
+              {
+                "t": "p",
+                "x": "Como tutor de AI se utilizó 'Khanmigo Lite', de Khan Academy. El grupo de búsqueda en internet usó el buscador DuckDuckGo con las funciones de asistencia por AI desactivadas."
+              },
+              {
+                "t": "p",
+                "x": "El grupo con docente humano registró en ambas sesiones el mayor número medio de intentos y la menor dificultad percibida, que bajó de 2.06 a 1.67 puntos en una escala de 5 puntos. En la segunda fase, el grupo de AI afirmó haberse esforzado más, pero encontró los problemas más difíciles."
+              },
+              {
+                "t": "p",
+                "x": "El porcentaje de quienes dijeron sentir estrés fue el más bajo en el grupo con docente humano, con un 5.8%, frente al 19.2% del grupo de AI y el 32% del grupo de búsqueda en internet. No obstante, el equipo no comprobó por separado la significación estadística de estas diferencias."
+              },
+              {
+                "t": "p",
+                "x": "El estudio no midió la tasa de aciertos ni la mejora de las calificaciones, y la AI utilizada en el experimento corresponde a la versión de entre noviembre de 2024 y julio de 2025."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Human teachers outdo AI\nin coaching advanced math",
+          "body": "Students taught by human teachers found the problems less difficult than those who used an AI tutor.",
+          "mini_headline": "Human teachers outdo AI in math tutoring",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "A study has found that human teachers have an edge over artificial intelligence (AI) tutors in easing the difficulty students feel when studying advanced math problems. Courtesy of Getty Images Bank"
+              },
+              {
+                "t": "p",
+                "x": "The UK's BBC on the 28th (local time) reported on a study by a research team at the University of Cambridge's Faculty of Education. The paper was published on November 13 (local time) in the British Journal of Educational Technology."
+              },
+              {
+                "t": "p",
+                "x": "The team randomly assigned 160 students aged 16 to 18 to three groups helped by a human teacher, a generative AI tutor or internet search, and analyzed results from 149 students after excluding those with incomplete data. The students solved 8 math problems beyond the A-level syllabus over two 20-minute sessions."
+              },
+              {
+                "t": "p",
+                "x": "For the AI tutor, the team used Khan Academy's 'Khanmigo Lite'. The internet search group used the search engine DuckDuckGo with its AI assistant features turned off."
+              },
+              {
+                "t": "p",
+                "x": "In both sessions, the human teacher group made the most attempts at the problems on average and reported the lowest perceived difficulty, which fell from 2.06 to 1.67 on a 5-point scale. In the second session, the AI group said it had put in more effort yet found the problems harder."
+              },
+              {
+                "t": "p",
+                "x": "The share of students who said they felt stressed was lowest in the human teacher group at 5.8%, compared with 19.2% in the AI group and 32% in the internet search group. The team did not separately test whether these differences were statistically significant."
+              },
+              {
+                "t": "p",
+                "x": "The study did not measure accuracy or improvement in grades, and the AI used in the experiment was the version from between November 2024 and July 2025."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "難しい数学の学習指導\n人間の教師がAIに勝る",
+          "body": "人間の教師に学んだ生徒は、AIチューターの利用者より問題を難しく感じなかった。",
+          "mini_headline": "数学指導、人間の教師がAIに勝る",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "難しい数学の問題に取り組む生徒が感じる難しさを和らげる点では、人間の教師が人工知能(AI)チューターより優れているとの研究結果が出た。ゲッティイメージバンク提供"
+              },
+              {
+                "t": "p",
+                "x": "英BBCは28日(現地時間)、英ケンブリッジ大学教育学部の研究チームによる研究結果を紹介した。論文は11月13日(現地時間)、『英国教育工学ジャーナル(British Journal of Educational Technology)』に掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは16〜18歳の生徒160人を、人間の教師、生成AIチューター、インターネット検索の助けを受ける三つのグループに無作為に割り当て、データが不完全な生徒を除く149人の結果を分析した。生徒は20分ずつ二回にわたり、A-levelの範囲を超える数学の問題8問を解いた。"
+              },
+              {
+                "t": "p",
+                "x": "AIチューターにはカーン・アカデミーの「Khanmigo Lite」を使った。インターネット検索グループは、AIアシスタント機能をオフにした検索エンジン「DuckDuckGo」を利用した。"
+              },
+              {
+                "t": "p",
+                "x": "人間の教師グループは二回とも平均の解答試行回数が最も多く、体感難度は最も低かった。体感難度は5点満点の尺度で2.06点から1.67点に下がった。二回目の段階では、AIグループはより多くの努力をしたと答えながらも、問題をより難しく感じていた。"
+              },
+              {
+                "t": "p",
+                "x": "ストレスを感じたと答えた割合は人間の教師グループが5.8%と最も低く、AIグループは19.2%、インターネット検索グループは32%だった。ただし研究チームは、この差の統計的有意性を別途検証していない。"
+              },
+              {
+                "t": "p",
+                "x": "今回の研究は正答率や成績の向上を測定しておらず、実験に使ったAIは2024年11月から2025年7月の間のバージョンだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "高难度数学辅导\n人类教师胜过AI",
+          "body": "接受人类教师辅导的学生比使用AI辅导工具的学生觉得题目没那么难。",
+          "mini_headline": "数学辅导,人类教师胜过AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "研究发现,在缓解学生学习高难度数学题时感受到的困难方面,人类教师比人工智能(AI)辅导工具更具优势。盖蒂图片库提供"
+              },
+              {
+                "t": "p",
+                "x": "英国BBC 28日(当地时间)介绍了英国剑桥大学教育学院研究团队的研究成果。论文于11月13日(当地时间)发表在《英国教育技术杂志》上。"
+              },
+              {
+                "t": "p",
+                "x": "研究团队将160名16~18岁的学生随机分为分别借助人类教师、生成式AI辅导工具和互联网搜索的三组,排除数据不完整的学生后分析了149人的结果。学生们分两次、每次20分钟,解答了8道超出A-level范围的数学题。"
+              },
+              {
+                "t": "p",
+                "x": "AI辅导工具采用的是可汗学院的“Khanmigo Lite”。互联网搜索组使用的是关闭了AI辅助功能的搜索引擎“DuckDuckGo”。"
+              },
+              {
+                "t": "p",
+                "x": "人类教师组在两轮中的平均解题尝试次数都最多,体感难度都最低。在5分制量表上,体感难度从2.06分降至1.67分。在第二阶段,AI组表示付出了更多努力,却觉得题目更难。"
+              },
+              {
+                "t": "p",
+                "x": "表示感到压力的比例,人类教师组最低,为5.8%,AI组为19.2%,互联网搜索组为32%。不过,研究团队没有另行检验这些差异的统计显著性。"
+              },
+              {
+                "t": "p",
+                "x": "该研究没有测量正确率或成绩提升,实验所用AI为2024年11月至2025年7月期间的版本。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Docentes humanos superan a\nla AI en matemáticas avanzadas",
+          "body": "Los alumnos guiados por docentes humanos encontraron los problemas menos difíciles que quienes usaron un tutor de AI.",
+          "mini_headline": "Docentes humanos superan a la AI en matemáticas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+                "cap": "Un estudio concluye que los docentes humanos superan a los tutores de inteligencia artificial (AI) a la hora de aliviar la dificultad que sienten los alumnos al estudiar problemas de matemáticas avanzadas. Cortesía de Getty Images Bank"
+              },
+              {
+                "t": "p",
+                "x": "La BBC británica presentó el día 28 (hora local) los resultados de un estudio de un equipo de la Facultad de Educación de la Universidad de Cambridge. El artículo se publicó el 13 de noviembre (hora local) en el British Journal of Educational Technology."
+              },
+              {
+                "t": "p",
+                "x": "El equipo asignó al azar a 160 estudiantes de 16 a 18 años a tres grupos que recibían ayuda de un docente humano, de un tutor de AI generativa o de búsquedas en internet, y analizó los resultados de 149 tras excluir a quienes tenían datos incompletos. Los estudiantes resolvieron 8 problemas de matemáticas que superaban el temario de A-level en dos sesiones de 20 minutos."
+              },
+              {
+                "t": "p",
+                "x": "Como tutor de AI se utilizó 'Khanmigo Lite', de Khan Academy. El grupo de búsqueda en internet usó el buscador DuckDuckGo con las funciones de asistencia por AI desactivadas."
+              },
+              {
+                "t": "p",
+                "x": "El grupo con docente humano registró en ambas sesiones el mayor número medio de intentos y la menor dificultad percibida, que bajó de 2.06 a 1.67 puntos en una escala de 5 puntos. En la segunda fase, el grupo de AI afirmó haberse esforzado más, pero encontró los problemas más difíciles."
+              },
+              {
+                "t": "p",
+                "x": "El porcentaje de quienes dijeron sentir estrés fue el más bajo en el grupo con docente humano, con un 5.8%, frente al 19.2% del grupo de AI y el 32% del grupo de búsqueda en internet. No obstante, el equipo no comprobó por separado la significación estadística de estas diferencias."
+              },
+              {
+                "t": "p",
+                "x": "El estudio no midió la tasa de aciertos ni la mejora de las calificaciones, y la AI utilizada en el experimento corresponde a la versión de entre noviembre de 2024 y julio de 2025."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pspb-ai-advice-distrust-gap",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "무작위 실험 하나면\n충분하다는 증명",
-      "body": "PNAS 증명대로면 한 실험이 방정식을 특정할 때 무작위 실험도 거의 다 통한다.",
-      "mini_headline": "무작위 실험 한 번이면 충분",
+      "headline": "AI 불신해도\nAI 조언은 따른다",
+      "body": "세 실험 참가자는 인간 조언자가 낫다면서도 AI 조언을 비슷하게 따랐다.",
+      "mini_headline": "AI 불신해도 의존은 그대로",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
+      "source": "Phys.org (City St George's, University of London)",
+      "url": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -613,185 +1175,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-            "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+            "cap": "사진: Pexels의 Monstera Production"
           },
           {
             "t": "p",
-            "x": "어떤 실험은 데이터를 모을 기회가 단 한 번뿐이다. 그래도 그 한 번이면 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다고 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면 거의 모든 무작위 실험도 성공한다는 내용이다."
+            "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 사람들이 금융 조언을 얼마나 받아들이는지 살핀 세 연구에서 1,250명이 넘는 참가자를 모았다."
           },
           {
             "t": "p",
-            "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
-          },
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-            "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
+            "x": "참가자들은 AI보다 인간 조언자를 선호했지만 실제로는 AI와 인간 조언자의 조언을 비슷하게 받아들였다."
           },
           {
             "t": "p",
-            "x": "열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 이 결과를 적용할 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만 해당하고 잡음 없는 환경이 전제다. 잡음이 있는 경우는 아직 연구 중이다."
+            "x": "AI를 덜 믿는 참가자일수록 인간을 더 선호했다. 그렇다고 AI 조언에 덜 기대지는 않았다. AI를 싫어하는 마음만으로는 남의 이익을 앞세운 조언을 걸러내기 어려울 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 그 분야에서도 사람들이 선호하는 학습 양식은 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "One random experiment can be\nenough, a proof shows",
-          "body": "A PNAS proof shows that if any single experiment can pin down a system's equations, almost any random one will too.",
-          "mini_headline": "One random shot suffices",
+          "headline": "Distrust of AI does not stop\npeople from following it",
+          "body": "In three experiments, people said they preferred human advisers yet followed AI and human advice about equally.",
+          "mini_headline": "Distrust of AI doesn't stop reliance",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "Zero level set of a 3D analytic function. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "Credit: Monstera Production from Pexels"
               },
               {
                 "t": "p",
-                "x": "Some experiments provide only one chance to gather data, but that one shot can be enough for scientists to learn the equations governing a physical system, Cornell researchers have found. With collaborators at Imperial College London and NYU's Courant Institute, they proved a zero-one law in PNAS: for a broad class of machine learning models, if any single experiment can identify the model, then almost any randomized experiment will succeed."
+                "x": "Constanza Musso and Dr Andreas Kappes of City St George's, University of London recruited over 1,250 participants across three studies of financial advice-taking."
               },
               {
                 "t": "p",
-                "x": "\"We don't need to find the perfect experiment; instead, we can pick any old one at random,\" said coauthor Alex Townsend. \"There was nothing in between,\" said Samuel Otto. \"It was 100% or 0%.\""
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "Identifiability across analytic systems. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "Participants preferred human over AI advisers, yet used advice from AI and human advisers to a similar degree."
               },
               {
                 "t": "p",
-                "x": "The result could apply to costly, destructive or hard-to-repeat experiments, from bridge displacement under a train to reaction-diffusion chemistry; the paper demonstrates it with simulations of fluid flow and chaotic motion. It applies only to models linear in their parameters, not neural networks, and only in a noiseless setting; work on the noisy case is in progress."
+                "x": "The less participants trust AI, the more they prefer humans, but lower trust did not reduce how much they relied on AI advice. Disliking AI may therefore offer little protection against advice that serves interests other than their own."
+              },
+              {
+                "t": "p",
+                "x": "The authors compare the gap to learning-styles research, where people's preferred learning styles do not matter for their learning. The study, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence,\" appears in Personality and Social Psychology Bulletin."
               }
             ]
           }
         },
         "ko": {
-          "headline": "무작위 실험 하나면\n충분하다는 증명",
-          "body": "PNAS 증명대로면 한 실험이 방정식을 특정할 때 무작위 실험도 거의 다 통한다.",
-          "mini_headline": "무작위 실험 한 번이면 충분",
+          "headline": "AI 불신해도\nAI 조언은 따른다",
+          "body": "세 실험 참가자는 인간 조언자가 낫다면서도 AI 조언을 비슷하게 따랐다.",
+          "mini_headline": "AI 불신해도 의존은 그대로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "사진: Pexels의 Monstera Production"
               },
               {
                 "t": "p",
-                "x": "어떤 실험은 데이터를 모을 기회가 단 한 번뿐이다. 그래도 그 한 번이면 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다고 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면 거의 모든 무작위 실험도 성공한다는 내용이다."
+                "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 사람들이 금융 조언을 얼마나 받아들이는지 살핀 세 연구에서 1,250명이 넘는 참가자를 모았다."
               },
               {
                 "t": "p",
-                "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "참가자들은 AI보다 인간 조언자를 선호했지만 실제로는 AI와 인간 조언자의 조언을 비슷하게 받아들였다."
               },
               {
                 "t": "p",
-                "x": "열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 이 결과를 적용할 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만 해당하고 잡음 없는 환경이 전제다. 잡음이 있는 경우는 아직 연구 중이다."
+                "x": "AI를 덜 믿는 참가자일수록 인간을 더 선호했다. 그렇다고 AI 조언에 덜 기대지는 않았다. AI를 싫어하는 마음만으로는 남의 이익을 앞세운 조언을 걸러내기 어려울 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 그 분야에서도 사람들이 선호하는 학습 양식은 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "無作為な実験は\n一つで足りると証明",
-          "body": "PNASの証明によれば、ある実験で方程式を特定できるなら、ほぼどの無作為な実験でも可能だ。",
-          "mini_headline": "無作為な一回で十分",
+          "headline": "AIを信用しなくても\n人はその助言に従う",
+          "body": "三つの実験で、人々は人間の助言者を好むと答えつつ、AIと人間の助言に同程度従った。",
+          "mini_headline": "AI不信でも依存は減らない",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 解析関数のゼロ等位集合。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "写真:Monstera Production(Pexels)"
               },
               {
                 "t": "p",
-                "x": "データを集める機会が一度しかない実験もあるが、その一回で物理系を支配する方程式を学ぶのに十分な場合があることを、Cornellの研究者らが明らかにした。Imperial College LondonとNYUのCourant Instituteの共同研究者とともに、彼らはPNASでゼロワン法則(zero-one law)を証明した。幅広い種類の機械学習モデルについて、ある単一の実験でモデルを特定できるなら、ほぼどの無作為な実験でも成功するというものだ。"
+                "x": "City St George's, University of LondonのConstanza Musso氏とアンドレアス・カッペス博士(Dr Andreas Kappes)は、金融アドバイスの受け入れに関する三つの研究で1,250人を超える参加者を集めた。"
               },
               {
                 "t": "p",
-                "x": "「完璧な実験を探す必要はない。代わりに、どれでも無作為に選べばよい」と共著者のAlex Townsendは述べた。Samuel Ottoは「その中間はなかった」と言い、「100%か0%かだった」と語った。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "解析的な系全体にわたる識別可能性。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "参加者はAIより人間の助言者を好んだが、AIと人間の助言者からの助言を同程度に活用した。"
               },
               {
                 "t": "p",
-                "x": "この成果は、列車通過時の橋の変位から反応拡散系の化学まで、費用がかかる、破壊的、あるいは繰り返しが難しい実験に応用できる可能性がある。論文では流体の流れとカオス運動のシミュレーションでこれを実証している。ただし対象はニューラルネットワークではなくパラメータについて線形なモデルに限られ、ノイズのない設定に限られる。ノイズがある場合の研究は進行中だ。"
+                "x": "参加者はAIを信頼しないほど人間を好んだが、信頼が低くてもAIの助言に頼る度合いは下がらなかった。そのため、AIを嫌うだけでは、自分以外の利益にかなう助言から身を守る効果はほとんどない可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "著者らはこのずれを学習スタイルの研究になぞらえる。この分野では、人々が好む学習スタイルは実際の学習に影響しない。研究「Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence」は『Personality and Social Psychology Bulletin』に掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "证明：一次随机实验\n可能就已足够",
-          "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
-          "mini_headline": "一次随机实验即足够",
+          "headline": "不信任AI的人\n照样听从AI建议",
+          "body": "三项实验显示,人们自称更喜欢人类顾问,却以相近程度采纳AI和人类的建议。",
+          "mini_headline": "不信任AI,依赖却未减少",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 解析函数的零水平集。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "图片来源:Monstera Production / Pexels"
               },
               {
                 "t": "p",
-                "x": "有些实验只提供一次收集数据的机会，但Cornell研究人员发现，这一次可能就足以让科学家掌握支配某个物理系统的方程。他们与Imperial College London和NYU的Courant Institute的合作者一道，在PNAS上证明了一条零一律（zero-one law）：对于一大类机器学习模型，只要有任何单个实验能够识别该模型，那么几乎任何随机实验都会成功。"
+                "x": "伦敦大学城市圣乔治学院(City St George's, University of London)的Constanza Musso和安德烈亚斯·卡佩斯博士(Dr Andreas Kappes)在三项关于采纳理财建议的研究中招募了1,250多名参与者。"
               },
               {
                 "t": "p",
-                "x": "“我们不需要寻找完美的实验，而是可以随便随机挑一个，”合著者Alex Townsend说。“中间状态根本不存在，”Samuel Otto说，“要么100%，要么0%。”"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "解析系统中的可识别性。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "参与者更偏好人类顾问而非AI顾问,但对AI和人类顾问建议的采纳程度相近。"
               },
               {
                 "t": "p",
-                "x": "这一结果可适用于成本高昂、具有破坏性或难以重复的实验，从火车驶过时桥梁的位移到反应扩散化学；论文用流体流动和混沌运动的模拟进行了演示。它仅适用于参数呈线性的模型，不适用于神经网络，且只在无噪声的条件下成立；针对有噪声情形的研究正在进行中。"
+                "x": "参与者越不信任AI,就越偏好人类,但较低的信任并没有减少他们对AI建议的依赖。因此,厌恶AI可能难以防范那些服务于他人利益而非自身利益的建议。"
+              },
+              {
+                "t": "p",
+                "x": "作者将这一落差与学习风格研究相类比:在那类研究中,人们偏好的学习风格对其学习并无影响。这项题为“Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence”的研究发表在《Personality and Social Psychology Bulletin》上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un solo experimento al azar\npuede bastar, según una prueba",
-          "body": "Según una demostración en PNAS, si un experimento fija las ecuaciones de un sistema, casi cualquiera al azar lo hace.",
-          "mini_headline": "Basta un solo intento al azar",
+          "headline": "Desconfiar de la AI no impide\nseguir sus consejos",
+          "body": "En tres experimentos, la gente dijo preferir asesores humanos, pero siguió casi por igual consejos de AI y humanos.",
+          "mini_headline": "Desconfiar de la AI no reduce la dependencia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "Conjunto de nivel cero de una función analítica 3D. Crédito: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "Crédito: Monstera Production en Pexels"
               },
               {
                 "t": "p",
-                "x": "Algunos experimentos ofrecen una sola oportunidad para recopilar datos, pero ese único intento puede bastar para que los científicos conozcan las ecuaciones que rigen un sistema físico, según han descubierto investigadores de Cornell. Junto con colaboradores del Imperial College London y del Courant Institute de NYU, demostraron en PNAS una ley de cero-uno (zero-one law): para una amplia clase de modelos de aprendizaje automático, si algún experimento individual puede identificar el modelo, casi cualquier experimento aleatorio lo conseguirá."
+                "x": "Constanza Musso y el Dr Andreas Kappes, de City St George's, University of London, reclutaron a más de 1,250 participantes en tres estudios sobre la aceptación de consejos financieros."
               },
               {
                 "t": "p",
-                "x": "\"No necesitamos encontrar el experimento perfecto; podemos elegir cualquiera al azar\", dijo el coautor Alex Townsend. \"No había nada intermedio\", dijo Samuel Otto. \"Era 100% o 0%\"."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "Identificabilidad en sistemas analíticos. Crédito: Proceedings of the National Academy of Sciences (2026)"
+                "x": "Los participantes preferían a los asesores humanos frente a los de AI, pero usaron los consejos de unos y otros en un grado similar."
               },
               {
                 "t": "p",
-                "x": "El resultado podría aplicarse a experimentos costosos, destructivos o difíciles de repetir, desde el desplazamiento de un puente al paso de un tren hasta la química de reacción-difusión; el artículo lo demuestra con simulaciones de flujo de fluidos y movimiento caótico. Solo se aplica a modelos lineales en sus parámetros, no a redes neuronales, y únicamente en un entorno sin ruido; el trabajo sobre el caso con ruido está en curso."
+                "x": "Cuanto menos confiaban los participantes en la AI, más preferían a los humanos, pero esa menor confianza no redujo cuánto se apoyaban en los consejos de la AI. Por ello, el rechazo a la AI puede ofrecer poca protección frente a consejos que sirven a intereses ajenos a los propios."
+              },
+              {
+                "t": "p",
+                "x": "Los autores comparan esta brecha con la investigación sobre estilos de aprendizaje, en la que los estilos preferidos por las personas no influyen en su aprendizaje. El estudio, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\", se publica en Personality and Social Psychology Bulletin."
               }
             ]
           }
@@ -799,129 +1355,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "무작위 실험 하나로\n충분하다는 증명",
-          "body": "PNAS 증명에 따르면 한 실험이 방정식을 특정하면 무작위 실험도 거의 다 된다.",
-          "mini_headline": "무작위 실험 한 번이면 충분",
+          "headline": "AI 불신해도\nAI 조언은 따른다",
+          "body": "세 실험 참가자들은 인간 조언자를 선호한다고 했지만 AI 조언도 비슷하게 따랐다.",
+          "mini_headline": "AI 불신해도 의존은 그대로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 해석 함수의 영 준위 집합. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "사진: Pexels의 Monstera Production"
               },
               {
                 "t": "p",
-                "x": "어떤 실험은 데이터를 모을 기회를 단 한 번만 주지만, 그 한 번으로도 과학자가 물리계를 지배하는 방정식을 알아내기에 충분할 수 있다는 사실을 Cornell 연구진이 밝혔다. 연구진은 Imperial College London, NYU의 Courant Institute 공동 연구자들과 함께 PNAS에서 영일 법칙(zero-one law)을 증명했다. 폭넓은 부류의 머신러닝 모델에서 어떤 단일 실험이든 모델을 식별할 수 있다면, 거의 모든 무작위 실험도 성공한다는 것이다."
+                "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 금융 조언 수용을 다룬 세 연구에서 1,250명이 넘는 참가자를 모집했다."
               },
               {
                 "t": "p",
-                "x": "\"완벽한 실험을 찾을 필요가 없다. 대신 아무 실험이나 무작위로 고르면 된다\"고 공저자 Alex Townsend는 말했다. Samuel Otto는 \"그 중간은 없었다\"며 \"100% 아니면 0%였다\"고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "해석적 계 전반의 식별 가능성. Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "참가자들은 AI보다 인간 조언자를 선호했지만, AI와 인간 조언자의 조언을 비슷한 정도로 활용했다."
               },
               {
                 "t": "p",
-                "x": "이 결과는 열차가 지날 때 다리의 변위부터 반응-확산 화학까지, 비용이 크거나 파괴적이거나 반복하기 어려운 실험에 적용될 수 있다. 논문은 유체 흐름과 혼돈 운동 시뮬레이션으로 이를 보여준다. 다만 신경망이 아니라 매개변수에 대해 선형인 모델에만, 그리고 잡음 없는 환경에서만 적용되며, 잡음이 있는 경우에 대한 연구는 진행 중이다."
+                "x": "참가자들은 AI를 덜 신뢰할수록 인간을 더 선호했지만, 신뢰가 낮다고 해서 AI 조언에 기대는 정도가 줄지는 않았다. 따라서 AI를 싫어하는 것만으로는 자신이 아닌 다른 쪽의 이익을 위한 조언을 막기 어려울 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 이 분야 연구에서는 사람들이 선호하는 학습 양식이 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "無作為な実験は\n一つで足りると証明",
-          "body": "PNASの証明によれば、ある実験で方程式を特定できるなら、ほぼどの無作為な実験でも可能だ。",
-          "mini_headline": "無作為な一回で十分",
+          "headline": "AIを信用しなくても\n人はその助言に従う",
+          "body": "三つの実験で、人々は人間の助言者を好むと答えつつ、AIと人間の助言に同程度従った。",
+          "mini_headline": "AI不信でも依存は減らない",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 解析関数のゼロ等位集合。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "写真:Monstera Production(Pexels)"
               },
               {
                 "t": "p",
-                "x": "データを集める機会が一度しかない実験もあるが、その一回で物理系を支配する方程式を学ぶのに十分な場合があることを、Cornellの研究者らが明らかにした。Imperial College LondonとNYUのCourant Instituteの共同研究者とともに、彼らはPNASでゼロワン法則(zero-one law)を証明した。幅広い種類の機械学習モデルについて、ある単一の実験でモデルを特定できるなら、ほぼどの無作為な実験でも成功するというものだ。"
+                "x": "City St George's, University of LondonのConstanza Musso氏とアンドレアス・カッペス博士(Dr Andreas Kappes)は、金融アドバイスの受け入れに関する三つの研究で1,250人を超える参加者を集めた。"
               },
               {
                 "t": "p",
-                "x": "「完璧な実験を探す必要はない。代わりに、どれでも無作為に選べばよい」と共著者のAlex Townsendは述べた。Samuel Ottoは「その中間はなかった」と言い、「100%か0%かだった」と語った。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "解析的な系全体にわたる識別可能性。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "参加者はAIより人間の助言者を好んだが、AIと人間の助言者からの助言を同程度に活用した。"
               },
               {
                 "t": "p",
-                "x": "この成果は、列車通過時の橋の変位から反応拡散系の化学まで、費用がかかる、破壊的、あるいは繰り返しが難しい実験に応用できる可能性がある。論文では流体の流れとカオス運動のシミュレーションでこれを実証している。ただし対象はニューラルネットワークではなくパラメータについて線形なモデルに限られ、ノイズのない設定に限られる。ノイズがある場合の研究は進行中だ。"
+                "x": "参加者はAIを信頼しないほど人間を好んだが、信頼が低くてもAIの助言に頼る度合いは下がらなかった。そのため、AIを嫌うだけでは、自分以外の利益にかなう助言から身を守る効果はほとんどない可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "著者らはこのずれを学習スタイルの研究になぞらえる。この分野では、人々が好む学習スタイルは実際の学習に影響しない。研究「Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence」は『Personality and Social Psychology Bulletin』に掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "证明：一次随机实验\n可能就已足够",
-          "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
-          "mini_headline": "一次随机实验即足够",
+          "headline": "不信任AI的人\n照样听从AI建议",
+          "body": "三项实验显示,人们自称更喜欢人类顾问,却以相近程度采纳AI和人类的建议。",
+          "mini_headline": "不信任AI,依赖却未减少",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "3D 解析函数的零水平集。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "图片来源:Monstera Production / Pexels"
               },
               {
                 "t": "p",
-                "x": "有些实验只提供一次收集数据的机会，但Cornell研究人员发现，这一次可能就足以让科学家掌握支配某个物理系统的方程。他们与Imperial College London和NYU的Courant Institute的合作者一道，在PNAS上证明了一条零一律（zero-one law）：对于一大类机器学习模型，只要有任何单个实验能够识别该模型，那么几乎任何随机实验都会成功。"
+                "x": "伦敦大学城市圣乔治学院(City St George's, University of London)的Constanza Musso和安德烈亚斯·卡佩斯博士(Dr Andreas Kappes)在三项关于采纳理财建议的研究中招募了1,250多名参与者。"
               },
               {
                 "t": "p",
-                "x": "“我们不需要寻找完美的实验，而是可以随便随机挑一个，”合著者Alex Townsend说。“中间状态根本不存在，”Samuel Otto说，“要么100%，要么0%。”"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "解析系统中的可识别性。Credit: Proceedings of the National Academy of Sciences (2026)"
+                "x": "参与者更偏好人类顾问而非AI顾问,但对AI和人类顾问建议的采纳程度相近。"
               },
               {
                 "t": "p",
-                "x": "这一结果可适用于成本高昂、具有破坏性或难以重复的实验，从火车驶过时桥梁的位移到反应扩散化学；论文用流体流动和混沌运动的模拟进行了演示。它仅适用于参数呈线性的模型，不适用于神经网络，且只在无噪声的条件下成立；针对有噪声情形的研究正在进行中。"
+                "x": "参与者越不信任AI,就越偏好人类,但较低的信任并没有减少他们对AI建议的依赖。因此,厌恶AI可能难以防范那些服务于他人利益而非自身利益的建议。"
+              },
+              {
+                "t": "p",
+                "x": "作者将这一落差与学习风格研究相类比:在那类研究中,人们偏好的学习风格对其学习并无影响。这项题为“Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence”的研究发表在《Personality and Social Psychology Bulletin》上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un solo experimento al azar\npuede bastar, según una prueba",
-          "body": "Según una demostración en PNAS, si un experimento fija las ecuaciones de un sistema, casi cualquiera al azar lo hace.",
-          "mini_headline": "Basta un solo intento al azar",
+          "headline": "Desconfiar de la AI no impide\nseguir sus consejos",
+          "body": "En tres experimentos, la gente dijo preferir asesores humanos, pero siguió casi por igual consejos de AI y humanos.",
+          "mini_headline": "Desconfiar de la AI no reduce la dependencia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-                "cap": "Conjunto de nivel cero de una función analítica 3D. Crédito: Proceedings of the National Academy of Sciences (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+                "cap": "Crédito: Monstera Production en Pexels"
               },
               {
                 "t": "p",
-                "x": "Algunos experimentos ofrecen una sola oportunidad para recopilar datos, pero ese único intento puede bastar para que los científicos conozcan las ecuaciones que rigen un sistema físico, según han descubierto investigadores de Cornell. Junto con colaboradores del Imperial College London y del Courant Institute de NYU, demostraron en PNAS una ley de cero-uno (zero-one law): para una amplia clase de modelos de aprendizaje automático, si algún experimento individual puede identificar el modelo, casi cualquier experimento aleatorio lo conseguirá."
+                "x": "Constanza Musso y el Dr Andreas Kappes, de City St George's, University of London, reclutaron a más de 1,250 participantes en tres estudios sobre la aceptación de consejos financieros."
               },
               {
                 "t": "p",
-                "x": "\"No necesitamos encontrar el experimento perfecto; podemos elegir cualquiera al azar\", dijo el coautor Alex Townsend. \"No había nada intermedio\", dijo Samuel Otto. \"Era 100% o 0%\"."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-can-learn-a.jpg",
-                "cap": "Identificabilidad en sistemas analíticos. Crédito: Proceedings of the National Academy of Sciences (2026)"
+                "x": "Los participantes preferían a los asesores humanos frente a los de AI, pero usaron los consejos de unos y otros en un grado similar."
               },
               {
                 "t": "p",
-                "x": "El resultado podría aplicarse a experimentos costosos, destructivos o difíciles de repetir, desde el desplazamiento de un puente al paso de un tren hasta la química de reacción-difusión; el artículo lo demuestra con simulaciones de flujo de fluidos y movimiento caótico. Solo se aplica a modelos lineales en sus parámetros, no a redes neuronales, y únicamente en un entorno sin ruido; el trabajo sobre el caso con ruido está en curso."
+                "x": "Cuanto menos confiaban los participantes en la AI, más preferían a los humanos, pero esa menor confianza no redujo cuánto se apoyaban en los consejos de la AI. Por ello, el rechazo a la AI puede ofrecer poca protección frente a consejos que sirven a intereses ajenos a los propios."
+              },
+              {
+                "t": "p",
+                "x": "Los autores comparan esta brecha con la investigación sobre estilos de aprendizaje, en la que los estilos preferidos por las personas no influyen en su aprendizaje. El estudio, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\", se publica en Personality and Social Psychology Bulletin."
               }
             ]
           }
@@ -929,15 +1481,15 @@
       }
     },
     {
-      "id": "verschure-esra-free-will",
+      "id": "fraunhofer-quantum-nn-crossover",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "자유의지, 검증 가능한\n기계 자율성으로",
-      "body": "Verschure의 ESRA는 AI의 흉내가 아니라 책임 있는 자율 기제를 따진다.",
-      "mini_headline": "기계의 자유의지를 시험하다",
+      "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
+      "body": "Fraunhofer IKS는 상태 준비·판독 부담에 양자 이점이 사라진다고 봤다.",
+      "mini_headline": "양자 학습, 우위 잃어",
       "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -945,155 +1497,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-            "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
+            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+            "cap": "신경망 학습용 고전-양자 하이브리드 파이프라인."
           },
           {
             "t": "p",
-            "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure는 자유의지가 실재하며 측정할 수도 있다고 본다. 그는 Philosophical Transactions of the Royal Society B에 실린 논문 두 편에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 통제 역량 여섯 가지로, Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
+            "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기로 대규모 신경망 학습을 가속할 수 있는지 엔드투엔드 오류 내성(fault-tolerant) 자원 추정으로 따져 발표했다."
           },
           {
             "t": "p",
-            "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻지 않는다. 대신 스스로 대안을 만드는지, 약속을 지키는지, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분하는지 묻는다."
+            "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기를 앞섰다."
           },
           {
             "t": "p",
-            "x": "Verschure는 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다고 본다. 2026년에 일어난 AI 관련(AI-related) 보안 사고 두 건을 두고 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
+            "x": "문제는 나머지 단계다. 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전 기울기 전처리까지 넣으면 실용 파이프라인 전체의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만 해도 풀이기 실행 시간이 r^5 log d로 늘어나고 가중치 희소성이 d^(1/5)보다 빨리 커지면 교차점은 아예 없어진다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 실용적인 양자 강화 머신러닝에는 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론 내렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Free will, recast as\ntestable machine autonomy",
-          "body": "Verschure's ESRA suite asks whether an AI has mechanisms of responsible autonomy, not whether it imitates people.",
-          "mini_headline": "Testing machine free will",
+          "headline": "Quantum neural-net training\nloses its edge end to end",
+          "body": "Fraunhofer IKS and Munich researchers find state preparation, readout and gradient overheads erase the quantum edge.",
+          "mini_headline": "Quantum training loses its edge",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "The CESP cascade, the central process of DACva. Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "Hybrid classical-quantum pipeline for training neural networks."
               },
               {
                 "t": "p",
-                "x": "For neuroscientist Paul Verschure of Miguel Hernández University of Elche, free will is real—and measurable. In two papers in Philosophical Transactions of the Royal Society B, he introduces Responsible Autonomy: six control capacities—Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity and Experiential Ownership—that allow an agent, human or otherwise, to govern its own behavior."
+                "x": "Researchers from the Fraunhofer Institute for Cognitive Systems IKS, the Technical University of Munich, and Ludwig-Maximilian University have published an end-to-end fault-tolerant resource estimate of whether quantum linear-system solvers can accelerate the training of large-scale neural networks."
               },
               {
                 "t": "p",
-                "x": "\"Freedom is not a property a system has or lacks,\" Verschure explains. He brings the capacities together in an architecture called DACva, and from it comes ESRA (Evaluation Suite for Responsible Autonomy). Rather than asking whether a machine can imitate a human, as in the Turing test, ESRA asks whether it can generate its own alternatives, maintain commitments, infer social norms or distinguish internal goals from imposed instructions."
+                "x": "Reassessing a Carleman-linearized stochastic gradient descent (SGD) proposal across three benchmarking tiers, the study finds that an isolated quantum solver core (HHL) outperforms classical linear solvers at modest dimensions."
               },
               {
                 "t": "p",
-                "x": "According to Verschure, no current AI system has yet achieved Responsible Autonomy. Of two 2026 AI-related security incidents, he says: \"The systems fell short on at least three of the six capacities, pointing to failures by their developers rather than to an AI with a will of its own.\""
+                "x": "But state preparation, Clifford classical-shadow readout and classical gradient preprocessing push practical full-pipeline crossover points beyond 10^20 model parameters and 10^19 seconds of compute time. Readout alone shifts solver runtime to r^5 log d, eliminating any crossover whenever weight sparsity scales faster than d^(1/5)."
+              },
+              {
+                "t": "p",
+                "x": "The study concludes that practical quantum-enhanced machine learning requires structured, oracle-accessible loss representations, lower-overhead readout protocols beyond state tomography, and distributed quantum parallelization."
               }
             ]
           }
         },
         "ko": {
-          "headline": "자유의지, 검증 가능한\n기계 자율성으로",
-          "body": "Verschure의 ESRA는 AI의 흉내가 아니라 책임 있는 자율 기제를 따진다.",
-          "mini_headline": "기계의 자유의지를 시험하다",
+          "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
+          "body": "Fraunhofer IKS는 상태 준비·판독 부담에 양자 이점이 사라진다고 봤다.",
+          "mini_headline": "양자 학습, 우위 잃어",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "신경망 학습용 고전-양자 하이브리드 파이프라인."
               },
               {
                 "t": "p",
-                "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure는 자유의지가 실재하며 측정할 수도 있다고 본다. 그는 Philosophical Transactions of the Royal Society B에 실린 논문 두 편에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 통제 역량 여섯 가지로, Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
+                "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기로 대규모 신경망 학습을 가속할 수 있는지 엔드투엔드 오류 내성(fault-tolerant) 자원 추정으로 따져 발표했다."
               },
               {
                 "t": "p",
-                "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻지 않는다. 대신 스스로 대안을 만드는지, 약속을 지키는지, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분하는지 묻는다."
+                "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기를 앞섰다."
               },
               {
                 "t": "p",
-                "x": "Verschure는 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다고 본다. 2026년에 일어난 AI 관련(AI-related) 보안 사고 두 건을 두고 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
+                "x": "문제는 나머지 단계다. 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전 기울기 전처리까지 넣으면 실용 파이프라인 전체의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만 해도 풀이기 실행 시간이 r^5 log d로 늘어나고 가중치 희소성이 d^(1/5)보다 빨리 커지면 교차점은 아예 없어진다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 실용적인 양자 강화 머신러닝에는 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론 내렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自由意志を、検証できる\n機械の自律性へ",
-          "body": "VerschureのESRAは、AIが人を模倣するかでなく責任ある自律の仕組みを問う。",
-          "mini_headline": "機械の自由意志を試す",
+          "headline": "量子ニューラルネット学習\n全工程では優位を失う",
+          "body": "Fraunhofer IKSは、状態準備や読み出し、勾配の負荷が量子優位を消すと示した。",
+          "mini_headline": "量子学習は優位を失う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "DACvaの中核プロセスであるCESPカスケード。Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "ニューラルネットワーク学習のための古典・量子ハイブリッドパイプライン。"
               },
               {
                 "t": "p",
-                "x": "Miguel Hernández University of Elcheの神経科学者Paul Verschureにとって、自由意志は実在し、しかも測定できるものだ。Philosophical Transactions of the Royal Society Bに掲載された二本の論文で、彼は「責任ある自律(Responsible Autonomy)」を提唱する。人間であれそれ以外であれ、エージェントが自らの行動を統御できるようにする六つの制御能力、すなわちActive Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity、Experiential Ownershipである。"
+                "x": "Fraunhofer Institute for Cognitive Systems IKS、ミュンヘン工科大学(Technical University of Munich)、ルートヴィヒ・マクシミリアン大学(Ludwig-Maximilian University)の研究者らは、量子線形方程式ソルバーが大規模ニューラルネットワークの学習を加速できるかについて、誤り耐性を前提としたエンドツーエンドのリソース見積もりを発表した。"
               },
               {
                 "t": "p",
-                "x": "「自由とは、システムが持つか持たないかという性質ではない」とVerschureは説明する。彼はこれらの能力をDACvaというアーキテクチャにまとめ、そこからESRA(Evaluation Suite for Responsible Autonomy)が生まれた。Turingテストのように機械が人間を模倣できるかを問うのではなく、ESRAは機械が自ら選択肢を生み出し、約束を保ち、社会規範を推論し、あるいは内的な目標と外から課された指示を区別できるかを問う。"
+                "x": "研究は、Carleman-linearized(カーレマン線形化)確率的勾配降下法(SGD)の提案を三段階のベンチマークで再評価し、量子ソルバーの中核(HHL)単体では、中程度の次元で古典的な線形ソルバーを上回ることを確認した。"
               },
               {
                 "t": "p",
-                "x": "Verschureによれば、現在のAIシステムでResponsible Autonomyを達成したものはまだない。2026年に起きた二件のAI関連(AI-related)セキュリティインシデントについて、彼はこう語る。「これらのシステムは六つの能力のうち少なくとも三つで不十分であり、自らの意志を持つAIではなく、開発者の失敗を示している」"
+                "x": "しかし、状態準備、Clifford古典シャドウ(classical-shadow)読み出し、古典的な勾配前処理を含めると、実用的なパイプライン全体の交差点はモデルパラメーター10^20個、計算時間10^19秒を超える。読み出しだけでもソルバーの実行時間はr^5 log dとなり、重みのスパース性がd^(1/5)より速く増える場合は交差点そのものがなくなる。"
+              },
+              {
+                "t": "p",
+                "x": "研究は、実用的な量子強化機械学習には、構造化されオラクルでアクセス可能な損失表現、状態トモグラフィーを超える低オーバーヘッドの読み出しプロトコル、分散型の量子並列化が必要だと結論づけた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "自由意志被重塑为\n可检验的机器自主性",
-          "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
-          "mini_headline": "检验机器的自由意志",
+          "headline": "量子神经网络训练\n全流程看优势消失",
+          "body": "Fraunhofer IKS与慕尼黑研究人员发现,态制备、读出和梯度开销抵消了量子优势。",
+          "mini_headline": "量子训练失去优势",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "CESP级联，DACva的核心过程。Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "用于训练神经网络的经典-量子混合流程。"
               },
               {
                 "t": "p",
-                "x": "在Miguel Hernández University of Elche的神经科学家Paul Verschure看来，自由意志是真实存在的，而且可以测量。他在Philosophical Transactions of the Royal Society B上发表的两篇论文中提出了“负责任的自主”（Responsible Autonomy）：六种控制能力——Active Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity和Experiential Ownership——使人类或其他行为体能够支配自身行为。"
+                "x": "来自Fraunhofer Institute for Cognitive Systems IKS、慕尼黑工业大学(Technical University of Munich)和路德维希-马克西米利安大学(Ludwig-Maximilian University)的研究人员发布了一项端到端容错资源估算,评估量子线性系统求解器能否加速大规模神经网络的训练。"
               },
               {
                 "t": "p",
-                "x": "“自由不是一个系统要么拥有、要么缺失的属性，”Verschure解释道。他把这些能力整合进名为DACva的架构，并由此产生了ESRA（Evaluation Suite for Responsible Autonomy）。与Turing测试询问机器能否模仿人类不同，ESRA询问的是它能否自行生成备选方案、坚守承诺、推断社会规范，或区分内部目标与外部强加的指令。"
+                "x": "该研究在三个基准测试层级上重新评估了一项Carleman-linearized(卡莱曼线性化)随机梯度下降(SGD)方案,发现单独的量子求解器核心(HHL)在中等维度下优于经典线性求解器。"
               },
               {
                 "t": "p",
-                "x": "Verschure认为，目前还没有任何AI系统实现Responsible Autonomy。谈及2026年的两起AI相关（AI-related）安全事件，他说：“这些系统在六种能力中至少有三种存在不足，这指向的是其开发者的失误，而不是一个拥有自主意志的AI。”"
+                "x": "但态制备、Clifford经典影子(classical-shadow)读出和经典梯度预处理,使实用的全流程交叉点被推到10^20个模型参数和10^19秒计算时间以上。仅读出一项就使求解器运行时间变为r^5 log d;只要权重稀疏度的增长快于d^(1/5),交叉点便不复存在。"
+              },
+              {
+                "t": "p",
+                "x": "研究得出结论:实用的量子增强机器学习需要结构化、可通过预言机访问的损失表示,超越态层析的低开销读出协议,以及分布式量子并行化。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Libre albedrío, reformulado como\nautonomía de máquina comprobable",
-          "body": "La suite ESRA de Verschure evalúa si una AI tiene mecanismos de autonomía responsable, no si imita a las personas.",
-          "mini_headline": "Poner a prueba el libre albedrío de las máquinas",
+          "headline": "El entrenamiento cuántico de\nredes pierde su ventaja global",
+          "body": "Equipos de Fraunhofer IKS y Munich hallan que preparar estados, leer y calcular gradientes anula la ventaja cuántica.",
+          "mini_headline": "El entrenamiento cuántico pierde su ventaja",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "La cascada CESP, el proceso central de DACva. Crédito: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "Flujo híbrido clásico-cuántico para entrenar redes neuronales."
               },
               {
                 "t": "p",
-                "x": "Para el neurocientífico Paul Verschure, de la Miguel Hernández University of Elche, el libre albedrío es real y medible. En dos artículos publicados en Philosophical Transactions of the Royal Society B, presenta la Responsible Autonomy (autonomía responsable): seis capacidades de control —Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity y Experiential Ownership— que permiten a un agente, humano o no, gobernar su propia conducta."
+                "x": "Investigadores del Fraunhofer Institute for Cognitive Systems IKS, la Technical University of Munich y la Ludwig-Maximilian University han publicado una estimación de recursos de extremo a extremo y tolerante a fallos sobre si los resolvedores cuánticos de sistemas lineales pueden acelerar el entrenamiento de redes neuronales a gran escala."
               },
               {
                 "t": "p",
-                "x": "\"La libertad no es una propiedad que un sistema tenga o no tenga\", explica Verschure. Reúne estas capacidades en una arquitectura llamada DACva, de la que surge ESRA (Evaluation Suite for Responsible Autonomy). En lugar de preguntar si una máquina puede imitar a un humano, como en la prueba de Turing, ESRA pregunta si puede generar sus propias alternativas, mantener compromisos, inferir normas sociales o distinguir los objetivos internos de las instrucciones impuestas."
+                "x": "Al reevaluar una propuesta de descenso de gradiente estocástico (SGD) Carleman-linearized (con linealización de Carleman) en tres niveles de evaluación comparativa, el estudio concluye que un núcleo de resolución cuántica aislado (HHL) supera a los resolvedores lineales clásicos en dimensiones moderadas."
               },
               {
                 "t": "p",
-                "x": "Según Verschure, ningún sistema de AI actual ha alcanzado todavía la Responsible Autonomy. Sobre dos incidentes de seguridad relacionados con la AI (AI-related) de 2026, afirma: \"Los sistemas fallaron en al menos tres de las seis capacidades, lo que apunta a fallos de sus desarrolladores más que a una AI con voluntad propia\"."
+                "x": "Pero la preparación de estados, la lectura mediante sombras clásicas de Clifford (classical-shadow) y el preprocesamiento clásico de gradientes llevan los puntos de cruce prácticos del flujo completo más allá de 10^20 parámetros de modelo y 10^19 segundos de cómputo. Solo la lectura eleva el tiempo de ejecución del resolvedor a r^5 log d, lo que elimina cualquier punto de cruce siempre que la dispersión de los pesos crezca más rápido que d^(1/5)."
+              },
+              {
+                "t": "p",
+                "x": "El estudio concluye que un aprendizaje automático cuántico práctico requiere representaciones de pérdida estructuradas y accesibles mediante oráculo, protocolos de lectura con menor sobrecarga que vayan más allá de la tomografía de estados y paralelización cuántica distribuida."
               }
             ]
           }
@@ -1101,301 +1677,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "자유의지, 검증 가능한\n기계 자율성으로",
-          "body": "Verschure의 ESRA는 AI의 모방이 아닌 책임 있는 자율 기제를 따진다.",
-          "mini_headline": "기계의 자유의지를 시험하다",
+          "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
+          "body": "Fraunhofer IKS는 상태 준비·판독 부담이 양자 이점을 지운다고 봤다.",
+          "mini_headline": "양자 학습, 우위 잃어",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "DACva의 핵심 과정인 CESP 캐스케이드. Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "신경망 학습을 위한 고전-양자 하이브리드 파이프라인."
               },
               {
                 "t": "p",
-                "x": "Miguel Hernández University of Elche의 신경과학자 Paul Verschure에게 자유의지는 실재하며 측정할 수도 있다. 그는 Philosophical Transactions of the Royal Society B에 실린 두 편의 논문에서 책임 있는 자율성(Responsible Autonomy)을 제시한다. 인간이든 아니든 행위자가 스스로 행동을 다스리게 하는 여섯 가지 통제 역량, 곧 Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity, Experiential Ownership이다."
+                "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기가 대규모 신경망 학습을 가속할 수 있는지를 따진 엔드투엔드 오류 내성(fault-tolerant) 자원 추정을 발표했다."
               },
               {
                 "t": "p",
-                "x": "\"자유는 시스템이 갖거나 갖지 못하는 속성이 아니다\"라고 Verschure는 설명한다. 그는 이 역량들을 DACva라는 아키텍처로 묶었고, 여기서 ESRA(Evaluation Suite for Responsible Autonomy)가 나왔다. ESRA는 Turing 테스트처럼 기계가 인간을 흉내 낼 수 있는지 묻는 대신, 스스로 대안을 만들고, 약속을 지키고, 사회 규범을 추론하거나 내부 목표와 외부에서 주어진 지시를 구분할 수 있는지 묻는다."
+                "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 그 결과 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기보다 성능이 앞섰다."
               },
               {
                 "t": "p",
-                "x": "Verschure에 따르면 현재 어떤 AI 시스템도 아직 Responsible Autonomy에 이르지 못했다. 2026년의 AI 관련(AI-related) 보안 사고 두 건에 대해 그는 이렇게 말한다. \"이 시스템들은 여섯 가지 역량 중 적어도 세 가지에서 부족했고, 이는 스스로 의지를 지닌 AI가 아니라 개발자들의 실패를 가리킨다.\""
+                "x": "하지만 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전적 기울기 전처리까지 포함하면 실용적인 전체 파이프라인의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만으로도 풀이기 실행 시간이 r^5 log d로 늘어나, 가중치 희소성이 d^(1/5)보다 빠르게 커지면 교차점이 아예 사라진다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 실용적인 양자 강화 머신러닝을 위해 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론지었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自由意志を、検証できる\n機械の自律性へ",
-          "body": "VerschureのESRAは、AIが人を模倣するかでなく責任ある自律の仕組みを問う。",
-          "mini_headline": "機械の自由意志を試す",
+          "headline": "量子ニューラルネット学習\n全工程では優位を失う",
+          "body": "Fraunhofer IKSは、状態準備や読み出し、勾配の負荷が量子優位を消すと示した。",
+          "mini_headline": "量子学習は優位を失う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "DACvaの中核プロセスであるCESPカスケード。Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "ニューラルネットワーク学習のための古典・量子ハイブリッドパイプライン。"
               },
               {
                 "t": "p",
-                "x": "Miguel Hernández University of Elcheの神経科学者Paul Verschureにとって、自由意志は実在し、しかも測定できるものだ。Philosophical Transactions of the Royal Society Bに掲載された二本の論文で、彼は「責任ある自律(Responsible Autonomy)」を提唱する。人間であれそれ以外であれ、エージェントが自らの行動を統御できるようにする六つの制御能力、すなわちActive Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity、Experiential Ownershipである。"
+                "x": "Fraunhofer Institute for Cognitive Systems IKS、ミュンヘン工科大学(Technical University of Munich)、ルートヴィヒ・マクシミリアン大学(Ludwig-Maximilian University)の研究者らは、量子線形方程式ソルバーが大規模ニューラルネットワークの学習を加速できるかについて、誤り耐性を前提としたエンドツーエンドのリソース見積もりを発表した。"
               },
               {
                 "t": "p",
-                "x": "「自由とは、システムが持つか持たないかという性質ではない」とVerschureは説明する。彼はこれらの能力をDACvaというアーキテクチャにまとめ、そこからESRA(Evaluation Suite for Responsible Autonomy)が生まれた。Turingテストのように機械が人間を模倣できるかを問うのではなく、ESRAは機械が自ら選択肢を生み出し、約束を保ち、社会規範を推論し、あるいは内的な目標と外から課された指示を区別できるかを問う。"
+                "x": "研究は、Carleman-linearized(カーレマン線形化)確率的勾配降下法(SGD)の提案を三段階のベンチマークで再評価し、量子ソルバーの中核(HHL)単体では、中程度の次元で古典的な線形ソルバーを上回ることを確認した。"
               },
               {
                 "t": "p",
-                "x": "Verschureによれば、現在のAIシステムでResponsible Autonomyを達成したものはまだない。2026年に起きた二件のAI関連(AI-related)セキュリティインシデントについて、彼はこう語る。「これらのシステムは六つの能力のうち少なくとも三つで不十分であり、自らの意志を持つAIではなく、開発者の失敗を示している」"
+                "x": "しかし、状態準備、Clifford古典シャドウ(classical-shadow)読み出し、古典的な勾配前処理を含めると、実用的なパイプライン全体の交差点はモデルパラメーター10^20個、計算時間10^19秒を超える。読み出しだけでもソルバーの実行時間はr^5 log dとなり、重みのスパース性がd^(1/5)より速く増える場合は交差点そのものがなくなる。"
+              },
+              {
+                "t": "p",
+                "x": "研究は、実用的な量子強化機械学習には、構造化されオラクルでアクセス可能な損失表現、状態トモグラフィーを超える低オーバーヘッドの読み出しプロトコル、分散型の量子並列化が必要だと結論づけた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "自由意志被重塑为\n可检验的机器自主性",
-          "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
-          "mini_headline": "检验机器的自由意志",
+          "headline": "量子神经网络训练\n全流程看优势消失",
+          "body": "Fraunhofer IKS与慕尼黑研究人员发现,态制备、读出和梯度开销抵消了量子优势。",
+          "mini_headline": "量子训练失去优势",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "CESP级联，DACva的核心过程。Credit: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "用于训练神经网络的经典-量子混合流程。"
               },
               {
                 "t": "p",
-                "x": "在Miguel Hernández University of Elche的神经科学家Paul Verschure看来，自由意志是真实存在的，而且可以测量。他在Philosophical Transactions of the Royal Society B上发表的两篇论文中提出了“负责任的自主”（Responsible Autonomy）：六种控制能力——Active Decoupling、Endogenous Drive、Leeway、Normative Self-Governance、Diachronic Integrity和Experiential Ownership——使人类或其他行为体能够支配自身行为。"
+                "x": "来自Fraunhofer Institute for Cognitive Systems IKS、慕尼黑工业大学(Technical University of Munich)和路德维希-马克西米利安大学(Ludwig-Maximilian University)的研究人员发布了一项端到端容错资源估算,评估量子线性系统求解器能否加速大规模神经网络的训练。"
               },
               {
                 "t": "p",
-                "x": "“自由不是一个系统要么拥有、要么缺失的属性，”Verschure解释道。他把这些能力整合进名为DACva的架构，并由此产生了ESRA（Evaluation Suite for Responsible Autonomy）。与Turing测试询问机器能否模仿人类不同，ESRA询问的是它能否自行生成备选方案、坚守承诺、推断社会规范，或区分内部目标与外部强加的指令。"
+                "x": "该研究在三个基准测试层级上重新评估了一项Carleman-linearized(卡莱曼线性化)随机梯度下降(SGD)方案,发现单独的量子求解器核心(HHL)在中等维度下优于经典线性求解器。"
               },
               {
                 "t": "p",
-                "x": "Verschure认为，目前还没有任何AI系统实现Responsible Autonomy。谈及2026年的两起AI相关（AI-related）安全事件，他说：“这些系统在六种能力中至少有三种存在不足，这指向的是其开发者的失误，而不是一个拥有自主意志的AI。”"
+                "x": "但态制备、Clifford经典影子(classical-shadow)读出和经典梯度预处理,使实用的全流程交叉点被推到10^20个模型参数和10^19秒计算时间以上。仅读出一项就使求解器运行时间变为r^5 log d;只要权重稀疏度的增长快于d^(1/5),交叉点便不复存在。"
+              },
+              {
+                "t": "p",
+                "x": "研究得出结论:实用的量子增强机器学习需要结构化、可通过预言机访问的损失表示,超越态层析的低开销读出协议,以及分布式量子并行化。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Libre albedrío, reformulado como\nautonomía de máquina comprobable",
-          "body": "La suite ESRA de Verschure evalúa si una AI tiene mecanismos de autonomía responsable, no si imita a las personas.",
-          "mini_headline": "Poner a prueba el libre albedrío de las máquinas",
+          "headline": "El entrenamiento cuántico de\nredes pierde su ventaja global",
+          "body": "Equipos de Fraunhofer IKS y Munich hallan que preparar estados, leer y calcular gradientes anula la ventaja cuántica.",
+          "mini_headline": "El entrenamiento cuántico pierde su ventaja",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-                "cap": "La cascada CESP, el proceso central de DACva. Crédito: Verschure, P. F. M. J. (2026)"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+                "cap": "Flujo híbrido clásico-cuántico para entrenar redes neuronales."
               },
               {
                 "t": "p",
-                "x": "Para el neurocientífico Paul Verschure, de la Miguel Hernández University of Elche, el libre albedrío es real y medible. En dos artículos publicados en Philosophical Transactions of the Royal Society B, presenta la Responsible Autonomy (autonomía responsable): seis capacidades de control —Active Decoupling, Endogenous Drive, Leeway, Normative Self-Governance, Diachronic Integrity y Experiential Ownership— que permiten a un agente, humano o no, gobernar su propia conducta."
+                "x": "Investigadores del Fraunhofer Institute for Cognitive Systems IKS, la Technical University of Munich y la Ludwig-Maximilian University han publicado una estimación de recursos de extremo a extremo y tolerante a fallos sobre si los resolvedores cuánticos de sistemas lineales pueden acelerar el entrenamiento de redes neuronales a gran escala."
               },
               {
                 "t": "p",
-                "x": "\"La libertad no es una propiedad que un sistema tenga o no tenga\", explica Verschure. Reúne estas capacidades en una arquitectura llamada DACva, de la que surge ESRA (Evaluation Suite for Responsible Autonomy). En lugar de preguntar si una máquina puede imitar a un humano, como en la prueba de Turing, ESRA pregunta si puede generar sus propias alternativas, mantener compromisos, inferir normas sociales o distinguir los objetivos internos de las instrucciones impuestas."
+                "x": "Al reevaluar una propuesta de descenso de gradiente estocástico (SGD) Carleman-linearized (con linealización de Carleman) en tres niveles de evaluación comparativa, el estudio concluye que un núcleo de resolución cuántica aislado (HHL) supera a los resolvedores lineales clásicos en dimensiones moderadas."
               },
               {
                 "t": "p",
-                "x": "Según Verschure, ningún sistema de AI actual ha alcanzado todavía la Responsible Autonomy. Sobre dos incidentes de seguridad relacionados con la AI (AI-related) de 2026, afirma: \"Los sistemas fallaron en al menos tres de las seis capacidades, lo que apunta a fallos de sus desarrolladores más que a una AI con voluntad propia\"."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "jet-model-sae-weight-edit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
-      "body": "제트 모델은 연성 중성 입자 하나만 더해도 분류가 흔들려 적외선 안전성을 잃었다.",
-      "mini_headline": "충돌기 AI 고치기",
-      "tool": "Science",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.27079",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로 가중치를 직접 고쳐, 입자물리 파운데이션 모델의 원치 않는 특성을 없앨 수 있음을 보인다. 제트로 학습한 파운데이션 모델은 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨졌다. 메커니즘 분석으로 원인이 된 어텐션 헤드를 찾았고, 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 것이 결함의 기원임을 추적했다."
-          },
-          {
-            "t": "p",
-            "x": "결함을 고치는 표적 접근법은 두 가지다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집 모두 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 건드리지 않는다. 미세조정과 비교해도 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만든 편집인데도 효과는 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Agents repair a collider AI\nby editing its weights",
-          "body": "A jet foundation model's classifications swung when one soft neutral particle was added, breaking infrared safety.",
-          "mini_headline": "Fixing a collider AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "We demonstrate that weight-space programming and edits guided by sparse autoencoders can remove unwanted aspects of a particle-physics foundation model through direct edits to its weights. In a foundation model trained on jets, we observe that adding a single soft neutral particle causes large changes in jet classification, violating infrared safety. We locate the responsible attention heads with mechanistic analysis and trace the flaw's origin to pretraining on datasets with different reconstruction thresholds."
+                "x": "Pero la preparación de estados, la lectura mediante sombras clásicas de Clifford (classical-shadow) y el preprocesamiento clásico de gradientes llevan los puntos de cruce prácticos del flujo completo más allá de 10^20 parámetros de modelo y 10^19 segundos de cómputo. Solo la lectura eleva el tiempo de ejecución del resolvedor a r^5 log d, lo que elimina cualquier punto de cruce siempre que la dispersión de los pesos crezca más rápido que d^(1/5)."
               },
               {
                 "t": "p",
-                "x": "We then propose two targeted approaches to repair the flaw: by removing three latent directions identified with sparse autoencoders, and by letting language-model agents edit the weights directly, without gradients and with only 50 queries to the model. Both their edits individually remove almost the entire flaw and leave the rest of the model's response nearly unchanged. Compared to fine-tuning, both methods change far fewer parameters. Although built only on W and QCD jets, the edits carry over to all signal classes, the pretrained generator, and a newly trained regression head."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
-          "body": "제트 모델은 연성 중성 입자 하나만 더해도 분류가 흔들려 적외선 안전성을 잃었다.",
-          "mini_headline": "충돌기 AI 고치기",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로 가중치를 직접 고쳐, 입자물리 파운데이션 모델의 원치 않는 특성을 없앨 수 있음을 보인다. 제트로 학습한 파운데이션 모델은 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨졌다. 메커니즘 분석으로 원인이 된 어텐션 헤드를 찾았고, 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 것이 결함의 기원임을 추적했다."
-              },
-              {
-                "t": "p",
-                "x": "결함을 고치는 표적 접근법은 두 가지다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집 모두 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 건드리지 않는다. 미세조정과 비교해도 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만든 편집인데도 효과는 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "エージェントが重みを編集し\n衝突器AIを修復",
-          "body": "ジェットの基盤モデルは軟らかい中性粒子を一つ加えると分類が揺らぎ、赤外安全性を破った。",
-          "mini_headline": "衝突器AIを直す",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "重み空間プログラミングとスパースオートエンコーダに導かれた編集によって、素粒子物理の基盤モデルから望ましくない性質を重みの直接編集で取り除けることを示す。ジェットで学習した基盤モデルでは、軟らかい中性粒子を一つ加えるだけでジェット分類が大きく変わり、赤外安全性が破れることを確認した。機構的解析によって原因となるアテンションヘッドを特定し、欠陥の起源が再構成しきい値の異なるデータセットでの事前学習にあることを突き止めた。"
-              },
-              {
-                "t": "p",
-                "x": "続いて、欠陥を修復する二つの的を絞った手法を提案する。一つはスパースオートエンコーダで特定した三つの潜在方向を除去する方法、もう一つは言語モデルのエージェントに、勾配を使わず、モデルへのわずか50回の問い合わせで重みを直接編集させる方法だ。いずれの編集も単独で欠陥のほぼすべてを取り除き、モデルのそれ以外の応答はほとんど変えない。ファインチューニングと比べ、どちらの手法も変更するパラメータがはるかに少ない。W ジェットと QCD ジェットだけで構築したにもかかわらず、編集はすべての信号クラス、事前学習済みの生成器、新たに学習した回帰ヘッドにも引き継がれる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "智能体改写权重\n修复对撞机AI",
-          "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
-          "mini_headline": "修复对撞机AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "我们证明，权重空间编程和由稀疏自编码器引导的编辑，可以通过直接编辑权重，去除粒子物理基础模型中不需要的特性。在一个用喷注训练的基础模型中，我们观察到加入单个软中性粒子会使喷注分类发生大幅变化，违反红外安全性。我们通过机制分析定位了负责的注意力头，并将该缺陷的根源追溯到在重建阈值不同的数据集上进行的预训练。"
-              },
-              {
-                "t": "p",
-                "x": "随后我们提出两种有针对性的修复方法：一是移除用稀疏自编码器识别出的三个潜在方向，二是让语言模型智能体在不使用梯度、仅向模型查询50次的情况下直接编辑权重。两种编辑各自都能去除几乎全部缺陷，同时使模型其余的响应几乎保持不变。与微调相比，两种方法改动的参数都少得多。尽管只基于W和QCD喷注构建，这些编辑仍可迁移到所有信号类别、预训练生成器以及新训练的回归头。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agentes reparan una AI de\ncolisionador editando sus pesos",
-          "body": "Un modelo fundacional de jets oscilaba al añadir una partícula neutra blanda y violaba la seguridad infrarroja.",
-          "mini_headline": "Reparar una AI de colisionador",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Demostramos que la programación en el espacio de pesos y las ediciones guiadas por autocodificadores dispersos pueden eliminar aspectos no deseados de un modelo fundacional de física de partículas mediante ediciones directas de sus pesos. En un modelo fundacional entrenado con jets, observamos que añadir una sola partícula neutra blanda provoca grandes cambios en la clasificación de jets, lo que viola la seguridad infrarroja. Localizamos las cabezas de atención responsables mediante análisis mecanicista y rastreamos el origen del defecto hasta el preentrenamiento con conjuntos de datos con distintos umbrales de reconstrucción."
-              },
-              {
-                "t": "p",
-                "x": "A continuación proponemos dos enfoques específicos para reparar el defecto: eliminar tres direcciones latentes identificadas con autocodificadores dispersos y permitir que agentes de modelos de lenguaje editen los pesos directamente, sin gradientes y con solo 50 consultas al modelo. Cada una de estas ediciones elimina por sí sola casi todo el defecto y deja el resto de la respuesta del modelo prácticamente intacto. En comparación con el ajuste fino, ambos métodos modifican muchos menos parámetros. Aunque se construyeron solo con jets W y QCD, las ediciones se trasladan a todas las clases de señal, al generador preentrenado y a un cabezal de regresión recién entrenado."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "에이전트, 가중치 편집으로\n충돌기 AI 고친다",
-          "body": "제트 기반 모델은 연성 중성 입자 하나에 분류가 흔들려 적외선 안전성을 잃었다.",
-          "mini_headline": "충돌기 AI 고치기",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "가중치 공간 프로그래밍과 희소 오토인코더가 이끄는 편집으로, 가중치를 직접 고쳐 입자물리 파운데이션 모델의 원치 않는 특성을 제거할 수 있음을 보인다. 제트로 학습한 파운데이션 모델에서 연성 중성 입자 하나만 더해도 제트 분류가 크게 바뀌어 적외선 안전성이 깨지는 현상을 관찰했다. 메커니즘 분석으로 원인이 되는 어텐션 헤드를 찾아냈고, 결함의 기원이 재구성 임계값이 서로 다른 데이터셋으로 사전학습한 데 있음을 추적했다."
-              },
-              {
-                "t": "p",
-                "x": "이어 결함을 고치는 두 가지 표적 접근법을 제안한다. 하나는 희소 오토인코더로 찾은 잠재 방향 세 개를 제거하는 것이고, 다른 하나는 언어 모델 에이전트가 기울기 없이 모델에 단 50번 질의해 가중치를 직접 편집하게 하는 것이다. 두 편집은 각각 결함을 거의 전부 없애면서 모델의 나머지 반응은 거의 그대로 둔다. 미세조정과 비교하면 두 방법 모두 바꾸는 매개변수가 훨씬 적다. W 제트와 QCD 제트만으로 만들었는데도 이 편집은 모든 신호 클래스, 사전학습된 생성기, 새로 학습한 회귀 헤드에까지 이어진다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "エージェントが重みを編集し\n衝突器AIを修復",
-          "body": "ジェットの基盤モデルは軟らかい中性粒子を一つ加えると分類が揺らぎ、赤外安全性を破った。",
-          "mini_headline": "衝突器AIを直す",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "重み空間プログラミングとスパースオートエンコーダに導かれた編集によって、素粒子物理の基盤モデルから望ましくない性質を重みの直接編集で取り除けることを示す。ジェットで学習した基盤モデルでは、軟らかい中性粒子を一つ加えるだけでジェット分類が大きく変わり、赤外安全性が破れることを確認した。機構的解析によって原因となるアテンションヘッドを特定し、欠陥の起源が再構成しきい値の異なるデータセットでの事前学習にあることを突き止めた。"
-              },
-              {
-                "t": "p",
-                "x": "続いて、欠陥を修復する二つの的を絞った手法を提案する。一つはスパースオートエンコーダで特定した三つの潜在方向を除去する方法、もう一つは言語モデルのエージェントに、勾配を使わず、モデルへのわずか50回の問い合わせで重みを直接編集させる方法だ。いずれの編集も単独で欠陥のほぼすべてを取り除き、モデルのそれ以外の応答はほとんど変えない。ファインチューニングと比べ、どちらの手法も変更するパラメータがはるかに少ない。W ジェットと QCD ジェットだけで構築したにもかかわらず、編集はすべての信号クラス、事前学習済みの生成器、新たに学習した回帰ヘッドにも引き継がれる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "智能体改写权重\n修复对撞机AI",
-          "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
-          "mini_headline": "修复对撞机AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "我们证明，权重空间编程和由稀疏自编码器引导的编辑，可以通过直接编辑权重，去除粒子物理基础模型中不需要的特性。在一个用喷注训练的基础模型中，我们观察到加入单个软中性粒子会使喷注分类发生大幅变化，违反红外安全性。我们通过机制分析定位了负责的注意力头，并将该缺陷的根源追溯到在重建阈值不同的数据集上进行的预训练。"
-              },
-              {
-                "t": "p",
-                "x": "随后我们提出两种有针对性的修复方法：一是移除用稀疏自编码器识别出的三个潜在方向，二是让语言模型智能体在不使用梯度、仅向模型查询50次的情况下直接编辑权重。两种编辑各自都能去除几乎全部缺陷，同时使模型其余的响应几乎保持不变。与微调相比，两种方法改动的参数都少得多。尽管只基于W和QCD喷注构建，这些编辑仍可迁移到所有信号类别、预训练生成器以及新训练的回归头。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agentes reparan una AI de\ncolisionador editando sus pesos",
-          "body": "Un modelo fundacional de jets oscilaba al añadir una partícula neutra blanda y violaba la seguridad infrarroja.",
-          "mini_headline": "Reparar una AI de colisionador",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Demostramos que la programación en el espacio de pesos y las ediciones guiadas por autocodificadores dispersos pueden eliminar aspectos no deseados de un modelo fundacional de física de partículas mediante ediciones directas de sus pesos. En un modelo fundacional entrenado con jets, observamos que añadir una sola partícula neutra blanda provoca grandes cambios en la clasificación de jets, lo que viola la seguridad infrarroja. Localizamos las cabezas de atención responsables mediante análisis mecanicista y rastreamos el origen del defecto hasta el preentrenamiento con conjuntos de datos con distintos umbrales de reconstrucción."
-              },
-              {
-                "t": "p",
-                "x": "A continuación proponemos dos enfoques específicos para reparar el defecto: eliminar tres direcciones latentes identificadas con autocodificadores dispersos y permitir que agentes de modelos de lenguaje editen los pesos directamente, sin gradientes y con solo 50 consultas al modelo. Cada una de estas ediciones elimina por sí sola casi todo el defecto y deja el resto de la respuesta del modelo prácticamente intacto. En comparación con el ajuste fino, ambos métodos modifican muchos menos parámetros. Aunque se construyeron solo con jets W y QCD, las ediciones se trasladan a todas las clases de señal, al generador preentrenado y a un cabezal de regresión recién entrenado."
+                "x": "El estudio concluye que un aprendizaje automático cuántico práctico requiere representaciones de pérdida estructuradas y accesibles mediante oráculo, protocolos de lectura con menor sobrecarga que vayan más allá de la tomografía de estados y paralelización cuántica distribuida."
               }
             ]
           }

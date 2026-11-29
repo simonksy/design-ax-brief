@@ -1,7 +1,30 @@
-{"date":"2026-11-29","section":"politics","media":[
-{"id":"politics-commons-metr-letter","type":"image","src":"pipeline/media/politics-commons-metr-letter.png"},
-{"id":"politics-japan-defense-ai-vision","type":"image","src":"pipeline/media/politics-japan-defense-ai-vision.jpg"},
-{"id":"politics-poland-palantir-maven","type":"image","src":"pipeline/media/politics-poland-palantir-maven.jpg"},
-{"id":"politics-aisi-monitor-sabotage","type":"image","src":"pipeline/media/politics-aisi-monitor-sabotage.png"},
-{"id":"politics-mims-davies-deepfake","type":"video","src":"pipeline/media/politics-mims-davies-deepfake.mp4","poster":"pipeline/media/politics-mims-davies-deepfake.jpg"}
-]}
+{
+ "date": "2026-11-30",
+ "section": "politics",
+ "media": [
+  {
+   "id": "politics-australia-dutyofcare",
+   "type": "image",
+   "src": "pipeline/media/politics-australia-dutyofcare.jpg"
+  },
+  {
+   "id": "eu-ombudsman-ai-standards",
+   "type": "svg"
+  },
+  {
+   "id": "leics-pcc-ai-meme",
+   "type": "image",
+   "src": "pipeline/media/leics-pcc-ai-meme.jpg"
+  },
+  {
+   "id": "donghae-gs-aidc",
+   "type": "image",
+   "src": "pipeline/media/donghae-gs-aidc.jpg"
+  },
+  {
+   "id": "lausd-google-ai-summaries",
+   "type": "image",
+   "src": "pipeline/media/lausd-google-ai-summaries.jpg"
+  }
+ ]
+}

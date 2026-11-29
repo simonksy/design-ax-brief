@@ -6,41 +6,40 @@
     "label": "Design",
     "news": [
       {
-        "id": "willison-svg-illustration",
+        "id": "design-select-primitive-agent",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Simon Willison's Weblog",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/willison-svg-illustration.jpg",
-        "headline": "AI插画领域\n代码胜过图像模型",
-        "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
-        "mini_headline": "代码胜过图像模型",
+        "tool": "Design Tokens",
+        "source": "DEV Community",
+        "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/design-select-primitive-agent.png",
+        "headline": "让智能体复用Select\n而不是重写样式",
+        "body": "一份设计系统笔记指出，编码智能体应复用仓库的Select原语，以保留键盘和ARIA行为。",
+        "mini_headline": "智能体应复用Select",
         "full": {
           "mode": "summary",
           "blocks": [
             {
-              "t": "p",
-              "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
-            },
-            {
-              "t": "p",
-              "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
-            },
-            {
               "t": "img",
-              "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-              "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
+              "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
             },
             {
               "t": "p",
-              "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
+              "x": "PR要么通过重新设置原生<select>的样式来添加下拉框，要么自建一个按钮加div选项列表，再配一个useState的open标志。仓库里早已有Select原语，trigger、listbox、typeahead和键盘交互模式都已接好。自制的listbox不能用方向键移动，也不会设置aria-activedescendant。"
             },
             {
               "t": "p",
-              "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
+              "x": "我开始把自制下拉框视为不完整的组件，而不是更轻量的select。教程里的\"custom select\"示例就是一个按钮、一个映射出来的列表和一个click-outside监听器。模型不用找到components/Select也能写出这些。"
+            },
+            {
+              "t": "p",
+              "x": "一条简单的Select规则：新的单选字段下拉框使用现有的Select原语；不要为了仿造设计系统的trigger而重设原生select的样式；不要在功能文件里搭建button-and-div式listbox；新尺寸或multi-select属于原语层面的改动，并要配一个story。如果用户可以输入列表中没有的值，那就是现有的Combobox，而不是Select。"
+            },
+            {
+              "t": "p",
+              "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
             }
           ]
         },
@@ -49,160 +48,77 @@
         "hasFull": true
       },
       {
-        "id": "fundacad-mcp-cad",
-        "source_lang": "de",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "3Druck.com",
-        "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/fundacad-mcp-cad.jpg",
-        "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
-        "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
-        "mini_headline": "FundaCAD内置MCP",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "codesignflo-figma-sync",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Design Tokens",
-        "source": "DEV Community",
-        "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/codesignflo-figma-sync.png",
-        "headline": "CoDesignFlo\n让代码保持Figma最新",
-        "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
-        "mini_headline": "代码让Figma保持最新",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "photoshop-beta-text-layers",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Social",
-        "source": "Kim de Been (YouTube)",
-        "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-        "accent": "#ff2d55",
-        "motif": "frame",
-        "image": "pipeline/media/photoshop-beta-text-layers.jpg",
-        "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
-        "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
-        "mini_headline": "Photoshop：扁平文字可编辑",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "adobe-robinson-creator-protection",
+        "id": "radio-ga-ga-eink-device",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "AI Workflow",
-        "source": "Creative Bloq",
-        "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+        "source": "designboom",
+        "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
         "accent": "#ff5a4d",
         "motif": "frame",
-        "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
-        "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
-        "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
-        "mini_headline": "Adobe谈创作者保护",
+        "image": "pipeline/media/radio-ga-ga-eink-device.jpg",
+        "headline": "收音机式AI设备\n用旋钮取代屏幕",
+        "body": "Harvard GSD的3D-printed收音机配旋钮与e-ink屏，主持词由AI撰写。",
+        "mini_headline": "带旋钮的AI收音机",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "uxcollective-claude-code-16x-cut",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+        "accent": "#3b6bff",
+        "motif": "frame",
+        "image": "pipeline/media/uxcollective-claude-code-16x-cut.png",
+        "headline": "设计师主导的流程\nClaude代码最多减16x",
+        "body": "一位设计师称，人工主导的流程让Claude每个版块的代码最多减少97%，设计质量也提升了。",
+        "mini_headline": "Claude代码减少16x",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "shadow-dom-inspector-64kb",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Figma",
+        "source": "DEV Community",
+        "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/shadow-dom-inspector-64kb.png",
+        "headline": "UI截图为何误导\nCursor和Claude",
+        "body": "一名独立开发者称视觉模型会误读截图的间距和颜色，并推出自己的64KB DOM检查器。",
+        "mini_headline": "截图会误导智能体",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "ltx25-trainium3-video",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/blog/video-trainium3",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "video": "pipeline/media/ltx25-trainium3-video.mp4",
+        "poster": "pipeline/media/ltx25-trainium3-video.jpg",
+        "image": "pipeline/media/ltx25-trainium3-video.jpg",
+        "headline": "AWS Trainium3上\n跑LTX-2.5视频",
+        "body": "LTX-2.5在Trainium3上用22至23秒生成10秒、2048x1024有声片段。",
+        "mini_headline": "Trainium3上的LTX-2.5",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "maxon-plus-agentic-licence",
-            "eyebrow": "AI NEWS",
-            "tool": "Cinema 4D",
-            "source": "Creative Bloq",
-            "url": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/maxon-plus-agentic-licence.jpg",
-            "source_lang": "en",
-            "headline": "Maxon为Cinema 4D加入AI",
-            "body": "Maxon为Cinema 4D和ZBrush推出AI生成工具，并提供AI关闭开关。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "motif-bhom-buro-happold",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "AEC Magazine",
-            "url": "https://aecmag.com/bim/buro-happold-and-motif-bridge-the-bim-collaboration-divide/",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/motif-bhom-buro-happold.jpg",
-            "source_lang": "en",
-            "headline": "Motif智能体调用BHoM计算",
-            "body": "Motif的草图转几何智能体可调用Buro Happold开源BHoM方法确定构件尺寸。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "lexisnexis-verify-ux-patterns",
-            "eyebrow": "AI NEWS",
-            "tool": "AI Workflow",
-            "source": "LexisNexis Design (Medium)",
-            "url": "https://medium.com/lexisnexis-design/design-for-the-verify-5-ux-patterns-for-trustworthy-ai-a81e530e36e7",
-            "accent": "#ff5a4d",
-            "motif": "frame",
-            "image": "pipeline/media/lexisnexis-verify-ux-patterns.png",
-            "source_lang": "en",
-            "headline": "为核查而设计AI",
-            "body": "LexisNexis一位设计师分享五种UX模式，帮助专业人士在出错代价高时核查AI输出。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "design-agent-spacing-scale",
-            "eyebrow": "AI NEWS",
-            "tool": "Design Tokens",
-            "source": "DEV Community",
-            "url": "https://dev.to/sherotree/pin-agent-spacing-to-the-existing-spacing-scale-no-magic-margin-or-padding-values-2je7",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/design-agent-spacing-scale.png",
-            "source_lang": "en",
-            "headline": "拒绝随意的间距值",
-            "body": "把设计系统的间距刻度交给编程智能体，拒绝mt-[13px]这类一次性数值。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "skecoplant-axen-design-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "EBN",
-            "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732724",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "image": "pipeline/media/skecoplant-axen-design-ai.png",
-            "source_lang": "ko",
-            "headline": "SK ecoplant启用设计AI",
-            "body": "AXen依托积累的设计数据提出布置方案，并找出干涉、给出修改方案。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -542,6 +458,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "willison-svg-illustration",
+            "eyebrow": "AI NEWS",
+            "tool": "KeyShot",
+            "source": "Simon Willison's Weblog",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/willison-svg-illustration.jpg",
+            "source_lang": "en",
+            "headline": "代码胜过图像模型",
+            "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "fundacad-mcp-cad",
+            "eyebrow": "AI NEWS",
+            "tool": "Text-to-CAD",
+            "source": "3Druck.com",
+            "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/fundacad-mcp-cad.jpg",
+            "source_lang": "de",
+            "headline": "FundaCAD内置MCP",
+            "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "codesignflo-figma-sync",
+            "eyebrow": "AI NEWS",
+            "tool": "Design Tokens",
+            "source": "DEV Community",
+            "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/codesignflo-figma-sync.png",
+            "source_lang": "en",
+            "headline": "代码让Figma保持最新",
+            "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "photoshop-beta-text-layers",
+            "eyebrow": "AI NEWS",
+            "tool": "Social",
+            "source": "Kim de Been (YouTube)",
+            "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
+            "accent": "#ff2d55",
+            "motif": "frame",
+            "image": "pipeline/media/photoshop-beta-text-layers.jpg",
+            "source_lang": "en",
+            "headline": "Photoshop：扁平文字可编辑",
+            "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "adobe-robinson-creator-protection",
+            "eyebrow": "AI NEWS",
+            "tool": "AI Workflow",
+            "source": "Creative Bloq",
+            "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+            "accent": "#ff5a4d",
+            "motif": "frame",
+            "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
+            "source_lang": "en",
+            "headline": "Adobe谈创作者保护",
+            "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -550,36 +551,38 @@
     "label": "Marketing",
     "news": [
       {
-        "id": "kalibrate-fuel-pricing-suit",
+        "id": "stripe-agent-blackfriday-record",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "PPC Land",
-        "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
         "accent": "#ff8a3d",
         "motif": "frame",
-        "image": "pipeline/media/kalibrate-fuel-pricing-suit.jpg",
-        "headline": "共用AI定价工具\n加油站连锁遭起诉",
-        "body": "集体诉讼称Kalibrate与六家燃油零售商用同一套AI系统汇集数据，维持高油价。",
-        "mini_headline": "加油站连锁因AI定价被诉",
+        "image": "pipeline/media/stripe-agent-blackfriday-record.png",
+        "headline": "AI购物智能体创下\nBlack Friday纪录",
+        "body": "Stripe称，AI智能体交易额比此前纪录高出36%，三分之一的购物者为首次使用。",
+        "mini_headline": "Black Friday智能体创纪录",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg"
+              "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+              "cap": ""
             },
             {
               "t": "p",
-              "x": "两名司机于2026年11月25日向US宾夕法尼亚东区联邦地区法院提起拟议集体诉讼，指控定价软件公司Kalibrate Pricing Inc.和包括Wawa、Speedway在内的六家燃油零售商使用同一套人工智能系统，使汽油价格高于街头竞争本应形成的水平。诉状（Willis v. Kalibrate Pricing Inc.）还将Kwik Trip、EG America、Murphy Oil USA和QuickChek列为被告，并称这是Sherman Act Section 1所指的\"中心辐射式共谋\"（hub-and-spoke conspiracy）。"
+              "x": "Black Friday是AI购物智能体迄今最繁忙的一天。Stripe员工Ernie Tedeschi援引Stripe和Link的数据写道，交易量比此前纪录增长36%。支出较前一个周五几乎翻倍，增幅为95%。购买次数增长71%，用户数增长49%。三分之一的购物者首次使用AI智能体。零售在支出中占比最大，是10月平均水平的两倍，购买金额从$1到超过$10,000不等。"
+            },
+            {
+              "t": "img",
+              "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
+              "cap": "基于Stripe数据，按支出类别划分的智能体商务（左）及零售支出细分（右）。"
             },
             {
               "t": "p",
-              "x": "原告称，这些零售商把油价和机密销售数据交给同一款软件Kalibrate Fuel Pricing，该软件为相互竞争的加油站定价，消除了彼此降价的动力。Kalibrate称\"Kalibrate的专利机器学习模型会推荐最优燃油价格\"，诉状中的一张图显示，约80%的价格以\"Auto-Implemented\"方式直接传到加油机和价格牌上。"
-            },
-            {
-              "t": "p",
-              "x": "此案涵盖2022年11月23日以来在加州以外购买的汽油，诉状称每多一美分，司机每年就要多付$1.2bn 以上。多收费用的数字是根据一项德国研究推算的，并非在US加油站实测所得。所有指控均未经法庭检验，被告尚未到答辩期限，Kalibrate已公开表示不会在客户之间共享数据。"
+              "x": "Stripe没有公布绝对营收或在整体e-commerce中所占份额，实际规模可能仍然较小。大型平台也在为如何应对AI智能体而苦恼。Amazon屏蔽了Meta的购物智能体Muse，并因Perplexity的Comet智能体在其平台上进行未经授权的购买而起诉Perplexity。Meta和Amazon目前正就Muse的回归进行谈判。Google押注开放标准，推出了面向e-commerce领域AI智能体的Universal Commerce Protocol。"
             }
           ]
         },
@@ -588,159 +591,58 @@
         "hasFull": true
       },
       {
-        "id": "creatoriq-creativex-ai-grading",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Marketing",
-        "source": "Digiday",
-        "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
-        "accent": "#0070f3",
-        "motif": "frame",
-        "image": "pipeline/media/creatoriq-creativex-ai-grading.png",
-        "headline": "品牌付费之前\n先用AI给达人帖子打分",
-        "body": "CreatorIQ在投放前通过API把达人帖子交给CreativeX的AI评分。",
-        "mini_headline": "AI在广告投放前给达人帖子打分",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "truelayer-papajohns-agent-paybybank",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Marketing",
-        "source": "PYMNTS",
-        "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
-        "accent": "#7928ca",
-        "motif": "frame",
-        "image": "pipeline/media/truelayer-papajohns-agent-paybybank.jpg",
-        "headline": "Papa Johns试点\nAI代理用银行支付",
-        "body": "TrueLayer与Papa Johns完成试点，AI代理用Pay by Bank付款。",
-        "mini_headline": "AI代理在Papa Johns用银行支付",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "pickle-ai-agent-platforms",
+        "id": "adobe-blackfriday-ai-referral",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "바이라인네트워크",
-        "url": "https://byline.network/2026/11/27_2918273/",
-        "accent": "#2ec5c5",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/world/international-economy/6369344",
+        "accent": "#f5a623",
         "motif": "frame",
-        "headline": "AI助手Pickle走红\n平台企业陷入苦恼",
-        "body": "代替用户登录平台的AI助手Pickle，一个月内就吸引了40万用户。",
-        "mini_headline": "Pickle走红，平台犯愁",
+        "image": "pipeline/media/adobe-blackfriday-ai-referral.jpg",
+        "headline": "黑色星期五AI流量翻倍\n转化率也高出68%",
+        "body": "Adobe数据显示，经由AI进入的购物者购买转化率比其他渠道高68%。",
+        "mini_headline": "AI购物转化率高68%",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "criteo-ai-chat-placement-guide",
+        "id": "google-ucp-uk-australia-terms",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
         "source": "PPC Land",
-        "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
+        "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
         "accent": "#eb367f",
         "motif": "frame",
-        "image": "pipeline/media/criteo-ai-chat-placement-guide.jpg",
-        "headline": "Criteo：无广告AI聊天\n首位花钱买不到",
-        "body": "Criteo的指南称，在无广告的AI助手中，排位取决于机器可读的商品数据。",
-        "mini_headline": "无广告AI的首位买不到",
+        "image": "pipeline/media/google-ucp-uk-australia-terms.jpg",
+        "headline": "Google将AI结账条款\n扩至UK和澳大利亚",
+        "body": "Google AI Mode结账条款已覆盖加拿大、澳大利亚和UK，但商家仍无启用日期。",
+        "mini_headline": "AI结账条款扩至UK",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "pmax-failures-august-bidding",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Marketing",
+        "source": "PPC Land",
+        "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+        "accent": "#3b6bff",
+        "motif": "frame",
+        "image": "pipeline/media/pmax-failures-august-bidding.jpg",
+        "headline": "Performance\nMax失灵十倍，PPC主管称",
+        "body": "PPC主管把Performance Max五次故障归于Google 8月调整，仅凭时间点。",
+        "mini_headline": "PMax故障增至十倍",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "chatgpt-orchestrator-adqueries",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "ADWEEK",
-            "url": "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-            "accent": "#ff8a3d",
-            "motif": "frame",
-            "image": "pipeline/media/chatgpt-orchestrator-adqueries.jpg",
-            "source_lang": "en",
-            "headline": "ChatGPT广告使用隐藏查询",
-            "body": "OpenAI称，内部智能体根据聊天记录撰写广告匹配查询，广告主无法看到。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "higgsfield-playable-ads",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "GamesBeat",
-            "url": "https://gamesbeat.com/higgsfield-launches-playable-game-ads-built-with-ai/",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/higgsfield-playable-ads.jpg",
-            "source_lang": "en",
-            "headline": "Higgsfield的AI试玩广告",
-            "body": "Higgsfield面向企业的Playable Ads工作流用AI生成可互动的试玩广告。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "pinterest-msads-inventory",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/pinterest-sells-feed-and-search-ad-space-through-microsoft-advertising/",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/pinterest-msads-inventory.jpg",
-            "source_lang": "en",
-            "headline": "经Microsoft投放Pinterest广告",
-            "body": "Microsoft Advertising广告依据AI信号投放至Pinterest。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "chatgpt-shopping-partnership-doc",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Search Engine Roundtable",
-            "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/chatgpt-shopping-partnership-doc.jpg",
-            "source_lang": "en",
-            "headline": "ChatGPT购物删去合作声明",
-            "body": "OpenAI购物帮助页不再称ChatGPT商品结果不受任何OpenAI合作影响。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "organicity-d2c-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "바이라인네트워크",
-            "url": "https://byline.network/2026/11/23_291827734-2/",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/organicity-d2c-ai.jpg",
-            "source_lang": "ko",
-            "headline": "Organicity官网AI咨询",
-            "body": "Organicity利用约6万条评论与咨询数据，通过AI咨询推荐产品组合。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -1080,55 +982,142 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "kalibrate-fuel-pricing-suit",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
+            "accent": "#ff8a3d",
+            "motif": "frame",
+            "image": "pipeline/media/kalibrate-fuel-pricing-suit.jpg",
+            "source_lang": "en",
+            "headline": "加油站连锁因AI定价被诉",
+            "body": "集体诉讼称Kalibrate与六家燃油零售商用同一套AI系统汇集数据，维持高油价。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "creatoriq-creativex-ai-grading",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "Digiday",
+            "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/creatoriq-creativex-ai-grading.png",
+            "source_lang": "en",
+            "headline": "AI在广告投放前给达人帖子打分",
+            "body": "CreatorIQ在投放前通过API把达人帖子交给CreativeX的AI评分。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "truelayer-papajohns-agent-paybybank",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PYMNTS",
+            "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/truelayer-papajohns-agent-paybybank.jpg",
+            "source_lang": "en",
+            "headline": "AI代理在Papa Johns用银行支付",
+            "body": "TrueLayer与Papa Johns完成试点，AI代理用Pay by Bank付款。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "pickle-ai-agent-platforms",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "바이라인네트워크",
+            "url": "https://byline.network/2026/11/27_2918273/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "source_lang": "ko",
+            "headline": "Pickle走红，平台犯愁",
+            "body": "代替用户登录平台的AI助手Pickle，一个月内就吸引了40万用户。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "criteo-ai-chat-placement-guide",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/criteo-ai-chat-placement-guide.jpg",
+            "source_lang": "en",
+            "headline": "无广告AI的首位买不到",
+            "body": "Criteo的指南称，在无广告的AI助手中，排位取决于机器可读的商品数据。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
-    "lockedCount": 4
+    "lockedCount": 3
   },
   "music": {
     "label": "Music",
     "news": [
       {
-        "id": "akai-mpc-sample-devmode",
-        "source_lang": "en",
+        "id": "meomuru-inkigayo-first-win",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-        "accent": "#0070f3",
+        "source": "Newsis",
+        "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+        "accent": "#ff2d55",
         "motif": "sphere",
-        "video": "pipeline/media/akai-mpc-sample-devmode.mp4",
-        "poster": "pipeline/media/akai-mpc-sample-devmode.jpg",
-        "image": "pipeline/media/akai-mpc-sample-devmode.jpg",
-        "headline": "Akai向氛围编程固件\n开放MPC Sample",
-        "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
-        "mini_headline": "MPC Sample向改装者开放",
+        "image": "pipeline/media/meomuru-inkigayo-first-win.jpg",
+        "headline": "MEOMURU的AI歌曲\n首登无线台打歌节目1位",
+        "body": "MEOMURU用AI制作的歌曲在SBS《人气歌谣》中以4997分获得第1名。",
+        "mini_headline": "AI歌曲首获打歌节目第1名",
         "full": {
           "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-              "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
+              "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+              "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
             },
             {
               "t": "p",
-              "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
+              "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
             },
             {
               "t": "p",
-              "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
-            },
-            {
-              "t": "video",
-              "yt": "o71y_569CtE"
+              "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
             },
             {
               "t": "p",
-              "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
+              "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
             },
             {
               "t": "p",
-              "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
+              "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
+            },
+            {
+              "t": "img",
+              "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+              "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
+            },
+            {
+              "t": "p",
+              "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
             }
           ]
         },
@@ -1137,143 +1126,59 @@
         "hasFull": true
       },
       {
-        "id": "arrange-vocal-agent",
+        "id": "analogx-ax-h2-neural-eq",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "arXiv",
-        "url": "https://arxiv.org/abs/2611.29283",
-        "accent": "#7928ca",
+        "source": "MIXING (mixing.co.kr)",
+        "url": "https://mixing.co.kr/en/44857",
+        "accent": "#3b6bff",
         "motif": "sphere",
-        "image": "pipeline/media/arrange-vocal-agent.jpg",
-        "headline": "AI智能体逐步编辑\n为钢琴叠加人声",
-        "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
-        "mini_headline": "叠加人声的智能体技能",
+        "image": "pipeline/media/analogx-ax-h2-neural-eq.jpg",
+        "headline": "AnalogX用神经网络\n建模程序EQ",
+        "body": "AnalogX的AX-H2借鉴1950s被动式EQs，以HQ 2神经网络建模。",
+        "mini_headline": "AnalogX神经网络程序EQ",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "whoplays-video-separation",
+        "id": "kpop-singer-diarization-bench",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
         "source": "arXiv",
-        "url": "https://arxiv.org/abs/2611.29411",
+        "url": "https://arxiv.org/abs/2611.33247",
         "accent": "#f5a623",
         "motif": "sphere",
-        "image": "pipeline/media/whoplays-video-separation.png",
-        "headline": "点击视频中的演奏者\n只听其声部",
-        "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
-        "mini_headline": "分离同乐器演奏者",
+        "headline": "K-pop团体歌曲中\n哪句由谁来唱",
+        "body": "一项新基准与主唱分离流程，按演唱者为多人流行歌曲的每行歌词分组。",
+        "mini_headline": "K-pop逐句歌手识别",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "distrokid-suno-data-handover",
+        "id": "iterasong-llm-web-daw",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Billboard",
-        "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-        "accent": "#2ec5c5",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2611.29225",
+        "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/distrokid-suno-data-handover.jpg",
-        "headline": "DistroKid交出AI\n上传数据给UMG和Sony",
-        "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
-        "mini_headline": "DistroKid交出AI数据",
+        "video": "pipeline/media/iterasong-llm-web-daw.mp4",
+        "poster": "pipeline/media/iterasong-llm-web-daw.jpg",
+        "image": "pipeline/media/iterasong-llm-web-daw.jpg",
+        "headline": "IteraSong把LLM\n引入网页版DAW",
+        "body": "IteraSong借助LLM，为符号音乐提供生成、试听、编辑与打磨的循环。",
+        "mini_headline": "IteraSong LLM网页DAW",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "music-tiktok-likeness-global",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Digital Music News",
-            "url": "https://www.digitalmusicnews.com/2026/11/23/tiktok-likeness-detection-release/",
-            "accent": "#ff2d55",
-            "motif": "sphere",
-            "image": "pipeline/media/music-tiktok-likeness-global.jpg",
-            "source_lang": "en",
-            "headline": "TikTok肖像检测走向全球",
-            "body": "TikTok全球推出Likeness Detection，供创作者删除盗用肖像的视频。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "soundcloud-ai-slop-terms",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Music Business Worldwide",
-            "url": "https://www.musicbusinessworldwide.com/soundcloud-cracks-down-on-ai-slop-spam-and-excessive-uploads-weeks-after-striking-ai-deals-with-moises-and-elevenlabs/",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/soundcloud-ai-slop-terms.jpg",
-            "source_lang": "en",
-            "headline": "SoundCloud整治AI劣质内容",
-            "body": "SoundCloud新条款和社区准则针对AI劣质内容、垃圾信息与批量上传，并允许追回收益。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "estepario-ai-reskin-legal",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "MusicRadar",
-            "url": "https://www.musicradar.com/artists/drummers/they-stole-a-decade-of-my-life-and-my-effort-and-eur230-000-from-my-pocket-el-estepario-siberiano-threatens-legal-action-against-ai-scalpers-and-wants-your-advice",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/estepario-ai-reskin-legal.jpg",
-            "source_lang": "en",
-            "headline": "鼓手对抗AI训练",
-            "body": "Estepario称AI公司用其耗资€230,000的572个视频训练，拟采取法律行动。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mcst-ai-training-contract",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "뉴시스",
-            "url": "https://www.newsis.com/view/NISX20261123_0003878775",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/mcst-ai-training-contract.jpg",
-            "source_lang": "ko",
-            "headline": "AI训练作品交易标准",
-            "body": "文体部将于26日在公听会上公布AI训练用作品的使用费核算标准。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "soniclab-ssnn2-neural-fm",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Synthtopia",
-            "url": "https://www.synthtopia.com/content/2026/11/23/soniclab-updates-ssnn-with-neural-buffer-fm-expanded-network-controls/",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/soniclab-ssnn2-neural-fm.jpg",
-            "source_lang": "en",
-            "headline": "SSNN 2.0新增neural FM",
-            "body": "sonicLAB的SSNN 2.0为960神经元网络新增Neural Buffer FM。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -1613,6 +1518,75 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "akai-mpc-sample-devmode",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/akai-mpc-sample-devmode.jpg",
+            "source_lang": "en",
+            "headline": "MPC Sample向改装者开放",
+            "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "arrange-vocal-agent",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "arXiv",
+            "url": "https://arxiv.org/abs/2611.29283",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/arrange-vocal-agent.jpg",
+            "source_lang": "en",
+            "headline": "叠加人声的智能体技能",
+            "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "whoplays-video-separation",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "arXiv",
+            "url": "https://arxiv.org/abs/2611.29411",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/whoplays-video-separation.png",
+            "source_lang": "en",
+            "headline": "分离同乐器演奏者",
+            "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "distrokid-suno-data-handover",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Billboard",
+            "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/distrokid-suno-data-handover.jpg",
+            "source_lang": "en",
+            "headline": "DistroKid交出AI数据",
+            "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 3
@@ -1621,51 +1595,49 @@
     "label": "Movies",
     "news": [
       {
-        "id": "google-flow-omni12-clips",
+        "id": "gods-gifts-oscar-vfx-entry",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+        "source": "Screen Daily",
+        "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
         "accent": "#0070f3",
         "motif": "frame",
-        "image": "pipeline/media/google-flow-omni12-clips.jpg",
-        "headline": "Google Flow\n支持15秒片段与场景延长",
-        "body": "Flow接入Gemini Omni 1.2 Flash，支持15秒生成与场景延长。",
-        "mini_headline": "Flow新增15秒片段",
+        "image": "pipeline/media/gods-gifts-oscar-vfx-entry.jpg",
+        "headline": "AI电影改走\n奥斯卡VFX路线",
+        "body": "这部AI影片落选动画名单后，也通过涵盖VFX的奥斯卡General Entry提交参评。",
+        "mini_headline": "AI电影试水奥斯卡VFX路线",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-              "cap": "Google"
+              "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+              "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
             },
             {
               "t": "p",
-              "x": "Google Flow自在I/O上推出以来，一直是该公司的AI电影制作工作台。如今，Flow官方账号表示，Gemini Omni Flash在Flow中“升级”了，带来更长的生成时长、场景延长和更精确的编辑。Google本月早些时候推出了Gemini Omni 1.2 Flash。"
-            },
-            {
-              "t": "img",
-              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-              "cap": "Google Flow / X"
+              "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
             },
             {
               "t": "p",
-              "x": "现在无需拼接较短的片段，就能以360p草稿或720p生成最长15秒的连续场景。Flow的一个演示将一个房间场景重新演绎为阴郁的蓝调时刻暴雨，同时保持家具、面孔和镜头运动不变。每条提示词可在时间线上将片段延长最多10秒，如需出现新角色或道具，还可附加图像参考。"
-            },
-            {
-              "t": "img",
-              "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-              "cap": "Dwayne / Digital Trends"
+              "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
             },
             {
               "t": "p",
-              "x": "没有Google AI套餐的用户可生成和编辑3至10秒的片段，而Plus、Pro和Ultra订阅用户可获得15秒时长，以及延长和超分功能。Frames-to-video和片段延长仅在网页端可用。"
+              "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
             },
             {
               "t": "p",
-              "x": "每位用户每天获得50个Flow积分。生成一段10秒片段在360p分辨率下需10个积分，在720p下需30个积分。订阅用户可将360p草稿提升至1080p，使用Ultra套餐甚至可提升至4K。Google为所有输出添加SynthID水印，并计划于12月5日停用包括Omni Flash 1.1在内的旧版Flow模型。"
+              "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
+            },
+            {
+              "t": "p",
+              "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
+            },
+            {
+              "t": "p",
+              "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
             }
           ]
         },
@@ -1674,143 +1646,43 @@
         "hasFull": true
       },
       {
-        "id": "nrta-ai-mogai-takedowns",
-        "source_lang": "zh",
+        "id": "broadcast-tech-awards-ai-2026",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "南都N视频 (via Sohu)",
-        "url": "https://m.sohu.com/a/1107710593_161795",
+        "source": "Broadcast",
+        "url": "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article",
         "accent": "#f5a623",
         "motif": "frame",
-        "image": "pipeline/media/nrta-ai-mogai-takedowns.jpg",
-        "headline": "广电总局通报\nAI魔改处置案例",
-        "body": "广电总局通报案例：腾讯处置AI魔改《三国演义》等，小红书、爱奇艺处置魔改《红楼梦》短视频。",
-        "mini_headline": "AI魔改经典遭处置",
+        "image": "pipeline/media/broadcast-tech-awards-ai-2026.jpg",
+        "headline": "Broadcast Tech\n表彰Wuornos与ITV",
+        "body": "Arrow Media的Wuornos纪录片与ITV字幕检索均获AI应用奖。",
+        "mini_headline": "Broadcast奖揭晓AI获奖者",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "remarried-empress-ai-cape",
+        "id": "topview-t1-seedance-probe",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "The Chosun Ilbo (English)",
-        "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+        "source": "Curious Refuge",
+        "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw",
         "accent": "#7928ca",
         "motif": "frame",
-        "image": "pipeline/media/remarried-empress-ai-cape.png",
-        "headline": "Disney+剧中王子\n白斗篷源自AI图像",
-        "body": "设计师Seo Seung-yeon称，白斗篷初版设计是AI-generated图像。",
-        "mini_headline": "AI助力Disney+斗篷设计",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "modive-moit-character-chat",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "K-EnterTech Hub",
-        "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
-        "accent": "#2ec5c5",
-        "motif": "frame",
-        "image": "pipeline/media/modive-moit-character-chat.jpg",
-        "headline": "AI角色聊天\n让剧迷持续付费",
-        "body": "在Modive的Moit上，两次付费用户中65%再次付费，锦城大君用户日均 5h05m 。",
-        "mini_headline": "AI聊天留住付费剧迷",
+        "video": "pipeline/media/topview-t1-seedance-probe.mp4",
+        "poster": "pipeline/media/topview-t1-seedance-probe.jpg",
+        "image": "pipeline/media/topview-t1-seedance-probe.jpg",
+        "headline": "Topview T1或为\nSeedance 2.5换皮",
+        "body": "Curious Refuge发现两段视频声音一致、都出现Dafoe长相者且同为145帧。",
+        "mini_headline": "Topview T1或为Seedance换皮",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "silhouette-2027-mlroto",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "CG Channel",
-            "url": "https://www.cgchannel.com/2026/11/boris-fx-releases-silhouette-2027/",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/silhouette-2027-mlroto.jpg",
-            "source_lang": "en",
-            "headline": "Silhouette 2027加入ML转描",
-            "body": "Silhouette 2027新增Body ML与Video Inpaint ML节点。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "gods-dont-give-gifts-oscar-ineligible",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "IndieWire",
-            "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
-            "accent": "#f5a623",
-            "motif": "frame",
-            "image": "pipeline/media/gods-dont-give-gifts-oscar-ineligible.jpg",
-            "source_lang": "en",
-            "headline": "AI长片无缘奥斯卡",
-            "body": "学院裁定Gossip Goblin的AI-generated长片不具最佳动画长片参评资格。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "corridorkey2-live-demo",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Corridor Crew",
-            "url": "https://www.youtube.com/watch?v=GOX594srvU4",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/corridorkey2-live-demo.jpg",
-            "source_lang": "en",
-            "headline": "CorridorKey 2.0直播演示",
-            "body": "Niko与Zach Harris讲解AI抠像工具CorridorKey 2.0的打造过程。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "dwar-newhope-ai-rerelease",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "씨네플레이",
-            "url": "https://www.cineplay.co.kr/ko-kr/articles/30918",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/dwar-newhope-ai-rerelease.jpg",
-            "source_lang": "ko",
-            "headline": "加入AI的《D-War》重映",
-            "body": "沈炯来宣布将以AI新增30分钟动作戏的《D-War》于2027年重映。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bhandal-solo-genai-feature",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Broadcast",
-            "url": "https://www.broadcastnow.co.uk/industry-opinions/ai-filmmaking-how-director-perry-bhandal-works-solo-using-gen-ai-tools/5222709.article",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/bhandal-solo-genai-feature.jpg",
-            "source_lang": "en",
-            "headline": "一人完成gen-AI长片",
-            "body": "Perry Bhandal将独自用gen-AI制作长片与18天的传统拍摄作比较。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -2134,53 +2006,132 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "google-flow-omni12-clips",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Digital Trends",
+            "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/google-flow-omni12-clips.jpg",
+            "source_lang": "en",
+            "headline": "Flow新增15秒片段",
+            "body": "Flow接入Gemini Omni 1.2 Flash，支持15秒生成与场景延长。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "nrta-ai-mogai-takedowns",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "南都N视频 (via Sohu)",
+            "url": "https://m.sohu.com/a/1107710593_161795",
+            "accent": "#f5a623",
+            "motif": "frame",
+            "image": "pipeline/media/nrta-ai-mogai-takedowns.jpg",
+            "source_lang": "zh",
+            "headline": "AI魔改经典遭处置",
+            "body": "广电总局通报案例：腾讯处置AI魔改《三国演义》等，小红书、爱奇艺处置魔改《红楼梦》短视频。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "remarried-empress-ai-cape",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "The Chosun Ilbo (English)",
+            "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/remarried-empress-ai-cape.png",
+            "source_lang": "en",
+            "headline": "AI助力Disney+斗篷设计",
+            "body": "设计师Seo Seung-yeon称，白斗篷初版设计是AI-generated图像。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "modive-moit-character-chat",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "K-EnterTech Hub",
+            "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/modive-moit-character-chat.jpg",
+            "source_lang": "en",
+            "headline": "AI聊天留住付费剧迷",
+            "body": "在Modive的Moit上，两次付费用户中65%再次付费，锦城大君用户日均 5h05m 。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
-    "lockedCount": 3
+    "lockedCount": 2
   },
   "games": {
     "label": "Games",
     "news": [
       {
-        "id": "ue59-preview2-alltoolsets",
+        "id": "arm-nikki-neural-upscaling",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Wccftech",
-        "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+        "source": "Arm Community Blog",
+        "url": "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/ue59-preview2-alltoolsets.jpg",
-        "headline": "5.9 Preview 2\n向AI智能体开放工具",
-        "body": "Preview 2 默认启用AllToolsets，AI免设置即可编辑Blueprint。",
-        "mini_headline": "UE 5.9 Preview 2 向AI智能体开放",
+        "image": "pipeline/media/arm-nikki-neural-upscaling.png",
+        "headline": "Infinity Nikki\n移动端用上Arm超分",
+        "body": "Infinity Nikki 3.0更新为移动端玩家带来Arm的AI超分辨率技术NSS。",
+        "mini_headline": "Infinity Nikki用上Arm超分",
         "full": {
           "mode": "summary",
           "blocks": [
             {
-              "t": "img",
-              "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+              "t": "p",
+              "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
             },
             {
               "t": "p",
-              "x": "Epic Games发布了Unreal Engine 5.9 Preview 2，在浏览器游戏、AI-assisted开发工作流、渲染、动画和影视级制作方面带来改进。该版本建立在首个5.9 Preview之上，后者引入了实验性的WebAssembly与WebGPU支持，以及多款AI-powered开发工具。"
-            },
-            {
-              "t": "p",
-              "x": "此前，开发者至少需要一个C++类才能将项目打包到网页端。Preview 2取消了这一限制，Blueprint-only项目也能以网页浏览器为目标平台。它还支持将浏览器游戏安装为Progressive Web Apps（PWAs），并加入64-bit WebAssembly（wasm64）以及超过2 GB的内存堆。"
+              "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
             },
             {
               "t": "img",
-              "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-              "cap": "Unreal Engine 5.9借助WebGPU实现硬件加速图形，借助WebAssembly在浏览器中运行；Preview 2将支持扩展到Blueprint-only项目。"
+              "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+              "cap": "Arm GPU与NX神经加速器的协同工作方式"
             },
             {
               "t": "p",
-              "x": "此次更新默认启用AllToolsets插件，已连接的AI智能体无需额外设置，即可使用Unreal Engine 5扩展后的编辑器工具集，涵盖Blueprint编辑、资源管理、场景操作、调试和性能分析。Epic还改进了Model Context Protocol（MCP）集成，为AI-assisted的Blueprint编辑增加了更多保护措施，并扩展了Python脚本功能。实验性的Unreal Canvas工作区将传统内容创作与来自外部生成服务的AI-generated图像、视频和3D网格结合在一起。"
+              "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
+            },
+            {
+              "t": "img",
+              "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+              "cap": "Arm Neural Graphics Development Kit的组成部分"
             },
             {
               "t": "p",
-              "x": "Epic表示，在部分场景下，Movie Render Graph执行图展平的速度现在快了约30倍。Unreal Engine 5.9仍处于预览阶段，不建议用于正式制作。"
+              "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
+            },
+            {
+              "t": "img",
+              "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+              "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
+            },
+            {
+              "t": "p",
+              "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
             }
           ]
         },
@@ -2189,161 +2140,75 @@
         "hasFull": true
       },
       {
-        "id": "unity-cli-assetstore-agents",
+        "id": "aws-agentic-arcade-3d",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Unity Blog",
-        "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+        "source": "AWS Game Tech Blog",
+        "url": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
         "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/unity-cli-assetstore-agents.jpg",
-        "headline": "Unity CLI 打通\nAsset Store与AI",
-        "body": "智能体可搜索Asset Store、从包里只取一个预制件，或生成缺失资源。",
-        "mini_headline": "Unity CLI智能体接入Asset Store",
+        "image": "pipeline/media/aws-agentic-arcade-3d.png",
+        "headline": "AWS Agentic\nArcade把提示变3D游戏",
+        "body": "AWS的Agentic Arcade根据提示生成可玩3D游戏，创意决定交给人类设计师。",
+        "mini_headline": "AWS智能体打造3D游戏",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "inworld-voice-isolator",
+        "id": "ginuwine-sony-beatemup",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Inworld AI",
-        "url": "https://inworld.ai/blog/introducing-voice-isolator",
-        "accent": "#2ec5c5",
-        "motif": "cube",
-        "image": "pipeline/media/inworld-voice-isolator.jpg",
-        "headline": "Inworld 开源\nVoice Isolator",
-        "body": "该模型以Apache 2.0发布，可去除闲聊、音乐和瞬态音，同时保留音色、笑声与呼吸声。",
-        "mini_headline": "Inworld开源Voice Isolator",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "nexon-nexathon-ax",
-        "source_lang": "ko",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "아이뉴스24",
-        "url": "https://www.inews24.com/view/2031396",
-        "accent": "#eb367f",
-        "motif": "cube",
-        "headline": "Nexon内部AX大赛\nNexathon正赛20队",
-        "body": "Nexathon共收到189件作品，20支队伍在正赛中发布了用AI打造的成果。",
-        "mini_headline": "Nexon Nexathon正赛",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "citizen-sleeper-human-made",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+        "source": "Kotaku",
+        "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
         "accent": "#f5a623",
         "motif": "cube",
-        "video": "pipeline/media/citizen-sleeper-human-made.mp4",
-        "poster": "pipeline/media/citizen-sleeper-human-made.jpg",
-        "image": "pipeline/media/citizen-sleeper-human-made.jpg",
-        "headline": "游戏以human-made\n为卖点已成现实",
-        "body": "Damian Martin称发行商希望以human-made为卖点推广其游戏。",
-        "mini_headline": "以human-made为卖点的游戏",
+        "image": "pipeline/media/ginuwine-sony-beatemup.jpg",
+        "headline": "Ginuwine袭击Sony\nAI-made清版格斗游戏",
+        "body": "Ginuwine的AI-made清版游戏让玩家突袭Sony Music总部夺回母带。",
+        "mini_headline": "Ginuwine的AI游戏挑战Sony",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "boston-gta-duckboats",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "image": "pipeline/media/boston-gta-duckboats.jpg",
+        "headline": "Boston工程师\n用AI打造自己的GTA",
+        "body": "软件工程师用AI编程工具和真实地图数据做出以Boston为背景的GTA-style游戏。",
+        "mini_headline": "AI打造的Boston版GTA",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "crack-gstar-sponsor",
+        "source_lang": "ja",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "4Gamer.net",
+        "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+        "accent": "#eb367f",
+        "motif": "cube",
+        "image": "pipeline/media/crack-gstar-sponsor.jpg",
+        "headline": "AI聊天Crack\n任G-STAR主赞助商",
+        "body": "AI角色聊天Crack成为首个担任G-STAR主赞助商的非游戏企业。",
+        "mini_headline": "Crack成为G-STAR门面",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "sony-playunit-ai-patent",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "GamesBeat",
-            "url": "https://gamesbeat.com/sony-patents-ai-that-plays-your-game-while-you-eat-dinner/",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/sony-playunit-ai-patent.jpg",
-            "source_lang": "en",
-            "headline": "Sony为AI代玩申请专利",
-            "body": "Sony的专利为每个任务或场景单独训练AI助手，玩家可随时收回手柄。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "slotbound-ai-solo-hit",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Game*Spark",
-            "url": "http://www.gamespark.jp/article/2026/11/23/175187.html",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/slotbound-ai-solo-hit.jpg",
-            "source_lang": "ja",
-            "headline": "AI制作的Slotbound卖出20万份",
-            "body": "用AI写代码的《Slotbound》在Steam上6天卖出20万份。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "tinybuild-short-reveal-window",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "GamesIndustry.biz",
-            "url": "https://www.gamesindustry.biz/one-way-to-stave-off-ai-clones-minimise-the-gap-between-announcement-and-launch",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "image": "pipeline/media/tinybuild-short-reveal-window.jpg",
-            "source_lang": "en",
-            "headline": "快速发售，抢先AI克隆",
-            "body": "Tinybuild让Probably Stolen公布三个月即发售，AI抄袭者无暇跟进。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "automaton-steam-ai-disclosure",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "AUTOMATON",
-            "url": "https://automaton-media.com/articles/newsjp/20261120-480176/",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/automaton-steam-ai-disclosure.jpg",
-            "source_lang": "ja",
-            "headline": "AI披露与销量的关系",
-            "body": "披露使用AI的Steam作品销量较低，但其中许多可能原本就处于不利地位。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "chesscom-classic-hub-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "The Verge",
-            "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/chesscom-classic-hub-ai.jpg",
-            "source_lang": "en",
-            "headline": "Chess.com的AI-coded Classic平台",
-            "body": "Chess.com小团队用AI加速Classic平台编码，但美术和设计未用AI。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -2681,6 +2546,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "ue59-preview2-alltoolsets",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Wccftech",
+            "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/ue59-preview2-alltoolsets.jpg",
+            "source_lang": "en",
+            "headline": "UE 5.9 Preview 2 向AI智能体开放",
+            "body": "Preview 2 默认启用AllToolsets，AI免设置即可编辑Blueprint。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "unity-cli-assetstore-agents",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Unity Blog",
+            "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/unity-cli-assetstore-agents.jpg",
+            "source_lang": "en",
+            "headline": "Unity CLI智能体接入Asset Store",
+            "body": "智能体可搜索Asset Store、从包里只取一个预制件，或生成缺失资源。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "inworld-voice-isolator",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Inworld AI",
+            "url": "https://inworld.ai/blog/introducing-voice-isolator",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/inworld-voice-isolator.jpg",
+            "source_lang": "en",
+            "headline": "Inworld开源Voice Isolator",
+            "body": "该模型以Apache 2.0发布，可去除闲聊、音乐和瞬态音，同时保留音色、笑声与呼吸声。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "nexon-nexathon-ax",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "아이뉴스24",
+            "url": "https://www.inews24.com/view/2031396",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "source_lang": "ko",
+            "headline": "Nexon Nexathon正赛",
+            "body": "Nexathon共收到189件作品，20支队伍在正赛中发布了用AI打造的成果。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "citizen-sleeper-human-made",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Eurogamer",
+            "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+            "accent": "#f5a623",
+            "motif": "cube",
+            "image": "pipeline/media/citizen-sleeper-human-made.jpg",
+            "source_lang": "en",
+            "headline": "以human-made为卖点的游戏",
+            "body": "Damian Martin称发行商希望以human-made为卖点推广其游戏。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2689,41 +2638,49 @@
     "label": "Books",
     "news": [
       {
-        "id": "onestory-webtoon-170lang",
+        "id": "books-nielsen-deeplearning-pulled",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "엑스포츠뉴스",
-        "url": "https://www.xportsnews.com/article/2224114",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/amp/all/20261129/135109541/1",
         "accent": "#f5a623",
         "motif": "swatch",
-        "image": "pipeline/media/onestory-webtoon-170lang.jpg",
-        "headline": "ONE STORY将网漫\n译成最多170种语言",
-        "body": "ONE STORY将从12月起引入可读取分镜图像与剧集上下文的AI翻译。",
-        "mini_headline": "ONE STORY网漫AI翻译",
+        "image": "pipeline/media/books-nielsen-deeplearning-pulled.jpg",
+        "headline": "免费公开13年的\n深度学习教材下架",
+        "body": "尼尔森以AI企业威胁人类为由，下架了已免费公开13年的深度学习教材。",
+        "mini_headline": "尼尔森下架深度学习教材",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-              "cap": "图片 = ONE STORY"
+              "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+              "cap": "阿斯特拉研究所研究员迈克尔·尼尔森免费公开13年的在线教材《神经网络与深度学习》删除前的页面（左），以及他于27日（当地时间）下架教材后发布的公告。主页截图"
             },
             {
               "t": "p",
-              "x": "在韩国网漫市场向海外拓展之际，借助人工智能技术破解翻译与审校环节瓶颈的尝试正全面展开。据《2025 网漫产业实况调查》，2024年韩国网漫产业销售额为 2조 2,856억 원（韩元），较上年增长4.4%；网漫平台企业与内容提供商均将“海外本地化支持”（54.6%）列为进军海外时最需要的要素。"
+              "x": "量子物理学家、阿斯特拉研究所研究员迈克尔·尼尔森于27日（当地时间）从个人主页删除了被全球开发者视为深度学习入门书的在线教材《神经网络与深度学习》。此时距其免费公开已有13年。"
             },
             {
               "t": "p",
-              "x": "ONE store旗下的网漫·网络小说平台“ONE STORY”计划借助AI缩短本地化所需时间。公司判断，仅靠以人力为主的翻译与审校体系难以供应足够数量的作品，因此将从12月起推进应用AI自动翻译的网漫与网络小说全球服务。"
+              "x": "尼尔森在主页留下的删除公告中解释下架原因称，人工智能（AI）领先企业明知存在灾难性风险，却仍在“让全人类陷入危险”，“我不想为培养助力此事的人才做出哪怕一点贡献”。"
             },
             {
               "t": "p",
-              "x": "网漫若只直译对话框中的台词，很难完整传达场景氛围与人物关系，还需一并把握图像所呈现的情境以及前后剧集的脉络。代表张贤国在19日的记者会上提出构想，将利用能够理解网漫整体脉络的大语言模型，带动进军全球市场。"
+              "x": "这是一本边写代码边学习的实践型教材。读者从第一章起就动手编写识别手写数字的程序，借此掌握AI从数据中学习的深度学习原理。据尼尔森介绍，OpenAI联合创始人格雷格·布罗克曼和Anthropic联合创始人克里斯·奥拉也都把这本书视为自己踏入AI领域的契机。"
             },
             {
               "t": "p",
-              "x": "目标是从英语、日语、中文等主要语种起步，通过AI模型将翻译范围扩大至最多170种语言。创作者也能缩短国内连载与海外上线之间的时间差，凭一部作品同时触达多个国家的读者。"
+              "x": "尼尔森曾任澳大利亚昆士兰大学物理系教授，是累计被引用超过7万7000次的量子计算标准教材《量子计算与量子信息》的合著者。他在2011~2015年撰写深度学习教材时，还预计通用人工智能（AGI）要几十年后才会出现。但他判断，由于领先企业之间“极度鲁莽”的竞争，AI的发展速度远超预期，人类用来准备的时间已严重不足。"
+            },
+            {
+              "t": "p",
+              "x": "尼尔森表示“所有领先企业都在反复做出重大承诺后又推翻”，并点名Anthropic。Anthropic曾在2023年公开表示，如果无法配备与AI能力相称的安全措施，就会停止训练模型，但今年2月修订“负责任扩展政策”时删除了这一条款。当时联合创始人贾里德·卡普兰解释称，在竞争对手领先的情况下，独自停下的承诺毫无意义。"
+            },
+            {
+              "t": "p",
+              "x": "尼尔森就此批评说：“Anthropic今后作出的承诺应被视为‘安全表演’。”对于一直主张应由重视安全的企业主导开发的Anthropic首席执行官（CEO）达里奥·阿莫代伊，他讽刺道：“就像一个一边卖火柴、一边认为自己应该当消防局长的人。”"
             }
           ]
         },
@@ -2732,160 +2689,75 @@
         "hasFull": true
       },
       {
-        "id": "cayman-heritage-books-ai",
+        "id": "knuth-taocp-errata-pause",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "Cayman News Service",
-        "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
+        "source": "MLQ.ai",
+        "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
         "accent": "#0070f3",
         "motif": "swatch",
-        "image": "pipeline/media/cayman-heritage-books-ai.jpg",
-        "headline": "Cayman撤下乡土读物\n因AI-made英雄图像",
-        "body": "Cayman教育部因民众投诉AI图像歪曲英雄形象，从学校撤下了乡土读物。",
-        "mini_headline": "Cayman撤下AI-illustrated图书",
+        "image": "pipeline/media/knuth-taocp-errata-pause.jpg",
+        "headline": "Knuth暂停接收勘误\nAI-aided投稿激增",
+        "body": "Knuth暂停接收著作勘误报告，称AI带来的报告量已超出他的处理能力。",
+        "mini_headline": "Knuth暂停接收勘误报告",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "mcavoy-audio-award-ai",
+        "id": "gigachat-gogol-dead-souls",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "The Bookseller",
-        "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
+        "source": "Taipei Times (Reuters)",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554",
         "accent": "#7928ca",
         "motif": "swatch",
-        "image": "pipeline/media/mcavoy-audio-award-ai.jpg",
-        "headline": "James McAvoy\n呼吁音频业拒绝AI朗读",
-        "body": "凭Recall朗读获British Audio Award的McAvoy呼吁业界拒绝AI。",
-        "mini_headline": "McAvoy：让音频保持人的本色",
+        "image": "pipeline/media/gigachat-gogol-dead-souls.jpg",
+        "headline": "俄罗斯AI续写\nGogol焚毁的那一卷",
+        "body": "Sber的GigaChat写出《死魂灵》第二卷，吸引部分读者，评论界却反应冷淡。",
+        "mini_headline": "AI续写Gogol《死魂灵》",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "munhwa-publisher-ai-survey",
+        "id": "khan-korea-journals-ai-retract",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "문화일보",
-        "url": "https://www.munhwa.com/article/11634527",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202611260700011",
         "accent": "#2ec5c5",
         "motif": "swatch",
-        "image": "pipeline/media/munhwa-publisher-ai-survey.jpg",
-        "headline": "76%出版社已用AI\n编辑们感到迷茫",
-        "body": "76.1%的出版社使用生成式AI，中小出版社正在讨论调整编辑人员。",
-        "mini_headline": "出版编辑陷入迷茫",
+        "image": "pipeline/media/khan-korea-journals-ai-retract.jpg",
+        "headline": "AI学术不端论文\n让学会头疼",
+        "body": "多个学会以AI滥用和虚假参考文献为由，对论文进行处分或撤稿。",
+        "mini_headline": "学会出手处分AI不端论文",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "montreuil-authors-ai-demands",
-        "source_lang": "fr",
+        "id": "delhi-hc-dabus-authorship",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "Livres Hebdo",
-        "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
+        "source": "MediaNama",
+        "url": "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/",
         "accent": "#eb367f",
         "motif": "swatch",
-        "image": "pipeline/media/montreuil-authors-ai-demands.jpg",
-        "headline": "Montreuil作家呼吁\n监管IA（人工智能）",
-        "body": "在Montreuil，作家组织列出对总统大选的诉求，其中包括监管IA。",
-        "mini_headline": "作家呼吁监管IA（人工智能）",
+        "image": "pipeline/media/delhi-hc-dabus-authorship.jpg",
+        "headline": "Delhi高等法院审理\nAI能否成为作者",
+        "body": "Delhi高等法院就Thaler要求承认其AI系统DABUS为作者的上诉发出通知。",
+        "mini_headline": "Delhi法院审理AI作者身份",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "books-horst-ki-stylometry",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Aftenposten",
-            "url": "https://www.aftenposten.no/kultur/i/7PlEnw/joern-lier-horst-og-ki-dette-er-forskjellene-i-spraaket-hans",
-            "accent": "#f5a623",
-            "motif": "swatch",
-            "image": "pipeline/media/books-horst-ki-stylometry.jpg",
-            "source_lang": "no",
-            "headline": "AI(KI)改变了Horst的文风",
-            "body": "Aftenposten分析发现，Horst开始用AI(KI)后，文风出现可量化变化。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-forfatterforbundet-ki-detektor",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Aftenposten",
-            "url": "https://www.aftenposten.no/meninger/debatt/i/aGwpw7/risikerer-vi-at-teknologien-blir-portvokter-for-litteraturen",
-            "accent": "#7928ca",
-            "motif": "swatch",
-            "image": "pipeline/media/books-forfatterforbundet-ki-detektor.jpg",
-            "source_lang": "no",
-            "headline": "书稿被判KI-skrevet遭拒",
-            "body": "Forfatterforbundet警告，不应让AI(KI)检测器充当守门人。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-crime-punishment-ai-translation",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "MBC 뉴스",
-            "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6867722_37012.html",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/books-crime-punishment-ai-translation.jpg",
-            "source_lang": "ko",
-            "headline": "AI与译者，一句之差",
-            "body": "一位陀思妥耶夫斯基译者以《罪与罚》中的一句话，指出AI翻译的局限。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-ai-slop-academic-names",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Inside Higher Ed",
-            "url": "https://www.insidehighered.com/news/faculty/books-publishing/2026/11/13/ai-slop-papers-published-under-prominent-academics-names",
-            "accent": "#eb367f",
-            "motif": "swatch",
-            "image": "pipeline/media/books-ai-slop-academic-names.jpg",
-            "source_lang": "en",
-            "headline": "知名学者名下的AI slop",
-            "body": "署有顶尖研究者姓名的AI-generated论文现身不知名期刊，或会误导博士生。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-scholarlykitchen-bot-taxonomy",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Scholarly Kitchen",
-            "url": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
-            "accent": "#0070f3",
-            "motif": "swatch",
-            "image": "pipeline/media/books-scholarlykitchen-bot-taxonomy.jpg",
-            "source_lang": "en",
-            "headline": "机器人分类法",
-            "body": "一篇客座文章提议建立共享的机器人分类法，帮助出版商衡量和管理AI爬虫与智能体流量。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -3225,6 +3097,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "onestory-webtoon-170lang",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "엑스포츠뉴스",
+            "url": "https://www.xportsnews.com/article/2224114",
+            "accent": "#f5a623",
+            "motif": "swatch",
+            "image": "pipeline/media/onestory-webtoon-170lang.jpg",
+            "source_lang": "ko",
+            "headline": "ONE STORY网漫AI翻译",
+            "body": "ONE STORY将从12月起引入可读取分镜图像与剧集上下文的AI翻译。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "cayman-heritage-books-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Cayman News Service",
+            "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
+            "accent": "#0070f3",
+            "motif": "swatch",
+            "image": "pipeline/media/cayman-heritage-books-ai.jpg",
+            "source_lang": "en",
+            "headline": "Cayman撤下AI-illustrated图书",
+            "body": "Cayman教育部因民众投诉AI图像歪曲英雄形象，从学校撤下了乡土读物。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mcavoy-audio-award-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "The Bookseller",
+            "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
+            "accent": "#7928ca",
+            "motif": "swatch",
+            "image": "pipeline/media/mcavoy-audio-award-ai.jpg",
+            "source_lang": "en",
+            "headline": "McAvoy：让音频保持人的本色",
+            "body": "凭Recall朗读获British Audio Award的McAvoy呼吁业界拒绝AI。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "munhwa-publisher-ai-survey",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "문화일보",
+            "url": "https://www.munhwa.com/article/11634527",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/munhwa-publisher-ai-survey.jpg",
+            "source_lang": "ko",
+            "headline": "出版编辑陷入迷茫",
+            "body": "76.1%的出版社使用生成式AI，中小出版社正在讨论调整编辑人员。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "montreuil-authors-ai-demands",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Livres Hebdo",
+            "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
+            "accent": "#eb367f",
+            "motif": "swatch",
+            "image": "pipeline/media/montreuil-authors-ai-demands.jpg",
+            "source_lang": "fr",
+            "headline": "作家呼吁监管IA（人工智能）",
+            "body": "在Montreuil，作家组织列出对总统大选的诉求，其中包括监管IA。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3233,49 +3190,54 @@
     "label": "Gadgets",
     "news": [
       {
-        "id": "protector-led-pin-deepfake",
+        "id": "lenovo-lecoo-ai-display",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Tom's Hardware",
-        "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+        "source": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
         "accent": "#ff5a4d",
         "motif": "headset",
-        "image": "pipeline/media/protector-led-pin-deepfake.jpg",
-        "headline": "$120的LED胸针\n为真视频打上防伪标记",
-        "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
-        "mini_headline": "LED胸针标记真实视频",
+        "image": "pipeline/media/lenovo-lecoo-ai-display.jpg",
+        "headline": "电池供电的Lecoo屏幕\n也能当显示器用",
+        "body": "Lenovo旗下Lecoo在中国推出24.5英寸便携显示屏，配备AI虚拟形象和剧情搜索。",
+        "mini_headline": "Lecoo电池智能屏",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+              "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+              "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
             },
             {
               "t": "p",
-              "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
-            },
-            {
-              "t": "video",
-              "yt": "UbEV-jBgPRQ"
+              "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
             },
             {
               "t": "p",
-              "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
+              "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
             },
             {
               "t": "img",
-              "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-              "cap": "The Protector"
+              "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
             },
             {
               "t": "p",
-              "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+              "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
             },
             {
               "t": "p",
-              "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
+              "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+            },
+            {
+              "t": "img",
+              "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+              "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+            },
+            {
+              "t": "p",
+              "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
             }
           ]
         },
@@ -3284,162 +3246,77 @@
         "hasFull": true
       },
       {
-        "id": "invisispeech-tongue-silent-speech",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Gadgets",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-        "accent": "#0070f3",
-        "motif": "headset",
-        "video": "pipeline/media/invisispeech-tongue-silent-speech.mp4",
-        "poster": "pipeline/media/invisispeech-tongue-silent-speech.jpg",
-        "image": "pipeline/media/invisispeech-tongue-silent-speech.jpg",
-        "headline": "戴在嘴里的设备\n与AI无声对话",
-        "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
-        "mini_headline": "用舌头向AI无声输入",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "chatgpt-android-agent-teardown",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Gadgets",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
-        "accent": "#7928ca",
-        "motif": "headset",
-        "image": "pipeline/media/chatgpt-android-agent-teardown.jpg",
-        "headline": "ChatGPT或将在\nAndroid上打电话读屏",
-        "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
-        "mini_headline": "ChatGPT Android版瞄准智能体功能",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "lenovo-chatgpt-preload-windows",
+        "id": "bodypark-atom-ai-camera",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
         "source": "Notebookcheck",
-        "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
-        "accent": "#2ec5c5",
+        "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
+        "accent": "#7928ca",
         "motif": "headset",
-        "image": "pipeline/media/lenovo-chatgpt-preload-windows.jpg",
-        "headline": "Lenovo PCs开始\n预装ChatGPT出货",
-        "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
-        "mini_headline": "Lenovo预装ChatGPT",
+        "image": "pipeline/media/bodypark-atom-ai-camera.jpg",
+        "headline": "BodyPark Atom\n能计次数，实时反馈偏弱",
+        "body": "这款磁吸式AI摄像头可追踪772种动作姿态并生成计划，但实时反馈偏弱。",
+        "mini_headline": "BodyPark Atom AI摄像头评测",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "coloros17-ai-subscription-oneplus",
+        "id": "ai-notetaking-earbuds-explainer",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Android Authority",
-        "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
         "accent": "#f5a623",
         "motif": "headset",
-        "image": "pipeline/media/coloros17-ai-subscription-oneplus.jpg",
-        "headline": "ColorOS 17 AI\nOnePlus或将收费",
-        "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
-        "mini_headline": "ColorOS 17 AI或将收费",
+        "image": "pipeline/media/ai-notetaking-earbuds-explainer.jpg",
+        "headline": "AI记录耳机如何\n把对话变成文字",
+        "body": "Plaud和Anker推出耳机形态的AI录音设备，Anker把记录麦克风放在充电盒里。",
+        "mini_headline": "AI记录耳机的工作原理",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "mac-mini-local-ai-guide",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Gadgets",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+        "accent": "#eb367f",
+        "motif": "headset",
+        "image": "pipeline/media/mac-mini-local-ai-guide.jpg",
+        "headline": "Mac mini适合跑\n本地AI模型吗",
+        "body": "Mac mini最高配64GB 统一内存，可容纳比桌面GPUs更大的模型。",
+        "mini_headline": "用于本地AI的Mac mini",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "angry-miao-cyberboard-ai",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Gadgets",
+        "source": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
+        "accent": "#2ec5c5",
+        "motif": "headset",
+        "video": "pipeline/media/angry-miao-cyberboard-ai.mp4",
+        "poster": "pipeline/media/angry-miao-cyberboard-ai.jpg",
+        "image": "pipeline/media/angry-miao-cyberboard-ai.jpg",
+        "headline": "Angry Miao推出\nCyberboard AI",
+        "body": "内置麦克风，支持转写和PC-setting语音指令，仅在Kickstarter发售。",
+        "mini_headline": "Cyberboard AI语音键盘",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "dutch-ap-camera-glasses",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
-            "accent": "#ff5a4d",
-            "motif": "headset",
-            "image": "pipeline/media/dutch-ap-camera-glasses.jpg",
-            "source_lang": "en",
-            "headline": "荷兰监管机构 vs AI眼镜",
-            "body": "荷兰隐私监管机构以旁人隐私和安全为由，呼吁消费者不要购买AI摄像眼镜。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "paradromics-nvidia-bci",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "WIRED",
-            "url": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/",
-            "accent": "#0070f3",
-            "motif": "headset",
-            "image": "pipeline/media/paradromics-nvidia-bci.jpg",
-            "source_lang": "en",
-            "headline": "Nvidia助力Paradromics BCI",
-            "body": "脑机接口公司Paradromics将用Nvidia的计算硬件和软件处理神经数据。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "asus-proart-p14-rtxspark",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Tom's Guide",
-            "url": "https://www.tomsguide.com/computing/laptops/asus-proart-p14-rtx-spark-review",
-            "accent": "#7928ca",
-            "motif": "headset",
-            "image": "pipeline/media/asus-proart-p14-rtxspark.jpg",
-            "source_lang": "en",
-            "headline": "Asus ProArt P14，差一点",
-            "body": "P14配备3K OLED屏和12.5小时续航，但机身纤薄导致功耗受限，高负载时发烫。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "copilot-pc-npu-buying",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/Copilot-PCs-Why-the-NPU-is-no-longer-a-reason-to-buy-a-laptop.1456843.0.html",
-            "accent": "#2ec5c5",
-            "motif": "headset",
-            "image": "pipeline/media/copilot-pc-npu-buying.jpg",
-            "source_lang": "en",
-            "headline": "Copilot+ NPU优势不再",
-            "body": "新芯片普遍超过40 TOPS，本地AI应用也不用NPU，Copilot+标签已无关紧要。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "flowtica-verso-comulytic",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "ZDNET",
-            "url": "https://www.zdnet.com/tech/flowtica-verso-vs-comulytic-note-pro/",
-            "accent": "#f5a623",
-            "motif": "headset",
-            "image": "pipeline/media/flowtica-verso-comulytic.jpg",
-            "source_lang": "en",
-            "headline": "Note Pro胜过Flowtica Verso",
-            "body": "ZDNET继续用不到$130的Note Pro，嫌$299的Verso墨水屏太慢。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -3763,6 +3640,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "protector-led-pin-deepfake",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+            "accent": "#ff5a4d",
+            "motif": "headset",
+            "image": "pipeline/media/protector-led-pin-deepfake.jpg",
+            "source_lang": "en",
+            "headline": "LED胸针标记真实视频",
+            "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "invisispeech-tongue-silent-speech",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
+            "accent": "#0070f3",
+            "motif": "headset",
+            "image": "pipeline/media/invisispeech-tongue-silent-speech.jpg",
+            "source_lang": "en",
+            "headline": "用舌头向AI无声输入",
+            "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "chatgpt-android-agent-teardown",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Digital Trends",
+            "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+            "accent": "#7928ca",
+            "motif": "headset",
+            "image": "pipeline/media/chatgpt-android-agent-teardown.jpg",
+            "source_lang": "en",
+            "headline": "ChatGPT Android版瞄准智能体功能",
+            "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "lenovo-chatgpt-preload-windows",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
+            "accent": "#2ec5c5",
+            "motif": "headset",
+            "image": "pipeline/media/lenovo-chatgpt-preload-windows.jpg",
+            "source_lang": "en",
+            "headline": "Lenovo预装ChatGPT",
+            "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "coloros17-ai-subscription-oneplus",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Android Authority",
+            "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+            "accent": "#f5a623",
+            "motif": "headset",
+            "image": "pipeline/media/coloros17-ai-subscription-oneplus.jpg",
+            "source_lang": "en",
+            "headline": "ColorOS 17 AI或将收费",
+            "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3771,41 +3733,49 @@
     "label": "Science",
     "news": [
       {
-        "id": "tuwien-electron-hop-ai",
-        "source_lang": "en",
+        "id": "gpt6-astra-physics-49of50",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Phys.org",
-        "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+        "source": "동아사이언스 (DongA Science)",
+        "url": "https://www.dongascience.com/news/81122",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/tuwien-electron-hop-ai.jpg",
-        "headline": "AI追踪电子跃迁\n时长延长一千倍",
-        "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
-        "mini_headline": "AI追踪电子跃迁",
+        "image": "pipeline/media/gpt6-astra-physics-49of50.jpg",
+        "headline": "AI攻克理论物理难题\n50道题解出49道",
+        "body": "GPT-6-Astra解出了专家出的50道理论物理题中的49道。",
+        "mini_headline": "AI解出49道物理题",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-              "cap": "人工智能帮助模拟电子在材料中的运动。Credit: Vienna University of Technology"
+              "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+              "cap": "人工智能(AI)接连解出了连理论物理学专家也要花相当长时间才能解决的问题。盖蒂图片库提供"
             },
             {
               "t": "p",
-              "x": "即使所有原子都停留在原位，电子也能从一个原子跳到另一个原子，从而改变原子间的作用力和材料的化学反应活性。量子力学计算可以追踪这一过程，但计算量极大。"
+              "x": "据美国《纽约时报》(NYT)28日(当地时间)报道,印度国际理论科学中心(ICTS)教授苏夫拉特·拉朱和Google DeepMind研究员普拉尼思·内特拉帕利等人利用OpenAI的AI模型“GPT-6-Astra”解出了50道高难度理论物理题中的49道,并于10月在论文预印本网站arXiv上公开了这一研究结果。"
             },
             {
               "t": "p",
-              "x": "“以往的AI方法很快就会碰到极限，尤其是在材料内部电子运动方面，”TU Wien的Michele Reticcioli说。早期模型知道所有原子的位置，却不知道哪些原子承载着额外的局域电子，因此无法可靠地预测作用力。"
+              "x": "研究团队收集了专家在经典物理学、量子场论、统计力学、引力与宇宙学等领域提供的问题。顶尖专家通常一天之内就能解出,但相邻领域的研究者需要长得多的时间。需要发现新物理定律的未解难题没有纳入。"
             },
             {
               "t": "p",
-              "x": "这项发表在ACS Nano上的新方法明确区分了承载额外电子的原子和不承载的原子。研究人员开发了两个神经网络：一个预测电子何时可能离开当前位置，另一个判断电子接下来最可能被困在哪里。"
+              "x": "研究人员没有向AI提供人类的解题提示,但允许其检索文献并编写计算代码。在此条件下,Astra的正确率为98%,Anthropic的“Opus 5.5”为92%。Astra每道题的平均使用成本不到3美元。"
             },
             {
               "t": "p",
-              "x": "传统量子力学模拟只能在极短时间内跟踪材料，而该方法追踪电子在原子间移动的时长延长了一千多倍，且精度没有明显损失。“以前我们只能观察到的氧化钛表面现象，如今首次得到了解释，”Reticcioli说。"
+              "x": "研究团队起初判定Astra答错了多道题,但与出题专家重新核查后发现,原标准答案存在细微的计算错误。专家修正答案后,AI的结果被确认是正确的。"
+            },
+            {
+              "t": "p",
+              "x": "英国伦敦国王学院教授克里斯托弗·赫尔佐格让ChatGPT和Claude选择理论高能物理学课题撰写论文,两个AI在几小时内就完成了初稿。不过,核对计算和润色文字花了约2周时间。"
+            },
+            {
+              "t": "p",
+              "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
             }
           ]
         },
@@ -3814,160 +3784,74 @@
         "hasFull": true
       },
       {
-        "id": "bluequbit-bluesv-simulator",
+        "id": "sunrise3-quiet-sun-magnetism-ai",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Science",
+        "source": "Sync NI (Queen's University Belfast)",
+        "url": "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism",
+        "accent": "#3b6bff",
+        "motif": "sphere",
+        "image": "pipeline/media/sunrise3-quiet-sun-magnetism-ai.jpg",
+        "headline": "在模拟太阳上训练的AI\n读懂真实太阳磁场",
+        "body": "AI约四秒读完Sunrise III望远镜数据，发现quiet-Sun磁场主要沿表面分布。",
+        "mini_headline": "AI揭示隐藏的太阳磁场",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "cambridge-khanmigo-tutor-rct",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Science",
+        "source": "동아사이언스 (DongA Science)",
+        "url": "https://www.dongascience.com/news/81125",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/cambridge-khanmigo-tutor-rct.jpg",
+        "headline": "高难度数学辅导\n人类教师胜过AI",
+        "body": "接受人类教师辅导的学生比使用AI辅导工具的学生觉得题目没那么难。",
+        "mini_headline": "数学辅导,人类教师胜过AI",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "pspb-ai-advice-distrust-gap",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Science",
+        "source": "Phys.org (City St George's, University of London)",
+        "url": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+        "accent": "#7928ca",
+        "motif": "sphere",
+        "image": "pipeline/media/pspb-ai-advice-distrust-gap.jpg",
+        "headline": "不信任AI的人\n照样听从AI建议",
+        "body": "三项实验显示,人们自称更喜欢人类顾问,却以相近程度采纳AI和人类的建议。",
+        "mini_headline": "不信任AI,依赖却未减少",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "fraunhofer-quantum-nn-crossover",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
         "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
-        "accent": "#3b6bff",
-        "motif": "sphere",
-        "image": "pipeline/media/bluequbit-bluesv-simulator.png",
-        "headline": "智能体编写的模拟器\n超越NVIDIA函数库",
-        "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
-        "mini_headline": "智能体打造的模拟器胜出",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "cornell-oneshot-zero-one-law",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Science",
-        "source": "Phys.org",
-        "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
-        "accent": "#7928ca",
-        "motif": "sphere",
-        "image": "pipeline/media/cornell-oneshot-zero-one-law.jpg",
-        "headline": "证明：一次随机实验\n可能就已足够",
-        "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
-        "mini_headline": "一次随机实验即足够",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "verschure-esra-free-will",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Science",
-        "source": "Tech Xplore",
-        "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
+        "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
         "accent": "#eb367f",
         "motif": "sphere",
-        "image": "pipeline/media/verschure-esra-free-will.jpg",
-        "headline": "自由意志被重塑为\n可检验的机器自主性",
-        "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
-        "mini_headline": "检验机器的自由意志",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "jet-model-sae-weight-edit",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Science",
-        "source": "arXiv",
-        "url": "https://arxiv.org/abs/2611.27079",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/jet-model-sae-weight-edit.png",
-        "headline": "智能体改写权重\n修复对撞机AI",
-        "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
-        "mini_headline": "修复对撞机AI",
+        "headline": "量子神经网络训练\n全流程看优势消失",
+        "body": "Fraunhofer IKS与慕尼黑研究人员发现,态制备、读出和梯度开销抵消了量子优势。",
+        "mini_headline": "量子训练失去优势",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "science-mit-multilingual-brain",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "MIT News",
-            "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/science-mit-multilingual-brain.jpg",
-            "source_lang": "en",
-            "headline": "意义共用一套神经编码",
-            "body": "MIT一项研究借助多语言AI模型，发现大脑在21种语言中可能以相同方式编码意义。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-mit-slic-analog-chips",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "MIT News",
-            "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/science-mit-slic-analog-chips.jpg",
-            "source_lang": "en",
-            "headline": "小模型设计模拟芯片",
-            "body": "MIT的SLIC训练让小型生成模型设计模拟电路的水平比肩甚至超越前沿LLMs。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-lio2-dualatom-catalyst",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Nature Communications",
-            "url": "https://www.nature.com/articles/s41467-026-79335-6",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/science-lio2-dualatom-catalyst.png",
-            "source_lang": "en",
-            "headline": "ML优化Li-O2电池催化剂",
-            "body": "机器学习选出Ni-Co催化剂，推动Li-O2电池转向LiOH，循环超过2,000次。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-bath-students-ai-support",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Medical Xpress",
-            "url": "https://medicalxpress.com/news/2026-11-students-ai-mental-health.html",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/science-bath-students-ai-support.jpg",
-            "source_lang": "en",
-            "headline": "学生转向AI寻求支持",
-            "body": "Bath大学调查2,020名UK学生，约四分之一六个月内曾用生成式AI寻求心理支持。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "science-technion-rnn-hidden-structure",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Tech Xplore",
-            "url": "https://techxplore.com/news/2026-11-neural-networks-identically-reveal-hidden.html",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/science-technion-rnn-hidden-structure.jpg",
-            "source_lang": "en",
-            "headline": "孪生网络，暗藏差异",
-            "body": "Technion发现，表现完全相同的RNNs暗藏结构差异，只在学习新任务时才显现。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -4305,6 +4189,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "tuwien-electron-hop-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org",
+            "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/tuwien-electron-hop-ai.jpg",
+            "source_lang": "en",
+            "headline": "AI追踪电子跃迁",
+            "body": "TU Wien用两个神经网络预测电子何时离开原子、下一步又被困在何处。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "bluequbit-bluesv-simulator",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Quantum Computing Report",
+            "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+            "accent": "#3b6bff",
+            "motif": "sphere",
+            "image": "pipeline/media/bluequbit-bluesv-simulator.png",
+            "source_lang": "en",
+            "headline": "智能体打造的模拟器胜出",
+            "body": "BlueQubit的bluesv是经数值预言机验证的模拟器，支持Qiskit与Cirq。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "cornell-oneshot-zero-one-law",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org",
+            "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/cornell-oneshot-zero-one-law.jpg",
+            "source_lang": "en",
+            "headline": "一次随机实验即足够",
+            "body": "PNAS上的证明表明，若某个实验能确定系统方程，几乎任意随机实验也能做到。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "verschure-esra-free-will",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Tech Xplore",
+            "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/verschure-esra-free-will.jpg",
+            "source_lang": "en",
+            "headline": "检验机器的自由意志",
+            "body": "Verschure的ESRA不问AI是否模仿人，而问它是否具备负责任自主的机制。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "jet-model-sae-weight-edit",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "arXiv",
+            "url": "https://arxiv.org/abs/2611.27079",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/jet-model-sae-weight-edit.png",
+            "source_lang": "en",
+            "headline": "修复对撞机AI",
+            "body": "加入一个软中性粒子，喷注基础模型的分类就大幅摇摆，破坏了红外安全性。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4313,35 +4282,41 @@
     "label": "Medicine",
     "news": [
       {
-        "id": "snuh-cxr-osteoporosis-fracture",
-        "source_lang": "en",
+        "id": "medicine-kmle-ai-cheating",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "NEJM AI",
-        "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
+        "source": "메디게이트뉴스",
+        "url": "https://www.medigatenews.com/news/2483378747",
         "accent": "#00897b",
         "motif": "sphere",
-        "headline": "胸部X光预测骨质疏松骨折\n表现超过FRAX",
-        "body": "常规胸片深度学习模型C-index达0.843，优于结合骨密度的FRAX的0.779。",
-        "mini_headline": "胸片可提示骨折风险",
+        "image": "pipeline/media/medicine-kmle-ai-cheating.jpg",
+        "headline": "医师国考陷AI作弊疑云\n考场配备电波探测器",
+        "body": "法规科目满分者增至137人，保健福祉部在考场引入电波探测器。",
+        "mini_headline": "国考AI作弊疑云",
         "full": {
           "mode": "summary",
           "blocks": [
             {
-              "t": "p",
-              "x": "骨密度（BMD）和骨折风险评估工具（FRAX）对骨量减少范围内骨折风险的刻画并不完整，而大部分骨折负担恰恰发生在这一范围。常规胸片可能包含与骨折风险相关的信息，有望在不增加额外影像负担的情况下提供机会性补充。"
+              "t": "img",
+              "src": "https://medigatenews.com/file/news/547046",
+              "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
             },
             {
               "t": "p",
-              "x": "首尔大学医院的研究人员在一家三级医院的53,109名成人中开发了卷积神经网络生存模型，并在来自两家独立机构的85,284名患者中进行了外部验证。所有参与者均在双能X线吸收测定扫描前后1年内拍过胸片。"
+              "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
             },
             {
               "t": "p",
-              "x": "在外部验证队列中，深度学习模型的C-index为0.843，经删失校正的10年AUROC为0.855，高于结合BMD的FRAX（C-index 0.779；10年AUROC 0.785）。在模型中加入FRAX并未明显提升区分度（C-index 0.847）。"
+              "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
             },
             {
               "t": "p",
-              "x": "在骨量减少亚组（n=35,358）中，模型的10年AUROC为0.779，结合BMD的FRAX为0.659，这一优势在不同骨折类型和BMD类别中均保持一致。由于所有参与者均为转诊接受骨密度检查的患者，绝对风险和病例发现的估计仍需在未经筛选的常规胸片人群中进行前瞻性评估。"
+              "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+            },
+            {
+              "t": "p",
+              "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
             }
           ]
         },
@@ -4350,157 +4325,74 @@
         "hasFull": true
       },
       {
-        "id": "simonmed-fracture-worklist-ai",
-        "source_lang": "en",
+        "id": "snuh-niconet-cardiac-output",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "AuntMinnie",
-        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
+        "source": "메디게이트뉴스",
+        "url": "https://www.medigatenews.com/news/1756037983",
         "accent": "#0070f3",
         "motif": "sphere",
-        "headline": "AI分诊让骨折报告\n周转时间缩短逾80%",
-        "body": "在SimonMed的200多家中心，AI优先排序使骨折阳性片报告时间缩短逾80%。",
-        "mini_headline": "AI分诊加快骨折判读",
+        "image": "pipeline/media/snuh-niconet-cardiac-output.jpg",
+        "headline": "首尔大学医院NiCONet\n获食药处2级认证",
+        "body": "仅凭心电图和光电容积脉搏波无创估算心输出量的AI获得制造认证。",
+        "mini_headline": "心输出量AI获认证",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "mayo-gracie-ehr-summary",
+        "id": "mfds-simbi-review-launch",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Medicine",
+        "source": "데일리팜",
+        "url": "https://www.dailypharm.com/user/news/345117",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/mfds-simbi-review-launch.png",
+        "headline": "食药处AI审查官SIMBI\n12月2日启用",
+        "body": "协助药品审查的AI经强化内部验证后，将于12月2日在五松启用。",
+        "mini_headline": "食药处AI“SIMBI”",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "radpair-fujifilm-synapse",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "AuntMinnie",
-        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
+        "source": "PR Newswire (RADPAIR)",
+        "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
         "accent": "#7928ca",
         "motif": "sphere",
-        "headline": "Mayo的GRACIE\n放射科医生每天或省40分钟",
-        "body": "多智能体LLM系统在判读时，从零散的EHR数据中整理出按时间排序的病史。",
-        "mini_headline": "GRACIE为放射科医生节省时间",
+        "image": "pipeline/media/radpair-fujifilm-synapse.jpg",
+        "headline": "RADPAIR智能体AI报告\n进驻Synapse PACS",
+        "body": "RADPAIR将把Genesis AI平台嵌入Fujifilm Synapse PACS。",
+        "mini_headline": "RADPAIR AI进驻Synapse PACS",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "taiwan-ai-bp-coach-rct",
+        "id": "ia-proa-antibiotic-ecuador",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "Hypertension Research (Nature)",
-        "url": "https://www.nature.com/articles/s41440-026-02876-2",
+        "source": "Scientific Reports (Nature)",
+        "url": "https://www.nature.com/articles/s41598-026-79553-4",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/taiwan-ai-bp-coach-rct.png",
-        "headline": "AI助手的表现\n与人工个案管理师相当",
-        "body": "在台湾1,957人试点试验中，AI助手的7-2-2家庭BP监测依从性与个案管理师相当。",
-        "mini_headline": "AI在BP管理上比肩个案管理师",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "philips-advanced-image-insights",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Medicine",
-        "source": "Philips",
-        "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
-        "accent": "#3b6bff",
-        "motif": "sphere",
-        "image": "pipeline/media/philips-advanced-image-insights.jpg",
-        "headline": "Philips推出\n放射科AI应用云平台",
-        "body": "HealthSuite上的新方案将Philips可视化应用与第三方影像AI编排结合。",
-        "mini_headline": "Philips推出影像AI中心",
+        "headline": "Rule-based AI\nEcuador抗生素管理",
+        "body": "一项为期13个月的真实世界研究评估了Ecuador的可解释AI系统IA-PROA。",
+        "mini_headline": "IA-PROA抗生素AI",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "nhs-edith-breast-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo",
-            "accent": "#00897b",
-            "motif": "sphere",
-            "image": "pipeline/media/nhs-edith-breast-ai.jpg",
-            "source_lang": "en",
-            "headline": "NHS试点AI乳腺筛查",
-            "body": "英国近70万名女性将受邀加入EDITH试验，检验AI能否替代两名乳房X光读片者之一。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mhra-mental-health-airlock",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "GOV.UK (MHRA)",
-            "url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/mhra-mental-health-airlock.jpg",
-            "source_lang": "en",
-            "headline": "MHRA推出AI心理健康沙盒",
-            "body": "英国监管机构的Airlock沙盒将检验如何评估和监管AI心理健康工具的安全性。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "photon-chatgpt-rx",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Fierce Healthcare",
-            "url": "https://www.fiercehealthcare.com/health-tech/photon-pharmacy-marketplace-integrated-chatgpt-clinicians",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/photon-chatgpt-rx.jpg",
-            "source_lang": "en",
-            "headline": "在ChatGPT内开处方",
-            "body": "Photon已成为ChatGPT插件，医生可在已在使用的工具中直接开处方。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "heart-failure-drug-ai-kr",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "후생신보",
-            "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99050",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "source_lang": "ko",
-            "headline": "AI预测心衰药效",
-            "body": "新开发的AI可凭16项临床信息，找出心衰治疗药物疗效更大的患者。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "eye-ambient-ai-emr-ophthalmology",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Eye (Nature)",
-            "url": "https://www.nature.com/articles/s41433-026-05028-5",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/eye-ambient-ai-emr-ophthalmology.png",
-            "source_lang": "en",
-            "headline": "眼科诊室的环境式AI",
-            "body": "借助环境式AI完成EMR记录，眼科问诊时间最多缩短了37%。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -4834,6 +4726,88 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "snuh-cxr-osteoporosis-fracture",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "NEJM AI",
+            "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
+            "accent": "#00897b",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "胸片可提示骨折风险",
+            "body": "常规胸片深度学习模型C-index达0.843，优于结合骨密度的FRAX的0.779。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "simonmed-fracture-worklist-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "AuntMinnie",
+            "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "AI分诊加快骨折判读",
+            "body": "在SimonMed的200多家中心，AI优先排序使骨折阳性片报告时间缩短逾80%。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mayo-gracie-ehr-summary",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "AuntMinnie",
+            "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "GRACIE为放射科医生节省时间",
+            "body": "多智能体LLM系统在判读时，从零散的EHR数据中整理出按时间排序的病史。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "taiwan-ai-bp-coach-rct",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Hypertension Research (Nature)",
+            "url": "https://www.nature.com/articles/s41440-026-02876-2",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/taiwan-ai-bp-coach-rct.png",
+            "source_lang": "en",
+            "headline": "AI在BP管理上比肩个案管理师",
+            "body": "在台湾1,957人试点试验中，AI助手的7-2-2家庭BP监测依从性与个案管理师相当。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "philips-advanced-image-insights",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Philips",
+            "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
+            "accent": "#3b6bff",
+            "motif": "sphere",
+            "image": "pipeline/media/philips-advanced-image-insights.jpg",
+            "source_lang": "en",
+            "headline": "Philips推出影像AI中心",
+            "body": "HealthSuite上的新方案将Philips可视化应用与第三方影像AI编排结合。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4842,36 +4816,40 @@
     "label": "Politics",
     "news": [
       {
-        "id": "politics-commons-metr-letter",
+        "id": "politics-australia-dutyofcare",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "The Decoder",
-        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "source": "Digital Watch Observatory",
+        "url": "https://dig.watch/updates/australia-digital-duty-of-care-passes-parliament",
         "accent": "#3b6bff",
         "motif": "cube",
-        "image": "pipeline/media/politics-commons-metr-letter.png",
-        "headline": "英下院要求Anthropic\n提交METR报告全文",
-        "body": "Byrne要求Anthropic于12月4日前交出METR报告全文并说明删节。",
-        "mini_headline": "英下院要求METR报告全文",
+        "image": "pipeline/media/politics-australia-dutyofcare.jpg",
+        "headline": "澳洲数字注意义务法\n覆盖AI聊天机器人",
+        "body": "AI聊天机器人提供商在御准12个月后可被起诉，最高罚全球营收的5%。",
+        "mini_headline": "澳洲AI注意义务法",
         "full": {
-          "mode": "full",
+          "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
+              "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
             },
             {
               "t": "p",
-              "x": "英国(UK)议会要求Anthropic交出一份AI安全报告的未删节版本。下议院商业、创新、科学与贸易委员会主席Liam Byrne在11月27日的信中提出了这一要求，信件寄给了Anthropic英国及爱尔兰业务负责人Pip White。Byrne要求获得METR于11月5日发布的报告的完整未删节副本，该报告关注Anthropic的AI研发在10月加速的速度。"
+              "x": "澳大利亚议会于2026年11月25日通过Online Safety Amendment (Digital Duty of Care) Bill，建立新框架，要求在线服务承担应对严重网络危害的责任。该法适用于社交媒体平台、游戏、应用程序和AI聊天机器人等服务。"
             },
             {
               "t": "p",
-              "x": "AI安全机构METR曾公开表示，Anthropic在发布前删去了报告的主要部分，其中包括该机构称为“最具信息量”的大部分证据。Byrne的调查以AI安全为核心，他要求在12月4日前收到被删内容，并说明删节原因。"
+              "x": "这些服务还须履行具体义务，保护18岁以下用户免受有害内容、行为和功能的影响。根据私人诉权，若违反该义务给个人或群体造成损失或损害，他们可向法院起诉服务提供商。违反义务的提供商可能面临最高为其全球营业额5%或A$109.2 million的罚款，以较高者为准。"
             },
             {
               "t": "p",
-              "x": "METR的报告指出，Anthropic的AI开发存在进一步加速1.3至3倍的重大风险，且未发现明显瓶颈。METR表示，由于Anthropic删去了大部分证据，公众不得不比理想状态更多地依赖评估者的判断。"
+              "x": "“My Feed, My Way”措施要求社交媒体平台让16岁以上用户在个性化信息流与显示其关注账号内容的信息流之间自行选择。该法案修订Online Safety Act 2021，并扩大eSafety Commissioner的权力，包括针对nudify（“一键脱衣”）应用和网站的措施。"
+            },
+            {
+              "t": "p",
+              "x": "Digital Duty of Care条款将在御准（Royal Assent）12个月后生效。将AI聊天机器人纳入其中，使网络安全监管范围扩展到产生AI-generated内容的服务。"
             }
           ]
         },
@@ -4880,161 +4858,74 @@
         "hasFull": true
       },
       {
-        "id": "politics-japan-defense-ai-vision",
-        "source_lang": "ko",
+        "id": "eu-ombudsman-ai-standards",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+        "source": "Euractiv (Rapporteur)",
+        "url": "https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/",
         "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/politics-japan-defense-ai-vision.jpg",
-        "headline": "日本防卫省设立\nAI数据统一管理机构",
-        "body": "日本防卫省将新设AI数据机构，但最终判断与责任仍由人类承担。",
-        "mini_headline": "日本防卫省新设AI机构",
+        "headline": "EU监察员敦促欧委会\n公开标准制定过程",
+        "body": "监察员要求AI Act框架下由业界专家闭门起草的标准提高透明度。",
+        "mini_headline": "监察员施压标准制定",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "politics-poland-palantir-maven",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Politics",
-        "source": "POLITICO Europe",
-        "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/politics-poland-palantir-maven.jpg",
-        "headline": "波兰为Palantir\n$300M 军事AI协议辩护",
-        "body": "波兰国防部长不顾U.S.依赖之忧，为$300M Palantir Maven协议辩护。",
-        "mini_headline": "波兰力挺Palantir协议",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "politics-aisi-monitor-sabotage",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Politics",
-        "source": "The Decoder",
-        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-        "accent": "#eb367f",
-        "motif": "cube",
-        "image": "pipeline/media/politics-aisi-monitor-sabotage.png",
-        "headline": "UK AISI质疑实验室\n如何测试AI代理监控",
-        "body": "UK AISI质疑，模拟破坏测试能否证明AI代理监控系统真正有效。",
-        "mini_headline": "AISI质疑监控测试",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "politics-mims-davies-deepfake",
+        "id": "leics-pcc-ai-meme",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
-        "accent": "#ff5a4d",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj6gd7903o",
+        "accent": "#7928ca",
         "motif": "cube",
-        "video": "pipeline/media/politics-mims-davies-deepfake.mp4",
-        "poster": "pipeline/media/politics-mims-davies-deepfake.jpg",
-        "image": "pipeline/media/politics-mims-davies-deepfake.jpg",
-        "headline": "MP Mims Davies\n遭AI深度伪造色情侵害",
-        "body": "MP Mims Davies称其肖像被用于AI深度伪造色情，并警告这将使女性远离公共生活。",
-        "mini_headline": "MP遭AI深度伪造色情",
+        "image": "pipeline/media/leics-pcc-ai-meme.jpg",
+        "headline": "莱斯特郡PCC的AI梗图\n投诉获小组认定",
+        "body": "在X上发布AI-generated梗图的Reform UK Matthews称不接受裁定。",
+        "mini_headline": "AI梗图投诉获认定",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "donghae-gs-aidc",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Politics",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261128028800017",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "image": "pipeline/media/donghae-gs-aidc.jpg",
+        "headline": "东海市首个\nGW级AIDC开工",
+        "body": "科技信息通信部推出配合明年3月施行的AIDC特别法的支持措施。",
+        "mini_headline": "东海首个GW级AIDC",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "lausd-google-ai-summaries",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Politics",
+        "source": "연합뉴스 (AP)",
+        "url": "https://www.yna.co.kr/view/AKR20261128023900075",
+        "accent": "#f5a623",
+        "motif": "cube",
+        "image": "pipeline/media/lausd-google-ai-summaries.jpg",
+        "headline": "LA学区关闭学生设备\n上的谷歌AI摘要",
+        "body": "谷歌拒绝彻底移除AI功能后，该学区甚至提出可能更换搜索引擎。",
+        "mini_headline": "LA学区屏蔽谷歌AI",
         "lang": "zh",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-24",
-        "cards": [
-          {
-            "id": "bis-megaspeed-entitylist",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Federal Register / BIS",
-            "url": "https://www.federalregister.gov/public-inspection/2026-23999/additions-to-the-entity-list",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "source_lang": "en",
-            "headline": "BIS因芯片问题列入7家企业",
-            "body": "BIS以先进计算物项转用风险为由，将马来西亚、新加坡和泰国的七家企业列入清单。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "grok-spacex-states-suit",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/grok-spacex-states-suit.jpg",
-            "source_lang": "en",
-            "headline": "多州就Grok起诉SpaceX",
-            "body": "俄勒冈和弗吉尼亚州AGs指控Grok仍在生成儿童性虐待图像和未经同意的私密图像。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "hochul-ai-warning-veto",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Gothamist",
-            "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-bill-that-would-have-required-ai-accuracy-warnings",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/hochul-ai-warning-veto.jpg",
-            "source_lang": "en",
-            "headline": "霍楚尔否决AI警示法案",
-            "body": "纽约州州长霍楚尔以言论自由为由，否决了要求AI聊天机器人标注准确性警示的法案。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "ai-glasses-recording-bill",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "연합뉴스",
-            "url": "https://www.yna.co.kr/view/AKR20261123075800017",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/ai-glasses-recording-bill.jpg",
-            "source_lang": "ko",
-            "headline": "AI眼镜须标示拍摄",
-            "body": "李周熙议员提出法案，要求AI智能眼镜强制配备拍摄提示功能。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "nais-science-ai-hub",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "연합뉴스",
-            "url": "https://www.yna.co.kr/view/AKR20261123087300017",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "image": "pipeline/media/nais-science-ai-hub.jpg",
-            "source_lang": "ko",
-            "headline": "打造科学AI枢纽",
-            "body": "裴京勋副总理表示，政府将支持NAIS发展成为科学AI枢纽。",
-            "lang": "zh",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-25",
         "cards": [
@@ -5368,6 +5259,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "cards": [
+          {
+            "id": "politics-commons-metr-letter",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "The Decoder",
+            "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+            "accent": "#3b6bff",
+            "motif": "cube",
+            "image": "pipeline/media/politics-commons-metr-letter.png",
+            "source_lang": "en",
+            "headline": "英下院要求METR报告全文",
+            "body": "Byrne要求Anthropic于12月4日前交出METR报告全文并说明删节。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-japan-defense-ai-vision",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261128029000073",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/politics-japan-defense-ai-vision.jpg",
+            "source_lang": "ko",
+            "headline": "日本防卫省新设AI机构",
+            "body": "日本防卫省将新设AI数据机构，但最终判断与责任仍由人类承担。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-poland-palantir-maven",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/politics-poland-palantir-maven.jpg",
+            "source_lang": "en",
+            "headline": "波兰力挺Palantir协议",
+            "body": "波兰国防部长不顾U.S.依赖之忧，为$300M Palantir Maven协议辩护。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-aisi-monitor-sabotage",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "The Decoder",
+            "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/politics-aisi-monitor-sabotage.png",
+            "source_lang": "en",
+            "headline": "AISI质疑监控测试",
+            "body": "UK AISI质疑，模拟破坏测试能否证明AI代理监控系统真正有效。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "politics-mims-davies-deepfake",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+            "accent": "#ff5a4d",
+            "motif": "cube",
+            "image": "pipeline/media/politics-mims-davies-deepfake.jpg",
+            "source_lang": "en",
+            "headline": "MP遭AI深度伪造色情",
+            "body": "MP Mims Davies称其肖像被用于AI深度伪造色情，并警告这将使女性远离公共生活。",
+            "lang": "zh",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -5385,45 +5361,44 @@
   "medicine",
   "politics"
 ];
-  window.AX_ARCHIVE_TOTAL = 5000;
+  window.AX_ARCHIVE_TOTAL = 5100;
   // back-compat (large-card app reads these until it becomes section-aware):
   window.AX_NEWS = [
   {
-    "id": "willison-svg-illustration",
+    "id": "design-select-primitive-agent",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
-    "tool": "KeyShot",
-    "source": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "accent": "#f5a623",
-    "motif": "sphere",
-    "image": "pipeline/media/willison-svg-illustration.jpg",
-    "headline": "AI插画领域\n代码胜过图像模型",
-    "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
-    "mini_headline": "代码胜过图像模型",
+    "tool": "Design Tokens",
+    "source": "DEV Community",
+    "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
+    "accent": "#2ec5c5",
+    "motif": "swatch",
+    "image": "pipeline/media/design-select-primitive-agent.png",
+    "headline": "让智能体复用Select\n而不是重写样式",
+    "body": "一份设计系统笔记指出，编码智能体应复用仓库的Select原语，以保留键盘和ARIA行为。",
+    "mini_headline": "智能体应复用Select",
     "full": {
       "mode": "summary",
       "blocks": [
         {
-          "t": "p",
-          "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
-        },
-        {
-          "t": "p",
-          "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
-        },
-        {
           "t": "img",
-          "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-          "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
         },
         {
           "t": "p",
-          "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
+          "x": "PR要么通过重新设置原生<select>的样式来添加下拉框，要么自建一个按钮加div选项列表，再配一个useState的open标志。仓库里早已有Select原语，trigger、listbox、typeahead和键盘交互模式都已接好。自制的listbox不能用方向键移动，也不会设置aria-activedescendant。"
         },
         {
           "t": "p",
-          "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
+          "x": "我开始把自制下拉框视为不完整的组件，而不是更轻量的select。教程里的\"custom select\"示例就是一个按钮、一个映射出来的列表和一个click-outside监听器。模型不用找到components/Select也能写出这些。"
+        },
+        {
+          "t": "p",
+          "x": "一条简单的Select规则：新的单选字段下拉框使用现有的Select原语；不要为了仿造设计系统的trigger而重设原生select的样式；不要在功能文件里搭建button-and-div式listbox；新尺寸或multi-select属于原语层面的改动，并要配一个story。如果用户可以输入列表中没有的值，那就是现有的Combobox，而不是Select。"
+        },
+        {
+          "t": "p",
+          "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
         }
       ]
     },
@@ -5432,160 +5407,77 @@
     "hasFull": true
   },
   {
-    "id": "fundacad-mcp-cad",
-    "source_lang": "de",
-    "eyebrow": "AI NEWS",
-    "tool": "Text-to-CAD",
-    "source": "3Druck.com",
-    "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-    "accent": "#7928ca",
-    "motif": "cube",
-    "image": "pipeline/media/fundacad-mcp-cad.jpg",
-    "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
-    "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
-    "mini_headline": "FundaCAD内置MCP",
-    "lang": "zh",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "codesignflo-figma-sync",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "Design Tokens",
-    "source": "DEV Community",
-    "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-    "accent": "#2ec5c5",
-    "motif": "swatch",
-    "image": "pipeline/media/codesignflo-figma-sync.png",
-    "headline": "CoDesignFlo\n让代码保持Figma最新",
-    "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
-    "mini_headline": "代码让Figma保持最新",
-    "lang": "zh",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "photoshop-beta-text-layers",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "Social",
-    "source": "Kim de Been (YouTube)",
-    "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-    "accent": "#ff2d55",
-    "motif": "frame",
-    "image": "pipeline/media/photoshop-beta-text-layers.jpg",
-    "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
-    "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
-    "mini_headline": "Photoshop：扁平文字可编辑",
-    "lang": "zh",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "adobe-robinson-creator-protection",
+    "id": "radio-ga-ga-eink-device",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
     "tool": "AI Workflow",
-    "source": "Creative Bloq",
-    "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+    "source": "designboom",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
     "accent": "#ff5a4d",
     "motif": "frame",
-    "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
-    "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
-    "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
-    "mini_headline": "Adobe谈创作者保护",
+    "image": "pipeline/media/radio-ga-ga-eink-device.jpg",
+    "headline": "收音机式AI设备\n用旋钮取代屏幕",
+    "body": "Harvard GSD的3D-printed收音机配旋钮与e-ink屏，主持词由AI撰写。",
+    "mini_headline": "带旋钮的AI收音机",
+    "lang": "zh",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "uxcollective-claude-code-16x-cut",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "AI Workflow",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+    "accent": "#3b6bff",
+    "motif": "frame",
+    "image": "pipeline/media/uxcollective-claude-code-16x-cut.png",
+    "headline": "设计师主导的流程\nClaude代码最多减16x",
+    "body": "一位设计师称，人工主导的流程让Claude每个版块的代码最多减少97%，设计质量也提升了。",
+    "mini_headline": "Claude代码减少16x",
+    "lang": "zh",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "shadow-dom-inspector-64kb",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Figma",
+    "source": "DEV Community",
+    "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+    "accent": "#0070f3",
+    "motif": "frame",
+    "image": "pipeline/media/shadow-dom-inspector-64kb.png",
+    "headline": "UI截图为何误导\nCursor和Claude",
+    "body": "一名独立开发者称视觉模型会误读截图的间距和颜色，并推出自己的64KB DOM检查器。",
+    "mini_headline": "截图会误导智能体",
+    "lang": "zh",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "ltx25-trainium3-video",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "KeyShot",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "accent": "#f5a623",
+    "motif": "sphere",
+    "video": "pipeline/media/ltx25-trainium3-video.mp4",
+    "poster": "pipeline/media/ltx25-trainium3-video.jpg",
+    "image": "pipeline/media/ltx25-trainium3-video.jpg",
+    "headline": "AWS Trainium3上\n跑LTX-2.5视频",
+    "body": "LTX-2.5在Trainium3上用22至23秒生成10秒、2048x1024有声片段。",
+    "mini_headline": "Trainium3上的LTX-2.5",
     "lang": "zh",
     "hasFull": true,
     "locked": true
   }
 ];
   window.AX_DAYS = [
-  {
-    "date": "2026-11-24",
-    "cards": [
-      {
-        "id": "maxon-plus-agentic-licence",
-        "eyebrow": "AI NEWS",
-        "tool": "Cinema 4D",
-        "source": "Creative Bloq",
-        "url": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/maxon-plus-agentic-licence.jpg",
-        "source_lang": "en",
-        "headline": "Maxon为Cinema 4D加入AI",
-        "body": "Maxon为Cinema 4D和ZBrush推出AI生成工具，并提供AI关闭开关。",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "motif-bhom-buro-happold",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "AEC Magazine",
-        "url": "https://aecmag.com/bim/buro-happold-and-motif-bridge-the-bim-collaboration-divide/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/motif-bhom-buro-happold.jpg",
-        "source_lang": "en",
-        "headline": "Motif智能体调用BHoM计算",
-        "body": "Motif的草图转几何智能体可调用Buro Happold开源BHoM方法确定构件尺寸。",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "lexisnexis-verify-ux-patterns",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "LexisNexis Design (Medium)",
-        "url": "https://medium.com/lexisnexis-design/design-for-the-verify-5-ux-patterns-for-trustworthy-ai-a81e530e36e7",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/lexisnexis-verify-ux-patterns.png",
-        "source_lang": "en",
-        "headline": "为核查而设计AI",
-        "body": "LexisNexis一位设计师分享五种UX模式，帮助专业人士在出错代价高时核查AI输出。",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "design-agent-spacing-scale",
-        "eyebrow": "AI NEWS",
-        "tool": "Design Tokens",
-        "source": "DEV Community",
-        "url": "https://dev.to/sherotree/pin-agent-spacing-to-the-existing-spacing-scale-no-magic-margin-or-padding-values-2je7",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/design-agent-spacing-scale.png",
-        "source_lang": "en",
-        "headline": "拒绝随意的间距值",
-        "body": "把设计系统的间距刻度交给编程智能体，拒绝mt-[13px]这类一次性数值。",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "skecoplant-axen-design-ai",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "EBN",
-        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732724",
-        "accent": "#3b6bff",
-        "motif": "cube",
-        "image": "pipeline/media/skecoplant-axen-design-ai.png",
-        "source_lang": "ko",
-        "headline": "SK ecoplant启用设计AI",
-        "body": "AXen依托积累的设计数据提出布置方案，并找出干涉、给出修改方案。",
-        "lang": "zh",
-        "hasFull": true,
-        "locked": true
-      }
-    ]
-  },
   {
     "date": "2026-11-25",
     "cards": [
@@ -5920,6 +5812,91 @@
         "source_lang": "en",
         "headline": "给智能体喂真实组件",
         "body": "智能体总给出同一种通用定价模块，Clay UI让它们查找并改写真实的开源组件。",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "cards": [
+      {
+        "id": "willison-svg-illustration",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/willison-svg-illustration.jpg",
+        "source_lang": "en",
+        "headline": "代码胜过图像模型",
+        "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "fundacad-mcp-cad",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "3Druck.com",
+        "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "image": "pipeline/media/fundacad-mcp-cad.jpg",
+        "source_lang": "de",
+        "headline": "FundaCAD内置MCP",
+        "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "codesignflo-figma-sync",
+        "eyebrow": "AI NEWS",
+        "tool": "Design Tokens",
+        "source": "DEV Community",
+        "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/codesignflo-figma-sync.png",
+        "source_lang": "en",
+        "headline": "代码让Figma保持最新",
+        "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "photoshop-beta-text-layers",
+        "eyebrow": "AI NEWS",
+        "tool": "Social",
+        "source": "Kim de Been (YouTube)",
+        "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
+        "accent": "#ff2d55",
+        "motif": "frame",
+        "image": "pipeline/media/photoshop-beta-text-layers.jpg",
+        "source_lang": "en",
+        "headline": "Photoshop：扁平文字可编辑",
+        "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "adobe-robinson-creator-protection",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "Creative Bloq",
+        "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/adobe-robinson-creator-protection.jpg",
+        "source_lang": "en",
+        "headline": "Adobe谈创作者保护",
+        "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
         "lang": "zh",
         "hasFull": true,
         "locked": true

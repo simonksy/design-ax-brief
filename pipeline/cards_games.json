@@ -1,221 +1,281 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "games",
   "cards": [
     {
-      "id": "ue59-preview2-alltoolsets",
+      "id": "arm-nikki-neural-upscaling",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "5.9 Preview 2\nAI 에이전트 도구 개방",
-      "body": "Preview 2는 AllToolsets를 켜 AI가 Blueprint를 다룬다.",
-      "mini_headline": "UE 5.9 Preview 2, AI 에이전트에 개방",
+      "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
+      "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
+      "mini_headline": "Infinity Nikki에 Arm 업스케일링",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+      "source": "Arm Community Blog",
+      "url": "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+            "t": "p",
+            "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0을 내놓으면서 게임에 Neural Super Sampling(NSS)을 넣었다. NSS는 모바일용으로 만든 AI-powered 그래픽 업스케일링 엔진이다. GPU 렌더링 부담은 줄이고 고해상도 이미지는 정밀하게 재구성한다."
           },
           {
             "t": "p",
-            "x": "Epic Games가 Unreal Engine 5.9 Preview 2를 공개했다. 브라우저 기반 게임과 AI-assisted 개발 워크플로, 렌더링, 애니메이션, 시네마틱 제작까지 두루 손봤다. 실험적 WebAssembly·WebGPU 지원과 AI-powered 개발 도구 여럿을 처음 내놓은 5.9 Preview의 후속판이다."
-          },
-          {
-            "t": "p",
-            "x": "지금까지는 프로젝트를 웹용으로 패키징하려면 C++ 클래스가 하나 이상 필요했다. Preview 2에서는 이 제약이 사라져 Blueprint-only 프로젝트도 웹 브라우저용으로 빌드할 수 있다. 브라우저 게임을 Progressive Web Apps(PWAs)로 설치하는 기능과 64-bit WebAssembly(wasm64), 2 GB를 넘는 메모리 힙도 지원한다."
+            "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 신경망 그래픽 작업만 맡는 전용 신경망 가속기(NX)를 갖춘 GPU다. NX는 Vulkan용 개방형 ML 확장으로 셰이더 코어와 메모리를 함께 쓰고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
           },
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-            "cap": "Unreal Engine 5.9는 하드웨어 가속 그래픽에 WebGPU를, 브라우저 실행에 WebAssembly를 쓴다. Preview 2부터는 Blueprint-only 프로젝트도 지원한다."
+            "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+            "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
           },
           {
             "t": "p",
-            "x": "AllToolsets 플러그인이 기본으로 켜져, 연결된 AI 에이전트는 따로 설정하지 않아도 Unreal Engine 5의 확장 에디터 툴셋을 쓴다. Blueprint 편집과 에셋 관리, 씬 조작, 디버깅, 성능 분석이 모두 들어 있다. Epic은 Model Context Protocol(MCP) 연동을 다듬고 AI-assisted Blueprint 편집에 안전장치를 더했으며 Python 스크립팅 범위도 넓혔다. 실험 기능 Unreal Canvas 워크스페이스에서는 외부 생성 서비스가 만든 AI-generated 이미지·영상·3D 메시를 기존 콘텐츠 제작에 섞어 쓸 수 있다."
+            "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB짜리 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
+          },
+          {
+            "t": "img",
+            "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+            "cap": "Arm Neural Graphics Development Kit 구성 요소"
           },
           {
             "t": "p",
-            "x": "Epic은 Movie Render Graph의 그래프 플래트닝이 일부 상황에서 약 30배 빨라진다고 밝혔다. Unreal Engine 5.9는 아직 프리뷰라 Epic은 프로덕션에 쓰지 말라고 권한다."
+            "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이 키트로 모델을 자기 게임의 아트 스타일에 맞게 미세 조정하면 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+            "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
+          },
+          {
+            "t": "p",
+            "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Unreal Engine 5.9 Preview 2\nturns on AI agent tools",
-          "body": "Preview 2 turns on AllToolsets by default, giving connected AI agents Blueprint editing and profiling with no setup.",
-          "mini_headline": "UE 5.9 Preview 2 opens to AI agents",
+          "headline": "Infinity Nikki ships Arm\nneural upscaling on mobile",
+          "body": "Infinity Nikki's version 3.0 update brings Arm Neural Super Sampling, an AI upscaler, to mobile players.",
+          "mini_headline": "Infinity Nikki gets\nArm upscaling",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm and Infinity Nikki have partnered to bring Neural Super Sampling (NSS) to the game with the launch of version 3.0 on November 27. Designed for mobile, NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering workload."
               },
               {
                 "t": "p",
-                "x": "Epic Games has released Unreal Engine 5.9 Preview 2, introducing improvements to browser-based gaming, AI-assisted development workflows, rendering, animation, and cinematic production. It builds on the initial 5.9 Preview, which introduced experimental WebAssembly and WebGPU support alongside several AI-powered development tools."
-              },
-              {
-                "t": "p",
-                "x": "Developers previously needed at least one C++ class to package a project for the web. Preview 2 removes this restriction, so Blueprint-only projects can target web browsers. It also adds installing browser games as Progressive Web Apps (PWAs), 64-bit WebAssembly (wasm64) and memory heaps exceeding 2 GB."
+                "x": "Arm introduced the Mali G2-Ultra NX GPU in September 2026, featuring a dedicated neural accelerator (NX) for neural graphics workloads. Through open ML extensions for Vulkan, NX shares memory with shader cores and participates in unified scheduling within the frame budget."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9 leverages WebGPU for hardware-accelerated graphics and WebAssembly for browser-based execution, with Preview 2 expanding support to Blueprint-only projects."
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "How the Arm GPU and NX neural accelerator work together"
               },
               {
                 "t": "p",
-                "x": "The update enables the AllToolsets plugin by default, allowing connected AI agents to access Unreal Engine 5's expanded editor toolsets without additional setup, covering Blueprint editing, asset management, scene manipulation, debugging, and performance analysis. Epic has also improved its Model Context Protocol (MCP) integration, introduced additional safeguards for AI-assisted Blueprint editing, and expanded Python scripting. The experimental Unreal Canvas workspace combines traditional content creation with AI-generated images, videos, and 3D meshes from external generation services."
+                "x": "As Arm's first open source neural graphics technology, NSS renders scenes at a lower resolution, then uses a lightweight kernel prediction network (KPN) of approximately 150 KB to reconstruct high-quality images. It offers three presets: Quality, Balanced and Performance."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Components of the Arm Neural Graphics Development Kit"
               },
               {
                 "t": "p",
-                "x": "Epic says Movie Render Graph now performs graph flattening approximately 30 times faster in some scenarios. Unreal Engine 5.9 remains in preview and is not recommended for production."
+                "x": "Arm's open Neural Graphics Development Kit includes an Unreal Engine plugin, an engine-agnostic SDK, PC-based Vulkan emulation, open pretrained NSS models and the Model Gym training toolkit, so developers can fine-tune models for their own game's art style."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Belt weave and metal ornament with Arm NSS upscaling"
+              },
+              {
+                "t": "p",
+                "x": "In Infinity Nikki, NSS reduces jagged edges, flicker and blur on fabric weaves, sequins and accessories, and substantially reduces GPU demands, freeing compute for frame-rate stability, richer visuals and power management."
               }
             ]
           }
         },
         "ko": {
-          "headline": "5.9 Preview 2\nAI 에이전트 도구 개방",
-          "body": "Preview 2는 AllToolsets를 켜 AI가 Blueprint를 다룬다.",
-          "mini_headline": "UE 5.9 Preview 2, AI 에이전트에 개방",
+          "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
+          "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
+          "mini_headline": "Infinity Nikki에 Arm 업스케일링",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0을 내놓으면서 게임에 Neural Super Sampling(NSS)을 넣었다. NSS는 모바일용으로 만든 AI-powered 그래픽 업스케일링 엔진이다. GPU 렌더링 부담은 줄이고 고해상도 이미지는 정밀하게 재구성한다."
               },
               {
                 "t": "p",
-                "x": "Epic Games가 Unreal Engine 5.9 Preview 2를 공개했다. 브라우저 기반 게임과 AI-assisted 개발 워크플로, 렌더링, 애니메이션, 시네마틱 제작까지 두루 손봤다. 실험적 WebAssembly·WebGPU 지원과 AI-powered 개발 도구 여럿을 처음 내놓은 5.9 Preview의 후속판이다."
-              },
-              {
-                "t": "p",
-                "x": "지금까지는 프로젝트를 웹용으로 패키징하려면 C++ 클래스가 하나 이상 필요했다. Preview 2에서는 이 제약이 사라져 Blueprint-only 프로젝트도 웹 브라우저용으로 빌드할 수 있다. 브라우저 게임을 Progressive Web Apps(PWAs)로 설치하는 기능과 64-bit WebAssembly(wasm64), 2 GB를 넘는 메모리 힙도 지원한다."
+                "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 신경망 그래픽 작업만 맡는 전용 신경망 가속기(NX)를 갖춘 GPU다. NX는 Vulkan용 개방형 ML 확장으로 셰이더 코어와 메모리를 함께 쓰고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9는 하드웨어 가속 그래픽에 WebGPU를, 브라우저 실행에 WebAssembly를 쓴다. Preview 2부터는 Blueprint-only 프로젝트도 지원한다."
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
               },
               {
                 "t": "p",
-                "x": "AllToolsets 플러그인이 기본으로 켜져, 연결된 AI 에이전트는 따로 설정하지 않아도 Unreal Engine 5의 확장 에디터 툴셋을 쓴다. Blueprint 편집과 에셋 관리, 씬 조작, 디버깅, 성능 분석이 모두 들어 있다. Epic은 Model Context Protocol(MCP) 연동을 다듬고 AI-assisted Blueprint 편집에 안전장치를 더했으며 Python 스크립팅 범위도 넓혔다. 실험 기능 Unreal Canvas 워크스페이스에서는 외부 생성 서비스가 만든 AI-generated 이미지·영상·3D 메시를 기존 콘텐츠 제작에 섞어 쓸 수 있다."
+                "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB짜리 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kit 구성 요소"
               },
               {
                 "t": "p",
-                "x": "Epic은 Movie Render Graph의 그래프 플래트닝이 일부 상황에서 약 30배 빨라진다고 밝혔다. Unreal Engine 5.9는 아직 프리뷰라 Epic은 프로덕션에 쓰지 말라고 권한다."
+                "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이 키트로 모델을 자기 게임의 아트 스타일에 맞게 미세 조정하면 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
+              },
+              {
+                "t": "p",
+                "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "5.9 Preview 2\nAIエージェントに開放",
-          "body": "Preview 2はAllToolsetsを既定で有効化しAIがBlueprintを扱う。",
-          "mini_headline": "UE 5.9 Preview 2、AIエージェントに開放",
+          "headline": "Infinity Nikki\nモバイル版にArm超解像",
+          "body": "Infinity Nikki 3.0がArmのAI超解像NSSをモバイルに導入した。",
+          "mini_headline": "Infinity NikkiにArm超解像",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "ArmとInfinity Nikkiが提携し、11月27日のバージョン3.0公開に合わせてNeural Super Sampling（NSS）をゲームに導入した。モバイル向けに設計されたNSSはAI-poweredのグラフィックアップスケーリングエンジンで、GPUのレンダリング負荷を抑えながら精細な高解像度画像を再構成する。"
               },
               {
                 "t": "p",
-                "x": "Epic GamesはUnreal Engine 5.9 Preview 2をリリースした。ブラウザゲーム、AI-assistedな開発ワークフロー、レンダリング、アニメーション、シネマティック制作に改良が加わる。実験的なWebAssemblyとWebGPUのサポートや、複数のAI-poweredな開発ツールを導入した最初の5.9 Previewを土台にしている。"
-              },
-              {
-                "t": "p",
-                "x": "これまでプロジェクトをWeb向けにパッケージ化するには、少なくとも一つのC++クラスが必要だった。Preview 2はこの制限を撤廃し、Blueprint-onlyのプロジェクトでもWebブラウザをターゲットにできるようにした。ブラウザゲームをProgressive Web Apps(PWAs)としてインストールする機能、64-bit WebAssembly(wasm64)、2 GBを超えるメモリヒープにも対応した。"
+                "x": "Armは2026年9月、ニューラルグラフィックス処理専用のニューラルアクセラレーター（NX）を備えたMali G2-Ultra NX GPUを発表した。NXはVulkan向けのオープンなML拡張を通じてシェーダーコアとメモリを共有し、フレーム予算内の統合スケジューリングに加わる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9はハードウェアアクセラレーションによるグラフィックスにWebGPUを、ブラウザ上での実行にWebAssemblyを用いる。Preview 2ではBlueprint-onlyのプロジェクトにも対応を広げた。"
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPUとNXニューラルアクセラレーターの連携の仕組み"
               },
               {
                 "t": "p",
-                "x": "今回のアップデートではAllToolsetsプラグインが既定で有効になり、接続したAIエージェントが追加設定なしでUnreal Engine 5の拡張されたエディタツールセットを使えるようになった。対象はBlueprintの編集、アセット管理、シーン操作、デバッグ、パフォーマンス分析に及ぶ。EpicはModel Context Protocol(MCP)連携も改善し、AI-assistedなBlueprint編集に安全策を追加したほか、Pythonスクリプトも拡充した。実験的なワークスペースUnreal Canvasは、従来のコンテンツ制作と、外部の生成サービスによるAI-generatedな画像、動画、3Dメッシュを組み合わせる。"
+                "x": "Arm初のオープンソースのニューラルグラフィックス技術であるNSSは、シーンを低い解像度でレンダリングした後、約150 KBの軽量なカーネル予測ネットワーク（KPN）で高品質な画像を再構成する。プリセットはQuality、Balanced、Performanceの三つだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kitの構成要素"
               },
               {
                 "t": "p",
-                "x": "Epicによると、Movie Render Graphは一部のシナリオでグラフのフラット化が約30倍速くなった。Unreal Engine 5.9はまだプレビュー段階で、本番制作での使用は推奨されていない。"
+                "x": "ArmのオープンなNeural Graphics Development Kitには、Unreal Engineプラグイン、エンジンを問わないSDK、PC-basedのVulkanエミュレーション、事前学習済みのオープンなNSSモデル、学習ツールキットModel Gymが含まれる。開発者は自分のゲームのアートスタイルに合わせてモデルを微調整できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Arm NSSでアップスケーリングしたベルトの織り目と金属の装飾"
+              },
+              {
+                "t": "p",
+                "x": "Infinity NikkiではNSSが生地の織り目やスパンコール、アクセサリーに出るジャギー、ちらつき、ぼやけを抑える。GPU負荷も大きく下がり、浮いた演算資源をフレームレートの安定、より豊かな映像、電力管理に回せる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "5.9 Preview 2\n向AI智能体开放工具",
-          "body": "Preview 2 默认启用AllToolsets，AI免设置即可编辑Blueprint。",
-          "mini_headline": "UE 5.9 Preview 2 向AI智能体开放",
+          "headline": "Infinity Nikki\n移动端用上Arm超分",
+          "body": "Infinity Nikki 3.0更新为移动端玩家带来Arm的AI超分辨率技术NSS。",
+          "mini_headline": "Infinity Nikki用上Arm超分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
               },
               {
                 "t": "p",
-                "x": "Epic Games发布了Unreal Engine 5.9 Preview 2，在浏览器游戏、AI-assisted开发工作流、渲染、动画和影视级制作方面带来改进。该版本建立在首个5.9 Preview之上，后者引入了实验性的WebAssembly与WebGPU支持，以及多款AI-powered开发工具。"
-              },
-              {
-                "t": "p",
-                "x": "此前，开发者至少需要一个C++类才能将项目打包到网页端。Preview 2取消了这一限制，Blueprint-only项目也能以网页浏览器为目标平台。它还支持将浏览器游戏安装为Progressive Web Apps（PWAs），并加入64-bit WebAssembly（wasm64）以及超过2 GB的内存堆。"
+                "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9借助WebGPU实现硬件加速图形，借助WebAssembly在浏览器中运行；Preview 2将支持扩展到Blueprint-only项目。"
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPU与NX神经加速器的协同工作方式"
               },
               {
                 "t": "p",
-                "x": "此次更新默认启用AllToolsets插件，已连接的AI智能体无需额外设置，即可使用Unreal Engine 5扩展后的编辑器工具集，涵盖Blueprint编辑、资源管理、场景操作、调试和性能分析。Epic还改进了Model Context Protocol（MCP）集成，为AI-assisted的Blueprint编辑增加了更多保护措施，并扩展了Python脚本功能。实验性的Unreal Canvas工作区将传统内容创作与来自外部生成服务的AI-generated图像、视频和3D网格结合在一起。"
+                "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kit的组成部分"
               },
               {
                 "t": "p",
-                "x": "Epic表示，在部分场景下，Movie Render Graph执行图展平的速度现在快了约30倍。Unreal Engine 5.9仍处于预览阶段，不建议用于正式制作。"
+                "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
+              },
+              {
+                "t": "p",
+                "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unreal Engine 5.9 Preview 2\nse abre a los agentes de AI",
-          "body": "Preview 2 activa AllToolsets por defecto y da a los agentes AI conectados edición de Blueprint y perfilado sin ajustes.",
-          "mini_headline": "UE 5.9 Preview 2 se abre a los agentes de AI",
+          "headline": "Infinity Nikki estrena en móvil\nel escalado neuronal de Arm",
+          "body": "La actualización 3.0 de Infinity Nikki lleva Arm Neural Super Sampling, un escalador con AI, a jugadores móviles.",
+          "mini_headline": "Infinity Nikki recibe el escalado de Arm",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm e Infinity Nikki se han asociado para llevar Neural Super Sampling (NSS) al juego con el lanzamiento de la versión 3.0 el 27 de noviembre. Diseñado para móviles, NSS es un motor de escalado gráfico AI-powered que reconstruye imágenes detalladas de alta resolución mientras reduce la carga de renderizado de la GPU."
               },
               {
                 "t": "p",
-                "x": "Epic Games ha lanzado Unreal Engine 5.9 Preview 2, con mejoras en los juegos en navegador, los flujos de desarrollo AI-assisted, el renderizado, la animación y la producción cinemática. La versión parte de la primera 5.9 Preview, que introdujo soporte experimental para WebAssembly y WebGPU junto a varias herramientas de desarrollo AI-powered."
-              },
-              {
-                "t": "p",
-                "x": "Hasta ahora, los desarrolladores necesitaban al menos una clase de C++ para empaquetar un proyecto para la web. Preview 2 elimina esa restricción, de modo que los proyectos Blueprint-only pueden tener como destino los navegadores web. También permite instalar juegos de navegador como Progressive Web Apps (PWAs) y añade WebAssembly de 64-bit (wasm64) y montículos de memoria de más de 2 GB."
+                "x": "Arm presentó la GPU Mali G2-Ultra NX en septiembre de 2026, con un acelerador neuronal dedicado (NX) para cargas de gráficos neuronales. Mediante extensiones ML abiertas para Vulkan, NX comparte memoria con los núcleos de sombreado y participa en una planificación unificada dentro del presupuesto de cada fotograma."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9 usa WebGPU para gráficos acelerados por hardware y WebAssembly para la ejecución en el navegador; Preview 2 amplía el soporte a los proyectos Blueprint-only."
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Cómo funcionan juntos la GPU de Arm y el acelerador neuronal NX"
               },
               {
                 "t": "p",
-                "x": "La actualización activa por defecto el plugin AllToolsets, lo que permite a los agentes AI conectados acceder sin configuración adicional a los conjuntos de herramientas ampliados del editor de Unreal Engine 5: edición de Blueprint, gestión de assets, manipulación de escenas, depuración y análisis de rendimiento. Epic también ha mejorado su integración con Model Context Protocol (MCP), ha añadido salvaguardas para la edición de Blueprint AI-assisted y ha ampliado el scripting en Python. El espacio de trabajo experimental Unreal Canvas combina la creación de contenido tradicional con imágenes, vídeos y mallas 3D AI-generated procedentes de servicios de generación externos."
+                "x": "Como primera tecnología de gráficos neuronales de código abierto de Arm, NSS renderiza las escenas a menor resolución y luego usa una red ligera de predicción de kernels (KPN) de unos 150 KB para reconstruir imágenes de alta calidad. Ofrece tres preajustes: Quality, Balanced y Performance."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Componentes del Arm Neural Graphics Development Kit"
               },
               {
                 "t": "p",
-                "x": "Según Epic, Movie Render Graph realiza ahora el aplanado de grafos unas 30 veces más rápido en algunos escenarios. Unreal Engine 5.9 sigue en fase preview y no se recomienda para producción."
+                "x": "El Neural Graphics Development Kit abierto de Arm incluye un plugin para Unreal Engine, un SDK independiente del motor, emulación de Vulkan PC-based, modelos NSS preentrenados abiertos y el kit de entrenamiento Model Gym, para que los desarrolladores ajusten los modelos al estilo artístico de su juego."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Tejido del cinturón y adorno metálico con escalado Arm NSS"
+              },
+              {
+                "t": "p",
+                "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
               }
             ]
           }
@@ -223,141 +283,181 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "5.9 Preview 2\nAI 에이전트 도구 개방",
-          "body": "Preview 2는 AllToolsets를 켜 AI가 Blueprint를 다룬다.",
-          "mini_headline": "UE 5.9 Preview 2, AI 에이전트에 개방",
+          "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
+          "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
+          "mini_headline": "Infinity Nikki에 Arm 업스케일링",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0 출시와 함께 게임에 Neural Super Sampling(NSS)을 도입했다. 모바일용으로 설계된 NSS는 AI-powered 그래픽 업스케일링 엔진으로, GPU 렌더링 부담을 줄이면서 정밀한 고해상도 이미지를 재구성한다."
               },
               {
                 "t": "p",
-                "x": "Epic Games가 Unreal Engine 5.9 Preview 2를 공개했다. 브라우저 기반 게임, AI-assisted 개발 워크플로, 렌더링, 애니메이션, 시네마틱 제작 전반이 개선됐다. 이번 버전은 실험적 WebAssembly·WebGPU 지원과 여러 AI-powered 개발 도구를 처음 선보인 5.9 Preview를 잇는다."
-              },
-              {
-                "t": "p",
-                "x": "기존에는 프로젝트를 웹용으로 패키징하려면 C++ 클래스가 최소 하나 있어야 했다. Preview 2는 이 제약을 없애 Blueprint-only 프로젝트도 웹 브라우저를 대상으로 삼을 수 있게 했다. 브라우저 게임을 Progressive Web Apps(PWAs)로 설치하는 기능, 64-bit WebAssembly(wasm64), 2 GB를 넘는 메모리 힙도 지원한다."
+                "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 이 GPU는 신경망 그래픽 작업을 위한 전용 신경망 가속기(NX)를 갖췄다. NX는 Vulkan용 개방형 ML 확장을 통해 셰이더 코어와 메모리를 공유하고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9는 하드웨어 가속 그래픽에 WebGPU를, 브라우저 실행에 WebAssembly를 쓰며, Preview 2에서 Blueprint-only 프로젝트까지 지원을 넓혔다."
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
               },
               {
                 "t": "p",
-                "x": "이번 업데이트는 AllToolsets 플러그인을 기본으로 켜, 연결된 AI 에이전트가 별도 설정 없이 Unreal Engine 5의 확장된 에디터 툴셋을 쓸 수 있게 했다. Blueprint 편집, 에셋 관리, 씬 조작, 디버깅, 성능 분석이 여기에 포함된다. Epic은 Model Context Protocol(MCP) 연동을 개선했고, AI-assisted Blueprint 편집에 안전장치를 더했으며, Python 스크립팅도 확장했다. 실험 기능인 Unreal Canvas 워크스페이스는 기존 콘텐츠 제작에 외부 생성 서비스의 AI-generated 이미지, 영상, 3D 메시를 결합한다."
+                "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB 크기의 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kit 구성 요소"
               },
               {
                 "t": "p",
-                "x": "Epic에 따르면 Movie Render Graph는 일부 상황에서 그래프 플래트닝을 약 30배 빠르게 수행한다. Unreal Engine 5.9는 아직 프리뷰 단계이며, Epic은 프로덕션 사용을 권장하지 않는다."
+                "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이를 활용해 자기 게임의 아트 스타일에 맞춰 모델을 미세 조정할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
+              },
+              {
+                "t": "p",
+                "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 낮춰, 남는 연산 자원을 프레임 레이트 안정, 더 풍부한 그래픽, 전력 관리에 돌릴 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "5.9 Preview 2\nAIエージェントに開放",
-          "body": "Preview 2はAllToolsetsを既定で有効化しAIがBlueprintを扱う。",
-          "mini_headline": "UE 5.9 Preview 2、AIエージェントに開放",
+          "headline": "Infinity Nikki\nモバイル版にArm超解像",
+          "body": "Infinity Nikki 3.0がArmのAI超解像NSSをモバイルに導入した。",
+          "mini_headline": "Infinity NikkiにArm超解像",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "ArmとInfinity Nikkiが提携し、11月27日のバージョン3.0公開に合わせてNeural Super Sampling（NSS）をゲームに導入した。モバイル向けに設計されたNSSはAI-poweredのグラフィックアップスケーリングエンジンで、GPUのレンダリング負荷を抑えながら精細な高解像度画像を再構成する。"
               },
               {
                 "t": "p",
-                "x": "Epic GamesはUnreal Engine 5.9 Preview 2をリリースした。ブラウザゲーム、AI-assistedな開発ワークフロー、レンダリング、アニメーション、シネマティック制作に改良が加わる。実験的なWebAssemblyとWebGPUのサポートや、複数のAI-poweredな開発ツールを導入した最初の5.9 Previewを土台にしている。"
-              },
-              {
-                "t": "p",
-                "x": "これまでプロジェクトをWeb向けにパッケージ化するには、少なくとも一つのC++クラスが必要だった。Preview 2はこの制限を撤廃し、Blueprint-onlyのプロジェクトでもWebブラウザをターゲットにできるようにした。ブラウザゲームをProgressive Web Apps(PWAs)としてインストールする機能、64-bit WebAssembly(wasm64)、2 GBを超えるメモリヒープにも対応した。"
+                "x": "Armは2026年9月、ニューラルグラフィックス処理専用のニューラルアクセラレーター（NX）を備えたMali G2-Ultra NX GPUを発表した。NXはVulkan向けのオープンなML拡張を通じてシェーダーコアとメモリを共有し、フレーム予算内の統合スケジューリングに加わる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9はハードウェアアクセラレーションによるグラフィックスにWebGPUを、ブラウザ上での実行にWebAssemblyを用いる。Preview 2ではBlueprint-onlyのプロジェクトにも対応を広げた。"
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPUとNXニューラルアクセラレーターの連携の仕組み"
               },
               {
                 "t": "p",
-                "x": "今回のアップデートではAllToolsetsプラグインが既定で有効になり、接続したAIエージェントが追加設定なしでUnreal Engine 5の拡張されたエディタツールセットを使えるようになった。対象はBlueprintの編集、アセット管理、シーン操作、デバッグ、パフォーマンス分析に及ぶ。EpicはModel Context Protocol(MCP)連携も改善し、AI-assistedなBlueprint編集に安全策を追加したほか、Pythonスクリプトも拡充した。実験的なワークスペースUnreal Canvasは、従来のコンテンツ制作と、外部の生成サービスによるAI-generatedな画像、動画、3Dメッシュを組み合わせる。"
+                "x": "Arm初のオープンソースのニューラルグラフィックス技術であるNSSは、シーンを低い解像度でレンダリングした後、約150 KBの軽量なカーネル予測ネットワーク（KPN）で高品質な画像を再構成する。プリセットはQuality、Balanced、Performanceの三つだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kitの構成要素"
               },
               {
                 "t": "p",
-                "x": "Epicによると、Movie Render Graphは一部のシナリオでグラフのフラット化が約30倍速くなった。Unreal Engine 5.9はまだプレビュー段階で、本番制作での使用は推奨されていない。"
+                "x": "ArmのオープンなNeural Graphics Development Kitには、Unreal Engineプラグイン、エンジンを問わないSDK、PC-basedのVulkanエミュレーション、事前学習済みのオープンなNSSモデル、学習ツールキットModel Gymが含まれる。開発者は自分のゲームのアートスタイルに合わせてモデルを微調整できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Arm NSSでアップスケーリングしたベルトの織り目と金属の装飾"
+              },
+              {
+                "t": "p",
+                "x": "Infinity NikkiではNSSが生地の織り目やスパンコール、アクセサリーに出るジャギー、ちらつき、ぼやけを抑える。GPU負荷も大きく下がり、浮いた演算資源をフレームレートの安定、より豊かな映像、電力管理に回せる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "5.9 Preview 2\n向AI智能体开放工具",
-          "body": "Preview 2 默认启用AllToolsets，AI免设置即可编辑Blueprint。",
-          "mini_headline": "UE 5.9 Preview 2 向AI智能体开放",
+          "headline": "Infinity Nikki\n移动端用上Arm超分",
+          "body": "Infinity Nikki 3.0更新为移动端玩家带来Arm的AI超分辨率技术NSS。",
+          "mini_headline": "Infinity Nikki用上Arm超分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
               },
               {
                 "t": "p",
-                "x": "Epic Games发布了Unreal Engine 5.9 Preview 2，在浏览器游戏、AI-assisted开发工作流、渲染、动画和影视级制作方面带来改进。该版本建立在首个5.9 Preview之上，后者引入了实验性的WebAssembly与WebGPU支持，以及多款AI-powered开发工具。"
-              },
-              {
-                "t": "p",
-                "x": "此前，开发者至少需要一个C++类才能将项目打包到网页端。Preview 2取消了这一限制，Blueprint-only项目也能以网页浏览器为目标平台。它还支持将浏览器游戏安装为Progressive Web Apps（PWAs），并加入64-bit WebAssembly（wasm64）以及超过2 GB的内存堆。"
+                "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9借助WebGPU实现硬件加速图形，借助WebAssembly在浏览器中运行；Preview 2将支持扩展到Blueprint-only项目。"
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Arm GPU与NX神经加速器的协同工作方式"
               },
               {
                 "t": "p",
-                "x": "此次更新默认启用AllToolsets插件，已连接的AI智能体无需额外设置，即可使用Unreal Engine 5扩展后的编辑器工具集，涵盖Blueprint编辑、资源管理、场景操作、调试和性能分析。Epic还改进了Model Context Protocol（MCP）集成，为AI-assisted的Blueprint编辑增加了更多保护措施，并扩展了Python脚本功能。实验性的Unreal Canvas工作区将传统内容创作与来自外部生成服务的AI-generated图像、视频和3D网格结合在一起。"
+                "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Arm Neural Graphics Development Kit的组成部分"
               },
               {
                 "t": "p",
-                "x": "Epic表示，在部分场景下，Movie Render Graph执行图展平的速度现在快了约30倍。Unreal Engine 5.9仍处于预览阶段，不建议用于正式制作。"
+                "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
+              },
+              {
+                "t": "p",
+                "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unreal Engine 5.9 Preview 2\nse abre a los agentes de AI",
-          "body": "Preview 2 activa AllToolsets por defecto y da a los agentes AI conectados edición de Blueprint y perfilado sin ajustes.",
-          "mini_headline": "UE 5.9 Preview 2 se abre a los agentes de AI",
+          "headline": "Infinity Nikki estrena en móvil\nel escalado neuronal de Arm",
+          "body": "La actualización 3.0 de Infinity Nikki lleva Arm Neural Super Sampling, un escalador con AI, a jugadores móviles.",
+          "mini_headline": "Infinity Nikki recibe el escalado de Arm",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+                "t": "p",
+                "x": "Arm e Infinity Nikki se han asociado para llevar Neural Super Sampling (NSS) al juego con el lanzamiento de la versión 3.0 el 27 de noviembre. Diseñado para móviles, NSS es un motor de escalado gráfico AI-powered que reconstruye imágenes detalladas de alta resolución mientras reduce la carga de renderizado de la GPU."
               },
               {
                 "t": "p",
-                "x": "Epic Games ha lanzado Unreal Engine 5.9 Preview 2, con mejoras en los juegos en navegador, los flujos de desarrollo AI-assisted, el renderizado, la animación y la producción cinemática. La versión parte de la primera 5.9 Preview, que introdujo soporte experimental para WebAssembly y WebGPU junto a varias herramientas de desarrollo AI-powered."
-              },
-              {
-                "t": "p",
-                "x": "Hasta ahora, los desarrolladores necesitaban al menos una clase de C++ para empaquetar un proyecto para la web. Preview 2 elimina esa restricción, de modo que los proyectos Blueprint-only pueden tener como destino los navegadores web. También permite instalar juegos de navegador como Progressive Web Apps (PWAs) y añade WebAssembly de 64-bit (wasm64) y montículos de memoria de más de 2 GB."
+                "x": "Arm presentó la GPU Mali G2-Ultra NX en septiembre de 2026, con un acelerador neuronal dedicado (NX) para cargas de gráficos neuronales. Mediante extensiones ML abiertas para Vulkan, NX comparte memoria con los núcleos de sombreado y participa en una planificación unificada dentro del presupuesto de cada fotograma."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
-                "cap": "Unreal Engine 5.9 usa WebGPU para gráficos acelerados por hardware y WebAssembly para la ejecución en el navegador; Preview 2 amplía el soporte a los proyectos Blueprint-only."
+                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+                "cap": "Cómo funcionan juntos la GPU de Arm y el acelerador neuronal NX"
               },
               {
                 "t": "p",
-                "x": "La actualización activa por defecto el plugin AllToolsets, lo que permite a los agentes AI conectados acceder sin configuración adicional a los conjuntos de herramientas ampliados del editor de Unreal Engine 5: edición de Blueprint, gestión de assets, manipulación de escenas, depuración y análisis de rendimiento. Epic también ha mejorado su integración con Model Context Protocol (MCP), ha añadido salvaguardas para la edición de Blueprint AI-assisted y ha ampliado el scripting en Python. El espacio de trabajo experimental Unreal Canvas combina la creación de contenido tradicional con imágenes, vídeos y mallas 3D AI-generated procedentes de servicios de generación externos."
+                "x": "Como primera tecnología de gráficos neuronales de código abierto de Arm, NSS renderiza las escenas a menor resolución y luego usa una red ligera de predicción de kernels (KPN) de unos 150 KB para reconstruir imágenes de alta calidad. Ofrece tres preajustes: Quality, Balanced y Performance."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+                "cap": "Componentes del Arm Neural Graphics Development Kit"
               },
               {
                 "t": "p",
-                "x": "Según Epic, Movie Render Graph realiza ahora el aplanado de grafos unas 30 veces más rápido en algunos escenarios. Unreal Engine 5.9 sigue en fase preview y no se recomienda para producción."
+                "x": "El Neural Graphics Development Kit abierto de Arm incluye un plugin para Unreal Engine, un SDK independiente del motor, emulación de Vulkan PC-based, modelos NSS preentrenados abiertos y el kit de entrenamiento Model Gym, para que los desarrolladores ajusten los modelos al estilo artístico de su juego."
+              },
+              {
+                "t": "img",
+                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+                "cap": "Tejido del cinturón y adorno metálico con escalado Arm NSS"
+              },
+              {
+                "t": "p",
+                "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
               }
             ]
           }
@@ -365,213 +465,279 @@
       }
     },
     {
-      "id": "unity-cli-assetstore-agents",
+      "id": "aws-agentic-arcade-3d",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Unity CLI 연동\nAsset Store·AI",
-      "body": "에이전트가 Asset Store에서 프리팹 하나만 받고, 없는 에셋은 직접 만든다.",
-      "mini_headline": "Unity CLI 에이전트, Asset Store 연결",
+      "headline": "AWS Agentic\nArcade로 3D 게임",
+      "body": "Agentic Arcade에선 프롬프트로 3D 게임을 만들고 결정은 사람이 내린다.",
+      "mini_headline": "AWS 에이전트가 만드는 3D 게임",
       "tool": "Games",
-      "source": "Unity Blog",
-      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "source": "AWS Game Tech Blog",
+      "url": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+            "t": "p",
+            "x": "Agentic Arcade는 사람의 창의성을 가운데 두고 AI로 게임을 만드는 법을 직접 해 보는 자리다. 지난해 데모는 여섯 나라 행사에 나왔고, 참가자들이 만든 게임은 2,500개가 넘는다."
           },
           {
             "t": "p",
-            "x": "이제 Unity CLI로 Claude Code, Codex, Grok Build, Google Antigravity 같은 코딩 에이전트를 Unity Asset Store와 60+ AI 에셋 생성기에 연결할 수 있다. 에이전트가 에셋을 찾아 내려받거나 생성해서 Unity 프로젝트에 곧바로 넣는다. 숲속 공터 블록아웃을 맡기면 Asset Store에서 스타일에 맞는 소나무를 찾아 그 모델 하나만 받아 온다. 소나무가 들어 있던 2 GB 환경 팩을 통째로 받지는 않는다."
-          },
-          {
-            "t": "p",
-            "x": "새 Asset Library 플러그인은 Unity CLI와 맞물려 기존 .unitypackage 형식을 쪼개고, 필요할 때 프리팹을 하나씩 보여 준다. 650 MB짜리 중세 소품 팩 대신 나무통 하나만 가져오는 식이다. 삼각형 수나 애니메이션 리깅 같은 정보도 같이 뜬다."
+            "x": "올해 버전은 AWS re:Invent 2026에서 처음 공개된다. 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 함께 일하지만 결정은 모두 참가자 몫이다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+            "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
           },
           {
             "t": "p",
-            "x": "원하는 에셋이 없으면 에이전트가 CLI로 AI 생성기를 돌린다. 스프라이트, 3D 모델, 효과음 등을 만들고 배경 제거와 업스케일링까지 한다. 견적은 무료다. 생성된 파일마다 어떤 모델과 프롬프트를 썼고 비용이 얼마였는지 기록된다. Unity ID 하나면 스토어와 60+ 모델을 모두 쓸 수 있다."
+            "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 붙는다. 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 한다. 커버 아트와 사운드트랙까지 정하면 아케이드 기계에서 게임을 직접 돌려 본다."
+          },
+          {
+            "t": "img",
+            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+            "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
           },
           {
             "t": "p",
-            "x": "두 기능 모두 오픈 베타다. 무료 에셋은 누구나 Asset Store CLI로 받을 수 있다. AI Generators는 Unity 유료 플랜 전체에 포함되며 플랜의 크레딧 할당량에서 차감된다."
+            "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 이미지와 모델은 검토 에이전트가 하나하나 확인한다. 같은 모델은 NVIDIA DGX Spark 머신에서 로컬로 돌아간다."
+          },
+          {
+            "t": "img",
+            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+            "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
+          },
+          {
+            "t": "p",
+            "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Unity CLI links coding agents\nto Asset Store and AI generators",
-          "body": "Agents can now search the Asset Store, pull one prefab from a pack, or generate a missing asset into the project.",
-          "mini_headline": "Unity CLI agents get the Asset Store",
+          "headline": "AWS Agentic Arcade turns\nprompts into 3D games",
+          "body": "AWS's Agentic Arcade builds playable 3D games from prompts while leaving creative decisions to human designers.",
+          "mini_headline": "AWS agents\nbuild 3D games",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade is a hands-on way to explore how to use AI in game production while keeping human creativity front and center. Last year's demo appeared at events in six countries, and attendees built more than 2,500 games."
               },
               {
                 "t": "p",
-                "x": "The Unity CLI now connects coding agents like Claude Code, Codex, Grok Build, and Google Antigravity to the Unity Asset Store and 60+ AI asset generators, so an agent can find, download, or generate assets directly into a Unity project. Asked to block out a forest clearing, an agent can search the Asset Store, find a pine tree in the right style and download that single model (not the 2 GB environment pack it came in)."
-              },
-              {
-                "t": "p",
-                "x": "The new Asset Library plugin combines with the Unity CLI to break up the old .unitypackage format, so individual prefabs show up when you need them: one wooden barrel, not a 650 MB medieval props pack. It also shows data like triangle count and animation rigging."
+                "x": "This year's edition, debuting at AWS re:Invent 2026, has attendees carry their game on an NFC coin through four zones: Build, Play, Grow and Talk. A crew of AI agents works with them in each zone, and the attendee makes every decision."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "Agentic Arcade 2.0 at re:Invent 2026 (rendered visualization)"
               },
               {
                 "t": "p",
-                "x": "When an asset doesn't exist, the agent can use AI generators through the CLI: sprites, 3D models, sound effects and more, plus background removal and upscaling. Quotes are free, and every generated file records its model, its prompt, and its cost. One Unity ID covers the store and all 60+ models."
+                "x": "In Build, four agents — Kaze, Hana, Tetsu and Rai — help plan the idea, pick a hero and rival from AI-generated 3D models, choose cover art and a soundtrack, and play the game on an arcade machine."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "Asset pipeline showcasing the creation of an animated 3D character"
               },
               {
                 "t": "p",
-                "x": "Both are in open beta. Asset Store CLI access to free assets is available to anyone; the AI Generators are included on all Unity paid plans and use the plan's credit allocation."
+                "x": "The asset pipeline uses Claude Sonnet 5.5 on Amazon Bedrock to write prompts, Qwen-Image for images, Hunyuan3D 2.1 for 3D models and SkinTokens for rigging. A review agent checks each image and model, and NVIDIA DGX Spark machines run the same models locally."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "Zone 2 kart racer game on an arcade machine"
+              },
+              {
+                "t": "p",
+                "x": "Agents do the heavy lifting, such as generating, reviewing, rigging and animating assets. People stay in control, choosing, rerolling and deciding what ships."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Unity CLI 연동\nAsset Store·AI",
-          "body": "에이전트가 Asset Store에서 프리팹 하나만 받고, 없는 에셋은 직접 만든다.",
-          "mini_headline": "Unity CLI 에이전트, Asset Store 연결",
+          "headline": "AWS Agentic\nArcade로 3D 게임",
+          "body": "Agentic Arcade에선 프롬프트로 3D 게임을 만들고 결정은 사람이 내린다.",
+          "mini_headline": "AWS 에이전트가 만드는 3D 게임",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade는 사람의 창의성을 가운데 두고 AI로 게임을 만드는 법을 직접 해 보는 자리다. 지난해 데모는 여섯 나라 행사에 나왔고, 참가자들이 만든 게임은 2,500개가 넘는다."
               },
               {
                 "t": "p",
-                "x": "이제 Unity CLI로 Claude Code, Codex, Grok Build, Google Antigravity 같은 코딩 에이전트를 Unity Asset Store와 60+ AI 에셋 생성기에 연결할 수 있다. 에이전트가 에셋을 찾아 내려받거나 생성해서 Unity 프로젝트에 곧바로 넣는다. 숲속 공터 블록아웃을 맡기면 Asset Store에서 스타일에 맞는 소나무를 찾아 그 모델 하나만 받아 온다. 소나무가 들어 있던 2 GB 환경 팩을 통째로 받지는 않는다."
-              },
-              {
-                "t": "p",
-                "x": "새 Asset Library 플러그인은 Unity CLI와 맞물려 기존 .unitypackage 형식을 쪼개고, 필요할 때 프리팹을 하나씩 보여 준다. 650 MB짜리 중세 소품 팩 대신 나무통 하나만 가져오는 식이다. 삼각형 수나 애니메이션 리깅 같은 정보도 같이 뜬다."
+                "x": "올해 버전은 AWS re:Invent 2026에서 처음 공개된다. 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 함께 일하지만 결정은 모두 참가자 몫이다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
               },
               {
                 "t": "p",
-                "x": "원하는 에셋이 없으면 에이전트가 CLI로 AI 생성기를 돌린다. 스프라이트, 3D 모델, 효과음 등을 만들고 배경 제거와 업스케일링까지 한다. 견적은 무료다. 생성된 파일마다 어떤 모델과 프롬프트를 썼고 비용이 얼마였는지 기록된다. Unity ID 하나면 스토어와 60+ 모델을 모두 쓸 수 있다."
+                "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 붙는다. 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 한다. 커버 아트와 사운드트랙까지 정하면 아케이드 기계에서 게임을 직접 돌려 본다."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
               },
               {
                 "t": "p",
-                "x": "두 기능 모두 오픈 베타다. 무료 에셋은 누구나 Asset Store CLI로 받을 수 있다. AI Generators는 Unity 유료 플랜 전체에 포함되며 플랜의 크레딧 할당량에서 차감된다."
+                "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 이미지와 모델은 검토 에이전트가 하나하나 확인한다. 같은 모델은 NVIDIA DGX Spark 머신에서 로컬로 돌아간다."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
+              },
+              {
+                "t": "p",
+                "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity CLIが連携\nAsset Store・AI",
-          "body": "エージェントがAsset Storeからプレハブを一つだけ取得し、ない素材は生成できる。",
-          "mini_headline": "Unity CLIのエージェントがAsset Storeへ",
+          "headline": "AWS Agentic\nArcadeが3Dゲーム生成",
+          "body": "AWSのAgentic Arcadeはプロンプトから3Dゲームを作り、判断は人に委ねる。",
+          "mini_headline": "AWSのエージェントが3Dゲーム制作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcadeは、人間の創造性を中心に据えたまま、ゲーム制作にAIをどう使うかを実際に体験できる場だ。昨年のデモは六か国のイベントに登場し、参加者は2,500本を超えるゲームを作った。"
               },
               {
                 "t": "p",
-                "x": "Unity CLIは、Claude Code、Codex、Grok Build、Google AntigravityといったコーディングエージェントをUnity Asset Storeと60+のAIアセット生成ツールにつなぐようになった。エージェントはアセットを探し、ダウンロードし、あるいは生成してUnityプロジェクトに直接取り込める。森の中の空き地のブロックアウトを頼まれたエージェントは、Asset Storeを検索して雰囲気に合う松の木を見つけ、そのモデル一つだけをダウンロードできる(元の2 GBの環境パックごとではない)。"
-              },
-              {
-                "t": "p",
-                "x": "新しいAsset LibraryプラグインはUnity CLIと組み合わさって従来の.unitypackage形式を分解し、必要なときに個々のプレハブを表示する。650 MBの中世小道具パックではなく、木樽一つというわけだ。三角形数やアニメーションのリギングといったデータも表示する。"
+                "x": "AWS re:Invent 2026でデビューする今年版では、参加者が自分のゲームをNFCコインに入れて、Build、Play、Grow、Talkの四つのゾーンを巡る。各ゾーンではAIエージェントのチームが参加者と共に作業し、すべての判断は参加者が下す。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026のAgentic Arcade 2.0（レンダリングによる可視化）"
               },
               {
                 "t": "p",
-                "x": "アセットが存在しない場合、エージェントはCLI経由でAI生成ツールを使える。スプライト、3Dモデル、効果音などを生成でき、背景除去やアップスケーリングにも対応する。見積もりは無料で、生成されたファイルにはそれぞれモデル、プロンプト、コストが記録される。一つのUnity IDでストアと60+のモデルすべてを利用できる。"
+                "x": "Buildでは、Kaze、Hana、Tetsu、Raiの四体のエージェントが、アイデアの企画、AI-generatedの3Dモデルからの主人公とライバルの選択、カバーアートとサウンドトラックの決定を手伝い、アーケード筐体でゲームをプレイさせる。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "アニメーション付き3Dキャラクターの制作を示すアセットパイプライン"
               },
               {
                 "t": "p",
-                "x": "いずれもオープンベータだ。無料アセットへのAsset Store CLIアクセスは誰でも利用でき、AI GeneratorsはUnityのすべての有料プランに含まれ、プランのクレジット枠を消費する。"
+                "x": "アセットパイプラインでは、プロンプト作成にAmazon Bedrock上のClaude Sonnet 5.5、画像にQwen-Image、3DモデルにHunyuan3D 2.1、リギングにSkinTokensを使う。レビュー用エージェントが画像とモデルを一つひとつ確認し、NVIDIA DGX Sparkマシンが同じモデルをローカルで動かす。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "アーケード筐体で動くZone 2のカートレースゲーム"
+              },
+              {
+                "t": "p",
+                "x": "生成、レビュー、リギング、アニメーションといった重い作業はエージェントが担う。何を選び、何をやり直し、何を出すかは人間が決める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity CLI 打通\nAsset Store与AI",
-          "body": "智能体可搜索Asset Store、从包里只取一个预制件，或生成缺失资源。",
-          "mini_headline": "Unity CLI智能体接入Asset Store",
+          "headline": "AWS Agentic\nArcade把提示变3D游戏",
+          "body": "AWS的Agentic Arcade根据提示生成可玩3D游戏，创意决定交给人类设计师。",
+          "mini_headline": "AWS智能体打造3D游戏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade让人亲手探索如何在游戏制作中运用AI，同时把人的创造力放在核心位置。去年的演示亮相六个国家的活动，参与者做出了2,500多款游戏。"
               },
               {
                 "t": "p",
-                "x": "Unity CLI现已把Claude Code、Codex、Grok Build和Google Antigravity等编程智能体接入Unity Asset Store及60+款AI资源生成器，智能体可以直接在Unity项目中查找、下载或生成资源。比如让它搭建一片林间空地的白模，智能体可以搜索Asset Store，找到风格合适的松树，并只下载这一个模型（而不是它所在的2 GB环境资源包）。"
-              },
-              {
-                "t": "p",
-                "x": "新的Asset Library插件与Unity CLI配合，拆开旧的.unitypackage格式，让单个预制件在需要时出现：一只木桶，而不是一整套650 MB的中世纪道具包。它还会显示三角面数和动画绑定等数据。"
+                "x": "今年的版本在AWS re:Invent 2026首次亮相，参与者把自己的游戏存在NFC硬币里，依次走过Build、Play、Grow和Talk四个区域。每个区域都有一组AI智能体与参与者协作，所有决定都由参与者做出。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026上的Agentic Arcade 2.0（渲染效果图）"
               },
               {
                 "t": "p",
-                "x": "当某个资源不存在时，智能体可以通过CLI调用AI生成器：精灵图、3D模型、音效等，还能去除背景和放大画质。报价免费，每个生成文件都会记录所用模型、提示词和费用。一个Unity ID即可通用商店和全部60+款模型。"
+                "x": "在Build区，Kaze、Hana、Tetsu和Rai四个智能体帮助参与者构思创意，从AI-generated 3D模型中挑选主角和对手，选定封面图和配乐，并在街机上试玩游戏。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "展示动画3D角色制作过程的资产管线"
               },
               {
                 "t": "p",
-                "x": "两项功能均处于公开测试阶段。任何人都可通过Asset Store CLI获取免费资源；AI Generators包含在所有Unity付费方案中，并消耗方案的积分额度。"
+                "x": "资产管线用Amazon Bedrock上的Claude Sonnet 5.5撰写提示词，用Qwen-Image生成图像，用Hunyuan3D 2.1生成3D模型，用SkinTokens完成绑定。一个审核智能体逐一检查每张图像和每个模型，NVIDIA DGX Spark机器则在本地运行同样的模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "街机上的Zone 2卡丁车竞速游戏"
+              },
+              {
+                "t": "p",
+                "x": "生成、审核、绑定和制作动画等繁重工作由智能体承担。选择什么、重新生成什么、最终发布什么，仍由人掌控。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity CLI conecta agentes\na Asset Store y generadores AI",
-          "body": "Los agentes ya buscan en Asset Store, sacan un solo prefab de un paquete o generan en el proyecto un asset ausente.",
-          "mini_headline": "Los agentes de Unity CLI llegan a Asset Store",
+          "headline": "AWS Agentic Arcade convierte\nprompts en juegos 3D",
+          "body": "Agentic Arcade de AWS crea juegos 3D jugables desde prompts y deja las decisiones creativas a diseñadores humanos.",
+          "mini_headline": "Agentes de AWS crean juegos 3D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade es una forma práctica de explorar cómo usar la AI en la producción de juegos sin quitarle el protagonismo a la creatividad humana. La demo del año pasado se presentó en eventos de seis países y los asistentes crearon más de 2,500 juegos."
               },
               {
                 "t": "p",
-                "x": "Unity CLI conecta ahora agentes de programación como Claude Code, Codex, Grok Build y Google Antigravity con Unity Asset Store y con 60+ generadores de assets con AI, de modo que un agente puede buscar, descargar o generar assets directamente en un proyecto de Unity. Si se le pide bloquear un claro en el bosque, un agente puede buscar en Asset Store, encontrar un pino del estilo adecuado y descargar solo ese modelo (no el paquete de entorno de 2 GB en el que venía)."
-              },
-              {
-                "t": "p",
-                "x": "El nuevo plugin Asset Library se combina con Unity CLI para descomponer el antiguo formato .unitypackage, de modo que los prefabs individuales aparecen cuando se necesitan: un barril de madera, no un paquete de objetos medievales de 650 MB. También muestra datos como el número de triángulos y el rigging de animación."
+                "x": "La edición de este año, que debuta en AWS re:Invent 2026, hace que los asistentes lleven su juego en una moneda NFC por cuatro zonas: Build, Play, Grow y Talk. En cada zona trabaja con ellos un equipo de agentes de AI, y el asistente toma todas las decisiones."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "Agentic Arcade 2.0 en re:Invent 2026 (visualización renderizada)"
               },
               {
                 "t": "p",
-                "x": "Cuando un asset no existe, el agente puede usar generadores de AI a través de la CLI: sprites, modelos 3D, efectos de sonido y más, además de eliminación de fondos y escalado. Los presupuestos son gratuitos, y cada archivo generado registra su modelo, su prompt y su coste. Un solo Unity ID cubre la tienda y los 60+ modelos."
+                "x": "En Build, cuatro agentes —Kaze, Hana, Tetsu y Rai— ayudan a planear la idea, elegir un héroe y un rival entre modelos 3D AI-generated, escoger la portada y la banda sonora, y jugar en una máquina arcade."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "Canal de assets que muestra la creación de un personaje 3D animado"
               },
               {
                 "t": "p",
-                "x": "Ambos están en beta abierta. El acceso de Asset Store CLI a los assets gratuitos está disponible para cualquiera; los AI Generators se incluyen en todos los planes de pago de Unity y consumen la asignación de créditos del plan."
+                "x": "El canal de assets usa Claude Sonnet 5.5 en Amazon Bedrock para escribir prompts, Qwen-Image para imágenes, Hunyuan3D 2.1 para modelos 3D y SkinTokens para el rigging. Un agente revisor comprueba cada imagen y modelo, y máquinas NVIDIA DGX Spark ejecutan los mismos modelos en local."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "Juego de carreras de karts de la Zone 2 en una máquina arcade"
+              },
+              {
+                "t": "p",
+                "x": "Los agentes hacen el trabajo pesado, como generar, revisar, riggear y animar los assets. Las personas mantienen el control: eligen, vuelven a generar y deciden qué se publica."
               }
             ]
           }
@@ -579,137 +745,181 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Unity CLI 연동\nAsset Store·AI",
-          "body": "에이전트가 Asset Store에서 프리팹 하나만 받거나 없는 에셋을 만든다.",
-          "mini_headline": "Unity CLI 에이전트, Asset Store 연결",
+          "headline": "AWS Agentic\nArcade로 3D 게임",
+          "body": "Agentic Arcade는 프롬프트로 3D 게임을 만들고 결정은 사람이 한다.",
+          "mini_headline": "AWS 에이전트가 만드는 3D 게임",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade는 사람의 창의성을 중심에 둔 채 게임 제작에 AI를 활용하는 법을 직접 체험해 보는 자리다. 지난해 데모는 여섯 나라의 행사에 등장했고, 참가자들은 게임을 2,500개 넘게 만들었다."
               },
               {
                 "t": "p",
-                "x": "Unity CLI가 이제 Claude Code, Codex, Grok Build, Google Antigravity 같은 코딩 에이전트를 Unity Asset Store와 60+ AI 에셋 생성기에 연결한다. 에이전트는 에셋을 찾고, 내려받고, 생성해 Unity 프로젝트에 바로 넣을 수 있다. 숲속 공터의 블록아웃을 맡기면 에이전트는 Asset Store를 검색해 스타일에 맞는 소나무를 찾고, 그 모델 하나만 내려받는다(원래 담겨 있던 2 GB 환경 팩 전체가 아니다)."
-              },
-              {
-                "t": "p",
-                "x": "새 Asset Library 플러그인은 Unity CLI와 함께 기존 .unitypackage 형식을 쪼개, 필요한 순간 개별 프리팹을 보여 준다. 650 MB짜리 중세 소품 팩이 아니라 나무통 하나를 가져오는 식이다. 삼각형 수, 애니메이션 리깅 같은 데이터도 함께 표시한다."
+                "x": "AWS re:Invent 2026에서 처음 선보이는 올해 버전에서 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 참가자와 함께 일하고, 모든 결정은 참가자가 내린다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
               },
               {
                 "t": "p",
-                "x": "필요한 에셋이 없으면 에이전트는 CLI로 AI 생성기를 쓸 수 있다. 스프라이트, 3D 모델, 효과음 등을 만들고 배경 제거와 업스케일링도 한다. 견적은 무료이며, 생성된 파일마다 사용한 모델, 프롬프트, 비용이 남는다. Unity ID 하나로 스토어와 60+ 모델 전부를 쓸 수 있다."
+                "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 하고, 커버 아트와 사운드트랙을 정한 뒤 아케이드 기계에서 게임을 해 보게 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
               },
               {
                 "t": "p",
-                "x": "두 기능 모두 오픈 베타다. 무료 에셋에 대한 Asset Store CLI 접근은 누구나 쓸 수 있고, AI Generators는 모든 Unity 유료 플랜에 포함되며 플랜의 크레딧 할당량을 사용한다."
+                "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 검토 에이전트가 이미지와 모델을 하나하나 확인하고, NVIDIA DGX Spark 머신이 같은 모델을 로컬에서 돌린다."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
+              },
+              {
+                "t": "p",
+                "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity CLIが連携\nAsset Store・AI",
-          "body": "エージェントがAsset Storeからプレハブを一つだけ取得し、ない素材は生成できる。",
-          "mini_headline": "Unity CLIのエージェントがAsset Storeへ",
+          "headline": "AWS Agentic\nArcadeが3Dゲーム生成",
+          "body": "AWSのAgentic Arcadeはプロンプトから3Dゲームを作り、判断は人に委ねる。",
+          "mini_headline": "AWSのエージェントが3Dゲーム制作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcadeは、人間の創造性を中心に据えたまま、ゲーム制作にAIをどう使うかを実際に体験できる場だ。昨年のデモは六か国のイベントに登場し、参加者は2,500本を超えるゲームを作った。"
               },
               {
                 "t": "p",
-                "x": "Unity CLIは、Claude Code、Codex、Grok Build、Google AntigravityといったコーディングエージェントをUnity Asset Storeと60+のAIアセット生成ツールにつなぐようになった。エージェントはアセットを探し、ダウンロードし、あるいは生成してUnityプロジェクトに直接取り込める。森の中の空き地のブロックアウトを頼まれたエージェントは、Asset Storeを検索して雰囲気に合う松の木を見つけ、そのモデル一つだけをダウンロードできる(元の2 GBの環境パックごとではない)。"
-              },
-              {
-                "t": "p",
-                "x": "新しいAsset LibraryプラグインはUnity CLIと組み合わさって従来の.unitypackage形式を分解し、必要なときに個々のプレハブを表示する。650 MBの中世小道具パックではなく、木樽一つというわけだ。三角形数やアニメーションのリギングといったデータも表示する。"
+                "x": "AWS re:Invent 2026でデビューする今年版では、参加者が自分のゲームをNFCコインに入れて、Build、Play、Grow、Talkの四つのゾーンを巡る。各ゾーンではAIエージェントのチームが参加者と共に作業し、すべての判断は参加者が下す。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026のAgentic Arcade 2.0（レンダリングによる可視化）"
               },
               {
                 "t": "p",
-                "x": "アセットが存在しない場合、エージェントはCLI経由でAI生成ツールを使える。スプライト、3Dモデル、効果音などを生成でき、背景除去やアップスケーリングにも対応する。見積もりは無料で、生成されたファイルにはそれぞれモデル、プロンプト、コストが記録される。一つのUnity IDでストアと60+のモデルすべてを利用できる。"
+                "x": "Buildでは、Kaze、Hana、Tetsu、Raiの四体のエージェントが、アイデアの企画、AI-generatedの3Dモデルからの主人公とライバルの選択、カバーアートとサウンドトラックの決定を手伝い、アーケード筐体でゲームをプレイさせる。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "アニメーション付き3Dキャラクターの制作を示すアセットパイプライン"
               },
               {
                 "t": "p",
-                "x": "いずれもオープンベータだ。無料アセットへのAsset Store CLIアクセスは誰でも利用でき、AI GeneratorsはUnityのすべての有料プランに含まれ、プランのクレジット枠を消費する。"
+                "x": "アセットパイプラインでは、プロンプト作成にAmazon Bedrock上のClaude Sonnet 5.5、画像にQwen-Image、3DモデルにHunyuan3D 2.1、リギングにSkinTokensを使う。レビュー用エージェントが画像とモデルを一つひとつ確認し、NVIDIA DGX Sparkマシンが同じモデルをローカルで動かす。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "アーケード筐体で動くZone 2のカートレースゲーム"
+              },
+              {
+                "t": "p",
+                "x": "生成、レビュー、リギング、アニメーションといった重い作業はエージェントが担う。何を選び、何をやり直し、何を出すかは人間が決める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity CLI 打通\nAsset Store与AI",
-          "body": "智能体可搜索Asset Store、从包里只取一个预制件，或生成缺失资源。",
-          "mini_headline": "Unity CLI智能体接入Asset Store",
+          "headline": "AWS Agentic\nArcade把提示变3D游戏",
+          "body": "AWS的Agentic Arcade根据提示生成可玩3D游戏，创意决定交给人类设计师。",
+          "mini_headline": "AWS智能体打造3D游戏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade让人亲手探索如何在游戏制作中运用AI，同时把人的创造力放在核心位置。去年的演示亮相六个国家的活动，参与者做出了2,500多款游戏。"
               },
               {
                 "t": "p",
-                "x": "Unity CLI现已把Claude Code、Codex、Grok Build和Google Antigravity等编程智能体接入Unity Asset Store及60+款AI资源生成器，智能体可以直接在Unity项目中查找、下载或生成资源。比如让它搭建一片林间空地的白模，智能体可以搜索Asset Store，找到风格合适的松树，并只下载这一个模型（而不是它所在的2 GB环境资源包）。"
-              },
-              {
-                "t": "p",
-                "x": "新的Asset Library插件与Unity CLI配合，拆开旧的.unitypackage格式，让单个预制件在需要时出现：一只木桶，而不是一整套650 MB的中世纪道具包。它还会显示三角面数和动画绑定等数据。"
+                "x": "今年的版本在AWS re:Invent 2026首次亮相，参与者把自己的游戏存在NFC硬币里，依次走过Build、Play、Grow和Talk四个区域。每个区域都有一组AI智能体与参与者协作，所有决定都由参与者做出。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "re:Invent 2026上的Agentic Arcade 2.0（渲染效果图）"
               },
               {
                 "t": "p",
-                "x": "当某个资源不存在时，智能体可以通过CLI调用AI生成器：精灵图、3D模型、音效等，还能去除背景和放大画质。报价免费，每个生成文件都会记录所用模型、提示词和费用。一个Unity ID即可通用商店和全部60+款模型。"
+                "x": "在Build区，Kaze、Hana、Tetsu和Rai四个智能体帮助参与者构思创意，从AI-generated 3D模型中挑选主角和对手，选定封面图和配乐，并在街机上试玩游戏。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "展示动画3D角色制作过程的资产管线"
               },
               {
                 "t": "p",
-                "x": "两项功能均处于公开测试阶段。任何人都可通过Asset Store CLI获取免费资源；AI Generators包含在所有Unity付费方案中，并消耗方案的积分额度。"
+                "x": "资产管线用Amazon Bedrock上的Claude Sonnet 5.5撰写提示词，用Qwen-Image生成图像，用Hunyuan3D 2.1生成3D模型，用SkinTokens完成绑定。一个审核智能体逐一检查每张图像和每个模型，NVIDIA DGX Spark机器则在本地运行同样的模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "街机上的Zone 2卡丁车竞速游戏"
+              },
+              {
+                "t": "p",
+                "x": "生成、审核、绑定和制作动画等繁重工作由智能体承担。选择什么、重新生成什么、最终发布什么，仍由人掌控。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity CLI conecta agentes\na Asset Store y generadores AI",
-          "body": "Los agentes ya buscan en Asset Store, sacan un solo prefab de un paquete o generan en el proyecto un asset ausente.",
-          "mini_headline": "Los agentes de Unity CLI llegan a Asset Store",
+          "headline": "AWS Agentic Arcade convierte\nprompts en juegos 3D",
+          "body": "Agentic Arcade de AWS crea juegos 3D jugables desde prompts y deja las decisiones creativas a diseñadores humanos.",
+          "mini_headline": "Agentes de AWS crean juegos 3D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/975d6169fac725a6b18b73f40b74ac123490055c-2291x1391.png"
+                "t": "p",
+                "x": "Agentic Arcade es una forma práctica de explorar cómo usar la AI en la producción de juegos sin quitarle el protagonismo a la creatividad humana. La demo del año pasado se presentó en eventos de seis países y los asistentes crearon más de 2,500 juegos."
               },
               {
                 "t": "p",
-                "x": "Unity CLI conecta ahora agentes de programación como Claude Code, Codex, Grok Build y Google Antigravity con Unity Asset Store y con 60+ generadores de assets con AI, de modo que un agente puede buscar, descargar o generar assets directamente en un proyecto de Unity. Si se le pide bloquear un claro en el bosque, un agente puede buscar en Asset Store, encontrar un pino del estilo adecuado y descargar solo ese modelo (no el paquete de entorno de 2 GB en el que venía)."
-              },
-              {
-                "t": "p",
-                "x": "El nuevo plugin Asset Library se combina con Unity CLI para descomponer el antiguo formato .unitypackage, de modo que los prefabs individuales aparecen cuando se necesitan: un barril de madera, no un paquete de objetos medievales de 650 MB. También muestra datos como el número de triángulos y el rigging de animación."
+                "x": "La edición de este año, que debuta en AWS re:Invent 2026, hace que los asistentes lleven su juego en una moneda NFC por cuatro zonas: Build, Play, Grow y Talk. En cada zona trabaja con ellos un equipo de agentes de AI, y el asistente toma todas las decisiones."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/3f1893beb101e864ed0fc563e0deebbd5e4f6107-2559x1391.png"
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+                "cap": "Agentic Arcade 2.0 en re:Invent 2026 (visualización renderizada)"
               },
               {
                 "t": "p",
-                "x": "Cuando un asset no existe, el agente puede usar generadores de AI a través de la CLI: sprites, modelos 3D, efectos de sonido y más, además de eliminación de fondos y escalado. Los presupuestos son gratuitos, y cada archivo generado registra su modelo, su prompt y su coste. Un solo Unity ID cubre la tienda y los 60+ modelos."
+                "x": "En Build, cuatro agentes —Kaze, Hana, Tetsu y Rai— ayudan a planear la idea, elegir un héroe y un rival entre modelos 3D AI-generated, escoger la portada y la banda sonora, y jugar en una máquina arcade."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+                "cap": "Canal de assets que muestra la creación de un personaje 3D animado"
               },
               {
                 "t": "p",
-                "x": "Ambos están en beta abierta. El acceso de Asset Store CLI a los assets gratuitos está disponible para cualquiera; los AI Generators se incluyen en todos los planes de pago de Unity y consumen la asignación de créditos del plan."
+                "x": "El canal de assets usa Claude Sonnet 5.5 en Amazon Bedrock para escribir prompts, Qwen-Image para imágenes, Hunyuan3D 2.1 para modelos 3D y SkinTokens para el rigging. Un agente revisor comprueba cada imagen y modelo, y máquinas NVIDIA DGX Spark ejecutan los mismos modelos en local."
+              },
+              {
+                "t": "img",
+                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+                "cap": "Juego de carreras de karts de la Zone 2 en una máquina arcade"
+              },
+              {
+                "t": "p",
+                "x": "Los agentes hacen el trabajo pesado, como generar, revisar, riggear y animar los assets. Las personas mantienen el control: eligen, vuelven a generar y deciden qué se publica."
               }
             ]
           }
@@ -717,189 +927,171 @@
       }
     },
     {
-      "id": "inworld-voice-isolator",
+      "id": "ginuwine-sony-beatemup",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Inworld 첫 오픈소스\nVoice Isolator",
-      "body": "Apache 2.0 모델로 잡담·음악·과도음은 지우고 음색·웃음·숨소리는 남긴다.",
-      "mini_headline": "Inworld, Voice Isolator 오픈소스 공개",
+      "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
+      "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
+      "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
       "tool": "Games",
-      "source": "Inworld AI",
-      "url": "https://inworld.ai/blog/introducing-voice-isolator",
-      "accent": "#2ec5c5",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
+      "accent": "#f5a623",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+            "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+            "cap": "My Ride: The Ginuwine Story Game"
           },
           {
             "t": "p",
-            "x": "Inworld가 첫 오픈소스 모델 Voice Isolator를 공개했다. 녹음된 목소리의 음색과 숨소리, 레벨은 그대로 두고 배경 잡담과 음악, 과도음만 걷어 내는 모델이다. 48 kHz에서 작동하고 체크포인트는 두 가지다. 기존 녹음에서 최고 품질을 내는 오프라인 모델과, 20 ms 룩어헤드로 스트리밍하는 라이브 애플리케이션용 실시간 모델이다."
+            "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라는 글과 함께 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 적었다."
           },
           {
             "t": "p",
-            "x": "디노이저 대부분은 웃음과 숨소리, 한숨을 잡음으로 여겨 지운다. Voice Isolator는 이 소리를 남기도록 학습했다. 실시간 대화에서 이런 소리는 음성 에이전트에게 많은 신호를 주고, 에이전트가 언제 말을 받을지 가늠하는 데도 쓰인다."
+            "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격하고 마스터 테이프를 되찾는다. 장르는 beat-em-up 격투로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 중간중간 녹음 스튜디오에 들러 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울리기도 한다."
           },
           {
             "t": "p",
-            "x": "Inworld는 오픈소스 모델을 평가하려고 여러 언어와 조건의 실제 발화를 모아 VIBE(Voice Isolation Benchmark and Evals)를 만들었다. 시험한 오픈소스 디노이저 중에서는 자사 모델이 가장 좋은 성능을 냈다. VIBE는 당분간 공개하지 않는다. 가중치는 Hugging Face에서 받을 수 있고 모델은 CUDA, Apple 실리콘, CPUs에서 돈다."
-          },
-          {
-            "t": "p",
-            "x": "Voice Isolator는 지금은 디노이징만 한다. 후속 학습이나 실시간 speech-to-text에 편향이 끼어들지 않게 하려는 선택이다. 라이선스는 Apache 2.0이며 GitHub와 Hugging Face에서 받을 수 있다."
+            "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 고맙다고 했다. 제작자는 거리낌 없이 AI로 게임을 만들었다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 잘 지키지 못한다. 어디를 봐도 갓 생긴 빗물 웅덩이투성이고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 것처럼 보인다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Inworld open-sources\nits Voice Isolator model",
-          "body": "Released under Apache 2.0, it strips chatter, music and transients while keeping timbre, laughs and breaths.",
-          "mini_headline": "Inworld open-sources Voice Isolator",
+          "headline": "Ginuwine releases an AI-made\nbeat-em-up about Sony",
+          "body": "Ginuwine's AI-made beat-em-up has players raid Sony Music's headquarters to recover his master tapes.",
+          "mini_headline": "Ginuwine's AI game\ntakes on Sony",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "Today we're releasing our first open-source model: Voice Isolator. It keeps the voice as it was recorded, with its timbre, breaths and level, and removes background chatter, music and transients. It works at 48 kHz and ships as two checkpoints: an offline model for the best quality on existing recordings, and a realtime model that streams with 20 ms of look-ahead for live applications."
+                "x": "'90s R&B sensation Ginuwine just dropped his own AI-developed game about robbing Sony. “yall play my game this weekend while you wait for me,” he posted, “the premise is to get my masters back from my label and live free and get what’s owed to me after over 30 years let’s see how far you make it”"
               },
               {
                 "t": "p",
-                "x": "Most denoisers treat a laugh, a breath or a sigh as noise and take it out. Voice Isolator is trained to keep them. In a live conversation, those sounds tell a voice agent a lot, and keeping them helps the agent decide when to respond."
+                "x": "In My Ride: The Ginuwine Story Game, you play as the musician as he raids Sony Music’s headquarters to recover the master tapes. A beat-em-up brawler, you’ll punch and kick security guards as sirens blare out. In between, you’ll hang out in the recording studio with AI-made likenesses of Missy Elliott, Timbaland, Magoo, Static Major and Aaliyah."
               },
               {
                 "t": "p",
-                "x": "Inworld built VIBE (Voice Isolation Benchmark and Evals), a multilingual, multi-condition set of real utterances, to score open-source models; its models performed best among the open-source denoisers it tested. VIBE is a private benchmark for now. The weights download from Hugging Face, and the model runs on CUDA, Apple silicon and CPUs."
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolator currently only does denoising, so that it introduces no bias into downstream training or realtime speech-to-text. It is available under Apache 2.0 on GitHub and Hugging Face."
+                "x": "Ginuwine thanked Anderson Westfield for creating the game, who unabashedly did so using AI. As is often the case, what is rendered struggles with object permanence: everything is covered in fresh rain puddles, and Ginuwine’s avatar seems to hover a few inches off the ground."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Inworld 첫 오픈소스\nVoice Isolator",
-          "body": "Apache 2.0 모델로 잡담·음악·과도음은 지우고 음색·웃음·숨소리는 남긴다.",
-          "mini_headline": "Inworld, Voice Isolator 오픈소스 공개",
+          "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
+          "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
+          "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "Inworld가 첫 오픈소스 모델 Voice Isolator를 공개했다. 녹음된 목소리의 음색과 숨소리, 레벨은 그대로 두고 배경 잡담과 음악, 과도음만 걷어 내는 모델이다. 48 kHz에서 작동하고 체크포인트는 두 가지다. 기존 녹음에서 최고 품질을 내는 오프라인 모델과, 20 ms 룩어헤드로 스트리밍하는 라이브 애플리케이션용 실시간 모델이다."
+                "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라는 글과 함께 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 적었다."
               },
               {
                 "t": "p",
-                "x": "디노이저 대부분은 웃음과 숨소리, 한숨을 잡음으로 여겨 지운다. Voice Isolator는 이 소리를 남기도록 학습했다. 실시간 대화에서 이런 소리는 음성 에이전트에게 많은 신호를 주고, 에이전트가 언제 말을 받을지 가늠하는 데도 쓰인다."
+                "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격하고 마스터 테이프를 되찾는다. 장르는 beat-em-up 격투로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 중간중간 녹음 스튜디오에 들러 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울리기도 한다."
               },
               {
                 "t": "p",
-                "x": "Inworld는 오픈소스 모델을 평가하려고 여러 언어와 조건의 실제 발화를 모아 VIBE(Voice Isolation Benchmark and Evals)를 만들었다. 시험한 오픈소스 디노이저 중에서는 자사 모델이 가장 좋은 성능을 냈다. VIBE는 당분간 공개하지 않는다. 가중치는 Hugging Face에서 받을 수 있고 모델은 CUDA, Apple 실리콘, CPUs에서 돈다."
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolator는 지금은 디노이징만 한다. 후속 학습이나 실시간 speech-to-text에 편향이 끼어들지 않게 하려는 선택이다. 라이선스는 Apache 2.0이며 GitHub와 Hugging Face에서 받을 수 있다."
+                "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 고맙다고 했다. 제작자는 거리낌 없이 AI로 게임을 만들었다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 잘 지키지 못한다. 어디를 봐도 갓 생긴 빗물 웅덩이투성이고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 것처럼 보인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Inworldが公開\nVoice Isolator",
-          "body": "Apache 2.0で公開され、雑談や音楽、過渡音を除き、音色や笑い声、息遣いは残す。",
-          "mini_headline": "Inworld、Voice Isolatorをオープンソース化",
+          "headline": "GinuwineがSony\nを襲うAI-made新作",
+          "body": "GinuwineのAI-made格闘ゲームはSony Music本社からマスターを奪還する。",
+          "mini_headline": "GinuwineのAIゲーム、Sonyに挑む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "本日、当社初のオープンソースモデルVoice Isolatorを公開する。声を録音されたとおりに、音色、息遣い、レベルまで保ったまま、背景の雑談、音楽、過渡音を取り除く。48 kHzで動作し、二つのチェックポイントで提供される。既存の録音で最高品質を得るためのオフラインモデルと、ライブ用途向けに20 msの先読みでストリーミングするリアルタイムモデルだ。"
+                "x": "'90sのR&BスターGinuwineが、Sonyから奪うことをテーマにした自作のAI-developedゲームを公開した。「俺を待つ間、今週末は俺のゲームをやってくれ」と彼は投稿し、「設定は、レーベルから俺のマスターを取り戻して自由に生き、30年以上経った今、俺に支払われるべきものを手にすることだ。どこまで行けるか見てみよう」と続けた。"
               },
               {
                 "t": "p",
-                "x": "多くのノイズ除去ツールは、笑い声や息、ため息をノイズとみなして消してしまう。Voice Isolatorはそれらを残すよう学習されている。ライブの会話では、こうした音が音声エージェントに多くを伝え、残しておくことでエージェントが応答のタイミングを判断しやすくなる。"
+                "x": "My Ride: The Ginuwine Story Gameでは、プレイヤーはこのミュージシャンとなり、マスターテープを取り戻すためSony Music本社を襲撃する。beat-em-upの格闘ゲームで、サイレンが鳴り響くなか警備員を殴り、蹴り倒す。その合間には、レコーディングスタジオでMissy Elliott、Timbaland、Magoo、Static Major、AaliyahのAI-madeの分身と過ごす。"
               },
               {
                 "t": "p",
-                "x": "Inworldはオープンソースモデルを評価するため、実際の発話を多言語・多条件で集めたVIBE(Voice Isolation Benchmark and Evals)を構築した。テストしたオープンソースのノイズ除去ツールの中で、同社のモデルが最も高い性能を示した。VIBEは現時点では非公開のベンチマークだ。重みはHugging Faceからダウンロードでき、モデルはCUDA、Appleシリコン、CPUsで動作する。"
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolatorは現在ノイズ除去のみを行う。下流の学習やリアルタイムのspeech-to-textにバイアスを持ち込まないためだ。Apache 2.0のもとでGitHubとHugging Faceから入手できる。"
+                "x": "Ginuwineはゲームを制作したAnderson Westfieldに感謝を述べた。Westfieldは臆面もなくAIを使って制作した。よくあることだが、描画された世界は物体の永続性を保てていない。あらゆる場所が雨上がりの水たまりに覆われ、Ginuwineのアバターは地面から数インチ浮いているように見える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Inworld 开源\nVoice Isolator",
-          "body": "该模型以Apache 2.0发布，可去除闲聊、音乐和瞬态音，同时保留音色、笑声与呼吸声。",
-          "mini_headline": "Inworld开源Voice Isolator",
+          "headline": "Ginuwine袭击Sony\nAI-made清版格斗游戏",
+          "body": "Ginuwine的AI-made清版游戏让玩家突袭Sony Music总部夺回母带。",
+          "mini_headline": "Ginuwine的AI游戏挑战Sony",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "今天，我们发布首个开源模型：Voice Isolator。它按原样保留录制下来的人声，包括音色、呼吸声和电平，同时去除背景闲聊、音乐和瞬态音。模型以48 kHz运行，提供两个检查点：一个是针对已有录音、追求最佳音质的离线模型，另一个是面向直播类应用、以20 ms前瞻进行流式处理的实时模型。"
+                "x": "'90s R&B巨星Ginuwine刚刚推出了一款以抢劫Sony为题材、由AI-developed的自制游戏。“等我的时候，这个周末大家来玩我的游戏，”他发帖称，“玩法就是从我的唱片公司拿回我的母带，自由地活着，拿回30多年来欠我的东西，看看你们能走多远”"
               },
               {
                 "t": "p",
-                "x": "大多数降噪工具会把笑声、呼吸声或叹息当作噪声去掉，而Voice Isolator经过训练会保留它们。在实时对话中，这些声音能向语音智能体传递大量信息，保留它们有助于智能体判断何时回应。"
+                "x": "在My Ride: The Ginuwine Story Game中，玩家扮演这位音乐人，突袭Sony Music总部夺回母带。这是一款beat-em-up清版格斗游戏，玩家要在刺耳的警报声中拳打脚踢保安。关卡之间，玩家会在录音室里与Missy Elliott、Timbaland、Magoo、Static Major和Aaliyah的AI-made形象相处。"
               },
               {
                 "t": "p",
-                "x": "Inworld构建了VIBE（Voice Isolation Benchmark and Evals），这是一套多语言、多条件的真实语音数据集，用于给开源模型打分；在其测试的开源降噪模型中，Inworld的模型表现最好。VIBE目前仍是非公开基准。模型权重可从Hugging Face下载，并可在CUDA、Apple芯片和CPUs上运行。"
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolator目前只做降噪，以免给下游训练或实时speech-to-text带来偏差。它以Apache 2.0许可在GitHub和Hugging Face上提供。"
+                "x": "Ginuwine感谢Anderson Westfield制作了这款游戏，后者毫不讳言自己使用了AI。和常见情况一样，渲染出的画面难以保持物体恒存性：到处都是刚下过雨的水坑，Ginuwine的形象似乎悬浮在离地几英寸的地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Inworld abre el código\nde su modelo Voice Isolator",
-          "body": "Publicado bajo Apache 2.0, elimina charlas, música y transitorios, y conserva el timbre, las risas y la respiración.",
-          "mini_headline": "Inworld libera Voice Isolator como código abierto",
+          "headline": "Ginuwine lanza un beat-em-up\nAI-made contra Sony",
+          "body": "El beat-em-up AI-made de Ginuwine lleva a asaltar la sede de Sony Music para recuperar sus cintas maestras.",
+          "mini_headline": "El juego de IA de Ginuwine\nse enfrenta a Sony",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "Hoy publicamos nuestro primer modelo de código abierto: Voice Isolator. Conserva la voz tal como se grabó, con su timbre, sus respiraciones y su nivel, y elimina las conversaciones de fondo, la música y los transitorios. Funciona a 48 kHz y se distribuye en dos checkpoints: un modelo offline para obtener la mejor calidad en grabaciones existentes y un modelo en tiempo real que procesa en streaming con 20 ms de anticipación para aplicaciones en directo."
+                "x": "Ginuwine, estrella del R&B de los '90s, acaba de lanzar su propio juego AI-developed sobre robar a Sony. “jueguen mi juego este fin de semana mientras me esperan”, publicó, “la premisa es recuperar mis masters de mi sello, vivir libre y conseguir lo que me deben después de más de 30 años, veamos hasta dónde llegan”"
               },
               {
                 "t": "p",
-                "x": "La mayoría de los eliminadores de ruido tratan una risa, una respiración o un suspiro como ruido y los quitan. Voice Isolator está entrenado para conservarlos. En una conversación en directo, esos sonidos le dicen mucho a un agente de voz, y conservarlos le ayuda a decidir cuándo responder."
+                "x": "En My Ride: The Ginuwine Story Game, el jugador controla al músico mientras asalta la sede de Sony Music para recuperar las cintas maestras. Es un beat-em-up en el que se golpea y patea a guardias de seguridad mientras suenan las sirenas. Entre una fase y otra, se pasa el rato en el estudio de grabación con réplicas AI-made de Missy Elliott, Timbaland, Magoo, Static Major y Aaliyah."
               },
               {
                 "t": "p",
-                "x": "Inworld creó VIBE (Voice Isolation Benchmark and Evals), un conjunto multilingüe y multicondición de enunciados reales, para evaluar modelos de código abierto; sus modelos obtuvieron los mejores resultados entre los eliminadores de ruido de código abierto que probó. Por ahora, VIBE es un benchmark privado. Los pesos se descargan desde Hugging Face, y el modelo funciona en CUDA, Apple silicon y CPUs."
-              },
-              {
-                "t": "p",
-                "x": "Por ahora, Voice Isolator solo elimina ruido, para no introducir sesgos en el entrenamiento posterior ni en la transcripción speech-to-text en tiempo real. Está disponible bajo Apache 2.0 en GitHub y Hugging Face."
+                "x": "Ginuwine agradeció a Anderson Westfield la creación del juego, que este hizo sin reparos con AI. Como suele ocurrir, lo que se renderiza tiene problemas con la permanencia de los objetos: todo está cubierto de charcos de lluvia recientes y el avatar de Ginuwine parece flotar a unas pulgadas del suelo."
               }
             ]
           }
@@ -907,121 +1099,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Inworld 오픈소스화\nVoice Isolator",
-          "body": "Apache 2.0 모델로, 잡담·음악·과도음은 빼고 음색·웃음·숨소리는 남긴다.",
-          "mini_headline": "Inworld, Voice Isolator 오픈소스 공개",
+          "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
+          "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
+          "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "오늘 첫 오픈소스 모델 Voice Isolator를 공개한다. 이 모델은 녹음된 목소리를 음색, 숨소리, 레벨까지 그대로 지키면서 배경 잡담, 음악, 과도음을 없앤다. 48 kHz에서 작동하며 두 가지 체크포인트로 나온다. 기존 녹음에서 최고 품질을 내는 오프라인 모델, 그리고 라이브 애플리케이션용으로 20 ms 룩어헤드로 스트리밍하는 실시간 모델이다."
+                "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 내용의 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라고 올리며 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 썼다."
               },
               {
                 "t": "p",
-                "x": "대부분의 디노이저는 웃음, 숨소리, 한숨을 잡음으로 보고 없앤다. Voice Isolator는 이를 남기도록 학습했다. 실시간 대화에서 이런 소리는 음성 에이전트에게 많은 것을 알려 주며, 이를 남겨 두면 에이전트가 언제 응답할지 판단하는 데 도움이 된다."
+                "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격해 마스터 테이프를 되찾는다. beat-em-up 격투 게임으로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 그 사이에는 녹음 스튜디오에서 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울린다."
               },
               {
                 "t": "p",
-                "x": "Inworld는 오픈소스 모델을 평가하려고 실제 발화를 다국어·다조건으로 모은 VIBE(Voice Isolation Benchmark and Evals)를 만들었다. 시험한 오픈소스 디노이저 가운데 자사 모델의 성능이 가장 좋았다. VIBE는 당분간 비공개 벤치마크다. 가중치는 Hugging Face에서 내려받을 수 있고, 모델은 CUDA, Apple 실리콘, CPUs에서 돌아간다."
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolator는 현재 디노이징만 수행한다. 후속 학습이나 실시간 speech-to-text에 편향을 끌어들이지 않기 위해서다. Apache 2.0으로 GitHub와 Hugging Face에서 받을 수 있다."
+                "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 감사를 전했는데, 그는 거리낌 없이 AI로 게임을 제작했다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 제대로 유지하지 못한다. 모든 곳이 막 생긴 빗물 웅덩이로 덮여 있고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 듯 보인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Inworldが公開\nVoice Isolator",
-          "body": "Apache 2.0で公開され、雑談や音楽、過渡音を除き、音色や笑い声、息遣いは残す。",
-          "mini_headline": "Inworld、Voice Isolatorをオープンソース化",
+          "headline": "GinuwineがSony\nを襲うAI-made新作",
+          "body": "GinuwineのAI-made格闘ゲームはSony Music本社からマスターを奪還する。",
+          "mini_headline": "GinuwineのAIゲーム、Sonyに挑む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "本日、当社初のオープンソースモデルVoice Isolatorを公開する。声を録音されたとおりに、音色、息遣い、レベルまで保ったまま、背景の雑談、音楽、過渡音を取り除く。48 kHzで動作し、二つのチェックポイントで提供される。既存の録音で最高品質を得るためのオフラインモデルと、ライブ用途向けに20 msの先読みでストリーミングするリアルタイムモデルだ。"
+                "x": "'90sのR&BスターGinuwineが、Sonyから奪うことをテーマにした自作のAI-developedゲームを公開した。「俺を待つ間、今週末は俺のゲームをやってくれ」と彼は投稿し、「設定は、レーベルから俺のマスターを取り戻して自由に生き、30年以上経った今、俺に支払われるべきものを手にすることだ。どこまで行けるか見てみよう」と続けた。"
               },
               {
                 "t": "p",
-                "x": "多くのノイズ除去ツールは、笑い声や息、ため息をノイズとみなして消してしまう。Voice Isolatorはそれらを残すよう学習されている。ライブの会話では、こうした音が音声エージェントに多くを伝え、残しておくことでエージェントが応答のタイミングを判断しやすくなる。"
+                "x": "My Ride: The Ginuwine Story Gameでは、プレイヤーはこのミュージシャンとなり、マスターテープを取り戻すためSony Music本社を襲撃する。beat-em-upの格闘ゲームで、サイレンが鳴り響くなか警備員を殴り、蹴り倒す。その合間には、レコーディングスタジオでMissy Elliott、Timbaland、Magoo、Static Major、AaliyahのAI-madeの分身と過ごす。"
               },
               {
                 "t": "p",
-                "x": "Inworldはオープンソースモデルを評価するため、実際の発話を多言語・多条件で集めたVIBE(Voice Isolation Benchmark and Evals)を構築した。テストしたオープンソースのノイズ除去ツールの中で、同社のモデルが最も高い性能を示した。VIBEは現時点では非公開のベンチマークだ。重みはHugging Faceからダウンロードでき、モデルはCUDA、Appleシリコン、CPUsで動作する。"
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolatorは現在ノイズ除去のみを行う。下流の学習やリアルタイムのspeech-to-textにバイアスを持ち込まないためだ。Apache 2.0のもとでGitHubとHugging Faceから入手できる。"
+                "x": "Ginuwineはゲームを制作したAnderson Westfieldに感謝を述べた。Westfieldは臆面もなくAIを使って制作した。よくあることだが、描画された世界は物体の永続性を保てていない。あらゆる場所が雨上がりの水たまりに覆われ、Ginuwineのアバターは地面から数インチ浮いているように見える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Inworld 开源\nVoice Isolator",
-          "body": "该模型以Apache 2.0发布，可去除闲聊、音乐和瞬态音，同时保留音色、笑声与呼吸声。",
-          "mini_headline": "Inworld开源Voice Isolator",
+          "headline": "Ginuwine袭击Sony\nAI-made清版格斗游戏",
+          "body": "Ginuwine的AI-made清版游戏让玩家突袭Sony Music总部夺回母带。",
+          "mini_headline": "Ginuwine的AI游戏挑战Sony",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "今天，我们发布首个开源模型：Voice Isolator。它按原样保留录制下来的人声，包括音色、呼吸声和电平，同时去除背景闲聊、音乐和瞬态音。模型以48 kHz运行，提供两个检查点：一个是针对已有录音、追求最佳音质的离线模型，另一个是面向直播类应用、以20 ms前瞻进行流式处理的实时模型。"
+                "x": "'90s R&B巨星Ginuwine刚刚推出了一款以抢劫Sony为题材、由AI-developed的自制游戏。“等我的时候，这个周末大家来玩我的游戏，”他发帖称，“玩法就是从我的唱片公司拿回我的母带，自由地活着，拿回30多年来欠我的东西，看看你们能走多远”"
               },
               {
                 "t": "p",
-                "x": "大多数降噪工具会把笑声、呼吸声或叹息当作噪声去掉，而Voice Isolator经过训练会保留它们。在实时对话中，这些声音能向语音智能体传递大量信息，保留它们有助于智能体判断何时回应。"
+                "x": "在My Ride: The Ginuwine Story Game中，玩家扮演这位音乐人，突袭Sony Music总部夺回母带。这是一款beat-em-up清版格斗游戏，玩家要在刺耳的警报声中拳打脚踢保安。关卡之间，玩家会在录音室里与Missy Elliott、Timbaland、Magoo、Static Major和Aaliyah的AI-made形象相处。"
               },
               {
                 "t": "p",
-                "x": "Inworld构建了VIBE（Voice Isolation Benchmark and Evals），这是一套多语言、多条件的真实语音数据集，用于给开源模型打分；在其测试的开源降噪模型中，Inworld的模型表现最好。VIBE目前仍是非公开基准。模型权重可从Hugging Face下载，并可在CUDA、Apple芯片和CPUs上运行。"
-              },
-              {
-                "t": "p",
-                "x": "Voice Isolator目前只做降噪，以免给下游训练或实时speech-to-text带来偏差。它以Apache 2.0许可在GitHub和Hugging Face上提供。"
+                "x": "Ginuwine感谢Anderson Westfield制作了这款游戏，后者毫不讳言自己使用了AI。和常见情况一样，渲染出的画面难以保持物体恒存性：到处都是刚下过雨的水坑，Ginuwine的形象似乎悬浮在离地几英寸的地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Inworld abre el código\nde su modelo Voice Isolator",
-          "body": "Publicado bajo Apache 2.0, elimina charlas, música y transitorios, y conserva el timbre, las risas y la respiración.",
-          "mini_headline": "Inworld libera Voice Isolator como código abierto",
+          "headline": "Ginuwine lanza un beat-em-up\nAI-made contra Sony",
+          "body": "El beat-em-up AI-made de Ginuwine lleva a asaltar la sede de Sony Music para recuperar sus cintas maestras.",
+          "mini_headline": "El juego de IA de Ginuwine\nse enfrenta a Sony",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
+                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+                "cap": "My Ride: The Ginuwine Story Game"
               },
               {
                 "t": "p",
-                "x": "Hoy publicamos nuestro primer modelo de código abierto: Voice Isolator. Conserva la voz tal como se grabó, con su timbre, sus respiraciones y su nivel, y elimina las conversaciones de fondo, la música y los transitorios. Funciona a 48 kHz y se distribuye en dos checkpoints: un modelo offline para obtener la mejor calidad en grabaciones existentes y un modelo en tiempo real que procesa en streaming con 20 ms de anticipación para aplicaciones en directo."
+                "x": "Ginuwine, estrella del R&B de los '90s, acaba de lanzar su propio juego AI-developed sobre robar a Sony. “jueguen mi juego este fin de semana mientras me esperan”, publicó, “la premisa es recuperar mis masters de mi sello, vivir libre y conseguir lo que me deben después de más de 30 años, veamos hasta dónde llegan”"
               },
               {
                 "t": "p",
-                "x": "La mayoría de los eliminadores de ruido tratan una risa, una respiración o un suspiro como ruido y los quitan. Voice Isolator está entrenado para conservarlos. En una conversación en directo, esos sonidos le dicen mucho a un agente de voz, y conservarlos le ayuda a decidir cuándo responder."
+                "x": "En My Ride: The Ginuwine Story Game, el jugador controla al músico mientras asalta la sede de Sony Music para recuperar las cintas maestras. Es un beat-em-up en el que se golpea y patea a guardias de seguridad mientras suenan las sirenas. Entre una fase y otra, se pasa el rato en el estudio de grabación con réplicas AI-made de Missy Elliott, Timbaland, Magoo, Static Major y Aaliyah."
               },
               {
                 "t": "p",
-                "x": "Inworld creó VIBE (Voice Isolation Benchmark and Evals), un conjunto multilingüe y multicondición de enunciados reales, para evaluar modelos de código abierto; sus modelos obtuvieron los mejores resultados entre los eliminadores de ruido de código abierto que probó. Por ahora, VIBE es un benchmark privado. Los pesos se descargan desde Hugging Face, y el modelo funciona en CUDA, Apple silicon y CPUs."
-              },
-              {
-                "t": "p",
-                "x": "Por ahora, Voice Isolator solo elimina ruido, para no introducir sesgos en el entrenamiento posterior ni en la transcripción speech-to-text en tiempo real. Está disponible bajo Apache 2.0 en GitHub y Hugging Face."
+                "x": "Ginuwine agradeció a Anderson Westfield la creación del juego, que este hizo sin reparos con AI. Como suele ocurrir, lo que se renderiza tiene problemas con la permanencia de los objetos: todo está cubierto de charcos de lluvia recientes y el avatar de Ginuwine parece flotar a unas pulgadas del suelo."
               }
             ]
           }
@@ -1029,15 +1209,427 @@
       }
     },
     {
-      "id": "nexon-nexathon-ax",
-      "source_lang": "ko",
+      "id": "boston-gta-duckboats",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "넥슨 사내 AX 공모전\n넥커톤 본선 20팀",
-      "body": "넥커톤에 189건이 출품됐고 본선에서 20팀이 AI로 만든 결과물을 발표했다.",
-      "mini_headline": "넥슨 넥커톤 본선",
+      "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
+      "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
+      "mini_headline": "AI로 만든 Boston판 GTA",
       "tool": "Games",
-      "source": "아이뉴스24",
-      "url": "https://www.inews24.com/view/2031396",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+            "cap": "Grand Theft Allston / Sam McGrail"
+          },
+          {
+            "t": "p",
+            "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현하고, 그 도시를 배경으로 직접 플레이하는 Grand Theft Auto를 만들었다."
+          },
+          {
+            "t": "p",
+            "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음엔 친구와 가족끼리 즐기려고 재미 삼아 벌인 프로젝트였다."
+          },
+          {
+            "t": "p",
+            "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했다. 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치거나 Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려갈 수도 있다. 야생 칠면조와 마주치기도 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+            "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 받아 개발을 이어가는 중이다. 이웃 도시를 지도에 넣고 지역 대학도 더 자세히 재현할 계획이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "A Boston engineer builds\nhis own GTA with AI",
+          "body": "A software engineer used AI coding tools and real map data to build a playable GTA-style game set in Boston.",
+          "mini_headline": "A Boston GTA,\nbuilt with AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "A software engineer has created his own playable version of Grand Theft Auto set in Boston, using AI and real-world map data to recreate the city."
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail began developing Grand Theft Allston in the weeks leading up to GTA 6’s release, initially intending it as a fun project for friends and family."
+              },
+              {
+                "t": "p",
+                "x": "McGrail used AI coding agents and publicly available geographical data to recreate Boston’s streets, parks, waterways, and buildings, even incorporating live weather and flight data. “I built it with a team of AI coding agents doing all the heavy lifting,” McGrail told WBZ News Radio."
+              },
+              {
+                "t": "p",
+                "x": "The game features recognizable landmarks such as Fenway Park and the Prudential Center. Players can also steal Boston Duck Tours boats, visit Dunkin’ Donuts, ride down the city’s infamous “cop slide”, and encounter wild turkeys."
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston is available to play for free through a web browser."
+              },
+              {
+                "t": "p",
+                "x": "McGrail’s wife shared the game on Reddit, jokingly pitching it as GTA 7. By November 25, as many as 4,500 people had explored his virtual Boston. McGrail continues to develop the game based on player feedback, with plans to expand its map to include neighboring cities and more detailed recreations of local universities."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
+          "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
+          "mini_headline": "AI로 만든 Boston판 GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현하고, 그 도시를 배경으로 직접 플레이하는 Grand Theft Auto를 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음엔 친구와 가족끼리 즐기려고 재미 삼아 벌인 프로젝트였다."
+              },
+              {
+                "t": "p",
+                "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했다. 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치거나 Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려갈 수도 있다. 야생 칠면조와 마주치기도 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 받아 개발을 이어가는 중이다. 이웃 도시를 지도에 넣고 지역 대학도 더 자세히 재현할 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Bostonの技術者が\nAIで自作したGTA",
+          "body": "技術者がAIツールと実在の地図データでBoston版GTA-styleゲームを作った。",
+          "mini_headline": "AIで作ったBoston版GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "あるソフトウェアエンジニアが、AIと実在の地図データでBostonの街を再現し、同市を舞台にしたプレイ可能なGrand Theft Autoを自作した。"
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrailはGTA 6の発売を数週間後に控えた時期にGrand Theft Allstonの開発を始めた。当初は友人や家族向けの遊びのプロジェクトのつもりだった。"
+              },
+              {
+                "t": "p",
+                "x": "McGrailはAIコーディングエージェントと公開されている地理データを使い、Bostonの通りや公園、水路、建物を再現したうえ、リアルタイムの天気やフライトのデータまで取り込んだ。「面倒な作業はすべてAIコーディングエージェントのチームに任せて作った」とMcGrailはWBZ News Radioに語った。"
+              },
+              {
+                "t": "p",
+                "x": "ゲームにはFenway ParkやPrudential Centerといったおなじみの名所が登場する。プレイヤーはBoston Duck Toursのボートを盗んだり、Dunkin’ Donutsに立ち寄ったり、悪名高い「cop slide」を滑り降りたり、野生の七面鳥に出くわしたりもできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allstonはウェブブラウザで無料でプレイできる。"
+              },
+              {
+                "t": "p",
+                "x": "McGrailの妻がRedditでゲームを共有し、冗談交じりにGTA 7として紹介した。11月25日までに最大4,500人が彼の仮想Bostonを訪れた。McGrailはプレイヤーの意見をもとに開発を続けており、マップを近隣都市に広げ、地元の大学をより細かく再現する計画だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Boston工程师\n用AI打造自己的GTA",
+          "body": "软件工程师用AI编程工具和真实地图数据做出以Boston为背景的GTA-style游戏。",
+          "mini_headline": "AI打造的Boston版GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "一位软件工程师借助AI和真实地图数据重现了Boston，打造出以这座城市为背景、可以游玩的Grand Theft Auto。"
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail在GTA 6发售前几周开始开发Grand Theft Allston，起初只是想给亲友做个好玩的项目。"
+              },
+              {
+                "t": "p",
+                "x": "McGrail用AI编程智能体和公开地理数据重现了Boston的街道、公园、水道和建筑，甚至接入了实时天气和航班数据。“我是靠一组AI编程智能体包揽所有繁重工作做出来的，”McGrail对WBZ News Radio说。"
+              },
+              {
+                "t": "p",
+                "x": "游戏中有Fenway Park和Prudential Center等知名地标。玩家还可以偷走Boston Duck Tours的游船、光顾Dunkin’ Donuts、从城里臭名昭著的“cop slide”上滑下，还会遇到野火鸡。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston可通过网页浏览器免费游玩。"
+              },
+              {
+                "t": "p",
+                "x": "McGrail的妻子把游戏分享到Reddit上，开玩笑地称之为GTA 7。截至11月25日，已有多达4,500人探索了他打造的虚拟Boston。McGrail正根据玩家反馈继续开发，计划把地图扩展到周边城市，并更细致地重现当地大学。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un ingeniero de Boston crea\nsu propio GTA con AI",
+          "body": "Un ingeniero usó herramientas de código con AI y mapas reales para crear un juego GTA-style jugable en Boston.",
+          "mini_headline": "Un GTA de Boston hecho con AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "Un ingeniero de software ha creado su propia versión jugable de Grand Theft Auto ambientada en Boston, con AI y datos cartográficos reales para recrear la ciudad."
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail empezó a desarrollar Grand Theft Allston en las semanas previas al lanzamiento de GTA 6, en principio como un proyecto divertido para amigos y familia."
+              },
+              {
+                "t": "p",
+                "x": "McGrail usó agentes de programación con AI y datos geográficos públicos para recrear las calles, parques, vías fluviales y edificios de Boston, e incluso incorporó datos meteorológicos y de vuelos en tiempo real. “Lo construí con un equipo de agentes de programación con AI que hicieron todo el trabajo pesado”, dijo McGrail a WBZ News Radio."
+              },
+              {
+                "t": "p",
+                "x": "El juego incluye lugares reconocibles como Fenway Park y el Prudential Center. Los jugadores también pueden robar barcos de Boston Duck Tours, visitar Dunkin’ Donuts, bajar por el famoso “cop slide” de la ciudad y toparse con pavos salvajes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston se puede jugar gratis en un navegador web."
+              },
+              {
+                "t": "p",
+                "x": "La esposa de McGrail compartió el juego en Reddit y lo presentó en broma como GTA 7. Para el 25 de noviembre, hasta 4,500 personas habían recorrido su Boston virtual. McGrail sigue desarrollando el juego a partir de los comentarios de los jugadores y planea ampliar el mapa a ciudades vecinas y recrear con más detalle las universidades locales."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
+          "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
+          "mini_headline": "AI로 만든 Boston판 GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현해, 이 도시를 배경으로 직접 플레이할 수 있는 Grand Theft Auto를 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음에는 친구와 가족을 위한 재미 삼은 프로젝트였다."
+              },
+              {
+                "t": "p",
+                "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했고, 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치고, Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려가고, 야생 칠면조와 마주칠 수도 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 반영해 개발을 이어가고 있으며, 이웃 도시를 지도에 추가하고 지역 대학을 더 자세히 재현할 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Bostonの技術者が\nAIで自作したGTA",
+          "body": "技術者がAIツールと実在の地図データでBoston版GTA-styleゲームを作った。",
+          "mini_headline": "AIで作ったBoston版GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "あるソフトウェアエンジニアが、AIと実在の地図データでBostonの街を再現し、同市を舞台にしたプレイ可能なGrand Theft Autoを自作した。"
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrailはGTA 6の発売を数週間後に控えた時期にGrand Theft Allstonの開発を始めた。当初は友人や家族向けの遊びのプロジェクトのつもりだった。"
+              },
+              {
+                "t": "p",
+                "x": "McGrailはAIコーディングエージェントと公開されている地理データを使い、Bostonの通りや公園、水路、建物を再現したうえ、リアルタイムの天気やフライトのデータまで取り込んだ。「面倒な作業はすべてAIコーディングエージェントのチームに任せて作った」とMcGrailはWBZ News Radioに語った。"
+              },
+              {
+                "t": "p",
+                "x": "ゲームにはFenway ParkやPrudential Centerといったおなじみの名所が登場する。プレイヤーはBoston Duck Toursのボートを盗んだり、Dunkin’ Donutsに立ち寄ったり、悪名高い「cop slide」を滑り降りたり、野生の七面鳥に出くわしたりもできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allstonはウェブブラウザで無料でプレイできる。"
+              },
+              {
+                "t": "p",
+                "x": "McGrailの妻がRedditでゲームを共有し、冗談交じりにGTA 7として紹介した。11月25日までに最大4,500人が彼の仮想Bostonを訪れた。McGrailはプレイヤーの意見をもとに開発を続けており、マップを近隣都市に広げ、地元の大学をより細かく再現する計画だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Boston工程师\n用AI打造自己的GTA",
+          "body": "软件工程师用AI编程工具和真实地图数据做出以Boston为背景的GTA-style游戏。",
+          "mini_headline": "AI打造的Boston版GTA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "一位软件工程师借助AI和真实地图数据重现了Boston，打造出以这座城市为背景、可以游玩的Grand Theft Auto。"
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail在GTA 6发售前几周开始开发Grand Theft Allston，起初只是想给亲友做个好玩的项目。"
+              },
+              {
+                "t": "p",
+                "x": "McGrail用AI编程智能体和公开地理数据重现了Boston的街道、公园、水道和建筑，甚至接入了实时天气和航班数据。“我是靠一组AI编程智能体包揽所有繁重工作做出来的，”McGrail对WBZ News Radio说。"
+              },
+              {
+                "t": "p",
+                "x": "游戏中有Fenway Park和Prudential Center等知名地标。玩家还可以偷走Boston Duck Tours的游船、光顾Dunkin’ Donuts、从城里臭名昭著的“cop slide”上滑下，还会遇到野火鸡。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston可通过网页浏览器免费游玩。"
+              },
+              {
+                "t": "p",
+                "x": "McGrail的妻子把游戏分享到Reddit上，开玩笑地称之为GTA 7。截至11月25日，已有多达4,500人探索了他打造的虚拟Boston。McGrail正根据玩家反馈继续开发，计划把地图扩展到周边城市，并更细致地重现当地大学。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un ingeniero de Boston crea\nsu propio GTA con AI",
+          "body": "Un ingeniero usó herramientas de código con AI y mapas reales para crear un juego GTA-style jugable en Boston.",
+          "mini_headline": "Un GTA de Boston hecho con AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+                "cap": "Grand Theft Allston / Sam McGrail"
+              },
+              {
+                "t": "p",
+                "x": "Un ingeniero de software ha creado su propia versión jugable de Grand Theft Auto ambientada en Boston, con AI y datos cartográficos reales para recrear la ciudad."
+              },
+              {
+                "t": "p",
+                "x": "Sam McGrail empezó a desarrollar Grand Theft Allston en las semanas previas al lanzamiento de GTA 6, en principio como un proyecto divertido para amigos y familia."
+              },
+              {
+                "t": "p",
+                "x": "McGrail usó agentes de programación con AI y datos geográficos públicos para recrear las calles, parques, vías fluviales y edificios de Boston, e incluso incorporó datos meteorológicos y de vuelos en tiempo real. “Lo construí con un equipo de agentes de programación con AI que hicieron todo el trabajo pesado”, dijo McGrail a WBZ News Radio."
+              },
+              {
+                "t": "p",
+                "x": "El juego incluye lugares reconocibles como Fenway Park y el Prudential Center. Los jugadores también pueden robar barcos de Boston Duck Tours, visitar Dunkin’ Donuts, bajar por el famoso “cop slide” de la ciudad y toparse con pavos salvajes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+                "cap": "Grand Theft Allston se puede jugar gratis en un navegador web."
+              },
+              {
+                "t": "p",
+                "x": "La esposa de McGrail compartió el juego en Reddit y lo presentó en broma como GTA 7. Para el 25 de noviembre, hasta 4,500 personas habían recorrido su Boston virtual. McGrail sigue desarrollando el juego a partir de los comentarios de los jugadores y planea ampliar el mapa a ciudades vecinas y recrear con más detalle las universidades locales."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "crack-gstar-sponsor",
+      "source_lang": "ja",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
+      "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
+      "mini_headline": "Crack, G-STAR의 얼굴로",
+      "tool": "Games",
+      "source": "4Gamer.net",
+      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1045,209 +1637,239 @@
         "blocks": [
           {
             "t": "p",
-            "x": "넥슨은 지난 24일부터 26일까지 판교 사옥에서 임직원 대상 창의 프로그램 '크리에이티브 어택(Creative Attack)'을 진행했다. 올해 행사는 '오래 기억될 세계'를 주제로, 분야별 창작자와의 대담과 함께 사내 AX 경진대회인 '넥커톤' 본선 피칭데이를 편성해 AI로 만든 결과물을 선보였다."
+            "x": "「G-STAR 2026」의 메인 스폰서는 AI 캐릭터 채팅 서비스 「Crack」이다. 그동안 한국 대형 게임사들이 맡아 온 자리를 게임 기업이 아닌 곳이 맡은 건 올해가 처음이다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
           },
           {
             "t": "img",
-            "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-            "cap": "넥슨의 '크리에이티브 어택' 대담 세션 전경. [사진=넥슨]"
+            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "1, 2일차에는 이종범 만화가와 이낙준 작가, 김상욱 물리학자와 김겨울 작가, 장동선 뇌과학자와 조승연 작가, 유현준 건축가와 김태호 PD가 네 차례 대담을 이어갔다."
-          },
-          {
-            "t": "p",
-            "x": "26일 판교 사옥 1994홀에서 열린 넥커톤 본선 피칭데이에서는 예선을 통과한 팀들이 AI로 구현한 결과물을 직접 소개했다. 올해는 'AX 시대의 새로운 창작 경험'을 주제로 189건이 출품돼 20개팀이 본선에 올랐다. 콘텐츠에 AI를 접목해 기존과 다른 플레이 경험을 구현한 게임 프로토타입이 제일 큰 비중을 차지했다. 본선을 거쳐 선정된 5개팀은 12월 결선에서 최종 수상작을 가리며, 넥슨은 우수 출품작의 실제 게임 개발·업무 적용을 검토할 계획이다."
+            "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이는 한국, 일본, 미국을 합친 매출이 14~15배로 늘었다고 밝혔다."
           },
           {
             "t": "img",
-            "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-            "cap": "'넥커톤' 본선 피칭데이 전경. [사진=넥슨]"
+            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+            "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
           },
           {
             "t": "p",
-            "x": "심사에 참여한 황재호 민트로켓 대표는 \"각자 발견한 문제를 AI로 풀어가는 과정이 신선했고 상당수는 현업에서 바로 쓸 수 있을 만큼 완성도가 높았다\"고 평가했다. 넥슨 인재성장팀 이은욱 부장은 \"AI가 답을 내놓는 시대일수록 무엇을 만들고 싶은지 묻고 직접 만들어보는 경험이 중요하다고 생각한다\"고 말했다."
+            "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들이고, 일시금에 더해 수익 일부를 나눠 준다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
+          },
+          {
+            "t": "p",
+            "x": "대화 내용은 암호화해 저장하며, 운영 측은 원칙적으로 내용을 보지 않는다. 뒤에서 돌아가는 건 외부 LLM인데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로만 작동하고, 중간에 더 싼 모델로 바뀌지 않는다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+            "cap": ""
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "넥슨 사내 AX 공모전\n넥커톤 본선 20팀",
-          "body": "넥커톤에 189건이 출품됐고 본선에서 20팀이 AI로 만든 결과물을 발표했다.",
-          "mini_headline": "넥슨 넥커톤 본선",
+        "ja": {
+          "headline": "AIチャットCrackが\nG-STARメインスポンサー",
+          "body": "AIキャラチャットCrackが非ゲーム企業で初めてG-STARのメインスポンサーを務めた。",
+          "mini_headline": "Crackが\nG-STARの顔に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "넥슨은 지난 24일부터 26일까지 판교 사옥에서 임직원 대상 창의 프로그램 '크리에이티브 어택(Creative Attack)'을 진행했다. 올해 행사는 '오래 기억될 세계'를 주제로, 분야별 창작자와의 대담과 함께 사내 AX 경진대회인 '넥커톤' 본선 피칭데이를 편성해 AI로 만든 결과물을 선보였다."
+                "x": "「G-STAR 2026」では，これまで韓国の大手ゲーム会社が担ってきたメインスポンサーを，今年はゲーム企業以外では初めて，AIキャラクターチャットサービスの「Crack」が務めている。Crackは日本では「キャラぷ」，アメリカでは「OOC」というサービス名で展開されている。"
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "넥슨의 '크리에이티브 어택' 대담 세션 전경. [사진=넥슨]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "1, 2일차에는 이종범 만화가와 이낙준 작가, 김상욱 물리학자와 김겨울 작가, 장동선 뇌과학자와 조승연 작가, 유현준 건축가와 김태호 PD가 네 차례 대담을 이어갔다."
-              },
-              {
-                "t": "p",
-                "x": "26일 판교 사옥 1994홀에서 열린 넥커톤 본선 피칭데이에서는 예선을 통과한 팀들이 AI로 구현한 결과물을 직접 소개했다. 올해는 'AX 시대의 새로운 창작 경험'을 주제로 189건이 출품돼 20개팀이 본선에 올랐다. 콘텐츠에 AI를 접목해 기존과 다른 플레이 경험을 구현한 게임 프로토타입이 제일 큰 비중을 차지했다. 본선을 거쳐 선정된 5개팀은 12월 결선에서 최종 수상작을 가리며, 넥슨은 우수 출품작의 실제 게임 개발·업무 적용을 검토할 계획이다."
+                "x": "サービスを展開するのは韓国の生成AIスタートアップのWrtn Technologies。日本法人代表の増田良平氏によれば，韓国，日本，アメリカの売り上げを合わせると14〜15倍になったという。"
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "'넥커톤' 본선 피칭데이 전경. [사진=넥슨]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "リートンテクノロジーズジャパン 日本法人代表 増田良平氏"
               },
               {
                 "t": "p",
-                "x": "심사에 참여한 황재호 민트로켓 대표는 \"각자 발견한 문제를 AI로 풀어가는 과정이 신선했고 상당수는 현업에서 바로 쓸 수 있을 만큼 완성도가 높았다\"고 평가했다. 넥슨 인재성장팀 이은욱 부장은 \"AI가 답을 내놓는 시대일수록 무엇을 만들고 싶은지 묻고 직접 만들어보는 경험이 중요하다고 생각한다\"고 말했다."
+                "x": "キャラぷでは二次創作をすべてNGにし，公開作品は毎日全量チェックしている。「キャラぷオリジナル」ではユーザーが作ったものを買い取り，一時金に加えて収益の一部を支払う。上限は1キャラ（シリーズ含む）につき1億円だ。"
+              },
+              {
+                "t": "p",
+                "x": "会話の内容は暗号化して保存し，運営が中身を見ることは基本的にない。裏では外部のLLMを使っており，各社のLLMは学習しないようになっているという。チャットモードを選ぶと決められたモデルで動き，途中で安いモデルに切り替わることはない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "en": {
-          "headline": "Nexon in-house AX contest\nNexathon main round: 20 teams",
-          "body": "Nexathon drew 189 entries, and 20 teams presented work made with AI in the main round.",
-          "mini_headline": "Nexon's Nexathon main round",
+          "headline": "AI chat service Crack becomes\nG-STAR main sponsor",
+          "body": "AI character chat service Crack became the first non-game company to serve as G-STAR's main sponsor.",
+          "mini_headline": "Crack becomes the face of G-STAR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Nexon ran 'Creative Attack,' a creativity program for its employees, at its Pangyo headquarters from the 24th to the 26th. Under the theme 'A World to Be Remembered,' this year's event paired talks with creators from various fields with the main-round pitching day of 'Nexathon,' its in-house AX competition, showcasing work made with AI."
+                "x": "At “G-STAR 2026,” the main sponsor role long held by major Korean game companies went this year, for the first time to a company outside the game industry, to the AI character chat service “Crack.” Crack operates under the name “キャラぷ” (Kyarapu) in Japan and “OOC” in the United States."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "A talk session at Nexon's 'Creative Attack.' [Photo=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Over days 1 and 2, four talks followed: cartoonist Lee Jong-beom and writer Lee Nak-jun, physicist Kim Sang-wook and writer Kim Kyeoul, neuroscientist Jang Dong-seon and writer Cho Seung-yeon, and architect Yoo Hyun-joon and PD Kim Tae-ho."
-              },
-              {
-                "t": "p",
-                "x": "At the Nexathon main-round pitching day, held on the 26th in Hall 1994 at the Pangyo headquarters, teams that passed the preliminaries presented what they had built with AI. Under this year's theme, 'New Creative Experiences in the AX Era,' 189 entries were submitted and 20 teams reached the main round. Game prototypes that bring AI into content to create play experiences unlike existing ones made up the largest share. The 5 teams selected through the main round will compete for the final awards in the December finals, and Nexon plans to review applying top entries to actual game development and work."
+                "x": "The service is run by Wrtn Technologies, a Korean generative AI startup. According to Ryohei Masuda, head of the Japanese subsidiary, combined sales across Korea, Japan and the United States have grown 14 to 15 times."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "The 'Nexathon' main-round pitching day. [Photo=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Ryohei Masuda, head of Wrtn Technologies Japan"
               },
               {
                 "t": "p",
-                "x": "Mintrocket CEO Hwang Jae-ho, who served as a judge, said, \"The process of each team solving the problems they found with AI was fresh, and many entries were polished enough to use right away in actual work.\" Lee Eun-wook, a department head on Nexon's Talent Growth Team, said, \"The more AI hands us answers, the more important I think it is to ask what we want to make and to try making it ourselves.\""
+                "x": "キャラぷ treats all derivative works as NG and checks every published work in full each day. Through “キャラぷ Original,” it buys characters made by users, paying a lump sum plus a share of revenue. The cap is 1億円 (one hundred million yen) for 1 character, series included."
+              },
+              {
+                "t": "p",
+                "x": "Conversations are stored encrypted, and as a rule the operator does not look at their content. Behind the scenes it uses an external LLM, and each provider's LLM is reportedly set not to learn from the data. Once a chat mode is chosen, it runs on the designated model and never switches to a cheaper one midway."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
-        "ja": {
-          "headline": "ネクソン社内AXコンテスト\nネッカソン本選20チーム",
-          "body": "ネッカソンに189件の応募があり、本選で20チームがAIで作った成果を発表した。",
-          "mini_headline": "ネクソン、ネッカソン本選",
+        "ko": {
+          "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
+          "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
+          "mini_headline": "Crack, G-STAR의 얼굴로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "ネクソンは24日から26日まで、板橋(パンギョ)本社で役職員向けの創造性プログラム「クリエイティブ・アタック(Creative Attack)」を開催した。今年は「長く記憶に残る世界」をテーマに、各分野のクリエイターとの対談に加え、社内AXコンテスト「ネッカソン」の本選ピッチングデーを組み、AIで作った成果物を披露した。"
+                "x": "「G-STAR 2026」의 메인 스폰서는 AI 캐릭터 채팅 서비스 「Crack」이다. 그동안 한국 대형 게임사들이 맡아 온 자리를 게임 기업이 아닌 곳이 맡은 건 올해가 처음이다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "ネクソン「クリエイティブ・アタック」の対談セッションの様子。[写真=ネクソン]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "1、2日目には、漫画家のイ・ジョンボム氏と作家のイ・ナクジュン氏、物理学者のキム・サンウク氏と作家のキム・ギョウル氏、脳科学者のチャン・ドンソン氏と作家のチョ・スンヨン氏、建築家のユ・ヒョンジュン氏とキム・テホPDが、四度にわたって対談した。"
-              },
-              {
-                "t": "p",
-                "x": "26日に板橋本社の1994ホールで開かれたネッカソン本選ピッチングデーでは、予選を通過したチームがAIで実装した成果物を自ら紹介した。今年は「AX時代の新たな創作体験」をテーマに189件の応募があり、20チームが本選に進んだ。コンテンツにAIを組み合わせ、従来とは異なるプレイ体験を実現したゲームプロトタイプが最も大きな割合を占めた。本選を経て選ばれた5チームは12月の決選で最終受賞作を決め、ネクソンは優秀作品を実際のゲーム開発や業務に活用することを検討する計画だ。"
+                "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이는 한국, 일본, 미국을 합친 매출이 14~15배로 늘었다고 밝혔다."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "「ネッカソン」本選ピッチングデーの様子。[写真=ネクソン]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
               },
               {
                 "t": "p",
-                "x": "審査に参加したMintrocketのファン・ジェホ代表は「それぞれが見つけた課題をAIで解いていく過程が新鮮で、その多くは現場ですぐに使えるほど完成度が高かった」と評価した。ネクソン人材成長チームのイ・ウヌク部長は「AIが答えを出す時代だからこそ、何を作りたいかを問い、自分で作ってみる経験が大切だと考えている」と述べた。"
+                "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들이고, 일시금에 더해 수익 일부를 나눠 준다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
+              },
+              {
+                "t": "p",
+                "x": "대화 내용은 암호화해 저장하며, 운영 측은 원칙적으로 내용을 보지 않는다. 뒤에서 돌아가는 건 외부 LLM인데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로만 작동하고, 중간에 더 싼 모델로 바뀌지 않는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nexon内部AX大赛\nNexathon正赛20队",
-          "body": "Nexathon共收到189件作品，20支队伍在正赛中发布了用AI打造的成果。",
-          "mini_headline": "Nexon Nexathon正赛",
+          "headline": "AI聊天Crack\n任G-STAR主赞助商",
+          "body": "AI角色聊天Crack成为首个担任G-STAR主赞助商的非游戏企业。",
+          "mini_headline": "Crack成为G-STAR门面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Nexon于24日至26日在板桥总部为员工举办了创意项目“Creative Attack”。今年的活动以“长久留存于记忆的世界”为主题，除了安排与各领域创作者的对谈外，还举行了公司内部AX竞赛“Nexathon”的正赛路演日，展示了用AI打造的成果。"
+                "x": "在「G-STAR 2026」上，以往一直由韩国大型游戏公司担任的主赞助商，今年首次由非游戏企业——AI角色聊天服务「Crack」担任。Crack在日本以「キャラぷ」、在美国以「OOC」的服务名运营。"
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "Nexon“Creative Attack”对谈环节现场。[图片=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "第1、2天，漫画家Lee Jong-beom与作家Lee Nak-jun、物理学家Kim Sang-wook与作家Kim Kyeoul、脑科学家Jang Dong-seon与作家Cho Seung-yeon、建筑师Yoo Hyun-joon与Kim Tae-ho PD先后进行了四场对谈。"
-              },
-              {
-                "t": "p",
-                "x": "26日在板桥总部1994厅举行的Nexathon正赛路演日上，通过预赛的团队亲自介绍了用AI实现的成果。今年以“AX时代的全新创作体验”为主题，共收到189件作品，20支队伍晋级正赛。其中占比最大的是将AI融入内容、带来不同以往游戏体验的游戏原型。经正赛选出的5支队伍将在12月的决赛中角逐最终奖项，Nexon计划研究将优秀作品实际应用于游戏开发和业务中。"
+                "x": "运营该服务的是韩国生成式AI初创公司Wrtn Technologies。据日本法人代表增田良平介绍，韩国、日本、美国的销售额合计增长到了14至15倍。"
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "“Nexathon”正赛路演日现场。[图片=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Wrtn Technologies日本法人代表 增田良平"
               },
               {
                 "t": "p",
-                "x": "担任评委的Mintrocket代表Hwang Jae-ho评价称：“各团队用AI解决自己发现的问题，这一过程令人耳目一新，相当多的作品完成度高到可以直接用于实际工作。”Nexon人才成长组部长Lee Eun-wook表示：“越是AI给出答案的时代，我认为追问自己想做什么、并亲手做出来的经验就越重要。”"
+                "x": "キャラぷ禁止一切二次创作（NG），并每天对所有公开作品进行全面检查。「キャラぷ原创」会收购用户创作的角色，除一次性费用外还支付部分收益，上限为每1个角色（含系列）1亿日元。"
+              },
+              {
+                "t": "p",
+                "x": "对话内容加密保存，运营方原则上不会查看。后台使用外部LLM，据称各家LLM都设置为不进行学习。选择聊天模式后，会以指定模型运行，中途不会切换到更便宜的模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "es": {
-          "headline": "Nexathon, concurso AX de Nexon\n20 equipos en la fase principal",
-          "body": "Nexathon recibió 189 propuestas y 20 equipos presentaron en la fase principal trabajos hechos con AI.",
-          "mini_headline": "Fase principal de Nexathon en Nexon",
+          "headline": "Crack, chat de AI, patrocinador\nprincipal de G-STAR",
+          "body": "Crack, chat de personajes con AI, fue la primera empresa no dedicada a juegos en ser patrocinador principal de G-STAR.",
+          "mini_headline": "Crack, la cara de G-STAR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Nexon celebró del 24 al 26 en su sede de Pangyo 'Creative Attack', un programa de creatividad para sus empleados. Con el lema 'Un mundo que se recordará por mucho tiempo', la edición de este año combinó conversaciones con creadores de distintos ámbitos con la jornada de presentaciones de la fase principal de 'Nexathon', el concurso interno de AX, en la que se mostraron trabajos hechos con AI."
+                "x": "En «G-STAR 2026», el patrocinio principal, que hasta ahora ocupaban grandes empresas coreanas de videojuegos, recae este año por primera vez en una compañía ajena al sector: el servicio de chat de personajes con AI «Crack». En Japón, Crack opera con el nombre «キャラぷ» (Kyarapu) y en Estados Unidos como «OOC»."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "Una sesión de conversación de 'Creative Attack' de Nexon. [Foto=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Los días 1 y 2 hubo cuatro conversaciones: el dibujante de cómics Lee Jong-beom y el escritor Lee Nak-jun, el físico Kim Sang-wook y la escritora Kim Kyeoul, el neurocientífico Jang Dong-seon y el escritor Cho Seung-yeon, y el arquitecto Yoo Hyun-joon y el PD Kim Tae-ho."
-              },
-              {
-                "t": "p",
-                "x": "En la jornada de presentaciones de la fase principal de Nexathon, celebrada el 26 en la sala 1994 de la sede de Pangyo, los equipos que superaron la fase previa presentaron en persona lo que habían construido con AI. Con el lema 'Nuevas experiencias creativas en la era de la AX', este año se recibieron 189 propuestas y 20 equipos llegaron a la fase principal. Los prototipos de juego que incorporan AI al contenido para ofrecer experiencias de juego distintas a las habituales fueron la categoría más numerosa. Los 5 equipos seleccionados en la fase principal se disputarán los premios en la final de diciembre, y Nexon estudiará aplicar las mejores propuestas al desarrollo real de juegos y al trabajo diario."
+                "x": "El servicio lo gestiona Wrtn Technologies, una startup coreana de AI generativa. Según Ryohei Masuda, representante de la filial japonesa, las ventas combinadas de Corea, Japón y Estados Unidos se han multiplicado por 14 a 15."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "La jornada de presentaciones de la fase principal de 'Nexathon'. [Foto=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Ryohei Masuda, representante de Wrtn Technologies Japan"
               },
               {
                 "t": "p",
-                "x": "Hwang Jae-ho, director ejecutivo de Mintrocket y miembro del jurado, afirmó: \"Fue refrescante ver cómo cada equipo resolvía con AI los problemas que había detectado, y muchas propuestas tenían un acabado suficiente para usarse de inmediato en el trabajo real\". Lee Eun-wook, jefe de departamento del equipo de Crecimiento de Talento de Nexon, dijo: \"Creo que, precisamente en una época en la que la AI da las respuestas, es importante la experiencia de preguntarse qué se quiere crear y hacerlo uno mismo\"."
+                "x": "キャラぷ considera NG todas las obras derivadas y revisa a diario la totalidad de las obras publicadas. Con «キャラぷ Original», compra personajes creados por los usuarios y paga un importe único más una parte de los ingresos, con un tope de 1億円 (cien millones de yenes) por 1 personaje, series incluidas."
+              },
+              {
+                "t": "p",
+                "x": "El contenido de las conversaciones se guarda cifrado y, en principio, el operador no lo ve. Por detrás usa un LLM externo, y el LLM de cada proveedor está configurado para no aprender de esos datos. Al elegir un modo de chat, funciona con el modelo asignado y nunca cambia a uno más barato a mitad de camino."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
@@ -1255,457 +1877,165 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Nexon in-house AX contest\nNexathon main round: 20 teams",
-          "body": "Nexathon drew 189 entries, and 20 teams presented work made with AI in the main round.",
-          "mini_headline": "Nexon's Nexathon main round",
+          "headline": "AI chat service Crack becomes\nG-STAR main sponsor",
+          "body": "AI character chat service Crack became the first non-game company to serve as G-STAR's main sponsor.",
+          "mini_headline": "Crack becomes the face of G-STAR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Nexon ran 'Creative Attack,' a creativity program for its employees, at its Pangyo headquarters from the 24th to the 26th. Under the theme 'A World to Be Remembered,' this year's event paired talks with creators from various fields with the main-round pitching day of 'Nexathon,' its in-house AX competition, showcasing work made with AI."
+                "x": "At “G-STAR 2026,” the main sponsor role long held by major Korean game companies went this year, for the first time to a company outside the game industry, to the AI character chat service “Crack.” Crack operates under the name “キャラぷ” (Kyarapu) in Japan and “OOC” in the United States."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "A talk session at Nexon's 'Creative Attack.' [Photo=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Over days 1 and 2, four talks followed: cartoonist Lee Jong-beom and writer Lee Nak-jun, physicist Kim Sang-wook and writer Kim Kyeoul, neuroscientist Jang Dong-seon and writer Cho Seung-yeon, and architect Yoo Hyun-joon and PD Kim Tae-ho."
-              },
-              {
-                "t": "p",
-                "x": "At the Nexathon main-round pitching day, held on the 26th in Hall 1994 at the Pangyo headquarters, teams that passed the preliminaries presented what they had built with AI. Under this year's theme, 'New Creative Experiences in the AX Era,' 189 entries were submitted and 20 teams reached the main round. Game prototypes that bring AI into content to create play experiences unlike existing ones made up the largest share. The 5 teams selected through the main round will compete for the final awards in the December finals, and Nexon plans to review applying top entries to actual game development and work."
+                "x": "The service is run by Wrtn Technologies, a Korean generative AI startup. According to Ryohei Masuda, head of the Japanese subsidiary, combined sales across Korea, Japan and the United States have grown 14 to 15 times."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "The 'Nexathon' main-round pitching day. [Photo=Nexon]"
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Ryohei Masuda, head of Wrtn Technologies Japan"
               },
               {
                 "t": "p",
-                "x": "Mintrocket CEO Hwang Jae-ho, who served as a judge, said, \"The process of each team solving the problems they found with AI was fresh, and many entries were polished enough to use right away in actual work.\" Lee Eun-wook, a department head on Nexon's Talent Growth Team, said, \"The more AI hands us answers, the more important I think it is to ask what we want to make and to try making it ourselves.\""
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ネクソン社内AXコンテスト\nネッカソン本選20チーム",
-          "body": "ネッカソンに189件の応募があり、本選で20チームがAIで作った成果を発表した。",
-          "mini_headline": "ネクソン、ネッカソン本選",
-          "full": {
-            "mode": "summary",
-            "blocks": [
+                "x": "キャラぷ treats all derivative works as NG and checks every published work in full each day. Through “キャラぷ Original,” it buys characters made by users, paying a lump sum plus a share of revenue. The cap is 1億円 (one hundred million yen) for 1 character, series included."
+              },
               {
                 "t": "p",
-                "x": "ネクソンは24日から26日まで、板橋(パンギョ)本社で役職員向けの創造性プログラム「クリエイティブ・アタック(Creative Attack)」を開催した。今年は「長く記憶に残る世界」をテーマに、各分野のクリエイターとの対談に加え、社内AXコンテスト「ネッカソン」の本選ピッチングデーを組み、AIで作った成果物を披露した。"
+                "x": "Conversations are stored encrypted, and as a rule the operator does not look at their content. Behind the scenes it uses an external LLM, and each provider's LLM is reportedly set not to learn from the data. Once a chat mode is chosen, it runs on the designated model and never switches to a cheaper one midway."
               },
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "ネクソン「クリエイティブ・アタック」の対談セッションの様子。[写真=ネクソン]"
-              },
-              {
-                "t": "p",
-                "x": "1、2日目には、漫画家のイ・ジョンボム氏と作家のイ・ナクジュン氏、物理学者のキム・サンウク氏と作家のキム・ギョウル氏、脳科学者のチャン・ドンソン氏と作家のチョ・スンヨン氏、建築家のユ・ヒョンジュン氏とキム・テホPDが、四度にわたって対談した。"
-              },
-              {
-                "t": "p",
-                "x": "26日に板橋本社の1994ホールで開かれたネッカソン本選ピッチングデーでは、予選を通過したチームがAIで実装した成果物を自ら紹介した。今年は「AX時代の新たな創作体験」をテーマに189件の応募があり、20チームが本選に進んだ。コンテンツにAIを組み合わせ、従来とは異なるプレイ体験を実現したゲームプロトタイプが最も大きな割合を占めた。本選を経て選ばれた5チームは12月の決選で最終受賞作を決め、ネクソンは優秀作品を実際のゲーム開発や業務に活用することを検討する計画だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "「ネッカソン」本選ピッチングデーの様子。[写真=ネクソン]"
-              },
-              {
-                "t": "p",
-                "x": "審査に参加したMintrocketのファン・ジェホ代表は「それぞれが見つけた課題をAIで解いていく過程が新鮮で、その多くは現場ですぐに使えるほど完成度が高かった」と評価した。ネクソン人材成長チームのイ・ウヌク部長は「AIが答えを出す時代だからこそ、何を作りたいかを問い、自分で作ってみる経験が大切だと考えている」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Nexon内部AX大赛\nNexathon正赛20队",
-          "body": "Nexathon共收到189件作品，20支队伍在正赛中发布了用AI打造的成果。",
-          "mini_headline": "Nexon Nexathon正赛",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Nexon于24日至26日在板桥总部为员工举办了创意项目“Creative Attack”。今年的活动以“长久留存于记忆的世界”为主题，除了安排与各领域创作者的对谈外，还举行了公司内部AX竞赛“Nexathon”的正赛路演日，展示了用AI打造的成果。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "Nexon“Creative Attack”对谈环节现场。[图片=Nexon]"
-              },
-              {
-                "t": "p",
-                "x": "第1、2天，漫画家Lee Jong-beom与作家Lee Nak-jun、物理学家Kim Sang-wook与作家Kim Kyeoul、脑科学家Jang Dong-seon与作家Cho Seung-yeon、建筑师Yoo Hyun-joon与Kim Tae-ho PD先后进行了四场对谈。"
-              },
-              {
-                "t": "p",
-                "x": "26日在板桥总部1994厅举行的Nexathon正赛路演日上，通过预赛的团队亲自介绍了用AI实现的成果。今年以“AX时代的全新创作体验”为主题，共收到189件作品，20支队伍晋级正赛。其中占比最大的是将AI融入内容、带来不同以往游戏体验的游戏原型。经正赛选出的5支队伍将在12月的决赛中角逐最终奖项，Nexon计划研究将优秀作品实际应用于游戏开发和业务中。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "“Nexathon”正赛路演日现场。[图片=Nexon]"
-              },
-              {
-                "t": "p",
-                "x": "担任评委的Mintrocket代表Hwang Jae-ho评价称：“各团队用AI解决自己发现的问题，这一过程令人耳目一新，相当多的作品完成度高到可以直接用于实际工作。”Nexon人才成长组部长Lee Eun-wook表示：“越是AI给出答案的时代，我认为追问自己想做什么、并亲手做出来的经验就越重要。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nexathon, concurso AX de Nexon\n20 equipos en la fase principal",
-          "body": "Nexathon recibió 189 propuestas y 20 equipos presentaron en la fase principal trabajos hechos con AI.",
-          "mini_headline": "Fase principal de Nexathon en Nexon",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Nexon celebró del 24 al 26 en su sede de Pangyo 'Creative Attack', un programa de creatividad para sus empleados. Con el lema 'Un mundo que se recordará por mucho tiempo', la edición de este año combinó conversaciones con creadores de distintos ámbitos con la jornada de presentaciones de la fase principal de 'Nexathon', el concurso interno de AX, en la que se mostraron trabajos hechos con AI."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/d08673f364cb07.jpg",
-                "cap": "Una sesión de conversación de 'Creative Attack' de Nexon. [Foto=Nexon]"
-              },
-              {
-                "t": "p",
-                "x": "Los días 1 y 2 hubo cuatro conversaciones: el dibujante de cómics Lee Jong-beom y el escritor Lee Nak-jun, el físico Kim Sang-wook y la escritora Kim Kyeoul, el neurocientífico Jang Dong-seon y el escritor Cho Seung-yeon, y el arquitecto Yoo Hyun-joon y el PD Kim Tae-ho."
-              },
-              {
-                "t": "p",
-                "x": "En la jornada de presentaciones de la fase principal de Nexathon, celebrada el 26 en la sala 1994 de la sede de Pangyo, los equipos que superaron la fase previa presentaron en persona lo que habían construido con AI. Con el lema 'Nuevas experiencias creativas en la era de la AX', este año se recibieron 189 propuestas y 20 equipos llegaron a la fase principal. Los prototipos de juego que incorporan AI al contenido para ofrecer experiencias de juego distintas a las habituales fueron la categoría más numerosa. Los 5 equipos seleccionados en la fase principal se disputarán los premios en la final de diciembre, y Nexon estudiará aplicar las mejores propuestas al desarrollo real de juegos y al trabajo diario."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/adba5f70596edc.jpg",
-                "cap": "La jornada de presentaciones de la fase principal de 'Nexathon'. [Foto=Nexon]"
-              },
-              {
-                "t": "p",
-                "x": "Hwang Jae-ho, director ejecutivo de Mintrocket y miembro del jurado, afirmó: \"Fue refrescante ver cómo cada equipo resolvía con AI los problemas que había detectado, y muchas propuestas tenían un acabado suficiente para usarse de inmediato en el trabajo real\". Lee Eun-wook, jefe de departamento del equipo de Crecimiento de Talento de Nexon, dijo: \"Creo que, precisamente en una época en la que la AI da las respuestas, es importante la experiencia de preguntarse qué se quiere crear y hacerlo uno mismo\"."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "citizen-sleeper-human-made",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "human-made 게임\n홍보 이미 시작됐다",
-      "body": "퍼블리셔는 Damian Martin의 게임을 human-made로 알릴 생각이다.",
-      "mini_headline": "게임을 human-made로 판다",
-      "tool": "Games",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Citizen Sleeper를 만든 Gareth Damian Martin(스튜디오명 Jump Over the Age로도 알려져 있다)은 gen-AI가 넘쳐나면서 게임 제작자들이 거꾸로 human-made라는 점을 앞세워 홍보하는 때가 오고 있다고 본다."
-          },
-          {
-            "t": "p",
-            "x": "“이미 그렇게 하고 있다. 맞다, 맞다, 맞다. 100퍼센트다.” Damian Martin은 신작 Signet City를 이야기하며 이렇게 말했다. “제 퍼블리셔 [Fellow Traveller]도 제 게임에서 그런 걸 더 하고 싶다고 이미 말하고 있었다. 특히 이번에는 제가 아트까지 맡고 있기 때문이다.”"
-          },
-          {
-            "t": "video",
-            "yt": "jtqxt6-tUEE"
-          },
-          {
-            "t": "p",
-            "x": "Citizen Sleeper 시리즈는 아트를 외부에 맡겼지만 Signet City는 Damian Martin이 직접 그리고, 제작에 gen-AI를 쓰지 않는다. “AI 때문에 우리가 그 점을 더 알아차리게 된다면 좋은 일이라고 생각한다... 우리가 어쩌면 잊고 있던 방식으로 human-made의 가치를 높여 준다면, 그것이 그 과정에서 나올 수 있는 유일한 좋은 점이다.”"
-          },
-          {
-            "t": "p",
-            "x": "“하지만 실제 위협이 있다.” Damian Martin은 이렇게 덧붙였다. 대기업에서 게임을 만드는 사람들이 “매우 형편없는 대우를 받고 있다... 임금을 주는 사람들조차 그들의 인간성을 존중하지 않는데, 그들이 기계로 대체되지 않을 이유가 있겠나?”라는 지적이다. Signet City는 아직 출시일이 없다. 올여름 발표 때 개발이 절반쯤 진행됐다고 알려졌다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Citizen Sleeper creator sees\ngames sold as human-made",
-          "body": "Gareth Damian Martin says their publisher wants to market their games as human-made, and draws Signet City's art.",
-          "mini_headline": "Selling games as human-made",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Citizen Sleeper creator Gareth Damian Martin - also known by their studio name Jump Over the Age - believes we're reaching a point of gen-AI saturation whereby game-makers are starting to counter-promote games as being human-made."
-              },
-              {
-                "t": "p",
-                "x": "\"We already are. Yeah, yeah, yeah. 100 percent,\" Damian Martin said, discussing their new game Signet City. \"That was already something that my publisher [Fellow Traveller] was saying they want to do with my games more, especially with me doing the art this time as well.\""
-              },
-              {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "The art in the Citizen Sleeper games was commissioned, but the art in Signet City is done by them, and they are not using gen-AI in making it. \"If AI makes us notice that more,\" they said, \"then I think that's great... if it gives value to human-made things, in a way that perhaps we'd been forgetting, then that's the only good thing that can come from that process.\""
-              },
-              {
-                "t": "p",
-                "x": "\"But there is a real threat,\" they added, because people who work on games for big companies \"are treated very poorly... So why would they not be replaced by machines if the people who pay their wages do not even respect their human nature?\" Signet City has no release date but was said to be halfway through development when announced this summer."
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "ko": {
-          "headline": "human-made 게임\n홍보 이미 시작됐다",
-          "body": "퍼블리셔는 Damian Martin의 게임을 human-made로 알릴 생각이다.",
-          "mini_headline": "게임을 human-made로 판다",
+          "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
+          "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
+          "mini_headline": "Crack, G-STAR의 얼굴로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Citizen Sleeper를 만든 Gareth Damian Martin(스튜디오명 Jump Over the Age로도 알려져 있다)은 gen-AI가 넘쳐나면서 게임 제작자들이 거꾸로 human-made라는 점을 앞세워 홍보하는 때가 오고 있다고 본다."
+                "x": "「G-STAR 2026」에서는 그동안 한국 대형 게임사들이 맡아 온 메인 스폰서를 올해 게임 기업이 아닌 곳으로는 처음으로 AI 캐릭터 채팅 서비스 「Crack」이 맡았다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "“이미 그렇게 하고 있다. 맞다, 맞다, 맞다. 100퍼센트다.” Damian Martin은 신작 Signet City를 이야기하며 이렇게 말했다. “제 퍼블리셔 [Fellow Traveller]도 제 게임에서 그런 걸 더 하고 싶다고 이미 말하고 있었다. 특히 이번에는 제가 아트까지 맡고 있기 때문이다.”"
+                "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이에 따르면 한국, 일본, 미국 매출을 합치면 14~15배로 늘었다."
               },
               {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeper 시리즈는 아트를 외부에 맡겼지만 Signet City는 Damian Martin이 직접 그리고, 제작에 gen-AI를 쓰지 않는다. “AI 때문에 우리가 그 점을 더 알아차리게 된다면 좋은 일이라고 생각한다... 우리가 어쩌면 잊고 있던 방식으로 human-made의 가치를 높여 준다면, 그것이 그 과정에서 나올 수 있는 유일한 좋은 점이다.”"
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
               },
               {
                 "t": "p",
-                "x": "“하지만 실제 위협이 있다.” Damian Martin은 이렇게 덧붙였다. 대기업에서 게임을 만드는 사람들이 “매우 형편없는 대우를 받고 있다... 임금을 주는 사람들조차 그들의 인간성을 존중하지 않는데, 그들이 기계로 대체되지 않을 이유가 있겠나?”라는 지적이다. Signet City는 아직 출시일이 없다. 올여름 발표 때 개발이 절반쯤 진행됐다고 알려졌다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "human-madeを売る\nゲーム、既に始まる",
-          "body": "Damian Martinの販売元は作品をhuman-madeとして売りたい考えだ。",
-          "mini_headline": "human-madeを売りにするゲーム",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Citizen Sleeperの開発者で、スタジオ名Jump Over the Ageでも知られるGareth Damian Martinは、gen-AIが飽和点に達しつつあり、ゲーム制作者が対抗策としてhuman-madeであることを打ち出し始めていると考えている。"
+                "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들여 일시금과 함께 수익 일부를 지급한다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
               },
               {
                 "t": "p",
-                "x": "「もうそうなっている。そう、そう、そう。100パーセントだ」とDamian Martinは新作Signet Cityについて語った。「パブリッシャー[Fellow Traveller]も、私のゲームでそれをもっと打ち出したいとすでに言っていた。特に今回は私自身がアートも手がけているからだ」"
+                "x": "대화 내용은 암호화해 저장하며, 운영 측이 내용을 보는 일은 원칙적으로 없다. 뒤에서는 외부 LLM을 쓰는데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로 작동하고, 도중에 더 싼 모델로 바뀌는 일은 없다."
               },
               {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeperシリーズのアートは外部に依頼したものだったが、Signet Cityのアートは本人が手がけ、制作にgen-AIは使っていない。「AIのおかげで私たちがそれにもっと気づくなら、素晴らしいことだと思う……私たちが忘れかけていたかもしれない形でhuman-madeなものに価値をもたらすなら、それこそがその過程から生まれうる唯一の良いことだ」"
-              },
-              {
-                "t": "p",
-                "x": "「だが、現実の脅威もある」と同氏は付け加えた。大企業でゲームを作る人々は「ひどい扱いを受けている……給料を払う側がその人間性すら尊重しないなら、なぜ機械に置き換えられずに済むだろうか」というのだ。Signet Cityの発売日は未定だが、今夏の発表時点で開発は半ばまで進んでいるとされた。"
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "zh": {
-          "headline": "游戏以human-made\n为卖点已成现实",
-          "body": "Damian Martin称发行商希望以human-made为卖点推广其游戏。",
-          "mini_headline": "以human-made为卖点的游戏",
+          "headline": "AI聊天Crack\n任G-STAR主赞助商",
+          "body": "AI角色聊天Crack成为首个担任G-STAR主赞助商的非游戏企业。",
+          "mini_headline": "Crack成为G-STAR门面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Citizen Sleeper开发者Gareth Damian Martin（其工作室名为Jump Over the Age）认为，gen-AI正趋于饱和，游戏开发者开始反向宣传，强调游戏是human-made的。"
+                "x": "在「G-STAR 2026」上，以往一直由韩国大型游戏公司担任的主赞助商，今年首次由非游戏企业——AI角色聊天服务「Crack」担任。Crack在日本以「キャラぷ」、在美国以「OOC」的服务名运营。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "“我们已经在这么做了。是的，是的，是的。100%。”Damian Martin在谈到新作Signet City时说，“我的发行商[Fellow Traveller]早就说过，想在我的游戏上更多地这样做，尤其是这次美术也由我亲自操刀。”"
+                "x": "运营该服务的是韩国生成式AI初创公司Wrtn Technologies。据日本法人代表增田良平介绍，韩国、日本、美国的销售额合计增长到了14至15倍。"
               },
               {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeper系列的美术是委托他人制作的，而Signet City的美术由Damian Martin本人完成，制作中没有使用gen-AI。“如果AI让我们更多地注意到这一点，”Damian Martin表示，“那我觉得很好……如果它能以一种我们或许已经遗忘的方式，赋予human-made的东西价值，那就是这一过程唯一可能带来的好处。”"
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Wrtn Technologies日本法人代表 增田良平"
               },
               {
                 "t": "p",
-                "x": "“但确实存在真正的威胁，”Damian Martin补充说，因为在大公司做游戏的人“受到的待遇非常差……既然付他们工资的人连他们作为人的本性都不尊重，他们凭什么不会被机器取代？”Signet City尚无发售日期，但今年夏天公布时据称开发已完成一半。"
+                "x": "キャラぷ禁止一切二次创作（NG），并每天对所有公开作品进行全面检查。「キャラぷ原创」会收购用户创作的角色，除一次性费用外还支付部分收益，上限为每1个角色（含系列）1亿日元。"
+              },
+              {
+                "t": "p",
+                "x": "对话内容加密保存，运营方原则上不会查看。后台使用外部LLM，据称各家LLM都设置为不进行学习。选择聊天模式后，会以指定模型运行，中途不会切换到更便宜的模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }
         },
         "es": {
-          "headline": "El autor de Citizen Sleeper ve\njuegos vendidos como human-made",
-          "body": "Gareth Damian Martin dice que su editora quiere vender sus juegos como human-made, y dibuja el arte de Signet City.",
-          "mini_headline": "Juegos vendidos como human-made",
+          "headline": "Crack, chat de AI, patrocinador\nprincipal de G-STAR",
+          "body": "Crack, chat de personajes con AI, fue la primera empresa no dedicada a juegos en ser patrocinador principal de G-STAR.",
+          "mini_headline": "Crack, la cara de G-STAR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Gareth Damian Martin, creador de Citizen Sleeper y conocido también por el nombre de su estudio, Jump Over the Age, cree que estamos llegando a un punto de saturación de la gen-AI en el que los desarrolladores empiezan a contrarrestarla promocionando los juegos como human-made."
+                "x": "En «G-STAR 2026», el patrocinio principal, que hasta ahora ocupaban grandes empresas coreanas de videojuegos, recae este año por primera vez en una compañía ajena al sector: el servicio de chat de personajes con AI «Crack». En Japón, Crack opera con el nombre «キャラぷ» (Kyarapu) y en Estados Unidos como «OOC»."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "\"Ya lo estamos. Sí, sí, sí. Al 100 por ciento\", dijo Damian Martin al hablar de su nuevo juego, Signet City. \"Eso ya era algo que mi editora [Fellow Traveller] decía que quería hacer más con mis juegos, sobre todo porque esta vez también me encargo yo del arte\"."
+                "x": "El servicio lo gestiona Wrtn Technologies, una startup coreana de AI generativa. Según Ryohei Masuda, representante de la filial japonesa, las ventas combinadas de Corea, Japón y Estados Unidos se han multiplicado por 14 a 15."
               },
               {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "El arte de los juegos de Citizen Sleeper se encargó a terceros, pero el de Signet City lo hace Damian Martin, sin usar gen-AI. \"Si la AI hace que nos fijemos más en eso\", dijo, \"creo que es estupendo... si da valor a lo human-made, de una forma que quizá habíamos olvidado, eso es lo único bueno que puede salir de ese proceso\"."
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+                "cap": "Ryohei Masuda, representante de Wrtn Technologies Japan"
               },
               {
                 "t": "p",
-                "x": "\"Pero hay una amenaza real\", añadió, porque quienes trabajan en juegos para grandes compañías \"reciben un trato muy malo... Así que ¿por qué no iban a ser sustituidos por máquinas si quienes les pagan el sueldo ni siquiera respetan su naturaleza humana?\". Signet City no tiene fecha de lanzamiento, pero cuando se anunció este verano se dijo que estaba a mitad de desarrollo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "human-made 게임\n홍보 이미 시작됐다",
-          "body": "Damian Martin의 퍼블리셔는 게임을 human-made로 알리려 한다.",
-          "mini_headline": "게임을 human-made로 판다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Citizen Sleeper를 만든 Gareth Damian Martin(스튜디오명 Jump Over the Age로도 알려져 있다)은 gen-AI가 포화 상태에 이르면서 게임 제작자들이 오히려 human-made 게임임을 내세워 홍보하기 시작하는 시점에 다다르고 있다고 본다."
+                "x": "キャラぷ considera NG todas las obras derivadas y revisa a diario la totalidad de las obras publicadas. Con «キャラぷ Original», compra personajes creados por los usuarios y paga un importe único más una parte de los ingresos, con un tope de 1億円 (cien millones de yenes) por 1 personaje, series incluidas."
               },
               {
                 "t": "p",
-                "x": "“이미 그렇게 하고 있다. 맞다, 맞다, 맞다. 100퍼센트다.” Damian Martin은 신작 Signet City를 이야기하며 이렇게 말했다. “제 퍼블리셔 [Fellow Traveller]도 제 게임에서 그런 걸 더 하고 싶다고 이미 말하고 있었다. 특히 이번에는 제가 아트까지 맡고 있기 때문이다.”"
+                "x": "El contenido de las conversaciones se guarda cifrado y, en principio, el operador no lo ve. Por detrás usa un LLM externo, y el LLM de cada proveedor está configurado para no aprender de esos datos. Al elegir un modo de chat, funciona con el modelo asignado y nunca cambia a uno más barato a mitad de camino."
               },
               {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeper 시리즈의 아트는 외부에 맡겼지만, Signet City의 아트는 Damian Martin이 직접 그리며 제작에 gen-AI를 쓰지 않는다. “AI 때문에 우리가 그 점을 더 알아차리게 된다면 좋은 일이라고 생각한다... 우리가 어쩌면 잊고 있던 방식으로 human-made의 가치를 높여 준다면, 그것이 그 과정에서 나올 수 있는 유일한 좋은 점이다.”"
-              },
-              {
-                "t": "p",
-                "x": "“하지만 실제 위협이 있다.” Damian Martin은 이렇게 덧붙였다. 대기업에서 게임을 만드는 사람들이 “매우 형편없는 대우를 받고 있다... 임금을 주는 사람들조차 그들의 인간성을 존중하지 않는데, 그들이 기계로 대체되지 않을 이유가 있겠나?”라는 것이다. Signet City는 출시일이 정해지지 않았지만, 올여름 발표 당시 개발이 절반쯤 진행됐다고 알려졌다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "human-madeを売る\nゲーム、既に始まる",
-          "body": "Damian Martinの販売元は作品をhuman-madeとして売りたい考えだ。",
-          "mini_headline": "human-madeを売りにするゲーム",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Citizen Sleeperの開発者で、スタジオ名Jump Over the Ageでも知られるGareth Damian Martinは、gen-AIが飽和点に達しつつあり、ゲーム制作者が対抗策としてhuman-madeであることを打ち出し始めていると考えている。"
-              },
-              {
-                "t": "p",
-                "x": "「もうそうなっている。そう、そう、そう。100パーセントだ」とDamian Martinは新作Signet Cityについて語った。「パブリッシャー[Fellow Traveller]も、私のゲームでそれをもっと打ち出したいとすでに言っていた。特に今回は私自身がアートも手がけているからだ」"
-              },
-              {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeperシリーズのアートは外部に依頼したものだったが、Signet Cityのアートは本人が手がけ、制作にgen-AIは使っていない。「AIのおかげで私たちがそれにもっと気づくなら、素晴らしいことだと思う……私たちが忘れかけていたかもしれない形でhuman-madeなものに価値をもたらすなら、それこそがその過程から生まれうる唯一の良いことだ」"
-              },
-              {
-                "t": "p",
-                "x": "「だが、現実の脅威もある」と同氏は付け加えた。大企業でゲームを作る人々は「ひどい扱いを受けている……給料を払う側がその人間性すら尊重しないなら、なぜ機械に置き換えられずに済むだろうか」というのだ。Signet Cityの発売日は未定だが、今夏の発表時点で開発は半ばまで進んでいるとされた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "游戏以human-made\n为卖点已成现实",
-          "body": "Damian Martin称发行商希望以human-made为卖点推广其游戏。",
-          "mini_headline": "以human-made为卖点的游戏",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Citizen Sleeper开发者Gareth Damian Martin（其工作室名为Jump Over the Age）认为，gen-AI正趋于饱和，游戏开发者开始反向宣传，强调游戏是human-made的。"
-              },
-              {
-                "t": "p",
-                "x": "“我们已经在这么做了。是的，是的，是的。100%。”Damian Martin在谈到新作Signet City时说，“我的发行商[Fellow Traveller]早就说过，想在我的游戏上更多地这样做，尤其是这次美术也由我亲自操刀。”"
-              },
-              {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "Citizen Sleeper系列的美术是委托他人制作的，而Signet City的美术由Damian Martin本人完成，制作中没有使用gen-AI。“如果AI让我们更多地注意到这一点，”Damian Martin表示，“那我觉得很好……如果它能以一种我们或许已经遗忘的方式，赋予human-made的东西价值，那就是这一过程唯一可能带来的好处。”"
-              },
-              {
-                "t": "p",
-                "x": "“但确实存在真正的威胁，”Damian Martin补充说，因为在大公司做游戏的人“受到的待遇非常差……既然付他们工资的人连他们作为人的本性都不尊重，他们凭什么不会被机器取代？”Signet City尚无发售日期，但今年夏天公布时据称开发已完成一半。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El autor de Citizen Sleeper ve\njuegos vendidos como human-made",
-          "body": "Gareth Damian Martin dice que su editora quiere vender sus juegos como human-made, y dibuja el arte de Signet City.",
-          "mini_headline": "Juegos vendidos como human-made",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Gareth Damian Martin, creador de Citizen Sleeper y conocido también por el nombre de su estudio, Jump Over the Age, cree que estamos llegando a un punto de saturación de la gen-AI en el que los desarrolladores empiezan a contrarrestarla promocionando los juegos como human-made."
-              },
-              {
-                "t": "p",
-                "x": "\"Ya lo estamos. Sí, sí, sí. Al 100 por ciento\", dijo Damian Martin al hablar de su nuevo juego, Signet City. \"Eso ya era algo que mi editora [Fellow Traveller] decía que quería hacer más con mis juegos, sobre todo porque esta vez también me encargo yo del arte\"."
-              },
-              {
-                "t": "video",
-                "yt": "jtqxt6-tUEE"
-              },
-              {
-                "t": "p",
-                "x": "El arte de los juegos de Citizen Sleeper se encargó a terceros, pero el de Signet City lo hace Damian Martin, sin usar gen-AI. \"Si la AI hace que nos fijemos más en eso\", dijo, \"creo que es estupendo... si da valor a lo human-made, de una forma que quizá habíamos olvidado, eso es lo único bueno que puede salir de ese proceso\"."
-              },
-              {
-                "t": "p",
-                "x": "\"Pero hay una amenaza real\", añadió, porque quienes trabajan en juegos para grandes compañías \"reciben un trato muy malo... Así que ¿por qué no iban a ser sustituidos por máquinas si quienes les pagan el sueldo ni siquiera respetan su naturaleza humana?\". Signet City no tiene fecha de lanzamiento, pero cuando se anunció este verano se dijo que estaba a mitad de desarrollo."
+                "t": "img",
+                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+                "cap": ""
               }
             ]
           }

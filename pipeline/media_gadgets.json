@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-29",
-  "section": "gadgets",
-  "media": [
-    {
-      "id": "protector-led-pin-deepfake",
-      "type": "image",
-      "src": "pipeline/media/protector-led-pin-deepfake.jpg"
-    },
-    {
-      "id": "invisispeech-tongue-silent-speech",
-      "type": "video",
-      "src": "pipeline/media/invisispeech-tongue-silent-speech.mp4",
-      "poster": "pipeline/media/invisispeech-tongue-silent-speech.jpg"
-    },
-    {
-      "id": "chatgpt-android-agent-teardown",
-      "type": "image",
-      "src": "pipeline/media/chatgpt-android-agent-teardown.jpg"
-    },
-    {
-      "id": "lenovo-chatgpt-preload-windows",
-      "type": "image",
-      "src": "pipeline/media/lenovo-chatgpt-preload-windows.jpg"
-    },
-    {
-      "id": "coloros17-ai-subscription-oneplus",
-      "type": "image",
-      "src": "pipeline/media/coloros17-ai-subscription-oneplus.jpg"
-    }
-  ]
+ "date": "2026-11-30",
+ "section": "gadgets",
+ "media": [
+  {
+   "id": "lenovo-lecoo-ai-display",
+   "type": "image",
+   "src": "pipeline/media/lenovo-lecoo-ai-display.jpg"
+  },
+  {
+   "id": "bodypark-atom-ai-camera",
+   "type": "image",
+   "src": "pipeline/media/bodypark-atom-ai-camera.jpg"
+  },
+  {
+   "id": "ai-notetaking-earbuds-explainer",
+   "type": "image",
+   "src": "pipeline/media/ai-notetaking-earbuds-explainer.jpg"
+  },
+  {
+   "id": "mac-mini-local-ai-guide",
+   "type": "image",
+   "src": "pipeline/media/mac-mini-local-ai-guide.jpg"
+  },
+  {
+   "id": "angry-miao-cyberboard-ai",
+   "type": "video",
+   "src": "pipeline/media/angry-miao-cyberboard-ai.mp4",
+   "poster": "pipeline/media/angry-miao-cyberboard-ai.jpg"
+  }
+ ]
 }

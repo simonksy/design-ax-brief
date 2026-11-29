@@ -1,158 +1,96 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "books",
-  "picks": [
+  "items": [
     {
-      "title": "원스토어 '원스토리', AI 자동 번역으로 K웹툰 최대 170개 언어권 공략",
-      "url": "https://www.xportsnews.com/article/2224114",
-      "source": "엑스포츠뉴스",
       "tool": "Books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "New product rollout: from December, ONEstory adds LLM auto-translation of webtoons and web novels into up to 170 languages, using the panel images and the surrounding episodes as context. Concrete and published today.",
-      "published_iso": "2026-11-29T07:00:02+09:00",
-      "og_image": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-      "excerpt": "원스토어의 웹툰·웹소설 플랫폼 원스토리가 12월부터 영어·일본어·중국어를 시작으로 최대 170개 언어 AI 자동 번역을 도입한다. LLM이 컷 이미지와 앞뒤 회차 맥락을 읽어 장면 분위기와 인물 관계를 살린다."
+      "title": "무료 공개 13년 만에 '딥러닝 입문서' 삭제한 석학, 왜?",
+      "url": "https://www.donga.com/news/amp/all/20261129/135109541/1",
+      "source": "동아일보",
+      "published_iso": "2026-11-29T14:40:00+09:00",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+      "excerpt": "Quantum physicist Michael Nielsen deleted his free online textbook 'Neural Networks and Deep Learning' on Nov 27 after 13 years, saying leading AI companies are 'endangering all of humanity' and he no longer wants to help train people for that work. He singled out Anthropic's revised scaling policy as 'safety theater'.",
+      "rationale": "A landmark free textbook pulled by its author over AI-safety concerns: a new, concrete authorial act, not in any prior card."
     },
     {
-      "title": "Local books pulled from schools over AI pics",
-      "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
-      "source": "Cayman News Service",
       "tool": "Books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "A concrete government action: Cayman's Ministry of Education pulled locally written heritage books from schools and libraries after complaints that their AI-generated images misrepresent the National Heroes.",
-      "published_iso": "2026-11-26T15:41:33Z",
-      "og_image": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg",
-      "excerpt": "Cayman's Ministry of Education removed locally written heritage books from government schools and libraries after complaints that their AI-generated images misrepresent the National Heroes."
+      "title": "Donald Knuth stops taking error reports as LLM-assisted submissions pile up",
+      "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
+      "source": "MLQ.ai",
+      "published_iso": "2026-11-28T19:16:58-05:00",
+      "og_image": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg",
+      "excerpt": "Knuth declared a temporary moratorium on error reports for The Art of Computer Programming and his other books, saying AI has brought more reports than he can handle (primary: Knuth's Stanford news page, undated). Off-list exception.",
+      "rationale": "Knuth freezing his famous TAOCP errata program because of LLM-generated reports is a concrete policy change with direct authorial impact."
     },
     {
-      "title": "'Keep it human': James McAvoy describes using AI for audio as 'food without calories'",
-      "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
-      "source": "The Bookseller",
       "tool": "Books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "A new event: McAvoy won the British Audio Award for narration and used his acceptance speech to urge the audio industry to reject AI narration. It is a fresh audiobook angle from a high-profile voice.",
-      "published_iso": "2026-11-25T12:00:00Z",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-      "excerpt": "James McAvoy, winner of the 2026 British Audio Award for Best Performance: Narrator for JD Kirk's Recall (Audible Originals), used his Speakies win to call on the audio industry to reject AI narration and 'keep it human'."
+      "title": "Russian AI model fills void in Nikolai Gogol's unfinished novel 'Dead Souls'",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554",
+      "source": "Taipei Times (Reuters)",
+      "published_iso": "2026-11-28T00:00:00+08:00",
+      "og_image": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+      "excerpt": "Sber's GigaChat wrote 'Dead Souls: Revival', its own version of the second volume Gogol burned; four months of style work with linguists and historians; a bestseller for readers, cold reception from critics. Off-list (Reuters syndication; reuters.com blocks curl) — no on-list outlet covered it.",
+      "rationale": "A published AI-written continuation of a classic that became a bestseller: a new release, unlike anything in the 30-day history."
     },
     {
-      "title": "출판계 갉아먹는 AI… 편집자들 막막하다[소소한 복도통신]",
-      "url": "https://www.munhwa.com/article/11634527",
-      "source": "문화일보",
       "tool": "Books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "Korean publishing labour story: 76.1% of 188 publishers surveyed use generative AI, and small presses without guidelines are discussing cuts to editor and designer staff. The topic differs from the 11-16 column in the same series, which was about the spring literary contest (신춘문예).",
-      "published_iso": "2026-11-27T09:37:47+09:00",
-      "og_image": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_R.jpg",
-      "excerpt": "한국출판인회의 7월 조사에서 출판사 188곳 중 76.1%가 생성형 AI를 콘텐츠 제작에 활용한다고 답한 가운데, 가이드라인 없이 AI를 쓰는 중소 출판사에서 편집자·디자이너 인력 조정이 논의되고 있다."
+      "title": "“너도 AI 썼지” 불신 팽배…AI 부정활용에 골머리 앓는 학회들",
+      "url": "https://www.khan.co.kr/article/202611260700011",
+      "source": "경향신문",
+      "published_iso": "2026-11-26T07:00:00+09:00",
+      "og_image": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+      "excerpt": "Korean academic journals (Economy and Society, KIHASA, Dongseo Yeongu) sanctioned or retracted papers over AI misuse and fake references; editors say AI-driven submission surges overwhelm review.",
+      "rationale": "Named Korean journals sanctioning and retracting papers over AI misuse: new domestic scholarly-publishing actions, separate from the US journal-prompt stories."
     },
     {
-      "title": "À Montreuil, les artistes-auteurs font entendre leurs revendications pour l'élection présidentielle",
-      "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
-      "source": "Livres Hebdo",
       "tool": "Books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "A new event: at the Montreuil children's book fair (SLPJ), French author organisations set out their presidential-election demands, including AI regulation. This gives the section a French and policy angle. The consultation details overlap the 11-26 ActuaLitté card, so the writer must lead with the demands.",
-      "published_iso": "2026-11-26T20:16:05+01:00",
-      "og_image": null,
-      "excerpt": "At the Montreuil children's book fair (SLPJ), author organisations set out presidential-election demands on pay, status, contracts and AI regulation; SNE, Sofia and CFC detailed how the citizen consultation on AI will run."
+      "title": "Delhi HC to examine if AI can be an author under copyright law",
+      "url": "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/",
+      "source": "MediaNama",
+      "published_iso": "2026-11-27T10:20:12+00:00",
+      "og_image": "https://www.medianama.com/wp-content/uploads/2025/02/copyright.jpg",
+      "excerpt": "Delhi High Court issued notice on Stephen Thaler's appeal seeking recognition of AI system DABUS as an author under Indian copyright law. Off-list exception.",
+      "rationale": "A new court action on whether AI can hold authorship in India, which goes to the root of book copyright. No prior card on this."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.xportsnews.com/article/2224114": {
+      "https://www.donga.com/news/amp/all/20261129/135109541/1": {
         "verdict": "new",
-        "nearest": "https://platum.kr/archives/298652",
+        "nearest": "",
         "new_action": ""
       },
-      "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/": {
+      "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/": {
         "verdict": "new",
-        "nearest": "https://www.globaltimes.cn/page/202610/1373304.shtml",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories": {
+      "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554": {
         "verdict": "new",
-        "nearest": "https://www.voiceoverherald.com/rnib-poll-ai-narrated-audiobooks-talking-books-90-narrators/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.munhwa.com/article/11634527": {
+      "https://www.khan.co.kr/article/202611260700011": {
         "verdict": "new",
-        "nearest": "https://www.munhwa.com/article/11631030",
+        "nearest": "https://www.insidehighered.com/news/faculty/research/2026/11/20/more-ai-prompts-found-journal-papers",
         "new_action": ""
       },
-      "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection": {
+      "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/": {
         "verdict": "new",
-        "nearest": "https://actualitte.com/article/135412/usages-numeriques/les-industries-culturelles-ouvrent-une-consultation-citoyenne-sur-l-ia",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates or follow-ups with no new action: Scholarly Kitchen ROSS analysis (the ROSS ruling was already carded 10-06 via the PW 'AAP, Authors Guild applaud decision in ROSS' story; this is analysis only); Radio-Canada Salon du livre de Montreal (feature on the Orelien AI-novel affair, carded 10-22 via CBC; no new event); Jane Friedman 'early drafts prove little' (commentary on the Mertens case carded 11-27); Donga 헌책 6000권 inquiry (same running bulk-buying story carded 10-12, 11-08, 11-15 and 11-27; an unconfirmed inquiry, not a new action); ANN Getbackers apology (follow-up to the 11-20 card; the apology is a reaction, not a new release). Lower-ranked and not picked: IPG x LBF AI training event (small event notice; would be a second Bookseller pick), Publishing Ireland conference (dated 11-16, a roundup), ActuaLitte manga/fan art reportage (feature), LitHub Blake essay (evergreen). Cross-section: checked the books block of published_urls.json; the picks' URLs are not in it. Other sections' blocks were not fully scanned, so the orchestrator should run its archive key-term scan (ONEstory/원스토리, Cayman, McAvoy)."
-  },
-  "items": [
-    {
-      "title": "원스토어 '원스토리', AI 자동 번역으로 K웹툰 최대 170개 언어권 공략",
-      "url": "https://www.xportsnews.com/article/2224114",
-      "source": "엑스포츠뉴스",
-      "tool": "Books",
-      "accent": "#f5a623",
-      "motif": "swatch",
-      "rationale": "New product rollout: from December, ONEstory adds LLM auto-translation of webtoons and web novels into up to 170 languages, using the panel images and the surrounding episodes as context. Concrete and published today.",
-      "published_iso": "2026-11-29T07:00:02+09:00",
-      "og_image": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-      "excerpt": "원스토어의 웹툰·웹소설 플랫폼 원스토리가 12월부터 영어·일본어·중국어를 시작으로 최대 170개 언어 AI 자동 번역을 도입한다. LLM이 컷 이미지와 앞뒤 회차 맥락을 읽어 장면 분위기와 인물 관계를 살린다."
-    },
-    {
-      "title": "Local books pulled from schools over AI pics",
-      "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
-      "source": "Cayman News Service",
-      "tool": "Books",
-      "accent": "#0070f3",
-      "motif": "swatch",
-      "rationale": "A concrete government action: Cayman's Ministry of Education pulled locally written heritage books from schools and libraries after complaints that their AI-generated images misrepresent the National Heroes.",
-      "published_iso": "2026-11-26T15:41:33Z",
-      "og_image": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg",
-      "excerpt": "Cayman's Ministry of Education removed locally written heritage books from government schools and libraries after complaints that their AI-generated images misrepresent the National Heroes."
-    },
-    {
-      "title": "'Keep it human': James McAvoy describes using AI for audio as 'food without calories'",
-      "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
-      "source": "The Bookseller",
-      "tool": "Books",
-      "accent": "#7928ca",
-      "motif": "swatch",
-      "rationale": "A new event: McAvoy won the British Audio Award for narration and used his acceptance speech to urge the audio industry to reject AI narration. It is a fresh audiobook angle from a high-profile voice.",
-      "published_iso": "2026-11-25T12:00:00Z",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-      "excerpt": "James McAvoy, winner of the 2026 British Audio Award for Best Performance: Narrator for JD Kirk's Recall (Audible Originals), used his Speakies win to call on the audio industry to reject AI narration and 'keep it human'."
-    },
-    {
-      "title": "출판계 갉아먹는 AI… 편집자들 막막하다[소소한 복도통신]",
-      "url": "https://www.munhwa.com/article/11634527",
-      "source": "문화일보",
-      "tool": "Books",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "rationale": "Korean publishing labour story: 76.1% of 188 publishers surveyed use generative AI, and small presses without guidelines are discussing cuts to editor and designer staff. The topic differs from the 11-16 column in the same series, which was about the spring literary contest (신춘문예).",
-      "published_iso": "2026-11-27T09:37:47+09:00",
-      "og_image": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_R.jpg",
-      "excerpt": "한국출판인회의 7월 조사에서 출판사 188곳 중 76.1%가 생성형 AI를 콘텐츠 제작에 활용한다고 답한 가운데, 가이드라인 없이 AI를 쓰는 중소 출판사에서 편집자·디자이너 인력 조정이 논의되고 있다."
-    },
-    {
-      "title": "À Montreuil, les artistes-auteurs font entendre leurs revendications pour l'élection présidentielle",
-      "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
-      "source": "Livres Hebdo",
-      "tool": "Books",
-      "accent": "#eb367f",
-      "motif": "swatch",
-      "rationale": "A new event: at the Montreuil children's book fair (SLPJ), French author organisations set out their presidential-election demands, including AI regulation. This gives the section a French and policy angle. The consultation details overlap the 11-26 ActuaLitté card, so the writer must lead with the demands.",
-      "published_iso": "2026-11-26T20:16:05+01:00",
-      "og_image": null,
-      "excerpt": "At the Montreuil children's book fair (SLPJ), author organisations set out presidential-election demands on pay, status, contracts and AI regulation; SNE, Sofia and CFC detailed how the citizen consultation on AI will run."
-    }
-  ]
+    "note": "Dropped as duplicates or follow-ups with no new action: #4 MCST 표준계약서 공청회 (= music 11-24 mcst-ai-training-contract, binding brief); #9 Australian university presses AI charter (likely-repeat of PW 11-13 charter card); #13 Jane Friedman process-notes analysis (analysis of the Mertens case, carded 11-27); #6 Audible AI expansion (feature expansion of the 11-17 TechCrunch card); #19 Saturday Paper Labor copyright talks (more reporting on the 11-26 B+P committee-report story, no new decision); #14 Getbackers apology (follow-up to 11-20). Not picked on merit: #2 헌책 6000권 (an acceptable follow-up to 11-08/11-15/11-27, but ranked below the five fresh stories); opinion and interview pieces #3, #7, #10, #12, #20; #8 colloquium report; #11 IPG/LBF training event; #18 audio-awards voiceover prize, whose link to books is weak. Cross-section NOT verified by curator: published_urls.json (~300k tokens) was too large to read without a grep tool. The orchestrator must exact-grep the 5 pick URLs and the key terms (Nielsen / Neural Networks and Deep Learning, Knuth, Gogol / GigaChat / Dead Souls, Thaler / DABUS) across all sections before roll."
+  }
 }

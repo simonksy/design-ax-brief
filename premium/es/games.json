@@ -13257,6 +13257,164 @@
           "x": "“Raon-1 mini refleja la capacidad tecnológica que KRAFTON ha construido al encargarse directamente de cada etapa, del diseño del modelo al entrenamiento”, dijo Kangwook Lee, CAIO de KRAFTON."
         }
       ]
+    },
+    "games/aws-agentic-arcade-3d": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Agentic Arcade es una forma práctica de explorar cómo usar la AI en la producción de juegos sin quitarle el protagonismo a la creatividad humana. La demo del año pasado se presentó en eventos de seis países y los asistentes crearon más de 2,500 juegos."
+        },
+        {
+          "t": "p",
+          "x": "La edición de este año, que debuta en AWS re:Invent 2026, hace que los asistentes lleven su juego en una moneda NFC por cuatro zonas: Build, Play, Grow y Talk. En cada zona trabaja con ellos un equipo de agentes de AI, y el asistente toma todas las decisiones."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+          "cap": "Agentic Arcade 2.0 en re:Invent 2026 (visualización renderizada)"
+        },
+        {
+          "t": "p",
+          "x": "En Build, cuatro agentes —Kaze, Hana, Tetsu y Rai— ayudan a planear la idea, elegir un héroe y un rival entre modelos 3D AI-generated, escoger la portada y la banda sonora, y jugar en una máquina arcade."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+          "cap": "Canal de assets que muestra la creación de un personaje 3D animado"
+        },
+        {
+          "t": "p",
+          "x": "El canal de assets usa Claude Sonnet 5.5 en Amazon Bedrock para escribir prompts, Qwen-Image para imágenes, Hunyuan3D 2.1 para modelos 3D y SkinTokens para el rigging. Un agente revisor comprueba cada imagen y modelo, y máquinas NVIDIA DGX Spark ejecutan los mismos modelos en local."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+          "cap": "Juego de carreras de karts de la Zone 2 en una máquina arcade"
+        },
+        {
+          "t": "p",
+          "x": "Los agentes hacen el trabajo pesado, como generar, revisar, riggear y animar los assets. Las personas mantienen el control: eligen, vuelven a generar y deciden qué se publica."
+        }
+      ]
+    },
+    "games/ginuwine-sony-beatemup": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+          "cap": "My Ride: The Ginuwine Story Game"
+        },
+        {
+          "t": "p",
+          "x": "Ginuwine, estrella del R&B de los '90s, acaba de lanzar su propio juego AI-developed sobre robar a Sony. “jueguen mi juego este fin de semana mientras me esperan”, publicó, “la premisa es recuperar mis masters de mi sello, vivir libre y conseguir lo que me deben después de más de 30 años, veamos hasta dónde llegan”"
+        },
+        {
+          "t": "p",
+          "x": "En My Ride: The Ginuwine Story Game, el jugador controla al músico mientras asalta la sede de Sony Music para recuperar las cintas maestras. Es un beat-em-up en el que se golpea y patea a guardias de seguridad mientras suenan las sirenas. Entre una fase y otra, se pasa el rato en el estudio de grabación con réplicas AI-made de Missy Elliott, Timbaland, Magoo, Static Major y Aaliyah."
+        },
+        {
+          "t": "p",
+          "x": "Ginuwine agradeció a Anderson Westfield la creación del juego, que este hizo sin reparos con AI. Como suele ocurrir, lo que se renderiza tiene problemas con la permanencia de los objetos: todo está cubierto de charcos de lluvia recientes y el avatar de Ginuwine parece flotar a unas pulgadas del suelo."
+        }
+      ]
+    },
+    "games/boston-gta-duckboats": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+          "cap": "Grand Theft Allston / Sam McGrail"
+        },
+        {
+          "t": "p",
+          "x": "Un ingeniero de software ha creado su propia versión jugable de Grand Theft Auto ambientada en Boston, con AI y datos cartográficos reales para recrear la ciudad."
+        },
+        {
+          "t": "p",
+          "x": "Sam McGrail empezó a desarrollar Grand Theft Allston en las semanas previas al lanzamiento de GTA 6, en principio como un proyecto divertido para amigos y familia."
+        },
+        {
+          "t": "p",
+          "x": "McGrail usó agentes de programación con AI y datos geográficos públicos para recrear las calles, parques, vías fluviales y edificios de Boston, e incluso incorporó datos meteorológicos y de vuelos en tiempo real. “Lo construí con un equipo de agentes de programación con AI que hicieron todo el trabajo pesado”, dijo McGrail a WBZ News Radio."
+        },
+        {
+          "t": "p",
+          "x": "El juego incluye lugares reconocibles como Fenway Park y el Prudential Center. Los jugadores también pueden robar barcos de Boston Duck Tours, visitar Dunkin’ Donuts, bajar por el famoso “cop slide” de la ciudad y toparse con pavos salvajes."
+        },
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+          "cap": "Grand Theft Allston se puede jugar gratis en un navegador web."
+        },
+        {
+          "t": "p",
+          "x": "La esposa de McGrail compartió el juego en Reddit y lo presentó en broma como GTA 7. Para el 25 de noviembre, hasta 4,500 personas habían recorrido su Boston virtual. McGrail sigue desarrollando el juego a partir de los comentarios de los jugadores y planea ampliar el mapa a ciudades vecinas y recrear con más detalle las universidades locales."
+        }
+      ]
+    },
+    "games/crack-gstar-sponsor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "En «G-STAR 2026», el patrocinio principal, que hasta ahora ocupaban grandes empresas coreanas de videojuegos, recae este año por primera vez en una compañía ajena al sector: el servicio de chat de personajes con AI «Crack». En Japón, Crack opera con el nombre «キャラぷ» (Kyarapu) y en Estados Unidos como «OOC»."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "El servicio lo gestiona Wrtn Technologies, una startup coreana de AI generativa. Según Ryohei Masuda, representante de la filial japonesa, las ventas combinadas de Corea, Japón y Estados Unidos se han multiplicado por 14 a 15."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+          "cap": "Ryohei Masuda, representante de Wrtn Technologies Japan"
+        },
+        {
+          "t": "p",
+          "x": "キャラぷ considera NG todas las obras derivadas y revisa a diario la totalidad de las obras publicadas. Con «キャラぷ Original», compra personajes creados por los usuarios y paga un importe único más una parte de los ingresos, con un tope de 1億円 (cien millones de yenes) por 1 personaje, series incluidas."
+        },
+        {
+          "t": "p",
+          "x": "El contenido de las conversaciones se guarda cifrado y, en principio, el operador no lo ve. Por detrás usa un LLM externo, y el LLM de cada proveedor está configurado para no aprender de esos datos. Al elegir un modo de chat, funciona con el modelo asignado y nunca cambia a uno más barato a mitad de camino."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+          "cap": ""
+        }
+      ]
+    },
+    "games/ue59-preview2-alltoolsets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Epic Games ha lanzado Unreal Engine 5.9 Preview 2, con mejoras en los juegos en navegador, los flujos de desarrollo AI-assisted, el renderizado, la animación y la producción cinemática. La versión parte de la primera 5.9 Preview, que introdujo soporte experimental para WebAssembly y WebGPU junto a varias herramientas de desarrollo AI-powered."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora, los desarrolladores necesitaban al menos una clase de C++ para empaquetar un proyecto para la web. Preview 2 elimina esa restricción, de modo que los proyectos Blueprint-only pueden tener como destino los navegadores web. También permite instalar juegos de navegador como Progressive Web Apps (PWAs) y añade WebAssembly de 64-bit (wasm64) y montículos de memoria de más de 2 GB."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
+          "cap": "Unreal Engine 5.9 usa WebGPU para gráficos acelerados por hardware y WebAssembly para la ejecución en el navegador; Preview 2 amplía el soporte a los proyectos Blueprint-only."
+        },
+        {
+          "t": "p",
+          "x": "La actualización activa por defecto el plugin AllToolsets, lo que permite a los agentes AI conectados acceder sin configuración adicional a los conjuntos de herramientas ampliados del editor de Unreal Engine 5: edición de Blueprint, gestión de assets, manipulación de escenas, depuración y análisis de rendimiento. Epic también ha mejorado su integración con Model Context Protocol (MCP), ha añadido salvaguardas para la edición de Blueprint AI-assisted y ha ampliado el scripting en Python. El espacio de trabajo experimental Unreal Canvas combina la creación de contenido tradicional con imágenes, vídeos y mallas 3D AI-generated procedentes de servicios de generación externos."
+        },
+        {
+          "t": "p",
+          "x": "Según Epic, Movie Render Graph realiza ahora el aplanado de grafos unas 30 veces más rápido en algunos escenarios. Unreal Engine 5.9 sigue en fase preview y no se recomienda para producción."
+        }
+      ]
     }
   }
 }

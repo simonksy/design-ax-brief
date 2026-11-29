@@ -1,158 +1,129 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "marketing",
   "items": [
     {
-      "title": "Wawa, Speedway and 4 other gas chains face suit over shared AI pricing tool",
-      "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
-      "source": "PPC Land",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "The Decoder",
       "tool": "Marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "published_iso": "2026-11-28T22:03:59+01:00",
-      "og_image": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg",
-      "excerpt": "A Nov 25 class action in E.D. Pa. accuses Kalibrate and six fuel retailers of using 'one artificial intelligence system' fed with pooled data to keep pump prices high; Kalibrate's ML models recommend fuel prices and it denies sharing data.",
-      "rationale": "New Nov 25 class action over AI-recommended pricing as a sales lever; a concrete legal risk for anyone using shared pricing algorithms."
+      "published_iso": "2026-11-29T11:12:57+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+      "excerpt": "Stripe and Link data show Black Friday was the busiest day yet for AI shopping agents: transaction volume rose 36% over the previous record and spending nearly doubled week over week. One-third of agent shoppers used an AI agent for the first time. (Off-list: no allowed-domain outlet carried Stripe's measured data.)",
+      "rationale": "First measured payments-side data on agent checkout during the first agentic Black Friday (36% over prior record, one-third first-time agent shoppers); real results, not the pre-holiday forecasts already carded."
     },
     {
-      "title": "Brands race to systematize how to know what makes creator content worth paying for",
-      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
-      "source": "Digiday",
+      "title": "AI가 바꾼 美 블프…매장 방문 줄고 온라인 매출 11% 급증(종합)",
+      "url": "https://www.news1.kr/world/international-economy/6369344",
+      "source": "뉴스1",
       "tool": "Marketing",
-      "accent": "#0070f3",
+      "accent": "#f5a623",
       "motif": "frame",
-      "published_iso": "2026-11-26T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png",
-      "excerpt": "Brands score creator posts for shareability before paid amplification; CreatorIQ sends creator content via API to CreativeX's AI-powered grading system to flag posts likely to perform as ads before any media buy.",
-      "rationale": "CreatorIQ-to-CreativeX AI grading pipeline changes how paid creator posts are chosen for amplification; distinct from the Nectar discovery agent."
+      "published_iso": "2026-11-29T09:10:15+09:00",
+      "og_image": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
+      "excerpt": "어도비 애널리틱스 집계로 美 블랙프라이데이 온라인 매출은 131억달러로 11.1% 늘었고, AI 도구 경유 소매 사이트 유입은 전년 대비 두 배가 됐다. AI 경유 쇼핑객의 구매 전환율은 다른 경로보다 68% 높았다(전년 38%).",
+      "rationale": "Adobe Analytics Black Friday tally: AI-referred retail traffic doubled and converts 68% better than other channels — a hard number for shifting acquisition budget toward AI surfaces. Distinct dataset from the Stripe pick (retail-site traffic vs. agent payments)."
     },
     {
-      "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
-      "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
-      "source": "PYMNTS",
-      "tool": "Marketing",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "published_iso": "2026-11-27T22:54:20+00:00",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg",
-      "excerpt": "Pay by Bank network TrueLayer and pizza retailer Papa Johns completed a pilot that showed that an artificial intelligence (AI) agent could complete a Pay",
-      "rationale": "A named retailer's completed pilot of an AI agent checking out via pay-by-bank; a new agentic checkout rail for sellers."
-    },
-    {
-      "title": "한 달 새 40만명 쓴 AI 에이전트 '피클'…고민 깊어지는 플랫폼 기업들",
-      "url": "https://byline.network/2026/11/27_2918273/",
-      "source": "바이라인네트워크",
-      "tool": "Marketing",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "published_iso": "2026-11-28T08:52:30+09:00",
-      "og_image": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg",
-      "excerpt": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 '피클(Pickle)'이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 그간 사람이 직접 서비스를 이용하는 것을 전제로 사업을 해 온 플랫폼 기업들은 새로운 이용 방식에 대응해야 하는 상황에 놓였다. 피클 외에도 X의 그록봇, 해시드벤처스의 부이(Vooy) 등이 국내에서 유사한 서비스를 제공하고",
-      "rationale": "Pickle reaches 400K Korean users in a month; platforms built on human visits (and their ad/commerce models) must adapt to agents shopping for users. Byline chosen over the 매일경제 version of the same story."
-    },
-    {
-      "title": "Criteo says brands can't simply buy the top spot in ad-free AI chats",
-      "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
+      "title": "Google adds the UK, Canada and Australia to its AI checkout terms",
+      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
       "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#eb367f",
       "motif": "frame",
-      "published_iso": "2026-11-28T15:55:00+01:00",
-      "og_image": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg",
-      "excerpt": "Criteo's 'Ultimate Guide to Commerce Intelligence' (commerce data plus AI decisioning, 27 uses) argues shopping is moving into AI assistants where placement can't be bought and depends on machine-readable product data; Criteo also sells ads inside ChatGPT.",
-      "rationale": "Retail-media major's new guide on winning product placement in AI assistants without paid slots (machine-readable product data); PPC Land notes Criteo itself sells ChatGPT ads. Different event from the 11-11 OpenAI business-agents card."
+      "published_iso": "2026-11-29T09:37:19+01:00",
+      "og_image": "https://ppc.land/content/images/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
+      "excerpt": "Google expanded the terms of service for its Universal Commerce Protocol checkout in AI Mode and the Gemini app from the US to Canada, Australia and the UK. Merchants in the new countries still have no start date, and Google's onboarding pages leave the UK out.",
+      "rationale": "Follow-up to the 11-07 Canada launch with a new official action: UCP checkout terms now cover the UK and Australia too, so merchants there can prepare for selling inside AI Mode and Gemini."
+    },
+    {
+      "title": "Google's automated campaigns break 10x more often since August, PPC lead says",
+      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+      "source": "PPC Land",
+      "tool": "Marketing",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "published_iso": "2026-11-29T09:18:09+01:00",
+      "og_image": "https://ppc.land/content/images/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
+      "excerpt": "A performance marketing lead says his Performance Max campaigns failed about five times in a month, up from one or two a quarter, as spend slid from Shopping into Display and YouTube. He ties it to Google's August 17 Smart Bidding change for budget-limited tCPA/tROAS campaigns, but the post shows timing, not cause.",
+      "rationale": "Practitioner report of AI-bidding (Performance Max) failures shifting spend into Display/YouTube; actionable monitoring signal for media buyers, attributed as one lead's claim (timing, not proven cause)."
     }
   ],
   "picks": [
     {
-      "title": "Wawa, Speedway and 4 other gas chains face suit over shared AI pricing tool",
-      "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/",
-      "source": "PPC Land",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "The Decoder",
       "tool": "Marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "published_iso": "2026-11-28T22:03:59+01:00",
-      "og_image": "https://ppc.land/content/images/2026/11/kalibrate-wawa-speedway-gas-price-algorithm-class-action-puppeteer-computer.jpg",
-      "excerpt": "A Nov 25 class action in E.D. Pa. accuses Kalibrate and six fuel retailers of using 'one artificial intelligence system' fed with pooled data to keep pump prices high; Kalibrate's ML models recommend fuel prices and it denies sharing data.",
-      "rationale": "New Nov 25 class action over AI-recommended pricing as a sales lever; a concrete legal risk for anyone using shared pricing algorithms."
+      "published_iso": "2026-11-29T11:12:57+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+      "excerpt": "Stripe and Link data show Black Friday was the busiest day yet for AI shopping agents: transaction volume rose 36% over the previous record and spending nearly doubled week over week. One-third of agent shoppers used an AI agent for the first time. (Off-list: no allowed-domain outlet carried Stripe's measured data.)",
+      "rationale": "First measured payments-side data on agent checkout during the first agentic Black Friday (36% over prior record, one-third first-time agent shoppers); real results, not the pre-holiday forecasts already carded."
     },
     {
-      "title": "Brands race to systematize how to know what makes creator content worth paying for",
-      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
-      "source": "Digiday",
+      "title": "AI가 바꾼 美 블프…매장 방문 줄고 온라인 매출 11% 급증(종합)",
+      "url": "https://www.news1.kr/world/international-economy/6369344",
+      "source": "뉴스1",
       "tool": "Marketing",
-      "accent": "#0070f3",
+      "accent": "#f5a623",
       "motif": "frame",
-      "published_iso": "2026-11-26T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png",
-      "excerpt": "Brands score creator posts for shareability before paid amplification; CreatorIQ sends creator content via API to CreativeX's AI-powered grading system to flag posts likely to perform as ads before any media buy.",
-      "rationale": "CreatorIQ-to-CreativeX AI grading pipeline changes how paid creator posts are chosen for amplification; distinct from the Nectar discovery agent."
+      "published_iso": "2026-11-29T09:10:15+09:00",
+      "og_image": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
+      "excerpt": "어도비 애널리틱스 집계로 美 블랙프라이데이 온라인 매출은 131억달러로 11.1% 늘었고, AI 도구 경유 소매 사이트 유입은 전년 대비 두 배가 됐다. AI 경유 쇼핑객의 구매 전환율은 다른 경로보다 68% 높았다(전년 38%).",
+      "rationale": "Adobe Analytics Black Friday tally: AI-referred retail traffic doubled and converts 68% better than other channels — a hard number for shifting acquisition budget toward AI surfaces. Distinct dataset from the Stripe pick (retail-site traffic vs. agent payments)."
     },
     {
-      "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
-      "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
-      "source": "PYMNTS",
-      "tool": "Marketing",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "published_iso": "2026-11-27T22:54:20+00:00",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Papa-Johns.jpeg",
-      "excerpt": "Pay by Bank network TrueLayer and pizza retailer Papa Johns completed a pilot that showed that an artificial intelligence (AI) agent could complete a Pay",
-      "rationale": "A named retailer's completed pilot of an AI agent checking out via pay-by-bank; a new agentic checkout rail for sellers."
-    },
-    {
-      "title": "한 달 새 40만명 쓴 AI 에이전트 '피클'…고민 깊어지는 플랫폼 기업들",
-      "url": "https://byline.network/2026/11/27_2918273/",
-      "source": "바이라인네트워크",
-      "tool": "Marketing",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "published_iso": "2026-11-28T08:52:30+09:00",
-      "og_image": "https://cdn.byline.network/wp-content/uploads/2026/11/20261125502758.jpg",
-      "excerpt": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 '피클(Pickle)'이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 그간 사람이 직접 서비스를 이용하는 것을 전제로 사업을 해 온 플랫폼 기업들은 새로운 이용 방식에 대응해야 하는 상황에 놓였다. 피클 외에도 X의 그록봇, 해시드벤처스의 부이(Vooy) 등이 국내에서 유사한 서비스를 제공하고",
-      "rationale": "Pickle reaches 400K Korean users in a month; platforms built on human visits (and their ad/commerce models) must adapt to agents shopping for users. Byline chosen over the 매일경제 version of the same story."
-    },
-    {
-      "title": "Criteo says brands can't simply buy the top spot in ad-free AI chats",
-      "url": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
+      "title": "Google adds the UK, Canada and Australia to its AI checkout terms",
+      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
       "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#eb367f",
       "motif": "frame",
-      "published_iso": "2026-11-28T15:55:00+01:00",
-      "og_image": "https://ppc.land/content/images/2026/11/criteo-commerce-intelligence-guide-ad-free-ai-assistants-podium-index-card-box-ignored-money-bag.jpg",
-      "excerpt": "Criteo's 'Ultimate Guide to Commerce Intelligence' (commerce data plus AI decisioning, 27 uses) argues shopping is moving into AI assistants where placement can't be bought and depends on machine-readable product data; Criteo also sells ads inside ChatGPT.",
-      "rationale": "Retail-media major's new guide on winning product placement in AI assistants without paid slots (machine-readable product data); PPC Land notes Criteo itself sells ChatGPT ads. Different event from the 11-11 OpenAI business-agents card."
+      "published_iso": "2026-11-29T09:37:19+01:00",
+      "og_image": "https://ppc.land/content/images/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
+      "excerpt": "Google expanded the terms of service for its Universal Commerce Protocol checkout in AI Mode and the Gemini app from the US to Canada, Australia and the UK. Merchants in the new countries still have no start date, and Google's onboarding pages leave the UK out.",
+      "rationale": "Follow-up to the 11-07 Canada launch with a new official action: UCP checkout terms now cover the UK and Australia too, so merchants there can prepare for selling inside AI Mode and Gemini."
+    },
+    {
+      "title": "Google's automated campaigns break 10x more often since August, PPC lead says",
+      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+      "source": "PPC Land",
+      "tool": "Marketing",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "published_iso": "2026-11-29T09:18:09+01:00",
+      "og_image": "https://ppc.land/content/images/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
+      "excerpt": "A performance marketing lead says his Performance Max campaigns failed about five times in a month, up from one or two a quarter, as spend slid from Shopping into Display and YouTube. He ties it to Google's August 17 Smart Bidding change for budget-limited tCPA/tROAS campaigns, but the post shows timing, not cause.",
+      "rationale": "Practitioner report of AI-bidding (Performance Max) failures shifting spend into Display/YouTube; actionable monitoring signal for media buyers, attributed as one lead's claim (timing, not proven cause)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/": {
+      "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/": {
+        "verdict": "new",
+        "nearest": "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/",
+        "new_action": ""
+      },
+      "https://www.news1.kr/world/international-economy/6369344": {
+        "verdict": "new",
+        "nearest": "https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/",
+        "new_action": ""
+      },
+      "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.searchenginejournal.com/google-brings-ucp-direct-checkout-to-ai-mode-in-canada/595882/",
+        "new_action": "Google published expanded UCP checkout terms of service covering the UK and Australia (plus Canada) for AI Mode and Gemini — a new official release beyond the 11-07 Canada-only checkout launch."
+      },
+      "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/": {
-        "verdict": "new",
-        "nearest": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-        "new_action": ""
-      },
-      "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/": {
-        "verdict": "new",
-        "nearest": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
-        "new_action": ""
-      },
-      "https://byline.network/2026/11/27_2918273/": {
-        "verdict": "new",
-        "nearest": "https://byline.network/2026/11/18_391287374/",
-        "new_action": ""
-      },
-      "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/": {
-        "verdict": "new",
-        "nearest": "https://digiday.com/marketing/openais-new-business-agents-give-brands-a-free-way-into-the-conversation-its-also-selling-as-an-ad/",
-        "new_action": ""
       }
     },
-    "note": "Pool of 8, none repeats a published marketing story. Dropped: 매일경제 Pickle piece (same story as the Byline pick, one per cluster per the brief); IAB agentic video audience-discovery guide (the guide was posted Nov 9, so stale; PPC Land would also have been a third pick from one outlet); Google Ads Search Insights (the author says it is not new, and AI is incidental to the reporting tool). The history_match tags on Digiday creator scoring (Nectar 11-13), Criteo (OpenAI business agents 11-11) and Search Insights (asset activity 11-11) were checked: each is a different event. Outlets: PPC Land x2, Digiday, PYMNTS, Byline (4 distinct). The cross-section key-term check relied on the orchestrator's archive scan; Pickle is assigned to marketing only."
+    "note": "Pool of 6; 4 picked (no padding). Dropped as duplicate: 뉴스1 '장보기 3분 컷 AI 비서 피클' — same running Pickle story carded 11-29 (byline.network/2026/11/27_2918273/); the piece is analysis (BC카드 MOU, 금융위 to discuss next month) with no dated new release. Dropped for diversity: PPC Land 'Shopify president puts AI agent sales up 3.3x' — would be a third PPC Land card and a third Black Friday AI-shopping stat (Stripe and Adobe kept as measured datasets; Shopify's 3.3x had no stated base); its history_match (Walmart x Meta Muse 11-25) is a different event. history_match tags checked: Stripe vs Digiday 11-27 pre-BF survey (different: actual results), Google UCP vs SEJ 11-07 Canada (follow-up with new terms release). Outlets: PPC Land x2, The Decoder, 뉴스1 (3 distinct). Cross-section key-term grep (published_urls.json all sections) not run by this agent — Read-only tools; relies on the orchestrator's archive scan, nothing in the brief assigns these stories elsewhere."
   }
 }

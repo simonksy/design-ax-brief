@@ -14269,6 +14269,181 @@
           "x": "The Sharp Simple Smartphone 8 will go on sale through SoftBank in Japan on December 4, 2026, at JPY 69,840 (approximately $439), including tax. Availability outside Japan has yet to be announced."
         }
       ]
+    },
+    "gadgets/bodypark-atom-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+          "cap": "The BodyPark Atom is a small digital workout partner"
+        },
+        {
+          "t": "p",
+          "x": "The BodyPark Atom is a small gadget with a display, camera, microphone, speaker, and network connectivity. It records and assesses your form and guides you through your workout. Because data is processed in the manufacturer's cloud, a Wi-Fi connection or smartphone hotspot is required, and the magnetic back makes it easy to attach the Atom to a rack."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+          "cap": "The workout analysis works very well overall"
+        },
+        {
+          "t": "p",
+          "x": "A camera films you and identifies your head and individual joints. You can generate a comprehensive report for each set, complete with recorded video and optional motion-path overlays, plus graphs for vertical and horizontal motion."
+        },
+        {
+          "t": "p",
+          "x": "Live feedback was not entirely convincing in testing: the Atom tends to be overly lenient, for example failing to flag when you do not lower the bar far enough toward your chest during a bench press, and there is very little you can configure."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+          "cap": "You can also generate a training plan through the graphical interface"
+        },
+        {
+          "t": "p",
+          "x": "The Atom relies heavily on AI to generate personalized training plans, though a generated plan cannot be edited manually. The app listed 1,006 exercises in total as of October 16, with 772 supporting active AI tracking."
+        },
+        {
+          "t": "p",
+          "x": "The Atom costs $239; a $299 bundle adds the Tripod Dock, a tripod, a Pocket Bag, and 12 months of Pro membership. Verdict: it basically works, but is weakest when it comes to concrete live feedback."
+        }
+      ]
+    },
+    "gadgets/ai-notetaking-earbuds-explainer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+          "cap": "A woman wearing the Soundcore Liberty 5 Pro Max."
+        },
+        {
+          "t": "p",
+          "x": "Both Plaud and Anker have started exploring earbud-shaped devices that offer access to AI-generated transcriptions. How these devices convert your audio into text is the same, but how they record does differ in some key ways."
+        },
+        {
+          "t": "p",
+          "x": "Anker's Soundcore Liberty 5 Pro Max has an AI Note-Taker that uses a microphone in the charging case to record audio that Anker then transcribes, summarizes and displays in the Soundcore app. It can't capture audio from video calls and phone calls."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+          "cap": "The Plaud One case on a table."
+        },
+        {
+          "t": "p",
+          "x": "The Plaud One combines two audio sources: the microphones on the charging case and those built into the earbuds, so you can set the case on a table for a meeting or wear the earbuds to capture a video call."
+        },
+        {
+          "t": "p",
+          "x": "Rather than local models like OpenAI's Whisper, both transfer recordings to the cloud to be transcribed. The Plaud One supports 4G LTE, so it doesn't need a smartphone."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+          "cap": "Someone holding the Plaud One charging case next to a smartphone displaying the Plaud app."
+        },
+        {
+          "t": "p",
+          "x": "Anker's free Starter Plan covers 120 minutes of transcription per month for 24 months; Plaud's Starter Plan includes 300 minutes per month. Recording without consent remains a concern, putting the legal burden on the person wearing them."
+        }
+      ]
+    },
+    "gadgets/mac-mini-local-ai-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+          "cap": "A person holding an Apple Mac mini in their hand."
+        },
+        {
+          "t": "p",
+          "x": "Local AI models can provide greater control over your data, but memory capacity can be a major bottleneck when working with large models. Apple Silicon Macs incorporate a unified memory architecture, and with the Mac mini offering configurations between 16GB and 64GB, they can accommodate larger AI models than conventional desktop GPUs."
+        },
+        {
+          "t": "p",
+          "x": "An M5 Pro Mac mini offers up to 64GB of unified memory, compared to 16GB of VRAM on an Nvidia RTX 5080. But in a llama.cpp benchmark using Llama 2 7B (Q4_0), the M5 Pro Mac mini generated around 67 tokens per second, compared to an approximate 185 tokens on the RTX 5080."
+        },
+        {
+          "t": "p",
+          "x": "Apple rates the M5 Pro Mac mini's maximum power consumption at 145W, compared to the RTX 5080's 360W for the GPU alone, which can make it appealing for running local AI servers around the clock."
+        },
+        {
+          "t": "p",
+          "x": "Unified memory locks you out of future upgrades, so choose a configuration that matches the model sizes you plan to run. Tools like LMstudio and Ollama support Apple Silicon natively. For modest needs a Mac mini could be all you need; for training models or serving multiple agents, a desktop PC with an Nvidia GPU is more appropriate."
+        }
+      ]
+    },
+    "gadgets/angry-miao-cyberboard-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+          "cap": "The Cyberboard AI is designed to stand out with a striking look inspired by cyberpunk and the Cybertruck."
+        },
+        {
+          "t": "p",
+          "x": "Angry Miao launched the first Cyberboard back in 2020 at a price equivalent to around $380, with a 200-LED matrix and a cyberpunk-style aluminum case inspired by Tesla's Cybertruck. Now the company plans to launch the \"Cyberboard AI\", which pairs the original design with a multicolored anodized aluminum case and AI features."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+          "cap": "A look at some of the features and specifications."
+        },
+        {
+          "t": "p",
+          "x": "It has a 10,000 mAh battery, supports up to 5 watts of Qi wireless charging, and connects via Bluetooth, 2.4 GHz or USB-C. It has a 75% form factor and comes exclusively in the ANSI layout, with hot-swappable switches."
+        },
+        {
+          "t": "p",
+          "x": "The keyboard also has built-in microphones and stereo speakers. It can be used for transcription, and the built-in AI is intended to let users change both keyboard and general PC settings with voice commands."
+        },
+        {
+          "t": "p",
+          "x": "For now, it is only available by backing the Kickstarter campaign. The white version costs the equivalent of around $850, the \"Vision\" design around $900, plus $45 shipping. Shipping is expected to start in February 2027."
+        },
+        {
+          "t": "video",
+          "yt": "rxYmq5dcHuw"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+          "cap": "Built-in AI is meant to let users adjust settings."
+        }
+      ]
+    },
+    "gadgets/protector-led-pin-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a \"watermark for humans\" who regularly appear in video recordings. \"It flashes a light pattern every second that's generated from a secret key and the time, so nobody without the pin can fake it,\" explained hardware researcher David Kramer. Deepfake checkers can upload a suspicious video to iamnotfake.com to verify whether it is genuine."
+        },
+        {
+          "t": "video",
+          "yt": "UbEV-jBgPRQ"
+        },
+        {
+          "t": "p",
+          "x": "The Protector contains a secret private key and a precise clock; its ESP32-S3 microcontroller generates what is claimed to be a unique and unpredictable sequence of flashing color lights. iamnotfake.com checks if the light patterns in the uploaded video match the ones generated by the device at the time of the recording. The pin is not connected to the internet except briefly when charging, to keep its clock accurate."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+          "cap": "The Protector"
+        },
+        {
+          "t": "p",
+          "x": "There seem to be obvious ways a determined deepfaker could circumvent it, such as editing the pin out of the video. Kramer also made a humorous physical NFT minting device, so it isn't easy to be sure whether The Protector is a genuine anti-deepfake product or a comment on the AI arms race."
+        },
+        {
+          "t": "p",
+          "x": "The Protector can be pre-ordered for $120, with delivery promised to U.S. residents by December 18. Buyers are limited to five units per order."
+        }
+      ]
     }
   }
 }

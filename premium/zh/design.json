@@ -13851,6 +13851,166 @@
           "x": "QbitAI还转述了一项由公司组织、数百名专业3D美术师和建模师参与的盲测，并称Hunyuan 3D系列的社区下载量已突破653万。这些都是公司数据，并非独立评测结论。"
         }
       ]
+    },
+    "design/radio-ga-ga-eink-device": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "ygC3JG6-R04"
+        },
+        {
+          "t": "p",
+          "x": "Radio Ga Ga由Harvard University Graduate School of Design的Lilith Yu、Jiayue Chloe Ni和Yanchen Shen开发，把智能体AI重新构想为家庭共享电器，而非个人屏幕设备。它装在3D printed PLA外壳中，融合了中世纪现代风格收音机的比例与当代硬件细节，用触感实体控件和低功耗Waveshare e-ink显示屏取代了应用、触摸屏和语音唤醒词。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+          "cap": "所有图片 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
+        },
+        {
+          "t": "p",
+          "x": "一个实体电位器可在私人简报、家庭频道和公共广播之间调节“注意力半径”（radius of attention）。四个常开频道分别提供本地新闻与天气简报、AI主持（AI-hosted）的脱口秀、音乐流和语音备忘录推送；按下call-in按钮，听众即可在直播中发言。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+          "cap": "Radio Ga Ga把智能体AI重新定位为家庭共享电器，而非个人屏幕设备"
+        },
+        {
+          "t": "p",
+          "x": "实体NFC令牌取代了数字配对：两名用户交换令牌并在RFID读卡器上轻触后，各自的收音机智能体会建立持久的peer-to-peer WebSocket连接，让朋友的AI主持人作为嘉宾出现在脱口秀中。"
+        },
+        {
+          "t": "p",
+          "x": "一台Raspberry Pi 5运行异步Python架构，将天气、新闻和音乐APIs与Anthropic的Claude SDK协同起来，生成经过编辑的稿件；ElevenLabs合成各具特色的主持人声音，Deepgram则转写听众的实时来电。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+          "cap": "Radio Ga Ga技术架构"
+        }
+      ]
+    },
+    "design/uxcollective-claude-code-16x-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+        },
+        {
+          "t": "p",
+          "x": "一位Lead Designer发现，让Claude复刻Figma设计会浪费token：没有指示时，它使用基础的HTML和CSS，为每个页面重复搭建相同的区块，而且每次会话都要重新读取Figma MCP指令。“我是在让概率性的AI（一种预测下一个符号的工具）去做确定性的工作（写代码）。”"
+        },
+        {
+          "t": "p",
+          "x": "于是他把繁重的工作转移到设计师这一侧：一个受21st.dev启发的私有组件库，每个组件都由设计师打造、经过交互测试，并自带动画和隔离的CSS。Claude Code不再设计UI，而是组装预先验证过的React组件。组件暴露出设计师可手动调整的属性（卡片数量、文本、布局变体），因此改文案不耗费token。"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+          "cap": "Low-fi ArticleGrid组件，带有Properties面板，无需AI token即可手动编辑"
+        },
+        {
+          "t": "p",
+          "x": "该组件库接入了Storybook，并配有确定性的WCAG测试，可在屏幕组装之前发现最多57%的无障碍问题。"
+        },
+        {
+          "t": "p",
+          "x": "节省效果：与不使用组件库构建相同屏幕相比，第一个屏幕约为4x，在3到6次迭代和多屏流程中最多可达16x。有了预先测试过的组件，Opus 5.5 medium就已足够。作者强调，这是一种原型设计架构，而非生产管线，并且有实实在在的前期成本。"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+          "cap": "token用量：vibe-design攀升至接近175k，人工主导的流程则保持在20k 左右"
+        }
+      ]
+    },
+    "design/shadow-dom-inspector-64kb": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+        },
+        {
+          "t": "p",
+          "x": "每当我在Linear或Stripe这类网站上看到简洁的bento卡片、navbar或定价布局，想弄懂它是怎么做的，或者想在自己的应用里重做类似的模式时，总有两件事打断我的思路："
+        },
+        {
+          "t": "p",
+          "x": "1. 浏览器DevTools会倾倒出150–200+ 行满是继承默认值的computed CSS，而不是干净的工具类。2. 截图会让Cursor、Claude Code和v0猜错。视觉模型会把padding: 22px 目测成p-8，漏掉-0.02em 的字距，凭空编造随机的hex灰色，还会把嵌套的flexbox网格压平。"
+        },
+        {
+          "t": "p",
+          "x": "于是在过去几周里（我是瑞典一名17岁的独立开发者），我做了PRISM CSS——一个~64KB 、zero-dependency的vanilla JS检查引擎，100%在隔离的Shadow DOM中本地运行。"
+        },
+        {
+          "t": "p",
+          "x": "直接向在线网站注入检查器样式，通常会改变或破坏宿主页面的CSS。PRISM把整个HUD、box-model激光叠加层和dock都挂载在隔离的Shadow root中，因此宿主样式不会渗入，PRISM也不会弄脏页面的DOM。"
+        },
+        {
+          "t": "p",
+          "x": "引擎不会原样输出getComputedStyle()，而是把元素与标签的基准默认值进行比较，合并方向性简写（padding-top/right/bottom/left -> p-6），将数值对齐到标准Tailwind刻度（只有在需要精确数值时才退回到rounded-[14px]或bg-[#0D1122]这类任意值），并输出干净的React/JSX或HTML。"
+        }
+      ]
+    },
+    "design/ltx25-trainium3-video": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Hugging Face在一台Trainium3机器（trn3.48xlarge，64个NeuronCores）上用了一个月，试用了Lightricks的LTX-2.5，它能同时生成视频和声音。模型加载完成后，在半台机器上生成一段2048×1024、带声音的10秒片段需要22到23秒，与LTX的在线API（10秒1080p片段需23.7秒）相当，还快了约一秒。"
+        },
+        {
+          "t": "p",
+          "x": "输入是一部影片：一个由镜头组成的JSON列表，每个镜头有名称和提示词，很像分镜脚本。由于仅靠提示词无法让主体在镜头之间保持一致，镜头通过from（从前一个镜头的最后几帧开始）和to（在后一个镜头的最初几帧结束）串联起来。三条diffusers管线共享这些模型，影片部分则是在其之上的约160行Python代码。"
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+          "cap": "海豹影片的镜头链"
+        },
+        {
+          "t": "p",
+          "x": "第一次尝试在4个核心上生成一段960×544的10秒片段，耗时约5分20秒。张量并行与序列并行（TP-4 × SP-8，32个核心）加上主机端修复，使其在像素多出~4× 的情况下缩短到22到23秒，提速14×。"
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+          "cap": "TP-4 × SP-8：32个核心处理一段片段"
+        },
+        {
+          "t": "p",
+          "x": "它仍停留在草稿阶段的原因：模型仍会弄错细节，每个镜头各自生成声音，单个镜头最长20秒。同样的代码还能从第一秒起延展真实的机器人和汽车画面，这是一种为训练数据服务的world-model用法。"
+        }
+      ]
+    },
+    "design/willison-svg-illustration": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
+        },
+        {
+          "t": "p",
+          "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
+        },
+        {
+          "t": "img",
+          "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+          "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
+        },
+        {
+          "t": "p",
+          "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
+        },
+        {
+          "t": "p",
+          "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
+        }
+      ]
     }
   }
 }

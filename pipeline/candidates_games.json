@@ -1,97 +1,124 @@
 {
-  "section": "games",
-  "now_iso": "2026-11-28T22:00:47Z",
-  "window_hours": 336,
-  "items": [
-    {
-      "title": "Ubisoft Says Generative AI Isn't Mandatory for Developers",
-      "url": "https://80.lv/articles/ubisoft-says-generative-ai-isn-t-mandatory-for-developers",
-      "source": "80 Level",
-      "category": "games",
-      "published_iso": "2026-11-27T10:12:00+00:00",
-      "excerpt": "Ubisoft issued a formal statement after Vertical Slice reported pitches must explain genAI use: it 'encourages teams to explore where AI can be useful' but 'this doesn't mean that projects are required to use generative AI'; teams decide whether and how it fits the game. (Formal-statement follow-up to the 11-26 pitch-policy card.)",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51209/images/6b09578131e3f/contain_1200x630.jpg"
-    },
-    {
-      "title": "Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default",
-      "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
-      "source": "Wccftech",
-      "category": "games",
-      "published_iso": "2026-11-22T16:16:43+00:00",
-      "excerpt": "UE 5.9 Preview 2 enables the AllToolsets plugin by default so connected AI agents get Blueprint editing, asset management, scene manipulation, debugging and profiling tools without setup; Epic also improved MCP integration, added safeguards for AI Blueprint editing, and the experimental Unreal Canvas mixes content creation with AI generation. New build after the 11-11 Preview 1 card.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
-    },
-    {
-      "title": "Access Asset Store and AI Generators using the Unity CLI",
-      "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
-      "source": "Unity Blog",
-      "category": "games",
-      "published_iso": "2026-11-23T00:00:00Z",
-      "excerpt": "The Unity CLI now connects coding agents (Claude Code, Codex, Grok Build, Google Antigravity) to the Unity Asset Store and 60+ AI asset generators, so an agent can search, pull a single prefab out of a pack, or generate a missing asset straight into a project. New feature after the 11-17 Unity CLI 1.0 card.",
-      "og_image": null
-    },
-    {
-      "title": "韓国最大級ゲームショウのメインスポンサーはAIキャラチャットの「Crack」。日本版「キャラぷ」の日本法人代表に聞く［G-STAR 2026］",
-      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
-      "source": "4Gamer.net",
-      "category": "games",
-      "published_iso": "2026-11-27T07:00:00+09:00",
-      "excerpt": "AI character-chat service Crack was the first non-game company to headline-sponsor G-STAR 2026; 4Gamer interviews the head of its Japanese arm (Charapu) on creator revenue sharing and an operating policy of not reading conversation content. Note: Wrtn/Crack webtoon-IP angle appeared in books 11-20 — this is the game-show/Japan angle.",
-      "og_image": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg"
-    },
-    {
-      "title": "AI 시대, 중요성 커진 창의력…넥슨은 어떻게 창작 역량 쌓을까",
-      "url": "https://www.inews24.com/view/2031396",
-      "source": "아이뉴스24",
-      "category": "games",
-      "published_iso": "2026-11-27T17:06:26+09:00",
-      "excerpt": "Nexon ran its in-house 'Creative Attack' program Nov 24-26 in Pangyo, capped by the finals of 'Nexathon', an internal AX contest where staff build ideas with AI: 189 entries on the theme 'new creative experiences in the AX era', 20 teams pitched AI-built results in the final.",
-      "og_image": "https://image.inews24.com/v1/d08673f364cb07.jpg"
-    },
-    {
-      "title": "Introducing Voice Isolator",
-      "url": "https://inworld.ai/blog/introducing-voice-isolator",
-      "source": "Inworld AI",
-      "category": "games",
-      "published_iso": "2026-11-18T00:00:00Z",
-      "excerpt": "Inworld's first open-source model: Voice Isolator removes background chatter, music and transients while keeping timbre, laughs and breaths; two 48 kHz checkpoints (offline and realtime streaming with 20 ms look-ahead), code and weights under Apache 2.0 on GitHub/Hugging Face. Separate product from the SAVA card of 11-19.",
-      "og_image": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg"
-    },
-    {
-      "title": "Unity and AI: What to vibe code and where to rely on infrastructure",
-      "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-      "source": "Unity Blog",
-      "category": "games",
-      "published_iso": "2026-11-23T00:00:00Z",
-      "excerpt": "Unity Industry post on where AI-assisted 'vibe coding' with the Unity CLI helps (prototypes, UI) and where teams should rely on managed Unity infrastructure for CAD, security and scale. Weaker/vendor-guidance item; same outlet as the Asset Store CLI post.",
-      "og_image": null
-    },
-    {
-      "title": "AI girlfriends based on Lucia from GTA 6 are making creators thousands",
-      "url": "https://www.dexerto.com/gta/ai-girlfriends-based-on-lucia-from-gta-6-are-making-creators-thousands-3431601/",
-      "source": "Dexerto",
-      "category": "games",
-      "published_iso": "2026-11-27T10:35:41Z",
-      "excerpt": "After GTA 6's Nov 19 launch, creators are selling AI-generated 'virtual influencer' girlfriends modeled on protagonist Lucia Caminos, with paid chat/date role-play; some claim tens of thousands of dollars a month (via New York Post). Character-IP / AI companion angle; weak design hook.",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/27/AI-girlfriends-based-on-Lucia-from-GTA-6-are-making-creators-thousands.jpg"
-    },
-    {
-      "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
-      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
-      "source": "Eurogamer",
-      "category": "games",
-      "published_iso": "2026-11-26T14:18:20+00:00",
-      "excerpt": "Gareth Damian Martin (Jump Over the Age) says gen-AI saturation means publishers like Fellow Traveller already want to counter-market games as human-made; Martin is doing the art personally on new game Signet City. Opinion piece, touches the deprioritized 'made without AI' label theme.",
-      "og_image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "Rogue Duck Interactive's Dora Özsoy on AI, Steam discoverability, and the future of indie games",
-      "url": "https://mobidictum.com/rogue-duck-dora-ozsoy-interview-ai-steam-indie/",
-      "source": "Mobidictum",
-      "category": "games",
-      "published_iso": "2026-11-27T13:00:32+03:00",
-      "excerpt": "Interview with Rogue Duck Interactive founder Dora Özsoy, after the studio's Mobidictum Conference 2026 Indie Awards win, on how the studio uses AI, Steam discoverability and where indie games go next. Interview/opinion; low priority.",
-      "og_image": "https://mobidictum.com/wp-content/uploads/2026/11/dora_ozsoy_rogue_duck_interactive-1.png"
-    }
-  ]
+ "section": "games",
+ "now_iso": "2026-11-29T22:01:05Z",
+ "window_hours": 336,
+ "items": [
+  {
+   "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony",
+   "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
+   "source": "Kotaku",
+   "category": "games",
+   "published_iso": "2026-11-28T22:26:42+00:00",
+   "excerpt": "Ginuwine released My Ride: The Ginuwine Story, a free AI-made browser beat-em-up in which fans help the R&B singer break into Sony and steal back his master recordings.",
+   "og_image": "https://kotaku.com/app/uploads/2026/11/ginuwineai-1200x675.jpg"
+  },
+  {
+   "title": "Agentic Arcade: Building playable 3D games with an agentic pipeline on AWS | Amazon Web Services",
+   "url": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
+   "source": "AWS Game Tech Blog",
+   "category": "games",
+   "published_iso": "2026-11-27T13:45:00-08:00",
+   "excerpt": "AWS details Agentic Arcade, an agentic pipeline on AWS that builds playable 3D games from prompts while keeping human designers in control of creative decisions, ahead of re:Invent 2026.",
+   "og_image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"
+  },
+  {
+   "title": "Arm and Infinity Nikki bring neural upscaling to mobile gaming",
+   "url": "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-",
+   "source": "Arm Community Blog",
+   "category": "games",
+   "published_iso": "2026-11-27T00:00:00Z",
+   "excerpt": "Infinity Nikki's mobile Ver.3.0 update (Nov 27) is the first commercial game to ship Arm Neural Super Sampling, a ~150KB neural upscaler that sharpens fabric and accessory detail while cutting GPU load; Arm also offers an open Unreal plugin, pretrained models and training tools.",
+   "og_image": null
+  },
+  {
+   "title": "Tencent launches Hy3D 3.6 for professional 3D asset generation",
+   "url": "https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/",
+   "source": "TechNode",
+   "category": "games",
+   "published_iso": "2026-11-27T13:44:57+00:00",
+   "excerpt": "Tencent Hunyuan released Hy3D 3.6, a native 3D generation model producing high-poly meshes (up to ~2M faces) and 2K-8K PBR textures from one or multi-view images, offered via API for professional 3D and game asset pipelines.",
+   "og_image": null
+  },
+  {
+   "title": "Boston man makes his own GTA where you can steal Duck Boats and grab Dunkin’",
+   "url": "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/",
+   "source": "Dexerto",
+   "category": "games",
+   "published_iso": "2026-11-29T21:11:42.000Z",
+   "excerpt": "A software engineer built a playable Boston-set GTA-style game using AI coding tools and real-world map data, letting players steal Duck Boats and grab Dunkin'.",
+   "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg"
+  },
+  {
+   "title": "How AI Powers Our Builders",
+   "url": "https://about.roblox.com/newsroom/2026/11/how-ai-powers-our-builders-speed-scale-and-security",
+   "source": "Roblox Newsroom",
+   "category": "games",
+   "published_iso": "2026-11-20T12:00:00.000Z",
+   "excerpt": "Roblox explains how AI is used internally to speed up its engineers and creators, scale moderation and harden security across the platform.",
+   "og_image": "https://cms-media.roblox.com/assets/ffcc66c6-3e6b-4b1a-a3bb-b58c544d3796.webp"
+  },
+  {
+   "title": "Access Accepted第880回：ゲーム業界はどこへ向かうのか。GDCの最新調査から見えてきた2026年の変化",
+   "url": "https://www.4gamer.net/games/036/G003691/20261127056/",
+   "source": "4Gamer.net",
+   "category": "games",
+   "published_iso": "2026-11-30T07:00:00+09:00",
+   "excerpt": "4Gamer's Access Accepted column reads GDC's latest developer survey: amid continuing mass layoffs (one in three developers laid off in the past two years), generative AI adoption and platform diversification are reshaping the industry, with a majority of respondents weighing in on generative AI.",
+   "og_image": "https://www.4gamer.net/games/036/G003691/20261127056/SS/002.jpg"
+  },
+  {
+   "title": "GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs",
+   "url": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis/",
+   "source": "Wccftech",
+   "category": "games",
+   "published_iso": "2026-11-28T06:22:02+00:00",
+   "excerpt": "GIGABYTE reportedly dismissed its Control Center team after AI-assisted reverse engineering showed the software's RGB module was causing frame-pacing stutter on NVIDIA GPUs in games.",
+   "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/GIGABYTE-control-center-causing-frame-pacing-issues-on-NVIDIA-GPUs.jpg"
+  },
+  {
+   "title": "Reports of AI psychosis at Ubisoft are good news to Epic CEO Tim Sweeney, who says \"the future of French game development is at stake\" as if Clair Obscur: Expedition 33 never happened",
+   "url": "https://www.gamesradar.com/games/reports-of-ai-psychosis-at-ubisoft-are-good-news-to-epic-ceo-tim-sweeney-who-says-the-future-of-french-game-development-is-at-stake-as-if-clair-obscur-expedition-33-never-happened/",
+   "source": "GamesRadar+",
+   "category": "games",
+   "published_iso": "2026-11-27T18:40:08Z",
+   "excerpt": "Epic CEO Tim Sweeney backed Ubisoft's company-wide generative AI push, saying the future of French game development is at stake, drawing pushback citing AI-free hits like Clair Obscur.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/925L6o9Ro3uNx7HgBCZWyn-1920-80.jpg"
+  },
+  {
+   "title": "From chicken farms to AI games: Alex Xu and Dean Takahashi on the future of gaming",
+   "url": "https://gamesbeat.com/from-chicken-farms-to-ai-games-alex-xu-and-dean-takahashi-on-the-future-of-gaming/",
+   "source": "GamesBeat",
+   "category": "games",
+   "published_iso": "2026-11-25T14:30:00+00:00",
+   "excerpt": "Alex Xu and GamesBeat's Dean Takahashi discuss a decade of change in games and where AI-native games and East-West innovation are heading.",
+   "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/alpha-build.jpg"
+  },
+  {
+   "title": "韓国最大級ゲームショウのメインスポンサーはAIキャラチャットの「Crack」。日本版「キャラぷ」の日本法人代表に，クリエイター還元や会話の中身を原則見ない運営を聞く［G-STAR 2026］",
+   "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+   "source": "4Gamer.net",
+   "category": "games",
+   "published_iso": "2026-11-27T07:00:00+09:00",
+   "excerpt": "AI character-chat service Crack became G-STAR 2026's first non-game main sponsor; its Japan lead discusses creator revenue sharing and a policy of not reading conversation contents.",
+   "og_image": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg"
+  },
+  {
+   "title": "AI girlfriends based on Lucia from GTA 6 are making creators thousands",
+   "url": "https://www.dexerto.com/gta/ai-girlfriends-based-on-lucia-from-gta-6-are-making-creators-thousands-3431601/",
+   "source": "Dexerto",
+   "category": "games",
+   "published_iso": "2026-11-27T10:35:41.000Z",
+   "excerpt": "GTA 6's Lucia has inspired a wave of AI-generated girlfriend characters, with some creators claiming tens of thousands of dollars a month.",
+   "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/27/AI-girlfriends-based-on-Lucia-from-GTA-6-are-making-creators-thousands.jpg"
+  },
+  {
+   "title": "Rogue Duck Interactive's Dora Özsoy on AI, Steam discoverability, and the future of indie games | Games Industry Network | Türkiye, Europe, MENA & Asia",
+   "url": "https://mobidictum.com/rogue-duck-dora-ozsoy-interview-ai-steam-indie/",
+   "source": "Mobidictum",
+   "category": "games",
+   "published_iso": "2026-11-27T13:00:32+03:00",
+   "excerpt": "Rogue Duck Interactive founder Dora Ozsoy discusses how the indie studio uses AI, Steam discoverability and the future of indie games.",
+   "og_image": "https://mobidictum.com/wp-content/uploads/2026/11/dora_ozsoy_rogue_duck_interactive-1.png"
+  }
+ ]
 }

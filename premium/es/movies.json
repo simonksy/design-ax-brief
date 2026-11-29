@@ -12790,6 +12790,108 @@
           "x": "Mozi debe su nombre a un célebre filósofo chino cuyos textos, hace unos 2400 años, describieron cómo la luz que atraviesa un pequeño orificio forma una imagen."
         }
       ]
+    },
+    "movies/broadcast-tech-awards-ai-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+          "cap": "Broadcast Tech Innovation Awards"
+        },
+        {
+          "t": "p",
+          "x": "Los ganadores de los Broadcast Tech Innovation Awards 2026 se dieron a conocer el 26 de noviembre en una cena de gala celebrada en The Brewery, en London, presentada por Simon Brodkin, con 400 asistentes de los sectores de producción, posproducción y emisión."
+        },
+        {
+          "t": "p",
+          "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Jurado: “Un gran ejemplo de una herramienta aplicada con éxito en una empresa, que aporta beneficios operativos y a la vez preserva el matiz creativo”."
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+          "cap": "Unmasking a Monster: Aileen Wuornos"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “Un gran ejemplo de cómo la AI generativa puede usarse para aumentar y amplificar la interpretación y el arte humanos”."
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+          "cap": "Subtitle-based Semantic Search - ITV"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “En lugar de procesar horas de vídeo, basta con consultar los subtítulos: una forma ingeniosa y asequible de entrar en el archivo”."
+        },
+        {
+          "t": "p",
+          "x": "Entre otros ganadores figuran el FIFA World Cup 2026 Studio de BBC Sport, Pixotope & MediaCity Studios (Best Studio Build), la Clean Energy Solution de Sky (Best Innovation Project y Best Sustainability Initiative), Untold Studios por Remarkably Bright Creatures (Excellence in VFX) y Marie Nichols, de Bumblebee (Post Producer of the Year)."
+        }
+      ]
+    },
+    "movies/topview-t1-seedance-probe": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "V0iq6EPfHmw"
+        },
+        {
+          "t": "p",
+          "x": "Mucha gente habla de este nuevo generador de vídeo con AI, Topview T1, y muchos dicen que podría ser mejor que Seedance 2.5. Curious Refuge compara Topview con un puñado de otros modelos para responder a una pregunta: ¿es Topview T1 simplemente Seedance 2.5 a 720p reescalado y maquillado como generaciones propias de Topview?"
+        },
+        {
+          "t": "p",
+          "x": "Con la misma imagen y el mismo prompt, los clips de estudio de T1 y Seedance 2.5 tenían una voz casi idéntica y una música muy parecida. El pelo en T1 se veía suave, como en un clip de menor resolución, más cercano a Seedance a 720p que a 1080p. También se probaron Kling 4.0, Wan 3.0 y Happy Horse."
+        },
+        {
+          "t": "p",
+          "x": "En el “Willem Dafoe test”, un hombre mayor en la barra de una cafetería, apareció un doble de Dafoe en ambos. Un análisis de audio dio a T1 un 87% frente a Seedance 2.5, exactamente lo que obtuvieron dos generaciones de Seedance comparadas entre sí (Kling 54%, Happy Horse 49%, Wan 21%)."
+        },
+        {
+          "t": "p",
+          "x": "Metadatos: el archivo de Seedance indica BytePlus ModelArk 1.0 como generador, mientras que la exportación de T1 deja ese campo en blanco; ambos tenían 145 fotogramas y 6.08 segundos."
+        },
+        {
+          "t": "p",
+          "x": "Veredicto: “Creemos que Topview T1 es un reskin de Seedance 2.5 que reescala metraje de menor resolución a 1080p”."
+        }
+      ]
+    },
+    "movies/google-flow-omni12-clips": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "Google Flow ha sido el banco de trabajo de cine con AI de la compañía desde su lanzamiento en I/O. Ahora, la cuenta oficial de Flow afirmó que Gemini Omni Flash ha “subido de nivel” en Flow, con generaciones más largas, extensión de escenas y una edición más precisa. Google presentó Gemini Omni 1.2 Flash a principios de este mes."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
+          "cap": "Google Flow / X"
+        },
+        {
+          "t": "p",
+          "x": "Ahora se puede generar una escena continua de hasta 15 segundos, como borrador en 360p o en 720p, sin unir clips más cortos. Una de las demostraciones de Flow reescenifica una habitación como una lúgubre tormenta en la hora azul, manteniendo iguales los muebles, los rostros y el movimiento de cámara. Es posible extender un clip en la línea de tiempo hasta 10 segundos por prompt y adjuntar referencias de imagen si se quiere que aparezca un nuevo personaje u objeto."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
+          "cap": "Dwayne / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios sin un plan Google AI pueden generar y editar clips de 3 a 10 segundos, mientras que los suscriptores de Plus, Pro y Ultra obtienen un margen de 15 segundos, además de extensiones y escalado. Frames-to-video y las extensiones de clips solo funcionan en la web."
+        },
+        {
+          "t": "p",
+          "x": "Cada usuario recibe 50 créditos de Flow al día. Crear un clip de 10 segundos cuesta 10 créditos en resolución 360p o 30 créditos en 720p. Los suscriptores pueden escalar un borrador de 360p a 1080p, o incluso a 4K con el plan Ultra. Google añade una marca de agua SynthID a todos los resultados y planea retirar los modelos anteriores de Flow, incluido Omni Flash 1.1, el 5 de diciembre."
+        }
+      ]
     }
   }
 }

@@ -13092,6 +13092,142 @@
           "x": "Compact, rigid cages performed best; the precise arrangement of metal atoms mattered more than cavity size, the internal electrical environment helped the reaction, and subtle angles within the cage were among the strongest predictors of activity. The team says the approach could help design catalysts that cut energy use and waste."
         }
       ]
+    },
+    "science/sunrise3-quiet-sun-magnetism-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+        },
+        {
+          "t": "p",
+          "x": "A Queen’s University Belfast researcher has trained artificial intelligence (AI) on a simulated Sun to uncover hidden magnetic patterns in real telescope observations, shedding new light on a long-running scientific debate."
+        },
+        {
+          "t": "p",
+          "x": "The AI revealed that weak magnetic fields in an apparently quiet region lay predominantly along the Sun’s surface, rather than pointing into or out of it. A separate analysis using an established method supported the finding."
+        },
+        {
+          "t": "p",
+          "x": "Dr Ryan J. Campbell, a Lecturer in the School of Mathematics and Physics at Queen’s, led the work, published in Astronomy & Astrophysics. The observations came from Sunrise III, a balloon-borne solar observatory led by the Max Planck Institute for Solar System Research, which flew in July 2024."
+        },
+        {
+          "t": "p",
+          "x": "The technology underpinning AI systems such as ChatGPT learns connections between words; here a similar approach learned connections between different colours of sunlight. Once trained, the AI analysed the entire dataset in around four seconds on a gaming PC - a task that would take hours or days using an established method on a supercomputer."
+        },
+        {
+          "t": "p",
+          "x": "“There is more work to do to make these methods trustworthy,” Dr Campbell says. “We also need to understand when the AI gets things wrong and how well it works on observations unlike the examples it learned from.”"
+        }
+      ]
+    },
+    "science/cambridge-khanmigo-tutor-rct": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+          "cap": "A study has found that human teachers have an edge over artificial intelligence (AI) tutors in easing the difficulty students feel when studying advanced math problems. Courtesy of Getty Images Bank"
+        },
+        {
+          "t": "p",
+          "x": "The UK's BBC on the 28th (local time) reported on a study by a research team at the University of Cambridge's Faculty of Education. The paper was published on November 13 (local time) in the British Journal of Educational Technology."
+        },
+        {
+          "t": "p",
+          "x": "The team randomly assigned 160 students aged 16 to 18 to three groups helped by a human teacher, a generative AI tutor or internet search, and analyzed results from 149 students after excluding those with incomplete data. The students solved 8 math problems beyond the A-level syllabus over two 20-minute sessions."
+        },
+        {
+          "t": "p",
+          "x": "For the AI tutor, the team used Khan Academy's 'Khanmigo Lite'. The internet search group used the search engine DuckDuckGo with its AI assistant features turned off."
+        },
+        {
+          "t": "p",
+          "x": "In both sessions, the human teacher group made the most attempts at the problems on average and reported the lowest perceived difficulty, which fell from 2.06 to 1.67 on a 5-point scale. In the second session, the AI group said it had put in more effort yet found the problems harder."
+        },
+        {
+          "t": "p",
+          "x": "The share of students who said they felt stressed was lowest in the human teacher group at 5.8%, compared with 19.2% in the AI group and 32% in the internet search group. The team did not separately test whether these differences were statistically significant."
+        },
+        {
+          "t": "p",
+          "x": "The study did not measure accuracy or improvement in grades, and the AI used in the experiment was the version from between November 2024 and July 2025."
+        }
+      ]
+    },
+    "science/pspb-ai-advice-distrust-gap": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+          "cap": "Credit: Monstera Production from Pexels"
+        },
+        {
+          "t": "p",
+          "x": "Constanza Musso and Dr Andreas Kappes of City St George's, University of London recruited over 1,250 participants across three studies of financial advice-taking."
+        },
+        {
+          "t": "p",
+          "x": "Participants preferred human over AI advisers, yet used advice from AI and human advisers to a similar degree."
+        },
+        {
+          "t": "p",
+          "x": "The less participants trust AI, the more they prefer humans, but lower trust did not reduce how much they relied on AI advice. Disliking AI may therefore offer little protection against advice that serves interests other than their own."
+        },
+        {
+          "t": "p",
+          "x": "The authors compare the gap to learning-styles research, where people's preferred learning styles do not matter for their learning. The study, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence,\" appears in Personality and Social Psychology Bulletin."
+        }
+      ]
+    },
+    "science/fraunhofer-quantum-nn-crossover": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+          "cap": "Hybrid classical-quantum pipeline for training neural networks."
+        },
+        {
+          "t": "p",
+          "x": "Researchers from the Fraunhofer Institute for Cognitive Systems IKS, the Technical University of Munich, and Ludwig-Maximilian University have published an end-to-end fault-tolerant resource estimate of whether quantum linear-system solvers can accelerate the training of large-scale neural networks."
+        },
+        {
+          "t": "p",
+          "x": "Reassessing a Carleman-linearized stochastic gradient descent (SGD) proposal across three benchmarking tiers, the study finds that an isolated quantum solver core (HHL) outperforms classical linear solvers at modest dimensions."
+        },
+        {
+          "t": "p",
+          "x": "But state preparation, Clifford classical-shadow readout and classical gradient preprocessing push practical full-pipeline crossover points beyond 10^20 model parameters and 10^19 seconds of compute time. Readout alone shifts solver runtime to r^5 log d, eliminating any crossover whenever weight sparsity scales faster than d^(1/5)."
+        },
+        {
+          "t": "p",
+          "x": "The study concludes that practical quantum-enhanced machine learning requires structured, oracle-accessible loss representations, lower-overhead readout protocols beyond state tomography, and distributed quantum parallelization."
+        }
+      ]
+    },
+    "science/tuwien-electron-hop-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
+          "cap": "Artificial intelligence helps simulate the movement of electrons through materials. Credit: Vienna University of Technology"
+        },
+        {
+          "t": "p",
+          "x": "Even if all the atoms stay where they are, electrons can jump from one atom to another, changing the forces between atoms and the material's chemical reactivity. Quantum-mechanical calculations can track this, but they are extremely computationally demanding."
+        },
+        {
+          "t": "p",
+          "x": "\"Previous AI methods quickly reach their limits, especially when it comes to the movement of electrons within a material,\" says Michele Reticcioli of TU Wien. Earlier models knew the positions of all the atoms, but not which atoms were hosting additional, localized electrons, so they could not reliably predict the forces."
+        },
+        {
+          "t": "p",
+          "x": "The new method, published in ACS Nano, explicitly distinguishes between atoms that host additional electrons and those that do not. Two neural networks were developed: one predicts when an electron might leave its current position, the other determines where the electron is likely to become trapped next."
+        },
+        {
+          "t": "p",
+          "x": "While conventional quantum-mechanical simulations follow the material only for very short periods, the method tracks how electrons move between atoms over a thousand times longer, with no significant loss of accuracy. \"Phenomena on the surface of titanium oxide that we could previously only observe can now be explained for the first time,\" says Reticcioli."
+        }
+      ]
     }
   }
 }

@@ -1,886 +1,191 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "design",
   "cards": [
     {
-      "id": "willison-svg-illustration",
+      "id": "design-select-primitive-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
-      "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
-      "mini_headline": "코드가 이미지 모델을 앞선다",
-      "tool": "KeyShot",
-      "source": "Simon Willison's Weblog",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-            "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
-          },
-          {
-            "t": "p",
-            "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
-          },
-          {
-            "t": "p",
-            "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Code beats image models\nfor AI illustration",
-          "body": "Simon Willison argues SVG code from frontier text LLMs beats image-model output because it stays editable.",
-          "mini_headline": "Code beats image models",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. Because their images are defined using code, you (or the model) can make further edits without the weirdness of iterating with a text-input, image-output model."
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison tried Gemini 4 Neon in AI Studio with the prompt: “Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design.” It took some iteration, partly because AI Studio doesn’t render SVGs."
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "The Kākāpō recovery poster generated as SVG by Gemini 4 Neon"
-              },
-              {
-                "t": "p",
-                "x": "The key thing is that everything is editable: you can edit the text in the SVG directly, or open it in Inkscape, Adobe Illustrator or Boxy SVG. A model hooked up to a coding agent can also target HTML and CSS, Canvas, Blender scripts, WebGPU shaders or PDF."
-              },
-              {
-                "t": "p",
-                "x": "Image models such as Nano Banana and ChatGPT Images still produce glitches, render text without font-based consistency and are inherently flat. For explanatory diagrams, editable posters, UI components, visualizations and game assets, code-driven images feel like a better bet; photorealism remains the place for dedicated image models. Willison calls it another variant of the bitter lesson."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI 일러스트에선\n코드가 이미지 모델 앞서",
-          "body": "Simon Willison은 편집되는 LLMs의 SVG가 이미지보다 낫다고 본다.",
-          "mini_headline": "코드가 이미지 모델을 앞선다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026년 하반기에 나온 프런티어 LLMs는 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능해졌다. 흥미로운 흐름이다. 이미지가 코드로 정의되니 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 고쳐 나갈 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 이런 프롬프트를 넣었다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 번 반복해야 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
-              },
-              {
-                "t": "p",
-                "x": "요점은 모든 요소를 고칠 수 있다는 데 있다. SVG 안 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG로 열면 된다. 코딩 에이전트에 연결하면 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF까지 출력한다."
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 아직도 결함을 만들고 폰트에 기반한 일관성 없이 텍스트를 그리며 태생적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋이라면 코드 기반 이미지가 더 나아 보인다. 사실적인 사진은 여전히 전용 이미지 모델 몫이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIイラストは\nコードが画像モデルに勝る",
-          "body": "Simon WillisonはLLMsのSVGコードは編集できる点で画像モデルに勝ると説く。",
-          "mini_headline": "コードが画像モデルに勝る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年下半期に登場したフロンティアLLMsの興味深い傾向は、前の世代より視覚的推論と創造的な「デザイン」がはるかに得意になっている点だ。画像がコードで定義されるため、ユーザー(あるいはモデル)はテキスト入力・画像出力モデルで反復するときの違和感なしに、さらに編集を加えられる。"
-              },
-              {
-                "t": "p",
-                "x": "Simon WillisonはAI StudioでGemini 4 Neonに次のプロンプトを与えた。「Kakapo保護プロジェクトを宣伝するSVGポスターを作って。まず詳細を調べ、ポスターをとにかくかっこよくして、1970sのグラフィックデザインにして」。AI StudioがSVGsを描画しないこともあり、何度か反復が必要だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 NeonがSVGで生成したKākāpō保護ポスター"
-              },
-              {
-                "t": "p",
-                "x": "肝心なのは、すべてが編集できることだ。SVG内のテキストを直接書き換えてもいいし、Inkscape、Adobe Illustrator、Boxy SVGで開いてもいい。コーディングエージェントにつないだモデルなら、HTMLとCSS、Canvas、Blenderスクリプト、WebGPUシェーダー、PDFも出力先にできる。"
-              },
-              {
-                "t": "p",
-                "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI插画领域\n代码胜过图像模型",
-          "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
-          "mini_headline": "代码胜过图像模型",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
-              },
-              {
-                "t": "p",
-                "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El código supera a los modelos\nde imagen en ilustración con AI",
-          "body": "Simon Willison sostiene que el código SVG de los LLMs de frontera supera a los modelos de imagen porque es editable.",
-          "mini_headline": "El código supera a los modelos de imagen",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Una tendencia interesante en los LLMs de frontera lanzados en la segunda mitad de 2026 es que suelen ser mucho mejores en razonamiento visual y en “diseño” creativo que sus predecesores. Como sus imágenes se definen con código, usted (o el modelo) puede seguir editándolas sin las rarezas de iterar con un modelo de entrada de texto y salida de imagen."
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison probó Gemini 4 Neon en AI Studio con la indicación: “Crea un póster en SVG que promocione el proyecto de recuperación del Kakapo, investiga primero los detalles, haz que el póster se vea realmente genial y dale un diseño gráfico de los 1970s.” Hizo falta iterar, en parte porque AI Studio no renderiza SVGs."
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "El póster de recuperación del Kākāpō generado como SVG por Gemini 4 Neon"
-              },
-              {
-                "t": "p",
-                "x": "Lo clave es que todo es editable: se puede editar el texto del SVG directamente o abrirlo en Inkscape, Adobe Illustrator o Boxy SVG. Un modelo conectado a un agente de programación también puede generar HTML y CSS, Canvas, scripts de Blender, shaders de WebGPU o PDF."
-              },
-              {
-                "t": "p",
-                "x": "Los modelos de imagen como Nano Banana y ChatGPT Images todavía producen fallos, renderizan texto sin la coherencia que da una fuente tipográfica y son planos por naturaleza. Para diagramas explicativos, pósteres editables, componentes de UI, visualizaciones y recursos para juegos, las imágenes generadas con código parecen una mejor apuesta; el fotorrealismo sigue siendo terreno de los modelos de imagen dedicados. Willison lo llama otra variante de la “bitter lesson” (la lección amarga)."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI 일러스트는\n코드가 이미지 모델 앞선다",
-          "body": "Simon Willison은 LLMs의 SVG가 편집돼 이미지보다 낫다고 본다.",
-          "mini_headline": "코드가 이미지 모델을 앞선다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026년 하반기에 나온 프런티어 LLMs의 흥미로운 경향은 이전 모델보다 시각적 추론과 창의적 ‘디자인’에 훨씬 능하다는 점이다. 이미지가 코드로 정의되므로, 사용자(또는 모델)는 텍스트 입력·이미지 출력 모델로 반복할 때의 어색함 없이 계속 편집할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison은 AI Studio에서 Gemini 4 Neon에 다음 프롬프트를 넣어 봤다. “Kakapo 복원 프로젝트를 홍보하는 SVG 포스터를 만들어 줘. 먼저 세부 사항을 조사하고, 포스터를 정말 멋지게 꾸미고, 1970s 그래픽 디자인을 입혀 줘.” AI Studio가 SVGs를 렌더링하지 않는 탓도 있어 몇 차례 반복이 필요했다."
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 Neon이 SVG로 생성한 Kākāpō 복원 포스터"
-              },
-              {
-                "t": "p",
-                "x": "핵심은 모든 요소를 편집할 수 있다는 점이다. SVG 안의 텍스트를 직접 고치거나 Inkscape, Adobe Illustrator, Boxy SVG에서 열면 된다. 코딩 에이전트와 연결한 모델은 HTML과 CSS, Canvas, Blender 스크립트, WebGPU 셰이더, PDF도 출력할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana나 ChatGPT Images 같은 이미지 모델은 여전히 결함을 만들고, 폰트 기반의 일관성 없이 텍스트를 그리며, 본질적으로 평면적이다. 설명용 다이어그램, 편집 가능한 포스터, UI 컴포넌트, 시각화, 게임 에셋에는 코드 기반 이미지가 더 나은 선택으로 보인다. 사실적인 사진 표현은 여전히 전용 이미지 모델의 영역이다. Willison은 이를 ‘쓴 교훈(bitter lesson)’의 또 다른 변형이라 부른다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIイラストは\nコードが画像モデルに勝る",
-          "body": "Simon WillisonはLLMsのSVGコードは編集できる点で画像モデルに勝ると説く。",
-          "mini_headline": "コードが画像モデルに勝る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年下半期に登場したフロンティアLLMsの興味深い傾向は、前の世代より視覚的推論と創造的な「デザイン」がはるかに得意になっている点だ。画像がコードで定義されるため、ユーザー(あるいはモデル)はテキスト入力・画像出力モデルで反復するときの違和感なしに、さらに編集を加えられる。"
-              },
-              {
-                "t": "p",
-                "x": "Simon WillisonはAI StudioでGemini 4 Neonに次のプロンプトを与えた。「Kakapo保護プロジェクトを宣伝するSVGポスターを作って。まず詳細を調べ、ポスターをとにかくかっこよくして、1970sのグラフィックデザインにして」。AI StudioがSVGsを描画しないこともあり、何度か反復が必要だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 NeonがSVGで生成したKākāpō保護ポスター"
-              },
-              {
-                "t": "p",
-                "x": "肝心なのは、すべてが編集できることだ。SVG内のテキストを直接書き換えてもいいし、Inkscape、Adobe Illustrator、Boxy SVGで開いてもいい。コーディングエージェントにつないだモデルなら、HTMLとCSS、Canvas、Blenderスクリプト、WebGPUシェーダー、PDFも出力先にできる。"
-              },
-              {
-                "t": "p",
-                "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI插画领域\n代码胜过图像模型",
-          "body": "Simon Willison认为，前沿LLMs生成的SVG代码可编辑，因而胜过图像模型。",
-          "mini_headline": "代码胜过图像模型",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年下半年发布的前沿LLMs呈现出一个有趣的趋势：它们在视觉推理和创意“设计”上比前代强得多。由于图像由代码定义，你（或模型）可以继续修改，而不会遇到用文本输入、图像输出模型反复迭代时的那种别扭。"
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison在AI Studio中用这条提示词测试了Gemini 4 Neon：“制作一张宣传Kakapo保育项目的SVG海报，先调研细节，让海报看起来非常酷，并采用1970s的平面设计风格。”部分由于AI Studio不渲染SVGs，这经过了几轮迭代。"
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "Gemini 4 Neon以SVG生成的Kākāpō保育海报"
-              },
-              {
-                "t": "p",
-                "x": "关键在于一切都可编辑：可以直接修改SVG中的文字，也可以用Inkscape、Adobe Illustrator或Boxy SVG打开。接入编码智能体的模型还能输出HTML和CSS、Canvas、Blender脚本、WebGPU着色器或PDF。"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El código supera a los modelos\nde imagen en ilustración con AI",
-          "body": "Simon Willison sostiene que el código SVG de los LLMs de frontera supera a los modelos de imagen porque es editable.",
-          "mini_headline": "El código supera a los modelos de imagen",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Una tendencia interesante en los LLMs de frontera lanzados en la segunda mitad de 2026 es que suelen ser mucho mejores en razonamiento visual y en “diseño” creativo que sus predecesores. Como sus imágenes se definen con código, usted (o el modelo) puede seguir editándolas sin las rarezas de iterar con un modelo de entrada de texto y salida de imagen."
-              },
-              {
-                "t": "p",
-                "x": "Simon Willison probó Gemini 4 Neon en AI Studio con la indicación: “Crea un póster en SVG que promocione el proyecto de recuperación del Kakapo, investiga primero los detalles, haz que el póster se vea realmente genial y dale un diseño gráfico de los 1970s.” Hizo falta iterar, en parte porque AI Studio no renderiza SVGs."
-              },
-              {
-                "t": "img",
-                "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-                "cap": "El póster de recuperación del Kākāpō generado como SVG por Gemini 4 Neon"
-              },
-              {
-                "t": "p",
-                "x": "Lo clave es que todo es editable: se puede editar el texto del SVG directamente o abrirlo en Inkscape, Adobe Illustrator o Boxy SVG. Un modelo conectado a un agente de programación también puede generar HTML y CSS, Canvas, scripts de Blender, shaders de WebGPU o PDF."
-              },
-              {
-                "t": "p",
-                "x": "Los modelos de imagen como Nano Banana y ChatGPT Images todavía producen fallos, renderizan texto sin la coherencia que da una fuente tipográfica y son planos por naturaleza. Para diagramas explicativos, pósteres editables, componentes de UI, visualizaciones y recursos para juegos, las imágenes generadas con código parecen una mejor apuesta; el fotorrealismo sigue siendo terreno de los modelos de imagen dedicados. Willison lo llama otra variante de la “bitter lesson” (la lección amarga)."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "fundacad-mcp-cad",
-      "source_lang": "de",
-      "eyebrow": "AI NEWS",
-      "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
-      "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
-      "mini_headline": "MCP 갖춘 FundaCAD",
-      "tool": "Text-to-CAD",
-      "source": "3Druck.com",
-      "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-          },
-          {
-            "t": "p",
-            "x": "3D 프린팅(3D-Druck) 사용자를 위한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 올라왔다. 파라메트릭 방식이고 Windows, macOS, Linux에서 돌아가며 부품은 STEP, STL, 3MF로 내보낸다. GitHub 사용자(GitHub-Nutzer) Paraxdev가 이끄는 프로젝트로, FundaCAD는 SindriCAD의 포크(Fork)에서 출발했고 AGPL-3.0 라이선스를 따른다."
-          },
-          {
-            "t": "p",
-            "x": "부품마다 만들어진 과정을 작업 단계별 타임라인으로 저장하고 각 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이, 이를 제어하는 일은 Rust로 짠 Funda Engine이 맡는다. 인터페이스는 Tauri, Vue, three.js로 만들었다."
-          },
-          {
-            "t": "p",
-            "x": "내장 MCP 서버(MCP-Server)로 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 붙일 수 있다. 연결된 어시스턴트는 모델을 만들고 편집하고 측정하고 살펴본다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만든다. 기업용 수준은 기대하기 어렵지만 그 덕에 반복이 매우 빠르다는 설명이다."
-          },
-          {
-            "t": "p",
-            "x": "Alpha-Version(알파 버전)은 새 Funda Engine을, Beta-Version(베타 버전)은 이전 코드를 쓴다."
-          }
-        ]
-      },
-      "text": {
-        "_src": {
-          "headline": "FundaCAD: freies CAD\nmit MCP für Claude",
-          "body": "Die freie CAD-Software für den 3D-Druck bringt einen MCP-Server mit, über den Claude Modelle erstellt und vermisst.",
-          "mini_headline": "FundaCAD mit MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Mit FundaCAD ist auf GitHub eine quelloffene CAD-Anwendung erschienen, die sich an Anwender im 3D-Druck richtet. Das Programm arbeitet parametrisch, läuft unter Windows, macOS und Linux und exportiert Bauteile als STEP, STL oder 3MF. Hinter dem Projekt steht der GitHub-Nutzer Paraxdev; FundaCAD begann als Fork von SindriCAD und steht unter der Lizenz AGPL-3.0."
-              },
-              {
-                "t": "p",
-                "x": "Jedes Bauteil speichert seine Entstehung als Zeitleiste einzelner Arbeitsschritte, die sich nachträglich ändern lassen. Die Geometrie berechnet der Open-CASCADE-Kern, den die in Rust geschriebene Funda Engine ansteuert; die Oberfläche basiert auf Tauri, Vue und three.js."
-              },
-              {
-                "t": "p",
-                "x": "Über einen eingebauten MCP-Server lassen sich KI-Assistenten wie Claude Code oder Claude Desktop an das Programm anbinden. Sie können dann Modelle erstellen, bearbeiten, vermessen und ansehen. Code und Tests entstehen laut Projektseite überwiegend oder ausschließlich mit KI-Werkzeugen. Unternehmenstauglichkeit solle man daher nicht erwarten, dafür erlaube der Ansatz sehr schnelle Iterationen."
-              },
-              {
-                "t": "p",
-                "x": "Die Alpha-Version nutzt die neue Funda Engine, die Beta-Version basiert auf dem älteren Code."
-              }
-            ]
-          },
-          "lang": "de"
-        },
-        "en": {
-          "headline": "FundaCAD: free CAD software\nwith MCP for Claude",
-          "body": "Free CAD-Software for 3D printing ships an MCP-Server that lets Claude create and measure models.",
-          "mini_headline": "FundaCAD with MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD, an open-source CAD application (CAD-Anwendung) aimed at users in 3D printing (3D-Druck), has appeared on GitHub. The program works parametrically, runs on Windows, macOS and Linux, and exports parts as STEP, STL or 3MF. Behind the project is the GitHub user (GitHub-Nutzer) Paraxdev; FundaCAD began as a fork of SindriCAD and is licensed under AGPL-3.0."
-              },
-              {
-                "t": "p",
-                "x": "Each part stores how it was built as a timeline of individual steps that can be changed afterwards. The geometry is computed by the Open CASCADE kernel (Open-CASCADE-Kern), which is driven by the Funda Engine written in Rust; the interface is based on Tauri, Vue and three.js."
-              },
-              {
-                "t": "p",
-                "x": "A built-in MCP server (MCP-Server) lets AI assistants (KI-Assistenten) such as Claude Code or Claude Desktop connect to the program. They can then create, edit, measure and view models. According to the project page, code and tests are created mostly or entirely with AI tools (KI-Werkzeugen). Users should therefore not expect enterprise readiness, but the approach allows very fast iterations."
-              },
-              {
-                "t": "p",
-                "x": "The alpha version (Alpha-Version) uses the new Funda Engine; the beta version (Beta-Version) is based on the older code."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
-          "body": "무료 3D 프린팅 CAD에 MCP 서버가 붙어 Claude가 모델을 만들고 잰다.",
-          "mini_headline": "MCP 갖춘 FundaCAD",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3D 프린팅(3D-Druck) 사용자를 위한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 올라왔다. 파라메트릭 방식이고 Windows, macOS, Linux에서 돌아가며 부품은 STEP, STL, 3MF로 내보낸다. GitHub 사용자(GitHub-Nutzer) Paraxdev가 이끄는 프로젝트로, FundaCAD는 SindriCAD의 포크(Fork)에서 출발했고 AGPL-3.0 라이선스를 따른다."
-              },
-              {
-                "t": "p",
-                "x": "부품마다 만들어진 과정을 작업 단계별 타임라인으로 저장하고 각 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이, 이를 제어하는 일은 Rust로 짠 Funda Engine이 맡는다. 인터페이스는 Tauri, Vue, three.js로 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "내장 MCP 서버(MCP-Server)로 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 붙일 수 있다. 연결된 어시스턴트는 모델을 만들고 편집하고 측정하고 살펴본다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만든다. 기업용 수준은 기대하기 어렵지만 그 덕에 반복이 매우 빠르다는 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version(알파 버전)은 새 Funda Engine을, Beta-Version(베타 버전)은 이전 코드를 쓴다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "無料CAD FundaCAD\nClaude向けMCP搭載",
-          "body": "3Dプリント向け無料CADのMCPサーバーで、Claudeがモデルを作成・計測する。",
-          "mini_headline": "MCP搭載のFundaCAD",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3Dプリント（3D-Druck）のユーザーを対象としたオープンソースのCADアプリケーション（CAD-Anwendung、CAD-Software）FundaCADがGitHubで公開された。パラメトリック方式で動作し、Windows、macOS、Linuxで動き、部品をSTEP、STL、3MFで書き出せる。プロジェクトを手がけるのはGitHubユーザー（GitHub-Nutzer）のParaxdevで、FundaCADはSindriCADのフォーク（Fork）として始まり、AGPL-3.0ライセンスで提供されている。"
-              },
-              {
-                "t": "p",
-                "x": "各部品は作成過程を個々の作業ステップのタイムラインとして保存し、後から変更できる。形状の計算はOpen CASCADEカーネル（Open-CASCADE-Kern）が担い、Rustで書かれたFunda Engineがこれを制御する。インターフェースはTauri、Vue、three.jsを基盤とする。"
-              },
-              {
-                "t": "p",
-                "x": "内蔵のMCPサーバー（MCP-Server）を通じて、Claude CodeやClaude DesktopといったAIアシスタント（KI-Assistenten）をプログラムに接続できる。接続したアシスタントはモデルの作成、編集、計測、表示ができる。プロジェクトページによると、コードとテストは大部分または全面的にAIツール（KI-Werkzeugen）で作られている。そのため企業向けの品質は期待すべきではないが、その代わりに非常に速い反復が可能だという。"
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version（アルファ版）は新しいFunda Engineを使い、Beta-Version（ベータ版）は旧来のコードに基づく。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
-          "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
-          "mini_headline": "FundaCAD内置MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD是一款面向3D打印（3D-Druck）用户的开源CAD应用（CAD-Anwendung，CAD-Software），已在GitHub上发布。该程序采用参数化方式工作，可在Windows、macOS和Linux上运行，并能将零件导出为STEP、STL或3MF格式。项目背后是GitHub用户（GitHub-Nutzer）Paraxdev；FundaCAD最初是SindriCAD的分支（Fork），采用AGPL-3.0许可证。"
-              },
-              {
-                "t": "p",
-                "x": "每个零件都会把自身的生成过程保存为由单个操作步骤组成的时间线，这些步骤可在事后修改。几何计算由Open CASCADE内核（Open-CASCADE-Kern）完成，并由用Rust编写的Funda Engine驱动；界面基于Tauri、Vue和three.js。"
-              },
-              {
-                "t": "p",
-                "x": "通过内置的MCP服务器（MCP-Server），可将Claude Code或Claude Desktop等AI助手（KI-Assistenten）接入该程序。之后它们可以创建、编辑、测量和查看模型。据项目页面介绍，代码和测试主要或完全借助AI工具（KI-Werkzeugen）完成。因此不应期待其达到企业级水准，但这种做法可以实现非常快速的迭代。"
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version（Alpha版）使用新的Funda Engine，Beta-Version（Beta版）则基于较旧的代码。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "FundaCAD: CAD libre\ncon MCP para Claude",
-          "body": "Este CAD-Software libre para impresión 3D incluye un MCP-Server con el que Claude crea y mide modelos.",
-          "mini_headline": "FundaCAD con MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD, una aplicación CAD de código abierto (CAD-Anwendung) dirigida a usuarios de impresión 3D (3D-Druck), ha aparecido en GitHub. El programa trabaja de forma paramétrica, funciona en Windows, macOS y Linux y exporta piezas como STEP, STL o 3MF. Detrás del proyecto está el usuario de GitHub (GitHub-Nutzer) Paraxdev; FundaCAD comenzó como un fork de SindriCAD y se distribuye bajo la licencia AGPL-3.0."
-              },
-              {
-                "t": "p",
-                "x": "Cada pieza guarda su proceso de creación como una línea de tiempo de pasos individuales que pueden modificarse después. La geometría la calcula el núcleo Open CASCADE (Open-CASCADE-Kern), controlado por Funda Engine, escrito en Rust; la interfaz se basa en Tauri, Vue y three.js."
-              },
-              {
-                "t": "p",
-                "x": "Mediante un servidor MCP integrado (MCP-Server) se pueden conectar al programa asistentes de IA (KI-Assistenten) como Claude Code o Claude Desktop. Así pueden crear, editar, medir y visualizar modelos. Según la página del proyecto, el código y las pruebas se generan principalmente o exclusivamente con herramientas de IA (KI-Werkzeugen). Por ello no cabe esperar aptitud para uso empresarial, aunque el enfoque permite iteraciones muy rápidas."
-              },
-              {
-                "t": "p",
-                "x": "La versión alfa (Alpha-Version) usa la nueva Funda Engine; la versión beta (Beta-Version) se basa en el código anterior."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "FundaCAD: free CAD software\nwith MCP for Claude",
-          "body": "Free CAD-Software for 3D printing ships an MCP-Server that lets Claude create and measure models.",
-          "mini_headline": "FundaCAD with MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD, an open-source CAD application (CAD-Anwendung) aimed at users in 3D printing (3D-Druck), has appeared on GitHub. The program works parametrically, runs on Windows, macOS and Linux, and exports parts as STEP, STL or 3MF. Behind the project is the GitHub user (GitHub-Nutzer) Paraxdev; FundaCAD began as a fork of SindriCAD and is licensed under AGPL-3.0."
-              },
-              {
-                "t": "p",
-                "x": "Each part stores how it was built as a timeline of individual steps that can be changed afterwards. The geometry is computed by the Open CASCADE kernel (Open-CASCADE-Kern), which is driven by the Funda Engine written in Rust; the interface is based on Tauri, Vue and three.js."
-              },
-              {
-                "t": "p",
-                "x": "A built-in MCP server (MCP-Server) lets AI assistants (KI-Assistenten) such as Claude Code or Claude Desktop connect to the program. They can then create, edit, measure and view models. According to the project page, code and tests are created mostly or entirely with AI tools (KI-Werkzeugen). Users should therefore not expect enterprise readiness, but the approach allows very fast iterations."
-              },
-              {
-                "t": "p",
-                "x": "The alpha version (Alpha-Version) uses the new Funda Engine; the beta version (Beta-Version) is based on the older code."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "FundaCAD 무료 공개\nClaude용 MCP 탑재",
-          "body": "무료 3D 프린팅 CAD의 MCP 서버로 Claude가 모델을 만들고 잰다.",
-          "mini_headline": "MCP 갖춘 FundaCAD",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3D 프린팅(3D-Druck) 사용자를 겨냥한 오픈소스 CAD 애플리케이션(CAD-Anwendung, CAD-Software) FundaCAD가 GitHub에 공개됐다. 파라메트릭 방식으로 작동하고 Windows, macOS, Linux에서 실행되며 부품을 STEP, STL, 3MF로 내보낸다. 프로젝트는 GitHub 사용자(GitHub-Nutzer) Paraxdev가 맡고 있으며, FundaCAD는 SindriCAD의 포크(Fork)로 출발했고 AGPL-3.0 라이선스를 따른다."
-              },
-              {
-                "t": "p",
-                "x": "각 부품은 만들어진 과정을 개별 작업 단계의 타임라인으로 저장하며, 이 단계는 나중에 고칠 수 있다. 형상 계산은 Open CASCADE 커널(Open-CASCADE-Kern)이 맡고, Rust로 작성된 Funda Engine이 이를 제어한다. 인터페이스는 Tauri, Vue, three.js를 기반으로 한다."
-              },
-              {
-                "t": "p",
-                "x": "내장 MCP 서버(MCP-Server)를 통해 Claude Code나 Claude Desktop 같은 인공지능 어시스턴트(KI-Assistenten)를 프로그램에 연결할 수 있다. 연결된 어시스턴트는 모델을 만들고, 편집하고, 측정하고, 살펴볼 수 있다. 프로젝트 페이지에 따르면 코드와 테스트는 대부분 또는 전부 인공지능 도구(KI-Werkzeugen)로 만들어진다. 그래서 기업용 수준을 기대해서는 안 되지만, 대신 이 방식은 매우 빠른 반복을 가능하게 한다고 한다."
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version(알파 버전)은 새 Funda Engine을 쓰고, Beta-Version(베타 버전)은 이전 코드를 기반으로 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "無料CAD FundaCAD\nClaude向けMCP搭載",
-          "body": "3Dプリント向け無料CADのMCPサーバーで、Claudeがモデルを作成・計測する。",
-          "mini_headline": "MCP搭載のFundaCAD",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3Dプリント（3D-Druck）のユーザーを対象としたオープンソースのCADアプリケーション（CAD-Anwendung、CAD-Software）FundaCADがGitHubで公開された。パラメトリック方式で動作し、Windows、macOS、Linuxで動き、部品をSTEP、STL、3MFで書き出せる。プロジェクトを手がけるのはGitHubユーザー（GitHub-Nutzer）のParaxdevで、FundaCADはSindriCADのフォーク（Fork）として始まり、AGPL-3.0ライセンスで提供されている。"
-              },
-              {
-                "t": "p",
-                "x": "各部品は作成過程を個々の作業ステップのタイムラインとして保存し、後から変更できる。形状の計算はOpen CASCADEカーネル（Open-CASCADE-Kern）が担い、Rustで書かれたFunda Engineがこれを制御する。インターフェースはTauri、Vue、three.jsを基盤とする。"
-              },
-              {
-                "t": "p",
-                "x": "内蔵のMCPサーバー（MCP-Server）を通じて、Claude CodeやClaude DesktopといったAIアシスタント（KI-Assistenten）をプログラムに接続できる。接続したアシスタントはモデルの作成、編集、計測、表示ができる。プロジェクトページによると、コードとテストは大部分または全面的にAIツール（KI-Werkzeugen）で作られている。そのため企業向けの品質は期待すべきではないが、その代わりに非常に速い反復が可能だという。"
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version（アルファ版）は新しいFunda Engineを使い、Beta-Version（ベータ版）は旧来のコードに基づく。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "免费CAD FundaCAD\n内置MCP支持Claude",
-          "body": "这款面向3D打印的免费CAD软件内置MCP服务器，Claude可借此创建并测量模型。",
-          "mini_headline": "FundaCAD内置MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD是一款面向3D打印（3D-Druck）用户的开源CAD应用（CAD-Anwendung，CAD-Software），已在GitHub上发布。该程序采用参数化方式工作，可在Windows、macOS和Linux上运行，并能将零件导出为STEP、STL或3MF格式。项目背后是GitHub用户（GitHub-Nutzer）Paraxdev；FundaCAD最初是SindriCAD的分支（Fork），采用AGPL-3.0许可证。"
-              },
-              {
-                "t": "p",
-                "x": "每个零件都会把自身的生成过程保存为由单个操作步骤组成的时间线，这些步骤可在事后修改。几何计算由Open CASCADE内核（Open-CASCADE-Kern）完成，并由用Rust编写的Funda Engine驱动；界面基于Tauri、Vue和three.js。"
-              },
-              {
-                "t": "p",
-                "x": "通过内置的MCP服务器（MCP-Server），可将Claude Code或Claude Desktop等AI助手（KI-Assistenten）接入该程序。之后它们可以创建、编辑、测量和查看模型。据项目页面介绍，代码和测试主要或完全借助AI工具（KI-Werkzeugen）完成。因此不应期待其达到企业级水准，但这种做法可以实现非常快速的迭代。"
-              },
-              {
-                "t": "p",
-                "x": "Alpha-Version（Alpha版）使用新的Funda Engine，Beta-Version（Beta版）则基于较旧的代码。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "FundaCAD: CAD libre\ncon MCP para Claude",
-          "body": "Este CAD-Software libre para impresión 3D incluye un MCP-Server con el que Claude crea y mide modelos.",
-          "mini_headline": "FundaCAD con MCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-              },
-              {
-                "t": "p",
-                "x": "FundaCAD, una aplicación CAD de código abierto (CAD-Anwendung) dirigida a usuarios de impresión 3D (3D-Druck), ha aparecido en GitHub. El programa trabaja de forma paramétrica, funciona en Windows, macOS y Linux y exporta piezas como STEP, STL o 3MF. Detrás del proyecto está el usuario de GitHub (GitHub-Nutzer) Paraxdev; FundaCAD comenzó como un fork de SindriCAD y se distribuye bajo la licencia AGPL-3.0."
-              },
-              {
-                "t": "p",
-                "x": "Cada pieza guarda su proceso de creación como una línea de tiempo de pasos individuales que pueden modificarse después. La geometría la calcula el núcleo Open CASCADE (Open-CASCADE-Kern), controlado por Funda Engine, escrito en Rust; la interfaz se basa en Tauri, Vue y three.js."
-              },
-              {
-                "t": "p",
-                "x": "Mediante un servidor MCP integrado (MCP-Server) se pueden conectar al programa asistentes de IA (KI-Assistenten) como Claude Code o Claude Desktop. Así pueden crear, editar, medir y visualizar modelos. Según la página del proyecto, el código y las pruebas se generan principalmente o exclusivamente con herramientas de IA (KI-Werkzeugen). Por ello no cabe esperar aptitud para uso empresarial, aunque el enfoque permite iteraciones muy rápidas."
-              },
-              {
-                "t": "p",
-                "x": "La versión alfa (Alpha-Version) usa la nueva Funda Engine; la versión beta (Beta-Version) se basa en el código anterior."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "codesignflo-figma-sync",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "CoDesignFlo,\n코드로 Figma 최신화",
-      "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
-      "mini_headline": "코드로 Figma 최신화",
+      "headline": "에이전트는 기존\nSelect를 쓰게 하라",
+      "body": "ARIA·키보드 동작을 지키려면 코딩 에이전트도 Select를 재사용해야 한다.",
+      "mini_headline": "에이전트는 Select를 재사용",
       "tool": "Design Tokens",
       "source": "DEV Community",
-      "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "0GuADEBqbYA"
+            "t": "img",
+            "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
           },
           {
             "t": "p",
-            "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 건 디자이너와 주고받는 과정이었다. Figma 파일은 앱보다 일주일 늦었고 리뷰는 Slack 스크린숏으로 오갔다. “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨 적어야 했다."
+            "x": "PR을 보면 네이티브 <select>를 다시 꾸며 드롭다운을 붙이거나 버튼과 div 옵션 목록, useState open 플래그를 직접 만든다. 저장소에는 이미 trigger, listbox, typeahead, 키보드 패턴까지 연결된 Select 프리미티브가 있다. 그런데 직접 만든 listbox는 화살표 키로 움직이지 않고 aria-activedescendant도 설정하지 않는다."
           },
           {
             "t": "p",
-            "x": "코드 → Figma: CLI가 Storybook 스토리를 하나씩 headless Chromium에서 렌더링해 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트로, flex와 grid는 오토 레이아웃으로, 디자인 토큰은 Figma 변수로 바뀐다. Figma 플러그인은 결과를 “Live”라는 페이지에 그려 커밋마다 갱신하고 브라우저 스크린숏도 옆에 둔다."
+            "x": "이제 나는 직접 만든 드롭다운을 가벼운 select가 아니라 미완성 컴포넌트로 본다. 튜토리얼의 \"custom select\" 예제는 버튼, 매핑된 목록, click-outside 리스너로 이뤄진다. 모델은 components/Select를 찾아보지 않고도 이 예제를 그대로 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "Figma → 코드: 디자이너가 자기 사본을 고친 뒤 Ready for dev를 누르면 CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 골라 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화마다 Live가 새로 만들어지고 제안은 코드가 맞아야만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+            "x": "간단한 Select 정책은 이렇다. 새 단일 선택 필드 드롭다운은 기존 Select 프리미티브를 쓴다. 디자인 시스템 trigger를 흉내 내려고 네이티브 select를 다시 꾸미지 않는다. 기능 파일 안에 button-and-div listbox를 만들지 않는다. 새 크기나 multi-select가 필요하면 story와 함께 프리미티브를 고친다. 목록에 없는 값을 사용자가 입력할 수 있다면 그건 Select가 아니라 기존 Combobox 몫이다."
           },
           {
             "t": "p",
-            "x": "Storybook과 Figma 데스크톱 앱이 있어야 한다. 팀은 1주째 이 도구를 매일 쓰고 있다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고 호스팅 서비스는 개발자에게 무료다."
+            "x": "프롬프트에 넣을 문장은 이렇다. \"이 단일 선택 필드에는 기존 Select 프리미티브를 사용하라. 네이티브 select를 다시 꾸미지 말고, 이 파일에서 div listbox를 만들지 마라. 키보드 이동과 trigger/listbox 관계는 프리미티브에 맡겨라.\" 여기에 기존 Select 사용 예 하나를 붙여 넣는다. 리뷰할 때는 diff에 raw <select>, 프리미티브가 아닌 role=\"listbox\", 직접 만든 메뉴를 둘러싼 useState open 플래그가 있는지 본다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "CoDesignFlo lets code\nkeep Figma current",
-          "body": "CoDesignFlo renders Storybook components into a live Figma page and returns designer edits to coding agents via MCP.",
-          "mini_headline": "Code keeps Figma current",
+          "headline": "Point agents at your Select\nprimitive, not a restyle",
+          "body": "A design-system note says coding agents should reuse the repo's Select primitive to keep keyboard and ARIA behaviour.",
+          "mini_headline": "Agents should reuse Select",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“I ship most of our UI with Claude Code.” The slow part became the loop with the designer: reviews from Slack screenshots because the Figma file was a week behind the app, and fixes like “make this 8px tighter” translated back into prompts."
+                "x": "The PR adds a dropdown by restyling a native <select>, or it builds a button plus a div list of options and a useState open flag. The repo already has a Select primitive with a trigger, a listbox, typeahead, and the keyboard pattern already wired. The homemade listbox does not move with the arrow keys or set aria-activedescendant."
               },
               {
                 "t": "p",
-                "x": "Code → Figma: a CLI renders each Storybook story in headless Chromium and compiles what the browser drew into Figma layers — stories become components with variants, flex and grid become auto layout, design tokens become Figma variables. A Figma plugin draws the result on a page called “Live”, updated on every commit, with the browser screenshot kept alongside."
+                "x": "I've started treating a homemade dropdown as an incomplete component, not as a lighter select. A tutorial \"custom select\" example is a button, a mapped list, and a click-outside listener. The model can write that without finding components/Select."
               },
               {
                 "t": "p",
-                "x": "Figma → code: when a designer edits their copy and clicks Ready for dev, CoDesignFlo diffs it against the original and sends only the changes — properties, layers, text, colours as tokens — to the developer's coding agent over MCP. Each sync rebuilds Live and the proposal closes only when the code matches. “It works like pull requests for design.”"
+                "x": "A simple Select policy: new single-choice field dropdowns use the existing Select primitive; do not restyle a native select to fake the design-system trigger; do not build a button-and-div listbox in a feature file; a new size or multi-select is a primitive change, with a story. If the user can type a value that is not in the list, that is the existing Combobox, not Select."
               },
               {
                 "t": "p",
-                "x": "It needs Storybook and the Figma desktop app, and has been the team's daily tool for 1 week. The plugin, CLI/MCP server and core engine are open source (MIT); the hosted service is free for developers."
+                "x": "What to put in the prompt: \"Use the existing Select primitive for this single-choice field. Do not restyle a native select, and do not build a div listbox in this file. Keep keyboard movement and the trigger/listbox relationship on the primitive.\" Paste one existing Select usage. In review, search the diff for a raw <select>, a role=\"listbox\" that is not the primitive, and a useState open flag around a homemade menu."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CoDesignFlo,\n코드로 Figma 최신화",
-          "body": "CoDesignFlo가 Storybook은 Figma로, 수정은 MCP로 보낸다.",
-          "mini_headline": "코드로 Figma 최신화",
+          "headline": "에이전트는 기존\nSelect를 쓰게 하라",
+          "body": "ARIA·키보드 동작을 지키려면 코딩 에이전트도 Select를 재사용해야 한다.",
+          "mini_headline": "에이전트는 Select를 재사용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 건 디자이너와 주고받는 과정이었다. Figma 파일은 앱보다 일주일 늦었고 리뷰는 Slack 스크린숏으로 오갔다. “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨 적어야 했다."
+                "x": "PR을 보면 네이티브 <select>를 다시 꾸며 드롭다운을 붙이거나 버튼과 div 옵션 목록, useState open 플래그를 직접 만든다. 저장소에는 이미 trigger, listbox, typeahead, 키보드 패턴까지 연결된 Select 프리미티브가 있다. 그런데 직접 만든 listbox는 화살표 키로 움직이지 않고 aria-activedescendant도 설정하지 않는다."
               },
               {
                 "t": "p",
-                "x": "코드 → Figma: CLI가 Storybook 스토리를 하나씩 headless Chromium에서 렌더링해 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트로, flex와 grid는 오토 레이아웃으로, 디자인 토큰은 Figma 변수로 바뀐다. Figma 플러그인은 결과를 “Live”라는 페이지에 그려 커밋마다 갱신하고 브라우저 스크린숏도 옆에 둔다."
+                "x": "이제 나는 직접 만든 드롭다운을 가벼운 select가 아니라 미완성 컴포넌트로 본다. 튜토리얼의 \"custom select\" 예제는 버튼, 매핑된 목록, click-outside 리스너로 이뤄진다. 모델은 components/Select를 찾아보지 않고도 이 예제를 그대로 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Figma → 코드: 디자이너가 자기 사본을 고친 뒤 Ready for dev를 누르면 CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 골라 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화마다 Live가 새로 만들어지고 제안은 코드가 맞아야만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+                "x": "간단한 Select 정책은 이렇다. 새 단일 선택 필드 드롭다운은 기존 Select 프리미티브를 쓴다. 디자인 시스템 trigger를 흉내 내려고 네이티브 select를 다시 꾸미지 않는다. 기능 파일 안에 button-and-div listbox를 만들지 않는다. 새 크기나 multi-select가 필요하면 story와 함께 프리미티브를 고친다. 목록에 없는 값을 사용자가 입력할 수 있다면 그건 Select가 아니라 기존 Combobox 몫이다."
               },
               {
                 "t": "p",
-                "x": "Storybook과 Figma 데스크톱 앱이 있어야 한다. 팀은 1주째 이 도구를 매일 쓰고 있다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고 호스팅 서비스는 개발자에게 무료다."
+                "x": "프롬프트에 넣을 문장은 이렇다. \"이 단일 선택 필드에는 기존 Select 프리미티브를 사용하라. 네이티브 select를 다시 꾸미지 말고, 이 파일에서 div listbox를 만들지 마라. 키보드 이동과 trigger/listbox 관계는 프리미티브에 맡겨라.\" 여기에 기존 Select 사용 예 하나를 붙여 넣는다. 리뷰할 때는 diff에 raw <select>, 프리미티브가 아닌 role=\"listbox\", 직접 만든 메뉴를 둘러싼 useState open 플래그가 있는지 본다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CoDesignFloで\nコードがFigmaを最新に",
-          "body": "CoDesignFloはStorybookをFigmaに描き、修正はMCPで返す。",
-          "mini_headline": "コードでFigmaを最新に",
+          "headline": "エージェントには\n既存Selectを使わせよ",
+          "body": "コーディングエージェントはARIAとキーボードの挙動を保つためSelectを使うべきだ。",
+          "mini_headline": "エージェントはSelectを再利用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "「UIの大半はClaude Codeで出荷している」。遅くなったのはデザイナーとのやり取りだった。Figmaファイルがアプリより一週間遅れていたためレビューはSlackのスクリーンショットで行われ、「ここを8px詰めて」といった修正はプロンプトに置き換え直す必要があった。"
+                "x": "PRはネイティブの<select>を装飾し直してドロップダウンを追加するか、ボタンとdivの選択肢リスト、useStateのopenフラグを自前で組む。リポジトリにはすでにtrigger、listbox、typeahead、キーボード操作のパターンまで配線済みのSelectプリミティブがある。自作のlistboxは矢印キーで移動せず、aria-activedescendantも設定しない。"
               },
               {
                 "t": "p",
-                "x": "コード → Figma：CLIが各Storybookストーリーをheadless Chromiumでレンダリングし、ブラウザーが描いたものをFigmaレイヤーにコンパイルする。ストーリーはバリアント付きのコンポーネントに、flexとgridはオートレイアウトに、デザイントークンはFigma変数になる。Figmaプラグインがその結果を「Live」というページに描き、コミットのたびに更新し、ブラウザーのスクリーンショットも横に残す。"
+                "x": "私は自作のドロップダウンを、軽量なselectではなく未完成のコンポーネントとして扱うようになった。チュートリアルの\"custom select\"の例は、ボタンとマップしたリスト、click-outsideリスナーでできている。モデルはcomponents/Selectを見つけなくてもそれを書けてしまう。"
               },
               {
                 "t": "p",
-                "x": "Figma → コード：デザイナーが自分のコピーを編集してReady for devを押すと、CoDesignFloが原本との差分を取り、プロパティ、レイヤー、テキスト、トークンとしての色といった変更点だけをMCP経由で開発者のコーディングエージェントに送る。同期のたびにLiveが再構築され、提案はコードが一致して初めて閉じる。「デザインのためのpull requestのように機能する」。"
+                "x": "シンプルなSelectのルールはこうだ。新しい単一選択フィールドのドロップダウンには既存のSelectプリミティブを使う。デザインシステムのtriggerを装うためにネイティブのselectを装飾し直さない。機能ファイル内でbutton-and-divのlistboxを作らない。新しいサイズやmulti-selectは、storyを伴うプリミティブの変更とする。ユーザーがリストにない値を入力できるなら、それはSelectではなく既存のComboboxだ。"
               },
               {
                 "t": "p",
-                "x": "StorybookとFigmaデスクトップアプリが必要で、チームは1週間前から日常的に使っている。プラグイン、CLI/MCPサーバー、コアエンジンはオープンソース(MIT)で、ホスト型サービスは開発者なら無料だ。"
+                "x": "プロンプトに入れる内容はこうだ。「この単一選択フィールドには既存のSelectプリミティブを使うこと。ネイティブのselectを装飾し直さず、このファイルでdivのlistboxを作らないこと。キーボード移動とtrigger/listboxの関係はプリミティブに任せること。」既存のSelectの使用例を一つ貼り付ける。レビューでは、diffの中から生の<select>、プリミティブではないrole=\"listbox\"、自作メニューを囲むuseStateのopenフラグを探す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CoDesignFlo\n让代码保持Figma最新",
-          "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
-          "mini_headline": "代码让Figma保持最新",
+          "headline": "让智能体复用Select\n而不是重写样式",
+          "body": "一份设计系统笔记指出，编码智能体应复用仓库的Select原语，以保留键盘和ARIA行为。",
+          "mini_headline": "智能体应复用Select",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“我们的大部分UI都用Claude Code交付。”慢下来的环节变成了与设计师的往返：Figma文件比应用落后一周，评审只能看Slack截图；像“这里再收紧8px”这样的修改，还得重新转写成提示词。"
+                "x": "PR要么通过重新设置原生<select>的样式来添加下拉框，要么自建一个按钮加div选项列表，再配一个useState的open标志。仓库里早已有Select原语，trigger、listbox、typeahead和键盘交互模式都已接好。自制的listbox不能用方向键移动，也不会设置aria-activedescendant。"
               },
               {
                 "t": "p",
-                "x": "代码 → Figma：一个CLI在headless Chromium中渲染每个Storybook故事，并把浏览器绘制的内容编译成Figma图层——故事变成带变体的组件，flex和grid变成自动布局，设计令牌变成Figma变量。Figma插件把结果绘制在名为“Live”的页面上，每次提交都会更新，浏览器截图也一并保留。"
+                "x": "我开始把自制下拉框视为不完整的组件，而不是更轻量的select。教程里的\"custom select\"示例就是一个按钮、一个映射出来的列表和一个click-outside监听器。模型不用找到components/Select也能写出这些。"
               },
               {
                 "t": "p",
-                "x": "Figma → 代码：设计师修改自己的副本并点击Ready for dev后，CoDesignFlo会与原稿比对，只把改动——属性、图层、文字、以令牌表示的颜色——通过MCP发送给开发者的编码智能体。每次同步都会重建Live，只有代码一致时提案才会关闭。“它就像设计领域的pull request。”"
+                "x": "一条简单的Select规则：新的单选字段下拉框使用现有的Select原语；不要为了仿造设计系统的trigger而重设原生select的样式；不要在功能文件里搭建button-and-div式listbox；新尺寸或multi-select属于原语层面的改动，并要配一个story。如果用户可以输入列表中没有的值，那就是现有的Combobox，而不是Select。"
               },
               {
                 "t": "p",
-                "x": "它需要Storybook和Figma桌面应用，已作为团队日常工具使用了1周。插件、CLI/MCP服务器和核心引擎均开源（MIT）；托管服务对开发者免费。"
+                "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
               }
             ]
           }
         },
         "es": {
-          "headline": "CoDesignFlo mantiene Figma\nal día desde el código",
-          "body": "CoDesignFlo lleva componentes de Storybook a una página viva de Figma y devuelve los cambios del diseñador vía MCP.",
-          "mini_headline": "El código mantiene Figma al día",
+          "headline": "Agentes: reutilizar Select\nen vez de rehacer estilos",
+          "body": "Una nota de diseño pide que los agentes de código reutilicen el Select del repo para conservar teclado y ARIA.",
+          "mini_headline": "Los agentes deben reutilizar Select",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“Lanzo la mayor parte de nuestra UI con Claude Code.” Lo lento pasó a ser el ciclo con el diseñador: revisiones a partir de capturas de Slack porque el archivo de Figma iba una semana por detrás de la app, y correcciones como “haz esto 8px más ajustado” que había que volver a traducir en prompts."
+                "x": "El PR añade un desplegable reestilizando un <select> nativo, o construye un botón más una lista de opciones en div y un indicador open con useState. El repositorio ya tiene un primitivo Select con trigger, listbox, typeahead y el patrón de teclado ya conectados. El listbox casero no se mueve con las flechas ni establece aria-activedescendant."
               },
               {
                 "t": "p",
-                "x": "Código → Figma: una CLI renderiza cada story de Storybook en Chromium headless y compila lo que dibujó el navegador en capas de Figma: las stories se convierten en componentes con variantes, flex y grid en auto layout, y los tokens de diseño en variables de Figma. Un plugin de Figma dibuja el resultado en una página llamada “Live”, que se actualiza con cada commit y conserva al lado la captura del navegador."
+                "x": "He empezado a tratar un desplegable casero como un componente incompleto, no como un select más ligero. Un ejemplo de tutorial de \"custom select\" es un botón, una lista mapeada y un listener click-outside. El modelo puede escribir eso sin encontrar components/Select."
               },
               {
                 "t": "p",
-                "x": "Figma → código: cuando un diseñador edita su copia y pulsa Ready for dev, CoDesignFlo la compara con el original y envía solo los cambios —propiedades, capas, texto, colores como tokens— al agente de programación del desarrollador mediante MCP. Cada sincronización reconstruye Live y la propuesta solo se cierra cuando el código coincide. “Funciona como pull requests para el diseño.”"
+                "x": "Una política simple para Select: los nuevos desplegables de campo de opción única usan el primitivo Select existente; no se reestiliza un select nativo para imitar el trigger del sistema de diseño; no se construye un listbox button-and-div en un archivo de funcionalidad; un nuevo tamaño o un multi-select es un cambio del primitivo, con una story. Si el usuario puede escribir un valor que no está en la lista, eso es el Combobox existente, no Select."
               },
               {
                 "t": "p",
-                "x": "Requiere Storybook y la app de escritorio de Figma, y lleva 1 semana siendo la herramienta diaria del equipo. El plugin, el servidor CLI/MCP y el motor principal son de código abierto (MIT); el servicio alojado es gratuito para desarrolladores."
+                "x": "Qué poner en el prompt: \"Usa el primitivo Select existente para este campo de opción única. No reestilices un select nativo y no construyas un listbox de div en este archivo. Mantén el movimiento con teclado y la relación trigger/listbox en el primitivo.\" Pega un uso existente de Select. En la revisión, busca en el diff un <select> sin más, un role=\"listbox\" que no sea el primitivo y un indicador open con useState alrededor de un menú casero."
               }
             ]
           }
@@ -888,121 +193,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CoDesignFlo,\n코드로 Figma 최신화",
-          "body": "CoDesignFlo는 Storybook을 Figma에, 수정은 MCP로 보낸다.",
-          "mini_headline": "코드로 Figma 최신화",
+          "headline": "에이전트는 기존\nSelect를 쓰게 하라",
+          "body": "코딩 에이전트는 ARIA·키보드 동작을 지키려 Select를 재사용해야 한다.",
+          "mini_headline": "에이전트는 Select를 재사용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“UI는 대부분 Claude Code로 만들어 내보낸다.” 느려진 쪽은 디자이너와 주고받는 과정이었다. Figma 파일이 앱보다 일주일 뒤처져 있어 리뷰는 Slack 스크린숏으로 이뤄졌고, “여기 8px 더 좁혀 줘” 같은 수정 요청은 다시 프롬프트로 옮겨야 했다."
+                "x": "PR은 네이티브 <select>를 다시 꾸며 드롭다운을 추가하거나, 버튼과 div 옵션 목록, useState open 플래그를 직접 만든다. 저장소에는 이미 trigger, listbox, typeahead, 키보드 패턴까지 연결된 Select 프리미티브가 있다. 직접 만든 listbox는 화살표 키로 이동하지 않고 aria-activedescendant도 설정하지 않는다."
               },
               {
                 "t": "p",
-                "x": "코드 → Figma: CLI가 각 Storybook 스토리를 headless Chromium에서 렌더링하고, 브라우저가 그린 결과를 Figma 레이어로 컴파일한다. 스토리는 배리언트를 갖춘 컴포넌트가 되고, flex와 grid는 오토 레이아웃이, 디자인 토큰은 Figma 변수가 된다. Figma 플러그인은 그 결과를 “Live”라는 페이지에 그리고, 커밋할 때마다 갱신하며 브라우저 스크린숏도 곁에 둔다."
+                "x": "나는 직접 만든 드롭다운을 가벼운 select가 아니라 미완성 컴포넌트로 보기 시작했다. 튜토리얼의 \"custom select\" 예제는 버튼, 매핑된 목록, click-outside 리스너로 이뤄진다. 모델은 components/Select를 찾지 않고도 그것을 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Figma → 코드: 디자이너가 자신의 사본을 고치고 Ready for dev를 누르면, CoDesignFlo가 원본과 비교해 속성, 레이어, 텍스트, 토큰으로 표현한 색상 등 바뀐 부분만 MCP로 개발자의 코딩 에이전트에 보낸다. 동기화할 때마다 Live가 다시 만들어지고, 제안은 코드가 일치할 때에만 닫힌다. “디자인을 위한 pull request처럼 작동한다.”"
+                "x": "간단한 Select 정책은 이렇다. 새 단일 선택 필드 드롭다운은 기존 Select 프리미티브를 쓴다. 디자인 시스템 trigger를 흉내 내려고 네이티브 select를 다시 꾸미지 않는다. 기능 파일 안에 button-and-div listbox를 만들지 않는다. 새 크기나 multi-select는 story와 함께 프리미티브를 바꾸는 일이다. 사용자가 목록에 없는 값을 입력할 수 있다면 그것은 Select가 아니라 기존 Combobox다."
               },
               {
                 "t": "p",
-                "x": "Storybook과 Figma 데스크톱 앱이 필요하며, 팀이 1주째 매일 쓰는 도구다. 플러그인, CLI/MCP 서버, 핵심 엔진은 오픈소스(MIT)이고, 호스팅 서비스는 개발자에게 무료다."
+                "x": "프롬프트에 넣을 문장은 이렇다. \"이 단일 선택 필드에는 기존 Select 프리미티브를 사용하라. 네이티브 select를 다시 꾸미지 말고, 이 파일에서 div listbox를 만들지 마라. 키보드 이동과 trigger/listbox 관계는 프리미티브에 맡겨라.\" 기존 Select 사용 예 하나를 붙여 넣는다. 리뷰에서는 diff에서 raw <select>, 프리미티브가 아닌 role=\"listbox\", 직접 만든 메뉴를 둘러싼 useState open 플래그를 찾는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CoDesignFloで\nコードがFigmaを最新に",
-          "body": "CoDesignFloはStorybookをFigmaに描き、修正はMCPで返す。",
-          "mini_headline": "コードでFigmaを最新に",
+          "headline": "エージェントには\n既存Selectを使わせよ",
+          "body": "コーディングエージェントはARIAとキーボードの挙動を保つためSelectを使うべきだ。",
+          "mini_headline": "エージェントはSelectを再利用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "「UIの大半はClaude Codeで出荷している」。遅くなったのはデザイナーとのやり取りだった。Figmaファイルがアプリより一週間遅れていたためレビューはSlackのスクリーンショットで行われ、「ここを8px詰めて」といった修正はプロンプトに置き換え直す必要があった。"
+                "x": "PRはネイティブの<select>を装飾し直してドロップダウンを追加するか、ボタンとdivの選択肢リスト、useStateのopenフラグを自前で組む。リポジトリにはすでにtrigger、listbox、typeahead、キーボード操作のパターンまで配線済みのSelectプリミティブがある。自作のlistboxは矢印キーで移動せず、aria-activedescendantも設定しない。"
               },
               {
                 "t": "p",
-                "x": "コード → Figma：CLIが各Storybookストーリーをheadless Chromiumでレンダリングし、ブラウザーが描いたものをFigmaレイヤーにコンパイルする。ストーリーはバリアント付きのコンポーネントに、flexとgridはオートレイアウトに、デザイントークンはFigma変数になる。Figmaプラグインがその結果を「Live」というページに描き、コミットのたびに更新し、ブラウザーのスクリーンショットも横に残す。"
+                "x": "私は自作のドロップダウンを、軽量なselectではなく未完成のコンポーネントとして扱うようになった。チュートリアルの\"custom select\"の例は、ボタンとマップしたリスト、click-outsideリスナーでできている。モデルはcomponents/Selectを見つけなくてもそれを書けてしまう。"
               },
               {
                 "t": "p",
-                "x": "Figma → コード：デザイナーが自分のコピーを編集してReady for devを押すと、CoDesignFloが原本との差分を取り、プロパティ、レイヤー、テキスト、トークンとしての色といった変更点だけをMCP経由で開発者のコーディングエージェントに送る。同期のたびにLiveが再構築され、提案はコードが一致して初めて閉じる。「デザインのためのpull requestのように機能する」。"
+                "x": "シンプルなSelectのルールはこうだ。新しい単一選択フィールドのドロップダウンには既存のSelectプリミティブを使う。デザインシステムのtriggerを装うためにネイティブのselectを装飾し直さない。機能ファイル内でbutton-and-divのlistboxを作らない。新しいサイズやmulti-selectは、storyを伴うプリミティブの変更とする。ユーザーがリストにない値を入力できるなら、それはSelectではなく既存のComboboxだ。"
               },
               {
                 "t": "p",
-                "x": "StorybookとFigmaデスクトップアプリが必要で、チームは1週間前から日常的に使っている。プラグイン、CLI/MCPサーバー、コアエンジンはオープンソース(MIT)で、ホスト型サービスは開発者なら無料だ。"
+                "x": "プロンプトに入れる内容はこうだ。「この単一選択フィールドには既存のSelectプリミティブを使うこと。ネイティブのselectを装飾し直さず、このファイルでdivのlistboxを作らないこと。キーボード移動とtrigger/listboxの関係はプリミティブに任せること。」既存のSelectの使用例を一つ貼り付ける。レビューでは、diffの中から生の<select>、プリミティブではないrole=\"listbox\"、自作メニューを囲むuseStateのopenフラグを探す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CoDesignFlo\n让代码保持Figma最新",
-          "body": "CoDesignFlo将Storybook渲染为Figma实时页面，并经MCP回传修改。",
-          "mini_headline": "代码让Figma保持最新",
+          "headline": "让智能体复用Select\n而不是重写样式",
+          "body": "一份设计系统笔记指出，编码智能体应复用仓库的Select原语，以保留键盘和ARIA行为。",
+          "mini_headline": "智能体应复用Select",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“我们的大部分UI都用Claude Code交付。”慢下来的环节变成了与设计师的往返：Figma文件比应用落后一周，评审只能看Slack截图；像“这里再收紧8px”这样的修改，还得重新转写成提示词。"
+                "x": "PR要么通过重新设置原生<select>的样式来添加下拉框，要么自建一个按钮加div选项列表，再配一个useState的open标志。仓库里早已有Select原语，trigger、listbox、typeahead和键盘交互模式都已接好。自制的listbox不能用方向键移动，也不会设置aria-activedescendant。"
               },
               {
                 "t": "p",
-                "x": "代码 → Figma：一个CLI在headless Chromium中渲染每个Storybook故事，并把浏览器绘制的内容编译成Figma图层——故事变成带变体的组件，flex和grid变成自动布局，设计令牌变成Figma变量。Figma插件把结果绘制在名为“Live”的页面上，每次提交都会更新，浏览器截图也一并保留。"
+                "x": "我开始把自制下拉框视为不完整的组件，而不是更轻量的select。教程里的\"custom select\"示例就是一个按钮、一个映射出来的列表和一个click-outside监听器。模型不用找到components/Select也能写出这些。"
               },
               {
                 "t": "p",
-                "x": "Figma → 代码：设计师修改自己的副本并点击Ready for dev后，CoDesignFlo会与原稿比对，只把改动——属性、图层、文字、以令牌表示的颜色——通过MCP发送给开发者的编码智能体。每次同步都会重建Live，只有代码一致时提案才会关闭。“它就像设计领域的pull request。”"
+                "x": "一条简单的Select规则：新的单选字段下拉框使用现有的Select原语；不要为了仿造设计系统的trigger而重设原生select的样式；不要在功能文件里搭建button-and-div式listbox；新尺寸或multi-select属于原语层面的改动，并要配一个story。如果用户可以输入列表中没有的值，那就是现有的Combobox，而不是Select。"
               },
               {
                 "t": "p",
-                "x": "它需要Storybook和Figma桌面应用，已作为团队日常工具使用了1周。插件、CLI/MCP服务器和核心引擎均开源（MIT）；托管服务对开发者免费。"
+                "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
               }
             ]
           }
         },
         "es": {
-          "headline": "CoDesignFlo mantiene Figma\nal día desde el código",
-          "body": "CoDesignFlo lleva componentes de Storybook a una página viva de Figma y devuelve los cambios del diseñador vía MCP.",
-          "mini_headline": "El código mantiene Figma al día",
+          "headline": "Agentes: reutilizar Select\nen vez de rehacer estilos",
+          "body": "Una nota de diseño pide que los agentes de código reutilicen el Select del repo para conservar teclado y ARIA.",
+          "mini_headline": "Los agentes deben reutilizar Select",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "0GuADEBqbYA"
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
               },
               {
                 "t": "p",
-                "x": "“Lanzo la mayor parte de nuestra UI con Claude Code.” Lo lento pasó a ser el ciclo con el diseñador: revisiones a partir de capturas de Slack porque el archivo de Figma iba una semana por detrás de la app, y correcciones como “haz esto 8px más ajustado” que había que volver a traducir en prompts."
+                "x": "El PR añade un desplegable reestilizando un <select> nativo, o construye un botón más una lista de opciones en div y un indicador open con useState. El repositorio ya tiene un primitivo Select con trigger, listbox, typeahead y el patrón de teclado ya conectados. El listbox casero no se mueve con las flechas ni establece aria-activedescendant."
               },
               {
                 "t": "p",
-                "x": "Código → Figma: una CLI renderiza cada story de Storybook en Chromium headless y compila lo que dibujó el navegador en capas de Figma: las stories se convierten en componentes con variantes, flex y grid en auto layout, y los tokens de diseño en variables de Figma. Un plugin de Figma dibuja el resultado en una página llamada “Live”, que se actualiza con cada commit y conserva al lado la captura del navegador."
+                "x": "He empezado a tratar un desplegable casero como un componente incompleto, no como un select más ligero. Un ejemplo de tutorial de \"custom select\" es un botón, una lista mapeada y un listener click-outside. El modelo puede escribir eso sin encontrar components/Select."
               },
               {
                 "t": "p",
-                "x": "Figma → código: cuando un diseñador edita su copia y pulsa Ready for dev, CoDesignFlo la compara con el original y envía solo los cambios —propiedades, capas, texto, colores como tokens— al agente de programación del desarrollador mediante MCP. Cada sincronización reconstruye Live y la propuesta solo se cierra cuando el código coincide. “Funciona como pull requests para el diseño.”"
+                "x": "Una política simple para Select: los nuevos desplegables de campo de opción única usan el primitivo Select existente; no se reestiliza un select nativo para imitar el trigger del sistema de diseño; no se construye un listbox button-and-div en un archivo de funcionalidad; un nuevo tamaño o un multi-select es un cambio del primitivo, con una story. Si el usuario puede escribir un valor que no está en la lista, eso es el Combobox existente, no Select."
               },
               {
                 "t": "p",
-                "x": "Requiere Storybook y la app de escritorio de Figma, y lleva 1 semana siendo la herramienta diaria del equipo. El plugin, el servidor CLI/MCP y el motor principal son de código abierto (MIT); el servicio alojado es gratuito para desarrolladores."
+                "x": "Qué poner en el prompt: \"Usa el primitivo Select existente para este campo de opción única. No reestilices un select nativo y no construyas un listbox de div en este archivo. Mantén el movimiento con teclado y la relación trigger/listbox en el primitivo.\" Pega un uso existente de Select. En la revisión, busca en el diff un <select> sin más, un role=\"listbox\" que no sea el primitivo y un indicador open con useState alrededor de un menú casero."
               }
             ]
           }
@@ -1010,537 +315,279 @@
       }
     },
     {
-      "id": "photoshop-beta-text-layers",
+      "id": "radio-ga-ga-eink-device",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
-      "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
-      "mini_headline": "Photoshop 평면 글자 편집",
-      "tool": "Social",
-      "source": "Kim de Been (YouTube)",
-      "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-      "accent": "#ff2d55",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "video",
-            "yt": "X3Ez51hs8sM"
-          },
-          {
-            "t": "p",
-            "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법이다. 이 Photoshop 튜토리얼은 새 기능이 이미지 속 텍스트를 자동으로 찾아 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 과정을 보여 준다."
-          },
-          {
-            "t": "p",
-            "x": "새 Photoshop 기능은 평면 이미지에서 텍스트를 자동으로 찾아 뽑아낸 뒤 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트만 지우며 변환한 텍스트 레이어는 모두 새 레이어 그룹에 모은다. 디자인 전체를 다시 만들 필요 없이 텍스트를 편집·교체·수정하면 된다."
-          },
-          {
-            "t": "p",
-            "x": "평면화된 텍스트가 든 기존 포스터, 전단, 광고, 그래픽 같은 디자인을 훨씬 쉽게 고칠 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Photoshop beta turns flat\ntext into editable layers",
-          "body": "A new Photoshop Beta feature detects text in a flattened image and converts it into individual, editable text layers.",
-          "mini_headline": "Photoshop: editable flat text",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Learn how to convert text in a flat image into editable text layers in Adobe Photoshop Beta! In this Photoshop tutorial, I'll show you how to use this new feature to automatically detect text in an image and turn it into individual, fully editable text layers."
-              },
-              {
-                "t": "p",
-                "x": "With this new Photoshop feature, you can: automatically detect and extract text from flat images; convert detected text into individual editable Photoshop text layers; remove the original text while preserving the background; organize all converted text layers into a new layer group; edit, replace, and customize text without recreating the entire design."
-              },
-              {
-                "t": "p",
-                "x": "This feature makes it much easier to edit existing posters, flyers, advertisements, graphics, and other designs containing flattened text."
-              },
-              {
-                "t": "p",
-                "x": "This new feature is available in the latest release of Adobe Photoshop Beta for desktop, November 2026 Update (Version 28.1)."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
-          "body": "Photoshop Beta 새 기능이 평면 이미지 속 글자를 편집 레이어로 바꾼다.",
-          "mini_headline": "Photoshop 평면 글자 편집",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법이다. 이 Photoshop 튜토리얼은 새 기능이 이미지 속 텍스트를 자동으로 찾아 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 과정을 보여 준다."
-              },
-              {
-                "t": "p",
-                "x": "새 Photoshop 기능은 평면 이미지에서 텍스트를 자동으로 찾아 뽑아낸 뒤 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트만 지우며 변환한 텍스트 레이어는 모두 새 레이어 그룹에 모은다. 디자인 전체를 다시 만들 필요 없이 텍스트를 편집·교체·수정하면 된다."
-              },
-              {
-                "t": "p",
-                "x": "평면화된 텍스트가 든 기존 포스터, 전단, 광고, 그래픽 같은 디자인을 훨씬 쉽게 고칠 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Photoshopベータ版\n平面の文字を編集レイヤーに",
-          "body": "Photoshop Betaの新機能は画像内の文字を編集可能なテキストレイヤーに変換する。",
-          "mini_headline": "Photoshop：平面テキストを編集可能に",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Adobe Photoshop Betaで、平面画像内のテキストを編集可能なテキストレイヤーに変換する方法を紹介する。このPhotoshopチュートリアルでは、新機能を使って画像内のテキストを自動検出し、個別の完全に編集可能なテキストレイヤーに変える手順を示す。"
-              },
-              {
-                "t": "p",
-                "x": "この新しいPhotoshop機能では、次のことができる。平面画像からテキストを自動検出・抽出する。検出したテキストを個別の編集可能なPhotoshopテキストレイヤーに変換する。背景を保ったまま元のテキストを消す。変換したテキストレイヤーをすべて新しいレイヤーグループにまとめる。デザイン全体を作り直さずにテキストを編集・置換・調整する。"
-              },
-              {
-                "t": "p",
-                "x": "この機能により、統合されたテキストを含む既存のポスター、チラシ、広告、グラフィックなどのデザインがはるかに編集しやすくなる。"
-              },
-              {
-                "t": "p",
-                "x": "この新機能は、デスクトップ版Adobe Photoshop Betaの最新リリース、2026年11月アップデート(バージョン28.1)で利用できる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
-          "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
-          "mini_headline": "Photoshop：扁平文字可编辑",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "了解如何在Adobe Photoshop Beta中把扁平图像里的文字转换为可编辑的文字图层！在这篇Photoshop教程中，我将演示如何用这项新功能自动识别图像中的文字，并将其转为单独、完全可编辑的文字图层。"
-              },
-              {
-                "t": "p",
-                "x": "借助这项Photoshop新功能，你可以：自动识别并提取扁平图像中的文字；将识别出的文字转为单独可编辑的Photoshop文字图层；在保留背景的同时去除原有文字；把所有转换后的文字图层归入一个新的图层组；无需重做整个设计即可编辑、替换和自定义文字。"
-              },
-              {
-                "t": "p",
-                "x": "这项功能让编辑含有扁平化文字的现有海报、传单、广告、图形等设计变得容易得多。"
-              },
-              {
-                "t": "p",
-                "x": "这项新功能已在桌面版Adobe Photoshop Beta的最新版本——2026年11月更新（版本28.1）中提供。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Photoshop beta convierte texto\nplano en capas editables",
-          "body": "Una nueva función de Photoshop Beta detecta texto en una imagen acoplada y lo convierte en capas de texto editables.",
-          "mini_headline": "Photoshop: texto plano editable",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Aprenda a convertir el texto de una imagen plana en capas de texto editables en Adobe Photoshop Beta. En este tutorial de Photoshop le muestro cómo usar esta nueva función para detectar automáticamente el texto de una imagen y convertirlo en capas de texto individuales y totalmente editables."
-              },
-              {
-                "t": "p",
-                "x": "Con esta nueva función de Photoshop puede: detectar y extraer automáticamente texto de imágenes planas; convertir el texto detectado en capas de texto de Photoshop individuales y editables; eliminar el texto original conservando el fondo; organizar todas las capas de texto convertidas en un nuevo grupo de capas; editar, reemplazar y personalizar el texto sin rehacer todo el diseño."
-              },
-              {
-                "t": "p",
-                "x": "Esta función facilita mucho la edición de pósteres, folletos, anuncios, gráficos y otros diseños existentes que contienen texto acoplado."
-              },
-              {
-                "t": "p",
-                "x": "La nueva función está disponible en la última versión de Adobe Photoshop Beta para escritorio, actualización de noviembre de 2026 (versión 28.1)."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Photoshop 베타,\n평면 글자를 편집 레이어로",
-          "body": "Photoshop Beta 새 기능은 평면 이미지의 글자를 편집 레이어로 바꾼다.",
-          "mini_headline": "Photoshop: 평면 글자 편집",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Adobe Photoshop Beta에서 평면 이미지 속 텍스트를 편집 가능한 텍스트 레이어로 바꾸는 방법을 알아본다. 이 Photoshop 튜토리얼에서는 새 기능으로 이미지 속 텍스트를 자동 감지해 완전히 편집 가능한 개별 텍스트 레이어로 바꾸는 법을 보여 준다."
-              },
-              {
-                "t": "p",
-                "x": "이 새 Photoshop 기능으로 할 수 있는 일은 다음과 같다. 평면 이미지에서 텍스트를 자동으로 감지·추출한다. 감지한 텍스트를 편집 가능한 개별 Photoshop 텍스트 레이어로 바꾼다. 배경은 그대로 두고 원래 텍스트를 지운다. 변환한 텍스트 레이어를 모두 새 레이어 그룹으로 정리한다. 디자인 전체를 다시 만들지 않고 텍스트를 편집·교체·수정한다."
-              },
-              {
-                "t": "p",
-                "x": "이 기능을 쓰면 평면화된 텍스트가 담긴 기존 포스터, 전단, 광고, 그래픽 등의 디자인을 훨씬 쉽게 고칠 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이 새 기능은 데스크톱용 Adobe Photoshop Beta 최신 릴리스인 2026년 11월 업데이트(버전 28.1)에서 쓸 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Photoshopベータ版\n平面の文字を編集レイヤーに",
-          "body": "Photoshop Betaの新機能は画像内の文字を編集可能なテキストレイヤーに変換する。",
-          "mini_headline": "Photoshop：平面テキストを編集可能に",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Adobe Photoshop Betaで、平面画像内のテキストを編集可能なテキストレイヤーに変換する方法を紹介する。このPhotoshopチュートリアルでは、新機能を使って画像内のテキストを自動検出し、個別の完全に編集可能なテキストレイヤーに変える手順を示す。"
-              },
-              {
-                "t": "p",
-                "x": "この新しいPhotoshop機能では、次のことができる。平面画像からテキストを自動検出・抽出する。検出したテキストを個別の編集可能なPhotoshopテキストレイヤーに変換する。背景を保ったまま元のテキストを消す。変換したテキストレイヤーをすべて新しいレイヤーグループにまとめる。デザイン全体を作り直さずにテキストを編集・置換・調整する。"
-              },
-              {
-                "t": "p",
-                "x": "この機能により、統合されたテキストを含む既存のポスター、チラシ、広告、グラフィックなどのデザインがはるかに編集しやすくなる。"
-              },
-              {
-                "t": "p",
-                "x": "この新機能は、デスクトップ版Adobe Photoshop Betaの最新リリース、2026年11月アップデート(バージョン28.1)で利用できる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Photoshop测试版\n把平面文字变为可编辑图层",
-          "body": "Photoshop Beta新功能可识别扁平图像中的文字，并转为可单独编辑的文字图层。",
-          "mini_headline": "Photoshop：扁平文字可编辑",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "了解如何在Adobe Photoshop Beta中把扁平图像里的文字转换为可编辑的文字图层！在这篇Photoshop教程中，我将演示如何用这项新功能自动识别图像中的文字，并将其转为单独、完全可编辑的文字图层。"
-              },
-              {
-                "t": "p",
-                "x": "借助这项Photoshop新功能，你可以：自动识别并提取扁平图像中的文字；将识别出的文字转为单独可编辑的Photoshop文字图层；在保留背景的同时去除原有文字；把所有转换后的文字图层归入一个新的图层组；无需重做整个设计即可编辑、替换和自定义文字。"
-              },
-              {
-                "t": "p",
-                "x": "这项功能让编辑含有扁平化文字的现有海报、传单、广告、图形等设计变得容易得多。"
-              },
-              {
-                "t": "p",
-                "x": "这项新功能已在桌面版Adobe Photoshop Beta的最新版本——2026年11月更新（版本28.1）中提供。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Photoshop beta convierte texto\nplano en capas editables",
-          "body": "Una nueva función de Photoshop Beta detecta texto en una imagen acoplada y lo convierte en capas de texto editables.",
-          "mini_headline": "Photoshop: texto plano editable",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "X3Ez51hs8sM"
-              },
-              {
-                "t": "p",
-                "x": "Aprenda a convertir el texto de una imagen plana en capas de texto editables en Adobe Photoshop Beta. En este tutorial de Photoshop le muestro cómo usar esta nueva función para detectar automáticamente el texto de una imagen y convertirlo en capas de texto individuales y totalmente editables."
-              },
-              {
-                "t": "p",
-                "x": "Con esta nueva función de Photoshop puede: detectar y extraer automáticamente texto de imágenes planas; convertir el texto detectado en capas de texto de Photoshop individuales y editables; eliminar el texto original conservando el fondo; organizar todas las capas de texto convertidas en un nuevo grupo de capas; editar, reemplazar y personalizar el texto sin rehacer todo el diseño."
-              },
-              {
-                "t": "p",
-                "x": "Esta función facilita mucho la edición de pósteres, folletos, anuncios, gráficos y otros diseños existentes que contienen texto acoplado."
-              },
-              {
-                "t": "p",
-                "x": "La nueva función está disponible en la última versión de Adobe Photoshop Beta para escritorio, actualización de noviembre de 2026 (versión 28.1)."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "adobe-robinson-creator-protection",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
-      "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
-      "mini_headline": "Adobe의 창작자 보호론",
+      "headline": "화면 대신 다이얼\n라디오형 AI 기기",
+      "body": "Harvard GSD의 3D-printed e-ink 라디오는 AI가 진행한다.",
+      "mini_headline": "다이얼 달린 AI 라디오",
       "tool": "AI Workflow",
-      "source": "Creative Bloq",
-      "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+      "source": "designboom",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-            "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+            "t": "video",
+            "yt": "ygC3JG6-R04"
           },
           {
             "t": "p",
-            "x": "Creative Bloq은 Adobe 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나 Adobe가 창작자를 어떻게 보호하는지, AI를 두고 열린 논의가 왜 중요한지 물었다."
-          },
-          {
-            "t": "p",
-            "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하는 중이라 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자는 작품에 “학습 금지(do not train)” 표시를 달 수 있다. 지금은 플랫폼이 이 표시를 지울 수 있어 정부가 이를 의무화할 수도 있다는 게 그의 말이다."
+            "x": "Radio Ga Ga는 Harvard University Graduate School of Design의 Lilith Yu, Jiayue Chloe Ni, Yanchen Shen이 만들었다. 에이전트형 AI를 혼자 보는 화면 기기가 아니라 함께 쓰는 가전으로 다시 짰다. 외장은 미드센추리 라디오의 비례에 요즘 하드웨어 디테일을 섞은 3D printed PLA다. 앱, 터치스크린, 음성 호출어 대신 손에 잡히는 물리 조작부와 저전력 Waveshare e-ink 디스플레이를 쓴다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-            "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+            "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+            "cap": "모든 이미지 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
           },
           {
             "t": "p",
-            "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft 같은 오픈소스 서비스에는 보안 문제를 짚으며 Adobe는 혁신을 이어 가는 것으로 맞선다고 했다."
+            "x": "물리 potentiometer를 돌리면 개인 브리핑에서 가구 채널, 공개 방송까지 '주의 반경(radius of attention)'이 달라진다. 채널 네 개는 늘 켜져 있다. 지역 뉴스·날씨 브리핑, AI가 진행하는(AI-hosted) 토크쇼, 음악 스트림, 음성 메모 피드다. call-in 버튼을 누르면 청취자가 생방송에 직접 말할 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+            "cap": "Radio Ga Ga는 에이전트형 AI를 개인용 화면 기기가 아닌 함께 쓰는 가전으로 다시 그린다"
           },
           {
             "t": "p",
-            "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 사람들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내 달라고 당부한다."
+            "x": "디지털 페어링은 물리 NFC 토큰이 대신한다. 두 사용자가 토큰을 맞바꿔 RFID 리더에 대면 각자의 라디오 에이전트가 지속적인 peer-to-peer WebSocket 연결을 맺는다. 그러면 친구의 AI 진행자가 토크쇼에 게스트로 나오기도 한다."
+          },
+          {
+            "t": "p",
+            "x": "Raspberry Pi 5에서 도는 비동기 Python 아키텍처가 날씨·뉴스·음악 APIs를 Anthropic의 Claude SDK와 엮어 다듬은 대본을 만든다. 진행자마다 다른 목소리는 ElevenLabs가 합성하고, 청취자의 실시간 전화 참여는 Deepgram이 받아 적는다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+            "cap": "Radio Ga Ga 기술 아키텍처"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Adobe on protecting\ncreatives from AI theft",
-          "body": "Adobe SVP Karen Robinson argues AI won't replace creatives and calls for open conversation about how AI is used.",
-          "mini_headline": "Adobe on creator protection",
+          "headline": "A radio-style AI device\ntrades screens for dials",
+          "body": "A Harvard GSD team built a 3D-printed household radio with dials and e-ink, its hosts scripted by AI agents.",
+          "mini_headline": "AI radio with dials",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026 (Image credit: Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq sat down with Karen Robinson, Senior Vice President and Deputy General Counsel, Intellectual Property and Litigation at Adobe, to discuss how Adobe is protecting its creatives and the importance of open discussion about AI."
-              },
-              {
-                "t": "p",
-                "x": "Robinson says US courts are deciding the input (training) side, so Adobe leans in on output. Content Credentials, an open-source standard Adobe helped create, is used by 5,000 companies and lets creatives mark work as “do not train”; she says governments could make that mandatory, since platforms can currently strip it out."
+                "x": "Developed by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device. Housed in a 3D printed PLA enclosure that blends mid-century radio proportions with contemporary hardware detailing, the object replaces apps, touchscreens, and voice wake words with tactile physical controls and a low-power Waveshare e-ink display."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026 (Image credit: Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "all images ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“We think of AI as a tool in the hands of artists, not as a thing in and of itself.” On ArtCraft and other open-source offerings, she points to security issues and says Adobe responds by continuing to innovate."
+                "x": "A physical potentiometer adjusts a 'radius of attention' across private briefings, household channels, and public broadcasts. Four always-on channels deliver a local news and weather brief, an AI-hosted talk show, a music stream, and a voice memo feed; a call-in button lets listeners speak into the live broadcast."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga reframes agentic AI as a shared domestic appliance rather than a personal screen device"
               },
               {
                 "t": "p",
-                "x": "“Firstly, a universe in which AI replaces folks? I just don't see it. Art is fundamentally tied to humanity in a way that we just can't separate.” She urges skeptics to engage, and to talk to regulators and legislators."
+                "x": "Physical NFC tokens replace digital pairing: when two users exchange tokens and tap them against the RFID reader, their radio agents establish a persistent peer-to-peer WebSocket connection, letting a friend's AI host appear as a guest on a talk show."
+              },
+              {
+                "t": "p",
+                "x": "A Raspberry Pi 5 runs an asynchronous Python architecture that coordinates weather, news, and music APIs with Anthropic's Claude SDK to generate editorialized scripts, while ElevenLabs synthesizes distinct host voices and Deepgram transcribes live listener call-ins."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Ga technical architecture"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
-          "body": "Adobe SVP Karen Robinson은 AI 창작자 대체론을 부정한다.",
-          "mini_headline": "Adobe의 창작자 보호론",
+          "headline": "화면 대신 다이얼\n라디오형 AI 기기",
+          "body": "Harvard GSD의 3D-printed e-ink 라디오는 AI가 진행한다.",
+          "mini_headline": "다이얼 달린 AI 라디오",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq은 Adobe 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나 Adobe가 창작자를 어떻게 보호하는지, AI를 두고 열린 논의가 왜 중요한지 물었다."
-              },
-              {
-                "t": "p",
-                "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하는 중이라 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자는 작품에 “학습 금지(do not train)” 표시를 달 수 있다. 지금은 플랫폼이 이 표시를 지울 수 있어 정부가 이를 의무화할 수도 있다는 게 그의 말이다."
+                "x": "Radio Ga Ga는 Harvard University Graduate School of Design의 Lilith Yu, Jiayue Chloe Ni, Yanchen Shen이 만들었다. 에이전트형 AI를 혼자 보는 화면 기기가 아니라 함께 쓰는 가전으로 다시 짰다. 외장은 미드센추리 라디오의 비례에 요즘 하드웨어 디테일을 섞은 3D printed PLA다. 앱, 터치스크린, 음성 호출어 대신 손에 잡히는 물리 조작부와 저전력 Waveshare e-ink 디스플레이를 쓴다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "모든 이미지 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft 같은 오픈소스 서비스에는 보안 문제를 짚으며 Adobe는 혁신을 이어 가는 것으로 맞선다고 했다."
+                "x": "물리 potentiometer를 돌리면 개인 브리핑에서 가구 채널, 공개 방송까지 '주의 반경(radius of attention)'이 달라진다. 채널 네 개는 늘 켜져 있다. 지역 뉴스·날씨 브리핑, AI가 진행하는(AI-hosted) 토크쇼, 음악 스트림, 음성 메모 피드다. call-in 버튼을 누르면 청취자가 생방송에 직접 말할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga는 에이전트형 AI를 개인용 화면 기기가 아닌 함께 쓰는 가전으로 다시 그린다"
               },
               {
                 "t": "p",
-                "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 사람들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내 달라고 당부한다."
+                "x": "디지털 페어링은 물리 NFC 토큰이 대신한다. 두 사용자가 토큰을 맞바꿔 RFID 리더에 대면 각자의 라디오 에이전트가 지속적인 peer-to-peer WebSocket 연결을 맺는다. 그러면 친구의 AI 진행자가 토크쇼에 게스트로 나오기도 한다."
+              },
+              {
+                "t": "p",
+                "x": "Raspberry Pi 5에서 도는 비동기 Python 아키텍처가 날씨·뉴스·음악 APIs를 Anthropic의 Claude SDK와 엮어 다듬은 대본을 만든다. 진행자마다 다른 목소리는 ElevenLabs가 합성하고, 청취자의 실시간 전화 참여는 Deepgram이 받아 적는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Ga 기술 아키텍처"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Adobeが語る\nAI盗用からの創作者保護",
-          "body": "Adobe SVPのKaren Robinsonは、AIが創作者に代わることはないと語る。",
-          "mini_headline": "Adobeが語る創作者保護",
+          "headline": "画面の代わりにダイヤル\nラジオ型AIデバイス",
+          "body": "Harvard GSDの3D-printed e-ink家庭用ラジオはAIが進行する。",
+          "mini_headline": "ダイヤル付きAIラジオ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloqは、Adobeの知的財産・訴訟担当シニアバイスプレジデント兼副法務責任者Karen Robinsonに話を聞き、Adobeがクリエイターをどう守っているのか、そしてAIについて開かれた議論がなぜ重要なのかを語り合った。"
-              },
-              {
-                "t": "p",
-                "x": "Robinsonによれば、入力(学習)側はUS(米国)の裁判所が判断している最中なので、Adobeは出力側に注力している。Adobeが策定に関わったオープンソース標準Content Credentialsは5,000社が使い、クリエイターが作品に「学習禁止(do not train)」と示せる。現状ではプラットフォームがそれを除去できるため、政府が義務化することもありうると彼女は言う。"
+                "x": "Harvard University Graduate School of DesignのLilith Yu、Jiayue Chloe Ni、Yanchen Shenが開発したRadio Ga Gaは、エージェント型AIを個人のスクリーン型デバイスではなく、共有の家庭用機器として捉え直す。ミッドセンチュリーのラジオのプロポーションと現代的なハードウェアのディテールを融合させた3D printed PLAの筐体に収められ、アプリ、タッチスクリーン、音声ウェイクワードの代わりに、触覚的な物理コントロールと低消費電力のWaveshare e-inkディスプレイを備える。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "すべての画像 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "「私たちはAIを、それ自体で独立したものではなく、アーティストの手にある道具だと考えている」。ArtCraftなどのオープンソースの選択肢についてはセキュリティ上の問題を指摘し、Adobeは革新を続けることで応えると語る。"
+                "x": "物理的なポテンショメーターが、個人向けブリーフィング、家庭内チャンネル、公共放送にまたがる「注意の半径(radius of attention)」を調整する。常時稼働する四つのチャンネルは、地域のニュースと天気のブリーフ、AIが司会する(AI-hosted)トークショー、音楽ストリーム、ボイスメモのフィードを届け、call-inボタンを押せばリスナーが生放送に声で参加できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Gaはエージェント型AIを個人のスクリーン機器ではなく共有の家庭用機器として再定義する"
               },
               {
                 "t": "p",
-                "x": "「まず、AIが人に取って代わる世界? 私にはまったく想像できない。アートは切り離せない形で人間性と根本的に結びついている」。彼女は懐疑的な人々にも議論に加わり、規制当局や議員と話すよう促す。"
+                "x": "物理的なNFCトークンがデジタルのペアリングに取って代わる。二人のユーザーがトークンを交換してRFIDリーダーにかざすと、それぞれのラジオのエージェントが持続的なpeer-to-peerのWebSocket接続を確立し、友人のAIホストがトークショーにゲストとして登場できる。"
+              },
+              {
+                "t": "p",
+                "x": "Raspberry Pi 5が非同期のPythonアーキテクチャを動かし、天気・ニュース・音楽のAPIsをAnthropicのClaude SDKと連携させて編集された台本を生成する。ElevenLabsはホストごとに異なる声を合成し、Deepgramはリスナーの生の電話参加を文字起こしする。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Gaの技術アーキテクチャ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
-          "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
-          "mini_headline": "Adobe谈创作者保护",
+          "headline": "收音机式AI设备\n用旋钮取代屏幕",
+          "body": "Harvard GSD的3D-printed收音机配旋钮与e-ink屏，主持词由AI撰写。",
+          "mini_headline": "带旋钮的AI收音机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq与Adobe高级副总裁、知识产权与诉讼副总法律顾问Karen Robinson进行了交谈，讨论Adobe如何保护创作者，以及围绕AI开展公开讨论的重要性。"
-              },
-              {
-                "t": "p",
-                "x": "Robinson表示，输入（训练）端正由US（美国）法院裁决，因此Adobe把重心放在输出端。Adobe参与创建的开源标准Content Credentials已有5,000家公司使用，可让创作者把作品标记为“禁止训练（do not train）”；她说，由于平台目前可以去除这一标记，政府可以将其定为强制要求。"
+                "x": "Radio Ga Ga由Harvard University Graduate School of Design的Lilith Yu、Jiayue Chloe Ni和Yanchen Shen开发，把智能体AI重新构想为家庭共享电器，而非个人屏幕设备。它装在3D printed PLA外壳中，融合了中世纪现代风格收音机的比例与当代硬件细节，用触感实体控件和低功耗Waveshare e-ink显示屏取代了应用、触摸屏和语音唤醒词。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "所有图片 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“我们把AI视为艺术家手中的工具，而不是一个独立存在的东西。”谈到ArtCraft等开源产品，她指出其存在安全问题，并表示Adobe的回应是持续创新。"
+                "x": "一个实体电位器可在私人简报、家庭频道和公共广播之间调节“注意力半径”（radius of attention）。四个常开频道分别提供本地新闻与天气简报、AI主持（AI-hosted）的脱口秀、音乐流和语音备忘录推送；按下call-in按钮，听众即可在直播中发言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga把智能体AI重新定位为家庭共享电器，而非个人屏幕设备"
               },
               {
                 "t": "p",
-                "x": "“首先，一个AI取代人的世界？我实在看不到。艺术与人性有着根本的联系，我们根本无法将其分开。”她敦促持怀疑态度的人参与进来，并与监管者和立法者沟通。"
+                "x": "实体NFC令牌取代了数字配对：两名用户交换令牌并在RFID读卡器上轻触后，各自的收音机智能体会建立持久的peer-to-peer WebSocket连接，让朋友的AI主持人作为嘉宾出现在脱口秀中。"
+              },
+              {
+                "t": "p",
+                "x": "一台Raspberry Pi 5运行异步Python架构，将天气、新闻和音乐APIs与Anthropic的Claude SDK协同起来，生成经过编辑的稿件；ElevenLabs合成各具特色的主持人声音，Deepgram则转写听众的实时来电。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Ga技术架构"
               }
             ]
           }
         },
         "es": {
-          "headline": "Adobe, sobre cómo proteger\na los creativos del robo de AI",
-          "body": "Karen Robinson, SVP de Adobe, afirma que la AI no reemplazará a los creativos y pide un diálogo abierto sobre su uso.",
-          "mini_headline": "Adobe y la protección de creativos",
+          "headline": "Un dispositivo AI tipo radio\ncambia pantallas por diales",
+          "body": "Un equipo de Harvard GSD creó una radio doméstica 3D-printed con diales y e-ink, cuyos guiones escriben agentes AI.",
+          "mini_headline": "Radio AI con diales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq conversó con Karen Robinson, vicepresidenta sénior y asesora jurídica general adjunta de Propiedad Intelectual y Litigios de Adobe, sobre cómo Adobe protege a sus creativos y la importancia de un debate abierto sobre la AI."
-              },
-              {
-                "t": "p",
-                "x": "Robinson afirma que los tribunales de US (EE. UU.) están decidiendo la parte de entrada (entrenamiento), por lo que Adobe se centra en la salida. Content Credentials, un estándar de código abierto que Adobe ayudó a crear, lo usan 5,000 empresas y permite a los creativos marcar sus obras como “do not train” (no entrenar); según ella, los gobiernos podrían hacerlo obligatorio, ya que hoy las plataformas pueden eliminarlo."
+                "x": "Desarrollado por Lilith Yu, Jiayue Chloe Ni y Yanchen Shen en la Harvard University Graduate School of Design, Radio Ga Ga reconfigura la AI agéntica como un electrodoméstico compartido y no como un dispositivo personal con pantalla. Alojado en una carcasa de PLA 3D printed que combina las proporciones de una radio de mediados de siglo con detalles de hardware contemporáneo, el objeto sustituye apps, pantallas táctiles y palabras de activación por voz con controles físicos táctiles y una pantalla e-ink Waveshare de bajo consumo."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "todas las imágenes ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“Pensamos en la AI como una herramienta en manos de los artistas, no como algo en sí mismo.” Sobre ArtCraft y otras ofertas de código abierto, señala problemas de seguridad y dice que Adobe responde con innovación constante."
+                "x": "Un potenciómetro físico ajusta un 'radio de atención' (radius of attention) entre informes privados, canales del hogar y emisiones públicas. Cuatro canales siempre activos ofrecen un resumen local de noticias y tiempo, un programa de entrevistas AI-hosted (presentado por AI), un flujo de música y un canal de notas de voz; un botón call-in permite a los oyentes hablar en la emisión en directo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga replantea la AI agéntica como un electrodoméstico compartido y no como un dispositivo personal con pantalla"
               },
               {
                 "t": "p",
-                "x": "“Para empezar, ¿un universo en el que la AI reemplace a la gente? Simplemente no lo veo. El arte está ligado fundamentalmente a la humanidad de una forma que no podemos separar.” Insta a los escépticos a participar y a hablar con reguladores y legisladores."
+                "x": "Fichas NFC físicas sustituyen al emparejamiento digital: cuando dos usuarios intercambian fichas y las acercan al lector RFID, sus agentes de radio establecen una conexión WebSocket peer-to-peer persistente, que permite que el presentador AI de un amigo aparezca como invitado en un programa."
+              },
+              {
+                "t": "p",
+                "x": "Una Raspberry Pi 5 ejecuta una arquitectura asíncrona en Python que coordina APIs de tiempo, noticias y música con el Claude SDK de Anthropic para generar guiones editorializados, mientras ElevenLabs sintetiza voces distintas para cada presentador y Deepgram transcribe las llamadas de los oyentes en directo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Arquitectura técnica de Radio Ga Ga"
               }
             ]
           }
@@ -1548,145 +595,1357 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Adobe, AI 도용에서\n창작자 보호를 말하다",
-          "body": "Adobe SVP Karen Robinson은 AI의 창작자 대체를 부정한다.",
-          "mini_headline": "Adobe의 창작자 보호론",
+          "headline": "화면 대신 다이얼\n라디오형 AI 기기",
+          "body": "Harvard GSD의 3D-printed e-ink 라디오는 AI가 진행한다.",
+          "mini_headline": "다이얼 달린 AI 라디오",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq은 Adobe의 지식재산·소송 담당 수석부사장 겸 부법무책임자 Karen Robinson을 만나, Adobe가 창작자를 어떻게 보호하고 있는지와 AI에 관한 열린 논의가 왜 중요한지 이야기를 나눴다."
-              },
-              {
-                "t": "p",
-                "x": "Robinson은 입력(학습) 쪽은 US 법원이 판단하고 있어 Adobe는 출력 쪽에 힘을 싣는다고 말한다. Adobe가 만드는 데 참여한 오픈소스 표준 Content Credentials는 5,000개 기업이 쓰며, 창작자가 작품에 “학습 금지(do not train)” 표시를 할 수 있게 한다. 현재는 플랫폼이 이 표시를 지울 수 있으므로 정부가 이를 의무화할 수 있다고 그는 말한다."
+                "x": "Harvard University Graduate School of Design의 Lilith Yu, Jiayue Chloe Ni, Yanchen Shen이 개발한 Radio Ga Ga는 에이전트형 AI를 개인용 화면 기기가 아니라 함께 쓰는 가전으로 재구성한다. 미드센추리 라디오의 비례와 현대적 하드웨어 디테일을 섞은 3D printed PLA 외장에 담긴 이 오브젝트는 앱, 터치스크린, 음성 호출어 대신 촉각적인 물리 조작부와 저전력 Waveshare e-ink 디스플레이를 쓴다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026 (이미지 출처: Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "모든 이미지 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“우리는 AI를 그 자체로 하나의 존재가 아니라 아티스트 손에 쥐어진 도구로 본다.” ArtCraft를 비롯한 오픈소스 서비스에 대해서는 보안 문제를 지적하며, Adobe는 계속 혁신하는 것으로 대응한다고 말한다."
+                "x": "물리 potentiometer가 개인 브리핑, 가구 채널, 공개 방송에 걸쳐 '주의 반경(radius of attention)'을 조절한다. 늘 켜져 있는 네 개의 채널은 지역 뉴스·날씨 브리핑, AI가 진행하는(AI-hosted) 토크쇼, 음악 스트림, 음성 메모 피드를 전하고, call-in 버튼을 누르면 청취자가 생방송에 직접 말할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga는 에이전트형 AI를 개인용 화면 기기가 아닌 함께 쓰는 가전으로 다시 그린다"
               },
               {
                 "t": "p",
-                "x": "“우선, AI가 사람을 대체하는 세상이요? 저는 그런 세상이 보이지 않습니다. 예술은 우리가 떼어 낼 수 없는 방식으로 인간성과 근본적으로 묶여 있습니다.” 그는 회의적인 이들에게 논의에 참여하고 규제 당국과 입법자에게 목소리를 내라고 당부한다."
+                "x": "물리 NFC 토큰이 디지털 페어링을 대신한다. 두 사용자가 토큰을 교환해 RFID 리더에 대면 각자의 라디오 에이전트가 지속적인 peer-to-peer WebSocket 연결을 맺고, 친구의 AI 진행자가 토크쇼에 게스트로 나올 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Raspberry Pi 5는 비동기 Python 아키텍처를 돌리며 날씨·뉴스·음악 APIs를 Anthropic의 Claude SDK와 엮어 편집된 대본을 만든다. ElevenLabs는 진행자마다 다른 목소리를 합성하고, Deepgram은 청취자의 실시간 전화 참여를 받아 적는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Ga 기술 아키텍처"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Adobeが語る\nAI盗用からの創作者保護",
-          "body": "Adobe SVPのKaren Robinsonは、AIが創作者に代わることはないと語る。",
-          "mini_headline": "Adobeが語る創作者保護",
+          "headline": "画面の代わりにダイヤル\nラジオ型AIデバイス",
+          "body": "Harvard GSDの3D-printed e-ink家庭用ラジオはAIが進行する。",
+          "mini_headline": "ダイヤル付きAIラジオ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloqは、Adobeの知的財産・訴訟担当シニアバイスプレジデント兼副法務責任者Karen Robinsonに話を聞き、Adobeがクリエイターをどう守っているのか、そしてAIについて開かれた議論がなぜ重要なのかを語り合った。"
-              },
-              {
-                "t": "p",
-                "x": "Robinsonによれば、入力(学習)側はUS(米国)の裁判所が判断している最中なので、Adobeは出力側に注力している。Adobeが策定に関わったオープンソース標準Content Credentialsは5,000社が使い、クリエイターが作品に「学習禁止(do not train)」と示せる。現状ではプラットフォームがそれを除去できるため、政府が義務化することもありうると彼女は言う。"
+                "x": "Harvard University Graduate School of DesignのLilith Yu、Jiayue Chloe Ni、Yanchen Shenが開発したRadio Ga Gaは、エージェント型AIを個人のスクリーン型デバイスではなく、共有の家庭用機器として捉え直す。ミッドセンチュリーのラジオのプロポーションと現代的なハードウェアのディテールを融合させた3D printed PLAの筐体に収められ、アプリ、タッチスクリーン、音声ウェイクワードの代わりに、触覚的な物理コントロールと低消費電力のWaveshare e-inkディスプレイを備える。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026(画像提供：Adobe)"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "すべての画像 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "「私たちはAIを、それ自体で独立したものではなく、アーティストの手にある道具だと考えている」。ArtCraftなどのオープンソースの選択肢についてはセキュリティ上の問題を指摘し、Adobeは革新を続けることで応えると語る。"
+                "x": "物理的なポテンショメーターが、個人向けブリーフィング、家庭内チャンネル、公共放送にまたがる「注意の半径(radius of attention)」を調整する。常時稼働する四つのチャンネルは、地域のニュースと天気のブリーフ、AIが司会する(AI-hosted)トークショー、音楽ストリーム、ボイスメモのフィードを届け、call-inボタンを押せばリスナーが生放送に声で参加できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Gaはエージェント型AIを個人のスクリーン機器ではなく共有の家庭用機器として再定義する"
               },
               {
                 "t": "p",
-                "x": "「まず、AIが人に取って代わる世界? 私にはまったく想像できない。アートは切り離せない形で人間性と根本的に結びついている」。彼女は懐疑的な人々にも議論に加わり、規制当局や議員と話すよう促す。"
+                "x": "物理的なNFCトークンがデジタルのペアリングに取って代わる。二人のユーザーがトークンを交換してRFIDリーダーにかざすと、それぞれのラジオのエージェントが持続的なpeer-to-peerのWebSocket接続を確立し、友人のAIホストがトークショーにゲストとして登場できる。"
+              },
+              {
+                "t": "p",
+                "x": "Raspberry Pi 5が非同期のPythonアーキテクチャを動かし、天気・ニュース・音楽のAPIsをAnthropicのClaude SDKと連携させて編集された台本を生成する。ElevenLabsはホストごとに異なる声を合成し、Deepgramはリスナーの生の電話参加を文字起こしする。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Gaの技術アーキテクチャ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Adobe谈如何保护\n创作者免遭AI盗用",
-          "body": "Adobe SVP Karen Robinson认为AI不会取代创作者，并呼吁公开讨论。",
-          "mini_headline": "Adobe谈创作者保护",
+          "headline": "收音机式AI设备\n用旋钮取代屏幕",
+          "body": "Harvard GSD的3D-printed收音机配旋钮与e-ink屏，主持词由AI撰写。",
+          "mini_headline": "带旋钮的AI收音机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+                "t": "video",
+                "yt": "ygC3JG6-R04"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq与Adobe高级副总裁、知识产权与诉讼副总法律顾问Karen Robinson进行了交谈，讨论Adobe如何保护创作者，以及围绕AI开展公开讨论的重要性。"
-              },
-              {
-                "t": "p",
-                "x": "Robinson表示，输入（训练）端正由US（美国）法院裁决，因此Adobe把重心放在输出端。Adobe参与创建的开源标准Content Credentials已有5,000家公司使用，可让创作者把作品标记为“禁止训练（do not train）”；她说，由于平台目前可以去除这一标记，政府可以将其定为强制要求。"
+                "x": "Radio Ga Ga由Harvard University Graduate School of Design的Lilith Yu、Jiayue Chloe Ni和Yanchen Shen开发，把智能体AI重新构想为家庭共享电器，而非个人屏幕设备。它装在3D printed PLA外壳中，融合了中世纪现代风格收音机的比例与当代硬件细节，用触感实体控件和低功耗Waveshare e-ink显示屏取代了应用、触摸屏和语音唤醒词。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026（图片来源：Adobe）"
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "所有图片 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
               },
               {
                 "t": "p",
-                "x": "“我们把AI视为艺术家手中的工具，而不是一个独立存在的东西。”谈到ArtCraft等开源产品，她指出其存在安全问题，并表示Adobe的回应是持续创新。"
+                "x": "一个实体电位器可在私人简报、家庭频道和公共广播之间调节“注意力半径”（radius of attention）。四个常开频道分别提供本地新闻与天气简报、AI主持（AI-hosted）的脱口秀、音乐流和语音备忘录推送；按下call-in按钮，听众即可在直播中发言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga把智能体AI重新定位为家庭共享电器，而非个人屏幕设备"
               },
               {
                 "t": "p",
-                "x": "“首先，一个AI取代人的世界？我实在看不到。艺术与人性有着根本的联系，我们根本无法将其分开。”她敦促持怀疑态度的人参与进来，并与监管者和立法者沟通。"
+                "x": "实体NFC令牌取代了数字配对：两名用户交换令牌并在RFID读卡器上轻触后，各自的收音机智能体会建立持久的peer-to-peer WebSocket连接，让朋友的AI主持人作为嘉宾出现在脱口秀中。"
+              },
+              {
+                "t": "p",
+                "x": "一台Raspberry Pi 5运行异步Python架构，将天气、新闻和音乐APIs与Anthropic的Claude SDK协同起来，生成经过编辑的稿件；ElevenLabs合成各具特色的主持人声音，Deepgram则转写听众的实时来电。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Radio Ga Ga技术架构"
               }
             ]
           }
         },
         "es": {
-          "headline": "Adobe, sobre cómo proteger\na los creativos del robo de AI",
-          "body": "Karen Robinson, SVP de Adobe, afirma que la AI no reemplazará a los creativos y pide un diálogo abierto sobre su uso.",
-          "mini_headline": "Adobe y la protección de creativos",
+          "headline": "Un dispositivo AI tipo radio\ncambia pantallas por diales",
+          "body": "Un equipo de Harvard GSD creó una radio doméstica 3D-printed con diales y e-ink, cuyos guiones escriben agentes AI.",
+          "mini_headline": "Radio AI con diales",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ygC3JG6-R04"
+              },
+              {
+                "t": "p",
+                "x": "Desarrollado por Lilith Yu, Jiayue Chloe Ni y Yanchen Shen en la Harvard University Graduate School of Design, Radio Ga Ga reconfigura la AI agéntica como un electrodoméstico compartido y no como un dispositivo personal con pantalla. Alojado en una carcasa de PLA 3D printed que combina las proporciones de una radio de mediados de siglo con detalles de hardware contemporáneo, el objeto sustituye apps, pantallas táctiles y palabras de activación por voz con controles físicos táctiles y una pantalla e-ink Waveshare de bajo consumo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+                "cap": "todas las imágenes ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
+              },
+              {
+                "t": "p",
+                "x": "Un potenciómetro físico ajusta un 'radio de atención' (radius of attention) entre informes privados, canales del hogar y emisiones públicas. Cuatro canales siempre activos ofrecen un resumen local de noticias y tiempo, un programa de entrevistas AI-hosted (presentado por AI), un flujo de música y un canal de notas de voz; un botón call-in permite a los oyentes hablar en la emisión en directo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+                "cap": "Radio Ga Ga replantea la AI agéntica como un electrodoméstico compartido y no como un dispositivo personal con pantalla"
+              },
+              {
+                "t": "p",
+                "x": "Fichas NFC físicas sustituyen al emparejamiento digital: cuando dos usuarios intercambian fichas y las acercan al lector RFID, sus agentes de radio establecen una conexión WebSocket peer-to-peer persistente, que permite que el presentador AI de un amigo aparezca como invitado en un programa."
+              },
+              {
+                "t": "p",
+                "x": "Una Raspberry Pi 5 ejecuta una arquitectura asíncrona en Python que coordina APIs de tiempo, noticias y música con el Claude SDK de Anthropic para generar guiones editorializados, mientras ElevenLabs sintetiza voces distintas para cada presentador y Deepgram transcribe las llamadas de los oyentes en directo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+                "cap": "Arquitectura técnica de Radio Ga Ga"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "uxcollective-claude-code-16x-cut",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "디자이너가 Claude\n코드 최대 16x 줄였다",
+      "body": "사람이 이끄는 공정으로 섹션당 Claude 코드는 최대 97% 줄고 품질은 올랐다.",
+      "mini_headline": "Claude 코드 16x 줄이기",
+      "tool": "AI Workflow",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+          },
+          {
+            "t": "p",
+            "x": "한 Lead Designer는 Claude에게 Figma 디자인을 재현하게 하면 토큰이 샌다는 걸 알게 됐다. 따로 지시하지 않으면 Claude는 기본 HTML과 CSS를 썼고 페이지마다 같은 블록을 새로 만들었다. Figma MCP 지시문도 세션마다 다시 읽었다. \"나는 확률적 AI(다음 기호를 예측하는 도구)에게 결정론적 작업(코드 작성)을 시키고 있었다.\""
+          },
+          {
+            "t": "p",
+            "x": "그래서 무거운 일을 디자이너 쪽으로 넘겼다. 21st.dev에서 착안한 비공개 컴포넌트 라이브러리다. 컴포넌트는 모두 디자이너가 만들고 인터랙션까지 테스트하며, 저마다 고유한 애니메이션과 격리된 CSS를 담는다. Claude Code는 이제 UI를 디자인하지 않는다. 미리 검증된 React 조각을 조립할 뿐이다. 디자이너가 손으로 조정할 속성(카드 개수, 텍스트, 레이아웃 변형)이 컴포넌트에 드러나 있어 문구를 고쳐도 토큰이 들지 않는다."
+          },
+          {
+            "t": "img",
+            "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+            "cap": "AI 토큰 없이 손으로 고칠 수 있는 Properties 패널을 갖춘 Low-fi ArticleGrid 컴포넌트"
+          },
+          {
+            "t": "p",
+            "x": "라이브러리는 결정론적 WCAG 테스트와 함께 Storybook에 물려 있어 화면을 조립하기 전에 접근성 문제를 최대 57%까지 잡아낸다."
+          },
+          {
+            "t": "p",
+            "x": "라이브러리 없이 같은 화면을 만들 때와 비교하면 첫 화면에서 약 4x, 3~6회 반복과 여러 화면 흐름에서는 최대 16x를 아꼈다. 컴포넌트를 미리 테스트해 둔 덕에 Opus 5.5 medium이면 충분했다. 다만 저자는 이 구조가 프로덕션 파이프라인이 아닌 프로토타이핑 아키텍처이고 초기 비용도 실제로 든다고 강조한다."
+          },
+          {
+            "t": "img",
+            "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+            "cap": "토큰 사용량: vibe-design은 175k 가까이 오르고, 사람 주도 공정은 20k 안팎에 머문다"
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "A designer-led process cuts\nClaude's code by up to 16x",
+          "body": "A product designer says a human-led process cut Claude's code per section by up to 97% and improved design quality.",
+          "mini_headline": "Cutting Claude's code 16x",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/S6WxNwjYACfddujTCEF8d.jpg",
-                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
               },
               {
                 "t": "p",
-                "x": "Creative Bloq conversó con Karen Robinson, vicepresidenta sénior y asesora jurídica general adjunta de Propiedad Intelectual y Litigios de Adobe, sobre cómo Adobe protege a sus creativos y la importancia de un debate abierto sobre la AI."
+                "x": "A Lead Designer found that asking Claude to replicate Figma designs wasted tokens: without instructions it used basic HTML and CSS, re-built the same blocks for every page, and Figma MCP instructions were read at each session. \"I was asking probabilistic AI (a tool that predicts the next sign) to do deterministic work (write code).\""
               },
               {
                 "t": "p",
-                "x": "Robinson afirma que los tribunales de US (EE. UU.) están decidiendo la parte de entrada (entrenamiento), por lo que Adobe se centra en la salida. Content Credentials, un estándar de código abierto que Adobe ayudó a crear, lo usan 5,000 empresas y permite a los creativos marcar sus obras como “do not train” (no entrenar); según ella, los gobiernos podrían hacerlo obligatorio, ya que hoy las plataformas pueden eliminarlo."
+                "x": "Instead he shifted the heavy lifting to the designer's side: a private component library, inspired by 21st.dev, where every component is crafted by designers, tested for interactions, and ships with its own animation and isolated CSS. Claude Code no longer designs UI; it assembles pre-verified React pieces. Components expose properties (card count, text, layout variants) the designer tweaks by hand, so no tokens go to copy edits."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/TqwNx2MGjZ7X4Li8LszK53.jpg",
-                "cap": "Adobe MAX 2026 (Crédito de imagen: Adobe)"
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "Low-fi ArticleGrid component with a Properties panel for manual edits without AI tokens"
               },
               {
                 "t": "p",
-                "x": "“Pensamos en la AI como una herramienta en manos de los artistas, no como algo en sí mismo.” Sobre ArtCraft y otras ofertas de código abierto, señala problemas de seguridad y dice que Adobe responde con innovación constante."
+                "x": "The library is wired into Storybook with deterministic WCAG tests, catching up to 57% of accessibility issues before a screen is assembled."
               },
               {
                 "t": "p",
-                "x": "“Para empezar, ¿un universo en el que la AI reemplace a la gente? Simplemente no lo veo. El arte está ligado fundamentalmente a la humanidad de una forma que no podemos separar.” Insta a los escépticos a participar y a hablar con reguladores y legisladores."
+                "x": "Savings: roughly 4x on a first screen, and up to 16x across 3 to 6 iterations and multi-screen flows compared to building the same screens without the library. With pre-tested components, Opus 5.5 medium was enough. The author stresses it is a prototyping architecture, not a production pipeline, with a real upfront cost."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "Token usage: vibe-design climbs toward 175k, the human-led process stays around 20k"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "디자이너가 Claude\n코드 최대 16x 줄였다",
+          "body": "사람이 이끄는 공정으로 섹션당 Claude 코드는 최대 97% 줄고 품질은 올랐다.",
+          "mini_headline": "Claude 코드 16x 줄이기",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "한 Lead Designer는 Claude에게 Figma 디자인을 재현하게 하면 토큰이 샌다는 걸 알게 됐다. 따로 지시하지 않으면 Claude는 기본 HTML과 CSS를 썼고 페이지마다 같은 블록을 새로 만들었다. Figma MCP 지시문도 세션마다 다시 읽었다. \"나는 확률적 AI(다음 기호를 예측하는 도구)에게 결정론적 작업(코드 작성)을 시키고 있었다.\""
+              },
+              {
+                "t": "p",
+                "x": "그래서 무거운 일을 디자이너 쪽으로 넘겼다. 21st.dev에서 착안한 비공개 컴포넌트 라이브러리다. 컴포넌트는 모두 디자이너가 만들고 인터랙션까지 테스트하며, 저마다 고유한 애니메이션과 격리된 CSS를 담는다. Claude Code는 이제 UI를 디자인하지 않는다. 미리 검증된 React 조각을 조립할 뿐이다. 디자이너가 손으로 조정할 속성(카드 개수, 텍스트, 레이아웃 변형)이 컴포넌트에 드러나 있어 문구를 고쳐도 토큰이 들지 않는다."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "AI 토큰 없이 손으로 고칠 수 있는 Properties 패널을 갖춘 Low-fi ArticleGrid 컴포넌트"
+              },
+              {
+                "t": "p",
+                "x": "라이브러리는 결정론적 WCAG 테스트와 함께 Storybook에 물려 있어 화면을 조립하기 전에 접근성 문제를 최대 57%까지 잡아낸다."
+              },
+              {
+                "t": "p",
+                "x": "라이브러리 없이 같은 화면을 만들 때와 비교하면 첫 화면에서 약 4x, 3~6회 반복과 여러 화면 흐름에서는 최대 16x를 아꼈다. 컴포넌트를 미리 테스트해 둔 덕에 Opus 5.5 medium이면 충분했다. 다만 저자는 이 구조가 프로덕션 파이프라인이 아닌 프로토타이핑 아키텍처이고 초기 비용도 실제로 든다고 강조한다."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "토큰 사용량: vibe-design은 175k 가까이 오르고, 사람 주도 공정은 20k 안팎에 머문다"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "デザイナー主導でClaude\nコードを最大16x 削減",
+          "body": "人間主導のプロセスでClaudeのセクション単位のコードが最大97%減り、品質も上がった。",
+          "mini_headline": "Claudeのコードを16x 削減",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "あるLead Designerは、ClaudeにFigmaのデザインを再現させるとトークンが無駄になることに気づいた。指示がなければ基本的なHTMLとCSSを使い、ページごとに同じブロックを作り直し、Figma MCPの指示はセッションごとに読み込まれた。「確率的なAI(次の記号を予測するツール)に、決定論的な作業(コードを書くこと)をさせていた」"
+              },
+              {
+                "t": "p",
+                "x": "そこで彼は重い作業をデザイナー側に移した。21st.devに着想を得た非公開のコンポーネントライブラリで、すべてのコンポーネントをデザイナーが作り、インタラクションをテストし、固有のアニメーションと分離されたCSSを備える。Claude CodeはもはやUIをデザインせず、事前検証済みのReactパーツを組み立てる。コンポーネントはデザイナーが手で調整するプロパティ(カード数、テキスト、レイアウトのバリエーション)を公開しているため、文言の修正にトークンを使わない。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "AIトークンを使わず手動編集できるPropertiesパネル付きのLow-fi ArticleGridコンポーネント"
+              },
+              {
+                "t": "p",
+                "x": "ライブラリは決定論的なWCAGテストとともにStorybookに組み込まれ、画面を組み立てる前にアクセシビリティの問題を最大57%検出する。"
+              },
+              {
+                "t": "p",
+                "x": "削減幅は、ライブラリなしで同じ画面を作る場合と比べ、最初の画面で約4x、3〜6回の反復や複数画面のフローでは最大16xだった。事前テスト済みのコンポーネントがあれば、Opus 5.5 mediumで十分だった。筆者は、これは本番パイプラインではなくプロトタイピング用のアーキテクチャであり、実際の初期コストがかかると強調する。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "トークン使用量: vibe-designは175k 近くまで増え、人間主導のプロセスは20k 前後にとどまる"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "设计师主导的流程\nClaude代码最多减16x",
+          "body": "一位设计师称，人工主导的流程让Claude每个版块的代码最多减少97%，设计质量也提升了。",
+          "mini_headline": "Claude代码减少16x",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "一位Lead Designer发现，让Claude复刻Figma设计会浪费token：没有指示时，它使用基础的HTML和CSS，为每个页面重复搭建相同的区块，而且每次会话都要重新读取Figma MCP指令。“我是在让概率性的AI（一种预测下一个符号的工具）去做确定性的工作（写代码）。”"
+              },
+              {
+                "t": "p",
+                "x": "于是他把繁重的工作转移到设计师这一侧：一个受21st.dev启发的私有组件库，每个组件都由设计师打造、经过交互测试，并自带动画和隔离的CSS。Claude Code不再设计UI，而是组装预先验证过的React组件。组件暴露出设计师可手动调整的属性（卡片数量、文本、布局变体），因此改文案不耗费token。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "Low-fi ArticleGrid组件，带有Properties面板，无需AI token即可手动编辑"
+              },
+              {
+                "t": "p",
+                "x": "该组件库接入了Storybook，并配有确定性的WCAG测试，可在屏幕组装之前发现最多57%的无障碍问题。"
+              },
+              {
+                "t": "p",
+                "x": "节省效果：与不使用组件库构建相同屏幕相比，第一个屏幕约为4x，在3到6次迭代和多屏流程中最多可达16x。有了预先测试过的组件，Opus 5.5 medium就已足够。作者强调，这是一种原型设计架构，而非生产管线，并且有实实在在的前期成本。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "token用量：vibe-design攀升至接近175k，人工主导的流程则保持在20k 左右"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un método de diseñador recorta\nhasta 16x el código de Claude",
+          "body": "Según un diseñador, un proceso guiado por humanos redujo hasta 97% el código de Claude por sección y mejoró el diseño.",
+          "mini_headline": "Recortar 16x el código de Claude",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "Un Lead Designer descubrió que pedir a Claude que replicara diseños de Figma desperdiciaba tokens: sin instrucciones usaba HTML y CSS básicos, reconstruía los mismos bloques en cada página y las instrucciones de Figma MCP se leían en cada sesión. \"Le estaba pidiendo a una AI probabilística (una herramienta que predice el siguiente signo) que hiciera un trabajo determinista (escribir código)\"."
+              },
+              {
+                "t": "p",
+                "x": "En su lugar, trasladó el trabajo pesado al lado del diseñador: una biblioteca privada de componentes, inspirada en 21st.dev, donde cada componente lo crean diseñadores, se prueba en sus interacciones e incluye su propia animación y CSS aislado. Claude Code ya no diseña UI; ensambla piezas de React verificadas de antemano. Los componentes exponen propiedades (número de tarjetas, texto, variantes de diseño) que el diseñador ajusta a mano, así que no se gastan tokens en cambios de texto."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "Componente ArticleGrid Low-fi con un panel Properties para ediciones manuales sin tokens de AI"
+              },
+              {
+                "t": "p",
+                "x": "La biblioteca está conectada a Storybook con pruebas WCAG deterministas y detecta hasta el 57% de los problemas de accesibilidad antes de montar una pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Ahorro: unas 4x en una primera pantalla y hasta 16x en 3 a 6 iteraciones y flujos de varias pantallas, frente a construir las mismas pantallas sin la biblioteca. Con componentes ya probados, bastó con Opus 5.5 medium. El autor subraya que es una arquitectura de prototipado, no un pipeline de producción, con un coste inicial real."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "Uso de tokens: el vibe-design sube hacia 175k, el proceso guiado por humanos se mantiene en torno a 20k"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "디자이너가 Claude\n코드 최대 16x 줄였다",
+          "body": "사람 주도 공정이 섹션당 Claude 코드를 최대 97% 줄이고 품질도 높였다.",
+          "mini_headline": "Claude 코드 16x 줄이기",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "한 Lead Designer는 Claude에게 Figma 디자인을 재현해 달라고 하면 토큰이 낭비된다는 것을 알게 됐다. 지시가 없으면 Claude는 기본 HTML과 CSS를 썼고, 페이지마다 같은 블록을 다시 만들었으며, Figma MCP 지시문은 세션마다 다시 읽혔다. \"나는 확률적 AI(다음 기호를 예측하는 도구)에게 결정론적 작업(코드 작성)을 시키고 있었다.\""
+              },
+              {
+                "t": "p",
+                "x": "그래서 그는 무거운 작업을 디자이너 쪽으로 옮겼다. 21st.dev에서 영감을 받은 비공개 컴포넌트 라이브러리로, 모든 컴포넌트를 디자이너가 만들고 인터랙션을 테스트하며 고유한 애니메이션과 격리된 CSS를 함께 담는다. Claude Code는 더 이상 UI를 디자인하지 않고, 미리 검증된 React 조각을 조립한다. 컴포넌트는 디자이너가 손으로 조정하는 속성(카드 개수, 텍스트, 레이아웃 변형)을 노출하므로 문구 수정에 토큰이 들지 않는다."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "AI 토큰 없이 수동으로 편집할 수 있는 Properties 패널을 갖춘 Low-fi ArticleGrid 컴포넌트"
+              },
+              {
+                "t": "p",
+                "x": "라이브러리는 결정론적 WCAG 테스트와 함께 Storybook에 연결돼, 화면을 조립하기 전에 접근성 문제를 최대 57%까지 잡아낸다."
+              },
+              {
+                "t": "p",
+                "x": "절감 효과는 라이브러리 없이 같은 화면을 만들 때와 비교해 첫 화면에서 약 4x, 3~6회 반복과 여러 화면 흐름에서는 최대 16x였다. 미리 테스트된 컴포넌트 덕분에 Opus 5.5 medium으로 충분했다. 저자는 이것이 프로덕션 파이프라인이 아니라 프로토타이핑 아키텍처이며 실제 초기 비용이 든다고 강조한다."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "토큰 사용량: vibe-design은 175k 가까이 오르고, 사람 주도 공정은 20k 안팎에 머문다"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "デザイナー主導でClaude\nコードを最大16x 削減",
+          "body": "人間主導のプロセスでClaudeのセクション単位のコードが最大97%減り、品質も上がった。",
+          "mini_headline": "Claudeのコードを16x 削減",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "あるLead Designerは、ClaudeにFigmaのデザインを再現させるとトークンが無駄になることに気づいた。指示がなければ基本的なHTMLとCSSを使い、ページごとに同じブロックを作り直し、Figma MCPの指示はセッションごとに読み込まれた。「確率的なAI(次の記号を予測するツール)に、決定論的な作業(コードを書くこと)をさせていた」"
+              },
+              {
+                "t": "p",
+                "x": "そこで彼は重い作業をデザイナー側に移した。21st.devに着想を得た非公開のコンポーネントライブラリで、すべてのコンポーネントをデザイナーが作り、インタラクションをテストし、固有のアニメーションと分離されたCSSを備える。Claude CodeはもはやUIをデザインせず、事前検証済みのReactパーツを組み立てる。コンポーネントはデザイナーが手で調整するプロパティ(カード数、テキスト、レイアウトのバリエーション)を公開しているため、文言の修正にトークンを使わない。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "AIトークンを使わず手動編集できるPropertiesパネル付きのLow-fi ArticleGridコンポーネント"
+              },
+              {
+                "t": "p",
+                "x": "ライブラリは決定論的なWCAGテストとともにStorybookに組み込まれ、画面を組み立てる前にアクセシビリティの問題を最大57%検出する。"
+              },
+              {
+                "t": "p",
+                "x": "削減幅は、ライブラリなしで同じ画面を作る場合と比べ、最初の画面で約4x、3〜6回の反復や複数画面のフローでは最大16xだった。事前テスト済みのコンポーネントがあれば、Opus 5.5 mediumで十分だった。筆者は、これは本番パイプラインではなくプロトタイピング用のアーキテクチャであり、実際の初期コストがかかると強調する。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "トークン使用量: vibe-designは175k 近くまで増え、人間主導のプロセスは20k 前後にとどまる"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "设计师主导的流程\nClaude代码最多减16x",
+          "body": "一位设计师称，人工主导的流程让Claude每个版块的代码最多减少97%，设计质量也提升了。",
+          "mini_headline": "Claude代码减少16x",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "一位Lead Designer发现，让Claude复刻Figma设计会浪费token：没有指示时，它使用基础的HTML和CSS，为每个页面重复搭建相同的区块，而且每次会话都要重新读取Figma MCP指令。“我是在让概率性的AI（一种预测下一个符号的工具）去做确定性的工作（写代码）。”"
+              },
+              {
+                "t": "p",
+                "x": "于是他把繁重的工作转移到设计师这一侧：一个受21st.dev启发的私有组件库，每个组件都由设计师打造、经过交互测试，并自带动画和隔离的CSS。Claude Code不再设计UI，而是组装预先验证过的React组件。组件暴露出设计师可手动调整的属性（卡片数量、文本、布局变体），因此改文案不耗费token。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "Low-fi ArticleGrid组件，带有Properties面板，无需AI token即可手动编辑"
+              },
+              {
+                "t": "p",
+                "x": "该组件库接入了Storybook，并配有确定性的WCAG测试，可在屏幕组装之前发现最多57%的无障碍问题。"
+              },
+              {
+                "t": "p",
+                "x": "节省效果：与不使用组件库构建相同屏幕相比，第一个屏幕约为4x，在3到6次迭代和多屏流程中最多可达16x。有了预先测试过的组件，Opus 5.5 medium就已足够。作者强调，这是一种原型设计架构，而非生产管线，并且有实实在在的前期成本。"
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "token用量：vibe-design攀升至接近175k，人工主导的流程则保持在20k 左右"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un método de diseñador recorta\nhasta 16x el código de Claude",
+          "body": "Según un diseñador, un proceso guiado por humanos redujo hasta 97% el código de Claude por sección y mejoró el diseño.",
+          "mini_headline": "Recortar 16x el código de Claude",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+              },
+              {
+                "t": "p",
+                "x": "Un Lead Designer descubrió que pedir a Claude que replicara diseños de Figma desperdiciaba tokens: sin instrucciones usaba HTML y CSS básicos, reconstruía los mismos bloques en cada página y las instrucciones de Figma MCP se leían en cada sesión. \"Le estaba pidiendo a una AI probabilística (una herramienta que predice el siguiente signo) que hiciera un trabajo determinista (escribir código)\"."
+              },
+              {
+                "t": "p",
+                "x": "En su lugar, trasladó el trabajo pesado al lado del diseñador: una biblioteca privada de componentes, inspirada en 21st.dev, donde cada componente lo crean diseñadores, se prueba en sus interacciones e incluye su propia animación y CSS aislado. Claude Code ya no diseña UI; ensambla piezas de React verificadas de antemano. Los componentes exponen propiedades (número de tarjetas, texto, variantes de diseño) que el diseñador ajusta a mano, así que no se gastan tokens en cambios de texto."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+                "cap": "Componente ArticleGrid Low-fi con un panel Properties para ediciones manuales sin tokens de AI"
+              },
+              {
+                "t": "p",
+                "x": "La biblioteca está conectada a Storybook con pruebas WCAG deterministas y detecta hasta el 57% de los problemas de accesibilidad antes de montar una pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Ahorro: unas 4x en una primera pantalla y hasta 16x en 3 a 6 iteraciones y flujos de varias pantallas, frente a construir las mismas pantallas sin la biblioteca. Con componentes ya probados, bastó con Opus 5.5 medium. El autor subraya que es una arquitectura de prototipado, no un pipeline de producción, con un coste inicial real."
+              },
+              {
+                "t": "img",
+                "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+                "cap": "Uso de tokens: el vibe-design sube hacia 175k, el proceso guiado por humanos se mantiene en torno a 20k"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "shadow-dom-inspector-64kb",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Cursor·Claude가\n스크린샷 UI에 속는 이유",
+      "body": "비전 모델이 간격·색을 잘못 읽는다며 개발자가 64KB DOM 인스펙터를 내놨다.",
+      "mini_headline": "스크린샷은 에이전트를 속인다",
+      "tool": "Figma",
+      "source": "DEV Community",
+      "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+          },
+          {
+            "t": "p",
+            "x": "Linear나 Stripe 같은 사이트에서 깔끔한 bento 카드, navbar, 가격표 레이아웃을 보면 어떻게 만들었는지 알고 싶고 내 앱에서도 비슷한 패턴을 다시 만들고 싶어진다. 그럴 때마다 늘 두 가지가 흐름을 끊는다."
+          },
+          {
+            "t": "p",
+            "x": "1. 브라우저 DevTools는 깔끔한 유틸리티 클래스 대신 상속된 기본값으로 가득 찬 150–200+ 줄의 computed CSS를 쏟아낸다. 2. 스크린샷을 주면 Cursor, Claude Code, v0가 엉뚱하게 추측한다. 비전 모델은 padding: 22px 값을 눈대중으로 p-8로 읽고 -0.02em 폰트 자간을 놓친다. 아무 hex 회색이나 지어내고 중첩된 flexbox 그리드는 평평하게 눌러 버린다."
+          },
+          {
+            "t": "p",
+            "x": "그래서 지난 몇 주 동안 PRISM CSS를 만들었다(나는 스웨덴의 17세 인디 개발자다). 격리된 Shadow DOM 안에서 100% 로컬로 도는 ~64KB짜리 zero-dependency vanilla JS 검사 엔진이다."
+          },
+          {
+            "t": "p",
+            "x": "라이브 웹사이트에 인스펙터 스타일을 직접 주입하면 대개 호스트 페이지의 CSS가 바뀌거나 깨진다. PRISM은 HUD 전체, box-model 레이저 오버레이, dock을 격리된 Shadow root 안에 올린다. 호스트 스타일이 스며들지 않고 페이지 DOM도 더러워지지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "엔진은 getComputedStyle()을 그대로 쏟아내지 않는다. 요소를 태그 기본값과 비교하고 방향별 축약형(padding-top/right/bottom/left -> p-6)을 합친 뒤 값을 표준 Tailwind 스케일에 맞춘다(정확한 정밀도가 중요할 때만 rounded-[14px]나 bg-[#0D1122] 같은 임의값을 쓴다). 결과물은 깔끔한 React/JSX나 HTML이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Why screenshots mislead\nCursor and Claude on UI",
+          "body": "An indie developer says vision models misread screenshot spacing and colour, and pitches their own 64KB DOM inspector.",
+          "mini_headline": "Screenshots mislead agents",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "Whenever I see a clean bento card, navbar, or pricing layout on a site like Linear or Stripe and want to understand how it's built—or rebuild a similar pattern in my own app—two things always break the flow:"
+              },
+              {
+                "t": "p",
+                "x": "1. Browser DevTools dumps 150–200+ computed CSS lines full of inherited defaults instead of clean utility classes. 2. Screenshots make Cursor, Claude Code, and v0 guess wrong. Vision models eyeball padding: 22px as p-8, miss -0.02em font tracking, invent random hex grays, and flatten nested flexbox grids."
+              },
+              {
+                "t": "p",
+                "x": "So over the past weeks (I'm a 17-year-old indie dev in Sweden), I built PRISM CSS—a ~64KB, zero-dependency vanilla JS inspection engine that runs 100% locally inside an isolated Shadow DOM."
+              },
+              {
+                "t": "p",
+                "x": "Injecting inspector styles directly into a live website usually mutates or breaks the host page's CSS. PRISM mounts its entire HUD, box-model laser overlays, and dock inside an isolated Shadow root so host styles never bleed in—and PRISM never dirties the page's DOM."
+              },
+              {
+                "t": "p",
+                "x": "Instead of dumping getComputedStyle() verbatim, the engine compares an element against baseline tag defaults, collapses directional shorthands (padding-top/right/bottom/left -> p-6), snaps values to standard Tailwind scales (falling back to arbitrary rounded-[14px] or bg-[#0D1122] only when exact precision matters), and outputs clean React/JSX or HTML."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Cursor·Claude가\n스크린샷 UI에 속는 이유",
+          "body": "비전 모델이 간격·색을 잘못 읽는다며 개발자가 64KB DOM 인스펙터를 내놨다.",
+          "mini_headline": "스크린샷은 에이전트를 속인다",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "Linear나 Stripe 같은 사이트에서 깔끔한 bento 카드, navbar, 가격표 레이아웃을 보면 어떻게 만들었는지 알고 싶고 내 앱에서도 비슷한 패턴을 다시 만들고 싶어진다. 그럴 때마다 늘 두 가지가 흐름을 끊는다."
+              },
+              {
+                "t": "p",
+                "x": "1. 브라우저 DevTools는 깔끔한 유틸리티 클래스 대신 상속된 기본값으로 가득 찬 150–200+ 줄의 computed CSS를 쏟아낸다. 2. 스크린샷을 주면 Cursor, Claude Code, v0가 엉뚱하게 추측한다. 비전 모델은 padding: 22px 값을 눈대중으로 p-8로 읽고 -0.02em 폰트 자간을 놓친다. 아무 hex 회색이나 지어내고 중첩된 flexbox 그리드는 평평하게 눌러 버린다."
+              },
+              {
+                "t": "p",
+                "x": "그래서 지난 몇 주 동안 PRISM CSS를 만들었다(나는 스웨덴의 17세 인디 개발자다). 격리된 Shadow DOM 안에서 100% 로컬로 도는 ~64KB짜리 zero-dependency vanilla JS 검사 엔진이다."
+              },
+              {
+                "t": "p",
+                "x": "라이브 웹사이트에 인스펙터 스타일을 직접 주입하면 대개 호스트 페이지의 CSS가 바뀌거나 깨진다. PRISM은 HUD 전체, box-model 레이저 오버레이, dock을 격리된 Shadow root 안에 올린다. 호스트 스타일이 스며들지 않고 페이지 DOM도 더러워지지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "엔진은 getComputedStyle()을 그대로 쏟아내지 않는다. 요소를 태그 기본값과 비교하고 방향별 축약형(padding-top/right/bottom/left -> p-6)을 합친 뒤 값을 표준 Tailwind 스케일에 맞춘다(정확한 정밀도가 중요할 때만 rounded-[14px]나 bg-[#0D1122] 같은 임의값을 쓴다). 결과물은 깔끔한 React/JSX나 HTML이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "スクショがCursorと\nClaudeのUIを誤らせる",
+          "body": "個人開発者が、視覚モデルは余白や色を誤読するとして64KB DOMインスペクタを出した。",
+          "mini_headline": "スクショはエージェントを惑わす",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "LinearやStripeのようなサイトで整ったbentoカードやnavbar、料金表のレイアウトを見て、その作り方を理解したい、あるいは自分のアプリで似たパターンを作り直したいと思うたび、いつも二つのことが流れを止める。"
+              },
+              {
+                "t": "p",
+                "x": "1. ブラウザのDevToolsは、すっきりしたユーティリティクラスではなく、継承されたデフォルト値だらけの150–200+ 行のcomputed CSSを吐き出す。2. スクリーンショットでは、Cursor、Claude Code、v0が誤った推測をする。視覚モデルはpadding: 22px をp-8と目測し、-0.02em のフォントトラッキングを見落とし、でたらめなhexのグレーを作り出し、入れ子のflexboxグリッドを平らにしてしまう。"
+              },
+              {
+                "t": "p",
+                "x": "そこでこの数週間(私はスウェーデンに住む17歳のインディー開発者だ)、PRISM CSSを作った。隔離されたShadow DOMの中で100%ローカルに動く、~64KB でzero-dependencyのvanilla JS検査エンジンだ。"
+              },
+              {
+                "t": "p",
+                "x": "稼働中のウェブサイトにインスペクタのスタイルを直接注入すると、たいていホストページのCSSが変化したり壊れたりする。PRISMはHUD全体、box-modelのレーザーオーバーレイ、ドックを隔離されたShadow rootの中にマウントするので、ホストのスタイルが入り込むことはなく、PRISMがページのDOMを汚すこともない。"
+              },
+              {
+                "t": "p",
+                "x": "エンジンはgetComputedStyle()をそのまま吐き出すのではなく、要素をタグの基準デフォルト値と比較し、方向別のショートハンド(padding-top/right/bottom/left -> p-6)をまとめ、値を標準のTailwindスケールに合わせる(厳密な精度が重要な場合に限り、rounded-[14px]やbg-[#0D1122]のような任意値に切り替える)。そして整ったReact/JSXまたはHTMLを出力する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UI截图为何误导\nCursor和Claude",
+          "body": "一名独立开发者称视觉模型会误读截图的间距和颜色，并推出自己的64KB DOM检查器。",
+          "mini_headline": "截图会误导智能体",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "每当我在Linear或Stripe这类网站上看到简洁的bento卡片、navbar或定价布局，想弄懂它是怎么做的，或者想在自己的应用里重做类似的模式时，总有两件事打断我的思路："
+              },
+              {
+                "t": "p",
+                "x": "1. 浏览器DevTools会倾倒出150–200+ 行满是继承默认值的computed CSS，而不是干净的工具类。2. 截图会让Cursor、Claude Code和v0猜错。视觉模型会把padding: 22px 目测成p-8，漏掉-0.02em 的字距，凭空编造随机的hex灰色，还会把嵌套的flexbox网格压平。"
+              },
+              {
+                "t": "p",
+                "x": "于是在过去几周里（我是瑞典一名17岁的独立开发者），我做了PRISM CSS——一个~64KB 、zero-dependency的vanilla JS检查引擎，100%在隔离的Shadow DOM中本地运行。"
+              },
+              {
+                "t": "p",
+                "x": "直接向在线网站注入检查器样式，通常会改变或破坏宿主页面的CSS。PRISM把整个HUD、box-model激光叠加层和dock都挂载在隔离的Shadow root中，因此宿主样式不会渗入，PRISM也不会弄脏页面的DOM。"
+              },
+              {
+                "t": "p",
+                "x": "引擎不会原样输出getComputedStyle()，而是把元素与标签的基准默认值进行比较，合并方向性简写（padding-top/right/bottom/left -> p-6），将数值对齐到标准Tailwind刻度（只有在需要精确数值时才退回到rounded-[14px]或bg-[#0D1122]这类任意值），并输出干净的React/JSX或HTML。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Por qué las capturas confunden\na Cursor y Claude con la UI",
+          "body": "Un desarrollador indie dice que los modelos de visión leen mal espaciado y color, y propone su inspector DOM de 64KB.",
+          "mini_headline": "Las capturas confunden a los agentes",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "Cada vez que veo una tarjeta bento, una navbar o un diseño de precios limpios en un sitio como Linear o Stripe y quiero entender cómo está hecho —o reconstruir un patrón similar en mi propia app—, dos cosas siempre rompen el flujo:"
+              },
+              {
+                "t": "p",
+                "x": "1. Las DevTools del navegador vuelcan 150–200+ líneas de computed CSS llenas de valores heredados por defecto en lugar de clases de utilidad limpias. 2. Las capturas hacen que Cursor, Claude Code y v0 adivinen mal. Los modelos de visión calculan a ojo padding: 22px como p-8, pasan por alto un tracking de fuente de -0.02em, inventan grises hex al azar y aplanan cuadrículas flexbox anidadas."
+              },
+              {
+                "t": "p",
+                "x": "Así que en las últimas semanas (soy un desarrollador indie de 17 años en Suecia) construí PRISM CSS: un motor de inspección en vanilla JS de ~64KB, zero-dependency, que se ejecuta 100% en local dentro de un Shadow DOM aislado."
+              },
+              {
+                "t": "p",
+                "x": "Inyectar estilos de inspector directamente en un sitio web en vivo suele alterar o romper el CSS de la página anfitriona. PRISM monta todo su HUD, las superposiciones láser del box-model y el dock dentro de un Shadow root aislado, de modo que los estilos del anfitrión nunca se filtran, y PRISM nunca ensucia el DOM de la página."
+              },
+              {
+                "t": "p",
+                "x": "En lugar de volcar getComputedStyle() tal cual, el motor compara un elemento con los valores por defecto de la etiqueta, contrae las abreviaturas direccionales (padding-top/right/bottom/left -> p-6), ajusta los valores a las escalas estándar de Tailwind (y recurre a valores arbitrarios como rounded-[14px] o bg-[#0D1122] solo cuando importa la precisión exacta) y genera React/JSX o HTML limpios."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Cursor·Claude가\n스크린샷 UI에 속는 이유",
+          "body": "비전 모델은 간격·색을 오독한다며 개발자가 64KB DOM 인스펙터를 내놨다.",
+          "mini_headline": "스크린샷은 에이전트를 속인다",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "Linear나 Stripe 같은 사이트에서 깔끔한 bento 카드, navbar, 가격표 레이아웃을 보고 어떻게 만들었는지 이해하거나 내 앱에서 비슷한 패턴을 다시 만들고 싶을 때마다, 늘 두 가지가 흐름을 끊는다."
+              },
+              {
+                "t": "p",
+                "x": "1. 브라우저 DevTools는 깔끔한 유틸리티 클래스 대신 상속된 기본값이 가득한 150–200+ 줄의 computed CSS를 쏟아낸다. 2. 스크린샷은 Cursor, Claude Code, v0가 잘못 추측하게 만든다. 비전 모델은 padding: 22px 값을 눈대중으로 p-8로 읽고, -0.02em 폰트 자간을 놓치고, 임의의 hex 회색을 지어내며, 중첩된 flexbox 그리드를 평평하게 만든다."
+              },
+              {
+                "t": "p",
+                "x": "그래서 지난 몇 주 동안(나는 스웨덴의 17세 인디 개발자다) PRISM CSS를 만들었다. 격리된 Shadow DOM 안에서 100% 로컬로 실행되는 ~64KB 크기의 zero-dependency vanilla JS 검사 엔진이다."
+              },
+              {
+                "t": "p",
+                "x": "라이브 웹사이트에 인스펙터 스타일을 직접 주입하면 대개 호스트 페이지의 CSS가 바뀌거나 깨진다. PRISM은 HUD 전체, box-model 레이저 오버레이, dock을 격리된 Shadow root 안에 올려 호스트 스타일이 스며들지 않게 하고, 페이지의 DOM도 더럽히지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "엔진은 getComputedStyle()을 그대로 쏟아내는 대신 요소를 태그 기본값과 비교하고, 방향별 축약형(padding-top/right/bottom/left -> p-6)을 합치고, 값을 표준 Tailwind 스케일에 맞춘다(정확한 정밀도가 중요할 때만 rounded-[14px]나 bg-[#0D1122] 같은 임의값으로 대체한다). 그리고 깔끔한 React/JSX나 HTML을 출력한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "スクショがCursorと\nClaudeのUIを誤らせる",
+          "body": "個人開発者が、視覚モデルは余白や色を誤読するとして64KB DOMインスペクタを出した。",
+          "mini_headline": "スクショはエージェントを惑わす",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "LinearやStripeのようなサイトで整ったbentoカードやnavbar、料金表のレイアウトを見て、その作り方を理解したい、あるいは自分のアプリで似たパターンを作り直したいと思うたび、いつも二つのことが流れを止める。"
+              },
+              {
+                "t": "p",
+                "x": "1. ブラウザのDevToolsは、すっきりしたユーティリティクラスではなく、継承されたデフォルト値だらけの150–200+ 行のcomputed CSSを吐き出す。2. スクリーンショットでは、Cursor、Claude Code、v0が誤った推測をする。視覚モデルはpadding: 22px をp-8と目測し、-0.02em のフォントトラッキングを見落とし、でたらめなhexのグレーを作り出し、入れ子のflexboxグリッドを平らにしてしまう。"
+              },
+              {
+                "t": "p",
+                "x": "そこでこの数週間(私はスウェーデンに住む17歳のインディー開発者だ)、PRISM CSSを作った。隔離されたShadow DOMの中で100%ローカルに動く、~64KB でzero-dependencyのvanilla JS検査エンジンだ。"
+              },
+              {
+                "t": "p",
+                "x": "稼働中のウェブサイトにインスペクタのスタイルを直接注入すると、たいていホストページのCSSが変化したり壊れたりする。PRISMはHUD全体、box-modelのレーザーオーバーレイ、ドックを隔離されたShadow rootの中にマウントするので、ホストのスタイルが入り込むことはなく、PRISMがページのDOMを汚すこともない。"
+              },
+              {
+                "t": "p",
+                "x": "エンジンはgetComputedStyle()をそのまま吐き出すのではなく、要素をタグの基準デフォルト値と比較し、方向別のショートハンド(padding-top/right/bottom/left -> p-6)をまとめ、値を標準のTailwindスケールに合わせる(厳密な精度が重要な場合に限り、rounded-[14px]やbg-[#0D1122]のような任意値に切り替える)。そして整ったReact/JSXまたはHTMLを出力する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UI截图为何误导\nCursor和Claude",
+          "body": "一名独立开发者称视觉模型会误读截图的间距和颜色，并推出自己的64KB DOM检查器。",
+          "mini_headline": "截图会误导智能体",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "每当我在Linear或Stripe这类网站上看到简洁的bento卡片、navbar或定价布局，想弄懂它是怎么做的，或者想在自己的应用里重做类似的模式时，总有两件事打断我的思路："
+              },
+              {
+                "t": "p",
+                "x": "1. 浏览器DevTools会倾倒出150–200+ 行满是继承默认值的computed CSS，而不是干净的工具类。2. 截图会让Cursor、Claude Code和v0猜错。视觉模型会把padding: 22px 目测成p-8，漏掉-0.02em 的字距，凭空编造随机的hex灰色，还会把嵌套的flexbox网格压平。"
+              },
+              {
+                "t": "p",
+                "x": "于是在过去几周里（我是瑞典一名17岁的独立开发者），我做了PRISM CSS——一个~64KB 、zero-dependency的vanilla JS检查引擎，100%在隔离的Shadow DOM中本地运行。"
+              },
+              {
+                "t": "p",
+                "x": "直接向在线网站注入检查器样式，通常会改变或破坏宿主页面的CSS。PRISM把整个HUD、box-model激光叠加层和dock都挂载在隔离的Shadow root中，因此宿主样式不会渗入，PRISM也不会弄脏页面的DOM。"
+              },
+              {
+                "t": "p",
+                "x": "引擎不会原样输出getComputedStyle()，而是把元素与标签的基准默认值进行比较，合并方向性简写（padding-top/right/bottom/left -> p-6），将数值对齐到标准Tailwind刻度（只有在需要精确数值时才退回到rounded-[14px]或bg-[#0D1122]这类任意值），并输出干净的React/JSX或HTML。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Por qué las capturas confunden\na Cursor y Claude con la UI",
+          "body": "Un desarrollador indie dice que los modelos de visión leen mal espaciado y color, y propone su inspector DOM de 64KB.",
+          "mini_headline": "Las capturas confunden a los agentes",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+              },
+              {
+                "t": "p",
+                "x": "Cada vez que veo una tarjeta bento, una navbar o un diseño de precios limpios en un sitio como Linear o Stripe y quiero entender cómo está hecho —o reconstruir un patrón similar en mi propia app—, dos cosas siempre rompen el flujo:"
+              },
+              {
+                "t": "p",
+                "x": "1. Las DevTools del navegador vuelcan 150–200+ líneas de computed CSS llenas de valores heredados por defecto en lugar de clases de utilidad limpias. 2. Las capturas hacen que Cursor, Claude Code y v0 adivinen mal. Los modelos de visión calculan a ojo padding: 22px como p-8, pasan por alto un tracking de fuente de -0.02em, inventan grises hex al azar y aplanan cuadrículas flexbox anidadas."
+              },
+              {
+                "t": "p",
+                "x": "Así que en las últimas semanas (soy un desarrollador indie de 17 años en Suecia) construí PRISM CSS: un motor de inspección en vanilla JS de ~64KB, zero-dependency, que se ejecuta 100% en local dentro de un Shadow DOM aislado."
+              },
+              {
+                "t": "p",
+                "x": "Inyectar estilos de inspector directamente en un sitio web en vivo suele alterar o romper el CSS de la página anfitriona. PRISM monta todo su HUD, las superposiciones láser del box-model y el dock dentro de un Shadow root aislado, de modo que los estilos del anfitrión nunca se filtran, y PRISM nunca ensucia el DOM de la página."
+              },
+              {
+                "t": "p",
+                "x": "En lugar de volcar getComputedStyle() tal cual, el motor compara un elemento con los valores por defecto de la etiqueta, contrae las abreviaturas direccionales (padding-top/right/bottom/left -> p-6), ajusta los valores a las escalas estándar de Tailwind (y recurre a valores arbitrarios como rounded-[14px] o bg-[#0D1122] solo cuando importa la precisión exacta) y genera React/JSX o HTML limpios."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ltx25-trainium3-video",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AWS Trainium3로\nLTX-2.5 영상 생성",
+      "body": "LTX-2.5는 2048x1024에 소리 있는 10초 클립을 22~23초에 만든다.",
+      "mini_headline": "Trainium3 위의 LTX-2.5",
+      "tool": "KeyShot",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "video",
+            "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Hugging Face는 Trainium3 머신(trn3.48xlarge, 64 NeuronCores)을 한 달간 쓰며 Lightricks의 LTX-2.5를 시험했다. 영상과 소리를 함께 만드는 모델이다. 모델을 올리고 나니 2048×1024 해상도에 소리가 붙은 10초 클립이 머신 절반으로 22~23초 만에 나왔다. LTX의 온라인 API(10초 1080p 클립에 23.7초)와 맞먹고, 오히려 한 초쯤 빠르다."
+          },
+          {
+            "t": "p",
+            "x": "입력은 영화 한 편, 곧 스토리보드처럼 숏마다 이름과 프롬프트를 적은 JSON 목록이다. 프롬프트만으로는 숏이 바뀔 때 피사체가 이어지지 않는다. 그래서 숏을 from(앞선 숏의 마지막 프레임에서 시작)과 to(뒤 숏의 첫 프레임에서 끝남)로 잇는다. diffusers 파이프라인 세 개가 모델을 나눠 쓰고, 그 위에 얹은 영화 부분은 Python 약 160줄이다."
+          },
+          {
+            "t": "img",
+            "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+            "cap": "물개 영화의 숏 체인"
+          },
+          {
+            "t": "p",
+            "x": "첫 시도에서는 코어 4개로 960×544 해상도 10초 클립을 만드는 데 약 5분 20초가 걸렸다. 텐서·시퀀스 병렬화(TP-4 × SP-8, 32개 코어)를 적용하고 호스트를 손보자 픽셀이 ~4× 많아졌는데도 22~23초까지 줄었다. 14× 빨라진 셈이다."
+          },
+          {
+            "t": "img",
+            "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+            "cap": "TP-4 × SP-8: 클립 하나에 32개 코어"
+          },
+          {
+            "t": "p",
+            "x": "아직은 초안 수준이다. 모델은 여전히 디테일을 틀리고 숏마다 소리를 따로 만들며, 숏 하나는 최대 20초다. 같은 코드로 실제 로봇·자동차 영상을 첫 초부터 이어 늘릴 수도 있다. 학습 데이터를 만드는 world-model 활용이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Hugging Face runs LTX-2.5\nvideo on AWS Trainium3",
+          "body": "Hugging Face renders a 10-second 2048x1024 LTX-2.5 clip with sound in 22 to 23 seconds on Trainium3 through diffusers.",
+          "mini_headline": "LTX-2.5 on Trainium3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "With a month on a Trainium3 machine (trn3.48xlarge, 64 NeuronCores), Hugging Face tried LTX-2.5 from Lightricks, which generates video and sound together. Once the models were loaded, a 10-second clip with sound at 2048×1024 took 22 to 23 s on half of the machine, matching LTX's online API (23.7 s for a 10-second 1080p clip) and beating it by about a second."
+              },
+              {
+                "t": "p",
+                "x": "The input is a film: a JSON list of shots, each with a name and a prompt, much like a storyboard. Shots are chained with from (start on an earlier shot's last frames) and to (end on a later shot's first frames), since prompts alone do not keep a subject from one shot to the next. Three diffusers pipelines share the models; the film part is about 160 lines of Python on top."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "The seal film's shot chain"
+              },
+              {
+                "t": "p",
+                "x": "The first attempt took about 5 min 20 s for a 10-second clip at 960×544 on 4 cores. Tensor and sequence parallelism (TP-4 × SP-8, 32 cores) plus host fixes brought it to 22 to 23 s at ~4× more pixels, 14× faster."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 32 cores on one clip"
+              },
+              {
+                "t": "p",
+                "x": "What keeps it at drafts: the model still gets details wrong, each shot makes its own sound, and a shot lasts at most 20 s. The same code also extends real robot and car footage from its first second, a world-model use for training data."
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Hugging Face ejecuta LTX-2.5\nen video sobre AWS Trainium3",
+          "body": "Hugging Face genera con diffusers un clip de LTX-2.5 de 10 segundos, 2048x1024 con sonido, en 22 a 23 segundos.",
+          "mini_headline": "LTX-2.5 en Trainium3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Con un mes en una máquina Trainium3 (trn3.48xlarge, 64 NeuronCores), Hugging Face probó LTX-2.5 de Lightricks, que genera video y sonido a la vez. Una vez cargados los modelos, un clip de 10 segundos con sonido a 2048×1024 tardó de 22 a 23 s en la mitad de la máquina, a la par de la API en línea de LTX (23.7 s para un clip de 10 segundos a 1080p) y superándola por cerca de un segundo."
+              },
+              {
+                "t": "p",
+                "x": "La entrada es una película: una lista JSON de planos, cada uno con un nombre y un prompt, muy parecida a un storyboard. Los planos se encadenan con from (empezar en los últimos fotogramas de un plano anterior) y to (terminar en los primeros fotogramas de un plano posterior), ya que los prompts por sí solos no mantienen un sujeto de un plano al siguiente. Tres pipelines de diffusers comparten los modelos; la parte de la película son unas 160 líneas de Python encima."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "La cadena de planos de la película de la foca"
+              },
+              {
+                "t": "p",
+                "x": "El primer intento tardó unos 5 min 20 s en un clip de 10 segundos a 960×544 con 4 núcleos. El paralelismo de tensor y de secuencia (TP-4 × SP-8, 32 núcleos) más ajustes en el host lo llevaron a 22 a 23 s con ~4× más píxeles, 14× más rápido."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 32 núcleos en un solo clip"
+              },
+              {
+                "t": "p",
+                "x": "Lo que lo mantiene en borradores: el modelo todavía falla en detalles, cada plano genera su propio sonido y un plano dura como máximo 20 s. El mismo código también extiende metraje real de robots y coches a partir de su primer segundo, un uso de world-model para datos de entrenamiento."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AWS Trainium3로\nLTX-2.5 영상 생성",
+          "body": "LTX-2.5는 2048x1024에 소리 있는 10초 클립을 22~23초에 만든다.",
+          "mini_headline": "Trainium3 위의 LTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hugging Face는 Trainium3 머신(trn3.48xlarge, 64 NeuronCores)을 한 달간 쓰며 Lightricks의 LTX-2.5를 시험했다. 영상과 소리를 함께 만드는 모델이다. 모델을 올리고 나니 2048×1024 해상도에 소리가 붙은 10초 클립이 머신 절반으로 22~23초 만에 나왔다. LTX의 온라인 API(10초 1080p 클립에 23.7초)와 맞먹고, 오히려 한 초쯤 빠르다."
+              },
+              {
+                "t": "p",
+                "x": "입력은 영화 한 편, 곧 스토리보드처럼 숏마다 이름과 프롬프트를 적은 JSON 목록이다. 프롬프트만으로는 숏이 바뀔 때 피사체가 이어지지 않는다. 그래서 숏을 from(앞선 숏의 마지막 프레임에서 시작)과 to(뒤 숏의 첫 프레임에서 끝남)로 잇는다. diffusers 파이프라인 세 개가 모델을 나눠 쓰고, 그 위에 얹은 영화 부분은 Python 약 160줄이다."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "물개 영화의 숏 체인"
+              },
+              {
+                "t": "p",
+                "x": "첫 시도에서는 코어 4개로 960×544 해상도 10초 클립을 만드는 데 약 5분 20초가 걸렸다. 텐서·시퀀스 병렬화(TP-4 × SP-8, 32개 코어)를 적용하고 호스트를 손보자 픽셀이 ~4× 많아졌는데도 22~23초까지 줄었다. 14× 빨라진 셈이다."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 클립 하나에 32개 코어"
+              },
+              {
+                "t": "p",
+                "x": "아직은 초안 수준이다. 모델은 여전히 디테일을 틀리고 숏마다 소리를 따로 만들며, 숏 하나는 최대 20초다. 같은 코드로 실제 로봇·자동차 영상을 첫 초부터 이어 늘릴 수도 있다. 학습 데이터를 만드는 world-model 활용이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AWS Trainium3で\nLTX-2.5動画生成",
+          "body": "LTX-2.5で音声付き10秒・2048x1024の動画を22〜23秒で生成した。",
+          "mini_headline": "Trainium3でLTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Trainium3マシン(trn3.48xlarge、64 NeuronCores)を一か月使い、Hugging Faceは映像と音声を同時に生成するLightricksのLTX-2.5を試した。モデルを読み込んだ後は、2048×1024で音声付きの10秒クリップがマシンの半分で22〜23秒かかった。これはLTXのオンラインAPI(10秒の1080pクリップで23.7秒)に並び、約一秒上回る。"
+              },
+              {
+                "t": "p",
+                "x": "入力は一本の映画だ。ストーリーボードのように、各ショットに名前とプロンプトを持たせたJSONのリストである。プロンプトだけでは被写体をショットからショットへ保てないため、ショットはfrom(前のショットの最後のフレームから始める)とto(後のショットの最初のフレームで終える)でつなぐ。三つのdiffusersパイプラインがモデルを共有し、映画部分はその上に約160行のPythonで書かれている。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "アザラシの映画のショットチェーン"
+              },
+              {
+                "t": "p",
+                "x": "最初の試みでは、4コアで960×544の10秒クリップに約5分20秒かかった。テンソル並列とシーケンス並列(TP-4 × SP-8、32コア)にホスト側の修正を加え、ピクセル数が~4× 多い状態で22〜23秒まで縮めた。14× の高速化だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 一本のクリップに32コア"
+              },
+              {
+                "t": "p",
+                "x": "まだ下書き段階にとどまる理由は、モデルがいまだに細部を誤ること、ショットごとに別々の音を作ること、ショットは最長20秒であることだ。同じコードは、実際のロボットや車の映像を最初の一秒から延長することもでき、学習データ向けのworld-modelとしての使い方になる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AWS Trainium3上\n跑LTX-2.5视频",
+          "body": "LTX-2.5在Trainium3上用22至23秒生成10秒、2048x1024有声片段。",
+          "mini_headline": "Trainium3上的LTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hugging Face在一台Trainium3机器（trn3.48xlarge，64个NeuronCores）上用了一个月，试用了Lightricks的LTX-2.5，它能同时生成视频和声音。模型加载完成后，在半台机器上生成一段2048×1024、带声音的10秒片段需要22到23秒，与LTX的在线API（10秒1080p片段需23.7秒）相当，还快了约一秒。"
+              },
+              {
+                "t": "p",
+                "x": "输入是一部影片：一个由镜头组成的JSON列表，每个镜头有名称和提示词，很像分镜脚本。由于仅靠提示词无法让主体在镜头之间保持一致，镜头通过from（从前一个镜头的最后几帧开始）和to（在后一个镜头的最初几帧结束）串联起来。三条diffusers管线共享这些模型，影片部分则是在其之上的约160行Python代码。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "海豹影片的镜头链"
+              },
+              {
+                "t": "p",
+                "x": "第一次尝试在4个核心上生成一段960×544的10秒片段，耗时约5分20秒。张量并行与序列并行（TP-4 × SP-8，32个核心）加上主机端修复，使其在像素多出~4× 的情况下缩短到22到23秒，提速14×。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8：32个核心处理一段片段"
+              },
+              {
+                "t": "p",
+                "x": "它仍停留在草稿阶段的原因：模型仍会弄错细节，每个镜头各自生成声音，单个镜头最长20秒。同样的代码还能从第一秒起延展真实的机器人和汽车画面，这是一种为训练数据服务的world-model用法。"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "es": {
+          "headline": "Hugging Face ejecuta LTX-2.5\nen video sobre AWS Trainium3",
+          "body": "Hugging Face genera con diffusers un clip de LTX-2.5 de 10 segundos, 2048x1024 con sonido, en 22 a 23 segundos.",
+          "mini_headline": "LTX-2.5 en Trainium3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Con un mes en una máquina Trainium3 (trn3.48xlarge, 64 NeuronCores), Hugging Face probó LTX-2.5 de Lightricks, que genera video y sonido a la vez. Una vez cargados los modelos, un clip de 10 segundos con sonido a 2048×1024 tardó de 22 a 23 s en la mitad de la máquina, a la par de la API en línea de LTX (23.7 s para un clip de 10 segundos a 1080p) y superándola por cerca de un segundo."
+              },
+              {
+                "t": "p",
+                "x": "La entrada es una película: una lista JSON de planos, cada uno con un nombre y un prompt, muy parecida a un storyboard. Los planos se encadenan con from (empezar en los últimos fotogramas de un plano anterior) y to (terminar en los primeros fotogramas de un plano posterior), ya que los prompts por sí solos no mantienen un sujeto de un plano al siguiente. Tres pipelines de diffusers comparten los modelos; la parte de la película son unas 160 líneas de Python encima."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "La cadena de planos de la película de la foca"
+              },
+              {
+                "t": "p",
+                "x": "El primer intento tardó unos 5 min 20 s en un clip de 10 segundos a 960×544 con 4 núcleos. El paralelismo de tensor y de secuencia (TP-4 × SP-8, 32 núcleos) más ajustes en el host lo llevaron a 22 a 23 s con ~4× más píxeles, 14× más rápido."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 32 núcleos en un solo clip"
+              },
+              {
+                "t": "p",
+                "x": "Lo que lo mantiene en borradores: el modelo todavía falla en detalles, cada plano genera su propio sonido y un plano dura como máximo 20 s. El mismo código también extiende metraje real de robots y coches a partir de su primer segundo, un uso de world-model para datos de entrenamiento."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AWS Trainium3로\nLTX-2.5 영상 생성",
+          "body": "LTX-2.5로 2048x1024 소리 있는 10초 클립을 22~23초에 만든다.",
+          "mini_headline": "Trainium3 위의 LTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Trainium3 머신(trn3.48xlarge, 64 NeuronCores)을 한 달간 쓰면서 Hugging Face는 영상과 소리를 함께 생성하는 Lightricks의 LTX-2.5를 시험했다. 모델을 올린 뒤에는 2048×1024 해상도에 소리가 있는 10초 클립이 머신 절반에서 22~23초 걸렸다. LTX의 온라인 API(10초 1080p 클립에 23.7초)와 맞먹고, 약 한 초 앞선다."
+              },
+              {
+                "t": "p",
+                "x": "입력은 영화 한 편이다. 스토리보드처럼 각 숏의 이름과 프롬프트를 담은 JSON 목록이다. 프롬프트만으로는 한 숏에서 다음 숏으로 피사체가 유지되지 않으므로, 숏은 from(앞선 숏의 마지막 프레임에서 시작)과 to(뒤 숏의 첫 프레임에서 끝남)로 이어진다. 세 개의 diffusers 파이프라인이 모델을 공유하고, 그 위에 얹은 영화 부분은 약 160줄의 Python이다."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "물개 영화의 숏 체인"
+              },
+              {
+                "t": "p",
+                "x": "첫 시도는 4개 코어에서 960×544 해상도의 10초 클립에 약 5분 20초가 걸렸다. 텐서·시퀀스 병렬화(TP-4 × SP-8, 32개 코어)와 호스트 수정으로 픽셀이 ~4× 많아진 상태에서 22~23초까지 줄였다. 14× 빨라진 셈이다."
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 클립 하나에 32개 코어"
+              },
+              {
+                "t": "p",
+                "x": "아직 초안 수준에 머무는 이유는 이렇다. 모델은 여전히 디테일을 틀리고, 숏마다 소리를 따로 만들며, 숏 하나는 최대 20초다. 같은 코드는 실제 로봇·자동차 영상을 첫 초에서부터 이어 늘리기도 한다. 학습 데이터를 위한 world-model 활용이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AWS Trainium3で\nLTX-2.5動画生成",
+          "body": "LTX-2.5で音声付き10秒・2048x1024の動画を22〜23秒で生成した。",
+          "mini_headline": "Trainium3でLTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Trainium3マシン(trn3.48xlarge、64 NeuronCores)を一か月使い、Hugging Faceは映像と音声を同時に生成するLightricksのLTX-2.5を試した。モデルを読み込んだ後は、2048×1024で音声付きの10秒クリップがマシンの半分で22〜23秒かかった。これはLTXのオンラインAPI(10秒の1080pクリップで23.7秒)に並び、約一秒上回る。"
+              },
+              {
+                "t": "p",
+                "x": "入力は一本の映画だ。ストーリーボードのように、各ショットに名前とプロンプトを持たせたJSONのリストである。プロンプトだけでは被写体をショットからショットへ保てないため、ショットはfrom(前のショットの最後のフレームから始める)とto(後のショットの最初のフレームで終える)でつなぐ。三つのdiffusersパイプラインがモデルを共有し、映画部分はその上に約160行のPythonで書かれている。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "アザラシの映画のショットチェーン"
+              },
+              {
+                "t": "p",
+                "x": "最初の試みでは、4コアで960×544の10秒クリップに約5分20秒かかった。テンソル並列とシーケンス並列(TP-4 × SP-8、32コア)にホスト側の修正を加え、ピクセル数が~4× 多い状態で22〜23秒まで縮めた。14× の高速化だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8: 一本のクリップに32コア"
+              },
+              {
+                "t": "p",
+                "x": "まだ下書き段階にとどまる理由は、モデルがいまだに細部を誤ること、ショットごとに別々の音を作ること、ショットは最長20秒であることだ。同じコードは、実際のロボットや車の映像を最初の一秒から延長することもでき、学習データ向けのworld-modelとしての使い方になる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AWS Trainium3上\n跑LTX-2.5视频",
+          "body": "LTX-2.5在Trainium3上用22至23秒生成10秒、2048x1024有声片段。",
+          "mini_headline": "Trainium3上的LTX-2.5",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hugging Face在一台Trainium3机器（trn3.48xlarge，64个NeuronCores）上用了一个月，试用了Lightricks的LTX-2.5，它能同时生成视频和声音。模型加载完成后，在半台机器上生成一段2048×1024、带声音的10秒片段需要22到23秒，与LTX的在线API（10秒1080p片段需23.7秒）相当，还快了约一秒。"
+              },
+              {
+                "t": "p",
+                "x": "输入是一部影片：一个由镜头组成的JSON列表，每个镜头有名称和提示词，很像分镜脚本。由于仅靠提示词无法让主体在镜头之间保持一致，镜头通过from（从前一个镜头的最后几帧开始）和to（在后一个镜头的最初几帧结束）串联起来。三条diffusers管线共享这些模型，影片部分则是在其之上的约160行Python代码。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+                "cap": "海豹影片的镜头链"
+              },
+              {
+                "t": "p",
+                "x": "第一次尝试在4个核心上生成一段960×544的10秒片段，耗时约5分20秒。张量并行与序列并行（TP-4 × SP-8，32个核心）加上主机端修复，使其在像素多出~4× 的情况下缩短到22到23秒，提速14×。"
+              },
+              {
+                "t": "img",
+                "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+                "cap": "TP-4 × SP-8：32个核心处理一段片段"
+              },
+              {
+                "t": "p",
+                "x": "它仍停留在草稿阶段的原因：模型仍会弄错细节，每个镜头各自生成声音，单个镜头最长20秒。同样的代码还能从第一秒起延展真实的机器人和汽车画面，这是一种为训练数据服务的world-model用法。"
               }
             ]
           }

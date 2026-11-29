@@ -12354,6 +12354,142 @@
           "x": "Careless People (Pan Macmillan) author Sarah Wynn-Williams has warned that what she described as “Pangram witch hunts” are unsustainable, calling for greater dialogue between authors, publishers, governments and the technology industry over the use of artificial intelligence."
         }
       ]
+    },
+    "books/knuth-taocp-errata-pause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Donald Knuth, the Stanford University computer scientist who wrote The Art of Computer Programming and created the TeX typesetting system, has stopped reviewing new error reports on his books because AI-assisted submissions have outrun his ability to check them."
+        },
+        {
+          "t": "p",
+          "x": "\"For more than fifty years I've been welcoming reports from readers of errors in my books,\" Knuth wrote in a notice titled \"Moratorium\" on his Stanford website, but \"the rise of LLMs has increased the productivity of my readers so greatly\" that \"the amount of available time is now less than zero.\""
+        },
+        {
+          "t": "p",
+          "x": "Random sampling indicated that \"the vast majority of errors that have been reported in recent weeks are repeats\" of errors already submitted. He \"shall not be able to look at any error reports submitted after 25 November, 2026\" until he has posted an updated list of known errors for the book in question. The list of books accepting reports was empty on Nov. 28; Knuth hopes to add titles soon."
+        },
+        {
+          "t": "p",
+          "x": "Knuth has for decades paid $2.56, which he calls one hexadecimal dollar, to the first finder of each error in his books. The curl project ended its bug bounty program on Jan. 31, 2026, after low-quality AI-generated reports piled up; Knuth's case differs in that the reports are mostly duplicates of real errors — the problem he cites is volume."
+        }
+      ]
+    },
+    "books/gigachat-gogol-dead-souls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Unable to complete his novel Dead Souls, the writer Nikolai Gogol suffered a breakdown and threw part of his manuscript into the fire only days before he died in 1852. Now a Russian artificial intelligence (AI) model has created its own version of the second volume that Gogol burnt, in a bold experiment to test whether AI can capture the spirit and style of a great author."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+          "cap": "Copies of Dead Souls: Revival are displayed during a presentation and book launch at a bookstore in Moscow on Oct. 28."
+        },
+        {
+          "t": "p",
+          "x": "The new book, Dead Souls: Revival, has caught the imagination of some readers while leaving critics cold. Linguists, engineers and historians were all involved in the project by GigaChat, an AI model developed by banking and tech conglomerate Sber. The person in charge, Vladislav Otroshenko, said it had taken about four months for the machine to develop a plausible literary style."
+        },
+        {
+          "t": "p",
+          "x": "“It is a bestseller... Readers are genuinely interested in it,” he said."
+        },
+        {
+          "t": "p",
+          "x": "Igor, a Muscovite who attended the book launch, said it really felt true to the spirit of the original. Larisa, a visitor to the Gogol Museum in Moscow, said there was no way for AI to successfully capture what was lost: “It will not move me and I don’t even want to read it.”"
+        },
+        {
+          "t": "p",
+          "x": "Gogol expert Artyom Nikitin said: “Even if we know the author’s language, style and plot lines, that does not point us to what they will write next.”"
+        }
+      ]
+    },
+    "books/khan-korea-journals-ai-retract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+          "cap": "A university graduate wearing a mortarboard walks through the snow. The photo is unrelated to the article. Reporter Kwon Do-hyun"
+        },
+        {
+          "t": "p",
+          "x": "In September, ‘Economy and Society’, the journal of the Critical Sociology Association, ruled before publication that 1 submitted paper suspected of inappropriately using artificial intelligence (AI) violated research ethics, and announced the finding. The reason was that many cases were found in which the content of the references differed from the actual originals."
+        },
+        {
+          "t": "p",
+          "x": "Last August, the Korea Institute for Health and Social Affairs caught a submitted paper citing literature that does not exist and announced the research ethics violation. This past August, the Cultural Territory Research Institute retracted 1 paper that cited AI-recommended false information without verification, and in May the editorial committee of ‘East and West Studies’ also ruled a paper on China’s space industry ecosystem a fake paper produced with AI and retracted it."
+        },
+        {
+          "t": "p",
+          "x": "Lee Geon-hyeok, president of the Korean Association for Communication and Information Studies and a professor at Changwon National University, said, “(Because of AI) paper submissions are growing exponentially, to the point that editorial committees can hardly handle them,” adding, “In the past we reviewed on the assumption that references were cited properly, but the situation is different now.”"
+        },
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+          "cap": "Notices from academic societies announcing research ethics violations and retractions for papers suspected of ‘AI plagiarism’. Captured from each society’s website"
+        },
+        {
+          "t": "p",
+          "x": "The Critical Sociology Association, the Korea Institute for Health and Social Affairs, the Cultural Territory Research Institute and others have created separate ethics rules requiring that AI be used only as an auxiliary research tool and that its use always be disclosed, but many, such as the Architectural Institute of Korea and the Korean Institute of Information Scientists and Engineers, have no particular ethics rules."
+        },
+        {
+          "t": "p",
+          "x": "Some also point out that academic practices that prize quantitative indicators such as the number of papers and citations are fueling indiscriminate use of AI."
+        }
+      ]
+    },
+    "books/delhi-hc-dabus-authorship": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Delhi High Court on November 26 issued notice on an appeal challenging the Indian Copyright Office’s refusal to recognise an artificial intelligence (AI) system as the author of an artwork, Bar and Bench reported."
+        },
+        {
+          "t": "p",
+          "x": "American computer scientist Stephen L Thaler filed the appeal seeking recognition of his AI system, DABUS, as the author of an artwork titled ‘A Recent Entrance to Paradise’. Justice Purushaindra Kumar Kaurav sought a response and scheduled the next hearing for March 2027."
+        },
+        {
+          "t": "p",
+          "x": "In August 2026, the Copyright Office found that the artwork met the originality requirement under the Copyright Act, 1957, but rejected DABUS’s claim to authorship, attributing it to Thaler because he developed the system. “DABUS is not a natural or juristic person recognised in law and cannot be entered as author,” Registrar of Copyrights Dr. Unnat P Pandit had held."
+        },
+        {
+          "t": "p",
+          "x": "The US Supreme Court declined to hear Thaler’s appeal in March 2026. The case leaves a broader question unresolved: how much human involvement is necessary to claim authorship of an AI-generated work?"
+        }
+      ]
+    },
+    "books/onestory-webtoon-170lang": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
+          "cap": "Photo = Onestory"
+        },
+        {
+          "t": "p",
+          "x": "As Korea's webtoon market expands overseas, efforts to resolve bottlenecks in translation and review with artificial intelligence are gaining pace. According to the '2025 Webtoon Industry Survey', domestic webtoon industry revenue in 2024 was 2조 2,856억 won, up 4.4% from the previous year, and both webtoon platforms and content providers named 'overseas localization support' (54.6%) as what they most need to expand abroad."
+        },
+        {
+          "t": "p",
+          "x": "Onestory, the webtoon and web novel platform of ONE store, plans to use AI to cut the time localization takes. Judging that the existing human-centered translation and review system cannot supply enough titles, it will push a global service of webtoons and web novels with AI automatic translation starting in December."
+        },
+        {
+          "t": "p",
+          "x": "With webtoons, translating only the dialogue in speech bubbles literally makes it hard to fully convey a scene's mood or the relationships between characters. The situation conveyed by the images and the context of the preceding and following episodes must also be understood. At a press conference on the 19th, CEO Jang Hyun-guk laid out a plan to lead the push into global markets using a large language model that understands the overall context of a webtoon."
+        },
+        {
+          "t": "p",
+          "x": "Starting with major languages such as English, Japanese and Chinese, the goal is to expand translation coverage to up to 170 languages through AI models. Creators will also be able to shorten the gap between domestic serialization and overseas release, reaching readers in multiple countries at once with a single work."
+        }
+      ]
     }
   }
 }

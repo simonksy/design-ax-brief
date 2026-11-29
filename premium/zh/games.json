@@ -13130,6 +13130,164 @@
           "x": "KRAFTON的CAIO Kangwook Lee表示：“Raon-1 mini体现了KRAFTON从模型设计到训练亲自掌控每个环节所积累的技术能力。”"
         }
       ]
+    },
+    "games/aws-agentic-arcade-3d": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Agentic Arcade让人亲手探索如何在游戏制作中运用AI，同时把人的创造力放在核心位置。去年的演示亮相六个国家的活动，参与者做出了2,500多款游戏。"
+        },
+        {
+          "t": "p",
+          "x": "今年的版本在AWS re:Invent 2026首次亮相，参与者把自己的游戏存在NFC硬币里，依次走过Build、Play、Grow和Talk四个区域。每个区域都有一组AI智能体与参与者协作，所有决定都由参与者做出。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+          "cap": "re:Invent 2026上的Agentic Arcade 2.0（渲染效果图）"
+        },
+        {
+          "t": "p",
+          "x": "在Build区，Kaze、Hana、Tetsu和Rai四个智能体帮助参与者构思创意，从AI-generated 3D模型中挑选主角和对手，选定封面图和配乐，并在街机上试玩游戏。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+          "cap": "展示动画3D角色制作过程的资产管线"
+        },
+        {
+          "t": "p",
+          "x": "资产管线用Amazon Bedrock上的Claude Sonnet 5.5撰写提示词，用Qwen-Image生成图像，用Hunyuan3D 2.1生成3D模型，用SkinTokens完成绑定。一个审核智能体逐一检查每张图像和每个模型，NVIDIA DGX Spark机器则在本地运行同样的模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+          "cap": "街机上的Zone 2卡丁车竞速游戏"
+        },
+        {
+          "t": "p",
+          "x": "生成、审核、绑定和制作动画等繁重工作由智能体承担。选择什么、重新生成什么、最终发布什么，仍由人掌控。"
+        }
+      ]
+    },
+    "games/ginuwine-sony-beatemup": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+          "cap": "My Ride: The Ginuwine Story Game"
+        },
+        {
+          "t": "p",
+          "x": "'90s R&B巨星Ginuwine刚刚推出了一款以抢劫Sony为题材、由AI-developed的自制游戏。“等我的时候，这个周末大家来玩我的游戏，”他发帖称，“玩法就是从我的唱片公司拿回我的母带，自由地活着，拿回30多年来欠我的东西，看看你们能走多远”"
+        },
+        {
+          "t": "p",
+          "x": "在My Ride: The Ginuwine Story Game中，玩家扮演这位音乐人，突袭Sony Music总部夺回母带。这是一款beat-em-up清版格斗游戏，玩家要在刺耳的警报声中拳打脚踢保安。关卡之间，玩家会在录音室里与Missy Elliott、Timbaland、Magoo、Static Major和Aaliyah的AI-made形象相处。"
+        },
+        {
+          "t": "p",
+          "x": "Ginuwine感谢Anderson Westfield制作了这款游戏，后者毫不讳言自己使用了AI。和常见情况一样，渲染出的画面难以保持物体恒存性：到处都是刚下过雨的水坑，Ginuwine的形象似乎悬浮在离地几英寸的地方。"
+        }
+      ]
+    },
+    "games/boston-gta-duckboats": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+          "cap": "Grand Theft Allston / Sam McGrail"
+        },
+        {
+          "t": "p",
+          "x": "一位软件工程师借助AI和真实地图数据重现了Boston，打造出以这座城市为背景、可以游玩的Grand Theft Auto。"
+        },
+        {
+          "t": "p",
+          "x": "Sam McGrail在GTA 6发售前几周开始开发Grand Theft Allston，起初只是想给亲友做个好玩的项目。"
+        },
+        {
+          "t": "p",
+          "x": "McGrail用AI编程智能体和公开地理数据重现了Boston的街道、公园、水道和建筑，甚至接入了实时天气和航班数据。“我是靠一组AI编程智能体包揽所有繁重工作做出来的，”McGrail对WBZ News Radio说。"
+        },
+        {
+          "t": "p",
+          "x": "游戏中有Fenway Park和Prudential Center等知名地标。玩家还可以偷走Boston Duck Tours的游船、光顾Dunkin’ Donuts、从城里臭名昭著的“cop slide”上滑下，还会遇到野火鸡。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+          "cap": "Grand Theft Allston可通过网页浏览器免费游玩。"
+        },
+        {
+          "t": "p",
+          "x": "McGrail的妻子把游戏分享到Reddit上，开玩笑地称之为GTA 7。截至11月25日，已有多达4,500人探索了他打造的虚拟Boston。McGrail正根据玩家反馈继续开发，计划把地图扩展到周边城市，并更细致地重现当地大学。"
+        }
+      ]
+    },
+    "games/crack-gstar-sponsor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "在「G-STAR 2026」上，以往一直由韩国大型游戏公司担任的主赞助商，今年首次由非游戏企业——AI角色聊天服务「Crack」担任。Crack在日本以「キャラぷ」、在美国以「OOC」的服务名运营。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "运营该服务的是韩国生成式AI初创公司Wrtn Technologies。据日本法人代表增田良平介绍，韩国、日本、美国的销售额合计增长到了14至15倍。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+          "cap": "Wrtn Technologies日本法人代表 增田良平"
+        },
+        {
+          "t": "p",
+          "x": "キャラぷ禁止一切二次创作（NG），并每天对所有公开作品进行全面检查。「キャラぷ原创」会收购用户创作的角色，除一次性费用外还支付部分收益，上限为每1个角色（含系列）1亿日元。"
+        },
+        {
+          "t": "p",
+          "x": "对话内容加密保存，运营方原则上不会查看。后台使用外部LLM，据称各家LLM都设置为不进行学习。选择聊天模式后，会以指定模型运行，中途不会切换到更便宜的模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+          "cap": ""
+        }
+      ]
+    },
+    "games/ue59-preview2-alltoolsets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Epic Games发布了Unreal Engine 5.9 Preview 2，在浏览器游戏、AI-assisted开发工作流、渲染、动画和影视级制作方面带来改进。该版本建立在首个5.9 Preview之上，后者引入了实验性的WebAssembly与WebGPU支持，以及多款AI-powered开发工具。"
+        },
+        {
+          "t": "p",
+          "x": "此前，开发者至少需要一个C++类才能将项目打包到网页端。Preview 2取消了这一限制，Blueprint-only项目也能以网页浏览器为目标平台。它还支持将浏览器游戏安装为Progressive Web Apps（PWAs），并加入64-bit WebAssembly（wasm64）以及超过2 GB的内存堆。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
+          "cap": "Unreal Engine 5.9借助WebGPU实现硬件加速图形，借助WebAssembly在浏览器中运行；Preview 2将支持扩展到Blueprint-only项目。"
+        },
+        {
+          "t": "p",
+          "x": "此次更新默认启用AllToolsets插件，已连接的AI智能体无需额外设置，即可使用Unreal Engine 5扩展后的编辑器工具集，涵盖Blueprint编辑、资源管理、场景操作、调试和性能分析。Epic还改进了Model Context Protocol（MCP）集成，为AI-assisted的Blueprint编辑增加了更多保护措施，并扩展了Python脚本功能。实验性的Unreal Canvas工作区将传统内容创作与来自外部生成服务的AI-generated图像、视频和3D网格结合在一起。"
+        },
+        {
+          "t": "p",
+          "x": "Epic表示，在部分场景下，Movie Render Graph执行图展平的速度现在快了约30倍。Unreal Engine 5.9仍处于预览阶段，不建议用于正式制作。"
+        }
+      ]
     }
   }
 }

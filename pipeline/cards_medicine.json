@@ -1,273 +1,323 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "medicine",
   "cards": [
     {
-      "id": "snuh-cxr-osteoporosis-fracture",
-      "source_lang": "en",
+      "id": "medicine-kmle-ai-cheating",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "흉부 X선, FRAX보다\n골다공증 골절 예측 우위",
-      "body": "흉부 X선 딥러닝이 C-index 0.843으로 FRAX(0.779)를 앞섰다.",
-      "mini_headline": "흉부 X선으로 골절 위험 포착",
+      "headline": "의사국시 AI 부정 의혹\n시험장에 전파탐지기",
+      "body": "법규 과목 만점자가 137명으로 늘자 복지부가 시험장에 전파탐지기를 들였다.",
+      "mini_headline": "국시 AI 치팅 의혹",
       "tool": "Medicine",
-      "source": "NEJM AI",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
+      "source": "메디게이트뉴스",
+      "url": "https://www.medigatenews.com/news/2483378747",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "골밀도(BMD)와 골절위험평가도구(FRAX)는 골감소증 구간에서 골절 위험을 제대로 잡아내지 못한다. 골절 부담의 상당 부분이 바로 이 구간에서 생긴다. 일상적으로 찍는 흉부 X선에는 골절 위험 정보가 담겨 있을 수 있고, 그렇다면 추가 촬영 없이도 이 빈틈을 기회적으로 메울 수 있다."
+            "t": "img",
+            "src": "https://medigatenews.com/file/news/547046",
+            "cap": "보건복지부 정은경 장관. 사진=보건복지부"
           },
           {
             "t": "p",
-            "x": "서울대병원 연구진은 한 상급종합병원 성인 53,109명의 데이터로 합성곱 신경망 생존 모델을 만들고, 독립된 두 기관의 환자 85,284명으로 외부 검증했다. 참가자는 모두 이중에너지 X선 흡수계측 검사 전후 1년 안에 흉부 X선을 찍었다."
+            "x": "인공지능(AI)을 활용한 시험 부정행위 논란이 의사 국가시험으로 번지고 있다. 정부가 전파탐지기와 가운형 전신 가리개 등을 도입하며 보건의료인 국가시험 관리 강화에 나섰다. 보건복지부 정은경 장관은 28일 서울 용산철도고등학교에서 치러진 제54회 치과기공사 국가시험 현장을 방문해 스마트기기 부정행위 방지 대책의 이행 상황을 점검했다."
           },
           {
             "t": "p",
-            "x": "외부 검증 코호트에서 딥러닝 모델은 C-index 0.843, 중도절단 보정 10년 AUROC 0.855로 BMD를 포함한 FRAX(C-index 0.779, 10년 AUROC 0.785)를 넘어섰다. 모델에 FRAX를 더해도 판별력은 별로 나아지지 않았다(C-index 0.847)."
+            "x": "최근 의사국시 보건의약관계법규 과목 만점자가 4년 전 20명에서 최근 137명으로 늘었다는 보도와 함께 일부 학생들이 AI를 활용한 부정행위 가능성이 제기되고 있다. 국시원은 만점자 수 증가는 인정하면서도, 시험 난이도와 응시자 수 등 다양한 요인을 고려해야 한다며 AI 활용 부정행위를 의심하기는 어렵다는 입장을 밝혔다."
           },
           {
             "t": "p",
-            "x": "골감소증 하위군(n=35,358)에서도 모델의 10년 AUROC는 0.779로, BMD를 포함한 FRAX(0.659)보다 높았다. 이 우위는 골절 유형과 BMD 범주를 가리지 않고 일관됐다. 다만 참가자가 모두 골밀도 검사를 의뢰받은 환자였던 만큼, 절대 위험과 환자 발견 추정치는 선별되지 않은 일반 흉부 촬영 집단에서 전향적으로 다시 따져 봐야 한다."
+            "x": "복지부는 28일 시행된 1·2급 응급구조사, 치과기공사, 의지·보조기기사 등 4종의 국가시험부터 강화된 대책을 적용했다. 전국 9개 시·도, 23개 시험장에서 약 4000명이 응시했다. 주요 대책은 전자기기 완전 수거, 전파탐지기 비치·운용, 응시자 무작위 전화연락 확인, 가운형 전신 가리개 시범 도입이다. 배경은 최근 주요 국가시험에서 스마트안경과 초소형 카메라 등 첨단기기를 이용한 부정행위가 적발됐다는 점이며, 의사국시의 AI 부정행위 적발 사례를 별도로 제시하지는 않았다."
+          },
+          {
+            "t": "p",
+            "x": "정 장관은 내년 초 의사·한의사·간호사 등 주요 국가시험을 앞두고 “시험 결과를 정밀 분석하여 부정행위 의심 사례를 철저히 조사하고, 적발 시 엄정하게 처리하는 등 사후 관리 체계를 빈틈없이 가동해 달라”고 당부했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Chest X-rays outpredict FRAX\nfor osteoporotic fractures",
-          "body": "A deep-learning model on routine chest X-rays beat FRAX with bone density, reaching a C-index of 0.843 versus 0.779.",
-          "mini_headline": "Chest X-rays flag fracture risk",
+        "ko": {
+          "headline": "의사국시 AI 부정 의혹\n시험장에 전파탐지기",
+          "body": "법규 과목 만점자가 137명으로 늘자 복지부가 시험장에 전파탐지기를 들였다.",
+          "mini_headline": "국시 AI 치팅 의혹",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Bone mineral density (BMD) and the Fracture Risk Assessment Tool (FRAX) incompletely capture fracture risk in the osteopenic range, where much of the fracture burden occurs. Routine chest radiographs may contain information relevant to fracture risk, offering a potential opportunistic complement without additional imaging burden."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "보건복지부 정은경 장관. 사진=보건복지부"
               },
               {
                 "t": "p",
-                "x": "Researchers at Seoul National University Hospital developed a convolutional neural network survival model in 53,109 adults at a tertiary hospital and externally validated it in 85,284 patients from two independent institutions. All participants had a chest radiograph within 1 year of a dual-energy X-ray absorptiometry scan."
+                "x": "인공지능(AI)을 활용한 시험 부정행위 논란이 의사 국가시험으로 번지고 있다. 정부가 전파탐지기와 가운형 전신 가리개 등을 도입하며 보건의료인 국가시험 관리 강화에 나섰다. 보건복지부 정은경 장관은 28일 서울 용산철도고등학교에서 치러진 제54회 치과기공사 국가시험 현장을 방문해 스마트기기 부정행위 방지 대책의 이행 상황을 점검했다."
               },
               {
                 "t": "p",
-                "x": "In the external validation cohorts, the deep-learning model achieved a C-index of 0.843 and a censoring-adjusted 10-year AUROC of 0.855, higher than FRAX with BMD (C-index 0.779; 10-year AUROC 0.785). Adding FRAX to the model did not meaningfully improve discrimination (C-index 0.847)."
+                "x": "최근 의사국시 보건의약관계법규 과목 만점자가 4년 전 20명에서 최근 137명으로 늘었다는 보도와 함께 일부 학생들이 AI를 활용한 부정행위 가능성이 제기되고 있다. 국시원은 만점자 수 증가는 인정하면서도, 시험 난이도와 응시자 수 등 다양한 요인을 고려해야 한다며 AI 활용 부정행위를 의심하기는 어렵다는 입장을 밝혔다."
               },
               {
                 "t": "p",
-                "x": "In the osteopenia subgroup (n=35,358), the model achieved a 10-year AUROC of 0.779 versus 0.659 for FRAX with BMD, an advantage consistent across fracture types and BMD categories. Because all participants had been referred for densitometry, absolute-risk and case-finding estimates require prospective evaluation in an unselected routine-radiography population."
+                "x": "복지부는 28일 시행된 1·2급 응급구조사, 치과기공사, 의지·보조기기사 등 4종의 국가시험부터 강화된 대책을 적용했다. 전국 9개 시·도, 23개 시험장에서 약 4000명이 응시했다. 주요 대책은 전자기기 완전 수거, 전파탐지기 비치·운용, 응시자 무작위 전화연락 확인, 가운형 전신 가리개 시범 도입이다. 배경은 최근 주요 국가시험에서 스마트안경과 초소형 카메라 등 첨단기기를 이용한 부정행위가 적발됐다는 점이며, 의사국시의 AI 부정행위 적발 사례를 별도로 제시하지는 않았다."
+              },
+              {
+                "t": "p",
+                "x": "정 장관은 내년 초 의사·한의사·간호사 등 주요 국가시험을 앞두고 “시험 결과를 정밀 분석하여 부정행위 의심 사례를 철저히 조사하고, 적발 시 엄정하게 처리하는 등 사후 관리 체계를 빈틈없이 가동해 달라”고 당부했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "흉부 X선, FRAX보다\n골다공증 골절 예측 우위",
-          "body": "흉부 X선 딥러닝이 C-index 0.843으로 FRAX(0.779)를 앞섰다.",
-          "mini_headline": "흉부 X선으로 골절 위험 포착",
+        "en": {
+          "headline": "AI cheating fears hit med exam\nRadio detectors at exam sites",
+          "body": "After perfect scores in the law subject rose to 137, the health ministry brought radio detectors into exam halls.",
+          "mini_headline": "AI cheating fears in med exam",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "골밀도(BMD)와 골절위험평가도구(FRAX)는 골감소증 구간에서 골절 위험을 제대로 잡아내지 못한다. 골절 부담의 상당 부분이 바로 이 구간에서 생긴다. 일상적으로 찍는 흉부 X선에는 골절 위험 정보가 담겨 있을 수 있고, 그렇다면 추가 촬영 없이도 이 빈틈을 기회적으로 메울 수 있다."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "Minister of Health and Welfare Jeong Eun-kyeong. Photo: Ministry of Health and Welfare"
               },
               {
                 "t": "p",
-                "x": "서울대병원 연구진은 한 상급종합병원 성인 53,109명의 데이터로 합성곱 신경망 생존 모델을 만들고, 독립된 두 기관의 환자 85,284명으로 외부 검증했다. 참가자는 모두 이중에너지 X선 흡수계측 검사 전후 1년 안에 흉부 X선을 찍었다."
+                "x": "Controversy over exam cheating using artificial intelligence (AI) is spreading to the national medical licensing exam. The government has moved to tighten management of national exams for health professionals, introducing radio-wave detectors and gown-style full-body screens, among other measures. Minister of Health and Welfare Jeong Eun-kyeong visited the site of the 54th national dental technician exam, held on the 28th at Yongsan Railroad High School in Seoul, to check how measures against cheating with smart devices are being carried out."
               },
               {
                 "t": "p",
-                "x": "외부 검증 코호트에서 딥러닝 모델은 C-index 0.843, 중도절단 보정 10년 AUROC 0.855로 BMD를 포함한 FRAX(C-index 0.779, 10년 AUROC 0.785)를 넘어섰다. 모델에 FRAX를 더해도 판별력은 별로 나아지지 않았다(C-index 0.847)."
+                "x": "Reports say the number of perfect scorers in the health and medical law subject of the medical licensing exam has risen from 20 people 4 years ago to 137 recently, and the possibility that some students cheated using AI has been raised. The Korea Health Personnel Licensing Examination Institute acknowledged the rise in perfect scorers but said various factors such as exam difficulty and the number of examinees must be considered, and that it is hard to suspect cheating with AI."
               },
               {
                 "t": "p",
-                "x": "골감소증 하위군(n=35,358)에서도 모델의 10년 AUROC는 0.779로, BMD를 포함한 FRAX(0.659)보다 높았다. 이 우위는 골절 유형과 BMD 범주를 가리지 않고 일관됐다. 다만 참가자가 모두 골밀도 검사를 의뢰받은 환자였던 만큼, 절대 위험과 환자 발견 추정치는 선별되지 않은 일반 흉부 촬영 집단에서 전향적으로 다시 따져 봐야 한다."
+                "x": "The ministry applied the strengthened measures starting with 4 types of national exams held on the 28th, including level 1 and 2 emergency medical technician, dental technician, and prosthetist-orthotist exams. About 4000 people sat the exams at 23 sites in 9 cities and provinces nationwide. The main measures are full collection of electronic devices, placement and operation of radio-wave detectors, random phone-call checks on examinees, and a pilot of gown-style full-body screens. The ministry cited recent cases in major national exams where cheating with advanced devices such as smart glasses and micro cameras was caught, but did not present any separate case of AI cheating detected in the medical licensing exam."
+              },
+              {
+                "t": "p",
+                "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "胸部X線がFRAX超え\n骨粗鬆症骨折を予測",
-          "body": "胸部X線の深層学習がC-index 0.843で骨密度併用FRAXの0.779を上回った。",
-          "mini_headline": "胸部X線で骨折リスクを検出",
+          "headline": "医師国試にAI不正疑惑\n試験場に電波探知機",
+          "body": "法規科目の満点者が137人に増え、保健福祉部が試験場に電波探知機を導入した。",
+          "mini_headline": "国試AI不正疑惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "骨密度(BMD)と骨折リスク評価ツール(FRAX)は、骨折負担の多くが生じる骨減少症の範囲で骨折リスクを十分に捉えきれない。日常的に撮影される胸部X線写真には骨折リスクに関わる情報が含まれている可能性があり、追加の撮影負担なしに機会的に補完できる見込みがある。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "保健福祉部の鄭銀敬長官。写真=保健福祉部"
               },
               {
                 "t": "p",
-                "x": "ソウル大学病院の研究チームは、三次医療機関の成人53,109人で畳み込みニューラルネットワークによる生存モデルを開発し、独立した2つの施設の患者85,284人で外部検証した。全参加者は二重エネルギーX線吸収測定法による検査の前後1年以内に胸部X線を撮影していた。"
+                "x": "人工知能（AI）を使った試験不正をめぐる論争が、医師国家試験にまで広がっている。政府は電波探知機やガウン型の全身ついたてなどを導入し、保健医療人国家試験の管理強化に乗り出した。保健福祉部の鄭銀敬長官は28日、ソウルの龍山鉄道高校で行われた第54回歯科技工士国家試験の会場を訪れ、スマート機器による不正防止対策の実施状況を点検した。"
               },
               {
                 "t": "p",
-                "x": "外部検証コホートで深層学習モデルはC-index 0.843、打ち切り補正後の10年AUROC 0.855を達成し、BMD併用FRAX(C-index 0.779、10年AUROC 0.785)を上回った。モデルにFRAXを加えても識別能は意味のある改善を示さなかった(C-index 0.847)。"
+                "x": "医師国試の保健医薬関係法規科目の満点者が4年前の20人から最近137人に増えたとの報道とともに、一部の学生がAIを使って不正をした可能性が指摘されている。国試院は満点者数の増加は認めつつも、試験の難易度や受験者数などさまざまな要因を考慮すべきだとして、AIを使った不正を疑うのは難しいとの立場を示した。"
               },
               {
                 "t": "p",
-                "x": "骨減少症サブグループ(n=35,358)では、モデルの10年AUROCは0.779で、BMD併用FRAXの0.659を上回り、この優位性は骨折の種類やBMDカテゴリーを問わず一貫していた。ただし全参加者が骨密度検査に紹介された患者であるため、絶対リスクや症例発見の推定には、選別されていない通常の胸部撮影集団での前向き評価が必要だ。"
+                "x": "保健福祉部は28日に実施された1・2級救急救命士、歯科技工士、義肢装具士など4種の国家試験から強化策を適用した。全国9つの市・道、23の試験場で約4000人が受験した。主な対策は電子機器の完全回収、電波探知機の配置・運用、受験者への無作為の電話確認、ガウン型全身ついたての試験導入である。背景には最近の主要国家試験でスマートグラスや超小型カメラなどの先端機器を使った不正が摘発されたことがあり、医師国試でのAI不正の摘発事例は別途示さなかった。"
+              },
+              {
+                "t": "p",
+                "x": "鄭長官は来年初めの医師・韓医師・看護師など主要国家試験を前に、「試験結果を精密に分析して不正が疑われる事例を徹底的に調査し、摘発時には厳正に処理するなど、事後管理体制を隙なく稼働させてほしい」と求めた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "胸部X光预测骨质疏松骨折\n表现超过FRAX",
-          "body": "常规胸片深度学习模型C-index达0.843，优于结合骨密度的FRAX的0.779。",
-          "mini_headline": "胸片可提示骨折风险",
+          "headline": "医师国考陷AI作弊疑云\n考场配备电波探测器",
+          "body": "法规科目满分者增至137人，保健福祉部在考场引入电波探测器。",
+          "mini_headline": "国考AI作弊疑云",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "骨密度（BMD）和骨折风险评估工具（FRAX）对骨量减少范围内骨折风险的刻画并不完整，而大部分骨折负担恰恰发生在这一范围。常规胸片可能包含与骨折风险相关的信息，有望在不增加额外影像负担的情况下提供机会性补充。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
               },
               {
                 "t": "p",
-                "x": "首尔大学医院的研究人员在一家三级医院的53,109名成人中开发了卷积神经网络生存模型，并在来自两家独立机构的85,284名患者中进行了外部验证。所有参与者均在双能X线吸收测定扫描前后1年内拍过胸片。"
+                "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
               },
               {
                 "t": "p",
-                "x": "在外部验证队列中，深度学习模型的C-index为0.843，经删失校正的10年AUROC为0.855，高于结合BMD的FRAX（C-index 0.779；10年AUROC 0.785）。在模型中加入FRAX并未明显提升区分度（C-index 0.847）。"
+                "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
               },
               {
                 "t": "p",
-                "x": "在骨量减少亚组（n=35,358）中，模型的10年AUROC为0.779，结合BMD的FRAX为0.659，这一优势在不同骨折类型和BMD类别中均保持一致。由于所有参与者均为转诊接受骨密度检查的患者，绝对风险和病例发现的估计仍需在未经筛选的常规胸片人群中进行前瞻性评估。"
+                "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+              },
+              {
+                "t": "p",
+                "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Radiografías de tórax superan\na FRAX al predecir fracturas",
-          "body": "Un modelo de aprendizaje profundo sobre radiografías de tórax alcanzó un C-index de 0.843, frente a 0.779 de FRAX.",
-          "mini_headline": "Las radiografías de tórax señalan el riesgo de fractura",
+          "headline": "Sospechas de trampas con AI\ny detectores en examen médico",
+          "body": "Tras subir a 137 los puntajes perfectos en la materia de leyes, el Gobierno llevó detectores de ondas a las sedes.",
+          "mini_headline": "Sospechas de trampa con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La densidad mineral ósea (BMD) y la herramienta de evaluación del riesgo de fractura (FRAX) captan de forma incompleta el riesgo de fractura en el rango de osteopenia, donde se concentra buena parte de la carga de fracturas. Las radiografías de tórax rutinarias pueden contener información relevante para ese riesgo y ofrecer un complemento oportunista sin carga adicional de imágenes."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "Jeong Eun-kyeong, ministra de Salud y Bienestar. Foto: Ministerio de Salud y Bienestar"
               },
               {
                 "t": "p",
-                "x": "Investigadores del Hospital de la Universidad Nacional de Seúl desarrollaron un modelo de supervivencia basado en una red neuronal convolucional en 53,109 adultos de un hospital terciario y lo validaron externamente en 85,284 pacientes de dos instituciones independientes. Todos los participantes tenían una radiografía de tórax tomada dentro de 1 año de una densitometría por absorciometría de rayos X de energía dual."
+                "x": "La polémica por las trampas en exámenes con inteligencia artificial (AI) se extiende al examen nacional de medicina. El Gobierno ha comenzado a reforzar la gestión de los exámenes nacionales para profesionales de la salud con detectores de ondas de radio y biombos de cuerpo entero tipo bata, entre otras medidas. La ministra de Salud y Bienestar, Jeong Eun-kyeong, visitó el día 28 la sede del 54.º examen nacional de técnicos dentales, celebrado en la Escuela Secundaria Ferroviaria de Yongsan, en Seúl, para revisar la aplicación de las medidas contra las trampas con dispositivos inteligentes."
               },
               {
                 "t": "p",
-                "x": "En las cohortes de validación externa, el modelo de aprendizaje profundo alcanzó un C-index de 0.843 y un AUROC a 10 años ajustado por censura de 0.855, superior a FRAX con BMD (C-index 0.779; AUROC a 10 años 0.785). Añadir FRAX al modelo no mejoró de forma relevante la discriminación (C-index 0.847)."
+                "x": "Según informes recientes, el número de personas con puntuación perfecta en la materia de legislación sanitaria y farmacéutica del examen de medicina pasó de 20 hace 4 años a 137 recientemente, y se plantea la posibilidad de que algunos estudiantes hayan hecho trampa con AI. El instituto de exámenes reconoció el aumento de puntuaciones perfectas, pero afirmó que deben considerarse diversos factores, como la dificultad del examen y el número de aspirantes, por lo que es difícil sospechar trampas con AI."
               },
               {
                 "t": "p",
-                "x": "En el subgrupo con osteopenia (n=35,358), el modelo logró un AUROC a 10 años de 0.779 frente a 0.659 de FRAX con BMD, una ventaja constante en todos los tipos de fractura y categorías de BMD. Como todos los participantes habían sido derivados a densitometría, las estimaciones de riesgo absoluto y de detección de casos requieren una evaluación prospectiva en una población no seleccionada de radiografía rutinaria."
+                "x": "El ministerio aplicó las medidas reforzadas a partir de 4 tipos de exámenes nacionales celebrados el día 28, entre ellos los de técnico en emergencias de nivel 1 y 2, técnico dental y técnico en prótesis y ortesis. Unas 4000 personas se presentaron en 23 sedes de 9 ciudades y provincias del país. Las principales medidas son la recogida total de dispositivos electrónicos, la instalación y operación de detectores de ondas de radio, la verificación aleatoria de aspirantes por llamada telefónica y la prueba piloto de biombos de cuerpo entero tipo bata. El motivo es que en exámenes nacionales recientes se detectaron trampas con dispositivos avanzados como gafas inteligentes y cámaras diminutas; el ministerio no presentó casos concretos de trampas con AI detectadas en el examen de medicina."
+              },
+              {
+                "t": "p",
+                "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "흉부 X선, FRAX보다\n골다공증 골절 예측 우위",
-          "body": "흉부 X선 딥러닝이 C-index 0.843으로 FRAX(0.779)를 앞섰다.",
-          "mini_headline": "흉부 X선으로 골절 위험 포착",
+        "en": {
+          "headline": "AI cheating fears hit med exam\nRadio detectors at exam sites",
+          "body": "After perfect scores in the law subject rose to 137, the health ministry brought radio detectors into exam halls.",
+          "mini_headline": "AI cheating fears in med exam",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "골밀도(BMD)와 골절위험평가도구(FRAX)는 골절 부담의 상당 부분이 발생하는 골감소증 구간에서 골절 위험을 충분히 포착하지 못한다. 일상적으로 찍는 흉부 X선에는 골절 위험과 관련된 정보가 담겨 있을 수 있어, 추가 촬영 부담 없이 기회적으로 이를 보완할 가능성이 있다."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "Minister of Health and Welfare Jeong Eun-kyeong. Photo: Ministry of Health and Welfare"
               },
               {
                 "t": "p",
-                "x": "서울대병원 연구진은 한 상급종합병원의 성인 53,109명을 대상으로 합성곱 신경망 생존 모델을 개발하고, 독립된 두 기관의 환자 85,284명에게서 외부 검증했다. 모든 참가자는 이중에너지 X선 흡수계측 검사 전후 1년 이내에 흉부 X선을 촬영했다."
+                "x": "Controversy over exam cheating using artificial intelligence (AI) is spreading to the national medical licensing exam. The government has moved to tighten management of national exams for health professionals, introducing radio-wave detectors and gown-style full-body screens, among other measures. Minister of Health and Welfare Jeong Eun-kyeong visited the site of the 54th national dental technician exam, held on the 28th at Yongsan Railroad High School in Seoul, to check how measures against cheating with smart devices are being carried out."
               },
               {
                 "t": "p",
-                "x": "외부 검증 코호트에서 딥러닝 모델은 C-index 0.843, 중도절단 보정 10년 AUROC 0.855를 기록해 BMD를 포함한 FRAX(C-index 0.779, 10년 AUROC 0.785)보다 높았다. 모델에 FRAX를 더해도 판별력은 의미 있게 나아지지 않았다(C-index 0.847)."
+                "x": "Reports say the number of perfect scorers in the health and medical law subject of the medical licensing exam has risen from 20 people 4 years ago to 137 recently, and the possibility that some students cheated using AI has been raised. The Korea Health Personnel Licensing Examination Institute acknowledged the rise in perfect scorers but said various factors such as exam difficulty and the number of examinees must be considered, and that it is hard to suspect cheating with AI."
               },
               {
                 "t": "p",
-                "x": "골감소증 하위군(n=35,358)에서 모델의 10년 AUROC는 0.779로 BMD를 포함한 FRAX의 0.659보다 높았고, 이 우위는 골절 유형과 BMD 범주 전반에서 일관됐다. 다만 모든 참가자가 골밀도 검사를 의뢰받은 환자였으므로, 절대 위험과 환자 발견 추정치는 선별되지 않은 일반 흉부 촬영 집단에서 전향적으로 평가해야 한다."
+                "x": "The ministry applied the strengthened measures starting with 4 types of national exams held on the 28th, including level 1 and 2 emergency medical technician, dental technician, and prosthetist-orthotist exams. About 4000 people sat the exams at 23 sites in 9 cities and provinces nationwide. The main measures are full collection of electronic devices, placement and operation of radio-wave detectors, random phone-call checks on examinees, and a pilot of gown-style full-body screens. The ministry cited recent cases in major national exams where cheating with advanced devices such as smart glasses and micro cameras was caught, but did not present any separate case of AI cheating detected in the medical licensing exam."
+              },
+              {
+                "t": "p",
+                "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "胸部X線がFRAX超え\n骨粗鬆症骨折を予測",
-          "body": "胸部X線の深層学習がC-index 0.843で骨密度併用FRAXの0.779を上回った。",
-          "mini_headline": "胸部X線で骨折リスクを検出",
+          "headline": "医師国試にAI不正疑惑\n試験場に電波探知機",
+          "body": "法規科目の満点者が137人に増え、保健福祉部が試験場に電波探知機を導入した。",
+          "mini_headline": "国試AI不正疑惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "骨密度(BMD)と骨折リスク評価ツール(FRAX)は、骨折負担の多くが生じる骨減少症の範囲で骨折リスクを十分に捉えきれない。日常的に撮影される胸部X線写真には骨折リスクに関わる情報が含まれている可能性があり、追加の撮影負担なしに機会的に補完できる見込みがある。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "保健福祉部の鄭銀敬長官。写真=保健福祉部"
               },
               {
                 "t": "p",
-                "x": "ソウル大学病院の研究チームは、三次医療機関の成人53,109人で畳み込みニューラルネットワークによる生存モデルを開発し、独立した2つの施設の患者85,284人で外部検証した。全参加者は二重エネルギーX線吸収測定法による検査の前後1年以内に胸部X線を撮影していた。"
+                "x": "人工知能（AI）を使った試験不正をめぐる論争が、医師国家試験にまで広がっている。政府は電波探知機やガウン型の全身ついたてなどを導入し、保健医療人国家試験の管理強化に乗り出した。保健福祉部の鄭銀敬長官は28日、ソウルの龍山鉄道高校で行われた第54回歯科技工士国家試験の会場を訪れ、スマート機器による不正防止対策の実施状況を点検した。"
               },
               {
                 "t": "p",
-                "x": "外部検証コホートで深層学習モデルはC-index 0.843、打ち切り補正後の10年AUROC 0.855を達成し、BMD併用FRAX(C-index 0.779、10年AUROC 0.785)を上回った。モデルにFRAXを加えても識別能は意味のある改善を示さなかった(C-index 0.847)。"
+                "x": "医師国試の保健医薬関係法規科目の満点者が4年前の20人から最近137人に増えたとの報道とともに、一部の学生がAIを使って不正をした可能性が指摘されている。国試院は満点者数の増加は認めつつも、試験の難易度や受験者数などさまざまな要因を考慮すべきだとして、AIを使った不正を疑うのは難しいとの立場を示した。"
               },
               {
                 "t": "p",
-                "x": "骨減少症サブグループ(n=35,358)では、モデルの10年AUROCは0.779で、BMD併用FRAXの0.659を上回り、この優位性は骨折の種類やBMDカテゴリーを問わず一貫していた。ただし全参加者が骨密度検査に紹介された患者であるため、絶対リスクや症例発見の推定には、選別されていない通常の胸部撮影集団での前向き評価が必要だ。"
+                "x": "保健福祉部は28日に実施された1・2級救急救命士、歯科技工士、義肢装具士など4種の国家試験から強化策を適用した。全国9つの市・道、23の試験場で約4000人が受験した。主な対策は電子機器の完全回収、電波探知機の配置・運用、受験者への無作為の電話確認、ガウン型全身ついたての試験導入である。背景には最近の主要国家試験でスマートグラスや超小型カメラなどの先端機器を使った不正が摘発されたことがあり、医師国試でのAI不正の摘発事例は別途示さなかった。"
+              },
+              {
+                "t": "p",
+                "x": "鄭長官は来年初めの医師・韓医師・看護師など主要国家試験を前に、「試験結果を精密に分析して不正が疑われる事例を徹底的に調査し、摘発時には厳正に処理するなど、事後管理体制を隙なく稼働させてほしい」と求めた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "胸部X光预测骨质疏松骨折\n表现超过FRAX",
-          "body": "常规胸片深度学习模型C-index达0.843，优于结合骨密度的FRAX的0.779。",
-          "mini_headline": "胸片可提示骨折风险",
+          "headline": "医师国考陷AI作弊疑云\n考场配备电波探测器",
+          "body": "法规科目满分者增至137人，保健福祉部在考场引入电波探测器。",
+          "mini_headline": "国考AI作弊疑云",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "骨密度（BMD）和骨折风险评估工具（FRAX）对骨量减少范围内骨折风险的刻画并不完整，而大部分骨折负担恰恰发生在这一范围。常规胸片可能包含与骨折风险相关的信息，有望在不增加额外影像负担的情况下提供机会性补充。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
               },
               {
                 "t": "p",
-                "x": "首尔大学医院的研究人员在一家三级医院的53,109名成人中开发了卷积神经网络生存模型，并在来自两家独立机构的85,284名患者中进行了外部验证。所有参与者均在双能X线吸收测定扫描前后1年内拍过胸片。"
+                "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
               },
               {
                 "t": "p",
-                "x": "在外部验证队列中，深度学习模型的C-index为0.843，经删失校正的10年AUROC为0.855，高于结合BMD的FRAX（C-index 0.779；10年AUROC 0.785）。在模型中加入FRAX并未明显提升区分度（C-index 0.847）。"
+                "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
               },
               {
                 "t": "p",
-                "x": "在骨量减少亚组（n=35,358）中，模型的10年AUROC为0.779，结合BMD的FRAX为0.659，这一优势在不同骨折类型和BMD类别中均保持一致。由于所有参与者均为转诊接受骨密度检查的患者，绝对风险和病例发现的估计仍需在未经筛选的常规胸片人群中进行前瞻性评估。"
+                "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+              },
+              {
+                "t": "p",
+                "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Radiografías de tórax superan\na FRAX al predecir fracturas",
-          "body": "Un modelo de aprendizaje profundo sobre radiografías de tórax alcanzó un C-index de 0.843, frente a 0.779 de FRAX.",
-          "mini_headline": "Las radiografías de tórax señalan el riesgo de fractura",
+          "headline": "Sospechas de trampas con AI\ny detectores en examen médico",
+          "body": "Tras subir a 137 los puntajes perfectos en la materia de leyes, el Gobierno llevó detectores de ondas a las sedes.",
+          "mini_headline": "Sospechas de trampa con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La densidad mineral ósea (BMD) y la herramienta de evaluación del riesgo de fractura (FRAX) captan de forma incompleta el riesgo de fractura en el rango de osteopenia, donde se concentra buena parte de la carga de fracturas. Las radiografías de tórax rutinarias pueden contener información relevante para ese riesgo y ofrecer un complemento oportunista sin carga adicional de imágenes."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/547046",
+                "cap": "Jeong Eun-kyeong, ministra de Salud y Bienestar. Foto: Ministerio de Salud y Bienestar"
               },
               {
                 "t": "p",
-                "x": "Investigadores del Hospital de la Universidad Nacional de Seúl desarrollaron un modelo de supervivencia basado en una red neuronal convolucional en 53,109 adultos de un hospital terciario y lo validaron externamente en 85,284 pacientes de dos instituciones independientes. Todos los participantes tenían una radiografía de tórax tomada dentro de 1 año de una densitometría por absorciometría de rayos X de energía dual."
+                "x": "La polémica por las trampas en exámenes con inteligencia artificial (AI) se extiende al examen nacional de medicina. El Gobierno ha comenzado a reforzar la gestión de los exámenes nacionales para profesionales de la salud con detectores de ondas de radio y biombos de cuerpo entero tipo bata, entre otras medidas. La ministra de Salud y Bienestar, Jeong Eun-kyeong, visitó el día 28 la sede del 54.º examen nacional de técnicos dentales, celebrado en la Escuela Secundaria Ferroviaria de Yongsan, en Seúl, para revisar la aplicación de las medidas contra las trampas con dispositivos inteligentes."
               },
               {
                 "t": "p",
-                "x": "En las cohortes de validación externa, el modelo de aprendizaje profundo alcanzó un C-index de 0.843 y un AUROC a 10 años ajustado por censura de 0.855, superior a FRAX con BMD (C-index 0.779; AUROC a 10 años 0.785). Añadir FRAX al modelo no mejoró de forma relevante la discriminación (C-index 0.847)."
+                "x": "Según informes recientes, el número de personas con puntuación perfecta en la materia de legislación sanitaria y farmacéutica del examen de medicina pasó de 20 hace 4 años a 137 recientemente, y se plantea la posibilidad de que algunos estudiantes hayan hecho trampa con AI. El instituto de exámenes reconoció el aumento de puntuaciones perfectas, pero afirmó que deben considerarse diversos factores, como la dificultad del examen y el número de aspirantes, por lo que es difícil sospechar trampas con AI."
               },
               {
                 "t": "p",
-                "x": "En el subgrupo con osteopenia (n=35,358), el modelo logró un AUROC a 10 años de 0.779 frente a 0.659 de FRAX con BMD, una ventaja constante en todos los tipos de fractura y categorías de BMD. Como todos los participantes habían sido derivados a densitometría, las estimaciones de riesgo absoluto y de detección de casos requieren una evaluación prospectiva en una población no seleccionada de radiografía rutinaria."
+                "x": "El ministerio aplicó las medidas reforzadas a partir de 4 tipos de exámenes nacionales celebrados el día 28, entre ellos los de técnico en emergencias de nivel 1 y 2, técnico dental y técnico en prótesis y ortesis. Unas 4000 personas se presentaron en 23 sedes de 9 ciudades y provincias del país. Las principales medidas son la recogida total de dispositivos electrónicos, la instalación y operación de detectores de ondas de radio, la verificación aleatoria de aspirantes por llamada telefónica y la prueba piloto de biombos de cuerpo entero tipo bata. El motivo es que en exámenes nacionales recientes se detectaron trampas con dispositivos avanzados como gafas inteligentes y cámaras diminutas; el ministerio no presentó casos concretos de trampas con AI detectadas en el examen de medicina."
+              },
+              {
+                "t": "p",
+                "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
               }
             ]
           }
@@ -275,311 +325,351 @@
       }
     },
     {
-      "id": "simonmed-fracture-worklist-ai",
-      "source_lang": "en",
+      "id": "snuh-niconet-cardiac-output",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI 트리아지로 골절\n판독 80% 넘게 단축",
-      "body": "SimonMed 200곳 이상에서 AI가 골절 판독을 80% 넘게 앞당겼다.",
-      "mini_headline": "AI 트리아지로 골절 판독 가속",
+      "headline": "서울대병원 NiCONet\n식약처 2등급 인증",
+      "body": "심전도·광용적맥파만으로 심박출량을 비침습 추정하는 AI가 제조인증을 받았다.",
+      "mini_headline": "심박출량 AI 인증",
       "tool": "Medicine",
-      "source": "AuntMinnie",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
+      "source": "메디게이트뉴스",
+      "url": "https://www.medigatenews.com/news/1756037983",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "AI 기반(AI-based) 워크리스트 우선순위화를 도입한 전국 외래 영상 네트워크에서 골절 양성 근골격계(MSK) 방사선 사진의 판독 보고 소요 시간이 80% 넘게 줄었다는 학술 발표가 나왔다."
+            "t": "img",
+            "src": "https://medigatenews.com/file/news/546988"
           },
           {
             "t": "p",
-            "x": "SimonMed 소속 발표자 Sean Raj(MD, PhD)와 동료들은 전향적 다기관 연구에서 200곳이 넘는 외래 센터의 MSK 방사선 사진 510,000건 이상을 세 기간으로 나눠 분석했다. AI 도입 전(2022년 상반기), 부분 도입(2023년 상반기), 전면 통합(2025년 상반기)이다. 골절 여부는 최종 판독문에 자연어 처리를 적용해 가려냈다."
+            "x": "서울대병원 융합의학기술원 전주기의료기기연구센터는 인공지능(AI) 기반 심박출량 측정 소프트웨어 ‘NiCONet’이 지난 5일 식품의약품안전처로부터 2등급 디지털 의료기기 제조인증을 받았다고 27일 밝혔다. 이번 인증으로 국내 유통과 의료현장 사용이 가능해졌다."
           },
           {
             "t": "p",
-            "x": "골절 양성 검사의 평균 소요 시간은 2022년 약 48시간에서 2025년 여덟 시간 미만으로 줄었고, 95th 백분위수는 약 176시간에서 23시간으로 떨어졌다. 골절 음성 검사도 48시간에서 약 42시간으로 빨라졌는데, 시스템 전체의 효율이 나아졌다는 신호다. 개선 효과는 연령·성별 하위군 어디서나 유지됐다."
+            "x": "NiCONet은 AI 모델로 심전도와 광용적맥파(피부에 빛을 비춰 혈류 변화를 측정한 파형)에서 일회박출량과 심박출량을 추정한다. 생체신호 파형과 분석값을 함께 보여주는 독립형 디지털 의료기기 소프트웨어다."
           },
           {
             "t": "p",
-            "x": "“대용량 외래 워크플로에 AI 기반(AI-driven) 워크리스트 우선순위화를 통합하자 골절 판독 보고 [소요 시간]이 크게, 그리고 지속적으로 줄었다”고 Raj는 썼다. “골절 음성 검사의 [소요 시간]도 개선된 데서 보듯, 이러한 성과는 일상 업무 흐름에 불이익을 주지 않고 달성됐다.”"
+            "x": "기존에 심박출량을 연속적으로 측정하려면 동맥에 관을 삽입하는 침습적 방법에 의존해야 해, 중환자실 등 제한된 환경에서만 모니터링이 이뤄져 왔다. 서울대병원은 동맥혈압 파형을 이용한 ‘APCONet’에 이어 비침습적 신호만으로 심박출량을 추정하는 NiCONet을 개발했으며, 임상시험수탁기관(CRO) 없이 병원 내부 역량만으로 2등급 제조인증을 받았다."
           },
           {
             "t": "p",
-            "x": "12월 2일(수) | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+            "x": "소프트웨어는 서울대병원 중환자의학과 이상민·류호걸 교수, 마취통증의학과 이형철 교수팀과 충남의대 양현림 교수팀이 공동 개발했다. 센터 측은 심박출량 모니터링 대상을 일반병동, 응급실 등 다양한 분야로 넓힐 수 있을 것으로 기대한다고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "조성용 센터장(비뇨의학과)은 “이번 인증으로 의료 AI 연구개발부터 의료기기 인허가까지 아우르는 서울대병원의 전주기 연구지원 역량을 다시 보여줬다”고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI triage cuts fracture\nreport times by over 80%",
-          "body": "At 200+ SimonMed centers, AI worklist prioritization cut turnaround on positive fracture radiographs by more than 80%.",
-          "mini_headline": "AI triage speeds fracture reads",
+        "ko": {
+          "headline": "서울대병원 NiCONet\n식약처 2등급 인증",
+          "body": "심전도·광용적맥파만으로 심박출량을 비침습 추정하는 AI가 제조인증을 받았다.",
+          "mini_headline": "심박출량 AI 인증",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI-based worklist prioritization cut report turnaround times for musculoskeletal (MSK) radiographs with positive fracture findings by more than 80% across a nationwide outpatient imaging network, according to this scientific presentation."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "In a prospective multicenter study, presenter Sean Raj, MD, PhD, of SimonMed, and colleagues analyzed more than 510,000 MSK radiographs acquired at more than 200 outpatient centers during three periods: before AI (first half of 2022), partial deployment (first half of 2023), and full integration (first half of 2025). Fracture status was determined using natural language processing of finalized reports."
+                "x": "서울대병원 융합의학기술원 전주기의료기기연구센터는 인공지능(AI) 기반 심박출량 측정 소프트웨어 ‘NiCONet’이 지난 5일 식품의약품안전처로부터 2등급 디지털 의료기기 제조인증을 받았다고 27일 밝혔다. 이번 인증으로 국내 유통과 의료현장 사용이 가능해졌다."
               },
               {
                 "t": "p",
-                "x": "For fracture-positive exams, mean turnaround time fell from about 48 hours in 2022 to under eight hours in 2025, and the 95th percentile dropped from about 176 hours to 23 hours. Fracture-negative exams also saw faster turnaround, from 48 to about 42 hours, suggesting system-wide efficiency gains. The improvements held across age and sex subgroups."
+                "x": "NiCONet은 AI 모델로 심전도와 광용적맥파(피부에 빛을 비춰 혈류 변화를 측정한 파형)에서 일회박출량과 심박출량을 추정한다. 생체신호 파형과 분석값을 함께 보여주는 독립형 디지털 의료기기 소프트웨어다."
               },
               {
                 "t": "p",
-                "x": "“The integration of AI-driven worklist prioritization into a high-volume outpatient workflow resulted in a drastic and sustained reduction in reporting [turnaround time] for fractures,” Raj wrote. “These gains were achieved without penalizing routine workflow, as evidenced by improved [turnaround time] for fracture-negative studies.”"
+                "x": "기존에 심박출량을 연속적으로 측정하려면 동맥에 관을 삽입하는 침습적 방법에 의존해야 해, 중환자실 등 제한된 환경에서만 모니터링이 이뤄져 왔다. 서울대병원은 동맥혈압 파형을 이용한 ‘APCONet’에 이어 비침습적 신호만으로 심박출량을 추정하는 NiCONet을 개발했으며, 임상시험수탁기관(CRO) 없이 병원 내부 역량만으로 2등급 제조인증을 받았다."
               },
               {
                 "t": "p",
-                "x": "Wednesday, December 2 | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "소프트웨어는 서울대병원 중환자의학과 이상민·류호걸 교수, 마취통증의학과 이형철 교수팀과 충남의대 양현림 교수팀이 공동 개발했다. 센터 측은 심박출량 모니터링 대상을 일반병동, 응급실 등 다양한 분야로 넓힐 수 있을 것으로 기대한다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "조성용 센터장(비뇨의학과)은 “이번 인증으로 의료 AI 연구개발부터 의료기기 인허가까지 아우르는 서울대병원의 전주기 연구지원 역량을 다시 보여줬다”고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 트리아지로 골절\n판독 80% 넘게 단축",
-          "body": "SimonMed 200곳 이상에서 AI가 골절 판독을 80% 넘게 앞당겼다.",
-          "mini_headline": "AI 트리아지로 골절 판독 가속",
+        "en": {
+          "headline": "SNUH's NiCONet AI wins\nClass 2 MFDS clearance",
+          "body": "An AI that estimates cardiac output noninvasively from ECG and PPG alone has received manufacturing certification.",
+          "mini_headline": "Cardiac output AI certified",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI 기반(AI-based) 워크리스트 우선순위화를 도입한 전국 외래 영상 네트워크에서 골절 양성 근골격계(MSK) 방사선 사진의 판독 보고 소요 시간이 80% 넘게 줄었다는 학술 발표가 나왔다."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "SimonMed 소속 발표자 Sean Raj(MD, PhD)와 동료들은 전향적 다기관 연구에서 200곳이 넘는 외래 센터의 MSK 방사선 사진 510,000건 이상을 세 기간으로 나눠 분석했다. AI 도입 전(2022년 상반기), 부분 도입(2023년 상반기), 전면 통합(2025년 상반기)이다. 골절 여부는 최종 판독문에 자연어 처리를 적용해 가려냈다."
+                "x": "The Lifecycle Medical Device Research Center at Seoul National University Hospital's Innovative Medical Technology Research Institute said on the 27th that its artificial intelligence (AI)-based cardiac output measurement software ‘NiCONet’ received Class 2 digital medical device manufacturing certification from the Ministry of Food and Drug Safety on the 5th. The certification allows it to be distributed in Korea and used in clinical settings."
               },
               {
                 "t": "p",
-                "x": "골절 양성 검사의 평균 소요 시간은 2022년 약 48시간에서 2025년 여덟 시간 미만으로 줄었고, 95th 백분위수는 약 176시간에서 23시간으로 떨어졌다. 골절 음성 검사도 48시간에서 약 42시간으로 빨라졌는데, 시스템 전체의 효율이 나아졌다는 신호다. 개선 효과는 연령·성별 하위군 어디서나 유지됐다."
+                "x": "NiCONet uses an AI model to estimate stroke volume and cardiac output from electrocardiograms and photoplethysmography (a waveform that measures blood-flow changes by shining light on the skin). It is standalone digital medical device software that displays biosignal waveforms together with the analysis values."
               },
               {
                 "t": "p",
-                "x": "“대용량 외래 워크플로에 AI 기반(AI-driven) 워크리스트 우선순위화를 통합하자 골절 판독 보고 [소요 시간]이 크게, 그리고 지속적으로 줄었다”고 Raj는 썼다. “골절 음성 검사의 [소요 시간]도 개선된 데서 보듯, 이러한 성과는 일상 업무 흐름에 불이익을 주지 않고 달성됐다.”"
+                "x": "Until now, continuous measurement of cardiac output relied on invasive methods that insert a catheter into an artery, so monitoring has been limited to settings such as intensive care units. Following ‘APCONet’, which uses arterial blood pressure waveforms, Seoul National University Hospital developed NiCONet to estimate cardiac output from noninvasive signals alone, and obtained the Class 2 manufacturing certification using only in-house capabilities, without a contract research organization (CRO)."
               },
               {
                 "t": "p",
-                "x": "12월 2일(수) | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "The software was jointly developed by Professors Lee Sang-min and Ryu Ho-geol of the hospital's Department of Critical Care Medicine, Professor Lee Hyung-chul's team in the Department of Anesthesiology and Pain Medicine, and Professor Yang Hyun-lim's team at Chungnam National University College of Medicine. The center said it expects to extend cardiac output monitoring to a range of areas, including general wards and emergency rooms."
+              },
+              {
+                "t": "p",
+                "x": "Center director Cho Sung-yong (Department of Urology) said, “This certification once again shows Seoul National University Hospital's full-cycle research support capabilities, spanning medical AI research and development through medical device approval.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIトリアージで骨折\n読影報告が80%超短縮",
-          "body": "SimonMedの200超の施設で、AI優先順位付けにより骨折報告時間が80%超短縮した。",
-          "mini_headline": "AIトリアージで骨折読影を迅速化",
+          "headline": "ソウル大病院NiCONet\n食薬処の2等級認証",
+          "body": "心電図と光電容積脈波だけで心拍出量を非侵襲的に推定するAIが製造認証を得た。",
+          "mini_headline": "心拍出量AIが認証取得",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "この学術発表によると、AIベース(AI-based)のワークリスト優先順位付けにより、全国規模の外来画像診断ネットワークで、骨折陽性所見のある筋骨格(MSK)X線写真の報告所要時間が80%超短縮した。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "SimonMedの発表者Sean Raj(MD, PhD)らは前向き多施設研究で、200超の外来施設で3つの期間、すなわちAI導入前(2022年上半期)、部分導入(2023年上半期)、完全統合(2025年上半期)に撮影された510,000件超のMSK X線写真を解析した。骨折の有無は確定報告書への自然言語処理で判定した。"
+                "x": "ソウル大学病院融合医学技術院の全周期医療機器研究センターは27日、人工知能（AI）を基盤とする心拍出量測定ソフトウェア「NiCONet」が5日に食品医薬品安全処から2等級デジタル医療機器の製造認証を受けたと発表した。今回の認証により、国内での流通と医療現場での使用が可能になった。"
               },
               {
                 "t": "p",
-                "x": "骨折陽性の検査では平均所要時間が2022年の約48時間から2025年には八時間未満に短縮し、95th パーセンタイルは約176時間から23時間に下がった。骨折陰性の検査も48時間から約42時間に短縮し、システム全体の効率向上がうかがえる。改善は年齢・性別のサブグループを問わず維持された。"
+                "x": "NiCONetはAIモデルを用いて、心電図と光電容積脈波（皮膚に光を当てて血流の変化を測定した波形）から一回拍出量と心拍出量を推定する。生体信号の波形と分析値を併せて表示する独立型のデジタル医療機器ソフトウェアである。"
               },
               {
                 "t": "p",
-                "x": "「大量の外来ワークフローにAI主導(AI-driven)のワークリスト優先順位付けを組み込んだ結果、骨折の報告[所要時間]は大幅かつ持続的に短縮した」とRajは記した。「骨折陰性の検査でも[所要時間]が改善したことが示すように、これらの成果は通常業務を犠牲にせずに達成された」"
+                "x": "これまで心拍出量を連続的に測定するには動脈にカテーテルを挿入する侵襲的な方法に頼るしかなく、モニタリングは集中治療室など限られた環境でしか行われてこなかった。ソウル大学病院は動脈圧波形を用いる「APCONet」に続き、非侵襲的な信号だけで心拍出量を推定するNiCONetを開発し、医薬品開発業務受託機関（CRO）を介さず病院内部の力だけで2等級の製造認証を取得した。"
               },
               {
                 "t": "p",
-                "x": "12月2日(水) | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "ソフトウェアはソウル大学病院集中治療医学科のイ・サンミン教授とリュ・ホゴル教授、麻酔痛症医学科のイ・ヒョンチョル教授チーム、忠南大学医学部のヤン・ヒョンリム教授チームが共同開発した。センター側は、心拍出量モニタリングの対象を一般病棟や救急室などさまざまな分野に広げられると期待していると述べた。"
+              },
+              {
+                "t": "p",
+                "x": "チョ・ソンヨンセンター長（泌尿器科）は「今回の認証で、医療AIの研究開発から医療機器の許認可までを網羅するソウル大学病院の全周期研究支援力を改めて示した」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI分诊让骨折报告\n周转时间缩短逾80%",
-          "body": "在SimonMed的200多家中心，AI优先排序使骨折阳性片报告时间缩短逾80%。",
-          "mini_headline": "AI分诊加快骨折判读",
+          "headline": "首尔大学医院NiCONet\n获食药处2级认证",
+          "body": "仅凭心电图和光电容积脉搏波无创估算心输出量的AI获得制造认证。",
+          "mini_headline": "心输出量AI获认证",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "这项学术报告显示，基于AI的（AI-based）工作列表优先排序，使一个全国性门诊影像网络中骨折阳性肌肉骨骼（MSK）X线片的报告周转时间缩短了逾80%。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "在一项前瞻性多中心研究中，SimonMed的报告人Sean Raj（MD，PhD）及同事分析了超过200家门诊中心在三个时期采集的逾510,000张MSK X线片：AI应用前（2022年上半年）、部分部署（2023年上半年）和全面整合（2025年上半年）。骨折状态通过对最终报告进行自然语言处理来判定。"
+                "x": "首尔大学医院融合医学技术院全周期医疗器械研究中心27日表示，基于人工智能（AI）的心输出量测量软件“NiCONet”已于5日获得食品药品安全处2级数字医疗器械制造认证。凭借此次认证，该软件可在韩国国内流通并在医疗现场使用。"
               },
               {
                 "t": "p",
-                "x": "对骨折阳性检查而言，平均周转时间从2022年的约48小时降至2025年的不到八小时，95th 百分位数从约176小时降至23小时。骨折阴性检查的周转时间也从48小时缩短至约42小时，显示出系统整体的效率提升。改善在不同年龄和性别亚组中均保持一致。"
+                "x": "NiCONet利用AI模型，从心电图和光电容积脉搏波（以光照射皮肤测量血流变化所得的波形）中估算每搏输出量和心输出量。它是一款同时显示生物信号波形与分析数值的独立型数字医疗器械软件。"
               },
               {
                 "t": "p",
-                "x": "“将AI驱动（AI-driven）的工作列表优先排序整合进高流量门诊工作流程后，骨折报告[周转时间]出现了大幅且持续的下降，”Raj写道。“骨折阴性检查的[周转时间]同样有所改善，说明这些成效并未以牺牲常规工作流程为代价。”"
+                "x": "此前要连续测量心输出量，只能依赖向动脉插管的有创方法，因此监测仅限于重症监护室等有限环境。首尔大学医院继利用动脉血压波形的“APCONet”之后，开发出仅凭无创信号估算心输出量的NiCONet，并在没有合同研究组织（CRO）参与的情况下，仅凭医院内部力量获得2级制造认证。"
               },
               {
                 "t": "p",
-                "x": "12月2日（周三）| 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "该软件由首尔大学医院重症医学科Lee Sang-min、Ryu Ho-geol教授，麻醉疼痛医学科Lee Hyung-chul教授团队，以及忠南大学医学院Yang Hyun-lim教授团队共同开发。中心方面表示，期待将心输出量监测对象扩展至普通病房、急诊室等多个领域。"
+              },
+              {
+                "t": "p",
+                "x": "中心主任Cho Sung-yong（泌尿外科）表示：“此次认证再次展现了首尔大学医院涵盖从医疗AI研发到医疗器械审批的全周期研究支持能力。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El triaje con AI reduce más de\nun 80% la demora en fracturas",
-          "body": "En más de 200 centros de SimonMed, la priorización con AI redujo más de un 80% la demora en fracturas positivas.",
-          "mini_headline": "El triaje con AI agiliza la lectura de fracturas",
+          "headline": "NiCONet de SNUH logra\ncertificación de clase 2 MFDS",
+          "body": "Una AI que estima el gasto cardíaco de forma no invasiva solo con ECG y PPG obtuvo la certificación de fabricación.",
+          "mini_headline": "AI de gasto cardíaco certificada",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Según esta presentación científica, la priorización de listas de trabajo basada en AI (AI-based) redujo en más de un 80% el tiempo de entrega de informes de radiografías musculoesqueléticas (MSK) con hallazgos positivos de fractura en una red nacional de imagen ambulatoria."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "En un estudio prospectivo multicéntrico, el ponente Sean Raj, MD, PhD, de SimonMed, y sus colegas analizaron más de 510,000 radiografías MSK obtenidas en más de 200 centros ambulatorios durante tres periodos: antes de la AI (primer semestre de 2022), implantación parcial (primer semestre de 2023) e integración completa (primer semestre de 2025). La presencia de fractura se determinó mediante procesamiento de lenguaje natural de los informes finalizados."
+                "x": "El Centro de Investigación de Dispositivos Médicos de Ciclo Completo del Instituto de Tecnología de Medicina Convergente del Hospital de la Universidad Nacional de Seúl anunció el día 27 que su software de medición del gasto cardíaco basado en inteligencia artificial (AI), ‘NiCONet’, recibió el día 5 la certificación de fabricación de dispositivo médico digital de clase 2 del Ministerio de Seguridad de Alimentos y Medicamentos. Con esta certificación ya puede distribuirse en el país y usarse en la práctica clínica."
               },
               {
                 "t": "p",
-                "x": "En los estudios con fractura, el tiempo medio de entrega bajó de unas 48 horas en 2022 a menos de ocho horas en 2025, y el percentil 95 pasó de unas 176 horas a 23 horas. Los estudios sin fractura también se agilizaron, de 48 a unas 42 horas, lo que sugiere mejoras de eficiencia en todo el sistema. Las mejoras se mantuvieron en los subgrupos por edad y sexo."
+                "x": "NiCONet estima el volumen sistólico y el gasto cardíaco a partir del electrocardiograma y la fotopletismografía (onda que mide los cambios del flujo sanguíneo al iluminar la piel) mediante un modelo de AI. Es un software independiente de dispositivo médico digital que muestra a la vez las ondas de las señales biológicas y los valores analizados."
               },
               {
                 "t": "p",
-                "x": "“La integración de la priorización de listas de trabajo impulsada por AI (AI-driven) en un flujo ambulatorio de gran volumen produjo una reducción drástica y sostenida del [tiempo de entrega] de los informes de fracturas”, escribió Raj. “Estos avances se lograron sin penalizar el flujo de trabajo habitual, como demuestra la mejora del [tiempo de entrega] en los estudios sin fractura”."
+                "x": "Hasta ahora, medir el gasto cardíaco de forma continua exigía métodos invasivos con un catéter insertado en una arteria, por lo que la monitorización se limitaba a entornos como las unidades de cuidados intensivos. Tras ‘APCONet’, que usa la onda de presión arterial, el hospital desarrolló NiCONet para estimar el gasto cardíaco solo con señales no invasivas, y obtuvo la certificación de fabricación de clase 2 únicamente con capacidades propias, sin una organización de investigación por contrato (CRO)."
               },
               {
                 "t": "p",
-                "x": "Miércoles, 2 de diciembre | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Sala E450A"
+                "x": "El software fue desarrollado conjuntamente por los profesores Lee Sang-min y Ryu Ho-geol, del departamento de Medicina de Cuidados Críticos del hospital; el equipo del profesor Lee Hyung-chul, de Anestesiología y Medicina del Dolor, y el equipo del profesor Yang Hyun-lim, de la Facultad de Medicina de la Universidad Nacional de Chungnam. El centro espera ampliar la monitorización del gasto cardíaco a diversos ámbitos, como las salas generales y urgencias."
+              },
+              {
+                "t": "p",
+                "x": "El director del centro, Cho Sung-yong (Urología), afirmó: “Esta certificación demuestra de nuevo la capacidad del Hospital de la Universidad Nacional de Seúl para apoyar la investigación en todo el ciclo, desde la investigación y el desarrollo de AI médica hasta la aprobación de dispositivos médicos”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 트리아지로 골절\n판독 80% 넘게 단축",
-          "body": "SimonMed 200곳 이상에서 AI가 골절 판독을 80% 넘게 앞당겼다.",
-          "mini_headline": "AI 트리아지로 골절 판독 가속",
+        "en": {
+          "headline": "SNUH's NiCONet AI wins\nClass 2 MFDS clearance",
+          "body": "An AI that estimates cardiac output noninvasively from ECG and PPG alone has received manufacturing certification.",
+          "mini_headline": "Cardiac output AI certified",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "이번 학술 발표에 따르면, AI 기반(AI-based) 워크리스트 우선순위화로 전국 외래 영상 네트워크에서 골절 양성 소견이 있는 근골격계(MSK) 방사선 사진의 판독 보고 소요 시간이 80% 넘게 줄었다."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "SimonMed의 발표자 Sean Raj(MD, PhD)와 동료들은 전향적 다기관 연구에서 200곳이 넘는 외래 센터가 세 기간, 즉 AI 도입 전(2022년 상반기), 부분 도입(2023년 상반기), 전면 통합(2025년 상반기)에 촬영한 510,000건 이상의 MSK 방사선 사진을 분석했다. 골절 여부는 최종 판독문에 자연어 처리를 적용해 판정했다."
+                "x": "The Lifecycle Medical Device Research Center at Seoul National University Hospital's Innovative Medical Technology Research Institute said on the 27th that its artificial intelligence (AI)-based cardiac output measurement software ‘NiCONet’ received Class 2 digital medical device manufacturing certification from the Ministry of Food and Drug Safety on the 5th. The certification allows it to be distributed in Korea and used in clinical settings."
               },
               {
                 "t": "p",
-                "x": "골절 양성 검사의 평균 소요 시간은 2022년 약 48시간에서 2025년 여덟 시간 미만으로 줄었고, 95th 백분위수는 약 176시간에서 23시간으로 떨어졌다. 골절 음성 검사도 48시간에서 약 42시간으로 빨라져 시스템 전반의 효율 개선을 시사했다. 개선 효과는 연령·성별 하위군 전반에서 유지됐다."
+                "x": "NiCONet uses an AI model to estimate stroke volume and cardiac output from electrocardiograms and photoplethysmography (a waveform that measures blood-flow changes by shining light on the skin). It is standalone digital medical device software that displays biosignal waveforms together with the analysis values."
               },
               {
                 "t": "p",
-                "x": "“대용량 외래 워크플로에 AI 기반(AI-driven) 워크리스트 우선순위화를 통합하자 골절 판독 보고 [소요 시간]이 크게, 그리고 지속적으로 줄었다”고 Raj는 썼다. “골절 음성 검사의 [소요 시간]도 개선된 데서 보듯, 이러한 성과는 일상 업무 흐름에 불이익을 주지 않고 달성됐다.”"
+                "x": "Until now, continuous measurement of cardiac output relied on invasive methods that insert a catheter into an artery, so monitoring has been limited to settings such as intensive care units. Following ‘APCONet’, which uses arterial blood pressure waveforms, Seoul National University Hospital developed NiCONet to estimate cardiac output from noninvasive signals alone, and obtained the Class 2 manufacturing certification using only in-house capabilities, without a contract research organization (CRO)."
               },
               {
                 "t": "p",
-                "x": "12월 2일(수) | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "The software was jointly developed by Professors Lee Sang-min and Ryu Ho-geol of the hospital's Department of Critical Care Medicine, Professor Lee Hyung-chul's team in the Department of Anesthesiology and Pain Medicine, and Professor Yang Hyun-lim's team at Chungnam National University College of Medicine. The center said it expects to extend cardiac output monitoring to a range of areas, including general wards and emergency rooms."
+              },
+              {
+                "t": "p",
+                "x": "Center director Cho Sung-yong (Department of Urology) said, “This certification once again shows Seoul National University Hospital's full-cycle research support capabilities, spanning medical AI research and development through medical device approval.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIトリアージで骨折\n読影報告が80%超短縮",
-          "body": "SimonMedの200超の施設で、AI優先順位付けにより骨折報告時間が80%超短縮した。",
-          "mini_headline": "AIトリアージで骨折読影を迅速化",
+          "headline": "ソウル大病院NiCONet\n食薬処の2等級認証",
+          "body": "心電図と光電容積脈波だけで心拍出量を非侵襲的に推定するAIが製造認証を得た。",
+          "mini_headline": "心拍出量AIが認証取得",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "この学術発表によると、AIベース(AI-based)のワークリスト優先順位付けにより、全国規模の外来画像診断ネットワークで、骨折陽性所見のある筋骨格(MSK)X線写真の報告所要時間が80%超短縮した。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "SimonMedの発表者Sean Raj(MD, PhD)らは前向き多施設研究で、200超の外来施設で3つの期間、すなわちAI導入前(2022年上半期)、部分導入(2023年上半期)、完全統合(2025年上半期)に撮影された510,000件超のMSK X線写真を解析した。骨折の有無は確定報告書への自然言語処理で判定した。"
+                "x": "ソウル大学病院融合医学技術院の全周期医療機器研究センターは27日、人工知能（AI）を基盤とする心拍出量測定ソフトウェア「NiCONet」が5日に食品医薬品安全処から2等級デジタル医療機器の製造認証を受けたと発表した。今回の認証により、国内での流通と医療現場での使用が可能になった。"
               },
               {
                 "t": "p",
-                "x": "骨折陽性の検査では平均所要時間が2022年の約48時間から2025年には八時間未満に短縮し、95th パーセンタイルは約176時間から23時間に下がった。骨折陰性の検査も48時間から約42時間に短縮し、システム全体の効率向上がうかがえる。改善は年齢・性別のサブグループを問わず維持された。"
+                "x": "NiCONetはAIモデルを用いて、心電図と光電容積脈波（皮膚に光を当てて血流の変化を測定した波形）から一回拍出量と心拍出量を推定する。生体信号の波形と分析値を併せて表示する独立型のデジタル医療機器ソフトウェアである。"
               },
               {
                 "t": "p",
-                "x": "「大量の外来ワークフローにAI主導(AI-driven)のワークリスト優先順位付けを組み込んだ結果、骨折の報告[所要時間]は大幅かつ持続的に短縮した」とRajは記した。「骨折陰性の検査でも[所要時間]が改善したことが示すように、これらの成果は通常業務を犠牲にせずに達成された」"
+                "x": "これまで心拍出量を連続的に測定するには動脈にカテーテルを挿入する侵襲的な方法に頼るしかなく、モニタリングは集中治療室など限られた環境でしか行われてこなかった。ソウル大学病院は動脈圧波形を用いる「APCONet」に続き、非侵襲的な信号だけで心拍出量を推定するNiCONetを開発し、医薬品開発業務受託機関（CRO）を介さず病院内部の力だけで2等級の製造認証を取得した。"
               },
               {
                 "t": "p",
-                "x": "12月2日(水) | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "ソフトウェアはソウル大学病院集中治療医学科のイ・サンミン教授とリュ・ホゴル教授、麻酔痛症医学科のイ・ヒョンチョル教授チーム、忠南大学医学部のヤン・ヒョンリム教授チームが共同開発した。センター側は、心拍出量モニタリングの対象を一般病棟や救急室などさまざまな分野に広げられると期待していると述べた。"
+              },
+              {
+                "t": "p",
+                "x": "チョ・ソンヨンセンター長（泌尿器科）は「今回の認証で、医療AIの研究開発から医療機器の許認可までを網羅するソウル大学病院の全周期研究支援力を改めて示した」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI分诊让骨折报告\n周转时间缩短逾80%",
-          "body": "在SimonMed的200多家中心，AI优先排序使骨折阳性片报告时间缩短逾80%。",
-          "mini_headline": "AI分诊加快骨折判读",
+          "headline": "首尔大学医院NiCONet\n获食药处2级认证",
+          "body": "仅凭心电图和光电容积脉搏波无创估算心输出量的AI获得制造认证。",
+          "mini_headline": "心输出量AI获认证",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "这项学术报告显示，基于AI的（AI-based）工作列表优先排序，使一个全国性门诊影像网络中骨折阳性肌肉骨骼（MSK）X线片的报告周转时间缩短了逾80%。"
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "在一项前瞻性多中心研究中，SimonMed的报告人Sean Raj（MD，PhD）及同事分析了超过200家门诊中心在三个时期采集的逾510,000张MSK X线片：AI应用前（2022年上半年）、部分部署（2023年上半年）和全面整合（2025年上半年）。骨折状态通过对最终报告进行自然语言处理来判定。"
+                "x": "首尔大学医院融合医学技术院全周期医疗器械研究中心27日表示，基于人工智能（AI）的心输出量测量软件“NiCONet”已于5日获得食品药品安全处2级数字医疗器械制造认证。凭借此次认证，该软件可在韩国国内流通并在医疗现场使用。"
               },
               {
                 "t": "p",
-                "x": "对骨折阳性检查而言，平均周转时间从2022年的约48小时降至2025年的不到八小时，95th 百分位数从约176小时降至23小时。骨折阴性检查的周转时间也从48小时缩短至约42小时，显示出系统整体的效率提升。改善在不同年龄和性别亚组中均保持一致。"
+                "x": "NiCONet利用AI模型，从心电图和光电容积脉搏波（以光照射皮肤测量血流变化所得的波形）中估算每搏输出量和心输出量。它是一款同时显示生物信号波形与分析数值的独立型数字医疗器械软件。"
               },
               {
                 "t": "p",
-                "x": "“将AI驱动（AI-driven）的工作列表优先排序整合进高流量门诊工作流程后，骨折报告[周转时间]出现了大幅且持续的下降，”Raj写道。“骨折阴性检查的[周转时间]同样有所改善，说明这些成效并未以牺牲常规工作流程为代价。”"
+                "x": "此前要连续测量心输出量，只能依赖向动脉插管的有创方法，因此监测仅限于重症监护室等有限环境。首尔大学医院继利用动脉血压波形的“APCONet”之后，开发出仅凭无创信号估算心输出量的NiCONet，并在没有合同研究组织（CRO）参与的情况下，仅凭医院内部力量获得2级制造认证。"
               },
               {
                 "t": "p",
-                "x": "12月2日（周三）| 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Room E450A"
+                "x": "该软件由首尔大学医院重症医学科Lee Sang-min、Ryu Ho-geol教授，麻醉疼痛医学科Lee Hyung-chul教授团队，以及忠南大学医学院Yang Hyun-lim教授团队共同开发。中心方面表示，期待将心输出量监测对象扩展至普通病房、急诊室等多个领域。"
+              },
+              {
+                "t": "p",
+                "x": "中心主任Cho Sung-yong（泌尿外科）表示：“此次认证再次展现了首尔大学医院涵盖从医疗AI研发到医疗器械审批的全周期研究支持能力。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El triaje con AI reduce más de\nun 80% la demora en fracturas",
-          "body": "En más de 200 centros de SimonMed, la priorización con AI redujo más de un 80% la demora en fracturas positivas.",
-          "mini_headline": "El triaje con AI agiliza la lectura de fracturas",
+          "headline": "NiCONet de SNUH logra\ncertificación de clase 2 MFDS",
+          "body": "Una AI que estima el gasto cardíaco de forma no invasiva solo con ECG y PPG obtuvo la certificación de fabricación.",
+          "mini_headline": "AI de gasto cardíaco certificada",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Según esta presentación científica, la priorización de listas de trabajo basada en AI (AI-based) redujo en más de un 80% el tiempo de entrega de informes de radiografías musculoesqueléticas (MSK) con hallazgos positivos de fractura en una red nacional de imagen ambulatoria."
+                "t": "img",
+                "src": "https://medigatenews.com/file/news/546988"
               },
               {
                 "t": "p",
-                "x": "En un estudio prospectivo multicéntrico, el ponente Sean Raj, MD, PhD, de SimonMed, y sus colegas analizaron más de 510,000 radiografías MSK obtenidas en más de 200 centros ambulatorios durante tres periodos: antes de la AI (primer semestre de 2022), implantación parcial (primer semestre de 2023) e integración completa (primer semestre de 2025). La presencia de fractura se determinó mediante procesamiento de lenguaje natural de los informes finalizados."
+                "x": "El Centro de Investigación de Dispositivos Médicos de Ciclo Completo del Instituto de Tecnología de Medicina Convergente del Hospital de la Universidad Nacional de Seúl anunció el día 27 que su software de medición del gasto cardíaco basado en inteligencia artificial (AI), ‘NiCONet’, recibió el día 5 la certificación de fabricación de dispositivo médico digital de clase 2 del Ministerio de Seguridad de Alimentos y Medicamentos. Con esta certificación ya puede distribuirse en el país y usarse en la práctica clínica."
               },
               {
                 "t": "p",
-                "x": "En los estudios con fractura, el tiempo medio de entrega bajó de unas 48 horas en 2022 a menos de ocho horas en 2025, y el percentil 95 pasó de unas 176 horas a 23 horas. Los estudios sin fractura también se agilizaron, de 48 a unas 42 horas, lo que sugiere mejoras de eficiencia en todo el sistema. Las mejoras se mantuvieron en los subgrupos por edad y sexo."
+                "x": "NiCONet estima el volumen sistólico y el gasto cardíaco a partir del electrocardiograma y la fotopletismografía (onda que mide los cambios del flujo sanguíneo al iluminar la piel) mediante un modelo de AI. Es un software independiente de dispositivo médico digital que muestra a la vez las ondas de las señales biológicas y los valores analizados."
               },
               {
                 "t": "p",
-                "x": "“La integración de la priorización de listas de trabajo impulsada por AI (AI-driven) en un flujo ambulatorio de gran volumen produjo una reducción drástica y sostenida del [tiempo de entrega] de los informes de fracturas”, escribió Raj. “Estos avances se lograron sin penalizar el flujo de trabajo habitual, como demuestra la mejora del [tiempo de entrega] en los estudios sin fractura”."
+                "x": "Hasta ahora, medir el gasto cardíaco de forma continua exigía métodos invasivos con un catéter insertado en una arteria, por lo que la monitorización se limitaba a entornos como las unidades de cuidados intensivos. Tras ‘APCONet’, que usa la onda de presión arterial, el hospital desarrolló NiCONet para estimar el gasto cardíaco solo con señales no invasivas, y obtuvo la certificación de fabricación de clase 2 únicamente con capacidades propias, sin una organización de investigación por contrato (CRO)."
               },
               {
                 "t": "p",
-                "x": "Miércoles, 2 de diciembre | 3:00 p.m.-4:00 p.m. | W7-SSMK08-1 | Sala E450A"
+                "x": "El software fue desarrollado conjuntamente por los profesores Lee Sang-min y Ryu Ho-geol, del departamento de Medicina de Cuidados Críticos del hospital; el equipo del profesor Lee Hyung-chul, de Anestesiología y Medicina del Dolor, y el equipo del profesor Yang Hyun-lim, de la Facultad de Medicina de la Universidad Nacional de Chungnam. El centro espera ampliar la monitorización del gasto cardíaco a diversos ámbitos, como las salas generales y urgencias."
+              },
+              {
+                "t": "p",
+                "x": "El director del centro, Cho Sung-yong (Urología), afirmó: “Esta certificación demuestra de nuevo la capacidad del Hospital de la Universidad Nacional de Seúl para apoyar la investigación en todo el ciclo, desde la investigación y el desarrollo de AI médica hasta la aprobación de dispositivos médicos”."
               }
             ]
           }
@@ -587,213 +677,511 @@
       }
     },
     {
-      "id": "mayo-gracie-ehr-summary",
+      "id": "mfds-simbi-review-launch",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "식약처 AI 심사관 심비\n12월 2일 출범",
+      "body": "의약품 심사를 돕는 AI가 내부 검증 강화를 거쳐 12월 2일 오송에서 출범한다.",
+      "mini_headline": "식약처 AI 심비",
+      "tool": "Medicine",
+      "source": "데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345117",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+            "cap": "AI 생성 이미지"
+          },
+          {
+            "t": "p",
+            "x": "식품의약품안전처의 의약품 허가·심사를 지원할 인공지능(AI) 심사 보조시스템이 ‘심비(SIMBI)’라는 이름을 달고 다음달 2일 정식 출범한다. 당초 11월 초 제약업계 설명회를 통해 윤곽을 드러낼 예정이었으나, 내부 검증 강화를 거쳐 약 한 달 만에 공식 명칭과 함께 구체적인 실체를 공개하게 됐다."
+          },
+          {
+            "t": "p",
+            "x": "식약처는 12월 2일 오후 2시 충북 청주 오송 C&V센터 2층 대회의실에서 ‘의약품 AI 심사 보조시스템 심비(SIMBI) 개통기념식’을 개최한다. 식의약인공지능전환추진단 주관으로 1부 개통 기념식과 2부 완료보고회로 나뉘어 진행된다."
+          },
+          {
+            "t": "p",
+            "x": "식약처는 ‘심사는 더 촘촘하고 빠르게, 업계의 허가 준비는 더 쉽게’라는 목표를 내세웠다. 심비 구축에는 LG AI연구원이 파트너로 참여해 의약품 심사 도메인에 특화된 모델을 구현했다. 범용 생성형 AI와 달리 의약품 허가·심사 데이터에 최적화해 학습된 것이 특징으로, 우선 신약 품질 및 생물학적동등성(생동성) 분야의 자료 리뷰와 품목허가 사전 체크리스트 정밀 검증을 지원한다. 식약처는 향후 안전성·유효성 심사 영역까지 적용 범위를 단계적으로 확대할 계획이다."
+          },
+          {
+            "t": "p",
+            "x": "이번 개통은 의약품 허가·심사 수수료 인상과 맞물려 식약처가 약속한 ‘심사 전문성 강화 및 허가 기간 단축’의 핵심 실행 수단이라는 점에서도 주목받고 있다. 지난 1월 추진단 출범 이후 1년도 채 되지 않아 시스템 개통까지 이끌어냈다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "식약처 AI 심사관 심비\n12월 2일 출범",
+          "body": "의약품 심사를 돕는 AI가 내부 검증 강화를 거쳐 12월 2일 오송에서 출범한다.",
+          "mini_headline": "식약처 AI 심비",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "AI 생성 이미지"
+              },
+              {
+                "t": "p",
+                "x": "식품의약품안전처의 의약품 허가·심사를 지원할 인공지능(AI) 심사 보조시스템이 ‘심비(SIMBI)’라는 이름을 달고 다음달 2일 정식 출범한다. 당초 11월 초 제약업계 설명회를 통해 윤곽을 드러낼 예정이었으나, 내부 검증 강화를 거쳐 약 한 달 만에 공식 명칭과 함께 구체적인 실체를 공개하게 됐다."
+              },
+              {
+                "t": "p",
+                "x": "식약처는 12월 2일 오후 2시 충북 청주 오송 C&V센터 2층 대회의실에서 ‘의약품 AI 심사 보조시스템 심비(SIMBI) 개통기념식’을 개최한다. 식의약인공지능전환추진단 주관으로 1부 개통 기념식과 2부 완료보고회로 나뉘어 진행된다."
+              },
+              {
+                "t": "p",
+                "x": "식약처는 ‘심사는 더 촘촘하고 빠르게, 업계의 허가 준비는 더 쉽게’라는 목표를 내세웠다. 심비 구축에는 LG AI연구원이 파트너로 참여해 의약품 심사 도메인에 특화된 모델을 구현했다. 범용 생성형 AI와 달리 의약품 허가·심사 데이터에 최적화해 학습된 것이 특징으로, 우선 신약 품질 및 생물학적동등성(생동성) 분야의 자료 리뷰와 품목허가 사전 체크리스트 정밀 검증을 지원한다. 식약처는 향후 안전성·유효성 심사 영역까지 적용 범위를 단계적으로 확대할 계획이다."
+              },
+              {
+                "t": "p",
+                "x": "이번 개통은 의약품 허가·심사 수수료 인상과 맞물려 식약처가 약속한 ‘심사 전문성 강화 및 허가 기간 단축’의 핵심 실행 수단이라는 점에서도 주목받고 있다. 지난 1월 추진단 출범 이후 1년도 채 되지 않아 시스템 개통까지 이끌어냈다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "MFDS AI reviewer SIMBI\nlaunches Dec. 2",
+          "body": "SIMBI, an AI that assists drug reviews, will launch in Osong on Dec. 2 after stronger internal validation.",
+          "mini_headline": "MFDS AI reviewer SIMBI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "Image generated by AI"
+              },
+              {
+                "t": "p",
+                "x": "An artificial intelligence (AI) review support system that will assist the Ministry of Food and Drug Safety with drug approvals and reviews will officially launch on the 2nd of next month under the name ‘SIMBI’. It had initially been expected to take shape at a pharmaceutical industry briefing in early November, but after stronger internal validation, its official name and concrete details were made public about a month later."
+              },
+              {
+                "t": "p",
+                "x": "The ministry will hold an ‘opening ceremony for SIMBI, the AI review support system for drugs’ at 2 p.m. on December 2 in the main conference room on the 2nd floor of the C&V Center in Osong, Cheongju, North Chungcheong Province. Organized by the ministry's AI transformation task force for food and drugs, the event will consist of Part 1, the opening ceremony, and Part 2, a completion report meeting."
+              },
+              {
+                "t": "p",
+                "x": "The ministry set the goal of making ‘reviews more thorough and faster, and industry approval preparation easier.’ LG AI Research took part in building SIMBI as a partner, implementing a model specialized in the drug review domain. Unlike general-purpose generative AI, it is trained and optimized on drug approval and review data, and it will first support document review in new drug quality and bioequivalence, along with detailed checks against the pre-approval checklist for product licenses. The ministry plans to expand its scope in stages to safety and efficacy reviews."
+              },
+              {
+                "t": "p",
+                "x": "The launch is also drawing attention as a key means of delivering the ‘stronger review expertise and shorter approval times’ the ministry promised alongside higher drug approval and review fees. The system went live less than a year after the task force was launched in January."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "食薬処のAI審査官SIMBI\n12月2日に始動",
+          "body": "医薬品審査を支えるAIが内部検証の強化を経て、12月2日に五松で始動する。",
+          "mini_headline": "食薬処のAI「SIMBI」",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "AI生成画像"
+              },
+              {
+                "t": "p",
+                "x": "食品医薬品安全処の医薬品許可・審査を支援する人工知能（AI）審査補助システムが「SIMBI（シムビ）」の名で来月2日に正式に始動する。当初は11月初めの製薬業界向け説明会で輪郭が示される予定だったが、内部検証の強化を経て、約ひと月後に正式名称とともに具体的な姿が公開された。"
+              },
+              {
+                "t": "p",
+                "x": "食薬処は12月2日午後2時、忠清北道清州市の五松C&Vセンター2階大会議室で「医薬品AI審査補助システムSIMBI開通記念式」を開く。食医薬人工知能転換推進団の主管で、第1部の開通記念式と第2部の完了報告会に分けて行われる。"
+              },
+              {
+                "t": "p",
+                "x": "食薬処は「審査はより緻密かつ迅速に、業界の許可準備はより容易に」という目標を掲げた。SIMBIの構築にはLG AI研究院がパートナーとして参加し、医薬品審査の領域に特化したモデルを実装した。汎用の生成AIとは異なり医薬品の許可・審査データに最適化して学習させた点が特徴で、まず新薬の品質と生物学的同等性の分野の資料レビューと、品目許可の事前チェックリストの精密検証を支援する。食薬処は今後、安全性・有効性審査の領域まで適用範囲を段階的に広げる計画だ。"
+              },
+              {
+                "t": "p",
+                "x": "今回の開通は、医薬品の許可・審査手数料の引き上げと合わせて食薬処が約束した「審査の専門性強化と許可期間の短縮」の中核的な実行手段という点でも注目されている。1月の推進団発足から1年足らずでシステム開通にこぎつけた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "食药处AI审查官SIMBI\n12月2日启用",
+          "body": "协助药品审查的AI经强化内部验证后，将于12月2日在五松启用。",
+          "mini_headline": "食药处AI“SIMBI”",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "AI生成图片"
+              },
+              {
+                "t": "p",
+                "x": "辅助食品药品安全处开展药品许可与审查的人工智能（AI）审查辅助系统将以“SIMBI”之名于下月2日正式启用。该系统原定于11月初通过制药业界说明会揭晓轮廓，但经过强化内部验证，约一个月后才连同正式名称公开了具体面貌。"
+              },
+              {
+                "t": "p",
+                "x": "食药处将于12月2日下午2点在忠清北道清州市五松C&V中心2楼大会议室举行“药品AI审查辅助系统SIMBI开通仪式”。活动由食药人工智能转型推进团主办，分为第1部分开通仪式和第2部分完成汇报会。"
+              },
+              {
+                "t": "p",
+                "x": "食药处提出“审查更细致、更快速，业界许可准备更轻松”的目标。LG AI研究院作为合作伙伴参与SIMBI的构建，打造了专门面向药品审查领域的模型。与通用生成式AI不同，它针对药品许可与审查数据进行了优化训练，将首先支持新药质量及生物等效性领域的资料审阅，以及品目许可事前核对清单的精细核验。食药处计划今后将适用范围逐步扩大至安全性与有效性审查领域。"
+              },
+              {
+                "t": "p",
+                "x": "此次开通与药品许可审查手续费上调相配合，被视为食药处承诺的“强化审查专业性、缩短许可时间”的核心执行手段，因而备受关注。自1月推进团成立以来，不到1年便实现了系统开通。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El revisor AI SIMBI del MFDS\nse lanza el 2 de diciembre",
+          "body": "La AI que apoya la revisión de fármacos se lanzará el 2 de diciembre en Osong tras reforzar su validación interna.",
+          "mini_headline": "SIMBI, la AI del MFDS",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "Imagen generada por AI"
+              },
+              {
+                "t": "p",
+                "x": "El sistema de apoyo a la revisión basado en inteligencia artificial (AI) que asistirá al Ministerio de Seguridad de Alimentos y Medicamentos en la autorización y revisión de medicamentos se lanzará oficialmente el día 2 del próximo mes con el nombre de ‘SIMBI’. En un principio iba a presentarse en una sesión informativa para la industria farmacéutica a principios de noviembre, pero tras reforzar la validación interna, su nombre oficial y sus detalles concretos se dieron a conocer cerca de un mes después."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio celebrará el 2 de diciembre a las 2 de la tarde, en la sala de conferencias principal del 2.º piso del C&V Center de Osong, en Cheongju (Chungcheong del Norte), la ‘ceremonia de apertura de SIMBI, el sistema de apoyo con AI a la revisión de medicamentos’. Organizada por el grupo de impulso a la transformación con AI de alimentos y medicamentos, constará de una 1.ª parte, la ceremonia de apertura, y una 2.ª parte, la presentación del informe final."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio fijó como objetivo que ‘la revisión sea más minuciosa y rápida, y la preparación de las autorizaciones por parte de la industria, más sencilla’. LG AI Research participó como socio en la construcción de SIMBI e implementó un modelo especializado en el dominio de la revisión de medicamentos. A diferencia de la AI generativa de uso general, está entrenado y optimizado con datos de autorización y revisión de medicamentos, y en primer lugar apoyará la revisión de documentación en calidad de nuevos fármacos y bioequivalencia, así como la verificación detallada de la lista de control previa a la autorización de productos. El ministerio prevé ampliar por etapas su alcance a la revisión de seguridad y eficacia."
+              },
+              {
+                "t": "p",
+                "x": "La puesta en marcha también llama la atención como instrumento clave para cumplir lo que el ministerio prometió junto con la subida de las tasas de autorización y revisión de medicamentos: ‘reforzar la especialización en la revisión y acortar los plazos de autorización’. El sistema entró en funcionamiento menos de un año después de la creación del grupo de impulso en enero."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "MFDS AI reviewer SIMBI\nlaunches Dec. 2",
+          "body": "SIMBI, an AI that assists drug reviews, will launch in Osong on Dec. 2 after stronger internal validation.",
+          "mini_headline": "MFDS AI reviewer SIMBI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "Image generated by AI"
+              },
+              {
+                "t": "p",
+                "x": "An artificial intelligence (AI) review support system that will assist the Ministry of Food and Drug Safety with drug approvals and reviews will officially launch on the 2nd of next month under the name ‘SIMBI’. It had initially been expected to take shape at a pharmaceutical industry briefing in early November, but after stronger internal validation, its official name and concrete details were made public about a month later."
+              },
+              {
+                "t": "p",
+                "x": "The ministry will hold an ‘opening ceremony for SIMBI, the AI review support system for drugs’ at 2 p.m. on December 2 in the main conference room on the 2nd floor of the C&V Center in Osong, Cheongju, North Chungcheong Province. Organized by the ministry's AI transformation task force for food and drugs, the event will consist of Part 1, the opening ceremony, and Part 2, a completion report meeting."
+              },
+              {
+                "t": "p",
+                "x": "The ministry set the goal of making ‘reviews more thorough and faster, and industry approval preparation easier.’ LG AI Research took part in building SIMBI as a partner, implementing a model specialized in the drug review domain. Unlike general-purpose generative AI, it is trained and optimized on drug approval and review data, and it will first support document review in new drug quality and bioequivalence, along with detailed checks against the pre-approval checklist for product licenses. The ministry plans to expand its scope in stages to safety and efficacy reviews."
+              },
+              {
+                "t": "p",
+                "x": "The launch is also drawing attention as a key means of delivering the ‘stronger review expertise and shorter approval times’ the ministry promised alongside higher drug approval and review fees. The system went live less than a year after the task force was launched in January."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "食薬処のAI審査官SIMBI\n12月2日に始動",
+          "body": "医薬品審査を支えるAIが内部検証の強化を経て、12月2日に五松で始動する。",
+          "mini_headline": "食薬処のAI「SIMBI」",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "AI生成画像"
+              },
+              {
+                "t": "p",
+                "x": "食品医薬品安全処の医薬品許可・審査を支援する人工知能（AI）審査補助システムが「SIMBI（シムビ）」の名で来月2日に正式に始動する。当初は11月初めの製薬業界向け説明会で輪郭が示される予定だったが、内部検証の強化を経て、約ひと月後に正式名称とともに具体的な姿が公開された。"
+              },
+              {
+                "t": "p",
+                "x": "食薬処は12月2日午後2時、忠清北道清州市の五松C&Vセンター2階大会議室で「医薬品AI審査補助システムSIMBI開通記念式」を開く。食医薬人工知能転換推進団の主管で、第1部の開通記念式と第2部の完了報告会に分けて行われる。"
+              },
+              {
+                "t": "p",
+                "x": "食薬処は「審査はより緻密かつ迅速に、業界の許可準備はより容易に」という目標を掲げた。SIMBIの構築にはLG AI研究院がパートナーとして参加し、医薬品審査の領域に特化したモデルを実装した。汎用の生成AIとは異なり医薬品の許可・審査データに最適化して学習させた点が特徴で、まず新薬の品質と生物学的同等性の分野の資料レビューと、品目許可の事前チェックリストの精密検証を支援する。食薬処は今後、安全性・有効性審査の領域まで適用範囲を段階的に広げる計画だ。"
+              },
+              {
+                "t": "p",
+                "x": "今回の開通は、医薬品の許可・審査手数料の引き上げと合わせて食薬処が約束した「審査の専門性強化と許可期間の短縮」の中核的な実行手段という点でも注目されている。1月の推進団発足から1年足らずでシステム開通にこぎつけた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "食药处AI审查官SIMBI\n12月2日启用",
+          "body": "协助药品审查的AI经强化内部验证后，将于12月2日在五松启用。",
+          "mini_headline": "食药处AI“SIMBI”",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "AI生成图片"
+              },
+              {
+                "t": "p",
+                "x": "辅助食品药品安全处开展药品许可与审查的人工智能（AI）审查辅助系统将以“SIMBI”之名于下月2日正式启用。该系统原定于11月初通过制药业界说明会揭晓轮廓，但经过强化内部验证，约一个月后才连同正式名称公开了具体面貌。"
+              },
+              {
+                "t": "p",
+                "x": "食药处将于12月2日下午2点在忠清北道清州市五松C&V中心2楼大会议室举行“药品AI审查辅助系统SIMBI开通仪式”。活动由食药人工智能转型推进团主办，分为第1部分开通仪式和第2部分完成汇报会。"
+              },
+              {
+                "t": "p",
+                "x": "食药处提出“审查更细致、更快速，业界许可准备更轻松”的目标。LG AI研究院作为合作伙伴参与SIMBI的构建，打造了专门面向药品审查领域的模型。与通用生成式AI不同，它针对药品许可与审查数据进行了优化训练，将首先支持新药质量及生物等效性领域的资料审阅，以及品目许可事前核对清单的精细核验。食药处计划今后将适用范围逐步扩大至安全性与有效性审查领域。"
+              },
+              {
+                "t": "p",
+                "x": "此次开通与药品许可审查手续费上调相配合，被视为食药处承诺的“强化审查专业性、缩短许可时间”的核心执行手段，因而备受关注。自1月推进团成立以来，不到1年便实现了系统开通。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El revisor AI SIMBI del MFDS\nse lanza el 2 de diciembre",
+          "body": "La AI que apoya la revisión de fármacos se lanzará el 2 de diciembre en Osong tras reforzar su validación interna.",
+          "mini_headline": "SIMBI, la AI del MFDS",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+                "cap": "Imagen generada por AI"
+              },
+              {
+                "t": "p",
+                "x": "El sistema de apoyo a la revisión basado en inteligencia artificial (AI) que asistirá al Ministerio de Seguridad de Alimentos y Medicamentos en la autorización y revisión de medicamentos se lanzará oficialmente el día 2 del próximo mes con el nombre de ‘SIMBI’. En un principio iba a presentarse en una sesión informativa para la industria farmacéutica a principios de noviembre, pero tras reforzar la validación interna, su nombre oficial y sus detalles concretos se dieron a conocer cerca de un mes después."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio celebrará el 2 de diciembre a las 2 de la tarde, en la sala de conferencias principal del 2.º piso del C&V Center de Osong, en Cheongju (Chungcheong del Norte), la ‘ceremonia de apertura de SIMBI, el sistema de apoyo con AI a la revisión de medicamentos’. Organizada por el grupo de impulso a la transformación con AI de alimentos y medicamentos, constará de una 1.ª parte, la ceremonia de apertura, y una 2.ª parte, la presentación del informe final."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio fijó como objetivo que ‘la revisión sea más minuciosa y rápida, y la preparación de las autorizaciones por parte de la industria, más sencilla’. LG AI Research participó como socio en la construcción de SIMBI e implementó un modelo especializado en el dominio de la revisión de medicamentos. A diferencia de la AI generativa de uso general, está entrenado y optimizado con datos de autorización y revisión de medicamentos, y en primer lugar apoyará la revisión de documentación en calidad de nuevos fármacos y bioequivalencia, así como la verificación detallada de la lista de control previa a la autorización de productos. El ministerio prevé ampliar por etapas su alcance a la revisión de seguridad y eficacia."
+              },
+              {
+                "t": "p",
+                "x": "La puesta en marcha también llama la atención como instrumento clave para cumplir lo que el ministerio prometió junto con la subida de las tasas de autorización y revisión de medicamentos: ‘reforzar la especialización en la revisión y acortar los plazos de autorización’. El sistema entró en funcionamiento menos de un año después de la creación del grupo de impulso en enero."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "radpair-fujifilm-synapse",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mayo의 GRACIE,\n판독의 하루 40분 아낀다",
-      "body": "멀티에이전트 LLM이 흩어진 EHR 데이터로 판독 시점에 시간순 병력을 만든다.",
-      "mini_headline": "GRACIE, 영상의학과 의사 시간 절약",
+      "headline": "RADPAIR AI 판독\nFujifilm PACS로",
+      "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
+      "mini_headline": "Synapse PACS에 RADPAIR AI",
       "tool": "Medicine",
-      "source": "AuntMinnie",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
+      "source": "PR Newswire (RADPAIR)",
+      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "환자 임상 이력을 요약해 주는 AI 도구가 영상의학과 의사의 시간을 하루 약 40분 아낄 수 있다는 학술 발표가 나왔다."
+            "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 바로 넣는다고 발표했다. 영상의학과 의사는 영상을 읽던 작업 공간을 떠나지 않은 채 기존 판독 보고 도구를 벗어나게 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
           },
           {
             "t": "p",
-            "x": "Mayo Clinic의 발표자 Abraham Baez Suarez(PhD)와 동료들은 흩어진 전자의무기록(EHR) 데이터에서 복잡한 임상 이력을 짜 맞추는 일이 시간을 잡아먹고 영상의학과 의사의 인지 부담을 키운다고 지적했다. 그래서 연구진은 판독 시점에 구조화된 시간순 환자 요약을 띄워 주는 대규모 언어 모델(LLM) 기반 멀티에이전트 시스템 GRACIE를 만들었다."
+            "x": "Fujifilm은 RSNA 2026에서 곧 나올 Synapse PACS Version 7.6 릴리스에 담길 이 내장 워크플로를 시연한다. Genesis는 판독 보고 도중 요청이 들어오면 움직이는 AI 에이전트 여러 개를 조율한다. 출시를 앞둔 Memory 에이전트는 의사마다 다른 판독 보고 선호를 증례가 바뀌어도 이어 가도록 설계됐다."
           },
           {
             "t": "p",
-            "x": "연구진은 2026년 3월과 4월 소속 기관의 영상의학과 전문의, 펠로, 전공의에게 도입 여부와 사용 빈도, 시간 절약, 업무 흐름 영향을 물었다."
+            "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
           },
           {
             "t": "p",
-            "x": "응답자의 약 93%가 GRACIE를 실제로 썼고, 사용자의 70%는 자주 또는 항상 활용했다. 사용자가 밝힌 사례당 시간 절약 중앙값은 5분이었다. 거의 모두가 시간이 줄고 차트를 뒤지는 부담이 덜하다고 답했고, 약 4분의 3은 자칫 놓쳤을 사실을 찾아 준다고 했다. 요약 하나에는 환자당 중앙값 109건의 EHR 항목이 들어갔다. 검사 결과, 임상 기록, 이전 영상 판독문 등이다."
-          },
-          {
-            "t": "p",
-            "x": "연구진은 “영상 판독(또는 시술) 시점에 출처 인용을 지원하는 자동 EHR 요약은 영상의학과 의사의 인지 부담을 줄여 일차 영상 분석에 더 집중하게 할 수 있다”고 썼다."
-          },
-          {
-            "t": "p",
-            "x": "12월 1일(화) | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+            "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mayo's GRACIE could save\nradiologists 40 minutes a day",
-          "body": "A multi-agent LLM system builds a time-ordered patient history from fragmented EHR data at the point of interpretation.",
-          "mini_headline": "GRACIE saves radiologists time",
+          "headline": "RADPAIR agentic AI reports\ncome to Fujifilm Synapse PACS",
+          "body": "RADPAIR will embed its Genesis agentic AI platform in Fujifilm Synapse PACS for real-time, voice-driven reporting.",
+          "mini_headline": "RADPAIR AI in Synapse PACS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "An AI tool that summarizes patients’ clinical history may save radiologists about 40 minutes a day, according to this scientific presentation."
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR today announced a prime partnership with FUJIFILM Healthcare Americas Corporation to embed RADPAIR Genesis, its agentic AI reporting platform, directly into Fujifilm's Synapse® Enterprise PACS workflow. The integration gives radiologists a way to move beyond legacy reporting tools without leaving the workspace where they read studies."
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Synthesizing complex clinical histories from fragmented electronic health record (EHR) data is time-consuming and adds to radiologists’ cognitive burden, noted presenter Abraham Baez Suarez, PhD, of the Mayo Clinic, and colleagues. To help, the group developed GRACIE, a large language model (LLM)-based multi-agent system that presents a structured, time-ordered patient summary at the time of interpretation."
+                "x": "Fujifilm plans to demonstrate the embedded workflow at RSNA 2026 as part of their upcoming Synapse PACS Version 7.6 release. Genesis coordinates AI agents that can act on requests during reporting. Its upcoming Memory agent is designed to carry each radiologist's reporting preferences from case to case."
               },
               {
                 "t": "p",
-                "x": "In March and April 2026, the researchers surveyed staff radiologists, fellows, and residents at their institution about adoption, usage frequency, time savings, and workflow impact."
+                "x": "\"It's an honor to work with Fujifilm. Their global PACS footprint helps us bring best-of-breed technology to more radiologists and bring the joy back to reporting,\" said Avez Rizvi, MD, Founder and CEO of RADPAIR. \"Genesis marks a transformative step in RADPAIR's history. Building on the foundation of PAIRsdk, which we announced last year, we've completely rewritten our codebase and redesigned our architecture to unlock fully agentic workflows.\""
               },
               {
                 "t": "p",
-                "x": "Nearly 93% of respondents actively used GRACIE, and 70% of users relied on it often or always. Users reported median time savings of five minutes per case. Nearly all said it saves time and reduces chart-search burden, and about three-quarters said it uncovers facts they might otherwise have missed. Each summary drew on a median of 109 EHR entries per patient, including lab results, clinical notes, and prior radiology reports."
-              },
-              {
-                "t": "p",
-                "x": "“Automated, citation-enabled EHR summarization at image interpretation (or procedure) may reduce radiologist cognitive burden, allowing greater focus on primary image analysis,” the researchers wrote."
-              },
-              {
-                "t": "p",
-                "x": "Tuesday, December 1 | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "\"Radiologists need tools that fit the way they read studies. Embedding RADPAIR directly in Synapse brings agentic AI reporting into the workspace they already use. They can stay focused on the images and review the report in the same workflow,\" said William Lacy, Senior Vice President, Medical Informatics Global Business, FUJIFILM Healthcare Americas Corporation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mayo의 GRACIE,\n판독의 하루 40분 아낀다",
-          "body": "멀티에이전트 LLM이 흩어진 EHR 데이터로 판독 시점에 시간순 병력을 만든다.",
-          "mini_headline": "GRACIE, 영상의학과 의사 시간 절약",
+          "headline": "RADPAIR AI 판독\nFujifilm PACS로",
+          "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
+          "mini_headline": "Synapse PACS에 RADPAIR AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "환자 임상 이력을 요약해 주는 AI 도구가 영상의학과 의사의 시간을 하루 약 40분 아낄 수 있다는 학술 발표가 나왔다."
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 바로 넣는다고 발표했다. 영상의학과 의사는 영상을 읽던 작업 공간을 떠나지 않은 채 기존 판독 보고 도구를 벗어나게 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic의 발표자 Abraham Baez Suarez(PhD)와 동료들은 흩어진 전자의무기록(EHR) 데이터에서 복잡한 임상 이력을 짜 맞추는 일이 시간을 잡아먹고 영상의학과 의사의 인지 부담을 키운다고 지적했다. 그래서 연구진은 판독 시점에 구조화된 시간순 환자 요약을 띄워 주는 대규모 언어 모델(LLM) 기반 멀티에이전트 시스템 GRACIE를 만들었다."
+                "x": "Fujifilm은 RSNA 2026에서 곧 나올 Synapse PACS Version 7.6 릴리스에 담길 이 내장 워크플로를 시연한다. Genesis는 판독 보고 도중 요청이 들어오면 움직이는 AI 에이전트 여러 개를 조율한다. 출시를 앞둔 Memory 에이전트는 의사마다 다른 판독 보고 선호를 증례가 바뀌어도 이어 가도록 설계됐다."
               },
               {
                 "t": "p",
-                "x": "연구진은 2026년 3월과 4월 소속 기관의 영상의학과 전문의, 펠로, 전공의에게 도입 여부와 사용 빈도, 시간 절약, 업무 흐름 영향을 물었다."
+                "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "응답자의 약 93%가 GRACIE를 실제로 썼고, 사용자의 70%는 자주 또는 항상 활용했다. 사용자가 밝힌 사례당 시간 절약 중앙값은 5분이었다. 거의 모두가 시간이 줄고 차트를 뒤지는 부담이 덜하다고 답했고, 약 4분의 3은 자칫 놓쳤을 사실을 찾아 준다고 했다. 요약 하나에는 환자당 중앙값 109건의 EHR 항목이 들어갔다. 검사 결과, 임상 기록, 이전 영상 판독문 등이다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 “영상 판독(또는 시술) 시점에 출처 인용을 지원하는 자동 EHR 요약은 영상의학과 의사의 인지 부담을 줄여 일차 영상 분석에 더 집중하게 할 수 있다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "12월 1일(화) | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MayoのGRACIE、\n読影医の時間を毎日40分短縮",
-          "body": "マルチエージェントLLMが断片的なEHRから読影時に時系列の病歴をまとめる。",
-          "mini_headline": "GRACIEが放射線科医の時間を節約",
+          "headline": "RADPAIRのAI読影\nFujifilm PACSへ",
+          "body": "RADPAIRがGenesis AIをFujifilm Synapse PACSに組み込む。",
+          "mini_headline": "Synapse PACSにRADPAIR AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "この学術発表によると、患者の臨床歴を要約するAIツールにより、放射線科医は1日約40分を節約できる可能性がある。"
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIRは本日、FUJIFILM Healthcare Americas Corporationとのプライムパートナーシップを発表した。エージェント型AIによる読影レポート作成プラットフォームRADPAIR Genesisを、FujifilmのSynapse® Enterprise PACSのワークフローに直接組み込む。この統合により、放射線科医は読影を行う作業環境を離れることなく、従来のレポート作成ツールから一歩先へ進める。"
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinicの発表者Abraham Baez Suarez(PhD)らは、断片化した電子カルテ(EHR)データから複雑な臨床歴をまとめる作業は時間がかかり、放射線科医の認知負荷を増やすと指摘した。そこで同グループは、読影時に構造化された時系列の患者要約を提示する大規模言語モデル(LLM)ベースのマルチエージェントシステム、GRACIEを開発した。"
+                "x": "Fujifilmは、近く公開するSynapse PACS Version 7.6の一環として、RSNA 2026でこの組み込み型ワークフローを実演する予定だ。Genesisはレポート作成中の依頼に応じて動作するAIエージェント群を統括する。今後提供予定のMemoryエージェントは、放射線科医ごとのレポート作成の好みを症例から症例へ引き継ぐよう設計されている。"
               },
               {
                 "t": "p",
-                "x": "研究チームは2026年3月と4月、所属機関の常勤放射線科医、フェロー、レジデントを対象に、導入状況、使用頻度、時間短縮、ワークフローへの影響について調査した。"
+                "x": "RADPAIRのFounder兼CEOであるAvez Rizvi, MDは「Fujifilmと協業できることを光栄に思う。同社の世界的なPACS基盤により、最高水準の技術をより多くの放射線科医に届け、レポート作成に喜びを取り戻せる」と述べた。さらに「GenesisはRADPAIRの歴史において変革的な一歩だ。昨年発表したPAIRsdkを土台に、コードベースを全面的に書き直し、アーキテクチャを再設計して、完全なエージェント型ワークフローを実現した」と語った。"
               },
               {
                 "t": "p",
-                "x": "回答者の約93%がGRACIEを実際に使用し、利用者の70%が頻繁に、または常に活用していた。利用者が報告した1症例あたりの時間短縮の中央値は五分だった。ほぼ全員が時間の節約とカルテ検索の負担軽減につながると答え、約4分の3は見落としていたかもしれない事実を見つけられると答えた。各要約は患者1人あたり中央値109件のEHR項目に基づき、検査結果、臨床記録、過去の放射線科レポートを含んでいた。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らは「画像読影(または手技)時に引用付きでEHRを自動要約すれば、放射線科医の認知負荷を減らし、主たる画像解析により集中できる可能性がある」と記した。"
-              },
-              {
-                "t": "p",
-                "x": "12月1日(火) | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas CorporationのSenior Vice President, Medical Informatics Global BusinessであるWilliam Lacy氏は「放射線科医には読影のやり方に合ったツールが必要だ。RADPAIRをSynapseに直接組み込むことで、すでに使っている作業環境にエージェント型AIのレポート作成が加わる。医師は画像に集中したまま、同じワークフローの中でレポートを確認できる」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo的GRACIE\n放射科医生每天或省40分钟",
-          "body": "多智能体LLM系统在判读时，从零散的EHR数据中整理出按时间排序的病史。",
-          "mini_headline": "GRACIE为放射科医生节省时间",
+          "headline": "RADPAIR智能体AI报告\n进驻Synapse PACS",
+          "body": "RADPAIR将把Genesis AI平台嵌入Fujifilm Synapse PACS。",
+          "mini_headline": "RADPAIR AI进驻Synapse PACS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "这项学术报告显示，一款汇总患者临床病史的AI工具每天可能为放射科医生节省约40分钟。"
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR今日宣布与FUJIFILM Healthcare Americas Corporation建立主要合作伙伴关系，将其智能体AI报告平台RADPAIR Genesis直接嵌入Fujifilm的Synapse® Enterprise PACS工作流程。此次整合使放射科医生无需离开阅片工作区，即可摆脱传统报告工具。"
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic的报告人Abraham Baez Suarez（PhD）及同事指出，从零散的电子健康记录（EHR）数据中整合复杂的临床病史十分耗时，并加重放射科医生的认知负担。为此，团队开发了GRACIE——一个基于大语言模型（LLM）的多智能体系统，可在判读时呈现结构化、按时间排序的患者摘要。"
+                "x": "Fujifilm计划在RSNA 2026上，作为即将推出的Synapse PACS Version 7.6版本的一部分，演示这一嵌入式工作流程。Genesis负责协调能够在报告过程中响应请求的AI智能体。即将推出的Memory智能体旨在让每位放射科医生的报告偏好在不同病例间延续。"
               },
               {
                 "t": "p",
-                "x": "2026年3月和4月，研究人员对本机构的在职放射科医生、专科培训医师和住院医师开展调查，内容涉及采用情况、使用频率、节省时间和对工作流程的影响。"
+                "x": "RADPAIR创始人（Founder）兼CEO Avez Rizvi, MD表示：“能与Fujifilm合作是我们的荣幸。其全球PACS布局帮助我们把一流技术带给更多放射科医生，让报告工作重拾乐趣。”他还说：“Genesis标志着RADPAIR历史上的变革性一步。在去年发布的PAIRsdk基础上，我们彻底重写了代码库并重新设计了架构，以实现完全的智能体工作流程。”"
               },
               {
                 "t": "p",
-                "x": "近93%的受访者在实际使用GRACIE，70%的用户经常或始终依赖它。用户报告的每例节省时间中位数为五分钟。几乎所有人都表示它能节省时间、减轻查阅病历的负担，约四分之三的人表示它能发现原本可能遗漏的事实。每份摘要基于每位患者中位数109条EHR记录，包括化验结果、临床记录和既往放射学报告。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员写道：“在影像判读（或操作）时进行带引用的自动化EHR摘要，可能减轻放射科医生的认知负担，使其更专注于主要的影像分析。”"
-              },
-              {
-                "t": "p",
-                "x": "12月1日（周二）| 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas Corporation的Senior Vice President, Medical Informatics Global Business William Lacy表示：“放射科医生需要契合其阅片方式的工具。将RADPAIR直接嵌入Synapse，可把智能体AI报告带进他们已在使用的工作区。他们可以专注于影像，并在同一工作流程中审阅报告。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "GRACIE, de Mayo, podría ahorrar\na radiólogos 40 minutos al día",
-          "body": "Un sistema LLM multiagente crea un historial cronológico del paciente con datos dispersos del EHR durante la lectura.",
-          "mini_headline": "GRACIE ahorra tiempo a los radiólogos",
+          "headline": "La AI agéntica de RADPAIR\nllega a Fujifilm Synapse PACS",
+          "body": "RADPAIR integrará su plataforma de AI agéntica Genesis en Fujifilm Synapse PACS para informes por voz en tiempo real.",
+          "mini_headline": "AI de RADPAIR en Synapse PACS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Según esta presentación científica, una herramienta de AI que resume la historia clínica de los pacientes podría ahorrar a los radiólogos unos 40 minutos al día."
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR anunció hoy una alianza principal con FUJIFILM Healthcare Americas Corporation para integrar RADPAIR Genesis, su plataforma de informes con AI agéntica, directamente en el flujo de trabajo de Synapse® Enterprise PACS de Fujifilm. La integración permite a los radiólogos ir más allá de las herramientas de informes heredadas sin salir del espacio de trabajo donde leen los estudios."
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Sintetizar historias clínicas complejas a partir de datos fragmentados de la historia clínica electrónica (EHR) lleva mucho tiempo y aumenta la carga cognitiva de los radiólogos, señalaron el ponente Abraham Baez Suarez, PhD, de Mayo Clinic, y sus colegas. Para ayudar, el grupo desarrolló GRACIE, un sistema multiagente basado en un modelo de lenguaje grande (LLM) que presenta un resumen estructurado y cronológico del paciente en el momento de la interpretación."
+                "x": "Fujifilm prevé mostrar el flujo de trabajo integrado en RSNA 2026 como parte del próximo lanzamiento de Synapse PACS Version 7.6. Genesis coordina agentes de AI que pueden actuar sobre las solicitudes durante la elaboración de informes. Su próximo agente Memory está diseñado para trasladar las preferencias de informe de cada radiólogo de un caso a otro."
               },
               {
                 "t": "p",
-                "x": "En marzo y abril de 2026, los investigadores encuestaron a radiólogos de plantilla, fellows y residentes de su institución sobre adopción, frecuencia de uso, ahorro de tiempo e impacto en el flujo de trabajo."
+                "x": "“Es un honor trabajar con Fujifilm. Su presencia global en PACS nos ayuda a llevar tecnología de primer nivel a más radiólogos y a devolver la satisfacción a la elaboración de informes”, dijo Avez Rizvi, MD, Founder y CEO de RADPAIR. “Genesis marca un paso transformador en la historia de RADPAIR. Sobre la base de PAIRsdk, que anunciamos el año pasado, reescribimos por completo nuestro código y rediseñamos nuestra arquitectura para habilitar flujos de trabajo totalmente agénticos”."
               },
               {
                 "t": "p",
-                "x": "Casi el 93% de los encuestados usaba GRACIE de forma activa, y el 70% de los usuarios recurría a él a menudo o siempre. Los usuarios indicaron un ahorro mediano de cinco minutos por caso. Casi todos dijeron que ahorra tiempo y reduce la carga de buscar en el historial, y unas tres cuartas partes afirmaron que revela datos que de otro modo podrían haber pasado por alto. Cada resumen se basó en una mediana de 109 entradas de la EHR por paciente, incluidos resultados de laboratorio, notas clínicas e informes radiológicos previos."
-              },
-              {
-                "t": "p",
-                "x": "“La síntesis automatizada de la EHR con citas en el momento de la interpretación de imágenes (o del procedimiento) puede reducir la carga cognitiva del radiólogo y permitir centrarse más en el análisis primario de la imagen”, escribieron los investigadores."
-              },
-              {
-                "t": "p",
-                "x": "Martes, 1 de diciembre | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Sala E450B"
+                "x": "“Los radiólogos necesitan herramientas que se adapten a su forma de leer los estudios. Integrar RADPAIR directamente en Synapse lleva los informes con AI agéntica al espacio de trabajo que ya utilizan. Pueden mantenerse centrados en las imágenes y revisar el informe en el mismo flujo de trabajo”, dijo William Lacy, Senior Vice President, Medical Informatics Global Business, de FUJIFILM Healthcare Americas Corporation."
               }
             ]
           }
@@ -801,137 +1189,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mayo의 GRACIE,\n판독의 하루 40분 아낀다",
-          "body": "멀티에이전트 LLM이 흩어진 EHR 데이터로 판독 시점에 시간순 병력을 만든다.",
-          "mini_headline": "GRACIE, 영상의학과 의사 시간 절약",
+          "headline": "RADPAIR AI 판독\nFujifilm PACS로",
+          "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
+          "mini_headline": "Synapse PACS에 RADPAIR AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "이번 학술 발표에 따르면, 환자의 임상 이력을 요약하는 AI 도구가 영상의학과 의사의 시간을 하루 약 40분 아껴 줄 수 있다."
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고, 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 직접 탑재한다고 발표했다. 이번 통합으로 영상의학과 의사는 영상을 판독하는 작업 공간을 떠나지 않고도 기존 판독 보고 도구에서 벗어날 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic의 발표자 Abraham Baez Suarez(PhD)와 동료들은 흩어진 전자의무기록(EHR) 데이터에서 복잡한 임상 이력을 종합하는 일이 시간이 많이 들고 영상의학과 의사의 인지 부담을 키운다고 지적했다. 이를 돕기 위해 연구진은 판독 시점에 구조화된 시간순 환자 요약을 제시하는 대규모 언어 모델(LLM) 기반 멀티에이전트 시스템 GRACIE를 개발했다."
+                "x": "Fujifilm은 곧 나올 Synapse PACS Version 7.6 릴리스의 일환으로 RSNA 2026에서 이 내장 워크플로를 시연할 계획이다. Genesis는 판독 보고 중 요청에 따라 작업할 수 있는 AI 에이전트들을 조율한다. 출시 예정인 Memory 에이전트는 영상의학과 의사 개개인의 판독 보고 선호를 증례마다 이어 가도록 설계됐다."
               },
               {
                 "t": "p",
-                "x": "연구진은 2026년 3월과 4월, 소속 기관의 영상의학과 전문의, 펠로, 전공의를 대상으로 도입 여부, 사용 빈도, 시간 절약, 업무 흐름 영향을 설문했다."
+                "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "응답자의 약 93%가 GRACIE를 실제로 사용했고, 사용자의 70%는 자주 또는 항상 이를 활용했다. 사용자들이 밝힌 사례당 시간 절약 중앙값은 5분이었다. 거의 모두가 시간을 아끼고 차트 검색 부담을 줄여 준다고 답했으며, 약 4분의 3은 놓칠 수도 있었던 사실을 찾아 준다고 답했다. 요약 하나는 환자당 중앙값 109건의 EHR 항목을 바탕으로 했으며, 여기에는 검사 결과, 임상 기록, 이전 영상 판독문이 포함됐다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 “영상 판독(또는 시술) 시점에 출처 인용을 지원하는 자동 EHR 요약은 영상의학과 의사의 인지 부담을 줄여 일차 영상 분석에 더 집중하게 할 수 있다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "12월 1일(화) | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MayoのGRACIE、\n読影医の時間を毎日40分短縮",
-          "body": "マルチエージェントLLMが断片的なEHRから読影時に時系列の病歴をまとめる。",
-          "mini_headline": "GRACIEが放射線科医の時間を節約",
+          "headline": "RADPAIRのAI読影\nFujifilm PACSへ",
+          "body": "RADPAIRがGenesis AIをFujifilm Synapse PACSに組み込む。",
+          "mini_headline": "Synapse PACSにRADPAIR AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "この学術発表によると、患者の臨床歴を要約するAIツールにより、放射線科医は1日約40分を節約できる可能性がある。"
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIRは本日、FUJIFILM Healthcare Americas Corporationとのプライムパートナーシップを発表した。エージェント型AIによる読影レポート作成プラットフォームRADPAIR Genesisを、FujifilmのSynapse® Enterprise PACSのワークフローに直接組み込む。この統合により、放射線科医は読影を行う作業環境を離れることなく、従来のレポート作成ツールから一歩先へ進める。"
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinicの発表者Abraham Baez Suarez(PhD)らは、断片化した電子カルテ(EHR)データから複雑な臨床歴をまとめる作業は時間がかかり、放射線科医の認知負荷を増やすと指摘した。そこで同グループは、読影時に構造化された時系列の患者要約を提示する大規模言語モデル(LLM)ベースのマルチエージェントシステム、GRACIEを開発した。"
+                "x": "Fujifilmは、近く公開するSynapse PACS Version 7.6の一環として、RSNA 2026でこの組み込み型ワークフローを実演する予定だ。Genesisはレポート作成中の依頼に応じて動作するAIエージェント群を統括する。今後提供予定のMemoryエージェントは、放射線科医ごとのレポート作成の好みを症例から症例へ引き継ぐよう設計されている。"
               },
               {
                 "t": "p",
-                "x": "研究チームは2026年3月と4月、所属機関の常勤放射線科医、フェロー、レジデントを対象に、導入状況、使用頻度、時間短縮、ワークフローへの影響について調査した。"
+                "x": "RADPAIRのFounder兼CEOであるAvez Rizvi, MDは「Fujifilmと協業できることを光栄に思う。同社の世界的なPACS基盤により、最高水準の技術をより多くの放射線科医に届け、レポート作成に喜びを取り戻せる」と述べた。さらに「GenesisはRADPAIRの歴史において変革的な一歩だ。昨年発表したPAIRsdkを土台に、コードベースを全面的に書き直し、アーキテクチャを再設計して、完全なエージェント型ワークフローを実現した」と語った。"
               },
               {
                 "t": "p",
-                "x": "回答者の約93%がGRACIEを実際に使用し、利用者の70%が頻繁に、または常に活用していた。利用者が報告した1症例あたりの時間短縮の中央値は五分だった。ほぼ全員が時間の節約とカルテ検索の負担軽減につながると答え、約4分の3は見落としていたかもしれない事実を見つけられると答えた。各要約は患者1人あたり中央値109件のEHR項目に基づき、検査結果、臨床記録、過去の放射線科レポートを含んでいた。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らは「画像読影(または手技)時に引用付きでEHRを自動要約すれば、放射線科医の認知負荷を減らし、主たる画像解析により集中できる可能性がある」と記した。"
-              },
-              {
-                "t": "p",
-                "x": "12月1日(火) | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas CorporationのSenior Vice President, Medical Informatics Global BusinessであるWilliam Lacy氏は「放射線科医には読影のやり方に合ったツールが必要だ。RADPAIRをSynapseに直接組み込むことで、すでに使っている作業環境にエージェント型AIのレポート作成が加わる。医師は画像に集中したまま、同じワークフローの中でレポートを確認できる」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo的GRACIE\n放射科医生每天或省40分钟",
-          "body": "多智能体LLM系统在判读时，从零散的EHR数据中整理出按时间排序的病史。",
-          "mini_headline": "GRACIE为放射科医生节省时间",
+          "headline": "RADPAIR智能体AI报告\n进驻Synapse PACS",
+          "body": "RADPAIR将把Genesis AI平台嵌入Fujifilm Synapse PACS。",
+          "mini_headline": "RADPAIR AI进驻Synapse PACS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "这项学术报告显示，一款汇总患者临床病史的AI工具每天可能为放射科医生节省约40分钟。"
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR今日宣布与FUJIFILM Healthcare Americas Corporation建立主要合作伙伴关系，将其智能体AI报告平台RADPAIR Genesis直接嵌入Fujifilm的Synapse® Enterprise PACS工作流程。此次整合使放射科医生无需离开阅片工作区，即可摆脱传统报告工具。"
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic的报告人Abraham Baez Suarez（PhD）及同事指出，从零散的电子健康记录（EHR）数据中整合复杂的临床病史十分耗时，并加重放射科医生的认知负担。为此，团队开发了GRACIE——一个基于大语言模型（LLM）的多智能体系统，可在判读时呈现结构化、按时间排序的患者摘要。"
+                "x": "Fujifilm计划在RSNA 2026上，作为即将推出的Synapse PACS Version 7.6版本的一部分，演示这一嵌入式工作流程。Genesis负责协调能够在报告过程中响应请求的AI智能体。即将推出的Memory智能体旨在让每位放射科医生的报告偏好在不同病例间延续。"
               },
               {
                 "t": "p",
-                "x": "2026年3月和4月，研究人员对本机构的在职放射科医生、专科培训医师和住院医师开展调查，内容涉及采用情况、使用频率、节省时间和对工作流程的影响。"
+                "x": "RADPAIR创始人（Founder）兼CEO Avez Rizvi, MD表示：“能与Fujifilm合作是我们的荣幸。其全球PACS布局帮助我们把一流技术带给更多放射科医生，让报告工作重拾乐趣。”他还说：“Genesis标志着RADPAIR历史上的变革性一步。在去年发布的PAIRsdk基础上，我们彻底重写了代码库并重新设计了架构，以实现完全的智能体工作流程。”"
               },
               {
                 "t": "p",
-                "x": "近93%的受访者在实际使用GRACIE，70%的用户经常或始终依赖它。用户报告的每例节省时间中位数为五分钟。几乎所有人都表示它能节省时间、减轻查阅病历的负担，约四分之三的人表示它能发现原本可能遗漏的事实。每份摘要基于每位患者中位数109条EHR记录，包括化验结果、临床记录和既往放射学报告。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员写道：“在影像判读（或操作）时进行带引用的自动化EHR摘要，可能减轻放射科医生的认知负担，使其更专注于主要的影像分析。”"
-              },
-              {
-                "t": "p",
-                "x": "12月1日（周二）| 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Room E450B"
+                "x": "FUJIFILM Healthcare Americas Corporation的Senior Vice President, Medical Informatics Global Business William Lacy表示：“放射科医生需要契合其阅片方式的工具。将RADPAIR直接嵌入Synapse，可把智能体AI报告带进他们已在使用的工作区。他们可以专注于影像，并在同一工作流程中审阅报告。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "GRACIE, de Mayo, podría ahorrar\na radiólogos 40 minutos al día",
-          "body": "Un sistema LLM multiagente crea un historial cronológico del paciente con datos dispersos del EHR durante la lectura.",
-          "mini_headline": "GRACIE ahorra tiempo a los radiólogos",
+          "headline": "La AI agéntica de RADPAIR\nllega a Fujifilm Synapse PACS",
+          "body": "RADPAIR integrará su plataforma de AI agéntica Genesis en Fujifilm Synapse PACS para informes por voz en tiempo real.",
+          "mini_headline": "AI de RADPAIR en Synapse PACS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Según esta presentación científica, una herramienta de AI que resume la historia clínica de los pacientes podría ahorrar a los radiólogos unos 40 minutos al día."
+                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR anunció hoy una alianza principal con FUJIFILM Healthcare Americas Corporation para integrar RADPAIR Genesis, su plataforma de informes con AI agéntica, directamente en el flujo de trabajo de Synapse® Enterprise PACS de Fujifilm. La integración permite a los radiólogos ir más allá de las herramientas de informes heredadas sin salir del espacio de trabajo donde leen los estudios."
+              },
+              {
+                "t": "img",
+                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
               },
               {
                 "t": "p",
-                "x": "Sintetizar historias clínicas complejas a partir de datos fragmentados de la historia clínica electrónica (EHR) lleva mucho tiempo y aumenta la carga cognitiva de los radiólogos, señalaron el ponente Abraham Baez Suarez, PhD, de Mayo Clinic, y sus colegas. Para ayudar, el grupo desarrolló GRACIE, un sistema multiagente basado en un modelo de lenguaje grande (LLM) que presenta un resumen estructurado y cronológico del paciente en el momento de la interpretación."
+                "x": "Fujifilm prevé mostrar el flujo de trabajo integrado en RSNA 2026 como parte del próximo lanzamiento de Synapse PACS Version 7.6. Genesis coordina agentes de AI que pueden actuar sobre las solicitudes durante la elaboración de informes. Su próximo agente Memory está diseñado para trasladar las preferencias de informe de cada radiólogo de un caso a otro."
               },
               {
                 "t": "p",
-                "x": "En marzo y abril de 2026, los investigadores encuestaron a radiólogos de plantilla, fellows y residentes de su institución sobre adopción, frecuencia de uso, ahorro de tiempo e impacto en el flujo de trabajo."
+                "x": "“Es un honor trabajar con Fujifilm. Su presencia global en PACS nos ayuda a llevar tecnología de primer nivel a más radiólogos y a devolver la satisfacción a la elaboración de informes”, dijo Avez Rizvi, MD, Founder y CEO de RADPAIR. “Genesis marca un paso transformador en la historia de RADPAIR. Sobre la base de PAIRsdk, que anunciamos el año pasado, reescribimos por completo nuestro código y rediseñamos nuestra arquitectura para habilitar flujos de trabajo totalmente agénticos”."
               },
               {
                 "t": "p",
-                "x": "Casi el 93% de los encuestados usaba GRACIE de forma activa, y el 70% de los usuarios recurría a él a menudo o siempre. Los usuarios indicaron un ahorro mediano de cinco minutos por caso. Casi todos dijeron que ahorra tiempo y reduce la carga de buscar en el historial, y unas tres cuartas partes afirmaron que revela datos que de otro modo podrían haber pasado por alto. Cada resumen se basó en una mediana de 109 entradas de la EHR por paciente, incluidos resultados de laboratorio, notas clínicas e informes radiológicos previos."
-              },
-              {
-                "t": "p",
-                "x": "“La síntesis automatizada de la EHR con citas en el momento de la interpretación de imágenes (o del procedimiento) puede reducir la carga cognitiva del radiólogo y permitir centrarse más en el análisis primario de la imagen”, escribieron los investigadores."
-              },
-              {
-                "t": "p",
-                "x": "Martes, 1 de diciembre | 3:00 p.m.-4:00 p.m. | T7-SSIN04-5 | Sala E450B"
+                "x": "“Los radiólogos necesitan herramientas que se adapten a su forma de leer los estudios. Integrar RADPAIR directamente en Synapse lleva los informes con AI agéntica al espacio de trabajo que ya utilizan. Pueden mantenerse centrados en las imágenes y revisar el informe en el mismo flujo de trabajo”, dijo William Lacy, Senior Vice President, Medical Informatics Global Business, de FUJIFILM Healthcare Americas Corporation."
               }
             ]
           }
@@ -939,189 +1311,165 @@
       }
     },
     {
-      "id": "taiwan-ai-bp-coach-rct",
+      "id": "ia-proa-antibiotic-ecuador",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 도우미, 인간\n사례관리자와 어깨 나란히",
-      "body": "대만 1,957명 시험서 AI의 7-2-2 가정 BP 순응도는 관리자와 같았다.",
-      "mini_headline": "AI, BP 관리서 사례관리자와 대등",
+      "headline": "Rule-based AI\nEcuador 항생제 관리",
+      "body": "Ecuador 병원이 항생제 관리 AI IA-PROA를 13개월 써 보고 평가했다.",
+      "mini_headline": "IA-PROA 항생제 AI",
       "tool": "Medicine",
-      "source": "Hypertension Research (Nature)",
-      "url": "https://www.nature.com/articles/s41440-026-02876-2",
+      "source": "Scientific Reports (Nature)",
+      "url": "https://www.nature.com/articles/s41598-026-79553-4",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+            "t": "p",
+            "x": "감염내과 진료가 늘 가능하지 않거나 전자처방이 제대로 연동되지 않은 Latin American(중남미) 병원일수록 항균제 내성 피해가 크다. 저자들이 평가한 IA-PROA는 설명 가능한 지식 기반(기호적) 인공지능 시스템이다. 머신러닝도 생성형 요소도 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가 기간은 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영에 들어간 뒤 첫 13개월이다."
           },
           {
             "t": "p",
-            "x": "이 시범 무작위 대조 시험(2024년 8–12월)은 AI 지원(AI-assisted) 교육을 붙인 인센티브 기반 디지털 고혈압 관리 플랫폼과 사람의 사례관리를 견줬다. 참가자 1957명은 AI Health Education Assistant군과 사람 사례관리자군에 1:1로 무작위 배정됐다."
+            "x": "IA-PROA가 처리한 승인 에피소드는 389건으로 제한 항생제 처방 403건과 연결돼 있었다. 이 가운데 251건(64.5%)은 72시간 폐쇄 루프 재평가까지 거쳤다. 승인율은 69.4%였고 74.0%에서 정확한 용량이 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
           },
           {
             "t": "p",
-            "x": "대만의 7-2-2 가정혈압(BP) 측정 프로토콜 순응도는 두 군이 비슷했고(50.9% 대 50.5%, P = 0.876), 탐색적 사후(post hoc) −5퍼센트포인트 마진 기준으로 비열등성도 충족했다. 기저치 보정 차이는 수축기 BP −0.49 mmHg, 이완기 BP 0.40 mmHg였다. 다만 이번 중간 완전사례 분석(n = 292)은 확증적 비열등성 결론을 내릴 만큼 검정력이 충분하지 않았다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+            "x": "ICU 항균제 사용량을 보면 카바페넴은 단조 감소 추세였지만(Mann–Kendall τ = −0.383, p = 0.047) 전체 항균제와 네 번째 세대 세팔로스포린은 그렇지 않았다. 분절 회귀분석에서는 도입 시점의 수준이나 기울기가 유의하게 바뀌지 않았다. IA-PROA와의 인과관계는 추론할 수 없다. MDR 밀도와 조사망률도 통계적으로 눈에 띄게 달라지지 않았다."
           },
           {
             "t": "p",
-            "x": "기저 BP가 높았던 참가자(n = 67)는 수축기 BP가 −3.0 mmHg, 이완기 BP가 −2.3 mmHg로 유의하게 낮아졌다. AI 지원(AI-assisted) 고혈압 자가관리가 실현 가능하다는 근거다. 시험 등록번호: NCT07147413."
+            "x": "단일기관·비대조 연구인 데다 도입 전 기준 기간도 짧았다. 결과는 확증이 아니라 가설을 세우는 수준이며 중재의 효과로 돌릴 수 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "An AI assistant keeps pace\nwith human case managers",
-          "body": "In a 1,957-patient Taiwanese pilot trial, an AI assistant matched case managers on 7-2-2 home BP monitoring adherence.",
-          "mini_headline": "AI matches case managers on BP",
+          "headline": "Rule-based AI for antibiotic\nstewardship in Ecuador",
+          "body": "A 13-month real-world study evaluated IA-PROA, an explainable AI for restricted-antibiotic stewardship in Ecuador.",
+          "mini_headline": "IA-PROA antibiotic AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "Antimicrobial resistance disproportionately affects Latin American hospitals operating without continuous infectious-diseases coverage or fully integrated electronic prescribing. The authors evaluated IA-PROA, an explainable knowledge-based (symbolic) artificial-intelligence system — a deterministic rule-based clinical decision-support system, without machine learning or generative components — for restricted-antibiotic authorization with protocol-mandated 72-hour reassessment, during its first 13 months of routine operation at a second-level public hospital in Ecuador (Hospital General Riobamba – IESS)."
               },
               {
                 "t": "p",
-                "x": "This pilot randomized controlled trial (August–December 2024) evaluated an incentive-based digital hypertension management platform integrating AI-assisted education compared with human case management. A total of 1957 participants were randomly assigned 1:1 to the AI Health Education Assistant or human case manager group."
+                "x": "IA-PROA processed 389 authorization episodes linked to 403 restricted antibiotic orders, with 251 (64.5%) closed-loop 72-hour reassessments. Approval rate was 69.4%; correct dosing was documented in 74.0%. De-escalation was recorded in 28.1% of reassessed episodes with documented outcome and early discontinuation in 20.8%."
               },
               {
                 "t": "p",
-                "x": "Adherence to Taiwan’s 7-2-2 home blood pressure (BP) monitoring protocol was comparable between groups (50.9% vs. 50.5%; P = 0.876), meeting the criterion for non-inferiority against an exploratory, post hoc −5-percentage-point margin. Baseline-adjusted differences were −0.49 mmHg for systolic BP and 0.40 mmHg for diastolic BP, though this interim complete-case analysis (n = 292) was not powered for a confirmatory non-inferiority conclusion."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICU antimicrobial consumption showed a declining monotonic trend for carbapenems (Mann–Kendall τ = −0.383, p = 0.047) but not for total antimicrobials or fourth-generation cephalosporins. Segmented regression detected no significant level or slope change at the implementation point, so no causal association with IA-PROA can be inferred. MDR density and crude mortality showed no statistically detectable change."
               },
               {
                 "t": "p",
-                "x": "Participants with elevated baseline BP (n = 67) showed significant reductions in systolic BP (−3.0 mmHg) and diastolic BP (−2.3 mmHg). The findings support the feasibility of AI-assisted hypertension self-management. Trial Registration: NCT07147413."
+                "x": "Because the study is single-centre, uncontrolled and has a short pre-implementation baseline, these findings are hypothesis-generating rather than confirmatory and cannot be attributed to the intervention."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 도우미, 인간\n사례관리자와 어깨 나란히",
-          "body": "대만 1,957명 시험서 AI의 7-2-2 가정 BP 순응도는 관리자와 같았다.",
-          "mini_headline": "AI, BP 관리서 사례관리자와 대등",
+          "headline": "Rule-based AI\nEcuador 항생제 관리",
+          "body": "Ecuador 병원이 항생제 관리 AI IA-PROA를 13개월 써 보고 평가했다.",
+          "mini_headline": "IA-PROA 항생제 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "감염내과 진료가 늘 가능하지 않거나 전자처방이 제대로 연동되지 않은 Latin American(중남미) 병원일수록 항균제 내성 피해가 크다. 저자들이 평가한 IA-PROA는 설명 가능한 지식 기반(기호적) 인공지능 시스템이다. 머신러닝도 생성형 요소도 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가 기간은 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영에 들어간 뒤 첫 13개월이다."
               },
               {
                 "t": "p",
-                "x": "이 시범 무작위 대조 시험(2024년 8–12월)은 AI 지원(AI-assisted) 교육을 붙인 인센티브 기반 디지털 고혈압 관리 플랫폼과 사람의 사례관리를 견줬다. 참가자 1957명은 AI Health Education Assistant군과 사람 사례관리자군에 1:1로 무작위 배정됐다."
+                "x": "IA-PROA가 처리한 승인 에피소드는 389건으로 제한 항생제 처방 403건과 연결돼 있었다. 이 가운데 251건(64.5%)은 72시간 폐쇄 루프 재평가까지 거쳤다. 승인율은 69.4%였고 74.0%에서 정확한 용량이 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
               },
               {
                 "t": "p",
-                "x": "대만의 7-2-2 가정혈압(BP) 측정 프로토콜 순응도는 두 군이 비슷했고(50.9% 대 50.5%, P = 0.876), 탐색적 사후(post hoc) −5퍼센트포인트 마진 기준으로 비열등성도 충족했다. 기저치 보정 차이는 수축기 BP −0.49 mmHg, 이완기 BP 0.40 mmHg였다. 다만 이번 중간 완전사례 분석(n = 292)은 확증적 비열등성 결론을 내릴 만큼 검정력이 충분하지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICU 항균제 사용량을 보면 카바페넴은 단조 감소 추세였지만(Mann–Kendall τ = −0.383, p = 0.047) 전체 항균제와 네 번째 세대 세팔로스포린은 그렇지 않았다. 분절 회귀분석에서는 도입 시점의 수준이나 기울기가 유의하게 바뀌지 않았다. IA-PROA와의 인과관계는 추론할 수 없다. MDR 밀도와 조사망률도 통계적으로 눈에 띄게 달라지지 않았다."
               },
               {
                 "t": "p",
-                "x": "기저 BP가 높았던 참가자(n = 67)는 수축기 BP가 −3.0 mmHg, 이완기 BP가 −2.3 mmHg로 유의하게 낮아졌다. AI 지원(AI-assisted) 고혈압 자가관리가 실현 가능하다는 근거다. 시험 등록번호: NCT07147413."
+                "x": "단일기관·비대조 연구인 데다 도입 전 기준 기간도 짧았다. 결과는 확증이 아니라 가설을 세우는 수준이며 중재의 효과로 돌릴 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIアシスタント、\n人のケースマネジャーに並ぶ",
-          "body": "台湾の1,957人の試験で、AIは7-2-2家庭BP測定の遵守率で人の管理者と同等だった。",
-          "mini_headline": "AIがBP管理でケースマネジャーに並ぶ",
+          "headline": "Rule-based AI\nEcuadorの抗菌薬管理",
+          "body": "EcuadorでIA-PROAという説明可能なAIを13か月間、実臨床で評価した。",
+          "mini_headline": "IA-PROA 抗菌薬AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "薬剤耐性は、感染症専門医が常時対応できず電子処方も完全に統合されていないLatin American（中南米）の病院に不均衡に大きな影響を与えている。著者らは、説明可能な知識ベース（記号的）人工知能システムIA-PROAを評価した。これは機械学習や生成的要素を持たない決定論的なルールベースの臨床意思決定支援システムで、使用制限抗菌薬の承認と、プロトコルで義務づけられた72時間後の再評価を担う。評価はEcuadorの二次公立病院（Hospital General Riobamba – IESS）で日常運用を始めてから最初の13か月間に行われた。"
               },
               {
                 "t": "p",
-                "x": "このパイロットランダム化比較試験(2024年8月〜12月)は、AI支援(AI-assisted)の教育を組み込んだインセンティブ型デジタル高血圧管理プラットフォームを、人によるケースマネジメントと比較評価した。計1957人の参加者がAI Health Education Assistant群または人のケースマネジャー群に1:1で無作為に割り付けられた。"
+                "x": "IA-PROAは使用制限抗菌薬の処方403件に紐づく承認エピソード389件を処理し、うち251件（64.5%）で72時間後のクローズドループ再評価が行われた。承認率は69.4%で、適正用量は74.0%で記録された。転帰が記録された再評価エピソードのうち、De-escalation（狭域化）は28.1%、早期中止は20.8%だった。"
               },
               {
                 "t": "p",
-                "x": "台湾の7-2-2家庭血圧(BP)測定プロトコルの遵守率は両群で同程度で(50.9%対50.5%、P = 0.876)、探索的な事後(post hoc)の−5パーセントポイントのマージンに対する非劣性基準を満たした。ベースライン調整後の差は収縮期BPで−0.49 mmHg、拡張期BPで0.40 mmHgだったが、この中間の完全ケース解析(n = 292)は確証的な非劣性の結論を導く検出力を持たなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICUの抗菌薬使用量はカルバペネム系で単調な減少傾向を示した（Mann–Kendall τ = −0.383, p = 0.047）が、抗菌薬全体や第四世代セファロスポリンでは見られなかった。分割回帰分析では導入時点に有意な水準や傾きの変化は検出されず、IA-PROAとの因果関係は推論できない。MDR密度と粗死亡率にも統計的に検出可能な変化はなかった。"
               },
               {
                 "t": "p",
-                "x": "ベースラインのBPが高い参加者(n = 67)では、収縮期BP(−3.0 mmHg)と拡張期BP(−2.3 mmHg)が有意に低下した。この結果はAI支援(AI-assisted)による高血圧セルフマネジメントの実現可能性を支持する。試験登録:NCT07147413。"
+                "x": "単施設・非対照の研究で導入前のベースライン期間も短いため、これらの結果は確証的なものではなく仮説生成的なものにとどまり、介入の効果とみなすことはできない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI助手的表现\n与人工个案管理师相当",
-          "body": "在台湾1,957人试点试验中，AI助手的7-2-2家庭BP监测依从性与个案管理师相当。",
-          "mini_headline": "AI在BP管理上比肩个案管理师",
+          "headline": "Rule-based AI\nEcuador抗生素管理",
+          "body": "一项为期13个月的真实世界研究评估了Ecuador的可解释AI系统IA-PROA。",
+          "mini_headline": "IA-PROA抗生素AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "抗菌药物耐药对缺乏持续感染科支持或尚未全面整合电子处方的Latin American（拉丁美洲）医院影响尤为严重。作者评估了IA-PROA——一种可解释的基于知识（符号式）的人工智能系统。它是不含机器学习或生成式组件的确定性规则型临床决策支持系统，用于限制级抗生素的使用审批，并按方案要求在72小时后重新评估。评估在Ecuador一家二级公立医院（Hospital General Riobamba – IESS）常规运行的前13个月内进行。"
               },
               {
                 "t": "p",
-                "x": "这项试点随机对照试验（2024年8月至12月）评估了一个融合AI辅助（AI-assisted）教育的激励型数字高血压管理平台，并与人工个案管理进行比较。共1957名参与者按1:1随机分配至AI Health Education Assistant组或人工个案管理师组。"
+                "x": "IA-PROA处理了与403份限制级抗生素医嘱相关的389次审批，其中251次（64.5%）完成了72小时闭环再评估。批准率为69.4%；74.0%记录了正确剂量。在有记录结局的再评估病例中，降阶梯治疗（De-escalation）占28.1%，提前停药占20.8%。"
               },
               {
                 "t": "p",
-                "x": "两组对台湾7-2-2家庭血压（BP）监测方案的依从性相当（50.9%对50.5%；P = 0.876），在探索性、事后（post hoc）设定的−5个百分点界值下达到非劣效标准。经基线校正后，收缩期BP差值为−0.49 mmHg，舒张期BP差值为0.40 mmHg，但这项中期完整病例分析（n = 292）的统计效力不足以得出确证性的非劣效结论。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICU抗菌药物用量中，碳青霉烯类呈单调下降趋势（Mann–Kendall τ = −0.383, p = 0.047），但抗菌药物总量和第四代头孢菌素并无此趋势。分段回归未发现实施节点处存在显著的水平或斜率变化，因此无法推断与IA-PROA存在因果关系。MDR密度和粗死亡率均未出现统计学上可检测的变化。"
               },
               {
                 "t": "p",
-                "x": "基线BP偏高的参与者（n = 67）收缩期BP（−3.0 mmHg）和舒张期BP（−2.3 mmHg）显著下降。研究结果支持AI辅助（AI-assisted）高血压自我管理的可行性。试验注册号：NCT07147413。"
+                "x": "由于该研究为单中心、无对照设计，且实施前基线期较短，这些结果仅能提出假设而非证实结论，也不能归因于该干预。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un asistente de AI rinde igual\nque gestores de casos humanos",
-          "body": "En un ensayo piloto en Taiwán con 1,957 pacientes, la AI igualó a los gestores en adherencia al control 7-2-2 de BP.",
-          "mini_headline": "La AI iguala a los gestores de casos en BP",
+          "headline": "AI Rule-based para gestionar\nantibióticos en Ecuador",
+          "body": "Un estudio de 13 meses en la práctica real evaluó IA-PROA, una AI explicable para antibióticos restringidos en Ecuador.",
+          "mini_headline": "IA-PROA, AI para antibióticos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "La resistencia a los antimicrobianos afecta de forma desproporcionada a los hospitales latinoamericanos (Latin American) que funcionan sin cobertura continua de enfermedades infecciosas ni prescripción electrónica plenamente integrada. Los autores evaluaron IA-PROA, un sistema de inteligencia artificial explicable basado en conocimiento (simbólico) —un sistema determinista de apoyo a la decisión clínica basado en reglas, sin aprendizaje automático ni componentes generativos— para la autorización de antibióticos restringidos con reevaluación obligatoria por protocolo a las 72 horas, durante sus primeros 13 meses de funcionamiento rutinario en un hospital público de segundo nivel de Ecuador (Hospital General Riobamba – IESS)."
               },
               {
                 "t": "p",
-                "x": "Este ensayo piloto controlado y aleatorizado (agosto–diciembre de 2024) evaluó una plataforma digital de manejo de la hipertensión basada en incentivos que integra educación asistida por AI (AI-assisted), en comparación con la gestión de casos humana. En total, 1957 participantes fueron asignados al azar 1:1 al grupo AI Health Education Assistant o al de gestor de casos humano."
+                "x": "IA-PROA procesó 389 episodios de autorización vinculados a 403 órdenes de antibióticos restringidos, con 251 (64.5%) reevaluaciones de circuito cerrado a las 72 horas. La tasa de aprobación fue del 69.4%; la dosificación correcta se documentó en el 74.0%. Se registró desescalada (De-escalation) en el 28.1% de los episodios reevaluados con resultado documentado y suspensión temprana en el 20.8%."
               },
               {
                 "t": "p",
-                "x": "La adherencia al protocolo 7-2-2 de Taiwán para el control domiciliario de la presión arterial (BP) fue comparable entre grupos (50.9% frente a 50.5%; P = 0.876), y cumplió el criterio de no inferioridad frente a un margen exploratorio post hoc de −5 puntos porcentuales. Las diferencias ajustadas por el valor basal fueron de −0.49 mmHg en la BP sistólica y de 0.40 mmHg en la diastólica, aunque este análisis intermedio de casos completos (n = 292) no tenía potencia para una conclusión confirmatoria de no inferioridad."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "El consumo de antimicrobianos en la ICU (unidad de cuidados intensivos) mostró una tendencia monótona descendente para los carbapenémicos (Mann–Kendall τ = −0.383, p = 0.047), pero no para el total de antimicrobianos ni para las cefalosporinas de cuarta generación. La regresión segmentada no detectó cambios significativos de nivel ni de pendiente en el momento de la implementación, por lo que no puede inferirse una asociación causal con IA-PROA. La densidad de MDR y la mortalidad bruta no mostraron cambios estadísticamente detectables."
               },
               {
                 "t": "p",
-                "x": "Los participantes con BP basal elevada (n = 67) mostraron reducciones significativas de la BP sistólica (−3.0 mmHg) y diastólica (−2.3 mmHg). Los resultados respaldan la viabilidad del autocontrol de la hipertensión asistido por AI (AI-assisted). Registro del ensayo: NCT07147413."
+                "x": "Como el estudio es unicéntrico, no controlado y con un periodo basal previo a la implementación corto, estos hallazgos generan hipótesis en lugar de confirmarlas y no pueden atribuirse a la intervención."
               }
             ]
           }
@@ -1129,433 +1477,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 도우미, 인간\n사례관리자와 어깨 나란히",
-          "body": "1,957명 대만 시험에서 AI는 7-2-2 가정 BP 순응도가 관리자와 같았다.",
-          "mini_headline": "AI, BP 관리서 사례관리자와 대등",
+          "headline": "Rule-based AI\nEcuador 항생제 관리",
+          "body": "Ecuador에서 항생제 관리 AI IA-PROA를 13개월 실사용 평가했다.",
+          "mini_headline": "IA-PROA 항생제 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "항균제 내성은 감염내과 진료가 상시 이뤄지지 않거나 전자처방이 완전히 통합되지 않은 Latin American(중남미) 병원에 특히 큰 타격을 준다. 저자들은 설명 가능한 지식 기반(기호적) 인공지능 시스템인 IA-PROA를 평가했다. IA-PROA는 머신러닝이나 생성형 요소가 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로, 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가는 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영을 시작한 첫 13개월 동안 이뤄졌다."
               },
               {
                 "t": "p",
-                "x": "이 시범 무작위 대조 시험(2024년 8–12월)은 AI 지원(AI-assisted) 교육을 통합한 인센티브 기반 디지털 고혈압 관리 플랫폼을 사람의 사례관리와 비교해 평가했다. 참가자 총 1957명이 AI Health Education Assistant군 또는 사람 사례관리자군에 1:1로 무작위 배정됐다."
+                "x": "IA-PROA는 제한 항생제 처방 403건과 연결된 승인 에피소드 389건을 처리했고, 이 가운데 251건(64.5%)에서 72시간 폐쇄 루프 재평가가 이뤄졌다. 승인율은 69.4%였고, 정확한 용량은 74.0%에서 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
               },
               {
                 "t": "p",
-                "x": "대만의 7-2-2 가정혈압(BP) 측정 프로토콜 순응도는 두 군이 비슷했으며(50.9% 대 50.5%, P = 0.876), 탐색적 사후(post hoc) −5퍼센트포인트 마진 대비 비열등성 기준을 충족했다. 기저치 보정 차이는 수축기 BP −0.49 mmHg, 이완기 BP 0.40 mmHg였으나, 이번 중간 완전사례 분석(n = 292)은 확증적 비열등성 결론을 내릴 검정력을 갖추지 못했다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICU 항균제 사용량은 카바페넴에서 단조 감소 추세를 보였으나(Mann–Kendall τ = −0.383, p = 0.047), 전체 항균제나 네 번째 세대 세팔로스포린에서는 그렇지 않았다. 분절 회귀분석에서는 도입 시점에 유의한 수준 변화나 기울기 변화가 나타나지 않아, IA-PROA와의 인과관계를 추론할 수 없다. MDR 밀도와 조사망률에도 통계적으로 감지할 만한 변화가 없었다."
               },
               {
                 "t": "p",
-                "x": "기저 BP가 높았던 참가자(n = 67)는 수축기 BP(−3.0 mmHg)와 이완기 BP(−2.3 mmHg)가 유의하게 낮아졌다. 이 결과는 AI 지원(AI-assisted) 고혈압 자가관리의 실현 가능성을 뒷받침한다. 시험 등록번호: NCT07147413."
+                "x": "이 연구는 단일기관·비대조 연구이고 도입 전 기준 기간이 짧아, 결과는 확증이 아닌 가설 생성 수준이며 중재의 효과로 돌릴 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIアシスタント、\n人のケースマネジャーに並ぶ",
-          "body": "台湾の1,957人の試験で、AIは7-2-2家庭BP測定の遵守率で人の管理者と同等だった。",
-          "mini_headline": "AIがBP管理でケースマネジャーに並ぶ",
+          "headline": "Rule-based AI\nEcuadorの抗菌薬管理",
+          "body": "EcuadorでIA-PROAという説明可能なAIを13か月間、実臨床で評価した。",
+          "mini_headline": "IA-PROA 抗菌薬AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "薬剤耐性は、感染症専門医が常時対応できず電子処方も完全に統合されていないLatin American（中南米）の病院に不均衡に大きな影響を与えている。著者らは、説明可能な知識ベース（記号的）人工知能システムIA-PROAを評価した。これは機械学習や生成的要素を持たない決定論的なルールベースの臨床意思決定支援システムで、使用制限抗菌薬の承認と、プロトコルで義務づけられた72時間後の再評価を担う。評価はEcuadorの二次公立病院（Hospital General Riobamba – IESS）で日常運用を始めてから最初の13か月間に行われた。"
               },
               {
                 "t": "p",
-                "x": "このパイロットランダム化比較試験(2024年8月〜12月)は、AI支援(AI-assisted)の教育を組み込んだインセンティブ型デジタル高血圧管理プラットフォームを、人によるケースマネジメントと比較評価した。計1957人の参加者がAI Health Education Assistant群または人のケースマネジャー群に1:1で無作為に割り付けられた。"
+                "x": "IA-PROAは使用制限抗菌薬の処方403件に紐づく承認エピソード389件を処理し、うち251件（64.5%）で72時間後のクローズドループ再評価が行われた。承認率は69.4%で、適正用量は74.0%で記録された。転帰が記録された再評価エピソードのうち、De-escalation（狭域化）は28.1%、早期中止は20.8%だった。"
               },
               {
                 "t": "p",
-                "x": "台湾の7-2-2家庭血圧(BP)測定プロトコルの遵守率は両群で同程度で(50.9%対50.5%、P = 0.876)、探索的な事後(post hoc)の−5パーセントポイントのマージンに対する非劣性基準を満たした。ベースライン調整後の差は収縮期BPで−0.49 mmHg、拡張期BPで0.40 mmHgだったが、この中間の完全ケース解析(n = 292)は確証的な非劣性の結論を導く検出力を持たなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICUの抗菌薬使用量はカルバペネム系で単調な減少傾向を示した（Mann–Kendall τ = −0.383, p = 0.047）が、抗菌薬全体や第四世代セファロスポリンでは見られなかった。分割回帰分析では導入時点に有意な水準や傾きの変化は検出されず、IA-PROAとの因果関係は推論できない。MDR密度と粗死亡率にも統計的に検出可能な変化はなかった。"
               },
               {
                 "t": "p",
-                "x": "ベースラインのBPが高い参加者(n = 67)では、収縮期BP(−3.0 mmHg)と拡張期BP(−2.3 mmHg)が有意に低下した。この結果はAI支援(AI-assisted)による高血圧セルフマネジメントの実現可能性を支持する。試験登録:NCT07147413。"
+                "x": "単施設・非対照の研究で導入前のベースライン期間も短いため、これらの結果は確証的なものではなく仮説生成的なものにとどまり、介入の効果とみなすことはできない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI助手的表现\n与人工个案管理师相当",
-          "body": "在台湾1,957人试点试验中，AI助手的7-2-2家庭BP监测依从性与个案管理师相当。",
-          "mini_headline": "AI在BP管理上比肩个案管理师",
+          "headline": "Rule-based AI\nEcuador抗生素管理",
+          "body": "一项为期13个月的真实世界研究评估了Ecuador的可解释AI系统IA-PROA。",
+          "mini_headline": "IA-PROA抗生素AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "抗菌药物耐药对缺乏持续感染科支持或尚未全面整合电子处方的Latin American（拉丁美洲）医院影响尤为严重。作者评估了IA-PROA——一种可解释的基于知识（符号式）的人工智能系统。它是不含机器学习或生成式组件的确定性规则型临床决策支持系统，用于限制级抗生素的使用审批，并按方案要求在72小时后重新评估。评估在Ecuador一家二级公立医院（Hospital General Riobamba – IESS）常规运行的前13个月内进行。"
               },
               {
                 "t": "p",
-                "x": "这项试点随机对照试验（2024年8月至12月）评估了一个融合AI辅助（AI-assisted）教育的激励型数字高血压管理平台，并与人工个案管理进行比较。共1957名参与者按1:1随机分配至AI Health Education Assistant组或人工个案管理师组。"
+                "x": "IA-PROA处理了与403份限制级抗生素医嘱相关的389次审批，其中251次（64.5%）完成了72小时闭环再评估。批准率为69.4%；74.0%记录了正确剂量。在有记录结局的再评估病例中，降阶梯治疗（De-escalation）占28.1%，提前停药占20.8%。"
               },
               {
                 "t": "p",
-                "x": "两组对台湾7-2-2家庭血压（BP）监测方案的依从性相当（50.9%对50.5%；P = 0.876），在探索性、事后（post hoc）设定的−5个百分点界值下达到非劣效标准。经基线校正后，收缩期BP差值为−0.49 mmHg，舒张期BP差值为0.40 mmHg，但这项中期完整病例分析（n = 292）的统计效力不足以得出确证性的非劣效结论。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "ICU抗菌药物用量中，碳青霉烯类呈单调下降趋势（Mann–Kendall τ = −0.383, p = 0.047），但抗菌药物总量和第四代头孢菌素并无此趋势。分段回归未发现实施节点处存在显著的水平或斜率变化，因此无法推断与IA-PROA存在因果关系。MDR密度和粗死亡率均未出现统计学上可检测的变化。"
               },
               {
                 "t": "p",
-                "x": "基线BP偏高的参与者（n = 67）收缩期BP（−3.0 mmHg）和舒张期BP（−2.3 mmHg）显著下降。研究结果支持AI辅助（AI-assisted）高血压自我管理的可行性。试验注册号：NCT07147413。"
+                "x": "由于该研究为单中心、无对照设计，且实施前基线期较短，这些结果仅能提出假设而非证实结论，也不能归因于该干预。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un asistente de AI rinde igual\nque gestores de casos humanos",
-          "body": "En un ensayo piloto en Taiwán con 1,957 pacientes, la AI igualó a los gestores en adherencia al control 7-2-2 de BP.",
-          "mini_headline": "La AI iguala a los gestores de casos en BP",
+          "headline": "AI Rule-based para gestionar\nantibióticos en Ecuador",
+          "body": "Un estudio de 13 meses en la práctica real evaluó IA-PROA, una AI explicable para antibióticos restringidos en Ecuador.",
+          "mini_headline": "IA-PROA, AI para antibióticos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Figa_HTML.png"
+                "t": "p",
+                "x": "La resistencia a los antimicrobianos afecta de forma desproporcionada a los hospitales latinoamericanos (Latin American) que funcionan sin cobertura continua de enfermedades infecciosas ni prescripción electrónica plenamente integrada. Los autores evaluaron IA-PROA, un sistema de inteligencia artificial explicable basado en conocimiento (simbólico) —un sistema determinista de apoyo a la decisión clínica basado en reglas, sin aprendizaje automático ni componentes generativos— para la autorización de antibióticos restringidos con reevaluación obligatoria por protocolo a las 72 horas, durante sus primeros 13 meses de funcionamiento rutinario en un hospital público de segundo nivel de Ecuador (Hospital General Riobamba – IESS)."
               },
               {
                 "t": "p",
-                "x": "Este ensayo piloto controlado y aleatorizado (agosto–diciembre de 2024) evaluó una plataforma digital de manejo de la hipertensión basada en incentivos que integra educación asistida por AI (AI-assisted), en comparación con la gestión de casos humana. En total, 1957 participantes fueron asignados al azar 1:1 al grupo AI Health Education Assistant o al de gestor de casos humano."
+                "x": "IA-PROA procesó 389 episodios de autorización vinculados a 403 órdenes de antibióticos restringidos, con 251 (64.5%) reevaluaciones de circuito cerrado a las 72 horas. La tasa de aprobación fue del 69.4%; la dosificación correcta se documentó en el 74.0%. Se registró desescalada (De-escalation) en el 28.1% de los episodios reevaluados con resultado documentado y suspensión temprana en el 20.8%."
               },
               {
                 "t": "p",
-                "x": "La adherencia al protocolo 7-2-2 de Taiwán para el control domiciliario de la presión arterial (BP) fue comparable entre grupos (50.9% frente a 50.5%; P = 0.876), y cumplió el criterio de no inferioridad frente a un margen exploratorio post hoc de −5 puntos porcentuales. Las diferencias ajustadas por el valor basal fueron de −0.49 mmHg en la BP sistólica y de 0.40 mmHg en la diastólica, aunque este análisis intermedio de casos completos (n = 292) no tenía potencia para una conclusión confirmatoria de no inferioridad."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41440-026-02876-2/MediaObjects/41440_2026_2876_Fig1_HTML.png"
+                "x": "El consumo de antimicrobianos en la ICU (unidad de cuidados intensivos) mostró una tendencia monótona descendente para los carbapenémicos (Mann–Kendall τ = −0.383, p = 0.047), pero no para el total de antimicrobianos ni para las cefalosporinas de cuarta generación. La regresión segmentada no detectó cambios significativos de nivel ni de pendiente en el momento de la implementación, por lo que no puede inferirse una asociación causal con IA-PROA. La densidad de MDR y la mortalidad bruta no mostraron cambios estadísticamente detectables."
               },
               {
                 "t": "p",
-                "x": "Los participantes con BP basal elevada (n = 67) mostraron reducciones significativas de la BP sistólica (−3.0 mmHg) y diastólica (−2.3 mmHg). Los resultados respaldan la viabilidad del autocontrol de la hipertensión asistido por AI (AI-assisted). Registro del ensayo: NCT07147413."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "philips-advanced-image-insights",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Philips, 클라우드\n영상의학 AI 허브 출시",
-      "body": "Philips가 HealthSuite로 시각화 앱과 외부 영상 AI를 묶었다.",
-      "mini_headline": "Philips, 영상 AI 허브 출시",
-      "tool": "Medicine",
-      "source": "Philips",
-      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Royal Philips가 Philips Advanced Image Insights on HealthSuite를 내놨다. Philips의 고급 시각화 애플리케이션에 외부 영상 AI 애플리케이션의 중앙 관리·오케스트레이션을 얹은 클라우드 기반 솔루션이다. Philips HealthSuite Imaging과 연결돼 분석 결과를 기존 영상의학 워크플로로 넘기고, 결과는 Philips Interactive Reporting Assistant로 구조화된 멀티미디어 판독문에 담을 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Philips의 Business Leader Imaging Informatics인 Madhuri Sebastian은 “영상의학의 기회는 단순히 AI 애플리케이션을 더 추가하는 데 있지 않고, 진단 여정 전반에서 지능이 더 잘 작동하게 하는 데 있다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "폐 CT 워크플로를 예로 들면, 한 AI 애플리케이션이 백그라운드에서 영상을 분석해 우연히 발견되는 폐색전증 징후를 찾고, 다른 애플리케이션은 폐결절 정량 평가를 돕는다. 영상과 AI 결과를 검토하고 최종 판독을 내리는 책임은 여전히 영상의학과 의사가 진다."
-          },
-          {
-            "t": "p",
-            "x": "Amazon Web Services(AWS) 기반 Philips HealthSuite에서 관리형 서비스형 소프트웨어로 제공되며, 시카고에서 열리는 RSNA 2026에서 선보인다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Philips launches cloud hub\nfor radiology AI apps",
-          "body": "Advanced Image Insights on HealthSuite pairs Philips visualization apps with orchestration of third-party imaging AI.",
-          "mini_headline": "Philips launches imaging AI hub",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips announced Philips Advanced Image Insights on HealthSuite, a cloud-based solution combining Philips advanced visualization applications with centralized management and orchestration of third-party AI applications for imaging. Connected to Philips HealthSuite Imaging, it delivers analysis results into existing radiology workflows, and results can be incorporated into structured multimedia reports using Philips Interactive Reporting Assistant."
-              },
-              {
-                "t": "p",
-                "x": "“The opportunity in radiology isn't simply to add more AI applications, but to make intelligence work better across the diagnostic journey,” said Madhuri Sebastian, Business Leader Imaging Informatics at Philips."
-              },
-              {
-                "t": "p",
-                "x": "For example, during a lung CT workflow, AI applications can analyze images in the background for signs of incidental pulmonary embolism, while other applications can support quantitative lung nodule assessment. Radiologists remain responsible for reviewing images and AI outputs and making the final interpretation."
-              },
-              {
-                "t": "p",
-                "x": "Delivered as a managed software-as-a-service offering on Philips HealthSuite, powered by Amazon Web Services (AWS), it will be showcased at RSNA 2026 in Chicago."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Philips, 클라우드\n영상의학 AI 허브 출시",
-          "body": "Philips가 HealthSuite로 시각화 앱과 외부 영상 AI를 묶었다.",
-          "mini_headline": "Philips, 영상 AI 허브 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips가 Philips Advanced Image Insights on HealthSuite를 내놨다. Philips의 고급 시각화 애플리케이션에 외부 영상 AI 애플리케이션의 중앙 관리·오케스트레이션을 얹은 클라우드 기반 솔루션이다. Philips HealthSuite Imaging과 연결돼 분석 결과를 기존 영상의학 워크플로로 넘기고, 결과는 Philips Interactive Reporting Assistant로 구조화된 멀티미디어 판독문에 담을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Philips의 Business Leader Imaging Informatics인 Madhuri Sebastian은 “영상의학의 기회는 단순히 AI 애플리케이션을 더 추가하는 데 있지 않고, 진단 여정 전반에서 지능이 더 잘 작동하게 하는 데 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "폐 CT 워크플로를 예로 들면, 한 AI 애플리케이션이 백그라운드에서 영상을 분석해 우연히 발견되는 폐색전증 징후를 찾고, 다른 애플리케이션은 폐결절 정량 평가를 돕는다. 영상과 AI 결과를 검토하고 최종 판독을 내리는 책임은 여전히 영상의학과 의사가 진다."
-              },
-              {
-                "t": "p",
-                "x": "Amazon Web Services(AWS) 기반 Philips HealthSuite에서 관리형 서비스형 소프트웨어로 제공되며, 시카고에서 열리는 RSNA 2026에서 선보인다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Philips、読影AI\nアプリのクラウド基盤発表",
-          "body": "HealthSuite上で自社の可視化アプリと他社製画像AIの統合管理を両立する。",
-          "mini_headline": "Philips、画像AIハブを発表",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal PhilipsはPhilips Advanced Image Insights on HealthSuiteを発表した。Philipsの高度な可視化アプリケーションと、他社製の画像AIアプリケーションの一元管理・オーケストレーションを組み合わせたクラウドベースのソリューションだ。Philips HealthSuite Imagingと接続して既存の放射線科ワークフローに解析結果を届け、結果はPhilips Interactive Reporting Assistantを使って構造化マルチメディアレポートに組み込める。"
-              },
-              {
-                "t": "p",
-                "x": "「放射線科における機会は、単にAIアプリケーションを増やすことではなく、診断の過程全体でインテリジェンスをより良く機能させることにある」と、PhilipsのBusiness Leader Imaging InformaticsであるMadhuri Sebastian氏は述べた。"
-              },
-              {
-                "t": "p",
-                "x": "たとえば肺CTのワークフローでは、AIアプリケーションがバックグラウンドで画像を解析して偶発的な肺塞栓症の兆候を探し、別のアプリケーションが肺結節の定量評価を支援できる。画像とAIの出力を確認し、最終的な読影を下す責任は引き続き放射線科医にある。"
-              },
-              {
-                "t": "p",
-                "x": "Amazon Web Services(AWS)を基盤とするPhilips HealthSuite上で、マネージド型のソフトウェア・アズ・ア・サービスとして提供され、シカゴで開かれるRSNA 2026で披露される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Philips推出\n放射科AI应用云平台",
-          "body": "HealthSuite上的新方案将Philips可视化应用与第三方影像AI编排结合。",
-          "mini_headline": "Philips推出影像AI中心",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips发布Philips Advanced Image Insights on HealthSuite，这是一款基于云的解决方案，将Philips高级可视化应用与第三方影像AI应用的集中管理和编排相结合。它与Philips HealthSuite Imaging连接，将分析结果送入现有放射科工作流程，结果还可借助Philips Interactive Reporting Assistant纳入结构化多媒体报告。"
-              },
-              {
-                "t": "p",
-                "x": "Philips的Business Leader Imaging Informatics Madhuri Sebastian表示：“放射学的机会不只是增加更多AI应用，而是让智能在整个诊断流程中更好地发挥作用。”"
-              },
-              {
-                "t": "p",
-                "x": "例如，在肺部CT工作流程中，AI应用可在后台分析图像以寻找偶发肺栓塞迹象，其他应用则可支持肺结节定量评估。审阅图像和AI输出并作出最终判读的责任仍在放射科医生。"
-              },
-              {
-                "t": "p",
-                "x": "该方案以托管式软件即服务形式，在由Amazon Web Services（AWS）提供支持的Philips HealthSuite上交付，并将在芝加哥举行的RSNA 2026上展示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Philips lanza un hub en la nube\npara apps de AI en radiología",
-          "body": "Advanced Image Insights on HealthSuite une apps de visualización de Philips con orquestación de AI de terceros.",
-          "mini_headline": "Philips lanza un hub de AI para imagen",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips anunció Philips Advanced Image Insights on HealthSuite, una solución en la nube que combina las aplicaciones de visualización avanzada de Philips con la gestión centralizada y la orquestación de aplicaciones de AI de terceros para imagen. Conectada a Philips HealthSuite Imaging, entrega los resultados de los análisis en los flujos de trabajo radiológicos existentes, y esos resultados pueden incorporarse a informes multimedia estructurados mediante Philips Interactive Reporting Assistant."
-              },
-              {
-                "t": "p",
-                "x": "“La oportunidad en radiología no consiste simplemente en añadir más aplicaciones de AI, sino en hacer que la inteligencia funcione mejor a lo largo de todo el recorrido diagnóstico”, afirmó Madhuri Sebastian, Business Leader Imaging Informatics de Philips."
-              },
-              {
-                "t": "p",
-                "x": "Por ejemplo, en un flujo de trabajo de CT pulmonar, las aplicaciones de AI pueden analizar las imágenes en segundo plano en busca de signos de embolia pulmonar incidental, mientras otras aplicaciones ayudan a la evaluación cuantitativa de nódulos pulmonares. Los radiólogos siguen siendo responsables de revisar las imágenes y los resultados de la AI y de emitir la interpretación final."
-              },
-              {
-                "t": "p",
-                "x": "Se ofrecerá como software como servicio gestionado en Philips HealthSuite, con tecnología de Amazon Web Services (AWS), y se presentará en RSNA 2026 en Chicago."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Philips, 클라우드\n영상의학 AI 허브 출시",
-          "body": "Philips가 HealthSuite로 시각화 앱과 외부 영상 AI를 묶었다.",
-          "mini_headline": "Philips, 영상 AI 허브 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips가 Philips Advanced Image Insights on HealthSuite를 발표했다. Philips의 고급 시각화 애플리케이션에 외부 영상 AI 애플리케이션의 중앙 관리와 오케스트레이션을 결합한 클라우드 기반 솔루션이다. Philips HealthSuite Imaging과 연결돼 분석 결과를 기존 영상의학 워크플로로 전달하며, 결과는 Philips Interactive Reporting Assistant로 구조화된 멀티미디어 판독문에 넣을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Philips의 Business Leader Imaging Informatics인 Madhuri Sebastian은 “영상의학의 기회는 단순히 AI 애플리케이션을 더 추가하는 데 있지 않고, 진단 여정 전반에서 지능이 더 잘 작동하게 하는 데 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "예를 들어 폐 CT 워크플로에서는 AI 애플리케이션이 백그라운드에서 영상을 분석해 우연히 발견되는 폐색전증 징후를 찾고, 다른 애플리케이션은 폐결절 정량 평가를 지원할 수 있다. 영상과 AI 결과를 검토하고 최종 판독을 내리는 책임은 여전히 영상의학과 의사에게 있다."
-              },
-              {
-                "t": "p",
-                "x": "Amazon Web Services(AWS) 기반의 Philips HealthSuite에서 관리형 서비스형 소프트웨어로 제공되며, 시카고에서 열리는 RSNA 2026에서 공개된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Philips、読影AI\nアプリのクラウド基盤発表",
-          "body": "HealthSuite上で自社の可視化アプリと他社製画像AIの統合管理を両立する。",
-          "mini_headline": "Philips、画像AIハブを発表",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal PhilipsはPhilips Advanced Image Insights on HealthSuiteを発表した。Philipsの高度な可視化アプリケーションと、他社製の画像AIアプリケーションの一元管理・オーケストレーションを組み合わせたクラウドベースのソリューションだ。Philips HealthSuite Imagingと接続して既存の放射線科ワークフローに解析結果を届け、結果はPhilips Interactive Reporting Assistantを使って構造化マルチメディアレポートに組み込める。"
-              },
-              {
-                "t": "p",
-                "x": "「放射線科における機会は、単にAIアプリケーションを増やすことではなく、診断の過程全体でインテリジェンスをより良く機能させることにある」と、PhilipsのBusiness Leader Imaging InformaticsであるMadhuri Sebastian氏は述べた。"
-              },
-              {
-                "t": "p",
-                "x": "たとえば肺CTのワークフローでは、AIアプリケーションがバックグラウンドで画像を解析して偶発的な肺塞栓症の兆候を探し、別のアプリケーションが肺結節の定量評価を支援できる。画像とAIの出力を確認し、最終的な読影を下す責任は引き続き放射線科医にある。"
-              },
-              {
-                "t": "p",
-                "x": "Amazon Web Services(AWS)を基盤とするPhilips HealthSuite上で、マネージド型のソフトウェア・アズ・ア・サービスとして提供され、シカゴで開かれるRSNA 2026で披露される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Philips推出\n放射科AI应用云平台",
-          "body": "HealthSuite上的新方案将Philips可视化应用与第三方影像AI编排结合。",
-          "mini_headline": "Philips推出影像AI中心",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips发布Philips Advanced Image Insights on HealthSuite，这是一款基于云的解决方案，将Philips高级可视化应用与第三方影像AI应用的集中管理和编排相结合。它与Philips HealthSuite Imaging连接，将分析结果送入现有放射科工作流程，结果还可借助Philips Interactive Reporting Assistant纳入结构化多媒体报告。"
-              },
-              {
-                "t": "p",
-                "x": "Philips的Business Leader Imaging Informatics Madhuri Sebastian表示：“放射学的机会不只是增加更多AI应用，而是让智能在整个诊断流程中更好地发挥作用。”"
-              },
-              {
-                "t": "p",
-                "x": "例如，在肺部CT工作流程中，AI应用可在后台分析图像以寻找偶发肺栓塞迹象，其他应用则可支持肺结节定量评估。审阅图像和AI输出并作出最终判读的责任仍在放射科医生。"
-              },
-              {
-                "t": "p",
-                "x": "该方案以托管式软件即服务形式，在由Amazon Web Services（AWS）提供支持的Philips HealthSuite上交付，并将在芝加哥举行的RSNA 2026上展示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Philips lanza un hub en la nube\npara apps de AI en radiología",
-          "body": "Advanced Image Insights on HealthSuite une apps de visualización de Philips con orquestación de AI de terceros.",
-          "mini_headline": "Philips lanza un hub de AI para imagen",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/rsna-advanced-image-insights/teaser-advanced-visualization-workspace.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Royal Philips anunció Philips Advanced Image Insights on HealthSuite, una solución en la nube que combina las aplicaciones de visualización avanzada de Philips con la gestión centralizada y la orquestación de aplicaciones de AI de terceros para imagen. Conectada a Philips HealthSuite Imaging, entrega los resultados de los análisis en los flujos de trabajo radiológicos existentes, y esos resultados pueden incorporarse a informes multimedia estructurados mediante Philips Interactive Reporting Assistant."
-              },
-              {
-                "t": "p",
-                "x": "“La oportunidad en radiología no consiste simplemente en añadir más aplicaciones de AI, sino en hacer que la inteligencia funcione mejor a lo largo de todo el recorrido diagnóstico”, afirmó Madhuri Sebastian, Business Leader Imaging Informatics de Philips."
-              },
-              {
-                "t": "p",
-                "x": "Por ejemplo, en un flujo de trabajo de CT pulmonar, las aplicaciones de AI pueden analizar las imágenes en segundo plano en busca de signos de embolia pulmonar incidental, mientras otras aplicaciones ayudan a la evaluación cuantitativa de nódulos pulmonares. Los radiólogos siguen siendo responsables de revisar las imágenes y los resultados de la AI y de emitir la interpretación final."
-              },
-              {
-                "t": "p",
-                "x": "Se ofrecerá como software como servicio gestionado en Philips HealthSuite, con tecnología de Amazon Web Services (AWS), y se presentará en RSNA 2026 en Chicago."
+                "x": "Como el estudio es unicéntrico, no controlado y con un periodo basal previo a la implementación corto, estos hallazgos generan hipótesis en lugar de confirmarlas y no pueden atribuirse a la intervención."
               }
             ]
           }

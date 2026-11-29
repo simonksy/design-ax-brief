@@ -14110,6 +14110,166 @@
           "x": "QbitAI also relays a company-organized blind test with hundreds of professional 3D artists and modelers, and says community downloads of the Hunyuan 3D series have passed 6.53 million. Those are company figures, not independent review conclusions."
         }
       ]
+    },
+    "design/radio-ga-ga-eink-device": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "ygC3JG6-R04"
+        },
+        {
+          "t": "p",
+          "x": "Developed by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device. Housed in a 3D printed PLA enclosure that blends mid-century radio proportions with contemporary hardware detailing, the object replaces apps, touchscreens, and voice wake words with tactile physical controls and a low-power Waveshare e-ink display."
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+          "cap": "all images ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
+        },
+        {
+          "t": "p",
+          "x": "A physical potentiometer adjusts a 'radius of attention' across private briefings, household channels, and public broadcasts. Four always-on channels deliver a local news and weather brief, an AI-hosted talk show, a music stream, and a voice memo feed; a call-in button lets listeners speak into the live broadcast."
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+          "cap": "Radio Ga Ga reframes agentic AI as a shared domestic appliance rather than a personal screen device"
+        },
+        {
+          "t": "p",
+          "x": "Physical NFC tokens replace digital pairing: when two users exchange tokens and tap them against the RFID reader, their radio agents establish a persistent peer-to-peer WebSocket connection, letting a friend's AI host appear as a guest on a talk show."
+        },
+        {
+          "t": "p",
+          "x": "A Raspberry Pi 5 runs an asynchronous Python architecture that coordinates weather, news, and music APIs with Anthropic's Claude SDK to generate editorialized scripts, while ElevenLabs synthesizes distinct host voices and Deepgram transcribes live listener call-ins."
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+          "cap": "Radio Ga Ga technical architecture"
+        }
+      ]
+    },
+    "design/uxcollective-claude-code-16x-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+        },
+        {
+          "t": "p",
+          "x": "A Lead Designer found that asking Claude to replicate Figma designs wasted tokens: without instructions it used basic HTML and CSS, re-built the same blocks for every page, and Figma MCP instructions were read at each session. \"I was asking probabilistic AI (a tool that predicts the next sign) to do deterministic work (write code).\""
+        },
+        {
+          "t": "p",
+          "x": "Instead he shifted the heavy lifting to the designer's side: a private component library, inspired by 21st.dev, where every component is crafted by designers, tested for interactions, and ships with its own animation and isolated CSS. Claude Code no longer designs UI; it assembles pre-verified React pieces. Components expose properties (card count, text, layout variants) the designer tweaks by hand, so no tokens go to copy edits."
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+          "cap": "Low-fi ArticleGrid component with a Properties panel for manual edits without AI tokens"
+        },
+        {
+          "t": "p",
+          "x": "The library is wired into Storybook with deterministic WCAG tests, catching up to 57% of accessibility issues before a screen is assembled."
+        },
+        {
+          "t": "p",
+          "x": "Savings: roughly 4x on a first screen, and up to 16x across 3 to 6 iterations and multi-screen flows compared to building the same screens without the library. With pre-tested components, Opus 5.5 medium was enough. The author stresses it is a prototyping architecture, not a production pipeline, with a real upfront cost."
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+          "cap": "Token usage: vibe-design climbs toward 175k, the human-led process stays around 20k"
+        }
+      ]
+    },
+    "design/shadow-dom-inspector-64kb": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+        },
+        {
+          "t": "p",
+          "x": "Whenever I see a clean bento card, navbar, or pricing layout on a site like Linear or Stripe and want to understand how it's built—or rebuild a similar pattern in my own app—two things always break the flow:"
+        },
+        {
+          "t": "p",
+          "x": "1. Browser DevTools dumps 150–200+ computed CSS lines full of inherited defaults instead of clean utility classes. 2. Screenshots make Cursor, Claude Code, and v0 guess wrong. Vision models eyeball padding: 22px as p-8, miss -0.02em font tracking, invent random hex grays, and flatten nested flexbox grids."
+        },
+        {
+          "t": "p",
+          "x": "So over the past weeks (I'm a 17-year-old indie dev in Sweden), I built PRISM CSS—a ~64KB, zero-dependency vanilla JS inspection engine that runs 100% locally inside an isolated Shadow DOM."
+        },
+        {
+          "t": "p",
+          "x": "Injecting inspector styles directly into a live website usually mutates or breaks the host page's CSS. PRISM mounts its entire HUD, box-model laser overlays, and dock inside an isolated Shadow root so host styles never bleed in—and PRISM never dirties the page's DOM."
+        },
+        {
+          "t": "p",
+          "x": "Instead of dumping getComputedStyle() verbatim, the engine compares an element against baseline tag defaults, collapses directional shorthands (padding-top/right/bottom/left -> p-6), snaps values to standard Tailwind scales (falling back to arbitrary rounded-[14px] or bg-[#0D1122] only when exact precision matters), and outputs clean React/JSX or HTML."
+        }
+      ]
+    },
+    "design/ltx25-trainium3-video": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+        },
+        {
+          "t": "p",
+          "x": "With a month on a Trainium3 machine (trn3.48xlarge, 64 NeuronCores), Hugging Face tried LTX-2.5 from Lightricks, which generates video and sound together. Once the models were loaded, a 10-second clip with sound at 2048×1024 took 22 to 23 s on half of the machine, matching LTX's online API (23.7 s for a 10-second 1080p clip) and beating it by about a second."
+        },
+        {
+          "t": "p",
+          "x": "The input is a film: a JSON list of shots, each with a name and a prompt, much like a storyboard. Shots are chained with from (start on an earlier shot's last frames) and to (end on a later shot's first frames), since prompts alone do not keep a subject from one shot to the next. Three diffusers pipelines share the models; the film part is about 160 lines of Python on top."
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+          "cap": "The seal film's shot chain"
+        },
+        {
+          "t": "p",
+          "x": "The first attempt took about 5 min 20 s for a 10-second clip at 960×544 on 4 cores. Tensor and sequence parallelism (TP-4 × SP-8, 32 cores) plus host fixes brought it to 22 to 23 s at ~4× more pixels, 14× faster."
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+          "cap": "TP-4 × SP-8: 32 cores on one clip"
+        },
+        {
+          "t": "p",
+          "x": "What keeps it at drafts: the model still gets details wrong, each shot makes its own sound, and a shot lasts at most 20 s. The same code also extends real robot and car footage from its first second, a world-model use for training data."
+        }
+      ]
+    },
+    "design/willison-svg-illustration": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. Because their images are defined using code, you (or the model) can make further edits without the weirdness of iterating with a text-input, image-output model."
+        },
+        {
+          "t": "p",
+          "x": "Simon Willison tried Gemini 4 Neon in AI Studio with the prompt: “Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design.” It took some iteration, partly because AI Studio doesn’t render SVGs."
+        },
+        {
+          "t": "img",
+          "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+          "cap": "The Kākāpō recovery poster generated as SVG by Gemini 4 Neon"
+        },
+        {
+          "t": "p",
+          "x": "The key thing is that everything is editable: you can edit the text in the SVG directly, or open it in Inkscape, Adobe Illustrator or Boxy SVG. A model hooked up to a coding agent can also target HTML and CSS, Canvas, Blender scripts, WebGPU shaders or PDF."
+        },
+        {
+          "t": "p",
+          "x": "Image models such as Nano Banana and ChatGPT Images still produce glitches, render text without font-based consistency and are inherently flat. For explanatory diagrams, editable posters, UI components, visualizations and game assets, code-driven images feel like a better bet; photorealism remains the place for dedicated image models. Willison calls it another variant of the bitter lesson."
+        }
+      ]
     }
   }
 }

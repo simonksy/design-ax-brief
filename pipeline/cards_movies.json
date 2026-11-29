@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "movies",
   "cards": [
     {
-      "id": "google-flow-omni12-clips",
+      "id": "gods-gifts-oscar-vfx-entry",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Flow\n15초 클립·장면 확장",
-      "body": "Flow가 Gemini Omni 1.2 Flash로 15초 클립까지 만든다.",
-      "mini_headline": "Flow, 15초 클립 추가",
+      "headline": "AI 영화, 이번엔\nVFX 부문 도전",
+      "body": "애니 명단에서 빠진 AI 영화가 VFX 포함 General Entry에도 출품했다.",
+      "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
       "tool": "Movies",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+      "source": "Screen Daily",
+      "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,405 +19,385 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-            "cap": "Google"
+            "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+            "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
           },
           {
             "t": "p",
-            "x": "Google Flow는 I/O에서 공개된 뒤 회사의 AI 영화 제작 작업대 노릇을 해 왔다. 공식 Flow 계정은 이번에 Flow의 Gemini Omni Flash가 “레벨업”했다며 더 긴 생성, 장면 확장, 더 정밀한 편집을 소개했다. Gemini Omni 1.2 Flash는 Google이 이달 초 선보였다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-            "cap": "Google Flow / X"
+            "x": "Academy가 장편 애니메이션 부문 자격 미달로 판정하자, YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가 입장을 밝혔다."
           },
           {
             "t": "p",
-            "x": "이제 짧은 클립을 이어 붙일 필요 없이 최대 15초짜리 연속 장면을 360p 초안이나 720p로 뽑을 수 있다. Flow가 내놓은 데모에서는 가구와 얼굴, 카메라 움직임을 그대로 둔 채 방 안 장면이 어스름한 블루아워의 폭우 속으로 바뀐다. 타임라인에서는 프롬프트 한 번에 클립을 최대 10초씩 늘린다. 새 인물이나 소품을 넣고 싶으면 이미지 레퍼런스를 첨부하면 된다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-            "cap": "Dwayne / Digital Trends"
+            "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정상 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
           },
           {
             "t": "p",
-            "x": "Google AI 요금제가 없어도 3초에서 10초 사이 클립은 생성하고 편집할 수 있다. Plus, Pro, Ultra 구독자는 15초 길이에 확장과 업스케일링까지 쓴다. Frames-to-video와 클립 확장은 웹에서만 된다."
+            "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 잡아 두었다. 시상식 자격용 상영은 12월 4일부터다."
           },
           {
             "t": "p",
-            "x": "사용자는 매일 50 Flow 크레딧을 받는다. 10초 클립 하나를 만들려면 360p에서 10 크레딧, 720p에서 30 크레딧이 든다. 구독자는 360p 초안을 1080p로 올릴 수 있고, Ultra 요금제라면 4K 화질까지 업스케일된다. Google은 결과물마다 SynthID 워터마크를 넣는다. Omni Flash 1.1을 비롯한 이전 Flow 모델은 12월 5일에 종료할 계획이다."
+            "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
+          },
+          {
+            "t": "p",
+            "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
+          },
+          {
+            "t": "p",
+            "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google Flow gets 15-second\nclips and scene extension",
-          "body": "Google's Flow now runs Gemini Omni 1.2 Flash, adding 15-second generations, scene extension and finer edits.",
-          "mini_headline": "Flow adds 15-second clips",
+          "headline": "AI film 'Gods Don't Give Gifts'\nnow tries the VFX route",
+          "body": "Left off the animated list, the AI-rendered film was also submitted through Oscars General Entry, which covers VFX.",
+          "mini_headline": "AI film tries\nthe Oscar VFX route",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "‘Gods Don’t Give Gifts’ (Source: AGC)"
               },
               {
                 "t": "p",
-                "x": "Google Flow has been the company’s AI filmmaking workbench since it launched at I/O. Now, the official Flow account said Gemini Omni Flash has “leveled up” in Flow, with longer generations, scene extension, and more precise editing. Google introduced Gemini Omni 1.2 Flash earlier this month."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "x": "The producer of AI-rendered sci-fi animation Gods Don’t Give Gifts, directed by YouTuber Gossip Goblin aka Zack London, has responded after the Academy deemed the film ineligible for its animated feature category."
               },
               {
                 "t": "p",
-                "x": "You can now generate a continuous scene of up to 15 seconds, in a 360p draft or at 720p, without stitching shorter clips together. One of Flow’s demos restages a room scene as a gloomy blue-hour rainstorm while keeping the furniture, faces, and camera move the same. You can extend a clip on the timeline by up to 10 seconds per prompt, and attach image references if you want a new character or prop to appear."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
+                "x": "Gods Don’t Give Gifts was not among the Academy’s list of 38 eligible animated features this week. The Academy’s definition of an animated film under the 99th Awards rules state that “characters or objects are given the illusion of life by having movement created for them, by any human means”."
               },
               {
                 "t": "p",
-                "x": "Users without a Google AI plan can generate and edit clips from 3 to 10 seconds, while Plus, Pro, and Ultra subscribers get a 15-second window, plus extensions and upscaling. Frames-to-video and clip extensions work only on the web."
+                "x": "Edward Saatchi of Fable Studios and London have planned a January 22, 2027, US release with an awards-qualifying run starting on December 4."
               },
               {
                 "t": "p",
-                "x": "Each user receives 50 Flow credits daily. Creating a 10-second clip costs 10 credits at 360p resolution or 30 credits at 720p. Subscribers can upscale a 360p draft to 1080p, or even 4K with the Ultra plan. Google adds a SynthID watermark to all outputs, and plans to retire older Flow models, including Omni Flash 1.1, on December 5."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Flow\n支持15秒片段与场景延长",
-          "body": "Flow接入Gemini Omni 1.2 Flash，支持15秒生成与场景延长。",
-          "mini_headline": "Flow新增15秒片段",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "x": "“It’s up to the Academy where AI fits – that’s a debate that will last way beyond Gods Don’t Give Gifts – but we respect their decisions and we’re excited for people to be able to watch the film and be moved emotionally in the cinema,” Saatchi said. “An audience coming together in the cinema, being moved by a film made by skilled artists – that’s the most important thing.”"
               },
               {
                 "t": "p",
-                "x": "Google Flow自在I/O上推出以来，一直是该公司的AI电影制作工作台。如今，Flow官方账号表示，Gemini Omni Flash在Flow中“升级”了，带来更长的生成时长、场景延长和更精确的编辑。Google本月早些时候推出了Gemini Omni 1.2 Flash。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "x": "Saatchi added, “We’ve submitted for the Oscar’s General Entry as well as for Animation. General Entry includes VFX so it will be up to the Academy both this year and beyond to decide if AI movies fit in animation, in VFX, as their own category – it’s going to be a great debate in the years to come.”"
               },
               {
                 "t": "p",
-                "x": "现在无需拼接较短的片段，就能以360p草稿或720p生成最长15秒的连续场景。Flow的一个演示将一个房间场景重新演绎为阴郁的蓝调时刻暴雨，同时保持家具、面孔和镜头运动不变。每条提示词可在时间线上将片段延长最多10秒，如需出现新角色或道具，还可附加图像参考。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "没有Google AI套餐的用户可生成和编辑3至10秒的片段，而Plus、Pro和Ultra订阅用户可获得15秒时长，以及延长和超分功能。Frames-to-video和片段延长仅在网页端可用。"
-              },
-              {
-                "t": "p",
-                "x": "每位用户每天获得50个Flow积分。生成一段10秒片段在360p分辨率下需10个积分，在720p下需30个积分。订阅用户可将360p草稿提升至1080p，使用Ultra套餐甚至可提升至4K。Google为所有输出添加SynthID水印，并计划于12月5日停用包括Omni Flash 1.1在内的旧版Flow模型。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Google Flow ya genera clips\nde 15 segundos y alarga escenas",
-          "body": "Flow de Google usa Gemini Omni 1.2 Flash y suma clips de 15 segundos, extensión de escenas y ediciones finas.",
-          "mini_headline": "Flow suma clips de 15 segundos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Google Flow ha sido el banco de trabajo de cine con AI de la compañía desde su lanzamiento en I/O. Ahora, la cuenta oficial de Flow afirmó que Gemini Omni Flash ha “subido de nivel” en Flow, con generaciones más largas, extensión de escenas y una edición más precisa. Google presentó Gemini Omni 1.2 Flash a principios de este mes."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
-              },
-              {
-                "t": "p",
-                "x": "Ahora se puede generar una escena continua de hasta 15 segundos, como borrador en 360p o en 720p, sin unir clips más cortos. Una de las demostraciones de Flow reescenifica una habitación como una lúgubre tormenta en la hora azul, manteniendo iguales los muebles, los rostros y el movimiento de cámara. Es posible extender un clip en la línea de tiempo hasta 10 segundos por prompt y adjuntar referencias de imagen si se quiere que aparezca un nuevo personaje u objeto."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios sin un plan Google AI pueden generar y editar clips de 3 a 10 segundos, mientras que los suscriptores de Plus, Pro y Ultra obtienen un margen de 15 segundos, además de extensiones y escalado. Frames-to-video y las extensiones de clips solo funcionan en la web."
-              },
-              {
-                "t": "p",
-                "x": "Cada usuario recibe 50 créditos de Flow al día. Crear un clip de 10 segundos cuesta 10 créditos en resolución 360p o 30 créditos en 720p. Los suscriptores pueden escalar un borrador de 360p a 1080p, o incluso a 4K con el plan Ultra. Google añade una marca de agua SynthID a todos los resultados y planea retirar los modelos anteriores de Flow, incluido Omni Flash 1.1, el 5 de diciembre."
+                "x": "AGC International screened the feature for AFM buyers and fans of the director’s work last month. London said, “AI was a tool to help us tell our story at scale, while still being able to maintain our core artistic vision without having to compromise or answer to other parties.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google Flow\n15초 클립·장면 확장",
-          "body": "Flow가 Gemini Omni 1.2 Flash로 15초 클립까지 만든다.",
-          "mini_headline": "Flow, 15초 클립 추가",
+          "headline": "AI 영화, 이번엔\nVFX 부문 도전",
+          "body": "애니 명단에서 빠진 AI 영화가 VFX 포함 General Entry에도 출품했다.",
+          "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
               },
               {
                 "t": "p",
-                "x": "Google Flow는 I/O에서 공개된 뒤 회사의 AI 영화 제작 작업대 노릇을 해 왔다. 공식 Flow 계정은 이번에 Flow의 Gemini Omni Flash가 “레벨업”했다며 더 긴 생성, 장면 확장, 더 정밀한 편집을 소개했다. Gemini Omni 1.2 Flash는 Google이 이달 초 선보였다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "x": "Academy가 장편 애니메이션 부문 자격 미달로 판정하자, YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가 입장을 밝혔다."
               },
               {
                 "t": "p",
-                "x": "이제 짧은 클립을 이어 붙일 필요 없이 최대 15초짜리 연속 장면을 360p 초안이나 720p로 뽑을 수 있다. Flow가 내놓은 데모에서는 가구와 얼굴, 카메라 움직임을 그대로 둔 채 방 안 장면이 어스름한 블루아워의 폭우 속으로 바뀐다. 타임라인에서는 프롬프트 한 번에 클립을 최대 10초씩 늘린다. 새 인물이나 소품을 넣고 싶으면 이미지 레퍼런스를 첨부하면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
+                "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정상 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
               },
               {
                 "t": "p",
-                "x": "Google AI 요금제가 없어도 3초에서 10초 사이 클립은 생성하고 편집할 수 있다. Plus, Pro, Ultra 구독자는 15초 길이에 확장과 업스케일링까지 쓴다. Frames-to-video와 클립 확장은 웹에서만 된다."
+                "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 잡아 두었다. 시상식 자격용 상영은 12월 4일부터다."
               },
               {
                 "t": "p",
-                "x": "사용자는 매일 50 Flow 크레딧을 받는다. 10초 클립 하나를 만들려면 360p에서 10 크레딧, 720p에서 30 크레딧이 든다. 구독자는 360p 초안을 1080p로 올릴 수 있고, Ultra 요금제라면 4K 화질까지 업스케일된다. Google은 결과물마다 SynthID 워터마크를 넣는다. Omni Flash 1.1을 비롯한 이전 Flow 모델은 12월 5일에 종료할 계획이다."
+                "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
+              },
+              {
+                "t": "p",
+                "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
+              },
+              {
+                "t": "p",
+                "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google Flow\n15秒クリップと場面延長",
-          "body": "FlowがGemini Omni 1.2 Flashで15秒生成と場面延長に対応した。",
-          "mini_headline": "Flow、15秒クリップに対応",
+          "headline": "AI映画、今度は\nVFX部門に挑む",
+          "body": "アニメ部門の候補から漏れたAI映画が、VFXを含むGeneral Entryにも応募した。",
+          "mini_headline": "AI映画、オスカーのVFX部門へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "『Gods Don’t Give Gifts』(出典:AGC)"
               },
               {
                 "t": "p",
-                "x": "Google Flowは I/O で発表されて以来、同社の AI 映画制作ワークベンチとなってきた。今回、公式 Flow アカウントは Flow で Gemini Omni Flash が「レベルアップ」したとして、より長い生成、場面延長、より精密な編集を紹介した。Google は今月初めに Gemini Omni 1.2 Flash を発表している。"
+                "x": "YouTuberのGossip Goblin(別名Zack London)が監督したAI-renderedのSFアニメーション『Gods Don’t Give Gifts』のプロデューサーが、Academyが本作を長編アニメーション部門の対象外と判断したことを受けて反応を示した。"
               },
+              {
+                "t": "p",
+                "x": "『Gods Don’t Give Gifts』は、今週Academyが発表した対象長編アニメーション38本のリストに入らなかった。第99回の規定におけるAcademyのアニメーション映画の定義は、「人間によるあらゆる手段で動きを作り出すことで、キャラクターや物体に生命の幻影が与えられる」ものである。"
+              },
+              {
+                "t": "p",
+                "x": "Fable StudiosのEdward SaatchiとLondonは、2027年1月22日のUS公開を予定しており、賞の資格を得るための上映を12月4日から始める。"
+              },
+              {
+                "t": "p",
+                "x": "「AIがどこに位置づけられるかはAcademyが決めることだ。それは『Gods Don’t Give Gifts』をはるかに超えて続く議論になる。だが私たちはその決定を尊重しているし、人々が映画館でこの作品を観て心を動かされることを楽しみにしている」とSaatchiは語った。「熟練したアーティストが作った映画に、映画館に集まった観客が心を動かされる。それが何より大切だ」"
+              },
+              {
+                "t": "p",
+                "x": "Saatchiはさらに「AnimationだけでなくOscar’s General Entryにも応募した。General EntryにはVFXが含まれるので、AI映画がアニメーションに入るのか、VFXに入るのか、独自の部門になるのかは、今年もその先もAcademyが決めることになる。今後何年にもわたる大きな議論になるだろう」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "AGC Internationalは先月、AFMのバイヤーと監督のファンに向けて本作を上映した。Londonは「AIは私たちの物語を大きなスケールで語るための道具であり、それでいて妥協したり他者の意向に従ったりすることなく、核となる芸術的ビジョンを保つことができた」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI电影改走\n奥斯卡VFX路线",
+          "body": "这部AI影片落选动画名单后，也通过涵盖VFX的奥斯卡General Entry提交参评。",
+          "mini_headline": "AI电影试水奥斯卡VFX路线",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
               },
               {
                 "t": "p",
-                "x": "短いクリップをつなぎ合わせなくても、最大15秒の連続した場面を 360p の下書きまたは 720p で生成できるようになった。Flow のデモの一つは、家具や顔、カメラの動きはそのままに、室内の場面を陰鬱なブルーアワーの豪雨へと作り替えている。タイムライン上ではプロンプト1回につき最大10秒までクリップを延長でき、新しい人物や小道具を登場させたい場合は画像リファレンスを添付できる。"
+                "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
               },
+              {
+                "t": "p",
+                "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
+              },
+              {
+                "t": "p",
+                "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
+              },
+              {
+                "t": "p",
+                "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
+              },
+              {
+                "t": "p",
+                "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
+              },
+              {
+                "t": "p",
+                "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Filme AI 'Gods Don't Give Gifts'\nprueba ahora la vía de los VFX",
+          "body": "Fuera de la lista de animación, el filme AI-rendered también se presentó a la Oscars General Entry, que abarca VFX.",
+          "mini_headline": "Un filme AI busca la vía VFX del Oscar",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "‘Gods Don’t Give Gifts’ (Fuente: AGC)"
               },
               {
                 "t": "p",
-                "x": "Google AI プランのないユーザーは3秒から10秒のクリップを生成・編集でき、Plus、Pro、Ultra の加入者は15秒の枠に加えて延長とアップスケーリングも使える。Frames-to-video とクリップ延長はウェブでのみ動作する。"
+                "x": "El productor de Gods Don’t Give Gifts, animación de ciencia ficción AI-rendered dirigida por el YouTuber Gossip Goblin, alias Zack London, respondió después de que la Academy declarara la película no elegible para su categoría de largometraje de animación."
               },
               {
                 "t": "p",
-                "x": "各ユーザーには毎日50 Flow クレジットが付与される。10秒のクリップを作るには、360p 解像度で10 クレジット、720p で30 クレジットかかる。加入者は 360p の下書きを 1080p に、Ultra プランなら 4K までアップスケールできる。Google はすべての出力に SynthID の透かしを入れ、Omni Flash 1.1 を含む旧 Flow モデルを12月5日に終了する予定だ。"
+                "x": "Gods Don’t Give Gifts no figuró esta semana en la lista de la Academy de 38 largometrajes de animación elegibles. La definición de película animada de la Academy según las reglas de la 99.ª edición de los premios establece que “a los personajes u objetos se les da la ilusión de vida al crearles movimiento, por cualquier medio humano”."
+              },
+              {
+                "t": "p",
+                "x": "Edward Saatchi, de Fable Studios, y London han previsto un estreno en US el 22 de enero de 2027, con un pase de calificación para premios a partir del 4 de diciembre."
+              },
+              {
+                "t": "p",
+                "x": "“Corresponde a la Academy decidir dónde encaja la AI —es un debate que irá mucho más allá de Gods Don’t Give Gifts—, pero respetamos sus decisiones y nos ilusiona que la gente pueda ver la película y emocionarse en el cine”, dijo Saatchi. “Un público reunido en el cine, conmovido por una película hecha por artistas cualificados: eso es lo más importante”."
+              },
+              {
+                "t": "p",
+                "x": "Saatchi añadió: “Hemos presentado la película a la Oscar’s General Entry y también a Animation. General Entry incluye VFX, así que corresponderá a la Academy, este año y en adelante, decidir si las películas de AI encajan en animación, en VFX o en una categoría propia; será un gran debate en los próximos años”."
+              },
+              {
+                "t": "p",
+                "x": "AGC International proyectó el largometraje el mes pasado para compradores del AFM y seguidores del trabajo del director. London dijo: “La AI fue una herramienta que nos ayudó a contar nuestra historia a gran escala, sin dejar de mantener nuestra visión artística esencial y sin tener que hacer concesiones ni rendir cuentas a terceros”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "zh": {
-          "headline": "Google Flow\n支持15秒片段与场景延长",
-          "body": "Flow接入Gemini Omni 1.2 Flash，支持15秒生成与场景延长。",
-          "mini_headline": "Flow新增15秒片段",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Google Flow自在I/O上推出以来，一直是该公司的AI电影制作工作台。如今，Flow官方账号表示，Gemini Omni Flash在Flow中“升级”了，带来更长的生成时长、场景延长和更精确的编辑。Google本月早些时候推出了Gemini Omni 1.2 Flash。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
-              },
-              {
-                "t": "p",
-                "x": "现在无需拼接较短的片段，就能以360p草稿或720p生成最长15秒的连续场景。Flow的一个演示将一个房间场景重新演绎为阴郁的蓝调时刻暴雨，同时保持家具、面孔和镜头运动不变。每条提示词可在时间线上将片段延长最多10秒，如需出现新角色或道具，还可附加图像参考。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "没有Google AI套餐的用户可生成和编辑3至10秒的片段，而Plus、Pro和Ultra订阅用户可获得15秒时长，以及延长和超分功能。Frames-to-video和片段延长仅在网页端可用。"
-              },
-              {
-                "t": "p",
-                "x": "每位用户每天获得50个Flow积分。生成一段10秒片段在360p分辨率下需10个积分，在720p下需30个积分。订阅用户可将360p草稿提升至1080p，使用Ultra套餐甚至可提升至4K。Google为所有输出添加SynthID水印，并计划于12月5日停用包括Omni Flash 1.1在内的旧版Flow模型。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Google Flow ya genera clips\nde 15 segundos y alarga escenas",
-          "body": "Flow de Google usa Gemini Omni 1.2 Flash y suma clips de 15 segundos, extensión de escenas y ediciones finas.",
-          "mini_headline": "Flow suma clips de 15 segundos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Google Flow ha sido el banco de trabajo de cine con AI de la compañía desde su lanzamiento en I/O. Ahora, la cuenta oficial de Flow afirmó que Gemini Omni Flash ha “subido de nivel” en Flow, con generaciones más largas, extensión de escenas y una edición más precisa. Google presentó Gemini Omni 1.2 Flash a principios de este mes."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
-              },
-              {
-                "t": "p",
-                "x": "Ahora se puede generar una escena continua de hasta 15 segundos, como borrador en 360p o en 720p, sin unir clips más cortos. Una de las demostraciones de Flow reescenifica una habitación como una lúgubre tormenta en la hora azul, manteniendo iguales los muebles, los rostros y el movimiento de cámara. Es posible extender un clip en la línea de tiempo hasta 10 segundos por prompt y adjuntar referencias de imagen si se quiere que aparezca un nuevo personaje u objeto."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios sin un plan Google AI pueden generar y editar clips de 3 a 10 segundos, mientras que los suscriptores de Plus, Pro y Ultra obtienen un margen de 15 segundos, además de extensiones y escalado. Frames-to-video y las extensiones de clips solo funcionan en la web."
-              },
-              {
-                "t": "p",
-                "x": "Cada usuario recibe 50 créditos de Flow al día. Crear un clip de 10 segundos cuesta 10 créditos en resolución 360p o 30 créditos en 720p. Los suscriptores pueden escalar un borrador de 360p a 1080p, o incluso a 4K con el plan Ultra. Google añade una marca de agua SynthID a todos los resultados y planea retirar los modelos anteriores de Flow, incluido Omni Flash 1.1, el 5 de diciembre."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Google Flow\n15초 클립·장면 확장",
-          "body": "Flow가 Gemini Omni 1.2 Flash로 15초 생성을 더했다.",
-          "mini_headline": "Flow, 15초 클립 추가",
+          "headline": "AI 영화, 이번엔\nVFX 부문 도전",
+          "body": "애니 명단서 빠진 AI 영화가 VFX 포함 General Entry로도 출품했다.",
+          "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
               },
               {
                 "t": "p",
-                "x": "Google Flow는 I/O에서 공개된 이후 회사의 AI 영화 제작 작업대 역할을 해 왔다. 이제 공식 Flow 계정은 Flow에서 Gemini Omni Flash가 “레벨업”했다며 더 긴 생성, 장면 확장, 더 정밀한 편집을 소개했다. Google은 이달 초 Gemini Omni 1.2 Flash를 선보였다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "x": "YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가, Academy가 이 작품을 장편 애니메이션 부문 자격 미달로 판정한 데 대해 입장을 밝혔다."
               },
               {
                 "t": "p",
-                "x": "이제 짧은 클립을 이어 붙이지 않고도 최대 15초 길이의 연속 장면을 360p 초안이나 720p로 생성할 수 있다. Flow의 데모 하나는 가구와 얼굴, 카메라 움직임은 그대로 둔 채 방 안 장면을 어스름한 블루아워의 폭우 장면으로 바꿔 보여 준다. 타임라인에서 프롬프트 한 번에 최대 10초씩 클립을 늘릴 수 있고, 새 인물이나 소품을 등장시키려면 이미지 레퍼런스를 첨부하면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
+                "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정에 따르면 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
               },
               {
                 "t": "p",
-                "x": "Google AI 요금제가 없는 사용자는 3초에서 10초 사이의 클립을 생성하고 편집할 수 있고, Plus, Pro, Ultra 구독자는 15초 길이에 확장과 업스케일링까지 쓸 수 있다. Frames-to-video와 클립 확장은 웹에서만 작동한다."
+                "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 계획하고 있으며, 시상식 자격을 얻기 위한 상영은 12월 4일부터 시작한다."
               },
               {
                 "t": "p",
-                "x": "사용자마다 매일 50 Flow 크레딧이 주어진다. 10초 클립 하나를 만드는 데 360p 해상도에서는 10 크레딧, 720p에서는 30 크레딧이 든다. 구독자는 360p 초안을 1080p로, Ultra 요금제라면 4K 화질까지 업스케일할 수 있다. Google은 모든 결과물에 SynthID 워터마크를 넣으며, Omni Flash 1.1을 포함한 이전 Flow 모델을 12월 5일에 종료할 계획이다."
+                "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
+              },
+              {
+                "t": "p",
+                "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
+              },
+              {
+                "t": "p",
+                "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들을 대상으로 이 작품을 상영했다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google Flow\n15秒クリップと場面延長",
-          "body": "FlowがGemini Omni 1.2 Flashで15秒生成と場面延長に対応した。",
-          "mini_headline": "Flow、15秒クリップに対応",
+          "headline": "AI映画、今度は\nVFX部門に挑む",
+          "body": "アニメ部門の候補から漏れたAI映画が、VFXを含むGeneral Entryにも応募した。",
+          "mini_headline": "AI映画、オスカーのVFX部門へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "『Gods Don’t Give Gifts』(出典:AGC)"
               },
               {
                 "t": "p",
-                "x": "Google Flowは I/O で発表されて以来、同社の AI 映画制作ワークベンチとなってきた。今回、公式 Flow アカウントは Flow で Gemini Omni Flash が「レベルアップ」したとして、より長い生成、場面延長、より精密な編集を紹介した。Google は今月初めに Gemini Omni 1.2 Flash を発表している。"
+                "x": "YouTuberのGossip Goblin(別名Zack London)が監督したAI-renderedのSFアニメーション『Gods Don’t Give Gifts』のプロデューサーが、Academyが本作を長編アニメーション部門の対象外と判断したことを受けて反応を示した。"
               },
+              {
+                "t": "p",
+                "x": "『Gods Don’t Give Gifts』は、今週Academyが発表した対象長編アニメーション38本のリストに入らなかった。第99回の規定におけるAcademyのアニメーション映画の定義は、「人間によるあらゆる手段で動きを作り出すことで、キャラクターや物体に生命の幻影が与えられる」ものである。"
+              },
+              {
+                "t": "p",
+                "x": "Fable StudiosのEdward SaatchiとLondonは、2027年1月22日のUS公開を予定しており、賞の資格を得るための上映を12月4日から始める。"
+              },
+              {
+                "t": "p",
+                "x": "「AIがどこに位置づけられるかはAcademyが決めることだ。それは『Gods Don’t Give Gifts』をはるかに超えて続く議論になる。だが私たちはその決定を尊重しているし、人々が映画館でこの作品を観て心を動かされることを楽しみにしている」とSaatchiは語った。「熟練したアーティストが作った映画に、映画館に集まった観客が心を動かされる。それが何より大切だ」"
+              },
+              {
+                "t": "p",
+                "x": "Saatchiはさらに「AnimationだけでなくOscar’s General Entryにも応募した。General EntryにはVFXが含まれるので、AI映画がアニメーションに入るのか、VFXに入るのか、独自の部門になるのかは、今年もその先もAcademyが決めることになる。今後何年にもわたる大きな議論になるだろう」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "AGC Internationalは先月、AFMのバイヤーと監督のファンに向けて本作を上映した。Londonは「AIは私たちの物語を大きなスケールで語るための道具であり、それでいて妥協したり他者の意向に従ったりすることなく、核となる芸術的ビジョンを保つことができた」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI电影改走\n奥斯卡VFX路线",
+          "body": "这部AI影片落选动画名单后，也通过涵盖VFX的奥斯卡General Entry提交参评。",
+          "mini_headline": "AI电影试水奥斯卡VFX路线",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
-                "cap": "Google Flow / X"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
               },
               {
                 "t": "p",
-                "x": "短いクリップをつなぎ合わせなくても、最大15秒の連続した場面を 360p の下書きまたは 720p で生成できるようになった。Flow のデモの一つは、家具や顔、カメラの動きはそのままに、室内の場面を陰鬱なブルーアワーの豪雨へと作り替えている。タイムライン上ではプロンプト1回につき最大10秒までクリップを延長でき、新しい人物や小道具を登場させたい場合は画像リファレンスを添付できる。"
+                "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
               },
+              {
+                "t": "p",
+                "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
+              },
+              {
+                "t": "p",
+                "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
+              },
+              {
+                "t": "p",
+                "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
+              },
+              {
+                "t": "p",
+                "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
+              },
+              {
+                "t": "p",
+                "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Filme AI 'Gods Don't Give Gifts'\nprueba ahora la vía de los VFX",
+          "body": "Fuera de la lista de animación, el filme AI-rendered también se presentó a la Oscars General Entry, que abarca VFX.",
+          "mini_headline": "Un filme AI busca la vía VFX del Oscar",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
-                "cap": "Dwayne / Digital Trends"
+                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+                "cap": "‘Gods Don’t Give Gifts’ (Fuente: AGC)"
               },
               {
                 "t": "p",
-                "x": "Google AI プランのないユーザーは3秒から10秒のクリップを生成・編集でき、Plus、Pro、Ultra の加入者は15秒の枠に加えて延長とアップスケーリングも使える。Frames-to-video とクリップ延長はウェブでのみ動作する。"
+                "x": "El productor de Gods Don’t Give Gifts, animación de ciencia ficción AI-rendered dirigida por el YouTuber Gossip Goblin, alias Zack London, respondió después de que la Academy declarara la película no elegible para su categoría de largometraje de animación."
               },
               {
                 "t": "p",
-                "x": "各ユーザーには毎日50 Flow クレジットが付与される。10秒のクリップを作るには、360p 解像度で10 クレジット、720p で30 クレジットかかる。加入者は 360p の下書きを 1080p に、Ultra プランなら 4K までアップスケールできる。Google はすべての出力に SynthID の透かしを入れ、Omni Flash 1.1 を含む旧 Flow モデルを12月5日に終了する予定だ。"
+                "x": "Gods Don’t Give Gifts no figuró esta semana en la lista de la Academy de 38 largometrajes de animación elegibles. La definición de película animada de la Academy según las reglas de la 99.ª edición de los premios establece que “a los personajes u objetos se les da la ilusión de vida al crearles movimiento, por cualquier medio humano”."
+              },
+              {
+                "t": "p",
+                "x": "Edward Saatchi, de Fable Studios, y London han previsto un estreno en US el 22 de enero de 2027, con un pase de calificación para premios a partir del 4 de diciembre."
+              },
+              {
+                "t": "p",
+                "x": "“Corresponde a la Academy decidir dónde encaja la AI —es un debate que irá mucho más allá de Gods Don’t Give Gifts—, pero respetamos sus decisiones y nos ilusiona que la gente pueda ver la película y emocionarse en el cine”, dijo Saatchi. “Un público reunido en el cine, conmovido por una película hecha por artistas cualificados: eso es lo más importante”."
+              },
+              {
+                "t": "p",
+                "x": "Saatchi añadió: “Hemos presentado la película a la Oscar’s General Entry y también a Animation. General Entry incluye VFX, así que corresponderá a la Academy, este año y en adelante, decidir si las películas de AI encajan en animación, en VFX o en una categoría propia; será un gran debate en los próximos años”."
+              },
+              {
+                "t": "p",
+                "x": "AGC International proyectó el largometraje el mes pasado para compradores del AFM y seguidores del trabajo del director. London dijo: “La AI fue una herramienta que nos ayudó a contar nuestra historia a gran escala, sin dejar de mantener nuestra visión artística esencial y sin tener que hacer concesiones ni rendir cuentas a terceros”."
               }
             ]
           }
@@ -425,531 +405,461 @@
       }
     },
     {
-      "id": "nrta-ai-mogai-takedowns",
-      "source_lang": "zh",
+      "id": "broadcast-tech-awards-ai-2026",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "광전총국, AI 변형\n콘텐츠 처분 사례 공개",
-      "body": "텐센트는 AI 변형 『삼국연의』를, 샤오훙수·아이치이는 『홍루몽』 영상을 처분했다.",
-      "mini_headline": "AI 변형 고전 처분",
+      "headline": "Broadcast Tech\nWuornos·ITV 수상",
+      "body": "Arrow Media의 Wuornos 다큐와 ITV 자막검색이 AI 활용상을 탔다.",
+      "mini_headline": "Broadcast 시상식, AI 수상작 발표",
       "tool": "Movies",
-      "source": "南都N视频 (via Sohu)",
-      "url": "https://m.sohu.com/a/1107710593_161795",
+      "source": "Broadcast",
+      "url": "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+            "cap": "Broadcast Tech Innovation Awards"
+          },
+          {
             "t": "p",
-            "x": "난두 N비디오 기자에 따르면 중국 국가광파전시총국은 11월 28일 위법·유해 콘텐츠의 온라인 유포를 처분한 사례들을 통보했다. 텐센트 플랫폼은 『삼국연의』, 『수호전』 같은 고전 영상물을 AI로 변형한 프로그램을, 샤오훙수와 아이치이 등은 AI로 변형한 『홍루몽』 쇼트폼 영상을 처분했다."
+            "x": "Broadcast Tech Innovation Awards 2026 수상작은 11월 26일 London의 The Brewery 갈라 디너에서 공개됐다. Simon Brodkin이 진행한 이 자리에 제작·후반 작업·방송 업계 사람 400명이 모였다."
+          },
+          {
+            "t": "p",
+            "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
           },
           {
             "t": "img",
-            "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-            "cap": "“몽회홍루” 계정이 올린 AI 숏드라마 영상."
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+            "cap": "Unmasking a Monster: Aileen Wuornos"
           },
           {
             "t": "p",
-            "x": "총국은 웹드라마, 마이크로 숏드라마, 웹 예능 등 온라인 시청각 프로그램의 부적절한 유포 생태를 집중적으로 다스리려고 올해 들어 부적절한 유포 행위를 특별 단속해 왔다고 밝혔다. 저작권 침해와 불법 복제, 폭력·테러, 저속·유해 콘텐츠, AI 변형 같은 위반 콘텐츠 유포를 시정해 유포 질서를 효과적으로 바로잡았고, 업계의 건전한 발전을 이끌며 깨끗하고 바른 온라인 시청각 환경을 꾸준히 만들어 왔다는 설명이다."
-          },
-          {
-            "t": "p",
-            "x": "총국은 위법·유해 콘텐츠의 온라인 유포를 처분한 대표 사례도 함께 통보했다. 텐센트 플랫폼은 『삼국연의』, 『수호전』 등 고전 영상 작품과 역사 속 유명 인물을 AI로 변형하거나, 미성년자에게 친숙한 애니메이션 캐릭터를 비틀어 악의적으로 컬트 호러로 만든 유해 프로그램을 규정대로 처분했다. 이런 프로그램이 청소년의 가치관을 오도한다는 이유에서다. 샤오훙수, 아이치이 등도 AI로 변형한 『홍루몽』 쇼트폼 영상을 규정대로 처분했다."
-          },
-          {
-            "t": "p",
-            "x": "총국은 앞으로도 온라인 시청각 프로그램의 부적절한 유포 행위 단속을 강화하고 플랫폼의 주체 책임을 더 확실히 다잡아, 더 맑고 건강한 온라인 시청각 산업 생태계를 만들겠다고 밝혔다."
+            "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
           },
           {
             "t": "img",
-            "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-            "cap": "난두의 이전 보도."
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+            "cap": "Subtitle-based Semantic Search - ITV"
           },
           {
             "t": "p",
-            "x": "난두 N비디오는 앞서 AI 생성 기술 남용으로 벌어지는 권리 침해의 배후 산업 사슬을 파헤친 탐사 보도를 잇달아 내보냈다. 보도가 나간 뒤 여러 지역 규제 당국이 “AI 기술 남용”을 단속 중점 분야로 지정했다. 4월 2일에는 중국광파전시연합회 배우위원회가 엄정 성명을 내고 배우의 목소리, 이미지 같은 인격권을 단호히 지키겠다며 기술 남용을 막을 법규를 서둘러 정비하라고 촉구했다."
+            "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
           },
           {
             "t": "p",
-            "x": "최근 “몽회홍루”라는 계정이 “대옥의 환생”을 줄거리로 한 AI 숏드라마를 소셜 플랫폼에 잇달아 올렸다. “임대옥이 길거리에서 설보채의 뺨을 때린다”, “가모가 임대옥에게 무릎을 꿇는다” 같은 비튼 설정이 나오면서 큰 논란이 일었다."
-          },
-          {
-            "t": "p",
-            "x": "“설보채” 역을 맡았던 장리는 11월 16일 난두 기자에게 단독으로 “배우의 초상을 무단 도용하고 고전 문학과 예술 창작을 모독하는 행위에 단호히 반대한다”고 밝혔다. 그는 “87년판 『홍루몽』에는 당시 카메라 앞뒤의 수많은 예술가, 그리고 이미 세상을 떠난 많은 원로 예술가들의 노력이 담겨 있다. 기술의 발전은 존중과 창조에 봉사해야 하며 법과 도덕의 마지노선을 넘어서는 안 된다”고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "11월 20일에는 중앙광파전시총대의 87년판 『홍루몽』 IP 산업 공동창작 대회가 베이징 메이디야센터에서 열렸다. 대회에서는 콘텐츠 각색, 상품화 개발, 브랜드 협업 등을 중심으로 표준화된 IP 라이선스 자산이 처음 공개됐고, 그동안 쌓인 홍루몽 IP 크로스오버 성과도 한자리에 소개됐다."
+            "x": "그 밖에도 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
           }
         ]
       },
       "text": {
-        "zh": {
-          "headline": "广电总局通报\nAI魔改处置案例",
-          "body": "广电总局通报案例：腾讯处置AI魔改《三国演义》等，小红书、爱奇艺处置魔改《红楼梦》短视频。",
-          "mini_headline": "AI魔改经典遭处置",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "南都N视频记者获悉，11月28日，国家广播电视总局通报一批处置违规有害内容网上传播的案例。其中提及，腾讯平台处置含有AI魔改《三国演义》《水浒传》等经典影视的节目。小红书、爱奇艺等处置传播AI魔改《红楼梦》的短视频。"
-              },
-              {
-                "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "“梦回红楼”账号发布的相关AI短剧视频。"
-              },
-              {
-                "t": "p",
-                "x": "国家广播电视总局发文称，为重点治理网络剧、微短剧、网络综艺等网络视听节目不良传播生态问题，今年以来，该局开展了网络视听节目不良传播行为专项治理工作，对传播侵权盗版、涉暴力恐怖、低俗不良、AI魔改等违规内容的问题予以整改，有效规范网络视听节目传播秩序，促进行业健康发展，持续营造风清气正的网络视听环境。"
-              },
-              {
-                "t": "p",
-                "x": "该局还通报了一批处置违规有害内容网上传播的典型案例。其中提及，腾讯平台依规处置含有AI魔改《三国演义》《水浒传》等经典影视作品、历史名人，魔改未成年人熟知的动画形象，恶意邪典化等误导青少年价值观有害节目内容。小红书、爱奇艺等平台依规处置传播AI魔改《红楼梦》短视频。"
-              },
-              {
-                "t": "p",
-                "x": "该局表示，下一步将持续加大对网络视听节目不良传播行为的整治力度，进一步压实网络视听平台主体责任，营造更加清朗健康的网络视听行业生态。"
-              },
-              {
-                "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "南都此前报道。"
-              },
-              {
-                "t": "p",
-                "x": "南都N视频此前持续推出调查报道，起底滥用AI生成技术的侵权现象背后产业链。调查报道发出后，多地监管部门将“AI技术滥用”列为整治的重点领域。4月2日，中国广电联合会演员委员会发布严正声明，坚决维护演员声音、形象等人格权益，呼吁加快完善法律法规，遏制技术滥用。"
-              },
-              {
-                "t": "p",
-                "x": "近日，一个名为“梦回红楼”的账号，在社交平台持续发布以“黛玉重生”为剧情主线的AI短剧，剧中出现了“林黛玉当街掌嘴薛宝钗”“贾母下跪林黛玉”等魔改情节，引发广泛热议。"
-              },
-              {
-                "t": "p",
-                "x": "11月16日，“薛宝钗”扮演者张莉独家回应南都记者表示，“坚决反对未经授权盗用演员肖像、亵渎经典文学与艺术创作的行为。”张莉表示，“87版《红楼梦》凝聚了当年无数台前幕后艺术家，包括许多已经离开我们的老艺术家的心血，技术的进步应当服务于尊重与创造，而不能逾越法律与道德的底线。”"
-              },
-              {
-                "t": "p",
-                "x": "11月20日，中央广播电视总台87版《红楼梦》IP产业共创大会在北京梅地亚中心举行。大会围绕内容改编、商品化开发、品牌联名等方向，首次发布标准化IP授权资产，还集中展示了已有的红楼IP跨界成果。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "China's broadcast regulator\nreports AI remix takedowns",
-          "body": "The regulator said Tencent removed AI remixes of Three Kingdoms and Xiaohongshu and iQiyi pulled Red Chamber clips.",
-          "mini_headline": "AI remixes of classics removed",
+          "headline": "Broadcast Tech awards honour\nWuornos doc and ITV search",
+          "body": "Arrow Media's Wuornos doc won Best Use of AI (Creative); ITV's subtitle-based archive search won Workflow.",
+          "mini_headline": "Broadcast awards\nname AI winners",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
+              },
+              {
                 "t": "p",
-                "x": "Southern Metropolis Daily's N Video learned that on November 28, the National Radio and Television Administration released a batch of cases in which illegal and harmful content spreading online was dealt with. Among them, the Tencent platform dealt with programs containing AI-altered versions of classic film and TV works such as Romance of the Three Kingdoms and Water Margin. Xiaohongshu, iQiyi and others dealt with short videos spreading AI-altered versions of Dream of the Red Chamber."
+                "x": "The winners of the Broadcast Tech Innovation Awards 2026 were revealed on 26 November at a gala dinner held at The Brewery, London, hosted by Simon Brodkin, with 400 attendees from across the production, post-production and broadcast sectors."
+              },
+              {
+                "t": "p",
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Judges: “A great example of a tool that has been applied successfully in a business - bringing operational gains as well as preserving creative nuance.”"
               },
               {
                 "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "A related AI short-drama video posted by the account “Dream Back to the Red Chamber.”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
               },
               {
                 "t": "p",
-                "x": "The National Radio and Television Administration stated that, to focus on problems in the dissemination of web dramas, micro-dramas, online variety shows and other online audiovisual programs, it has carried out a special campaign this year against improper dissemination of such programs. It ordered corrections for violating content including infringement and piracy, violence and terror, vulgar and harmful material and AI alterations, effectively regulating the order of online audiovisual dissemination, promoting the healthy development of the industry and continuing to foster a clean and upright online audiovisual environment."
-              },
-              {
-                "t": "p",
-                "x": "The administration also released a batch of typical cases of dealing with illegal and harmful content spreading online. Among them, the Tencent platform, in accordance with its rules, dealt with harmful program content that used AI to alter classic film and TV works such as Romance of the Three Kingdoms and Water Margin as well as historical figures, altered animated characters familiar to minors, and maliciously turned them into cult-horror material that misleads young people's values. Xiaohongshu, iQiyi and other platforms, in accordance with their rules, dealt with short videos spreading AI-altered versions of Dream of the Red Chamber."
-              },
-              {
-                "t": "p",
-                "x": "The administration said it will next continue to step up the rectification of improper dissemination of online audiovisual programs, further hold online audiovisual platforms to their primary responsibility, and foster a cleaner and healthier online audiovisual industry ecosystem."
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “A great example of how generative AI can be used to augment and amplify human performance and artistry.”"
               },
               {
                 "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "Earlier reporting by Southern Metropolis Daily."
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
               },
               {
                 "t": "p",
-                "x": "Southern Metropolis Daily's N Video has previously run a series of investigative reports exposing the industry chain behind infringement involving the abuse of AI generation technology. After the reports were published, regulators in several regions listed “abuse of AI technology” as a key area for rectification. On April 2, the Actors Committee of the China Federation of Radio and Television Associations issued a solemn statement firmly defending actors' personality rights, including their voices and likenesses, and calling for faster improvement of laws and regulations to curb the abuse of technology."
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “Instead of crunching through hours of video, simply asking the subtitles is a clever and affordable way into the archive.”"
               },
               {
                 "t": "p",
-                "x": "Recently, an account named “Dream Back to the Red Chamber” has been posting AI short dramas on social platforms built around the storyline “Daiyu Reborn,” featuring altered plots such as “Lin Daiyu slaps Xue Baochai in the street” and “Grandmother Jia kneels before Lin Daiyu,” sparking widespread debate."
-              },
-              {
-                "t": "p",
-                "x": "On November 16, Zhang Li, who played “Xue Baochai,” told a Southern Metropolis Daily reporter in an exclusive response: “I firmly oppose the unauthorized use of actors' likenesses and acts that desecrate classic literature and artistic creation.” Zhang Li said: “The '87 version of Dream of the Red Chamber embodies the hard work of countless artists in front of and behind the camera at the time, including many veteran artists who have since left us. Technological progress should serve respect and creativity, and must not cross the bottom lines of law and morality.”"
-              },
-              {
-                "t": "p",
-                "x": "On November 20, China Media Group's '87 Dream of the Red Chamber IP Industry Co-creation Conference was held at the Meidiya Center in Beijing. Focusing on content adaptation, merchandise development and brand collaborations, the conference released standardized IP licensing assets for the first time and showcased existing cross-sector achievements of the Red Chamber IP."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "광전총국, AI 변형\n콘텐츠 처분 사례 공개",
-          "body": "텐센트는 AI 변형 『삼국연의』를, 샤오훙수·아이치이는 『홍루몽』 영상을 처분했다.",
-          "mini_headline": "AI 변형 고전 처분",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "난두 N비디오 기자에 따르면 중국 국가광파전시총국은 11월 28일 위법·유해 콘텐츠의 온라인 유포를 처분한 사례들을 통보했다. 텐센트 플랫폼은 『삼국연의』, 『수호전』 같은 고전 영상물을 AI로 변형한 프로그램을, 샤오훙수와 아이치이 등은 AI로 변형한 『홍루몽』 쇼트폼 영상을 처분했다."
-              },
-              {
-                "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "“몽회홍루” 계정이 올린 AI 숏드라마 영상."
-              },
-              {
-                "t": "p",
-                "x": "총국은 웹드라마, 마이크로 숏드라마, 웹 예능 등 온라인 시청각 프로그램의 부적절한 유포 생태를 집중적으로 다스리려고 올해 들어 부적절한 유포 행위를 특별 단속해 왔다고 밝혔다. 저작권 침해와 불법 복제, 폭력·테러, 저속·유해 콘텐츠, AI 변형 같은 위반 콘텐츠 유포를 시정해 유포 질서를 효과적으로 바로잡았고, 업계의 건전한 발전을 이끌며 깨끗하고 바른 온라인 시청각 환경을 꾸준히 만들어 왔다는 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "총국은 위법·유해 콘텐츠의 온라인 유포를 처분한 대표 사례도 함께 통보했다. 텐센트 플랫폼은 『삼국연의』, 『수호전』 등 고전 영상 작품과 역사 속 유명 인물을 AI로 변형하거나, 미성년자에게 친숙한 애니메이션 캐릭터를 비틀어 악의적으로 컬트 호러로 만든 유해 프로그램을 규정대로 처분했다. 이런 프로그램이 청소년의 가치관을 오도한다는 이유에서다. 샤오훙수, 아이치이 등도 AI로 변형한 『홍루몽』 쇼트폼 영상을 규정대로 처분했다."
-              },
-              {
-                "t": "p",
-                "x": "총국은 앞으로도 온라인 시청각 프로그램의 부적절한 유포 행위 단속을 강화하고 플랫폼의 주체 책임을 더 확실히 다잡아, 더 맑고 건강한 온라인 시청각 산업 생태계를 만들겠다고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "난두의 이전 보도."
-              },
-              {
-                "t": "p",
-                "x": "난두 N비디오는 앞서 AI 생성 기술 남용으로 벌어지는 권리 침해의 배후 산업 사슬을 파헤친 탐사 보도를 잇달아 내보냈다. 보도가 나간 뒤 여러 지역 규제 당국이 “AI 기술 남용”을 단속 중점 분야로 지정했다. 4월 2일에는 중국광파전시연합회 배우위원회가 엄정 성명을 내고 배우의 목소리, 이미지 같은 인격권을 단호히 지키겠다며 기술 남용을 막을 법규를 서둘러 정비하라고 촉구했다."
-              },
-              {
-                "t": "p",
-                "x": "최근 “몽회홍루”라는 계정이 “대옥의 환생”을 줄거리로 한 AI 숏드라마를 소셜 플랫폼에 잇달아 올렸다. “임대옥이 길거리에서 설보채의 뺨을 때린다”, “가모가 임대옥에게 무릎을 꿇는다” 같은 비튼 설정이 나오면서 큰 논란이 일었다."
-              },
-              {
-                "t": "p",
-                "x": "“설보채” 역을 맡았던 장리는 11월 16일 난두 기자에게 단독으로 “배우의 초상을 무단 도용하고 고전 문학과 예술 창작을 모독하는 행위에 단호히 반대한다”고 밝혔다. 그는 “87년판 『홍루몽』에는 당시 카메라 앞뒤의 수많은 예술가, 그리고 이미 세상을 떠난 많은 원로 예술가들의 노력이 담겨 있다. 기술의 발전은 존중과 창조에 봉사해야 하며 법과 도덕의 마지노선을 넘어서는 안 된다”고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "11월 20일에는 중앙광파전시총대의 87년판 『홍루몽』 IP 산업 공동창작 대회가 베이징 메이디야센터에서 열렸다. 대회에서는 콘텐츠 각색, 상품화 개발, 브랜드 협업 등을 중심으로 표준화된 IP 라이선스 자산이 처음 공개됐고, 그동안 쌓인 홍루몽 IP 크로스오버 성과도 한자리에 소개됐다."
+                "x": "Other winners included BBC Sport, Pixotope & MediaCity Studios’ FIFA World Cup 2026 Studio (Best Studio Build), Sky’s Clean Energy Solution (Best Innovation Project and Best Sustainability Initiative), Untold Studios for Remarkably Bright Creatures (Excellence in VFX) and Marie Nichols of Bumblebee (Post Producer of the Year)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "広電総局がAIによる\n古典改変の処分事例公表",
-          "body": "テンセントはAI改変の『三国志演義』を、小紅書・愛奇芸は『紅楼夢』動画を処分した。",
-          "mini_headline": "AI改変の古典作品を処分",
+          "headline": "Broadcast Tech\nWuornosとITVに栄冠",
+          "body": "Arrow MediaのWuornos作とITVの字幕検索がAI活用賞を受賞した。",
+          "mini_headline": "Broadcast賞、AI部門の受賞作",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
+              },
+              {
                 "t": "p",
-                "x": "南都N視頻の記者によると、国家ラジオテレビ総局は11月28日、違法・有害コンテンツのネット拡散を処分した事例を公表した。その中で、テンセントのプラットフォームが『三国志演義』『水滸伝』など古典映像作品をAIで改変した番組を処分したことが挙げられた。小紅書や愛奇芸なども、AIで改変した『紅楼夢』のショート動画を処分した。"
+                "x": "Broadcast Tech Innovation Awards 2026の受賞者が11月26日、LondonのThe Breweryで開かれたガラディナーで発表された。司会はSimon Brodkinが務め、制作、ポストプロダクション、放送の各分野から400人が出席した。"
+              },
+              {
+                "t": "p",
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios。審査員評:「ビジネスにうまく適用されたツールの好例だ。運用面での効果をもたらしつつ、クリエイティブなニュアンスも保っている」"
               },
               {
                 "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "「夢回紅楼」アカウントが投稿した関連AIショートドラマ動画。"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
               },
               {
                 "t": "p",
-                "x": "国家ラジオテレビ総局は、ウェブドラマ、マイクロショートドラマ、ネットバラエティなどオンライン視聴番組の不適切な拡散という問題を重点的に是正するため、今年に入ってオンライン視聴番組の不適切な拡散行為に対する特別整備を実施してきたと発表した。権利侵害・海賊版、暴力・テロ、低俗・不良、AI改変などの違反コンテンツを拡散する問題を是正させ、オンライン視聴番組の拡散秩序を効果的に整え、業界の健全な発展を促し、清らかで健全なオンライン視聴環境を引き続き築いているという。"
-              },
-              {
-                "t": "p",
-                "x": "同総局はさらに、違法・有害コンテンツのネット拡散を処分した典型事例も公表した。その中では、テンセントのプラットフォームが規定に基づき、『三国志演義』『水滸伝』などの古典映像作品や歴史上の著名人をAIで改変したもの、未成年者になじみのあるアニメキャラクターを改変したもの、悪意をもってカルトホラー化し青少年の価値観を誤らせる有害な番組を処分したことが挙げられた。小紅書や愛奇芸などのプラットフォームも、規定に基づきAIで改変した『紅楼夢』のショート動画を処分した。"
-              },
-              {
-                "t": "p",
-                "x": "同総局は今後、オンライン視聴番組の不適切な拡散行為への取り締まりを一段と強化し、オンライン視聴プラットフォームの主体責任をさらに徹底させ、より清らかで健全なオンライン視聴業界の環境づくりを進めるとしている。"
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media。「生成AIが人間の演技と芸術性を補い、増幅するためにどう使えるかを示す好例だ」"
               },
               {
                 "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "南都の過去の報道。"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
               },
               {
                 "t": "p",
-                "x": "南都N視頻はこれまで調査報道を相次いで発表し、AI生成技術の濫用による権利侵害の背後にある産業チェーンを明らかにしてきた。報道後、各地の規制当局が「AI技術の濫用」を重点取り締まり分野に指定した。4月2日には、中国広播電視社会組織連合会の俳優委員会が厳正な声明を発表し、俳優の声や肖像などの人格権を断固として守るとともに、法規の整備を急ぎ技術の濫用を抑止するよう呼びかけた。"
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV。「何時間もの映像を処理する代わりに、字幕に問いかけるだけで済む。アーカイブに入るための賢く手頃な方法だ」"
               },
               {
                 "t": "p",
-                "x": "最近、「夢回紅楼」という名のアカウントが、ソーシャルプラットフォーム上で「黛玉の転生」を主軸とするAIショートドラマを次々と投稿している。作中には「林黛玉が路上で薛宝釵に平手打ちする」「賈母が林黛玉にひざまずく」といった改変された筋書きが登場し、大きな議論を呼んだ。"
+                "x": "ほかに、BBC Sport、Pixotope & MediaCity StudiosのFIFA World Cup 2026 Studio(Best Studio Build)、SkyのClean Energy Solution(Best Innovation ProjectとBest Sustainability Initiative)、Remarkably Bright CreaturesのUntold Studios(Excellence in VFX)、BumblebeeのMarie Nichols(Post Producer of the Year)が受賞した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Broadcast Tech\n表彰Wuornos与ITV",
+          "body": "Arrow Media的Wuornos纪录片与ITV字幕检索均获AI应用奖。",
+          "mini_headline": "Broadcast奖揭晓AI获奖者",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
               },
               {
                 "t": "p",
-                "x": "11月16日、「薛宝釵」役を演じた張莉は南都の記者の独占取材に応じ、「許可なく俳優の肖像を盗用し、古典文学と芸術創作を冒涜する行為に断固反対する」と述べた。張莉は「87年版『紅楼夢』には、当時の数え切れないほどの出演者や裏方の芸術家、そしてすでに亡くなった多くのベテラン芸術家たちの心血が注がれている。技術の進歩は尊重と創造に資するべきであり、法と道徳の一線を越えてはならない」と語った。"
+                "x": "Broadcast Tech Innovation Awards 2026获奖名单于11月26日在London The Brewery举行的晚宴上揭晓。晚宴由Simon Brodkin主持，来自制作、后期制作和广播行业的400名嘉宾出席。"
               },
               {
                 "t": "p",
-                "x": "11月20日、中央広播電視総台による87年版『紅楼夢』IP産業共創大会が北京の梅地亜センターで開かれた。大会はコンテンツの翻案、商品化、ブランドコラボなどを軸に、標準化されたIPライセンス資産を初めて発表し、既存の紅楼IPのクロスオーバー成果もまとめて紹介した。"
+                "x": "Best AI Tool：SFRM File[less] Editorial Match - Yahoo Studios。评委评语：“这是一个成功应用于业务的工具的绝佳范例——既带来运营收益，又保留了创作上的细微之处。”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Creative)：Unmasking a Monster: Aileen Wuornos - Arrow Media。“这是生成式AI如何用于增强和放大人类表演与艺术性的绝佳范例。”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Workflow)：Subtitle-based Semantic Search - ITV。“无需逐一处理数小时的视频，只需检索字幕，这是进入档案库的一种巧妙且经济的方式。”"
+              },
+              {
+                "t": "p",
+                "x": "其他获奖者包括BBC Sport、Pixotope & MediaCity Studios的FIFA World Cup 2026 Studio(Best Studio Build)、Sky的Clean Energy Solution(Best Innovation Project和Best Sustainability Initiative)、凭Remarkably Bright Creatures获奖的Untold Studios(Excellence in VFX)，以及Bumblebee的Marie Nichols(Post Producer of the Year)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El regulador chino expone\ncasos de remezclas con AI",
-          "body": "Tencent retiró remezclas con AI de Los tres reinos, y Xiaohongshu e iQiyi, videos de Sueño en el pabellón rojo.",
-          "mini_headline": "Retiran clásicos alterados con AI",
+          "headline": "Los Broadcast Tech premian al\ndoc de Wuornos y al buscador ITV",
+          "body": "El doc de Wuornos de Arrow Media ganó Best Use of AI (Creative) y la búsqueda por subtítulos de ITV, Workflow.",
+          "mini_headline": "Los premios Broadcast nombran ganadores de AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
+              },
+              {
                 "t": "p",
-                "x": "Según supo un periodista de N Video de Nandu, el 28 de noviembre la Administración Nacional de Radio y Televisión dio a conocer una serie de casos de contenidos ilegales y nocivos difundidos en internet que fueron retirados. Entre ellos, la plataforma de Tencent actuó contra programas con versiones alteradas con AI de clásicos del cine y la televisión como Los tres reinos y A la orilla del agua. Xiaohongshu, iQiyi y otras plataformas actuaron contra videos cortos que difundían versiones alteradas con AI de Sueño en el pabellón rojo."
+                "x": "Los ganadores de los Broadcast Tech Innovation Awards 2026 se dieron a conocer el 26 de noviembre en una cena de gala celebrada en The Brewery, en London, presentada por Simon Brodkin, con 400 asistentes de los sectores de producción, posproducción y emisión."
+              },
+              {
+                "t": "p",
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Jurado: “Un gran ejemplo de una herramienta aplicada con éxito en una empresa, que aporta beneficios operativos y a la vez preserva el matiz creativo”."
               },
               {
                 "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "Video de un microdrama con AI publicado por la cuenta “Sueño de regreso al pabellón rojo”."
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
               },
               {
                 "t": "p",
-                "x": "La Administración Nacional de Radio y Televisión indicó que, para atajar los problemas de difusión indebida de series web, microdramas, programas de variedades en línea y otros contenidos audiovisuales en internet, este año puso en marcha una campaña especial contra las conductas de difusión indebida de estos programas. Ordenó corregir la difusión de contenidos infractores como la vulneración de derechos y la piratería, la violencia y el terrorismo, lo vulgar y nocivo y las alteraciones con AI, con lo que reguló de forma eficaz el orden de difusión de los programas audiovisuales en línea, impulsó el desarrollo sano del sector y siguió fomentando un entorno audiovisual en línea limpio y recto."
-              },
-              {
-                "t": "p",
-                "x": "La Administración también divulgó una serie de casos típicos de retirada de contenidos ilegales y nocivos difundidos en internet. Entre ellos, la plataforma de Tencent retiró conforme a sus normas programas nocivos que alteraban con AI clásicos del cine y la televisión como Los tres reinos y A la orilla del agua, así como a figuras históricas, que alteraban personajes animados conocidos por los menores y que los convertían de forma maliciosa en contenido de culto macabro capaz de desorientar los valores de los jóvenes. Xiaohongshu, iQiyi y otras plataformas retiraron conforme a sus normas videos cortos que difundían versiones alteradas con AI de Sueño en el pabellón rojo."
-              },
-              {
-                "t": "p",
-                "x": "La Administración afirmó que seguirá intensificando la corrección de las conductas de difusión indebida de programas audiovisuales en línea, reforzará la responsabilidad principal de las plataformas y promoverá un ecosistema del sector audiovisual en línea más limpio y saludable."
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “Un gran ejemplo de cómo la AI generativa puede usarse para aumentar y amplificar la interpretación y el arte humanos”."
               },
               {
                 "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "Reportaje anterior de Nandu."
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
               },
               {
                 "t": "p",
-                "x": "N Video de Nandu publicó antes una serie de reportajes de investigación que destaparon la cadena industrial detrás de las infracciones derivadas del abuso de la tecnología de generación con AI. Tras su publicación, reguladores de varias regiones incluyeron el “abuso de la tecnología de AI” entre sus áreas prioritarias de control. El 2 de abril, el Comité de Actores de la Federación de Asociaciones de Radio y Televisión de China emitió una declaración solemne en firme defensa de los derechos de personalidad de los actores, como su voz y su imagen, y pidió acelerar la mejora de las leyes y normas para frenar el abuso tecnológico."
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “En lugar de procesar horas de vídeo, basta con consultar los subtítulos: una forma ingeniosa y asequible de entrar en el archivo”."
               },
               {
                 "t": "p",
-                "x": "Recientemente, una cuenta llamada “Sueño de regreso al pabellón rojo” ha publicado de forma continua en redes sociales microdramas con AI cuya trama central es “el renacimiento de Daiyu”, con escenas alteradas como “Lin Daiyu abofetea a Xue Baochai en plena calle” o “la abuela Jia se arrodilla ante Lin Daiyu”, lo que generó un amplio debate."
+                "x": "Entre otros ganadores figuran el FIFA World Cup 2026 Studio de BBC Sport, Pixotope & MediaCity Studios (Best Studio Build), la Clean Energy Solution de Sky (Best Innovation Project y Best Sustainability Initiative), Untold Studios por Remarkably Bright Creatures (Excellence in VFX) y Marie Nichols, de Bumblebee (Post Producer of the Year)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Broadcast Tech\nWuornos·ITV 수상",
+          "body": "Arrow Media의 Wuornos 다큐와 ITV 자막검색이 AI 활용상을 탔다.",
+          "mini_headline": "Broadcast 시상식, AI 수상작 발표",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
               },
               {
                 "t": "p",
-                "x": "El 16 de noviembre, Zhang Li, intérprete de “Xue Baochai”, respondió en exclusiva a un periodista de Nandu: “Me opongo firmemente al uso no autorizado de la imagen de los actores y a los actos que profanan la literatura clásica y la creación artística”. Zhang Li añadió: “La versión del 87 de Sueño en el pabellón rojo reúne el esfuerzo de innumerables artistas delante y detrás de cámara de entonces, incluidos muchos veteranos que ya nos han dejado. El progreso tecnológico debe servir al respeto y a la creación, y no puede traspasar los límites de la ley y la moral”."
+                "x": "Broadcast Tech Innovation Awards 2026 수상작은 11월 26일 London의 The Brewery 갈라 디너에서 공개됐다. Simon Brodkin이 진행한 이 자리에 제작·후반 작업·방송 업계 사람 400명이 모였다."
               },
               {
                 "t": "p",
-                "x": "El 20 de noviembre se celebró en el Centro Meidiya de Pekín la Conferencia de Cocreación Industrial de la IP de Sueño en el pabellón rojo versión del 87, organizada por el Grupo de Medios de China. Centrada en la adaptación de contenidos, el desarrollo de productos y las colaboraciones de marca, la conferencia presentó por primera vez activos estandarizados de licencias de IP y mostró los logros transversales ya obtenidos con la IP del pabellón rojo."
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
+              },
+              {
+                "t": "p",
+                "x": "그 밖에도 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "China's broadcast regulator\nreports AI remix takedowns",
-          "body": "The regulator said Tencent removed AI remixes of Three Kingdoms and Xiaohongshu and iQiyi pulled Red Chamber clips.",
-          "mini_headline": "AI remixes of classics removed",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Southern Metropolis Daily's N Video learned that on November 28, the National Radio and Television Administration released a batch of cases in which illegal and harmful content spreading online was dealt with. Among them, the Tencent platform dealt with programs containing AI-altered versions of classic film and TV works such as Romance of the Three Kingdoms and Water Margin. Xiaohongshu, iQiyi and others dealt with short videos spreading AI-altered versions of Dream of the Red Chamber."
-              },
-              {
-                "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "A related AI short-drama video posted by the account “Dream Back to the Red Chamber.”"
-              },
-              {
-                "t": "p",
-                "x": "The National Radio and Television Administration stated that, to focus on problems in the dissemination of web dramas, micro-dramas, online variety shows and other online audiovisual programs, it has carried out a special campaign this year against improper dissemination of such programs. It ordered corrections for violating content including infringement and piracy, violence and terror, vulgar and harmful material and AI alterations, effectively regulating the order of online audiovisual dissemination, promoting the healthy development of the industry and continuing to foster a clean and upright online audiovisual environment."
-              },
-              {
-                "t": "p",
-                "x": "The administration also released a batch of typical cases of dealing with illegal and harmful content spreading online. Among them, the Tencent platform, in accordance with its rules, dealt with harmful program content that used AI to alter classic film and TV works such as Romance of the Three Kingdoms and Water Margin as well as historical figures, altered animated characters familiar to minors, and maliciously turned them into cult-horror material that misleads young people's values. Xiaohongshu, iQiyi and other platforms, in accordance with their rules, dealt with short videos spreading AI-altered versions of Dream of the Red Chamber."
-              },
-              {
-                "t": "p",
-                "x": "The administration said it will next continue to step up the rectification of improper dissemination of online audiovisual programs, further hold online audiovisual platforms to their primary responsibility, and foster a cleaner and healthier online audiovisual industry ecosystem."
-              },
-              {
-                "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "Earlier reporting by Southern Metropolis Daily."
-              },
-              {
-                "t": "p",
-                "x": "Southern Metropolis Daily's N Video has previously run a series of investigative reports exposing the industry chain behind infringement involving the abuse of AI generation technology. After the reports were published, regulators in several regions listed “abuse of AI technology” as a key area for rectification. On April 2, the Actors Committee of the China Federation of Radio and Television Associations issued a solemn statement firmly defending actors' personality rights, including their voices and likenesses, and calling for faster improvement of laws and regulations to curb the abuse of technology."
-              },
-              {
-                "t": "p",
-                "x": "Recently, an account named “Dream Back to the Red Chamber” has been posting AI short dramas on social platforms built around the storyline “Daiyu Reborn,” featuring altered plots such as “Lin Daiyu slaps Xue Baochai in the street” and “Grandmother Jia kneels before Lin Daiyu,” sparking widespread debate."
-              },
-              {
-                "t": "p",
-                "x": "On November 16, Zhang Li, who played “Xue Baochai,” told a Southern Metropolis Daily reporter in an exclusive response: “I firmly oppose the unauthorized use of actors' likenesses and acts that desecrate classic literature and artistic creation.” Zhang Li said: “The '87 version of Dream of the Red Chamber embodies the hard work of countless artists in front of and behind the camera at the time, including many veteran artists who have since left us. Technological progress should serve respect and creativity, and must not cross the bottom lines of law and morality.”"
-              },
-              {
-                "t": "p",
-                "x": "On November 20, China Media Group's '87 Dream of the Red Chamber IP Industry Co-creation Conference was held at the Meidiya Center in Beijing. Focusing on content adaptation, merchandise development and brand collaborations, the conference released standardized IP licensing assets for the first time and showcased existing cross-sector achievements of the Red Chamber IP."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "광전총국, AI 변형\n콘텐츠 처분 사례 공개",
-          "body": "텐센트는 AI 변형 『삼국연의』를 샤오훙수·아이치이는 『홍루몽』 영상을 처분했다.",
-          "mini_headline": "AI 변형 고전 처분",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "난두 N비디오 기자에 따르면 11월 28일 중국 국가광파전시총국은 위법·유해 콘텐츠의 온라인 유포를 처분한 사례들을 통보했다. 이 가운데 텐센트 플랫폼은 『삼국연의』, 『수호전』 등 고전 영상물을 AI로 변형한 프로그램을 처분했다. 샤오훙수, 아이치이 등은 AI로 변형한 『홍루몽』 쇼트폼 영상을 처분했다."
-              },
-              {
-                "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "“몽회홍루” 계정이 올린 관련 AI 숏드라마 영상."
-              },
-              {
-                "t": "p",
-                "x": "국가광파전시총국은 웹드라마, 마이크로 숏드라마, 웹 예능 등 온라인 시청각 프로그램의 부적절한 유포 생태 문제를 집중적으로 다스리기 위해 올해 들어 온라인 시청각 프로그램의 부적절한 유포 행위에 대한 특별 단속을 벌여 왔다고 밝혔다. 저작권 침해와 불법 복제, 폭력·테러, 저속·유해 콘텐츠, AI 변형 등 위반 콘텐츠 유포 문제를 시정해 온라인 시청각 프로그램의 유포 질서를 효과적으로 바로잡고, 업계의 건전한 발전을 이끌며, 깨끗하고 바른 온라인 시청각 환경을 꾸준히 조성했다는 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "총국은 위법·유해 콘텐츠의 온라인 유포를 처분한 대표 사례도 함께 통보했다. 이에 따르면 텐센트 플랫폼은 『삼국연의』, 『수호전』 등 고전 영상 작품과 역사 속 유명 인물을 AI로 변형하거나, 미성년자에게 친숙한 애니메이션 캐릭터를 변형하고 악의적으로 컬트 호러화해 청소년의 가치관을 오도하는 유해 프로그램을 규정에 따라 처분했다. 샤오훙수, 아이치이 등 플랫폼은 AI로 변형한 『홍루몽』 쇼트폼 영상을 규정에 따라 처분했다."
-              },
-              {
-                "t": "p",
-                "x": "총국은 앞으로 온라인 시청각 프로그램의 부적절한 유포 행위에 대한 단속을 계속 강화하고, 온라인 시청각 플랫폼의 주체 책임을 더욱 확실히 해 더 맑고 건강한 온라인 시청각 산업 생태계를 만들겠다고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "난두의 이전 보도."
-              },
-              {
-                "t": "p",
-                "x": "난두 N비디오는 앞서 AI 생성 기술 남용에 따른 권리 침해 현상의 배후 산업 사슬을 파헤치는 탐사 보도를 연이어 내보냈다. 보도 이후 여러 지역 규제 당국이 “AI 기술 남용”을 단속 중점 분야로 지정했다. 4월 2일 중국광파전시연합회 배우위원회는 엄정 성명을 내고 배우의 목소리, 이미지 등 인격권을 단호히 지키겠다며 법규를 서둘러 정비해 기술 남용을 막아야 한다고 촉구했다."
-              },
-              {
-                "t": "p",
-                "x": "최근 “몽회홍루”라는 계정이 소셜 플랫폼에 “대옥의 환생”을 줄거리로 한 AI 숏드라마를 잇달아 올렸다. 극중에는 “임대옥이 길거리에서 설보채의 뺨을 때린다”, “가모가 임대옥에게 무릎을 꿇는다” 같은 변형된 설정이 등장해 큰 논란을 불렀다."
-              },
-              {
-                "t": "p",
-                "x": "11월 16일 “설보채” 역을 맡았던 장리는 난두 기자에게 단독으로 “배우의 초상을 무단 도용하고 고전 문학과 예술 창작을 모독하는 행위에 단호히 반대한다”고 밝혔다. 장리는 “87년판 『홍루몽』에는 당시 카메라 앞뒤의 수많은 예술가, 그리고 이미 세상을 떠난 많은 원로 예술가들의 노력이 담겨 있다. 기술의 발전은 존중과 창조에 봉사해야 하며 법과 도덕의 마지노선을 넘어서는 안 된다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "11월 20일 중앙광파전시총대의 87년판 『홍루몽』 IP 산업 공동창작 대회가 베이징 메이디야센터에서 열렸다. 대회는 콘텐츠 각색, 상품화 개발, 브랜드 협업 등을 중심으로 표준화된 IP 라이선스 자산을 처음 공개하고, 기존 홍루몽 IP의 크로스오버 성과도 한자리에 선보였다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "広電総局がAIによる\n古典改変の処分事例公表",
-          "body": "テンセントはAI改変の『三国志演義』を、小紅書・愛奇芸は『紅楼夢』動画を処分した。",
-          "mini_headline": "AI改変の古典作品を処分",
+          "headline": "Broadcast Tech\nWuornosとITVに栄冠",
+          "body": "Arrow MediaのWuornos作とITVの字幕検索がAI活用賞を受賞した。",
+          "mini_headline": "Broadcast賞、AI部門の受賞作",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
+              },
+              {
                 "t": "p",
-                "x": "南都N視頻の記者によると、国家ラジオテレビ総局は11月28日、違法・有害コンテンツのネット拡散を処分した事例を公表した。その中で、テンセントのプラットフォームが『三国志演義』『水滸伝』など古典映像作品をAIで改変した番組を処分したことが挙げられた。小紅書や愛奇芸なども、AIで改変した『紅楼夢』のショート動画を処分した。"
+                "x": "Broadcast Tech Innovation Awards 2026の受賞者が11月26日、LondonのThe Breweryで開かれたガラディナーで発表された。司会はSimon Brodkinが務め、制作、ポストプロダクション、放送の各分野から400人が出席した。"
+              },
+              {
+                "t": "p",
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios。審査員評:「ビジネスにうまく適用されたツールの好例だ。運用面での効果をもたらしつつ、クリエイティブなニュアンスも保っている」"
               },
               {
                 "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "「夢回紅楼」アカウントが投稿した関連AIショートドラマ動画。"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
               },
               {
                 "t": "p",
-                "x": "国家ラジオテレビ総局は、ウェブドラマ、マイクロショートドラマ、ネットバラエティなどオンライン視聴番組の不適切な拡散という問題を重点的に是正するため、今年に入ってオンライン視聴番組の不適切な拡散行為に対する特別整備を実施してきたと発表した。権利侵害・海賊版、暴力・テロ、低俗・不良、AI改変などの違反コンテンツを拡散する問題を是正させ、オンライン視聴番組の拡散秩序を効果的に整え、業界の健全な発展を促し、清らかで健全なオンライン視聴環境を引き続き築いているという。"
-              },
-              {
-                "t": "p",
-                "x": "同総局はさらに、違法・有害コンテンツのネット拡散を処分した典型事例も公表した。その中では、テンセントのプラットフォームが規定に基づき、『三国志演義』『水滸伝』などの古典映像作品や歴史上の著名人をAIで改変したもの、未成年者になじみのあるアニメキャラクターを改変したもの、悪意をもってカルトホラー化し青少年の価値観を誤らせる有害な番組を処分したことが挙げられた。小紅書や愛奇芸などのプラットフォームも、規定に基づきAIで改変した『紅楼夢』のショート動画を処分した。"
-              },
-              {
-                "t": "p",
-                "x": "同総局は今後、オンライン視聴番組の不適切な拡散行為への取り締まりを一段と強化し、オンライン視聴プラットフォームの主体責任をさらに徹底させ、より清らかで健全なオンライン視聴業界の環境づくりを進めるとしている。"
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media。「生成AIが人間の演技と芸術性を補い、増幅するためにどう使えるかを示す好例だ」"
               },
               {
                 "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "南都の過去の報道。"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
               },
               {
                 "t": "p",
-                "x": "南都N視頻はこれまで調査報道を相次いで発表し、AI生成技術の濫用による権利侵害の背後にある産業チェーンを明らかにしてきた。報道後、各地の規制当局が「AI技術の濫用」を重点取り締まり分野に指定した。4月2日には、中国広播電視社会組織連合会の俳優委員会が厳正な声明を発表し、俳優の声や肖像などの人格権を断固として守るとともに、法規の整備を急ぎ技術の濫用を抑止するよう呼びかけた。"
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV。「何時間もの映像を処理する代わりに、字幕に問いかけるだけで済む。アーカイブに入るための賢く手頃な方法だ」"
               },
               {
                 "t": "p",
-                "x": "最近、「夢回紅楼」という名のアカウントが、ソーシャルプラットフォーム上で「黛玉の転生」を主軸とするAIショートドラマを次々と投稿している。作中には「林黛玉が路上で薛宝釵に平手打ちする」「賈母が林黛玉にひざまずく」といった改変された筋書きが登場し、大きな議論を呼んだ。"
+                "x": "ほかに、BBC Sport、Pixotope & MediaCity StudiosのFIFA World Cup 2026 Studio(Best Studio Build)、SkyのClean Energy Solution(Best Innovation ProjectとBest Sustainability Initiative)、Remarkably Bright CreaturesのUntold Studios(Excellence in VFX)、BumblebeeのMarie Nichols(Post Producer of the Year)が受賞した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Broadcast Tech\n表彰Wuornos与ITV",
+          "body": "Arrow Media的Wuornos纪录片与ITV字幕检索均获AI应用奖。",
+          "mini_headline": "Broadcast奖揭晓AI获奖者",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
               },
               {
                 "t": "p",
-                "x": "11月16日、「薛宝釵」役を演じた張莉は南都の記者の独占取材に応じ、「許可なく俳優の肖像を盗用し、古典文学と芸術創作を冒涜する行為に断固反対する」と述べた。張莉は「87年版『紅楼夢』には、当時の数え切れないほどの出演者や裏方の芸術家、そしてすでに亡くなった多くのベテラン芸術家たちの心血が注がれている。技術の進歩は尊重と創造に資するべきであり、法と道徳の一線を越えてはならない」と語った。"
+                "x": "Broadcast Tech Innovation Awards 2026获奖名单于11月26日在London The Brewery举行的晚宴上揭晓。晚宴由Simon Brodkin主持，来自制作、后期制作和广播行业的400名嘉宾出席。"
               },
               {
                 "t": "p",
-                "x": "11月20日、中央広播電視総台による87年版『紅楼夢』IP産業共創大会が北京の梅地亜センターで開かれた。大会はコンテンツの翻案、商品化、ブランドコラボなどを軸に、標準化されたIPライセンス資産を初めて発表し、既存の紅楼IPのクロスオーバー成果もまとめて紹介した。"
+                "x": "Best AI Tool：SFRM File[less] Editorial Match - Yahoo Studios。评委评语：“这是一个成功应用于业务的工具的绝佳范例——既带来运营收益，又保留了创作上的细微之处。”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Creative)：Unmasking a Monster: Aileen Wuornos - Arrow Media。“这是生成式AI如何用于增强和放大人类表演与艺术性的绝佳范例。”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Workflow)：Subtitle-based Semantic Search - ITV。“无需逐一处理数小时的视频，只需检索字幕，这是进入档案库的一种巧妙且经济的方式。”"
+              },
+              {
+                "t": "p",
+                "x": "其他获奖者包括BBC Sport、Pixotope & MediaCity Studios的FIFA World Cup 2026 Studio(Best Studio Build)、Sky的Clean Energy Solution(Best Innovation Project和Best Sustainability Initiative)、凭Remarkably Bright Creatures获奖的Untold Studios(Excellence in VFX)，以及Bumblebee的Marie Nichols(Post Producer of the Year)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El regulador chino expone\ncasos de remezclas con AI",
-          "body": "Tencent retiró remezclas con AI de Los tres reinos, y Xiaohongshu e iQiyi, videos de Sueño en el pabellón rojo.",
-          "mini_headline": "Retiran clásicos alterados con AI",
+          "headline": "Los Broadcast Tech premian al\ndoc de Wuornos y al buscador ITV",
+          "body": "El doc de Wuornos de Arrow Media ganó Best Use of AI (Creative) y la búsqueda por subtítulos de ITV, Workflow.",
+          "mini_headline": "Los premios Broadcast nombran ganadores de AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
+              },
+              {
                 "t": "p",
-                "x": "Según supo un periodista de N Video de Nandu, el 28 de noviembre la Administración Nacional de Radio y Televisión dio a conocer una serie de casos de contenidos ilegales y nocivos difundidos en internet que fueron retirados. Entre ellos, la plataforma de Tencent actuó contra programas con versiones alteradas con AI de clásicos del cine y la televisión como Los tres reinos y A la orilla del agua. Xiaohongshu, iQiyi y otras plataformas actuaron contra videos cortos que difundían versiones alteradas con AI de Sueño en el pabellón rojo."
+                "x": "Los ganadores de los Broadcast Tech Innovation Awards 2026 se dieron a conocer el 26 de noviembre en una cena de gala celebrada en The Brewery, en London, presentada por Simon Brodkin, con 400 asistentes de los sectores de producción, posproducción y emisión."
+              },
+              {
+                "t": "p",
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Jurado: “Un gran ejemplo de una herramienta aplicada con éxito en una empresa, que aporta beneficios operativos y a la vez preserva el matiz creativo”."
               },
               {
                 "t": "img",
-                "src": "https://q8.itc.cn/q_70/images03/20261128/bf22bd44c87f42458c02658977be06f6.jpeg",
-                "cap": "Video de un microdrama con AI publicado por la cuenta “Sueño de regreso al pabellón rojo”."
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
               },
               {
                 "t": "p",
-                "x": "La Administración Nacional de Radio y Televisión indicó que, para atajar los problemas de difusión indebida de series web, microdramas, programas de variedades en línea y otros contenidos audiovisuales en internet, este año puso en marcha una campaña especial contra las conductas de difusión indebida de estos programas. Ordenó corregir la difusión de contenidos infractores como la vulneración de derechos y la piratería, la violencia y el terrorismo, lo vulgar y nocivo y las alteraciones con AI, con lo que reguló de forma eficaz el orden de difusión de los programas audiovisuales en línea, impulsó el desarrollo sano del sector y siguió fomentando un entorno audiovisual en línea limpio y recto."
-              },
-              {
-                "t": "p",
-                "x": "La Administración también divulgó una serie de casos típicos de retirada de contenidos ilegales y nocivos difundidos en internet. Entre ellos, la plataforma de Tencent retiró conforme a sus normas programas nocivos que alteraban con AI clásicos del cine y la televisión como Los tres reinos y A la orilla del agua, así como a figuras históricas, que alteraban personajes animados conocidos por los menores y que los convertían de forma maliciosa en contenido de culto macabro capaz de desorientar los valores de los jóvenes. Xiaohongshu, iQiyi y otras plataformas retiraron conforme a sus normas videos cortos que difundían versiones alteradas con AI de Sueño en el pabellón rojo."
-              },
-              {
-                "t": "p",
-                "x": "La Administración afirmó que seguirá intensificando la corrección de las conductas de difusión indebida de programas audiovisuales en línea, reforzará la responsabilidad principal de las plataformas y promoverá un ecosistema del sector audiovisual en línea más limpio y saludable."
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “Un gran ejemplo de cómo la AI generativa puede usarse para aumentar y amplificar la interpretación y el arte humanos”."
               },
               {
                 "t": "img",
-                "src": "https://q1.itc.cn/q_70/images03/20261128/c1f6dd5d7ddb4ae2a6f2b6c6bcdf3a60.jpeg",
-                "cap": "Reportaje anterior de Nandu."
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
               },
               {
                 "t": "p",
-                "x": "N Video de Nandu publicó antes una serie de reportajes de investigación que destaparon la cadena industrial detrás de las infracciones derivadas del abuso de la tecnología de generación con AI. Tras su publicación, reguladores de varias regiones incluyeron el “abuso de la tecnología de AI” entre sus áreas prioritarias de control. El 2 de abril, el Comité de Actores de la Federación de Asociaciones de Radio y Televisión de China emitió una declaración solemne en firme defensa de los derechos de personalidad de los actores, como su voz y su imagen, y pidió acelerar la mejora de las leyes y normas para frenar el abuso tecnológico."
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “En lugar de procesar horas de vídeo, basta con consultar los subtítulos: una forma ingeniosa y asequible de entrar en el archivo”."
               },
               {
                 "t": "p",
-                "x": "Recientemente, una cuenta llamada “Sueño de regreso al pabellón rojo” ha publicado de forma continua en redes sociales microdramas con AI cuya trama central es “el renacimiento de Daiyu”, con escenas alteradas como “Lin Daiyu abofetea a Xue Baochai en plena calle” o “la abuela Jia se arrodilla ante Lin Daiyu”, lo que generó un amplio debate."
+                "x": "Entre otros ganadores figuran el FIFA World Cup 2026 Studio de BBC Sport, Pixotope & MediaCity Studios (Best Studio Build), la Clean Energy Solution de Sky (Best Innovation Project y Best Sustainability Initiative), Untold Studios por Remarkably Bright Creatures (Excellence in VFX) y Marie Nichols, de Bumblebee (Post Producer of the Year)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Broadcast Tech\nWuornos·ITV 수상",
+          "body": "Arrow Media의 Wuornos 다큐·ITV 자막검색이 AI 활용상을 받았다.",
+          "mini_headline": "Broadcast 시상식, AI 수상작 발표",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+                "cap": "Broadcast Tech Innovation Awards"
               },
               {
                 "t": "p",
-                "x": "El 16 de noviembre, Zhang Li, intérprete de “Xue Baochai”, respondió en exclusiva a un periodista de Nandu: “Me opongo firmemente al uso no autorizado de la imagen de los actores y a los actos que profanan la literatura clásica y la creación artística”. Zhang Li añadió: “La versión del 87 de Sueño en el pabellón rojo reúne el esfuerzo de innumerables artistas delante y detrás de cámara de entonces, incluidos muchos veteranos que ya nos han dejado. El progreso tecnológico debe servir al respeto y a la creación, y no puede traspasar los límites de la ley y la moral”."
+                "x": "Broadcast Tech Innovation Awards 2026 수상작이 11월 26일 London의 The Brewery에서 열린 갈라 디너에서 발표됐다. 진행은 Simon Brodkin이 맡았고, 제작·후반 작업·방송 업계 전반에서 400명이 참석했다."
               },
               {
                 "t": "p",
-                "x": "El 20 de noviembre se celebró en el Centro Meidiya de Pekín la Conferencia de Cocreación Industrial de la IP de Sueño en el pabellón rojo versión del 87, organizada por el Grupo de Medios de China. Centrada en la adaptación de contenidos, el desarrollo de productos y las colaboraciones de marca, la conferencia presentó por primera vez activos estandarizados de licencias de IP y mostró los logros transversales ya obtenidos con la IP del pabellón rojo."
+                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+                "cap": "Unmasking a Monster: Aileen Wuornos"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+                "cap": "Subtitle-based Semantic Search - ITV"
+              },
+              {
+                "t": "p",
+                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
+              },
+              {
+                "t": "p",
+                "x": "이 밖에 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
               }
             ]
           }
@@ -957,695 +867,213 @@
       }
     },
     {
-      "id": "remarried-empress-ai-cape",
+      "id": "topview-t1-seedance-probe",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Disney+ 드라마 속\nAI가 빚은 흰 망토",
-      "body": "서승연은 하인리의 흰 망토 첫 디자인이 AI-generated 이미지였다고 밝혔다.",
-      "mini_headline": "AI가 도운 Disney+ 망토 디자인",
+      "headline": "Topview T1 정체는\nSeedance 2.5?",
+      "body": "Curious Refuge 비교 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
+      "mini_headline": "Topview T1, 실은 Seedance 재포장?",
       "tool": "Movies",
-      "source": "The Chosun Ilbo (English)",
-      "url": "https://www.chosun.com/english/travel-food-en/2026/11/28/CNN45VHB6RFNNFH7IQAIMKICEE/",
+      "source": "Curious Refuge",
+      "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-            "cap": "Disney+ 『재혼황후』 속 하인리 왕자 역 이종석과 그가 변신한 새 ‘퀸’. /Walt Disney Company"
-          },
-          {
-            "t": "p",
-            "x": "Disney+ 오리지널 시리즈 『재혼황후』 9회에서 서왕국의 왕이 된 하인리(이종석)는 나비에 황후(신민아)를 맞으러 말을 달리고, 흰 망토가 새 “퀸”의 날개처럼 펼쳐진다. 이 의상을 만든 “Deniche by Seo Seung-yeon”의 서승연 디자이너가 종영 뒤 비하인드 스토리를 들려줬다."
-          },
-          {
-            "t": "img",
-            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-            "cap": "Disney+ 『재혼황후』에서 신민아를 맞으러 가는 이종석. /Walt Disney Company"
-          },
-          {
-            "t": "p",
-            "x": "이종석은 임영웅의 공연 의상을 만든 이 디자이너를 직접 찾아가 자신의 구상을 담은 Pinterest 콘셉트 이미지를 보여 줬다. 서승연은 “흰 망토의 초기 디자인은 AI-generated 이미지였다”며 “가장 판타지적인 장면이 될 것으로 기대했다”고 말했다. 이종석이 이 디자인에 AI를 썼다는 사실이 알려진 건 이번이 처음이다."
-          },
-          {
-            "t": "img",
-            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-            "cap": "서승연 디자이너가 완성한 『재혼황후』 하인리 왕자 역 이종석의 의상. /사진 제공 DENISHIR by Seo Seung-yeon"
-          },
-          {
-            "t": "p",
-            "x": "말을 타는 동안 펄럭여야 하는 망토라 원단은 가벼우면서도 고급스러워야 했다. 두 주 만에 여덟 벌, 십여 점에 이르는 의상을 만드는 건 거의 불가능한 일이었지만 서승연이 수십 년간 모아 온 원단 컬렉션이 큰 힘이 됐다. 망토 원단은 실크 자카드다. 영화 속 장면처럼 날리게 하려면 패턴을 여러 차례 고쳐야 했지만, 가볍다는 이유로 이 원단을 택했다."
-          },
-          {
-            "t": "p",
-            "x": "서승연은 AI 드라마도 챙겨 보며 AI가 원단을 어떻게 표현하는지 연구한다. “AI가 내 옷과 닮은 옷을 그릴 때 판타지를 표현하는 새로운 방법을 배운다”는 게 그의 말이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "An AI image shaped a prince's\nwhite cape in Disney+ drama",
-          "body": "Designer Seo Seung-yeon said the initial design for Prince Heinrey's white cape was an AI-generated image.",
-          "mini_headline": "AI helps design a Disney+ cape",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+ 'The Remarried Empress' depicts Heinrey Prince Lee Jong-suk and his transformed bird 'Queen'. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Episode 9 of the Disney+ original series The Remarried Empress depicts Heinrey of the Western Kingdom (Lee Jong-suk), now king, rushing on horseback to greet Empress Navier (Shin Min-a), his white cloak unfurling like the wings of the bird “Queen.” Designer Seo Seung-yeon of “Deniche by Seo Seung-yeon,” who crafted his costume, shared the behind-the-scenes story after the finale."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+ 'The Remarried Empress' shows Lee Jong-suk going to greet Shin Min-a. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Lee had sought out the designer of Lim Young-woong’s performance outfit and shared concept images from Pinterest reflecting his vision. “The initial design for the white cloak was an AI-generated image,” Seo said. “We expected it to be the most fantastical scene.” Lee’s use of AI for this design was newly disclosed."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "Costume for Heinrey Prince Lee Jong-suk in 'The Remarried Empress', completed by designer Seo Seung-yeon. /Courtesy of DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "The cloak had to flutter while horseback riding, so the fabric had to be lightweight yet luxurious. Creating eight outfits—over a dozen pieces—in two weeks was nearly impossible, but Seo’s decades-long fabric collection proved invaluable. The cloak was silk jacquard, chosen for its lightness despite needing multiple pattern adjustments to fly like a movie scene."
-              },
-              {
-                "t": "p",
-                "x": "Seo also watches AI dramas, studying how they render fabrics. “When AI draws clothes resembling mine, I learn new ways to express fantasy,” she said."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Disney+ 드라마 속\nAI가 빚은 흰 망토",
-          "body": "서승연은 하인리의 흰 망토 첫 디자인이 AI-generated 이미지였다고 밝혔다.",
-          "mini_headline": "AI가 도운 Disney+ 망토 디자인",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+ 『재혼황후』 속 하인리 왕자 역 이종석과 그가 변신한 새 ‘퀸’. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Disney+ 오리지널 시리즈 『재혼황후』 9회에서 서왕국의 왕이 된 하인리(이종석)는 나비에 황후(신민아)를 맞으러 말을 달리고, 흰 망토가 새 “퀸”의 날개처럼 펼쳐진다. 이 의상을 만든 “Deniche by Seo Seung-yeon”의 서승연 디자이너가 종영 뒤 비하인드 스토리를 들려줬다."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+ 『재혼황후』에서 신민아를 맞으러 가는 이종석. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "이종석은 임영웅의 공연 의상을 만든 이 디자이너를 직접 찾아가 자신의 구상을 담은 Pinterest 콘셉트 이미지를 보여 줬다. 서승연은 “흰 망토의 초기 디자인은 AI-generated 이미지였다”며 “가장 판타지적인 장면이 될 것으로 기대했다”고 말했다. 이종석이 이 디자인에 AI를 썼다는 사실이 알려진 건 이번이 처음이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "서승연 디자이너가 완성한 『재혼황후』 하인리 왕자 역 이종석의 의상. /사진 제공 DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "말을 타는 동안 펄럭여야 하는 망토라 원단은 가벼우면서도 고급스러워야 했다. 두 주 만에 여덟 벌, 십여 점에 이르는 의상을 만드는 건 거의 불가능한 일이었지만 서승연이 수십 년간 모아 온 원단 컬렉션이 큰 힘이 됐다. 망토 원단은 실크 자카드다. 영화 속 장면처럼 날리게 하려면 패턴을 여러 차례 고쳐야 했지만, 가볍다는 이유로 이 원단을 택했다."
-              },
-              {
-                "t": "p",
-                "x": "서승연은 AI 드라마도 챙겨 보며 AI가 원단을 어떻게 표현하는지 연구한다. “AI가 내 옷과 닮은 옷을 그릴 때 판타지를 표현하는 새로운 방법을 배운다”는 게 그의 말이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Disney+ドラマ\n王子の白マントにAI画像",
-          "body": "デザイナーのソ・スンヨンは白いマントの初期案がAI-generated画像だったと語った。",
-          "mini_headline": "Disney+のマントにAIデザイン",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+『再婚承認を要求します』でハインリー王子を演じるイ・ジョンソクと、彼が変身した鳥「クイーン」。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Disney+オリジナルシリーズ『再婚承認を要求します』第9話では、王となった西王国のハインリー(イ・ジョンソク)が皇后ナビエ(シン・ミナ)を迎えに馬を駆り、その白いマントが鳥「クイーン」の翼のように広がる。彼の衣装を手がけた「Deniche by Seo Seung-yeon」のデザイナー、ソ・スンヨンが最終回の後に舞台裏を明かした。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+『再婚承認を要求します』で、シン・ミナを迎えに行くイ・ジョンソク。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "イ・ジョンソクは、イム・ヨンウンの公演衣装を手がけたデザイナーを訪ね、自身の構想を反映したPinterestのコンセプト画像を共有した。ソ・スンヨンは「白いマントの初期デザインはAI-generated画像だった」と述べ、「最も幻想的なシーンになると期待していた」と語った。イ・ジョンソクがこのデザインにAIを使っていたことは、今回初めて明らかになった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "デザイナーのソ・スンヨンが完成させた『再婚承認を要求します』のハインリー王子役イ・ジョンソクの衣装。/提供:DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "マントは乗馬中にはためく必要があったため、生地は軽くて高級感のあるものでなければならなかった。二週間で八着、十数点に及ぶ衣装を仕上げるのはほぼ不可能だったが、ソ・スンヨンが数十年かけて集めてきた生地のコレクションが大いに役立った。マントにはシルクジャカードを使った。映画のワンシーンのようになびかせるためにパターンを何度も調整する必要があったが、軽さを理由に選んだという。"
-              },
-              {
-                "t": "p",
-                "x": "ソ・スンヨンはAIドラマも視聴し、AIが生地をどう表現するかを研究している。「AIが私の服に似た服を描くと、ファンタジーを表現する新しい方法を学べる」と彼女は語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Disney+剧中王子\n白斗篷源自AI图像",
-          "body": "设计师Seo Seung-yeon称，白斗篷初版设计是AI-generated图像。",
-          "mini_headline": "AI助力Disney+斗篷设计",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+《再婚皇后》中饰演海因里王子的李钟硕与他化身的鸟“Queen”。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "在Disney+原创剧集《再婚皇后》第9集中，已成为国王的西王国海因里（李钟硕）策马赶去迎接皇后纳维尔（申敏儿），他的白色斗篷像鸟儿“Queen”的翅膀一样展开。为他打造服装的“Deniche by Seo Seung-yeon”设计师Seo Seung-yeon在大结局后分享了幕后故事。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+《再婚皇后》中李钟硕前去迎接申敏儿。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "李钟硕曾主动找到为林英雄设计演出服的设计师，并分享了体现自己构想的Pinterest概念图。Seo Seung-yeon说：“白色斗篷的最初设计是一张AI-generated图像。”“我们预计那会是最具奇幻色彩的一场戏。”李钟硕在这一设计中使用AI一事系首次披露。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "设计师Seo Seung-yeon完成的《再婚皇后》海因里王子李钟硕的服装。/图片由DENISHIR by Seo Seung-yeon提供"
-              },
-              {
-                "t": "p",
-                "x": "斗篷需要在骑马时飘动，因此面料必须轻盈又华贵。两周内做出八套、十几件服装几乎是不可能的，但Seo Seung-yeon几十年来收藏的面料派上了大用场。斗篷采用真丝提花面料，尽管为了像电影场景一样飞扬而需要多次调整版型，但因其轻盈仍被选用。"
-              },
-              {
-                "t": "p",
-                "x": "Seo Seung-yeon也会看AI剧，研究它们如何呈现面料。她说：“当AI画出和我的作品相似的衣服时，我会学到表现奇幻的新方法。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Una imagen de AI dio forma\na la capa blanca de Disney+",
-          "body": "Seo Seung-yeon dijo que el primer diseño de la capa blanca del príncipe Heinrey fue una imagen AI-generated.",
-          "mini_headline": "La AI ayuda a diseñar una capa de Disney+",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+ 'The Remarried Empress' muestra al príncipe Heinrey, Lee Jong-suk, y a su pájaro transformado 'Queen'. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "El episodio 9 de la serie original de Disney+ The Remarried Empress muestra a Heinrey del Reino Occidental (Lee Jong-suk), ya convertido en rey, galopando para recibir a la emperatriz Navier (Shin Min-a), con su capa blanca desplegándose como las alas del pájaro “Queen”. La diseñadora Seo Seung-yeon, de “Deniche by Seo Seung-yeon”, quien creó su vestuario, compartió la historia detrás de cámaras tras el final."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "En Disney+ 'The Remarried Empress', Lee Jong-suk va a recibir a Shin Min-a. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Lee buscó a la diseñadora del vestuario de los conciertos de Lim Young-woong y le compartió imágenes conceptuales de Pinterest que reflejaban su idea. “El diseño inicial de la capa blanca fue una imagen AI-generated”, dijo Seo. “Esperábamos que fuera la escena más fantástica”. El uso de AI por parte de Lee para este diseño se dio a conocer ahora por primera vez."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "Vestuario del príncipe Heinrey, Lee Jong-suk, en 'The Remarried Empress', terminado por la diseñadora Seo Seung-yeon. /Cortesía de DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "La capa debía ondear mientras él cabalgaba, por lo que la tela tenía que ser ligera y a la vez lujosa. Crear ocho atuendos —más de una docena de piezas— en dos semanas era casi imposible, pero la colección de telas que Seo reunió durante décadas resultó de gran valor. La capa se hizo en jacquard de seda, elegido por su ligereza, aunque hubo que ajustar el patrón varias veces para que volara como en una escena de película."
-              },
-              {
-                "t": "p",
-                "x": "Seo también ve dramas hechos con AI y estudia cómo representan las telas. “Cuando la AI dibuja ropa parecida a la mía, aprendo nuevas formas de expresar la fantasía”, dijo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Disney+ 드라마 속\nAI가 빚은 흰 망토",
-          "body": "서승연은 하인리의 흰 망토 초안이 AI-generated 이미지였다고 했다.",
-          "mini_headline": "AI가 도운 Disney+ 망토 디자인",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+ 『재혼황후』 속 하인리 왕자 역 이종석과 그가 변신한 새 ‘퀸’. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Disney+ 오리지널 시리즈 『재혼황후』 9회에서는 왕이 된 서왕국의 하인리(이종석)가 나비에 황후(신민아)를 맞으러 말을 달리고, 그의 흰 망토가 새 “퀸”의 날개처럼 펼쳐진다. 그의 의상을 만든 “Deniche by Seo Seung-yeon”의 서승연 디자이너가 종영 후 비하인드 스토리를 전했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+ 『재혼황후』에서 신민아를 맞으러 가는 이종석. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "이종석은 임영웅의 공연 의상을 만든 디자이너를 직접 찾아가 자신의 구상을 담은 Pinterest 콘셉트 이미지를 공유했다. 서승연은 “흰 망토의 초기 디자인은 AI-generated 이미지였다”며 “가장 판타지적인 장면이 될 것으로 기대했다”고 말했다. 이종석이 이 디자인에 AI를 활용했다는 사실은 이번에 처음 알려졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "서승연 디자이너가 완성한 『재혼황후』 하인리 왕자 역 이종석의 의상. /사진 제공 DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "망토는 말을 타는 동안 펄럭여야 했기 때문에 원단이 가벼우면서도 고급스러워야 했다. 두 주 만에 여덟 벌, 십여 점에 이르는 의상을 만드는 일은 거의 불가능했지만 수십 년간 모아 온 서승연의 원단 컬렉션이 큰 힘이 됐다. 망토는 실크 자카드로 만들었다. 영화 속 장면처럼 날리도록 패턴을 여러 차례 고쳐야 했지만 가벼움 때문에 이 원단을 골랐다."
-              },
-              {
-                "t": "p",
-                "x": "서승연은 AI 드라마도 챙겨 보며 AI가 원단을 어떻게 표현하는지 연구한다. 그는 “AI가 내 옷과 닮은 옷을 그릴 때 판타지를 표현하는 새로운 방법을 배운다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Disney+ドラマ\n王子の白マントにAI画像",
-          "body": "デザイナーのソ・スンヨンは白いマントの初期案がAI-generated画像だったと語った。",
-          "mini_headline": "Disney+のマントにAIデザイン",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+『再婚承認を要求します』でハインリー王子を演じるイ・ジョンソクと、彼が変身した鳥「クイーン」。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Disney+オリジナルシリーズ『再婚承認を要求します』第9話では、王となった西王国のハインリー(イ・ジョンソク)が皇后ナビエ(シン・ミナ)を迎えに馬を駆り、その白いマントが鳥「クイーン」の翼のように広がる。彼の衣装を手がけた「Deniche by Seo Seung-yeon」のデザイナー、ソ・スンヨンが最終回の後に舞台裏を明かした。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+『再婚承認を要求します』で、シン・ミナを迎えに行くイ・ジョンソク。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "イ・ジョンソクは、イム・ヨンウンの公演衣装を手がけたデザイナーを訪ね、自身の構想を反映したPinterestのコンセプト画像を共有した。ソ・スンヨンは「白いマントの初期デザインはAI-generated画像だった」と述べ、「最も幻想的なシーンになると期待していた」と語った。イ・ジョンソクがこのデザインにAIを使っていたことは、今回初めて明らかになった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "デザイナーのソ・スンヨンが完成させた『再婚承認を要求します』のハインリー王子役イ・ジョンソクの衣装。/提供:DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "マントは乗馬中にはためく必要があったため、生地は軽くて高級感のあるものでなければならなかった。二週間で八着、十数点に及ぶ衣装を仕上げるのはほぼ不可能だったが、ソ・スンヨンが数十年かけて集めてきた生地のコレクションが大いに役立った。マントにはシルクジャカードを使った。映画のワンシーンのようになびかせるためにパターンを何度も調整する必要があったが、軽さを理由に選んだという。"
-              },
-              {
-                "t": "p",
-                "x": "ソ・スンヨンはAIドラマも視聴し、AIが生地をどう表現するかを研究している。「AIが私の服に似た服を描くと、ファンタジーを表現する新しい方法を学べる」と彼女は語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Disney+剧中王子\n白斗篷源自AI图像",
-          "body": "设计师Seo Seung-yeon称，白斗篷初版设计是AI-generated图像。",
-          "mini_headline": "AI助力Disney+斗篷设计",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+《再婚皇后》中饰演海因里王子的李钟硕与他化身的鸟“Queen”。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "在Disney+原创剧集《再婚皇后》第9集中，已成为国王的西王国海因里（李钟硕）策马赶去迎接皇后纳维尔（申敏儿），他的白色斗篷像鸟儿“Queen”的翅膀一样展开。为他打造服装的“Deniche by Seo Seung-yeon”设计师Seo Seung-yeon在大结局后分享了幕后故事。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "Disney+《再婚皇后》中李钟硕前去迎接申敏儿。/Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "李钟硕曾主动找到为林英雄设计演出服的设计师，并分享了体现自己构想的Pinterest概念图。Seo Seung-yeon说：“白色斗篷的最初设计是一张AI-generated图像。”“我们预计那会是最具奇幻色彩的一场戏。”李钟硕在这一设计中使用AI一事系首次披露。"
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "设计师Seo Seung-yeon完成的《再婚皇后》海因里王子李钟硕的服装。/图片由DENISHIR by Seo Seung-yeon提供"
-              },
-              {
-                "t": "p",
-                "x": "斗篷需要在骑马时飘动，因此面料必须轻盈又华贵。两周内做出八套、十几件服装几乎是不可能的，但Seo Seung-yeon几十年来收藏的面料派上了大用场。斗篷采用真丝提花面料，尽管为了像电影场景一样飞扬而需要多次调整版型，但因其轻盈仍被选用。"
-              },
-              {
-                "t": "p",
-                "x": "Seo Seung-yeon也会看AI剧，研究它们如何呈现面料。她说：“当AI画出和我的作品相似的衣服时，我会学到表现奇幻的新方法。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Una imagen de AI dio forma\na la capa blanca de Disney+",
-          "body": "Seo Seung-yeon dijo que el primer diseño de la capa blanca del príncipe Heinrey fue una imagen AI-generated.",
-          "mini_headline": "La AI ayuda a diseñar una capa de Disney+",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T5PFYHIWKFCEBL4Q7TKKR5I5TE.png",
-                "cap": "Disney+ 'The Remarried Empress' muestra al príncipe Heinrey, Lee Jong-suk, y a su pájaro transformado 'Queen'. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "El episodio 9 de la serie original de Disney+ The Remarried Empress muestra a Heinrey del Reino Occidental (Lee Jong-suk), ya convertido en rey, galopando para recibir a la emperatriz Navier (Shin Min-a), con su capa blanca desplegándose como las alas del pájaro “Queen”. La diseñadora Seo Seung-yeon, de “Deniche by Seo Seung-yeon”, quien creó su vestuario, compartió la historia detrás de cámaras tras el final."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LDNKZBT6FF63BCM7GGI6LMU2U.jpg",
-                "cap": "En Disney+ 'The Remarried Empress', Lee Jong-suk va a recibir a Shin Min-a. /Walt Disney Company"
-              },
-              {
-                "t": "p",
-                "x": "Lee buscó a la diseñadora del vestuario de los conciertos de Lim Young-woong y le compartió imágenes conceptuales de Pinterest que reflejaban su idea. “El diseño inicial de la capa blanca fue una imagen AI-generated”, dijo Seo. “Esperábamos que fuera la escena más fantástica”. El uso de AI por parte de Lee para este diseño se dio a conocer ahora por primera vez."
-              },
-              {
-                "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DDKNUBHCCRHLNGSBYG5ILBVOIE.jpg",
-                "cap": "Vestuario del príncipe Heinrey, Lee Jong-suk, en 'The Remarried Empress', terminado por la diseñadora Seo Seung-yeon. /Cortesía de DENISHIR by Seo Seung-yeon"
-              },
-              {
-                "t": "p",
-                "x": "La capa debía ondear mientras él cabalgaba, por lo que la tela tenía que ser ligera y a la vez lujosa. Crear ocho atuendos —más de una docena de piezas— en dos semanas era casi imposible, pero la colección de telas que Seo reunió durante décadas resultó de gran valor. La capa se hizo en jacquard de seda, elegido por su ligereza, aunque hubo que ajustar el patrón varias veces para que volara como en una escena de película."
-              },
-              {
-                "t": "p",
-                "x": "Seo también ve dramas hechos con AI y estudia cómo representan las telas. “Cuando la AI dibuja ropa parecida a la mía, aprendo nuevas formas de expresar la fantasía”, dijo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "modive-moit-character-chat",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 캐릭터 대화에\n드라마 팬 지갑 연다",
-      "body": "금성대군 이용자는 하루 평균 5h05m, 두 번 결제자 65%가 다시 결제했다.",
-      "mini_headline": "AI 대화가 팬 결제를 붙잡는다",
-      "tool": "Movies",
-      "source": "K-EnterTech Hub",
-      "url": "https://www.kentertechhub.com/icnx-modive-moit-en/",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-            "cap": "ICNX 2026 세션 4에서 발표하는 임다솔 Modive CEO"
-          },
-          {
-            "t": "p",
-            "x": "임다솔 Modive CEO는 11월 4일 인천 송도컨벤시아에서 열린 ICNX 2026에서 발표에 나섰다. MBC 사내벤처로 출발한 Modive는 “커피프린스” 같은 MBC 드라마부터 영화 “왕과 사는 남자”까지 공식 라이선스를 받은 캐릭터로 AI 채팅 서비스 Moit를 운영한다."
-          },
-          {
-            "t": "p",
-            "x": "그는 “제작자들은 콘텐츠 팬을 철새라고 부른다”며 드라마가 끝나면 시청자가 흩어진다고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "9월 28일~10월 2일 리포트를 보면 이용자들은 하루 평균 금성대군과 5시간 5분, 이신(“궁”)과 5시간, 학연과 4시간 48분을 보냈다. 금성대군과 50,000턴을 채운 한 이용자는 석 달 동안 700,000원(약 $520)을 썼다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-            "cap": "2026년 9월 28일~10월 2일 Moit 캐릭터별 이용자당 하루 평균 이용 시간. 출처: Modive"
-          },
-          {
-            "t": "p",
-            "x": "베타 기간에 두 번 결제한 이용자 가운데 65%가 세 번째 결제까지 했다. Moit의 캐릭터 엔진은 네 층으로 짜여 있다. 원작의 성격과 세계관, 목표와 반응, 이전 대화의 기억, 에피소드를 하나로 잇는 서사다. 임 대표는 “GPT나 Gemini는 반발 없이 동의하는 경향이 있지만, 까칠하거나 원칙적인 캐릭터는 그렇게 말할 수 없다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "다음 작품은 CoffeeBreak와 함께 만든 AI 아이돌 드라마 “데뷔 못 하면 삭제됩니다”다. 그는 “이 영상은 모두 AI로 만들었다”며 “연습생들과 일대일로 채팅할 수 있다”고 소개했다."
-          },
-          {
             "t": "video",
-            "yt": "T57-TUVQpNQ"
+            "yt": "V0iq6EPfHmw"
+          },
+          {
+            "t": "p",
+            "x": "새 AI 영상 생성기 Topview T1을 두고 말이 많다. Seedance 2.5보다 나을 수도 있다는 평까지 나온다. Curious Refuge는 Topview를 다른 여러 모델과 견주며 한 가지를 따져본다. Topview T1은 그저 Seedance 2.5 720p를 업스케일해 Topview 자체 생성물처럼 겉만 바꾼 것인가?"
+          },
+          {
+            "t": "p",
+            "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 흡사했다. T1의 머리카락은 저해상도 클립처럼 부드러워서 1080p보다는 720p Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 시험했다."
+          },
+          {
+            "t": "p",
+            "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%였다. Seedance 생성물 두 개끼리 비교한 점수와 정확히 같다(Kling 54%, Happy Horse 49%, Wan 21%)."
+          },
+          {
+            "t": "p",
+            "x": "메타데이터상 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 적혀 있지만 T1 출력물은 그 칸이 비어 있다. 둘 다 145프레임, 6.08초였다."
+          },
+          {
+            "t": "p",
+            "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI character chats keep\ndrama fans paying",
-          "body": "On Modive's Moit, 65% of two-time payers paid again, and 'Grand Prince Geumseong' users averaged 5h05m a day.",
-          "mini_headline": "AI chats keep fans paying",
+          "headline": "Topview T1 may be a rebadged\nSeedance 2.5, tests suggest",
+          "body": "Curious Refuge found matching voices, the same Dafoe lookalike and an identical 145-frame count in both exports.",
+          "mini_headline": "Topview T1 may be\na rebadged Seedance",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "Modive CEO Lim Da-sol presents at ICNX 2026 Session 4"
-              },
-              {
-                "t": "p",
-                "x": "Lim Da-sol, CEO of Modive, spoke at ICNX 2026 on Nov. 4 at Songdo Convensia in Incheon. Modive began as an in-house venture at MBC and runs Moit, an AI chat service built on officially licensed characters, from MBC dramas such as \"Coffee Prince\" to the film \"The Man Who Lives With the King.\""
-              },
-              {
-                "t": "p",
-                "x": "“Producers call content fans migratory birds,” she said: a drama audience scatters once the series ends."
-              },
-              {
-                "t": "p",
-                "x": "In a Sept. 28–Oct. 2 report, users spent an average of 5 hours 5 minutes a day with Grand Prince Geumseong, 5 hours with Lee Shin (\"Goong\") and 4 hours 48 minutes with Hakyeon. One user who reached 50,000 turns with Geumseong spent 700,000 won (about $520) in three months."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "Average daily time per user by Moit character, Sept. 28–Oct. 2, 2026. Source: Modive"
-              },
-              {
-                "t": "p",
-                "x": "In beta, 65% of two-time payers paid a third time. Moit's character engine has four layers: the original's personality and world, goals and reactions, memory of earlier conversations, and a narrative tying episodes together. “GPT and Gemini tend to agree without pushback, but a prickly or principled character can't talk like that,” Lim said."
-              },
-              {
-                "t": "p",
-                "x": "Next is the AI idol drama \"If You Fail to Debut, You Will Be Deleted,\" made with CoffeeBreak. “All of these videos were made with AI,” she said, “and you can chat one-on-one with the trainees.”"
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "So many people have been talking about this new AI video generator, Topview T1, and a lot of people are saying it might be better than Seedance 2.5. Curious Refuge compares Topview against a handful of other models to answer one question: is Topview T1 just Seedance 2.5 720p upscaled and reskinned as Topview’s own generations?"
+              },
+              {
+                "t": "p",
+                "x": "Using the same image and prompt, the T1 and Seedance 2.5 studio clips had an almost identical voice and very similar music. T1’s hair looked soft like a lower-resolution clip, closer to Seedance at 720p than at 1080p. Kling 4.0, Wan 3.0 and Happy Horse were also tested."
+              },
+              {
+                "t": "p",
+                "x": "In the “Willem Dafoe test”, an older man at a diner counter, a Dafoe lookalike showed up in both. An audio analysis scored T1 at 87% against Seedance 2.5 — exactly what two Seedance generations scored against each other (Kling 54%, Happy Horse 49%, Wan 21%)."
+              },
+              {
+                "t": "p",
+                "x": "Metadata: the Seedance file lists BytePlus ModelArk 1.0 as the generator, while the T1 export leaves that field blank; both came in at 145 frames and 6.08 seconds."
+              },
+              {
+                "t": "p",
+                "x": "Verdict: “We think Topview T1 is a reskin of Seedance 2.5 that upscales lower-resolution footage to 1080p.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 캐릭터 대화에\n드라마 팬 지갑 연다",
-          "body": "금성대군 이용자는 하루 평균 5h05m, 두 번 결제자 65%가 다시 결제했다.",
-          "mini_headline": "AI 대화가 팬 결제를 붙잡는다",
+          "headline": "Topview T1 정체는\nSeedance 2.5?",
+          "body": "Curious Refuge 비교 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
+          "mini_headline": "Topview T1, 실은 Seedance 재포장?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "ICNX 2026 세션 4에서 발표하는 임다솔 Modive CEO"
-              },
-              {
-                "t": "p",
-                "x": "임다솔 Modive CEO는 11월 4일 인천 송도컨벤시아에서 열린 ICNX 2026에서 발표에 나섰다. MBC 사내벤처로 출발한 Modive는 “커피프린스” 같은 MBC 드라마부터 영화 “왕과 사는 남자”까지 공식 라이선스를 받은 캐릭터로 AI 채팅 서비스 Moit를 운영한다."
-              },
-              {
-                "t": "p",
-                "x": "그는 “제작자들은 콘텐츠 팬을 철새라고 부른다”며 드라마가 끝나면 시청자가 흩어진다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "9월 28일~10월 2일 리포트를 보면 이용자들은 하루 평균 금성대군과 5시간 5분, 이신(“궁”)과 5시간, 학연과 4시간 48분을 보냈다. 금성대군과 50,000턴을 채운 한 이용자는 석 달 동안 700,000원(약 $520)을 썼다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026년 9월 28일~10월 2일 Moit 캐릭터별 이용자당 하루 평균 이용 시간. 출처: Modive"
-              },
-              {
-                "t": "p",
-                "x": "베타 기간에 두 번 결제한 이용자 가운데 65%가 세 번째 결제까지 했다. Moit의 캐릭터 엔진은 네 층으로 짜여 있다. 원작의 성격과 세계관, 목표와 반응, 이전 대화의 기억, 에피소드를 하나로 잇는 서사다. 임 대표는 “GPT나 Gemini는 반발 없이 동의하는 경향이 있지만, 까칠하거나 원칙적인 캐릭터는 그렇게 말할 수 없다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "다음 작품은 CoffeeBreak와 함께 만든 AI 아이돌 드라마 “데뷔 못 하면 삭제됩니다”다. 그는 “이 영상은 모두 AI로 만들었다”며 “연습생들과 일대일로 채팅할 수 있다”고 소개했다."
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "새 AI 영상 생성기 Topview T1을 두고 말이 많다. Seedance 2.5보다 나을 수도 있다는 평까지 나온다. Curious Refuge는 Topview를 다른 여러 모델과 견주며 한 가지를 따져본다. Topview T1은 그저 Seedance 2.5 720p를 업스케일해 Topview 자체 생성물처럼 겉만 바꾼 것인가?"
+              },
+              {
+                "t": "p",
+                "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 흡사했다. T1의 머리카락은 저해상도 클립처럼 부드러워서 1080p보다는 720p Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 시험했다."
+              },
+              {
+                "t": "p",
+                "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%였다. Seedance 생성물 두 개끼리 비교한 점수와 정확히 같다(Kling 54%, Happy Horse 49%, Wan 21%)."
+              },
+              {
+                "t": "p",
+                "x": "메타데이터상 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 적혀 있지만 T1 출력물은 그 칸이 비어 있다. 둘 다 145프레임, 6.08초였다."
+              },
+              {
+                "t": "p",
+                "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIキャラとの対話が\nドラマファンの課金継続",
-          "body": "Moitでは二度課金した人の65%が再課金し、錦城大君は一日平均 5h05m 利用された。",
-          "mini_headline": "AIチャットがファンの課金を維持",
+          "headline": "Topview T1の正体は\nSeedance 2.5か",
+          "body": "Curious Refugeの検証で、音声もDafoe似の人物も145フレームも一致した。",
+          "mini_headline": "Topview T1はSeedanceの看板替えか",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "ICNX 2026 セッション4で発表するModiveのイム・ダソルCEO"
-              },
-              {
-                "t": "p",
-                "x": "Modiveのイム・ダソルCEOは11月4日、仁川・松島コンベンシアで開かれたICNX 2026で講演した。ModiveはMBCの社内ベンチャーとして始まり、「コーヒープリンス」などのMBCドラマから映画「王と生きる男」まで、公式ライセンスを受けたキャラクターによるAIチャットサービスMoitを運営している。"
-              },
-              {
-                "t": "p",
-                "x": "「制作者たちはコンテンツのファンを渡り鳥と呼ぶ」と彼女は語った。ドラマの視聴者はシリーズが終わると散ってしまうという意味だ。"
-              },
-              {
-                "t": "p",
-                "x": "9月28日〜10月2日のレポートによると、ユーザーは一日平均で錦城大君と5時間5分、イ・シン(「宮」)と5時間、ハギョンと4時間48分を過ごした。錦城大君との対話が50,000ターンに達したあるユーザーは、三か月で700,000ウォン(約$520)を使った。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026年9月28日〜10月2日のMoitキャラクター別、ユーザーあたりの一日平均利用時間。出典:Modive"
-              },
-              {
-                "t": "p",
-                "x": "ベータ版では、二度課金した人の65%が三度目の課金をした。Moitのキャラクターエンジンは、原作の性格と世界観、目標と反応、過去の会話の記憶、エピソードをつなぐ物語の四つの層で構成される。「GPTやGeminiは反発せずに同意しがちだが、とげのある性格や信念を持つキャラクターはそんな話し方はできない」とイムCEOは語った。"
-              },
-              {
-                "t": "p",
-                "x": "次はCoffeeBreakと制作したAIアイドルドラマ「デビューできなければ削除されます」だ。「これらの映像はすべてAIで作った」と彼女は述べ、「練習生たちと一対一でチャットできる」と語った。"
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "新しいAI動画生成ツールTopview T1が大きな話題となり、Seedance 2.5より優れているのではという声も多い。Curious RefugeはTopviewをほかのいくつかのモデルと比較し、一つの問いに答えようとする。Topview T1は、Seedance 2.5の720pをアップスケールしてTopview独自の生成物に見せかけただけなのか。"
+              },
+              {
+                "t": "p",
+                "x": "同じ画像とプロンプトを使うと、T1とSeedance 2.5のスタジオクリップは声がほぼ同一で、音楽も非常によく似ていた。T1の髪は低解像度クリップのように柔らかく見え、1080pより720pのSeedanceに近かった。Kling 4.0、Wan 3.0、Happy Horseもテストした。"
+              },
+              {
+                "t": "p",
+                "x": "ダイナーのカウンターにいる年配の男性を描く「Willem Dafoe test」では、両方にDafoeそっくりの人物が現れた。音声分析ではT1はSeedance 2.5に対して87%を記録し、これはSeedanceの生成物二つ同士を比べたスコアとまったく同じだった(Kling 54%、Happy Horse 49%、Wan 21%)。"
+              },
+              {
+                "t": "p",
+                "x": "メタデータを見ると、Seedanceのファイルには生成元としてBytePlus ModelArk 1.0が記載されているが、T1の書き出しファイルではその欄が空白だった。どちらも145フレーム、6.08秒だった。"
+              },
+              {
+                "t": "p",
+                "x": "結論:「Topview T1は、低解像度の映像を1080pにアップスケールするSeedance 2.5のリスキンだと考える」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI角色聊天\n让剧迷持续付费",
-          "body": "在Modive的Moit上，两次付费用户中65%再次付费，锦城大君用户日均 5h05m 。",
-          "mini_headline": "AI聊天留住付费剧迷",
+          "headline": "Topview T1或为\nSeedance 2.5换皮",
+          "body": "Curious Refuge发现两段视频声音一致、都出现Dafoe长相者且同为145帧。",
+          "mini_headline": "Topview T1或为Seedance换皮",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "Modive CEO Lim Da-sol在ICNX 2026第4场环节发表演讲"
-              },
-              {
-                "t": "p",
-                "x": "Modive CEO Lim Da-sol于11月4日在仁川松岛会展中心举行的ICNX 2026上发表演讲。Modive起步于MBC的内部创业项目，运营AI聊天服务Moit。该服务基于获得正式授权的角色打造，涵盖从《咖啡王子》等MBC剧集到电影《与王同住的男人》的角色。"
-              },
-              {
-                "t": "p",
-                "x": "她说：“制作人把内容粉丝称为候鸟。”也就是说，剧集一结束，观众就会散去。"
-              },
-              {
-                "t": "p",
-                "x": "在9月28日至10月2日的报告中，用户平均每天与锦城大君相处5小时5分钟，与李信（《宫》）相处5小时，与Hakyeon相处4小时48分钟。一名与锦城大君对话达到50,000轮的用户在三个月内花费了700,000韩元（约$520）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026年9月28日至10月2日Moit各角色用户日均使用时长。来源：Modive"
-              },
-              {
-                "t": "p",
-                "x": "在测试阶段，两次付费用户中有65%进行了第三次付费。Moit的角色引擎分为四层：原作的性格与世界观、目标与反应、对此前对话的记忆，以及串联各集的叙事。Lim Da-sol说：“GPT和Gemini往往不加反驳地附和，但一个尖刻或有原则的角色不可能那样说话。”"
-              },
-              {
-                "t": "p",
-                "x": "下一个项目是与CoffeeBreak合作的AI偶像剧《出道失败就会被删除》。她说：“这些视频全部用AI制作，”“而且你可以和练习生们一对一聊天。”"
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "很多人都在谈论新的AI视频生成器Topview T1，不少人说它可能比Seedance 2.5更好。Curious Refuge将Topview与其他几款模型进行比较，试图回答一个问题：Topview T1是否只是把Seedance 2.5的720p画面放大，再换皮成Topview自己的生成结果？"
+              },
+              {
+                "t": "p",
+                "x": "使用相同的图像和提示词，T1与Seedance 2.5的工作室片段声音几乎一模一样，音乐也非常相似。T1的头发看起来像低分辨率片段那样柔和，更接近720p而非1080p的Seedance。Kling 4.0、Wan 3.0和Happy Horse也参与了测试。"
+              },
+              {
+                "t": "p",
+                "x": "在“Willem Dafoe test”(一位坐在餐馆柜台前的老人)中，两者都出现了一个长得像Dafoe的人。音频分析显示，T1与Seedance 2.5的相似度为87%，与两段Seedance生成结果互相比较的得分完全相同(Kling 54%、Happy Horse 49%、Wan 21%)。"
+              },
+              {
+                "t": "p",
+                "x": "元数据方面，Seedance文件将BytePlus ModelArk 1.0列为生成器，而T1导出文件的该字段为空；两者均为145帧、6.08秒。"
+              },
+              {
+                "t": "p",
+                "x": "结论：“我们认为Topview T1是Seedance 2.5的换皮版本，会把低分辨率画面放大到1080p。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los chats con personajes de AI\nmantienen el pago de los fans",
-          "body": "En Moit, el 65% de quienes pagaron dos veces volvió a pagar y los usuarios de Geumseong promediaron 5h05m al día.",
-          "mini_headline": "Los chats de AI retienen a los fans que pagan",
+          "headline": "Topview T1 sería un Seedance 2.5\ncon otra marca, según pruebas",
+          "body": "Curious Refuge halló voces coincidentes, el mismo doble de Dafoe y 145 fotogramas idénticos en ambas exportaciones.",
+          "mini_headline": "Topview T1, ¿un Seedance con otra marca?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "Lim Da-sol, CEO de Modive, en la Sesión 4 de ICNX 2026"
-              },
-              {
-                "t": "p",
-                "x": "Lim Da-sol, CEO de Modive, habló en ICNX 2026 el 4 de noviembre en Songdo Convensia, en Incheon. Modive nació como empresa interna de MBC y opera Moit, un servicio de chat con AI basado en personajes con licencia oficial, desde dramas de MBC como \"Coffee Prince\" hasta la película \"The Man Who Lives With the King\"."
-              },
-              {
-                "t": "p",
-                "x": "“Los productores llaman aves migratorias a los fans del contenido”, dijo: la audiencia de un drama se dispersa cuando termina la serie."
-              },
-              {
-                "t": "p",
-                "x": "Según un informe del 28 de septiembre al 2 de octubre, los usuarios pasaron en promedio 5 horas 5 minutos al día con el Gran Príncipe Geumseong, 5 horas con Lee Shin (\"Goong\") y 4 horas 48 minutos con Hakyeon. Un usuario que llegó a 50,000 turnos con Geumseong gastó 700,000 wones (unos $520) en tres meses."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "Tiempo diario promedio por usuario según personaje de Moit, del 28 de septiembre al 2 de octubre de 2026. Fuente: Modive"
-              },
-              {
-                "t": "p",
-                "x": "En la beta, el 65% de quienes pagaron dos veces pagó una tercera vez. El motor de personajes de Moit tiene cuatro capas: la personalidad y el mundo del original, los objetivos y las reacciones, la memoria de conversaciones anteriores y una narrativa que une los episodios. “GPT y Gemini tienden a darte la razón sin objetar, pero un personaje áspero o con principios no puede hablar así”, dijo Lim."
-              },
-              {
-                "t": "p",
-                "x": "Lo siguiente es el drama de ídolos con AI \"If You Fail to Debut, You Will Be Deleted\", hecho con CoffeeBreak. “Todos estos videos se hicieron con AI”, dijo, “y puedes chatear uno a uno con los aprendices”."
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "Mucha gente habla de este nuevo generador de vídeo con AI, Topview T1, y muchos dicen que podría ser mejor que Seedance 2.5. Curious Refuge compara Topview con un puñado de otros modelos para responder a una pregunta: ¿es Topview T1 simplemente Seedance 2.5 a 720p reescalado y maquillado como generaciones propias de Topview?"
+              },
+              {
+                "t": "p",
+                "x": "Con la misma imagen y el mismo prompt, los clips de estudio de T1 y Seedance 2.5 tenían una voz casi idéntica y una música muy parecida. El pelo en T1 se veía suave, como en un clip de menor resolución, más cercano a Seedance a 720p que a 1080p. También se probaron Kling 4.0, Wan 3.0 y Happy Horse."
+              },
+              {
+                "t": "p",
+                "x": "En el “Willem Dafoe test”, un hombre mayor en la barra de una cafetería, apareció un doble de Dafoe en ambos. Un análisis de audio dio a T1 un 87% frente a Seedance 2.5, exactamente lo que obtuvieron dos generaciones de Seedance comparadas entre sí (Kling 54%, Happy Horse 49%, Wan 21%)."
+              },
+              {
+                "t": "p",
+                "x": "Metadatos: el archivo de Seedance indica BytePlus ModelArk 1.0 como generador, mientras que la exportación de T1 deja ese campo en blanco; ambos tenían 145 fotogramas y 6.08 segundos."
+              },
+              {
+                "t": "p",
+                "x": "Veredicto: “Creemos que Topview T1 es un reskin de Seedance 2.5 que reescala metraje de menor resolución a 1080p”."
               }
             ]
           }
@@ -1653,177 +1081,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 캐릭터 대화에\n드라마 팬 지갑 연다",
-          "body": "금성대군 이용자는 하루 평균 5h05m, 두 번 결제자의 65%는 또 결제했다.",
-          "mini_headline": "AI 대화가 팬 결제를 붙잡는다",
+          "headline": "Topview T1 정체는\nSeedance 2.5?",
+          "body": "Curious Refuge 검증 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
+          "mini_headline": "Topview T1, 실은 Seedance 재포장?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "ICNX 2026 세션 4에서 발표하는 임다솔 Modive CEO"
-              },
-              {
-                "t": "p",
-                "x": "임다솔 Modive CEO는 11월 4일 인천 송도컨벤시아에서 열린 ICNX 2026에서 발표했다. Modive는 MBC 사내벤처로 출발했으며, “커피프린스” 같은 MBC 드라마부터 영화 “왕과 사는 남자”까지 공식 라이선스를 받은 캐릭터로 만든 AI 채팅 서비스 Moit를 운영한다."
-              },
-              {
-                "t": "p",
-                "x": "그는 “제작자들은 콘텐츠 팬을 철새라고 부른다”며, 드라마가 끝나면 시청자가 흩어진다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "9월 28일~10월 2일 리포트에 따르면 이용자는 하루 평균 금성대군과 5시간 5분, 이신(“궁”)과 5시간, 학연과 4시간 48분을 보냈다. 금성대군과 50,000턴을 달성한 한 이용자는 석 달 동안 700,000원(약 $520)을 썼다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026년 9월 28일~10월 2일 Moit 캐릭터별 이용자당 하루 평균 이용 시간. 출처: Modive"
-              },
-              {
-                "t": "p",
-                "x": "베타 기간에 두 번 결제한 이용자의 65%가 세 번째 결제를 했다. Moit의 캐릭터 엔진은 원작의 성격과 세계관, 목표와 반응, 이전 대화에 대한 기억, 에피소드를 하나로 잇는 서사의 네 층으로 이뤄진다. 임 대표는 “GPT나 Gemini는 반발 없이 동의하는 경향이 있지만, 까칠하거나 원칙적인 캐릭터는 그렇게 말할 수 없다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "다음 작품은 CoffeeBreak와 함께 만든 AI 아이돌 드라마 “데뷔 못 하면 삭제됩니다”다. 그는 “이 영상은 모두 AI로 만들었다”며 “연습생들과 일대일로 채팅할 수 있다”고 말했다."
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "새 AI 영상 생성기 Topview T1을 두고 많은 사람이 이야기하고 있고, Seedance 2.5보다 나을 수도 있다는 말도 많다. Curious Refuge는 Topview를 여러 다른 모델과 비교해 한 가지 질문에 답한다. Topview T1은 그저 Seedance 2.5 720p를 업스케일하고 Topview 자체 생성물처럼 겉모습만 바꾼 것인가?"
+              },
+              {
+                "t": "p",
+                "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 매우 비슷했다. T1의 머리카락은 저해상도 클립처럼 부드럽게 보여, 1080p보다는 720p의 Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 테스트했다."
+              },
+              {
+                "t": "p",
+                "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%를 기록했는데, 이는 Seedance 생성물 두 개를 서로 비교한 점수와 정확히 같았다(Kling 54%, Happy Horse 49%, Wan 21%)."
+              },
+              {
+                "t": "p",
+                "x": "메타데이터를 보면 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 기재돼 있지만, T1 출력물은 해당 항목이 비어 있다. 둘 다 145프레임, 6.08초였다."
+              },
+              {
+                "t": "p",
+                "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIキャラとの対話が\nドラマファンの課金継続",
-          "body": "Moitでは二度課金した人の65%が再課金し、錦城大君は一日平均 5h05m 利用された。",
-          "mini_headline": "AIチャットがファンの課金を維持",
+          "headline": "Topview T1の正体は\nSeedance 2.5か",
+          "body": "Curious Refugeの検証で、音声もDafoe似の人物も145フレームも一致した。",
+          "mini_headline": "Topview T1はSeedanceの看板替えか",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "ICNX 2026 セッション4で発表するModiveのイム・ダソルCEO"
-              },
-              {
-                "t": "p",
-                "x": "Modiveのイム・ダソルCEOは11月4日、仁川・松島コンベンシアで開かれたICNX 2026で講演した。ModiveはMBCの社内ベンチャーとして始まり、「コーヒープリンス」などのMBCドラマから映画「王と生きる男」まで、公式ライセンスを受けたキャラクターによるAIチャットサービスMoitを運営している。"
-              },
-              {
-                "t": "p",
-                "x": "「制作者たちはコンテンツのファンを渡り鳥と呼ぶ」と彼女は語った。ドラマの視聴者はシリーズが終わると散ってしまうという意味だ。"
-              },
-              {
-                "t": "p",
-                "x": "9月28日〜10月2日のレポートによると、ユーザーは一日平均で錦城大君と5時間5分、イ・シン(「宮」)と5時間、ハギョンと4時間48分を過ごした。錦城大君との対話が50,000ターンに達したあるユーザーは、三か月で700,000ウォン(約$520)を使った。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026年9月28日〜10月2日のMoitキャラクター別、ユーザーあたりの一日平均利用時間。出典:Modive"
-              },
-              {
-                "t": "p",
-                "x": "ベータ版では、二度課金した人の65%が三度目の課金をした。Moitのキャラクターエンジンは、原作の性格と世界観、目標と反応、過去の会話の記憶、エピソードをつなぐ物語の四つの層で構成される。「GPTやGeminiは反発せずに同意しがちだが、とげのある性格や信念を持つキャラクターはそんな話し方はできない」とイムCEOは語った。"
-              },
-              {
-                "t": "p",
-                "x": "次はCoffeeBreakと制作したAIアイドルドラマ「デビューできなければ削除されます」だ。「これらの映像はすべてAIで作った」と彼女は述べ、「練習生たちと一対一でチャットできる」と語った。"
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "新しいAI動画生成ツールTopview T1が大きな話題となり、Seedance 2.5より優れているのではという声も多い。Curious RefugeはTopviewをほかのいくつかのモデルと比較し、一つの問いに答えようとする。Topview T1は、Seedance 2.5の720pをアップスケールしてTopview独自の生成物に見せかけただけなのか。"
+              },
+              {
+                "t": "p",
+                "x": "同じ画像とプロンプトを使うと、T1とSeedance 2.5のスタジオクリップは声がほぼ同一で、音楽も非常によく似ていた。T1の髪は低解像度クリップのように柔らかく見え、1080pより720pのSeedanceに近かった。Kling 4.0、Wan 3.0、Happy Horseもテストした。"
+              },
+              {
+                "t": "p",
+                "x": "ダイナーのカウンターにいる年配の男性を描く「Willem Dafoe test」では、両方にDafoeそっくりの人物が現れた。音声分析ではT1はSeedance 2.5に対して87%を記録し、これはSeedanceの生成物二つ同士を比べたスコアとまったく同じだった(Kling 54%、Happy Horse 49%、Wan 21%)。"
+              },
+              {
+                "t": "p",
+                "x": "メタデータを見ると、Seedanceのファイルには生成元としてBytePlus ModelArk 1.0が記載されているが、T1の書き出しファイルではその欄が空白だった。どちらも145フレーム、6.08秒だった。"
+              },
+              {
+                "t": "p",
+                "x": "結論:「Topview T1は、低解像度の映像を1080pにアップスケールするSeedance 2.5のリスキンだと考える」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI角色聊天\n让剧迷持续付费",
-          "body": "在Modive的Moit上，两次付费用户中65%再次付费，锦城大君用户日均 5h05m 。",
-          "mini_headline": "AI聊天留住付费剧迷",
+          "headline": "Topview T1或为\nSeedance 2.5换皮",
+          "body": "Curious Refuge发现两段视频声音一致、都出现Dafoe长相者且同为145帧。",
+          "mini_headline": "Topview T1或为Seedance换皮",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "Modive CEO Lim Da-sol在ICNX 2026第4场环节发表演讲"
-              },
-              {
-                "t": "p",
-                "x": "Modive CEO Lim Da-sol于11月4日在仁川松岛会展中心举行的ICNX 2026上发表演讲。Modive起步于MBC的内部创业项目，运营AI聊天服务Moit。该服务基于获得正式授权的角色打造，涵盖从《咖啡王子》等MBC剧集到电影《与王同住的男人》的角色。"
-              },
-              {
-                "t": "p",
-                "x": "她说：“制作人把内容粉丝称为候鸟。”也就是说，剧集一结束，观众就会散去。"
-              },
-              {
-                "t": "p",
-                "x": "在9月28日至10月2日的报告中，用户平均每天与锦城大君相处5小时5分钟，与李信（《宫》）相处5小时，与Hakyeon相处4小时48分钟。一名与锦城大君对话达到50,000轮的用户在三个月内花费了700,000韩元（约$520）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "2026年9月28日至10月2日Moit各角色用户日均使用时长。来源：Modive"
-              },
-              {
-                "t": "p",
-                "x": "在测试阶段，两次付费用户中有65%进行了第三次付费。Moit的角色引擎分为四层：原作的性格与世界观、目标与反应、对此前对话的记忆，以及串联各集的叙事。Lim Da-sol说：“GPT和Gemini往往不加反驳地附和，但一个尖刻或有原则的角色不可能那样说话。”"
-              },
-              {
-                "t": "p",
-                "x": "下一个项目是与CoffeeBreak合作的AI偶像剧《出道失败就会被删除》。她说：“这些视频全部用AI制作，”“而且你可以和练习生们一对一聊天。”"
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "很多人都在谈论新的AI视频生成器Topview T1，不少人说它可能比Seedance 2.5更好。Curious Refuge将Topview与其他几款模型进行比较，试图回答一个问题：Topview T1是否只是把Seedance 2.5的720p画面放大，再换皮成Topview自己的生成结果？"
+              },
+              {
+                "t": "p",
+                "x": "使用相同的图像和提示词，T1与Seedance 2.5的工作室片段声音几乎一模一样，音乐也非常相似。T1的头发看起来像低分辨率片段那样柔和，更接近720p而非1080p的Seedance。Kling 4.0、Wan 3.0和Happy Horse也参与了测试。"
+              },
+              {
+                "t": "p",
+                "x": "在“Willem Dafoe test”(一位坐在餐馆柜台前的老人)中，两者都出现了一个长得像Dafoe的人。音频分析显示，T1与Seedance 2.5的相似度为87%，与两段Seedance生成结果互相比较的得分完全相同(Kling 54%、Happy Horse 49%、Wan 21%)。"
+              },
+              {
+                "t": "p",
+                "x": "元数据方面，Seedance文件将BytePlus ModelArk 1.0列为生成器，而T1导出文件的该字段为空；两者均为145帧、6.08秒。"
+              },
+              {
+                "t": "p",
+                "x": "结论：“我们认为Topview T1是Seedance 2.5的换皮版本，会把低分辨率画面放大到1080p。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los chats con personajes de AI\nmantienen el pago de los fans",
-          "body": "En Moit, el 65% de quienes pagaron dos veces volvió a pagar y los usuarios de Geumseong promediaron 5h05m al día.",
-          "mini_headline": "Los chats de AI retienen a los fans que pagan",
+          "headline": "Topview T1 sería un Seedance 2.5\ncon otra marca, según pruebas",
+          "body": "Curious Refuge halló voces coincidentes, el mismo doble de Dafoe y 145 fotogramas idénticos en ambas exportaciones.",
+          "mini_headline": "Topview T1, ¿un Seedance con otra marca?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/ovt77e_202611260308.jpg",
-                "cap": "Lim Da-sol, CEO de Modive, en la Sesión 4 de ICNX 2026"
-              },
-              {
-                "t": "p",
-                "x": "Lim Da-sol, CEO de Modive, habló en ICNX 2026 el 4 de noviembre en Songdo Convensia, en Incheon. Modive nació como empresa interna de MBC y opera Moit, un servicio de chat con AI basado en personajes con licencia oficial, desde dramas de MBC como \"Coffee Prince\" hasta la película \"The Man Who Lives With the King\"."
-              },
-              {
-                "t": "p",
-                "x": "“Los productores llaman aves migratorias a los fans del contenido”, dijo: la audiencia de un drama se dispersa cuando termina la serie."
-              },
-              {
-                "t": "p",
-                "x": "Según un informe del 28 de septiembre al 2 de octubre, los usuarios pasaron en promedio 5 horas 5 minutos al día con el Gran Príncipe Geumseong, 5 horas con Lee Shin (\"Goong\") y 4 horas 48 minutos con Hakyeon. Un usuario que llegó a 50,000 turnos con Geumseong gastó 700,000 wones (unos $520) en tres meses."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/qxh0sq_202611260309.png",
-                "cap": "Tiempo diario promedio por usuario según personaje de Moit, del 28 de septiembre al 2 de octubre de 2026. Fuente: Modive"
-              },
-              {
-                "t": "p",
-                "x": "En la beta, el 65% de quienes pagaron dos veces pagó una tercera vez. El motor de personajes de Moit tiene cuatro capas: la personalidad y el mundo del original, los objetivos y las reacciones, la memoria de conversaciones anteriores y una narrativa que une los episodios. “GPT y Gemini tienden a darte la razón sin objetar, pero un personaje áspero o con principios no puede hablar así”, dijo Lim."
-              },
-              {
-                "t": "p",
-                "x": "Lo siguiente es el drama de ídolos con AI \"If You Fail to Debut, You Will Be Deleted\", hecho con CoffeeBreak. “Todos estos videos se hicieron con AI”, dijo, “y puedes chatear uno a uno con los aprendices”."
-              },
-              {
                 "t": "video",
-                "yt": "T57-TUVQpNQ"
+                "yt": "V0iq6EPfHmw"
+              },
+              {
+                "t": "p",
+                "x": "Mucha gente habla de este nuevo generador de vídeo con AI, Topview T1, y muchos dicen que podría ser mejor que Seedance 2.5. Curious Refuge compara Topview con un puñado de otros modelos para responder a una pregunta: ¿es Topview T1 simplemente Seedance 2.5 a 720p reescalado y maquillado como generaciones propias de Topview?"
+              },
+              {
+                "t": "p",
+                "x": "Con la misma imagen y el mismo prompt, los clips de estudio de T1 y Seedance 2.5 tenían una voz casi idéntica y una música muy parecida. El pelo en T1 se veía suave, como en un clip de menor resolución, más cercano a Seedance a 720p que a 1080p. También se probaron Kling 4.0, Wan 3.0 y Happy Horse."
+              },
+              {
+                "t": "p",
+                "x": "En el “Willem Dafoe test”, un hombre mayor en la barra de una cafetería, apareció un doble de Dafoe en ambos. Un análisis de audio dio a T1 un 87% frente a Seedance 2.5, exactamente lo que obtuvieron dos generaciones de Seedance comparadas entre sí (Kling 54%, Happy Horse 49%, Wan 21%)."
+              },
+              {
+                "t": "p",
+                "x": "Metadatos: el archivo de Seedance indica BytePlus ModelArk 1.0 como generador, mientras que la exportación de T1 deja ese campo en blanco; ambos tenían 145 fotogramas y 6.08 segundos."
+              },
+              {
+                "t": "p",
+                "x": "Veredicto: “Creemos que Topview T1 es un reskin de Seedance 2.5 que reescala metraje de menor resolución a 1080p”."
               }
             ]
           }

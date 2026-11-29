@@ -13656,6 +13656,164 @@
           "x": "\"Raon-1 mini reflects the technological capabilities KRAFTON has built by directly handling every stage from model design to training,\" said Kangwook Lee, CAIO of KRAFTON."
         }
       ]
+    },
+    "games/aws-agentic-arcade-3d": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Agentic Arcade is a hands-on way to explore how to use AI in game production while keeping human creativity front and center. Last year's demo appeared at events in six countries, and attendees built more than 2,500 games."
+        },
+        {
+          "t": "p",
+          "x": "This year's edition, debuting at AWS re:Invent 2026, has attendees carry their game on an NFC coin through four zones: Build, Play, Grow and Talk. A crew of AI agents works with them in each zone, and the attendee makes every decision."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+          "cap": "Agentic Arcade 2.0 at re:Invent 2026 (rendered visualization)"
+        },
+        {
+          "t": "p",
+          "x": "In Build, four agents — Kaze, Hana, Tetsu and Rai — help plan the idea, pick a hero and rival from AI-generated 3D models, choose cover art and a soundtrack, and play the game on an arcade machine."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+          "cap": "Asset pipeline showcasing the creation of an animated 3D character"
+        },
+        {
+          "t": "p",
+          "x": "The asset pipeline uses Claude Sonnet 5.5 on Amazon Bedrock to write prompts, Qwen-Image for images, Hunyuan3D 2.1 for 3D models and SkinTokens for rigging. A review agent checks each image and model, and NVIDIA DGX Spark machines run the same models locally."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+          "cap": "Zone 2 kart racer game on an arcade machine"
+        },
+        {
+          "t": "p",
+          "x": "Agents do the heavy lifting, such as generating, reviewing, rigging and animating assets. People stay in control, choosing, rerolling and deciding what ships."
+        }
+      ]
+    },
+    "games/ginuwine-sony-beatemup": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+          "cap": "My Ride: The Ginuwine Story Game"
+        },
+        {
+          "t": "p",
+          "x": "'90s R&B sensation Ginuwine just dropped his own AI-developed game about robbing Sony. “yall play my game this weekend while you wait for me,” he posted, “the premise is to get my masters back from my label and live free and get what’s owed to me after over 30 years let’s see how far you make it”"
+        },
+        {
+          "t": "p",
+          "x": "In My Ride: The Ginuwine Story Game, you play as the musician as he raids Sony Music’s headquarters to recover the master tapes. A beat-em-up brawler, you’ll punch and kick security guards as sirens blare out. In between, you’ll hang out in the recording studio with AI-made likenesses of Missy Elliott, Timbaland, Magoo, Static Major and Aaliyah."
+        },
+        {
+          "t": "p",
+          "x": "Ginuwine thanked Anderson Westfield for creating the game, who unabashedly did so using AI. As is often the case, what is rendered struggles with object permanence: everything is covered in fresh rain puddles, and Ginuwine’s avatar seems to hover a few inches off the ground."
+        }
+      ]
+    },
+    "games/boston-gta-duckboats": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+          "cap": "Grand Theft Allston / Sam McGrail"
+        },
+        {
+          "t": "p",
+          "x": "A software engineer has created his own playable version of Grand Theft Auto set in Boston, using AI and real-world map data to recreate the city."
+        },
+        {
+          "t": "p",
+          "x": "Sam McGrail began developing Grand Theft Allston in the weeks leading up to GTA 6’s release, initially intending it as a fun project for friends and family."
+        },
+        {
+          "t": "p",
+          "x": "McGrail used AI coding agents and publicly available geographical data to recreate Boston’s streets, parks, waterways, and buildings, even incorporating live weather and flight data. “I built it with a team of AI coding agents doing all the heavy lifting,” McGrail told WBZ News Radio."
+        },
+        {
+          "t": "p",
+          "x": "The game features recognizable landmarks such as Fenway Park and the Prudential Center. Players can also steal Boston Duck Tours boats, visit Dunkin’ Donuts, ride down the city’s infamous “cop slide”, and encounter wild turkeys."
+        },
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+          "cap": "Grand Theft Allston is available to play for free through a web browser."
+        },
+        {
+          "t": "p",
+          "x": "McGrail’s wife shared the game on Reddit, jokingly pitching it as GTA 7. By November 25, as many as 4,500 people had explored his virtual Boston. McGrail continues to develop the game based on player feedback, with plans to expand its map to include neighboring cities and more detailed recreations of local universities."
+        }
+      ]
+    },
+    "games/crack-gstar-sponsor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "At “G-STAR 2026,” the main sponsor role long held by major Korean game companies went this year, for the first time to a company outside the game industry, to the AI character chat service “Crack.” Crack operates under the name “キャラぷ” (Kyarapu) in Japan and “OOC” in the United States."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "The service is run by Wrtn Technologies, a Korean generative AI startup. According to Ryohei Masuda, head of the Japanese subsidiary, combined sales across Korea, Japan and the United States have grown 14 to 15 times."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+          "cap": "Ryohei Masuda, head of Wrtn Technologies Japan"
+        },
+        {
+          "t": "p",
+          "x": "キャラぷ treats all derivative works as NG and checks every published work in full each day. Through “キャラぷ Original,” it buys characters made by users, paying a lump sum plus a share of revenue. The cap is 1億円 (one hundred million yen) for 1 character, series included."
+        },
+        {
+          "t": "p",
+          "x": "Conversations are stored encrypted, and as a rule the operator does not look at their content. Behind the scenes it uses an external LLM, and each provider's LLM is reportedly set not to learn from the data. Once a chat mode is chosen, it runs on the designated model and never switches to a cheaper one midway."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+          "cap": ""
+        }
+      ]
+    },
+    "games/ue59-preview2-alltoolsets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Epic Games has released Unreal Engine 5.9 Preview 2, introducing improvements to browser-based gaming, AI-assisted development workflows, rendering, animation, and cinematic production. It builds on the initial 5.9 Preview, which introduced experimental WebAssembly and WebGPU support alongside several AI-powered development tools."
+        },
+        {
+          "t": "p",
+          "x": "Developers previously needed at least one C++ class to package a project for the web. Preview 2 removes this restriction, so Blueprint-only projects can target web browsers. It also adds installing browser games as Progressive Web Apps (PWAs), 64-bit WebAssembly (wasm64) and memory heaps exceeding 2 GB."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
+          "cap": "Unreal Engine 5.9 leverages WebGPU for hardware-accelerated graphics and WebAssembly for browser-based execution, with Preview 2 expanding support to Blueprint-only projects."
+        },
+        {
+          "t": "p",
+          "x": "The update enables the AllToolsets plugin by default, allowing connected AI agents to access Unreal Engine 5's expanded editor toolsets without additional setup, covering Blueprint editing, asset management, scene manipulation, debugging, and performance analysis. Epic has also improved its Model Context Protocol (MCP) integration, introduced additional safeguards for AI-assisted Blueprint editing, and expanded Python scripting. The experimental Unreal Canvas workspace combines traditional content creation with AI-generated images, videos, and 3D meshes from external generation services."
+        },
+        {
+          "t": "p",
+          "x": "Epic says Movie Render Graph now performs graph flattening approximately 30 times faster in some scenarios. Unreal Engine 5.9 remains in preview and is not recommended for production."
+        }
+      ]
     }
   }
 }

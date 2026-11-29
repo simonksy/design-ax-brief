@@ -1,137 +1,87 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "music",
   "items": [
     {
-      "tool": "Music",
-      "accent": "#0070f3",
-      "motif": "sphere",
+      "rank": 1,
       "category": "music",
-      "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
-      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-      "source": "The Verge",
-      "published_iso": "2026-11-27T20:48:04+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "excerpt": "MPC Sample 1.4 officially opens Akai's cheapest MPC to modders. It adds a Developer Mode that runs scripts from microSD and exposes the internal filesystem over USB, aimed at the modders vibe-coding custom firmware and effects. This is the shipped update, a follow-on to the 11-28 firmware-mod feature.",
-      "rationale": "A shipped firmware release (MPC Sample 1.4 Developer Mode) that changes what producers can build on the hardware with AI-written code."
+      "tool": "Music",
+      "accent": "#ff2d55",
+      "motif": "sphere",
+      "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
+      "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+      "source": "Newsis",
+      "published_iso": "2026-11-30T05:50:47+09:00",
+      "og_image": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+      "excerpt": "생성형 AI로 제작한 머무르(MEOMURU)의 '꿈꾸던 어른이 되었나요?'가 11월 29일 SBS '인기가요'에서 총점 4997점으로 1위에 올라, AI 활용곡이 지상파 음악 순위 프로그램 정상에 오른 첫 사례가 됐다. 무대에 설 가수가 없어 앙코르도 없었다.",
+      "rationale": "Follow-up with a new concrete milestone: the first AI-assisted track to win a terrestrial TV music show (SBS Inkigayo, 11-29), beyond the Melon #1 carded 11-14."
     },
     {
-      "tool": "Music",
-      "accent": "#7928ca",
-      "motif": "sphere",
+      "rank": 2,
       "category": "music",
-      "title": "ARRANGE: Agentic Skills for Layering Vocals",
-      "url": "https://arxiv.org/abs/2611.29283",
-      "source": "arXiv",
-      "published_iso": "2026-11-22T07:11:03+00:00",
-      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "excerpt": "An agent-skill architecture for adding a singing voice to an existing piano recording. An LLM turns plain-English instructions, keyboard notes and vocal references into local edits, with composer approval checkpoints and an editable Score Canvas. Typed edits reached 0.83-0.98 exact-change correctness, against 0.33-0.69 for whole-plan rewriting.",
-      "rationale": "Composer-in-the-loop agent design with a clear measured result: local typed edits beat whole-plan rewriting."
+      "tool": "Music",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "title": "AnalogX Unveils Neural Network-Based Program Equalizer 'AX-H2 Program Equaliser'",
+      "url": "https://mixing.co.kr/en/44857",
+      "source": "MIXING (mixing.co.kr)",
+      "published_iso": "2026-11-29T09:35:53+09:00",
+      "og_image": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+      "excerpt": "AnalogX has unveiled the AX-H2 Program Equaliser, a program EQ whose analog behaviour is modelled with a neural network rather than conventional circuit emulation.",
+      "rationale": "New plugin release: a neural-modelled program EQ that producers can use in a mix right away."
     },
     {
+      "rank": 3,
+      "category": "music",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "category": "music",
-      "title": "Who Plays What: Same-Instrument Music Separation from Video",
-      "url": "https://arxiv.org/abs/2611.29411",
+      "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
+      "url": "https://arxiv.org/abs/2611.33247",
       "source": "arXiv",
-      "published_iso": "2026-11-22T11:29:23+00:00",
-      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "excerpt": "Click one musician in an ensemble video and get that player's audio alone, even when others play the same instrument. A pretrained separator attends to the player's motion keypoints. Median SDR is 5.3 dB on real URMP ensembles, against 0.3 dB or less for four released separators.",
-      "rationale": "Handles a case current stem separators fail at (two players on the same instrument), with a big measured margin over four released separators."
+      "published_iso": "2026-11-24T16:02:05Z",
+      "og_image": null,
+      "excerpt": "Commercial diarizers find only one or two speakers in songs by 4-8 member groups; this work builds a benchmark and a lead-vocal-isolation pipeline that assigns each lyric line of a K-pop-style song to the member who sings it.",
+      "rationale": "New benchmark and method for working out which member sings each line in K-pop group songs, useful for line-distribution analysis and crediting."
     },
     {
-      "tool": "Music",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
+      "rank": 4,
       "category": "music",
-      "title": "DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal",
-      "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-      "source": "Billboard",
-      "published_iso": "2026-11-18T00:49:19+00:00",
-      "og_image": "https://www.billboard.com/wp-content/uploads/2025/06/distrokid-logo-2025-billboard-1548.jpg?w=1024",
-      "excerpt": "After first refusing, DistroKid handed AI-upload data to UMG and Sony for their copyright suit against Suno once the labels put legal pressure on the DIY distributor. Older (11-18) but not in the music archive.",
-      "rationale": "A new legal step in the 10-17 story: the distributor has now handed over the AI-upload data it first refused to give, which matters to every DIY artist who distributes AI-assisted tracks."
+      "tool": "Music",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "title": "IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW",
+      "url": "https://arxiv.org/abs/2611.29225",
+      "source": "arXiv",
+      "published_iso": "2026-11-22T04:57:00Z",
+      "og_image": null,
+      "excerpt": "A web DAW where an LLM supports a generate-audition-edit-refine loop for symbolic music, instead of one-shot generation of isolated outputs.",
+      "rationale": "Workflow-oriented research: an LLM co-creation loop inside a DAW (generate, audition, edit, refine) rather than one-shot generation."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk": {
+      "https://www.newsis.com/view/NISX20261130_0003887891": {
         "verdict": "follow-up",
-        "nearest": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments",
-        "new_action": "Akai shipped MPC Sample firmware 1.4 with an official Developer Mode (runs microSD scripts, exposes the filesystem over USB). This is a product release, not the earlier modding feature."
+        "nearest": "https://www.yna.co.kr/view/AKR20261113157000005",
+        "new_action": "First AI-assisted song to take #1 on a terrestrial TV music show (SBS Inkigayo, 2026-11-29, 4997 points); the prior card covered the Melon Top 100 #1."
       },
-      "https://arxiv.org/abs/2611.29283": {
+      "https://mixing.co.kr/en/44857": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.29411": {
+      "https://arxiv.org/abs/2611.33247": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.billboard.com/pro/umg-sony-demand-distrokid-admit-suno-song-uploads/",
-        "new_action": "DistroKid turned over its AI-upload data to UMG and Sony after first refusing. The 10-17 card covered only the labels' demand; the handover is the new event. (The history_match was the MBW 11-18 Suno freeze-bid story, which is a different event.)"
+      "https://arxiv.org/abs/2611.29225": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2611.13834",
+        "new_action": ""
       }
     },
-    "note": "Dropped: Binding of Isaac AI music (Verge), because the orchestrator says it is the same story as the games 11-23 card. 문체부 AI 학습 표준계약서 (mixing.co.kr/44783), a likely repeat of the 11-24 newsis card; it describes the draft contract and does not report what happened at the 26th hearing, so there is no new action. ARIA/TMN and CMU on the Australian committee AI report: one cluster, and both are industry reactions to the committee proposal already covered on 11-20 (Guardian), with no new official action. Wavefinder free version: removed upstream as a repeat of the 11-08 Synthtopia card. Not picked on merit: the 엄인호 interview (yna) is opinion only, and IteraSong (arXiv) would be a third arXiv card. Outlets: BPB, Verge, Billboard, arXiv x2. I could not fully grep published_urls.json for cross-section hits on 'Ableton Live 13' or 'MPC Sample 1.4', so the orchestrator should run its archive scan for both."
-  },
-  "picks": [
-    {
-      "tool": "Music",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "category": "music",
-      "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
-      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-      "source": "The Verge",
-      "published_iso": "2026-11-27T20:48:04+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "excerpt": "MPC Sample 1.4 officially opens Akai's cheapest MPC to modders. It adds a Developer Mode that runs scripts from microSD and exposes the internal filesystem over USB, aimed at the modders vibe-coding custom firmware and effects. This is the shipped update, a follow-on to the 11-28 firmware-mod feature.",
-      "rationale": "A shipped firmware release (MPC Sample 1.4 Developer Mode) that changes what producers can build on the hardware with AI-written code."
-    },
-    {
-      "tool": "Music",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "category": "music",
-      "title": "ARRANGE: Agentic Skills for Layering Vocals",
-      "url": "https://arxiv.org/abs/2611.29283",
-      "source": "arXiv",
-      "published_iso": "2026-11-22T07:11:03+00:00",
-      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "excerpt": "An agent-skill architecture for adding a singing voice to an existing piano recording. An LLM turns plain-English instructions, keyboard notes and vocal references into local edits, with composer approval checkpoints and an editable Score Canvas. Typed edits reached 0.83-0.98 exact-change correctness, against 0.33-0.69 for whole-plan rewriting.",
-      "rationale": "Composer-in-the-loop agent design with a clear measured result: local typed edits beat whole-plan rewriting."
-    },
-    {
-      "tool": "Music",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "category": "music",
-      "title": "Who Plays What: Same-Instrument Music Separation from Video",
-      "url": "https://arxiv.org/abs/2611.29411",
-      "source": "arXiv",
-      "published_iso": "2026-11-22T11:29:23+00:00",
-      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "excerpt": "Click one musician in an ensemble video and get that player's audio alone, even when others play the same instrument. A pretrained separator attends to the player's motion keypoints. Median SDR is 5.3 dB on real URMP ensembles, against 0.3 dB or less for four released separators.",
-      "rationale": "Handles a case current stem separators fail at (two players on the same instrument), with a big measured margin over four released separators."
-    },
-    {
-      "tool": "Music",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "category": "music",
-      "title": "DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal",
-      "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-      "source": "Billboard",
-      "published_iso": "2026-11-18T00:49:19+00:00",
-      "og_image": "https://www.billboard.com/wp-content/uploads/2025/06/distrokid-logo-2025-billboard-1548.jpg?w=1024",
-      "excerpt": "After first refusing, DistroKid handed AI-upload data to UMG and Sony for their copyright suit against Suno once the labels put legal pressure on the DIY distributor. Older (11-18) but not in the music archive.",
-      "rationale": "A new legal step in the 10-17 story: the distributor has now handed over the AI-upload data it first refused to give, which matters to every DIY artist who distributes AI-assisted tracks."
-    }
-  ]
+    "note": "Dropped: Newsis MEOMURU revenue piece (NISX20261127_0003885547), same story as pick #1 (at most one per brief). Ginuwine AI game (Consequence), assigned to games by the orchestrator. CMU + Music Ally Australia Joint Select Committee AI/copyright report, same story already published in books 11-26 (australia-ai-committee-optout), so cross-section duplicate. 김하온 AI / GIST (aitimes.kr), follow-up of music 11-22 newsis NISX20261120_0003877136 with no new release (method details plus 7M views only). Not picked: 엄인호 interview (yna), an opinion piece that is weak and not news. Beat This! Live (arXiv 2611.34277), fresh and distinct, but dropped under the max-2-per-outlet guard because arXiv already has 2 picks. Only 4 picks because the post-Thanksgiving pool is thin; not padded."
+  }
 }

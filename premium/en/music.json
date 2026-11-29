@@ -12924,6 +12924,101 @@
           "x": "BumaStemra v. YourNeuroTune could be a harbinger of things to come: different AI audio companies, multiple also based in Europe, claim they can help customers save by putting public performance licenses in the rearview."
         }
       ]
+    },
+    "music/analogx-ax-h2-neural-eq": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+          "cap": "AX-H2 Program Equaliser"
+        },
+        {
+          "t": "p",
+          "x": "AnalogX has unveiled a neural network-based program equalizer, the 'AX-H2 Program Equaliser'."
+        },
+        {
+          "t": "p",
+          "x": "AX-H2 is a plugin inspired by classic 1950s passive equalizer designs."
+        },
+        {
+          "t": "p",
+          "x": "AnalogX modeled the plugin with its own latest HQ 2 neural network technology. The company says the goal is to bring out natural high-end air and low-end weight. It is designed to support GPU acceleration."
+        },
+        {
+          "t": "p",
+          "x": "The manufacturer's product page currently lists AX-H2 Program Equaliser beta v1.0.10 in VST3 and AU formats. A 14-day free trial version is also available."
+        },
+        {
+          "t": "p",
+          "x": "For more details, visit the AnalogX website."
+        }
+      ]
+    },
+    "music/kpop-singer-diarization-bench": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fans of multi-member pop groups annotate songs line by line with the member who sings each line, but speech diarization does not transfer: a commercial diarizer finds one or two speakers in songs by groups of four to eight. The paper studies line-level singer diarization — given a song and its lyric-line timings, group the lines by singer with no prior knowledge of the group."
+        },
+        {
+          "t": "p",
+          "x": "It releases ColorCoded-SD, a benchmark of 43 K-pop songs (1,740 lines, 3-8 singers per song) built from crowd annotations verified by independent annotators, and derives line labels for the IdolSongsJp corpus for evaluation on unseen singers."
+        },
+        {
+          "t": "p",
+          "x": "Combining lead-vocal isolation with a karaoke separator, singing-adapted speaker embeddings and two training-free song-level decoders (a sticky Viterbi pass over line order and unsupervised linking of a group's songs) improves B-cubed F1 over the standard pipeline by +0.058 on ColorCoded-SD (p=0.001) and +0.066 on IdolSongsJp (p=0.003). Isolating the lead is the largest single factor (+0.04 to +0.06); remaining errors concentrate on short lines that carry too little audio for a voiceprint."
+        }
+      ]
+    },
+    "music/iterasong-llm-web-daw": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "XZaHHms5Kl0"
+        },
+        {
+          "t": "p",
+          "x": "Music creation is inherently iterative, yet many symbolic generation systems still center on producing or regenerating isolated outputs. We present IteraSong, an interactive web-based Digital Audio Workstation (DAW) for LLM-guided iterative symbolic music creation. Unlike one-shot generation systems, IteraSong supports a generate-audition-edit-refine loop over a persistent multi-track project."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+          "cap": "Figure 1: Overall IteraSong architecture for initial draft generation and iterative song editing in the Web DAW."
+        },
+        {
+          "t": "p",
+          "x": "Users initialize a fully labeled pop draft, then progressively refine it through natural-language instructions. The LLM maps requests to a hierarchical action space of editing primitives exposed via Model Context Protocol (MCP) tools, spanning global, track, section, and bar/note scopes. The demo enables attendees to edit multi-track compositions in natural language, apply deterministic and generative edits, and undo/redo changes in real time."
+        }
+      ]
+    },
+    "music/akai-mpc-sample-devmode": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "cap": "The MPC Sample is tiny, affordable, and getting more powerful every day. Image: Terrence O’Brien / The Verge"
+        },
+        {
+          "t": "p",
+          "x": "Akai is continuing to open up its various music-making platforms with the MPC Sample 1.4 firmware. My favorite (and the most affordable) of the MPC samplers has become a popular home for vibe-coded custom firmwares and mods. The company has decided, rather than fight it, to embrace the modding community. The latest update adds several new developer features, including support for the new SDK and custom Knob Effects plugins."
+        },
+        {
+          "t": "p",
+          "x": "Plugins added to the appropriate folder on your microSD card are now automatically recognized and will appear at the bottom of the list in the Knob Effects menu. There’s also a Developer Mode, which lets you run scripts from the microSD card or access the sampler’s internal filesystem over USB, which will be handy for all those modders vibe-coding their own add-ons for the MPC. There’s also remote screen access for mirroring the display on an external monitor through the MPC Remote Screen Viewer app."
+        },
+        {
+          "t": "video",
+          "yt": "o71y_569CtE"
+        },
+        {
+          "t": "p",
+          "x": "There are a few other nice updates, including flatten pad, which speeds up the resampling process for baking in effects on individual pads, and sequence record autoplay, which adds a looper-like experience. Akai also added a scale option to the 16-levels pad mode, so you’re not limited to 16 chromatic notes, and can instead play melodic one-shots in E minor pentatonic, B major, or whatever key your track happens to be in."
+        },
+        {
+          "t": "p",
+          "x": "For a look at some of the custom firmwares, effects, and other mods already available for the MPC Sample, check out this video from Loopop."
+        }
+      ]
     }
   }
 }

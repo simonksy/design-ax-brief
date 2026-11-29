@@ -13525,6 +13525,181 @@
           "x": "Sharp Simple Smartphone 8将于2026年12月4日通过SoftBank在日本发售，含税价格为JPY 69,840（约$439）。日本以外地区的上市计划尚未公布。"
         }
       ]
+    },
+    "gadgets/bodypark-atom-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+          "cap": "BodyPark Atom是一款小巧的数字健身伙伴"
+        },
+        {
+          "t": "p",
+          "x": "BodyPark Atom是一款配备显示屏、摄像头、麦克风、扬声器和网络连接功能的小型设备，可记录并评估你的动作姿态，指导你完成训练。由于数据在厂商云端处理，需要Wi-Fi连接或智能手机热点；背部的磁吸设计让Atom可以轻松吸附在训练架上。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+          "cap": "训练分析整体表现非常出色"
+        },
+        {
+          "t": "p",
+          "x": "摄像头拍摄用户并识别头部和各个关节。每组训练都可生成一份完整报告，包含录制视频、可选的运动轨迹叠加层，以及垂直和水平运动曲线图。"
+        },
+        {
+          "t": "p",
+          "x": "测试中，实时反馈并不完全令人信服：Atom往往过于宽松，例如卧推时杠铃没有充分下放到胸前也不会提示，而且可供设置的选项非常少。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+          "cap": "也可以通过图形界面生成训练计划"
+        },
+        {
+          "t": "p",
+          "x": "Atom在生成个性化训练计划时高度依赖AI，但生成的计划无法手动编辑。截至10月16日，应用共收录1,006种动作，其中772种支持主动AI追踪。"
+        },
+        {
+          "t": "p",
+          "x": "Atom售价$239；$299套装另含Tripod Dock、三脚架、Pocket Bag以及12个月Pro会员。结论：基本可用，但最弱的一环是具体的实时反馈。"
+        }
+      ]
+    },
+    "gadgets/ai-notetaking-earbuds-explainer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+          "cap": "一位佩戴Soundcore Liberty 5 Pro Max的女性。"
+        },
+        {
+          "t": "p",
+          "x": "Plaud和Anker都已开始探索耳机形态的设备，提供AI-generated转写功能。这些设备把音频转换成文字的方式相同，但录音方式在几个关键方面有所不同。"
+        },
+        {
+          "t": "p",
+          "x": "Anker的Soundcore Liberty 5 Pro Max配有AI Note-Taker，通过充电盒中的麦克风录音，再由Anker完成转写和摘要，并在Soundcore应用中显示。它无法录制视频通话和电话通话的音频。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+          "cap": "放在桌上的Plaud One充电盒。"
+        },
+        {
+          "t": "p",
+          "x": "Plaud One结合了两种音频来源：充电盒上的麦克风和耳机内置的麦克风。因此开会时可以把充电盒放在桌上，视频通话时则可以戴上耳机录音。"
+        },
+        {
+          "t": "p",
+          "x": "两者都没有采用OpenAI的Whisper这类本地模型，而是把录音上传到云端转写。Plaud One支持4G LTE，因此无需智能手机。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+          "cap": "有人手持Plaud One充电盒，旁边的智能手机显示着Plaud应用。"
+        },
+        {
+          "t": "p",
+          "x": "Anker的免费Starter Plan在24个月内每月提供120分钟转写，Plaud的Starter Plan每月包含300分钟。未经同意的录音仍是隐患，法律责任落在佩戴者身上。"
+        }
+      ]
+    },
+    "gadgets/mac-mini-local-ai-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+          "cap": "一个人手里拿着Apple Mac mini。"
+        },
+        {
+          "t": "p",
+          "x": "本地AI模型能让你更好地掌控自己的数据，但处理大型模型时，内存容量可能成为主要瓶颈。Apple Silicon Macs采用统一内存架构，而Mac mini提供16GB 到64GB 的配置，因此能容纳比传统桌面GPUs更大的AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "M5 Pro Mac mini最高提供64GB 统一内存，而Nvidia RTX 5080仅有16GB VRAM。不过，在使用Llama 2 7B (Q4_0)的llama.cpp基准测试中，M5 Pro Mac mini每秒生成约67个词元，RTX 5080则约为185个。"
+        },
+        {
+          "t": "p",
+          "x": "Apple标称M5 Pro Mac mini的最大功耗为145W，而RTX 5080仅GPU一项就达360W，因此用它全天候运行本地AI服务器颇具吸引力。"
+        },
+        {
+          "t": "p",
+          "x": "统一内存无法在日后升级，因此要选择与计划运行的模型规模相匹配的配置。LMstudio和Ollama等工具原生支持Apple Silicon。如果需求不高，Mac mini可能就够用；若要训练模型或同时服务多个智能体，配备Nvidia GPU的台式PC更合适。"
+        }
+      ]
+    },
+    "gadgets/angry-miao-cyberboard-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+          "cap": "Cyberboard AI以受赛博朋克和Cybertruck启发的醒目外观脱颖而出。"
+        },
+        {
+          "t": "p",
+          "x": "Angry Miao早在2020年就推出了首款Cyberboard，售价约合$380，配备200-LED点阵和受Tesla Cybertruck启发的赛博朋克风铝制外壳。如今该公司计划推出“Cyberboard AI”，在原有设计基础上加入多彩阳极氧化铝外壳和AI功能。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+          "cap": "部分功能与规格一览。"
+        },
+        {
+          "t": "p",
+          "x": "它配备10,000 mAh电池，支持最高5瓦的Qi无线充电，可通过Bluetooth、2.4 GHz或USB-C连接。采用75%配列，仅提供ANSI布局，支持热插拔轴体。"
+        },
+        {
+          "t": "p",
+          "x": "键盘还内置麦克风和立体声扬声器，可用于语音转写；内置AI旨在让用户通过语音指令更改键盘及PC的整体设置。"
+        },
+        {
+          "t": "p",
+          "x": "目前只能通过支持Kickstarter众筹活动购买。白色版约合$850，“Vision”设计约合$900，另加$45运费。预计2027年2月开始发货。"
+        },
+        {
+          "t": "video",
+          "yt": "rxYmq5dcHuw"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+          "cap": "内置AI旨在让用户调整设置。"
+        }
+      ]
+    },
+    "gadgets/protector-led-pin-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
+        },
+        {
+          "t": "video",
+          "yt": "UbEV-jBgPRQ"
+        },
+        {
+          "t": "p",
+          "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+          "cap": "The Protector"
+        },
+        {
+          "t": "p",
+          "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+        },
+        {
+          "t": "p",
+          "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
+        }
+      ]
     }
   }
 }

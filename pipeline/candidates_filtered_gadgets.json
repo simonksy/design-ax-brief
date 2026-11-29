@@ -1,205 +1,115 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-11-28T22:00:47Z",
+  "now_iso": "2026-11-29T22:01:05Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-      "source": "Tom's Hardware",
+      "title": "How do AI note-taking earbuds work?",
+      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+      "source": "Engadget",
       "category": "gadgets",
-      "published_iso": "2026-11-28T14:30:00Z",
-      "excerpt": "The Protector, a $120 wearable ESP32-S3 pin with an LED matrix, flashes secret time-synced light codes every second so genuine video of its wearer can be told apart from AI deepfakes.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
-    },
-    {
-      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-      "source": "Tom's Hardware",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T14:00:00Z",
-      "excerpt": "A hobbyist turned a retired crypto-mining rig into a local AI box, pooling 72GB of VRAM across mismatched GPUs to run a 120B model; the PCIe x1 links sat at only about 10% load.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/kqVBuGYgUcKMkyHTYZKSNC-1080-80.jpg"
-    },
-    {
-      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "source": "Tom's Hardware",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T12:00:00Z",
-      "excerpt": "A developer wrote a 24KB bare-metal x86-64 assembly OS that boots in 74 ms and runs Qwen3 locally, claiming up to 54% faster inference than llama.cpp on the same hardware.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg"
-    },
-    {
-      "title": "New Raspberry Pi alternative launches with eMMC storage, an NPU, and Wi-Fi",
-      "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
-      "source": "Notebookcheck",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T14:58:00+01:00",
-      "excerpt": "The Banana Pi BPI-M2C single-board computer is on sale now with built-in eMMC, Wi-Fi and an IMG AG3596 NPU rated up to 8 TOPS, pitched at on-device image recognition rather than local LLMs.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Banana-Pi-BPI-M2C2.jpg"
-    },
-    {
-      "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
-      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
-      "source": "Notebookcheck",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T15:59:00+01:00",
-      "excerpt": "Select Lenovo Windows 11 PCs now ship with ChatGPT preinstalled, and OpenAI adds ChatGPT Business credits: $100 per existing workspace or $100 per seat for new workspaces.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg",
+      "published_iso": "2026-11-29T21:00:00Z",
+      "excerpt": "Explainer on earbud-shaped AI recorders from Plaud and Anker: Anker's Soundcore Liberty 5 Pro Max puts an AI Note-Taker mic in the charging case, and some models produce transcripts without a smartphone.",
+      "og_image": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg",
       "history_match": {
-        "score": 0.153,
-        "date": "2026-11-03",
-        "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
-        "title": "OpenAI is retiring ChatGPT Classic app, will soon combine Chat and Work tabs in new app",
+        "score": 0.202,
+        "date": "2026-11-13",
+        "url": "https://www.digitaltrends.com/computing/anker-soundcore-work-typeless-ai-dictation/",
+        "title": "Anker’s tiny AI recorder gets voice dictation support with Typeless",
         "band": "related"
       }
     },
     {
-      "title": "OpenAI accuses Apple of trying to sabotage its AI hardware push and steal its secrets",
-      "url": "https://www.notebookcheck.net/OpenAI-accuses-Apple-of-trying-to-sabotage-its-AI-hardware-push-and-steal-its-secrets.1462400.0.html",
-      "source": "Notebookcheck",
+      "title": "Is the Mac mini a good pick for local AI?",
+      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+      "source": "Engadget",
       "category": "gadgets",
-      "published_iso": "2026-11-28T20:26:00+01:00",
-      "excerpt": "OpenAI's counterclaims accuse Apple of pressuring suppliers to shun OpenAI's upcoming AI devices and of using restrictive employment agreements to limit its access to hardware talent.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/OpenAI-vs-Apple.png"
-    },
-    {
-      "title": "Will future generations shove earbuds into their mouths to avoid the embarrassment of visibly talking to AI?",
-      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-      "source": "The Verge",
-      "category": "gadgets",
-      "published_iso": "2026-11-27T19:14:55+00:00",
-      "excerpt": "InvisiSpeech, from researchers at Aarhus, ETH Zurich and Penn State, is an intraoral device that reads subtle tongue movements as silent speech, so users can talk to AI assistants without being seen.",
-      "og_image": null
-    },
-    {
-      "title": "Android's DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "category": "gadgets",
-      "published_iso": "2026-11-27T14:00:00+00:00",
-      "excerpt": "Hands-on with Android Intelligence's Gemini-powered 'Create My Widget', which builds custom home-screen widgets on the phone from a plain-language prompt.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "published_iso": "2026-11-29T19:45:00Z",
+      "excerpt": "Engadget weighs the Mac mini as a local-LLM box: 16-64GB unified memory configurations can hold larger models than typical desktop GPUs, trading peak speed for bang-for-buck on-device AI.",
+      "og_image": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg",
       "history_match": {
-        "score": 0.213,
+        "score": 0.165,
         "date": "2026-11-11",
-        "url": "https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/",
-        "title": "Pixel 10 with Gemini Intelligence, custom widgets, and more in our November Pixel Drop",
+        "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+        "title": "Apple has new Mac app coming to make running local AI models easy",
         "band": "related"
       }
     },
     {
-      "title": "Here's how much OnePlus could charge you for using ColorOS 17's AI features",
-      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "title": "BodyPark Atom review: AI camera tracks your reps and analyzes lifting form",
+      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-11-29T08:30:00Z",
+      "excerpt": "Hands-on review of the BodyPark Atom, a magnetic-mount AI workout camera that counts reps, analyzes form and motion paths across 772 AI-tracked exercises and generates training plans via a language model; live feedback is its weak spot.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/BodyParkAtom005.jpg"
+    },
+    {
+      "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
+      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-11-29T12:21:00Z",
+      "excerpt": "Lenovo's Lecoo sub-brand launched the AI Portable Smart Display in China (CNY 1,799, ~$269): a 24.5-inch battery-powered screen with a digital-avatar assistant, AI search that finds shows by plot description or dialogue and understands regional dialects.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-lecoo-ai-smart-display-featured.jpg"
+    },
+    {
+      "title": "Cyberboard AI: A keyboard inspired by Tesla's Cybertruck with voice input and AI features",
+      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-11-28T11:05:00Z",
+      "excerpt": "Angry Miao's Cyberboard AI adds built-in mics, speakers and AI to its LED keyboard: voice transcription and voice commands that change keyboard and PC settings. Available only via Kickstarter for now (crowdfunding).",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Cyberboard-Teaser.jpg"
+    },
+    {
+      "title": "The Roborock Saros 20 Flow is an expensive robot vacuum that's almost worth every penny",
+      "url": "https://www.androidauthority.com/roborock-saros-20-flow-review-3733113/",
       "source": "Android Authority",
       "category": "gadgets",
-      "published_iso": "2026-11-27T08:26:05+00:00",
-      "excerpt": "OnePlus/Oppo may start charging for ColorOS 17 AI features; a leaked post outlines credit-based AI subscription tiers, reportedly about Rs 289 to Rs 959 a month in India.",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+      "published_iso": "2026-11-27T11:00:19Z",
+      "excerpt": "Review of Roborock's ultra-premium Saros 20 Flow: 36,000Pa suction, roller mop, AI dirt detection and AI obstacle recognition, with the app using AI to set suction, water and cleaning sequence per room.",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/roborock-saros-20-flow-review-5.jpg"
     },
     {
-      "title": "Gemini ran my errands on the Pixel 10 like I was in a sci-fi movie",
-      "url": "https://www.androidauthority.com/gemini-screen-automation-pixel-10-test-3740565/",
-      "source": "Android Authority",
+      "title": "Apple's new 'HomeView' is exactly the home product I've been waiting for",
+      "url": "https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for/",
+      "source": "9to5Mac",
       "category": "gadgets",
-      "published_iso": "2026-11-27T11:30:20+00:00",
-      "excerpt": "A hands-on test of Gemini's screen automation on the Pixel 10, letting the phone agent handle grocery shopping, food orders and ride booking across apps. It was imperfect but felt futuristic.",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/The-Gemini-app-on-a-smartphone-screen-scaled.jpg",
+      "published_iso": "2026-11-27T16:14:17Z",
+      "excerpt": "A month with Apple's HomeView smart display: 9to5Mac calls it the fall's best new product but says Siri AI is 'about 60% of what Alexa+ is' for conversational voice prompts.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-facetime.jpg?quality=82&strip=all&resize=1200,628",
       "history_match": {
-        "score": 0.228,
-        "date": "2026-11-12",
-        "url": "https://www.androidauthority.com/blue-os-google-pixel-10-pro-3733835/",
-        "title": "Blue Phone gives Google's Pixel 10 Pro an AI assistant that goes beyond Gemini",
+        "score": 0.21,
+        "date": "2026-11-07",
+        "url": "https://9to5mac.com/2026/11/05/homeview-will-support-third-party-ai-chatbots-suggests-code/",
+        "title": "HomeView will support third-party AI chatbots, suggests code",
         "band": "related"
       }
     },
     {
-      "title": "ChatGPT on Android looks ready to move from chatting to doing things for you",
-      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
-      "source": "Digital Trends",
+      "title": "Apple Faces Korean Regulator Review Over iPhone 16 AI Advertising",
+      "url": "https://www.macrumors.com/2026/11/26/apple-korea-regulator-iphone-16-ai-advertising/",
+      "source": "MacRumors",
       "category": "gadgets",
-      "published_iso": "2026-11-28T08:31:52-08:00",
-      "excerpt": "An APK teardown suggests ChatGPT for Android could soon place calls, read and send texts, control music and read the screen, putting it up against Gemini as a phone-level agent. The code is unreleased.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1",
-      "history_match": {
-        "score": 0.224,
-        "date": "2026-11-03",
-        "url": "https://www.androidauthority.com/chatgpt-health-google-health-integration-apk-teardown-3730462/",
-        "title": "ChatGPT could soon turn your Android health data into something you can actually use",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI agents making calls on your behalf are convenient. For restaurant owners, they're raising hell.",
-      "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
-      "source": "Digital Trends",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T06:50:15-08:00",
-      "excerpt": "UK restaurants are going back to phone-only bookings and blocking online reservations as AI agents like Meta's Muse flood them with automated calls.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/meta-muse-phone-call-featured.jpg?resize=1200%2C630&ssl=1",
-      "history_match": {
-        "score": 0.171,
-        "date": "2026-11-10",
-        "url": "https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/",
-        "title": "Meta's Muse AI Agent Comes to Apple Watch",
-        "band": "related"
-      }
-    },
-    {
-      "title": "I ran a 16B LLM on a cluster of old phones and tablets, and I might keep it permanently",
-      "url": "https://www.xda-developers.com/i-ran-a-16b-llm-on-a-cluster-of-old-phones-and-tablets-and-i-might-keep-it-permanently/",
-      "source": "XDA Developers",
-      "category": "gadgets",
-      "published_iso": "2026-11-27T15:00:22Z",
-      "excerpt": "XDA pooled the compute of retired phones and tablets into a distributed cluster that runs a 16B-parameter LLM locally, turning old devices into a private on-device AI server.",
-      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/phones-llm-lead-xda.jpg?w=1600&h=900&fit=crop",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-14",
-        "url": "https://www.sammobile.com/news/geminis-ai-task-automation-will-work-with-dozens-of-apps-on-galaxy-phones/",
-        "title": "Gemini's AI task automation will work with dozens of apps on Galaxy phones",
-        "band": "related"
-      }
+      "published_iso": "2026-11-26T11:19:46Z",
+      "excerpt": "South Korea's Fair Trade Commission referred Apple and Apple Korea for review, alleging iPhone 16 ads promised Apple Intelligence features (Genmoji, Siri personal context) that arrived in Korea up to ~18 months late.",
+      "og_image": "https://images.macrumors.com/t/rq6uND0A8DlsVKCHk_zNpVeueFg=/2632x/article-new/2024/09/iphone-16-apple-intelligence.jpg"
     }
   ],
+  "notes": "Thin weekend + Cyber Monday: ~40 feeds harvested (+Google News RSS 23 queries, 2 WebSearch). Prefer-11-29 rule relaxed to 11-26..11-29 to fill. Caveats for curator: Cyberboard=crowdfunding (max 1); BodyPark=AI camera (max 1); Roborock=robot vacuum review (max 1); 2 Engadget explainers; AI earbuds explainer touches recorder cap. Dropped: OpenAI-Apple countersuit (passed over 11-29), Samsung humanoid CES (humanoid 0), Wired Meta glasses crackdown + Even Realities interview (glasses 0), TC Granola date-recording (software), TC smart lenses (no AI), Verge MPC vibe-coding (AI peripheral), Dyson R3/Alexa Tablet/VoicePad (already published lines), Notebookcheck AI-memory shipment slump + Gorgon Point (outlet cap / AI only in name), etnews telecom spending (fails AI-headline test).",
   "dedup": {
     "dropped": 0,
-    "kept": 13,
+    "kept": 8,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 6,
+    "review": 3,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-30",
-      "title": "Google Home update should make Gemini stop saying 'Sorry, I didn't understand' so much",
-      "url": "https://9to5google.com/2026/10/29/google-home-gemini-update-fixes-understand-phrase-bug/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Strava adds Google Gemini integration with personalized workout insights",
-      "url": "https://9to5mac.com/2026/10/29/strava-adds-google-gemini-integration-with-personalized-workout-insights/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Google's new Android XR tools let developers test apps without needing to buy expensive smart glasses",
-      "url": "https://www.digitaltrends.com/phones/google-android-xr-cli-developer-tools-2026/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Raycast's new iOS keyboard app lets you dictate, swipe type and use AI commands without switching apps",
-      "url": "https://www.digitaltrends.com/phones/raycast-primary-ios-keyboard-lets-you-dictate-swipe-type-and-use-ai-commands-without-switching-apps/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Rokid Glasses 2 launch with upgraded design, bigger battery, and Dolby Audio support",
-      "url": "https://www.notebookcheck.net/Rokid-Glasses-2-launch-with-upgraded-design-bigger-battery-and-Dolby-Audio-support.1435436.0.html"
-    },
     {
       "date": "2026-11-02",
       "title": "Google is giving Gemini's overlay a literal sparkle on your Android phone",
@@ -864,6 +774,31 @@
       "date": "2026-11-28",
       "title": "I asked Claude Code, Codex, and Google Antigravity to write the same ESP32 firmware, and only one worked on the first flash",
       "url": "https://www.xda-developers.com/claude-code-codex-google-antigravity-write-same-esp32-firmware-only-one-worked-first-flash/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Here's how much OnePlus could charge you for using ColorOS 17's AI features",
+      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "ChatGPT on Android looks ready to move from chatting to doing things for you",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
+      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Will future generations shove earbuds into their mouths to avoid the embarrassment of visibly talking to AI?",
+      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second"
     }
   ]
 }

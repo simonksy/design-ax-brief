@@ -1,7 +1,31 @@
-{"date":"2026-11-29","section":"games","media":[
-{"id":"ue59-preview2-alltoolsets","type":"image","src":"pipeline/media/ue59-preview2-alltoolsets.jpg"},
-{"id":"unity-cli-assetstore-agents","type":"image","src":"pipeline/media/unity-cli-assetstore-agents.jpg"},
-{"id":"inworld-voice-isolator","type":"image","src":"pipeline/media/inworld-voice-isolator.jpg"},
-{"id":"nexon-nexathon-ax","type":"svg"},
-{"id":"citizen-sleeper-human-made","type":"video","src":"pipeline/media/citizen-sleeper-human-made.mp4","poster":"pipeline/media/citizen-sleeper-human-made.jpg"}
-]}
+{
+ "date": "2026-11-30",
+ "section": "games",
+ "media": [
+  {
+   "id": "arm-nikki-neural-upscaling",
+   "type": "image",
+   "src": "pipeline/media/arm-nikki-neural-upscaling.png"
+  },
+  {
+   "id": "aws-agentic-arcade-3d",
+   "type": "image",
+   "src": "pipeline/media/aws-agentic-arcade-3d.png"
+  },
+  {
+   "id": "ginuwine-sony-beatemup",
+   "type": "image",
+   "src": "pipeline/media/ginuwine-sony-beatemup.jpg"
+  },
+  {
+   "id": "boston-gta-duckboats",
+   "type": "image",
+   "src": "pipeline/media/boston-gta-duckboats.jpg"
+  },
+  {
+   "id": "crack-gstar-sponsor",
+   "type": "image",
+   "src": "pipeline/media/crack-gstar-sponsor.jpg"
+  }
+ ]
+}

@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "gadgets",
   "cards": [
     {
-      "id": "protector-led-pin-deepfake",
+      "id": "lenovo-lecoo-ai-display",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
-      "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 진짜 영상임을 알린다.",
-      "mini_headline": "LED 핀이 진짜 영상 표시",
+      "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
+      "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 내놨다.",
+      "mini_headline": "Lecoo 배터리 스마트 화면",
       "tool": "Gadgets",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,227 +19,257 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+            "cap": "96Wh 배터리 덕에 24.5인치 FHD 화면으로 영상을 약 네다섯 시간 볼 수 있다."
           },
           {
             "t": "p",
-            "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
-          },
-          {
-            "t": "video",
-            "yt": "UbEV-jBgPRQ"
+            "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 배터리를 내장한 24.5인치 화면으로, 노트북이나 데스크톱에 연결하면 외장 모니터로도 쓴다. 권장 소비자가는 CNY 1,799(약 $269)이고 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
           },
           {
             "t": "p",
-            "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
+            "x": "디스플레이는 1920 x 1080 해상도에 75Hz 주사율의 VA 패널이다. 최대 밝기는 350 nits, 색역은 sRGB의 92%다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-            "cap": "The Protector"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
           },
           {
             "t": "p",
-            "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+            "x": "Lenovo는 96Wh 배터리를 넣고 연속 영상 재생 시간을 네다섯 시간으로 잡았다. 무게는 4.8kg이다. 10W 스피커 두 개에 별도 저음 진동판이 붙어 합계 20W 스테레오 사운드를 낸다."
           },
           {
             "t": "p",
-            "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
+            "x": "운영체제는 Lenovo AIOS 3.0 맞춤 버전이고, 기능은 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와 나누는 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+            "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트로 연결하면 노트북 보조 화면으로도 쓴다."
+          },
+          {
+            "t": "p",
+            "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명만으로 영화와 시리즈를 찾고 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았다. 중국 밖 판매 계획도 발표하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A $120 LED pin that marks\nreal video against deepfakes",
-          "body": "The Protector pin flashes secret time-synced light codes each second to mark real video of its wearer.",
-          "mini_headline": "LED pin marks real video",
+          "headline": "A battery-powered Lecoo screen\nthat doubles as a monitor",
+          "body": "Lenovo's Lecoo launched a 24.5-inch portable display in China with an AI avatar and plot-based show search.",
+          "mini_headline": "Lecoo's battery smart screen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "A 96Wh cell keeps the 24.5-inch FHD screen running for roughly four to five hours of video."
               },
               {
                 "t": "p",
-                "x": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a \"watermark for humans\" who regularly appear in video recordings. \"It flashes a light pattern every second that's generated from a secret key and the time, so nobody without the pin can fake it,\" explained hardware researcher David Kramer. Deepfake checkers can upload a suspicious video to iamnotfake.com to verify whether it is genuine."
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo has launched the Lecoo AI Portable Smart Display in China, a 24.5-inch screen that runs on an internal battery and can also connect to a laptop or desktop as an external monitor. It carries a suggested retail price of CNY 1,799 (about $269), while early buyers can get it for CNY 1,599 (about $239)."
               },
               {
                 "t": "p",
-                "x": "The Protector contains a secret private key and a precise clock; its ESP32-S3 microcontroller generates what is claimed to be a unique and unpredictable sequence of flashing color lights. iamnotfake.com checks if the light patterns in the uploaded video match the ones generated by the device at the time of the recording. The pin is not connected to the internet except briefly when charging, to keep its clock accurate."
+                "x": "The display uses a VA panel with a 1920 x 1080 resolution and a 75Hz refresh rate, reaching 350 nits of peak brightness and covering 92% of the sRGB color gamut."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "There seem to be obvious ways a determined deepfaker could circumvent it, such as editing the pin out of the video. Kramer also made a humorous physical NFT minting device, so it isn't easy to be sure whether The Protector is a genuine anti-deepfake product or a comment on the AI arms race."
+                "x": "Lenovo fitted a 96Wh battery that it rates for four to five hours of continuous video playback. The unit weighs 4.8kg. Two 10W speakers work with a separate bass diaphragm to deliver stereo sound at a combined 20W."
               },
               {
                 "t": "p",
-                "x": "The Protector can be pre-ordered for $120, with delivery promised to U.S. residents by December 18. Buyers are limited to five units per order."
+                "x": "The screen runs a customized version of Lenovo's AIOS 3.0, which groups its features into seven smart scenarios, including basic interaction with a digital avatar assistant, audio and video entertainment, device control, preschool education, and AI creation."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "Voice and dialect search run on AIOS 3.0, and an HDMI port lets a laptop use it as a second screen."
+              },
+              {
+                "t": "p",
+                "x": "The built-in AI search finds films and series by title, actor, character, a line of dialogue, or a description of the plot, and it can recognize regional Chinese dialects. Lenovo has not disclosed the processor, memory, storage, or Wi-Fi specifications, and has announced no plans to sell the device outside China."
               }
             ]
           }
         },
         "ko": {
-          "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
-          "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 진짜 영상임을 알린다.",
-          "mini_headline": "LED 핀이 진짜 영상 표시",
+          "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
+          "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 내놨다.",
+          "mini_headline": "Lecoo 배터리 스마트 화면",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Wh 배터리 덕에 24.5인치 FHD 화면으로 영상을 약 네다섯 시간 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 배터리를 내장한 24.5인치 화면으로, 노트북이나 데스크톱에 연결하면 외장 모니터로도 쓴다. 권장 소비자가는 CNY 1,799(약 $269)이고 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
               },
               {
                 "t": "p",
-                "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
+                "x": "디스플레이는 1920 x 1080 해상도에 75Hz 주사율의 VA 패널이다. 최대 밝기는 350 nits, 색역은 sRGB의 92%다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+                "x": "Lenovo는 96Wh 배터리를 넣고 연속 영상 재생 시간을 네다섯 시간으로 잡았다. 무게는 4.8kg이다. 10W 스피커 두 개에 별도 저음 진동판이 붙어 합계 20W 스테레오 사운드를 낸다."
               },
               {
                 "t": "p",
-                "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
+                "x": "운영체제는 Lenovo AIOS 3.0 맞춤 버전이고, 기능은 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와 나누는 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트로 연결하면 노트북 보조 화면으로도 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명만으로 영화와 시리즈를 찾고 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았다. 중국 밖 판매 계획도 발표하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "$120のLEDピンが\n本物の映像を証明する",
-          "body": "The Protectorは毎秒時刻と連動した秘密の光コードを点滅させ、本物の映像を示す。",
-          "mini_headline": "LEDピンが本物の映像を証明",
+          "headline": "電池内蔵のLecoo画面\nモニターにもなる",
+          "body": "LenovoのLecooがAIアバター搭載の24.5インチ携帯画面を中国で発売した。",
+          "mini_headline": "Lecooのバッテリー式スマート画面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Whのバッテリーにより、24.5インチのFHD画面で約四〜五時間の動画再生ができる。"
               },
               {
                 "t": "p",
-                "x": "The Protectorは、LEDマトリクスを搭載したESP32-S3-poweredのウェアラブルピンで、動画に頻繁に登場する人のための「人間用の透かし」として設計された。ハードウェア研究者のDavid Kramerは「秘密鍵と時刻から生成した光のパターンを毎秒点滅させるので、ピンを持たない者には偽造できない」と説明する。ディープフェイクを確認したい人は、疑わしい動画をiamnotfake.comにアップロードして本物かどうかを検証できる。"
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovoは中国でLecoo AI Portable Smart Displayを発売した。内蔵バッテリーで動く24.5インチの画面で、ノートパソコンやデスクトップにつないで外部モニターとしても使える。希望小売価格はCNY 1,799（約$269）で、早期購入者はCNY 1,599（約$239）で入手できる。"
               },
               {
                 "t": "p",
-                "x": "The Protectorには秘密の非公開鍵と正確な時計が内蔵されており、ESP32-S3マイクロコントローラーが、固有で予測不能だとされる色付きの光の点滅シーケンスを生成する。iamnotfake.comは、アップロードされた動画の光のパターンが、録画時点でデバイスが生成したパターンと一致するかを確認する。ピンは時計の精度を保つため、充電中に短時間つながる以外はインターネットに接続しない。"
+                "x": "パネルは解像度1920 x 1080、リフレッシュレート75HzのVAパネルで、ピーク輝度は350 nits、sRGB色域の92%をカバーする。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "意志の固いディープフェイク作成者なら、動画からピンを編集で消すなど、明らかな回避策がありそうだ。Kramerはユーモラスな物理NFTミント装置も作っており、The Protectorが本物のディープフェイク対策製品なのか、AI軍拡競争への風刺なのかは判断しにくい。"
+                "x": "Lenovoは96Whのバッテリーを搭載し、動画の連続再生時間を四〜五時間としている。重さは4.8kgである。10Wスピーカー二基が独立した低音用振動板と組み合わさり、合計20Wのステレオ音声を出す。"
               },
               {
                 "t": "p",
-                "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
+                "x": "画面はLenovoのAIOS 3.0のカスタム版で動き、機能を七つのスマートシナリオにまとめている。デジタルアバターアシスタントとの基本的な対話、音声・映像エンターテインメント、機器の操作、未就学児向け教育、AIによる創作などである。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "音声・方言検索はAIOS 3.0上で動き、HDMIポートでノートパソコンのセカンドスクリーンとしても使える。"
+              },
+              {
+                "t": "p",
+                "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "$120的LED胸针\n为真视频打上防伪标记",
-          "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
-          "mini_headline": "LED胸针标记真实视频",
+          "headline": "电池供电的Lecoo屏幕\n也能当显示器用",
+          "body": "Lenovo旗下Lecoo在中国推出24.5英寸便携显示屏，配备AI虚拟形象和剧情搜索。",
+          "mini_headline": "Lecoo电池智能屏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
               },
               {
                 "t": "p",
-                "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
               },
               {
                 "t": "p",
-                "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
+                "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+                "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
               },
               {
                 "t": "p",
-                "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
+                "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+              },
+              {
+                "t": "p",
+                "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un pin LED de $120 que marca\nel video real frente a deepfakes",
-          "body": "El pin The Protector emite cada segundo códigos de luz secretos sincronizados para marcar el video real de su portador.",
-          "mini_headline": "Un pin LED marca el video real",
+          "headline": "Una pantalla Lecoo con batería\nque también sirve de monitor",
+          "body": "Lecoo, de Lenovo, lanzó en China una pantalla portátil de 24.5 pulgadas con avatar de AI y búsqueda por trama.",
+          "mini_headline": "La pantalla inteligente con batería de Lecoo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "Una celda de 96Wh mantiene la pantalla FHD de 24.5 pulgadas en funcionamiento durante unas cuatro a cinco horas de video."
               },
               {
                 "t": "p",
-                "x": "The Protector, un pin ponible ESP32-S3-powered con una matriz LED, está pensado como una \"marca de agua para humanos\" que aparecen con frecuencia en grabaciones de video. \"Emite cada segundo un patrón de luz generado a partir de una clave secreta y la hora, así que nadie sin el pin puede falsificarlo\", explicó el investigador de hardware David Kramer. Quienes verifican deepfakes pueden subir un video sospechoso a iamnotfake.com para comprobar si es auténtico."
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo ha lanzado en China la Lecoo AI Portable Smart Display, una pantalla de 24.5 pulgadas que funciona con batería interna y que también puede conectarse a un portátil o a un equipo de escritorio como monitor externo. Tiene un precio de venta sugerido de CNY 1,799 (unos $269), mientras que los primeros compradores pueden conseguirla por CNY 1,599 (unos $239)."
               },
               {
                 "t": "p",
-                "x": "The Protector contiene una clave privada secreta y un reloj preciso; su microcontrolador ESP32-S3 genera lo que se afirma es una secuencia única e impredecible de luces de colores intermitentes. iamnotfake.com comprueba si los patrones de luz del video subido coinciden con los que generó el dispositivo en el momento de la grabación. El pin no se conecta a internet salvo brevemente durante la carga, para mantener la precisión de su reloj."
+                "x": "La pantalla usa un panel VA con resolución de 1920 x 1080 y frecuencia de actualización de 75Hz, alcanza un brillo máximo de 350 nits y cubre el 92% de la gama de color sRGB."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "Parece haber formas obvias en que un creador de deepfakes decidido podría eludirlo, como eliminar el pin del video mediante edición. Kramer también creó un humorístico dispositivo físico para acuñar NFT, así que no es fácil saber si The Protector es un producto genuino contra los deepfakes o un comentario sobre la carrera armamentista de la AI."
+                "x": "Lenovo incorporó una batería de 96Wh con una autonomía declarada de cuatro a cinco horas de reproducción continua de video. El equipo pesa 4.8kg. Dos altavoces de 10W funcionan junto a un diafragma de graves independiente para ofrecer sonido estéreo con una potencia combinada de 20W."
               },
               {
                 "t": "p",
-                "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
+                "x": "La pantalla ejecuta una versión personalizada de AIOS 3.0 de Lenovo, que agrupa sus funciones en siete escenarios inteligentes, entre ellos la interacción básica con un asistente de avatar digital, el entretenimiento de audio y video, el control de dispositivos, la educación preescolar y la creación con AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "La búsqueda por voz y por dialecto funciona sobre AIOS 3.0, y un puerto HDMI permite que un portátil la use como segunda pantalla."
+              },
+              {
+                "t": "p",
+                "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
               }
             ]
           }
@@ -247,157 +277,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "$120짜리 LED 핀이\n딥페이크 속 진짜를 표시",
-          "body": "The Protector 핀은 매초 비밀 빛 코드를 깜박여 실제 영상을 표시한다.",
-          "mini_headline": "LED 핀이 진짜 영상 표시",
+          "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
+          "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 냈다.",
+          "mini_headline": "Lecoo 배터리 스마트 화면",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Wh 배터리로 24.5인치 FHD 화면에서 영상을 약 네다섯 시간 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "The Protector는 LED 매트릭스를 담은 ESP32-S3-powered 웨어러블 핀으로, 영상에 자주 등장하는 사람을 위한 \"인간용 워터마크\"를 표방한다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 딥페이크를 확인하려는 사람은 의심스러운 영상을 iamnotfake.com에 올려 진위를 검증할 수 있다."
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 내장 배터리로 작동하는 24.5인치 화면으로, 노트북이나 데스크톱에 연결해 외장 모니터로도 쓸 수 있다. 권장 소비자가는 CNY 1,799(약 $269)이며, 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
               },
               {
                 "t": "p",
-                "x": "The Protector에는 비밀 개인 키와 정밀한 시계가 들어 있으며, ESP32-S3 마이크로컨트롤러가 고유하고 예측할 수 없다고 하는 컬러 빛 깜박임 시퀀스를 생성한다. iamnotfake.com은 업로드된 영상 속 빛 패턴이 녹화 시점에 기기가 생성한 패턴과 일치하는지 확인한다. 핀은 시계를 정확하게 유지하려고 충전할 때 잠깐 연결되는 것 말고는 인터넷에 연결되지 않는다."
+                "x": "디스플레이는 해상도 1920 x 1080, 주사율 75Hz의 VA 패널을 쓰며, 최대 밝기 350 nits에 sRGB 색역의 92%를 지원한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지우는 식으로 이를 우회할 뻔한 방법이 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기도 만든 적이 있어, The Protector가 진짜 딥페이크 대응 제품인지 AI 군비 경쟁을 꼬집는 작품인지 단정하기 쉽지 않다."
+                "x": "Lenovo는 96Wh 배터리를 넣었고, 연속 영상 재생 시간을 네다섯 시간으로 제시했다. 무게는 4.8kg이다. 10W 스피커 두 개가 별도의 저음 진동판과 함께 합계 20W 스테레오 사운드를 낸다."
               },
               {
                 "t": "p",
-                "x": "The Protector는 $120에 사전 주문할 수 있으며, U.S.(미국) 거주자에게 12월 18일까지 배송을 약속한다. 주문당 구매 수량은 다섯 개로 제한된다."
+                "x": "화면은 Lenovo AIOS 3.0의 맞춤 버전으로 구동되며, 기능을 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와의 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이 여기에 들어간다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트를 통해 노트북의 보조 화면으로도 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명으로 영화와 시리즈를 찾고, 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았고, 중국 밖 판매 계획도 발표하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "$120のLEDピンが\n本物の映像を証明する",
-          "body": "The Protectorは毎秒時刻と連動した秘密の光コードを点滅させ、本物の映像を示す。",
-          "mini_headline": "LEDピンが本物の映像を証明",
+          "headline": "電池内蔵のLecoo画面\nモニターにもなる",
+          "body": "LenovoのLecooがAIアバター搭載の24.5インチ携帯画面を中国で発売した。",
+          "mini_headline": "Lecooのバッテリー式スマート画面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Whのバッテリーにより、24.5インチのFHD画面で約四〜五時間の動画再生ができる。"
               },
               {
                 "t": "p",
-                "x": "The Protectorは、LEDマトリクスを搭載したESP32-S3-poweredのウェアラブルピンで、動画に頻繁に登場する人のための「人間用の透かし」として設計された。ハードウェア研究者のDavid Kramerは「秘密鍵と時刻から生成した光のパターンを毎秒点滅させるので、ピンを持たない者には偽造できない」と説明する。ディープフェイクを確認したい人は、疑わしい動画をiamnotfake.comにアップロードして本物かどうかを検証できる。"
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovoは中国でLecoo AI Portable Smart Displayを発売した。内蔵バッテリーで動く24.5インチの画面で、ノートパソコンやデスクトップにつないで外部モニターとしても使える。希望小売価格はCNY 1,799（約$269）で、早期購入者はCNY 1,599（約$239）で入手できる。"
               },
               {
                 "t": "p",
-                "x": "The Protectorには秘密の非公開鍵と正確な時計が内蔵されており、ESP32-S3マイクロコントローラーが、固有で予測不能だとされる色付きの光の点滅シーケンスを生成する。iamnotfake.comは、アップロードされた動画の光のパターンが、録画時点でデバイスが生成したパターンと一致するかを確認する。ピンは時計の精度を保つため、充電中に短時間つながる以外はインターネットに接続しない。"
+                "x": "パネルは解像度1920 x 1080、リフレッシュレート75HzのVAパネルで、ピーク輝度は350 nits、sRGB色域の92%をカバーする。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "意志の固いディープフェイク作成者なら、動画からピンを編集で消すなど、明らかな回避策がありそうだ。Kramerはユーモラスな物理NFTミント装置も作っており、The Protectorが本物のディープフェイク対策製品なのか、AI軍拡競争への風刺なのかは判断しにくい。"
+                "x": "Lenovoは96Whのバッテリーを搭載し、動画の連続再生時間を四〜五時間としている。重さは4.8kgである。10Wスピーカー二基が独立した低音用振動板と組み合わさり、合計20Wのステレオ音声を出す。"
               },
               {
                 "t": "p",
-                "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
+                "x": "画面はLenovoのAIOS 3.0のカスタム版で動き、機能を七つのスマートシナリオにまとめている。デジタルアバターアシスタントとの基本的な対話、音声・映像エンターテインメント、機器の操作、未就学児向け教育、AIによる創作などである。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "音声・方言検索はAIOS 3.0上で動き、HDMIポートでノートパソコンのセカンドスクリーンとしても使える。"
+              },
+              {
+                "t": "p",
+                "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "$120的LED胸针\n为真视频打上防伪标记",
-          "body": "The Protector胸针每秒闪烁与时间同步的秘密光码，为佩戴者的真实视频做标记。",
-          "mini_headline": "LED胸针标记真实视频",
+          "headline": "电池供电的Lecoo屏幕\n也能当显示器用",
+          "body": "Lenovo旗下Lecoo在中国推出24.5英寸便携显示屏，配备AI虚拟形象和剧情搜索。",
+          "mini_headline": "Lecoo电池智能屏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
               },
               {
                 "t": "p",
-                "x": "The Protector是一款搭载LED矩阵、ESP32-S3-powered的可穿戴胸针，定位为经常出现在视频录像中的人的“人类水印”。硬件研究者David Kramer解释说：“它每秒闪烁一种由密钥和时间生成的光模式，所以没有这枚胸针的人无法伪造。”深度伪造核查者可以把可疑视频上传到iamnotfake.com，验证其是否真实。"
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
               },
               {
                 "t": "p",
-                "x": "The Protector内含秘密私钥和精确时钟；其ESP32-S3微控制器会生成据称独特且不可预测的彩色闪光序列。iamnotfake.com会检查上传视频中的光模式是否与设备在录制时生成的模式一致。为保持时钟准确，这枚胸针除充电时短暂联网外，不连接互联网。"
+                "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "下定决心的深度伪造者似乎有明显的办法绕过它，例如把胸针从视频中剪掉。Kramer还做过一个幽默的实体NFT铸造装置，因此很难确定The Protector究竟是真正的反深度伪造产品，还是对AI军备竞赛的一种评论。"
+                "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
               },
               {
                 "t": "p",
-                "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
+                "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+              },
+              {
+                "t": "p",
+                "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un pin LED de $120 que marca\nel video real frente a deepfakes",
-          "body": "El pin The Protector emite cada segundo códigos de luz secretos sincronizados para marcar el video real de su portador.",
-          "mini_headline": "Un pin LED marca el video real",
+          "headline": "Una pantalla Lecoo con batería\nque también sirve de monitor",
+          "body": "Lecoo, de Lenovo, lanzó en China una pantalla portátil de 24.5 pulgadas con avatar de AI y búsqueda por trama.",
+          "mini_headline": "La pantalla inteligente con batería de Lecoo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+                "cap": "Una celda de 96Wh mantiene la pantalla FHD de 24.5 pulgadas en funcionamiento durante unas cuatro a cinco horas de video."
               },
               {
                 "t": "p",
-                "x": "The Protector, un pin ponible ESP32-S3-powered con una matriz LED, está pensado como una \"marca de agua para humanos\" que aparecen con frecuencia en grabaciones de video. \"Emite cada segundo un patrón de luz generado a partir de una clave secreta y la hora, así que nadie sin el pin puede falsificarlo\", explicó el investigador de hardware David Kramer. Quienes verifican deepfakes pueden subir un video sospechoso a iamnotfake.com para comprobar si es auténtico."
-              },
-              {
-                "t": "video",
-                "yt": "UbEV-jBgPRQ"
+                "x": "Lenovo ha lanzado en China la Lecoo AI Portable Smart Display, una pantalla de 24.5 pulgadas que funciona con batería interna y que también puede conectarse a un portátil o a un equipo de escritorio como monitor externo. Tiene un precio de venta sugerido de CNY 1,799 (unos $269), mientras que los primeros compradores pueden conseguirla por CNY 1,599 (unos $239)."
               },
               {
                 "t": "p",
-                "x": "The Protector contiene una clave privada secreta y un reloj preciso; su microcontrolador ESP32-S3 genera lo que se afirma es una secuencia única e impredecible de luces de colores intermitentes. iamnotfake.com comprueba si los patrones de luz del video subido coinciden con los que generó el dispositivo en el momento de la grabación. El pin no se conecta a internet salvo brevemente durante la carga, para mantener la precisión de su reloj."
+                "x": "La pantalla usa un panel VA con resolución de 1920 x 1080 y frecuencia de actualización de 75Hz, alcanza un brillo máximo de 350 nits y cubre el 92% de la gama de color sRGB."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
-                "cap": "The Protector"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
               },
               {
                 "t": "p",
-                "x": "Parece haber formas obvias en que un creador de deepfakes decidido podría eludirlo, como eliminar el pin del video mediante edición. Kramer también creó un humorístico dispositivo físico para acuñar NFT, así que no es fácil saber si The Protector es un producto genuino contra los deepfakes o un comentario sobre la carrera armamentista de la AI."
+                "x": "Lenovo incorporó una batería de 96Wh con una autonomía declarada de cuatro a cinco horas de reproducción continua de video. El equipo pesa 4.8kg. Dos altavoces de 10W funcionan junto a un diafragma de graves independiente para ofrecer sonido estéreo con una potencia combinada de 20W."
               },
               {
                 "t": "p",
-                "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
+                "x": "La pantalla ejecuta una versión personalizada de AIOS 3.0 de Lenovo, que agrupa sus funciones en siete escenarios inteligentes, entre ellos la interacción básica con un asistente de avatar digital, el entretenimiento de audio y video, el control de dispositivos, la educación preescolar y la creación con AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+                "cap": "La búsqueda por voz y por dialecto funciona sobre AIOS 3.0, y un puerto HDMI permite que un portátil la use como segunda pantalla."
+              },
+              {
+                "t": "p",
+                "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
               }
             ]
           }
@@ -405,207 +455,15 @@
       }
     },
     {
-      "id": "invisispeech-tongue-silent-speech",
+      "id": "bodypark-atom-ai-camera",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
-      "body": "입속 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽어낸다.",
-      "mini_headline": "AI용 무음 혀 입력",
+      "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
+      "body": "자석으로 붙이는 AI 카메라가 772개 운동을 추적하지만 실시간 피드백은 약하다.",
+      "mini_headline": "BodyPark Atom AI 카메라 리뷰",
       "tool": "Gadgets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-      "accent": "#0070f3",
-      "motif": "headset",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀이 만들었다. 연구팀은 이를 “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서 Siri는 “미세한 혀 움직임”만으로 “주식 시장은 어때?” 같은 기본 명령 50개를 알아들었다."
-          },
-          {
-            "t": "video",
-            "yt": "AvEWl3u6c7g"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A mouth-worn device for\nsilent talk with AI",
-          "body": "InvisiSpeech, a research device worn inside the mouth, reads tongue movements as silent speech for AI assistants.",
-          "mini_headline": "Silent tongue input for AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "The InvisiSpeech is the work of Aarhus doctoral student Yijing Jiang and a team spanning ETH Zürich and Penn State; it claims to be “the first silent speech interface that is designed for truly invisible interaction through an intraoral device.” In an early 15-person study, “subtle tongue movements” were enough to help Siri recognize 50 basic commands like “How’s the stock market doing?”"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
-          "body": "입속 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽어낸다.",
-          "mini_headline": "AI용 무음 혀 입력",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀이 만들었다. 연구팀은 이를 “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서 Siri는 “미세한 혀 움직임”만으로 “주식 시장은 어때?” 같은 기본 명령 50개를 알아들었다."
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "口に装着する機器で\nAIと無言で会話",
-          "body": "InvisiSpeechは口内装着型の研究機器で、舌の動きをAI向け無声発話として読む。",
-          "mini_headline": "舌で無声入力するAI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeechは、Aarhusの博士課程学生Yijing Jiangと、ETH ZürichおよびPenn Stateにまたがるチームによる成果で、「口腔内デバイスによる真に見えないインタラクションのために設計された初のサイレントスピーチインターフェース」をうたう。15人を対象とした初期の研究では、「舌のわずかな動き」だけで、Siriが「株式市場の調子はどう?」のような基本コマンド50種を認識するのに十分だった。"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "戴在嘴里的设备\n与AI无声对话",
-          "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
-          "mini_headline": "用舌头向AI无声输入",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech出自Aarhus博士生Yijing Jiang以及横跨ETH Zürich和Penn State的团队之手，号称是“首个通过口内设备、为真正隐形交互而设计的无声语音接口”。在一项15人参与的早期研究中，“细微的舌头动作”就足以帮助Siri识别50条基本指令，例如“股市怎么样？”"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un dispositivo bucal para\nhablar en silencio con la AI",
-          "body": "InvisiSpeech, un dispositivo colocado en la boca, lee los movimientos de la lengua como habla silenciosa para la AI.",
-          "mini_headline": "Entrada silenciosa con la lengua para AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech es obra de Yijing Jiang, estudiante de doctorado en Aarhus, y de un equipo que abarca ETH Zürich y Penn State; afirma ser “la primera interfaz de habla silenciosa diseñada para una interacción verdaderamente invisible mediante un dispositivo intraoral”. En un estudio inicial con 15 personas, “movimientos sutiles de la lengua” bastaron para ayudar a Siri a reconocer 50 comandos básicos como “¿Cómo va la bolsa?”"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "입에 끼우는 기기로\nAI와 소리 없이 대화",
-          "body": "구강 기기 InvisiSpeech는 혀 움직임을 AI용 무음 발화로 읽는다.",
-          "mini_headline": "AI용 무음 혀 입력",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech는 Aarhus 박사과정생 Yijing Jiang과 ETH Zürich, Penn State에 걸친 연구팀의 작업으로, “구강 내 기기를 통해 진정으로 보이지 않는 상호작용을 위해 설계된 최초의 무음 발화 인터페이스”라고 주장한다. 15명이 참여한 초기 연구에서는 “미세한 혀 움직임”만으로 Siri가 “주식 시장은 어때?” 같은 기본 명령 50개를 인식하기에 충분했다."
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "口に装着する機器で\nAIと無言で会話",
-          "body": "InvisiSpeechは口内装着型の研究機器で、舌の動きをAI向け無声発話として読む。",
-          "mini_headline": "舌で無声入力するAI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeechは、Aarhusの博士課程学生Yijing Jiangと、ETH ZürichおよびPenn Stateにまたがるチームによる成果で、「口腔内デバイスによる真に見えないインタラクションのために設計された初のサイレントスピーチインターフェース」をうたう。15人を対象とした初期の研究では、「舌のわずかな動き」だけで、Siriが「株式市場の調子はどう?」のような基本コマンド50種を認識するのに十分だった。"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "戴在嘴里的设备\n与AI无声对话",
-          "body": "InvisiSpeech是戴在口中的研究设备，把舌头动作读作AI助手的无声语音。",
-          "mini_headline": "用舌头向AI无声输入",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech出自Aarhus博士生Yijing Jiang以及横跨ETH Zürich和Penn State的团队之手，号称是“首个通过口内设备、为真正隐形交互而设计的无声语音接口”。在一项15人参与的早期研究中，“细微的舌头动作”就足以帮助Siri识别50条基本指令，例如“股市怎么样？”"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un dispositivo bucal para\nhablar en silencio con la AI",
-          "body": "InvisiSpeech, un dispositivo colocado en la boca, lee los movimientos de la lengua como habla silenciosa para la AI.",
-          "mini_headline": "Entrada silenciosa con la lengua para AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "InvisiSpeech es obra de Yijing Jiang, estudiante de doctorado en Aarhus, y de un equipo que abarca ETH Zürich y Penn State; afirma ser “la primera interfaz de habla silenciosa diseñada para una interacción verdaderamente invisible mediante un dispositivo intraoral”. En un estudio inicial con 15 personas, “movimientos sutiles de la lengua” bastaron para ayudar a Siri a reconocer 50 comandos básicos como “¿Cómo va la bolsa?”"
-              },
-              {
-                "t": "video",
-                "yt": "AvEWl3u6c7g"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "chatgpt-android-agent-teardown",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
-      "body": "Android ChatGPT 코드에서 Gemini급 통화·문자·화면 기능이 나왔다.",
-      "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
-      "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -613,203 +471,263 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+            "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
           },
           {
             "t": "p",
-            "x": "Android Authority가 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해해 보니 전화 걸기, 문자 읽기·보내기, 음악 제어, 화면 보기 같은 동작의 권한을 요청하는 미공개 문구가 나왔다."
-          },
-          {
-            "t": "p",
-            "x": "ChatGPT는 최근 통화 기록을 읽고 연락처를 검색하며, 요청을 받으면 전화를 걸고 메시지를 읽거나 보내게 될 전망이다. Android 알림 접근 권한으로 음악을 일시 정지하거나 다시 틀고 곡을 넘기는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면 속 내용도 읽을 것으로 보인다."
+            "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커에 네트워크 연결까지 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리하므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하다. 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
           },
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-            "cap": "ChatGPT Dots"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+            "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
           },
           {
             "t": "p",
-            "x": "OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 잇는 새 방식도 함께 드러났다. 코드에 있는 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현을 보면 휴대폰이 잠겨 있어도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있을 듯하다."
+            "x": "카메라가 사용자를 찍어 머리와 각 관절을 식별한다. 세트가 끝날 때마다 종합 리포트를 만들 수 있는데, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 들어간다."
           },
           {
             "t": "p",
-            "x": "실제로 어떻게 작동할지, 언제 나올지는 아직 알 수 없다."
+            "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대했다. 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+            "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
+          },
+          {
+            "t": "p",
+            "x": "Atom은 개인 맞춤 훈련 계획을 짤 때 AI에 크게 기대지만, 만들어진 계획을 직접 고칠 수는 없다. 10월 16일 기준 앱에 있는 운동은 총 1,006개였고, 그중 772개가 능동형 AI 추적을 지원했다."
+          },
+          {
+            "t": "p",
+            "x": "Atom 가격은 $239다. $299 번들을 고르면 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 기본 기능은 제대로 작동하지만, 가장 약한 부분은 구체적인 실시간 피드백이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ChatGPT on Android may soon\ncall, text and read your screen",
-          "body": "Unreleased code in ChatGPT for Android points to calls, texts, music control and screen reading, rivaling Gemini.",
-          "mini_headline": "ChatGPT Android eyes agent tools",
+          "headline": "BodyPark Atom counts reps\nbut lags on live feedback",
+          "body": "The magnetic-mount AI camera tracks form across 772 exercises and drafts plans, but its live feedback is weak.",
+          "mini_headline": "BodyPark Atom AI camera review",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "The BodyPark Atom is a small digital workout partner"
               },
               {
                 "t": "p",
-                "x": "According to Android Authority, an APK teardown of ChatGPT’s Android app version 1.2026.328 has revealed unreleased permission prompts covering actions like placing calls, reading and sending texts, controlling music, and looking at your screen."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT may be able to read recent calls, search contacts, place a call when you ask, and read or send messages. It could control music through Android’s notification access, with the ability to pause, resume, or change tracks. Like Gemini’s “Ask about screen” feature, it might also read what’s on your screen once the “Use screen and app data” option is turned on."
+                "x": "The BodyPark Atom is a small gadget with a display, camera, microphone, speaker, and network connectivity. It records and assesses your form and guides you through your workout. Because data is processed in the manufacturer's cloud, a Wi-Fi connection or smartphone hotspot is required, and the magnetic back makes it easy to attach the Atom to a rack."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "The workout analysis works very well overall"
               },
               {
                 "t": "p",
-                "x": "The teardown also suggests a new way to connect Dots, OpenAI’s always-on AI agents introduced in September, with Android through a dedicated Dot card. Code references “allowedWhileLocked” and “useDotAsAssistant” hint that a Dot could be accessed while the phone is locked and used as a default digital assistant."
+                "x": "A camera films you and identifies your head and individual joints. You can generate a comprehensive report for each set, complete with recorded video and optional motion-path overlays, plus graphs for vertical and horizontal motion."
               },
               {
                 "t": "p",
-                "x": "It is unclear exactly how these functions will work in practice and when they will arrive."
+                "x": "Live feedback was not entirely convincing in testing: the Atom tends to be overly lenient, for example failing to flag when you do not lower the bar far enough toward your chest during a bench press, and there is very little you can configure."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "You can also generate a training plan through the graphical interface"
+              },
+              {
+                "t": "p",
+                "x": "The Atom relies heavily on AI to generate personalized training plans, though a generated plan cannot be edited manually. The app listed 1,006 exercises in total as of October 16, with 772 supporting active AI tracking."
+              },
+              {
+                "t": "p",
+                "x": "The Atom costs $239; a $299 bundle adds the Tripod Dock, a tripod, a Pocket Bag, and 12 months of Pro membership. Verdict: it basically works, but is weakest when it comes to concrete live feedback."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
-          "body": "Android ChatGPT 코드에서 Gemini급 통화·문자·화면 기능이 나왔다.",
-          "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
+          "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
+          "body": "자석으로 붙이는 AI 카메라가 772개 운동을 추적하지만 실시간 피드백은 약하다.",
+          "mini_headline": "BodyPark Atom AI 카메라 리뷰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
               },
               {
                 "t": "p",
-                "x": "Android Authority가 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해해 보니 전화 걸기, 문자 읽기·보내기, 음악 제어, 화면 보기 같은 동작의 권한을 요청하는 미공개 문구가 나왔다."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT는 최근 통화 기록을 읽고 연락처를 검색하며, 요청을 받으면 전화를 걸고 메시지를 읽거나 보내게 될 전망이다. Android 알림 접근 권한으로 음악을 일시 정지하거나 다시 틀고 곡을 넘기는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면 속 내용도 읽을 것으로 보인다."
+                "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커에 네트워크 연결까지 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리하므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하다. 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 잇는 새 방식도 함께 드러났다. 코드에 있는 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현을 보면 휴대폰이 잠겨 있어도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있을 듯하다."
+                "x": "카메라가 사용자를 찍어 머리와 각 관절을 식별한다. 세트가 끝날 때마다 종합 리포트를 만들 수 있는데, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 들어간다."
               },
               {
                 "t": "p",
-                "x": "실제로 어떻게 작동할지, 언제 나올지는 아직 알 수 없다."
+                "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대했다. 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
+              },
+              {
+                "t": "p",
+                "x": "Atom은 개인 맞춤 훈련 계획을 짤 때 AI에 크게 기대지만, 만들어진 계획을 직접 고칠 수는 없다. 10월 16일 기준 앱에 있는 운동은 총 1,006개였고, 그중 772개가 능동형 AI 추적을 지원했다."
+              },
+              {
+                "t": "p",
+                "x": "Atom 가격은 $239다. $299 번들을 고르면 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 기본 기능은 제대로 작동하지만, 가장 약한 부분은 구체적인 실시간 피드백이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTが近く\nAndroidで通話・画面も",
-          "body": "Android版ChatGPTの未公開コードにGemini対抗の通話・画面読取機能がある。",
-          "mini_headline": "ChatGPT Android版にエージェント機能の兆し",
+          "headline": "BodyPark Atom\n回数は数えるが即時指導は弱い",
+          "body": "マグネット装着のAIカメラは772種目のフォームを追跡し計画も作るが、即時の指摘は弱い。",
+          "mini_headline": "BodyPark Atom AIカメラレビュー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atomは小さなデジタル運動パートナーだ"
               },
               {
                 "t": "p",
-                "x": "Android Authorityによると、ChatGPTのAndroidアプリ、バージョン1.2026.328のAPKを解析したところ、電話の発信、メッセージの読み取りと送信、音楽の操作、画面の閲覧といった動作に関する未公開の権限プロンプトが見つかった。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPTは最近の通話履歴の読み取り、連絡先の検索、依頼に応じた電話の発信、メッセージの読み取りや送信ができるようになる可能性がある。Androidの通知へのアクセスを通じて音楽を操作し、一時停止、再開、曲の切り替えもできるかもしれない。Geminiの「Ask about screen」機能のように、「Use screen and app data」オプションをオンにすれば画面に表示された内容を読み取ることもできそうだ。"
+                "x": "BodyPark Atomは、ディスプレイ、カメラ、マイク、スピーカー、ネットワーク接続を備えた小型ガジェットだ。フォームを記録・評価し、ワークアウトを案内する。データはメーカーのクラウドで処理されるため、Wi-Fi接続かスマートフォンのテザリングが必要で、背面がマグネットなのでAtomをラックに簡単に取り付けられる。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "ワークアウト分析は全体として非常によく機能する"
               },
               {
                 "t": "p",
-                "x": "解析からは、OpenAIが9月に発表した常時稼働型AIエージェントDotsを、専用のDotカードを通じてAndroidと連携させる新たな方法も示唆されている。コード内の「allowedWhileLocked」と「useDotAsAssistant」という記述は、スマートフォンのロック中でもDotにアクセスでき、Dotを標準のデジタルアシスタントとして使えることをうかがわせる。"
+                "x": "カメラがユーザーを撮影し、頭部と各関節を識別する。セットごとに包括的なレポートを作成でき、録画映像と任意の動作軌跡オーバーレイ、垂直・水平方向の動きのグラフが含まれる。"
               },
               {
                 "t": "p",
-                "x": "これらの機能が実際にどう動作し、いつ提供されるのかは明らかではない。"
+                "x": "テストでは、リアルタイムのフィードバックは十分に納得できるものではなかった。Atomは判定が甘くなりがちで、たとえばベンチプレスでバーを胸まで十分に下ろさなくても指摘しなかった。設定できる項目もごくわずかだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "グラフィカルなインターフェースからトレーニング計画も作成できる"
+              },
+              {
+                "t": "p",
+                "x": "Atomはパーソナライズされたトレーニングプランの生成をAIに大きく頼っているが、生成されたプランは手動で編集できない。アプリには10月16日時点で計1,006種目が登録され、そのうち772種目がAIによるアクティブなトラッキングに対応していた。"
+              },
+              {
+                "t": "p",
+                "x": "Atomの価格は$239で、$299のバンドルにはTripod Dock、三脚、Pocket Bag、12か月分のProメンバーシップが付く。結論として、基本的には機能するが、具体的なリアルタイムのフィードバックが最大の弱点である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT或将在\nAndroid上打电话读屏",
-          "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
-          "mini_headline": "ChatGPT Android版瞄准智能体功能",
+          "headline": "BodyPark Atom\n能计次数，实时反馈偏弱",
+          "body": "这款磁吸式AI摄像头可追踪772种动作姿态并生成计划，但实时反馈偏弱。",
+          "mini_headline": "BodyPark Atom AI摄像头评测",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atom是一款小巧的数字健身伙伴"
               },
               {
                 "t": "p",
-                "x": "据Android Authority报道，对ChatGPT Android应用1.2026.328版本的APK拆解发现了尚未发布的权限提示，涉及拨打电话、读取和发送短信、控制音乐以及查看屏幕等操作。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT或许能够读取最近通话记录、搜索联系人、按要求拨打电话，以及读取或发送消息。它还可能通过Android的通知访问权限控制音乐，实现暂停、继续播放或切换曲目。与Gemini的“Ask about screen”功能类似，在开启“Use screen and app data”选项后，它或许还能读取屏幕上的内容。"
+                "x": "BodyPark Atom是一款配备显示屏、摄像头、麦克风、扬声器和网络连接功能的小型设备，可记录并评估你的动作姿态，指导你完成训练。由于数据在厂商云端处理，需要Wi-Fi连接或智能手机热点；背部的磁吸设计让Atom可以轻松吸附在训练架上。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "训练分析整体表现非常出色"
               },
               {
                 "t": "p",
-                "x": "拆解还显示了一种新方式，可通过专用的Dot卡片将OpenAI在九月推出的常驻AI智能体Dots与Android连接。代码中的“allowedWhileLocked”和“useDotAsAssistant”暗示，Dot可在手机锁定时访问，并可用作默认数字助理。"
+                "x": "摄像头拍摄用户并识别头部和各个关节。每组训练都可生成一份完整报告，包含录制视频、可选的运动轨迹叠加层，以及垂直和水平运动曲线图。"
               },
               {
                 "t": "p",
-                "x": "这些功能在实际中究竟如何运作、何时推出，目前尚不清楚。"
+                "x": "测试中，实时反馈并不完全令人信服：Atom往往过于宽松，例如卧推时杠铃没有充分下放到胸前也不会提示，而且可供设置的选项非常少。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "也可以通过图形界面生成训练计划"
+              },
+              {
+                "t": "p",
+                "x": "Atom在生成个性化训练计划时高度依赖AI，但生成的计划无法手动编辑。截至10月16日，应用共收录1,006种动作，其中772种支持主动AI追踪。"
+              },
+              {
+                "t": "p",
+                "x": "Atom售价$239；$299套装另含Tripod Dock、三脚架、Pocket Bag以及12个月Pro会员。结论：基本可用，但最弱的一环是具体的实时反馈。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT podría llamar, escribir\ny leer tu pantalla en Android",
-          "body": "El código inédito de ChatGPT para Android apunta a llamadas, mensajes, música y lectura de pantalla, frente a Gemini.",
-          "mini_headline": "ChatGPT para Android apunta a funciones de agente",
+          "headline": "BodyPark Atom cuenta movimientos\npero flaquea en la guía en vivo",
+          "body": "La cámara magnética con AI sigue la técnica en 772 ejercicios y crea planes, pero su guía en vivo es débil.",
+          "mini_headline": "Análisis de la cámara con AI BodyPark Atom",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "El BodyPark Atom es un pequeño compañero digital de entrenamiento"
               },
               {
                 "t": "p",
-                "x": "Según Android Authority, un análisis del APK de la versión 1.2026.328 de la app de ChatGPT para Android ha revelado solicitudes de permisos no publicadas para acciones como hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver tu pantalla."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT podría leer las llamadas recientes, buscar contactos, hacer una llamada cuando se lo pidas y leer o enviar mensajes. Podría controlar la música mediante el acceso a notificaciones de Android, con la posibilidad de pausar, reanudar o cambiar de pista. Al igual que la función “Ask about screen” de Gemini, también podría leer lo que aparece en tu pantalla una vez activada la opción “Use screen and app data”."
+                "x": "El BodyPark Atom es un pequeño dispositivo con pantalla, cámara, micrófono, altavoz y conectividad de red. Graba y evalúa tu técnica y te guía durante el entrenamiento. Como los datos se procesan en la nube del fabricante, necesita conexión Wi-Fi o un punto de acceso del teléfono, y su parte trasera magnética facilita fijar el Atom a un rack."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "El análisis del entrenamiento funciona muy bien en general"
               },
               {
                 "t": "p",
-                "x": "El análisis también sugiere una nueva forma de conectar Dots, los agentes de AI siempre activos que OpenAI presentó en septiembre, con Android mediante una tarjeta Dot dedicada. Las referencias en el código “allowedWhileLocked” y “useDotAsAssistant” indican que se podría acceder a un Dot con el teléfono bloqueado y usarlo como asistente digital predeterminado."
+                "x": "Una cámara te graba e identifica tu cabeza y cada articulación. Puedes generar un informe completo de cada serie, con el video grabado y superposiciones opcionales de la trayectoria del movimiento, además de gráficos del movimiento vertical y horizontal."
               },
               {
                 "t": "p",
-                "x": "No está claro cómo funcionarán exactamente estas funciones en la práctica ni cuándo llegarán."
+                "x": "En las pruebas, la guía en vivo no resultó del todo convincente: el Atom tiende a ser demasiado permisivo y, por ejemplo, no avisa cuando no bajas la barra lo suficiente hacia el pecho en un press de banca; además, hay muy poco que se pueda configurar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "También puedes generar un plan de entrenamiento desde la interfaz gráfica"
+              },
+              {
+                "t": "p",
+                "x": "El Atom depende en gran medida de la AI para generar planes de entrenamiento personalizados, aunque un plan generado no se puede editar manualmente. Al 16 de octubre, la app incluía 1,006 ejercicios en total, de los cuales 772 admitían seguimiento activo con AI."
+              },
+              {
+                "t": "p",
+                "x": "El Atom cuesta $239; un paquete de $299 añade el Tripod Dock, un trípode, una Pocket Bag y 12 meses de membresía Pro. Veredicto: en lo básico funciona, pero su punto más débil es la guía concreta en vivo."
               }
             ]
           }
@@ -817,141 +735,181 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ChatGPT가 통화·문자\nAndroid 화면까지",
-          "body": "Android ChatGPT 코드에 Gemini급 통화·문자·화면 기능이 있다.",
-          "mini_headline": "ChatGPT Android, 에이전트 기능 노린다",
+          "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
+          "body": "자석으로 붙이는 AI 카메라로 772개 운동을 추적하지만 실시간 피드백은 약하다.",
+          "mini_headline": "BodyPark Atom AI 카메라 리뷰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
               },
               {
                 "t": "p",
-                "x": "Android Authority에 따르면 ChatGPT Android 앱 1.2026.328 버전의 APK를 분해 분석한 결과, 전화 걸기, 문자 읽기와 보내기, 음악 제어, 화면 보기 같은 동작에 대한 미공개 권한 요청 문구가 발견됐다."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT는 최근 통화 기록을 읽고, 연락처를 검색하고, 요청하면 전화를 걸고, 메시지를 읽거나 보낼 수 있게 될 전망이다. Android의 알림 접근 권한을 통해 음악을 일시 정지하거나 다시 재생하고 곡을 바꾸는 등 음악도 제어할 수 있다. Gemini의 “Ask about screen”(화면에 대해 묻기) 기능처럼 “Use screen and app data”(화면 및 앱 데이터 사용) 옵션을 켜면 화면에 표시된 내용도 읽을 수 있을 것으로 보인다."
+                "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커, 네트워크 연결 기능을 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리되므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하며, 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
               },
               {
                 "t": "p",
-                "x": "분해 분석에서는 OpenAI가 9월에 선보인 상시 작동 AI 에이전트 Dots를 전용 Dot 카드로 Android와 연결하는 새 방식도 드러났다. 코드 속 “allowedWhileLocked”와 “useDotAsAssistant”라는 표현은 휴대폰이 잠긴 상태에서도 Dot에 접근하고 Dot을 기본 디지털 비서로 쓸 수 있음을 시사한다."
+                "x": "카메라가 사용자를 촬영해 머리와 각 관절을 식별한다. 세트마다 종합 리포트를 만들 수 있으며, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 담긴다."
               },
               {
                 "t": "p",
-                "x": "이 기능들이 실제로 어떻게 작동할지, 언제 나올지는 아직 분명하지 않다."
+                "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대한 편이어서, 예컨대 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
+              },
+              {
+                "t": "p",
+                "x": "Atom은 개인 맞춤 훈련 계획을 만드는 데 AI에 크게 의존하지만, 생성된 계획은 직접 수정할 수 없다. 앱에는 10월 16일 기준 총 1,006개 운동이 있었고, 그중 772개가 능동형 AI 추적을 지원했다."
+              },
+              {
+                "t": "p",
+                "x": "Atom 가격은 $239이며, $299 번들에는 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 결론적으로 기본 기능은 작동하지만, 구체적인 실시간 피드백이 가장 약하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTが近く\nAndroidで通話・画面も",
-          "body": "Android版ChatGPTの未公開コードにGemini対抗の通話・画面読取機能がある。",
-          "mini_headline": "ChatGPT Android版にエージェント機能の兆し",
+          "headline": "BodyPark Atom\n回数は数えるが即時指導は弱い",
+          "body": "マグネット装着のAIカメラは772種目のフォームを追跡し計画も作るが、即時の指摘は弱い。",
+          "mini_headline": "BodyPark Atom AIカメラレビュー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atomは小さなデジタル運動パートナーだ"
               },
               {
                 "t": "p",
-                "x": "Android Authorityによると、ChatGPTのAndroidアプリ、バージョン1.2026.328のAPKを解析したところ、電話の発信、メッセージの読み取りと送信、音楽の操作、画面の閲覧といった動作に関する未公開の権限プロンプトが見つかった。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPTは最近の通話履歴の読み取り、連絡先の検索、依頼に応じた電話の発信、メッセージの読み取りや送信ができるようになる可能性がある。Androidの通知へのアクセスを通じて音楽を操作し、一時停止、再開、曲の切り替えもできるかもしれない。Geminiの「Ask about screen」機能のように、「Use screen and app data」オプションをオンにすれば画面に表示された内容を読み取ることもできそうだ。"
+                "x": "BodyPark Atomは、ディスプレイ、カメラ、マイク、スピーカー、ネットワーク接続を備えた小型ガジェットだ。フォームを記録・評価し、ワークアウトを案内する。データはメーカーのクラウドで処理されるため、Wi-Fi接続かスマートフォンのテザリングが必要で、背面がマグネットなのでAtomをラックに簡単に取り付けられる。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "ワークアウト分析は全体として非常によく機能する"
               },
               {
                 "t": "p",
-                "x": "解析からは、OpenAIが9月に発表した常時稼働型AIエージェントDotsを、専用のDotカードを通じてAndroidと連携させる新たな方法も示唆されている。コード内の「allowedWhileLocked」と「useDotAsAssistant」という記述は、スマートフォンのロック中でもDotにアクセスでき、Dotを標準のデジタルアシスタントとして使えることをうかがわせる。"
+                "x": "カメラがユーザーを撮影し、頭部と各関節を識別する。セットごとに包括的なレポートを作成でき、録画映像と任意の動作軌跡オーバーレイ、垂直・水平方向の動きのグラフが含まれる。"
               },
               {
                 "t": "p",
-                "x": "これらの機能が実際にどう動作し、いつ提供されるのかは明らかではない。"
+                "x": "テストでは、リアルタイムのフィードバックは十分に納得できるものではなかった。Atomは判定が甘くなりがちで、たとえばベンチプレスでバーを胸まで十分に下ろさなくても指摘しなかった。設定できる項目もごくわずかだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "グラフィカルなインターフェースからトレーニング計画も作成できる"
+              },
+              {
+                "t": "p",
+                "x": "Atomはパーソナライズされたトレーニングプランの生成をAIに大きく頼っているが、生成されたプランは手動で編集できない。アプリには10月16日時点で計1,006種目が登録され、そのうち772種目がAIによるアクティブなトラッキングに対応していた。"
+              },
+              {
+                "t": "p",
+                "x": "Atomの価格は$239で、$299のバンドルにはTripod Dock、三脚、Pocket Bag、12か月分のProメンバーシップが付く。結論として、基本的には機能するが、具体的なリアルタイムのフィードバックが最大の弱点である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT或将在\nAndroid上打电话读屏",
-          "body": "Android版ChatGPT未发布代码指向通话、短信、音乐控制和读屏，对标Gemini。",
-          "mini_headline": "ChatGPT Android版瞄准智能体功能",
+          "headline": "BodyPark Atom\n能计次数，实时反馈偏弱",
+          "body": "这款磁吸式AI摄像头可追踪772种动作姿态并生成计划，但实时反馈偏弱。",
+          "mini_headline": "BodyPark Atom AI摄像头评测",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "BodyPark Atom是一款小巧的数字健身伙伴"
               },
               {
                 "t": "p",
-                "x": "据Android Authority报道，对ChatGPT Android应用1.2026.328版本的APK拆解发现了尚未发布的权限提示，涉及拨打电话、读取和发送短信、控制音乐以及查看屏幕等操作。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT或许能够读取最近通话记录、搜索联系人、按要求拨打电话，以及读取或发送消息。它还可能通过Android的通知访问权限控制音乐，实现暂停、继续播放或切换曲目。与Gemini的“Ask about screen”功能类似，在开启“Use screen and app data”选项后，它或许还能读取屏幕上的内容。"
+                "x": "BodyPark Atom是一款配备显示屏、摄像头、麦克风、扬声器和网络连接功能的小型设备，可记录并评估你的动作姿态，指导你完成训练。由于数据在厂商云端处理，需要Wi-Fi连接或智能手机热点；背部的磁吸设计让Atom可以轻松吸附在训练架上。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "训练分析整体表现非常出色"
               },
               {
                 "t": "p",
-                "x": "拆解还显示了一种新方式，可通过专用的Dot卡片将OpenAI在九月推出的常驻AI智能体Dots与Android连接。代码中的“allowedWhileLocked”和“useDotAsAssistant”暗示，Dot可在手机锁定时访问，并可用作默认数字助理。"
+                "x": "摄像头拍摄用户并识别头部和各个关节。每组训练都可生成一份完整报告，包含录制视频、可选的运动轨迹叠加层，以及垂直和水平运动曲线图。"
               },
               {
                 "t": "p",
-                "x": "这些功能在实际中究竟如何运作、何时推出，目前尚不清楚。"
+                "x": "测试中，实时反馈并不完全令人信服：Atom往往过于宽松，例如卧推时杠铃没有充分下放到胸前也不会提示，而且可供设置的选项非常少。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "也可以通过图形界面生成训练计划"
+              },
+              {
+                "t": "p",
+                "x": "Atom在生成个性化训练计划时高度依赖AI，但生成的计划无法手动编辑。截至10月16日，应用共收录1,006种动作，其中772种支持主动AI追踪。"
+              },
+              {
+                "t": "p",
+                "x": "Atom售价$239；$299套装另含Tripod Dock、三脚架、Pocket Bag以及12个月Pro会员。结论：基本可用，但最弱的一环是具体的实时反馈。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT podría llamar, escribir\ny leer tu pantalla en Android",
-          "body": "El código inédito de ChatGPT para Android apunta a llamadas, mensajes, música y lectura de pantalla, frente a Gemini.",
-          "mini_headline": "ChatGPT para Android apunta a funciones de agente",
+          "headline": "BodyPark Atom cuenta movimientos\npero flaquea en la guía en vivo",
+          "body": "La cámara magnética con AI sigue la técnica en 772 ejercicios y crea planes, pero su guía en vivo es débil.",
+          "mini_headline": "Análisis de la cámara con AI BodyPark Atom",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+                "cap": "El BodyPark Atom es un pequeño compañero digital de entrenamiento"
               },
               {
                 "t": "p",
-                "x": "Según Android Authority, un análisis del APK de la versión 1.2026.328 de la app de ChatGPT para Android ha revelado solicitudes de permisos no publicadas para acciones como hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver tu pantalla."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT podría leer las llamadas recientes, buscar contactos, hacer una llamada cuando se lo pidas y leer o enviar mensajes. Podría controlar la música mediante el acceso a notificaciones de Android, con la posibilidad de pausar, reanudar o cambiar de pista. Al igual que la función “Ask about screen” de Gemini, también podría leer lo que aparece en tu pantalla una vez activada la opción “Use screen and app data”."
+                "x": "El BodyPark Atom es un pequeño dispositivo con pantalla, cámara, micrófono, altavoz y conectividad de red. Graba y evalúa tu técnica y te guía durante el entrenamiento. Como los datos se procesan en la nube del fabricante, necesita conexión Wi-Fi o un punto de acceso del teléfono, y su parte trasera magnética facilita fijar el Atom a un rack."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ChatGPT-Dots.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "ChatGPT Dots"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+                "cap": "El análisis del entrenamiento funciona muy bien en general"
               },
               {
                 "t": "p",
-                "x": "El análisis también sugiere una nueva forma de conectar Dots, los agentes de AI siempre activos que OpenAI presentó en septiembre, con Android mediante una tarjeta Dot dedicada. Las referencias en el código “allowedWhileLocked” y “useDotAsAssistant” indican que se podría acceder a un Dot con el teléfono bloqueado y usarlo como asistente digital predeterminado."
+                "x": "Una cámara te graba e identifica tu cabeza y cada articulación. Puedes generar un informe completo de cada serie, con el video grabado y superposiciones opcionales de la trayectoria del movimiento, además de gráficos del movimiento vertical y horizontal."
               },
               {
                 "t": "p",
-                "x": "No está claro cómo funcionarán exactamente estas funciones en la práctica ni cuándo llegarán."
+                "x": "En las pruebas, la guía en vivo no resultó del todo convincente: el Atom tiende a ser demasiado permisivo y, por ejemplo, no avisa cuando no bajas la barra lo suficiente hacia el pecho en un press de banca; además, hay muy poco que se pueda configurar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+                "cap": "También puedes generar un plan de entrenamiento desde la interfaz gráfica"
+              },
+              {
+                "t": "p",
+                "x": "El Atom depende en gran medida de la AI para generar planes de entrenamiento personalizados, aunque un plan generado no se puede editar manualmente. Al 16 de octubre, la app incluía 1,006 ejercicios en total, de los cuales 772 admitían seguimiento activo con AI."
+              },
+              {
+                "t": "p",
+                "x": "El Atom cuesta $239; un paquete de $299 añade el Tripod Dock, un trípode, una Pocket Bag y 12 meses de membresía Pro. Veredicto: en lo básico funciona, pero su punto más débil es la guía concreta en vivo."
               }
             ]
           }
@@ -959,287 +917,15 @@
       }
     },
     {
-      "id": "lenovo-chatgpt-preload-windows",
+      "id": "ai-notetaking-earbuds-explainer",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
-      "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 따라온다.",
-      "mini_headline": "Lenovo, ChatGPT 기본 탑재",
+      "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
+      "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 팔기 시작했다.",
+      "mini_headline": "AI 필기 이어버드의 작동 원리",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
-      "accent": "#2ec5c5",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-          },
-          {
-            "t": "p",
-            "x": "OpenAI가 고객센터 문서를 올려 ChatGPT Business 프로모션을 소개했다. ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs용이다. 어떤 모델과 지역이 해당하는지는 문서에 없고, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에 나타날 수도 있다."
-          },
-          {
-            "t": "p",
-            "x": "혜택은 두 가지이며 워크스페이스당 하나만 받을 수 있다. 기존 ChatGPT Business 워크스페이스가 사전 설치 앱으로 로그인하면 총 $100를 받는다. 사전 설치 앱에서 새로 만든 워크스페이스는 처음 90일 동안 산 대상 좌석마다 $100씩 받는다."
-          },
-          {
-            "t": "p",
-            "x": "프로모션 크레딧은 지급 후 60일 안에 써야 한다. 구독료를 깎는 데는 쓸 수 없고 API 크레딧도 주지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하다. Lenovo 기기에 ChatGPT를 직접 깔아서는 자격이 생기지 않는다. ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 OpenAI는 밝히지 않았다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Lenovo PCs now ship\nwith ChatGPT preinstalled",
-          "body": "Select Lenovo Windows 11 PCs ship with ChatGPT, and OpenAI adds $100 in Business credits per workspace or new seat.",
-          "mini_headline": "Lenovo preloads ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI has published a help center article detailing a ChatGPT Business promotion for eligible Lenovo Windows PCs that come with the ChatGPT desktop app preinstalled. The article does not list eligible models or regions, and Lenovo has not commented. The app may also appear in Lenovo Now or Lenovo Vantage."
-              },
-              {
-                "t": "p",
-                "x": "A workspace can receive only one of two offers. Existing ChatGPT Business workspaces that sign in through the preinstalled app get $100 in total. New workspaces created from the preinstalled app can receive $100 for each qualifying seat purchased during the first 90 days."
-              },
-              {
-                "t": "p",
-                "x": "Promotional credits must be used within 60 days of being added. They do not reduce subscription fees and do not provide API credits. Both offers require ChatGPT desktop app version 26.1117.31558 or later, and installing ChatGPT yourself on a Lenovo device does not establish eligibility. OpenAI has not said how many Lenovo PCs ship with ChatGPT preinstalled."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
-          "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 따라온다.",
-          "mini_headline": "Lenovo, ChatGPT 기본 탑재",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 고객센터 문서를 올려 ChatGPT Business 프로모션을 소개했다. ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs용이다. 어떤 모델과 지역이 해당하는지는 문서에 없고, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에 나타날 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "혜택은 두 가지이며 워크스페이스당 하나만 받을 수 있다. 기존 ChatGPT Business 워크스페이스가 사전 설치 앱으로 로그인하면 총 $100를 받는다. 사전 설치 앱에서 새로 만든 워크스페이스는 처음 90일 동안 산 대상 좌석마다 $100씩 받는다."
-              },
-              {
-                "t": "p",
-                "x": "프로모션 크레딧은 지급 후 60일 안에 써야 한다. 구독료를 깎는 데는 쓸 수 없고 API 크레딧도 주지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하다. Lenovo 기기에 ChatGPT를 직접 깔아서는 자격이 생기지 않는다. ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 OpenAI는 밝히지 않았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Lenovo PCsに\nChatGPTを標準搭載",
-          "body": "Lenovo Windows 11 PCsにChatGPT搭載、$100特典も付く。",
-          "mini_headline": "Lenovo、ChatGPTをプリインストール",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは、ChatGPTデスクトップアプリがプリインストールされた対象のLenovo Windows PCs向けChatGPT Businessプロモーションを説明するヘルプセンター記事を公開した。記事には対象モデルや地域が記載されておらず、Lenovoはコメントしていない。アプリはLenovo NowやLenovo Vantageに表示される場合もある。"
-              },
-              {
-                "t": "p",
-                "x": "一つのワークスペースが受けられるのは、二つの特典のうち一つだけだ。既存のChatGPT Businessワークスペースがプリインストールアプリからサインインすると、合計$100が付与される。プリインストールアプリから新規作成したワークスペースは、最初の90日間に購入した対象シートごとに$100を受け取れる。"
-              },
-              {
-                "t": "p",
-                "x": "プロモーションクレジットは付与から60日以内に使う必要がある。サブスクリプション料金の割引には使えず、APIクレジットも提供されない。いずれの特典もChatGPTデスクトップアプリのバージョン26.1117.31558以降が必要で、Lenovoデバイスに自分でChatGPTをインストールしても対象にはならない。OpenAIは、ChatGPTがプリインストールされて出荷されるLenovo PCsの台数を明らかにしていない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Lenovo PCs开始\n预装ChatGPT出货",
-          "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
-          "mini_headline": "Lenovo预装ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI发布了一篇帮助中心文章，详细介绍面向预装ChatGPT桌面应用的合格Lenovo Windows PCs的ChatGPT Business促销活动。文章未列出符合条件的机型或地区，Lenovo也未置评。该应用也可能出现在Lenovo Now或Lenovo Vantage中。"
-              },
-              {
-                "t": "p",
-                "x": "每个工作区只能获得两项优惠中的一项。通过预装应用登录的现有ChatGPT Business工作区总共可获得$100。通过预装应用新建的工作区，在前90天内每购买一个符合条件的席位可获得$100。"
-              },
-              {
-                "t": "p",
-                "x": "促销额度须在到账后60天内使用。它们不能抵扣订阅费用，也不提供API额度。两项优惠均要求ChatGPT桌面应用版本为26.1117.31558或更高，在Lenovo设备上自行安装ChatGPT并不能获得资格。OpenAI未透露有多少台Lenovo PCs预装ChatGPT出货。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Los PCs de Lenovo ya vienen\ncon ChatGPT preinstalado",
-          "body": "Unos PCs Lenovo Windows 11 traen ChatGPT y OpenAI da $100 en créditos Business por espacio de trabajo o puesto nuevo.",
-          "mini_headline": "Lenovo preinstala ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI ha publicado un artículo en su centro de ayuda que detalla una promoción de ChatGPT Business para PCs Lenovo con Windows elegibles que traen preinstalada la app de escritorio de ChatGPT. El artículo no indica qué modelos ni regiones son elegibles, y Lenovo no ha hecho comentarios. La app también puede aparecer en Lenovo Now o Lenovo Vantage."
-              },
-              {
-                "t": "p",
-                "x": "Un espacio de trabajo solo puede recibir una de dos ofertas. Los espacios de trabajo de ChatGPT Business existentes que inicien sesión a través de la app preinstalada reciben $100 en total. Los nuevos espacios de trabajo creados desde la app preinstalada pueden recibir $100 por cada puesto elegible comprado durante los primeros 90 días."
-              },
-              {
-                "t": "p",
-                "x": "Los créditos promocionales deben usarse dentro de los 60 días posteriores a su abono. No reducen las cuotas de suscripción ni otorgan créditos de API. Ambas ofertas requieren la versión 26.1117.31558 o posterior de la app de escritorio de ChatGPT, e instalar ChatGPT por cuenta propia en un dispositivo Lenovo no otorga elegibilidad. OpenAI no ha dicho cuántos PCs Lenovo se venden con ChatGPT preinstalado."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Lenovo PCs에\nChatGPT 기본 탑재",
-          "body": "Lenovo Windows 11 PCs에 ChatGPT·$100 크레딧이 붙는다.",
-          "mini_headline": "Lenovo, ChatGPT 기본 탑재",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 ChatGPT 데스크톱 앱이 사전 설치된 대상 Lenovo Windows PCs를 위한 ChatGPT Business 프로모션을 소개하는 고객센터 문서를 게시했다. 문서에는 대상 모델이나 지역이 나와 있지 않으며, Lenovo는 입장을 밝히지 않았다. 앱은 Lenovo Now나 Lenovo Vantage에도 표시될 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "워크스페이스 하나는 두 가지 혜택 중 하나만 받을 수 있다. 사전 설치된 앱으로 로그인하는 기존 ChatGPT Business 워크스페이스는 총 $100를 받는다. 사전 설치된 앱에서 새로 만든 워크스페이스는 처음 90일 동안 구매한 대상 좌석마다 $100를 받을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "프로모션 크레딧은 지급 후 60일 이내에 사용해야 한다. 크레딧으로 구독료를 낮출 수는 없고 API 크레딧도 제공되지 않는다. 두 혜택 모두 ChatGPT 데스크톱 앱 26.1117.31558 버전 이상이 필요하며, Lenovo 기기에 ChatGPT를 직접 설치해서는 자격이 생기지 않는다. OpenAI는 ChatGPT가 사전 설치된 Lenovo PCs가 몇 대인지 밝히지 않았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Lenovo PCsに\nChatGPTを標準搭載",
-          "body": "Lenovo Windows 11 PCsにChatGPT搭載、$100特典も付く。",
-          "mini_headline": "Lenovo、ChatGPTをプリインストール",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは、ChatGPTデスクトップアプリがプリインストールされた対象のLenovo Windows PCs向けChatGPT Businessプロモーションを説明するヘルプセンター記事を公開した。記事には対象モデルや地域が記載されておらず、Lenovoはコメントしていない。アプリはLenovo NowやLenovo Vantageに表示される場合もある。"
-              },
-              {
-                "t": "p",
-                "x": "一つのワークスペースが受けられるのは、二つの特典のうち一つだけだ。既存のChatGPT Businessワークスペースがプリインストールアプリからサインインすると、合計$100が付与される。プリインストールアプリから新規作成したワークスペースは、最初の90日間に購入した対象シートごとに$100を受け取れる。"
-              },
-              {
-                "t": "p",
-                "x": "プロモーションクレジットは付与から60日以内に使う必要がある。サブスクリプション料金の割引には使えず、APIクレジットも提供されない。いずれの特典もChatGPTデスクトップアプリのバージョン26.1117.31558以降が必要で、Lenovoデバイスに自分でChatGPTをインストールしても対象にはならない。OpenAIは、ChatGPTがプリインストールされて出荷されるLenovo PCsの台数を明らかにしていない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Lenovo PCs开始\n预装ChatGPT出货",
-          "body": "Lenovo Windows 11 PCs预装ChatGPT，OpenAI送$100额度。",
-          "mini_headline": "Lenovo预装ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI发布了一篇帮助中心文章，详细介绍面向预装ChatGPT桌面应用的合格Lenovo Windows PCs的ChatGPT Business促销活动。文章未列出符合条件的机型或地区，Lenovo也未置评。该应用也可能出现在Lenovo Now或Lenovo Vantage中。"
-              },
-              {
-                "t": "p",
-                "x": "每个工作区只能获得两项优惠中的一项。通过预装应用登录的现有ChatGPT Business工作区总共可获得$100。通过预装应用新建的工作区，在前90天内每购买一个符合条件的席位可获得$100。"
-              },
-              {
-                "t": "p",
-                "x": "促销额度须在到账后60天内使用。它们不能抵扣订阅费用，也不提供API额度。两项优惠均要求ChatGPT桌面应用版本为26.1117.31558或更高，在Lenovo设备上自行安装ChatGPT并不能获得资格。OpenAI未透露有多少台Lenovo PCs预装ChatGPT出货。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Los PCs de Lenovo ya vienen\ncon ChatGPT preinstalado",
-          "body": "Unos PCs Lenovo Windows 11 traen ChatGPT y OpenAI da $100 en créditos Business por espacio de trabajo o puesto nuevo.",
-          "mini_headline": "Lenovo preinstala ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Lenovo-ChatGPT42.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI ha publicado un artículo en su centro de ayuda que detalla una promoción de ChatGPT Business para PCs Lenovo con Windows elegibles que traen preinstalada la app de escritorio de ChatGPT. El artículo no indica qué modelos ni regiones son elegibles, y Lenovo no ha hecho comentarios. La app también puede aparecer en Lenovo Now o Lenovo Vantage."
-              },
-              {
-                "t": "p",
-                "x": "Un espacio de trabajo solo puede recibir una de dos ofertas. Los espacios de trabajo de ChatGPT Business existentes que inicien sesión a través de la app preinstalada reciben $100 en total. Los nuevos espacios de trabajo creados desde la app preinstalada pueden recibir $100 por cada puesto elegible comprado durante los primeros 90 días."
-              },
-              {
-                "t": "p",
-                "x": "Los créditos promocionales deben usarse dentro de los 60 días posteriores a su abono. No reducen las cuotas de suscripción ni otorgan créditos de API. Ambas ofertas requieren la versión 26.1117.31558 o posterior de la app de escritorio de ChatGPT, e instalar ChatGPT por cuenta propia en un dispositivo Lenovo no otorga elegibilidad. OpenAI no ha dicho cuántos PCs Lenovo se venden con ChatGPT preinstalado."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "coloros17-ai-subscription-oneplus",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
-      "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
-      "mini_headline": "ColorOS 17 AI 유료화 가능성",
-      "tool": "Gadgets",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
       "accent": "#f5a623",
       "motif": "headset",
       "full": {
@@ -1247,179 +933,263 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+            "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
           },
           {
             "t": "p",
-            "x": "OnePlus는 최근 ColorOS 17 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량이 바닥나면 돈을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물을 보면 OPPO가 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
+            "x": "Plaud와 Anker가 나란히 AI-generated 전사 기능을 갖춘 이어버드형 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음하는 방식은 몇 군데 중요하게 다르다."
+          },
+          {
+            "t": "p",
+            "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 들어 있다. 충전 케이스 마이크로 오디오를 녹음하면 Anker가 전사하고 요약해 Soundcore 앱에 띄워준다. 영상 통화나 전화 통화 오디오는 녹음하지 못한다."
           },
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-            "cap": "@_techibee / X"
+            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+            "cap": "테이블 위에 놓인 Plaud One 케이스."
           },
           {
             "t": "p",
-            "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 함께 쓰인다고 한다. Basic으로는 Photo Agent 약 50회 또는 번역 100분, Pro로는 125회 또는 250분, Ultra로는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하고 유효기간은 일 년이다. 기간 한정으로 일 년간 매달 10,000 크레딧도 무료로 준다."
+            "x": "Plaud One은 충전 케이스 마이크와 이어버드 내장 마이크를 오디오 소스로 함께 쓴다. 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 낀 채 녹음하면 된다."
           },
           {
             "t": "p",
-            "x": "ColorOS 17의 나머지 AI 기능은 적어도 당분간 무료일 수 있다. OnePlus와 OPPO 어느 쪽도 출시를 공식 발표하거나 다른 지역 요금을 확인해 주지 않았다."
+            "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델을 쓰지 않고 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰 없이도 쓸 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+            "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
+          },
+          {
+            "t": "p",
+            "x": "Anker의 무료 Starter Plan은 24개월간 매달 120분 전사를 제공하고, Plaud의 Starter Plan에는 매달 300분이 들어 있다. 동의 없는 녹음은 여전히 걱정거리이고, 법적 책임은 착용자가 진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OnePlus may start charging\nfor ColorOS 17 AI features",
-          "body": "An X post outlines credit-based Oppo ColorOS 17 AI tiers at about Rs 289 to Rs 959 a month in India.",
-          "mini_headline": "ColorOS 17 AI may go paid",
+          "headline": "How AI note-taking earbuds\nturn talk into transcripts",
+          "body": "Plaud and Anker sell earbud-shaped AI recorders, and Anker puts its note-taker mic in the charging case.",
+          "mini_headline": "How AI note-taking earbuds work",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "A woman wearing the Soundcore Liberty 5 Pro Max."
               },
               {
                 "t": "p",
-                "x": "OnePlus recently confirmed that it will start imposing usage limits on some AI features in ColorOS 17, with a free allowance after which users can pay for more or wait for a reset. According to a post on X by user Ashok Mor, OPPO has started offering subscription-based AI plans for ColorOS 17 in India: Basic at Rs. 289/month (~$3) for 20,000 credits, Pro at Rs. 579/month (~$6) for 50,000 credits, and Ultra at Rs. 959/month (~$10) for 100,000 credits."
+                "x": "Both Plaud and Anker have started exploring earbud-shaped devices that offer access to AI-generated transcriptions. How these devices convert your audio into text is the same, but how they record does differ in some key ways."
+              },
+              {
+                "t": "p",
+                "x": "Anker's Soundcore Liberty 5 Pro Max has an AI Note-Taker that uses a microphone in the charging case to record audio that Anker then transcribes, summarizes and displays in the Soundcore app. It can't capture audio from video calls and phone calls."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "The Plaud One case on a table."
               },
               {
                 "t": "p",
-                "x": "Credits are reportedly shared across Live Translation, AI Photo Agent, and Transcription. Basic gets roughly 50 Photo Agent uses or 100 minutes of translation, Pro 125 uses or 250 minutes, and Ultra around 250 uses or 500 minutes. Top-up packs start at Rs. 189 (~$2) for 10,000 credits, valid for one year, and a limited-time offer gives 10,000 free credits per month for one year."
+                "x": "The Plaud One combines two audio sources: the microphones on the charging case and those built into the earbuds, so you can set the case on a table for a meeting or wear the earbuds to capture a video call."
               },
               {
                 "t": "p",
-                "x": "Other ColorOS 17 AI features could remain free, at least for now. Neither OnePlus nor OPPO has officially announced a rollout or confirmed pricing for other regions."
+                "x": "Rather than local models like OpenAI's Whisper, both transfer recordings to the cloud to be transcribed. The Plaud One supports 4G LTE, so it doesn't need a smartphone."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Someone holding the Plaud One charging case next to a smartphone displaying the Plaud app."
+              },
+              {
+                "t": "p",
+                "x": "Anker's free Starter Plan covers 120 minutes of transcription per month for 24 months; Plaud's Starter Plan includes 300 minutes per month. Recording without consent remains a concern, putting the legal burden on the person wearing them."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
-          "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
-          "mini_headline": "ColorOS 17 AI 유료화 가능성",
+          "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
+          "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 팔기 시작했다.",
+          "mini_headline": "AI 필기 이어버드의 작동 원리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
               },
               {
                 "t": "p",
-                "x": "OnePlus는 최근 ColorOS 17 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량이 바닥나면 돈을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물을 보면 OPPO가 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
+                "x": "Plaud와 Anker가 나란히 AI-generated 전사 기능을 갖춘 이어버드형 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음하는 방식은 몇 군데 중요하게 다르다."
+              },
+              {
+                "t": "p",
+                "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 들어 있다. 충전 케이스 마이크로 오디오를 녹음하면 Anker가 전사하고 요약해 Soundcore 앱에 띄워준다. 영상 통화나 전화 통화 오디오는 녹음하지 못한다."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "테이블 위에 놓인 Plaud One 케이스."
               },
               {
                 "t": "p",
-                "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 함께 쓰인다고 한다. Basic으로는 Photo Agent 약 50회 또는 번역 100분, Pro로는 125회 또는 250분, Ultra로는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하고 유효기간은 일 년이다. 기간 한정으로 일 년간 매달 10,000 크레딧도 무료로 준다."
+                "x": "Plaud One은 충전 케이스 마이크와 이어버드 내장 마이크를 오디오 소스로 함께 쓴다. 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 낀 채 녹음하면 된다."
               },
               {
                 "t": "p",
-                "x": "ColorOS 17의 나머지 AI 기능은 적어도 당분간 무료일 수 있다. OnePlus와 OPPO 어느 쪽도 출시를 공식 발표하거나 다른 지역 요금을 확인해 주지 않았다."
+                "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델을 쓰지 않고 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰 없이도 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
+              },
+              {
+                "t": "p",
+                "x": "Anker의 무료 Starter Plan은 24개월간 매달 120분 전사를 제공하고, Plaud의 Starter Plan에는 매달 300분이 들어 있다. 동의 없는 녹음은 여전히 걱정거리이고, 법적 책임은 착용자가 진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ColorOS 17のAI\nOnePlusが有料化か",
-          "body": "X投稿ではOppoのColorOS 17 AIはインドで月約Rs 289〜Rs 959だ。",
-          "mini_headline": "ColorOS 17のAIが有料化か",
+          "headline": "AI議事録イヤホンは\n会話をどう文字にするか",
+          "body": "PlaudとAnkerがイヤホン型AIレコーダーを売り、Ankerはケースにマイクを置く。",
+          "mini_headline": "AI議事録イヤホンの仕組み",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Soundcore Liberty 5 Pro Maxを装着した女性。"
               },
               {
                 "t": "p",
-                "x": "OnePlusは最近、ColorOS 17の一部AI機能に利用上限を設けると認めた。無料枠を使い切った後は、追加料金を払うかリセットを待つことになる。XユーザーのAshok Morの投稿によると、OPPOはインドでColorOS 17向けのサブスクリプション型AIプランの提供を始めた。Basicは月Rs. 289(~$3)で20,000クレジット、Proは月Rs. 579(~$6)で50,000クレジット、Ultraは月Rs. 959(~$10)で100,000クレジットだ。"
+                "x": "PlaudとAnkerはいずれも、AI-generatedの文字起こしを利用できるイヤホン型デバイスに取り組み始めている。音声をテキストに変換する仕組みは同じだが、録音の方法にはいくつか重要な違いがある。"
+              },
+              {
+                "t": "p",
+                "x": "AnkerのSoundcore Liberty 5 Pro Maxには「AI Note-Taker」があり、充電ケースのマイクで音声を録音し、Ankerがそれを文字起こし・要約してSoundcoreアプリに表示する。ビデオ通話や電話の音声は録音できない。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "テーブルに置かれたPlaud Oneのケース。"
               },
               {
                 "t": "p",
-                "x": "クレジットはLive Translation、AI Photo Agent、Transcriptionで共有されるという。BasicではPhoto Agentを約50回または翻訳を100分、Proでは125回または250分、Ultraでは約250回または500分使える。追加パックは10,000クレジットでRs. 189(~$2)からで、有効期間は一年だ。期間限定で、一年間にわたり毎月10,000クレジットが無料で付与される。"
+                "x": "Plaud Oneは、充電ケースのマイクとイヤホン内蔵のマイクという二つの音声ソースを組み合わせる。会議ではケースをテーブルに置き、ビデオ通話ではイヤホンを装着して録音できる。"
               },
               {
                 "t": "p",
-                "x": "ColorOS 17のその他のAI機能は、少なくとも当面は無料のままとなる可能性がある。OnePlusもOPPOも提供開始を正式に発表しておらず、他地域の価格も明らかにしていない。"
+                "x": "どちらもOpenAIのWhisperのようなローカルモデルではなく、録音をクラウドに送って文字起こしする。Plaud Oneは4G LTEに対応しているため、スマートフォンを必要としない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Plaudアプリを表示したスマートフォンの横でPlaud Oneの充電ケースを持つ人。"
+              },
+              {
+                "t": "p",
+                "x": "Ankerの無料Starter Planは24か月間、毎月120分の文字起こしを提供し、PlaudのStarter Planには毎月300分が含まれる。同意なき録音は依然として懸念材料で、法的な責任は装着する本人が負うことになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ColorOS 17 AI\nOnePlus或将收费",
-          "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
-          "mini_headline": "ColorOS 17 AI或将收费",
+          "headline": "AI记录耳机如何\n把对话变成文字",
+          "body": "Plaud和Anker推出耳机形态的AI录音设备，Anker把记录麦克风放在充电盒里。",
+          "mini_headline": "AI记录耳机的工作原理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "一位佩戴Soundcore Liberty 5 Pro Max的女性。"
               },
               {
                 "t": "p",
-                "x": "OnePlus近日确认，将开始对ColorOS 17中的部分AI功能设置使用上限：免费额度用完后，用户可付费购买更多，或等待额度重置。根据X用户Ashok Mor发布的帖子，OPPO已开始在印度为ColorOS 17提供订阅制AI套餐：Basic每月Rs. 289（~$3），含20,000积分；Pro每月Rs. 579（~$6），含50,000积分；Ultra每月Rs. 959（~$10），含100,000积分。"
+                "x": "Plaud和Anker都已开始探索耳机形态的设备，提供AI-generated转写功能。这些设备把音频转换成文字的方式相同，但录音方式在几个关键方面有所不同。"
+              },
+              {
+                "t": "p",
+                "x": "Anker的Soundcore Liberty 5 Pro Max配有AI Note-Taker，通过充电盒中的麦克风录音，再由Anker完成转写和摘要，并在Soundcore应用中显示。它无法录制视频通话和电话通话的音频。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "放在桌上的Plaud One充电盒。"
               },
               {
                 "t": "p",
-                "x": "据报道，积分在Live Translation、AI Photo Agent和Transcription之间共享。Basic大约可使用Photo Agent 50次或翻译100分钟，Pro为125次或250分钟，Ultra约为250次或500分钟。充值包起价Rs. 189（~$2），含10,000积分，有效期一年；另有限时优惠，一年内每月赠送10,000免费积分。"
+                "x": "Plaud One结合了两种音频来源：充电盒上的麦克风和耳机内置的麦克风。因此开会时可以把充电盒放在桌上，视频通话时则可以戴上耳机录音。"
               },
               {
                 "t": "p",
-                "x": "ColorOS 17的其他AI功能可能仍将免费，至少目前如此。OnePlus和OPPO均未正式宣布推出计划，也未确认其他地区的定价。"
+                "x": "两者都没有采用OpenAI的Whisper这类本地模型，而是把录音上传到云端转写。Plaud One支持4G LTE，因此无需智能手机。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "有人手持Plaud One充电盒，旁边的智能手机显示着Plaud应用。"
+              },
+              {
+                "t": "p",
+                "x": "Anker的免费Starter Plan在24个月内每月提供120分钟转写，Plaud的Starter Plan每月包含300分钟。未经同意的录音仍是隐患，法律责任落在佩戴者身上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OnePlus podría empezar a cobrar\npor la AI de ColorOS 17",
-          "body": "Una publicación en X detalla planes de AI por créditos de Oppo ColorOS 17 en India, de unas Rs 289 a Rs 959 al mes.",
-          "mini_headline": "La AI de ColorOS 17 podría ser de pago",
+          "headline": "Cómo los auriculares con AI\nconvierten la charla en texto",
+          "body": "Plaud y Anker venden grabadoras con AI con forma de auriculares, y Anker pone el micrófono en el estuche de carga.",
+          "mini_headline": "Cómo funcionan los auriculares que toman notas con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Una mujer con los Soundcore Liberty 5 Pro Max."
               },
               {
                 "t": "p",
-                "x": "OnePlus confirmó recientemente que empezará a imponer límites de uso a algunas funciones de AI en ColorOS 17, con una cuota gratuita tras la cual los usuarios podrán pagar por más o esperar a que se reinicie. Según una publicación en X del usuario Ashok Mor, OPPO ha empezado a ofrecer en India planes de AI por suscripción para ColorOS 17: Basic a Rs. 289/mes (~$3) por 20,000 créditos, Pro a Rs. 579/mes (~$6) por 50,000 créditos y Ultra a Rs. 959/mes (~$10) por 100,000 créditos."
+                "x": "Plaud y Anker han empezado a explorar dispositivos con forma de auriculares que dan acceso a transcripciones generadas por AI (AI-generated). La forma en que convierten el audio en texto es la misma, pero su manera de grabar difiere en algunos aspectos clave."
+              },
+              {
+                "t": "p",
+                "x": "El Soundcore Liberty 5 Pro Max de Anker incluye un AI Note-Taker que usa un micrófono del estuche de carga para grabar audio que Anker luego transcribe, resume y muestra en la app Soundcore. No puede captar el audio de videollamadas ni de llamadas telefónicas."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "El estuche del Plaud One sobre una mesa."
               },
               {
                 "t": "p",
-                "x": "Según se informa, los créditos se comparten entre Live Translation, AI Photo Agent y Transcription. Basic ofrece unos 50 usos de Photo Agent o 100 minutos de traducción; Pro, 125 usos o 250 minutos, y Ultra, alrededor de 250 usos o 500 minutos. Los paquetes de recarga parten de Rs. 189 (~$2) por 10,000 créditos, válidos durante un año, y una oferta por tiempo limitado regala 10,000 créditos gratuitos al mes durante un año."
+                "x": "El Plaud One combina dos fuentes de audio, los micrófonos del estuche de carga y los integrados en los auriculares, de modo que se puede dejar el estuche sobre la mesa en una reunión o llevar los auriculares puestos para captar una videollamada."
               },
               {
                 "t": "p",
-                "x": "Otras funciones de AI de ColorOS 17 podrían seguir siendo gratuitas, al menos por ahora. Ni OnePlus ni OPPO han anunciado oficialmente un despliegue ni confirmado precios para otras regiones."
+                "x": "En lugar de modelos locales como Whisper de OpenAI, ambos envían las grabaciones a la nube para transcribirlas. El Plaud One es compatible con 4G LTE, así que no necesita un smartphone."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Una persona sostiene el estuche de carga del Plaud One junto a un smartphone que muestra la app de Plaud."
+              },
+              {
+                "t": "p",
+                "x": "El Starter Plan gratuito de Anker cubre 120 minutos de transcripción al mes durante 24 meses; el Starter Plan de Plaud incluye 300 minutos al mes. Grabar sin consentimiento sigue siendo motivo de preocupación, y la carga legal recae en quien los lleva puestos."
               }
             ]
           }
@@ -1427,125 +1197,965 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ColorOS 17 AI\nOnePlus 유료화하나",
-          "body": "X에 따르면 Oppo ColorOS 17 AI는 월 약 Rs 289~Rs 959다.",
-          "mini_headline": "ColorOS 17 AI 유료화 가능성",
+          "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
+          "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 판매하고 있다.",
+          "mini_headline": "AI 필기 이어버드의 작동 원리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
               },
               {
                 "t": "p",
-                "x": "OnePlus는 최근 ColorOS 17의 일부 AI 기능에 사용 한도를 두겠다고 확인했다. 무료 사용량을 다 쓰면 비용을 내고 더 쓰거나 초기화를 기다려야 한다. X 사용자 Ashok Mor의 게시물에 따르면 OPPO는 인도에서 ColorOS 17용 구독형 AI 요금제를 내놓기 시작했다. Basic은 월 Rs. 289(~$3)에 20,000 크레딧, Pro는 월 Rs. 579(~$6)에 50,000 크레딧, Ultra는 월 Rs. 959(~$10)에 100,000 크레딧이다."
+                "x": "Plaud와 Anker 모두 AI-generated 전사 기능을 제공하는 이어버드 형태의 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음 방식에는 몇 가지 중요한 차이가 있다."
+              },
+              {
+                "t": "p",
+                "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 있다. 충전 케이스의 마이크로 오디오를 녹음하면 Anker가 이를 전사·요약해 Soundcore 앱에 보여준다. 영상 통화와 전화 통화의 오디오는 녹음할 수 없다."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "테이블 위에 놓인 Plaud One 케이스."
               },
               {
                 "t": "p",
-                "x": "크레딧은 Live Translation, AI Photo Agent, Transcription에 공통으로 쓰이는 것으로 알려졌다. Basic은 Photo Agent 약 50회 또는 번역 100분, Pro는 125회 또는 250분, Ultra는 약 250회 또는 500분을 쓸 수 있다. 추가 충전 팩은 10,000 크레딧에 Rs. 189(~$2)부터 시작하며 유효기간은 일 년이다. 기간 한정 혜택으로 일 년 동안 매달 10,000 크레딧을 무료로 준다."
+                "x": "Plaud One은 충전 케이스의 마이크와 이어버드에 내장된 마이크, 두 가지 오디오 소스를 함께 쓴다. 그래서 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 착용해 녹음할 수 있다."
               },
               {
                 "t": "p",
-                "x": "ColorOS 17의 다른 AI 기능은 적어도 당분간 무료로 남을 수 있다. OnePlus와 OPPO 모두 출시를 공식 발표하거나 다른 지역 요금을 확인하지 않았다."
+                "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델 대신 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰이 없어도 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
+              },
+              {
+                "t": "p",
+                "x": "Anker의 무료 Starter Plan은 24개월 동안 매달 120분의 전사를 제공하고, Plaud의 Starter Plan은 매달 300분을 포함한다. 동의 없는 녹음은 여전히 우려 사항이며, 법적 책임은 착용자에게 돌아간다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ColorOS 17のAI\nOnePlusが有料化か",
-          "body": "X投稿ではOppoのColorOS 17 AIはインドで月約Rs 289〜Rs 959だ。",
-          "mini_headline": "ColorOS 17のAIが有料化か",
+          "headline": "AI議事録イヤホンは\n会話をどう文字にするか",
+          "body": "PlaudとAnkerがイヤホン型AIレコーダーを売り、Ankerはケースにマイクを置く。",
+          "mini_headline": "AI議事録イヤホンの仕組み",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Soundcore Liberty 5 Pro Maxを装着した女性。"
               },
               {
                 "t": "p",
-                "x": "OnePlusは最近、ColorOS 17の一部AI機能に利用上限を設けると認めた。無料枠を使い切った後は、追加料金を払うかリセットを待つことになる。XユーザーのAshok Morの投稿によると、OPPOはインドでColorOS 17向けのサブスクリプション型AIプランの提供を始めた。Basicは月Rs. 289(~$3)で20,000クレジット、Proは月Rs. 579(~$6)で50,000クレジット、Ultraは月Rs. 959(~$10)で100,000クレジットだ。"
+                "x": "PlaudとAnkerはいずれも、AI-generatedの文字起こしを利用できるイヤホン型デバイスに取り組み始めている。音声をテキストに変換する仕組みは同じだが、録音の方法にはいくつか重要な違いがある。"
+              },
+              {
+                "t": "p",
+                "x": "AnkerのSoundcore Liberty 5 Pro Maxには「AI Note-Taker」があり、充電ケースのマイクで音声を録音し、Ankerがそれを文字起こし・要約してSoundcoreアプリに表示する。ビデオ通話や電話の音声は録音できない。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "テーブルに置かれたPlaud Oneのケース。"
               },
               {
                 "t": "p",
-                "x": "クレジットはLive Translation、AI Photo Agent、Transcriptionで共有されるという。BasicではPhoto Agentを約50回または翻訳を100分、Proでは125回または250分、Ultraでは約250回または500分使える。追加パックは10,000クレジットでRs. 189(~$2)からで、有効期間は一年だ。期間限定で、一年間にわたり毎月10,000クレジットが無料で付与される。"
+                "x": "Plaud Oneは、充電ケースのマイクとイヤホン内蔵のマイクという二つの音声ソースを組み合わせる。会議ではケースをテーブルに置き、ビデオ通話ではイヤホンを装着して録音できる。"
               },
               {
                 "t": "p",
-                "x": "ColorOS 17のその他のAI機能は、少なくとも当面は無料のままとなる可能性がある。OnePlusもOPPOも提供開始を正式に発表しておらず、他地域の価格も明らかにしていない。"
+                "x": "どちらもOpenAIのWhisperのようなローカルモデルではなく、録音をクラウドに送って文字起こしする。Plaud Oneは4G LTEに対応しているため、スマートフォンを必要としない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Plaudアプリを表示したスマートフォンの横でPlaud Oneの充電ケースを持つ人。"
+              },
+              {
+                "t": "p",
+                "x": "Ankerの無料Starter Planは24か月間、毎月120分の文字起こしを提供し、PlaudのStarter Planには毎月300分が含まれる。同意なき録音は依然として懸念材料で、法的な責任は装着する本人が負うことになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ColorOS 17 AI\nOnePlus或将收费",
-          "body": "X帖子称，Oppo ColorOS 17 AI在印度每月收费约Rs 289至Rs 959。",
-          "mini_headline": "ColorOS 17 AI或将收费",
+          "headline": "AI记录耳机如何\n把对话变成文字",
+          "body": "Plaud和Anker推出耳机形态的AI录音设备，Anker把记录麦克风放在充电盒里。",
+          "mini_headline": "AI记录耳机的工作原理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "一位佩戴Soundcore Liberty 5 Pro Max的女性。"
               },
               {
                 "t": "p",
-                "x": "OnePlus近日确认，将开始对ColorOS 17中的部分AI功能设置使用上限：免费额度用完后，用户可付费购买更多，或等待额度重置。根据X用户Ashok Mor发布的帖子，OPPO已开始在印度为ColorOS 17提供订阅制AI套餐：Basic每月Rs. 289（~$3），含20,000积分；Pro每月Rs. 579（~$6），含50,000积分；Ultra每月Rs. 959（~$10），含100,000积分。"
+                "x": "Plaud和Anker都已开始探索耳机形态的设备，提供AI-generated转写功能。这些设备把音频转换成文字的方式相同，但录音方式在几个关键方面有所不同。"
+              },
+              {
+                "t": "p",
+                "x": "Anker的Soundcore Liberty 5 Pro Max配有AI Note-Taker，通过充电盒中的麦克风录音，再由Anker完成转写和摘要，并在Soundcore应用中显示。它无法录制视频通话和电话通话的音频。"
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "放在桌上的Plaud One充电盒。"
               },
               {
                 "t": "p",
-                "x": "据报道，积分在Live Translation、AI Photo Agent和Transcription之间共享。Basic大约可使用Photo Agent 50次或翻译100分钟，Pro为125次或250分钟，Ultra约为250次或500分钟。充值包起价Rs. 189（~$2），含10,000积分，有效期一年；另有限时优惠，一年内每月赠送10,000免费积分。"
+                "x": "Plaud One结合了两种音频来源：充电盒上的麦克风和耳机内置的麦克风。因此开会时可以把充电盒放在桌上，视频通话时则可以戴上耳机录音。"
               },
               {
                 "t": "p",
-                "x": "ColorOS 17的其他AI功能可能仍将免费，至少目前如此。OnePlus和OPPO均未正式宣布推出计划，也未确认其他地区的定价。"
+                "x": "两者都没有采用OpenAI的Whisper这类本地模型，而是把录音上传到云端转写。Plaud One支持4G LTE，因此无需智能手机。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "有人手持Plaud One充电盒，旁边的智能手机显示着Plaud应用。"
+              },
+              {
+                "t": "p",
+                "x": "Anker的免费Starter Plan在24个月内每月提供120分钟转写，Plaud的Starter Plan每月包含300分钟。未经同意的录音仍是隐患，法律责任落在佩戴者身上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OnePlus podría empezar a cobrar\npor la AI de ColorOS 17",
-          "body": "Una publicación en X detalla planes de AI por créditos de Oppo ColorOS 17 en India, de unas Rs 289 a Rs 959 al mes.",
-          "mini_headline": "La AI de ColorOS 17 podría ser de pago",
+          "headline": "Cómo los auriculares con AI\nconvierten la charla en texto",
+          "body": "Plaud y Anker venden grabadoras con AI con forma de auriculares, y Anker pone el micrófono en el estuche de carga.",
+          "mini_headline": "Cómo funcionan los auriculares que toman notas con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-liquid-glass-settings.jpg"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+                "cap": "Una mujer con los Soundcore Liberty 5 Pro Max."
               },
               {
                 "t": "p",
-                "x": "OnePlus confirmó recientemente que empezará a imponer límites de uso a algunas funciones de AI en ColorOS 17, con una cuota gratuita tras la cual los usuarios podrán pagar por más o esperar a que se reinicie. Según una publicación en X del usuario Ashok Mor, OPPO ha empezado a ofrecer en India planes de AI por suscripción para ColorOS 17: Basic a Rs. 289/mes (~$3) por 20,000 créditos, Pro a Rs. 579/mes (~$6) por 50,000 créditos y Ultra a Rs. 959/mes (~$10) por 100,000 créditos."
+                "x": "Plaud y Anker han empezado a explorar dispositivos con forma de auriculares que dan acceso a transcripciones generadas por AI (AI-generated). La forma en que convierten el audio en texto es la misma, pero su manera de grabar difiere en algunos aspectos clave."
+              },
+              {
+                "t": "p",
+                "x": "El Soundcore Liberty 5 Pro Max de Anker incluye un AI Note-Taker que usa un micrófono del estuche de carga para grabar audio que Anker luego transcribe, resume y muestra en la app Soundcore. No puede captar el audio de videollamadas ni de llamadas telefónicas."
               },
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/oppo-coloros-17-ai-features-paid-plans-x-post.jpg",
-                "cap": "@_techibee / X"
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+                "cap": "El estuche del Plaud One sobre una mesa."
               },
               {
                 "t": "p",
-                "x": "Según se informa, los créditos se comparten entre Live Translation, AI Photo Agent y Transcription. Basic ofrece unos 50 usos de Photo Agent o 100 minutos de traducción; Pro, 125 usos o 250 minutos, y Ultra, alrededor de 250 usos o 500 minutos. Los paquetes de recarga parten de Rs. 189 (~$2) por 10,000 créditos, válidos durante un año, y una oferta por tiempo limitado regala 10,000 créditos gratuitos al mes durante un año."
+                "x": "El Plaud One combina dos fuentes de audio, los micrófonos del estuche de carga y los integrados en los auriculares, de modo que se puede dejar el estuche sobre la mesa en una reunión o llevar los auriculares puestos para captar una videollamada."
               },
               {
                 "t": "p",
-                "x": "Otras funciones de AI de ColorOS 17 podrían seguir siendo gratuitas, al menos por ahora. Ni OnePlus ni OPPO han anunciado oficialmente un despliegue ni confirmado precios para otras regiones."
+                "x": "En lugar de modelos locales como Whisper de OpenAI, ambos envían las grabaciones a la nube para transcribirlas. El Plaud One es compatible con 4G LTE, así que no necesita un smartphone."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+                "cap": "Una persona sostiene el estuche de carga del Plaud One junto a un smartphone que muestra la app de Plaud."
+              },
+              {
+                "t": "p",
+                "x": "El Starter Plan gratuito de Anker cubre 120 minutos de transcripción al mes durante 24 meses; el Starter Plan de Plaud incluye 300 minutos al mes. Grabar sin consentimiento sigue siendo motivo de preocupación, y la carga legal recae en quien los lleva puestos."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mac-mini-local-ai-guide",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
+      "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
+      "mini_headline": "로컬 AI용 Mac mini",
+      "tool": "Gadgets",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+            "cap": "Apple Mac mini를 손에 든 사람."
+          },
+          {
+            "t": "p",
+            "x": "로컬 AI 모델을 쓰면 데이터를 더 잘 통제할 수 있지만, 대형 모델에서는 메모리 용량이 큰 병목이 되기 쉽다. Apple Silicon Macs는 통합 메모리 구조를 쓰고, Mac mini는 16GB ~ 64GB 구성으로 나와 일반 데스크톱 GPUs보다 큰 AI 모델을 담을 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "M5 Pro Mac mini는 통합 메모리를 최대 64GB까지 넣을 수 있고, Nvidia RTX 5080의 VRAM은 16GB다. 그런데 Llama 2 7B (Q4_0)로 돌린 llama.cpp 벤치마크에서는 M5 Pro Mac mini가 초당 약 67토큰, RTX 5080이 약 185토큰을 생성했다."
+          },
+          {
+            "t": "p",
+            "x": "Apple이 밝힌 M5 Pro Mac mini의 최대 소비 전력은 145W다. RTX 5080은 GPU 하나만으로 360W를 쓴다. 로컬 AI 서버를 쉬지 않고 돌리려면 Mac mini 쪽이 매력적일 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "통합 메모리는 나중에 늘릴 수 없으니 돌릴 모델 크기에 맞춰 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분하겠지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 단 데스크톱 PC가 낫다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Is the Mac mini the right\nbox for local AI models",
+          "body": "With up to 64GB of unified memory, the Mac mini can hold larger models than desktop GPUs, trading peak speed for value.",
+          "mini_headline": "Mac mini for local AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "A person holding an Apple Mac mini in their hand."
+              },
+              {
+                "t": "p",
+                "x": "Local AI models can provide greater control over your data, but memory capacity can be a major bottleneck when working with large models. Apple Silicon Macs incorporate a unified memory architecture, and with the Mac mini offering configurations between 16GB and 64GB, they can accommodate larger AI models than conventional desktop GPUs."
+              },
+              {
+                "t": "p",
+                "x": "An M5 Pro Mac mini offers up to 64GB of unified memory, compared to 16GB of VRAM on an Nvidia RTX 5080. But in a llama.cpp benchmark using Llama 2 7B (Q4_0), the M5 Pro Mac mini generated around 67 tokens per second, compared to an approximate 185 tokens on the RTX 5080."
+              },
+              {
+                "t": "p",
+                "x": "Apple rates the M5 Pro Mac mini's maximum power consumption at 145W, compared to the RTX 5080's 360W for the GPU alone, which can make it appealing for running local AI servers around the clock."
+              },
+              {
+                "t": "p",
+                "x": "Unified memory locks you out of future upgrades, so choose a configuration that matches the model sizes you plan to run. Tools like LMstudio and Ollama support Apple Silicon natively. For modest needs a Mac mini could be all you need; for training models or serving multiple agents, a desktop PC with an Nvidia GPU is more appropriate."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
+          "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
+          "mini_headline": "로컬 AI용 Mac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Apple Mac mini를 손에 든 사람."
+              },
+              {
+                "t": "p",
+                "x": "로컬 AI 모델을 쓰면 데이터를 더 잘 통제할 수 있지만, 대형 모델에서는 메모리 용량이 큰 병목이 되기 쉽다. Apple Silicon Macs는 통합 메모리 구조를 쓰고, Mac mini는 16GB ~ 64GB 구성으로 나와 일반 데스크톱 GPUs보다 큰 AI 모델을 담을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac mini는 통합 메모리를 최대 64GB까지 넣을 수 있고, Nvidia RTX 5080의 VRAM은 16GB다. 그런데 Llama 2 7B (Q4_0)로 돌린 llama.cpp 벤치마크에서는 M5 Pro Mac mini가 초당 약 67토큰, RTX 5080이 약 185토큰을 생성했다."
+              },
+              {
+                "t": "p",
+                "x": "Apple이 밝힌 M5 Pro Mac mini의 최대 소비 전력은 145W다. RTX 5080은 GPU 하나만으로 360W를 쓴다. 로컬 AI 서버를 쉬지 않고 돌리려면 Mac mini 쪽이 매력적일 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "통합 메모리는 나중에 늘릴 수 없으니 돌릴 모델 크기에 맞춰 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분하겠지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 단 데스크톱 PC가 낫다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Mac miniは\nローカルAIに向くか",
+          "body": "最大64GB 統合メモリのMac miniはデスクトップGPUsより大型モデルを扱える。",
+          "mini_headline": "ローカルAI向けのMac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Apple Mac miniを手に持つ人。"
+              },
+              {
+                "t": "p",
+                "x": "ローカルAIモデルはデータをより細かく管理できる一方、大規模モデルを扱う際にはメモリ容量が大きなボトルネックになりうる。Apple Silicon Macsはユニファイドメモリ構造を採用しており、Mac miniは16GB から64GB までの構成を用意しているため、従来のデスクトップGPUsより大きなAIモデルを収められる。"
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac miniは最大64GB のユニファイドメモリを搭載できるのに対し、Nvidia RTX 5080は16GB VRAMにとどまる。ただしLlama 2 7B (Q4_0)を使ったllama.cppのベンチマークでは、M5 Pro Mac miniが毎秒約67トークンを生成したのに対し、RTX 5080は約185トークンだった。"
+              },
+              {
+                "t": "p",
+                "x": "AppleはM5 Pro Mac miniの最大消費電力を145Wとしており、RTX 5080はGPU単体で360Wに達する。このため、ローカルAIサーバーを常時稼働させる用途では魅力的になりうる。"
+              },
+              {
+                "t": "p",
+                "x": "ユニファイドメモリは後から増設できないため、動かす予定のモデルサイズに合った構成を選ぶ必要がある。LMstudioやOllamaといったツールはApple Siliconにネイティブ対応している。用途が控えめならMac miniで十分かもしれないが、モデルの学習や複数エージェントの運用には、Nvidia GPUを積んだデスクトップPCの方が適している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mac mini适合跑\n本地AI模型吗",
+          "body": "Mac mini最高配64GB 统一内存，可容纳比桌面GPUs更大的模型。",
+          "mini_headline": "用于本地AI的Mac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "一个人手里拿着Apple Mac mini。"
+              },
+              {
+                "t": "p",
+                "x": "本地AI模型能让你更好地掌控自己的数据，但处理大型模型时，内存容量可能成为主要瓶颈。Apple Silicon Macs采用统一内存架构，而Mac mini提供16GB 到64GB 的配置，因此能容纳比传统桌面GPUs更大的AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac mini最高提供64GB 统一内存，而Nvidia RTX 5080仅有16GB VRAM。不过，在使用Llama 2 7B (Q4_0)的llama.cpp基准测试中，M5 Pro Mac mini每秒生成约67个词元，RTX 5080则约为185个。"
+              },
+              {
+                "t": "p",
+                "x": "Apple标称M5 Pro Mac mini的最大功耗为145W，而RTX 5080仅GPU一项就达360W，因此用它全天候运行本地AI服务器颇具吸引力。"
+              },
+              {
+                "t": "p",
+                "x": "统一内存无法在日后升级，因此要选择与计划运行的模型规模相匹配的配置。LMstudio和Ollama等工具原生支持Apple Silicon。如果需求不高，Mac mini可能就够用；若要训练模型或同时服务多个智能体，配备Nvidia GPU的台式PC更合适。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "¿Es el Mac mini la máquina\nidónea para la AI local?",
+          "body": "Con hasta 64GB de memoria unificada, el Mac mini admite modelos más grandes que las GPUs de escritorio.",
+          "mini_headline": "El Mac mini para AI local",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Una persona sostiene un Apple Mac mini en la mano."
+              },
+              {
+                "t": "p",
+                "x": "Los modelos de AI locales ofrecen más control sobre los datos, pero la capacidad de memoria puede ser un cuello de botella importante al trabajar con modelos grandes. Los Macs con Apple Silicon incorporan una arquitectura de memoria unificada y, con configuraciones del Mac mini de entre 16GB y 64GB, pueden alojar modelos de AI más grandes que las GPUs de escritorio convencionales."
+              },
+              {
+                "t": "p",
+                "x": "Un M5 Pro Mac mini ofrece hasta 64GB de memoria unificada, frente a los 16GB de VRAM de una Nvidia RTX 5080. Sin embargo, en una prueba de llama.cpp con Llama 2 7B (Q4_0), el M5 Pro Mac mini generó unos 67 tokens por segundo, frente a aproximadamente 185 tokens de la RTX 5080."
+              },
+              {
+                "t": "p",
+                "x": "Apple fija el consumo máximo del M5 Pro Mac mini en 145W, frente a los 360W de la RTX 5080 solo para la GPU, lo que puede hacerlo atractivo para mantener servidores de AI locales funcionando de forma continua."
+              },
+              {
+                "t": "p",
+                "x": "La memoria unificada impide ampliaciones futuras, así que conviene elegir una configuración acorde con el tamaño de los modelos que se piensa ejecutar. Herramientas como LMstudio y Ollama son compatibles de forma nativa con Apple Silicon. Para necesidades modestas, un Mac mini puede bastar; para entrenar modelos o atender a varios agentes, es más adecuado un PC de escritorio con una GPU de Nvidia."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
+          "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
+          "mini_headline": "로컬 AI용 Mac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Apple Mac mini를 손에 든 사람."
+              },
+              {
+                "t": "p",
+                "x": "로컬 AI 모델은 데이터를 더 잘 통제할 수 있게 해주지만, 대형 모델을 다룰 때는 메모리 용량이 큰 병목이 될 수 있다. Apple Silicon Macs는 통합 메모리 구조를 채택했고, Mac mini는 16GB ~ 64GB 구성을 제공해 일반 데스크톱 GPUs보다 큰 AI 모델을 수용할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac mini는 최대 64GB 통합 메모리를 제공하는 반면, Nvidia RTX 5080은 16GB VRAM을 갖췄다. 하지만 Llama 2 7B (Q4_0)를 사용한 llama.cpp 벤치마크에서 M5 Pro Mac mini는 초당 약 67토큰을 생성했고, RTX 5080은 약 185토큰을 생성했다."
+              },
+              {
+                "t": "p",
+                "x": "Apple은 M5 Pro Mac mini의 최대 소비 전력을 145W로 제시했다. RTX 5080은 GPU 단독으로 360W를 쓰므로, Mac mini는 로컬 AI 서버를 쉬지 않고 돌리기에 매력적일 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "통합 메모리는 나중에 업그레이드할 수 없으므로 돌릴 모델 크기에 맞는 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분할 수 있지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 갖춘 데스크톱 PC가 더 적합하다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Mac miniは\nローカルAIに向くか",
+          "body": "最大64GB 統合メモリのMac miniはデスクトップGPUsより大型モデルを扱える。",
+          "mini_headline": "ローカルAI向けのMac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Apple Mac miniを手に持つ人。"
+              },
+              {
+                "t": "p",
+                "x": "ローカルAIモデルはデータをより細かく管理できる一方、大規模モデルを扱う際にはメモリ容量が大きなボトルネックになりうる。Apple Silicon Macsはユニファイドメモリ構造を採用しており、Mac miniは16GB から64GB までの構成を用意しているため、従来のデスクトップGPUsより大きなAIモデルを収められる。"
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac miniは最大64GB のユニファイドメモリを搭載できるのに対し、Nvidia RTX 5080は16GB VRAMにとどまる。ただしLlama 2 7B (Q4_0)を使ったllama.cppのベンチマークでは、M5 Pro Mac miniが毎秒約67トークンを生成したのに対し、RTX 5080は約185トークンだった。"
+              },
+              {
+                "t": "p",
+                "x": "AppleはM5 Pro Mac miniの最大消費電力を145Wとしており、RTX 5080はGPU単体で360Wに達する。このため、ローカルAIサーバーを常時稼働させる用途では魅力的になりうる。"
+              },
+              {
+                "t": "p",
+                "x": "ユニファイドメモリは後から増設できないため、動かす予定のモデルサイズに合った構成を選ぶ必要がある。LMstudioやOllamaといったツールはApple Siliconにネイティブ対応している。用途が控えめならMac miniで十分かもしれないが、モデルの学習や複数エージェントの運用には、Nvidia GPUを積んだデスクトップPCの方が適している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mac mini适合跑\n本地AI模型吗",
+          "body": "Mac mini最高配64GB 统一内存，可容纳比桌面GPUs更大的模型。",
+          "mini_headline": "用于本地AI的Mac mini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "一个人手里拿着Apple Mac mini。"
+              },
+              {
+                "t": "p",
+                "x": "本地AI模型能让你更好地掌控自己的数据，但处理大型模型时，内存容量可能成为主要瓶颈。Apple Silicon Macs采用统一内存架构，而Mac mini提供16GB 到64GB 的配置，因此能容纳比传统桌面GPUs更大的AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "M5 Pro Mac mini最高提供64GB 统一内存，而Nvidia RTX 5080仅有16GB VRAM。不过，在使用Llama 2 7B (Q4_0)的llama.cpp基准测试中，M5 Pro Mac mini每秒生成约67个词元，RTX 5080则约为185个。"
+              },
+              {
+                "t": "p",
+                "x": "Apple标称M5 Pro Mac mini的最大功耗为145W，而RTX 5080仅GPU一项就达360W，因此用它全天候运行本地AI服务器颇具吸引力。"
+              },
+              {
+                "t": "p",
+                "x": "统一内存无法在日后升级，因此要选择与计划运行的模型规模相匹配的配置。LMstudio和Ollama等工具原生支持Apple Silicon。如果需求不高，Mac mini可能就够用；若要训练模型或同时服务多个智能体，配备Nvidia GPU的台式PC更合适。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "¿Es el Mac mini la máquina\nidónea para la AI local?",
+          "body": "Con hasta 64GB de memoria unificada, el Mac mini admite modelos más grandes que las GPUs de escritorio.",
+          "mini_headline": "El Mac mini para AI local",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+                "cap": "Una persona sostiene un Apple Mac mini en la mano."
+              },
+              {
+                "t": "p",
+                "x": "Los modelos de AI locales ofrecen más control sobre los datos, pero la capacidad de memoria puede ser un cuello de botella importante al trabajar con modelos grandes. Los Macs con Apple Silicon incorporan una arquitectura de memoria unificada y, con configuraciones del Mac mini de entre 16GB y 64GB, pueden alojar modelos de AI más grandes que las GPUs de escritorio convencionales."
+              },
+              {
+                "t": "p",
+                "x": "Un M5 Pro Mac mini ofrece hasta 64GB de memoria unificada, frente a los 16GB de VRAM de una Nvidia RTX 5080. Sin embargo, en una prueba de llama.cpp con Llama 2 7B (Q4_0), el M5 Pro Mac mini generó unos 67 tokens por segundo, frente a aproximadamente 185 tokens de la RTX 5080."
+              },
+              {
+                "t": "p",
+                "x": "Apple fija el consumo máximo del M5 Pro Mac mini en 145W, frente a los 360W de la RTX 5080 solo para la GPU, lo que puede hacerlo atractivo para mantener servidores de AI locales funcionando de forma continua."
+              },
+              {
+                "t": "p",
+                "x": "La memoria unificada impide ampliaciones futuras, así que conviene elegir una configuración acorde con el tamaño de los modelos que se piensa ejecutar. Herramientas como LMstudio y Ollama son compatibles de forma nativa con Apple Silicon. Para necesidades modestas, un Mac mini puede bastar; para entrenar modelos o atender a varios agentes, es más adecuado un PC de escritorio con una GPU de Nvidia."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "angry-miao-cyberboard-ai",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Angry Miao가 낸\nCyberboard AI",
+      "body": "전사 기능과 PC-setting 음성 명령을 담았고 Kickstarter로만 판다.",
+      "mini_headline": "Cyberboard AI 음성 키보드",
+      "tool": "Gadgets",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
+      "accent": "#2ec5c5",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+            "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 따온 강렬한 외관으로 눈길을 끈다."
+          },
+          {
+            "t": "p",
+            "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당에 내놨다. 200-LED 매트릭스에 Tesla Cybertruck에서 영감을 얻은 사이버펑크풍 알루미늄 케이스를 얹은 제품이었다. 이번에는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+            "cap": "주요 기능과 사양 일부."
+          },
+          {
+            "t": "p",
+            "x": "10,000 mAh 배터리를 넣었고 최대 5와트 Qi 무선 충전을 지원한다. 연결은 Bluetooth, 2.4 GHz, USB-C로 한다. 75% 배열의 ANSI 레이아웃 전용이며 스위치는 핫스왑이 된다."
+          },
+          {
+            "t": "p",
+            "x": "마이크와 스테레오 스피커도 내장했다. 전사에 쓸 수 있고, 내장 AI에 음성으로 명령해 키보드 설정과 PC 전반의 설정을 바꾸게 할 예정이다."
+          },
+          {
+            "t": "p",
+            "x": "지금은 Kickstarter 캠페인에 후원해야만 살 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이고 배송비 $45가 붙는다. 배송은 2027년 2월에 시작할 예정이다."
+          },
+          {
+            "t": "video",
+            "yt": "rxYmq5dcHuw"
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+            "cap": "내장 AI로 사용자가 설정을 바꿀 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Angry Miao's Cyberboard AI\nadds voice to the keyboard",
+          "body": "Built-in mics and speakers bring voice transcription and PC-setting commands, though it is sold only via Kickstarter.",
+          "mini_headline": "Cyberboard AI voice keyboard",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "The Cyberboard AI is designed to stand out with a striking look inspired by cyberpunk and the Cybertruck."
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao launched the first Cyberboard back in 2020 at a price equivalent to around $380, with a 200-LED matrix and a cyberpunk-style aluminum case inspired by Tesla's Cybertruck. Now the company plans to launch the \"Cyberboard AI\", which pairs the original design with a multicolored anodized aluminum case and AI features."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "A look at some of the features and specifications."
+              },
+              {
+                "t": "p",
+                "x": "It has a 10,000 mAh battery, supports up to 5 watts of Qi wireless charging, and connects via Bluetooth, 2.4 GHz or USB-C. It has a 75% form factor and comes exclusively in the ANSI layout, with hot-swappable switches."
+              },
+              {
+                "t": "p",
+                "x": "The keyboard also has built-in microphones and stereo speakers. It can be used for transcription, and the built-in AI is intended to let users change both keyboard and general PC settings with voice commands."
+              },
+              {
+                "t": "p",
+                "x": "For now, it is only available by backing the Kickstarter campaign. The white version costs the equivalent of around $850, the \"Vision\" design around $900, plus $45 shipping. Shipping is expected to start in February 2027."
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "Built-in AI is meant to let users adjust settings."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Angry Miao가 낸\nCyberboard AI",
+          "body": "전사 기능과 PC-setting 음성 명령을 담았고 Kickstarter로만 판다.",
+          "mini_headline": "Cyberboard AI 음성 키보드",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 따온 강렬한 외관으로 눈길을 끈다."
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당에 내놨다. 200-LED 매트릭스에 Tesla Cybertruck에서 영감을 얻은 사이버펑크풍 알루미늄 케이스를 얹은 제품이었다. 이번에는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "주요 기능과 사양 일부."
+              },
+              {
+                "t": "p",
+                "x": "10,000 mAh 배터리를 넣었고 최대 5와트 Qi 무선 충전을 지원한다. 연결은 Bluetooth, 2.4 GHz, USB-C로 한다. 75% 배열의 ANSI 레이아웃 전용이며 스위치는 핫스왑이 된다."
+              },
+              {
+                "t": "p",
+                "x": "마이크와 스테레오 스피커도 내장했다. 전사에 쓸 수 있고, 내장 AI에 음성으로 명령해 키보드 설정과 PC 전반의 설정을 바꾸게 할 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "지금은 Kickstarter 캠페인에 후원해야만 살 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이고 배송비 $45가 붙는다. 배송은 2027년 2월에 시작할 예정이다."
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "내장 AI로 사용자가 설정을 바꿀 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Angry Miaoの新作\nCyberboard AI",
+          "body": "文字起こしとPC-setting音声操作に対応し、Kickstarterのみで販売する。",
+          "mini_headline": "Cyberboard AI音声キーボード",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AIは、サイバーパンクとCybertruckに着想を得た目を引く外観で存在感を放つよう設計されている。"
+              },
+              {
+                "t": "p",
+                "x": "Angry Miaoは2020年に初代Cyberboardを約$380相当の価格で発売した。200-LEDのマトリクスと、TeslaのCybertruckに着想を得たサイバーパンク風のアルミケースを備えていた。同社は今回、オリジナルのデザインに多色アルマイト加工のアルミケースとAI機能を組み合わせた「Cyberboard AI」を投入する計画だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "主な機能と仕様の一部。"
+              },
+              {
+                "t": "p",
+                "x": "10,000 mAhのバッテリーを搭載し、最大5ワットのQiワイヤレス充電に対応、Bluetooth、2.4 GHz、USB-Cで接続できる。75%のフォームファクターで、ANSI配列のみの展開となり、スイッチはホットスワップに対応する。"
+              },
+              {
+                "t": "p",
+                "x": "キーボードにはマイクとステレオスピーカーも内蔵されている。文字起こしに使えるほか、内蔵AIにより、キーボードとPC全般の設定を音声コマンドで変更できるようにする狙いだ。"
+              },
+              {
+                "t": "p",
+                "x": "現時点では、Kickstarterキャンペーンを支援する形でしか入手できない。ホワイト版は約$850相当、「Vision」デザインは約$900相当で、別途送料$45がかかる。出荷は2027年2月に始まる見込みだ。"
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "内蔵AIで設定を調整できるようにする。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Angry Miao推出\nCyberboard AI",
+          "body": "内置麦克风，支持转写和PC-setting语音指令，仅在Kickstarter发售。",
+          "mini_headline": "Cyberboard AI语音键盘",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AI以受赛博朋克和Cybertruck启发的醒目外观脱颖而出。"
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao早在2020年就推出了首款Cyberboard，售价约合$380，配备200-LED点阵和受Tesla Cybertruck启发的赛博朋克风铝制外壳。如今该公司计划推出“Cyberboard AI”，在原有设计基础上加入多彩阳极氧化铝外壳和AI功能。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "部分功能与规格一览。"
+              },
+              {
+                "t": "p",
+                "x": "它配备10,000 mAh电池，支持最高5瓦的Qi无线充电，可通过Bluetooth、2.4 GHz或USB-C连接。采用75%配列，仅提供ANSI布局，支持热插拔轴体。"
+              },
+              {
+                "t": "p",
+                "x": "键盘还内置麦克风和立体声扬声器，可用于语音转写；内置AI旨在让用户通过语音指令更改键盘及PC的整体设置。"
+              },
+              {
+                "t": "p",
+                "x": "目前只能通过支持Kickstarter众筹活动购买。白色版约合$850，“Vision”设计约合$900，另加$45运费。预计2027年2月开始发货。"
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "内置AI旨在让用户调整设置。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Angry Miao suma voz al teclado\ncon el Cyberboard AI",
+          "body": "Micrófonos y altavoces integrados permiten transcribir y dar órdenes PC-setting, pero solo se vende en Kickstarter.",
+          "mini_headline": "Teclado con voz Cyberboard AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "El Cyberboard AI está diseñado para destacar con un aspecto llamativo inspirado en el cyberpunk y en el Cybertruck."
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao lanzó el primer Cyberboard en 2020 a un precio equivalente a unos $380, con una matriz de 200-LED y una carcasa de aluminio de estilo cyberpunk inspirada en el Cybertruck de Tesla. Ahora la empresa prevé lanzar el \"Cyberboard AI\", que combina el diseño original con una carcasa de aluminio anodizado multicolor y funciones de AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "Un vistazo a algunas de sus funciones y especificaciones."
+              },
+              {
+                "t": "p",
+                "x": "Tiene una batería de 10,000 mAh, admite carga inalámbrica Qi de hasta 5 vatios y se conecta por Bluetooth, 2.4 GHz o USB-C. Usa un formato del 75%, se ofrece solo con distribución ANSI y tiene interruptores intercambiables en caliente."
+              },
+              {
+                "t": "p",
+                "x": "El teclado también incorpora micrófonos y altavoces estéreo. Puede usarse para transcribir, y la AI integrada pretende permitir a los usuarios cambiar con comandos de voz tanto la configuración del teclado como la del PC en general."
+              },
+              {
+                "t": "p",
+                "x": "Por ahora solo puede conseguirse apoyando la campaña de Kickstarter. La versión blanca cuesta el equivalente a unos $850 y el diseño \"Vision\" unos $900, más $45 de envío. Se espera que los envíos comiencen en febrero de 2027."
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "La AI integrada está pensada para que los usuarios ajusten la configuración."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Angry Miao가 낸\nCyberboard AI",
+          "body": "전사와 PC-setting 음성 명령을 갖췄고 Kickstarter로만 판다.",
+          "mini_headline": "Cyberboard AI 음성 키보드",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 영감을 받은 강렬한 외관으로 눈길을 끌도록 디자인됐다."
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당의 가격에 출시했다. 200-LED 매트릭스와 Tesla Cybertruck에서 영감을 받은 사이버펑크풍 알루미늄 케이스를 갖춘 제품이었다. 이제 회사는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "주요 기능과 사양 일부."
+              },
+              {
+                "t": "p",
+                "x": "10,000 mAh 배터리를 탑재하고 최대 5와트 Qi 무선 충전을 지원하며, Bluetooth, 2.4 GHz, USB-C로 연결된다. 75% 배열에 ANSI 레이아웃 전용이며, 핫스왑 스위치를 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "키보드에는 마이크와 스테레오 스피커도 내장됐다. 전사에 쓸 수 있고, 내장 AI로 키보드 설정과 PC 전반의 설정을 음성 명령으로 바꿀 수 있게 할 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "현재로서는 Kickstarter 캠페인 후원으로만 구매할 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이며 배송비 $45가 추가된다. 배송은 2027년 2월 시작될 예정이다."
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "내장 AI로 사용자가 설정을 조정할 수 있게 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Angry Miaoの新作\nCyberboard AI",
+          "body": "文字起こしとPC-setting音声操作に対応し、Kickstarterのみで販売する。",
+          "mini_headline": "Cyberboard AI音声キーボード",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AIは、サイバーパンクとCybertruckに着想を得た目を引く外観で存在感を放つよう設計されている。"
+              },
+              {
+                "t": "p",
+                "x": "Angry Miaoは2020年に初代Cyberboardを約$380相当の価格で発売した。200-LEDのマトリクスと、TeslaのCybertruckに着想を得たサイバーパンク風のアルミケースを備えていた。同社は今回、オリジナルのデザインに多色アルマイト加工のアルミケースとAI機能を組み合わせた「Cyberboard AI」を投入する計画だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "主な機能と仕様の一部。"
+              },
+              {
+                "t": "p",
+                "x": "10,000 mAhのバッテリーを搭載し、最大5ワットのQiワイヤレス充電に対応、Bluetooth、2.4 GHz、USB-Cで接続できる。75%のフォームファクターで、ANSI配列のみの展開となり、スイッチはホットスワップに対応する。"
+              },
+              {
+                "t": "p",
+                "x": "キーボードにはマイクとステレオスピーカーも内蔵されている。文字起こしに使えるほか、内蔵AIにより、キーボードとPC全般の設定を音声コマンドで変更できるようにする狙いだ。"
+              },
+              {
+                "t": "p",
+                "x": "現時点では、Kickstarterキャンペーンを支援する形でしか入手できない。ホワイト版は約$850相当、「Vision」デザインは約$900相当で、別途送料$45がかかる。出荷は2027年2月に始まる見込みだ。"
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "内蔵AIで設定を調整できるようにする。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Angry Miao推出\nCyberboard AI",
+          "body": "内置麦克风，支持转写和PC-setting语音指令，仅在Kickstarter发售。",
+          "mini_headline": "Cyberboard AI语音键盘",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "Cyberboard AI以受赛博朋克和Cybertruck启发的醒目外观脱颖而出。"
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao早在2020年就推出了首款Cyberboard，售价约合$380，配备200-LED点阵和受Tesla Cybertruck启发的赛博朋克风铝制外壳。如今该公司计划推出“Cyberboard AI”，在原有设计基础上加入多彩阳极氧化铝外壳和AI功能。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "部分功能与规格一览。"
+              },
+              {
+                "t": "p",
+                "x": "它配备10,000 mAh电池，支持最高5瓦的Qi无线充电，可通过Bluetooth、2.4 GHz或USB-C连接。采用75%配列，仅提供ANSI布局，支持热插拔轴体。"
+              },
+              {
+                "t": "p",
+                "x": "键盘还内置麦克风和立体声扬声器，可用于语音转写；内置AI旨在让用户通过语音指令更改键盘及PC的整体设置。"
+              },
+              {
+                "t": "p",
+                "x": "目前只能通过支持Kickstarter众筹活动购买。白色版约合$850，“Vision”设计约合$900，另加$45运费。预计2027年2月开始发货。"
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "内置AI旨在让用户调整设置。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Angry Miao suma voz al teclado\ncon el Cyberboard AI",
+          "body": "Micrófonos y altavoces integrados permiten transcribir y dar órdenes PC-setting, pero solo se vende en Kickstarter.",
+          "mini_headline": "Teclado con voz Cyberboard AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+                "cap": "El Cyberboard AI está diseñado para destacar con un aspecto llamativo inspirado en el cyberpunk y en el Cybertruck."
+              },
+              {
+                "t": "p",
+                "x": "Angry Miao lanzó el primer Cyberboard en 2020 a un precio equivalente a unos $380, con una matriz de 200-LED y una carcasa de aluminio de estilo cyberpunk inspirada en el Cybertruck de Tesla. Ahora la empresa prevé lanzar el \"Cyberboard AI\", que combina el diseño original con una carcasa de aluminio anodizado multicolor y funciones de AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+                "cap": "Un vistazo a algunas de sus funciones y especificaciones."
+              },
+              {
+                "t": "p",
+                "x": "Tiene una batería de 10,000 mAh, admite carga inalámbrica Qi de hasta 5 vatios y se conecta por Bluetooth, 2.4 GHz o USB-C. Usa un formato del 75%, se ofrece solo con distribución ANSI y tiene interruptores intercambiables en caliente."
+              },
+              {
+                "t": "p",
+                "x": "El teclado también incorpora micrófonos y altavoces estéreo. Puede usarse para transcribir, y la AI integrada pretende permitir a los usuarios cambiar con comandos de voz tanto la configuración del teclado como la del PC en general."
+              },
+              {
+                "t": "p",
+                "x": "Por ahora solo puede conseguirse apoyando la campaña de Kickstarter. La versión blanca cuesta el equivalente a unos $850 y el diseño \"Vision\" unos $900, más $45 de envío. Se espera que los envíos comiencen en febrero de 2027."
+              },
+              {
+                "t": "video",
+                "yt": "rxYmq5dcHuw"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+                "cap": "La AI integrada está pensada para que los usuarios ajusten la configuración."
               }
             ]
           }
