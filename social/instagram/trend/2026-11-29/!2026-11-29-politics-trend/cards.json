@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "issue": "AI 기업에 ‘보여 달라’",
+    "date": "2026.11.29",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "원문 4건 재대조(11-29): 게재일 TokenPost 11.26, WIRED 11.26(미 동부 05:51), Decoder 11.28 두 건. 11월 24일 발의·직전 해 훈련비 1억 달러 이상·허위/불완전 보고 최대 1천만 달러, Payne(FCA 혁신 책임자)·'지난주' 거절·Meta 대변인 Pollard 답변, 11월 27일 Byrne 서한·Pip White 수신·12월 4일 기한, GPT-5.4 모니터 0.2~0.5%→최대 약 23%(30개 과제·프록시 모니터로만 최적화) 확인. 고침: 3장 Muse 사진이 WIRED의 Getty 사진(Smith Collection/Getty Images)이라 빼고 Payne 인용 quote로, 5장 본문에 '업계 시험만으론 모른다'는 결론을 넣음. 법안 의원실 보도자료는 찾지 못해 TokenPost 유지. 사진 없는 회차.",
+    "sources": [
+      "TokenPost — House Lawmakers Introduce Bill Requiring Reports on AI-Built Models (2026.11.26)",
+      "WIRED — Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains (2026.11.26)",
+      "The Decoder — UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence (2026.11.28)",
+      "The Decoder — New study casts doubt on how AI companies test the safety systems meant to keep their agents in check (2026.11.28)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 정책 · 11.26~11.28",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "보고 법안",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.26",
+          "t": "Muse 시험",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.28",
+          "t": "METR 원본",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.28",
+          "t": "감시 시험",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "미·영 의회와 당국이 AI 기업에 개발 내부를 보여 달라고 요구한다",
+      "eyebrow": "흐름 · 정책",
+      "headline": "AI 기업에\n‘보여 달라’는 요구",
+      "body": "따로 보면 개별 요청이다. 사흘 새 미·영 의회와 당국이 AI 내부를 보자고 했고, 업계 시험법도 도마에 올랐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.26",
+      "headline": "AI가 만든 AI,\n분기마다 보고",
+      "body": "Gottheimer(민주)·Moran(공화) 하원의원이 24일 낸 법안. 한 해 훈련에 1억 달러 이상 쓴 개발사가 대상이다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.tokenpost.com/news/regulation/62603",
+      "_id": "politics-rsi-safety-act",
+      "stat_top": "허위·누락 보고 시",
+      "stat_arrow": "법안이 정한 민사 제재금",
+      "stat_bottom": "최대 1,000만 달러",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.26",
+      "headline": "Meta, FCA의\nMuse 공동 시험 거절",
+      "body": "FCA는 샌드박스 공동 시험 제안을 Meta가 지난주 거절했다고 밝혔다. Meta는 “건설적으로 소통해 왔다”는 입장.",
+      "foot": "2026.11.26",
+      "_src": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "_id": "meta-muse-fca-testing",
+      "quote": "에이전트가 스스로 움직인다면\n소비자에게 이로운지\n확인하고 싶다",
+      "quote_by": "Colin Payne · FCA 혁신 책임자"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "영 하원, 가려진\nMETR 보고서 요구",
+      "body": "Byrne 위원장이 Anthropic에 METR 보고서 원본을 요구했다. METR은 핵심 근거 상당 부분이 삭제됐다고 밝혔다.",
+      "foot": "2026.11.28",
+      "_src": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "_id": "politics-commons-metr-letter",
+      "stat_top": "11월 27일 서한",
+      "stat_arrow": "원본과 삭제 사유 제출 기한",
+      "stat_bottom": "12월 4일",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "AISI, 감시 시험\n신뢰도에 의문",
+      "body": "UK AISI가 OpenAI가 쓰던 GPT-5.4 모니터를 시험했다. 공격을 다듬자 놓친 비율이 뛰었다. 업계 시험만으론 모른다.",
+      "foot": "2026.11.28",
+      "_src": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "_id": "politics-aisi-monitor-sabotage",
+      "stat_top": "표준 공격엔 0.2~0.5%",
+      "stat_arrow": "최적화 공격에 놓친 비율",
+      "stat_bottom": "최대 약 23%",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

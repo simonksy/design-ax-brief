@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "AI 그림, 이미지 모델보다 코드로 그린 쪽이 쓸모 있다",
+    "date": "2026.11.28",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "Simon Willison 블로그 원문(2026.11.28 5:45 pm 게시) 대조. 정정: 초안 날짜 11.29 → 게시일 11.28. 확인: Gemini 4 Neon을 AI Studio에서 썼고, 프롬프트는 'Kakapo 복원 프로젝트를 알리는 SVG 포스터, 먼저 조사하고, 1970년대 그래픽 디자인으로'. AI Studio가 SVG를 렌더링하지 않아 모델이 시각 오류를 스스로 못 봤고, 글자가 알약 모양 칸을 넘친 곳 등을 그가 짚어 가며 고쳤음. 포스터 수치는 AI Studio가 구글 검색으로 찾았고 Willison이 '모두 맞다'고 확인(카드엔 포스터 수치를 싣지 않음). 편집 경로 Inkscape·Adobe Illustrator·Boxy SVG, 이미지 모델 한계(확대 시 결함·폰트 아닌 글자 모양·요소 직접 조작 불가)와 실사엔 여전히 쓸모, Claude Design·'쓴 교훈(bitter lesson)' 결론 모두 원문 그대로 Willison 의견으로 귀속. 원문 업데이트(Ideogram 4.0이 JSON 프롬프트로 '바운딩 박스 레이아웃 제어'를 내세움)는 캡션에 반영. 이미지: 개인 블로그 이미지는 쓰지 않기로 하고 표지 포함 전부 stat·quote로 구성(초안 pipeline/media 사본 제거).",
+    "sources": [
+      "Simon Willison’s Weblog — Code-driven AI illustrations are more useful than images from dedicated image models (2026.11.28)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "eyebrow": "AI × 디자인 · 2026.11.28",
+      "headline": "그림도 코드로 그린다",
+      "body": "개발자 Simon Willison은 코드로 그린 AI 그림이 전용 이미지 모델 결과물보다 쓸모 있다고 본다.",
+      "foot": "밀어서 보기 →",
+      "n": 1,
+      "stat_top": "이미지 모델 그림",
+      "stat_arrow": "코드로 그리면",
+      "stat_bottom": "고칠 수 있는 그림",
+      "stat_strike": false
+    },
+    {
+      "kind": "quote",
+      "quote": "카카포 복원 프로젝트를 알리는\nSVG 포스터를, 1970년대 풍으로.",
+      "quote_by": "Willison이 Gemini 4 Neon에 준 프롬프트",
+      "eyebrow": "무엇을 시켰나",
+      "headline": "70년대 풍 새 포스터",
+      "body": "AI Studio는 SVG를 화면에 그려 주지 않는다. 글자가 칸을 넘친 곳은 그가 짚어 주며 몇 번 고쳤다.",
+      "foot": "2026.11.28",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "통째로 한 장",
+      "stat_arrow": "코드로 그리면",
+      "stat_bottom": "요소마다 편집",
+      "stat_strike": false,
+      "eyebrow": "왜 코드인가",
+      "headline": "글자 하나도 고친다",
+      "body": "SVG 속 글자를 바로 바꾸거나 Inkscape·Illustrator·Boxy SVG에서 손으로 다듬으면 된다.",
+      "foot": "2026.11.28",
+      "n": 3
+    },
+    {
+      "kind": "quote",
+      "quote": "확대하면 이상한 결함이 보이고,\n글자는 폰트가 아니라 모델이 그린다.",
+      "quote_by": "Simon Willison · 이미지 모델의 한계",
+      "eyebrow": "이미지 모델은",
+      "headline": "레이어가 없다",
+      "body": "말이나 표시로 고쳐 달라 할 순 있어도 요소를 집어 직접 옮길 순 없다. 실사 이미지라면 여전히 쓸모 있다.",
+      "foot": "2026.11.28",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "이미지 모델 부재",
+      "stat_arrow": "코드로 그려 메웠다",
+      "stat_bottom": "Claude Design",
+      "stat_strike": false,
+      "eyebrow": "그래서 지금",
+      "headline": "약점이 아니었다",
+      "body": "그는 이를 '쓴 교훈'의 변형이라 했다. 텍스트 LLM이 계속 좋아져 코드로 디자인까지 해냈다는 것이다.",
+      "foot": "2026.11.28",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
