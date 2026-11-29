@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "엔진 편집기, AI에게 열리다",
+    "date": "2026.11.29",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고치고(UE 5.9 P2 11.29→11.22, Unity CLI 11.29→11.23, Kimodo 11.25→11.24, Spark 11.27→11.25) 시간순으로 재배열. AllToolsets 기본 활성·Blueprint 편집·디버깅, 650 MB 팩·60+ 생성 모델, 프롬프트·스플라인·목표 포즈, Annotate(그리기·선택·가리키기) 확인. Unity 정지 화면은 쓰지 않고 stat으로.",
+    "sources": [
+      "Wccftech — Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default And Improves Rendering (2026.11.22)",
+      "Unity Blog — Unity Asset Store and CLI: Let Your AI Agent Find and Add Assets (2026.11.23)",
+      "NVIDIA Technical Blog — What's New for Game Developers: AI Animation and RTX Tools (2026.11.24)",
+      "Unity (YouTube) — Instead of just describing where things go, you can annotate (draw, select, point) in the scene (2026.11.25)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 게임 · 11.22~11.25",
+      "thread": [
+        {
+          "d": "11.22",
+          "t": "툴셋 개방",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.23",
+          "t": "에셋 조달",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.24",
+          "t": "AI 모션",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.25",
+          "t": "장면 지시",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "게임 엔진이 편집기를 사람 손만이 아니라 AI 에이전트에게 연다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "엔진 편집기,\nAI에게 열리다",
+      "body": "한 건씩 보면 기능 추가다. 그런데 나흘 사이 Unreal과 Unity가 편집기·스토어·애니메이션을 AI에 열었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.22",
+      "headline": "Unreal, AI 툴셋\n기본으로 켰다",
+      "body": "5.9 Preview 2가 AllToolsets를 기본으로 켰다. 연결한 AI 에이전트가 Blueprint 편집과 디버깅까지 맡는다.",
+      "foot": "2026.11.22",
+      "_src": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+      "_id": "ue59-preview2-alltoolsets",
+      "media": "pipeline/media/ue59-preview2-alltoolsets.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.23",
+      "headline": "에셋도 에이전트가\n직접 구한다",
+      "body": "Unity CLI에 연결된 Claude Code·Codex가 Asset Store에서 필요한 것만 받고, 없으면 생성 모델로 만든다.",
+      "foot": "2026.11.23",
+      "_src": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "_id": "unity-cli-assetstore-agents",
+      "stat_top": "650 MB 소품 팩",
+      "stat_arrow": "에이전트가 받아 오는 것",
+      "stat_bottom": "나무통 하나",
+      "stat_strike": true
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.24",
+      "headline": "UE 5.9 첫 AI\n모션 모델 Kimodo",
+      "body": "애니메이터가 Sequencer 안에서 텍스트 프롬프트, 스플라인 경로, 목표 포즈로 캐릭터 모션을 만든다.",
+      "foot": "2026.11.24",
+      "_src": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
+      "_id": "nvidia-kimodo-ue59-motion",
+      "video": "pipeline/media/nvidia-kimodo-ue59-motion.mp4"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.25",
+      "headline": "말 대신 장면을\n짚어 AI에 지시",
+      "body": "Unity Spark의 Annotate는 장면에 그리고 고르고 가리켜 AI에 시각 맥락을 준다. 위치를 말로 풀 필요가 없다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.youtube.com/watch?v=QmX2VKa1_24",
+      "_id": "unity-spark-annotate",
+      "video": "pipeline/media/unity-spark-annotate.mp4"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

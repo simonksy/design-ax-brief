@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "issue": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+    "date": "2026.11.29",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "자동 초안. 썸네일은 초안이라 겹친다 — 올리기로 정하면 원문을 받아 숫자를 확인하고 글을 다시 쓰면서 stat·quote 로 장을 세운다.",
+    "sources": [
+      "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 과학 · 2026.11.29",
+      "headline": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+      "body": "모든 원자가 제자리에 있어도 전자는 한 원자에서 다른 원자로 뛰어넘을 수 있다. 그러면 원자 사이의 힘과 물질의 화학 반응성이…",
+      "foot": "밀어서 보기 →",
+      "media": "pipeline/media/tuwien-electron-hop-ai.jpg",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "무슨 일인가",
+      "headline": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+      "body": "\"기존 AI 방법은 특히 물질 내부 전자의 움직임에서 금세 한계에 부딪힌다\"고 TU Wien의 Michele Reticcioli는…",
+      "foot": "2026.11.29",
+      "media": "pipeline/media/tuwien-electron-hop-ai.jpg",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "어떻게 되는가",
+      "headline": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+      "body": "ACS Nano에 발표된 새 방법은 추가 전자를 품은 원자와 그렇지 않은 원자를 명시적으로 구분한다. 연구진이 개발한 신경망은 두…",
+      "foot": "2026.11.29",
+      "media": "pipeline/media/tuwien-electron-hop-ai.jpg",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "짚을 대목",
+      "headline": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+      "body": "기존 양자역학 시뮬레이션이 물질을 아주 짧은 시간만 따라가는 데 비해, 이 방법은 전자가 원자 사이를 오가는 과정을 정확도를 크게…",
+      "foot": "2026.11.29",
+      "media": "pipeline/media/tuwien-electron-hop-ai.jpg",
+      "n": 4
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "그래서 지금",
+      "headline": "AI가 전자 도약을 천 배 더 오래 쫓는다",
+      "body": "TU Wien은 신경망 두 개로 전자가 원자를 떠날 시점과 다음 자리를 예측한다.",
+      "foot": "2026.11.29",
+      "media": "pipeline/media/tuwien-electron-hop-ai.jpg",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "issue": "AI, 판독 순서를 바꾸다",
+    "date": "2026.11.29",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 대조: 날짜를 원문 게재일로 고침(SimonMed AuntMinnie 11.29→11.19, Philips 11.29→11.19, a2z Diagnostic Imaging 11.26→11.20, STAT 알래스카 11.26→11.24). AuntMinnie는 Cloudflare로 막혀 파이프라인 전문(full)으로 51만 건·200곳·48→8시간 미만 확인. a2z 아홉 소견·Moritz 인용, 45분·수 초·한 시간 이상, Sebastian 인용 원문 확인. 사진은 알래스카 한 장만.",
+    "sources": [
+      "AuntMinnie — Worklist prioritization speeds up fracture detection on radiographs (2026.11.19)",
+      "Philips — Philips introduces Advanced Image Insights for advanced visualization and AI orchestration (2026.11.19)",
+      "Diagnostic Imaging — FDA Clears Emerging AI Triage Software for Nine Findings on Abdominopelvic CT (2026.11.20)",
+      "STAT — Rural Alaskan hospitals use AI to create ‘the Skynet of stroke’ (2026.11.24)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 11.19~11.24",
+      "thread": [
+        {
+          "d": "11.19",
+          "t": "골절 먼저",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "11.19",
+          "t": "AI 허브",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "11.20",
+          "t": "CT 9소견",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "11.24",
+          "t": "뇌졸중",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "AI가 판독 대기열에서 급한 영상을 앞으로 당긴다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "AI, 판독 순서를\n바꾸다",
+      "body": "골절, 복부 CT, 뇌졸중. 따로 보면 각각의 도구다. 묶어 보면 AI가 무엇을 먼저 읽을지 정하는 자리에 들어섰다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.19",
+      "headline": "골절부터\n먼저 읽는다",
+      "body": "SimonMed 외래 200곳 넘는 센터의 방사선 사진 51만 건 이상. AI가 대기열 순서를 정하자 골절 판독이 빨라졌다.",
+      "foot": "2026.11.19",
+      "_src": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542079/worklist-prioritization-speeds-up-fracture-detection-on-radiographs",
+      "_id": "simonmed-fracture-worklist-ai",
+      "stat_top": "2022년 평균 약 48시간",
+      "stat_arrow": "AI 워크리스트 우선순위화 후 2025년",
+      "stat_bottom": "8시간 미만",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.19",
+      "headline": "흩어진 AI를\n한곳에 모으다",
+      "body": "Philips가 외부 영상 AI 앱을 클라우드에서 한데 관리하고, 그 결과를 기존 판독 흐름에 넣는 허브를 내놨다.",
+      "foot": "2026.11.19",
+      "_src": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
+      "_id": "philips-advanced-image-insights",
+      "quote": "AI 앱을 더 늘리는 게 아니라\n진단 여정 전반에서\n지능이 더 잘 작동하게 하는 것",
+      "quote_by": "Madhuri Sebastian · Philips 영상 인포매틱스"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.20",
+      "headline": "루틴 CT도\n앞으로 당긴다",
+      "body": "FDA가 a2z-Omni-Triage를 허가했다. 복부·골반 CT에서 기흉, 장 천공, 골절 등 아홉 소견이 의심되면 표시한다.",
+      "foot": "2026.11.20",
+      "_src": "https://www.diagnosticimaging.com/view/fda-emerging-ai-triage-software-nine-findings-abdominopelvic-ct",
+      "_id": "a2z-omni-triage-ct",
+      "quote": "바쁜 근무, 긴 워크리스트.\n루틴으로 찍은 CT도\n급할 수 있다",
+      "quote_by": "Michael Moritz · a2z Radiology AI CMIO"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.24",
+      "headline": "멀리 있는 뇌졸중,\n먼저 알린다",
+      "body": "알래스카 시골 병원 CT를 보내는 데만 45분까지 걸렸다. 이젠 AI 앱이 수 초 만에 앵커리지 당직의에게 알린다.",
+      "foot": "2026.11.24",
+      "_src": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
+      "_id": "alaska-stroke-ai-triage",
+      "media": "pipeline/media/alaska-stroke-ai-triage.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "issue": "칩 다음은 기본 비서 자리",
+    "date": "2026.11.29",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(Notebookcheck NPU 11.24→11.23, AA S27 11.28→11.27, AA ColorOS 11.29→11.27, Notebookcheck Lenovo·Digital Trends 11.29→11.28). 40·80 TOPS, Rs 289·959·2만 크레딧, 20263·20271·30+, 좌석당 $100·90일·60일, 통화·문자·화면 권한과 Dot 기본 비서 설정 확인. 사진은 ChatGPT 한 장만, 나머지는 stat.",
+    "sources": [
+      "Notebookcheck — Copilot+ PCs: Why the NPU is no longer a reason to buy a laptop (2026.11.23)",
+      "Android Authority — Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27 (2026.11.27)",
+      "Android Authority — Here's how much OnePlus could charge you for using ColorOS 17's AI features (2026.11.27)",
+      "Notebookcheck — Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits (2026.11.28)",
+      "Digital Trends — ChatGPT on Android looks ready to move from chatting to doing things for you (2026.11.28)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 가젯 · 11.23~11.28",
+      "thread": [
+        {
+          "d": "11.23",
+          "t": "NPU",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.27",
+          "t": "AI 요금",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.27",
+          "t": "S27 전용",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.28",
+          "t": "기본 탑재",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.28",
+          "t": "기본 비서",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "기기 AI 경쟁이 칩 사양에서 '누가 기본으로 깔리고 얼마를 받나'로 옮겨 간다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "칩 다음은\n기본 비서 자리",
+      "body": "한 건씩 보면 유출과 프로모션이다. 엿새 사이 NPU는 구매 이유에서 빠지고, 기기 AI엔 요금과 기본 앱 경쟁이 붙었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.23",
+      "headline": "NPU, 구매\n이유에서 빠지다",
+      "body": "새 중급·고급 노트북 칩은 거의 다 40 TOPS를 넘는다. Ollama·LM Studio 등 로컬 AI 앱은 NPU를 안 쓴다.",
+      "foot": "2026.11.23",
+      "_src": "https://www.notebookcheck.net/Copilot-PCs-Why-the-NPU-is-no-longer-a-reason-to-buy-a-laptop.1456843.0.html",
+      "_id": "copilot-pc-npu-buying",
+      "stat_top": "Copilot+ 문턱 40 TOPS",
+      "stat_arrow": "Snapdragon X2 Elite·Plus",
+      "stat_bottom": "80 TOPS",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "headline": "OS 속 AI에\n월 요금이 붙다",
+      "body": "X 게시물에 따르면 Oppo가 인도에서 ColorOS 17 AI 구독 3단계를 내놨다. 번역 등 세 기능만 크레딧을 쓴다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "_id": "coloros17-ai-subscription-oneplus",
+      "stat_top": "Basic 월 Rs 289 · 2만 크레딧",
+      "stat_arrow": "월 구독 3단계",
+      "stat_bottom": "Ultra 월 Rs 959",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "headline": "S27 전용으로\n묶인 AI 30+",
+      "body": "One UI 9.5 베타 코드는 AI 기능 30여 개를 S27의 AI 버전에 묶었다. 일부는 유료 Premium 등급용이다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "_id": "s27-oneui95-ai-teardown",
+      "stat_top": "S26 Ultra는 20263",
+      "stat_arrow": "기능 30+가 확인하는 버전",
+      "stat_bottom": "20271 = S27",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "Lenovo PC에\nChatGPT 기본 탑재",
+      "body": "Lenovo Windows PC에 미리 깔린 ChatGPT로 Business에 가입하면 크레딧을 준다. 60일 안에 써야 한다.",
+      "foot": "2026.11.28",
+      "_src": "https://www.notebookcheck.net/Lenovo-preloads-ChatGPT-on-Windows-11-PCs-with-OpenAI-credits.1462314.0.html",
+      "_id": "lenovo-chatgpt-preload-windows",
+      "stat_top": "미리 깔린 앱으로 Business 가입",
+      "stat_arrow": "새 워크스페이스 첫 90일",
+      "stat_bottom": "좌석당 $100",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.11.28",
+      "headline": "ChatGPT의 표적\nAndroid 비서",
+      "body": "ChatGPT Android 앱 코드에 통화·문자·화면 읽기 권한 요청이 숨어 있었다. Dot을 기본 비서로 쓰는 설정도 보였다.",
+      "foot": "2026.11.28",
+      "_src": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "_id": "chatgpt-android-agent-teardown",
+      "media": "pipeline/media/chatgpt-android-agent-teardown.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "issue": "AI 답변 광고, 판이 커진다",
+    "date": "2026.11.29",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 curl 대조. 날짜는 기사 게재일(AdExchanger 11.24, SER 11.25·11.27, PPC Land 11.27·11.28; ICO 보고서 자체는 11.13). 30%+·Learn more 기본 링크·Reach/Frequency·Business Agent 미국 밖 확대(광고 자체가 아님 — 아카이브 문구 바로잡음)·테두리 제거·51쪽·명시적 동의·Criteo 인용 확인. 11.25 마케팅 트렌드(불투명성)와 카드 안 겹침. 사진은 Bing 한 장만, 나머지 stat/quote.",
+    "sources": [
+      "AdExchanger — Healthcare Ads Are Coming To ChatGPT (2026.11.24)",
+      "Search Engine Roundtable — ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics & More (2026.11.25)",
+      "Search Engine Roundtable — Bing AI Mode Ads Blending More With Organic Results (2026.11.27)",
+      "PPC Land — Advertisers stay responsible when AI agents run campaigns, UK's ICO says (2026.11.27)",
+      "PPC Land — Criteo says brands can't simply buy the top spot in ad-free AI chats (2026.11.28)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 11.24~11.28",
+      "thread": [
+        {
+          "d": "11.24",
+          "t": "건강 광고",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.25",
+          "t": "새 버튼",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.27",
+          "t": "테두리 삭제",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.27",
+          "t": "명시 동의",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.28",
+          "t": "못 사는 칸",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "AI 답변 옆 광고판이 넓어질수록, 선을 긋는 쪽도 바빠진다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "AI 답변 광고,\n판이 커진다",
+      "body": "한 건씩 보면 기능 업데이트다. 닷새 사이 업종이 열리고 버튼이 붙고 테두리가 지워졌고, 규제기관과 업계는 선을 그었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.24",
+      "headline": "ChatGPT,\n건강 광고 연다",
+      "body": "1월엔 건강 광고를 막았다. 이제 미국에선 병원·의료기관 광고를 받고, WebMD Ignite가 대행을 시작했다.",
+      "foot": "2026.11.24",
+      "_src": "https://www.adexchanger.com/marketers/healthcare-ads-are-coming-to-chatgpt/",
+      "_id": "chatgpt-health-ads-webmd",
+      "stat_top": "건강 정보를 AI 챗봇에",
+      "stat_arrow": "물어본 미국인",
+      "stat_bottom": "30%+",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.25",
+      "headline": "ChatGPT 광고에\n버튼·지표",
+      "body": "이미지 광고에 'Learn more' 링크가 기본으로 붙었다. 도달·빈도 지표도 생겼고 Business Agent는 미국 밖으로.",
+      "foot": "2026.11.25",
+      "_src": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
+      "_id": "chatgpt-ads-learnmore-cta",
+      "stat_top": "Learn more 링크",
+      "stat_arrow": "단일 이미지 광고에",
+      "stat_bottom": "기본 탑재",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "headline": "Bing AI Mode,\n광고 테두리 지워",
+      "body": "Bing AI Mode 답변 속 광고에서 테두리가 사라졌다. 광고와 일반 답변을 가르기가 더 어려워졌다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+      "_id": "bing-aimode-ads-labels",
+      "media": "pipeline/media/bing-aimode-ads-labels.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.11.27",
+      "headline": "UK ICO\n\"책임은 못 넘긴다\"",
+      "body": "51쪽 보고서. 챗봇에 쓴 말로 건강·종교·정치를 추정해 광고하려면 본인의 명시적 동의가 필요하다.",
+      "foot": "2026.11.27",
+      "_src": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+      "_id": "ico-adtech-agent-accountability",
+      "quote": "에이전트에 캠페인을\n맡겨도 책임은\n넘길 수 없다",
+      "quote_by": "ICO 'AdTech 3.0' 보고서"
+    },
+    {
+      "n": 6,
+      "kind": "quote",
+      "eyebrow": "2026.11.28",
+      "headline": "광고 없는 AI 답변\n돈으로 못 산다",
+      "body": "광고가 적거나 없는 AI 비서에선 정확한 기계 판독용 상품 데이터와 관련성 신호가 있어야 노출된다고 봤다.",
+      "foot": "2026.11.28",
+      "_src": "https://ppc.land/criteo-says-brands-cant-simply-buy-the-top-spot-in-ad-free-ai-chats/",
+      "_id": "criteo-ai-chat-placement-guide",
+      "quote": "브랜드는 돈으로\n꼭대기를 살 수 없다",
+      "quote_by": "Criteo 'Ultimate Guide to Commerce Intelligence'"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
