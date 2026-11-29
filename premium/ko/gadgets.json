@@ -19534,6 +19534,181 @@
           "x": "Sharp Simple Smartphone 8은 2026년 12월 4일 일본 SoftBank에서 세금 포함 JPY 69,840(약 $439)에 나온다. 일본 외 출시 여부는 아직 발표되지 않았다."
         }
       ]
+    },
+    "gadgets/bodypark-atom-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+          "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
+        },
+        {
+          "t": "p",
+          "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커에 네트워크 연결까지 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리하므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하다. 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+          "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
+        },
+        {
+          "t": "p",
+          "x": "카메라가 사용자를 찍어 머리와 각 관절을 식별한다. 세트가 끝날 때마다 종합 리포트를 만들 수 있는데, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 들어간다."
+        },
+        {
+          "t": "p",
+          "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대했다. 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+          "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
+        },
+        {
+          "t": "p",
+          "x": "Atom은 개인 맞춤 훈련 계획을 짤 때 AI에 크게 기대지만, 만들어진 계획을 직접 고칠 수는 없다. 10월 16일 기준 앱에 있는 운동은 총 1,006개였고, 그중 772개가 능동형 AI 추적을 지원했다."
+        },
+        {
+          "t": "p",
+          "x": "Atom 가격은 $239다. $299 번들을 고르면 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 기본 기능은 제대로 작동하지만, 가장 약한 부분은 구체적인 실시간 피드백이다."
+        }
+      ]
+    },
+    "gadgets/ai-notetaking-earbuds-explainer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+          "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
+        },
+        {
+          "t": "p",
+          "x": "Plaud와 Anker가 나란히 AI-generated 전사 기능을 갖춘 이어버드형 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음하는 방식은 몇 군데 중요하게 다르다."
+        },
+        {
+          "t": "p",
+          "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 들어 있다. 충전 케이스 마이크로 오디오를 녹음하면 Anker가 전사하고 요약해 Soundcore 앱에 띄워준다. 영상 통화나 전화 통화 오디오는 녹음하지 못한다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+          "cap": "테이블 위에 놓인 Plaud One 케이스."
+        },
+        {
+          "t": "p",
+          "x": "Plaud One은 충전 케이스 마이크와 이어버드 내장 마이크를 오디오 소스로 함께 쓴다. 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 낀 채 녹음하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델을 쓰지 않고 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰 없이도 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+          "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
+        },
+        {
+          "t": "p",
+          "x": "Anker의 무료 Starter Plan은 24개월간 매달 120분 전사를 제공하고, Plaud의 Starter Plan에는 매달 300분이 들어 있다. 동의 없는 녹음은 여전히 걱정거리이고, 법적 책임은 착용자가 진다."
+        }
+      ]
+    },
+    "gadgets/mac-mini-local-ai-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+          "cap": "Apple Mac mini를 손에 든 사람."
+        },
+        {
+          "t": "p",
+          "x": "로컬 AI 모델을 쓰면 데이터를 더 잘 통제할 수 있지만, 대형 모델에서는 메모리 용량이 큰 병목이 되기 쉽다. Apple Silicon Macs는 통합 메모리 구조를 쓰고, Mac mini는 16GB ~ 64GB 구성으로 나와 일반 데스크톱 GPUs보다 큰 AI 모델을 담을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "M5 Pro Mac mini는 통합 메모리를 최대 64GB까지 넣을 수 있고, Nvidia RTX 5080의 VRAM은 16GB다. 그런데 Llama 2 7B (Q4_0)로 돌린 llama.cpp 벤치마크에서는 M5 Pro Mac mini가 초당 약 67토큰, RTX 5080이 약 185토큰을 생성했다."
+        },
+        {
+          "t": "p",
+          "x": "Apple이 밝힌 M5 Pro Mac mini의 최대 소비 전력은 145W다. RTX 5080은 GPU 하나만으로 360W를 쓴다. 로컬 AI 서버를 쉬지 않고 돌리려면 Mac mini 쪽이 매력적일 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "통합 메모리는 나중에 늘릴 수 없으니 돌릴 모델 크기에 맞춰 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분하겠지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 단 데스크톱 PC가 낫다."
+        }
+      ]
+    },
+    "gadgets/angry-miao-cyberboard-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+          "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 따온 강렬한 외관으로 눈길을 끈다."
+        },
+        {
+          "t": "p",
+          "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당에 내놨다. 200-LED 매트릭스에 Tesla Cybertruck에서 영감을 얻은 사이버펑크풍 알루미늄 케이스를 얹은 제품이었다. 이번에는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+          "cap": "주요 기능과 사양 일부."
+        },
+        {
+          "t": "p",
+          "x": "10,000 mAh 배터리를 넣었고 최대 5와트 Qi 무선 충전을 지원한다. 연결은 Bluetooth, 2.4 GHz, USB-C로 한다. 75% 배열의 ANSI 레이아웃 전용이며 스위치는 핫스왑이 된다."
+        },
+        {
+          "t": "p",
+          "x": "마이크와 스테레오 스피커도 내장했다. 전사에 쓸 수 있고, 내장 AI에 음성으로 명령해 키보드 설정과 PC 전반의 설정을 바꾸게 할 예정이다."
+        },
+        {
+          "t": "p",
+          "x": "지금은 Kickstarter 캠페인에 후원해야만 살 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이고 배송비 $45가 붙는다. 배송은 2027년 2월에 시작할 예정이다."
+        },
+        {
+          "t": "video",
+          "yt": "rxYmq5dcHuw"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+          "cap": "내장 AI로 사용자가 설정을 바꿀 수 있다."
+        }
+      ]
+    },
+    "gadgets/protector-led-pin-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Protector는 LED 매트릭스를 넣은 ESP32-S3-powered 웨어러블 핀이다. 영상에 자주 나오는 사람을 위한 \"인간용 워터마크\"를 내세운다. 하드웨어 연구자 David Kramer는 \"비밀 키와 시간으로 생성한 빛 패턴을 매초 깜박이기 때문에 핀이 없는 사람은 이를 위조할 수 없다\"고 설명했다. 의심스러운 영상은 iamnotfake.com에 올려 진위를 가리면 된다."
+        },
+        {
+          "t": "video",
+          "yt": "UbEV-jBgPRQ"
+        },
+        {
+          "t": "p",
+          "x": "The Protector 안에는 비밀 개인 키와 정밀한 시계가 있다. ESP32-S3 마이크로컨트롤러가 만드는 컬러 빛 깜박임 시퀀스는 고유하고 예측할 수 없다고 한다. iamnotfake.com은 올라온 영상 속 빛 패턴이 녹화 당시 기기가 만든 패턴과 맞는지 확인한다. 핀은 시계를 정확히 맞추려고 충전할 때 잠깐 연결될 뿐, 그 밖에는 인터넷에 연결되지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+          "cap": "The Protector"
+        },
+        {
+          "t": "p",
+          "x": "작정한 딥페이크 제작자라면 영상에서 핀을 편집으로 지워 버리는 뻔한 우회로도 있어 보인다. Kramer는 장난스러운 실물 NFT 발행 기기를 만든 적도 있다. 그래서 The Protector가 진짜 딥페이크 대응 제품인지, AI 군비 경쟁을 꼬집는 작품인지 단정하기 어렵다."
+        },
+        {
+          "t": "p",
+          "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
+        }
+      ]
     }
   }
 }

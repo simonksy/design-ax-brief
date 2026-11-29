@@ -1,151 +1,185 @@
 {
  "section": "design",
- "now_iso": "2026-11-28T22:00:47Z",
+ "now_iso": "2026-11-29T22:01:05Z",
  "window_hours": 72,
+ "generated_by": "librarian",
+ "notes": "Thanksgiving/Cyber Monday lull: vendor feeds (Figma, Vercel, OpenAI, Anthropic, Google, DeepMind, Cursor, Claude, NVIDIA, AWS, UploadVR, Smashing, Storybook, Autodesk, develop3d beyond THEIA) have no fresh AI design items. cgchannel fresh items (OctaneStudio+, KIRI 4.4) are sponsored 'Article by' posts and were rejected; Maya 2027.3 is dated 11-19 (stale). Kling Image 4.0 is dated 11-17/18 (stale). Rejected as dup or noise: Samsung humanoid (already published), BOT VFX (published in movies), Embo funding, Rocket shutdown, Programa (no AI), Adobe Robinson interview (carded 11-29), UX Collective solo designer (carded 11-28). The cad and vr categories have no on-list fresh items.",
  "items": [
   {
-   "title": "How Adobe is protecting its creatives from AI theft",
-   "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
-   "source": "Creative Bloq",
-   "category": "workflow",
-   "published_iso": "2026-11-28T12:00:00Z",
-   "excerpt": "Interview feature with Adobe SVP Karen Robinson on how Adobe approaches AI and creator protection, arguing AI won't replace creatives and stressing open conversation about AI use.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/uuAGGWst5eFVLY3Lmk8zKT-1920-80.jpg"
-  },
-  {
-   "title": "Our coding agents outran our designer. So we made the code update Figma.",
-   "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-   "source": "DEV Community",
-   "category": "tokens",
-   "published_iso": "2026-11-28T16:43:30Z",
-   "excerpt": "A team shipping UI with Claude Code built CoDesignFlo (MIT repo + free hosted service): it renders Storybook components in headless Chromium into an always-current Live page in Figma, then sends only designer-changed props/layers/text/tokens back to the coding agent over MCP. Product-promotion post; numbers limited (one week of daily use).",
-   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uxknm8fxh18qmfymyvh.png"
-  },
-  {
-   "title": "The end of the interface is the beginning of design",
-   "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
-   "source": "UX Collective",
-   "category": "workflow",
-   "published_iso": "2026-11-28T10:05:49Z",
-   "excerpt": "Essay: AI already builds interfaces without a designer pushing pixels, and soon users' agents rather than users will see the interfaces; argues design and DesignOps must return to problem-solving. (Date from outlet RSS; page Cloudflare-blocked.)",
-   "og_image": "https://cdn-images-1.medium.com/max/1023/0*-RIc5HEqKgisO7V-"
-  },
-  {
-   "title": "What working with AI is doing to us",
-   "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
-   "source": "UX Collective",
-   "category": "workflow",
-   "published_iso": "2026-11-28T11:48:55Z",
-   "excerpt": "UX Collective launches 'Humankind', an experimental essay series by designers on what AI is shifting inside the people doing design work - successor to its year-end State of UX. (Date from outlet RSS; page Cloudflare-blocked.)",
-   "og_image": "https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png"
-  },
-  {
-   "title": "Machines are trying to get gut feelings while you're telling me to ignore mine",
-   "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
-   "source": "UX Collective",
-   "category": "workflow",
-   "published_iso": "2026-11-26T12:18:31Z",
-   "excerpt": "Essay on design taste and intuition: AI is learning intuition from itself while designers learn from AI, and nobody is minding the loop. Opinion piece. (Date from outlet RSS.)",
-   "og_image": "https://cdn-images-1.medium.com/max/1024/0*smZ6ATMVtUz6qucK.jpeg"
-  },
-  {
-   "title": "Beating Even Human Designers: The Mystery AI 'Gestalt'",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008865503",
-   "source": "SBS News",
-   "category": "workflow",
-   "published_iso": "2026-11-26T17:03:48+09:00",
-   "excerpt": "An unattributed AI model called 'Gestalt' took first place in Contra Labs' Frontier Design Benchmark, ahead of human designers and GPT/Claude; GPT and Claude scored higher on design-principle adherence but professional designers preferred Gestalt's output. Developer not yet revealed; no scores given.",
-   "og_image": "https://img.sbs.co.kr/newimg/news/20261126/202244606_1280.jpg"
-  },
-  {
-   "title": "트리포 AI, 지스타서 3D 생성 기술 공개…한국 게임시장 공략 강화",
-   "url": "https://zdnet.co.kr/view/?no=20261127140249",
-   "source": "ZDNet Korea",
-   "category": "render",
-   "published_iso": "2026-11-27T14:02:49+09:00",
-   "excerpt": "Tripo AI showed its AI 3D content-generation tech at G-Star 2026, pitching automation of repetitive modeling and rigging for Korean game studios. (Note: 3D-gen cooling after Hy3D/Cascadeur; games cross-section risk.)",
-   "og_image": "https://image.zdnet.co.kr/2026/11/27/2051bb8cb2daf210d88f97d2753192e9.jpg"
-  },
-  {
-   "title": "디자인, '보기 좋은 것'에서 'AX 실행력'으로…코엑스 디자인 주간 현장을 가다",
-   "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=100440",
-   "source": "톱뉴스 (Seoul Top News)",
-   "category": "workflow",
-   "published_iso": "2026-11-28T18:01:23+09:00",
-   "excerpt": "On-site report from Seoul Design Festival and Design Korea 2026 at COEX: the common keyword was design moving from final styling to an 'execution engine' for AI transformation (AX), physical AI and regional manufacturing, with exhibits spanning AI as a design tool and humanoid concept design.",
-   "og_image": "https://cdn.seoultopnews.kr/news/photo/202611/100440_90317_2640.jpg"
-  },
-  {
-   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-   "source": "The Decoder",
-   "category": "workflow",
-   "published_iso": "2026-11-27T16:58:56+00:00",
-   "excerpt": "LeCun's AMI Labs and Meta publish three studies showing JEPA world-model progress in robot planning and related tasks - the architecture aims to give machines an internal model of cause and effect. Concept/world-model item; design hook indirect.",
-   "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe-1200x670.png"
+   "title": "Android's DIY widgets are a bit of vibe-coding fun",
+   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+   "source": "The Verge",
+   "category": "figma",
+   "published_iso": "2026-11-27T14:00:00Z",
+   "excerpt": "Hands-on with Google's Create My Widget, the Gemini Intelligence beta now rolling out to Pixel phones, which generates custom home-screen widgets from a text prompt; the reviewer couldn't get a live bus-arrival widget but built several others. Follow-up: gadgets carded the Play Store listing 2026-09-26.",
+   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "on_list_domain": true,
+   "freshness": "FRESH"
   },
   {
    "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
    "source": "The Verge",
    "category": "render",
-   "published_iso": "2026-11-28T18:54:58+00:00",
-   "excerpt": "A new AI 'Recompose' feature in testing for One UI could let users reframe already-taken photos in 3D, changing the camera angle after capture. (Gadgets cross-section risk.)",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all"
+   "published_iso": "2026-11-28T18:54:58Z",
+   "excerpt": "Code in the One UI 9.5 beta Photo Editor points to 'Recompose', which uses a Spatial Core depth map to turn a photo into a 3D scene so users can change its perspective, with generative AI in the cloud filling the gaps. It is an unreleased APK find, and the story could also land in gadgets.",
+   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+   "on_list_domain": true,
+   "freshness": "FRESH"
   },
   {
-   "title": "Adobe's Eric Snowden on How AI Is Changing the Way Designers Work",
-   "url": "https://www.printmag.com/design-events-conferences/adobes-eric-snowden-on-how-ai-is-changing-the-way-designers-work/",
-   "source": "PRINT Magazine",
-   "category": "workflow",
-   "published_iso": "2026-11-25T22:22:41+00:00",
-   "excerpt": "Post-MAX conversation with Adobe design VP Eric Snowden on where AI concretely helps designers and which parts of the craft designers want to keep doing themselves. (Fresh by ~20 min at gate time.)",
-   "og_image": "https://www.printmag.com/wp-content/uploads/2026/11/KRE86713_1-1.jpg"
-  },
-  {
-   "title": "Gansam Puts AI to Work With Design Data From 105 Projects, Wins Vision Award at BIM Awards 2026",
-   "url": "https://www.kspost.biz/en-us/articles/3334",
-   "source": "Korea Startup Post",
-   "category": "cad",
-   "published_iso": "2026-11-26T13:51:47+09:00",
-   "excerpt": "Gansam Architects won the BIM Awards 2026 Vision Award; it feeds BIM data from 105 projects into an in-house AI Integration Platform (launched Sept) for real-time project-knowledge search, keeps a 1,500-family asset library and a Detail Database of designer decisions, and is automating site research and massing review with Rhino 3D + generative AI.",
-   "og_image": "https://cdn.www.kspost.biz/w1200/q100/f_jpg/article-images/2026-11-26/7acb2fe5-41d8-4b65-a923-88a14afc0c52.jpg"
-  },
-  {
-   "title": "FundaCAD: Freie parametrische CAD-Software für den 3D-Druck mit Rust-Engine und MCP-Schnittstelle",
-   "url": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
-   "source": "3Druck.com",
-   "category": "cad",
-   "published_iso": "2026-11-28T09:40:54+00:00",
-   "excerpt": "FundaCAD, a free AGPL-3.0 parametric CAD app for 3D printing (Rust engine, Win/macOS/Linux, STEP/STL/3MF export), ships a built-in MCP server so Claude Code/Claude Desktop can create, edit, measure and view models; the developer reportedly wrote most of the code with AI tools.",
-   "og_image": "https://3druck.com/wp-content/uploads/2026/11/fundacad.jpg"
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "source": "Simon Willison's Weblog",
-   "category": "render",
-   "published_iso": "2026-11-28T17:45:40+00:00",
-   "excerpt": "Simon Willison argues 2026's frontier text LLMs are now strong at visual design, and SVG/code output beats image models because it stays editable; demonstrates Gemini 4 Neon in AI Studio iterating a 1970s-style SVG poster for the Kakapo recovery project.",
-   "og_image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
-  },
-  {
-   "title": "Convert text in flat images into editable text layers | Photoshop Beta Update",
-   "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM",
-   "source": "Kim de Been (YouTube)",
-   "category": "social",
-   "published_iso": "2026-11-27T01:13:28-08:00",
-   "excerpt": "Tutorial on a new Photoshop Beta feature that automatically detects text in a flattened image and converts it into individual, fully editable text layers.",
-   "og_image": "https://i.ytimg.com/vi/X3Ez51hs8sM/maxresdefault.jpg"
-  },
-  {
-   "title": "Xiaomi reportedly plans December launch for second-generation AI glasses, including display version",
-   "url": "https://technode.com/2026/11/27/xiaomi-reportedly-plans-december-launch-for-second-generation-ai-glasses-including-display-version/",
-   "source": "TechNode",
+   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+   "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+   "source": "The Decoder",
    "category": "vr",
-   "published_iso": "2026-11-27T13:46:04+00:00",
-   "excerpt": "Report: Xiaomi plans to launch second-gen AI glasses, including a display version, in mid-December alongside the Xiaomi 18. Rumor-stage; gadgets cross-section risk; only vr item found.",
-   "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
+   "published_iso": "2026-11-27T16:58:56Z",
+   "excerpt": "Three new papers from Meta and LeCun's startup AMI Labs report progress with JEPA world models, which learn cause and effect internally, on robot planning and related tasks. Concept and research coverage, not a tool launch.",
+   "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe-1200x670.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
+   "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+   "source": "UX Collective",
+   "category": "workflow",
+   "published_iso": "2026-11-28T11:46:43Z",
+   "excerpt": "A product designer sets out a human-led design process that cut Claude's generated code per section by up to 16x (97%) and, by their account, improved design quality. A first-person workflow case.",
+   "og_image": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "The end of the interface is the beginning of design",
+   "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
+   "source": "UX Collective",
+   "category": "workflow",
+   "published_iso": "2026-11-27T12:29:24Z",
+   "excerpt": "An essay arguing that AI already builds interfaces without designers and that users' agents, not users, will soon be the ones reading interfaces, so design and DesignOps must go back to problem-solving. Opinion piece (the brief deprioritizes essays). Published time comes from the Medium canonical page because uxdesign.cc is behind Cloudflare.",
+   "og_image": "https://cdn-images-1.medium.com/max/1023/0*-RIc5HEqKgisO7V-",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "What working with AI is doing to us",
+   "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
+   "source": "UX Collective",
+   "category": "workflow",
+   "published_iso": "2026-11-28T11:48:02Z",
+   "excerpt": "UX Collective launches 'Humankind', an experimental essay series by designers on what AI is changing inside the people doing design work. It succeeds the outlet's year-end State of UX. Opinion series.",
+   "og_image": "https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "Hugging Face",
+   "category": "render",
+   "published_iso": "2026-11-27T00:00:00Z",
+   "excerpt": "Hugging Face runs Lightricks' open LTX-2.5 audio-video model through diffusers on AWS Trainium3, producing a 10-second 2048x1024 clip with sound in about 22 seconds. It chains shots by first and last frames so short films stay consistent, though clips cap at 20 seconds.",
+   "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "8 Tools To Give Your Coding Agent Design Taste",
+   "url": "https://dev.to/sourabh_upreti_c745f69224/8-tools-to-give-your-coding-agent-design-taste-3hno",
+   "source": "DEV Community",
+   "category": "figma",
+   "published_iso": "2026-11-27T07:12:06Z",
+   "excerpt": "A roundup of design agents, skills and inspiration galleries meant to stop Claude Code, Cursor and Codex producing the same generic site for every prompt. Listicle.",
+   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkww7bxnn5cti73vm7hnf.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
+   "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
+   "source": "DEV Community",
+   "category": "tokens",
+   "published_iso": "2026-11-29T14:35:37Z",
+   "excerpt": "A design-system practice note for coding agents: when generating a dropdown, point them at the repo's Select primitive so they don't restyle a native select or hand-roll a listbox that breaks keyboard and ARIA behaviour. Part of a series on agent component reuse.",
+   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)",
+   "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+   "source": "DEV Community",
+   "category": "figma",
+   "published_iso": "2026-11-29T14:51:07Z",
+   "excerpt": "An indie developer explains that vision models misread spacing, tracking and colours from UI screenshots, and built a 64KB Shadow-DOM inspector that extracts clean utility classes to hand to Cursor, Claude Code and v0 instead. Partly promotes the author's own tool.",
+   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png",
+   "on_list_domain": true,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
+   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+   "source": "designboom",
+   "category": "workflow",
+   "published_iso": "2026-11-28T08:45:43Z",
+   "excerpt": "A Harvard GSD team (Lilith Yu, Jiayue Chloe Ni, Yanchen Shen) built a 3D-printed, radio-style shared household device with tactile dials and an e-ink display. Agents write its scripts with Claude's SDK, ElevenLabs voices the hosts and Deepgram transcribes call-ins. A working design prototype. Off-list domain, used because no on-list industrial-design or AI item was fresh.",
+   "og_image": "https://www.designboom.com/twitterimages/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-1200-1-1.jpg",
+   "on_list_domain": false,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "This app uses AI to let users create custom Wear OS watchfaces",
+   "url": "https://www.androidheadlines.com/2026/11/this-app-uses-ai-to-let-users-create-custom-wear-os-watchfaces.html",
+   "source": "Android Headlines",
+   "category": "figma",
+   "published_iso": "2026-11-27T21:52:38Z",
+   "excerpt": "Watchland is an upcoming Wear OS watchface app whose main feature is generating custom watchfaces with AI from user prompts. Off-list domain. Not yet released.",
+   "og_image": "https://www.androidheadlines.com/wp-content/uploads/2026/08/Google-Pixel-Watch-5-Review-AH-10.jpg",
+   "on_list_domain": false,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+   "url": "https://thenewstack.io/karpathy-claude-code-map/",
+   "source": "The New Stack",
+   "category": "workflow",
+   "published_iso": "2026-11-28T15:30:00Z",
+   "excerpt": "Karpathy had Claude Code build a Civilization-style map of the US from 31 datasets in seven hours, and the result raises questions about verifying long agent runs (it left out some states). The data-visualization angle is weak. Off-list domain.",
+   "og_image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-scaled.jpg",
+   "on_list_domain": false,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "Papercraft Agent Skill: 1,400 Stars for Pop-Up Paper Style",
+   "url": "https://explainx.ai/blog/papercraft-agent-skill-pop-up-paper-style-games-three-js-github-trending-2026",
+   "source": "explainx.ai",
+   "category": "render",
+   "published_iso": "2026-11-29T00:00:00Z",
+   "excerpt": "xikhar/papercraft is an MIT-licensed agent skill that teaches coding agents a pop-up paper visual style for three.js games, pages and Reels, and it is trending on GitHub with about 1,400 stars. Aggregator source, off-list. The primary source would be the GitHub repo.",
+   "og_image": "https://explainx.ai/images/blog-library/cheatsheet-folded-card-green-edge.webp",
+   "on_list_domain": false,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "트리포 AI, 3D 콘텐츠 제작 자동화 기술 공개…한국 시장 확대 추진",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028099",
+   "source": "내외경제TV",
+   "category": "render",
+   "published_iso": "2026-11-27T17:28:17+09:00",
+   "excerpt": "Tripo AI showed Korean game developers at G-STAR 2026 its tools for automating 3D content production, from 3D model generation through to animation, and said it plans to expand in Korea. Off-list domain. The story could also land in games.",
+   "og_image": "https://cdn.nbntv.co.kr/news/photo/202611/4028099_303534_584.jpg",
+   "on_list_domain": false,
+   "freshness": "FRESH"
+  },
+  {
+   "title": "I built a feature-rich Google Tasks rival using Gemini; it blew my mind",
+   "url": "https://www.androidpolice.com/built-feature-rich-google-tasks-rival-using-gemini-results-surprised-me/",
+   "source": "Android Police",
+   "category": "figma",
+   "published_iso": "2026-11-29T18:24:10Z",
+   "excerpt": "A first-person vibe-coding test: the writer used Gemini to build a to-do app with the features Google Tasks lacks. Consumer prompt-to-app story, off-list domain.",
+   "og_image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/creating-google-tasks-rival-using-gemini.jpg?w=1600&h=900&fit=crop",
+   "on_list_domain": false,
+   "freshness": "FRESH"
   }
  ]
 }

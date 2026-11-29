@@ -14237,6 +14237,166 @@
           "x": "QbitAIはまた、同社が実施した数百人のプロ3Dアーティストやモデラーによるブラインドテストを紹介し、Hunyuan 3Dシリーズのコミュニティでのダウンロード数が653万を超えたと伝えている。いずれも同社の数字であり、独立した評価の結論ではない。"
         }
       ]
+    },
+    "design/radio-ga-ga-eink-device": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "ygC3JG6-R04"
+        },
+        {
+          "t": "p",
+          "x": "Harvard University Graduate School of DesignのLilith Yu、Jiayue Chloe Ni、Yanchen Shenが開発したRadio Ga Gaは、エージェント型AIを個人のスクリーン型デバイスではなく、共有の家庭用機器として捉え直す。ミッドセンチュリーのラジオのプロポーションと現代的なハードウェアのディテールを融合させた3D printed PLAの筐体に収められ、アプリ、タッチスクリーン、音声ウェイクワードの代わりに、触覚的な物理コントロールと低消費電力のWaveshare e-inkディスプレイを備える。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-1-6b061b99f37b4.jpg",
+          "cap": "すべての画像 ©Lilith Yu, Jiayue Chloe Ni, Yanchen Shen"
+        },
+        {
+          "t": "p",
+          "x": "物理的なポテンショメーターが、個人向けブリーフィング、家庭内チャンネル、公共放送にまたがる「注意の半径(radius of attention)」を調整する。常時稼働する四つのチャンネルは、地域のニュースと天気のブリーフ、AIが司会する(AI-hosted)トークショー、音楽ストリーム、ボイスメモのフィードを届け、call-inボタンを押せばリスナーが生放送に声で参加できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-4-6b061b99f38b3.jpg",
+          "cap": "Radio Ga Gaはエージェント型AIを個人のスクリーン機器ではなく共有の家庭用機器として再定義する"
+        },
+        {
+          "t": "p",
+          "x": "物理的なNFCトークンがデジタルのペアリングに取って代わる。二人のユーザーがトークンを交換してRFIDリーダーにかざすと、それぞれのラジオのエージェントが持続的なpeer-to-peerのWebSocket接続を確立し、友人のAIホストがトークショーにゲストとして登場できる。"
+        },
+        {
+          "t": "p",
+          "x": "Raspberry Pi 5が非同期のPythonアーキテクチャを動かし、天気・ニュース・音楽のAPIsをAnthropicのClaude SDKと連携させて編集された台本を生成する。ElevenLabsはホストごとに異なる声を合成し、Deepgramはリスナーの生の電話参加を文字起こしする。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.designboom.com/wp-content/dbsub/467082/2026-11-24/radio-ga-ga-reimagining-radio-for-the-age-of-agentic-ai-5-6b061b99f38f5.jpg",
+          "cap": "Radio Ga Gaの技術アーキテクチャ"
+        }
+      ]
+    },
+    "design/uxcollective-claude-code-16x-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png"
+        },
+        {
+          "t": "p",
+          "x": "あるLead Designerは、ClaudeにFigmaのデザインを再現させるとトークンが無駄になることに気づいた。指示がなければ基本的なHTMLとCSSを使い、ページごとに同じブロックを作り直し、Figma MCPの指示はセッションごとに読み込まれた。「確率的なAI(次の記号を予測するツール)に、決定論的な作業(コードを書くこと)をさせていた」"
+        },
+        {
+          "t": "p",
+          "x": "そこで彼は重い作業をデザイナー側に移した。21st.devに着想を得た非公開のコンポーネントライブラリで、すべてのコンポーネントをデザイナーが作り、インタラクションをテストし、固有のアニメーションと分離されたCSSを備える。Claude CodeはもはやUIをデザインせず、事前検証済みのReactパーツを組み立てる。コンポーネントはデザイナーが手で調整するプロパティ(カード数、テキスト、レイアウトのバリエーション)を公開しているため、文言の修正にトークンを使わない。"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*WhC8NknXJL6HV-gGNEUWyg.png",
+          "cap": "AIトークンを使わず手動編集できるPropertiesパネル付きのLow-fi ArticleGridコンポーネント"
+        },
+        {
+          "t": "p",
+          "x": "ライブラリは決定論的なWCAGテストとともにStorybookに組み込まれ、画面を組み立てる前にアクセシビリティの問題を最大57%検出する。"
+        },
+        {
+          "t": "p",
+          "x": "削減幅は、ライブラリなしで同じ画面を作る場合と比べ、最初の画面で約4x、3〜6回の反復や複数画面のフローでは最大16xだった。事前テスト済みのコンポーネントがあれば、Opus 5.5 mediumで十分だった。筆者は、これは本番パイプラインではなくプロトタイピング用のアーキテクチャであり、実際の初期コストがかかると強調する。"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1000/1*Pmi5w2d5Y031y2guacQ1rw.png",
+          "cap": "トークン使用量: vibe-designは175k 近くまで増え、人間主導のプロセスは20k 前後にとどまる"
+        }
+      ]
+    },
+    "design/shadow-dom-inspector-64kb": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png"
+        },
+        {
+          "t": "p",
+          "x": "LinearやStripeのようなサイトで整ったbentoカードやnavbar、料金表のレイアウトを見て、その作り方を理解したい、あるいは自分のアプリで似たパターンを作り直したいと思うたび、いつも二つのことが流れを止める。"
+        },
+        {
+          "t": "p",
+          "x": "1. ブラウザのDevToolsは、すっきりしたユーティリティクラスではなく、継承されたデフォルト値だらけの150–200+ 行のcomputed CSSを吐き出す。2. スクリーンショットでは、Cursor、Claude Code、v0が誤った推測をする。視覚モデルはpadding: 22px をp-8と目測し、-0.02em のフォントトラッキングを見落とし、でたらめなhexのグレーを作り出し、入れ子のflexboxグリッドを平らにしてしまう。"
+        },
+        {
+          "t": "p",
+          "x": "そこでこの数週間(私はスウェーデンに住む17歳のインディー開発者だ)、PRISM CSSを作った。隔離されたShadow DOMの中で100%ローカルに動く、~64KB でzero-dependencyのvanilla JS検査エンジンだ。"
+        },
+        {
+          "t": "p",
+          "x": "稼働中のウェブサイトにインスペクタのスタイルを直接注入すると、たいていホストページのCSSが変化したり壊れたりする。PRISMはHUD全体、box-modelのレーザーオーバーレイ、ドックを隔離されたShadow rootの中にマウントするので、ホストのスタイルが入り込むことはなく、PRISMがページのDOMを汚すこともない。"
+        },
+        {
+          "t": "p",
+          "x": "エンジンはgetComputedStyle()をそのまま吐き出すのではなく、要素をタグの基準デフォルト値と比較し、方向別のショートハンド(padding-top/right/bottom/left -> p-6)をまとめ、値を標準のTailwindスケールに合わせる(厳密な精度が重要な場合に限り、rounded-[14px]やbg-[#0D1122]のような任意値に切り替える)。そして整ったReact/JSXまたはHTMLを出力する。"
+        }
+      ]
+    },
+    "design/ltx25-trainium3-video": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://huggingface.co/buckets/dacorvo/video-generation/resolve/entertainment/seal.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Trainium3マシン(trn3.48xlarge、64 NeuronCores)を一か月使い、Hugging Faceは映像と音声を同時に生成するLightricksのLTX-2.5を試した。モデルを読み込んだ後は、2048×1024で音声付きの10秒クリップがマシンの半分で22〜23秒かかった。これはLTXのオンラインAPI(10秒の1080pクリップで23.7秒)に並び、約一秒上回る。"
+        },
+        {
+          "t": "p",
+          "x": "入力は一本の映画だ。ストーリーボードのように、各ショットに名前とプロンプトを持たせたJSONのリストである。プロンプトだけでは被写体をショットからショットへ保てないため、ショットはfrom(前のショットの最後のフレームから始める)とto(後のショットの最初のフレームで終える)でつなぐ。三つのdiffusersパイプラインがモデルを共有し、映画部分はその上に約160行のPythonで書かれている。"
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/shot-chain-diagram.svg",
+          "cap": "アザラシの映画のショットチェーン"
+        },
+        {
+          "t": "p",
+          "x": "最初の試みでは、4コアで960×544の10秒クリップに約5分20秒かかった。テンソル並列とシーケンス並列(TP-4 × SP-8、32コア)にホスト側の修正を加え、ピクセル数が~4× 多い状態で22〜23秒まで縮めた。14× の高速化だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+          "cap": "TP-4 × SP-8: 一本のクリップに32コア"
+        },
+        {
+          "t": "p",
+          "x": "まだ下書き段階にとどまる理由は、モデルがいまだに細部を誤ること、ショットごとに別々の音を作ること、ショットは最長20秒であることだ。同じコードは、実際のロボットや車の映像を最初の一秒から延長することもでき、学習データ向けのworld-modelとしての使い方になる。"
+        }
+      ]
+    },
+    "design/willison-svg-illustration": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年下半期に登場したフロンティアLLMsの興味深い傾向は、前の世代より視覚的推論と創造的な「デザイン」がはるかに得意になっている点だ。画像がコードで定義されるため、ユーザー(あるいはモデル)はテキスト入力・画像出力モデルで反復するときの違和感なしに、さらに編集を加えられる。"
+        },
+        {
+          "t": "p",
+          "x": "Simon WillisonはAI StudioでGemini 4 Neonに次のプロンプトを与えた。「Kakapo保護プロジェクトを宣伝するSVGポスターを作って。まず詳細を調べ、ポスターをとにかくかっこよくして、1970sのグラフィックデザインにして」。AI StudioがSVGsを描画しないこともあり、何度か反復が必要だった。"
+        },
+        {
+          "t": "img",
+          "src": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+          "cap": "Gemini 4 NeonがSVGで生成したKākāpō保護ポスター"
+        },
+        {
+          "t": "p",
+          "x": "肝心なのは、すべてが編集できることだ。SVG内のテキストを直接書き換えてもいいし、Inkscape、Adobe Illustrator、Boxy SVGで開いてもいい。コーディングエージェントにつないだモデルなら、HTMLとCSS、Canvas、Blenderスクリプト、WebGPUシェーダー、PDFも出力先にできる。"
+        },
+        {
+          "t": "p",
+          "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
+        }
+      ]
     }
   }
 }

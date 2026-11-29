@@ -14313,6 +14313,181 @@
           "x": "El Sharp Simple Smartphone 8 saldrá a la venta a través de SoftBank en Japón el 4 de diciembre de 2026, por JPY 69,840 (unos $439), impuestos incluidos. Aún no se ha anunciado su disponibilidad fuera de Japón."
         }
       ]
+    },
+    "gadgets/bodypark-atom-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+          "cap": "El BodyPark Atom es un pequeño compañero digital de entrenamiento"
+        },
+        {
+          "t": "p",
+          "x": "El BodyPark Atom es un pequeño dispositivo con pantalla, cámara, micrófono, altavoz y conectividad de red. Graba y evalúa tu técnica y te guía durante el entrenamiento. Como los datos se procesan en la nube del fabricante, necesita conexión Wi-Fi o un punto de acceso del teléfono, y su parte trasera magnética facilita fijar el Atom a un rack."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+          "cap": "El análisis del entrenamiento funciona muy bien en general"
+        },
+        {
+          "t": "p",
+          "x": "Una cámara te graba e identifica tu cabeza y cada articulación. Puedes generar un informe completo de cada serie, con el video grabado y superposiciones opcionales de la trayectoria del movimiento, además de gráficos del movimiento vertical y horizontal."
+        },
+        {
+          "t": "p",
+          "x": "En las pruebas, la guía en vivo no resultó del todo convincente: el Atom tiende a ser demasiado permisivo y, por ejemplo, no avisa cuando no bajas la barra lo suficiente hacia el pecho en un press de banca; además, hay muy poco que se pueda configurar."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+          "cap": "También puedes generar un plan de entrenamiento desde la interfaz gráfica"
+        },
+        {
+          "t": "p",
+          "x": "El Atom depende en gran medida de la AI para generar planes de entrenamiento personalizados, aunque un plan generado no se puede editar manualmente. Al 16 de octubre, la app incluía 1,006 ejercicios en total, de los cuales 772 admitían seguimiento activo con AI."
+        },
+        {
+          "t": "p",
+          "x": "El Atom cuesta $239; un paquete de $299 añade el Tripod Dock, un trípode, una Pocket Bag y 12 meses de membresía Pro. Veredicto: en lo básico funciona, pero su punto más débil es la guía concreta en vivo."
+        }
+      ]
+    },
+    "gadgets/ai-notetaking-earbuds-explainer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+          "cap": "Una mujer con los Soundcore Liberty 5 Pro Max."
+        },
+        {
+          "t": "p",
+          "x": "Plaud y Anker han empezado a explorar dispositivos con forma de auriculares que dan acceso a transcripciones generadas por AI (AI-generated). La forma en que convierten el audio en texto es la misma, pero su manera de grabar difiere en algunos aspectos clave."
+        },
+        {
+          "t": "p",
+          "x": "El Soundcore Liberty 5 Pro Max de Anker incluye un AI Note-Taker que usa un micrófono del estuche de carga para grabar audio que Anker luego transcribe, resume y muestra en la app Soundcore. No puede captar el audio de videollamadas ni de llamadas telefónicas."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+          "cap": "El estuche del Plaud One sobre una mesa."
+        },
+        {
+          "t": "p",
+          "x": "El Plaud One combina dos fuentes de audio, los micrófonos del estuche de carga y los integrados en los auriculares, de modo que se puede dejar el estuche sobre la mesa en una reunión o llevar los auriculares puestos para captar una videollamada."
+        },
+        {
+          "t": "p",
+          "x": "En lugar de modelos locales como Whisper de OpenAI, ambos envían las grabaciones a la nube para transcribirlas. El Plaud One es compatible con 4G LTE, así que no necesita un smartphone."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+          "cap": "Una persona sostiene el estuche de carga del Plaud One junto a un smartphone que muestra la app de Plaud."
+        },
+        {
+          "t": "p",
+          "x": "El Starter Plan gratuito de Anker cubre 120 minutos de transcripción al mes durante 24 meses; el Starter Plan de Plaud incluye 300 minutos al mes. Grabar sin consentimiento sigue siendo motivo de preocupación, y la carga legal recae en quien los lleva puestos."
+        }
+      ]
+    },
+    "gadgets/mac-mini-local-ai-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+          "cap": "Una persona sostiene un Apple Mac mini en la mano."
+        },
+        {
+          "t": "p",
+          "x": "Los modelos de AI locales ofrecen más control sobre los datos, pero la capacidad de memoria puede ser un cuello de botella importante al trabajar con modelos grandes. Los Macs con Apple Silicon incorporan una arquitectura de memoria unificada y, con configuraciones del Mac mini de entre 16GB y 64GB, pueden alojar modelos de AI más grandes que las GPUs de escritorio convencionales."
+        },
+        {
+          "t": "p",
+          "x": "Un M5 Pro Mac mini ofrece hasta 64GB de memoria unificada, frente a los 16GB de VRAM de una Nvidia RTX 5080. Sin embargo, en una prueba de llama.cpp con Llama 2 7B (Q4_0), el M5 Pro Mac mini generó unos 67 tokens por segundo, frente a aproximadamente 185 tokens de la RTX 5080."
+        },
+        {
+          "t": "p",
+          "x": "Apple fija el consumo máximo del M5 Pro Mac mini en 145W, frente a los 360W de la RTX 5080 solo para la GPU, lo que puede hacerlo atractivo para mantener servidores de AI locales funcionando de forma continua."
+        },
+        {
+          "t": "p",
+          "x": "La memoria unificada impide ampliaciones futuras, así que conviene elegir una configuración acorde con el tamaño de los modelos que se piensa ejecutar. Herramientas como LMstudio y Ollama son compatibles de forma nativa con Apple Silicon. Para necesidades modestas, un Mac mini puede bastar; para entrenar modelos o atender a varios agentes, es más adecuado un PC de escritorio con una GPU de Nvidia."
+        }
+      ]
+    },
+    "gadgets/angry-miao-cyberboard-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+          "cap": "El Cyberboard AI está diseñado para destacar con un aspecto llamativo inspirado en el cyberpunk y en el Cybertruck."
+        },
+        {
+          "t": "p",
+          "x": "Angry Miao lanzó el primer Cyberboard en 2020 a un precio equivalente a unos $380, con una matriz de 200-LED y una carcasa de aluminio de estilo cyberpunk inspirada en el Cybertruck de Tesla. Ahora la empresa prevé lanzar el \"Cyberboard AI\", que combina el diseño original con una carcasa de aluminio anodizado multicolor y funciones de AI."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+          "cap": "Un vistazo a algunas de sus funciones y especificaciones."
+        },
+        {
+          "t": "p",
+          "x": "Tiene una batería de 10,000 mAh, admite carga inalámbrica Qi de hasta 5 vatios y se conecta por Bluetooth, 2.4 GHz o USB-C. Usa un formato del 75%, se ofrece solo con distribución ANSI y tiene interruptores intercambiables en caliente."
+        },
+        {
+          "t": "p",
+          "x": "El teclado también incorpora micrófonos y altavoces estéreo. Puede usarse para transcribir, y la AI integrada pretende permitir a los usuarios cambiar con comandos de voz tanto la configuración del teclado como la del PC en general."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora solo puede conseguirse apoyando la campaña de Kickstarter. La versión blanca cuesta el equivalente a unos $850 y el diseño \"Vision\" unos $900, más $45 de envío. Se espera que los envíos comiencen en febrero de 2027."
+        },
+        {
+          "t": "video",
+          "yt": "rxYmq5dcHuw"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+          "cap": "La AI integrada está pensada para que los usuarios ajusten la configuración."
+        }
+      ]
+    },
+    "gadgets/protector-led-pin-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Protector, un pin ponible ESP32-S3-powered con una matriz LED, está pensado como una \"marca de agua para humanos\" que aparecen con frecuencia en grabaciones de video. \"Emite cada segundo un patrón de luz generado a partir de una clave secreta y la hora, así que nadie sin el pin puede falsificarlo\", explicó el investigador de hardware David Kramer. Quienes verifican deepfakes pueden subir un video sospechoso a iamnotfake.com para comprobar si es auténtico."
+        },
+        {
+          "t": "video",
+          "yt": "UbEV-jBgPRQ"
+        },
+        {
+          "t": "p",
+          "x": "The Protector contiene una clave privada secreta y un reloj preciso; su microcontrolador ESP32-S3 genera lo que se afirma es una secuencia única e impredecible de luces de colores intermitentes. iamnotfake.com comprueba si los patrones de luz del video subido coinciden con los que generó el dispositivo en el momento de la grabación. El pin no se conecta a internet salvo brevemente durante la carga, para mantener la precisión de su reloj."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+          "cap": "The Protector"
+        },
+        {
+          "t": "p",
+          "x": "Parece haber formas obvias en que un creador de deepfakes decidido podría eludirlo, como eliminar el pin del video mediante edición. Kramer también creó un humorístico dispositivo físico para acuñar NFT, así que no es fácil saber si The Protector es un producto genuino contra los deepfakes o un comentario sobre la carrera armamentista de la AI."
+        },
+        {
+          "t": "p",
+          "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
+        }
+      ]
     }
   }
 }

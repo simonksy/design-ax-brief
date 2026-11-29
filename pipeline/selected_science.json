@@ -1,158 +1,96 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "science",
-  "picks": [
+  "items": [
     {
-      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-      "source": "Phys.org",
+      "title": "수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결",
+      "url": "https://www.dongascience.com/news/81122",
+      "source": "동아사이언스 (DongA Science)",
+      "published_iso": "2026-11-29T10:46:14+09:00",
+      "og_image": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+      "excerpt": "ICTS professor Subrata Raju and Google DeepMind's Praneeth Netrapalli et al. report OpenAI GPT-6 Astra solved 49 of 50 expert-set theoretical physics research problems (classical, QFT, stat mech, gravity/cosmology) with literature search and code — 98% vs Anthropic Opus 5.5 92%, under $3 per problem; several 'wrong' answers exposed errors in the experts' keys (arXiv; NYT Nov 28).",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-27T23:40:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-      "excerpt": "TU Wien pairs atomic-force calculations with two neural networks, one predicting when an electron leaves its atom and one predicting where it gets trapped next. The combination tracks electron movement over times more than a thousand times longer than conventional quantum calculations allow (ACS Nano).",
-      "rationale": "Freshest physics item: concrete method (two-network electron-hop predictor) with a hard 1000x simulation-time gain, peer-reviewed in ACS Nano."
+      "rationale": "New expert-set 50-problem theoretical-physics benchmark with cross-model scores and answer-key errors found; distinct from the 11-27 Stanford quantum-gravity and 11-14 Nature 'mechanic' cards."
     },
     {
-      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
-      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
-      "source": "Quantum Computing Report",
+      "title": "Queen's researcher uses AI technology behind ChatGPT to reveal hidden solar magnetism",
+      "url": "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism",
+      "source": "Sync NI (Queen's University Belfast)",
+      "published_iso": "2026-11-25T12:00:00Z",
+      "og_image": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394",
+      "excerpt": "QUB's Dr Ryan J. Campbell trained a transformer-style AI on a simulated Sun, then applied it to real Sunrise III balloon-telescope data, which it analysed in about four seconds. The model found that weak quiet-Sun magnetic fields mostly run along the surface, a finding an established method confirmed (Astronomy & Astrophysics).",
       "tool": "Science",
       "accent": "#3b6bff",
       "motif": "sphere",
-      "published_iso": "2026-11-28T04:44:48Z",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png",
-      "excerpt": "BlueQubit's bluesv, an exact quantum state-vector simulator built in weeks through agentic coding with Claude Code and verified against deterministic numerical oracles, beats NVIDIA's cuStateVec and Google's qsim in benchmarks. It is API-compatible with Qiskit and Cirq.",
-      "rationale": "New quantum tool release, usable now (Qiskit/Cirq-compatible), showing agent-built scientific software verified against oracles beating incumbent simulators."
+      "rationale": "Concrete observational result (quiet-Sun field orientation) from a transformer on real Sunrise III data, cross-checked by a classical method; fresh astronomy angle not in the 30-day history."
     },
     {
-      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
-      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
-      "source": "Phys.org",
-      "tool": "Science",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "published_iso": "2026-11-23T12:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-      "excerpt": "Cornell, Imperial College London and NYU Courant proved a zero-one law for one-shot system identification: for a broad class of models linear in their parameters, if any single experiment can pin down a system's governing equations, then almost any randomized experiment will too (PNAS). The result holds in the noiseless setting for now.",
-      "rationale": "Math/learning-theory result (PNAS) with a practical takeaway for data-driven discovery of governing equations: a random experiment is almost always enough."
-    },
-    {
-      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
-      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
-      "source": "Tech Xplore",
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "published_iso": "2026-11-27T15:20:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-      "excerpt": "Paul Verschure (Miguel Hernandez University of Elche) frames free will as six measurable capacities of responsible autonomy and proposes ESRA, an evaluation suite that asks whether an AI has the underlying mechanisms rather than whether it imitates people. Applied to two 2026 AI security incidents, current systems fall short on at least three capacities (Phil. Trans. R. Soc. B).",
-      "rationale": "Cognition slot: a testable evaluation suite (ESRA) for machine autonomy, applied to real 2026 incidents — more concrete than the consciousness essays in the pool."
-    },
-    {
-      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
-      "url": "https://arxiv.org/abs/2611.27079",
-      "source": "arXiv",
+      "title": "\"고난도 수학 학습지도, 인간 교사가 AI보다 더 잘해\" (Cambridge RCT: human tutor vs Khanmigo AI tutor vs search)",
+      "url": "https://www.dongascience.com/news/81125",
+      "source": "동아사이언스 (DongA Science)",
+      "published_iso": "2026-11-29T17:44:37+09:00",
+      "og_image": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
+      "excerpt": "University of Cambridge Faculty of Education randomly assigned 160 students aged 16-18 to a human tutor, a generative AI tutor (Khan Academy Khanmigo Lite) or AI-free DuckDuckGo search for eight beyond-A-level math problems; human-tutored students attempted more problems and found them less difficult, while AI-tutor users reported higher difficulty (British Journal of Educational Technology, Nov 13).",
       "tool": "Science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-20T03:46:32Z",
-      "og_image": null,
-      "excerpt": "A jet foundation model used in collider physics broke infrared safety: adding one soft neutral particle flipped its classifications. The team traced the flaw to mismatched pretraining thresholds and repaired it by deleting three sparse-autoencoder directions and letting language-model agents edit the weights directly.",
-      "rationale": "Interpretability applied to real physics: diagnoses and repairs a collider foundation model's infrared-safety bug via SAE directions and agent weight edits."
+      "rationale": "Randomised controlled comparison of human vs AI tutoring on hard math, a peer-reviewed learning-science result; no prior card on AI tutoring outcomes."
+    },
+    {
+      "title": "Disliking AI doesn't deter its influence",
+      "url": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+      "source": "Phys.org (City St George's, University of London)",
+      "published_iso": "2026-11-25T12:00:00-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+      "excerpt": "Three financial decision experiments with more than 1,250 participants found that people said they preferred human advisers but followed AI and human advice about equally. Lower trust in AI predicted a stronger stated preference for humans but did not reduce reliance on AI advice (Personality and Social Psychology Bulletin).",
+      "tool": "Science",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "rationale": "Separate PSPB study (3 experiments, n>1,250) showing a stated-vs-revealed gap in AI advice reliance; different study from the 11-27 PsyPost AI-label and 11-23 arXiv advice cards."
+    },
+    {
+      "title": "Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training",
+      "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
+      "source": "Quantum Computing Report",
+      "published_iso": "2026-11-29T02:47:06+00:00",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
+      "excerpt": "New research quantifies the viability of quantum-enhanced neural network training: isolated quantum linear solvers show promise, but state preparation, readout and classical gradient preprocessing overheads erase the advantage end-to-end, pushing any crossover far beyond near-term hardware.",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "rationale": "Freshest quantum item (11-29): an end-to-end cost analysis that tempers quantum-ML speedup claims; not covered by prior quantum cards."
     }
   ],
   "dedup": {
     "checks": {
-      "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html": {
+      "https://www.dongascience.com/news/81122": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-10-machine-track-semiconductor-defects-realistic.html",
+        "nearest": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
         "new_action": ""
       },
-      "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/": {
+      "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism": {
+        "verdict": "new",
+        "nearest": "https://phys.org/news/2026-11-artificial-intelligence-tools-astrophysical.html",
+        "new_action": ""
+      },
+      "https://www.dongascience.com/news/81125": {
+        "verdict": "new",
+        "nearest": "https://www.psypost.org/prior-expertise-may-determine-whether-ai-builds-skills-or-substitutes-for-them-field-experiment-suggests/",
+        "new_action": ""
+      },
+      "https://phys.org/news/2026-11-ai-doesnt-deter.html": {
+        "verdict": "new",
+        "nearest": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/",
+        "new_action": ""
+      },
+      "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/": {
         "verdict": "new",
         "nearest": "https://thequantuminsider.com/2026/11/24/researchers-fit-quantum-circuits-into-a-30-billion-parameter-ai-model/",
         "new_action": ""
-      },
-      "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://arxiv.org/abs/2611.27079": {
-        "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-particle-jets-background-noise.html",
-        "new_action": ""
       }
     },
-    "note": "Dropped as duplicates of published science stories: #6 DeepMind quantum algorithms w/ Lean (same work as 11-11 Quantum Insider 'Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements'); #7 GPT-6 Astra weight-reading (same as 11-14 Nature 'AI mechanic peer inside black box'); #8 AI 'stroke' language circuits (same as 11-20 Tech Xplore LLM injuries); #18 Riemann bittersweet and #19 mathocalypse (commentary on 11-21 Riemann proof, no new action). Skipped per brief (classifier risk): #1 #2 #3 #9 #10 #14 #15 (protein/RNA/CRISPR/biology design). Not chosen on merit: #12 MIT TR Nagel (newsletter commentary), #13 ScienceDaily consciousness review (AI incidental). Cross-section check of published_urls.json was not grep-able from this agent (Read-only tools); picks are niche physics/quantum/cognition items unlikely to appear elsewhere — orchestrator should confirm via archive scan."
-  },
-  "items": [
-    {
-      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-      "source": "Phys.org",
-      "tool": "Science",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "published_iso": "2026-11-27T23:40:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg",
-      "excerpt": "TU Wien pairs atomic-force calculations with two neural networks, one predicting when an electron leaves its atom and one predicting where it gets trapped next. The combination tracks electron movement over times more than a thousand times longer than conventional quantum calculations allow (ACS Nano).",
-      "rationale": "Freshest physics item: concrete method (two-network electron-hop predictor) with a hard 1000x simulation-time gain, peer-reviewed in ACS Nano."
-    },
-    {
-      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
-      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
-      "source": "Quantum Computing Report",
-      "tool": "Science",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "published_iso": "2026-11-28T04:44:48Z",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png",
-      "excerpt": "BlueQubit's bluesv, an exact quantum state-vector simulator built in weeks through agentic coding with Claude Code and verified against deterministic numerical oracles, beats NVIDIA's cuStateVec and Google's qsim in benchmarks. It is API-compatible with Qiskit and Cirq.",
-      "rationale": "New quantum tool release, usable now (Qiskit/Cirq-compatible), showing agent-built scientific software verified against oracles beating incumbent simulators."
-    },
-    {
-      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
-      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
-      "source": "Phys.org",
-      "tool": "Science",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "published_iso": "2026-11-23T12:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg",
-      "excerpt": "Cornell, Imperial College London and NYU Courant proved a zero-one law for one-shot system identification: for a broad class of models linear in their parameters, if any single experiment can pin down a system's governing equations, then almost any randomized experiment will too (PNAS). The result holds in the noiseless setting for now.",
-      "rationale": "Math/learning-theory result (PNAS) with a practical takeaway for data-driven discovery of governing equations: a random experiment is almost always enough."
-    },
-    {
-      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
-      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
-      "source": "Tech Xplore",
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "published_iso": "2026-11-27T15:20:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg",
-      "excerpt": "Paul Verschure (Miguel Hernandez University of Elche) frames free will as six measurable capacities of responsible autonomy and proposes ESRA, an evaluation suite that asks whether an AI has the underlying mechanisms rather than whether it imitates people. Applied to two 2026 AI security incidents, current systems fall short on at least three capacities (Phil. Trans. R. Soc. B).",
-      "rationale": "Cognition slot: a testable evaluation suite (ESRA) for machine autonomy, applied to real 2026 incidents — more concrete than the consciousness essays in the pool."
-    },
-    {
-      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
-      "url": "https://arxiv.org/abs/2611.27079",
-      "source": "arXiv",
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-11-20T03:46:32Z",
-      "og_image": null,
-      "excerpt": "A jet foundation model used in collider physics broke infrared safety: adding one soft neutral particle flipped its classifications. The team traced the flaw to mismatched pretraining thresholds and repaired it by deleting three sparse-autoencoder directions and letting language-model agents edit the weights directly.",
-      "rationale": "Interpretability applied to real physics: diagnoses and repairs a collider foundation model's infrared-safety bug via SAE directions and agent weight edits."
-    }
-  ]
+    "note": "Skipped #1-#6 (protein/RNA/CRISPR/genome items) per curator brief classifier-risk rule. Dropped as duplicates/running stories: OpenAI 'Searching for distant planets with Astra' (same amateur-astronomers-with-AI story as Nature 11-22 d41586-026-03790-w); SciAm amateur dwarf-planet (likely-same running story as Nature 11-22, held back); DeepMind 'faster quantum algorithms with agents and formal verification' (same Lean-verified resource-cut work as TQI 11-11 google-researchers-use-ai-and-mathematical-proofs); Anthropic Claude black-hole physics (11-17, likely overlaps 11-27 Stanford quantum-gravity card and is a vendor claim). Not picked on merit: Physics World starlight suppression (AI role unclear, physics-based algorithms), arXiv AGB classifier and cosmic-filament GNN (no image, minor), ScienceDaily consciousness review (AI incidental). Cross-section: published_urls.json could not be grepped from this agent (Read-only); orchestrator should exact-grep the 5 URLs and 'GPT-6 Astra 49/50', 'Khanmigo', 'Sunrise III' across sections. Outlets: DongA x2, Sync NI, Phys.org, QCR (4 outlets)."
+  }
 }

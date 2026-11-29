@@ -13284,6 +13284,164 @@
           "x": "「Raon-1 miniは、モデル設計から学習まですべての段階を自ら手がけてKRAFTONが築いてきた技術力を示すものだ」と、KRAFTONのCAIOであるKangwook Lee氏は述べた。"
         }
       ]
+    },
+    "games/aws-agentic-arcade-3d": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Agentic Arcadeは、人間の創造性を中心に据えたまま、ゲーム制作にAIをどう使うかを実際に体験できる場だ。昨年のデモは六か国のイベントに登場し、参加者は2,500本を超えるゲームを作った。"
+        },
+        {
+          "t": "p",
+          "x": "AWS re:Invent 2026でデビューする今年版では、参加者が自分のゲームをNFCコインに入れて、Build、Play、Grow、Talkの四つのゾーンを巡る。各ゾーンではAIエージェントのチームが参加者と共に作業し、すべての判断は参加者が下す。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
+          "cap": "re:Invent 2026のAgentic Arcade 2.0（レンダリングによる可視化）"
+        },
+        {
+          "t": "p",
+          "x": "Buildでは、Kaze、Hana、Tetsu、Raiの四体のエージェントが、アイデアの企画、AI-generatedの3Dモデルからの主人公とライバルの選択、カバーアートとサウンドトラックの決定を手伝い、アーケード筐体でゲームをプレイさせる。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
+          "cap": "アニメーション付き3Dキャラクターの制作を示すアセットパイプライン"
+        },
+        {
+          "t": "p",
+          "x": "アセットパイプラインでは、プロンプト作成にAmazon Bedrock上のClaude Sonnet 5.5、画像にQwen-Image、3DモデルにHunyuan3D 2.1、リギングにSkinTokensを使う。レビュー用エージェントが画像とモデルを一つひとつ確認し、NVIDIA DGX Sparkマシンが同じモデルをローカルで動かす。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
+          "cap": "アーケード筐体で動くZone 2のカートレースゲーム"
+        },
+        {
+          "t": "p",
+          "x": "生成、レビュー、リギング、アニメーションといった重い作業はエージェントが担う。何を選び、何をやり直し、何を出すかは人間が決める。"
+        }
+      ]
+    },
+    "games/ginuwine-sony-beatemup": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
+          "cap": "My Ride: The Ginuwine Story Game"
+        },
+        {
+          "t": "p",
+          "x": "'90sのR&BスターGinuwineが、Sonyから奪うことをテーマにした自作のAI-developedゲームを公開した。「俺を待つ間、今週末は俺のゲームをやってくれ」と彼は投稿し、「設定は、レーベルから俺のマスターを取り戻して自由に生き、30年以上経った今、俺に支払われるべきものを手にすることだ。どこまで行けるか見てみよう」と続けた。"
+        },
+        {
+          "t": "p",
+          "x": "My Ride: The Ginuwine Story Gameでは、プレイヤーはこのミュージシャンとなり、マスターテープを取り戻すためSony Music本社を襲撃する。beat-em-upの格闘ゲームで、サイレンが鳴り響くなか警備員を殴り、蹴り倒す。その合間には、レコーディングスタジオでMissy Elliott、Timbaland、Magoo、Static Major、AaliyahのAI-madeの分身と過ごす。"
+        },
+        {
+          "t": "p",
+          "x": "Ginuwineはゲームを制作したAnderson Westfieldに感謝を述べた。Westfieldは臆面もなくAIを使って制作した。よくあることだが、描画された世界は物体の永続性を保てていない。あらゆる場所が雨上がりの水たまりに覆われ、Ginuwineのアバターは地面から数インチ浮いているように見える。"
+        }
+      ]
+    },
+    "games/boston-gta-duckboats": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
+          "cap": "Grand Theft Allston / Sam McGrail"
+        },
+        {
+          "t": "p",
+          "x": "あるソフトウェアエンジニアが、AIと実在の地図データでBostonの街を再現し、同市を舞台にしたプレイ可能なGrand Theft Autoを自作した。"
+        },
+        {
+          "t": "p",
+          "x": "Sam McGrailはGTA 6の発売を数週間後に控えた時期にGrand Theft Allstonの開発を始めた。当初は友人や家族向けの遊びのプロジェクトのつもりだった。"
+        },
+        {
+          "t": "p",
+          "x": "McGrailはAIコーディングエージェントと公開されている地理データを使い、Bostonの通りや公園、水路、建物を再現したうえ、リアルタイムの天気やフライトのデータまで取り込んだ。「面倒な作業はすべてAIコーディングエージェントのチームに任せて作った」とMcGrailはWBZ News Radioに語った。"
+        },
+        {
+          "t": "p",
+          "x": "ゲームにはFenway ParkやPrudential Centerといったおなじみの名所が登場する。プレイヤーはBoston Duck Toursのボートを盗んだり、Dunkin’ Donutsに立ち寄ったり、悪名高い「cop slide」を滑り降りたり、野生の七面鳥に出くわしたりもできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
+          "cap": "Grand Theft Allstonはウェブブラウザで無料でプレイできる。"
+        },
+        {
+          "t": "p",
+          "x": "McGrailの妻がRedditでゲームを共有し、冗談交じりにGTA 7として紹介した。11月25日までに最大4,500人が彼の仮想Bostonを訪れた。McGrailはプレイヤーの意見をもとに開発を続けており、マップを近隣都市に広げ、地元の大学をより細かく再現する計画だ。"
+        }
+      ]
+    },
+    "games/crack-gstar-sponsor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "「G-STAR 2026」では，これまで韓国の大手ゲーム会社が担ってきたメインスポンサーを，今年はゲーム企業以外では初めて，AIキャラクターチャットサービスの「Crack」が務めている。Crackは日本では「キャラぷ」，アメリカでは「OOC」というサービス名で展開されている。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "サービスを展開するのは韓国の生成AIスタートアップのWrtn Technologies。日本法人代表の増田良平氏によれば，韓国，日本，アメリカの売り上げを合わせると14〜15倍になったという。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
+          "cap": "リートンテクノロジーズジャパン 日本法人代表 増田良平氏"
+        },
+        {
+          "t": "p",
+          "x": "キャラぷでは二次創作をすべてNGにし，公開作品は毎日全量チェックしている。「キャラぷオリジナル」ではユーザーが作ったものを買い取り，一時金に加えて収益の一部を支払う。上限は1キャラ（シリーズ含む）につき1億円だ。"
+        },
+        {
+          "t": "p",
+          "x": "会話の内容は暗号化して保存し，運営が中身を見ることは基本的にない。裏では外部のLLMを使っており，各社のLLMは学習しないようになっているという。チャットモードを選ぶと決められたモデルで動き，途中で安いモデルに切り替わることはない。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
+          "cap": ""
+        }
+      ]
+    },
+    "games/ue59-preview2-alltoolsets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-60.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Epic GamesはUnreal Engine 5.9 Preview 2をリリースした。ブラウザゲーム、AI-assistedな開発ワークフロー、レンダリング、アニメーション、シネマティック制作に改良が加わる。実験的なWebAssemblyとWebGPUのサポートや、複数のAI-poweredな開発ツールを導入した最初の5.9 Previewを土台にしている。"
+        },
+        {
+          "t": "p",
+          "x": "これまでプロジェクトをWeb向けにパッケージ化するには、少なくとも一つのC++クラスが必要だった。Preview 2はこの制限を撤廃し、Blueprint-onlyのプロジェクトでもWebブラウザをターゲットにできるようにした。ブラウザゲームをProgressive Web Apps(PWAs)としてインストールする機能、64-bit WebAssembly(wasm64)、2 GBを超えるメモリヒープにも対応した。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/WebGPU-and-WebAssembly.jpg",
+          "cap": "Unreal Engine 5.9はハードウェアアクセラレーションによるグラフィックスにWebGPUを、ブラウザ上での実行にWebAssemblyを用いる。Preview 2ではBlueprint-onlyのプロジェクトにも対応を広げた。"
+        },
+        {
+          "t": "p",
+          "x": "今回のアップデートではAllToolsetsプラグインが既定で有効になり、接続したAIエージェントが追加設定なしでUnreal Engine 5の拡張されたエディタツールセットを使えるようになった。対象はBlueprintの編集、アセット管理、シーン操作、デバッグ、パフォーマンス分析に及ぶ。EpicはModel Context Protocol(MCP)連携も改善し、AI-assistedなBlueprint編集に安全策を追加したほか、Pythonスクリプトも拡充した。実験的なワークスペースUnreal Canvasは、従来のコンテンツ制作と、外部の生成サービスによるAI-generatedな画像、動画、3Dメッシュを組み合わせる。"
+        },
+        {
+          "t": "p",
+          "x": "Epicによると、Movie Render Graphは一部のシナリオでグラフのフラット化が約30倍速くなった。Unreal Engine 5.9はまだプレビュー段階で、本番制作での使用は推奨されていない。"
+        }
+      ]
     }
   }
 }

@@ -12311,6 +12311,101 @@
           "x": "BumaStemra v. YourNeuroTune podría anticipar lo que está por venir: distintas empresas de audio con AI, varias de ellas también con sede en Europa, aseguran que pueden ayudar a sus clientes a ahorrar dejando atrás las licencias de comunicación pública."
         }
       ]
+    },
+    "music/analogx-ax-h2-neural-eq": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+          "cap": "AX-H2 Program Equaliser"
+        },
+        {
+          "t": "p",
+          "x": "AnalogX ha presentado un ecualizador de programa basado en redes neuronales, el 'AX-H2 Program Equaliser'."
+        },
+        {
+          "t": "p",
+          "x": "AX-H2 es un plugin inspirado en los diseños clásicos de ecualizadores pasivos de los 1950s."
+        },
+        {
+          "t": "p",
+          "x": "AnalogX modeló el plugin con su propia tecnología de red neuronal más reciente, HQ 2. Según la compañía, el objetivo es aportar un aire natural en los agudos y peso en los graves. Está diseñado para admitir aceleración por GPU."
+        },
+        {
+          "t": "p",
+          "x": "La página del producto del fabricante incluye actualmente AX-H2 Program Equaliser beta v1.0.10 en formatos VST3 y AU. También hay disponible una versión de prueba gratuita de 14 días."
+        },
+        {
+          "t": "p",
+          "x": "Para más información, visite el sitio web de AnalogX."
+        }
+      ]
+    },
+    "music/kpop-singer-diarization-bench": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los fans de los grupos pop de varios miembros anotan las canciones línea a línea con el miembro que canta cada una, pero la diarización del habla no se traslada: un diarizador comercial encuentra uno o dos hablantes en canciones de grupos de cuatro a ocho integrantes. El artículo estudia la diarización de cantantes por línea: dada una canción y los tiempos de cada línea de la letra, agrupar las líneas por cantante sin conocimiento previo del grupo."
+        },
+        {
+          "t": "p",
+          "x": "Publica ColorCoded-SD, un benchmark de canciones: 43 K-pop, con 1,740 líneas y de 3-8 cantantes por canción, creado a partir de anotaciones colectivas verificadas por anotadores independientes, y deriva etiquetas de línea para el corpus IdolSongsJp para evaluar con cantantes no vistos."
+        },
+        {
+          "t": "p",
+          "x": "Combinar el aislamiento de la voz principal con un separador de karaoke, embeddings de hablante adaptados al canto y dos decodificadores a nivel de canción que no requieren entrenamiento (una pasada sticky Viterbi sobre el orden de las líneas y la vinculación no supervisada de las canciones de un grupo) mejora el B-cubed F1 frente al pipeline estándar en +0.058 en ColorCoded-SD (p=0.001) y en +0.066 en IdolSongsJp (p=0.003). Aislar la voz principal es el factor individual de mayor peso (de +0.04 a +0.06); los errores restantes se concentran en líneas cortas con demasiado poco audio para una huella de voz."
+        }
+      ]
+    },
+    "music/iterasong-llm-web-daw": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "XZaHHms5Kl0"
+        },
+        {
+          "t": "p",
+          "x": "La creación musical es iterativa por naturaleza, pero muchos sistemas de generación simbólica siguen centrados en producir o regenerar resultados aislados. Presentamos IteraSong, una estación de trabajo de audio digital (Digital Audio Workstation, DAW) interactiva y basada en la web para la creación iterativa de música simbólica LLM-guided, es decir, guiada por un LLM. A diferencia de los sistemas de generación de un solo intento, IteraSong admite un ciclo de generar, escuchar, editar y refinar sobre un proyecto multipista persistente."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+          "cap": "Figure 1: arquitectura general de IteraSong para la generación del borrador inicial y la edición iterativa de canciones en la Web DAW."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios inicializan un borrador pop totalmente etiquetado y luego lo refinan progresivamente mediante instrucciones en lenguaje natural. El LLM asigna las solicitudes a un espacio de acciones jerárquico de primitivas de edición expuestas mediante herramientas de Model Context Protocol (MCP), que abarca los ámbitos global, de pista, de sección y de compás/nota. La demo permite a los asistentes editar composiciones multipista en lenguaje natural, aplicar ediciones deterministas y generativas, y deshacer/rehacer cambios en tiempo real."
+        }
+      ]
+    },
+    "music/akai-mpc-sample-devmode": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "cap": "El MPC Sample es pequeño, asequible y cada día más potente. Image: Terrence O’Brien / The Verge"
+        },
+        {
+          "t": "p",
+          "x": "Akai sigue abriendo sus distintas plataformas de creación musical con el firmware 1.4 del MPC Sample. Mi favorito (y el más asequible) de los samplers MPC se ha convertido en un refugio popular para firmwares personalizados y mods hechos con vibe coding. En lugar de combatirlo, la empresa ha decidido acoger a la comunidad de modders. La última actualización añade varias funciones nuevas para desarrolladores, entre ellas compatibilidad con el nuevo SDK y con plugins personalizados de Knob Effects."
+        },
+        {
+          "t": "p",
+          "x": "Los plugins que se colocan en la carpeta correspondiente de la tarjeta microSD ahora se reconocen automáticamente y aparecen al final de la lista del menú Knob Effects. También hay un Developer Mode, que permite ejecutar scripts desde la tarjeta microSD o acceder al sistema de archivos interno del sampler por USB, algo útil para todos los modders que crean con vibe coding sus propios complementos para el MPC. Además, hay acceso remoto a la pantalla para replicarla en un monitor externo mediante la app MPC Remote Screen Viewer."
+        },
+        {
+          "t": "video",
+          "yt": "o71y_569CtE"
+        },
+        {
+          "t": "p",
+          "x": "Hay otras mejoras interesantes, como flatten pad, que agiliza el remuestreo para fijar efectos en pads individuales, y sequence record autoplay, que añade una experiencia similar a un looper. Akai también incorporó una opción de escala al modo de pads 16-levels, de modo que ya no se limita a 16 notas cromáticas y se pueden tocar one-shots melódicos en E minor pentatónica, B major o la tonalidad que tenga la pista."
+        },
+        {
+          "t": "p",
+          "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
+        }
+      ]
     }
   }
 }

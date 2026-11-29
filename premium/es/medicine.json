@@ -6106,6 +6106,123 @@
           "x": "Los errores con consecuencias clínicas se concentraron en un pequeño subconjunto de preguntas, y la descomposición de la varianza situó la condición de despliegue por encima de la familia de modelos en todas las métricas de seguridad. En esta evaluación, la seguridad de los LLM clínicos no siguió al escalado de la precisión, sino que surgió como una propiedad del despliegue."
         }
       ]
+    },
+    "medicine/snuh-niconet-cardiac-output": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/546988"
+        },
+        {
+          "t": "p",
+          "x": "El Centro de Investigación de Dispositivos Médicos de Ciclo Completo del Instituto de Tecnología de Medicina Convergente del Hospital de la Universidad Nacional de Seúl anunció el día 27 que su software de medición del gasto cardíaco basado en inteligencia artificial (AI), ‘NiCONet’, recibió el día 5 la certificación de fabricación de dispositivo médico digital de clase 2 del Ministerio de Seguridad de Alimentos y Medicamentos. Con esta certificación ya puede distribuirse en el país y usarse en la práctica clínica."
+        },
+        {
+          "t": "p",
+          "x": "NiCONet estima el volumen sistólico y el gasto cardíaco a partir del electrocardiograma y la fotopletismografía (onda que mide los cambios del flujo sanguíneo al iluminar la piel) mediante un modelo de AI. Es un software independiente de dispositivo médico digital que muestra a la vez las ondas de las señales biológicas y los valores analizados."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora, medir el gasto cardíaco de forma continua exigía métodos invasivos con un catéter insertado en una arteria, por lo que la monitorización se limitaba a entornos como las unidades de cuidados intensivos. Tras ‘APCONet’, que usa la onda de presión arterial, el hospital desarrolló NiCONet para estimar el gasto cardíaco solo con señales no invasivas, y obtuvo la certificación de fabricación de clase 2 únicamente con capacidades propias, sin una organización de investigación por contrato (CRO)."
+        },
+        {
+          "t": "p",
+          "x": "El software fue desarrollado conjuntamente por los profesores Lee Sang-min y Ryu Ho-geol, del departamento de Medicina de Cuidados Críticos del hospital; el equipo del profesor Lee Hyung-chul, de Anestesiología y Medicina del Dolor, y el equipo del profesor Yang Hyun-lim, de la Facultad de Medicina de la Universidad Nacional de Chungnam. El centro espera ampliar la monitorización del gasto cardíaco a diversos ámbitos, como las salas generales y urgencias."
+        },
+        {
+          "t": "p",
+          "x": "El director del centro, Cho Sung-yong (Urología), afirmó: “Esta certificación demuestra de nuevo la capacidad del Hospital de la Universidad Nacional de Seúl para apoyar la investigación en todo el ciclo, desde la investigación y el desarrollo de AI médica hasta la aprobación de dispositivos médicos”."
+        }
+      ]
+    },
+    "medicine/mfds-simbi-review-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
+          "cap": "Imagen generada por AI"
+        },
+        {
+          "t": "p",
+          "x": "El sistema de apoyo a la revisión basado en inteligencia artificial (AI) que asistirá al Ministerio de Seguridad de Alimentos y Medicamentos en la autorización y revisión de medicamentos se lanzará oficialmente el día 2 del próximo mes con el nombre de ‘SIMBI’. En un principio iba a presentarse en una sesión informativa para la industria farmacéutica a principios de noviembre, pero tras reforzar la validación interna, su nombre oficial y sus detalles concretos se dieron a conocer cerca de un mes después."
+        },
+        {
+          "t": "p",
+          "x": "El ministerio celebrará el 2 de diciembre a las 2 de la tarde, en la sala de conferencias principal del 2.º piso del C&V Center de Osong, en Cheongju (Chungcheong del Norte), la ‘ceremonia de apertura de SIMBI, el sistema de apoyo con AI a la revisión de medicamentos’. Organizada por el grupo de impulso a la transformación con AI de alimentos y medicamentos, constará de una 1.ª parte, la ceremonia de apertura, y una 2.ª parte, la presentación del informe final."
+        },
+        {
+          "t": "p",
+          "x": "El ministerio fijó como objetivo que ‘la revisión sea más minuciosa y rápida, y la preparación de las autorizaciones por parte de la industria, más sencilla’. LG AI Research participó como socio en la construcción de SIMBI e implementó un modelo especializado en el dominio de la revisión de medicamentos. A diferencia de la AI generativa de uso general, está entrenado y optimizado con datos de autorización y revisión de medicamentos, y en primer lugar apoyará la revisión de documentación en calidad de nuevos fármacos y bioequivalencia, así como la verificación detallada de la lista de control previa a la autorización de productos. El ministerio prevé ampliar por etapas su alcance a la revisión de seguridad y eficacia."
+        },
+        {
+          "t": "p",
+          "x": "La puesta en marcha también llama la atención como instrumento clave para cumplir lo que el ministerio prometió junto con la subida de las tasas de autorización y revisión de medicamentos: ‘reforzar la especialización en la revisión y acortar los plazos de autorización’. El sistema entró en funcionamiento menos de un año después de la creación del grupo de impulso en enero."
+        }
+      ]
+    },
+    "medicine/radpair-fujifilm-synapse": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR anunció hoy una alianza principal con FUJIFILM Healthcare Americas Corporation para integrar RADPAIR Genesis, su plataforma de informes con AI agéntica, directamente en el flujo de trabajo de Synapse® Enterprise PACS de Fujifilm. La integración permite a los radiólogos ir más allá de las herramientas de informes heredadas sin salir del espacio de trabajo donde leen los estudios."
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+        },
+        {
+          "t": "p",
+          "x": "Fujifilm prevé mostrar el flujo de trabajo integrado en RSNA 2026 como parte del próximo lanzamiento de Synapse PACS Version 7.6. Genesis coordina agentes de AI que pueden actuar sobre las solicitudes durante la elaboración de informes. Su próximo agente Memory está diseñado para trasladar las preferencias de informe de cada radiólogo de un caso a otro."
+        },
+        {
+          "t": "p",
+          "x": "“Es un honor trabajar con Fujifilm. Su presencia global en PACS nos ayuda a llevar tecnología de primer nivel a más radiólogos y a devolver la satisfacción a la elaboración de informes”, dijo Avez Rizvi, MD, Founder y CEO de RADPAIR. “Genesis marca un paso transformador en la historia de RADPAIR. Sobre la base de PAIRsdk, que anunciamos el año pasado, reescribimos por completo nuestro código y rediseñamos nuestra arquitectura para habilitar flujos de trabajo totalmente agénticos”."
+        },
+        {
+          "t": "p",
+          "x": "“Los radiólogos necesitan herramientas que se adapten a su forma de leer los estudios. Integrar RADPAIR directamente en Synapse lleva los informes con AI agéntica al espacio de trabajo que ya utilizan. Pueden mantenerse centrados en las imágenes y revisar el informe en el mismo flujo de trabajo”, dijo William Lacy, Senior Vice President, Medical Informatics Global Business, de FUJIFILM Healthcare Americas Corporation."
+        }
+      ]
+    },
+    "medicine/ia-proa-antibiotic-ecuador": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La resistencia a los antimicrobianos afecta de forma desproporcionada a los hospitales latinoamericanos (Latin American) que funcionan sin cobertura continua de enfermedades infecciosas ni prescripción electrónica plenamente integrada. Los autores evaluaron IA-PROA, un sistema de inteligencia artificial explicable basado en conocimiento (simbólico) —un sistema determinista de apoyo a la decisión clínica basado en reglas, sin aprendizaje automático ni componentes generativos— para la autorización de antibióticos restringidos con reevaluación obligatoria por protocolo a las 72 horas, durante sus primeros 13 meses de funcionamiento rutinario en un hospital público de segundo nivel de Ecuador (Hospital General Riobamba – IESS)."
+        },
+        {
+          "t": "p",
+          "x": "IA-PROA procesó 389 episodios de autorización vinculados a 403 órdenes de antibióticos restringidos, con 251 (64.5%) reevaluaciones de circuito cerrado a las 72 horas. La tasa de aprobación fue del 69.4%; la dosificación correcta se documentó en el 74.0%. Se registró desescalada (De-escalation) en el 28.1% de los episodios reevaluados con resultado documentado y suspensión temprana en el 20.8%."
+        },
+        {
+          "t": "p",
+          "x": "El consumo de antimicrobianos en la ICU (unidad de cuidados intensivos) mostró una tendencia monótona descendente para los carbapenémicos (Mann–Kendall τ = −0.383, p = 0.047), pero no para el total de antimicrobianos ni para las cefalosporinas de cuarta generación. La regresión segmentada no detectó cambios significativos de nivel ni de pendiente en el momento de la implementación, por lo que no puede inferirse una asociación causal con IA-PROA. La densidad de MDR y la mortalidad bruta no mostraron cambios estadísticamente detectables."
+        },
+        {
+          "t": "p",
+          "x": "Como el estudio es unicéntrico, no controlado y con un periodo basal previo a la implementación corto, estos hallazgos generan hipótesis en lugar de confirmarlas y no pueden atribuirse a la intervención."
+        }
+      ]
+    },
+    "medicine/snuh-cxr-osteoporosis-fracture": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La densidad mineral ósea (BMD) y la herramienta de evaluación del riesgo de fractura (FRAX) captan de forma incompleta el riesgo de fractura en el rango de osteopenia, donde se concentra buena parte de la carga de fracturas. Las radiografías de tórax rutinarias pueden contener información relevante para ese riesgo y ofrecer un complemento oportunista sin carga adicional de imágenes."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores del Hospital de la Universidad Nacional de Seúl desarrollaron un modelo de supervivencia basado en una red neuronal convolucional en 53,109 adultos de un hospital terciario y lo validaron externamente en 85,284 pacientes de dos instituciones independientes. Todos los participantes tenían una radiografía de tórax tomada dentro de 1 año de una densitometría por absorciometría de rayos X de energía dual."
+        },
+        {
+          "t": "p",
+          "x": "En las cohortes de validación externa, el modelo de aprendizaje profundo alcanzó un C-index de 0.843 y un AUROC a 10 años ajustado por censura de 0.855, superior a FRAX con BMD (C-index 0.779; AUROC a 10 años 0.785). Añadir FRAX al modelo no mejoró de forma relevante la discriminación (C-index 0.847)."
+        },
+        {
+          "t": "p",
+          "x": "En el subgrupo con osteopenia (n=35,358), el modelo logró un AUROC a 10 años de 0.779 frente a 0.659 de FRAX con BMD, una ventaja constante en todos los tipos de fractura y categorías de BMD. Como todos los participantes habían sido derivados a densitometría, las estimaciones de riesgo absoluto y de detección de casos requieren una evaluación prospectiva en una población no seleccionada de radiografía rutinaria."
+        }
+      ]
     }
   }
 }

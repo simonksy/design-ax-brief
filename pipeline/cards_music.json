@@ -1,685 +1,413 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "music",
   "cards": [
     {
-      "id": "akai-mpc-sample-devmode",
-      "source_lang": "en",
+      "id": "meomuru-inkigayo-first-win",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
-      "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
-      "mini_headline": "MPC Sample, 개조에 문 열다",
+      "headline": "AI 활용곡 머무르\n지상파 음방 첫 1위",
+      "body": "AI로 만든 머무르의 곡이 SBS '인기가요'에서 4997점으로 1위에 올랐다.",
+      "mini_headline": "AI곡 첫 음방 1위",
       "tool": "Music",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-      "accent": "#0070f3",
+      "source": "Newsis",
+      "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+      "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "cap": "MPC Sample은 작고 저렴한데 날로 강력해진다. Image: Terrence O’Brien / The Verge"
+            "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+            "cap": "프로듀싱팀 '글로리웨이브'의 AI 프로젝트 '머무르'의 히트곡 '꿈꾸던 어른이 되었나요?' 커버. (사진 = 글로리웨이브 제공)"
           },
           {
             "t": "p",
-            "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 열어 간다. 필자가 가장 아끼는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조가 활발한 무대가 됐다. 회사는 이를 막는 대신 개조 커뮤니티를 받아들였다. 이번 업데이트엔 새 SDK, 커스텀 Knob Effects 플러그인 지원 등 개발자 기능이 여럿 들어갔다."
+            "x": "생성형 인공지능(AI) 기술을 활용해 제작한 노래가 국내 지상파 음악 순위 프로그램에서 처음으로 1위를 차지했다."
           },
           {
             "t": "p",
-            "x": "microSD 카드의 지정 폴더에 플러그인을 넣으면 이제 자동으로 인식돼 Knob Effects 메뉴 목록 맨 아래에 뜬다. Developer Mode도 새로 생겼다. microSD 카드의 스크립트를 실행하거나 USB로 샘플러 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자에게 쓸모가 크다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 띄우는 원격 화면 기능도 더해졌다."
-          },
-          {
-            "t": "video",
-            "yt": "o71y_569CtE"
+            "x": "30일 가요계에 따르면, 음악 프로젝트 '머무르(MEOMURU)'의 '꿈꾸던 어른이 되었나요?'는 전날 방송된 SBS TV '인기가요'에서 총점 4997점으로 11월 마지막 주 정상에 올랐다. 함께 1위 후보에 오른 그룹 '아일릿'의 '체포하겠어'(4834점)와 '투모로우바이투게더'(TXT)의 '앤젤 바이트'(4720점)를 제친 결과다."
           },
           {
             "t": "p",
-            "x": "반가운 업데이트는 이 밖에도 있다. 개별 패드에 이펙트를 입히는 리샘플링을 빠르게 해 주는 flatten pad, 루퍼처럼 쓰게 해 주는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개 반음계 음에 묶일 필요 없이 E minor 펜타토닉이나 B major, 또는 트랙의 어떤 키로든 멜로디 원샷을 연주한다."
+            "x": "머무르는 음반·소셜미디어·실시간 앱 투표에서 모두 0점을 기록하고 시청자 사전투표에서 1점을 얻는 데 그쳤으나, 전체 배점의 50%를 차지하는 온라인 음원 부문에서 4883점(온에어 113점)을 쓸어 담으며 팬덤 지표 없이 순수 음원 성적만으로 판을 뒤집었다. 실존 가수가 없는 탓에 이날 방송은 별도의 수상 소감이나 앙코르 무대 없이 MC들의 짧은 축하 인사로 마무리됐다."
           },
           {
             "t": "p",
-            "x": "MPC Sample용으로 이미 나온 커스텀 펌웨어와 이펙트, 그 밖의 개조가 궁금하다면 Loopop의 이 영상을 보면 된다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Akai opens the MPC Sample\nto vibe-coded firmware",
-          "body": "MPC Sample firmware 1.4 adds a Developer Mode that runs scripts from microSD and exposes the filesystem over USB.",
-          "mini_headline": "MPC Sample opens to modders",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "The MPC Sample is tiny, affordable, and getting more powerful every day. Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai is continuing to open up its various music-making platforms with the MPC Sample 1.4 firmware. My favorite (and the most affordable) of the MPC samplers has become a popular home for vibe-coded custom firmwares and mods. The company has decided, rather than fight it, to embrace the modding community. The latest update adds several new developer features, including support for the new SDK and custom Knob Effects plugins."
-              },
-              {
-                "t": "p",
-                "x": "Plugins added to the appropriate folder on your microSD card are now automatically recognized and will appear at the bottom of the list in the Knob Effects menu. There’s also a Developer Mode, which lets you run scripts from the microSD card or access the sampler’s internal filesystem over USB, which will be handy for all those modders vibe-coding their own add-ons for the MPC. There’s also remote screen access for mirroring the display on an external monitor through the MPC Remote Screen Viewer app."
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "There are a few other nice updates, including flatten pad, which speeds up the resampling process for baking in effects on individual pads, and sequence record autoplay, which adds a looper-like experience. Akai also added a scale option to the 16-levels pad mode, so you’re not limited to 16 chromatic notes, and can instead play melodic one-shots in E minor pentatonic, B major, or whatever key your track happens to be in."
-              },
-              {
-                "t": "p",
-                "x": "For a look at some of the custom firmwares, effects, and other mods already available for the MPC Sample, check out this video from Loopop."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
-          "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
-          "mini_headline": "MPC Sample, 개조에 문 열다",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sample은 작고 저렴한데 날로 강력해진다. Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 열어 간다. 필자가 가장 아끼는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조가 활발한 무대가 됐다. 회사는 이를 막는 대신 개조 커뮤니티를 받아들였다. 이번 업데이트엔 새 SDK, 커스텀 Knob Effects 플러그인 지원 등 개발자 기능이 여럿 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "microSD 카드의 지정 폴더에 플러그인을 넣으면 이제 자동으로 인식돼 Knob Effects 메뉴 목록 맨 아래에 뜬다. Developer Mode도 새로 생겼다. microSD 카드의 스크립트를 실행하거나 USB로 샘플러 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자에게 쓸모가 크다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 띄우는 원격 화면 기능도 더해졌다."
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "반가운 업데이트는 이 밖에도 있다. 개별 패드에 이펙트를 입히는 리샘플링을 빠르게 해 주는 flatten pad, 루퍼처럼 쓰게 해 주는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개 반음계 음에 묶일 필요 없이 E minor 펜타토닉이나 B major, 또는 트랙의 어떤 키로든 멜로디 원샷을 연주한다."
-              },
-              {
-                "t": "p",
-                "x": "MPC Sample용으로 이미 나온 커스텀 펌웨어와 이펙트, 그 밖의 개조가 궁금하다면 Loopop의 이 영상을 보면 된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Akai、改造勢を公認\nMPC Sampleを開放",
-          "body": "MPC Sample 1.4はDeveloper ModeでmicroSDとUSBを開く。",
-          "mini_headline": "MPC Sampleが改造に門戸",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sampleは小さく手頃で、日に日に強力になっている。Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "AkaiはMPC Sample 1.4ファームウェアで、自社の音楽制作プラットフォームの開放を続けている。筆者が最も気に入っている（そして最も手頃な）MPCサンプラーであるこの機種は、バイブコーディングで作られたカスタムファームウェアや改造の人気の舞台となった。同社はこれと戦うのではなく、改造コミュニティを受け入れることにした。最新アップデートでは、新しいSDKやカスタムKnob Effectsプラグインへの対応など、開発者向け機能がいくつも加わった。"
-              },
-              {
-                "t": "p",
-                "x": "microSDカードの所定フォルダに入れたプラグインは自動で認識され、Knob Effectsメニューのリスト最下部に表示されるようになった。Developer Modeも追加された。microSDカードからスクリプトを実行したり、USB経由でサンプラー内部のファイルシステムにアクセスしたりでき、MPC向けアドオンをバイブコーディングで作る改造ユーザーには便利だ。MPC Remote Screen Viewerアプリで外部モニターに画面をミラーリングするリモート画面アクセスも用意された。"
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "ほかにも嬉しい更新がいくつかある。個々のパッドにエフェクトを焼き込むリサンプリング作業を速めるflatten padや、ルーパーのような体験を加えるsequence record autoplayだ。Akaiは16-levelsパッドモードにスケールオプションも追加した。16の半音階の音に縛られず、E minorペンタトニックやB major、あるいはトラックのどのキーでもメロディックなワンショットを演奏できる。"
-              },
-              {
-                "t": "p",
-                "x": "MPC Sample向けにすでに公開されているカスタムファームウェアやエフェクト、その他の改造を見るなら、Loopopのこの動画を参照してほしい。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Akai向氛围编程固件\n开放MPC Sample",
-          "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
-          "mini_headline": "MPC Sample向改装者开放",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
-              },
-              {
-                "t": "p",
-                "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
-              },
-              {
-                "t": "p",
-                "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Akai abre el MPC Sample\nal firmware con vibe coding",
-          "body": "El firmware 1.4 del MPC Sample añade un Developer Mode que lee scripts de microSD y expone sus archivos por USB.",
-          "mini_headline": "El MPC Sample se abre a los modders",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "El MPC Sample es pequeño, asequible y cada día más potente. Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai sigue abriendo sus distintas plataformas de creación musical con el firmware 1.4 del MPC Sample. Mi favorito (y el más asequible) de los samplers MPC se ha convertido en un refugio popular para firmwares personalizados y mods hechos con vibe coding. En lugar de combatirlo, la empresa ha decidido acoger a la comunidad de modders. La última actualización añade varias funciones nuevas para desarrolladores, entre ellas compatibilidad con el nuevo SDK y con plugins personalizados de Knob Effects."
-              },
-              {
-                "t": "p",
-                "x": "Los plugins que se colocan en la carpeta correspondiente de la tarjeta microSD ahora se reconocen automáticamente y aparecen al final de la lista del menú Knob Effects. También hay un Developer Mode, que permite ejecutar scripts desde la tarjeta microSD o acceder al sistema de archivos interno del sampler por USB, algo útil para todos los modders que crean con vibe coding sus propios complementos para el MPC. Además, hay acceso remoto a la pantalla para replicarla en un monitor externo mediante la app MPC Remote Screen Viewer."
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "Hay otras mejoras interesantes, como flatten pad, que agiliza el remuestreo para fijar efectos en pads individuales, y sequence record autoplay, que añade una experiencia similar a un looper. Akai también incorporó una opción de escala al modo de pads 16-levels, de modo que ya no se limita a 16 notas cromáticas y se pueden tocar one-shots melódicos en E minor pentatónica, B major o la tonalidad que tenga la pista."
-              },
-              {
-                "t": "p",
-                "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Akai, 바이브 코딩에\nMPC Sample 개방",
-          "body": "MPC Sample 1.4 Developer Mode로 microSD·USB 연다.",
-          "mini_headline": "MPC Sample, 개조에 문 열다",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sample은 작고 저렴하며 날마다 더 강력해지고 있다. Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai가 MPC Sample 1.4 펌웨어로 자사 음악 제작 플랫폼을 계속 개방하고 있다. 필자가 가장 좋아하는(그리고 가장 저렴한) MPC 샘플러인 이 기기는 바이브 코딩으로 만든 커스텀 펌웨어와 개조의 인기 있는 무대가 됐다. 회사는 이를 막기보다 개조 커뮤니티를 받아들이기로 했다. 이번 업데이트에는 새 SDK와 커스텀 Knob Effects 플러그인 지원을 비롯한 여러 개발자 기능이 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "microSD 카드의 지정 폴더에 넣은 플러그인은 이제 자동으로 인식되며 Knob Effects 메뉴 목록 맨 아래에 나타난다. Developer Mode도 생겼다. microSD 카드에서 스크립트를 실행하거나 USB로 샘플러의 내부 파일시스템에 접근할 수 있어, MPC용 애드온을 바이브 코딩으로 만드는 개조 사용자들에게 요긴하다. MPC Remote Screen Viewer 앱으로 외부 모니터에 화면을 미러링하는 원격 화면 접근 기능도 추가됐다."
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "그 밖에도 반가운 업데이트가 몇 가지 있다. 개별 패드에 이펙트를 입히는 리샘플링 과정을 빠르게 해 주는 flatten pad, 루퍼 같은 경험을 더하는 sequence record autoplay가 대표적이다. Akai는 16-levels 패드 모드에 스케일 옵션도 넣었다. 16개의 반음계 음에 묶이지 않고 E minor 펜타토닉이나 B major, 혹은 트랙의 어떤 키로든 멜로디 원샷을 연주할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "MPC Sample용으로 이미 나와 있는 커스텀 펌웨어와 이펙트, 그 밖의 개조를 살펴보려면 Loopop의 이 영상을 보면 된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Akai、改造勢を公認\nMPC Sampleを開放",
-          "body": "MPC Sample 1.4はDeveloper ModeでmicroSDとUSBを開く。",
-          "mini_headline": "MPC Sampleが改造に門戸",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sampleは小さく手頃で、日に日に強力になっている。Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "AkaiはMPC Sample 1.4ファームウェアで、自社の音楽制作プラットフォームの開放を続けている。筆者が最も気に入っている（そして最も手頃な）MPCサンプラーであるこの機種は、バイブコーディングで作られたカスタムファームウェアや改造の人気の舞台となった。同社はこれと戦うのではなく、改造コミュニティを受け入れることにした。最新アップデートでは、新しいSDKやカスタムKnob Effectsプラグインへの対応など、開発者向け機能がいくつも加わった。"
-              },
-              {
-                "t": "p",
-                "x": "microSDカードの所定フォルダに入れたプラグインは自動で認識され、Knob Effectsメニューのリスト最下部に表示されるようになった。Developer Modeも追加された。microSDカードからスクリプトを実行したり、USB経由でサンプラー内部のファイルシステムにアクセスしたりでき、MPC向けアドオンをバイブコーディングで作る改造ユーザーには便利だ。MPC Remote Screen Viewerアプリで外部モニターに画面をミラーリングするリモート画面アクセスも用意された。"
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "ほかにも嬉しい更新がいくつかある。個々のパッドにエフェクトを焼き込むリサンプリング作業を速めるflatten padや、ルーパーのような体験を加えるsequence record autoplayだ。Akaiは16-levelsパッドモードにスケールオプションも追加した。16の半音階の音に縛られず、E minorペンタトニックやB major、あるいはトラックのどのキーでもメロディックなワンショットを演奏できる。"
-              },
-              {
-                "t": "p",
-                "x": "MPC Sample向けにすでに公開されているカスタムファームウェアやエフェクト、その他の改造を見るなら、Loopopのこの動画を参照してほしい。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Akai向氛围编程固件\n开放MPC Sample",
-          "body": "MPC Sample 1.4新增Developer Mode，开放microSD与USB。",
-          "mini_headline": "MPC Sample向改装者开放",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "MPC Sample小巧、实惠，而且一天比一天强大。Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai借助MPC Sample 1.4固件，继续开放旗下各类音乐制作平台。这款我最喜欢（也最实惠）的MPC采样器，已成为氛围编程定制固件和改装的热门阵地。公司决定不与之对抗，而是拥抱改装社区。最新更新加入了多项开发者功能，包括支持新的SDK和自定义Knob Effects插件。"
-              },
-              {
-                "t": "p",
-                "x": "放入microSD卡相应文件夹的插件现在会被自动识别，并显示在Knob Effects菜单列表底部。新增的Developer Mode可以从microSD卡运行脚本，或通过USB访问采样器的内部文件系统，对那些用氛围编程为MPC制作附加组件的改装者十分方便。此外还有远程屏幕访问功能，可通过MPC Remote Screen Viewer应用把画面镜像到外接显示器上。"
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "还有几项不错的更新：flatten pad能加快在单个打击垫上固化效果的重采样流程，sequence record autoplay则带来类似循环器的体验。Akai还为16-levels打击垫模式加入了音阶选项，不再局限于16个半音阶音符，可以用E minor五声音阶、B major或曲目所在的任何调来演奏旋律性单次采样。"
-              },
-              {
-                "t": "p",
-                "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Akai abre el MPC Sample\nal firmware con vibe coding",
-          "body": "El firmware 1.4 del MPC Sample añade un Developer Mode que lee scripts de microSD y expone sus archivos por USB.",
-          "mini_headline": "El MPC Sample se abre a los modders",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "cap": "El MPC Sample es pequeño, asequible y cada día más potente. Image: Terrence O’Brien / The Verge"
-              },
-              {
-                "t": "p",
-                "x": "Akai sigue abriendo sus distintas plataformas de creación musical con el firmware 1.4 del MPC Sample. Mi favorito (y el más asequible) de los samplers MPC se ha convertido en un refugio popular para firmwares personalizados y mods hechos con vibe coding. En lugar de combatirlo, la empresa ha decidido acoger a la comunidad de modders. La última actualización añade varias funciones nuevas para desarrolladores, entre ellas compatibilidad con el nuevo SDK y con plugins personalizados de Knob Effects."
-              },
-              {
-                "t": "p",
-                "x": "Los plugins que se colocan en la carpeta correspondiente de la tarjeta microSD ahora se reconocen automáticamente y aparecen al final de la lista del menú Knob Effects. También hay un Developer Mode, que permite ejecutar scripts desde la tarjeta microSD o acceder al sistema de archivos interno del sampler por USB, algo útil para todos los modders que crean con vibe coding sus propios complementos para el MPC. Además, hay acceso remoto a la pantalla para replicarla en un monitor externo mediante la app MPC Remote Screen Viewer."
-              },
-              {
-                "t": "video",
-                "yt": "o71y_569CtE"
-              },
-              {
-                "t": "p",
-                "x": "Hay otras mejoras interesantes, como flatten pad, que agiliza el remuestreo para fijar efectos en pads individuales, y sequence record autoplay, que añade una experiencia similar a un looper. Akai también incorporó una opción de escala al modo de pads 16-levels, de modo que ya no se limita a 16 notas cromáticas y se pueden tocar one-shots melódicos en E minor pentatónica, B major o la tonalidad que tenga la pista."
-              },
-              {
-                "t": "p",
-                "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "arrange-vocal-agent",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
-      "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
-      "mini_headline": "보컬 레이어용 에이전트 스킬",
-      "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.29283",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "기존 피아노 녹음에 노래하는 목소리를 입히려면 멜로디, 음절 배치, 발음, 타이밍, 성역을 하나하나 정해야 한다. ARRANGE는 이 작업을 일련의 에이전트 스킬로 짜고, 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 둔다."
-          },
-          {
-            "t": "p",
-            "x": "LLM은 평이한 영어(English) 지시, 키보드로 친 음, 보컬 레퍼런스를 국소 편집으로 옮긴다. 결정론적 스크립트가 편집을 검증해 적용하면 공개 오디오 모델이 결과를 렌더링한다. Score Canvas에서는 음, 음절, 발음 결정을 들여다보고 고칠 수 있다."
+            "x": "지난 6월23일 발매된 이 곡은 작곡가 이용석·최성혁으로 구성된 프로듀싱팀 '글로리웨이브'가 기획과 작사를 맡고, 음악 생성 AI '수노(Suno)'로 멜로디와 편곡·보컬을 구현했다. 숏폼 플랫폼을 통해 3040 세대 등의 공감을 얻으며 입소문을 탔다. 지난 13일 국내 최대 음원 플랫폼 멜론 '톱100' 1위를 기록한 데 이어 써클차트 7개 부문 정상을 휩쓸었다."
           },
           {
             "t": "img",
-            "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-            "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
+            "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+            "cap": "머무르 1위. (사진 = SBS TV '인기가요' 캡처)"
           },
           {
             "t": "p",
-            "x": "수정 요청 16건에 요청당 추출 세 번, LLMs 다섯 개로 돌린 벤치마크에서 타입 지정 편집의 정확한 변경 정확도는 0.83-0.98이었다. ARRANGE 지시 없이 계획 전체를 다시 쓰게 하면 0.33-0.69에 그쳤다. 저자 청취 평가에는 복제한 목소리 여덟 개, 청취 제시 185회가 들어갔다."
-          },
-          {
-            "t": "p",
-            "x": "이 연구가 내놓는 것은 새 가창 모델도, 일반 사용성의 증거도 아니다. 음악적 결정을 들여다볼 수 있는 중간 표현으로 붙잡아 두는 상호작용 아키텍처다."
+            "x": "AI 음악의 지상파 음악방송 1위를 계기로 가요계 안팎에서는 실존 가수와의 형평성을 고려한 방송 순위 집계 기준 마련과 저작권 제도 정비가 시급하다는 목소리가 커지고 있다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "An AI agent layers vocals\nonto piano, edit by edit",
-          "body": "ARRANGE's local typed edits hit 0.83-0.98 exact-change correctness, versus 0.33-0.69 for rewriting the whole plan.",
-          "mini_headline": "Agent skills for vocal layers",
+        "ko": {
+          "headline": "AI 활용곡 머무르\n지상파 음방 첫 1위",
+          "body": "AI로 만든 머무르의 곡이 SBS '인기가요'에서 4997점으로 1위에 올랐다.",
+          "mini_headline": "AI곡 첫 음방 1위",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Adding a singing voice to an existing piano recording requires decisions about melody, syllable placement, pronunciation, timing, and vocal register. ARRANGE organizes this work as a sequence of agent skills with readable intermediate artifacts and composer approval checkpoints."
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "프로듀싱팀 '글로리웨이브'의 AI 프로젝트 '머무르'의 히트곡 '꿈꾸던 어른이 되었나요?' 커버. (사진 = 글로리웨이브 제공)"
               },
               {
                 "t": "p",
-                "x": "An LLM translates instructions in plain English, notes played on a keyboard, and vocal references into local edits; deterministic scripts validate and apply those edits before open audio models render the result. The Score Canvas makes note, syllable, and pronunciation decisions inspectable and editable."
+                "x": "생성형 인공지능(AI) 기술을 활용해 제작한 노래가 국내 지상파 음악 순위 프로그램에서 처음으로 1위를 차지했다."
+              },
+              {
+                "t": "p",
+                "x": "30일 가요계에 따르면, 음악 프로젝트 '머무르(MEOMURU)'의 '꿈꾸던 어른이 되었나요?'는 전날 방송된 SBS TV '인기가요'에서 총점 4997점으로 11월 마지막 주 정상에 올랐다. 함께 1위 후보에 오른 그룹 '아일릿'의 '체포하겠어'(4834점)와 '투모로우바이투게더'(TXT)의 '앤젤 바이트'(4720점)를 제친 결과다."
+              },
+              {
+                "t": "p",
+                "x": "머무르는 음반·소셜미디어·실시간 앱 투표에서 모두 0점을 기록하고 시청자 사전투표에서 1점을 얻는 데 그쳤으나, 전체 배점의 50%를 차지하는 온라인 음원 부문에서 4883점(온에어 113점)을 쓸어 담으며 팬덤 지표 없이 순수 음원 성적만으로 판을 뒤집었다. 실존 가수가 없는 탓에 이날 방송은 별도의 수상 소감이나 앙코르 무대 없이 MC들의 짧은 축하 인사로 마무리됐다."
+              },
+              {
+                "t": "p",
+                "x": "지난 6월23일 발매된 이 곡은 작곡가 이용석·최성혁으로 구성된 프로듀싱팀 '글로리웨이브'가 기획과 작사를 맡고, 음악 생성 AI '수노(Suno)'로 멜로디와 편곡·보컬을 구현했다. 숏폼 플랫폼을 통해 3040 세대 등의 공감을 얻으며 입소문을 탔다. 지난 13일 국내 최대 음원 플랫폼 멜론 '톱100' 1위를 기록한 데 이어 써클차트 7개 부문 정상을 휩쓸었다."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "Schematic score example from the ARRANGE project page. Notes share syllable labels, display indices, and per-note sounds."
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "머무르 1위. (사진 = SBS TV '인기가요' 캡처)"
               },
               {
                 "t": "p",
-                "x": "In a benchmark of 16 revision requests, three draws per request, and five LLMs, typed edits achieved exact-change correctness of 0.83-0.98, compared with 0.33-0.69 for whole-plan rewriting without ARRANGE instructions. Author listening evaluations include 185 listening presentations across eight copied voices."
-              },
-              {
-                "t": "p",
-                "x": "The contribution is an interaction architecture for retaining musical decisions through inspectable intermediate representations, rather than a new singing model or evidence of general usability."
+                "x": "AI 음악의 지상파 음악방송 1위를 계기로 가요계 안팎에서는 실존 가수와의 형평성을 고려한 방송 순위 집계 기준 마련과 저작권 제도 정비가 시급하다는 목소리가 커지고 있다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
-          "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
-          "mini_headline": "보컬 레이어용 에이전트 스킬",
+        "en": {
+          "headline": "AI-assisted MEOMURU song gets\nfirst No. 1 on broadcast TV",
+          "body": "An AI-made song by MEOMURU took No. 1 on SBS's 'Inkigayo' with 4997 points.",
+          "mini_headline": "AI song's first music show No. 1",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "기존 피아노 녹음에 노래하는 목소리를 입히려면 멜로디, 음절 배치, 발음, 타이밍, 성역을 하나하나 정해야 한다. ARRANGE는 이 작업을 일련의 에이전트 스킬로 짜고, 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 둔다."
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "Cover of 'Have I Become the Adult I Dreamed Of?', the hit by MEOMURU, an AI project from producing team Glorywave. (Photo = provided by Glorywave)"
               },
               {
                 "t": "p",
-                "x": "LLM은 평이한 영어(English) 지시, 키보드로 친 음, 보컬 레퍼런스를 국소 편집으로 옮긴다. 결정론적 스크립트가 편집을 검증해 적용하면 공개 오디오 모델이 결과를 렌더링한다. Score Canvas에서는 음, 음절, 발음 결정을 들여다보고 고칠 수 있다."
+                "x": "A song made with generative artificial intelligence (AI) technology has reached No. 1 on a domestic terrestrial music ranking program for the first time."
+              },
+              {
+                "t": "p",
+                "x": "According to the music industry on the 30th, 'Have I Become the Adult I Dreamed Of?' by the music project MEOMURU topped the last week of November on SBS TV's 'Inkigayo', aired the previous day, with a total of 4997 points. It beat fellow No. 1 candidates 'I'll Arrest You' by the group ILLIT (4834 points) and 'Angel Bite' by TOMORROW X TOGETHER (TXT) (4720 points)."
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU scored 0 points in album, social media and live app voting, and only 1 point in the viewers' pre-vote, but swept 4883 points (113 on-air points) in the online digital music category, which makes up 50% of the total score, turning the result on streaming performance alone without any fandom metrics. With no real singer, the broadcast ended with brief congratulations from the MCs, without an acceptance speech or encore stage."
+              },
+              {
+                "t": "p",
+                "x": "Released on June 23, the song was planned and written by Glorywave, a producing team of composers Lee Yong-seok and Choi Sung-hyuk, with the melody, arrangement and vocals created using the music-generation AI 'Suno'. It spread by word of mouth on short-form platforms, resonating with the 3040 generation, among others. After reaching No. 1 on the 'Top 100' of Melon, Korea's largest music platform, on the 13th, it went on to top 7 categories of the Circle Chart."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU at No. 1. (Photo = SBS TV 'Inkigayo' screen capture)"
               },
               {
                 "t": "p",
-                "x": "수정 요청 16건에 요청당 추출 세 번, LLMs 다섯 개로 돌린 벤치마크에서 타입 지정 편집의 정확한 변경 정확도는 0.83-0.98이었다. ARRANGE 지시 없이 계획 전체를 다시 쓰게 하면 0.33-0.69에 그쳤다. 저자 청취 평가에는 복제한 목소리 여덟 개, 청취 제시 185회가 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "이 연구가 내놓는 것은 새 가창 모델도, 일반 사용성의 증거도 아니다. 음악적 결정을 들여다볼 수 있는 중간 표현으로 붙잡아 두는 상호작용 아키텍처다."
+                "x": "With AI music taking No. 1 on a terrestrial music show, voices inside and outside the music industry are growing louder that broadcast ranking criteria accounting for fairness to real singers, and an overhaul of the copyright system, are urgently needed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントが一手ずつ\nピアノに歌声を重ねる",
-          "body": "ARRANGEの局所編集は正確度0.83-0.98、全体書き直しは0.33-0.69だ。",
-          "mini_headline": "歌声を重ねるエージェントスキル",
+          "headline": "AI活用曲のMEOMURU\n地上波音楽番組で初の1位",
+          "body": "AIで作ったMEOMURUの曲が、SBS『人気歌謡』で4997点を獲得し1位となった。",
+          "mini_headline": "AI曲が初の音楽番組1位",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "既存のピアノ録音に歌声を加えるには、メロディ、音節の配置、発音、タイミング、声域について判断が要る。ARRANGEはこの作業を、読める中間成果物と作曲者による承認チェックポイントを備えた一連のエージェントスキルとして組み立てる。"
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "プロデュースチーム「グローリーウェーブ」のAIプロジェクト「MEOMURU」のヒット曲『夢見た大人になれましたか？』のジャケット。（写真＝グローリーウェーブ提供）"
               },
               {
                 "t": "p",
-                "x": "LLMが平易な英語（English）の指示、キーボードで弾いた音、ボーカルのリファレンスを局所的な編集に変換する。決定的なスクリプトがその編集を検証・適用し、そのうえでオープンな音声モデルが結果をレンダリングする。Score Canvasは音符、音節、発音に関する判断を確認・編集できるようにする。"
+                "x": "生成AI（人工知能）技術を活用して制作された楽曲が、韓国の地上波音楽ランキング番組で初めて1位を獲得した。"
+              },
+              {
+                "t": "p",
+                "x": "30日の歌謡界によると、音楽プロジェクト「MEOMURU」の『夢見た大人になれましたか？』は、前日に放送されたSBS TV『人気歌謡』で総合4997点を獲得し、11月最終週の首位に立った。ともに1位候補に挙がったグループILLITの『逮捕しちゃう』（4834点）とTOMORROW X TOGETHER（TXT）の『エンジェル・バイト』（4720点）を抑えた結果だ。"
+              },
+              {
+                "t": "p",
+                "x": "MEOMURUはアルバム・SNS・リアルタイムアプリ投票でいずれも0点、視聴者事前投票でも1点にとどまったが、全体配点の50%を占めるオンライン音源部門で4883点（オンエア113点）を稼ぎ、ファンダム指標なしに純粋な音源成績だけで形勢を覆した。実在の歌手がいないため、この日の放送は受賞コメントやアンコールステージもなく、MCたちの短い祝福の言葉で締めくくられた。"
+              },
+              {
+                "t": "p",
+                "x": "6月23日にリリースされたこの曲は、作曲家イ・ヨンソクとチェ・ソンヒョクからなるプロデュースチーム「グローリーウェーブ」が企画と作詞を担い、音楽生成AI「Suno」でメロディー、編曲、ボーカルを生み出した。ショート動画プラットフォームを通じて3040世代などの共感を集め、口コミで広がった。13日に韓国最大の音源プラットフォームMelonの「Top 100」で1位を記録したのに続き、サークルチャートの7部門で首位を独占した。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGEプロジェクトページにある楽譜例の模式図。音符は音節ラベル、表示インデックス、音符ごとの音を共有する。"
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURUの1位。（写真＝SBS TV『人気歌謡』キャプチャー）"
               },
               {
                 "t": "p",
-                "x": "16件の修正依頼、依頼ごとに三回の生成、五つのLLMsによるベンチマークで、型付き編集は厳密な変更の正確度0.83-0.98を達成した。ARRANGEの指示なしで計画全体を書き直した場合は0.33-0.69だった。著者による聴取評価には、複製した八つの声にわたる185回の聴取提示が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "この研究の貢献は、新しい歌声モデルや一般的な使いやすさの証拠ではなく、確認可能な中間表現を通じて音楽的判断を保持する対話アーキテクチャにある。"
+                "x": "AI音楽が地上波音楽番組で1位を取ったことを機に、歌謡界の内外では、実在の歌手との公平性を考慮した放送ランキングの集計基準づくりと著作権制度の整備が急務だとの声が高まっている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体逐步编辑\n为钢琴叠加人声",
-          "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
-          "mini_headline": "叠加人声的智能体技能",
+          "headline": "MEOMURU的AI歌曲\n首登无线台打歌节目1位",
+          "body": "MEOMURU用AI制作的歌曲在SBS《人气歌谣》中以4997分获得第1名。",
+          "mini_headline": "AI歌曲首获打歌节目第1名",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "为现有钢琴录音加入歌声，需要在旋律、音节位置、发音、时值和声区上做出决定。ARRANGE把这项工作组织为一系列智能体技能，配有可读的中间产物和作曲者审批检查点。"
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
               },
               {
                 "t": "p",
-                "x": "LLM把平实英语（English）指令、键盘弹奏的音符和人声参考转化为局部编辑；确定性脚本先验证并应用这些编辑，再由开放音频模型渲染结果。Score Canvas让有关音符、音节和发音的决定可以查看和编辑。"
+                "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
+              },
+              {
+                "t": "p",
+                "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
+              },
+              {
+                "t": "p",
+                "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGE项目页面上的乐谱示意图。音符共享音节标签、显示索引和逐音符的声音。"
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
               },
               {
                 "t": "p",
-                "x": "在包含16个修改请求、每个请求三次抽样、五个LLMs的基准测试中，类型化编辑的精确修改正确率达到0.83-0.98，而不使用ARRANGE指令的整体计划重写为0.33-0.69。作者的听感评估包括覆盖八种复制声音的185次聆听呈现。"
-              },
-              {
-                "t": "p",
-                "x": "这项工作的贡献是一种借助可检查的中间表示来保留音乐决策的交互架构，而不是新的歌唱模型，也不是普遍可用性的证据。"
+                "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un agente AI añade voces\nal piano, edición a edición",
-          "body": "Las ediciones locales tipadas de ARRANGE logran 0.83-0.98 de exactitud, frente a 0.33-0.69 al reescribir todo el plan.",
-          "mini_headline": "Habilidades de agente para capas vocales",
+          "headline": "Primer n.º 1 en TV abierta\npara un tema con AI: MEOMURU",
+          "body": "Una canción de MEOMURU creada con AI llegó al n.º 1 en 'Inkigayo' de SBS con 4997 puntos.",
+          "mini_headline": "Primer n.º 1 de una canción AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Añadir una voz cantada a una grabación de piano existente exige decisiones sobre melodía, colocación de sílabas, pronunciación, ritmo y registro vocal. ARRANGE organiza este trabajo como una secuencia de habilidades de agente con artefactos intermedios legibles y puntos de aprobación del compositor."
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "Portada de '¿Me he convertido en el adulto que soñaba?', éxito de MEOMURU, el proyecto de AI del equipo de producción Glorywave. (Foto = cortesía de Glorywave)"
               },
               {
                 "t": "p",
-                "x": "Un LLM traduce instrucciones en inglés llano (English), notas tocadas en un teclado y referencias vocales en ediciones locales; scripts deterministas validan y aplican esas ediciones antes de que modelos de audio abiertos rendericen el resultado. El Score Canvas permite inspeccionar y editar las decisiones sobre notas, sílabas y pronunciación."
+                "x": "Una canción creada con tecnología de inteligencia artificial (AI) generativa ha alcanzado por primera vez el n.º 1 en un programa de listas musicales de la televisión abierta del país."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria musical el día 30, '¿Me he convertido en el adulto que soñaba?', del proyecto musical MEOMURU, se situó en lo más alto de la última semana de noviembre en 'Inkigayo' de SBS TV, emitido el día anterior, con un total de 4997 puntos. Superó a las otras candidatas al n.º 1, 'Te voy a arrestar' del grupo ILLIT (4834 puntos) y 'Angel Bite' de TOMORROW X TOGETHER (TXT) (4720 puntos)."
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU obtuvo 0 puntos en álbumes, redes sociales y votación por app en directo, y solo 1 punto en la votación previa de los espectadores, pero acumuló 4883 puntos (113 en emisión) en la categoría de música digital, que supone el 50% de la puntuación total, y dio la vuelta al resultado solo con sus cifras de escucha, sin métricas de fandom. Al no haber un cantante real, la emisión terminó con una breve felicitación de los MC, sin discurso de agradecimiento ni actuación de encore."
+              },
+              {
+                "t": "p",
+                "x": "Publicada el 23 de junio, la canción fue concebida y escrita por Glorywave, un equipo de producción formado por los compositores Lee Yong-seok y Choi Sung-hyuk, y su melodía, arreglos y voz se crearon con la AI de generación musical 'Suno'. Se difundió de boca en boca en plataformas de vídeo corto y conectó con la generación 3040, entre otros públicos. Tras alcanzar el n.º 1 del 'Top 100' de Melon, la mayor plataforma musical del país, el día 13, encabezó 7 categorías de Circle Chart."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "Ejemplo esquemático de partitura de la página del proyecto ARRANGE. Las notas comparten etiquetas de sílaba, índices de visualización y sonidos por nota."
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU en el n.º 1. (Foto = captura de 'Inkigayo' de SBS TV)"
               },
               {
                 "t": "p",
-                "x": "En una prueba con 16 solicitudes de revisión, tres generaciones por solicitud y cinco LLMs, las ediciones tipadas lograron una exactitud de cambio de 0.83-0.98, frente a 0.33-0.69 al reescribir el plan completo sin las instrucciones de ARRANGE. Las evaluaciones de escucha de los autores incluyen 185 presentaciones de escucha con ocho voces copiadas."
-              },
-              {
-                "t": "p",
-                "x": "La aportación es una arquitectura de interacción para conservar decisiones musicales mediante representaciones intermedias inspeccionables, no un nuevo modelo de canto ni una prueba de usabilidad general."
+                "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 에이전트가 피아노에\n편집 단위로 보컬 얹는다",
-          "body": "ARRANGE 국소 편집은 0.83-0.98, 전체 재작성은 0.33-0.69였다.",
-          "mini_headline": "보컬 레이어용 에이전트 스킬",
+        "en": {
+          "headline": "AI-assisted MEOMURU song gets\nfirst No. 1 on broadcast TV",
+          "body": "An AI-made song by MEOMURU took No. 1 on SBS's 'Inkigayo' with 4997 points.",
+          "mini_headline": "AI song's first music show No. 1",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "기존 피아노 녹음에 노래하는 목소리를 더하려면 멜로디, 음절 배치, 발음, 타이밍, 성역에 관한 결정이 필요하다. ARRANGE는 이 작업을 읽을 수 있는 중간 산출물과 작곡가 승인 체크포인트를 갖춘 일련의 에이전트 스킬로 구성한다."
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "Cover of 'Have I Become the Adult I Dreamed Of?', the hit by MEOMURU, an AI project from producing team Glorywave. (Photo = provided by Glorywave)"
               },
               {
                 "t": "p",
-                "x": "LLM이 평이한 영어(English) 지시, 키보드로 연주한 음, 보컬 레퍼런스를 국소 편집으로 바꾼다. 결정론적 스크립트가 이 편집을 검증하고 적용한 뒤 공개 오디오 모델이 결과를 렌더링한다. Score Canvas는 음, 음절, 발음에 관한 결정을 들여다보고 고칠 수 있게 한다."
+                "x": "A song made with generative artificial intelligence (AI) technology has reached No. 1 on a domestic terrestrial music ranking program for the first time."
+              },
+              {
+                "t": "p",
+                "x": "According to the music industry on the 30th, 'Have I Become the Adult I Dreamed Of?' by the music project MEOMURU topped the last week of November on SBS TV's 'Inkigayo', aired the previous day, with a total of 4997 points. It beat fellow No. 1 candidates 'I'll Arrest You' by the group ILLIT (4834 points) and 'Angel Bite' by TOMORROW X TOGETHER (TXT) (4720 points)."
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU scored 0 points in album, social media and live app voting, and only 1 point in the viewers' pre-vote, but swept 4883 points (113 on-air points) in the online digital music category, which makes up 50% of the total score, turning the result on streaming performance alone without any fandom metrics. With no real singer, the broadcast ended with brief congratulations from the MCs, without an acceptance speech or encore stage."
+              },
+              {
+                "t": "p",
+                "x": "Released on June 23, the song was planned and written by Glorywave, a producing team of composers Lee Yong-seok and Choi Sung-hyuk, with the melody, arrangement and vocals created using the music-generation AI 'Suno'. It spread by word of mouth on short-form platforms, resonating with the 3040 generation, among others. After reaching No. 1 on the 'Top 100' of Melon, Korea's largest music platform, on the 13th, it went on to top 7 categories of the Circle Chart."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGE 프로젝트 페이지의 악보 예시 도식. 음표마다 음절 레이블, 표시 인덱스, 음표별 소리가 붙는다."
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU at No. 1. (Photo = SBS TV 'Inkigayo' screen capture)"
               },
               {
                 "t": "p",
-                "x": "수정 요청 16건, 요청당 세 번의 추출, LLMs 다섯 개로 진행한 벤치마크에서 타입 지정 편집은 정확한 변경 정확도 0.83-0.98을 기록했다. ARRANGE 지시 없이 계획 전체를 다시 쓴 경우는 0.33-0.69였다. 저자 청취 평가에는 복제한 목소리 여덟 개에 걸친 185회의 청취 제시가 포함됐다."
-              },
-              {
-                "t": "p",
-                "x": "이 연구의 기여는 새로운 가창 모델이나 일반적 사용성의 증거가 아니라, 들여다볼 수 있는 중간 표현으로 음악적 결정을 유지하는 상호작용 아키텍처에 있다."
+                "x": "With AI music taking No. 1 on a terrestrial music show, voices inside and outside the music industry are growing louder that broadcast ranking criteria accounting for fairness to real singers, and an overhaul of the copyright system, are urgently needed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントが一手ずつ\nピアノに歌声を重ねる",
-          "body": "ARRANGEの局所編集は正確度0.83-0.98、全体書き直しは0.33-0.69だ。",
-          "mini_headline": "歌声を重ねるエージェントスキル",
+          "headline": "AI活用曲のMEOMURU\n地上波音楽番組で初の1位",
+          "body": "AIで作ったMEOMURUの曲が、SBS『人気歌謡』で4997点を獲得し1位となった。",
+          "mini_headline": "AI曲が初の音楽番組1位",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "既存のピアノ録音に歌声を加えるには、メロディ、音節の配置、発音、タイミング、声域について判断が要る。ARRANGEはこの作業を、読める中間成果物と作曲者による承認チェックポイントを備えた一連のエージェントスキルとして組み立てる。"
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "プロデュースチーム「グローリーウェーブ」のAIプロジェクト「MEOMURU」のヒット曲『夢見た大人になれましたか？』のジャケット。（写真＝グローリーウェーブ提供）"
               },
               {
                 "t": "p",
-                "x": "LLMが平易な英語（English）の指示、キーボードで弾いた音、ボーカルのリファレンスを局所的な編集に変換する。決定的なスクリプトがその編集を検証・適用し、そのうえでオープンな音声モデルが結果をレンダリングする。Score Canvasは音符、音節、発音に関する判断を確認・編集できるようにする。"
+                "x": "生成AI（人工知能）技術を活用して制作された楽曲が、韓国の地上波音楽ランキング番組で初めて1位を獲得した。"
+              },
+              {
+                "t": "p",
+                "x": "30日の歌謡界によると、音楽プロジェクト「MEOMURU」の『夢見た大人になれましたか？』は、前日に放送されたSBS TV『人気歌謡』で総合4997点を獲得し、11月最終週の首位に立った。ともに1位候補に挙がったグループILLITの『逮捕しちゃう』（4834点）とTOMORROW X TOGETHER（TXT）の『エンジェル・バイト』（4720点）を抑えた結果だ。"
+              },
+              {
+                "t": "p",
+                "x": "MEOMURUはアルバム・SNS・リアルタイムアプリ投票でいずれも0点、視聴者事前投票でも1点にとどまったが、全体配点の50%を占めるオンライン音源部門で4883点（オンエア113点）を稼ぎ、ファンダム指標なしに純粋な音源成績だけで形勢を覆した。実在の歌手がいないため、この日の放送は受賞コメントやアンコールステージもなく、MCたちの短い祝福の言葉で締めくくられた。"
+              },
+              {
+                "t": "p",
+                "x": "6月23日にリリースされたこの曲は、作曲家イ・ヨンソクとチェ・ソンヒョクからなるプロデュースチーム「グローリーウェーブ」が企画と作詞を担い、音楽生成AI「Suno」でメロディー、編曲、ボーカルを生み出した。ショート動画プラットフォームを通じて3040世代などの共感を集め、口コミで広がった。13日に韓国最大の音源プラットフォームMelonの「Top 100」で1位を記録したのに続き、サークルチャートの7部門で首位を独占した。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGEプロジェクトページにある楽譜例の模式図。音符は音節ラベル、表示インデックス、音符ごとの音を共有する。"
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURUの1位。（写真＝SBS TV『人気歌謡』キャプチャー）"
               },
               {
                 "t": "p",
-                "x": "16件の修正依頼、依頼ごとに三回の生成、五つのLLMsによるベンチマークで、型付き編集は厳密な変更の正確度0.83-0.98を達成した。ARRANGEの指示なしで計画全体を書き直した場合は0.33-0.69だった。著者による聴取評価には、複製した八つの声にわたる185回の聴取提示が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "この研究の貢献は、新しい歌声モデルや一般的な使いやすさの証拠ではなく、確認可能な中間表現を通じて音楽的判断を保持する対話アーキテクチャにある。"
+                "x": "AI音楽が地上波音楽番組で1位を取ったことを機に、歌謡界の内外では、実在の歌手との公平性を考慮した放送ランキングの集計基準づくりと著作権制度の整備が急務だとの声が高まっている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体逐步编辑\n为钢琴叠加人声",
-          "body": "ARRANGE局部编辑的精确修改正确率达0.83-0.98，整体重写仅0.33-0.69。",
-          "mini_headline": "叠加人声的智能体技能",
+          "headline": "MEOMURU的AI歌曲\n首登无线台打歌节目1位",
+          "body": "MEOMURU用AI制作的歌曲在SBS《人气歌谣》中以4997分获得第1名。",
+          "mini_headline": "AI歌曲首获打歌节目第1名",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "为现有钢琴录音加入歌声，需要在旋律、音节位置、发音、时值和声区上做出决定。ARRANGE把这项工作组织为一系列智能体技能，配有可读的中间产物和作曲者审批检查点。"
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
               },
               {
                 "t": "p",
-                "x": "LLM把平实英语（English）指令、键盘弹奏的音符和人声参考转化为局部编辑；确定性脚本先验证并应用这些编辑，再由开放音频模型渲染结果。Score Canvas让有关音符、音节和发音的决定可以查看和编辑。"
+                "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
+              },
+              {
+                "t": "p",
+                "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
+              },
+              {
+                "t": "p",
+                "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "ARRANGE项目页面上的乐谱示意图。音符共享音节标签、显示索引和逐音符的声音。"
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
               },
               {
                 "t": "p",
-                "x": "在包含16个修改请求、每个请求三次抽样、五个LLMs的基准测试中，类型化编辑的精确修改正确率达到0.83-0.98，而不使用ARRANGE指令的整体计划重写为0.33-0.69。作者的听感评估包括覆盖八种复制声音的185次聆听呈现。"
-              },
-              {
-                "t": "p",
-                "x": "这项工作的贡献是一种借助可检查的中间表示来保留音乐决策的交互架构，而不是新的歌唱模型，也不是普遍可用性的证据。"
+                "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un agente AI añade voces\nal piano, edición a edición",
-          "body": "Las ediciones locales tipadas de ARRANGE logran 0.83-0.98 de exactitud, frente a 0.33-0.69 al reescribir todo el plan.",
-          "mini_headline": "Habilidades de agente para capas vocales",
+          "headline": "Primer n.º 1 en TV abierta\npara un tema con AI: MEOMURU",
+          "body": "Una canción de MEOMURU creada con AI llegó al n.º 1 en 'Inkigayo' de SBS con 4997 puntos.",
+          "mini_headline": "Primer n.º 1 de una canción AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Añadir una voz cantada a una grabación de piano existente exige decisiones sobre melodía, colocación de sílabas, pronunciación, ritmo y registro vocal. ARRANGE organiza este trabajo como una secuencia de habilidades de agente con artefactos intermedios legibles y puntos de aprobación del compositor."
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+                "cap": "Portada de '¿Me he convertido en el adulto que soñaba?', éxito de MEOMURU, el proyecto de AI del equipo de producción Glorywave. (Foto = cortesía de Glorywave)"
               },
               {
                 "t": "p",
-                "x": "Un LLM traduce instrucciones en inglés llano (English), notas tocadas en un teclado y referencias vocales en ediciones locales; scripts deterministas validan y aplican esas ediciones antes de que modelos de audio abiertos rendericen el resultado. El Score Canvas permite inspeccionar y editar las decisiones sobre notas, sílabas y pronunciación."
+                "x": "Una canción creada con tecnología de inteligencia artificial (AI) generativa ha alcanzado por primera vez el n.º 1 en un programa de listas musicales de la televisión abierta del país."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria musical el día 30, '¿Me he convertido en el adulto que soñaba?', del proyecto musical MEOMURU, se situó en lo más alto de la última semana de noviembre en 'Inkigayo' de SBS TV, emitido el día anterior, con un total de 4997 puntos. Superó a las otras candidatas al n.º 1, 'Te voy a arrestar' del grupo ILLIT (4834 puntos) y 'Angel Bite' de TOMORROW X TOGETHER (TXT) (4720 puntos)."
+              },
+              {
+                "t": "p",
+                "x": "MEOMURU obtuvo 0 puntos en álbumes, redes sociales y votación por app en directo, y solo 1 punto en la votación previa de los espectadores, pero acumuló 4883 puntos (113 en emisión) en la categoría de música digital, que supone el 50% de la puntuación total, y dio la vuelta al resultado solo con sus cifras de escucha, sin métricas de fandom. Al no haber un cantante real, la emisión terminó con una breve felicitación de los MC, sin discurso de agradecimiento ni actuación de encore."
+              },
+              {
+                "t": "p",
+                "x": "Publicada el 23 de junio, la canción fue concebida y escrita por Glorywave, un equipo de producción formado por los compositores Lee Yong-seok y Choi Sung-hyuk, y su melodía, arreglos y voz se crearon con la AI de generación musical 'Suno'. Se difundió de boca en boca en plataformas de vídeo corto y conectó con la generación 3040, entre otros públicos. Tras alcanzar el n.º 1 del 'Top 100' de Melon, la mayor plataforma musical del país, el día 13, encabezó 7 categorías de Circle Chart."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29283v1/score_canvas.png",
-                "cap": "Ejemplo esquemático de partitura de la página del proyecto ARRANGE. Las notas comparten etiquetas de sílaba, índices de visualización y sonidos por nota."
+                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+                "cap": "MEOMURU en el n.º 1. (Foto = captura de 'Inkigayo' de SBS TV)"
               },
               {
                 "t": "p",
-                "x": "En una prueba con 16 solicitudes de revisión, tres generaciones por solicitud y cinco LLMs, las ediciones tipadas lograron una exactitud de cambio de 0.83-0.98, frente a 0.33-0.69 al reescribir el plan completo sin las instrucciones de ARRANGE. Las evaluaciones de escucha de los autores incluyen 185 presentaciones de escucha con ocho voces copiadas."
-              },
-              {
-                "t": "p",
-                "x": "La aportación es una arquitectura de interacción para conservar decisiones musicales mediante representaciones intermedias inspeccionables, no un nuevo modelo de canto ni una prueba de usabilidad general."
+                "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
               }
             ]
           }
@@ -687,15 +415,377 @@
       }
     },
     {
-      "id": "whoplays-video-separation",
+      "id": "analogx-ax-h2-neural-eq",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
-      "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
-      "mini_headline": "같은 악기 연주자 분리",
+      "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
+      "body": "AnalogX가 1950s EQs 감성 AX-H2를 HQ 2 신경망으로 모델링했다.",
+      "mini_headline": "AnalogX 신경망 프로그램 EQ",
+      "tool": "Music",
+      "source": "MIXING (mixing.co.kr)",
+      "url": "https://mixing.co.kr/en/44857",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+            "cap": "AX-H2 Program Equaliser"
+          },
+          {
+            "t": "p",
+            "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+          },
+          {
+            "t": "p",
+            "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 착안한 플러그인이다."
+          },
+          {
+            "t": "p",
+            "x": "모델링에는 AnalogX의 최신 자체 기술인 HQ 2 신경망을 썼다. 회사는 고역의 자연스러운 공기감과 저역의 무게감을 끌어내려 했다고 밝혔다. GPU 가속도 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있고, 14일 무료 체험판도 제공된다."
+          },
+          {
+            "t": "p",
+            "x": "자세한 내용은 AnalogX 웹사이트에 나와 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AnalogX models a program EQ\nwith a neural network",
+          "body": "AnalogX's AX-H2 Program Equaliser, inspired by 1950s passive EQs, is modelled with its HQ 2 neural network.",
+          "mini_headline": "AnalogX neural program EQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX has unveiled a neural network-based program equalizer, the 'AX-H2 Program Equaliser'."
+              },
+              {
+                "t": "p",
+                "x": "AX-H2 is a plugin inspired by classic 1950s passive equalizer designs."
+              },
+              {
+                "t": "p",
+                "x": "AnalogX modeled the plugin with its own latest HQ 2 neural network technology. The company says the goal is to bring out natural high-end air and low-end weight. It is designed to support GPU acceleration."
+              },
+              {
+                "t": "p",
+                "x": "The manufacturer's product page currently lists AX-H2 Program Equaliser beta v1.0.10 in VST3 and AU formats. A 14-day free trial version is also available."
+              },
+              {
+                "t": "p",
+                "x": "For more details, visit the AnalogX website."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
+          "body": "AnalogX가 1950s EQs 감성 AX-H2를 HQ 2 신경망으로 모델링했다.",
+          "mini_headline": "AnalogX 신경망 프로그램 EQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+              },
+              {
+                "t": "p",
+                "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 착안한 플러그인이다."
+              },
+              {
+                "t": "p",
+                "x": "모델링에는 AnalogX의 최신 자체 기술인 HQ 2 신경망을 썼다. 회사는 고역의 자연스러운 공기감과 저역의 무게감을 끌어내려 했다고 밝혔다. GPU 가속도 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있고, 14일 무료 체험판도 제공된다."
+              },
+              {
+                "t": "p",
+                "x": "자세한 내용은 AnalogX 웹사이트에 나와 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AnalogXがプログラム\nEQをニューラル再現",
+          "body": "AnalogXのAX-H2は1950s型パッシブEQsを手本にHQ 2でモデル化した。",
+          "mini_headline": "AnalogXのニューラルプログラムEQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogXは、ニューラルネットワークを基盤とするプログラムイコライザー「AX-H2 Program Equaliser」を発表した。"
+              },
+              {
+                "t": "p",
+                "x": "AX-H2は、1950sのクラシックなパッシブイコライザー設計に着想を得たプラグインである。"
+              },
+              {
+                "t": "p",
+                "x": "AnalogXは自社の最新技術であるHQ 2 ニューラルネットワークでこのプラグインをモデリングした。同社によると、自然な高域の空気感と低域の重みを引き出すことが狙いだという。GPUアクセラレーションに対応するよう設計されている。"
+              },
+              {
+                "t": "p",
+                "x": "メーカーの製品ページには現在、AX-H2 Program Equaliser beta v1.0.10がVST3およびAU形式で掲載されている。14日間の無料試用版も用意されている。"
+              },
+              {
+                "t": "p",
+                "x": "詳細はAnalogXのウェブサイトで確認できる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AnalogX用神经网络\n建模程序EQ",
+          "body": "AnalogX的AX-H2借鉴1950s被动式EQs，以HQ 2神经网络建模。",
+          "mini_headline": "AnalogX神经网络程序EQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX发布了基于神经网络的程序均衡器“AX-H2 Program Equaliser”。"
+              },
+              {
+                "t": "p",
+                "x": "AX-H2是一款插件，灵感来自1950s经典被动式均衡器设计。"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX使用自家最新的HQ 2神经网络技术对该插件进行建模。该公司表示，目标是呈现自然的高频空气感和低频厚重感。该插件设计为支持GPU加速。"
+              },
+              {
+                "t": "p",
+                "x": "制造商的产品页面目前列出了AX-H2 Program Equaliser beta v1.0.10，提供VST3和AU格式，另有14天免费试用版。"
+              },
+              {
+                "t": "p",
+                "x": "更多详情请访问AnalogX网站。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "AnalogX modela un EQ de programa\ncon una red neuronal",
+          "body": "El AX-H2 Program Equaliser de AnalogX, inspirado en EQs pasivos de los 1950s, se modela con su red neuronal HQ 2.",
+          "mini_headline": "EQ de programa neuronal de AnalogX",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX ha presentado un ecualizador de programa basado en redes neuronales, el 'AX-H2 Program Equaliser'."
+              },
+              {
+                "t": "p",
+                "x": "AX-H2 es un plugin inspirado en los diseños clásicos de ecualizadores pasivos de los 1950s."
+              },
+              {
+                "t": "p",
+                "x": "AnalogX modeló el plugin con su propia tecnología de red neuronal más reciente, HQ 2. Según la compañía, el objetivo es aportar un aire natural en los agudos y peso en los graves. Está diseñado para admitir aceleración por GPU."
+              },
+              {
+                "t": "p",
+                "x": "La página del producto del fabricante incluye actualmente AX-H2 Program Equaliser beta v1.0.10 en formatos VST3 y AU. También hay disponible una versión de prueba gratuita de 14 días."
+              },
+              {
+                "t": "p",
+                "x": "Para más información, visite el sitio web de AnalogX."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
+          "body": "AnalogX가 1950s EQs풍 AX-H2를 HQ 2 신경망으로 모델링했다.",
+          "mini_headline": "AnalogX 신경망 프로그램 EQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+              },
+              {
+                "t": "p",
+                "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 영감을 받은 플러그인이다."
+              },
+              {
+                "t": "p",
+                "x": "AnalogX는 자체 최신 HQ 2 신경망 기술로 이 플러그인을 모델링했다. 회사는 자연스러운 고역의 공기감과 저역의 무게감을 끌어내는 것이 목표라고 밝혔다. GPU 가속을 지원하도록 설계됐다."
+              },
+              {
+                "t": "p",
+                "x": "제조사 제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있다. 14일 무료 체험판도 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "자세한 내용은 AnalogX 웹사이트에서 확인할 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AnalogXがプログラム\nEQをニューラル再現",
+          "body": "AnalogXのAX-H2は1950s型パッシブEQsを手本にHQ 2でモデル化した。",
+          "mini_headline": "AnalogXのニューラルプログラムEQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogXは、ニューラルネットワークを基盤とするプログラムイコライザー「AX-H2 Program Equaliser」を発表した。"
+              },
+              {
+                "t": "p",
+                "x": "AX-H2は、1950sのクラシックなパッシブイコライザー設計に着想を得たプラグインである。"
+              },
+              {
+                "t": "p",
+                "x": "AnalogXは自社の最新技術であるHQ 2 ニューラルネットワークでこのプラグインをモデリングした。同社によると、自然な高域の空気感と低域の重みを引き出すことが狙いだという。GPUアクセラレーションに対応するよう設計されている。"
+              },
+              {
+                "t": "p",
+                "x": "メーカーの製品ページには現在、AX-H2 Program Equaliser beta v1.0.10がVST3およびAU形式で掲載されている。14日間の無料試用版も用意されている。"
+              },
+              {
+                "t": "p",
+                "x": "詳細はAnalogXのウェブサイトで確認できる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AnalogX用神经网络\n建模程序EQ",
+          "body": "AnalogX的AX-H2借鉴1950s被动式EQs，以HQ 2神经网络建模。",
+          "mini_headline": "AnalogX神经网络程序EQ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX发布了基于神经网络的程序均衡器“AX-H2 Program Equaliser”。"
+              },
+              {
+                "t": "p",
+                "x": "AX-H2是一款插件，灵感来自1950s经典被动式均衡器设计。"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX使用自家最新的HQ 2神经网络技术对该插件进行建模。该公司表示，目标是呈现自然的高频空气感和低频厚重感。该插件设计为支持GPU加速。"
+              },
+              {
+                "t": "p",
+                "x": "制造商的产品页面目前列出了AX-H2 Program Equaliser beta v1.0.10，提供VST3和AU格式，另有14天免费试用版。"
+              },
+              {
+                "t": "p",
+                "x": "更多详情请访问AnalogX网站。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "AnalogX modela un EQ de programa\ncon una red neuronal",
+          "body": "El AX-H2 Program Equaliser de AnalogX, inspirado en EQs pasivos de los 1950s, se modela con su red neuronal HQ 2.",
+          "mini_headline": "EQ de programa neuronal de AnalogX",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
+                "cap": "AX-H2 Program Equaliser"
+              },
+              {
+                "t": "p",
+                "x": "AnalogX ha presentado un ecualizador de programa basado en redes neuronales, el 'AX-H2 Program Equaliser'."
+              },
+              {
+                "t": "p",
+                "x": "AX-H2 es un plugin inspirado en los diseños clásicos de ecualizadores pasivos de los 1950s."
+              },
+              {
+                "t": "p",
+                "x": "AnalogX modeló el plugin con su propia tecnología de red neuronal más reciente, HQ 2. Según la compañía, el objetivo es aportar un aire natural en los agudos y peso en los graves. Está diseñado para admitir aceleración por GPU."
+              },
+              {
+                "t": "p",
+                "x": "La página del producto del fabricante incluye actualmente AX-H2 Program Equaliser beta v1.0.10 en formatos VST3 y AU. También hay disponible una versión de prueba gratuita de 14 días."
+              },
+              {
+                "t": "p",
+                "x": "Para más información, visite el sitio web de AnalogX."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "kpop-singer-diarization-bench",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
+      "body": "새 벤치마크와 리드 보컬 분리로 다인조 팝 곡의 가사 줄을 가수별로 묶는다.",
+      "mini_headline": "K-pop 소절별 가수 분리",
       "tool": "Music",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.29411",
+      "url": "https://arxiv.org/abs/2611.33247",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -703,179 +793,125 @@
         "blocks": [
           {
             "t": "p",
-            "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 악기 모양도 비슷하다. 오디오만 쓰는 분리기든 겉모습에 기대는 시청각 분리기든 둘을 가려내지 못한다. 그래도 차이는 있다. 각 연주자가 어떻게, 언제 움직이느냐다."
+            "x": "다인조 팝 그룹 팬들은 곡마다 줄별로 부르는 멤버를 한 줄씩 표기한다. 그런데 음성용 화자 분리 기술은 노래에 그대로 먹히지 않는다. 상용 화자 분리 도구로 네 명에서 여덟 명 규모 그룹의 노래를 돌리면 화자는 한두 명만 잡힌다. 논문이 다루는 과제는 줄 단위 가수 분리다. 곡과 가사 줄별 타이밍만 주어지면 그룹 사전 정보 없이 줄을 가수별로 묶어야 한다."
           },
           {
             "t": "p",
-            "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭된 연주자를 추적하면서 고수준 영상 특징과 몸·손 키포인트 속도로 그 연주자를 나타낸다. 사전 학습된 음악 분리기는 크로스 어텐션으로 이 토큰들을 참조한다."
-          },
-          {
-            "t": "img",
-            "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-            "cap": "방법 개요. 클릭으로 대상 연주자를 고르고, 추적한 크롭에서 영상 특징과 키포인트 속도를 뽑아 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
+            "x": "연구진은 크라우드 주석을 독립 주석자가 검증해 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 이뤄졌다. 처음 보는 가수를 평가하려고 IdolSongsJp 코퍼스의 줄 라벨도 새로 달았다."
           },
           {
             "t": "p",
-            "x": "곡 안에서 다른 연주자 최소 한 명과 악기가 겹치는 URMP 연주자 58명에게서 모델은 SDR 중앙값 5.3 dB를 냈다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하였다."
-          },
-          {
-            "t": "p",
-            "x": "성능 향상은 움직임에서 나왔다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지였다."
+            "x": "카라오케 분리기로 리드 보컬을 떼어 내고, 노래에 맞춘 화자 임베딩과 학습 없이 쓰는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 묶었다. 그러자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 올랐다. 단일 요인 중에서는 리드 분리 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 오디오가 적어 성문을 얻기 힘든 짧은 줄에 몰려 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Click a player in video,\nhear only their part",
-          "body": "Guided by motion keypoints, a separator isolates one player among same-instrument musicians at 5.3 dB median SDR.",
-          "mini_headline": "Splitting same-instrument players",
+          "headline": "Who sings which line\nin a K-pop group song",
+          "body": "A new benchmark and lead-vocal isolation pipeline group each lyric line of multi-member pop songs by singer.",
+          "mini_headline": "K-pop line diarization",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "When two musicians in an ensemble play the same instrument, they sound alike and their instruments look alike. Audio-only separators, and audio-visual separators that rely on appearance, cannot tell them apart. What still differs is how each player moves, and when."
+                "x": "Fans of multi-member pop groups annotate songs line by line with the member who sings each line, but speech diarization does not transfer: a commercial diarizer finds one or two speakers in songs by groups of four to eight. The paper studies line-level singer diarization — given a song and its lyric-line timings, group the lines by singer with no prior knowledge of the group."
               },
               {
                 "t": "p",
-                "x": "A user clicks one musician in a video and receives that musician's sound alone. The model follows the clicked player and describes them with high level video features and the velocities of body and hand keypoints. A pretrained music separator attends to these tokens through cross-attention."
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "Method overview. A click selects the target player. Tracked crops provide video features and keypoint velocities, which condition a pretrained music separator through cross-attention."
+                "x": "It releases ColorCoded-SD, a benchmark of 43 K-pop songs (1,740 lines, 3-8 singers per song) built from crowd annotations verified by independent annotators, and derives line labels for the IdolSongsJp corpus for evaluation on unseen singers."
               },
               {
                 "t": "p",
-                "x": "On 58 players in URMP, each sharing an instrument with at least one other player in the piece, the model reaches a median SDR of 5.3 dB, while four released separators, audio-only and audio-visual, stay at or below 0.3 dB."
-              },
-              {
-                "t": "p",
-                "x": "Tests show that the gain comes from movement: replacing the video with a still frame removes it, and so does shifting the video by a fraction of a second against the audio."
+                "x": "Combining lead-vocal isolation with a karaoke separator, singing-adapted speaker embeddings and two training-free song-level decoders (a sticky Viterbi pass over line order and unsupervised linking of a group's songs) improves B-cubed F1 over the standard pipeline by +0.058 on ColorCoded-SD (p=0.001) and +0.066 on IdolSongsJp (p=0.003). Isolating the lead is the largest single factor (+0.04 to +0.06); remaining errors concentrate on short lines that carry too little audio for a voiceprint."
               }
             ]
           }
         },
         "ko": {
-          "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
-          "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
-          "mini_headline": "같은 악기 연주자 분리",
+          "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
+          "body": "새 벤치마크와 리드 보컬 분리로 다인조 팝 곡의 가사 줄을 가수별로 묶는다.",
+          "mini_headline": "K-pop 소절별 가수 분리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 악기 모양도 비슷하다. 오디오만 쓰는 분리기든 겉모습에 기대는 시청각 분리기든 둘을 가려내지 못한다. 그래도 차이는 있다. 각 연주자가 어떻게, 언제 움직이느냐다."
+                "x": "다인조 팝 그룹 팬들은 곡마다 줄별로 부르는 멤버를 한 줄씩 표기한다. 그런데 음성용 화자 분리 기술은 노래에 그대로 먹히지 않는다. 상용 화자 분리 도구로 네 명에서 여덟 명 규모 그룹의 노래를 돌리면 화자는 한두 명만 잡힌다. 논문이 다루는 과제는 줄 단위 가수 분리다. 곡과 가사 줄별 타이밍만 주어지면 그룹 사전 정보 없이 줄을 가수별로 묶어야 한다."
               },
               {
                 "t": "p",
-                "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭된 연주자를 추적하면서 고수준 영상 특징과 몸·손 키포인트 속도로 그 연주자를 나타낸다. 사전 학습된 음악 분리기는 크로스 어텐션으로 이 토큰들을 참조한다."
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "방법 개요. 클릭으로 대상 연주자를 고르고, 추적한 크롭에서 영상 특징과 키포인트 속도를 뽑아 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
+                "x": "연구진은 크라우드 주석을 독립 주석자가 검증해 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 이뤄졌다. 처음 보는 가수를 평가하려고 IdolSongsJp 코퍼스의 줄 라벨도 새로 달았다."
               },
               {
                 "t": "p",
-                "x": "곡 안에서 다른 연주자 최소 한 명과 악기가 겹치는 URMP 연주자 58명에게서 모델은 SDR 중앙값 5.3 dB를 냈다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하였다."
-              },
-              {
-                "t": "p",
-                "x": "성능 향상은 움직임에서 나왔다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지였다."
+                "x": "카라오케 분리기로 리드 보컬을 떼어 내고, 노래에 맞춘 화자 임베딩과 학습 없이 쓰는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 묶었다. 그러자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 올랐다. 단일 요인 중에서는 리드 분리 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 오디오가 적어 성문을 얻기 힘든 짧은 줄에 몰려 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "映像の奏者をクリックで\nそのパートだけ聞こえる",
-          "body": "動きのキーポイントで同じ楽器の奏者一人を中央値SDR 5.3 dBで分離する。",
-          "mini_headline": "同じ楽器の奏者を分離",
+          "headline": "K-popグループ曲で\n誰がどのパートを歌うか",
+          "body": "新ベンチマークとリードボーカル分離手法が、多人数ポップ曲の歌詞を行ごとに歌手別に分ける。",
+          "mini_headline": "K-popの歌唱パート識別",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "アンサンブルで二人の奏者が同じ楽器を弾くと、音も楽器の見た目も似通う。音声だけの分離器も、外見に頼る視聴覚分離器も、二人を区別できない。それでも違うのは、各奏者がどう動き、いつ動くかだ。"
+                "x": "多人数ポップグループのファンは、各行を歌うメンバーを1行ずつ曲に書き込んでいるが、音声の話者ダイアライゼーションはそのままでは通用しない。市販のダイアライザーは、四人から八人のグループの曲で話者を一人か二人しか見つけられない。論文が扱うのは行単位の歌手ダイアライゼーションだ。曲と歌詞の行ごとのタイミングが与えられたとき、グループに関する事前知識なしに行を歌手ごとにまとめる。"
               },
               {
                 "t": "p",
-                "x": "ユーザーが映像の奏者一人をクリックすると、その奏者の音だけが得られる。モデルはクリックされた奏者を追跡し、高レベルの映像特徴と体や手のキーポイントの速度でその奏者を表現する。事前学習済みの音楽分離器がクロスアテンションでこれらのトークンを参照する。"
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "手法の概要。クリックで対象の奏者を選ぶ。追跡したクロップから映像特徴とキーポイント速度を得て、クロスアテンションで事前学習済みの音楽分離器を条件付けする。"
+                "x": "論文は、独立したアノテーターが検証したクラウドアノテーションから作ったベンチマークColorCoded-SDを公開した。43 K-pop曲(1,740行、1曲あたり3-8人の歌手)で構成される。未知の歌手での評価に向け、IdolSongsJpコーパスの行ラベルも作成した。"
               },
               {
                 "t": "p",
-                "x": "曲中で少なくとも一人の他の奏者と楽器が重なるURMPの奏者58人で、モデルはSDRの中央値5.3 dBに達した。公開済みの分離器四つは、音声のみでも視聴覚でも0.3 dB以下にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "実験によれば、向上は動きから生まれている。映像を静止フレームに置き換えると向上は消え、映像を音声に対して一秒に満たないほどずらしても同様だった。"
+                "x": "カラオケ分離器を使ったリードボーカル分離、歌唱に適応させた話者埋め込み、学習不要の曲単位デコーダー二種(行の順序に沿うsticky Viterbiパスと、グループの曲同士の教師なしリンク)を組み合わせると、B-cubed F1は標準パイプラインに比べColorCoded-SDで+0.058(p=0.001)、IdolSongsJpで+0.066(p=0.003)向上した。単独で最も効いたのはリードの分離だ(+0.04から+0.06)。残る誤りは、声紋を取るには音声が少なすぎる短い行に集中している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "点击视频中的演奏者\n只听其声部",
-          "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
-          "mini_headline": "分离同乐器演奏者",
+          "headline": "K-pop团体歌曲中\n哪句由谁来唱",
+          "body": "一项新基准与主唱分离流程，按演唱者为多人流行歌曲的每行歌词分组。",
+          "mini_headline": "K-pop逐句歌手识别",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "合奏中两位乐手演奏同一种乐器时，声音相近，乐器外观也相似。仅用音频的分离器，以及依赖外观的视听分离器，都无法区分他们。仍然不同的，是每位演奏者如何动作、何时动作。"
+                "x": "多人流行团体的粉丝会逐行标注歌曲中每一句由哪位成员演唱，但语音说话人日志技术无法直接迁移：一款商用说话人日志工具在四到八人团体的歌曲中只能找出一两个说话人。论文研究的是行级歌手日志——给定一首歌及其歌词逐行时间，在不了解该团体的前提下按歌手将各行分组。"
               },
               {
                 "t": "p",
-                "x": "用户在视频中点击一位乐手，即可只得到这位乐手的声音。模型跟踪被点击的演奏者，用高层视频特征以及身体和手部关键点的速度来描述他。预训练的音乐分离器通过交叉注意力关注这些token。"
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "方法概览。点击选定目标演奏者。跟踪裁剪提供视频特征和关键点速度，并通过交叉注意力为预训练音乐分离器提供条件。"
+                "x": "论文发布了基准ColorCoded-SD，由43 K-pop歌曲构成（1,740行，每首3-8位歌手），基于经独立标注者核验的众包标注建成；并为IdolSongsJp语料库生成了行标签，用于在未见过的歌手上评估。"
               },
               {
                 "t": "p",
-                "x": "在URMP中的58位演奏者上（每人在曲中至少与另一位演奏者使用同一乐器），该模型的SDR中位数达到5.3 dB，而四个已发布的分离器，无论仅音频还是视听，都停留在0.3 dB或以下。"
-              },
-              {
-                "t": "p",
-                "x": "测试表明，提升来自动作：把视频换成静止画面，提升就消失；把视频相对音频错开不到一秒，同样如此。"
+                "x": "将借助卡拉OK分离器的主唱分离、适配歌唱的说话人嵌入，以及两种无需训练的歌曲级解码器（沿行顺序的sticky Viterbi过程，以及对同一团体歌曲的无监督关联）结合后，B-cubed F1较标准流程在ColorCoded-SD上提高+0.058（p=0.001），在IdolSongsJp上提高+0.066（p=0.003）。分离主唱是影响最大的单一因素（+0.04至+0.06）；剩余错误集中在音频过少、不足以提取声纹的短句上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Haz clic en un músico del video\ny escucha solo su parte",
-          "body": "Con puntos clave de movimiento, un separador aísla a un músico entre colegas de instrumento con 5.3 dB de SDR mediana.",
-          "mini_headline": "Separar músicos del mismo instrumento",
+          "headline": "Quién canta cada línea\nen una canción grupal de K-pop",
+          "body": "Un nuevo benchmark y un método que aísla la voz principal agrupan por cantante cada línea de canciones pop grupales.",
+          "mini_headline": "Diarización por líneas en K-pop",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Cuando dos músicos de un conjunto tocan el mismo instrumento, suenan parecido y sus instrumentos se ven parecidos. Los separadores solo de audio, y los audiovisuales que dependen de la apariencia, no logran distinguirlos. Lo que sigue siendo distinto es cómo se mueve cada intérprete, y cuándo."
+                "x": "Los fans de los grupos pop de varios miembros anotan las canciones línea a línea con el miembro que canta cada una, pero la diarización del habla no se traslada: un diarizador comercial encuentra uno o dos hablantes en canciones de grupos de cuatro a ocho integrantes. El artículo estudia la diarización de cantantes por línea: dada una canción y los tiempos de cada línea de la letra, agrupar las líneas por cantante sin conocimiento previo del grupo."
               },
               {
                 "t": "p",
-                "x": "El usuario hace clic en un músico del video y recibe solo el sonido de ese músico. El modelo sigue al intérprete seleccionado y lo describe con rasgos de video de alto nivel y las velocidades de los puntos clave del cuerpo y las manos. Un separador musical preentrenado atiende a estos tokens mediante atención cruzada."
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "Resumen del método. Un clic selecciona al intérprete objetivo. Los recortes rastreados aportan rasgos de video y velocidades de puntos clave, que condicionan un separador musical preentrenado mediante atención cruzada."
+                "x": "Publica ColorCoded-SD, un benchmark de canciones: 43 K-pop, con 1,740 líneas y de 3-8 cantantes por canción, creado a partir de anotaciones colectivas verificadas por anotadores independientes, y deriva etiquetas de línea para el corpus IdolSongsJp para evaluar con cantantes no vistos."
               },
               {
                 "t": "p",
-                "x": "Con 58 intérpretes de URMP, cada uno de los cuales comparte instrumento con al menos otro intérprete de la pieza, el modelo alcanza una SDR mediana de 5.3 dB, mientras que cuatro separadores publicados, solo de audio y audiovisuales, se quedan en 0.3 dB o menos."
-              },
-              {
-                "t": "p",
-                "x": "Las pruebas muestran que la mejora proviene del movimiento: sustituir el video por un fotograma fijo la elimina, y lo mismo ocurre al desfasar el video una fracción de segundo respecto del audio."
+                "x": "Combinar el aislamiento de la voz principal con un separador de karaoke, embeddings de hablante adaptados al canto y dos decodificadores a nivel de canción que no requieren entrenamiento (una pasada sticky Viterbi sobre el orden de las líneas y la vinculación no supervisada de las canciones de un grupo) mejora el B-cubed F1 frente al pipeline estándar en +0.058 en ColorCoded-SD (p=0.001) y en +0.066 en IdolSongsJp (p=0.003). Aislar la voz principal es el factor individual de mayor peso (de +0.04 a +0.06); los errores restantes se concentran en líneas cortas con demasiado poco audio para una huella de voz."
               }
             ]
           }
@@ -883,125 +919,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "영상 속 연주자 클릭하면\n그 파트만 들린다",
-          "body": "동작 키포인트로 같은 악기 연주자 한 명을 SDR 중앙값 5.3 dB로 분리한다.",
-          "mini_headline": "같은 악기 연주자 분리",
+          "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
+          "body": "새 벤치마크와 리드 보컬 분리 기법이 다인조 팝 곡 가사 줄을 가수별로 묶는다.",
+          "mini_headline": "K-pop 소절별 가수 분리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "앙상블에서 두 연주자가 같은 악기를 연주하면 소리도 비슷하고 악기 모양도 비슷하다. 오디오만 쓰는 분리기도, 겉모습에 의존하는 시청각 분리기도 둘을 구별하지 못한다. 그래도 다른 점은 각 연주자가 어떻게, 언제 움직이느냐다."
+                "x": "다인조 팝 그룹 팬들은 곡마다 각 줄을 부르는 멤버를 한 줄씩 표기하지만, 음성 화자 분리 기술은 그대로 통하지 않는다. 상용 화자 분리 도구는 네 명에서 여덟 명으로 이뤄진 그룹의 노래에서 화자를 한두 명만 찾아낸다. 논문은 줄 단위 가수 분리를 다룬다. 곡과 가사 줄별 타이밍이 주어지면 그룹에 대한 사전 정보 없이 줄을 가수별로 묶는 과제다."
               },
               {
                 "t": "p",
-                "x": "사용자가 영상 속 연주자 한 명을 클릭하면 그 연주자의 소리만 받는다. 모델은 클릭한 연주자를 추적하고, 고수준 영상 특징과 몸·손 키포인트의 속도로 그를 묘사한다. 사전 학습된 음악 분리기가 크로스 어텐션으로 이 토큰들을 참조한다."
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "방법 개요. 클릭으로 대상 연주자를 고른다. 추적한 크롭에서 영상 특징과 키포인트 속도를 얻고, 이것이 크로스 어텐션으로 사전 학습된 음악 분리기를 조건화한다."
+                "x": "논문은 독립 주석자가 검증한 크라우드 주석으로 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 구성된다. 처음 보는 가수에 대한 평가를 위해 IdolSongsJp 코퍼스의 줄 라벨도 만들었다."
               },
               {
                 "t": "p",
-                "x": "곡 안에서 최소 한 명의 다른 연주자와 악기가 겹치는 URMP 연주자 58명을 대상으로, 모델은 SDR 중앙값 5.3 dB를 기록했다. 공개된 분리기 네 개는 오디오 전용이든 시청각이든 0.3 dB 이하에 머물렀다."
-              },
-              {
-                "t": "p",
-                "x": "실험 결과 성능 향상은 움직임에서 나온다. 영상을 정지 프레임으로 바꾸면 향상이 사라지고, 영상을 오디오보다 몇 분의 일 초만 어긋나게 해도 마찬가지다."
+                "x": "카라오케 분리기를 이용한 리드 보컬 분리, 노래에 맞춘 화자 임베딩, 학습이 필요 없는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 결합하자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 높아졌다. 단일 요인으로는 리드 분리의 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 성문을 얻기에는 오디오가 너무 적은 짧은 줄에 몰려 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "映像の奏者をクリックで\nそのパートだけ聞こえる",
-          "body": "動きのキーポイントで同じ楽器の奏者一人を中央値SDR 5.3 dBで分離する。",
-          "mini_headline": "同じ楽器の奏者を分離",
+          "headline": "K-popグループ曲で\n誰がどのパートを歌うか",
+          "body": "新ベンチマークとリードボーカル分離手法が、多人数ポップ曲の歌詞を行ごとに歌手別に分ける。",
+          "mini_headline": "K-popの歌唱パート識別",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "アンサンブルで二人の奏者が同じ楽器を弾くと、音も楽器の見た目も似通う。音声だけの分離器も、外見に頼る視聴覚分離器も、二人を区別できない。それでも違うのは、各奏者がどう動き、いつ動くかだ。"
+                "x": "多人数ポップグループのファンは、各行を歌うメンバーを1行ずつ曲に書き込んでいるが、音声の話者ダイアライゼーションはそのままでは通用しない。市販のダイアライザーは、四人から八人のグループの曲で話者を一人か二人しか見つけられない。論文が扱うのは行単位の歌手ダイアライゼーションだ。曲と歌詞の行ごとのタイミングが与えられたとき、グループに関する事前知識なしに行を歌手ごとにまとめる。"
               },
               {
                 "t": "p",
-                "x": "ユーザーが映像の奏者一人をクリックすると、その奏者の音だけが得られる。モデルはクリックされた奏者を追跡し、高レベルの映像特徴と体や手のキーポイントの速度でその奏者を表現する。事前学習済みの音楽分離器がクロスアテンションでこれらのトークンを参照する。"
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "手法の概要。クリックで対象の奏者を選ぶ。追跡したクロップから映像特徴とキーポイント速度を得て、クロスアテンションで事前学習済みの音楽分離器を条件付けする。"
+                "x": "論文は、独立したアノテーターが検証したクラウドアノテーションから作ったベンチマークColorCoded-SDを公開した。43 K-pop曲(1,740行、1曲あたり3-8人の歌手)で構成される。未知の歌手での評価に向け、IdolSongsJpコーパスの行ラベルも作成した。"
               },
               {
                 "t": "p",
-                "x": "曲中で少なくとも一人の他の奏者と楽器が重なるURMPの奏者58人で、モデルはSDRの中央値5.3 dBに達した。公開済みの分離器四つは、音声のみでも視聴覚でも0.3 dB以下にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "実験によれば、向上は動きから生まれている。映像を静止フレームに置き換えると向上は消え、映像を音声に対して一秒に満たないほどずらしても同様だった。"
+                "x": "カラオケ分離器を使ったリードボーカル分離、歌唱に適応させた話者埋め込み、学習不要の曲単位デコーダー二種(行の順序に沿うsticky Viterbiパスと、グループの曲同士の教師なしリンク)を組み合わせると、B-cubed F1は標準パイプラインに比べColorCoded-SDで+0.058(p=0.001)、IdolSongsJpで+0.066(p=0.003)向上した。単独で最も効いたのはリードの分離だ(+0.04から+0.06)。残る誤りは、声紋を取るには音声が少なすぎる短い行に集中している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "点击视频中的演奏者\n只听其声部",
-          "body": "分离器借助动作关键点，从同乐器演奏者中分离出一人，SDR中位数达5.3 dB。",
-          "mini_headline": "分离同乐器演奏者",
+          "headline": "K-pop团体歌曲中\n哪句由谁来唱",
+          "body": "一项新基准与主唱分离流程，按演唱者为多人流行歌曲的每行歌词分组。",
+          "mini_headline": "K-pop逐句歌手识别",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "合奏中两位乐手演奏同一种乐器时，声音相近，乐器外观也相似。仅用音频的分离器，以及依赖外观的视听分离器，都无法区分他们。仍然不同的，是每位演奏者如何动作、何时动作。"
+                "x": "多人流行团体的粉丝会逐行标注歌曲中每一句由哪位成员演唱，但语音说话人日志技术无法直接迁移：一款商用说话人日志工具在四到八人团体的歌曲中只能找出一两个说话人。论文研究的是行级歌手日志——给定一首歌及其歌词逐行时间，在不了解该团体的前提下按歌手将各行分组。"
               },
               {
                 "t": "p",
-                "x": "用户在视频中点击一位乐手，即可只得到这位乐手的声音。模型跟踪被点击的演奏者，用高层视频特征以及身体和手部关键点的速度来描述他。预训练的音乐分离器通过交叉注意力关注这些token。"
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "方法概览。点击选定目标演奏者。跟踪裁剪提供视频特征和关键点速度，并通过交叉注意力为预训练音乐分离器提供条件。"
+                "x": "论文发布了基准ColorCoded-SD，由43 K-pop歌曲构成（1,740行，每首3-8位歌手），基于经独立标注者核验的众包标注建成；并为IdolSongsJp语料库生成了行标签，用于在未见过的歌手上评估。"
               },
               {
                 "t": "p",
-                "x": "在URMP中的58位演奏者上（每人在曲中至少与另一位演奏者使用同一乐器），该模型的SDR中位数达到5.3 dB，而四个已发布的分离器，无论仅音频还是视听，都停留在0.3 dB或以下。"
-              },
-              {
-                "t": "p",
-                "x": "测试表明，提升来自动作：把视频换成静止画面，提升就消失；把视频相对音频错开不到一秒，同样如此。"
+                "x": "将借助卡拉OK分离器的主唱分离、适配歌唱的说话人嵌入，以及两种无需训练的歌曲级解码器（沿行顺序的sticky Viterbi过程，以及对同一团体歌曲的无监督关联）结合后，B-cubed F1较标准流程在ColorCoded-SD上提高+0.058（p=0.001），在IdolSongsJp上提高+0.066（p=0.003）。分离主唱是影响最大的单一因素（+0.04至+0.06）；剩余错误集中在音频过少、不足以提取声纹的短句上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Haz clic en un músico del video\ny escucha solo su parte",
-          "body": "Con puntos clave de movimiento, un separador aísla a un músico entre colegas de instrumento con 5.3 dB de SDR mediana.",
-          "mini_headline": "Separar músicos del mismo instrumento",
+          "headline": "Quién canta cada línea\nen una canción grupal de K-pop",
+          "body": "Un nuevo benchmark y un método que aísla la voz principal agrupan por cantante cada línea de canciones pop grupales.",
+          "mini_headline": "Diarización por líneas en K-pop",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Cuando dos músicos de un conjunto tocan el mismo instrumento, suenan parecido y sus instrumentos se ven parecidos. Los separadores solo de audio, y los audiovisuales que dependen de la apariencia, no logran distinguirlos. Lo que sigue siendo distinto es cómo se mueve cada intérprete, y cuándo."
+                "x": "Los fans de los grupos pop de varios miembros anotan las canciones línea a línea con el miembro que canta cada una, pero la diarización del habla no se traslada: un diarizador comercial encuentra uno o dos hablantes en canciones de grupos de cuatro a ocho integrantes. El artículo estudia la diarización de cantantes por línea: dada una canción y los tiempos de cada línea de la letra, agrupar las líneas por cantante sin conocimiento previo del grupo."
               },
               {
                 "t": "p",
-                "x": "El usuario hace clic en un músico del video y recibe solo el sonido de ese músico. El modelo sigue al intérprete seleccionado y lo describe con rasgos de video de alto nivel y las velocidades de los puntos clave del cuerpo y las manos. Un separador musical preentrenado atiende a estos tokens mediante atención cruzada."
-              },
-              {
-                "t": "img",
-                "src": "https://arxiv.org/html/2611.29411v1/method_video_music.png",
-                "cap": "Resumen del método. Un clic selecciona al intérprete objetivo. Los recortes rastreados aportan rasgos de video y velocidades de puntos clave, que condicionan un separador musical preentrenado mediante atención cruzada."
+                "x": "Publica ColorCoded-SD, un benchmark de canciones: 43 K-pop, con 1,740 líneas y de 3-8 cantantes por canción, creado a partir de anotaciones colectivas verificadas por anotadores independientes, y deriva etiquetas de línea para el corpus IdolSongsJp para evaluar con cantantes no vistos."
               },
               {
                 "t": "p",
-                "x": "Con 58 intérpretes de URMP, cada uno de los cuales comparte instrumento con al menos otro intérprete de la pieza, el modelo alcanza una SDR mediana de 5.3 dB, mientras que cuatro separadores publicados, solo de audio y audiovisuales, se quedan en 0.3 dB o menos."
-              },
-              {
-                "t": "p",
-                "x": "Las pruebas muestran que la mejora proviene del movimiento: sustituir el video por un fotograma fijo la elimina, y lo mismo ocurre al desfasar el video una fracción de segundo respecto del audio."
+                "x": "Combinar el aislamiento de la voz principal con un separador de karaoke, embeddings de hablante adaptados al canto y dos decodificadores a nivel de canción que no requieren entrenamiento (una pasada sticky Viterbi sobre el orden de las líneas y la vinculación no supervisada de las canciones de un grupo) mejora el B-cubed F1 frente al pipeline estándar en +0.058 en ColorCoded-SD (p=0.001) y en +0.066 en IdolSongsJp (p=0.003). Aislar la voz principal es el factor individual de mayor peso (de +0.04 a +0.06); los errores restantes se concentran en líneas cortas con demasiado poco audio para una huella de voz."
               }
             ]
           }
@@ -1009,189 +1009,171 @@
       }
     },
     {
-      "id": "distrokid-suno-data-handover",
+      "id": "iterasong-llm-web-daw",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
-      "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
-      "mini_headline": "DistroKid, AI 자료 제출",
+      "headline": "IteraSong, LLM\n품은 웹 DAW",
+      "body": "IteraSong은 LLM으로 기호 음악을 만들고 듣고 고치는 반복 작업을 돕는다.",
+      "mini_headline": "IteraSong LLM 웹 DAW",
       "tool": "Music",
-      "source": "Billboard",
-      "url": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-      "accent": "#2ec5c5",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.29225",
+      "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박에 DistroKid가 자사 유통망으로 나가는 AI-generated 음악 비중 데이터를 내놓았다."
+            "t": "video",
+            "yt": "XZaHHms5Kl0"
           },
           {
             "t": "p",
-            "x": "월요일(Nov. 16) 제출된 법원 문서를 보면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송에서 발부된 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 중 Suno와 기타 AI 생성기로 만든 것으로 보이는 물량이 얼마인지 수치를 요구했다."
+            "x": "음악 창작은 원래 반복 작업이지만, 많은 기호 음악 생성 시스템은 여전히 결과물을 하나씩 만들거나 다시 생성하는 데 그친다. IteraSong은 LLM-guided 방식으로 기호 음악을 거듭 다듬어 가는 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)이다. 한 번에 결과를 내는 생성 시스템과 달리 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 돌린다."
+          },
+          {
+            "t": "img",
+            "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+            "cap": "Figure 1: Web DAW에서 첫 초안을 만들고 곡을 반복 편집하는 IteraSong 전체 구조."
           },
           {
             "t": "p",
-            "x": "UMG와 Sony는 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 사실을 입증하려면 이 데이터가 핵심이라고 말한다. 이 대목은 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송 당사자가 아니다."
-          },
-          {
-            "t": "p",
-            "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 문서를 제출하면서 소환장 관련 청원은 철회됐다."
-          },
-          {
-            "t": "p",
-            "x": "UMG가 September에 낸 별도 소송은 아직 진행 중이다. Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다는 주장이다."
+            "x": "사용자는 라벨이 모두 붙은 팝 초안에서 출발해 자연어 지시로 조금씩 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑한다. 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고 결정적 편집과 생성적 편집을 적용하며, 변경 사항을 실시간으로 실행 취소/다시 실행할 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "DistroKid gives AI upload\ndata to UMG and Sony",
-          "body": "After first refusing, DistroKid gave UMG and Sony its AI-upload data for their copyright lawsuit against Suno.",
-          "mini_headline": "DistroKid hands over AI data",
+          "headline": "IteraSong brings an LLM\ninto a web-based DAW",
+          "body": "IteraSong lets an LLM support a generate, audition, edit and refine loop for symbolic music instead of one-shot output.",
+          "mini_headline": "IteraSong LLM web DAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Amid legal pressure from Universal Music Group (UMG) and Sony Music, DistroKid has provided data about the prevalence of AI-generated music moving through its pipes."
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "A Monday (Nov. 16) court filing says DistroKid has complied with the third-party subpoena served by UMG and Sony as part of their copyright infringement lawsuit against AI music service Suno. The subpoena sought numbers regarding how much of the music that passes through the distributor is thought to be made with Suno and other AI generators."
+                "x": "Music creation is inherently iterative, yet many symbolic generation systems still center on producing or regenerating isolated outputs. We present IteraSong, an interactive web-based Digital Audio Workstation (DAW) for LLM-guided iterative symbolic music creation. Unlike one-shot generation systems, IteraSong supports a generate-audition-edit-refine loop over a persistent multi-track project."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1: Overall IteraSong architecture for initial draft generation and iterative song editing in the Web DAW."
               },
               {
                 "t": "p",
-                "x": "UMG and Sony say this data is key to proving that Suno-generated music is eating into their market share and royalty distributions — a key part of the “fair use” inquiry. DistroKid is not a party to the Suno suit."
-              },
-              {
-                "t": "p",
-                "x": "DistroKid initially refused, leading the labels to initiate a legal action last month seeking to force compliance. The distributor has since produced responsive documents, and the subpoena petition was withdrawn."
-              },
-              {
-                "t": "p",
-                "x": "UMG still has an ongoing lawsuit, filed in September, that alleges DistroKid is to blame for a surge in AI music on streaming services like Spotify."
+                "x": "Users initialize a fully labeled pop draft, then progressively refine it through natural-language instructions. The LLM maps requests to a hierarchical action space of editing primitives exposed via Model Context Protocol (MCP) tools, spanning global, track, section, and bar/note scopes. The demo enables attendees to edit multi-track compositions in natural language, apply deterministic and generative edits, and undo/redo changes in real time."
               }
             ]
           }
         },
         "ko": {
-          "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
-          "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
-          "mini_headline": "DistroKid, AI 자료 제출",
+          "headline": "IteraSong, LLM\n품은 웹 DAW",
+          "body": "IteraSong은 LLM으로 기호 음악을 만들고 듣고 고치는 반복 작업을 돕는다.",
+          "mini_headline": "IteraSong LLM 웹 DAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박에 DistroKid가 자사 유통망으로 나가는 AI-generated 음악 비중 데이터를 내놓았다."
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "월요일(Nov. 16) 제출된 법원 문서를 보면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송에서 발부된 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 중 Suno와 기타 AI 생성기로 만든 것으로 보이는 물량이 얼마인지 수치를 요구했다."
+                "x": "음악 창작은 원래 반복 작업이지만, 많은 기호 음악 생성 시스템은 여전히 결과물을 하나씩 만들거나 다시 생성하는 데 그친다. IteraSong은 LLM-guided 방식으로 기호 음악을 거듭 다듬어 가는 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)이다. 한 번에 결과를 내는 생성 시스템과 달리 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 돌린다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1: Web DAW에서 첫 초안을 만들고 곡을 반복 편집하는 IteraSong 전체 구조."
               },
               {
                 "t": "p",
-                "x": "UMG와 Sony는 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 사실을 입증하려면 이 데이터가 핵심이라고 말한다. 이 대목은 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송 당사자가 아니다."
-              },
-              {
-                "t": "p",
-                "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 문서를 제출하면서 소환장 관련 청원은 철회됐다."
-              },
-              {
-                "t": "p",
-                "x": "UMG가 September에 낸 별도 소송은 아직 진행 중이다. Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다는 주장이다."
+                "x": "사용자는 라벨이 모두 붙은 팝 초안에서 출발해 자연어 지시로 조금씩 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑한다. 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고 결정적 편집과 생성적 편집을 적용하며, 변경 사항을 실시간으로 실행 취소/다시 실행할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DistroKid、AI投稿\nデータをUMGとSonyへ",
-          "body": "DistroKidは結局Suno訴訟用AI-uploadデータをUMGとSonyに渡した。",
-          "mini_headline": "DistroKidがAIデータ提出",
+          "headline": "IteraSong、LLMを\nウェブDAWに統合",
+          "body": "IteraSongはLLMで記号音楽の生成・試聴・編集・改良の反復を支える。",
+          "mini_headline": "IteraSongのLLM搭載ウェブDAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Universal Music Group（UMG）とSony Musicからの法的圧力を受け、DistroKidは自社の配信網を流れるAI-generated音楽の割合に関するデータを提供した。"
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "月曜（Nov. 16）の裁判所提出書類によると、DistroKidは、UMGとSonyがAI音楽サービスSunoを相手取った著作権侵害訴訟の一環として出した第三者召喚令状に応じた。令状は、このディストリビューターを通る音楽のうちSunoやその他のAI生成ツールで作られたと見られるものがどれほどあるかの数値を求めていた。"
+                "x": "音楽制作は本質的に反復的な作業だが、多くの記号音楽生成システムはいまだに個別の出力の生成や再生成が中心である。本研究では、LLM-guidedな反復的記号音楽制作のための、インタラクティブなウェブベースのデジタル・オーディオ・ワークステーション（Digital Audio Workstation、DAW）であるIteraSongを提示する。一発生成型のシステムと異なり、IteraSongは永続的なマルチトラックプロジェクト上で生成・試聴・編集・改良のループを支える。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1：Web DAWにおける初期ドラフト生成と反復的な楽曲編集のためのIteraSong全体アーキテクチャ。"
               },
               {
                 "t": "p",
-                "x": "UMGとSonyは、このデータがSuno生成の音楽が自社の市場シェアとロイヤリティ分配を侵食していることを証明する鍵であり、「フェアユース（fair use）」の審理の重要な部分だとしている。DistroKidはSuno訴訟の当事者ではない。"
-              },
-              {
-                "t": "p",
-                "x": "DistroKidが当初拒否したため、レーベル側は先月、履行を強制する法的措置を起こした。その後ディストリビューターは該当文書を提出し、召喚令状に関する申し立ては取り下げられた。"
-              },
-              {
-                "t": "p",
-                "x": "UMGはSeptemberに起こした別の訴訟を今も続けている。この訴訟は、Spotifyなどのストリーミングサービスで AI音楽が急増した責任はDistroKidにあると主張している。"
+                "x": "ユーザーは完全にラベル付けされたポップスのドラフトを初期化し、自然言語の指示で段階的に洗練させる。LLMはリクエストを、Model Context Protocol（MCP）ツールとして公開された編集プリミティブの階層的な行動空間に対応付ける。この空間はグローバル、トラック、セクション、小節/音符の各スコープにわたる。デモでは参加者が自然言語でマルチトラック曲を編集し、決定的・生成的な編集を適用し、変更をリアルタイムで元に戻す/やり直すことができる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DistroKid交出AI\n上传数据给UMG和Sony",
-          "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
-          "mini_headline": "DistroKid交出AI数据",
+          "headline": "IteraSong把LLM\n引入网页版DAW",
+          "body": "IteraSong借助LLM，为符号音乐提供生成、试听、编辑与打磨的循环。",
+          "mini_headline": "IteraSong LLM网页DAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "在Universal Music Group（UMG）和Sony Music的法律压力下，DistroKid提供了其渠道中AI-generated音乐占比的数据。"
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "周一（Nov. 16）的一份法庭文件显示，DistroKid已遵从UMG和Sony发出的第三方传票，这是两家公司起诉AI音乐服务Suno侵犯版权案的一部分。传票要求提供数据，说明经这家发行商流转的音乐中，有多少被认为是用Suno及其他AI生成工具制作的。"
+                "x": "音乐创作本质上是反复迭代的过程，但许多符号音乐生成系统仍以生成或重新生成孤立的输出为中心。我们推出IteraSong，一款用于LLM-guided迭代式符号音乐创作的交互式网页数字音频工作站（Digital Audio Workstation，DAW）。与一次性生成系统不同，IteraSong在持久的多轨项目上支持“生成-试听-编辑-打磨”循环。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1：IteraSong在Web DAW中进行初稿生成与迭代式歌曲编辑的整体架构。"
               },
               {
                 "t": "p",
-                "x": "UMG和Sony表示，这些数据是证明Suno生成的音乐正在蚕食其市场份额和版税分配的关键，而这正是“合理使用（fair use）”审查的核心部分。DistroKid并非Suno案的当事方。"
-              },
-              {
-                "t": "p",
-                "x": "DistroKid起初拒绝，唱片公司随即在上个月提起法律行动，要求强制其配合。此后这家发行商提交了相关文件，传票申请也已撤回。"
-              },
-              {
-                "t": "p",
-                "x": "UMG于September提起的另一起诉讼仍在进行，该诉讼指控DistroKid应为Spotify等流媒体服务上AI音乐激增负责。"
+                "x": "用户先初始化一份完整标注的流行歌曲草稿，再通过自然语言指令逐步打磨。LLM将请求映射到由Model Context Protocol（MCP）工具提供的编辑原语所构成的分层动作空间，涵盖全局、音轨、段落以及小节/音符等范围。演示让参与者能够用自然语言编辑多轨作品，应用确定性和生成式编辑，并实时撤销/重做更改。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DistroKid da a UMG y Sony\nsus datos de subidas con AI",
-          "body": "Tras negarse al principio, DistroKid entregó a UMG y Sony sus datos de AI-upload para su demanda contra Suno.",
-          "mini_headline": "DistroKid entrega datos de AI",
+          "headline": "IteraSong integra un LLM\nen una DAW basada en la web",
+          "body": "IteraSong usa un LLM para un ciclo de generar, escuchar, editar y refinar música simbólica, no de un solo intento.",
+          "mini_headline": "IteraSong: DAW web con LLM",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Bajo la presión legal de Universal Music Group (UMG) y Sony Music, DistroKid ha entregado datos sobre la prevalencia de la música AI-generated que circula por sus canales."
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "Un escrito judicial del lunes (Nov. 16) indica que DistroKid ha cumplido con la citación a terceros que UMG y Sony le enviaron en el marco de su demanda por infracción de derechos de autor contra el servicio de música con AI Suno. La citación pedía cifras sobre cuánta de la música que pasa por la distribuidora se cree que está hecha con Suno y otros generadores de AI."
+                "x": "La creación musical es iterativa por naturaleza, pero muchos sistemas de generación simbólica siguen centrados en producir o regenerar resultados aislados. Presentamos IteraSong, una estación de trabajo de audio digital (Digital Audio Workstation, DAW) interactiva y basada en la web para la creación iterativa de música simbólica LLM-guided, es decir, guiada por un LLM. A diferencia de los sistemas de generación de un solo intento, IteraSong admite un ciclo de generar, escuchar, editar y refinar sobre un proyecto multipista persistente."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1: arquitectura general de IteraSong para la generación del borrador inicial y la edición iterativa de canciones en la Web DAW."
               },
               {
                 "t": "p",
-                "x": "UMG y Sony afirman que estos datos son clave para demostrar que la música generada con Suno está mermando su cuota de mercado y sus repartos de regalías, un elemento central del análisis de “fair use”. DistroKid no es parte en la demanda contra Suno."
-              },
-              {
-                "t": "p",
-                "x": "DistroKid se negó en un principio, lo que llevó a los sellos a iniciar el mes pasado una acción legal para obligarla a cumplir. Desde entonces, la distribuidora ha presentado los documentos solicitados y la petición sobre la citación fue retirada."
-              },
-              {
-                "t": "p",
-                "x": "UMG mantiene una demanda en curso, presentada en septiembre (September), que acusa a DistroKid de ser responsable del aumento de música con AI en servicios de streaming como Spotify."
+                "x": "Los usuarios inicializan un borrador pop totalmente etiquetado y luego lo refinan progresivamente mediante instrucciones en lenguaje natural. El LLM asigna las solicitudes a un espacio de acciones jerárquico de primitivas de edición expuestas mediante herramientas de Model Context Protocol (MCP), que abarca los ámbitos global, de pista, de sección y de compás/nota. La demo permite a los asistentes editar composiciones multipista en lenguaje natural, aplicar ediciones deterministas y generativas, y deshacer/rehacer cambios en tiempo real."
               }
             ]
           }
@@ -1199,121 +1181,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "DistroKid가 AI\n자료 UMG·Sony 제출",
-          "body": "DistroKid가 Suno 소송용 AI-upload 자료 UMG·Sony에 줬다.",
-          "mini_headline": "DistroKid, AI 자료 제출",
+          "headline": "IteraSong은 웹\nDAW에 LLM 결합",
+          "body": "IteraSong은 LLM으로 기호 음악의 생성·청취·편집·다듬기 반복을 돕는다.",
+          "mini_headline": "IteraSong LLM 웹 DAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Universal Music Group(UMG)과 Sony Music의 법적 압박 속에 DistroKid가 자사 유통망을 거치는 AI-generated 음악의 비중에 관한 데이터를 제공했다."
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "월요일(Nov. 16) 제출된 법원 문서에 따르면 DistroKid는 UMG와 Sony가 AI 음악 서비스 Suno를 상대로 낸 저작권 침해 소송의 일환으로 발부한 제3자 소환장에 응했다. 소환장은 이 유통사를 거치는 음악 가운데 Suno와 기타 AI 생성기로 만든 것으로 보이는 양이 얼마인지에 관한 수치를 요구했다."
+                "x": "음악 창작은 본질적으로 반복적인 작업이지만, 많은 기호 음악 생성 시스템은 여전히 개별 결과물을 만들거나 다시 생성하는 데 머문다. 우리는 LLM-guided 방식의 반복적 기호 음악 창작을 위한 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)인 IteraSong을 소개한다. 한 번에 결과를 내는 생성 시스템과 달리, IteraSong은 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1: Web DAW에서 초기 초안 생성과 반복적 곡 편집을 수행하는 IteraSong 전체 구조."
               },
               {
                 "t": "p",
-                "x": "UMG와 Sony는 이 데이터가 Suno로 만든 음악이 자신들의 시장 점유율과 로열티 분배를 잠식한다는 점을 입증하는 핵심이라고 말한다. 이는 ‘공정 이용(fair use)’ 판단의 핵심 요소다. DistroKid는 Suno 소송의 당사자가 아니다."
-              },
-              {
-                "t": "p",
-                "x": "DistroKid가 처음에 거부하자 레이블들은 지난달 이행을 강제하는 법적 조치에 나섰다. 이후 유통사가 해당 문서를 제출했고, 소환장 관련 청원은 철회됐다."
-              },
-              {
-                "t": "p",
-                "x": "UMG는 September에 제기한 별도 소송을 여전히 진행 중이다. 이 소송은 Spotify 같은 스트리밍 서비스에서 AI 음악이 급증한 책임이 DistroKid에 있다고 주장한다."
+                "x": "사용자는 라벨이 모두 붙은 팝 초안으로 시작한 뒤 자연어 지시로 점차 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑하며, 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고, 결정적 편집과 생성적 편집을 적용하며, 변경을 실시간으로 실행 취소/다시 실행할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DistroKid、AI投稿\nデータをUMGとSonyへ",
-          "body": "DistroKidは結局Suno訴訟用AI-uploadデータをUMGとSonyに渡した。",
-          "mini_headline": "DistroKidがAIデータ提出",
+          "headline": "IteraSong、LLMを\nウェブDAWに統合",
+          "body": "IteraSongはLLMで記号音楽の生成・試聴・編集・改良の反復を支える。",
+          "mini_headline": "IteraSongのLLM搭載ウェブDAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Universal Music Group（UMG）とSony Musicからの法的圧力を受け、DistroKidは自社の配信網を流れるAI-generated音楽の割合に関するデータを提供した。"
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "月曜（Nov. 16）の裁判所提出書類によると、DistroKidは、UMGとSonyがAI音楽サービスSunoを相手取った著作権侵害訴訟の一環として出した第三者召喚令状に応じた。令状は、このディストリビューターを通る音楽のうちSunoやその他のAI生成ツールで作られたと見られるものがどれほどあるかの数値を求めていた。"
+                "x": "音楽制作は本質的に反復的な作業だが、多くの記号音楽生成システムはいまだに個別の出力の生成や再生成が中心である。本研究では、LLM-guidedな反復的記号音楽制作のための、インタラクティブなウェブベースのデジタル・オーディオ・ワークステーション（Digital Audio Workstation、DAW）であるIteraSongを提示する。一発生成型のシステムと異なり、IteraSongは永続的なマルチトラックプロジェクト上で生成・試聴・編集・改良のループを支える。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1：Web DAWにおける初期ドラフト生成と反復的な楽曲編集のためのIteraSong全体アーキテクチャ。"
               },
               {
                 "t": "p",
-                "x": "UMGとSonyは、このデータがSuno生成の音楽が自社の市場シェアとロイヤリティ分配を侵食していることを証明する鍵であり、「フェアユース（fair use）」の審理の重要な部分だとしている。DistroKidはSuno訴訟の当事者ではない。"
-              },
-              {
-                "t": "p",
-                "x": "DistroKidが当初拒否したため、レーベル側は先月、履行を強制する法的措置を起こした。その後ディストリビューターは該当文書を提出し、召喚令状に関する申し立ては取り下げられた。"
-              },
-              {
-                "t": "p",
-                "x": "UMGはSeptemberに起こした別の訴訟を今も続けている。この訴訟は、Spotifyなどのストリーミングサービスで AI音楽が急増した責任はDistroKidにあると主張している。"
+                "x": "ユーザーは完全にラベル付けされたポップスのドラフトを初期化し、自然言語の指示で段階的に洗練させる。LLMはリクエストを、Model Context Protocol（MCP）ツールとして公開された編集プリミティブの階層的な行動空間に対応付ける。この空間はグローバル、トラック、セクション、小節/音符の各スコープにわたる。デモでは参加者が自然言語でマルチトラック曲を編集し、決定的・生成的な編集を適用し、変更をリアルタイムで元に戻す/やり直すことができる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DistroKid交出AI\n上传数据给UMG和Sony",
-          "body": "DistroKid起初拒绝，后将AI-upload数据交给起诉Suno的UMG和Sony。",
-          "mini_headline": "DistroKid交出AI数据",
+          "headline": "IteraSong把LLM\n引入网页版DAW",
+          "body": "IteraSong借助LLM，为符号音乐提供生成、试听、编辑与打磨的循环。",
+          "mini_headline": "IteraSong LLM网页DAW",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "在Universal Music Group（UMG）和Sony Music的法律压力下，DistroKid提供了其渠道中AI-generated音乐占比的数据。"
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "周一（Nov. 16）的一份法庭文件显示，DistroKid已遵从UMG和Sony发出的第三方传票，这是两家公司起诉AI音乐服务Suno侵犯版权案的一部分。传票要求提供数据，说明经这家发行商流转的音乐中，有多少被认为是用Suno及其他AI生成工具制作的。"
+                "x": "音乐创作本质上是反复迭代的过程，但许多符号音乐生成系统仍以生成或重新生成孤立的输出为中心。我们推出IteraSong，一款用于LLM-guided迭代式符号音乐创作的交互式网页数字音频工作站（Digital Audio Workstation，DAW）。与一次性生成系统不同，IteraSong在持久的多轨项目上支持“生成-试听-编辑-打磨”循环。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1：IteraSong在Web DAW中进行初稿生成与迭代式歌曲编辑的整体架构。"
               },
               {
                 "t": "p",
-                "x": "UMG和Sony表示，这些数据是证明Suno生成的音乐正在蚕食其市场份额和版税分配的关键，而这正是“合理使用（fair use）”审查的核心部分。DistroKid并非Suno案的当事方。"
-              },
-              {
-                "t": "p",
-                "x": "DistroKid起初拒绝，唱片公司随即在上个月提起法律行动，要求强制其配合。此后这家发行商提交了相关文件，传票申请也已撤回。"
-              },
-              {
-                "t": "p",
-                "x": "UMG于September提起的另一起诉讼仍在进行，该诉讼指控DistroKid应为Spotify等流媒体服务上AI音乐激增负责。"
+                "x": "用户先初始化一份完整标注的流行歌曲草稿，再通过自然语言指令逐步打磨。LLM将请求映射到由Model Context Protocol（MCP）工具提供的编辑原语所构成的分层动作空间，涵盖全局、音轨、段落以及小节/音符等范围。演示让参与者能够用自然语言编辑多轨作品，应用确定性和生成式编辑，并实时撤销/重做更改。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DistroKid da a UMG y Sony\nsus datos de subidas con AI",
-          "body": "Tras negarse al principio, DistroKid entregó a UMG y Sony sus datos de AI-upload para su demanda contra Suno.",
-          "mini_headline": "DistroKid entrega datos de AI",
+          "headline": "IteraSong integra un LLM\nen una DAW basada en la web",
+          "body": "IteraSong usa un LLM para un ciclo de generar, escuchar, editar y refinar música simbólica, no de un solo intento.",
+          "mini_headline": "IteraSong: DAW web con LLM",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Bajo la presión legal de Universal Music Group (UMG) y Sony Music, DistroKid ha entregado datos sobre la prevalencia de la música AI-generated que circula por sus canales."
+                "t": "video",
+                "yt": "XZaHHms5Kl0"
               },
               {
                 "t": "p",
-                "x": "Un escrito judicial del lunes (Nov. 16) indica que DistroKid ha cumplido con la citación a terceros que UMG y Sony le enviaron en el marco de su demanda por infracción de derechos de autor contra el servicio de música con AI Suno. La citación pedía cifras sobre cuánta de la música que pasa por la distribuidora se cree que está hecha con Suno y otros generadores de AI."
+                "x": "La creación musical es iterativa por naturaleza, pero muchos sistemas de generación simbólica siguen centrados en producir o regenerar resultados aislados. Presentamos IteraSong, una estación de trabajo de audio digital (Digital Audio Workstation, DAW) interactiva y basada en la web para la creación iterativa de música simbólica LLM-guided, es decir, guiada por un LLM. A diferencia de los sistemas de generación de un solo intento, IteraSong admite un ciclo de generar, escuchar, editar y refinar sobre un proyecto multipista persistente."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
+                "cap": "Figure 1: arquitectura general de IteraSong para la generación del borrador inicial y la edición iterativa de canciones en la Web DAW."
               },
               {
                 "t": "p",
-                "x": "UMG y Sony afirman que estos datos son clave para demostrar que la música generada con Suno está mermando su cuota de mercado y sus repartos de regalías, un elemento central del análisis de “fair use”. DistroKid no es parte en la demanda contra Suno."
-              },
-              {
-                "t": "p",
-                "x": "DistroKid se negó en un principio, lo que llevó a los sellos a iniciar el mes pasado una acción legal para obligarla a cumplir. Desde entonces, la distribuidora ha presentado los documentos solicitados y la petición sobre la citación fue retirada."
-              },
-              {
-                "t": "p",
-                "x": "UMG mantiene una demanda en curso, presentada en septiembre (September), que acusa a DistroKid de ser responsable del aumento de música con AI en servicios de streaming como Spotify."
+                "x": "Los usuarios inicializan un borrador pop totalmente etiquetado y luego lo refinan progresivamente mediante instrucciones en lenguaje natural. El LLM asigna las solicitudes a un espacio de acciones jerárquico de primitivas de edición expuestas mediante herramientas de Model Context Protocol (MCP), que abarca los ámbitos global, de pista, de sección y de compás/nota. La demo permite a los asistentes editar composiciones multipista en lenguaje natural, aplicar ediciones deterministas y generativas, y deshacer/rehacer cambios en tiempo real."
               }
             ]
           }

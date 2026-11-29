@@ -13205,6 +13205,108 @@
           "x": "Mozi is named after a famous Chinese philosopher whose texts, about 2400 years ago, noted how light passing through a small hole forms an image."
         }
       ]
+    },
+    "movies/broadcast-tech-awards-ai-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+          "cap": "Broadcast Tech Innovation Awards"
+        },
+        {
+          "t": "p",
+          "x": "The winners of the Broadcast Tech Innovation Awards 2026 were revealed on 26 November at a gala dinner held at The Brewery, London, hosted by Simon Brodkin, with 400 attendees from across the production, post-production and broadcast sectors."
+        },
+        {
+          "t": "p",
+          "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Judges: “A great example of a tool that has been applied successfully in a business - bringing operational gains as well as preserving creative nuance.”"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+          "cap": "Unmasking a Monster: Aileen Wuornos"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “A great example of how generative AI can be used to augment and amplify human performance and artistry.”"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+          "cap": "Subtitle-based Semantic Search - ITV"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “Instead of crunching through hours of video, simply asking the subtitles is a clever and affordable way into the archive.”"
+        },
+        {
+          "t": "p",
+          "x": "Other winners included BBC Sport, Pixotope & MediaCity Studios’ FIFA World Cup 2026 Studio (Best Studio Build), Sky’s Clean Energy Solution (Best Innovation Project and Best Sustainability Initiative), Untold Studios for Remarkably Bright Creatures (Excellence in VFX) and Marie Nichols of Bumblebee (Post Producer of the Year)."
+        }
+      ]
+    },
+    "movies/topview-t1-seedance-probe": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "V0iq6EPfHmw"
+        },
+        {
+          "t": "p",
+          "x": "So many people have been talking about this new AI video generator, Topview T1, and a lot of people are saying it might be better than Seedance 2.5. Curious Refuge compares Topview against a handful of other models to answer one question: is Topview T1 just Seedance 2.5 720p upscaled and reskinned as Topview’s own generations?"
+        },
+        {
+          "t": "p",
+          "x": "Using the same image and prompt, the T1 and Seedance 2.5 studio clips had an almost identical voice and very similar music. T1’s hair looked soft like a lower-resolution clip, closer to Seedance at 720p than at 1080p. Kling 4.0, Wan 3.0 and Happy Horse were also tested."
+        },
+        {
+          "t": "p",
+          "x": "In the “Willem Dafoe test”, an older man at a diner counter, a Dafoe lookalike showed up in both. An audio analysis scored T1 at 87% against Seedance 2.5 — exactly what two Seedance generations scored against each other (Kling 54%, Happy Horse 49%, Wan 21%)."
+        },
+        {
+          "t": "p",
+          "x": "Metadata: the Seedance file lists BytePlus ModelArk 1.0 as the generator, while the T1 export leaves that field blank; both came in at 145 frames and 6.08 seconds."
+        },
+        {
+          "t": "p",
+          "x": "Verdict: “We think Topview T1 is a reskin of Seedance 2.5 that upscales lower-resolution footage to 1080p.”"
+        }
+      ]
+    },
+    "movies/google-flow-omni12-clips": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "Google Flow has been the company’s AI filmmaking workbench since it launched at I/O. Now, the official Flow account said Gemini Omni Flash has “leveled up” in Flow, with longer generations, scene extension, and more precise editing. Google introduced Gemini Omni 1.2 Flash earlier this month."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
+          "cap": "Google Flow / X"
+        },
+        {
+          "t": "p",
+          "x": "You can now generate a continuous scene of up to 15 seconds, in a 360p draft or at 720p, without stitching shorter clips together. One of Flow’s demos restages a room scene as a gloomy blue-hour rainstorm while keeping the furniture, faces, and camera move the same. You can extend a clip on the timeline by up to 10 seconds per prompt, and attach image references if you want a new character or prop to appear."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
+          "cap": "Dwayne / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Users without a Google AI plan can generate and edit clips from 3 to 10 seconds, while Plus, Pro, and Ultra subscribers get a 15-second window, plus extensions and upscaling. Frames-to-video and clip extensions work only on the web."
+        },
+        {
+          "t": "p",
+          "x": "Each user receives 50 Flow credits daily. Creating a 10-second clip costs 10 credits at 360p resolution or 30 credits at 720p. Subscribers can upscale a 360p draft to 1080p, or even 4K with the Ultra plan. Google adds a SynthID watermark to all outputs, and plans to retire older Flow models, including Omni Flash 1.1, on December 5."
+        }
+      ]
     }
   }
 }

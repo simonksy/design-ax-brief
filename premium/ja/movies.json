@@ -12803,6 +12803,108 @@
           "x": "Moziの名は、約2400年前に小さな穴を通った光が像を結ぶことを書き記した、中国の著名な思想家にちなむ。"
         }
       ]
+    },
+    "movies/broadcast-tech-awards-ai-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+          "cap": "Broadcast Tech Innovation Awards"
+        },
+        {
+          "t": "p",
+          "x": "Broadcast Tech Innovation Awards 2026の受賞者が11月26日、LondonのThe Breweryで開かれたガラディナーで発表された。司会はSimon Brodkinが務め、制作、ポストプロダクション、放送の各分野から400人が出席した。"
+        },
+        {
+          "t": "p",
+          "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios。審査員評:「ビジネスにうまく適用されたツールの好例だ。運用面での効果をもたらしつつ、クリエイティブなニュアンスも保っている」"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+          "cap": "Unmasking a Monster: Aileen Wuornos"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media。「生成AIが人間の演技と芸術性を補い、増幅するためにどう使えるかを示す好例だ」"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+          "cap": "Subtitle-based Semantic Search - ITV"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV。「何時間もの映像を処理する代わりに、字幕に問いかけるだけで済む。アーカイブに入るための賢く手頃な方法だ」"
+        },
+        {
+          "t": "p",
+          "x": "ほかに、BBC Sport、Pixotope & MediaCity StudiosのFIFA World Cup 2026 Studio(Best Studio Build)、SkyのClean Energy Solution(Best Innovation ProjectとBest Sustainability Initiative)、Remarkably Bright CreaturesのUntold Studios(Excellence in VFX)、BumblebeeのMarie Nichols(Post Producer of the Year)が受賞した。"
+        }
+      ]
+    },
+    "movies/topview-t1-seedance-probe": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "V0iq6EPfHmw"
+        },
+        {
+          "t": "p",
+          "x": "新しいAI動画生成ツールTopview T1が大きな話題となり、Seedance 2.5より優れているのではという声も多い。Curious RefugeはTopviewをほかのいくつかのモデルと比較し、一つの問いに答えようとする。Topview T1は、Seedance 2.5の720pをアップスケールしてTopview独自の生成物に見せかけただけなのか。"
+        },
+        {
+          "t": "p",
+          "x": "同じ画像とプロンプトを使うと、T1とSeedance 2.5のスタジオクリップは声がほぼ同一で、音楽も非常によく似ていた。T1の髪は低解像度クリップのように柔らかく見え、1080pより720pのSeedanceに近かった。Kling 4.0、Wan 3.0、Happy Horseもテストした。"
+        },
+        {
+          "t": "p",
+          "x": "ダイナーのカウンターにいる年配の男性を描く「Willem Dafoe test」では、両方にDafoeそっくりの人物が現れた。音声分析ではT1はSeedance 2.5に対して87%を記録し、これはSeedanceの生成物二つ同士を比べたスコアとまったく同じだった(Kling 54%、Happy Horse 49%、Wan 21%)。"
+        },
+        {
+          "t": "p",
+          "x": "メタデータを見ると、Seedanceのファイルには生成元としてBytePlus ModelArk 1.0が記載されているが、T1の書き出しファイルではその欄が空白だった。どちらも145フレーム、6.08秒だった。"
+        },
+        {
+          "t": "p",
+          "x": "結論:「Topview T1は、低解像度の映像を1080pにアップスケールするSeedance 2.5のリスキンだと考える」"
+        }
+      ]
+    },
+    "movies/google-flow-omni12-clips": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "Google Flowは I/O で発表されて以来、同社の AI 映画制作ワークベンチとなってきた。今回、公式 Flow アカウントは Flow で Gemini Omni Flash が「レベルアップ」したとして、より長い生成、場面延長、より精密な編集を紹介した。Google は今月初めに Gemini Omni 1.2 Flash を発表している。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
+          "cap": "Google Flow / X"
+        },
+        {
+          "t": "p",
+          "x": "短いクリップをつなぎ合わせなくても、最大15秒の連続した場面を 360p の下書きまたは 720p で生成できるようになった。Flow のデモの一つは、家具や顔、カメラの動きはそのままに、室内の場面を陰鬱なブルーアワーの豪雨へと作り替えている。タイムライン上ではプロンプト1回につき最大10秒までクリップを延長でき、新しい人物や小道具を登場させたい場合は画像リファレンスを添付できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
+          "cap": "Dwayne / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Google AI プランのないユーザーは3秒から10秒のクリップを生成・編集でき、Plus、Pro、Ultra の加入者は15秒の枠に加えて延長とアップスケーリングも使える。Frames-to-video とクリップ延長はウェブでのみ動作する。"
+        },
+        {
+          "t": "p",
+          "x": "各ユーザーには毎日50 Flow クレジットが付与される。10秒のクリップを作るには、360p 解像度で10 クレジット、720p で30 クレジットかかる。加入者は 360p の下書きを 1080p に、Ultra プランなら 4K までアップスケールできる。Google はすべての出力に SynthID の透かしを入れ、Omni Flash 1.1 を含む旧 Flow モデルを12月5日に終了する予定だ。"
+        }
+      ]
     }
   }
 }

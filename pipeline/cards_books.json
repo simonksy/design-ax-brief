@@ -1,635 +1,403 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "section": "books",
   "cards": [
     {
-      "id": "onestory-webtoon-170lang",
+      "id": "books-nielsen-deeplearning-pulled",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "원스토리, 웹툰을\n최대 170개 언어로 번역",
-      "body": "원스토리가 12월부터 컷 이미지와 회차 맥락을 읽는 AI 번역을 도입한다.",
-      "mini_headline": "원스토리 웹툰 AI 번역",
+      "headline": "13년 무료 공개한\n딥러닝 교과서 삭제",
+      "body": "AI 기업이 인류를 위협한다며 닐슨이 13년 된 무료 딥러닝 교과서를 내렸다.",
+      "mini_headline": "닐슨, 딥러닝 교과서 삭제",
       "tool": "Books",
-      "source": "엑스포츠뉴스",
-      "url": "https://www.xportsnews.com/article/2224114",
+      "source": "동아일보",
+      "url": "https://www.donga.com/news/amp/all/20261129/135109541/1",
       "accent": "#f5a623",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-            "cap": "사진 = 원스토리"
-          },
-          {
-            "t": "p",
-            "x": "국내 웹툰 시장이 해외로 외연을 넓히는 가운데, 번역과 검수 과정의 병목 현상을 인공지능 기술로 해소하려는 시도가 본격화된다. '2025 웹툰산업 실태조사'를 보면 2024년 국내 웹툰 산업 매출은 2조 2,856억 원으로 전년보다 4.4% 성장했고, 웹툰 플랫폼사와 콘텐츠제공사업자 모두 해외 진출 시 가장 필요한 요소로 '해외 현지화 지원'(54.6%)을 지목했다."
-          },
-          {
-            "t": "p",
-            "x": "원스토어의 웹툰·웹소설 플랫폼 '원스토리'는 이 같은 현지화 소요 시간을 AI로 단축할 방침이다. 기존 인력 중심의 번역 및 검수 체계로는 충분한 작품 수를 공급하기 어렵다는 판단에, 12월부터 AI 자동 번역을 적용한 웹툰과 웹소설의 글로벌 서비스를 추진한다."
-          },
-          {
-            "t": "p",
-            "x": "웹툰은 말풍선 속 대사만 직역해서는 장면의 분위기나 인물 간 관계성을 온전히 살리기 어렵다. 이미지가 전달하는 상황과 전후 회차의 맥락까지 함께 파악해야 한다. 장현국 대표는 19일 기자간담회에서 웹툰의 전반적인 맥락을 이해하는 대규모언어모델을 활용해 글로벌 시장 진출을 이끌겠다는 구상을 내놓았다."
-          },
-          {
-            "t": "p",
-            "x": "영어와 일본어, 중국어 등 주요 언어권을 시작으로 AI 모델을 통해 최대 170개 언어까지 번역 범위를 넓히는 것이 목표다. 창작자 역시 국내 연재와 해외 공개 사이의 시차를 줄여 한 작품으로 여러 국가의 독자를 동시에 만날 수 있게 된다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "원스토리, 웹툰을\n최대 170개 언어로 번역",
-          "body": "원스토리가 12월부터 컷 이미지와 회차 맥락을 읽는 AI 번역을 도입한다.",
-          "mini_headline": "원스토리 웹툰 AI 번역",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "사진 = 원스토리"
-              },
-              {
-                "t": "p",
-                "x": "국내 웹툰 시장이 해외로 외연을 넓히는 가운데, 번역과 검수 과정의 병목 현상을 인공지능 기술로 해소하려는 시도가 본격화된다. '2025 웹툰산업 실태조사'를 보면 2024년 국내 웹툰 산업 매출은 2조 2,856억 원으로 전년보다 4.4% 성장했고, 웹툰 플랫폼사와 콘텐츠제공사업자 모두 해외 진출 시 가장 필요한 요소로 '해외 현지화 지원'(54.6%)을 지목했다."
-              },
-              {
-                "t": "p",
-                "x": "원스토어의 웹툰·웹소설 플랫폼 '원스토리'는 이 같은 현지화 소요 시간을 AI로 단축할 방침이다. 기존 인력 중심의 번역 및 검수 체계로는 충분한 작품 수를 공급하기 어렵다는 판단에, 12월부터 AI 자동 번역을 적용한 웹툰과 웹소설의 글로벌 서비스를 추진한다."
-              },
-              {
-                "t": "p",
-                "x": "웹툰은 말풍선 속 대사만 직역해서는 장면의 분위기나 인물 간 관계성을 온전히 살리기 어렵다. 이미지가 전달하는 상황과 전후 회차의 맥락까지 함께 파악해야 한다. 장현국 대표는 19일 기자간담회에서 웹툰의 전반적인 맥락을 이해하는 대규모언어모델을 활용해 글로벌 시장 진출을 이끌겠다는 구상을 내놓았다."
-              },
-              {
-                "t": "p",
-                "x": "영어와 일본어, 중국어 등 주요 언어권을 시작으로 AI 모델을 통해 최대 170개 언어까지 번역 범위를 넓히는 것이 목표다. 창작자 역시 국내 연재와 해외 공개 사이의 시차를 줄여 한 작품으로 여러 국가의 독자를 동시에 만날 수 있게 된다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Onestory to translate webtoons\ninto up to 170 languages",
-          "body": "Starting in December, Onestory will use AI translation that reads panel images and episode context.",
-          "mini_headline": "Onestory webtoon AI translation",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "Photo = Onestory"
-              },
-              {
-                "t": "p",
-                "x": "As Korea's webtoon market expands overseas, efforts to resolve bottlenecks in translation and review with artificial intelligence are gaining pace. According to the '2025 Webtoon Industry Survey', domestic webtoon industry revenue in 2024 was 2조 2,856억 won, up 4.4% from the previous year, and both webtoon platforms and content providers named 'overseas localization support' (54.6%) as what they most need to expand abroad."
-              },
-              {
-                "t": "p",
-                "x": "Onestory, the webtoon and web novel platform of ONE store, plans to use AI to cut the time localization takes. Judging that the existing human-centered translation and review system cannot supply enough titles, it will push a global service of webtoons and web novels with AI automatic translation starting in December."
-              },
-              {
-                "t": "p",
-                "x": "With webtoons, translating only the dialogue in speech bubbles literally makes it hard to fully convey a scene's mood or the relationships between characters. The situation conveyed by the images and the context of the preceding and following episodes must also be understood. At a press conference on the 19th, CEO Jang Hyun-guk laid out a plan to lead the push into global markets using a large language model that understands the overall context of a webtoon."
-              },
-              {
-                "t": "p",
-                "x": "Starting with major languages such as English, Japanese and Chinese, the goal is to expand translation coverage to up to 170 languages through AI models. Creators will also be able to shorten the gap between domestic serialization and overseas release, reaching readers in multiple countries at once with a single work."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ワンストーリー、ウェブ漫画\n最大170言語へ翻訳",
-          "body": "ワンストーリーは12月から、カット画像と各話の文脈を読むAI翻訳を導入する。",
-          "mini_headline": "ワンストーリーのウェブトゥーンAI翻訳",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "写真＝ワンストーリー"
-              },
-              {
-                "t": "p",
-                "x": "国内ウェブトゥーン市場が海外へと広がるなか、翻訳と校閲工程のボトルネックを人工知能技術で解消しようとする試みが本格化する。『2025ウェブトゥーン産業実態調査』によると、2024年の国内ウェブトゥーン産業の売上は2兆2,856億ウォンで前年比4.4%成長し、ウェブトゥーンプラットフォーム事業者とコンテンツ提供事業者はいずれも、海外進出時に最も必要な要素として「海外ローカライズ支援」（54.6%）を挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "ONE storeのウェブトゥーン・ウェブ小説プラットフォーム「ワンストーリー」は、こうしたローカライズにかかる時間をAIで短縮する方針だ。従来の人手中心の翻訳・校閲体制では十分な作品数を供給しにくいと判断し、12月からAI自動翻訳を適用したウェブトゥーンとウェブ小説のグローバルサービスを進める。"
-              },
-              {
-                "t": "p",
-                "x": "ウェブトゥーンは吹き出しの台詞だけを直訳しても、場面の雰囲気や登場人物同士の関係性を十分に生かすのは難しい。画像が伝える状況や前後の話の文脈までともに把握する必要がある。チャン・ヒョングク代表は19日の記者懇談会で、ウェブトゥーン全体の文脈を理解する大規模言語モデルを活用してグローバル市場への進出を率いる構想を示した。"
-              },
-              {
-                "t": "p",
-                "x": "英語、日本語、中国語など主要言語圏を皮切りに、AIモデルを通じて最大170言語まで翻訳範囲を広げるのが目標だ。創作者も国内連載と海外公開の時間差を縮め、一つの作品で複数の国の読者に同時に届けられるようになる。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Onestory traducirá webtoons\na hasta 170 idiomas",
-          "body": "Desde diciembre, Onestory usará una traducción con AI que lee las viñetas y el contexto de cada episodio.",
-          "mini_headline": "Traducción con AI de webtoons de Onestory",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "Foto = Onestory"
-              },
-              {
-                "t": "p",
-                "x": "Mientras el mercado coreano de webtoons amplía su alcance en el extranjero, cobran impulso los intentos de resolver con inteligencia artificial los cuellos de botella de la traducción y la revisión. Según la 'Encuesta sobre la industria del webtoon 2025', los ingresos de la industria coreana del webtoon en 2024 fueron de 2조 2,856억 wones, un 4.4% más que el año anterior, y tanto las plataformas de webtoons como los proveedores de contenido señalaron el 'apoyo a la localización en el extranjero' (54.6%) como el elemento más necesario para salir al exterior."
-              },
-              {
-                "t": "p",
-                "x": "Onestory, la plataforma de webtoons y novelas web de ONE store, prevé acortar con AI el tiempo que exige la localización. Al considerar que el sistema actual de traducción y revisión, basado en personal humano, no permite ofrecer suficientes obras, impulsará desde diciembre un servicio global de webtoons y novelas web con traducción automática por AI."
-              },
-              {
-                "t": "p",
-                "x": "En los webtoons, traducir literalmente solo los diálogos de los bocadillos dificulta transmitir por completo el ambiente de una escena o la relación entre los personajes. También hay que captar la situación que transmiten las imágenes y el contexto de los episodios anteriores y posteriores. En una rueda de prensa celebrada el día 19, el director ejecutivo Jang Hyun-guk presentó su plan de impulsar la expansión al mercado global con un modelo de lenguaje de gran tamaño que comprende el contexto general del webtoon."
-              },
-              {
-                "t": "p",
-                "x": "El objetivo es empezar por los principales idiomas, como el inglés, el japonés y el chino, y ampliar el alcance de la traducción hasta 170 idiomas mediante modelos de AI. Los creadores también podrán reducir el desfase entre la publicación nacional y la extranjera, y llegar a la vez a lectores de varios países con una sola obra."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "ONE STORY将网漫\n译成最多170种语言",
-          "body": "ONE STORY将从12月起引入可读取分镜图像与剧集上下文的AI翻译。",
-          "mini_headline": "ONE STORY网漫AI翻译",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "图片 = ONE STORY"
-              },
-              {
-                "t": "p",
-                "x": "在韩国网漫市场向海外拓展之际，借助人工智能技术破解翻译与审校环节瓶颈的尝试正全面展开。据《2025 网漫产业实况调查》，2024年韩国网漫产业销售额为 2조 2,856억 원（韩元），较上年增长4.4%；网漫平台企业与内容提供商均将“海外本地化支持”（54.6%）列为进军海外时最需要的要素。"
-              },
-              {
-                "t": "p",
-                "x": "ONE store旗下的网漫·网络小说平台“ONE STORY”计划借助AI缩短本地化所需时间。公司判断，仅靠以人力为主的翻译与审校体系难以供应足够数量的作品，因此将从12月起推进应用AI自动翻译的网漫与网络小说全球服务。"
-              },
-              {
-                "t": "p",
-                "x": "网漫若只直译对话框中的台词，很难完整传达场景氛围与人物关系，还需一并把握图像所呈现的情境以及前后剧集的脉络。代表张贤国在19日的记者会上提出构想，将利用能够理解网漫整体脉络的大语言模型，带动进军全球市场。"
-              },
-              {
-                "t": "p",
-                "x": "目标是从英语、日语、中文等主要语种起步，通过AI模型将翻译范围扩大至最多170种语言。创作者也能缩短国内连载与海外上线之间的时间差，凭一部作品同时触达多个国家的读者。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Onestory to translate webtoons\ninto up to 170 languages",
-          "body": "Starting in December, Onestory will use AI translation that reads panel images and episode context.",
-          "mini_headline": "Onestory webtoon AI translation",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "Photo = Onestory"
-              },
-              {
-                "t": "p",
-                "x": "As Korea's webtoon market expands overseas, efforts to resolve bottlenecks in translation and review with artificial intelligence are gaining pace. According to the '2025 Webtoon Industry Survey', domestic webtoon industry revenue in 2024 was 2조 2,856억 won, up 4.4% from the previous year, and both webtoon platforms and content providers named 'overseas localization support' (54.6%) as what they most need to expand abroad."
-              },
-              {
-                "t": "p",
-                "x": "Onestory, the webtoon and web novel platform of ONE store, plans to use AI to cut the time localization takes. Judging that the existing human-centered translation and review system cannot supply enough titles, it will push a global service of webtoons and web novels with AI automatic translation starting in December."
-              },
-              {
-                "t": "p",
-                "x": "With webtoons, translating only the dialogue in speech bubbles literally makes it hard to fully convey a scene's mood or the relationships between characters. The situation conveyed by the images and the context of the preceding and following episodes must also be understood. At a press conference on the 19th, CEO Jang Hyun-guk laid out a plan to lead the push into global markets using a large language model that understands the overall context of a webtoon."
-              },
-              {
-                "t": "p",
-                "x": "Starting with major languages such as English, Japanese and Chinese, the goal is to expand translation coverage to up to 170 languages through AI models. Creators will also be able to shorten the gap between domestic serialization and overseas release, reaching readers in multiple countries at once with a single work."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ワンストーリー、ウェブ漫画\n最大170言語へ翻訳",
-          "body": "ワンストーリーは12月から、カット画像と各話の文脈を読むAI翻訳を導入する。",
-          "mini_headline": "ワンストーリーのウェブトゥーンAI翻訳",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "写真＝ワンストーリー"
-              },
-              {
-                "t": "p",
-                "x": "国内ウェブトゥーン市場が海外へと広がるなか、翻訳と校閲工程のボトルネックを人工知能技術で解消しようとする試みが本格化する。『2025ウェブトゥーン産業実態調査』によると、2024年の国内ウェブトゥーン産業の売上は2兆2,856億ウォンで前年比4.4%成長し、ウェブトゥーンプラットフォーム事業者とコンテンツ提供事業者はいずれも、海外進出時に最も必要な要素として「海外ローカライズ支援」（54.6%）を挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "ONE storeのウェブトゥーン・ウェブ小説プラットフォーム「ワンストーリー」は、こうしたローカライズにかかる時間をAIで短縮する方針だ。従来の人手中心の翻訳・校閲体制では十分な作品数を供給しにくいと判断し、12月からAI自動翻訳を適用したウェブトゥーンとウェブ小説のグローバルサービスを進める。"
-              },
-              {
-                "t": "p",
-                "x": "ウェブトゥーンは吹き出しの台詞だけを直訳しても、場面の雰囲気や登場人物同士の関係性を十分に生かすのは難しい。画像が伝える状況や前後の話の文脈までともに把握する必要がある。チャン・ヒョングク代表は19日の記者懇談会で、ウェブトゥーン全体の文脈を理解する大規模言語モデルを活用してグローバル市場への進出を率いる構想を示した。"
-              },
-              {
-                "t": "p",
-                "x": "英語、日本語、中国語など主要言語圏を皮切りに、AIモデルを通じて最大170言語まで翻訳範囲を広げるのが目標だ。創作者も国内連載と海外公開の時間差を縮め、一つの作品で複数の国の読者に同時に届けられるようになる。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Onestory traducirá webtoons\na hasta 170 idiomas",
-          "body": "Desde diciembre, Onestory usará una traducción con AI que lee las viñetas y el contexto de cada episodio.",
-          "mini_headline": "Traducción con AI de webtoons de Onestory",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "Foto = Onestory"
-              },
-              {
-                "t": "p",
-                "x": "Mientras el mercado coreano de webtoons amplía su alcance en el extranjero, cobran impulso los intentos de resolver con inteligencia artificial los cuellos de botella de la traducción y la revisión. Según la 'Encuesta sobre la industria del webtoon 2025', los ingresos de la industria coreana del webtoon en 2024 fueron de 2조 2,856억 wones, un 4.4% más que el año anterior, y tanto las plataformas de webtoons como los proveedores de contenido señalaron el 'apoyo a la localización en el extranjero' (54.6%) como el elemento más necesario para salir al exterior."
-              },
-              {
-                "t": "p",
-                "x": "Onestory, la plataforma de webtoons y novelas web de ONE store, prevé acortar con AI el tiempo que exige la localización. Al considerar que el sistema actual de traducción y revisión, basado en personal humano, no permite ofrecer suficientes obras, impulsará desde diciembre un servicio global de webtoons y novelas web con traducción automática por AI."
-              },
-              {
-                "t": "p",
-                "x": "En los webtoons, traducir literalmente solo los diálogos de los bocadillos dificulta transmitir por completo el ambiente de una escena o la relación entre los personajes. También hay que captar la situación que transmiten las imágenes y el contexto de los episodios anteriores y posteriores. En una rueda de prensa celebrada el día 19, el director ejecutivo Jang Hyun-guk presentó su plan de impulsar la expansión al mercado global con un modelo de lenguaje de gran tamaño que comprende el contexto general del webtoon."
-              },
-              {
-                "t": "p",
-                "x": "El objetivo es empezar por los principales idiomas, como el inglés, el japonés y el chino, y ampliar el alcance de la traducción hasta 170 idiomas mediante modelos de AI. Los creadores también podrán reducir el desfase entre la publicación nacional y la extranjera, y llegar a la vez a lectores de varios países con una sola obra."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "ONE STORY将网漫\n译成最多170种语言",
-          "body": "ONE STORY将从12月起引入可读取分镜图像与剧集上下文的AI翻译。",
-          "mini_headline": "ONE STORY网漫AI翻译",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
-                "cap": "图片 = ONE STORY"
-              },
-              {
-                "t": "p",
-                "x": "在韩国网漫市场向海外拓展之际，借助人工智能技术破解翻译与审校环节瓶颈的尝试正全面展开。据《2025 网漫产业实况调查》，2024年韩国网漫产业销售额为 2조 2,856억 원（韩元），较上年增长4.4%；网漫平台企业与内容提供商均将“海外本地化支持”（54.6%）列为进军海外时最需要的要素。"
-              },
-              {
-                "t": "p",
-                "x": "ONE store旗下的网漫·网络小说平台“ONE STORY”计划借助AI缩短本地化所需时间。公司判断，仅靠以人力为主的翻译与审校体系难以供应足够数量的作品，因此将从12月起推进应用AI自动翻译的网漫与网络小说全球服务。"
-              },
-              {
-                "t": "p",
-                "x": "网漫若只直译对话框中的台词，很难完整传达场景氛围与人物关系，还需一并把握图像所呈现的情境以及前后剧集的脉络。代表张贤国在19日的记者会上提出构想，将利用能够理解网漫整体脉络的大语言模型，带动进军全球市场。"
-              },
-              {
-                "t": "p",
-                "x": "目标是从英语、日语、中文等主要语种起步，通过AI模型将翻译范围扩大至最多170种语言。创作者也能缩短国内连载与海外上线之间的时间差，凭一部作品同时触达多个国家的读者。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "cayman-heritage-books-ai",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI-made 영웅 그림에\nCayman 향토책 회수",
-      "body": "AI 그림이 영웅을 왜곡했다는 민원에 Cayman 교육부가 향토책을 거뒀다.",
-      "mini_headline": "Cayman, AI-illustrated 책 회수",
-      "tool": "Books",
-      "source": "Cayman News Service",
-      "url": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
-      "accent": "#0070f3",
       "motif": "swatch",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+            "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+            "cap": "마이클 닐슨 아스테라 연구소 연구위원이 13년간 무료 공개해 온 온라인 교재 ‘신경망과 딥러닝’의 삭제 전 화면(왼쪽)과 27일(현지 시간) 교재를 내린 뒤 올린 공지문. 홈페이지 캡처"
           },
           {
             "t": "p",
-            "x": "(CNS): 교육부(Ministry of Education)가 Cayman 국가 영웅(National Heroes)을 그린 AI-generated 이미지의 질이 떨어진다며 현지에서 쓰고 펴낸 책 일부를 공립학교와 도서관에서 거둬들였다. 월요일에는 민원이 들어오자 한 CIG 학교가 행사 때 지역 영웅을 게시하라는 새 요구에 맞춰 만들어 나눠 준 포스터도 회수됐다. AI-generated 이미지에 이목이 쏠린 지금, 이 책들은 교육부가 최근 떠안은 망신거리가 됐다."
+            "x": "양자물리학자 마이클 닐슨 아스테라 연구소 연구위원이 27일(현지 시간) 전 세계 개발자들의 딥러닝 입문서로 꼽히는 온라인 교재 ‘신경망과 딥러닝’을 홈페이지에서 삭제했다. 무료 공개 13년 만이다."
           },
           {
             "t": "p",
-            "x": "“지난 한 주 동안 교육훈련부(Ministry of Education and Training, MoET)는 지역 유산을 다룬 책 시리즈에 대한 공식 민원을 접수했다”고 관계자들은 수요일 발표한 짧은 성명에서 밝혔다. “일부 책에는 국가 영웅을 잘못 묘사한 AI-generated 이미지가 담겨 있다. 교육부는 이 책 시리즈를 의뢰하거나 승인하거나 지지한 적이 없음을 밝힌다."
+            "x": "닐슨은 홈페이지에 남긴 삭제 공지문에서 인공지능(AI) 선도 기업들이 재앙적 위험을 알면서도 “인류 전체를 위험에 빠뜨리고 있다”며 “이런 일에 힘을 보탤 인력을 키우는 데 조금이라도 보탬이 되고 싶지 않다”고 교재를 내린 이유를 밝혔다."
           },
           {
             "t": "p",
-            "x": "“이 책들은 직원들이 개인 자격으로 집필한 것으로 파악했다. 학교에 기증된 책은 모두 회수했으며 사안을 검토하고 있다. Cayman Islands의 국가 영웅은 정확하고 존중받는 방식으로 표현돼야 하며, 우리는 반드시 그렇게 되도록 하겠다”고 성명은 밝혔다."
+            "x": "이 책은 코드를 직접 짜며 배우는 실습형 교재다. 독자는 첫 장부터 손 글씨 숫자를 인식하는 프로그램을 만들며 AI가 데이터로 학습하는 딥러닝 원리를 익힌다. 닐슨에 따르면 그레그 브록먼 오픈AI 공동창업자와 크리스 올라 앤스로픽 공동창업자도 이 책을 AI 입문 계기로 꼽았다."
           },
           {
             "t": "p",
-            "x": "정부는 이미지를 제공하지 않았고 어떤 책인지도 밝히지 않았다."
+            "x": "호주 퀸즐랜드대 물리학과 교수를 지낸 닐슨은 누적 인용 수 7만7000회를 넘긴 양자컴퓨팅 표준 교재 ‘양자 계산과 양자 정보’를 공동 집필한 석학이다. 그는 2011~2015년 딥러닝 교재를 쓸 때만 해도 범용인공지능(AGI)이 수십 년 뒤에나 등장할 것으로 내다봤다. 하지만 선도 기업들의 ‘극도로 무모한’ 경쟁 탓에 AI가 예상을 훌쩍 뛰어넘는 속도로 발전하면서, 인류가 대비할 시간이 턱없이 부족해졌다고 진단했다."
+          },
+          {
+            "t": "p",
+            "x": "닐슨은 “모든 선도 기업에서 중대한 약속을 내걸었다가 뒤집는 행태가 반복된다”며 앤스로픽을 지목했다. 앤스로픽은 2023년 AI 성능에 걸맞은 안전장치를 갖추지 못하면 모델 훈련을 멈추겠다고 공언했지만, 올 2월 ‘책임 있는 확장 정책’을 개정하며 이 조항을 삭제했다. 당시 재러드 캐플런 공동창업자는 경쟁사가 앞서가는 상황에서 홀로 멈추겠다는 약속은 의미가 없다고 해명했다."
+          },
+          {
+            "t": "p",
+            "x": "닐슨은 이를 두고 “앤스로픽이 앞으로 내놓을 약속은 ‘안전 연극’으로 봐야 한다”고 비판했다. 안전을 중시하는 기업이 개발을 이끌어야 한다고 주장해 온 다리오 아모데이 앤스로픽 최고경영자(CEO)를 향해서는 “성냥을 팔면서 자신이 소방서장이 돼야 한다고 믿는 사람 같다”고 꼬집었다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Cayman pulls heritage books\nover AI-made hero images",
-          "body": "Cayman's Education Ministry pulled heritage books from schools after complaints their AI images misrepresent heroes.",
-          "mini_headline": "Cayman pulls AI-illustrated books",
+        "ko": {
+          "headline": "13년 무료 공개한\n딥러닝 교과서 삭제",
+          "body": "AI 기업이 인류를 위협한다며 닐슨이 13년 된 무료 딥러닝 교과서를 내렸다.",
+          "mini_headline": "닐슨, 딥러닝 교과서 삭제",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "마이클 닐슨 아스테라 연구소 연구위원이 13년간 무료 공개해 온 온라인 교재 ‘신경망과 딥러닝’의 삭제 전 화면(왼쪽)과 27일(현지 시간) 교재를 내린 뒤 올린 공지문. 홈페이지 캡처"
               },
               {
                 "t": "p",
-                "x": "(CNS): The Ministry of Education has pulled some locally written and published books from government schools and libraries because of the poor quality of AI-generated images depicting Cayman’s National Heroes. In response to complaints, a poster created and circulated by a CIG school to meet new demands to display local heroes at events was pulled on Monday. But with the focus now on AI-generated images, the books have become the latest embarrassment for the ministry."
+                "x": "양자물리학자 마이클 닐슨 아스테라 연구소 연구위원이 27일(현지 시간) 전 세계 개발자들의 딥러닝 입문서로 꼽히는 온라인 교재 ‘신경망과 딥러닝’을 홈페이지에서 삭제했다. 무료 공개 13년 만이다."
               },
               {
                 "t": "p",
-                "x": "“Over the past week, the Ministry of Education and Training (MoET) has received formal complaints about a series of books on local heritage,” officials said in a short statement issued Wednesday. “Some of the books contain AI-generated images that misrepresent the National Heroes. We wish to state that the ministry did not commission, approve or endorse the book series."
+                "x": "닐슨은 홈페이지에 남긴 삭제 공지문에서 인공지능(AI) 선도 기업들이 재앙적 위험을 알면서도 “인류 전체를 위험에 빠뜨리고 있다”며 “이런 일에 힘을 보탤 인력을 키우는 데 조금이라도 보탬이 되고 싶지 않다”고 교재를 내린 이유를 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“We have come to understand that the books were authored by staff members in their personal capacities. Any books donated to schools have been removed and the matter is under review. Cayman Islands’ National Heroes deserve to be represented accurately and with respect, and we are committed to making sure they are,” the statement read."
+                "x": "이 책은 코드를 직접 짜며 배우는 실습형 교재다. 독자는 첫 장부터 손 글씨 숫자를 인식하는 프로그램을 만들며 AI가 데이터로 학습하는 딥러닝 원리를 익힌다. 닐슨에 따르면 그레그 브록먼 오픈AI 공동창업자와 크리스 올라 앤스로픽 공동창업자도 이 책을 AI 입문 계기로 꼽았다."
               },
               {
                 "t": "p",
-                "x": "The government did not provide imagery or describe the books used."
+                "x": "호주 퀸즐랜드대 물리학과 교수를 지낸 닐슨은 누적 인용 수 7만7000회를 넘긴 양자컴퓨팅 표준 교재 ‘양자 계산과 양자 정보’를 공동 집필한 석학이다. 그는 2011~2015년 딥러닝 교재를 쓸 때만 해도 범용인공지능(AGI)이 수십 년 뒤에나 등장할 것으로 내다봤다. 하지만 선도 기업들의 ‘극도로 무모한’ 경쟁 탓에 AI가 예상을 훌쩍 뛰어넘는 속도로 발전하면서, 인류가 대비할 시간이 턱없이 부족해졌다고 진단했다."
+              },
+              {
+                "t": "p",
+                "x": "닐슨은 “모든 선도 기업에서 중대한 약속을 내걸었다가 뒤집는 행태가 반복된다”며 앤스로픽을 지목했다. 앤스로픽은 2023년 AI 성능에 걸맞은 안전장치를 갖추지 못하면 모델 훈련을 멈추겠다고 공언했지만, 올 2월 ‘책임 있는 확장 정책’을 개정하며 이 조항을 삭제했다. 당시 재러드 캐플런 공동창업자는 경쟁사가 앞서가는 상황에서 홀로 멈추겠다는 약속은 의미가 없다고 해명했다."
+              },
+              {
+                "t": "p",
+                "x": "닐슨은 이를 두고 “앤스로픽이 앞으로 내놓을 약속은 ‘안전 연극’으로 봐야 한다”고 비판했다. 안전을 중시하는 기업이 개발을 이끌어야 한다고 주장해 온 다리오 아모데이 앤스로픽 최고경영자(CEO)를 향해서는 “성냥을 팔면서 자신이 소방서장이 돼야 한다고 믿는 사람 같다”고 꼬집었다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI-made 영웅 그림에\nCayman 향토책 회수",
-          "body": "AI 그림이 영웅을 왜곡했다는 민원에 Cayman 교육부가 향토책을 거뒀다.",
-          "mini_headline": "Cayman, AI-illustrated 책 회수",
+        "en": {
+          "headline": "Free deep learning textbook\npulled after 13 years",
+          "body": "Nielsen took down his 13-year-old free deep learning textbook, saying AI companies are endangering humanity.",
+          "mini_headline": "Nielsen pulls deep learning book",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "The online textbook ‘Neural Networks and Deep Learning’, which Astera Institute research fellow Michael Nielsen had made freely available for 13 years, before its removal (left), and the notice he posted after taking it down on the 27th (local time). Homepage capture"
               },
               {
                 "t": "p",
-                "x": "(CNS): 교육부(Ministry of Education)가 Cayman 국가 영웅(National Heroes)을 그린 AI-generated 이미지의 질이 떨어진다며 현지에서 쓰고 펴낸 책 일부를 공립학교와 도서관에서 거둬들였다. 월요일에는 민원이 들어오자 한 CIG 학교가 행사 때 지역 영웅을 게시하라는 새 요구에 맞춰 만들어 나눠 준 포스터도 회수됐다. AI-generated 이미지에 이목이 쏠린 지금, 이 책들은 교육부가 최근 떠안은 망신거리가 됐다."
+                "x": "Quantum physicist Michael Nielsen, a research fellow at the Astera Institute, on the 27th (local time) removed from his homepage the online textbook ‘Neural Networks and Deep Learning’, regarded by developers around the world as an introduction to deep learning. It comes 13 years after he made it freely available."
               },
               {
                 "t": "p",
-                "x": "“지난 한 주 동안 교육훈련부(Ministry of Education and Training, MoET)는 지역 유산을 다룬 책 시리즈에 대한 공식 민원을 접수했다”고 관계자들은 수요일 발표한 짧은 성명에서 밝혔다. “일부 책에는 국가 영웅을 잘못 묘사한 AI-generated 이미지가 담겨 있다. 교육부는 이 책 시리즈를 의뢰하거나 승인하거나 지지한 적이 없음을 밝힌다."
+                "x": "In the removal notice left on his homepage, Nielsen explained why he took the textbook down: leading artificial intelligence (AI) companies, though aware of catastrophic risks, are “putting all of humanity at risk,” and “I do not want to contribute even slightly to training the people who will help with this.”"
               },
               {
                 "t": "p",
-                "x": "“이 책들은 직원들이 개인 자격으로 집필한 것으로 파악했다. 학교에 기증된 책은 모두 회수했으며 사안을 검토하고 있다. Cayman Islands의 국가 영웅은 정확하고 존중받는 방식으로 표현돼야 하며, 우리는 반드시 그렇게 되도록 하겠다”고 성명은 밝혔다."
+                "x": "The book is a hands-on textbook in which readers learn by writing code. From the first chapter, readers build a program that recognizes handwritten digits, learning the principles of deep learning by which AI learns from data. According to Nielsen, OpenAI co-founder Greg Brockman and Anthropic co-founder Chris Olah have both named the book as their entry point into AI."
               },
               {
                 "t": "p",
-                "x": "정부는 이미지를 제공하지 않았고 어떤 책인지도 밝히지 않았다."
+                "x": "Nielsen, a former physics professor at the University of Queensland in Australia, is a leading scholar who co-authored ‘Quantum Computation and Quantum Information’, the standard quantum computing textbook, cited more than 7만7000 times. When he wrote the deep learning textbook in 2011~2015, he expected artificial general intelligence (AGI) to arrive only decades later. But he concluded that the ‘extremely reckless’ race among leading companies has pushed AI forward far faster than expected, leaving humanity with far too little time to prepare."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen singled out Anthropic, saying, “At every leading company, a pattern repeats of making major commitments and then reversing them.” In 2023, Anthropic publicly pledged to stop training models if it could not put in place safeguards matching AI capabilities, but in February this year it deleted that clause when it revised its ‘Responsible Scaling Policy’. At the time, co-founder Jared Kaplan explained that a pledge to stop alone while competitors pulled ahead was meaningless."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen criticized this, saying, “Anthropic’s future commitments should be seen as ‘safety theater’.” Of Anthropic chief executive officer (CEO) Dario Amodei, who has argued that safety-focused companies should lead development, he remarked, “He is like someone who sells matches while believing he should be the fire chief.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-made英雄画像で\nCaymanが郷土本を回収",
-          "body": "Cayman教育省は、AI画像が英雄を誤って描くとの苦情を受け、郷土本を学校から撤去した。",
-          "mini_headline": "Cayman、AI-illustratedの本を撤去",
+          "headline": "13年無料公開した\nディープラーニング教科書削除",
+          "body": "AI企業が人類を脅かすとして、ニールセンが13年前の無料深層学習教科書を取り下げた。",
+          "mini_headline": "ニールセン、深層学習教科書を削除",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "アステラ研究所研究員のマイケル・ニールセン氏が13年間無料公開してきたオンライン教材『ニューラルネットワークと深層学習』の削除前の画面（左）と、27日（現地時間）に教材を取り下げた後に掲載した告知文。ホームページのキャプチャ"
               },
               {
                 "t": "p",
-                "x": "（CNS）：教育省（Ministry of Education）は、Caymanの国民的英雄（National Heroes）を描いたAI-generated画像の質が低いことを理由に、地元で執筆・出版された一部の書籍を公立学校と図書館から撤去した。苦情を受け、行事で地元の英雄を掲示するよう求める新たな要請に応えてCIGの学校が作成・配布したポスターも月曜日に撤去された。AI-generated画像に注目が集まるなか、これらの書籍は同省にとって最新の失態となった。"
+                "x": "量子物理学者でアステラ研究所研究員のマイケル・ニールセン氏は27日（現地時間）、世界中の開発者に深層学習の入門書として知られるオンライン教材『ニューラルネットワークと深層学習』をホームページから削除した。無料公開から13年でのことだ。"
               },
               {
                 "t": "p",
-                "x": "「この一週間、教育訓練省（Ministry of Education and Training、MoET）は郷土の遺産を扱う書籍シリーズについて正式な苦情を受けた」と、当局者は水曜日に出した短い声明で述べた。「一部の書籍には、国民的英雄を誤って描いたAI-generated画像が含まれている。同省はこの書籍シリーズを発注、承認、推奨していないことを表明したい。"
+                "x": "ニールセン氏はホームページに残した削除の告知文で、人工知能（AI）の先導企業が破滅的なリスクを知りながら「人類全体を危険にさらしている」とし、「こうしたことに力を貸す人材を育てることに少しでも寄与したくない」と、教材を取り下げた理由を説明した。"
               },
               {
                 "t": "p",
-                "x": "「これらの書籍は職員が個人の立場で執筆したものだと把握した。学校に寄贈された書籍はすべて撤去し、本件を検討中だ。Cayman Islandsの国民的英雄は正確かつ敬意をもって表現されるべきであり、我々はそれを確実にすることに取り組む」と声明は述べた。"
+                "x": "この本はコードを自ら書きながら学ぶ実践型の教材だ。読者は第一章から手書きの数字を認識するプログラムを作りながら、AIがデータから学習する深層学習の原理を身につける。ニールセン氏によれば、OpenAI共同創業者のグレッグ・ブロックマン氏とAnthropic共同創業者のクリス・オラー氏も、この本をAIに入門したきっかけに挙げた。"
               },
               {
                 "t": "p",
-                "x": "政府は画像を提供せず、使われた書籍についても説明しなかった。"
+                "x": "オーストラリアのクイーンズランド大学で物理学教授を務めたニールセン氏は、累計被引用数が7万7000回を超える量子コンピューティングの標準教科書『量子計算と量子情報』を共著した碩学だ。2011〜2015年に深層学習の教材を書いた当時は、汎用人工知能（AGI）の登場は数十年先だと見ていた。しかし先導企業の「極めて無謀な」競争のせいでAIが予想をはるかに上回る速度で発展し、人類が備える時間が大きく不足していると診断した。"
+              },
+              {
+                "t": "p",
+                "x": "ニールセン氏は「すべての先導企業で、重大な約束を掲げては覆す行為が繰り返されている」としてAnthropicを名指しした。Anthropicは2023年、AIの性能に見合う安全措置を備えられなければモデルの訓練を止めると公言していたが、今年2月に「責任あるスケーリング方針」を改定し、この条項を削除した。当時、共同創業者のジャレッド・カプラン氏は、競合が先行する状況で自社だけが止まるという約束には意味がないと釈明した。"
+              },
+              {
+                "t": "p",
+                "x": "ニールセン氏はこれについて「Anthropicが今後示す約束は『安全劇場』と見るべきだ」と批判した。安全を重視する企業が開発を主導すべきだと主張してきたAnthropicのダリオ・アモデイ最高経営責任者（CEO）に対しては、「マッチを売りながら自分が消防署長になるべきだと信じている人のようだ」と皮肉った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cayman撤下乡土读物\n因AI-made英雄图像",
-          "body": "Cayman教育部因民众投诉AI图像歪曲英雄形象，从学校撤下了乡土读物。",
-          "mini_headline": "Cayman撤下AI-illustrated图书",
+          "headline": "免费公开13年的\n深度学习教材下架",
+          "body": "尼尔森以AI企业威胁人类为由，下架了已免费公开13年的深度学习教材。",
+          "mini_headline": "尼尔森下架深度学习教材",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "阿斯特拉研究所研究员迈克尔·尼尔森免费公开13年的在线教材《神经网络与深度学习》删除前的页面（左），以及他于27日（当地时间）下架教材后发布的公告。主页截图"
               },
               {
                 "t": "p",
-                "x": "（CNS）：教育部（Ministry of Education）以描绘Cayman国家英雄（National Heroes）的AI-generated图像质量低劣为由，从公立学校和图书馆撤下了部分本地撰写和出版的图书。在收到投诉后，一所CIG学校为满足在活动中展示本地英雄的新要求而制作并分发的海报已于周一撤下。而随着焦点转向AI-generated图像，这些图书成了该部最新的尴尬事件。"
+                "x": "量子物理学家、阿斯特拉研究所研究员迈克尔·尼尔森于27日（当地时间）从个人主页删除了被全球开发者视为深度学习入门书的在线教材《神经网络与深度学习》。此时距其免费公开已有13年。"
               },
               {
                 "t": "p",
-                "x": "“过去一周，教育与培训部（Ministry of Education and Training，MoET）收到了关于一套本地遗产系列图书的正式投诉，”官员在周三发布的简短声明中表示。“部分图书包含歪曲国家英雄形象的AI-generated图像。我们在此声明，该部并未委托、批准或认可这套系列图书。"
+                "x": "尼尔森在主页留下的删除公告中解释下架原因称，人工智能（AI）领先企业明知存在灾难性风险，却仍在“让全人类陷入危险”，“我不想为培养助力此事的人才做出哪怕一点贡献”。"
               },
               {
                 "t": "p",
-                "x": "“我们了解到，这些图书是工作人员以个人身份撰写的。所有捐赠给学校的图书均已撤下，此事正在审查中。Cayman Islands的国家英雄理应得到准确而尊重的呈现，我们致力于确保做到这一点，”声明写道。"
+                "x": "这是一本边写代码边学习的实践型教材。读者从第一章起就动手编写识别手写数字的程序，借此掌握AI从数据中学习的深度学习原理。据尼尔森介绍，OpenAI联合创始人格雷格·布罗克曼和Anthropic联合创始人克里斯·奥拉也都把这本书视为自己踏入AI领域的契机。"
               },
               {
                 "t": "p",
-                "x": "政府没有提供相关图像，也未说明所涉图书的情况。"
+                "x": "尼尔森曾任澳大利亚昆士兰大学物理系教授，是累计被引用超过7万7000次的量子计算标准教材《量子计算与量子信息》的合著者。他在2011~2015年撰写深度学习教材时，还预计通用人工智能（AGI）要几十年后才会出现。但他判断，由于领先企业之间“极度鲁莽”的竞争，AI的发展速度远超预期，人类用来准备的时间已严重不足。"
+              },
+              {
+                "t": "p",
+                "x": "尼尔森表示“所有领先企业都在反复做出重大承诺后又推翻”，并点名Anthropic。Anthropic曾在2023年公开表示，如果无法配备与AI能力相称的安全措施，就会停止训练模型，但今年2月修订“负责任扩展政策”时删除了这一条款。当时联合创始人贾里德·卡普兰解释称，在竞争对手领先的情况下，独自停下的承诺毫无意义。"
+              },
+              {
+                "t": "p",
+                "x": "尼尔森就此批评说：“Anthropic今后作出的承诺应被视为‘安全表演’。”对于一直主张应由重视安全的企业主导开发的Anthropic首席执行官（CEO）达里奥·阿莫代伊，他讽刺道：“就像一个一边卖火柴、一边认为自己应该当消防局长的人。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cayman retira libros locales\npor imágenes AI-made de héroes",
-          "body": "Cayman retiró de las escuelas libros de patrimonio tras quejas de que sus imágenes AI deforman a los héroes.",
-          "mini_headline": "Cayman retira libros AI-illustrated",
+          "headline": "Nielsen retira tras 13 años\nsu libro de aprendizaje profundo",
+          "body": "Nielsen retiró su manual gratuito de 13 años y acusó a las empresas de AI de amenazar a la humanidad.",
+          "mini_headline": "Nielsen retira su manual de deep learning",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "Pantalla del libro en línea ‘Redes neuronales y aprendizaje profundo’, que Michael Nielsen, investigador del Astera Institute, ofreció gratis durante 13 años, antes de su retirada (izquierda), y el aviso que publicó tras retirarlo el día 27 (hora local). Captura de su página web"
               },
               {
                 "t": "p",
-                "x": "(CNS): El Ministerio de Educación (Ministry of Education) ha retirado de las escuelas y bibliotecas públicas algunos libros escritos y publicados localmente por la mala calidad de las imágenes AI-generated que representan a los Héroes Nacionales (National Heroes) de Cayman. En respuesta a las quejas, el lunes se retiró un cartel creado y distribuido por una escuela del CIG para cumplir con las nuevas exigencias de exhibir a los héroes locales en los actos. Pero, con la atención puesta ahora en las imágenes AI-generated, los libros se han convertido en el último bochorno para el ministerio."
+                "x": "El físico cuántico Michael Nielsen, investigador del Astera Institute, retiró el día 27 (hora local) de su página web el libro en línea ‘Redes neuronales y aprendizaje profundo’, considerado por desarrolladores de todo el mundo una introducción al aprendizaje profundo. Lo hizo 13 años después de publicarlo de forma gratuita."
               },
               {
                 "t": "p",
-                "x": "“Durante la última semana, el Ministerio de Educación y Formación (Ministry of Education and Training, MoET) ha recibido quejas formales sobre una serie de libros de patrimonio local”, señalaron las autoridades en un breve comunicado emitido el miércoles. “Algunos de los libros contienen imágenes AI-generated que representan de forma errónea a los Héroes Nacionales. Queremos dejar claro que el ministerio no encargó, aprobó ni respaldó la serie de libros."
+                "x": "En el aviso de retirada que dejó en su página, Nielsen explicó que las empresas líderes de inteligencia artificial (AI), aun conociendo los riesgos catastróficos, “están poniendo en peligro a toda la humanidad”, y que “no quiero contribuir ni un poco a formar a las personas que ayudarán a esto”."
               },
               {
                 "t": "p",
-                "x": "“Hemos sabido que los libros fueron escritos por miembros del personal a título personal. Todos los libros donados a las escuelas se han retirado y el asunto está en revisión. Los Héroes Nacionales de Cayman Islands merecen ser representados con precisión y respeto, y nos comprometemos a garantizarlo”, decía el comunicado."
+                "x": "El libro es un manual práctico en el que se aprende escribiendo código. Desde el primer capítulo, el lector crea un programa que reconoce dígitos escritos a mano y así aprende los principios del aprendizaje profundo, con el que la AI aprende de los datos. Según Nielsen, el cofundador de OpenAI Greg Brockman y el cofundador de Anthropic Chris Olah también señalaron este libro como su punto de entrada a la AI."
               },
               {
                 "t": "p",
-                "x": "El gobierno no facilitó imágenes ni describió los libros en cuestión."
+                "x": "Nielsen, exprofesor de Física de la Universidad de Queensland (Australia), es un reconocido académico coautor de ‘Computación cuántica e información cuántica’, el manual de referencia de la computación cuántica, con más de 7만7000 citas acumuladas. Cuando escribió el libro de aprendizaje profundo en 2011~2015, preveía que la inteligencia artificial general (AGI) no llegaría hasta dentro de varias décadas. Pero concluyó que, por la competencia ‘extremadamente temeraria’ entre las empresas líderes, la AI ha avanzado mucho más rápido de lo previsto y a la humanidad le falta tiempo para prepararse."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen señaló a Anthropic: “En todas las empresas líderes se repite el patrón de asumir compromisos importantes y luego revocarlos”. En 2023, Anthropic se comprometió públicamente a detener el entrenamiento de modelos si no lograba salvaguardas acordes con la capacidad de la AI, pero en febrero de este año eliminó esa cláusula al revisar su ‘Política de Escalado Responsable’. Entonces, el cofundador Jared Kaplan explicó que no tenía sentido comprometerse a parar en solitario mientras la competencia avanzaba."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen lo criticó: “Los compromisos que Anthropic asuma en adelante deben verse como ‘teatro de seguridad’”. Sobre Dario Amodei, director ejecutivo (CEO) de Anthropic, que ha defendido que las empresas que priorizan la seguridad deben liderar el desarrollo, ironizó: “Es como alguien que vende cerillas y cree que debería ser el jefe de bomberos”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI-made 영웅 그림에\nCayman 향토책 회수",
-          "body": "Cayman 교육부가 AI 그림의 영웅 왜곡 민원에 학교에서 향토책을 뺐다.",
-          "mini_headline": "Cayman, AI-illustrated 책 회수",
+        "en": {
+          "headline": "Free deep learning textbook\npulled after 13 years",
+          "body": "Nielsen took down his 13-year-old free deep learning textbook, saying AI companies are endangering humanity.",
+          "mini_headline": "Nielsen pulls deep learning book",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "The online textbook ‘Neural Networks and Deep Learning’, which Astera Institute research fellow Michael Nielsen had made freely available for 13 years, before its removal (left), and the notice he posted after taking it down on the 27th (local time). Homepage capture"
               },
               {
                 "t": "p",
-                "x": "(CNS): 교육부(Ministry of Education)가 Cayman 국가 영웅(National Heroes)을 묘사한 AI-generated 이미지의 품질이 낮다는 이유로, 현지에서 집필·출간된 일부 책을 공립학교와 도서관에서 회수했다. 민원이 들어오자, 행사에서 지역 영웅을 게시하라는 새 요구에 맞춰 한 CIG 학교가 만들어 배포한 포스터도 월요일에 회수됐다. 이제 AI-generated 이미지에 관심이 쏠리면서 이 책들은 교육부의 최근 망신거리가 됐다."
+                "x": "Quantum physicist Michael Nielsen, a research fellow at the Astera Institute, on the 27th (local time) removed from his homepage the online textbook ‘Neural Networks and Deep Learning’, regarded by developers around the world as an introduction to deep learning. It comes 13 years after he made it freely available."
               },
               {
                 "t": "p",
-                "x": "“지난 한 주 동안 교육훈련부(Ministry of Education and Training, MoET)는 지역 유산을 다룬 책 시리즈에 대한 공식 민원을 접수했다”고 관계자들은 수요일 발표한 짧은 성명에서 밝혔다. “일부 책에는 국가 영웅을 잘못 묘사한 AI-generated 이미지가 담겨 있다. 교육부는 이 책 시리즈를 의뢰하거나 승인하거나 지지한 적이 없음을 밝힌다."
+                "x": "In the removal notice left on his homepage, Nielsen explained why he took the textbook down: leading artificial intelligence (AI) companies, though aware of catastrophic risks, are “putting all of humanity at risk,” and “I do not want to contribute even slightly to training the people who will help with this.”"
               },
               {
                 "t": "p",
-                "x": "“이 책들은 직원들이 개인 자격으로 집필한 것으로 파악했다. 학교에 기증된 책은 모두 회수했으며 사안을 검토하고 있다. Cayman Islands의 국가 영웅은 정확하고 존중받는 방식으로 표현돼야 하며, 우리는 반드시 그렇게 되도록 하겠다”고 성명은 밝혔다."
+                "x": "The book is a hands-on textbook in which readers learn by writing code. From the first chapter, readers build a program that recognizes handwritten digits, learning the principles of deep learning by which AI learns from data. According to Nielsen, OpenAI co-founder Greg Brockman and Anthropic co-founder Chris Olah have both named the book as their entry point into AI."
               },
               {
                 "t": "p",
-                "x": "정부는 이미지를 제공하지 않았고, 해당 책들이 어떤 것인지도 설명하지 않았다."
+                "x": "Nielsen, a former physics professor at the University of Queensland in Australia, is a leading scholar who co-authored ‘Quantum Computation and Quantum Information’, the standard quantum computing textbook, cited more than 7만7000 times. When he wrote the deep learning textbook in 2011~2015, he expected artificial general intelligence (AGI) to arrive only decades later. But he concluded that the ‘extremely reckless’ race among leading companies has pushed AI forward far faster than expected, leaving humanity with far too little time to prepare."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen singled out Anthropic, saying, “At every leading company, a pattern repeats of making major commitments and then reversing them.” In 2023, Anthropic publicly pledged to stop training models if it could not put in place safeguards matching AI capabilities, but in February this year it deleted that clause when it revised its ‘Responsible Scaling Policy’. At the time, co-founder Jared Kaplan explained that a pledge to stop alone while competitors pulled ahead was meaningless."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen criticized this, saying, “Anthropic’s future commitments should be seen as ‘safety theater’.” Of Anthropic chief executive officer (CEO) Dario Amodei, who has argued that safety-focused companies should lead development, he remarked, “He is like someone who sells matches while believing he should be the fire chief.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-made英雄画像で\nCaymanが郷土本を回収",
-          "body": "Cayman教育省は、AI画像が英雄を誤って描くとの苦情を受け、郷土本を学校から撤去した。",
-          "mini_headline": "Cayman、AI-illustratedの本を撤去",
+          "headline": "13年無料公開した\nディープラーニング教科書削除",
+          "body": "AI企業が人類を脅かすとして、ニールセンが13年前の無料深層学習教科書を取り下げた。",
+          "mini_headline": "ニールセン、深層学習教科書を削除",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "アステラ研究所研究員のマイケル・ニールセン氏が13年間無料公開してきたオンライン教材『ニューラルネットワークと深層学習』の削除前の画面（左）と、27日（現地時間）に教材を取り下げた後に掲載した告知文。ホームページのキャプチャ"
               },
               {
                 "t": "p",
-                "x": "（CNS）：教育省（Ministry of Education）は、Caymanの国民的英雄（National Heroes）を描いたAI-generated画像の質が低いことを理由に、地元で執筆・出版された一部の書籍を公立学校と図書館から撤去した。苦情を受け、行事で地元の英雄を掲示するよう求める新たな要請に応えてCIGの学校が作成・配布したポスターも月曜日に撤去された。AI-generated画像に注目が集まるなか、これらの書籍は同省にとって最新の失態となった。"
+                "x": "量子物理学者でアステラ研究所研究員のマイケル・ニールセン氏は27日（現地時間）、世界中の開発者に深層学習の入門書として知られるオンライン教材『ニューラルネットワークと深層学習』をホームページから削除した。無料公開から13年でのことだ。"
               },
               {
                 "t": "p",
-                "x": "「この一週間、教育訓練省（Ministry of Education and Training、MoET）は郷土の遺産を扱う書籍シリーズについて正式な苦情を受けた」と、当局者は水曜日に出した短い声明で述べた。「一部の書籍には、国民的英雄を誤って描いたAI-generated画像が含まれている。同省はこの書籍シリーズを発注、承認、推奨していないことを表明したい。"
+                "x": "ニールセン氏はホームページに残した削除の告知文で、人工知能（AI）の先導企業が破滅的なリスクを知りながら「人類全体を危険にさらしている」とし、「こうしたことに力を貸す人材を育てることに少しでも寄与したくない」と、教材を取り下げた理由を説明した。"
               },
               {
                 "t": "p",
-                "x": "「これらの書籍は職員が個人の立場で執筆したものだと把握した。学校に寄贈された書籍はすべて撤去し、本件を検討中だ。Cayman Islandsの国民的英雄は正確かつ敬意をもって表現されるべきであり、我々はそれを確実にすることに取り組む」と声明は述べた。"
+                "x": "この本はコードを自ら書きながら学ぶ実践型の教材だ。読者は第一章から手書きの数字を認識するプログラムを作りながら、AIがデータから学習する深層学習の原理を身につける。ニールセン氏によれば、OpenAI共同創業者のグレッグ・ブロックマン氏とAnthropic共同創業者のクリス・オラー氏も、この本をAIに入門したきっかけに挙げた。"
               },
               {
                 "t": "p",
-                "x": "政府は画像を提供せず、使われた書籍についても説明しなかった。"
+                "x": "オーストラリアのクイーンズランド大学で物理学教授を務めたニールセン氏は、累計被引用数が7万7000回を超える量子コンピューティングの標準教科書『量子計算と量子情報』を共著した碩学だ。2011〜2015年に深層学習の教材を書いた当時は、汎用人工知能（AGI）の登場は数十年先だと見ていた。しかし先導企業の「極めて無謀な」競争のせいでAIが予想をはるかに上回る速度で発展し、人類が備える時間が大きく不足していると診断した。"
+              },
+              {
+                "t": "p",
+                "x": "ニールセン氏は「すべての先導企業で、重大な約束を掲げては覆す行為が繰り返されている」としてAnthropicを名指しした。Anthropicは2023年、AIの性能に見合う安全措置を備えられなければモデルの訓練を止めると公言していたが、今年2月に「責任あるスケーリング方針」を改定し、この条項を削除した。当時、共同創業者のジャレッド・カプラン氏は、競合が先行する状況で自社だけが止まるという約束には意味がないと釈明した。"
+              },
+              {
+                "t": "p",
+                "x": "ニールセン氏はこれについて「Anthropicが今後示す約束は『安全劇場』と見るべきだ」と批判した。安全を重視する企業が開発を主導すべきだと主張してきたAnthropicのダリオ・アモデイ最高経営責任者（CEO）に対しては、「マッチを売りながら自分が消防署長になるべきだと信じている人のようだ」と皮肉った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cayman撤下乡土读物\n因AI-made英雄图像",
-          "body": "Cayman教育部因民众投诉AI图像歪曲英雄形象，从学校撤下了乡土读物。",
-          "mini_headline": "Cayman撤下AI-illustrated图书",
+          "headline": "免费公开13年的\n深度学习教材下架",
+          "body": "尼尔森以AI企业威胁人类为由，下架了已免费公开13年的深度学习教材。",
+          "mini_headline": "尼尔森下架深度学习教材",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "阿斯特拉研究所研究员迈克尔·尼尔森免费公开13年的在线教材《神经网络与深度学习》删除前的页面（左），以及他于27日（当地时间）下架教材后发布的公告。主页截图"
               },
               {
                 "t": "p",
-                "x": "（CNS）：教育部（Ministry of Education）以描绘Cayman国家英雄（National Heroes）的AI-generated图像质量低劣为由，从公立学校和图书馆撤下了部分本地撰写和出版的图书。在收到投诉后，一所CIG学校为满足在活动中展示本地英雄的新要求而制作并分发的海报已于周一撤下。而随着焦点转向AI-generated图像，这些图书成了该部最新的尴尬事件。"
+                "x": "量子物理学家、阿斯特拉研究所研究员迈克尔·尼尔森于27日（当地时间）从个人主页删除了被全球开发者视为深度学习入门书的在线教材《神经网络与深度学习》。此时距其免费公开已有13年。"
               },
               {
                 "t": "p",
-                "x": "“过去一周，教育与培训部（Ministry of Education and Training，MoET）收到了关于一套本地遗产系列图书的正式投诉，”官员在周三发布的简短声明中表示。“部分图书包含歪曲国家英雄形象的AI-generated图像。我们在此声明，该部并未委托、批准或认可这套系列图书。"
+                "x": "尼尔森在主页留下的删除公告中解释下架原因称，人工智能（AI）领先企业明知存在灾难性风险，却仍在“让全人类陷入危险”，“我不想为培养助力此事的人才做出哪怕一点贡献”。"
               },
               {
                 "t": "p",
-                "x": "“我们了解到，这些图书是工作人员以个人身份撰写的。所有捐赠给学校的图书均已撤下，此事正在审查中。Cayman Islands的国家英雄理应得到准确而尊重的呈现，我们致力于确保做到这一点，”声明写道。"
+                "x": "这是一本边写代码边学习的实践型教材。读者从第一章起就动手编写识别手写数字的程序，借此掌握AI从数据中学习的深度学习原理。据尼尔森介绍，OpenAI联合创始人格雷格·布罗克曼和Anthropic联合创始人克里斯·奥拉也都把这本书视为自己踏入AI领域的契机。"
               },
               {
                 "t": "p",
-                "x": "政府没有提供相关图像，也未说明所涉图书的情况。"
+                "x": "尼尔森曾任澳大利亚昆士兰大学物理系教授，是累计被引用超过7万7000次的量子计算标准教材《量子计算与量子信息》的合著者。他在2011~2015年撰写深度学习教材时，还预计通用人工智能（AGI）要几十年后才会出现。但他判断，由于领先企业之间“极度鲁莽”的竞争，AI的发展速度远超预期，人类用来准备的时间已严重不足。"
+              },
+              {
+                "t": "p",
+                "x": "尼尔森表示“所有领先企业都在反复做出重大承诺后又推翻”，并点名Anthropic。Anthropic曾在2023年公开表示，如果无法配备与AI能力相称的安全措施，就会停止训练模型，但今年2月修订“负责任扩展政策”时删除了这一条款。当时联合创始人贾里德·卡普兰解释称，在竞争对手领先的情况下，独自停下的承诺毫无意义。"
+              },
+              {
+                "t": "p",
+                "x": "尼尔森就此批评说：“Anthropic今后作出的承诺应被视为‘安全表演’。”对于一直主张应由重视安全的企业主导开发的Anthropic首席执行官（CEO）达里奥·阿莫代伊，他讽刺道：“就像一个一边卖火柴、一边认为自己应该当消防局长的人。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cayman retira libros locales\npor imágenes AI-made de héroes",
-          "body": "Cayman retiró de las escuelas libros de patrimonio tras quejas de que sus imágenes AI deforman a los héroes.",
-          "mini_headline": "Cayman retira libros AI-illustrated",
+          "headline": "Nielsen retira tras 13 años\nsu libro de aprendizaje profundo",
+          "body": "Nielsen retiró su manual gratuito de 13 años y acusó a las empresas de AI de amenazar a la humanidad.",
+          "mini_headline": "Nielsen retira su manual de deep learning",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://caymannewsservice.com/wp-content/uploads/2022/05/Miss-Sybil-on-Heroes-Day-2015.jpg"
+                "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+                "cap": "Pantalla del libro en línea ‘Redes neuronales y aprendizaje profundo’, que Michael Nielsen, investigador del Astera Institute, ofreció gratis durante 13 años, antes de su retirada (izquierda), y el aviso que publicó tras retirarlo el día 27 (hora local). Captura de su página web"
               },
               {
                 "t": "p",
-                "x": "(CNS): El Ministerio de Educación (Ministry of Education) ha retirado de las escuelas y bibliotecas públicas algunos libros escritos y publicados localmente por la mala calidad de las imágenes AI-generated que representan a los Héroes Nacionales (National Heroes) de Cayman. En respuesta a las quejas, el lunes se retiró un cartel creado y distribuido por una escuela del CIG para cumplir con las nuevas exigencias de exhibir a los héroes locales en los actos. Pero, con la atención puesta ahora en las imágenes AI-generated, los libros se han convertido en el último bochorno para el ministerio."
+                "x": "El físico cuántico Michael Nielsen, investigador del Astera Institute, retiró el día 27 (hora local) de su página web el libro en línea ‘Redes neuronales y aprendizaje profundo’, considerado por desarrolladores de todo el mundo una introducción al aprendizaje profundo. Lo hizo 13 años después de publicarlo de forma gratuita."
               },
               {
                 "t": "p",
-                "x": "“Durante la última semana, el Ministerio de Educación y Formación (Ministry of Education and Training, MoET) ha recibido quejas formales sobre una serie de libros de patrimonio local”, señalaron las autoridades en un breve comunicado emitido el miércoles. “Algunos de los libros contienen imágenes AI-generated que representan de forma errónea a los Héroes Nacionales. Queremos dejar claro que el ministerio no encargó, aprobó ni respaldó la serie de libros."
+                "x": "En el aviso de retirada que dejó en su página, Nielsen explicó que las empresas líderes de inteligencia artificial (AI), aun conociendo los riesgos catastróficos, “están poniendo en peligro a toda la humanidad”, y que “no quiero contribuir ni un poco a formar a las personas que ayudarán a esto”."
               },
               {
                 "t": "p",
-                "x": "“Hemos sabido que los libros fueron escritos por miembros del personal a título personal. Todos los libros donados a las escuelas se han retirado y el asunto está en revisión. Los Héroes Nacionales de Cayman Islands merecen ser representados con precisión y respeto, y nos comprometemos a garantizarlo”, decía el comunicado."
+                "x": "El libro es un manual práctico en el que se aprende escribiendo código. Desde el primer capítulo, el lector crea un programa que reconoce dígitos escritos a mano y así aprende los principios del aprendizaje profundo, con el que la AI aprende de los datos. Según Nielsen, el cofundador de OpenAI Greg Brockman y el cofundador de Anthropic Chris Olah también señalaron este libro como su punto de entrada a la AI."
               },
               {
                 "t": "p",
-                "x": "El gobierno no facilitó imágenes ni describió los libros en cuestión."
+                "x": "Nielsen, exprofesor de Física de la Universidad de Queensland (Australia), es un reconocido académico coautor de ‘Computación cuántica e información cuántica’, el manual de referencia de la computación cuántica, con más de 7만7000 citas acumuladas. Cuando escribió el libro de aprendizaje profundo en 2011~2015, preveía que la inteligencia artificial general (AGI) no llegaría hasta dentro de varias décadas. Pero concluyó que, por la competencia ‘extremadamente temeraria’ entre las empresas líderes, la AI ha avanzado mucho más rápido de lo previsto y a la humanidad le falta tiempo para prepararse."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen señaló a Anthropic: “En todas las empresas líderes se repite el patrón de asumir compromisos importantes y luego revocarlos”. En 2023, Anthropic se comprometió públicamente a detener el entrenamiento de modelos si no lograba salvaguardas acordes con la capacidad de la AI, pero en febrero de este año eliminó esa cláusula al revisar su ‘Política de Escalado Responsable’. Entonces, el cofundador Jared Kaplan explicó que no tenía sentido comprometerse a parar en solitario mientras la competencia avanzaba."
+              },
+              {
+                "t": "p",
+                "x": "Nielsen lo criticó: “Los compromisos que Anthropic asuma en adelante deben verse como ‘teatro de seguridad’”. Sobre Dario Amodei, director ejecutivo (CEO) de Anthropic, que ha defendido que las empresas que priorizan la seguridad deben liderar el desarrollo, ironizó: “Es como alguien que vende cerillas y cree que debería ser el jefe de bomberos”."
               }
             ]
           }
@@ -637,123 +405,531 @@
       }
     },
     {
-      "id": "mcavoy-audio-award-ai",
+      "id": "knuth-taocp-errata-pause",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "James McAvoy\nAI 내레이션 거부 촉구",
-      "body": "Recall 낭독으로 수상한 McAvoy가 오디오 업계에 AI를 거부하자고 했다.",
-      "mini_headline": "McAvoy, 오디오는 사람의 몫",
+      "headline": "Knuth 오류 제보 중단\nAI-aided 제보 쇄도",
+      "body": "AI 도움을 받은 제보가 감당 못 할 만큼 늘자 Knuth가 접수를 멈췄다.",
+      "mini_headline": "Knuth, 오류 제보 중단",
       "tool": "Books",
-      "source": "The Bookseller",
-      "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
+      "accent": "#0070f3",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+          },
+          {
+            "t": "p",
+            "x": "『The Art of Computer Programming』을 쓰고 TeX 조판 시스템을 만든 Stanford University(스탠퍼드대) 컴퓨터과학자 도널드 커누스(Donald Knuth)가 자기 책의 새 오류 제보를 더는 검토하지 않기로 했다. AI-assisted(AI 지원) 제보가 그가 확인하는 속도보다 빨리 쌓였다."
+          },
+          {
+            "t": "p",
+            "x": "“쉰 해 넘게 저는 제 책의 오류를 알려 주는 독자들의 제보를 반겨 왔습니다”라고 Knuth는 Stanford 웹사이트에 올린 ‘Moratorium’이라는 제목의 공지에 썼다. 하지만 “LLMs의 부상으로 독자들의 생산성이 크게 높아져” “이제 쓸 수 있는 시간은 영보다 적다”고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "무작위로 표본을 뽑아 보니 “최근 몇 주간 제보된 오류의 대다수는” 이미 들어온 오류의 “반복”이었다. 그는 해당 책의 알려진 오류 목록 갱신판을 올리기 전까지는 “2026년 11월 25일 이후 접수된 오류 제보는 볼 수 없다”고 밝혔다. 11월 28일 현재 제보를 받는 책 목록은 비어 있다. Knuth는 곧 책을 추가하길 바란다고 했다."
+          },
+          {
+            "t": "p",
+            "x": "Knuth는 수십 년 동안 자기 책의 오류를 처음 찾은 사람에게 그가 ‘한 헥사데시멀 달러(one hexadecimal dollar)’라고 부르는 $2.56를 지급해 왔다. curl 프로젝트는 저품질 AI-generated(AI 생성) 보고서가 쌓이자 2026년 1월 31일 버그 바운티 프로그램을 끝냈다. Knuth 쪽은 사정이 다르다. 제보 대부분이 실제 오류를 중복해 알린 것이고, 그가 문제 삼는 건 양이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Knuth pauses error reports\nas AI-aided submissions pile up",
+          "body": "Knuth has paused error reports for The Art of Computer Programming, saying AI brought more than he can handle.",
+          "mini_headline": "Knuth pauses error reports",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Donald Knuth, the Stanford University computer scientist who wrote The Art of Computer Programming and created the TeX typesetting system, has stopped reviewing new error reports on his books because AI-assisted submissions have outrun his ability to check them."
+              },
+              {
+                "t": "p",
+                "x": "\"For more than fifty years I've been welcoming reports from readers of errors in my books,\" Knuth wrote in a notice titled \"Moratorium\" on his Stanford website, but \"the rise of LLMs has increased the productivity of my readers so greatly\" that \"the amount of available time is now less than zero.\""
+              },
+              {
+                "t": "p",
+                "x": "Random sampling indicated that \"the vast majority of errors that have been reported in recent weeks are repeats\" of errors already submitted. He \"shall not be able to look at any error reports submitted after 25 November, 2026\" until he has posted an updated list of known errors for the book in question. The list of books accepting reports was empty on Nov. 28; Knuth hopes to add titles soon."
+              },
+              {
+                "t": "p",
+                "x": "Knuth has for decades paid $2.56, which he calls one hexadecimal dollar, to the first finder of each error in his books. The curl project ended its bug bounty program on Jan. 31, 2026, after low-quality AI-generated reports piled up; Knuth's case differs in that the reports are mostly duplicates of real errors — the problem he cites is volume."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Knuth 오류 제보 중단\nAI-aided 제보 쇄도",
+          "body": "AI 도움을 받은 제보가 감당 못 할 만큼 늘자 Knuth가 접수를 멈췄다.",
+          "mini_headline": "Knuth, 오류 제보 중단",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "『The Art of Computer Programming』을 쓰고 TeX 조판 시스템을 만든 Stanford University(스탠퍼드대) 컴퓨터과학자 도널드 커누스(Donald Knuth)가 자기 책의 새 오류 제보를 더는 검토하지 않기로 했다. AI-assisted(AI 지원) 제보가 그가 확인하는 속도보다 빨리 쌓였다."
+              },
+              {
+                "t": "p",
+                "x": "“쉰 해 넘게 저는 제 책의 오류를 알려 주는 독자들의 제보를 반겨 왔습니다”라고 Knuth는 Stanford 웹사이트에 올린 ‘Moratorium’이라는 제목의 공지에 썼다. 하지만 “LLMs의 부상으로 독자들의 생산성이 크게 높아져” “이제 쓸 수 있는 시간은 영보다 적다”고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "무작위로 표본을 뽑아 보니 “최근 몇 주간 제보된 오류의 대다수는” 이미 들어온 오류의 “반복”이었다. 그는 해당 책의 알려진 오류 목록 갱신판을 올리기 전까지는 “2026년 11월 25일 이후 접수된 오류 제보는 볼 수 없다”고 밝혔다. 11월 28일 현재 제보를 받는 책 목록은 비어 있다. Knuth는 곧 책을 추가하길 바란다고 했다."
+              },
+              {
+                "t": "p",
+                "x": "Knuth는 수십 년 동안 자기 책의 오류를 처음 찾은 사람에게 그가 ‘한 헥사데시멀 달러(one hexadecimal dollar)’라고 부르는 $2.56를 지급해 왔다. curl 프로젝트는 저품질 AI-generated(AI 생성) 보고서가 쌓이자 2026년 1월 31일 버그 바운티 프로그램을 끝냈다. Knuth 쪽은 사정이 다르다. 제보 대부분이 실제 오류를 중복해 알린 것이고, 그가 문제 삼는 건 양이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Knuth、誤り報告を停止\nAI-aidedの投稿急増",
+          "body": "Knuthは、AIで手に負えない量が届いたとして著書の誤り報告受付を止めた。",
+          "mini_headline": "Knuth、誤り報告の受付を停止",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "『The Art of Computer Programming』を著し、TeX組版システムを生み出したStanford University（スタンフォード大学）の計算機科学者Donald Knuth（ドナルド・クヌース）は、著書に関する新たな誤り報告の確認をやめた。AI-assisted（AI支援）の投稿が、確認できる能力を上回ったためだ。"
+              },
+              {
+                "t": "p",
+                "x": "「五十年以上にわたり、私は著書の誤りを知らせる読者からの報告を歓迎してきた」。KnuthはStanfordのウェブサイトに「Moratorium」と題した告知を掲載し、そう書いた。しかし「LLMsの台頭で読者の生産性があまりに大きく高まった」ため、「使える時間はいまやゼロを下回っている」という。"
+              },
+              {
+                "t": "p",
+                "x": "無作為抽出によれば、「ここ数週間に報告された誤りの大多数は」既に提出された誤りの「繰り返し」だった。Knuthは該当書籍の既知の誤りの更新リストを公開するまで、「2026年11月25日以降に提出された誤り報告には目を通せない」とした。11月28日時点で報告を受け付ける書籍のリストは空で、Knuthは近く書籍を追加したい考えだ。"
+              },
+              {
+                "t": "p",
+                "x": "Knuthは数十年にわたり、著書の各誤りの最初の発見者に、本人が「十六進数で一ドル」と呼ぶ$2.56を支払ってきた。curlプロジェクトは低品質なAI-generated（AI生成）報告が積み重なったことを受け、2026年1月31日にバグ報奨金プログラムを終了した。Knuthのケースは、報告の大半が本物の誤りの重複である点で異なる。彼が挙げる問題は量だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Knuth暂停接收勘误\nAI-aided投稿激增",
+          "body": "Knuth暂停接收著作勘误报告，称AI带来的报告量已超出他的处理能力。",
+          "mini_headline": "Knuth暂停接收勘误报告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "斯坦福大学（Stanford University）计算机科学家Donald Knuth（高德纳）著有《The Art of Computer Programming》，并创造了TeX排版系统。由于AI-assisted（AI辅助）投稿已超出他的核查能力，他已停止审阅关于其著作的新勘误报告。"
+              },
+              {
+                "t": "p",
+                "x": "Knuth在其Stanford网站上一则题为“Moratorium”的公告中写道：“五十多年来，我一直欢迎读者报告我书中的错误。”但“LLMs的兴起极大提高了读者的生产力”，以至于“可用时间如今已少于零”。"
+              },
+              {
+                "t": "p",
+                "x": "随机抽样显示，“近几周报告的错误绝大多数”是已提交错误的“重复”。在发布相关书籍已知错误的更新清单之前，他“将无法查看2026年11月25日之后提交的任何错误报告”。截至11月28日，接受报告的书目清单为空；Knuth希望尽快加入书目。"
+              },
+              {
+                "t": "p",
+                "x": "数十年来，Knuth一直向每处错误的首位发现者支付$2.56，他称之为“一个十六进制美元”。curl项目在低质量AI-generated（AI生成）报告堆积后，于2026年1月31日终止了漏洞赏金计划；Knuth的情况不同之处在于，这些报告大多是真实错误的重复——他指出的问题在于数量。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Knuth deja de revisar erratas\nante envíos AI-aided en aumento",
+          "body": "Knuth dejó de aceptar erratas de The Art of Computer Programming: la AI le envía más de lo que puede revisar.",
+          "mini_headline": "Knuth suspende los avisos de erratas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Donald Knuth, el informático de la Stanford University que escribió The Art of Computer Programming y creó el sistema de composición tipográfica TeX, dejó de revisar los nuevos avisos de errores de sus libros porque los envíos AI-assisted (asistidos por AI) superaron su capacidad de comprobarlos."
+              },
+              {
+                "t": "p",
+                "x": "“Durante más de cincuenta años he recibido con gusto los avisos de los lectores sobre errores en mis libros”, escribió Knuth en un aviso titulado “Moratorium” en su web de Stanford, pero “el auge de los LLMs ha aumentado tanto la productividad de mis lectores” que “el tiempo disponible es ahora menor que cero”."
+              },
+              {
+                "t": "p",
+                "x": "Un muestreo aleatorio indicó que “la gran mayoría de los errores comunicados en las últimas semanas son repeticiones” de errores ya enviados. Knuth “no podrá examinar ningún aviso de error enviado después del 25 de noviembre de 2026” hasta que publique una lista actualizada de erratas conocidas del libro correspondiente. La lista de libros que aceptan avisos estaba vacía el 28 de noviembre; Knuth espera añadir títulos pronto."
+              },
+              {
+                "t": "p",
+                "x": "Durante décadas, Knuth ha pagado $2.56, lo que él llama un dólar hexadecimal, a la primera persona que encuentra cada error en sus libros. El proyecto curl cerró su programa de recompensas por fallos el 31 de enero de 2026, tras acumularse informes AI-generated de baja calidad; el caso de Knuth es distinto porque los avisos son en su mayoría duplicados de errores reales: el problema que señala es el volumen."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Knuth 오류 제보 중단\nAI-aided 제보 쇄도",
+          "body": "Knuth가 AI로 감당 못 할 만큼 제보가 늘자 저서 오류 제보 접수를 멈췄다.",
+          "mini_headline": "Knuth, 오류 제보 중단",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "『The Art of Computer Programming』을 쓰고 TeX 조판 시스템을 만든 Stanford University(스탠퍼드대) 컴퓨터과학자 도널드 커누스(Donald Knuth)가 자기 책에 대한 새 오류 제보 검토를 멈췄다. AI-assisted(AI 지원) 제보가 그가 확인할 수 있는 속도를 앞질렀기 때문이다."
+              },
+              {
+                "t": "p",
+                "x": "“쉰 해 넘게 저는 제 책의 오류를 알려 주는 독자들의 제보를 반겨 왔습니다”라고 Knuth는 Stanford 웹사이트에 올린 ‘Moratorium’이라는 제목의 공지에 썼다. 그러나 “LLMs의 부상으로 독자들의 생산성이 크게 높아져” “이제 쓸 수 있는 시간은 영보다 적다”고 했다."
+              },
+              {
+                "t": "p",
+                "x": "무작위 표본 조사 결과 “최근 몇 주간 제보된 오류의 대다수는” 이미 접수된 오류의 “반복”이었다. 그는 해당 책의 알려진 오류 목록 갱신판을 올리기 전까지는 “2026년 11월 25일 이후 접수된 오류 제보는 볼 수 없다”고 밝혔다. 제보를 받는 책 목록은 11월 28일 기준 비어 있었고, Knuth는 곧 책을 추가하기를 바란다."
+              },
+              {
+                "t": "p",
+                "x": "Knuth는 수십 년 동안 자기 책의 오류를 처음 찾은 사람에게 그가 ‘한 헥사데시멀 달러(one hexadecimal dollar)’라고 부르는 $2.56를 지급해 왔다. curl 프로젝트는 저품질 AI-generated(AI 생성) 보고서가 쌓이자 2026년 1월 31일 버그 바운티 프로그램을 끝냈다. Knuth의 경우는 제보 대부분이 실제 오류의 중복이라는 점에서 다르다. 그가 문제로 꼽는 것은 양이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Knuth、誤り報告を停止\nAI-aidedの投稿急増",
+          "body": "Knuthは、AIで手に負えない量が届いたとして著書の誤り報告受付を止めた。",
+          "mini_headline": "Knuth、誤り報告の受付を停止",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "『The Art of Computer Programming』を著し、TeX組版システムを生み出したStanford University（スタンフォード大学）の計算機科学者Donald Knuth（ドナルド・クヌース）は、著書に関する新たな誤り報告の確認をやめた。AI-assisted（AI支援）の投稿が、確認できる能力を上回ったためだ。"
+              },
+              {
+                "t": "p",
+                "x": "「五十年以上にわたり、私は著書の誤りを知らせる読者からの報告を歓迎してきた」。KnuthはStanfordのウェブサイトに「Moratorium」と題した告知を掲載し、そう書いた。しかし「LLMsの台頭で読者の生産性があまりに大きく高まった」ため、「使える時間はいまやゼロを下回っている」という。"
+              },
+              {
+                "t": "p",
+                "x": "無作為抽出によれば、「ここ数週間に報告された誤りの大多数は」既に提出された誤りの「繰り返し」だった。Knuthは該当書籍の既知の誤りの更新リストを公開するまで、「2026年11月25日以降に提出された誤り報告には目を通せない」とした。11月28日時点で報告を受け付ける書籍のリストは空で、Knuthは近く書籍を追加したい考えだ。"
+              },
+              {
+                "t": "p",
+                "x": "Knuthは数十年にわたり、著書の各誤りの最初の発見者に、本人が「十六進数で一ドル」と呼ぶ$2.56を支払ってきた。curlプロジェクトは低品質なAI-generated（AI生成）報告が積み重なったことを受け、2026年1月31日にバグ報奨金プログラムを終了した。Knuthのケースは、報告の大半が本物の誤りの重複である点で異なる。彼が挙げる問題は量だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Knuth暂停接收勘误\nAI-aided投稿激增",
+          "body": "Knuth暂停接收著作勘误报告，称AI带来的报告量已超出他的处理能力。",
+          "mini_headline": "Knuth暂停接收勘误报告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "斯坦福大学（Stanford University）计算机科学家Donald Knuth（高德纳）著有《The Art of Computer Programming》，并创造了TeX排版系统。由于AI-assisted（AI辅助）投稿已超出他的核查能力，他已停止审阅关于其著作的新勘误报告。"
+              },
+              {
+                "t": "p",
+                "x": "Knuth在其Stanford网站上一则题为“Moratorium”的公告中写道：“五十多年来，我一直欢迎读者报告我书中的错误。”但“LLMs的兴起极大提高了读者的生产力”，以至于“可用时间如今已少于零”。"
+              },
+              {
+                "t": "p",
+                "x": "随机抽样显示，“近几周报告的错误绝大多数”是已提交错误的“重复”。在发布相关书籍已知错误的更新清单之前，他“将无法查看2026年11月25日之后提交的任何错误报告”。截至11月28日，接受报告的书目清单为空；Knuth希望尽快加入书目。"
+              },
+              {
+                "t": "p",
+                "x": "数十年来，Knuth一直向每处错误的首位发现者支付$2.56，他称之为“一个十六进制美元”。curl项目在低质量AI-generated（AI生成）报告堆积后，于2026年1月31日终止了漏洞赏金计划；Knuth的情况不同之处在于，这些报告大多是真实错误的重复——他指出的问题在于数量。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Knuth deja de revisar erratas\nante envíos AI-aided en aumento",
+          "body": "Knuth dejó de aceptar erratas de The Art of Computer Programming: la AI le envía más de lo que puede revisar.",
+          "mini_headline": "Knuth suspende los avisos de erratas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Donald Knuth, el informático de la Stanford University que escribió The Art of Computer Programming y creó el sistema de composición tipográfica TeX, dejó de revisar los nuevos avisos de errores de sus libros porque los envíos AI-assisted (asistidos por AI) superaron su capacidad de comprobarlos."
+              },
+              {
+                "t": "p",
+                "x": "“Durante más de cincuenta años he recibido con gusto los avisos de los lectores sobre errores en mis libros”, escribió Knuth en un aviso titulado “Moratorium” en su web de Stanford, pero “el auge de los LLMs ha aumentado tanto la productividad de mis lectores” que “el tiempo disponible es ahora menor que cero”."
+              },
+              {
+                "t": "p",
+                "x": "Un muestreo aleatorio indicó que “la gran mayoría de los errores comunicados en las últimas semanas son repeticiones” de errores ya enviados. Knuth “no podrá examinar ningún aviso de error enviado después del 25 de noviembre de 2026” hasta que publique una lista actualizada de erratas conocidas del libro correspondiente. La lista de libros que aceptan avisos estaba vacía el 28 de noviembre; Knuth espera añadir títulos pronto."
+              },
+              {
+                "t": "p",
+                "x": "Durante décadas, Knuth ha pagado $2.56, lo que él llama un dólar hexadecimal, a la primera persona que encuentra cada error en sus libros. El proyecto curl cerró su programa de recompensas por fallos el 31 de enero de 2026, tras acumularse informes AI-generated de baja calidad; el caso de Knuth es distinto porque los avisos son en su mayoría duplicados de errores reales: el problema que señala es el volumen."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "gigachat-gogol-dead-souls",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "러시아 AI가 쓴\nGogol이 불태운 원고",
+      "body": "Sber GigaChat의 죽은 혼 속편, 일부 독자는 반겼지만 평단은 냉담했다.",
+      "mini_headline": "AI가 완성한 Gogol의 Dead Souls",
+      "tool": "Books",
+      "source": "Taipei Times (Reuters)",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554",
       "accent": "#7928ca",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "소설 『죽은 혼(Dead Souls)』을 끝내지 못한 작가 니콜라이 고골(Nikolai Gogol)은 신경쇠약에 시달리다 1852년 세상을 떠나기 불과 며칠 전 원고 일부를 불 속에 던졌다. 그렇게 타 버린 둘째 권을 이번에 러시아의 한 인공지능(AI) 모델이 나름대로 다시 써냈다. AI가 대문호의 정신과 문체를 담아낼 수 있는지 시험해 본 대담한 실험이다."
+          },
+          {
             "t": "img",
-            "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-            "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+            "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+            "cap": "10월 28일 모스크바의 한 서점에서 열린 발표회 겸 출간 행사에 『죽은 혼: 부활(Dead Souls: Revival)』이 진열돼 있다."
           },
           {
             "t": "p",
-            "x": "배우 James McAvoy가 오디오 업계에 AI를 거부하고 “keep it human(사람의 것으로 지키자)”을 실천하자고 촉구했다. 그는 JD Kirk의 Recall(Audible Originals)을 낭독해 2026 British Audio Award 최우수 연기상(Best Performance: Narrator)을 받았다. 오디오에 AI를 쓰는 일은 “칼로리 없는 음식”이라고 했다."
+            "x": "일부 독자는 새 책 『죽은 혼: 부활(Dead Souls: Revival)』에 끌렸지만 비평가들은 냉담했다. Sber가 개발한 AI 모델 GigaChat이 맡은 이 프로젝트에는 언어학자와 엔지니어, 역사학자가 함께 참여했다. 책임자 블라디슬라프 오트로셴코(Vladislav Otroshenko)에 따르면 기계가 그럴듯한 문체를 익히기까지 넉 달쯤 걸렸다."
+          },
+          {
+            "t": "p",
+            "x": "“베스트셀러다... 독자들이 정말로 관심을 보인다”고 그는 말했다."
+          },
+          {
+            "t": "p",
+            "x": "출간 행사에 온 모스크바 시민 이고르(Igor)는 원작의 정신에 정말 충실한 느낌이었다고 했다. 모스크바 고골 박물관을 찾은 라리사(Larisa)는 AI가 잃어버린 것을 제대로 담아낼 방법은 없다며 “나를 움직이지 못할 것이고 읽고 싶지도 않다”고 했다."
+          },
+          {
+            "t": "p",
+            "x": "고골 전문가 아르툠 니키틴(Artyom Nikitin)의 지적은 이렇다. “작가의 언어와 문체, 줄거리를 안다 해도 그것이 작가가 다음에 무엇을 쓸지 알려주지는 않는다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "James McAvoy urges audio\nto reject AI narration",
-          "body": "After winning a British Audio Award for narrating Recall, James McAvoy urged the industry to reject AI in audio.",
-          "mini_headline": "McAvoy: keep audio human",
+          "headline": "Russian AI writes the Gogol\nvolume the author burned",
+          "body": "Sber's GigaChat wrote its own second volume of Dead Souls, which caught some readers' imagination but left critics cold.",
+          "mini_headline": "AI completes Gogol's Dead Souls",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Unable to complete his novel Dead Souls, the writer Nikolai Gogol suffered a breakdown and threw part of his manuscript into the fire only days before he died in 1852. Now a Russian artificial intelligence (AI) model has created its own version of the second volume that Gogol burnt, in a bold experiment to test whether AI can capture the spirit and style of a great author."
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "Copies of Dead Souls: Revival are displayed during a presentation and book launch at a bookstore in Moscow on Oct. 28."
               },
               {
                 "t": "p",
-                "x": "Actor, and winner of the 2026 British Audio Award for Best Performance: Narrator for his work on JD Kirk’s Recall (Audible Originals), James McAvoy has called for the industry to reject the use of AI in audio and “keep it human”, describing using AI for audio as “food without calories”."
+                "x": "The new book, Dead Souls: Revival, has caught the imagination of some readers while leaving critics cold. Linguists, engineers and historians were all involved in the project by GigaChat, an AI model developed by banking and tech conglomerate Sber. The person in charge, Vladislav Otroshenko, said it had taken about four months for the machine to develop a plausible literary style."
+              },
+              {
+                "t": "p",
+                "x": "“It is a bestseller... Readers are genuinely interested in it,” he said."
+              },
+              {
+                "t": "p",
+                "x": "Igor, a Muscovite who attended the book launch, said it really felt true to the spirit of the original. Larisa, a visitor to the Gogol Museum in Moscow, said there was no way for AI to successfully capture what was lost: “It will not move me and I don’t even want to read it.”"
+              },
+              {
+                "t": "p",
+                "x": "Gogol expert Artyom Nikitin said: “Even if we know the author’s language, style and plot lines, that does not point us to what they will write next.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "James McAvoy\nAI 내레이션 거부 촉구",
-          "body": "Recall 낭독으로 수상한 McAvoy가 오디오 업계에 AI를 거부하자고 했다.",
-          "mini_headline": "McAvoy, 오디오는 사람의 몫",
+          "headline": "러시아 AI가 쓴\nGogol이 불태운 원고",
+          "body": "Sber GigaChat의 죽은 혼 속편, 일부 독자는 반겼지만 평단은 냉담했다.",
+          "mini_headline": "AI가 완성한 Gogol의 Dead Souls",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "소설 『죽은 혼(Dead Souls)』을 끝내지 못한 작가 니콜라이 고골(Nikolai Gogol)은 신경쇠약에 시달리다 1852년 세상을 떠나기 불과 며칠 전 원고 일부를 불 속에 던졌다. 그렇게 타 버린 둘째 권을 이번에 러시아의 한 인공지능(AI) 모델이 나름대로 다시 써냈다. AI가 대문호의 정신과 문체를 담아낼 수 있는지 시험해 본 대담한 실험이다."
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10월 28일 모스크바의 한 서점에서 열린 발표회 겸 출간 행사에 『죽은 혼: 부활(Dead Souls: Revival)』이 진열돼 있다."
               },
               {
                 "t": "p",
-                "x": "배우 James McAvoy가 오디오 업계에 AI를 거부하고 “keep it human(사람의 것으로 지키자)”을 실천하자고 촉구했다. 그는 JD Kirk의 Recall(Audible Originals)을 낭독해 2026 British Audio Award 최우수 연기상(Best Performance: Narrator)을 받았다. 오디오에 AI를 쓰는 일은 “칼로리 없는 음식”이라고 했다."
+                "x": "일부 독자는 새 책 『죽은 혼: 부활(Dead Souls: Revival)』에 끌렸지만 비평가들은 냉담했다. Sber가 개발한 AI 모델 GigaChat이 맡은 이 프로젝트에는 언어학자와 엔지니어, 역사학자가 함께 참여했다. 책임자 블라디슬라프 오트로셴코(Vladislav Otroshenko)에 따르면 기계가 그럴듯한 문체를 익히기까지 넉 달쯤 걸렸다."
+              },
+              {
+                "t": "p",
+                "x": "“베스트셀러다... 독자들이 정말로 관심을 보인다”고 그는 말했다."
+              },
+              {
+                "t": "p",
+                "x": "출간 행사에 온 모스크바 시민 이고르(Igor)는 원작의 정신에 정말 충실한 느낌이었다고 했다. 모스크바 고골 박물관을 찾은 라리사(Larisa)는 AI가 잃어버린 것을 제대로 담아낼 방법은 없다며 “나를 움직이지 못할 것이고 읽고 싶지도 않다”고 했다."
+              },
+              {
+                "t": "p",
+                "x": "고골 전문가 아르툠 니키틴(Artyom Nikitin)의 지적은 이렇다. “작가의 언어와 문체, 줄거리를 안다 해도 그것이 작가가 다음에 무엇을 쓸지 알려주지는 않는다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "James McAvoy、\nAI朗読の拒否を訴え",
-          "body": "Recallの朗読で受賞したMcAvoyが、オーディオでのAI拒否を業界に訴えた。",
-          "mini_headline": "McAvoy「オーディオは人間の手で」",
+          "headline": "ロシアのAIが書く\nGogolが焼いた続編",
+          "body": "SberのGigaChatが『死せる魂』の続編を書き、一部読者は惹かれたが批評家は冷淡だ。",
+          "mini_headline": "AIがGogolの『死せる魂』を完成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "小説『死せる魂（Dead Souls）』を完成できなかった作家ニコライ・ゴーゴリ（Nikolai Gogol）は神経衰弱に陥り、1852年に亡くなるわずか数日前、原稿の一部を火に投じた。いま、ロシアの人工知能（AI）モデルが、ゴーゴリが焼いた第二巻の独自版を生み出した。AIが偉大な作家の精神と文体を捉えられるかを試す大胆な実験だ。"
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10月28日、モスクワの書店で開かれた発表会と出版記念イベントで並べられた『死せる魂：復活（Dead Souls: Revival）』。"
               },
               {
                 "t": "p",
-                "x": "俳優で、JD KirkのRecall（Audible Originals）の朗読により2026 British Audio AwardのBest Performance: Narrator部門を受賞したJames McAvoyは、業界に対しオーディオでのAI使用を拒否し「keep it human（人間の手に）」と呼びかけ、オーディオにAIを使うことを「カロリーのない食べ物」と表現した。"
+                "x": "新刊『死せる魂：復活（Dead Souls: Revival）』は一部の読者の想像力をかき立てる一方、批評家の反応は冷ややかだ。銀行・テクノロジー複合企業Sberが開発したAIモデルGigaChatによるこのプロジェクトには、言語学者、エンジニア、歴史家が参加した。責任者のウラジスラフ・オトロシェンコ（Vladislav Otroshenko）氏は、機械がもっともらしい文体を身につけるまでに約四か月かかったと語った。"
+              },
+              {
+                "t": "p",
+                "x": "「ベストセラーだ……読者は本当に関心を持っている」と同氏は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "出版記念イベントに参加したモスクワ市民のイーゴリ（Igor）さんは、原作の精神に本当に忠実だと感じたと話した。モスクワのゴーゴリ博物館を訪れたラリサ（Larisa）さんは、失われたものをAIがうまく捉える方法はないとし、「心は動かされないだろうし、読みたいとも思わない」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "ゴーゴリ研究者のアルチョム・ニキーチン（Artyom Nikitin）氏は「作家の言語や文体、筋書きを知っていても、それは作家が次に何を書くかを示してはくれない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "James McAvoy\n呼吁音频业拒绝AI朗读",
-          "body": "凭Recall朗读获British Audio Award的McAvoy呼吁业界拒绝AI。",
-          "mini_headline": "McAvoy：让音频保持人的本色",
+          "headline": "俄罗斯AI续写\nGogol焚毁的那一卷",
+          "body": "Sber的GigaChat写出《死魂灵》第二卷，吸引部分读者，评论界却反应冷淡。",
+          "mini_headline": "AI续写Gogol《死魂灵》",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "作家尼古拉·果戈理（Nikolai Gogol）未能完成小说《死魂灵》（Dead Souls），精神崩溃，在1852年去世前仅几天将部分手稿投入火中。如今，一个俄罗斯人工智能（AI）模型创作了果戈理所焚毁的第二卷的自有版本，这是一场检验AI能否捕捉伟大作家精神与风格的大胆实验。"
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10月28日，在莫斯科一家书店举行的发布会暨新书首发活动上展示的《死魂灵：复兴》（Dead Souls: Revival）。"
               },
               {
                 "t": "p",
-                "x": "演员James McAvoy凭借朗读JD Kirk的Recall（Audible Originals）获得2026 British Audio Award最佳表演：旁白奖（Best Performance: Narrator），他呼吁业界拒绝在音频中使用AI，做到“keep it human”（保持人的本色），并将在音频中使用AI形容为“没有卡路里的食物”。"
+                "x": "新书《死魂灵：复兴》（Dead Souls: Revival）引起了部分读者的兴趣，评论界却反应冷淡。银行与科技集团Sber开发的AI模型GigaChat推出的这一项目，有语言学家、工程师和历史学家共同参与。负责人弗拉季斯拉夫·奥特罗先科（Vladislav Otroshenko）表示，机器用了大约四个月才形成可信的文学风格。"
+              },
+              {
+                "t": "p",
+                "x": "“这是一本畅销书……读者真的很感兴趣。”他说。"
+              },
+              {
+                "t": "p",
+                "x": "出席新书首发活动的莫斯科市民伊戈尔（Igor）说，这本书确实忠于原作精神。参观莫斯科果戈理博物馆的拉里莎（Larisa）则表示，AI不可能成功捕捉已经失去的东西：“它打动不了我，我甚至不想读。”"
+              },
+              {
+                "t": "p",
+                "x": "果戈理研究专家阿尔乔姆·尼基京（Artyom Nikitin）说：“即便我们了解作者的语言、风格和情节线索，也无法据此得知他们接下来会写什么。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "James McAvoy pide al audio\nrechazar la narración con AI",
-          "body": "Tras ganar un British Audio Award por narrar Recall, James McAvoy pidió a la industria rechazar la AI en el audio.",
-          "mini_headline": "McAvoy: que el audio siga siendo humano",
+          "headline": "Una AI rusa escribe el tomo\nque Gogol quemó",
+          "body": "GigaChat, de Sber, escribió un segundo tomo de Dead Souls que sedujo a algunos lectores y no a la crítica.",
+          "mini_headline": "Una AI completa Dead Souls de Gogol",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Incapaz de terminar su novela Almas muertas (Dead Souls), el escritor Nikolai Gogol sufrió una crisis nerviosa y arrojó parte de su manuscrito al fuego pocos días antes de morir en 1852. Ahora, un modelo ruso de inteligencia artificial (AI) ha creado su propia versión del segundo tomo que Gogol quemó, en un audaz experimento para comprobar si la AI puede captar el espíritu y el estilo de un gran autor."
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "Ejemplares de Dead Souls: Revival expuestos durante una presentación del libro en una librería de Moscú el 28 de octubre."
               },
               {
                 "t": "p",
-                "x": "James McAvoy, actor y ganador del British Audio Award 2026 a la mejor interpretación de narrador (Best Performance: Narrator) por su trabajo en Recall de JD Kirk (Audible Originals), ha pedido a la industria que rechace el uso de la AI en el audio y que lo mantenga humano (“keep it human”), y ha descrito el uso de la AI para el audio como “comida sin calorías”."
+                "x": "El nuevo libro, Dead Souls: Revival, ha despertado la imaginación de algunos lectores, pero ha dejado fríos a los críticos. En el proyecto de GigaChat, un modelo de AI desarrollado por el conglomerado bancario y tecnológico Sber, participaron lingüistas, ingenieros e historiadores. El responsable, Vladislav Otroshenko, dijo que la máquina tardó unos cuatro meses en desarrollar un estilo literario verosímil."
+              },
+              {
+                "t": "p",
+                "x": "“Es un bestseller... Los lectores están realmente interesados”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Igor, un moscovita que asistió a la presentación, dijo que de verdad se sentía fiel al espíritu del original. Larisa, visitante del Museo Gogol de Moscú, dijo que la AI no tiene forma de captar con éxito lo que se perdió: “No me va a conmover y ni siquiera quiero leerlo”."
+              },
+              {
+                "t": "p",
+                "x": "El experto en Gogol Artyom Nikitin dijo: “Aunque conozcamos la lengua, el estilo y las tramas del autor, eso no nos indica qué escribirá a continuación”."
               }
             ]
           }
@@ -761,77 +937,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "James McAvoy\nAI 내레이션 거부 촉구",
-          "body": "Recall 낭독으로 상을 받은 McAvoy가 오디오 업계에 AI 거부를 촉구했다.",
-          "mini_headline": "McAvoy: 오디오는 사람의 몫",
+          "headline": "러시아 AI가 쓴\nGogol이 불태운 원고",
+          "body": "Sber GigaChat의 죽은 혼 속편, 일부 독자는 반겼고 평단은 냉담했다.",
+          "mini_headline": "AI가 완성한 Gogol의 Dead Souls",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "소설 『죽은 혼(Dead Souls)』을 끝내지 못한 작가 니콜라이 고골(Nikolai Gogol)은 신경쇠약에 시달리다 1852년 세상을 떠나기 불과 며칠 전 원고 일부를 불 속에 던졌다. 이제 러시아의 한 인공지능(AI) 모델이 고골이 태운 둘째 권을 자기 나름대로 만들어냈다. AI가 위대한 작가의 정신과 문체를 담아낼 수 있는지 시험하는 과감한 실험이다."
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10월 28일 모스크바의 한 서점에서 열린 발표회 겸 출간 행사에 『죽은 혼: 부활(Dead Souls: Revival)』이 진열돼 있다."
               },
               {
                 "t": "p",
-                "x": "배우이자 JD Kirk의 Recall(Audible Originals) 낭독으로 2026 British Audio Award 최우수 연기상(Best Performance: Narrator)을 받은 James McAvoy가 업계에 오디오에서 AI 사용을 거부하고 “keep it human(사람의 것으로 지키자)”을 실천하자고 촉구했다. 그는 오디오에 AI를 쓰는 것을 “칼로리 없는 음식”이라고 표현했다."
+                "x": "새 책 『죽은 혼: 부활(Dead Souls: Revival)』은 일부 독자의 상상력을 사로잡았지만 비평가들의 반응은 냉담했다. 은행·기술 대기업 Sber가 개발한 AI 모델 GigaChat의 이 프로젝트에는 언어학자, 엔지니어, 역사학자가 모두 참여했다. 책임자 블라디슬라프 오트로셴코(Vladislav Otroshenko)는 기계가 그럴듯한 문체를 갖추는 데 약 넉 달이 걸렸다고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "“베스트셀러다... 독자들이 정말로 관심을 보인다”고 그는 말했다."
+              },
+              {
+                "t": "p",
+                "x": "출간 행사에 참석한 모스크바 시민 이고르(Igor)는 원작의 정신에 정말 충실하게 느껴졌다고 말했다. 모스크바 고골 박물관을 찾은 라리사(Larisa)는 AI가 잃어버린 것을 제대로 담아낼 방법은 없다며 “나를 움직이지 못할 것이고 읽고 싶지도 않다”고 했다."
+              },
+              {
+                "t": "p",
+                "x": "고골 전문가 아르툠 니키틴(Artyom Nikitin)은 “작가의 언어와 문체, 줄거리를 안다 해도 그것이 작가가 다음에 무엇을 쓸지 알려주지는 않는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "James McAvoy、\nAI朗読の拒否を訴え",
-          "body": "Recallの朗読で受賞したMcAvoyが、オーディオでのAI拒否を業界に訴えた。",
-          "mini_headline": "McAvoy「オーディオは人間の手で」",
+          "headline": "ロシアのAIが書く\nGogolが焼いた続編",
+          "body": "SberのGigaChatが『死せる魂』の続編を書き、一部読者は惹かれたが批評家は冷淡だ。",
+          "mini_headline": "AIがGogolの『死せる魂』を完成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "小説『死せる魂（Dead Souls）』を完成できなかった作家ニコライ・ゴーゴリ（Nikolai Gogol）は神経衰弱に陥り、1852年に亡くなるわずか数日前、原稿の一部を火に投じた。いま、ロシアの人工知能（AI）モデルが、ゴーゴリが焼いた第二巻の独自版を生み出した。AIが偉大な作家の精神と文体を捉えられるかを試す大胆な実験だ。"
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10月28日、モスクワの書店で開かれた発表会と出版記念イベントで並べられた『死せる魂：復活（Dead Souls: Revival）』。"
               },
               {
                 "t": "p",
-                "x": "俳優で、JD KirkのRecall（Audible Originals）の朗読により2026 British Audio AwardのBest Performance: Narrator部門を受賞したJames McAvoyは、業界に対しオーディオでのAI使用を拒否し「keep it human（人間の手に）」と呼びかけ、オーディオにAIを使うことを「カロリーのない食べ物」と表現した。"
+                "x": "新刊『死せる魂：復活（Dead Souls: Revival）』は一部の読者の想像力をかき立てる一方、批評家の反応は冷ややかだ。銀行・テクノロジー複合企業Sberが開発したAIモデルGigaChatによるこのプロジェクトには、言語学者、エンジニア、歴史家が参加した。責任者のウラジスラフ・オトロシェンコ（Vladislav Otroshenko）氏は、機械がもっともらしい文体を身につけるまでに約四か月かかったと語った。"
+              },
+              {
+                "t": "p",
+                "x": "「ベストセラーだ……読者は本当に関心を持っている」と同氏は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "出版記念イベントに参加したモスクワ市民のイーゴリ（Igor）さんは、原作の精神に本当に忠実だと感じたと話した。モスクワのゴーゴリ博物館を訪れたラリサ（Larisa）さんは、失われたものをAIがうまく捉える方法はないとし、「心は動かされないだろうし、読みたいとも思わない」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "ゴーゴリ研究者のアルチョム・ニキーチン（Artyom Nikitin）氏は「作家の言語や文体、筋書きを知っていても、それは作家が次に何を書くかを示してはくれない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "James McAvoy\n呼吁音频业拒绝AI朗读",
-          "body": "凭Recall朗读获British Audio Award的McAvoy呼吁业界拒绝AI。",
-          "mini_headline": "McAvoy：让音频保持人的本色",
+          "headline": "俄罗斯AI续写\nGogol焚毁的那一卷",
+          "body": "Sber的GigaChat写出《死魂灵》第二卷，吸引部分读者，评论界却反应冷淡。",
+          "mini_headline": "AI续写Gogol《死魂灵》",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "作家尼古拉·果戈理（Nikolai Gogol）未能完成小说《死魂灵》（Dead Souls），精神崩溃，在1852年去世前仅几天将部分手稿投入火中。如今，一个俄罗斯人工智能（AI）模型创作了果戈理所焚毁的第二卷的自有版本，这是一场检验AI能否捕捉伟大作家精神与风格的大胆实验。"
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "10月28日，在莫斯科一家书店举行的发布会暨新书首发活动上展示的《死魂灵：复兴》（Dead Souls: Revival）。"
               },
               {
                 "t": "p",
-                "x": "演员James McAvoy凭借朗读JD Kirk的Recall（Audible Originals）获得2026 British Audio Award最佳表演：旁白奖（Best Performance: Narrator），他呼吁业界拒绝在音频中使用AI，做到“keep it human”（保持人的本色），并将在音频中使用AI形容为“没有卡路里的食物”。"
+                "x": "新书《死魂灵：复兴》（Dead Souls: Revival）引起了部分读者的兴趣，评论界却反应冷淡。银行与科技集团Sber开发的AI模型GigaChat推出的这一项目，有语言学家、工程师和历史学家共同参与。负责人弗拉季斯拉夫·奥特罗先科（Vladislav Otroshenko）表示，机器用了大约四个月才形成可信的文学风格。"
+              },
+              {
+                "t": "p",
+                "x": "“这是一本畅销书……读者真的很感兴趣。”他说。"
+              },
+              {
+                "t": "p",
+                "x": "出席新书首发活动的莫斯科市民伊戈尔（Igor）说，这本书确实忠于原作精神。参观莫斯科果戈理博物馆的拉里莎（Larisa）则表示，AI不可能成功捕捉已经失去的东西：“它打动不了我，我甚至不想读。”"
+              },
+              {
+                "t": "p",
+                "x": "果戈理研究专家阿尔乔姆·尼基京（Artyom Nikitin）说：“即便我们了解作者的语言、风格和情节线索，也无法据此得知他们接下来会写什么。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "James McAvoy pide al audio\nrechazar la narración con AI",
-          "body": "Tras ganar un British Audio Award por narrar Recall, James McAvoy pidió a la industria rechazar la AI en el audio.",
-          "mini_headline": "McAvoy: que el audio siga siendo humano",
+          "headline": "Una AI rusa escribe el tomo\nque Gogol quemó",
+          "body": "GigaChat, de Sber, escribió un segundo tomo de Dead Souls que sedujo a algunos lectores y no a la crítica.",
+          "mini_headline": "Una AI completa Dead Souls de Gogol",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Incapaz de terminar su novela Almas muertas (Dead Souls), el escritor Nikolai Gogol sufrió una crisis nerviosa y arrojó parte de su manuscrito al fuego pocos días antes de morir en 1852. Ahora, un modelo ruso de inteligencia artificial (AI) ha creado su propia versión del segundo tomo que Gogol quemó, en un audaz experimento para comprobar si la AI puede captar el espíritu y el estilo de un gran autor."
+              },
+              {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe1.jpg",
-                "cap": "James McAvoy ©David Monteith-Hodge / The Speakies 2026"
+                "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+                "cap": "Ejemplares de Dead Souls: Revival expuestos durante una presentación del libro en una librería de Moscú el 28 de octubre."
               },
               {
                 "t": "p",
-                "x": "James McAvoy, actor y ganador del British Audio Award 2026 a la mejor interpretación de narrador (Best Performance: Narrator) por su trabajo en Recall de JD Kirk (Audible Originals), ha pedido a la industria que rechace el uso de la AI en el audio y que lo mantenga humano (“keep it human”), y ha descrito el uso de la AI para el audio como “comida sin calorías”."
+                "x": "El nuevo libro, Dead Souls: Revival, ha despertado la imaginación de algunos lectores, pero ha dejado fríos a los críticos. En el proyecto de GigaChat, un modelo de AI desarrollado por el conglomerado bancario y tecnológico Sber, participaron lingüistas, ingenieros e historiadores. El responsable, Vladislav Otroshenko, dijo que la máquina tardó unos cuatro meses en desarrollar un estilo literario verosímil."
+              },
+              {
+                "t": "p",
+                "x": "“Es un bestseller... Los lectores están realmente interesados”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Igor, un moscovita que asistió a la presentación, dijo que de verdad se sentía fiel al espíritu del original. Larisa, visitante del Museo Gogol de Moscú, dijo que la AI no tiene forma de captar con éxito lo que se perdió: “No me va a conmover y ni siquiera quiero leerlo”."
+              },
+              {
+                "t": "p",
+                "x": "El experto en Gogol Artyom Nikitin dijo: “Aunque conozcamos la lengua, el estilo y las tramas del autor, eso no nos indica qué escribirá a continuación”."
               }
             ]
           }
@@ -839,237 +1079,249 @@
       }
     },
     {
-      "id": "munhwa-publisher-ai-survey",
+      "id": "khan-korea-journals-ai-retract",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI 쓰는 출판사 76%\n편집자들은 막막하다",
-      "body": "출판사 76.1%가 생성형 AI를 쓰고 중소 출판사는 편집 인력 조정을 논의한다.",
-      "mini_headline": "출판 편집자들 막막",
+      "headline": "AI 부정 논문에\n골머리 앓는 학회들",
+      "body": "학회들이 AI 부정활용과 가짜 참고문헌을 이유로 논문을 제재하거나 철회하고 있다.",
+      "mini_headline": "AI 부정 논문 제재 나선 학회",
       "tool": "Books",
-      "source": "문화일보",
-      "url": "https://www.munhwa.com/article/11634527",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202611260700011",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+            "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+            "cap": "학사모를 쓰고 눈길을 걷는 한 대학 졸업생의 모습. 사진은 기사와 관계없음. 권도현 기자"
           },
           {
             "t": "p",
-            "x": "“요즘 생성형 인공지능(AI)을 전혀 활용하지 않는다고 말할 수 있는 출판사가 몇이나 될까요. 그런데 그 혼란이나 여파는 작은 출판사들이 더 크게 겪는 것 같아요.”"
+            "x": "지난 9월 비판사회학회 학술지 ‘경제와 사회’는 인공지능(AI)을 부적절하게 활용한 것으로 의심되는 투고 논문 1건을 게재 전 연구윤리 위반으로 판정해 공지했다. 참고문헌 내용이 실제 원문과 다른 사례가 다수 발견됐다는 이유였다."
           },
           {
             "t": "p",
-            "x": "AI라는 거대한 바람이 출판계를 휩쓰는 가운데, 당장 가장 깊은 고민에 빠진 곳은 작은 출판사들이다. 대형 출판사들이 업계의 AI 활용 움직임을 조심스레 살피는 동안, 작은 출판사들은 준비할 틈도 없이 변화의 한복판에 놓였다. 적은 인력으로 업무 효율을 높이고 비용까지 절감해야 하는 이들에게는 AI가 외면하기 어려운 선택지여서다. 활용 과정에서 발생할 수 있는 부작용과 사고를 우려하면서도 그 효용성을 쉽게 포기하기 어려운 처지다."
+            "x": "한국보건사회연구원은 지난해 8월 존재하지 않는 문헌을 인용한 투고 논문을 적발해 연구윤리 위반 사실을 공지했다. 문화영토연구원은 지난 8월 AI가 추천한 거짓정보를 확인 없이 인용한 논문 1건의 게재를 철회했고, ‘동서연구’ 편집위원회도 지난 5월 중국 우주산업 생태계 관련 논문을 AI 활용 가짜논문으로 판정하고 철회했다."
           },
           {
             "t": "p",
-            "x": "중소 규모의 출판사에서 일하는 한 편집자는 “주변 얘기를 들어보면 작은 회사일수록 편집자마다 활용 정도나 범위가 말 그대로 천차만별, 중구난방이지만 어쩔 수 없다”면서 “비용, 인력 여력이 없다 보니 AI 활용 가이드라인을 만들 여유도 없다”고 털어놨다."
+            "x": "한국언론정보학회장 이건혁 창원대 교수는 “(AI로 인해) 편집위원회가 감당키 어려울 정도로 논문 투고가 기하급수적으로 늘고 있다”며 “과거엔 참고문헌은 제대로 인용했다고 전제하고 심사했지만 지금은 상황이 다르다”고 말했다."
+          },
+          {
+            "t": "img",
+            "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+            "cap": "학회별로 ‘AI 표절’로 의심되는 논문에 대해 연구윤리 위반 및 논문철회를 공지한 모습. 각 학회 홈페이지 캡처"
           },
           {
             "t": "p",
-            "x": "한국출판인회의가 지난 7월 국내 출판사 188곳을 대상으로 진행한 설문조사에서 응답 기업의 76.1%는 생성형 AI를 콘텐츠 제작에 적극적으로 또는 일부 활용한다고 답했다."
+            "x": "비판사회학회, 한국보건사회연구원, 문화영토연구원 등은 AI를 연구의 보조도구로만 활용하고 이용 사실을 반드시 기술하도록 하는 별도 윤리규정을 만들었지만, 대한건축학회, 한국정보과학회 등 별다른 윤리규정을 두고 있지 않은 곳도 많다."
           },
           {
             "t": "p",
-            "x": "AI 활용 방식과 범위가 아직 정착되지 않은 상황에서, 일부 출판사에서는 이를 편집인력 감축의 근거로 삼을 수 있다는 우려도 커지고 있다. 특히 비용 절감 압박이 큰 중소 출판사에서 편집자와 디자이너의 역할 및 인력을 조정하는 안이 논의 테이블에 오르고 있다. 최근 한 중소 출판사에서는 최근 AI 활용이 가능한 실무 인력을 중심으로 조직 개편을 검토한 것으로 알려졌다."
-          },
-          {
-            "t": "p",
-            "x": "한 출판계 관계자는 “가장 먼저 그 바람을 맞는 작은 출판사들이 변화에 적응할 수 있도록 돕는 방안을 고민해야 한다”고 말했다."
+            "x": "논문 편수와 피인용 수 등 정량적 지표를 중시하는 학계 관행이 무분별한 AI 활용을 부채질하고 있다는 지적도 나온다."
           }
         ]
       },
       "text": {
         "ko": {
-          "headline": "AI 쓰는 출판사 76%\n편집자들은 막막하다",
-          "body": "출판사 76.1%가 생성형 AI를 쓰고 중소 출판사는 편집 인력 조정을 논의한다.",
-          "mini_headline": "출판 편집자들 막막",
+          "headline": "AI 부정 논문에\n골머리 앓는 학회들",
+          "body": "학회들이 AI 부정활용과 가짜 참고문헌을 이유로 논문을 제재하거나 철회하고 있다.",
+          "mini_headline": "AI 부정 논문 제재 나선 학회",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "학사모를 쓰고 눈길을 걷는 한 대학 졸업생의 모습. 사진은 기사와 관계없음. 권도현 기자"
               },
               {
                 "t": "p",
-                "x": "“요즘 생성형 인공지능(AI)을 전혀 활용하지 않는다고 말할 수 있는 출판사가 몇이나 될까요. 그런데 그 혼란이나 여파는 작은 출판사들이 더 크게 겪는 것 같아요.”"
+                "x": "지난 9월 비판사회학회 학술지 ‘경제와 사회’는 인공지능(AI)을 부적절하게 활용한 것으로 의심되는 투고 논문 1건을 게재 전 연구윤리 위반으로 판정해 공지했다. 참고문헌 내용이 실제 원문과 다른 사례가 다수 발견됐다는 이유였다."
               },
               {
                 "t": "p",
-                "x": "AI라는 거대한 바람이 출판계를 휩쓰는 가운데, 당장 가장 깊은 고민에 빠진 곳은 작은 출판사들이다. 대형 출판사들이 업계의 AI 활용 움직임을 조심스레 살피는 동안, 작은 출판사들은 준비할 틈도 없이 변화의 한복판에 놓였다. 적은 인력으로 업무 효율을 높이고 비용까지 절감해야 하는 이들에게는 AI가 외면하기 어려운 선택지여서다. 활용 과정에서 발생할 수 있는 부작용과 사고를 우려하면서도 그 효용성을 쉽게 포기하기 어려운 처지다."
+                "x": "한국보건사회연구원은 지난해 8월 존재하지 않는 문헌을 인용한 투고 논문을 적발해 연구윤리 위반 사실을 공지했다. 문화영토연구원은 지난 8월 AI가 추천한 거짓정보를 확인 없이 인용한 논문 1건의 게재를 철회했고, ‘동서연구’ 편집위원회도 지난 5월 중국 우주산업 생태계 관련 논문을 AI 활용 가짜논문으로 판정하고 철회했다."
               },
               {
                 "t": "p",
-                "x": "중소 규모의 출판사에서 일하는 한 편집자는 “주변 얘기를 들어보면 작은 회사일수록 편집자마다 활용 정도나 범위가 말 그대로 천차만별, 중구난방이지만 어쩔 수 없다”면서 “비용, 인력 여력이 없다 보니 AI 활용 가이드라인을 만들 여유도 없다”고 털어놨다."
+                "x": "한국언론정보학회장 이건혁 창원대 교수는 “(AI로 인해) 편집위원회가 감당키 어려울 정도로 논문 투고가 기하급수적으로 늘고 있다”며 “과거엔 참고문헌은 제대로 인용했다고 전제하고 심사했지만 지금은 상황이 다르다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "학회별로 ‘AI 표절’로 의심되는 논문에 대해 연구윤리 위반 및 논문철회를 공지한 모습. 각 학회 홈페이지 캡처"
               },
               {
                 "t": "p",
-                "x": "한국출판인회의가 지난 7월 국내 출판사 188곳을 대상으로 진행한 설문조사에서 응답 기업의 76.1%는 생성형 AI를 콘텐츠 제작에 적극적으로 또는 일부 활용한다고 답했다."
+                "x": "비판사회학회, 한국보건사회연구원, 문화영토연구원 등은 AI를 연구의 보조도구로만 활용하고 이용 사실을 반드시 기술하도록 하는 별도 윤리규정을 만들었지만, 대한건축학회, 한국정보과학회 등 별다른 윤리규정을 두고 있지 않은 곳도 많다."
               },
               {
                 "t": "p",
-                "x": "AI 활용 방식과 범위가 아직 정착되지 않은 상황에서, 일부 출판사에서는 이를 편집인력 감축의 근거로 삼을 수 있다는 우려도 커지고 있다. 특히 비용 절감 압박이 큰 중소 출판사에서 편집자와 디자이너의 역할 및 인력을 조정하는 안이 논의 테이블에 오르고 있다. 최근 한 중소 출판사에서는 최근 AI 활용이 가능한 실무 인력을 중심으로 조직 개편을 검토한 것으로 알려졌다."
-              },
-              {
-                "t": "p",
-                "x": "한 출판계 관계자는 “가장 먼저 그 바람을 맞는 작은 출판사들이 변화에 적응할 수 있도록 돕는 방안을 고민해야 한다”고 말했다."
+                "x": "논문 편수와 피인용 수 등 정량적 지표를 중시하는 학계 관행이 무분별한 AI 활용을 부채질하고 있다는 지적도 나온다."
               }
             ]
           }
         },
         "en": {
-          "headline": "76% of publishers use AI,\nand editors feel lost",
-          "body": "76.1% of publishers use generative AI, while small and midsize houses discuss adjusting editorial staff.",
-          "mini_headline": "Publishing editors feel lost",
+          "headline": "Academic societies grapple\nwith AI misuse in papers",
+          "body": "Academic societies are sanctioning or retracting papers over AI misuse and fake references.",
+          "mini_headline": "Societies crack down on AI misuse",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "A university graduate wearing a mortarboard walks through the snow. The photo is unrelated to the article. Reporter Kwon Do-hyun"
               },
               {
                 "t": "p",
-                "x": "“How many publishers these days can say they don't use generative artificial intelligence (AI) at all? But it seems the smaller publishers bear more of the confusion and fallout.”"
+                "x": "In September, ‘Economy and Society’, the journal of the Critical Sociology Association, ruled before publication that 1 submitted paper suspected of inappropriately using artificial intelligence (AI) violated research ethics, and announced the finding. The reason was that many cases were found in which the content of the references differed from the actual originals."
               },
               {
                 "t": "p",
-                "x": "As the strong wind of AI sweeps through publishing, it is small publishers that face the deepest worries right now. While large publishers cautiously watch the industry's moves on AI, small publishers have been thrown into the middle of the change with no time to prepare. For those who must raise efficiency and even cut costs with few staff, AI is an option that is hard to turn away from. They worry about the side effects and accidents that can arise in its use, yet find it hard to give up its usefulness."
+                "x": "Last August, the Korea Institute for Health and Social Affairs caught a submitted paper citing literature that does not exist and announced the research ethics violation. This past August, the Cultural Territory Research Institute retracted 1 paper that cited AI-recommended false information without verification, and in May the editorial committee of ‘East and West Studies’ also ruled a paper on China’s space industry ecosystem a fake paper produced with AI and retracted it."
               },
               {
                 "t": "p",
-                "x": "An editor at a small to midsize publisher confided, “From what I hear around me, the smaller the company, the more the degree and scope of use differ from editor to editor, literally all over the place, but there's nothing we can do,” adding, “With no spare money or staff, we don't even have room to make AI usage guidelines.”"
+                "x": "Lee Geon-hyeok, president of the Korean Association for Communication and Information Studies and a professor at Changwon National University, said, “(Because of AI) paper submissions are growing exponentially, to the point that editorial committees can hardly handle them,” adding, “In the past we reviewed on the assumption that references were cited properly, but the situation is different now.”"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "Notices from academic societies announcing research ethics violations and retractions for papers suspected of ‘AI plagiarism’. Captured from each society’s website"
               },
               {
                 "t": "p",
-                "x": "In a survey of 188 domestic publishers conducted last July by the Korean Publishers Society, 76.1% of responding companies said they actively or partly use generative AI in content production."
+                "x": "The Critical Sociology Association, the Korea Institute for Health and Social Affairs, the Cultural Territory Research Institute and others have created separate ethics rules requiring that AI be used only as an auxiliary research tool and that its use always be disclosed, but many, such as the Architectural Institute of Korea and the Korean Institute of Information Scientists and Engineers, have no particular ethics rules."
               },
               {
                 "t": "p",
-                "x": "With the methods and scope of AI use not yet settled, concern is growing that some publishers could use it as grounds for cutting editorial staff. Especially at small and midsize publishers under heavy pressure to cut costs, plans to adjust the roles and staffing of editors and designers are on the discussion table. One small to midsize publisher is reported to have recently considered a reorganization centered on working staff who can use AI."
-              },
-              {
-                "t": "p",
-                "x": "A publishing industry official said, “We need to think about ways to help the small publishers, who are the first to be hit by that wind, adapt to the change.”"
+                "x": "Some also point out that academic practices that prize quantitative indicators such as the number of papers and citations are fueling indiscriminate use of AI."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI活用の出版社76%\n編集者は途方に暮れる",
-          "body": "出版社の76.1%が生成AIを使い、中小出版社は編集人員の調整を議論している。",
-          "mini_headline": "出版編集者の戸惑い",
+          "headline": "AI不正論文に\n頭を抱える学会",
+          "body": "学会がAIの不正利用や偽の参考文献を理由に、論文を制裁・撤回している。",
+          "mini_headline": "AI不正論文の制裁に乗り出す学会",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "角帽をかぶり雪道を歩く大学卒業生。写真は記事と関係ない。クォン・ドヒョン記者"
               },
               {
                 "t": "p",
-                "x": "「最近、生成人工知能（AI）をまったく使っていないと言える出版社がどれだけあるでしょうか。でも、その混乱や余波は小さな出版社のほうが大きく受けているようです」"
+                "x": "批判社会学会の学術誌『経済と社会』は9月、人工知能（AI）を不適切に活用した疑いのある投稿論文1件について、掲載前に研究倫理違反と判定して公表した。参考文献の内容が実際の原文と異なる事例が多数見つかったためだ。"
               },
               {
                 "t": "p",
-                "x": "AIという大きな風が出版界を席巻するなか、いま最も深く悩んでいるのは小さな出版社だ。大手出版社が業界のAI活用の動きを慎重に見守る間、小さな出版社は準備する間もなく変化のただ中に置かれた。少ない人員で業務効率を高め、コストまで削減しなければならない彼らにとって、AIは無視しがたい選択肢だからだ。活用の過程で起こりうる副作用や事故を懸念しながらも、その有用性を簡単には手放せない立場にある。"
+                "x": "韓国保健社会研究院は昨年8月、存在しない文献を引用した投稿論文を摘発し、研究倫理違反を公表した。文化領土研究院は今年8月、AIが推薦した虚偽情報を確認せずに引用した論文1件の掲載を撤回し、『東西研究』編集委員会も5月、中国の宇宙産業エコシステムに関する論文をAIを使った偽論文と判定して撤回した。"
               },
               {
                 "t": "p",
-                "x": "中小規模の出版社で働くある編集者は「周りの話を聞くと、小さな会社ほど編集者ごとに活用の程度や範囲が文字どおり千差万別で、ばらばらだが、仕方がない」とし、「費用にも人員にも余裕がないので、AI活用のガイドラインを作る余裕もない」と打ち明けた。"
+                "x": "韓国言論情報学会長のイ・ゴンヒョク昌原大教授は「（AIによって）編集委員会が対応しきれないほど論文投稿が指数関数的に増えている」とし、「かつては参考文献は正しく引用されているという前提で審査したが、今は状況が違う」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "「AI盗用」が疑われる論文について、学会ごとに研究倫理違反と論文撤回を公表した様子。各学会のホームページのキャプチャ"
               },
               {
                 "t": "p",
-                "x": "韓国出版人会議が去る7月に国内出版社188社を対象に実施したアンケート調査で、回答企業の76.1%が生成AIをコンテンツ制作に積極的に、または一部活用していると答えた。"
+                "x": "批判社会学会、韓国保健社会研究院、文化領土研究院などは、AIを研究の補助ツールとしてのみ使い、利用した事実を必ず記載するよう求める独自の倫理規定を設けたが、大韓建築学会や韓国情報科学会など、特段の倫理規定を置いていないところも多い。"
               },
               {
                 "t": "p",
-                "x": "AIの活用方法と範囲がまだ定着していない状況で、一部の出版社ではこれを編集人員削減の根拠にしかねないとの懸念も強まっている。特にコスト削減の圧力が大きい中小出版社では、編集者とデザイナーの役割と人員を調整する案が議論の俎上に載っている。最近ある中小出版社では、AIを活用できる実務人員を中心に組織再編を検討したとされる。"
-              },
-              {
-                "t": "p",
-                "x": "ある出版業界関係者は「最初にその風を受ける小さな出版社が変化に適応できるよう支援する方策を考えるべきだ」と述べた。"
+                "x": "論文数や被引用数などの定量指標を重視する学界の慣行が、無分別なAI活用をあおっているとの指摘も出ている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "76%出版社已用AI\n编辑们感到迷茫",
-          "body": "76.1%的出版社使用生成式AI，中小出版社正在讨论调整编辑人员。",
-          "mini_headline": "出版编辑陷入迷茫",
+          "headline": "AI学术不端论文\n让学会头疼",
+          "body": "多个学会以AI滥用和虚假参考文献为由，对论文进行处分或撤稿。",
+          "mini_headline": "学会出手处分AI不端论文",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "一名戴着学士帽的大学毕业生走在雪地上。照片与报道无关。记者权道贤"
               },
               {
                 "t": "p",
-                "x": "“如今有几家出版社敢说完全没有使用生成式人工智能（AI）？不过，这种混乱和冲击似乎在小出版社身上更为明显。”"
+                "x": "批判社会学会学术期刊《经济与社会》9月判定1篇涉嫌不当使用人工智能（AI）的投稿论文在刊发前即违反研究伦理，并发布公告。理由是发现多处参考文献内容与实际原文不符。"
               },
               {
                 "t": "p",
-                "x": "在AI这股巨大的风潮席卷出版界之际，眼下陷入最深困扰的是小出版社。在大型出版社谨慎观望业界AI应用动向的同时，小出版社来不及准备便被推到了变革的中心。对于必须以有限人手提高效率、还要削减成本的他们来说，AI是难以回避的选项。他们一边担心使用过程中可能出现的副作用和事故，一边又难以轻易放弃其效用。"
+                "x": "韩国保健社会研究院去年8月查出一篇引用不存在文献的投稿论文，并公告了其违反研究伦理的事实。文化领土研究院今年8月撤回了1篇未经核实便引用AI推荐虚假信息的论文；《东西研究》编辑委员会也于5月将一篇有关中国航天产业生态系统的论文判定为利用AI制作的假论文并予以撤回。"
               },
               {
                 "t": "p",
-                "x": "一位在中小出版社工作的编辑坦言：“听周围的说法，公司越小，每位编辑的使用程度和范围就真的是千差万别、各行其是，但也没办法。”“由于缺乏资金和人力，连制定AI使用指南的余力都没有。”"
+                "x": "韩国言论信息学会会长、昌原大学教授李建赫表示：“（由于AI）论文投稿呈指数级增长，编辑委员会已难以应付。”他还说：“过去审稿时默认参考文献引用无误，但现在情况不同了。”"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "各学会针对涉嫌“AI剽窃”的论文发布违反研究伦理及撤稿公告的情形。各学会主页截图"
               },
               {
                 "t": "p",
-                "x": "韩国出版人会议在7月以国内188家出版社为对象进行的问卷调查显示，76.1%的受访企业表示在内容制作中积极或部分使用生成式AI。"
+                "x": "批判社会学会、韩国保健社会研究院、文化领土研究院等制定了单独的伦理规定，要求仅将AI用作研究辅助工具并必须注明使用情况，但大韩建筑学会、韩国信息科学会等许多机构并未设立专门的伦理规定。"
               },
               {
                 "t": "p",
-                "x": "在AI的使用方式和范围尚未定型的情况下，外界越来越担心部分出版社可能会以此作为削减编辑人员的依据。尤其是在成本压力较大的中小出版社，调整编辑和设计师角色及人员的方案已被摆上讨论桌。据悉，最近一家中小出版社曾考虑以能够运用AI的实务人员为中心进行组织调整。"
-              },
-              {
-                "t": "p",
-                "x": "一位出版界人士表示：“应当思考如何帮助最先受到这股风潮冲击的小出版社适应变化。”"
+                "x": "也有人指出，重视论文数量和被引次数等量化指标的学界惯例，正在助长对AI的滥用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El 76% de editoriales usa AI\ny los editores, desorientados",
-          "body": "El 76.1% de las editoriales usa AI generativa y las pequeñas y medianas debaten ajustar su personal editorial.",
-          "mini_headline": "Editores desorientados ante la AI",
+          "headline": "Las sociedades académicas\nlidian con el fraude con AI",
+          "body": "Las sociedades académicas sancionan o retiran artículos por el uso indebido de AI y por referencias falsas.",
+          "mini_headline": "Sociedades académicas frenan el mal uso de AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "Un graduado universitario con birrete camina por la nieve. La foto no guarda relación con el artículo. Kwon Do-hyun, periodista"
               },
               {
                 "t": "p",
-                "x": "“¿Cuántas editoriales pueden decir hoy que no usan en absoluto la inteligencia artificial (AI) generativa? Pero parece que las editoriales pequeñas sufren más la confusión y sus efectos.”"
+                "x": "En septiembre, ‘Economía y Sociedad’, la revista de la Asociación de Sociología Crítica, dictaminó antes de su publicación que 1 artículo enviado, sospechoso de usar la inteligencia artificial (AI) de forma inapropiada, violaba la ética de la investigación, y lo anunció. El motivo fue que se hallaron numerosos casos en que el contenido de las referencias no coincidía con los textos originales."
               },
               {
                 "t": "p",
-                "x": "Mientras el gran viento de la AI barre el sector editorial, quienes viven ahora la preocupación más honda son las editoriales pequeñas. Mientras las grandes observan con cautela los movimientos del sector en torno a la AI, las pequeñas se han visto en medio del cambio sin tiempo para prepararse. Para quienes deben mejorar la eficiencia y además recortar costes con poco personal, la AI es una opción difícil de ignorar. Aunque temen los efectos secundarios y los incidentes que pueden surgir en su uso, les cuesta renunciar a su utilidad."
+                "x": "En agosto del año pasado, el Instituto Coreano de Salud y Asuntos Sociales detectó un artículo enviado que citaba obras inexistentes y anunció la violación de la ética de la investigación. En agosto de este año, el Instituto de Investigación del Territorio Cultural retiró 1 artículo que citaba sin verificar información falsa recomendada por la AI, y en mayo el comité editorial de ‘Estudios Este-Oeste’ también calificó de artículo falso hecho con AI un trabajo sobre el ecosistema de la industria espacial china y lo retiró."
               },
               {
                 "t": "p",
-                "x": "Un editor de una editorial pequeña y mediana confesó: “Por lo que oigo a mi alrededor, cuanto más pequeña es la empresa, más varían el grado y el alcance del uso de un editor a otro, literalmente cada uno a su manera, pero no hay alternativa”, y añadió: “Como no hay margen de dinero ni de personal, ni siquiera hay tiempo para elaborar pautas de uso de la AI”."
+                "x": "Lee Geon-hyeok, presidente de la Asociación Coreana de Estudios de Comunicación e Información y profesor de la Universidad Nacional de Changwon, dijo: “(Por la AI) los envíos de artículos crecen de forma exponencial, hasta el punto de que el comité editorial apenas puede gestionarlos”, y añadió: “Antes evaluábamos dando por hecho que las referencias estaban bien citadas, pero ahora la situación es otra”."
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "Avisos de distintas sociedades académicas sobre violaciones de la ética de la investigación y retractaciones de artículos sospechosos de ‘plagio con AI’. Capturas de las páginas web de cada sociedad"
               },
               {
                 "t": "p",
-                "x": "En una encuesta realizada el pasado julio por la Sociedad Coreana de Editores a 188 editoriales del país, el 76.1% de las empresas que respondieron dijo usar la AI generativa en la producción de contenidos de forma activa o parcial."
+                "x": "La Asociación de Sociología Crítica, el Instituto Coreano de Salud y Asuntos Sociales y el Instituto de Investigación del Territorio Cultural, entre otros, han creado normas éticas propias que exigen usar la AI solo como herramienta auxiliar de investigación y declarar siempre su uso, pero muchas otras, como el Instituto de Arquitectura de Corea o la Sociedad Coreana de Ciencias de la Información, no cuentan con normas éticas específicas."
               },
               {
                 "t": "p",
-                "x": "Con los métodos y el alcance del uso de la AI aún sin asentarse, crece también la preocupación de que algunas editoriales lo utilicen como argumento para reducir el personal editorial. Sobre todo en las editoriales pequeñas y medianas, con fuerte presión para recortar costes, se ha puesto sobre la mesa la propuesta de ajustar las funciones y la plantilla de editores y diseñadores. Según se ha sabido, una editorial pequeña y mediana estudió recientemente una reorganización centrada en el personal operativo capaz de usar la AI."
-              },
-              {
-                "t": "p",
-                "x": "Un responsable del sector editorial afirmó: “Hay que pensar en cómo ayudar a las editoriales pequeñas, las primeras en recibir ese viento, a adaptarse al cambio”."
+                "x": "También hay quien señala que la costumbre académica de priorizar indicadores cuantitativos, como el número de artículos y de citas, alimenta el uso indiscriminado de la AI."
               }
             ]
           }
@@ -1077,153 +1329,161 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "76% of publishers use AI,\nand editors feel lost",
-          "body": "76.1% of publishers use generative AI, while small and midsize houses discuss adjusting editorial staff.",
-          "mini_headline": "Publishing editors feel lost",
+          "headline": "Academic societies grapple\nwith AI misuse in papers",
+          "body": "Academic societies are sanctioning or retracting papers over AI misuse and fake references.",
+          "mini_headline": "Societies crack down on AI misuse",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "A university graduate wearing a mortarboard walks through the snow. The photo is unrelated to the article. Reporter Kwon Do-hyun"
               },
               {
                 "t": "p",
-                "x": "“How many publishers these days can say they don't use generative artificial intelligence (AI) at all? But it seems the smaller publishers bear more of the confusion and fallout.”"
+                "x": "In September, ‘Economy and Society’, the journal of the Critical Sociology Association, ruled before publication that 1 submitted paper suspected of inappropriately using artificial intelligence (AI) violated research ethics, and announced the finding. The reason was that many cases were found in which the content of the references differed from the actual originals."
               },
               {
                 "t": "p",
-                "x": "As the strong wind of AI sweeps through publishing, it is small publishers that face the deepest worries right now. While large publishers cautiously watch the industry's moves on AI, small publishers have been thrown into the middle of the change with no time to prepare. For those who must raise efficiency and even cut costs with few staff, AI is an option that is hard to turn away from. They worry about the side effects and accidents that can arise in its use, yet find it hard to give up its usefulness."
+                "x": "Last August, the Korea Institute for Health and Social Affairs caught a submitted paper citing literature that does not exist and announced the research ethics violation. This past August, the Cultural Territory Research Institute retracted 1 paper that cited AI-recommended false information without verification, and in May the editorial committee of ‘East and West Studies’ also ruled a paper on China’s space industry ecosystem a fake paper produced with AI and retracted it."
               },
               {
                 "t": "p",
-                "x": "An editor at a small to midsize publisher confided, “From what I hear around me, the smaller the company, the more the degree and scope of use differ from editor to editor, literally all over the place, but there's nothing we can do,” adding, “With no spare money or staff, we don't even have room to make AI usage guidelines.”"
+                "x": "Lee Geon-hyeok, president of the Korean Association for Communication and Information Studies and a professor at Changwon National University, said, “(Because of AI) paper submissions are growing exponentially, to the point that editorial committees can hardly handle them,” adding, “In the past we reviewed on the assumption that references were cited properly, but the situation is different now.”"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "Notices from academic societies announcing research ethics violations and retractions for papers suspected of ‘AI plagiarism’. Captured from each society’s website"
               },
               {
                 "t": "p",
-                "x": "In a survey of 188 domestic publishers conducted last July by the Korean Publishers Society, 76.1% of responding companies said they actively or partly use generative AI in content production."
+                "x": "The Critical Sociology Association, the Korea Institute for Health and Social Affairs, the Cultural Territory Research Institute and others have created separate ethics rules requiring that AI be used only as an auxiliary research tool and that its use always be disclosed, but many, such as the Architectural Institute of Korea and the Korean Institute of Information Scientists and Engineers, have no particular ethics rules."
               },
               {
                 "t": "p",
-                "x": "With the methods and scope of AI use not yet settled, concern is growing that some publishers could use it as grounds for cutting editorial staff. Especially at small and midsize publishers under heavy pressure to cut costs, plans to adjust the roles and staffing of editors and designers are on the discussion table. One small to midsize publisher is reported to have recently considered a reorganization centered on working staff who can use AI."
-              },
-              {
-                "t": "p",
-                "x": "A publishing industry official said, “We need to think about ways to help the small publishers, who are the first to be hit by that wind, adapt to the change.”"
+                "x": "Some also point out that academic practices that prize quantitative indicators such as the number of papers and citations are fueling indiscriminate use of AI."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI活用の出版社76%\n編集者は途方に暮れる",
-          "body": "出版社の76.1%が生成AIを使い、中小出版社は編集人員の調整を議論している。",
-          "mini_headline": "出版編集者の戸惑い",
+          "headline": "AI不正論文に\n頭を抱える学会",
+          "body": "学会がAIの不正利用や偽の参考文献を理由に、論文を制裁・撤回している。",
+          "mini_headline": "AI不正論文の制裁に乗り出す学会",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "角帽をかぶり雪道を歩く大学卒業生。写真は記事と関係ない。クォン・ドヒョン記者"
               },
               {
                 "t": "p",
-                "x": "「最近、生成人工知能（AI）をまったく使っていないと言える出版社がどれだけあるでしょうか。でも、その混乱や余波は小さな出版社のほうが大きく受けているようです」"
+                "x": "批判社会学会の学術誌『経済と社会』は9月、人工知能（AI）を不適切に活用した疑いのある投稿論文1件について、掲載前に研究倫理違反と判定して公表した。参考文献の内容が実際の原文と異なる事例が多数見つかったためだ。"
               },
               {
                 "t": "p",
-                "x": "AIという大きな風が出版界を席巻するなか、いま最も深く悩んでいるのは小さな出版社だ。大手出版社が業界のAI活用の動きを慎重に見守る間、小さな出版社は準備する間もなく変化のただ中に置かれた。少ない人員で業務効率を高め、コストまで削減しなければならない彼らにとって、AIは無視しがたい選択肢だからだ。活用の過程で起こりうる副作用や事故を懸念しながらも、その有用性を簡単には手放せない立場にある。"
+                "x": "韓国保健社会研究院は昨年8月、存在しない文献を引用した投稿論文を摘発し、研究倫理違反を公表した。文化領土研究院は今年8月、AIが推薦した虚偽情報を確認せずに引用した論文1件の掲載を撤回し、『東西研究』編集委員会も5月、中国の宇宙産業エコシステムに関する論文をAIを使った偽論文と判定して撤回した。"
               },
               {
                 "t": "p",
-                "x": "中小規模の出版社で働くある編集者は「周りの話を聞くと、小さな会社ほど編集者ごとに活用の程度や範囲が文字どおり千差万別で、ばらばらだが、仕方がない」とし、「費用にも人員にも余裕がないので、AI活用のガイドラインを作る余裕もない」と打ち明けた。"
+                "x": "韓国言論情報学会長のイ・ゴンヒョク昌原大教授は「（AIによって）編集委員会が対応しきれないほど論文投稿が指数関数的に増えている」とし、「かつては参考文献は正しく引用されているという前提で審査したが、今は状況が違う」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "「AI盗用」が疑われる論文について、学会ごとに研究倫理違反と論文撤回を公表した様子。各学会のホームページのキャプチャ"
               },
               {
                 "t": "p",
-                "x": "韓国出版人会議が去る7月に国内出版社188社を対象に実施したアンケート調査で、回答企業の76.1%が生成AIをコンテンツ制作に積極的に、または一部活用していると答えた。"
+                "x": "批判社会学会、韓国保健社会研究院、文化領土研究院などは、AIを研究の補助ツールとしてのみ使い、利用した事実を必ず記載するよう求める独自の倫理規定を設けたが、大韓建築学会や韓国情報科学会など、特段の倫理規定を置いていないところも多い。"
               },
               {
                 "t": "p",
-                "x": "AIの活用方法と範囲がまだ定着していない状況で、一部の出版社ではこれを編集人員削減の根拠にしかねないとの懸念も強まっている。特にコスト削減の圧力が大きい中小出版社では、編集者とデザイナーの役割と人員を調整する案が議論の俎上に載っている。最近ある中小出版社では、AIを活用できる実務人員を中心に組織再編を検討したとされる。"
-              },
-              {
-                "t": "p",
-                "x": "ある出版業界関係者は「最初にその風を受ける小さな出版社が変化に適応できるよう支援する方策を考えるべきだ」と述べた。"
+                "x": "論文数や被引用数などの定量指標を重視する学界の慣行が、無分別なAI活用をあおっているとの指摘も出ている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "76%出版社已用AI\n编辑们感到迷茫",
-          "body": "76.1%的出版社使用生成式AI，中小出版社正在讨论调整编辑人员。",
-          "mini_headline": "出版编辑陷入迷茫",
+          "headline": "AI学术不端论文\n让学会头疼",
+          "body": "多个学会以AI滥用和虚假参考文献为由，对论文进行处分或撤稿。",
+          "mini_headline": "学会出手处分AI不端论文",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "一名戴着学士帽的大学毕业生走在雪地上。照片与报道无关。记者权道贤"
               },
               {
                 "t": "p",
-                "x": "“如今有几家出版社敢说完全没有使用生成式人工智能（AI）？不过，这种混乱和冲击似乎在小出版社身上更为明显。”"
+                "x": "批判社会学会学术期刊《经济与社会》9月判定1篇涉嫌不当使用人工智能（AI）的投稿论文在刊发前即违反研究伦理，并发布公告。理由是发现多处参考文献内容与实际原文不符。"
               },
               {
                 "t": "p",
-                "x": "在AI这股巨大的风潮席卷出版界之际，眼下陷入最深困扰的是小出版社。在大型出版社谨慎观望业界AI应用动向的同时，小出版社来不及准备便被推到了变革的中心。对于必须以有限人手提高效率、还要削减成本的他们来说，AI是难以回避的选项。他们一边担心使用过程中可能出现的副作用和事故，一边又难以轻易放弃其效用。"
+                "x": "韩国保健社会研究院去年8月查出一篇引用不存在文献的投稿论文，并公告了其违反研究伦理的事实。文化领土研究院今年8月撤回了1篇未经核实便引用AI推荐虚假信息的论文；《东西研究》编辑委员会也于5月将一篇有关中国航天产业生态系统的论文判定为利用AI制作的假论文并予以撤回。"
               },
               {
                 "t": "p",
-                "x": "一位在中小出版社工作的编辑坦言：“听周围的说法，公司越小，每位编辑的使用程度和范围就真的是千差万别、各行其是，但也没办法。”“由于缺乏资金和人力，连制定AI使用指南的余力都没有。”"
+                "x": "韩国言论信息学会会长、昌原大学教授李建赫表示：“（由于AI）论文投稿呈指数级增长，编辑委员会已难以应付。”他还说：“过去审稿时默认参考文献引用无误，但现在情况不同了。”"
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "各学会针对涉嫌“AI剽窃”的论文发布违反研究伦理及撤稿公告的情形。各学会主页截图"
               },
               {
                 "t": "p",
-                "x": "韩国出版人会议在7月以国内188家出版社为对象进行的问卷调查显示，76.1%的受访企业表示在内容制作中积极或部分使用生成式AI。"
+                "x": "批判社会学会、韩国保健社会研究院、文化领土研究院等制定了单独的伦理规定，要求仅将AI用作研究辅助工具并必须注明使用情况，但大韩建筑学会、韩国信息科学会等许多机构并未设立专门的伦理规定。"
               },
               {
                 "t": "p",
-                "x": "在AI的使用方式和范围尚未定型的情况下，外界越来越担心部分出版社可能会以此作为削减编辑人员的依据。尤其是在成本压力较大的中小出版社，调整编辑和设计师角色及人员的方案已被摆上讨论桌。据悉，最近一家中小出版社曾考虑以能够运用AI的实务人员为中心进行组织调整。"
-              },
-              {
-                "t": "p",
-                "x": "一位出版界人士表示：“应当思考如何帮助最先受到这股风潮冲击的小出版社适应变化。”"
+                "x": "也有人指出，重视论文数量和被引次数等量化指标的学界惯例，正在助长对AI的滥用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El 76% de editoriales usa AI\ny los editores, desorientados",
-          "body": "El 76.1% de las editoriales usa AI generativa y las pequeñas y medianas debaten ajustar su personal editorial.",
-          "mini_headline": "Editores desorientados ante la AI",
+          "headline": "Las sociedades académicas\nlidian con el fraude con AI",
+          "body": "Las sociedades académicas sancionan o retiran artículos por el uso indebido de AI y por referencias falsas.",
+          "mini_headline": "Sociedades académicas frenan el mal uso de AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.munhwa.com/news/cms/2026/11/27/news-p.v1.20261127.3871fab3412d4e04907caf49e706c67c_P1.jpg"
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+                "cap": "Un graduado universitario con birrete camina por la nieve. La foto no guarda relación con el artículo. Kwon Do-hyun, periodista"
               },
               {
                 "t": "p",
-                "x": "“¿Cuántas editoriales pueden decir hoy que no usan en absoluto la inteligencia artificial (AI) generativa? Pero parece que las editoriales pequeñas sufren más la confusión y sus efectos.”"
+                "x": "En septiembre, ‘Economía y Sociedad’, la revista de la Asociación de Sociología Crítica, dictaminó antes de su publicación que 1 artículo enviado, sospechoso de usar la inteligencia artificial (AI) de forma inapropiada, violaba la ética de la investigación, y lo anunció. El motivo fue que se hallaron numerosos casos en que el contenido de las referencias no coincidía con los textos originales."
               },
               {
                 "t": "p",
-                "x": "Mientras el gran viento de la AI barre el sector editorial, quienes viven ahora la preocupación más honda son las editoriales pequeñas. Mientras las grandes observan con cautela los movimientos del sector en torno a la AI, las pequeñas se han visto en medio del cambio sin tiempo para prepararse. Para quienes deben mejorar la eficiencia y además recortar costes con poco personal, la AI es una opción difícil de ignorar. Aunque temen los efectos secundarios y los incidentes que pueden surgir en su uso, les cuesta renunciar a su utilidad."
+                "x": "En agosto del año pasado, el Instituto Coreano de Salud y Asuntos Sociales detectó un artículo enviado que citaba obras inexistentes y anunció la violación de la ética de la investigación. En agosto de este año, el Instituto de Investigación del Territorio Cultural retiró 1 artículo que citaba sin verificar información falsa recomendada por la AI, y en mayo el comité editorial de ‘Estudios Este-Oeste’ también calificó de artículo falso hecho con AI un trabajo sobre el ecosistema de la industria espacial china y lo retiró."
               },
               {
                 "t": "p",
-                "x": "Un editor de una editorial pequeña y mediana confesó: “Por lo que oigo a mi alrededor, cuanto más pequeña es la empresa, más varían el grado y el alcance del uso de un editor a otro, literalmente cada uno a su manera, pero no hay alternativa”, y añadió: “Como no hay margen de dinero ni de personal, ni siquiera hay tiempo para elaborar pautas de uso de la AI”."
+                "x": "Lee Geon-hyeok, presidente de la Asociación Coreana de Estudios de Comunicación e Información y profesor de la Universidad Nacional de Changwon, dijo: “(Por la AI) los envíos de artículos crecen de forma exponencial, hasta el punto de que el comité editorial apenas puede gestionarlos”, y añadió: “Antes evaluábamos dando por hecho que las referencias estaban bien citadas, pero ahora la situación es otra”."
+              },
+              {
+                "t": "img",
+                "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+                "cap": "Avisos de distintas sociedades académicas sobre violaciones de la ética de la investigación y retractaciones de artículos sospechosos de ‘plagio con AI’. Capturas de las páginas web de cada sociedad"
               },
               {
                 "t": "p",
-                "x": "En una encuesta realizada el pasado julio por la Sociedad Coreana de Editores a 188 editoriales del país, el 76.1% de las empresas que respondieron dijo usar la AI generativa en la producción de contenidos de forma activa o parcial."
+                "x": "La Asociación de Sociología Crítica, el Instituto Coreano de Salud y Asuntos Sociales y el Instituto de Investigación del Territorio Cultural, entre otros, han creado normas éticas propias que exigen usar la AI solo como herramienta auxiliar de investigación y declarar siempre su uso, pero muchas otras, como el Instituto de Arquitectura de Corea o la Sociedad Coreana de Ciencias de la Información, no cuentan con normas éticas específicas."
               },
               {
                 "t": "p",
-                "x": "Con los métodos y el alcance del uso de la AI aún sin asentarse, crece también la preocupación de que algunas editoriales lo utilicen como argumento para reducir el personal editorial. Sobre todo en las editoriales pequeñas y medianas, con fuerte presión para recortar costes, se ha puesto sobre la mesa la propuesta de ajustar las funciones y la plantilla de editores y diseñadores. Según se ha sabido, una editorial pequeña y mediana estudió recientemente una reorganización centrada en el personal operativo capaz de usar la AI."
-              },
-              {
-                "t": "p",
-                "x": "Un responsable del sector editorial afirmó: “Hay que pensar en cómo ayudar a las editoriales pequeñas, las primeras en recibir ese viento, a adaptarse al cambio”."
+                "x": "También hay quien señala que la costumbre académica de priorizar indicadores cuantitativos, como el número de artículos y de citas, alimenta el uso indiscriminado de la AI."
               }
             ]
           }
@@ -1231,15 +1491,15 @@
       }
     },
     {
-      "id": "montreuil-authors-ai-demands",
-      "source_lang": "fr",
+      "id": "delhi-hc-dabus-authorship",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Montreuil 작가들\nIA(AI) 규제 요구",
-      "body": "작가 단체들이 Montreuil에서 IA 규제를 담은 대선 요구안을 내놨다.",
-      "mini_headline": "작가들, IA(AI) 규제 요구",
+      "headline": "델리 고등법원,\nAI 저자 인정 심리",
+      "body": "델리 고법이 Stephen Thaler의 DABUS 저자 인정 항소에 통지를 냈다.",
+      "mini_headline": "델리 법원, AI 저자 인정 심리",
       "tool": "Books",
-      "source": "Livres Hebdo",
-      "url": "http://www.livreshebdo.fr/article/montreuil-les-artistes-auteurs-font-entendre-leurs-revendications-pour-lelection",
+      "source": "MediaNama",
+      "url": "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
@@ -1247,320 +1507,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-            "cap": "Hélène Conand(SNE), Geoffroy Pelletier(Sofia), Anouk Marienneau(CFC)가 11월 26일 목요일 SLPJ에서 IA(AI) 시민 의견 수렴 방식을 설명했다. - Photo EC"
+            "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
           },
           {
             "t": "p",
-            "x": "대선을 앞두고 Montreuil의 Salon du livre et de la presse jeunesse(SLPJ)에서는 작가 보호 문제가 정치권을 압박하는 카드로 떠올랐다. 작가는 예부터 불안정한 직업이었고 이제는 IA(AI)로 더 흔들린다. 수입, 사회적 지위, 출판 계약, 기술 규제… Société des gens de lettres(SGDL)는 이 자리에서 후보들에게 보낸 40개 제안을 공개했다. 보장되고 상각되지 않는 최소 10 % 비례 인세도 그중 하나다."
+            "x": "Bar and Bench 보도에 따르면 델리 고등법원은 November 26 인공지능(AI) 시스템을 미술 작품의 저자로 인정하지 않은 인도 저작권청 결정에 불복한 항소 건에 통지를 냈다."
           },
           {
             "t": "p",
-            "x": "Sofia의 Geoffroy Pelletier 국장은 \"생성형 IA(AI)는 기계에 약탈당하는 것을 한 번도 허락한 적 없는 정신의 작품들을 통째로 털어 간, 누군가는 세기의 강탈이라 부르는 일의 책임이 있다\"고 짚었다. États-Unis(미국)에서는 소송이 140건 제기됐고, France(프랑스)에서는 SNE, Snac, SGDL이 Meta와 소송 중이다. 다음 심리는 2027년 2월로 잡혀 있다."
+            "x": "미국 컴퓨터 과학자 Stephen L Thaler는 자신의 AI 시스템 DABUS를 ‘A Recent Entrance to Paradise’라는 작품의 저자로 인정해 달라며 항소했다. Purushaindra Kumar Kaurav 판사는 답변을 요구하고 다음 심리 기일을 March 2027로 정했다."
           },
           {
             "t": "p",
-            "x": "직능 단체들은 11월 23일 월요일 IA(AI) 시민 의견 수렴을 시작해 \"시민들이 어떻게 생각하는지, 인간의 창작을 지키기 위해 어떤 수단을 떠올리는지 묻기로\" 했다. Geoffroy Pelletier는 \"이것은 법정 싸움이지만 규제 정비의 문제이기도 하다\"며 \"국가 차원에서도 유럽 차원에서도 정치권이 필요하다\"고 정리했다."
+            "x": "August 2026 저작권청은 이 작품이 Copyright Act, 1957의 독창성 요건을 충족한다고 봤다. 다만 DABUS를 저자로 올려 달라는 주장은 기각하고, 시스템을 개발한 Thaler를 저자로 귀속시켰다. 저작권 등록관 Dr. Unnat P Pandit는 “DABUS는 법이 인정하는 자연인이나 법인이 아니므로 저자로 등재될 수 없다”고 판단했다."
+          },
+          {
+            "t": "p",
+            "x": "US 대법원은 March 2026 Thaler의 상고를 심리하지 않기로 했다. 사건 뒤에는 더 큰 질문이 남는다. AI-generated 작품의 저자가 되려면 사람은 얼마나 관여해야 하는가?"
           }
         ]
       },
       "text": {
-        "_src": {
-          "headline": "À Montreuil, les auteurs\nréclament une régulation de l'IA",
-          "body": "À Montreuil, les organisations d'auteurs ont listé leurs demandes pour la présidentielle, dont la régulation de l'IA.",
-          "mini_headline": "Les auteurs veulent réguler l'IA",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand (SNE), Geoffroy Pelletier (Sofia) et Anouk Marienneau (CFC) ont détaillé, jeudi 26 novembre au SLPJ, les modalités de la consultation citoyenne sur l'IA. - Photo EC"
-              },
-              {
-                "t": "p",
-                "x": "À l’approche de l'élection présidentielle, la protection des auteurs, profession historiquement marquée par la précarité et aujourd’hui davantage encore fragilisée par l’IA, s’impose au Salon du livre et de la presse jeunesse (SLPJ) de Montreuil comme un levier d’interpellation politique. Revenus, statut social, contrats d’édition, régulation technologique… La Société des gens de lettres (SGDL) y a présenté les 40 propositions qu’elle a formulées auprès des candidats, dont une rémunération proportionnelle minimale de 10 %, garantie et non amortissable."
-              },
-              {
-                "t": "p",
-                "x": "« L’IA générative est responsable d’un hold-up complet, certains disent du siècle, des œuvres de l’esprit qui n’ont jamais donné leur autorisation pour être pillées par des machines », a rappelé Geoffroy Pelletier, directeur de la Sofia. Les États-Unis ont enclenché 140 procédures, pendant qu’en France, le SNE, le Snac et la SGDL mènent une action contre Meta, dont la prochaine audience devrait avoir lieu en février 2027."
-              },
-              {
-                "t": "p",
-                "x": "Les organisations professionnelles ont décidé de « demander aux citoyens ce qu’ils en pensent et à quels moyens ils pensent pour préserver la création humaine », via une consultation citoyenne sur l’IA lancée lundi 23 novembre. « C’est une bataille judiciaire, mais aussi une question de régularisation, a résumé Geoffroy Pelletier. Nous avons besoin des politiques, à l’échelle nationale comme européenne. »"
-              }
-            ]
-          },
-          "lang": "fr"
-        },
         "en": {
-          "headline": "In Montreuil, authors call\nfor rules on AI (IA)",
-          "body": "In Montreuil, authors' organizations listed their demands for the presidential race, including AI (IA) regulation.",
-          "mini_headline": "Authors want AI (IA) regulated",
+          "headline": "Delhi High Court weighs\nwhether AI can be an author",
+          "body": "The Delhi High Court issued notice on Stephen Thaler's appeal to have his AI system DABUS recognised as an author.",
+          "mini_headline": "Delhi court weighs AI authorship",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand (SNE), Geoffroy Pelletier (Sofia) and Anouk Marienneau (CFC) set out the terms of the citizen consultation on AI (IA) on Thursday, 26 November, at the SLPJ. - Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "With the presidential election approaching, the protection of authors, a profession historically marked by precarity and now weakened further by AI (IA), has emerged at the Salon du livre et de la presse jeunesse (SLPJ) in Montreuil as a lever for political pressure. Income, social status, publishing contracts, technology regulation… The Société des gens de lettres (SGDL) presented there the 40 proposals it has put to the candidates, including a guaranteed, non-recoupable minimum proportional royalty of 10 %."
+                "x": "The Delhi High Court on November 26 issued notice on an appeal challenging the Indian Copyright Office’s refusal to recognise an artificial intelligence (AI) system as the author of an artwork, Bar and Bench reported."
               },
               {
                 "t": "p",
-                "x": "“Generative AI (IA) is responsible for a complete heist, some say the heist of the century, of works of the mind that never gave permission to be plundered by machines,” said Geoffroy Pelletier, director of Sofia. The United States (États-Unis) has launched 140 lawsuits, while in France the SNE, the Snac and the SGDL are pursuing a case against Meta, whose next hearing is expected in February 2027."
+                "x": "American computer scientist Stephen L Thaler filed the appeal seeking recognition of his AI system, DABUS, as the author of an artwork titled ‘A Recent Entrance to Paradise’. Justice Purushaindra Kumar Kaurav sought a response and scheduled the next hearing for March 2027."
               },
               {
                 "t": "p",
-                "x": "The professional organizations decided to “ask citizens what they think and what means they see for preserving human creation,” through a citizen consultation on AI (IA) launched on Monday, 23 November. “It is a legal battle, but also a question of regularisation,” Geoffroy Pelletier summed up. “We need policymakers, at the national as well as the European level.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Montreuil 작가들\nIA(AI) 규제 요구",
-          "body": "작가 단체들이 Montreuil에서 IA 규제를 담은 대선 요구안을 내놨다.",
-          "mini_headline": "작가들, IA(AI) 규제 요구",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand(SNE), Geoffroy Pelletier(Sofia), Anouk Marienneau(CFC)가 11월 26일 목요일 SLPJ에서 IA(AI) 시민 의견 수렴 방식을 설명했다. - Photo EC"
+                "x": "In August 2026, the Copyright Office found that the artwork met the originality requirement under the Copyright Act, 1957, but rejected DABUS’s claim to authorship, attributing it to Thaler because he developed the system. “DABUS is not a natural or juristic person recognised in law and cannot be entered as author,” Registrar of Copyrights Dr. Unnat P Pandit had held."
               },
               {
                 "t": "p",
-                "x": "대선을 앞두고 Montreuil의 Salon du livre et de la presse jeunesse(SLPJ)에서는 작가 보호 문제가 정치권을 압박하는 카드로 떠올랐다. 작가는 예부터 불안정한 직업이었고 이제는 IA(AI)로 더 흔들린다. 수입, 사회적 지위, 출판 계약, 기술 규제… Société des gens de lettres(SGDL)는 이 자리에서 후보들에게 보낸 40개 제안을 공개했다. 보장되고 상각되지 않는 최소 10 % 비례 인세도 그중 하나다."
-              },
-              {
-                "t": "p",
-                "x": "Sofia의 Geoffroy Pelletier 국장은 \"생성형 IA(AI)는 기계에 약탈당하는 것을 한 번도 허락한 적 없는 정신의 작품들을 통째로 털어 간, 누군가는 세기의 강탈이라 부르는 일의 책임이 있다\"고 짚었다. États-Unis(미국)에서는 소송이 140건 제기됐고, France(프랑스)에서는 SNE, Snac, SGDL이 Meta와 소송 중이다. 다음 심리는 2027년 2월로 잡혀 있다."
-              },
-              {
-                "t": "p",
-                "x": "직능 단체들은 11월 23일 월요일 IA(AI) 시민 의견 수렴을 시작해 \"시민들이 어떻게 생각하는지, 인간의 창작을 지키기 위해 어떤 수단을 떠올리는지 묻기로\" 했다. Geoffroy Pelletier는 \"이것은 법정 싸움이지만 규제 정비의 문제이기도 하다\"며 \"국가 차원에서도 유럽 차원에서도 정치권이 필요하다\"고 정리했다."
+                "x": "The US Supreme Court declined to hear Thaler’s appeal in March 2026. The case leaves a broader question unresolved: how much human involvement is necessary to claim authorship of an AI-generated work?"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Montreuil で作家ら\nIA(AI)規制を要求",
-          "body": "Montreuilで作家団体が大統領選への要望を示し、IA規制も求めた。",
-          "mini_headline": "作家らがIA(AI)規制を要求",
+          "headline": "Delhi高裁、AIは\n著作者になれるか審理",
+          "body": "Delhi高裁は、AIのDABUSを著作者にと求めるThalerの控訴で通知を出した。",
+          "mini_headline": "Delhi高裁、AIの著作者性を審理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand（SNE）、Geoffroy Pelletier（Sofia）、Anouk Marienneau（CFC）は11月26日木曜日、SLPJでIA（AI）に関する市民意見募集の方法を説明した。- Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "大統領選が近づくなか、歴史的に不安定な立場に置かれ、いまやIA（AI）によっていっそう脆弱になった作家という職業の保護が、MontreuilのSalon du livre et de la presse jeunesse（SLPJ）で政治に働きかける手段として浮上している。収入、社会的地位、出版契約、技術規制……。Société des gens de lettres（SGDL）はこの場で、候補者に示した40の提案を発表した。その中には、保証され償却されない最低10 %の比例報酬が含まれる。"
+                "x": "Bar and Benchによると、Delhi High Court（デリー高等裁判所）は11月26日、人工知能（AI）システムを美術作品の著作者と認めなかったIndian Copyright Office（インド著作権局）の判断に異議を唱える控訴について通知を出した。"
               },
               {
                 "t": "p",
-                "x": "「生成IA（AI）は、機械に略奪されることを一度も許可していない精神の作品を丸ごと奪った、世紀のとも言われる強奪の責任を負っている」と、SofiaのディレクターGeoffroy Pelletierは指摘した。États-Unis（米国）では140件の訴訟が起こされ、France（フランス）ではSNE、Snac、SGDLがMetaを相手取って訴訟を進めている。次回の審理は2027年2月に開かれる見通しだ。"
+                "x": "米国の計算機科学者Stephen L Thaler（スティーブン・L・セイラー）氏は、自身のAIシステムDABUSを『A Recent Entrance to Paradise』と題する美術作品の著作者として認めるよう求めて控訴した。Justice Purushaindra Kumar Kaurav判事は答弁を求め、次回審理を2027年3月に設定した。"
               },
               {
                 "t": "p",
-                "x": "職能団体は、11月23日月曜日に始めたIA（AI）に関する市民意見募集を通じて、「市民がどう考え、人間の創作を守るためにどんな手段を思い描くのかを尋ねる」ことにした。「これは法廷闘争であると同時に、規制整備の問題でもある」とGeoffroy Pelletierはまとめた。「国レベルでも欧州レベルでも、政治の力が必要だ」"
+                "x": "著作権局は2026年8月、作品がCopyright Act, 1957（著作権法）上の独創性要件を満たすと認めたが、DABUSの著作者性の主張は退け、システムを開発したThaler氏に帰属させた。Registrar of Copyrights（著作権登録官）のDr. Unnat P Pandit氏は「DABUSは法が認める自然人でも法人でもなく、著作者として登録できない」と判断していた。"
+              },
+              {
+                "t": "p",
+                "x": "US Supreme Court（米連邦最高裁）は2026年3月、Thaler氏の上訴の審理を退けた。この件は、より広い問いを未解決のまま残している。AI-generated（AI生成）作品の著作者性を主張するには、人間がどの程度関与する必要があるのか。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Montreuil作家呼吁\n监管IA（人工智能）",
-          "body": "在Montreuil，作家组织列出对总统大选的诉求，其中包括监管IA。",
-          "mini_headline": "作家呼吁监管IA（人工智能）",
+          "headline": "Delhi高等法院审理\nAI能否成为作者",
+          "body": "Delhi高等法院就Thaler要求承认其AI系统DABUS为作者的上诉发出通知。",
+          "mini_headline": "Delhi法院审理AI作者身份",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand（SNE）、Geoffroy Pelletier（Sofia）和Anouk Marienneau（CFC）于11月26日周四在SLPJ详细介绍了关于IA（人工智能）的公民意见征集方式。- Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "随着总统大选临近，作家这一历来处境不稳、如今又因IA（人工智能）而更加脆弱的职业的保护问题，在Montreuil的Salon du livre et de la presse jeunesse（SLPJ）上成为向政界施压的抓手。收入、社会身份、出版合同、技术监管……Société des gens de lettres（SGDL）在会上发布了向候选人提出的40项建议，其中包括有保障且不可冲抵的最低10 %比例版税。"
+                "x": "据Bar and Bench报道，Delhi High Court（德里高等法院）于11月26日就一项上诉发出通知。该上诉针对Indian Copyright Office（印度版权局）拒绝承认一个人工智能（AI）系统为一件艺术作品作者的决定。"
               },
               {
                 "t": "p",
-                "x": "Sofia负责人Geoffroy Pelletier表示：“生成式IA（人工智能）要为一场彻底的劫掠负责，有人称之为世纪劫案，被掠夺的是从未授权让机器攫取的精神作品。”États-Unis（美国）已启动140起诉讼；在France（法国），SNE、Snac和SGDL正对Meta提起诉讼，下一次庭审预计于2027年2月举行。"
+                "x": "美国计算机科学家Stephen L Thaler提起上诉，要求承认其AI系统DABUS为艺术作品《A Recent Entrance to Paradise》的作者。法官Justice Purushaindra Kumar Kaurav要求对方答复，并将下次听证定于2027年3月。"
               },
               {
                 "t": "p",
-                "x": "各行业组织决定通过11月23日周一启动的IA（人工智能）公民意见征集，“询问公民的看法，以及他们设想用哪些手段来保护人类创作”。Geoffroy Pelletier总结道：“这是一场司法之战，也是一个规范化的问题。我们需要政界在国家和欧洲层面都发挥作用。”"
+                "x": "2026年8月，版权局认定该作品符合Copyright Act, 1957（版权法）规定的原创性要求，但驳回了DABUS的作者身份主张，并因Thaler开发了该系统而将作品归于他名下。版权登记官（Registrar of Copyrights）Dr. Unnat P Pandit曾裁定：“DABUS并非法律认可的自然人或法人，不能登记为作者。”"
+              },
+              {
+                "t": "p",
+                "x": "US Supreme Court（美国最高法院）于2026年3月拒绝审理Thaler的上诉。此案留下了一个更宽泛的问题悬而未决：要主张AI-generated（AI生成）作品的作者身份，人类需要参与到何种程度？"
               }
             ]
           }
         },
         "es": {
-          "headline": "En Montreuil, los autores\npiden regular la IA",
-          "body": "En Montreuil, las organizaciones de autores enumeraron sus demandas para la presidencial, entre ellas regular la IA.",
-          "mini_headline": "Los autores quieren regular la IA",
+          "headline": "El Tribunal Superior de Delhi\nevalúa si la AI puede ser autora",
+          "body": "El Tribunal Superior de Delhi dio curso a la apelación de Stephen Thaler para que su AI DABUS figure como autor.",
+          "mini_headline": "Delhi estudia la autoría de una AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand (SNE), Geoffroy Pelletier (Sofia) y Anouk Marienneau (CFC) detallaron el jueves 26 de noviembre en el SLPJ las modalidades de la consulta ciudadana sobre la IA. - Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "Ante la cercanía de la elección presidencial, la protección de los autores, una profesión marcada históricamente por la precariedad y hoy aún más fragilizada por la IA, se impone en el Salon du livre et de la presse jeunesse (SLPJ) de Montreuil como una palanca de presión política. Ingresos, estatus social, contratos de edición, regulación tecnológica… La Société des gens de lettres (SGDL) presentó allí las 40 propuestas que ha formulado a los candidatos, entre ellas una remuneración proporcional mínima del 10 %, garantizada y no amortizable."
+                "x": "El Tribunal Superior de Delhi (Delhi High Court) emitió el 26 de noviembre una notificación sobre una apelación que impugna la negativa de la Oficina de Derechos de Autor de la India (Indian Copyright Office) a reconocer un sistema de inteligencia artificial (AI) como autor de una obra artística, informó Bar and Bench."
               },
               {
                 "t": "p",
-                "x": "«La IA generativa es responsable de un atraco completo, algunos dicen que del siglo, de obras del espíritu que nunca dieron su autorización para ser saqueadas por máquinas», recordó Geoffroy Pelletier, director de la Sofia. Estados Unidos (États-Unis) ha iniciado 140 procedimientos, mientras que en France (Francia) el SNE, el Snac y la SGDL llevan adelante una acción contra Meta, cuya próxima audiencia debería celebrarse en febrero de 2027."
+                "x": "El informático estadounidense Stephen L Thaler presentó la apelación para que su sistema de AI, DABUS, sea reconocido como autor de una obra titulada ‘A Recent Entrance to Paradise’. El juez (Justice) Purushaindra Kumar Kaurav pidió una respuesta y fijó la próxima audiencia para marzo de 2027."
               },
               {
                 "t": "p",
-                "x": "Las organizaciones profesionales decidieron «preguntar a los ciudadanos qué opinan y en qué medios piensan para preservar la creación humana», mediante una consulta ciudadana sobre la IA lanzada el lunes 23 de noviembre. «Es una batalla judicial, pero también una cuestión de regularización», resumió Geoffroy Pelletier. «Necesitamos a los políticos, tanto a escala nacional como europea»."
+                "x": "En agosto de 2026, la Oficina de Derechos de Autor concluyó que la obra cumplía el requisito de originalidad de la Copyright Act, 1957, pero rechazó la autoría de DABUS y la atribuyó a Thaler por haber desarrollado el sistema. “DABUS no es una persona física ni jurídica reconocida por la ley y no puede figurar como autor”, había resuelto el registrador de derechos de autor (Registrar of Copyrights), Dr. Unnat P Pandit."
+              },
+              {
+                "t": "p",
+                "x": "El Tribunal Supremo de Estados Unidos (US Supreme Court) se negó a examinar la apelación de Thaler en marzo de 2026. El caso deja sin resolver una cuestión más amplia: ¿cuánta intervención humana se necesita para reclamar la autoría de una obra AI-generated (generada por AI)?"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "델리 고등법원,\nAI 저자 인정 심리",
+          "body": "델리 고법이 Stephen Thaler의 DABUS 저자 인정 항소에 통지를 냈다.",
+          "mini_headline": "델리 법원, AI 저자 인정 심리",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Bar and Bench 보도에 따르면 델리 고등법원은 November 26 인공지능(AI) 시스템을 미술 작품의 저자로 인정하지 않은 인도 저작권청 결정에 불복한 항소 건에 통지를 냈다."
+              },
+              {
+                "t": "p",
+                "x": "미국 컴퓨터 과학자 Stephen L Thaler는 자신의 AI 시스템 DABUS를 ‘A Recent Entrance to Paradise’라는 작품의 저자로 인정해 달라며 항소했다. Purushaindra Kumar Kaurav 판사는 답변을 요구하고 다음 심리 기일을 March 2027로 정했다."
+              },
+              {
+                "t": "p",
+                "x": "August 2026 저작권청은 이 작품이 Copyright Act, 1957의 독창성 요건을 충족한다고 봤다. 다만 DABUS를 저자로 올려 달라는 주장은 기각하고, 시스템을 개발한 Thaler를 저자로 귀속시켰다. 저작권 등록관 Dr. Unnat P Pandit는 “DABUS는 법이 인정하는 자연인이나 법인이 아니므로 저자로 등재될 수 없다”고 판단했다."
+              },
+              {
+                "t": "p",
+                "x": "US 대법원은 March 2026 Thaler의 상고를 심리하지 않기로 했다. 사건 뒤에는 더 큰 질문이 남는다. AI-generated 작품의 저자가 되려면 사람은 얼마나 관여해야 하는가?"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "In Montreuil, authors call\nfor rules on AI (IA)",
-          "body": "In Montreuil, authors' organizations listed their demands for the presidential race, including AI (IA) regulation.",
-          "mini_headline": "Authors want AI (IA) regulated",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand (SNE), Geoffroy Pelletier (Sofia) and Anouk Marienneau (CFC) set out the terms of the citizen consultation on AI (IA) on Thursday, 26 November, at the SLPJ. - Photo EC"
-              },
-              {
-                "t": "p",
-                "x": "With the presidential election approaching, the protection of authors, a profession historically marked by precarity and now weakened further by AI (IA), has emerged at the Salon du livre et de la presse jeunesse (SLPJ) in Montreuil as a lever for political pressure. Income, social status, publishing contracts, technology regulation… The Société des gens de lettres (SGDL) presented there the 40 proposals it has put to the candidates, including a guaranteed, non-recoupable minimum proportional royalty of 10 %."
-              },
-              {
-                "t": "p",
-                "x": "“Generative AI (IA) is responsible for a complete heist, some say the heist of the century, of works of the mind that never gave permission to be plundered by machines,” said Geoffroy Pelletier, director of Sofia. The United States (États-Unis) has launched 140 lawsuits, while in France the SNE, the Snac and the SGDL are pursuing a case against Meta, whose next hearing is expected in February 2027."
-              },
-              {
-                "t": "p",
-                "x": "The professional organizations decided to “ask citizens what they think and what means they see for preserving human creation,” through a citizen consultation on AI (IA) launched on Monday, 23 November. “It is a legal battle, but also a question of regularisation,” Geoffroy Pelletier summed up. “We need policymakers, at the national as well as the European level.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Montreuil 작가들\nIA(AI) 규제 요구",
-          "body": "Montreuil에서 작가 단체들이 IA 규제를 포함한 대선 요구안을 내놓았다.",
-          "mini_headline": "작가들, IA(AI) 규제 요구",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand(SNE), Geoffroy Pelletier(Sofia), Anouk Marienneau(CFC)가 11월 26일 목요일 SLPJ에서 IA(AI) 시민 의견 수렴의 방식을 설명했다. - Photo EC"
-              },
-              {
-                "t": "p",
-                "x": "대선이 다가오면서, 예부터 불안정한 처지에 놓여 왔고 이제 IA(AI)로 더욱 흔들리는 작가 직업의 보호 문제가 Montreuil의 Salon du livre et de la presse jeunesse(SLPJ)에서 정치권을 향한 압박 수단으로 떠올랐다. 수입, 사회적 지위, 출판 계약, 기술 규제… Société des gens de lettres(SGDL)는 이 자리에서 후보들에게 전달한 40개 제안을 공개했다. 여기에는 보장되고 상각되지 않는 최소 10 % 비례 인세가 들어 있다."
-              },
-              {
-                "t": "p",
-                "x": "Sofia의 Geoffroy Pelletier 국장은 \"생성형 IA(AI)는 기계에 약탈당하는 것을 한 번도 허락한 적 없는 정신의 작품들을 통째로 털어 간, 누군가는 세기의 강탈이라 부르는 일의 책임이 있다\"고 짚었다. États-Unis(미국)에서는 140건의 소송이 제기됐고, France(프랑스)에서는 SNE, Snac, SGDL이 Meta를 상대로 소송을 벌이고 있다. 다음 심리는 2027년 2월에 열릴 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "직능 단체들은 11월 23일 월요일 시작한 IA(AI) 시민 의견 수렴을 통해 \"시민들이 어떻게 생각하는지, 인간의 창작을 지키기 위해 어떤 수단을 떠올리는지 묻기로\" 했다. Geoffroy Pelletier는 \"이것은 법정 싸움이지만 규제 정비의 문제이기도 하다\"며 \"국가 차원에서도 유럽 차원에서도 정치권이 필요하다\"고 정리했다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "Montreuil で作家ら\nIA(AI)規制を要求",
-          "body": "Montreuilで作家団体が大統領選への要望を示し、IA規制も求めた。",
-          "mini_headline": "作家らがIA(AI)規制を要求",
+          "headline": "Delhi高裁、AIは\n著作者になれるか審理",
+          "body": "Delhi高裁は、AIのDABUSを著作者にと求めるThalerの控訴で通知を出した。",
+          "mini_headline": "Delhi高裁、AIの著作者性を審理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand（SNE）、Geoffroy Pelletier（Sofia）、Anouk Marienneau（CFC）は11月26日木曜日、SLPJでIA（AI）に関する市民意見募集の方法を説明した。- Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "大統領選が近づくなか、歴史的に不安定な立場に置かれ、いまやIA（AI）によっていっそう脆弱になった作家という職業の保護が、MontreuilのSalon du livre et de la presse jeunesse（SLPJ）で政治に働きかける手段として浮上している。収入、社会的地位、出版契約、技術規制……。Société des gens de lettres（SGDL）はこの場で、候補者に示した40の提案を発表した。その中には、保証され償却されない最低10 %の比例報酬が含まれる。"
+                "x": "Bar and Benchによると、Delhi High Court（デリー高等裁判所）は11月26日、人工知能（AI）システムを美術作品の著作者と認めなかったIndian Copyright Office（インド著作権局）の判断に異議を唱える控訴について通知を出した。"
               },
               {
                 "t": "p",
-                "x": "「生成IA（AI）は、機械に略奪されることを一度も許可していない精神の作品を丸ごと奪った、世紀のとも言われる強奪の責任を負っている」と、SofiaのディレクターGeoffroy Pelletierは指摘した。États-Unis（米国）では140件の訴訟が起こされ、France（フランス）ではSNE、Snac、SGDLがMetaを相手取って訴訟を進めている。次回の審理は2027年2月に開かれる見通しだ。"
+                "x": "米国の計算機科学者Stephen L Thaler（スティーブン・L・セイラー）氏は、自身のAIシステムDABUSを『A Recent Entrance to Paradise』と題する美術作品の著作者として認めるよう求めて控訴した。Justice Purushaindra Kumar Kaurav判事は答弁を求め、次回審理を2027年3月に設定した。"
               },
               {
                 "t": "p",
-                "x": "職能団体は、11月23日月曜日に始めたIA（AI）に関する市民意見募集を通じて、「市民がどう考え、人間の創作を守るためにどんな手段を思い描くのかを尋ねる」ことにした。「これは法廷闘争であると同時に、規制整備の問題でもある」とGeoffroy Pelletierはまとめた。「国レベルでも欧州レベルでも、政治の力が必要だ」"
+                "x": "著作権局は2026年8月、作品がCopyright Act, 1957（著作権法）上の独創性要件を満たすと認めたが、DABUSの著作者性の主張は退け、システムを開発したThaler氏に帰属させた。Registrar of Copyrights（著作権登録官）のDr. Unnat P Pandit氏は「DABUSは法が認める自然人でも法人でもなく、著作者として登録できない」と判断していた。"
+              },
+              {
+                "t": "p",
+                "x": "US Supreme Court（米連邦最高裁）は2026年3月、Thaler氏の上訴の審理を退けた。この件は、より広い問いを未解決のまま残している。AI-generated（AI生成）作品の著作者性を主張するには、人間がどの程度関与する必要があるのか。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Montreuil作家呼吁\n监管IA（人工智能）",
-          "body": "在Montreuil，作家组织列出对总统大选的诉求，其中包括监管IA。",
-          "mini_headline": "作家呼吁监管IA（人工智能）",
+          "headline": "Delhi高等法院审理\nAI能否成为作者",
+          "body": "Delhi高等法院就Thaler要求承认其AI系统DABUS为作者的上诉发出通知。",
+          "mini_headline": "Delhi法院审理AI作者身份",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand（SNE）、Geoffroy Pelletier（Sofia）和Anouk Marienneau（CFC）于11月26日周四在SLPJ详细介绍了关于IA（人工智能）的公民意见征集方式。- Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "随着总统大选临近，作家这一历来处境不稳、如今又因IA（人工智能）而更加脆弱的职业的保护问题，在Montreuil的Salon du livre et de la presse jeunesse（SLPJ）上成为向政界施压的抓手。收入、社会身份、出版合同、技术监管……Société des gens de lettres（SGDL）在会上发布了向候选人提出的40项建议，其中包括有保障且不可冲抵的最低10 %比例版税。"
+                "x": "据Bar and Bench报道，Delhi High Court（德里高等法院）于11月26日就一项上诉发出通知。该上诉针对Indian Copyright Office（印度版权局）拒绝承认一个人工智能（AI）系统为一件艺术作品作者的决定。"
               },
               {
                 "t": "p",
-                "x": "Sofia负责人Geoffroy Pelletier表示：“生成式IA（人工智能）要为一场彻底的劫掠负责，有人称之为世纪劫案，被掠夺的是从未授权让机器攫取的精神作品。”États-Unis（美国）已启动140起诉讼；在France（法国），SNE、Snac和SGDL正对Meta提起诉讼，下一次庭审预计于2027年2月举行。"
+                "x": "美国计算机科学家Stephen L Thaler提起上诉，要求承认其AI系统DABUS为艺术作品《A Recent Entrance to Paradise》的作者。法官Justice Purushaindra Kumar Kaurav要求对方答复，并将下次听证定于2027年3月。"
               },
               {
                 "t": "p",
-                "x": "各行业组织决定通过11月23日周一启动的IA（人工智能）公民意见征集，“询问公民的看法，以及他们设想用哪些手段来保护人类创作”。Geoffroy Pelletier总结道：“这是一场司法之战，也是一个规范化的问题。我们需要政界在国家和欧洲层面都发挥作用。”"
+                "x": "2026年8月，版权局认定该作品符合Copyright Act, 1957（版权法）规定的原创性要求，但驳回了DABUS的作者身份主张，并因Thaler开发了该系统而将作品归于他名下。版权登记官（Registrar of Copyrights）Dr. Unnat P Pandit曾裁定：“DABUS并非法律认可的自然人或法人，不能登记为作者。”"
+              },
+              {
+                "t": "p",
+                "x": "US Supreme Court（美国最高法院）于2026年3月拒绝审理Thaler的上诉。此案留下了一个更宽泛的问题悬而未决：要主张AI-generated（AI生成）作品的作者身份，人类需要参与到何种程度？"
               }
             ]
           }
         },
         "es": {
-          "headline": "En Montreuil, los autores\npiden regular la IA",
-          "body": "En Montreuil, las organizaciones de autores enumeraron sus demandas para la presidencial, entre ellas regular la IA.",
-          "mini_headline": "Los autores quieren regular la IA",
+          "headline": "El Tribunal Superior de Delhi\nevalúa si la AI puede ser autora",
+          "body": "El Tribunal Superior de Delhi dio curso a la apelación de Stephen Thaler para que su AI DABUS figure como autor.",
+          "mini_headline": "Delhi estudia la autoría de una AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-11/Avenir%20de%20la%20cr%C3%A9ation%20humaine%20%C3%A0%20l%27%C3%A8re%20de%20l%27IA.jpeg",
-                "cap": "Hélène Conand (SNE), Geoffroy Pelletier (Sofia) y Anouk Marienneau (CFC) detallaron el jueves 26 de noviembre en el SLPJ las modalidades de la consulta ciudadana sobre la IA. - Photo EC"
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
               },
               {
                 "t": "p",
-                "x": "Ante la cercanía de la elección presidencial, la protección de los autores, una profesión marcada históricamente por la precariedad y hoy aún más fragilizada por la IA, se impone en el Salon du livre et de la presse jeunesse (SLPJ) de Montreuil como una palanca de presión política. Ingresos, estatus social, contratos de edición, regulación tecnológica… La Société des gens de lettres (SGDL) presentó allí las 40 propuestas que ha formulado a los candidatos, entre ellas una remuneración proporcional mínima del 10 %, garantizada y no amortizable."
+                "x": "El Tribunal Superior de Delhi (Delhi High Court) emitió el 26 de noviembre una notificación sobre una apelación que impugna la negativa de la Oficina de Derechos de Autor de la India (Indian Copyright Office) a reconocer un sistema de inteligencia artificial (AI) como autor de una obra artística, informó Bar and Bench."
               },
               {
                 "t": "p",
-                "x": "«La IA generativa es responsable de un atraco completo, algunos dicen que del siglo, de obras del espíritu que nunca dieron su autorización para ser saqueadas por máquinas», recordó Geoffroy Pelletier, director de la Sofia. Estados Unidos (États-Unis) ha iniciado 140 procedimientos, mientras que en France (Francia) el SNE, el Snac y la SGDL llevan adelante una acción contra Meta, cuya próxima audiencia debería celebrarse en febrero de 2027."
+                "x": "El informático estadounidense Stephen L Thaler presentó la apelación para que su sistema de AI, DABUS, sea reconocido como autor de una obra titulada ‘A Recent Entrance to Paradise’. El juez (Justice) Purushaindra Kumar Kaurav pidió una respuesta y fijó la próxima audiencia para marzo de 2027."
               },
               {
                 "t": "p",
-                "x": "Las organizaciones profesionales decidieron «preguntar a los ciudadanos qué opinan y en qué medios piensan para preservar la creación humana», mediante una consulta ciudadana sobre la IA lanzada el lunes 23 de noviembre. «Es una batalla judicial, pero también una cuestión de regularización», resumió Geoffroy Pelletier. «Necesitamos a los políticos, tanto a escala nacional como europea»."
+                "x": "En agosto de 2026, la Oficina de Derechos de Autor concluyó que la obra cumplía el requisito de originalidad de la Copyright Act, 1957, pero rechazó la autoría de DABUS y la atribuyó a Thaler por haber desarrollado el sistema. “DABUS no es una persona física ni jurídica reconocida por la ley y no puede figurar como autor”, había resuelto el registrador de derechos de autor (Registrar of Copyrights), Dr. Unnat P Pandit."
+              },
+              {
+                "t": "p",
+                "x": "El Tribunal Supremo de Estados Unidos (US Supreme Court) se negó a examinar la apelación de Thaler en marzo de 2026. El caso deja sin resolver una cuestión más amplia: ¿cuánta intervención humana se necesita para reclamar la autoría de una obra AI-generated (generada por AI)?"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "델리 고등법원,\nAI 저자 인정 심리",
+          "body": "델리 고법이 Stephen Thaler의 DABUS 저자 인정 항소에 통지했다.",
+          "mini_headline": "델리 법원, AI 저자 인정 심리",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
+              },
+              {
+                "t": "p",
+                "x": "델리 고등법원은 November 26 인공지능(AI) 시스템을 미술 작품의 저자로 인정하지 않은 인도 저작권청의 결정에 불복한 항소에 대해 통지를 냈다고 Bar and Bench가 보도했다."
+              },
+              {
+                "t": "p",
+                "x": "미국 컴퓨터 과학자 Stephen L Thaler는 자신의 AI 시스템 DABUS를 ‘A Recent Entrance to Paradise’라는 작품의 저자로 인정해 달라며 항소했다. Purushaindra Kumar Kaurav 판사는 답변을 요구하고 다음 심리를 March 2027로 잡았다."
+              },
+              {
+                "t": "p",
+                "x": "August 2026 저작권청은 이 작품이 Copyright Act, 1957의 독창성 요건을 충족한다고 판단했지만, DABUS의 저자 주장은 기각하고 시스템을 개발한 Thaler를 저자로 귀속시켰다. 저작권 등록관 Dr. Unnat P Pandit는 “DABUS는 법이 인정하는 자연인이나 법인이 아니므로 저자로 등재될 수 없다”고 판단한 바 있다."
+              },
+              {
+                "t": "p",
+                "x": "US 대법원은 March 2026 Thaler의 상고를 심리하지 않기로 했다. 이 사건은 더 넓은 질문을 남긴다. AI-generated 작품의 저자가 되려면 사람이 얼마나 관여해야 하는가?"
               }
             ]
           }

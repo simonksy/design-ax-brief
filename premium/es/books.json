@@ -12120,6 +12120,142 @@
           "x": "Sarah Wynn-Williams, autora de Careless People (Pan Macmillan), ha advertido de que lo que describió como “cazas de brujas con Pangram” son insostenibles, y ha pedido un mayor diálogo entre autores, editoriales, gobiernos y la industria tecnológica sobre el uso de la inteligencia artificial."
         }
       ]
+    },
+    "books/knuth-taocp-errata-pause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Donald Knuth, el informático de la Stanford University que escribió The Art of Computer Programming y creó el sistema de composición tipográfica TeX, dejó de revisar los nuevos avisos de errores de sus libros porque los envíos AI-assisted (asistidos por AI) superaron su capacidad de comprobarlos."
+        },
+        {
+          "t": "p",
+          "x": "“Durante más de cincuenta años he recibido con gusto los avisos de los lectores sobre errores en mis libros”, escribió Knuth en un aviso titulado “Moratorium” en su web de Stanford, pero “el auge de los LLMs ha aumentado tanto la productividad de mis lectores” que “el tiempo disponible es ahora menor que cero”."
+        },
+        {
+          "t": "p",
+          "x": "Un muestreo aleatorio indicó que “la gran mayoría de los errores comunicados en las últimas semanas son repeticiones” de errores ya enviados. Knuth “no podrá examinar ningún aviso de error enviado después del 25 de noviembre de 2026” hasta que publique una lista actualizada de erratas conocidas del libro correspondiente. La lista de libros que aceptan avisos estaba vacía el 28 de noviembre; Knuth espera añadir títulos pronto."
+        },
+        {
+          "t": "p",
+          "x": "Durante décadas, Knuth ha pagado $2.56, lo que él llama un dólar hexadecimal, a la primera persona que encuentra cada error en sus libros. El proyecto curl cerró su programa de recompensas por fallos el 31 de enero de 2026, tras acumularse informes AI-generated de baja calidad; el caso de Knuth es distinto porque los avisos son en su mayoría duplicados de errores reales: el problema que señala es el volumen."
+        }
+      ]
+    },
+    "books/gigachat-gogol-dead-souls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Incapaz de terminar su novela Almas muertas (Dead Souls), el escritor Nikolai Gogol sufrió una crisis nerviosa y arrojó parte de su manuscrito al fuego pocos días antes de morir en 1852. Ahora, un modelo ruso de inteligencia artificial (AI) ha creado su propia versión del segundo tomo que Gogol quemó, en un audaz experimento para comprobar si la AI puede captar el espíritu y el estilo de un gran autor."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
+          "cap": "Ejemplares de Dead Souls: Revival expuestos durante una presentación del libro en una librería de Moscú el 28 de octubre."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo libro, Dead Souls: Revival, ha despertado la imaginación de algunos lectores, pero ha dejado fríos a los críticos. En el proyecto de GigaChat, un modelo de AI desarrollado por el conglomerado bancario y tecnológico Sber, participaron lingüistas, ingenieros e historiadores. El responsable, Vladislav Otroshenko, dijo que la máquina tardó unos cuatro meses en desarrollar un estilo literario verosímil."
+        },
+        {
+          "t": "p",
+          "x": "“Es un bestseller... Los lectores están realmente interesados”, dijo."
+        },
+        {
+          "t": "p",
+          "x": "Igor, un moscovita que asistió a la presentación, dijo que de verdad se sentía fiel al espíritu del original. Larisa, visitante del Museo Gogol de Moscú, dijo que la AI no tiene forma de captar con éxito lo que se perdió: “No me va a conmover y ni siquiera quiero leerlo”."
+        },
+        {
+          "t": "p",
+          "x": "El experto en Gogol Artyom Nikitin dijo: “Aunque conozcamos la lengua, el estilo y las tramas del autor, eso no nos indica qué escribirá a continuación”."
+        }
+      ]
+    },
+    "books/khan-korea-journals-ai-retract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
+          "cap": "Un graduado universitario con birrete camina por la nieve. La foto no guarda relación con el artículo. Kwon Do-hyun, periodista"
+        },
+        {
+          "t": "p",
+          "x": "En septiembre, ‘Economía y Sociedad’, la revista de la Asociación de Sociología Crítica, dictaminó antes de su publicación que 1 artículo enviado, sospechoso de usar la inteligencia artificial (AI) de forma inapropiada, violaba la ética de la investigación, y lo anunció. El motivo fue que se hallaron numerosos casos en que el contenido de las referencias no coincidía con los textos originales."
+        },
+        {
+          "t": "p",
+          "x": "En agosto del año pasado, el Instituto Coreano de Salud y Asuntos Sociales detectó un artículo enviado que citaba obras inexistentes y anunció la violación de la ética de la investigación. En agosto de este año, el Instituto de Investigación del Territorio Cultural retiró 1 artículo que citaba sin verificar información falsa recomendada por la AI, y en mayo el comité editorial de ‘Estudios Este-Oeste’ también calificó de artículo falso hecho con AI un trabajo sobre el ecosistema de la industria espacial china y lo retiró."
+        },
+        {
+          "t": "p",
+          "x": "Lee Geon-hyeok, presidente de la Asociación Coreana de Estudios de Comunicación e Información y profesor de la Universidad Nacional de Changwon, dijo: “(Por la AI) los envíos de artículos crecen de forma exponencial, hasta el punto de que el comité editorial apenas puede gestionarlos”, y añadió: “Antes evaluábamos dando por hecho que las referencias estaban bien citadas, pero ahora la situación es otra”."
+        },
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.13c6dcb514324d19b7c43e9a340335bb_P1.png",
+          "cap": "Avisos de distintas sociedades académicas sobre violaciones de la ética de la investigación y retractaciones de artículos sospechosos de ‘plagio con AI’. Capturas de las páginas web de cada sociedad"
+        },
+        {
+          "t": "p",
+          "x": "La Asociación de Sociología Crítica, el Instituto Coreano de Salud y Asuntos Sociales y el Instituto de Investigación del Territorio Cultural, entre otros, han creado normas éticas propias que exigen usar la AI solo como herramienta auxiliar de investigación y declarar siempre su uso, pero muchas otras, como el Instituto de Arquitectura de Corea o la Sociedad Coreana de Ciencias de la Información, no cuentan con normas éticas específicas."
+        },
+        {
+          "t": "p",
+          "x": "También hay quien señala que la costumbre académica de priorizar indicadores cuantitativos, como el número de artículos y de citas, alimenta el uso indiscriminado de la AI."
+        }
+      ]
+    },
+    "books/delhi-hc-dabus-authorship": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.medianama.com/wp-content/uploads/2025/02/copyright-1024x682.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El Tribunal Superior de Delhi (Delhi High Court) emitió el 26 de noviembre una notificación sobre una apelación que impugna la negativa de la Oficina de Derechos de Autor de la India (Indian Copyright Office) a reconocer un sistema de inteligencia artificial (AI) como autor de una obra artística, informó Bar and Bench."
+        },
+        {
+          "t": "p",
+          "x": "El informático estadounidense Stephen L Thaler presentó la apelación para que su sistema de AI, DABUS, sea reconocido como autor de una obra titulada ‘A Recent Entrance to Paradise’. El juez (Justice) Purushaindra Kumar Kaurav pidió una respuesta y fijó la próxima audiencia para marzo de 2027."
+        },
+        {
+          "t": "p",
+          "x": "En agosto de 2026, la Oficina de Derechos de Autor concluyó que la obra cumplía el requisito de originalidad de la Copyright Act, 1957, pero rechazó la autoría de DABUS y la atribuyó a Thaler por haber desarrollado el sistema. “DABUS no es una persona física ni jurídica reconocida por la ley y no puede figurar como autor”, había resuelto el registrador de derechos de autor (Registrar of Copyrights), Dr. Unnat P Pandit."
+        },
+        {
+          "t": "p",
+          "x": "El Tribunal Supremo de Estados Unidos (US Supreme Court) se negó a examinar la apelación de Thaler en marzo de 2026. El caso deja sin resolver una cuestión más amplia: ¿cuánta intervención humana se necesita para reclamar la autoría de una obra AI-generated (generada por AI)?"
+        }
+      ]
+    },
+    "books/onestory-webtoon-170lang": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.xportsnews.com/contents/images/upload/article/2026/1129/1795880172669827.webp",
+          "cap": "Foto = Onestory"
+        },
+        {
+          "t": "p",
+          "x": "Mientras el mercado coreano de webtoons amplía su alcance en el extranjero, cobran impulso los intentos de resolver con inteligencia artificial los cuellos de botella de la traducción y la revisión. Según la 'Encuesta sobre la industria del webtoon 2025', los ingresos de la industria coreana del webtoon en 2024 fueron de 2조 2,856억 wones, un 4.4% más que el año anterior, y tanto las plataformas de webtoons como los proveedores de contenido señalaron el 'apoyo a la localización en el extranjero' (54.6%) como el elemento más necesario para salir al exterior."
+        },
+        {
+          "t": "p",
+          "x": "Onestory, la plataforma de webtoons y novelas web de ONE store, prevé acortar con AI el tiempo que exige la localización. Al considerar que el sistema actual de traducción y revisión, basado en personal humano, no permite ofrecer suficientes obras, impulsará desde diciembre un servicio global de webtoons y novelas web con traducción automática por AI."
+        },
+        {
+          "t": "p",
+          "x": "En los webtoons, traducir literalmente solo los diálogos de los bocadillos dificulta transmitir por completo el ambiente de una escena o la relación entre los personajes. También hay que captar la situación que transmiten las imágenes y el contexto de los episodios anteriores y posteriores. En una rueda de prensa celebrada el día 19, el director ejecutivo Jang Hyun-guk presentó su plan de impulsar la expansión al mercado global con un modelo de lenguaje de gran tamaño que comprende el contexto general del webtoon."
+        },
+        {
+          "t": "p",
+          "x": "El objetivo es empezar por los principales idiomas, como el inglés, el japonés y el chino, y ampliar el alcance de la traducción hasta 170 idiomas mediante modelos de AI. Los creadores también podrán reducir el desfase entre la publicación nacional y la extranjera, y llegar a la vez a lectores de varios países con una sola obra."
+        }
+      ]
     }
   }
 }

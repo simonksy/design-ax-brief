@@ -13864,6 +13864,181 @@
           "x": "Sharp Simple Smartphone 8は2026年12月4日、日本でSoftBankを通じて税込みJPY 69,840（約$439）で発売される。日本以外での販売はまだ発表されていない。"
         }
       ]
+    },
+    "gadgets/bodypark-atom-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
+          "cap": "BodyPark Atomは小さなデジタル運動パートナーだ"
+        },
+        {
+          "t": "p",
+          "x": "BodyPark Atomは、ディスプレイ、カメラ、マイク、スピーカー、ネットワーク接続を備えた小型ガジェットだ。フォームを記録・評価し、ワークアウトを案内する。データはメーカーのクラウドで処理されるため、Wi-Fi接続かスマートフォンのテザリングが必要で、背面がマグネットなのでAtomをラックに簡単に取り付けられる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
+          "cap": "ワークアウト分析は全体として非常によく機能する"
+        },
+        {
+          "t": "p",
+          "x": "カメラがユーザーを撮影し、頭部と各関節を識別する。セットごとに包括的なレポートを作成でき、録画映像と任意の動作軌跡オーバーレイ、垂直・水平方向の動きのグラフが含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "テストでは、リアルタイムのフィードバックは十分に納得できるものではなかった。Atomは判定が甘くなりがちで、たとえばベンチプレスでバーを胸まで十分に下ろさなくても指摘しなかった。設定できる項目もごくわずかだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
+          "cap": "グラフィカルなインターフェースからトレーニング計画も作成できる"
+        },
+        {
+          "t": "p",
+          "x": "Atomはパーソナライズされたトレーニングプランの生成をAIに大きく頼っているが、生成されたプランは手動で編集できない。アプリには10月16日時点で計1,006種目が登録され、そのうち772種目がAIによるアクティブなトラッキングに対応していた。"
+        },
+        {
+          "t": "p",
+          "x": "Atomの価格は$239で、$299のバンドルにはTripod Dock、三脚、Pocket Bag、12か月分のProメンバーシップが付く。結論として、基本的には機能するが、具体的なリアルタイムのフィードバックが最大の弱点である。"
+        }
+      ]
+    },
+    "gadgets/ai-notetaking-earbuds-explainer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
+          "cap": "Soundcore Liberty 5 Pro Maxを装着した女性。"
+        },
+        {
+          "t": "p",
+          "x": "PlaudとAnkerはいずれも、AI-generatedの文字起こしを利用できるイヤホン型デバイスに取り組み始めている。音声をテキストに変換する仕組みは同じだが、録音の方法にはいくつか重要な違いがある。"
+        },
+        {
+          "t": "p",
+          "x": "AnkerのSoundcore Liberty 5 Pro Maxには「AI Note-Taker」があり、充電ケースのマイクで音声を録音し、Ankerがそれを文字起こし・要約してSoundcoreアプリに表示する。ビデオ通話や電話の音声は録音できない。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
+          "cap": "テーブルに置かれたPlaud Oneのケース。"
+        },
+        {
+          "t": "p",
+          "x": "Plaud Oneは、充電ケースのマイクとイヤホン内蔵のマイクという二つの音声ソースを組み合わせる。会議ではケースをテーブルに置き、ビデオ通話ではイヤホンを装着して録音できる。"
+        },
+        {
+          "t": "p",
+          "x": "どちらもOpenAIのWhisperのようなローカルモデルではなく、録音をクラウドに送って文字起こしする。Plaud Oneは4G LTEに対応しているため、スマートフォンを必要としない。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
+          "cap": "Plaudアプリを表示したスマートフォンの横でPlaud Oneの充電ケースを持つ人。"
+        },
+        {
+          "t": "p",
+          "x": "Ankerの無料Starter Planは24か月間、毎月120分の文字起こしを提供し、PlaudのStarter Planには毎月300分が含まれる。同意なき録音は依然として懸念材料で、法的な責任は装着する本人が負うことになる。"
+        }
+      ]
+    },
+    "gadgets/mac-mini-local-ai-guide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
+          "cap": "Apple Mac miniを手に持つ人。"
+        },
+        {
+          "t": "p",
+          "x": "ローカルAIモデルはデータをより細かく管理できる一方、大規模モデルを扱う際にはメモリ容量が大きなボトルネックになりうる。Apple Silicon Macsはユニファイドメモリ構造を採用しており、Mac miniは16GB から64GB までの構成を用意しているため、従来のデスクトップGPUsより大きなAIモデルを収められる。"
+        },
+        {
+          "t": "p",
+          "x": "M5 Pro Mac miniは最大64GB のユニファイドメモリを搭載できるのに対し、Nvidia RTX 5080は16GB VRAMにとどまる。ただしLlama 2 7B (Q4_0)を使ったllama.cppのベンチマークでは、M5 Pro Mac miniが毎秒約67トークンを生成したのに対し、RTX 5080は約185トークンだった。"
+        },
+        {
+          "t": "p",
+          "x": "AppleはM5 Pro Mac miniの最大消費電力を145Wとしており、RTX 5080はGPU単体で360Wに達する。このため、ローカルAIサーバーを常時稼働させる用途では魅力的になりうる。"
+        },
+        {
+          "t": "p",
+          "x": "ユニファイドメモリは後から増設できないため、動かす予定のモデルサイズに合った構成を選ぶ必要がある。LMstudioやOllamaといったツールはApple Siliconにネイティブ対応している。用途が控えめならMac miniで十分かもしれないが、モデルの学習や複数エージェントの運用には、Nvidia GPUを積んだデスクトップPCの方が適している。"
+        }
+      ]
+    },
+    "gadgets/angry-miao-cyberboard-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
+          "cap": "Cyberboard AIは、サイバーパンクとCybertruckに着想を得た目を引く外観で存在感を放つよう設計されている。"
+        },
+        {
+          "t": "p",
+          "x": "Angry Miaoは2020年に初代Cyberboardを約$380相当の価格で発売した。200-LEDのマトリクスと、TeslaのCybertruckに着想を得たサイバーパンク風のアルミケースを備えていた。同社は今回、オリジナルのデザインに多色アルマイト加工のアルミケースとAI機能を組み合わせた「Cyberboard AI」を投入する計画だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
+          "cap": "主な機能と仕様の一部。"
+        },
+        {
+          "t": "p",
+          "x": "10,000 mAhのバッテリーを搭載し、最大5ワットのQiワイヤレス充電に対応、Bluetooth、2.4 GHz、USB-Cで接続できる。75%のフォームファクターで、ANSI配列のみの展開となり、スイッチはホットスワップに対応する。"
+        },
+        {
+          "t": "p",
+          "x": "キーボードにはマイクとステレオスピーカーも内蔵されている。文字起こしに使えるほか、内蔵AIにより、キーボードとPC全般の設定を音声コマンドで変更できるようにする狙いだ。"
+        },
+        {
+          "t": "p",
+          "x": "現時点では、Kickstarterキャンペーンを支援する形でしか入手できない。ホワイト版は約$850相当、「Vision」デザインは約$900相当で、別途送料$45がかかる。出荷は2027年2月に始まる見込みだ。"
+        },
+        {
+          "t": "video",
+          "yt": "rxYmq5dcHuw"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
+          "cap": "内蔵AIで設定を調整できるようにする。"
+        }
+      ]
+    },
+    "gadgets/protector-led-pin-deepfake": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Protectorは、LEDマトリクスを搭載したESP32-S3-poweredのウェアラブルピンで、動画に頻繁に登場する人のための「人間用の透かし」として設計された。ハードウェア研究者のDavid Kramerは「秘密鍵と時刻から生成した光のパターンを毎秒点滅させるので、ピンを持たない者には偽造できない」と説明する。ディープフェイクを確認したい人は、疑わしい動画をiamnotfake.comにアップロードして本物かどうかを検証できる。"
+        },
+        {
+          "t": "video",
+          "yt": "UbEV-jBgPRQ"
+        },
+        {
+          "t": "p",
+          "x": "The Protectorには秘密の非公開鍵と正確な時計が内蔵されており、ESP32-S3マイクロコントローラーが、固有で予測不能だとされる色付きの光の点滅シーケンスを生成する。iamnotfake.comは、アップロードされた動画の光のパターンが、録画時点でデバイスが生成したパターンと一致するかを確認する。ピンは時計の精度を保つため、充電中に短時間つながる以外はインターネットに接続しない。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/K37twVAfMLqZFuVubNWcnW.jpg",
+          "cap": "The Protector"
+        },
+        {
+          "t": "p",
+          "x": "意志の固いディープフェイク作成者なら、動画からピンを編集で消すなど、明らかな回避策がありそうだ。Kramerはユーモラスな物理NFTミント装置も作っており、The Protectorが本物のディープフェイク対策製品なのか、AI軍拡競争への風刺なのかは判断しにくい。"
+        },
+        {
+          "t": "p",
+          "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
+        }
+      ]
     }
   }
 }

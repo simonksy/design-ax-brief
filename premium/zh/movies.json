@@ -12395,6 +12395,108 @@
           "x": "Mozi得名于一位中国著名哲学家，约2400年前，他的著作记载了光线穿过小孔成像的现象。"
         }
       ]
+    },
+    "movies/broadcast-tech-awards-ai-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
+          "cap": "Broadcast Tech Innovation Awards"
+        },
+        {
+          "t": "p",
+          "x": "Broadcast Tech Innovation Awards 2026获奖名单于11月26日在London The Brewery举行的晚宴上揭晓。晚宴由Simon Brodkin主持，来自制作、后期制作和广播行业的400名嘉宾出席。"
+        },
+        {
+          "t": "p",
+          "x": "Best AI Tool：SFRM File[less] Editorial Match - Yahoo Studios。评委评语：“这是一个成功应用于业务的工具的绝佳范例——既带来运营收益，又保留了创作上的细微之处。”"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
+          "cap": "Unmasking a Monster: Aileen Wuornos"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Creative)：Unmasking a Monster: Aileen Wuornos - Arrow Media。“这是生成式AI如何用于增强和放大人类表演与艺术性的绝佳范例。”"
+        },
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
+          "cap": "Subtitle-based Semantic Search - ITV"
+        },
+        {
+          "t": "p",
+          "x": "Best Use of AI (Workflow)：Subtitle-based Semantic Search - ITV。“无需逐一处理数小时的视频，只需检索字幕，这是进入档案库的一种巧妙且经济的方式。”"
+        },
+        {
+          "t": "p",
+          "x": "其他获奖者包括BBC Sport、Pixotope & MediaCity Studios的FIFA World Cup 2026 Studio(Best Studio Build)、Sky的Clean Energy Solution(Best Innovation Project和Best Sustainability Initiative)、凭Remarkably Bright Creatures获奖的Untold Studios(Excellence in VFX)，以及Bumblebee的Marie Nichols(Post Producer of the Year)。"
+        }
+      ]
+    },
+    "movies/topview-t1-seedance-probe": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "V0iq6EPfHmw"
+        },
+        {
+          "t": "p",
+          "x": "很多人都在谈论新的AI视频生成器Topview T1，不少人说它可能比Seedance 2.5更好。Curious Refuge将Topview与其他几款模型进行比较，试图回答一个问题：Topview T1是否只是把Seedance 2.5的720p画面放大，再换皮成Topview自己的生成结果？"
+        },
+        {
+          "t": "p",
+          "x": "使用相同的图像和提示词，T1与Seedance 2.5的工作室片段声音几乎一模一样，音乐也非常相似。T1的头发看起来像低分辨率片段那样柔和，更接近720p而非1080p的Seedance。Kling 4.0、Wan 3.0和Happy Horse也参与了测试。"
+        },
+        {
+          "t": "p",
+          "x": "在“Willem Dafoe test”(一位坐在餐馆柜台前的老人)中，两者都出现了一个长得像Dafoe的人。音频分析显示，T1与Seedance 2.5的相似度为87%，与两段Seedance生成结果互相比较的得分完全相同(Kling 54%、Happy Horse 49%、Wan 21%)。"
+        },
+        {
+          "t": "p",
+          "x": "元数据方面，Seedance文件将BytePlus ModelArk 1.0列为生成器，而T1导出文件的该字段为空；两者均为145帧、6.08秒。"
+        },
+        {
+          "t": "p",
+          "x": "结论：“我们认为Topview T1是Seedance 2.5的换皮版本，会把低分辨率画面放大到1080p。”"
+        }
+      ]
+    },
+    "movies/google-flow-omni12-clips": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-official-hero.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "Google Flow自在I/O上推出以来，一直是该公司的AI电影制作工作台。如今，Flow官方账号表示，Gemini Omni Flash在Flow中“升级”了，带来更长的生成时长、场景延长和更精确的编辑。Google本月早些时候推出了Gemini Omni 1.2 Flash。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-omni-1-2-announced-on-x.jpg?resize=800%2C806&ssl=1",
+          "cap": "Google Flow / X"
+        },
+        {
+          "t": "p",
+          "x": "现在无需拼接较短的片段，就能以360p草稿或720p生成最长15秒的连续场景。Flow的一个演示将一个房间场景重新演绎为阴郁的蓝调时刻暴雨，同时保持家具、面孔和镜头运动不变。每条提示词可在时间线上将片段延长最多10秒，如需出现新角色或道具，还可附加图像参考。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-flow-clip-extend.jpg?resize=1500%2C1080&ssl=1",
+          "cap": "Dwayne / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "没有Google AI套餐的用户可生成和编辑3至10秒的片段，而Plus、Pro和Ultra订阅用户可获得15秒时长，以及延长和超分功能。Frames-to-video和片段延长仅在网页端可用。"
+        },
+        {
+          "t": "p",
+          "x": "每位用户每天获得50个Flow积分。生成一段10秒片段在360p分辨率下需10个积分，在720p下需30个积分。订阅用户可将360p草稿提升至1080p，使用Ultra套餐甚至可提升至4K。Google为所有输出添加SynthID水印，并计划于12月5日停用包括Omni Flash 1.1在内的旧版Flow模型。"
+        }
+      ]
     }
   }
 }

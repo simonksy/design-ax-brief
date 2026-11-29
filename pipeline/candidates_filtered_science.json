@@ -1,19 +1,18 @@
 {
   "section": "science",
-  "now_iso": "2026-11-28T22:00:47Z",
+  "now_iso": "2026-11-29T22:01:05Z",
   "window_hours": 336,
   "items": [
     {
       "title": "Watch out, AlphaFold: Claude and ChatGPT's new biology skills wow scientists",
       "url": "https://www.nature.com/articles/d41586-026-03836-z",
       "source": "Nature",
-      "category": "science",
-      "subtopic": "life_science",
+      "category": "life_science",
       "published_iso": "2026-11-24T00:00:00Z",
       "excerpt": "General-purpose language models from Anthropic and OpenAI are matching specialist protein tools at predicting sequences and structure steps, and on 24 November OpenAI reported lab-tested designs from its newest models. Some researchers argue part of the skill could be training-data recall rather than real biology understanding.",
       "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03836-z/d41586-026-03836-z_54015654.jpg",
       "history_match": {
-        "score": 0.175,
+        "score": 0.177,
         "date": "2026-11-07",
         "url": "https://www.nature.com/articles/d41586-026-03552-8",
         "title": "AI agents run this automated biology lab that sequences DNA and more",
@@ -21,51 +20,187 @@
       }
     },
     {
-      "title": "Programmable functional RNA design with a virtual scientist",
-      "url": "https://www.nature.com/articles/s41587-026-03362-3",
-      "source": "Nature Biotechnology",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-11-19T00:00:00Z",
-      "excerpt": "RhoAgent, an agentic system built on a diffusion generator conditioned on base interactions and motifs, designs RNA molecules and refines them with experimental feedback. It produced active ribozymes at only 40-70% identity to wild type, raised hovlinc ribozyme cleavage up to sixfold, and made a fluorogenic aptamer scaffold 230% brighter.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41587-026-03362-3/MediaObjects/41587_2026_3362_Fig1_HTML.png"
-    },
-    {
       "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
       "url": "https://www.nature.com/articles/s42256-026-01329-2",
       "source": "Nature Machine Intelligence",
-      "category": "science",
-      "subtopic": "life_science",
+      "category": "life_science",
       "published_iso": "2026-11-27T00:00:00Z",
       "excerpt": "MIT's Berger lab presents ProDiT, a multimodal diffusion model that unifies sequence and structure generation so designs can be conditioned on predicted function, including proteins that adopt multiple states. The paper argues this moves generative design past single-state backbone generation.",
       "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01329-2/MediaObjects/42256_2026_1329_Fig1_HTML.png"
     },
     {
-      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-      "source": "Phys.org",
-      "category": "science",
-      "subtopic": "physics",
-      "published_iso": "2026-11-27T23:40:00Z",
-      "excerpt": "TU Wien pairs atomic-force calculations with two neural networks, one predicting when an electron leaves its atom and one predicting where it gets trapped next. The combination tracks electron movement over times more than a thousand times longer than conventional quantum calculations allow (ACS Nano).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/artificial-intelligenc-29.jpg"
+      "title": "A long-context generative foundation model for versatile RNA design (EVA)",
+      "url": "https://www.nature.com/articles/s42256-026-01321-w",
+      "source": "Nature Machine Intelligence",
+      "category": "life_science",
+      "published_iso": "2026-11-27T00:00:00Z",
+      "excerpt": "Huang, Lv, Gao and colleagues study RNA scaling laws and introduce EVA, a long-context RNA foundation model for function prediction and diverse RNA design. The paper includes experimental validation of designed functional RNAs.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01321-w/MediaObjects/42256_2026_1321_Fig1_HTML.png"
     },
     {
-      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
-      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html",
-      "source": "Phys.org",
-      "category": "science",
-      "subtopic": "physics",
-      "published_iso": "2026-11-23T12:00:00Z",
-      "excerpt": "Cornell, Imperial College London and NYU Courant proved a zero-one law for one-shot system identification: for a broad class of models linear in their parameters, if any single experiment can pin down a system's governing equations, then almost any randomized experiment will too (PNAS). The result holds in the noiseless setting for now.",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-random-shot-or-non.jpg"
+      "title": "Scientists discover protein knot once thought impossible – thanks to AI",
+      "url": "https://scienceinpoland.pl/en/news/news%2C115830%2Cscientists-discover-protein-knot-once-thought-impossible-thanks-ai.html",
+      "source": "Science in Poland",
+      "category": "life_science",
+      "published_iso": "2026-11-24T09:36:38+01:00",
+      "excerpt": "Polish researchers, following up AI structure-prediction 'hallucinations', describe in PNAS a protein family with an eight-crossing knot, the most complex protein knot identified to date. (Off-list: no on-list outlet carried it.)",
+      "og_image": "https://scienceinpoland.pl/sites/default/files/styles/new_720_x_405/public/202611/586b8c4f-7261-4a36-9c83-3d499e0e3c40.jpg?h=52ba8c93&itok=BWx3Whr-"
+    },
+    {
+      "title": "Scientists Use AI-Designed CRISPR to Make Disease-Resistant Rice",
+      "url": "https://singularityhub.com/2026/11/18/scientists-use-ai-designed-crispr-to-make-disease-resistant-rice/",
+      "source": "Singularity Hub",
+      "category": "life_science",
+      "published_iso": "2026-11-18T18:17:56Z",
+      "excerpt": "A University of Missouri team reworked OpenCRISPR-1, the freely available AI-generated gene editor from Profluent, into a plant editor and shut down the genes bacterial blight needs with 90%-plus efficiency. The edits passed to the next generation, a step toward blight-resistant rice lines.",
+      "og_image": "https://singularityhub.com/uploads/2026/11/rice-terraces-bali.jpeg?auto=webp"
+    },
+    {
+      "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
+      "url": "https://arxiv.org/abs/2611.28529",
+      "source": "arXiv",
+      "category": "life_science",
+      "published_iso": "2026-11-21T03:32:51Z",
+      "excerpt": "Mungall and Joachimiak test the assumption that generalist text models fail at sequence tasks and specialist protein models fail at symbolic ones, finding frontier generalist models annotate gene function from sequence surprisingly well.",
+      "og_image": null
+    },
+    {
+      "title": "\"고난도 수학 학습지도, 인간 교사가 AI보다 더 잘해\" (Cambridge RCT: human tutor vs Khanmigo AI tutor vs search)",
+      "url": "https://www.dongascience.com/news/81125",
+      "source": "동아사이언스 (DongA Science)",
+      "category": "psychology",
+      "published_iso": "2026-11-29T17:44:37+09:00",
+      "excerpt": "University of Cambridge Faculty of Education randomly assigned 160 students aged 16-18 to a human tutor, a generative AI tutor (Khan Academy Khanmigo Lite) or AI-free DuckDuckGo search for eight beyond-A-level math problems; human-tutored students attempted more problems and found them less difficult, while AI-tutor users reported higher difficulty (British Journal of Educational Technology, Nov 13).",
+      "og_image": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg"
+    },
+    {
+      "title": "Disliking AI doesn't deter its influence",
+      "url": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+      "source": "Phys.org (City St George's, University of London)",
+      "category": "psychology",
+      "published_iso": "2026-11-25T12:00:00-05:00",
+      "excerpt": "Three financial decision experiments with more than 1,250 participants found that people said they preferred human advisers but followed AI and human advice about equally. Lower trust in AI predicted a stronger stated preference for humans but did not reduce reliance on AI advice (Personality and Social Psychology Bulletin).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
+      "history_match": {
+        "score": 0.153,
+        "date": "2026-11-27",
+        "url": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/",
+        "title": "Marking an informational text as AI-generated does not influence its ratings, study finds",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "source": "Scientific American",
+      "category": "astronomy",
+      "published_iso": "2026-11-29T06:00:00-05:00",
+      "excerpt": "A software engineer and his colleagues used large language models to sift survey data and find what could be a hidden world in the outer solar system — a potential dwarf planet candidate.",
+      "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+      "history_match": {
+        "score": 0.286,
+        "date": "2026-11-22",
+        "url": "https://www.nature.com/articles/d41586-026-03790-w",
+        "title": "Claude, find me a planet: amateur astronomers are using AI with mixed results",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Machine learning reveals new Galactic C-rich and O-rich AGB sources",
+      "url": "https://arxiv.org/abs/2611.26701",
+      "source": "arXiv (MNRAS accepted)",
+      "category": "astronomy",
+      "published_iso": "2026-11-19T19:01:00Z",
+      "excerpt": "A classifier trained on known asymptotic-giant-branch stars identifies new carbon-rich and oxygen-rich AGB sources across Galactic survey photometry. Accepted for publication in MNRAS.",
+      "og_image": null
+    },
+    {
+      "title": "Learning to find cosmic filaments with graph neural networks",
+      "url": "https://arxiv.org/abs/2611.31494",
+      "source": "arXiv",
+      "category": "astronomy",
+      "published_iso": "2026-11-23T00:00:00Z",
+      "excerpt": "A graph neural network traces the cosmic web's filamentary structure directly from galaxy catalogues, outperforming classical filament finders. Accepted at the Machine Learning and the Physical Sciences workshop.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.155,
+        "date": "2026-11-03",
+        "url": "https://quantumcomputingreport.com/gothenburg-and-chalmers-researchers-develop-modular-graph-neural-decoder-for-surface-code-memory-and-lattice-surgery",
+        "title": "Gothenburg and Chalmers Researchers Develop Modular Graph Neural Decoder for Surface Code Memory and Lattice Surgery",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Suppressing starlight reveals new exoplanets",
+      "url": "https://physicsworld.com/a/suppressing-starlight-reveals-new-exoplanets/",
+      "source": "Physics World",
+      "category": "astronomy",
+      "published_iso": "2026-11-25T12:00:39Z",
+      "excerpt": "Physics-based image-processing algorithms strip residual starlight from direct-imaging data, letting astronomers pick out planets previously too faint to see. The team reports new detections from reprocessed observations.",
+      "og_image": "https://physicsworld.com/wp-content/uploads/2026/11/comparison-image.jpg",
+      "history_match": {
+        "score": 0.268,
+        "date": "2026-11-06",
+        "url": "https://www.universetoday.com/articles/exoplanets-cant-hide-from-the-jwsts-digital-twin",
+        "title": "Exoplanets Can't Hide From The JWST's 'Digital Twin'",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Queen's researcher uses AI technology behind ChatGPT to reveal hidden solar magnetism",
+      "url": "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism",
+      "source": "Sync NI (Queen's University Belfast)",
+      "category": "astronomy",
+      "published_iso": "2026-11-25T12:00:00Z",
+      "excerpt": "QUB's Dr Ryan J. Campbell trained a transformer-style AI on a simulated Sun, then applied it to real Sunrise III balloon-telescope data, which it analysed in about four seconds. The model found that weak quiet-Sun magnetic fields mostly run along the surface, a finding an established method confirmed (Astronomy & Astrophysics). Off-list domain, used because no on-list fresh observational-astronomy AI item was found.",
+      "og_image": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "source": "OpenAI",
+      "category": "astronomy",
+      "published_iso": "2026-11-24T13:00:00Z",
+      "excerpt": "Two amateur astronomers used Codex and GPT-6 Astra to scan public Kepler and TESS data and flag potential exoplanets; none confirmed yet. OFF-LIST domain (openai.com); exoplanet-candidate hunting is deprioritized.",
+      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
+      "history_match": {
+        "score": 0.235,
+        "date": "2026-11-22",
+        "url": "https://www.nature.com/articles/d41586-026-03790-w",
+        "title": "Claude, find me a planet: amateur astronomers are using AI with mixed results",
+        "band": "related"
+      }
+    },
+    {
+      "title": "수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결",
+      "url": "https://www.dongascience.com/news/81122",
+      "source": "동아사이언스 (DongA Science)",
+      "category": "physics",
+      "published_iso": "2026-11-29T10:46:14+09:00",
+      "excerpt": "ICTS professor Subrata Raju and Google DeepMind's Praneeth Netrapalli et al. report OpenAI GPT-6 Astra solved 49 of 50 expert-set theoretical physics research problems (classical, QFT, stat mech, gravity/cosmology) with literature search and code — 98% vs Anthropic Opus 5.5 92%, under $3 per problem; several 'wrong' answers exposed errors in the experts' keys (arXiv; NYT Nov 28).",
+      "og_image": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg"
+    },
+    {
+      "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "source": "Anthropic",
+      "category": "physics",
+      "published_iso": "2026-11-17T00:00:00Z",
+      "excerpt": "Anthropic says Claude Fable 5.2 solved two open problems in theoretical physics concerning black holes and the search for quantum gravity. OFF-LIST domain (anthropic.com), vendor claim.",
+      "og_image": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg",
+      "history_match": {
+        "score": 0.185,
+        "date": "2026-11-21",
+        "url": "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
+        "title": "AI just solved the 'real' Navier-Stokes problem",
+        "band": "related"
+      }
     },
     {
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "source": "Google DeepMind",
-      "category": "science",
-      "subtopic": "quantum",
+      "category": "quantum",
       "published_iso": "2026-11-23T17:00:00Z",
       "excerpt": "Independent teams of Gemini 4 agents, with every result checked in the Lean theorem prover, found cheaper versions of known quantum algorithms: an 11.8x cut in cost for a fusion-energy calculation (5,650 to 4,338 qubits), 8x for a photoactive molecule, and 2.5x for cytochrome P450 (481 to 333 qubits). Paper: arXiv:2611.09822.",
       "og_image": "https://lh3.googleusercontent.com/ppTuFPcwer2JwP-NysiQGW7mZrWpEmV6QsV_YD6IJn-skKzS1jTbtLbietmjpGkVxUOZBn3jQaCKfzcJVVR1FvvS-3QglWPDyh520ZSF7tvsHtdy=w1440-h810-n-nu",
@@ -78,169 +213,22 @@
       }
     },
     {
-      "title": "This AI Tweaks LLM Neural Networks Like a Gene Editor",
-      "url": "https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/",
-      "source": "Singularity Hub",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-11-25T15:00:00Z",
-      "excerpt": "In an MIT preprint, GPT-6 Astra read raw model weights well enough to say what parts of other networks do, find failure points and write new models from scratch. Editing 0.016% of weights pulled a small reasoning model out of repetitive loops; the Alan Turing Institute replicated the results and called it promising but early.",
-      "og_image": "https://singularityhub.com/uploads/2026/11/lighted-spherical-networks-and-nodes.jpeg?auto=webp",
-      "history_match": {
-        "score": 0.2,
-        "date": "2026-11-14",
-        "url": "https://www.nature.com/articles/d41586-026-03679-8",
-        "title": "This AI 'mechanic' can peer inside the black box of other neural networks",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Scientists Gave AI a 'Stroke' to Map Its Language Circuits",
-      "url": "https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/",
-      "source": "Singularity Hub",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-11-26T15:00:00Z",
-      "excerpt": "Researchers deliberately damaged parts of large language models, borrowing the lesion method from neuroscience, to see which components carry which language functions. The resulting error patterns are compared with human aphasia.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.363,
-        "date": "2026-11-20",
-        "url": "https://techxplore.com/news/2026-11-brain-afflict-llms-injuries-similar.html",
-        "title": "Brain researchers afflict LLMs with 'injuries' similar to those of stroke victims to unpack AI language mechanisms",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Scientists Use AI-Designed CRISPR to Make Disease-Resistant Rice",
-      "url": "https://singularityhub.com/2026/11/18/scientists-use-ai-designed-crispr-to-make-disease-resistant-rice/",
-      "source": "Singularity Hub",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-11-18T18:17:56Z",
-      "excerpt": "A University of Missouri team reworked OpenCRISPR-1, the freely available AI-generated gene editor from Profluent, into a plant editor and shut down the genes bacterial blight needs with 90%-plus efficiency. The edits passed to the next generation, a step toward blight-resistant rice lines.",
-      "og_image": "https://singularityhub.com/uploads/2026/11/rice-terraces-bali.jpeg?auto=webp"
-    },
-    {
-      "title": "AI-designed protein tricks defective insulin receptors into working in new mouse study",
-      "url": "https://www.livescience.com/health/medicine-drugs/like-designing-a-new-key-to-open-a-defective-lock-ai-designed-protein-tricks-defective-insulin-receptors-into-working",
-      "source": "Live Science",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-11-25T19:00:00Z",
-      "excerpt": "A de novo protein designed with AI activated broken insulin receptors in lab mice, acting like a new key cut for a defective lock. The work is an early demonstration that designed binders can switch on a receptor rather than just block it.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/RsXQCKjW56LjHJgXtfjFiZ-2000-80.jpg"
-    },
-    {
-      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
-      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+      "title": "Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training",
+      "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
       "source": "Quantum Computing Report",
-      "category": "science",
-      "subtopic": "quantum",
-      "published_iso": "2026-11-28T04:44:48Z",
-      "excerpt": "BlueQubit's bluesv, an exact quantum state-vector simulator built in weeks through agentic coding with Claude Code and verified against deterministic numerical oracles, beats NVIDIA's cuStateVec and Google's qsim in benchmarks. It is API-compatible with Qiskit and Cirq.",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-210.png"
-    },
-    {
-      "title": "A legendary philosopher isn't buying Anthropic's consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-      "source": "MIT Technology Review",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-11-23T17:36:08Z",
-      "excerpt": "Anthropic listed possible model sentience as an investor risk factor; Thomas Nagel, who wrote the founding text of modern consciousness philosophy, rejects the reasoning behind taking AI welfare seriously. The piece lays out where the empirical claims actually stand.",
-      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/simulacra2a.jpg?resize=1200,600"
+      "category": "quantum",
+      "published_iso": "2026-11-29T02:47:06+00:00",
+      "excerpt": "New research quantifies the viability of quantum-enhanced neural network training: isolated quantum linear solvers show promise, but state preparation, readout and classical gradient preprocessing overheads erase the advantage end-to-end, pushing any crossover far beyond near-term hardware.",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png"
     },
     {
       "title": "What is a thought made of? Why human consciousness may be beyond AI's reach",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
       "source": "ScienceDaily",
-      "category": "science",
-      "subtopic": "cognition",
+      "category": "cognition",
       "published_iso": "2026-11-25T09:30:54Z",
       "excerpt": "A review by Gerard Marx and Chaim Gilon (Hebrew University of Jerusalem) proposes that memory is written and read chemically through neurons, astrocytes and the surrounding molecular matrix, not by electrical signalling alone. If so, computation alone may not reproduce the consciousness living brains have.",
       "og_image": "https://www.sciencedaily.com/images/1920/human-vs-ai-brain-thought-consciousness.webp"
-    },
-    {
-      "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
-      "url": "https://arxiv.org/abs/2611.28529",
-      "source": "arXiv",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-11-21T03:32:51Z",
-      "excerpt": "Mungall and Joachimiak test the assumption that generalist text models fail at sequence tasks and specialist protein models fail at symbolic ones, finding frontier generalist models annotate gene function from sequence surprisingly well.",
-      "og_image": null
-    },
-    {
-      "title": "RumiFold: Teaching an LLM to Natively Fold Proteins and Reason About Their Function",
-      "url": "https://arxiv.org/abs/2611.29444",
-      "source": "arXiv",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-11-22T12:41:51Z",
-      "excerpt": "RumiFold is a pretrained chat model that predicts protein structure from its own hidden states through repeated folding passes, matching dedicated single-representation folders while setting state-of-the-art marks on Gene Ontology function prediction and free-text function description.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-11-10",
-        "url": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
-        "title": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
-      "url": "https://arxiv.org/abs/2611.27079",
-      "source": "arXiv",
-      "category": "science",
-      "subtopic": "physics",
-      "published_iso": "2026-11-20T03:46:32Z",
-      "excerpt": "A jet foundation model used in collider physics broke infrared safety: adding one soft neutral particle flipped its classifications. The team traced the flaw to mismatched pretraining thresholds and repaired it by deleting three sparse-autoencoder directions and letting language-model agents edit the weights directly.",
-      "og_image": null
-    },
-    {
-      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
-      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-11-27T15:20:00Z",
-      "excerpt": "Paul Verschure (Miguel Hernandez University of Elche) frames free will as six measurable capacities of responsible autonomy and proposes ESRA, an evaluation suite that asks whether an AI has the underlying mechanisms rather than whether it imitates people. Applied to two 2026 AI security incidents, current systems fall short on at least three capacities (Phil. Trans. R. Soc. B).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/free-will-is-not-an-il.jpg"
-    },
-    {
-      "title": "Why AI's proof of the Riemann hypothesis is so bittersweet",
-      "url": "https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/",
-      "source": "Scientific American",
-      "category": "science",
-      "subtopic": "research_automation",
-      "published_iso": "2026-11-25T16:20:00Z",
-      "excerpt": "With the Riemann hypothesis settled by an AI-assisted proof, mathematicians weigh what is gained and what is lost when a 167-year-old problem falls to machine-verified search rather than human insight.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.401,
-        "date": "2026-11-21",
-        "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-        "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math",
-        "band": "likely-repeat"
-      }
-    },
-    {
-      "title": "Following the 'mathocalypse,' mathematicians consider the future",
-      "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
-      "source": "MIT News",
-      "category": "science",
-      "subtopic": "research_automation",
-      "published_iso": "2026-11-20T15:20:00Z",
-      "excerpt": "MIT mathematicians discuss how their day-to-day work changes now that AI systems produce machine-verified proofs of long-open problems, from what counts as understanding to how students should be trained.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.228,
-        "date": "2026-11-21",
-        "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-        "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math",
-        "band": "related"
-      }
     }
   ],
   "dedup": {
@@ -251,35 +239,10 @@
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
+    "review": 8,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-10-30",
-      "title": "Hidden and forgotten 2D materials are discovered with AI",
-      "url": "https://phys.org/news/2026-10-ai-uncover-overlooked-2d-materials.html"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "A new physics-informed AI tool aims to predict wildfire spread in real time and assist wildfire response",
-      "url": "https://phys.org/news/2026-10-physics-ai-tool-aims-wildfire.html"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Yonsei University Researchers Develop Mamba State-Space Neural Decoder to Enable Real-Time Quantum Error Correction",
-      "url": "https://quantumcomputingreport.com/yonsei-university-researchers-develop-mamba-state-space-neural-decoder-to-enable-real-time-quantum-error-correction/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-      "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Fluent language makes a hallucinatory chatbot just as credible as a curt, flawless one",
-      "url": "https://techxplore.com/news/2026-10-fluent-language-hallucinatory-chatbot-credible.html"
-    },
     {
       "date": "2026-11-02",
       "title": "New AI tool helps scientists identify bacteria hidden in soil",
@@ -949,6 +912,31 @@
       "date": "2026-11-28",
       "title": "Frozen language model helps predict materials properties with roughly 95% less training time",
       "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics",
+      "url": "https://arxiv.org/abs/2611.27079"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
+      "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "One random shot or none: A mathematical proof for learning a physical system from one experiment",
+      "url": "https://phys.org/news/2026-11-random-shot-mathematical-proof-physical.html"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
+      "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Free will is not an illusion but a control achievement of the brain--and it can be tested in machines",
+      "url": "https://techxplore.com/news/2026-11-free-illusion-brain-machines.html"
     }
   ]
 }
