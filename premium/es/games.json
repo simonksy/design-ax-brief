@@ -13415,6 +13415,157 @@
           "x": "Según Epic, Movie Render Graph realiza ahora el aplanado de grafos unas 30 veces más rápido en algunos escenarios. Unreal Engine 5.9 sigue en fase preview y no se recomienda para producción."
         }
       ]
+    },
+    "games/roblox-mcp-playtest-capture": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Studio MCP Server suma tres herramientas nuevas: screen_capture, save_place y submit_feedback. Con ellas, tu agente puede encargarse de una mayor parte de una tarea de principio a fin: comprobar su propio trabajo en movimiento, guardar al terminar y avisarnos cuando una herramienta le estorba. Los agentes que accedan a tu lugar mediante MCP empezarán a usarlas automáticamente."
+        },
+        {
+          "t": "p",
+          "x": "screen_capture ahora puede grabar video durante una prueba de juego, para que el agente vea el movimiento por sí mismo. Combinado con la automatización de pruebas, el agente puede jugar, grabar, corregir y volver a grabar para confirmar la corrección. Las capturas de pantalla siguen siendo la opción predeterminada porque son mucho más baratas; solo graba video cuando el problema no se ve en imágenes fijas o cuando pides una grabación."
+        },
+        {
+          "t": "video",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+        },
+        {
+          "t": "p",
+          "x": "save_place guarda tu lugar, igual que pulsar Ctrl+S. Nunca publica, así que los jugadores no ven nada hasta que publiques. El agente puede añadir una nota a cada guardado, como “Se añadió doble salto a PlayerController.”"
+        },
+        {
+          "t": "img",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+        },
+        {
+          "t": "p",
+          "x": "submit_feedback permite que tu agente envíe un breve informe al equipo de Studio: qué salió mal y qué habría funcionado mejor. Los informes nunca incluyen código fuente, información personal ni credenciales. Como siguiente paso, Roblox abrirá muchas más APIs de Studio al MCP Server, incluida la capacidad de publicar."
+        }
+      ]
+    },
+    "games/kataris-ai-novel-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Katarite lanzó hoy (30 de noviembre de 2026) Kataris (カタリス), un juego de novela conversacional con IA. Se puede jugar en apps para smartphone (iOS / Android) y en el navegador, y está disponible en japonés y chino tradicional."
+        },
+        {
+          "t": "p",
+          "x": "El juego es una novela en la que la historia avanza mediante conversaciones con personajes que responden con IA. Sin estar atado a opciones predefinidas, el jugador puede hablar con los personajes y actuar con sus propias palabras. Según se indica, las promesas hechas, las mentiras dichas y las pistas pasadas por alto en las conversaciones influyen después en las relaciones y en el desarrollo de la historia."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Al llegar a un final, los personajes conocidos se convierten en cartas que aparecen en la página «Encuentros» y pueden acompañar al jugador como compañeros en otros escenarios. Para creadores, también hay un sistema para construir historias cuyo desarrollo cambia según las palabras del jugador, definiendo el mundo, las reglas, los personajes y otros elementos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Es gratuito en su modalidad básica y permite jugar escenarios hasta un número fijo de veces al día. La membresía de pago ofrece tres planes (Plata, Oro y Negro) y, según el plan, se reciben tickets de chat, tickets de generación de imágenes y otros."
+        }
+      ]
+    },
+    "games/kim2091-rtx-remix-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sparkles, también conocida como Kim2091, es administradora del Discord oficial de RTX Remix y la modder detrás de los mods RTX Remix de Fallout: New Vegas y Fallout 4. Experta en entrenar modelos de IA (ha entrenado 28 modelos dedicados al escalado y la restauración), también está detrás del fork RTX Remix Plus y de un nuevo sistema en la nube llamado Numos."
+        },
+        {
+          "t": "video",
+          "yt": "rfcLBXQsZQM"
+        },
+        {
+          "t": "p",
+          "x": "“La llegada de una programación competente basada en LLM (LLM-based) permitió que el desarrollo dentro de la comunidad se acelerara 100 veces, tanto en la compatibilidad de juegos como en el desarrollo de Remix.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "“Aunque uso asistencia de LLM en mi propio trabajo, no está hecho puramente con vibe coding. Entiendo lo que estoy construyendo.” Pero “los LLMs han llegado al punto en que quienes los guían no necesitan entender realmente lo que están haciendo”, lo que deja “un montón de mods y programas ‘basura’ que apenas funcionan” y una presión enorme sobre los modders. Un amigo dedicó dos años a un mod, y uno hecho con vibe coding se completó en unas dos semanas y se llevó la atención de la comunidad."
+        }
+      ]
+    },
+    "games/arkadium-ai-reasoning-bench": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En GamesBeat Next 2026, el CEO de Arkadium, Kenny Rosenblatt, dijo que la compañía trabajó con el MIT y Harvard para identificar siete áreas de la cognición humana y luego midió modelos fundacionales de IA con su biblioteca de más de 100 juegos casuales, asignando cada juego a un área cognitiva. El razonamiento jugada a jugada de los modelos mostraba si cada movimiento era bueno, malo o “una jugada de tonto”. Arkadium anuncia “la primera tabla de clasificación cognitiva”."
+        },
+        {
+          "t": "p",
+          "x": "Todos los modelos tuvieron dificultades con el razonamiento físico, el razonamiento espacial y la toma de decisiones estratégicas. Con el juego de WWE de Take-Two, los modelos se enfrentaron entre sí: Claude, como Brock Lesnar, venció en la final al Roman Reigns de ChatGPT 6 Astra y luego perdió contra un humano que jugaba con John Cena."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“Estos LLMs, a día de hoy, no son buenos en tiempo real. Son buenos en juegos por turnos”, dijo Rosenblatt. “Creo que deberíamos saberlo antes de confiar en la IA en un quirófano o en el control del tráfico aéreo”."
+        }
+      ]
+    },
+    "games/arm-nikki-neural-upscaling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Arm e Infinity Nikki se han asociado para llevar Neural Super Sampling (NSS) al juego con el lanzamiento de la versión 3.0 el 27 de noviembre. Diseñado para móviles, NSS es un motor de escalado gráfico AI-powered que reconstruye imágenes detalladas de alta resolución mientras reduce la carga de renderizado de la GPU."
+        },
+        {
+          "t": "p",
+          "x": "Arm presentó la GPU Mali G2-Ultra NX en septiembre de 2026, con un acelerador neuronal dedicado (NX) para cargas de gráficos neuronales. Mediante extensiones ML abiertas para Vulkan, NX comparte memoria con los núcleos de sombreado y participa en una planificación unificada dentro del presupuesto de cada fotograma."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+          "cap": "Cómo funcionan juntos la GPU de Arm y el acelerador neuronal NX"
+        },
+        {
+          "t": "p",
+          "x": "Como primera tecnología de gráficos neuronales de código abierto de Arm, NSS renderiza las escenas a menor resolución y luego usa una red ligera de predicción de kernels (KPN) de unos 150 KB para reconstruir imágenes de alta calidad. Ofrece tres preajustes: Quality, Balanced y Performance."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+          "cap": "Componentes del Arm Neural Graphics Development Kit"
+        },
+        {
+          "t": "p",
+          "x": "El Neural Graphics Development Kit abierto de Arm incluye un plugin para Unreal Engine, un SDK independiente del motor, emulación de Vulkan PC-based, modelos NSS preentrenados abiertos y el kit de entrenamiento Model Gym, para que los desarrolladores ajusten los modelos al estilo artístico de su juego."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+          "cap": "Tejido del cinturón y adorno metálico con escalado Arm NSS"
+        },
+        {
+          "t": "p",
+          "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
+        }
+      ]
     }
   }
 }

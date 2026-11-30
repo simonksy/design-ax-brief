@@ -1,187 +1,205 @@
 {
- "section": "books",
- "now_iso": "2026-11-29T22:01:05Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "무료 공개 13년 만에 '딥러닝 입문서' 삭제한 석학, 왜?",
-   "url": "https://www.donga.com/news/amp/all/20261129/135109541/1",
-   "source": "동아일보",
-   "published_iso": "2026-11-29T14:40:00+09:00",
-   "excerpt": "Quantum physicist Michael Nielsen deleted his free online textbook 'Neural Networks and Deep Learning' on Nov 27 after 13 years, saying leading AI companies are 'endangering all of humanity' and he no longer wants to help train people for that work. He singled out Anthropic's revised scaling policy as 'safety theater'.",
-   "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
-   "category": "books"
-  },
-  {
-   "title": "“헌책 6000권 사겠다”… ‘AI 학습용 의심’ 구매 문의에 출판계 촉각",
-   "url": "https://www.donga.com/news/Society/article/all/20261128/135106807/1",
-   "source": "동아일보",
-   "published_iso": "2026-11-28T08:08:00+09:00",
-   "excerpt": "Seoul used-book dealers received anonymous bulk-purchase calls (e.g. 6,000 Korean-studies volumes) on Nov 23; publishers suspect AI-training scanning buyers following the Anthropic-linked book exports. New Korean field reporting, not the Woongjin/BWB story.",
-   "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/28/135106805.1.jpg",
-   "category": "books"
-  },
-  {
-   "title": "윤고은 \"AI로 5분 만에 '뚝딱'?…소설가에겐 쓰는 행위가 중요\"",
-   "url": "https://www.yna.co.kr/view/AKR20261130001200087",
-   "source": "연합뉴스",
-   "published_iso": "2026-11-30T07:00:01+09:00",
-   "excerpt": "Novelist Yun Ko-eun, in Mexico City for the Spanish edition of The Disaster Tourist, says writing a novel with AI in five minutes is incomprehensible; her new novel 'Tennis Tree' features AI. Author-commentary (interview) — weaker.",
-   "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130001200087_01_i_P4.jpg",
-   "category": "books"
-  },
-  {
-   "title": "AI의 저작물 학습, 어디까지 허용…26일 표준계약서 공청회",
-   "url": "https://www.yna.co.kr/view/AKR20261123015300005",
-   "source": "연합뉴스",
-   "published_iso": "2026-11-23T08:00:00+09:00",
-   "excerpt": "MCST released two draft standard contracts for AI training (licence vs. assignment of economic rights) and held a public hearing Nov 26; licence type lets rightsholders audit use yearly and requires deletion within 30 days. NOTE: music section carded the hearing announcement 11-24 (Newsis); books angle = publisher/author contracts (newsyonhap 11-29 explainer).",
-   "og_image": "https://img2.yna.co.kr/etc/inner/KR/2026/11/23/AKR20261123015300005_01_i_P4.jpg",
-   "category": "books"
-  },
-  {
-   "title": "“너도 AI 썼지” 불신 팽배…AI 부정활용에 골머리 앓는 학회들",
-   "url": "https://www.khan.co.kr/article/202611260700011",
-   "source": "경향신문",
-   "published_iso": "2026-11-26T07:00:00+09:00",
-   "excerpt": "Korean academic journals (Economy and Society, KIHASA, Dongseo Yeongu) sanctioned or retracted papers over AI misuse and fake references; editors say AI-driven submission surges overwhelm review.",
-   "og_image": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
-   "category": "books"
-  },
-  {
-   "title": "L’intelligence artificielle répond aux questions sur les livres audio chez Audible",
-   "url": "https://actualitte.com/article/135534/technologie/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible",
-   "source": "ActuaLitté",
-   "published_iso": "2026-11-29T14:38:00+01:00",
-   "excerpt": "Audible widens its AI 'Ask a Question' and spoiler-free 'Recaps' features to more US titles from December, plus partly AI-voiced audio previews. Follow-up to Audible AI cards 10-02/11-17 — expansion only.",
-   "og_image": "https://actualitte.com/uploads/images/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible-6b0c2ab3939b6749786062.jpg",
-   "category": "books"
-  },
-  {
-   "title": "“Corriger le texte d'une machine et traduire une œuvre sont deux gestes différents”",
-   "url": "https://actualitte.com/article/135442/tribunes/corriger-le-texte-d-une-machine-et-traduire-une-oeuvre-sont-deux-gestes-differents",
-   "source": "ActuaLitté",
-   "published_iso": "2026-11-25T10:30:00+01:00",
-   "excerpt": "Op-ed by AIPIA's Rafael Patron on literary translation and AI: contractual limits on post-editing, protecting translations from model training, reader transparency; cites CEATL October figures. Opinion piece.",
-   "og_image": "https://actualitte.com/uploads/images/corriger-le-texte-d-une-machine-et-traduire-une-oeuvre-sont-deux-gestes-differents-6b06a332c0e04225872281.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Fan art, mangas et IA : France et Japon face à l’avenir de la création",
-   "url": "https://actualitte.com/article/135455/reportages/fan-art-mangas-et-ia-france-et-japon-face-a-l-avenir-de-la-creation",
-   "source": "ActuaLitté",
-   "published_iso": "2026-11-25T17:00:00+01:00",
-   "excerpt": "Report from a France-Japan manga colloquium: generative AI (Ghibli-style, Goldorak), fan art and scantrad as threats to authors' rights and artistic vocations.",
-   "og_image": "https://actualitte.com/uploads/images/fan-art-mangas-et-ia-france-et-japon-face-a-l-avenir-de-la-creation-6b06cdd45561d481989191.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Australian university presses sign up to AI charter",
-   "url": "https://www.booksandpublishing.com.au/articles/2026/11/26/346520/australian-university-presses-sign-up-to-ai-charter/",
-   "source": "Books+Publishing",
-   "published_iso": "2026-11-26T00:02:05+00:00",
-   "excerpt": "Several Australian university presses signed the charter launched in November by Cambridge University Press and Bristol University Press in response to AI pressures. Paywalled; follow-up to PW 11-13 academic-publisher charter card.",
-   "og_image": null,
-   "category": "books"
-  },
-  {
-   "title": "Objections to the use of AI are real – and human",
-   "url": "https://www.thebookseller.com/comment/objections-to-the-use-of-ai-are-real-and-human",
-   "source": "The Bookseller",
-   "published_iso": "2026-11-27T08:45:00Z",
-   "excerpt": "Editor's letter: Philip Jones argues even the most benign use of generative AI services should raise ethical concerns for publishers. Opinion.",
-   "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/573/shutterstock_24176304991.jpg",
-   "category": "books"
-  },
-  {
-   "title": "IPG partners with London Book Fair on AI training event",
-   "url": "https://www.thebookseller.com/news/ipg-partners-with-london-book-fair-on-ai-training-event",
-   "source": "The Bookseller",
-   "published_iso": "2026-11-25T08:45:00Z",
-   "excerpt": "The Independent Publishers Guild and the London Book Fair will deliver a half-day training event on the use of artificial intelligence for publishers.",
-   "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/571/George-Walkley1.jpg",
-   "category": "books"
-  },
-  {
-   "title": "AI is not the solution for under-represented writers",
-   "url": "https://www.thebookseller.com/comment/ai-is-not-the-solution-for-under-represented-writers",
-   "source": "The Bookseller",
-   "published_iso": "2026-11-26T16:00:00Z",
-   "excerpt": "Author Julia Kelly argues that whatever challenges writers face, they must guard against the use of AI. Opinion.",
-   "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe6.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use",
-   "url": "https://janefriedman.com/early-drafts-and-process-notes-prove-little-to-nothing-about-authors-ai-use/",
-   "source": "Jane Friedman",
-   "published_iso": "2026-11-27T10:00:00+00:00",
-   "excerpt": "An author dropped by her agent over suspected AI use showed 11 drafts and notes, but since writers can use AI throughout revision, process documents may prove less than authors hope. Analysis tied to Mertens case (carded 11-27).",
-   "og_image": "https://janefriedman.com/wp-content/uploads/2026/11/friedman_process_notes-social.png",
-   "category": "books"
-  },
-  {
-   "title": "Getbackers Voice Comic Staff Apologizes for Generative AI Use in PR Video",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-23/getbackers-voice-comic-staff-apologizes-for-generative-ai-use-in-pr-video/.244140",
-   "source": "Anime News Network",
-   "published_iso": "2026-11-24T03:22:47+00:00",
-   "excerpt": "Getbackers voice-comic staff apologized for undisclosed generative AI in a promo that fans read as an AI anime; the voice comic resumes Dec 1 without gen AI on source material. Follow-up to 11-20 Getbackers card.",
-   "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFC/cms/news.10/244140/getbackers.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Russian AI model fills void in Nikolai Gogol’s unfinished novel ‘Dead Souls’",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554",
-   "source": "Taipei Times (Reuters)",
-   "published_iso": "2026-11-28T00:00:00+08:00",
-   "excerpt": "Sber's GigaChat wrote 'Dead Souls: Revival', its own version of the second volume Gogol burned; four months of style work with linguists and historians; a bestseller for readers, cold reception from critics. Off-list (Reuters syndication; reuters.com blocks curl) — no on-list outlet covered it.",
-   "og_image": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Delhi HC to examine if AI can be an author under copyright law",
-   "url": "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/",
-   "source": "MediaNama",
-   "published_iso": "2026-11-27T10:20:12+00:00",
-   "excerpt": "Delhi High Court issued notice on Stephen Thaler's appeal seeking recognition of AI system DABUS as an author under Indian copyright law. Off-list exception.",
-   "og_image": "https://www.medianama.com/wp-content/uploads/2025/02/copyright.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Donald Knuth stops taking error reports as LLM-assisted submissions pile up",
-   "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
-   "source": "MLQ.ai",
-   "published_iso": "2026-11-28T19:16:58-05:00",
-   "excerpt": "Knuth declared a temporary moratorium on error reports for The Art of Computer Programming and his other books, saying AI has brought more reports than he can handle (primary: Knuth's Stanford news page, undated). Off-list exception.",
-   "og_image": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Australian Audio Awards add a no-AI voiceover prize",
-   "url": "https://www.voiceoverherald.com/australian-audio-awards-2027-best-voiceover-artist-no-ai/",
-   "source": "Voice Over Herald",
-   "published_iso": "2026-11-28T14:10:00+00:00",
-   "excerpt": "The Australian Audio Awards add Best Voiceover Artist for 2027; any AI-cloned voice in an entry disqualifies it. Entries close 11 March. Audio-industry (radio/podcast) policy; books link moderate. Off-list.",
-   "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/11/hero-164.jpg",
-   "category": "books"
-  },
-  {
-   "title": "Inside Labor’s confidential AI copyright talks",
-   "url": "https://www.thesaturdaypaper.com.au/news/technology/2026/11/28/inside-labors-confidential-ai-copyright-talks",
-   "source": "The Saturday Paper",
-   "published_iso": "2026-11-28T00:00:00+11:00",
-   "excerpt": "Attorney-General Michelle Rowland says the government will craft 'world-first' protocols for AI use of books, music and journalism despite creatives' protests. Follow-up to B+P 11-26 committee-report card; off-list.",
-   "og_image": "https://admin.thesaturdaypaper.com.au/sites/default/files/styles/news/public/2026-11/P3%20AI%20policy.png",
-   "category": "books"
-  },
-  {
-   "title": "「AIを使い始めたきっかけは、自分の仕事がなくなるという危機感」それでも又吉直樹がAIを「小説の執筆」に使わない理由",
-   "url": "https://bunshun.jp/articles/-/94060",
-   "source": "文春オンライン",
-   "published_iso": "2026-11-29T10:00:00+09:00",
-   "excerpt": "Akutagawa-winning novelist Naoki Matayoshi says he took up AI early because it felt like a threat, but explains why he won't use it to write his novels. Interview; off-list Japanese.",
-   "og_image": "https://bunshun.jp/mwimgs/e/e/1200wm/img_eed5ee7a27faa14d87018004ca4624cd58707.jpg",
-   "category": "books"
-  }
- ]
+  "section": "books",
+  "now_iso": "2026-11-30T22:00:35Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "ActuaLitte: Audible extends AI 'Ask' and recap features that answer questions about an audiobook",
+      "url": "https://actualitte.com/article/135534/technologie/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible",
+      "source": "ActuaLitté",
+      "category": "books",
+      "published_iso": "2026-11-29T14:38:00+01:00",
+      "excerpt": "Audible is extending two AI features that let listeners ask questions about an audiobook (a forgotten character, a lost plot thread) or get a recap of events before they stopped listening.",
+      "og_image": "https://actualitte.com/uploads/images/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible-6b0c2ab3939b6749786062.jpg"
+    },
+    {
+      "title": "KI-Einsatz? Rowohlt veröffentlicht Orélien nicht",
+      "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+      "source": "Börsenblatt",
+      "category": "books",
+      "published_iso": "2026-11-23T08:10:37+01:00",
+      "excerpt": "Rowohlt has dropped its planned German edition of Thélyson Orélien's novel after allegations of AI use and plagiarism (follow-up to the 10-22 CBC card on the Quebec publisher splitting with him).",
+      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+    },
+    {
+      "title": "Le Salon du livre de Montréal à l’épreuve de l’IA",
+      "url": "https://ici.radio-canada.ca/article/info/2303749/intelligence-artificielle-salon-livre-montreal",
+      "source": "Radio-Canada",
+      "category": "books",
+      "published_iso": "2026-11-28T04:00:00-05:00",
+      "excerpt": "The first Montreal book fair since the Orélien affair swapped his scheduled event for a panel on creating books with AI. Publishers say Quebec's literary world still has no shared rules for AI use.",
+      "og_image": "https://images.radio-canada.ca/q_auto,w_1250/v1/ici-info/16x9/myriam-vincent-salon-livre-montreal.png"
+    },
+    {
+      "title": "Literary Translators Warn AI Threatens Their Livelihoods in Copyright Case",
+      "url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101802-literary-translators-warn-ai-threatens-their-livelihoods-in-copyright-case.html",
+      "source": "Publishers Weekly",
+      "category": "books",
+      "published_iso": "2026-11-18T00:00:00-05:00",
+      "excerpt": "In a filing in an AI copyright case, the American Literary Translators Association argues that AI translation tools could turn translators 'from interpreters into primarily editors of large language model outputs.'",
+      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/132/132919-3.JPG"
+    },
+    {
+      "title": "Vellum Removes AI Automation Feature After Creator Backlash",
+      "url": "https://selfpublishingadvice.org/vellum-removes-ai-automation-feature/",
+      "source": "ALLi (Self-Publishing Advice Center)",
+      "category": "books",
+      "published_iso": "2026-11-19T13:00:38+00:00",
+      "excerpt": "Book-formatting app Vellum pulled its new AI automation feature one day after launch, following strong backlash from indie authors.",
+      "og_image": "https://selfpublishingadvice.org/wp-content/uploads/2026/11/News-November-19.jpg"
+    },
+    {
+      "title": "AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/",
+      "source": "The Scholarly Kitchen",
+      "category": "books",
+      "published_iso": "2026-11-20T10:30:24+00:00",
+      "excerpt": "An analysis of the Third Circuit's Thomson Reuters v. ROSS ruling, which found AI training to be copyright infringement. It argues that the more an AI tool is marketed as solving research problems, the less transformative its use of STM content is.",
+      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/iStock-2241423243.jpg"
+    },
+    {
+      "title": "Early Drafts and Process Notes Prove Little to Nothing About Authors’ AI Use",
+      "url": "https://janefriedman.com/early-drafts-and-process-notes-prove-little-to-nothing-about-authors-ai-use/",
+      "source": "Jane Friedman",
+      "category": "books",
+      "published_iso": "2026-11-27T10:00:00+00:00",
+      "excerpt": "An author was dropped by her agent over suspected AI use even after showing 11 drafts and her notes. Friedman argues that because writers can use AI throughout revision, process documents prove less than authors hope.",
+      "og_image": "https://janefriedman.com/wp-content/uploads/2026/11/friedman_process_notes-social.png"
+    },
+    {
+      "title": "Caine Prize clears accused author using drafts, emails and interviews after an AI detector got it wrong",
+      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+      "source": "The Decoder",
+      "category": "books",
+      "published_iso": "2026-11-30T14:23:14+00:00",
+      "excerpt": "After The Atlantic alleged that Simbarashe Kundizeza's work was AI-generated, the Caine Prize committee investigated and cleared him without relying on AI-detection tools.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png"
+    },
+    {
+      "title": "AI Narration Is Changing Audiobooks. Can Listeners Tell the Difference?",
+      "url": "https://the-digital-reader.com/ai-narration-is-changing-audiobooks-can-listeners-tell-the-difference/",
+      "source": "The Digital Reader",
+      "category": "books",
+      "published_iso": "2026-11-27T08:57:24+00:00",
+      "excerpt": "An explainer on how AI narration is changing audiobook production and whether listeners notice. Weak: it is a general explainer.",
+      "og_image": "https://the-digital-reader.com/wp-content/uploads/2026/11/AI-Narration-Is-Changing-Audiobooks.-Can-Listeners-Tell-the-Difference.webp"
+    },
+    {
+      "title": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "category": "books",
+      "published_iso": "2026-11-30T20:09:28+00:00",
+      "excerpt": "OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, raising questions about AI de-anonymising historical documents. Borderline fit for books: it is about archives and provenance.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+    },
+    {
+      "title": "日経「星新一賞」今期で終了のお知らせ (Nikkei Hoshi Shinichi Award, which accepted AI-assisted entries, to end)",
+      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
+      "source": "Nikkei Hoshi Shinichi Award (official)",
+      "category": "books",
+      "published_iso": "2026-11-30T00:00:00+09:00",
+      "excerpt": "Nikkei's Hoshi Shinichi Award, a literary prize that accepted AI-assisted entries from its first edition and wrote the first AI-use entry rules, will end after its 14th edition. 491 entries in the 13th edition were recognised as partly AI-created.",
+      "og_image": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+    },
+    {
+      "title": "『みんな使ってる』ってことはないと思います――漫画家たちが相次いで生成AI不使用を宣言",
+      "url": "https://hashout.jp/ai/15108/",
+      "source": "shiritomo (hashout.jp)",
+      "category": "books",
+      "published_iso": "2026-11-30T23:32:02+09:00",
+      "excerpt": "After an X post claimed every professional mangaka already uses AI, a string of Japanese manga artists publicly declared that they do not use generative AI.",
+      "og_image": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+    },
+    {
+      "title": "Bokhandlerne vil ha merking av KI-bruk i bøker",
+      "url": "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315",
+      "source": "Samtiden",
+      "category": "books",
+      "published_iso": "2026-11-27T13:10:29+00:00",
+      "excerpt": "Norway's Booksellers Association, ARK and Norli have drafted a guideline for labelling books when AI was used to produce them.",
+      "og_image": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683"
+    },
+    {
+      "title": "Går hardt ut mot kristne forlags KI–bruk: – En form for svindel",
+      "url": "https://www.vl.no/kultur/reagerer-pa-kibruk-en-form-for-svindel/10651277",
+      "source": "Vårt Land",
+      "category": "books",
+      "published_iso": "2026-11-28T19:30:00+00:00",
+      "excerpt": "The head of Norway's non-fiction authors' and translators' association calls Christian publishers' AI use, including Lunde forlag's AI-translated novel, 'a form of fraud' and calls for better labelling.",
+      "og_image": "https://image.vl.no/10657034.jpg?imageId=10657034&x=0&y=11.88&cropw=100&croph=63.55&panox=0&panoy=11.88&panow=100&panoh=63.55&width=1200&height=683"
+    },
+    {
+      "title": "KI kopiert das \"NEINhorn\": Carlsen Verlag zieht gegen OpenAI vor Gericht",
+      "url": "https://www.ndr.de/nachrichten/hamburg/neinhorn-hamburger-carlsen-verlag-verklagt-openai,carlsenopenai-100.html",
+      "source": "NDR",
+      "category": "books",
+      "published_iso": "2026-11-26T20:41:00+01:00",
+      "excerpt": "NDR on Carlsen's Munich suit against OpenAI over 'Das NEINhorn'. New in this piece: OpenAI's statement to NDR, a law professor's view that memorisation is decisive, and an NDR test finding ChatGPT no longer generates NEINhorn.",
+      "og_image": "https://images.ndr.de/image/dca54d7e-b10f-49e9-b2d9-e427c320ceb9/AAABohkiy1s/AAABnSSvrFg/16x9-big/screenshot-267374.webp?width=1920"
+    },
+    {
+      "title": "AI is reshaping the role of academic librarians, Elsevier study finds",
+      "url": "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124",
+      "source": "InPublishing",
+      "category": "books",
+      "published_iso": "2026-11-30T09:08:23+00:00",
+      "excerpt": "In an Elsevier study, 83% of academic librarians name AI as the biggest driver of change in research, and 81% name AI misuse as the top threat to the scholarly record.",
+      "og_image": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg"
+    },
+    {
+      "title": "Questions mount over the world’s biggest scientific journal: 50,000 papers a year, AI-driven errors",
+      "url": "https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html",
+      "source": "EL PAÍS English",
+      "category": "books",
+      "published_iso": "2026-11-30T15:37:05+01:00",
+      "excerpt": "Springer Nature's Scientific Reports, which publishes 50,000 papers a year, is under scrutiny over its rapid growth and AI-driven errors.",
+      "og_image": "https://imagenes.elpais.com/resizer/v2/2PXJ3DZXLBCPBC6VEDZ6F5R6YU.jpg?auth=c5c07b3003674a2f42ef8fa61a749adae327f2ace96eb63167f62afb0ec40daa&width=1200"
+    },
+    {
+      "title": "Margaret Atwood Used AI to Make Herself a Tolkien Wizard, Then Conceded Her Critics Had a Point",
+      "url": "https://thoughtcatalog.com/jeremy-london/2026/11/margaret-atwood-used-ai-to-make-herself-a-tolkien-wizard-then-conceded-her-critics-had-a-point/",
+      "source": "Thought Catalog",
+      "category": "books",
+      "published_iso": "2026-11-30T15:00:50+00:00",
+      "excerpt": "Margaret Atwood illustrated an essay with an AI portrait of herself as a Tolkien wizard, then acknowledged critics' concerns about AI fakes and environmental costs.",
+      "og_image": "https://thoughtcatalog.com/wp-content/uploads/2026/11/margaret-atwood-used-ai-to-make-herself-a-tolkien-wizard-then-conceded-her-criti.jpg?w=1536&h=768&crop=1"
+    },
+    {
+      "title": "All Booked Out pushes back against generative AI",
+      "url": "https://timesnewsgroup.com.au/ballarat/living/all-booked-out-pushes-back-against-generative-ai/",
+      "source": "Ballarat Times",
+      "category": "books",
+      "published_iso": "2026-11-27T17:00:00+00:00",
+      "excerpt": "Ballarat's All Booked Out event for indie authors and readers, run with Coven Press, takes a firm anti-generative-AI stance. Small, local story.",
+      "og_image": "https://static.timesnewsgroup.com.au/prod/uploads/sites/9/2026/11/FeatureImage-40.jpg"
+    },
+    {
+      "title": "윤고은 \"AI로 5분 만에 '뚝딱'?…소설가에겐 쓰는 행위가 중요\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130001200087",
+      "source": "연합뉴스",
+      "category": "books",
+      "published_iso": "2026-11-30T07:00:01+09:00",
+      "excerpt": "Novelist Yun Ko-eun, interviewed in Mexico City, on why the act of writing matters to a novelist when AI can produce a story in five minutes. Interview/opinion, so weak.",
+      "og_image": "https://img5.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130001200087_08_i_P4.jpg"
+    },
+    {
+      "title": "AI 없이 웹소설 쓰면 안 될까?",
+      "url": "https://vop.co.kr/A00001697840.html",
+      "source": "민중의소리",
+      "category": "books",
+      "published_iso": "2026-11-30T20:59:18+09:00",
+      "excerpt": "Part 4 of a series on young people in the AI era: web-novel writer Park Su-bin on the pressure to use AI on web-novel platforms. Feature.",
+      "og_image": "https://archivenew.vop.co.kr/images/mobilethumbnail/2026-11/_87i47y9N.jpg"
+    },
+    {
+      "title": "La création littéraire ne peut devenir ventriloque",
+      "url": "http://www.livreshebdo.fr/article/la-creation-litteraire-ne-peut-devenir-ventriloque",
+      "source": "Livres Hebdo",
+      "category": "books",
+      "published_iso": "2026-11-30T14:41:53+01:00",
+      "excerpt": "An op-ed arguing the Orélien controversy exposes the literary world's contradictions over AI, which can produce whole works with no real creative input. Opinion, and the same story as the Rowohlt and Radio-Canada items.",
+      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-11/Ecriture%20plume%20e%CC%81crivain%20%28c%29%20Monika%20Skolimowska%20-%20DPA%20Picture%20Alliance%20via%20AFP.jpg"
+    }
+  ]
 }

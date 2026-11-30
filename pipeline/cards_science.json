@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "science",
   "cards": [
     {
-      "id": "gpt6-astra-physics-49of50",
-      "source_lang": "ko",
+      "id": "nature-pubkey-crypto-rumour",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI, 이론물리 문제\n50개 중 49개 풀었다",
-      "body": "GPT-6-아스트라가 전문가가 낸 이론물리 문제 50개 중 49개를 풀었다.",
-      "mini_headline": "AI, 물리 문제 49개 해결",
+      "headline": "AI가 공개키 암호를\n깼다는 소문",
+      "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 확인 전이다.",
+      "mini_headline": "AI 암호 해독 소문",
       "tool": "Science",
-      "source": "동아사이언스 (DongA Science)",
-      "url": "https://www.dongascience.com/news/81122",
+      "source": "Nature (News Explainer)",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,385 +19,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-            "cap": "이론물리학 전문가도 상당한 시간을 들여야 하는 문제를 인공지능(AI)이 잇달아 풀어냈다. 게티이미지뱅크 제공"
+            "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+            "cap": "온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지, 공개키 암호는 거의 모든 것을 지키는 데 쓰인다."
           },
           {
             "t": "p",
-            "x": "28일(현지시간) 미국 뉴욕타임스(NYT)에 따르면 수브라트 라주 인도 국제이론과학센터(ICTS) 교수와 프라니트 네트라팔리 구글 딥마인드 연구원 등이 오픈AI의 AI모델 'GPT-6-아스트라'를 이용해 고난도 이론물리학 문제 50개 중 49개를 해결한 연구결과를 10월 논문 사전공개 사이트 '아카이브(arXiv)'에 공개했다."
+            "x": "OpenAI, Anthropic 같은 선두 AI 연구소가 인터넷(Internet) 통신 보안을 무너뜨릴 알고리즘을 찾아냈다는 암시가 여러 컴퓨터과학자의 소셜미디어에 올라왔다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 그 구체적 성격은 세부 내용을 보기 전까지 훨씬 덜 확신한다고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "연구팀은 고전물리학과 양자장론, 통계역학, 중력·우주론 등에서 전문가들이 제공한 문제를 모았다. 최고 전문가가 대체로 하루 이내에 풀 수 있지만 인접 분야 연구자에게는 훨씬 긴 시간이 필요한 수준이다. 새로운 물리 법칙을 발견해야 하는 미해결 난제는 포함하지 않았다."
+            "x": "소문대로라면 이 알고리즘은 소수의 수학 위에 선 RSA와 그보다 발전된 기술을 겨냥한다. 확인된 내용은 아니다."
           },
           {
             "t": "p",
-            "x": "AI에는 사람의 풀이 힌트를 주지 않고 문헌 검색과 계산용 코드 작성을 허용했다. 이 조건에서 아스트라의 정답률은 98%였고 앤트로픽의 '오퍼스 5.5'는 92%를 기록했다. 아스트라의 문제당 평균 이용 비용은 3달러 미만이었다."
+            "x": "주장대로라면 공개키 암호는 ‘다항 시간’ 안에 깨진다. 물론 다항 시간 알고리즘도 예컨대 n^10000 단계가 필요하면 쓸모가 없을 수 있다. 하지만 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
           },
           {
             "t": "p",
-            "x": "연구팀은 당초 아스트라가 여러 문제에서 틀렸다고 판단했지만 출제 전문가들과 다시 검토한 결과 원래 정답에 미묘한 계산 오류가 있음을 발견했다. 전문가들이 답을 수정하자 AI의 결과가 맞는 것으로 확인됐다."
-          },
-          {
-            "t": "p",
-            "x": "크리스토퍼 헤르초그 영국 킹스칼리지런던 교수는 챗GPT와 클로드에 이론 고에너지물리학 주제를 골라 논문을 쓰도록 했고, 두 AI는 몇 시간 만에 초안을 완성했다. 다만 계산을 확인하고 글을 다듬는 데는 약 2주가 걸렸다."
-          },
-          {
-            "t": "p",
-            "x": "라주 교수는 NYT에 AI가 세부 계산과 기술적인 문제에 집착하는 경향이 있으며 중요한 연구 방향을 제시하는 수준에는 아직 이르지 못했다고 말했다."
+            "x": "모든 공개키 암호가 무너질지는 미해결 문제 ‘P = NP’에 달렸는데, 연구자 대부분은 그럴 가능성을 낮게 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있다는 이론 컴퓨터과학 성과를 내놨다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI, 이론물리 문제\n50개 중 49개 풀었다",
-          "body": "GPT-6-아스트라가 전문가가 낸 이론물리 문제 50개 중 49개를 풀었다.",
-          "mini_headline": "AI, 물리 문제 49개 해결",
+        "en": {
+          "headline": "Rumoured AI break of\npublic-key encryption",
+          "body": "Unconfirmed rumours say labs such as OpenAI and Anthropic may have AI-found attacks on public-key cryptography.",
+          "mini_headline": "AI encryption break rumour",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "이론물리학 전문가도 상당한 시간을 들여야 하는 문제를 인공지능(AI)이 잇달아 풀어냈다. 게티이미지뱅크 제공"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "Public-key cryptography helps to secure everything from online banking and private messages to sensitive government communications."
               },
               {
                 "t": "p",
-                "x": "28일(현지시간) 미국 뉴욕타임스(NYT)에 따르면 수브라트 라주 인도 국제이론과학센터(ICTS) 교수와 프라니트 네트라팔리 구글 딥마인드 연구원 등이 오픈AI의 AI모델 'GPT-6-아스트라'를 이용해 고난도 이론물리학 문제 50개 중 49개를 해결한 연구결과를 10월 논문 사전공개 사이트 '아카이브(arXiv)'에 공개했다."
+                "x": "Several computer scientists have suggested on social media that the leading AI laboratories — companies such as OpenAI and Anthropic — have discovered algorithms that could derail the security of Internet communications. “I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells,” Scott Aaronson wrote on his blog, adding that until he sees details he feels much less confident about their specific nature."
               },
               {
                 "t": "p",
-                "x": "연구팀은 고전물리학과 양자장론, 통계역학, 중력·우주론 등에서 전문가들이 제공한 문제를 모았다. 최고 전문가가 대체로 하루 이내에 풀 수 있지만 인접 분야 연구자에게는 훨씬 긴 시간이 필요한 수준이다. 새로운 물리 법칙을 발견해야 하는 미해결 난제는 포함하지 않았다."
+                "x": "The algorithms are rumoured to target RSA, which relies on the mathematics of prime numbers, as well as more-advanced technologies. The rumours could not be confirmed."
               },
               {
                 "t": "p",
-                "x": "AI에는 사람의 풀이 힌트를 주지 않고 문헌 검색과 계산용 코드 작성을 허용했다. 이 조건에서 아스트라의 정답률은 98%였고 앤트로픽의 '오퍼스 5.5'는 92%를 기록했다. 아스트라의 문제당 평균 이용 비용은 3달러 미만이었다."
+                "x": "The claim is that public-key cryptography could be broken in ‘polynomial time’. Even a polynomial-time algorithm could be impractical — one requiring n^10000 steps, for example — but such proofs have usually been followed by improvements. “The idea that [the problem] was hard — because of needing exponential time — is dead,” Aaronson tells Nature."
               },
               {
                 "t": "p",
-                "x": "연구팀은 당초 아스트라가 여러 문제에서 틀렸다고 판단했지만 출제 전문가들과 다시 검토한 결과 원래 정답에 미묘한 계산 오류가 있음을 발견했다. 전문가들이 답을 수정하자 AI의 결과가 맞는 것으로 확인됐다."
-              },
-              {
-                "t": "p",
-                "x": "크리스토퍼 헤르초그 영국 킹스칼리지런던 교수는 챗GPT와 클로드에 이론 고에너지물리학 주제를 골라 논문을 쓰도록 했고, 두 AI는 몇 시간 만에 초안을 완성했다. 다만 계산을 확인하고 글을 다듬는 데는 약 2주가 걸렸다."
-              },
-              {
-                "t": "p",
-                "x": "라주 교수는 NYT에 AI가 세부 계산과 기술적인 문제에 집착하는 경향이 있으며 중요한 연구 방향을 제시하는 수준에는 아직 이르지 못했다고 말했다."
+                "x": "Whether all public-key cryptography is doomed hinges on the open question ‘P = NP’, and most researchers think that is unlikely. Earlier this week, Anthropic and OpenAI announced results in theoretical computer science suggesting many similar problems could be hard to solve; MIT’s Ryan Williams says one result “seems to provide a brand-new framework for proving limitations on efficient computation”."
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI solves 49 of 50 expert\ntheoretical physics problems",
-          "body": "GPT-6-Astra solved 49 of 50 theoretical physics problems set by domain experts.",
-          "mini_headline": "AI solves 49 physics problems",
+        "ko": {
+          "headline": "AI가 공개키 암호를\n깼다는 소문",
+          "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 확인 전이다.",
+          "mini_headline": "AI 암호 해독 소문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "Artificial intelligence (AI) has solved one problem after another that take even theoretical physics experts considerable time. Courtesy of Getty Images Bank"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지, 공개키 암호는 거의 모든 것을 지키는 데 쓰인다."
               },
               {
                 "t": "p",
-                "x": "The American newspaper The New York Times (NYT) reported on the 28th (local time) that Professor Suvrat Raju of the International Centre for Theoretical Sciences (ICTS) in India, Google DeepMind researcher Praneeth Netrapalli and colleagues used OpenAI's AI model 'GPT-6-Astra' to solve 49 of 50 difficult theoretical physics problems, and posted the results in October on the preprint site arXiv."
+                "x": "OpenAI, Anthropic 같은 선두 AI 연구소가 인터넷(Internet) 통신 보안을 무너뜨릴 알고리즘을 찾아냈다는 암시가 여러 컴퓨터과학자의 소셜미디어에 올라왔다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 그 구체적 성격은 세부 내용을 보기 전까지 훨씬 덜 확신한다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "The team gathered problems contributed by experts in classical physics, quantum field theory, statistical mechanics, gravity and cosmology, and other fields. Top experts can usually solve them within a day, but researchers in adjacent fields would need much longer. Open problems that require discovering new physical laws were not included."
+                "x": "소문대로라면 이 알고리즘은 소수의 수학 위에 선 RSA와 그보다 발전된 기술을 겨냥한다. 확인된 내용은 아니다."
               },
               {
                 "t": "p",
-                "x": "The AI was given no hints from human solutions but was allowed to search the literature and write code for calculations. Under these conditions, Astra scored 98% and Anthropic's 'Opus 5.5' scored 92%. Astra's average cost per problem was under $3."
+                "x": "주장대로라면 공개키 암호는 ‘다항 시간’ 안에 깨진다. 물론 다항 시간 알고리즘도 예컨대 n^10000 단계가 필요하면 쓸모가 없을 수 있다. 하지만 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "The team initially judged that Astra had got several problems wrong, but on reviewing them again with the experts who set them, it found subtle calculation errors in the original answers. Once the experts corrected the answers, the AI's results were confirmed to be correct."
-              },
-              {
-                "t": "p",
-                "x": "Professor Christopher Herzog of King's College London asked ChatGPT and Claude to pick a topic in theoretical high-energy physics and write a paper, and both AIs finished drafts within a few hours. Checking the calculations and polishing the text, however, took about 2 weeks."
-              },
-              {
-                "t": "p",
-                "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
+                "x": "모든 공개키 암호가 무너질지는 미해결 문제 ‘P = NP’에 달렸는데, 연구자 대부분은 그럴 가능성을 낮게 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있다는 이론 컴퓨터과학 성과를 내놨다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI、理論物理の難問\n50問中49問を解く",
-          "body": "GPT-6-Astraが専門家の出した理論物理の問題50問中49問を解いた。",
-          "mini_headline": "AI、物理の問題49問を解く",
+          "headline": "AIが公開鍵暗号を\n破ったとの噂",
+          "body": "OpenAIやAnthropicがAI-foundの公開鍵攻撃法を持つとの噂は未確認だ。",
+          "mini_headline": "AIによる暗号破りの噂",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "理論物理学の専門家でも相当な時間を要する問題を、人工知能(AI)が次々と解いた。ゲッティイメージバンク提供"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "公開鍵暗号は、オンラインバンキングや個人のメッセージから機密性の高い政府の通信まで、あらゆるものの安全を支えている。"
               },
               {
                 "t": "p",
-                "x": "米ニューヨーク・タイムズ(NYT)の28日(現地時間)の報道によると、インド国際理論科学センター(ICTS)のスブラト・ラジュ教授とGoogle DeepMindのプラニート・ネトラパッリ研究員らは、OpenAIのAIモデル「GPT-6-Astra」を使って高難度の理論物理学の問題50問中49問を解いた研究結果を、10月に論文プレプリントサイト「arXiv」で公開した。"
+                "x": "複数のコンピューター科学者がソーシャルメディア上で、OpenAIやAnthropicといった主要なAI研究所が、インターネット（Internet）通信の安全性を揺るがしかねないアルゴリズムを発見したと示唆した。スコット・アーロンソン（Scott Aaronson）はブログに「複数の信頼できる情報源から、AI研究所がいま一つ以上の爆弾を抱えていることはほぼ確実だと思う」と書いた。ただし、詳細を見るまではその具体的な中身についてはずっと自信が持てないとも付け加えた。"
               },
               {
                 "t": "p",
-                "x": "研究チームは古典物理学、場の量子論、統計力学、重力・宇宙論などの分野で専門家が提供した問題を集めた。トップクラスの専門家ならおおむね一日以内に解けるが、隣接分野の研究者にははるかに長い時間が必要な水準だ。新たな物理法則の発見を要する未解決問題は含めなかった。"
+                "x": "このアルゴリズムは、素数の数学に基づくRSAや、より高度な技術を標的にしているとうわさされている。うわさは確認できなかった。"
               },
               {
                 "t": "p",
-                "x": "AIには人間の解答のヒントを与えず、文献検索と計算用コードの作成を認めた。この条件でAstraの正答率は98%、Anthropicの「Opus 5.5」は92%だった。Astraの一問あたりの平均利用コストは3ドル未満だった。"
+                "x": "主張の要点は、公開鍵暗号が「多項式時間」で破られうるというものだ。多項式時間のアルゴリズムでも、たとえばn^10000ステップを要するなら実用的でない可能性はあるが、こうした証明の後には通常、改良が続いてきた。アーロンソンはNatureに「［この問題が］指数時間を要するから難しいという考えは死んだ」と語った。"
               },
               {
                 "t": "p",
-                "x": "研究チームは当初、Astraがいくつかの問題で誤答したと判断したが、出題した専門家と再検討した結果、元の正解に微妙な計算ミスがあることが分かった。専門家が答えを修正すると、AIの結果が正しいことが確認された。"
-              },
-              {
-                "t": "p",
-                "x": "英キングス・カレッジ・ロンドンのクリストファー・ハーツォグ教授がChatGPTとClaudeに理論高エネルギー物理学のテーマを選んで論文を書かせたところ、両AIは数時間で草稿を仕上げた。ただし計算の確認と文章の推敲には約2週間かかった。"
-              },
-              {
-                "t": "p",
-                "x": "ラジュ教授はNYTに対し、AIは細かな計算や技術的な問題にこだわる傾向があり、重要な研究の方向性を示す段階にはまだ達していないと語った。"
+                "x": "あらゆる公開鍵暗号が終わるかどうかは「P = NP」という未解決問題にかかっており、大半の研究者はその可能性は低いと考えている。今週初め、AnthropicとOpenAIは、似た問題の多くが解くのに難しい可能性を示す理論計算機科学の成果を発表した。MITのライアン・ウィリアムズ（Ryan Williams）は、その一つが「効率的な計算の限界を証明するためのまったく新しい枠組みを提供するように見える」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI攻克理论物理难题\n50道题解出49道",
-          "body": "GPT-6-Astra解出了专家出的50道理论物理题中的49道。",
-          "mini_headline": "AI解出49道物理题",
+          "headline": "传闻AI已能破解\n公钥加密",
+          "body": "传闻OpenAI和Anthropic等握有AI-found的公钥密码攻击法，尚未证实。",
+          "mini_headline": "AI破解加密传闻",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "人工智能(AI)接连解出了连理论物理学专家也要花相当长时间才能解决的问题。盖蒂图片库提供"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "从网上银行、私人消息到敏感的政府通信，公钥密码学为各类信息提供安全保障。"
               },
               {
                 "t": "p",
-                "x": "据美国《纽约时报》(NYT)28日(当地时间)报道,印度国际理论科学中心(ICTS)教授苏夫拉特·拉朱和Google DeepMind研究员普拉尼思·内特拉帕利等人利用OpenAI的AI模型“GPT-6-Astra”解出了50道高难度理论物理题中的49道,并于10月在论文预印本网站arXiv上公开了这一研究结果。"
+                "x": "数位计算机科学家在社交媒体上暗示，OpenAI和Anthropic等领先的AI实验室已发现可能动摇互联网（Internet）通信安全的算法。斯科特·阿伦森（Scott Aaronson）在博客中写道：“根据多个可靠来源，我几乎可以确定，AI实验室现在正握着一枚或多枚重磅炸弹。”他补充说，在看到细节之前，他对其具体性质远没有那么有把握。"
               },
               {
                 "t": "p",
-                "x": "研究团队收集了专家在经典物理学、量子场论、统计力学、引力与宇宙学等领域提供的问题。顶尖专家通常一天之内就能解出,但相邻领域的研究者需要长得多的时间。需要发现新物理定律的未解难题没有纳入。"
+                "x": "据传这些算法针对的是依赖素数数学的RSA，以及更先进的技术。这些传闻尚无法证实。"
               },
               {
                 "t": "p",
-                "x": "研究人员没有向AI提供人类的解题提示,但允许其检索文献并编写计算代码。在此条件下,Astra的正确率为98%,Anthropic的“Opus 5.5”为92%。Astra每道题的平均使用成本不到3美元。"
+                "x": "其说法是，公钥密码可以在“多项式时间”内被破解。即便是多项式时间算法也可能不切实际——例如需要n^10000步——但此类证明通常会随后迎来改进。阿伦森对Nature表示：“认为[这个问题]因为需要指数时间而很难的观念，已经死了。”"
               },
               {
                 "t": "p",
-                "x": "研究团队起初判定Astra答错了多道题,但与出题专家重新核查后发现,原标准答案存在细微的计算错误。专家修正答案后,AI的结果被确认是正确的。"
-              },
-              {
-                "t": "p",
-                "x": "英国伦敦国王学院教授克里斯托弗·赫尔佐格让ChatGPT和Claude选择理论高能物理学课题撰写论文,两个AI在几小时内就完成了初稿。不过,核对计算和润色文字花了约2周时间。"
-              },
-              {
-                "t": "p",
-                "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
+                "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI resuelve 49 de 50\nproblemas de física teórica",
-          "body": "GPT-6-Astra resolvió 49 de 50 problemas de física teórica planteados por expertos.",
-          "mini_headline": "Una AI resuelve 49 problemas de física",
+          "headline": "Rumores de que la AI rompió\nel cifrado de clave pública",
+          "body": "Rumores sin confirmar dicen que OpenAI y Anthropic tendrían ataques AI-found contra la criptografía de clave pública.",
+          "mini_headline": "Rumor de AI que rompe el cifrado",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "La inteligencia artificial (AI) ha resuelto uno tras otro problemas que incluso a los expertos en física teórica les llevan mucho tiempo. Cortesía de Getty Images Bank"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "La criptografía de clave pública ayuda a proteger todo, desde la banca en línea y los mensajes privados hasta las comunicaciones gubernamentales sensibles."
               },
               {
                 "t": "p",
-                "x": "Según informó el diario estadounidense The New York Times (NYT) el día 28 (hora local), el profesor Suvrat Raju, del Centro Internacional de Ciencias Teóricas (ICTS) de la India, el investigador de Google DeepMind Praneeth Netrapalli y otros colegas publicaron en octubre en el repositorio de preprints arXiv un estudio en el que resolvieron 49 de 50 problemas difíciles de física teórica con el modelo de AI 'GPT-6-Astra' de OpenAI."
+                "x": "Varios informáticos han sugerido en redes sociales que los principales laboratorios de AI —empresas como OpenAI y Anthropic— han descubierto algoritmos capaces de desbaratar la seguridad de las comunicaciones en Internet. “Estoy prácticamente seguro, por múltiples fuentes fiables, de que los laboratorios de AI tienen ahora en sus manos una o más bombas”, escribió Scott Aaronson en su blog, y añadió que, hasta ver los detalles, se siente mucho menos seguro sobre su naturaleza concreta."
               },
               {
                 "t": "p",
-                "x": "El equipo reunió problemas aportados por expertos en física clásica, teoría cuántica de campos, mecánica estadística, gravedad y cosmología, entre otras áreas. Los mejores expertos suelen resolverlos en menos de un día, pero a los investigadores de campos cercanos les llevaría mucho más tiempo. No se incluyeron problemas abiertos que exigieran descubrir nuevas leyes físicas."
+                "x": "Según los rumores, los algoritmos apuntan a RSA, que se basa en las matemáticas de los números primos, así como a tecnologías más avanzadas. Los rumores no pudieron confirmarse."
               },
               {
                 "t": "p",
-                "x": "A la AI no se le dieron pistas de soluciones humanas, pero se le permitió buscar en la literatura y escribir código para los cálculos. En estas condiciones, Astra acertó el 98% y 'Opus 5.5' de Anthropic, el 92%. El coste medio de uso de Astra por problema fue inferior a 3 dólares."
+                "x": "La afirmación es que la criptografía de clave pública podría romperse en ‘tiempo polinómico’. Incluso un algoritmo de tiempo polinómico podría ser poco práctico —uno que requiera n^10000 pasos, por ejemplo—, pero a este tipo de pruebas suelen seguirles mejoras. “La idea de que [el problema] era difícil —por necesitar tiempo exponencial— está muerta”, dice Aaronson a Nature."
               },
               {
                 "t": "p",
-                "x": "Al principio, el equipo creyó que Astra había fallado varios problemas, pero al revisarlos de nuevo con los expertos que los plantearon descubrió sutiles errores de cálculo en las respuestas originales. Cuando los expertos corrigieron las respuestas, se confirmó que los resultados de la AI eran correctos."
-              },
-              {
-                "t": "p",
-                "x": "Christopher Herzog, profesor del King's College London, en el Reino Unido, pidió a ChatGPT y Claude que eligieran un tema de física teórica de altas energías y escribieran un artículo, y ambas AI completaron un borrador en pocas horas. Sin embargo, comprobar los cálculos y pulir el texto llevó unas 2 semanas."
-              },
-              {
-                "t": "p",
-                "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
+                "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI solves 49 of 50 expert\ntheoretical physics problems",
-          "body": "GPT-6-Astra solved 49 of 50 theoretical physics problems set by domain experts.",
-          "mini_headline": "AI solves 49 physics problems",
+        "ko": {
+          "headline": "AI가 공개키 암호를\n깼다는 소문",
+          "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 미확인이다.",
+          "mini_headline": "AI 암호 해독 소문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "Artificial intelligence (AI) has solved one problem after another that take even theoretical physics experts considerable time. Courtesy of Getty Images Bank"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "공개키 암호는 온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지 거의 모든 것을 보호하는 데 쓰인다."
               },
               {
                 "t": "p",
-                "x": "The American newspaper The New York Times (NYT) reported on the 28th (local time) that Professor Suvrat Raju of the International Centre for Theoretical Sciences (ICTS) in India, Google DeepMind researcher Praneeth Netrapalli and colleagues used OpenAI's AI model 'GPT-6-Astra' to solve 49 of 50 difficult theoretical physics problems, and posted the results in October on the preprint site arXiv."
+                "x": "여러 컴퓨터과학자가 소셜미디어에서 OpenAI, Anthropic 같은 선두 AI 연구소들이 인터넷(Internet) 통신의 보안을 무너뜨릴 수 있는 알고리즘을 발견했다고 시사했다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 세부 내용을 보기 전까지는 그 구체적 성격에 대해 훨씬 덜 확신한다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "The team gathered problems contributed by experts in classical physics, quantum field theory, statistical mechanics, gravity and cosmology, and other fields. Top experts can usually solve them within a day, but researchers in adjacent fields would need much longer. Open problems that require discovering new physical laws were not included."
+                "x": "이 알고리즘은 소수의 수학에 기반한 RSA와 더 발전된 기술들을 겨냥한다는 소문이다. 소문은 확인되지 않았다."
               },
               {
                 "t": "p",
-                "x": "The AI was given no hints from human solutions but was allowed to search the literature and write code for calculations. Under these conditions, Astra scored 98% and Anthropic's 'Opus 5.5' scored 92%. Astra's average cost per problem was under $3."
+                "x": "공개키 암호를 ‘다항 시간’ 안에 깰 수 있다는 것이 주장의 요지다. 다항 시간 알고리즘이라도 예컨대 n^10000 단계가 필요하다면 실용성이 없을 수 있지만, 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "The team initially judged that Astra had got several problems wrong, but on reviewing them again with the experts who set them, it found subtle calculation errors in the original answers. Once the experts corrected the answers, the AI's results were confirmed to be correct."
-              },
-              {
-                "t": "p",
-                "x": "Professor Christopher Herzog of King's College London asked ChatGPT and Claude to pick a topic in theoretical high-energy physics and write a paper, and both AIs finished drafts within a few hours. Checking the calculations and polishing the text, however, took about 2 weeks."
-              },
-              {
-                "t": "p",
-                "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
+                "x": "모든 공개키 암호가 무너질지는 ‘P = NP’라는 미해결 문제에 달려 있고, 대부분의 연구자는 그럴 가능성이 낮다고 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있음을 시사하는 이론 컴퓨터과학 성과를 발표했다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI、理論物理の難問\n50問中49問を解く",
-          "body": "GPT-6-Astraが専門家の出した理論物理の問題50問中49問を解いた。",
-          "mini_headline": "AI、物理の問題49問を解く",
+          "headline": "AIが公開鍵暗号を\n破ったとの噂",
+          "body": "OpenAIやAnthropicがAI-foundの公開鍵攻撃法を持つとの噂は未確認だ。",
+          "mini_headline": "AIによる暗号破りの噂",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "理論物理学の専門家でも相当な時間を要する問題を、人工知能(AI)が次々と解いた。ゲッティイメージバンク提供"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "公開鍵暗号は、オンラインバンキングや個人のメッセージから機密性の高い政府の通信まで、あらゆるものの安全を支えている。"
               },
               {
                 "t": "p",
-                "x": "米ニューヨーク・タイムズ(NYT)の28日(現地時間)の報道によると、インド国際理論科学センター(ICTS)のスブラト・ラジュ教授とGoogle DeepMindのプラニート・ネトラパッリ研究員らは、OpenAIのAIモデル「GPT-6-Astra」を使って高難度の理論物理学の問題50問中49問を解いた研究結果を、10月に論文プレプリントサイト「arXiv」で公開した。"
+                "x": "複数のコンピューター科学者がソーシャルメディア上で、OpenAIやAnthropicといった主要なAI研究所が、インターネット（Internet）通信の安全性を揺るがしかねないアルゴリズムを発見したと示唆した。スコット・アーロンソン（Scott Aaronson）はブログに「複数の信頼できる情報源から、AI研究所がいま一つ以上の爆弾を抱えていることはほぼ確実だと思う」と書いた。ただし、詳細を見るまではその具体的な中身についてはずっと自信が持てないとも付け加えた。"
               },
               {
                 "t": "p",
-                "x": "研究チームは古典物理学、場の量子論、統計力学、重力・宇宙論などの分野で専門家が提供した問題を集めた。トップクラスの専門家ならおおむね一日以内に解けるが、隣接分野の研究者にははるかに長い時間が必要な水準だ。新たな物理法則の発見を要する未解決問題は含めなかった。"
+                "x": "このアルゴリズムは、素数の数学に基づくRSAや、より高度な技術を標的にしているとうわさされている。うわさは確認できなかった。"
               },
               {
                 "t": "p",
-                "x": "AIには人間の解答のヒントを与えず、文献検索と計算用コードの作成を認めた。この条件でAstraの正答率は98%、Anthropicの「Opus 5.5」は92%だった。Astraの一問あたりの平均利用コストは3ドル未満だった。"
+                "x": "主張の要点は、公開鍵暗号が「多項式時間」で破られうるというものだ。多項式時間のアルゴリズムでも、たとえばn^10000ステップを要するなら実用的でない可能性はあるが、こうした証明の後には通常、改良が続いてきた。アーロンソンはNatureに「［この問題が］指数時間を要するから難しいという考えは死んだ」と語った。"
               },
               {
                 "t": "p",
-                "x": "研究チームは当初、Astraがいくつかの問題で誤答したと判断したが、出題した専門家と再検討した結果、元の正解に微妙な計算ミスがあることが分かった。専門家が答えを修正すると、AIの結果が正しいことが確認された。"
-              },
-              {
-                "t": "p",
-                "x": "英キングス・カレッジ・ロンドンのクリストファー・ハーツォグ教授がChatGPTとClaudeに理論高エネルギー物理学のテーマを選んで論文を書かせたところ、両AIは数時間で草稿を仕上げた。ただし計算の確認と文章の推敲には約2週間かかった。"
-              },
-              {
-                "t": "p",
-                "x": "ラジュ教授はNYTに対し、AIは細かな計算や技術的な問題にこだわる傾向があり、重要な研究の方向性を示す段階にはまだ達していないと語った。"
+                "x": "あらゆる公開鍵暗号が終わるかどうかは「P = NP」という未解決問題にかかっており、大半の研究者はその可能性は低いと考えている。今週初め、AnthropicとOpenAIは、似た問題の多くが解くのに難しい可能性を示す理論計算機科学の成果を発表した。MITのライアン・ウィリアムズ（Ryan Williams）は、その一つが「効率的な計算の限界を証明するためのまったく新しい枠組みを提供するように見える」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI攻克理论物理难题\n50道题解出49道",
-          "body": "GPT-6-Astra解出了专家出的50道理论物理题中的49道。",
-          "mini_headline": "AI解出49道物理题",
+          "headline": "传闻AI已能破解\n公钥加密",
+          "body": "传闻OpenAI和Anthropic等握有AI-found的公钥密码攻击法，尚未证实。",
+          "mini_headline": "AI破解加密传闻",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "人工智能(AI)接连解出了连理论物理学专家也要花相当长时间才能解决的问题。盖蒂图片库提供"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "从网上银行、私人消息到敏感的政府通信，公钥密码学为各类信息提供安全保障。"
               },
               {
                 "t": "p",
-                "x": "据美国《纽约时报》(NYT)28日(当地时间)报道,印度国际理论科学中心(ICTS)教授苏夫拉特·拉朱和Google DeepMind研究员普拉尼思·内特拉帕利等人利用OpenAI的AI模型“GPT-6-Astra”解出了50道高难度理论物理题中的49道,并于10月在论文预印本网站arXiv上公开了这一研究结果。"
+                "x": "数位计算机科学家在社交媒体上暗示，OpenAI和Anthropic等领先的AI实验室已发现可能动摇互联网（Internet）通信安全的算法。斯科特·阿伦森（Scott Aaronson）在博客中写道：“根据多个可靠来源，我几乎可以确定，AI实验室现在正握着一枚或多枚重磅炸弹。”他补充说，在看到细节之前，他对其具体性质远没有那么有把握。"
               },
               {
                 "t": "p",
-                "x": "研究团队收集了专家在经典物理学、量子场论、统计力学、引力与宇宙学等领域提供的问题。顶尖专家通常一天之内就能解出,但相邻领域的研究者需要长得多的时间。需要发现新物理定律的未解难题没有纳入。"
+                "x": "据传这些算法针对的是依赖素数数学的RSA，以及更先进的技术。这些传闻尚无法证实。"
               },
               {
                 "t": "p",
-                "x": "研究人员没有向AI提供人类的解题提示,但允许其检索文献并编写计算代码。在此条件下,Astra的正确率为98%,Anthropic的“Opus 5.5”为92%。Astra每道题的平均使用成本不到3美元。"
+                "x": "其说法是，公钥密码可以在“多项式时间”内被破解。即便是多项式时间算法也可能不切实际——例如需要n^10000步——但此类证明通常会随后迎来改进。阿伦森对Nature表示：“认为[这个问题]因为需要指数时间而很难的观念，已经死了。”"
               },
               {
                 "t": "p",
-                "x": "研究团队起初判定Astra答错了多道题,但与出题专家重新核查后发现,原标准答案存在细微的计算错误。专家修正答案后,AI的结果被确认是正确的。"
-              },
-              {
-                "t": "p",
-                "x": "英国伦敦国王学院教授克里斯托弗·赫尔佐格让ChatGPT和Claude选择理论高能物理学课题撰写论文,两个AI在几小时内就完成了初稿。不过,核对计算和润色文字花了约2周时间。"
-              },
-              {
-                "t": "p",
-                "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
+                "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI resuelve 49 de 50\nproblemas de física teórica",
-          "body": "GPT-6-Astra resolvió 49 de 50 problemas de física teórica planteados por expertos.",
-          "mini_headline": "Una AI resuelve 49 problemas de física",
+          "headline": "Rumores de que la AI rompió\nel cifrado de clave pública",
+          "body": "Rumores sin confirmar dicen que OpenAI y Anthropic tendrían ataques AI-found contra la criptografía de clave pública.",
+          "mini_headline": "Rumor de AI que rompe el cifrado",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
-                "cap": "La inteligencia artificial (AI) ha resuelto uno tras otro problemas que incluso a los expertos en física teórica les llevan mucho tiempo. Cortesía de Getty Images Bank"
+                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+                "cap": "La criptografía de clave pública ayuda a proteger todo, desde la banca en línea y los mensajes privados hasta las comunicaciones gubernamentales sensibles."
               },
               {
                 "t": "p",
-                "x": "Según informó el diario estadounidense The New York Times (NYT) el día 28 (hora local), el profesor Suvrat Raju, del Centro Internacional de Ciencias Teóricas (ICTS) de la India, el investigador de Google DeepMind Praneeth Netrapalli y otros colegas publicaron en octubre en el repositorio de preprints arXiv un estudio en el que resolvieron 49 de 50 problemas difíciles de física teórica con el modelo de AI 'GPT-6-Astra' de OpenAI."
+                "x": "Varios informáticos han sugerido en redes sociales que los principales laboratorios de AI —empresas como OpenAI y Anthropic— han descubierto algoritmos capaces de desbaratar la seguridad de las comunicaciones en Internet. “Estoy prácticamente seguro, por múltiples fuentes fiables, de que los laboratorios de AI tienen ahora en sus manos una o más bombas”, escribió Scott Aaronson en su blog, y añadió que, hasta ver los detalles, se siente mucho menos seguro sobre su naturaleza concreta."
               },
               {
                 "t": "p",
-                "x": "El equipo reunió problemas aportados por expertos en física clásica, teoría cuántica de campos, mecánica estadística, gravedad y cosmología, entre otras áreas. Los mejores expertos suelen resolverlos en menos de un día, pero a los investigadores de campos cercanos les llevaría mucho más tiempo. No se incluyeron problemas abiertos que exigieran descubrir nuevas leyes físicas."
+                "x": "Según los rumores, los algoritmos apuntan a RSA, que se basa en las matemáticas de los números primos, así como a tecnologías más avanzadas. Los rumores no pudieron confirmarse."
               },
               {
                 "t": "p",
-                "x": "A la AI no se le dieron pistas de soluciones humanas, pero se le permitió buscar en la literatura y escribir código para los cálculos. En estas condiciones, Astra acertó el 98% y 'Opus 5.5' de Anthropic, el 92%. El coste medio de uso de Astra por problema fue inferior a 3 dólares."
+                "x": "La afirmación es que la criptografía de clave pública podría romperse en ‘tiempo polinómico’. Incluso un algoritmo de tiempo polinómico podría ser poco práctico —uno que requiera n^10000 pasos, por ejemplo—, pero a este tipo de pruebas suelen seguirles mejoras. “La idea de que [el problema] era difícil —por necesitar tiempo exponencial— está muerta”, dice Aaronson a Nature."
               },
               {
                 "t": "p",
-                "x": "Al principio, el equipo creyó que Astra había fallado varios problemas, pero al revisarlos de nuevo con los expertos que los plantearon descubrió sutiles errores de cálculo en las respuestas originales. Cuando los expertos corrigieron las respuestas, se confirmó que los resultados de la AI eran correctos."
-              },
-              {
-                "t": "p",
-                "x": "Christopher Herzog, profesor del King's College London, en el Reino Unido, pidió a ChatGPT y Claude que eligieran un tema de física teórica de altas energías y escribieran un artículo, y ambas AI completaron un borrador en pocas horas. Sin embargo, comprobar los cálculos y pulir el texto llevó unas 2 semanas."
-              },
-              {
-                "t": "p",
-                "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
+                "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
               }
             ]
           }
@@ -405,15 +325,15 @@
       }
     },
     {
-      "id": "sunrise3-quiet-sun-magnetism-ai",
+      "id": "janelia-connectome-virtual-fly",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
-      "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 찾았다.",
-      "mini_headline": "AI가 찾은 숨은 태양 자기장",
+      "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
+      "body": "Janelia가 초파리 커넥톰을 가상 몸에 붙인 심사 전 연구를 SfN에 냈다.",
+      "mini_headline": "걷는 디지털 초파리 뇌",
       "tool": "Science",
-      "source": "Sync NI (Queen's University Belfast)",
-      "url": "https://syncni.com/article/16281/queen-s-researcher-uses-ai-technology-behind-chat-gpt-to-reveal-hidden-solar-magnetism",
+      "source": "Singularity Hub",
+      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
       "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
@@ -421,197 +341,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+            "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
           },
           {
             "t": "p",
-            "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새 실마리가 될 결과다."
+            "x": "Science 보도에 따르면 HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀은 초파리 커넥톰을 근육과 감각기관까지 가상으로 재현한 몸에 연결했다. 모델은 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 공개됐다."
           },
           {
             "t": "p",
-            "x": "AI 분석을 보면 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장은 태양 표면을 뚫고 드나드는 방향이 아니라 대부분 표면을 따라 누워 있었다. 기존 방법으로 따로 한 분석도 같은 결과를 냈다."
+            "x": "커넥톰만 봐서는 신경 신호의 타이밍도, 어떤 세포가 특정 행동에 중요한지도 알 수 없다. 그래서 Janelia 연구진은 실제 신경계와 똑같이 배선한 AI 모델을 만들어 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 가상 몸은 암컷 초파리의 현미경 이미지로 만들었다. 67개 신체 부위가 66개 관절로 이어져 물리 시뮬레이터 안에서 움직이고, 96개 다리 근육은 저마다 자신을 움직이는 운동 뉴런과 연결됐다."
           },
           {
             "t": "p",
-            "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 얻었다. 이 관측소는 July 2024에 비행했다."
+            "x": "기계학습에 움직이는 초파리 영상, 신경 기록 같은 데이터를 더해 가상 초파리에게 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 본 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
           },
           {
             "t": "p",
-            "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 배운다. 이번에는 비슷한 방식으로 서로 다른 색의 햇빛 사이 연결을 익혔다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 돌리면 몇 시간에서 며칠이 걸린다."
-          },
-          {
-            "t": "p",
-            "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
+            "x": "결과는 아직 동료 심사 전이다. Ellis-Joyce도 모델의 예측이 때로 틀릴 게 거의 확실하다고 인정했다. 그래도 동물이 그토록 능숙하게 움직이는 원리를 밝히고 로봇 설계에 참고가 될 여지가 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI trained on a simulated Sun\nreads real solar magnetism",
-          "body": "An AI read Sunrise III telescope data in about four seconds and found quiet-Sun fields mostly run along the surface.",
-          "mini_headline": "AI reveals hidden solar magnetism",
+          "headline": "A digital fly brain\nwalks a virtual body",
+          "body": "Janelia researchers wired the fruit-fly connectome to a virtual body, in work shown at SfN and not yet peer reviewed.",
+          "mini_headline": "Digital fly brain walks",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "A Queen’s University Belfast researcher has trained artificial intelligence (AI) on a simulated Sun to uncover hidden magnetic patterns in real telescope observations, shedding new light on a long-running scientific debate."
+                "x": "A multi-institution team led by HHMI’s Janelia Research Campus plugged the fruit fly’s connectome into a virtual re-creation of its muscles and sensory organs, and presented the model at the annual Society for Neuroscience meeting earlier this month, Science reported."
               },
               {
                 "t": "p",
-                "x": "The AI revealed that weak magnetic fields in an apparently quiet region lay predominantly along the Sun’s surface, rather than pointing into or out of it. A separate analysis using an established method supported the finding."
+                "x": "Because a connectome doesn’t capture the timing of nerve impulses or which cells matter for a behavior, Janelia researchers have been building AI models wired exactly like a real nervous system and training them on tasks a living fly performs. The virtual body, built from microscope images of a female fly, has 67 body parts linked by 66 joints and runs in a physics simulator; each of its 96 leg muscles was hooked up to the motor neurons that trigger it."
               },
               {
                 "t": "p",
-                "x": "Dr Ryan J. Campbell, a Lecturer in the School of Mathematics and Physics at Queen’s, led the work, published in Astronomy & Astrophysics. The observations came from Sunrise III, a balloon-borne solar observatory led by the Max Planck Institute for Solar System Research, which flew in July 2024."
+                "x": "Guided by machine learning and data such as video of flies in motion and neural recordings, instructing the virtual fly to walk left or right sparked activity in neurons resembling those seen in living flies — and switching on those neurons made the walking digital fly veer. “That, to me, was amazing,” said Justin Ellis-Joyce."
               },
               {
                 "t": "p",
-                "x": "The technology underpinning AI systems such as ChatGPT learns connections between words; here a similar approach learned connections between different colours of sunlight. Once trained, the AI analysed the entire dataset in around four seconds on a gaming PC - a task that would take hours or days using an established method on a supercomputer."
-              },
-              {
-                "t": "p",
-                "x": "“There is more work to do to make these methods trustworthy,” Dr Campbell says. “We also need to understand when the AI gets things wrong and how well it works on observations unlike the examples it learned from.”"
+                "x": "The results have yet to be peer reviewed, and Ellis-Joyce acknowledged that the model’s predictions will almost certainly be wrong at times. The work could help explain how animals move so deftly and inform robot design."
               }
             ]
           }
         },
         "ko": {
-          "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
-          "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 찾았다.",
-          "mini_headline": "AI가 찾은 숨은 태양 자기장",
+          "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
+          "body": "Janelia가 초파리 커넥톰을 가상 몸에 붙인 심사 전 연구를 SfN에 냈다.",
+          "mini_headline": "걷는 디지털 초파리 뇌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새 실마리가 될 결과다."
+                "x": "Science 보도에 따르면 HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀은 초파리 커넥톰을 근육과 감각기관까지 가상으로 재현한 몸에 연결했다. 모델은 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 공개됐다."
               },
               {
                 "t": "p",
-                "x": "AI 분석을 보면 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장은 태양 표면을 뚫고 드나드는 방향이 아니라 대부분 표면을 따라 누워 있었다. 기존 방법으로 따로 한 분석도 같은 결과를 냈다."
+                "x": "커넥톰만 봐서는 신경 신호의 타이밍도, 어떤 세포가 특정 행동에 중요한지도 알 수 없다. 그래서 Janelia 연구진은 실제 신경계와 똑같이 배선한 AI 모델을 만들어 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 가상 몸은 암컷 초파리의 현미경 이미지로 만들었다. 67개 신체 부위가 66개 관절로 이어져 물리 시뮬레이터 안에서 움직이고, 96개 다리 근육은 저마다 자신을 움직이는 운동 뉴런과 연결됐다."
               },
               {
                 "t": "p",
-                "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 얻었다. 이 관측소는 July 2024에 비행했다."
+                "x": "기계학습에 움직이는 초파리 영상, 신경 기록 같은 데이터를 더해 가상 초파리에게 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 본 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 배운다. 이번에는 비슷한 방식으로 서로 다른 색의 햇빛 사이 연결을 익혔다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 돌리면 몇 시간에서 며칠이 걸린다."
-              },
-              {
-                "t": "p",
-                "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
+                "x": "결과는 아직 동료 심사 전이다. Ellis-Joyce도 모델의 예측이 때로 틀릴 게 거의 확실하다고 인정했다. 그래도 동물이 그토록 능숙하게 움직이는 원리를 밝히고 로봇 설계에 참고가 될 여지가 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "模擬太陽で学んだAIが\n実際の太陽磁場を読む",
-          "body": "AIがSunrise IIIを約四秒で解析、quiet-Sun磁場は主に表面沿いと判明した。",
-          "mini_headline": "AIが隠れた太陽磁場を明らかに",
+          "headline": "デジタルのハエの脳が\n仮想の体で歩く",
+          "body": "Janeliaがハエのコネクトームを仮想の体につなぎ、未査読ながらSfNで発表した。",
+          "mini_headline": "歩くデジタルのハエの脳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfastの研究者が、模擬太陽で人工知能（AI）を学習させ、実際の望遠鏡観測に隠れた磁気パターンを明らかにした。長年続く科学論争に新たな光を当てる成果である。"
+                "x": "HHMIのJanelia Research Campusが率いる複数機関のチームが、ショウジョウバエのコネクトームを筋肉と感覚器官を仮想的に再現した体に組み込み、今月初めの北米神経科学学会（Society for Neuroscience）年次大会でこのモデルを発表したと、Scienceが報じた。"
               },
               {
                 "t": "p",
-                "x": "AIは、一見静かな領域（quiet-Sun）の弱い磁場が、太陽表面に出入りする向きではなく、主に表面に沿って横たわっていることを示した。確立された手法による別の解析もこの結果を支持した。"
+                "x": "コネクトームだけでは神経インパルスのタイミングや、ある行動にどの細胞が重要かはわからない。そのためJaneliaの研究者は、実際の神経系とまったく同じ配線のAIモデルを構築し、生きたハエが行う課題で訓練してきた。雌のハエの顕微鏡画像から作った仮想の体は、66の関節でつながる67の部位を持ち、物理シミュレーター上で動く。96本の脚の筋肉はそれぞれ、それを動かす運動ニューロンに接続された。"
               },
               {
                 "t": "p",
-                "x": "研究を率いたのはQueen’sの数学・物理学部講師Dr Ryan J. Campbellで、成果はAstronomy & Astrophysicsに掲載された。観測データは、Max Planck Institute for Solar System Researchが主導する気球搭載型太陽観測装置Sunrise IIIによるもので、同装置は2024年七月に飛行した。"
+                "x": "機械学習と、動くハエの動画や神経記録といったデータを手がかりに、仮想のハエに左右へ歩くよう指示すると、生きたハエで見られるものに似たニューロンが活動した。さらにそのニューロンを作動させると、歩くデジタルのハエは向きを変えた。ジャスティン・エリス＝ジョイス（Justin Ellis-Joyce）は「これには本当に驚いた」と語った。"
               },
               {
                 "t": "p",
-                "x": "ChatGPTなどのAIシステムを支える技術は単語同士のつながりを学習する。今回は同様の手法が、異なる色の太陽光同士のつながりを学習した。学習を終えたAIは、ゲーミングPC上でデータセット全体を約四秒で解析した。スーパーコンピューター上で確立された手法を使えば数時間から数日かかる作業である。"
-              },
-              {
-                "t": "p",
-                "x": "「これらの手法を信頼できるものにするには、まだやるべきことがある」とDr Campbellは言う。「AIがどんなときに誤るのか、学習した例と異なる観測でどれほどうまく機能するのかも理解する必要がある」"
+                "x": "結果はまだ査読を経ておらず、Ellis-Joyceはモデルの予測がときに誤ることはほぼ確実だと認めた。この研究は、動物がなぜこれほど巧みに動けるのかの解明やロボット設計に役立つ可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "在模拟太阳上训练的AI\n读懂真实太阳磁场",
-          "body": "AI约四秒读完Sunrise III望远镜数据，发现quiet-Sun磁场主要沿表面分布。",
-          "mini_headline": "AI揭示隐藏的太阳磁场",
+          "headline": "数字果蝇大脑\n驱动虚拟身体行走",
+          "body": "Janelia研究人员将果蝇连接组接入虚拟身体，成果在SfN展示，尚未经同行评审。",
+          "mini_headline": "数字果蝇大脑会走路",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfast的一名研究人员用模拟太阳训练人工智能（AI），揭示了真实望远镜观测中隐藏的磁场模式，为一场长期存在的科学争论带来新的线索。"
+                "x": "据Science报道，由HHMI旗下Janelia Research Campus牵头的多机构团队，将果蝇连接组接入一个虚拟重建其肌肉和感觉器官的身体，并于本月早些时候在神经科学学会（Society for Neuroscience）年会上展示了该模型。"
               },
               {
                 "t": "p",
-                "x": "AI显示，一个看似宁静的区域（quiet-Sun）中的弱磁场主要沿太阳表面分布，而不是指向表面内部或外部。另一项采用成熟方法的独立分析也支持这一发现。"
+                "x": "由于连接组无法反映神经冲动的时序，也无法说明哪些细胞对某种行为至关重要，Janelia的研究人员一直在构建与真实神经系统布线完全相同的AI模型，并用活果蝇执行的任务来训练它们。这具虚拟身体依据一只雌性果蝇的显微图像构建，拥有由66个关节相连的67个身体部位，在物理模拟器中运行；其96块腿部肌肉各自连接到驱动它的运动神经元。"
               },
               {
                 "t": "p",
-                "x": "这项研究由Queen’s数学与物理学院讲师Dr Ryan J. Campbell主导，发表于Astronomy & Astrophysics。观测数据来自由Max Planck Institute for Solar System Research牵头的球载太阳观测台Sunrise III，该观测台于2024年七月升空。"
+                "x": "在机器学习以及果蝇运动视频、神经记录等数据的引导下，指示虚拟果蝇向左或向右走时，会激活与活果蝇中所见相似的神经元；而开启这些神经元，正在行走的数字果蝇便会转向。贾斯汀·埃利斯-乔伊斯（Justin Ellis-Joyce）说：“这让我感到惊叹。”"
               },
               {
                 "t": "p",
-                "x": "支撑ChatGPT等AI系统的技术学习的是词语之间的联系；这里，类似的方法学习的是不同颜色阳光之间的联系。训练完成后，这一AI在一台游戏PC上约四秒就分析完整个数据集，而在超级计算机上用成熟方法完成同样的任务需要数小时乃至数天。"
-              },
-              {
-                "t": "p",
-                "x": "“要让这些方法值得信赖，还有更多工作要做，”Dr Campbell说。“我们还需要了解AI何时会出错，以及它在与训练样例不同的观测上表现如何。”"
+                "x": "这些结果尚未经过同行评审，Ellis-Joyce也承认，模型的预测几乎肯定有时会出错。这项研究有助于解释动物为何能如此灵巧地运动，并为机器人设计提供参考。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IA entrenada con un Sol simulado\nlee el magnetismo solar real",
-          "body": "Una IA leyó datos de Sunrise III en unos cuatro segundos y halló campos quiet-Sun mayormente paralelos a la superficie.",
-          "mini_headline": "La IA revela el magnetismo solar oculto",
+          "headline": "Un cerebro digital de mosca\ncamina en un cuerpo virtual",
+          "body": "Janelia conectó el conectoma de la mosca a un cuerpo virtual y lo mostró en SfN, aún sin revisión por pares.",
+          "mini_headline": "Un cerebro digital de mosca camina",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Un investigador de Queen’s University Belfast entrenó inteligencia artificial (AI) con un Sol simulado para descubrir patrones magnéticos ocultos en observaciones reales de telescopio, lo que arroja nueva luz sobre un largo debate científico."
+                "x": "Un equipo de varias instituciones liderado por el Janelia Research Campus del HHMI conectó el conectoma de la mosca de la fruta a una recreación virtual de sus músculos y órganos sensoriales, y presentó el modelo en la reunión anual de la Society for Neuroscience a principios de este mes, informó Science."
               },
               {
                 "t": "p",
-                "x": "La IA reveló que los campos magnéticos débiles de una región aparentemente tranquila (quiet-Sun) se extendían sobre todo a lo largo de la superficie del Sol, en lugar de apuntar hacia dentro o hacia fuera de ella. Un análisis independiente con un método establecido respaldó el hallazgo."
+                "x": "Como un conectoma no recoge el momento de los impulsos nerviosos ni qué células importan para una conducta, los investigadores de Janelia han construido modelos de AI cableados exactamente como un sistema nervioso real y los han entrenado en tareas que realiza una mosca viva. El cuerpo virtual, creado a partir de imágenes de microscopio de una mosca hembra, tiene 67 partes unidas por 66 articulaciones y funciona en un simulador físico; cada uno de sus 96 músculos de las patas se conectó a las neuronas motoras que lo activan."
               },
               {
                 "t": "p",
-                "x": "Dr Ryan J. Campbell, profesor de la School of Mathematics and Physics de Queen’s, dirigió el trabajo, publicado en Astronomy & Astrophysics. Las observaciones procedían de Sunrise III, un observatorio solar transportado en globo y dirigido por el Max Planck Institute for Solar System Research, que voló en julio de 2024."
+                "x": "Con la guía del aprendizaje automático y de datos como vídeos de moscas en movimiento y registros neuronales, ordenar a la mosca virtual que caminara a la izquierda o a la derecha activó neuronas parecidas a las observadas en moscas vivas, y al encender esas neuronas la mosca digital cambió de dirección mientras caminaba. “Eso, para mí, fue asombroso”, dijo Justin Ellis-Joyce."
               },
               {
                 "t": "p",
-                "x": "La tecnología que sustenta sistemas de IA como ChatGPT aprende conexiones entre palabras; aquí, un enfoque similar aprendió conexiones entre distintos colores de la luz solar. Una vez entrenada, la IA analizó todo el conjunto de datos en unos cuatro segundos en un PC para videojuegos, una tarea que llevaría horas o días con un método establecido en un superordenador."
-              },
-              {
-                "t": "p",
-                "x": "“Queda más trabajo por hacer para que estos métodos sean fiables”, dice Dr Campbell. “También necesitamos entender cuándo se equivoca la IA y qué tan bien funciona con observaciones distintas de los ejemplos con los que aprendió”."
+                "x": "Los resultados aún no han pasado una revisión por pares, y Ellis-Joyce reconoció que las predicciones del modelo casi con certeza fallarán a veces. El trabajo podría ayudar a explicar cómo se mueven los animales con tanta destreza y orientar el diseño de robots."
               }
             ]
           }
@@ -619,137 +515,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "가상 태양 배운 AI,\n실제 태양 자기장 읽다",
-          "body": "AI가 Sunrise III 자료로 quiet-Sun 자장이 대개 수평임을 밝혔다.",
-          "mini_headline": "AI, 숨은 태양 자기장을 드러내다",
+          "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
+          "body": "Janelia가 초파리 커넥톰을 가상 몸에 이은 미심사 연구를 SfN에서 냈다.",
+          "mini_headline": "걷는 디지털 초파리 뇌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfast의 한 연구자가 가상의 태양으로 인공지능(AI)을 학습시켜 실제 망원경 관측에 숨은 자기 패턴을 찾아냈다. 오랜 과학 논쟁에 새로운 실마리를 던지는 결과다."
+                "x": "HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀이 초파리 커넥톰을 근육과 감각기관을 가상으로 재현한 몸에 연결하고, 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 이 모델을 발표했다고 Science가 보도했다."
               },
               {
                 "t": "p",
-                "x": "AI는 겉보기에 조용한 영역(quiet-Sun)의 약한 자기장이 태양 표면을 뚫고 들어가거나 나오는 방향이 아니라 주로 표면을 따라 놓여 있음을 보여 줬다. 기존 방법을 쓴 별도 분석도 이 결과를 뒷받침했다."
+                "x": "커넥톰만으로는 신경 신호의 타이밍이나 어떤 세포가 특정 행동에 중요한지 알 수 없어, Janelia 연구진은 실제 신경계와 똑같이 배선된 AI 모델을 만들고 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 암컷 초파리의 현미경 이미지로 만든 가상 몸은 66개 관절로 이어진 67개 신체 부위를 갖추고 물리 시뮬레이터에서 작동하며, 96개 다리 근육은 각각 이를 움직이는 운동 뉴런에 연결됐다."
               },
               {
                 "t": "p",
-                "x": "연구는 Queen’s 수학·물리학부 강사 Dr Ryan J. Campbell이 이끌었고 Astronomy & Astrophysics에 실렸다. 관측 자료는 Max Planck Institute for Solar System Research가 주도한 풍선 탑재 태양 관측소 Sunrise III에서 나왔으며, 이 관측소는 July 2024에 비행했다."
+                "x": "기계학습과 움직이는 초파리 영상, 신경 기록 같은 데이터를 바탕으로 가상 초파리에 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 관찰된 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT 같은 AI 시스템의 바탕 기술은 단어 사이의 연결을 학습한다. 여기서는 비슷한 방식이 서로 다른 색의 햇빛 사이의 연결을 학습했다. 학습을 마친 AI는 게이밍 PC에서 전체 데이터를 약 사 초 만에 분석했다. 슈퍼컴퓨터에서 기존 방법으로 하면 몇 시간에서 며칠이 걸리는 작업이다."
-              },
-              {
-                "t": "p",
-                "x": "Dr Campbell은 “이 방법을 신뢰할 수 있게 만들려면 할 일이 더 있다”고 말한다. “AI가 언제 틀리는지, 그리고 학습한 예와 다른 관측에서 얼마나 잘 작동하는지도 이해해야 한다.”"
+                "x": "결과는 아직 동료 심사를 거치지 않았고, Ellis-Joyce는 모델의 예측이 때로 틀릴 것이 거의 확실하다고 인정했다. 이 연구는 동물이 어떻게 그토록 능숙하게 움직이는지 설명하고 로봇 설계에 참고가 될 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "模擬太陽で学んだAIが\n実際の太陽磁場を読む",
-          "body": "AIがSunrise IIIを約四秒で解析、quiet-Sun磁場は主に表面沿いと判明した。",
-          "mini_headline": "AIが隠れた太陽磁場を明らかに",
+          "headline": "デジタルのハエの脳が\n仮想の体で歩く",
+          "body": "Janeliaがハエのコネクトームを仮想の体につなぎ、未査読ながらSfNで発表した。",
+          "mini_headline": "歩くデジタルのハエの脳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfastの研究者が、模擬太陽で人工知能（AI）を学習させ、実際の望遠鏡観測に隠れた磁気パターンを明らかにした。長年続く科学論争に新たな光を当てる成果である。"
+                "x": "HHMIのJanelia Research Campusが率いる複数機関のチームが、ショウジョウバエのコネクトームを筋肉と感覚器官を仮想的に再現した体に組み込み、今月初めの北米神経科学学会（Society for Neuroscience）年次大会でこのモデルを発表したと、Scienceが報じた。"
               },
               {
                 "t": "p",
-                "x": "AIは、一見静かな領域（quiet-Sun）の弱い磁場が、太陽表面に出入りする向きではなく、主に表面に沿って横たわっていることを示した。確立された手法による別の解析もこの結果を支持した。"
+                "x": "コネクトームだけでは神経インパルスのタイミングや、ある行動にどの細胞が重要かはわからない。そのためJaneliaの研究者は、実際の神経系とまったく同じ配線のAIモデルを構築し、生きたハエが行う課題で訓練してきた。雌のハエの顕微鏡画像から作った仮想の体は、66の関節でつながる67の部位を持ち、物理シミュレーター上で動く。96本の脚の筋肉はそれぞれ、それを動かす運動ニューロンに接続された。"
               },
               {
                 "t": "p",
-                "x": "研究を率いたのはQueen’sの数学・物理学部講師Dr Ryan J. Campbellで、成果はAstronomy & Astrophysicsに掲載された。観測データは、Max Planck Institute for Solar System Researchが主導する気球搭載型太陽観測装置Sunrise IIIによるもので、同装置は2024年七月に飛行した。"
+                "x": "機械学習と、動くハエの動画や神経記録といったデータを手がかりに、仮想のハエに左右へ歩くよう指示すると、生きたハエで見られるものに似たニューロンが活動した。さらにそのニューロンを作動させると、歩くデジタルのハエは向きを変えた。ジャスティン・エリス＝ジョイス（Justin Ellis-Joyce）は「これには本当に驚いた」と語った。"
               },
               {
                 "t": "p",
-                "x": "ChatGPTなどのAIシステムを支える技術は単語同士のつながりを学習する。今回は同様の手法が、異なる色の太陽光同士のつながりを学習した。学習を終えたAIは、ゲーミングPC上でデータセット全体を約四秒で解析した。スーパーコンピューター上で確立された手法を使えば数時間から数日かかる作業である。"
-              },
-              {
-                "t": "p",
-                "x": "「これらの手法を信頼できるものにするには、まだやるべきことがある」とDr Campbellは言う。「AIがどんなときに誤るのか、学習した例と異なる観測でどれほどうまく機能するのかも理解する必要がある」"
+                "x": "結果はまだ査読を経ておらず、Ellis-Joyceはモデルの予測がときに誤ることはほぼ確実だと認めた。この研究は、動物がなぜこれほど巧みに動けるのかの解明やロボット設計に役立つ可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "在模拟太阳上训练的AI\n读懂真实太阳磁场",
-          "body": "AI约四秒读完Sunrise III望远镜数据，发现quiet-Sun磁场主要沿表面分布。",
-          "mini_headline": "AI揭示隐藏的太阳磁场",
+          "headline": "数字果蝇大脑\n驱动虚拟身体行走",
+          "body": "Janelia研究人员将果蝇连接组接入虚拟身体，成果在SfN展示，尚未经同行评审。",
+          "mini_headline": "数字果蝇大脑会走路",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Queen’s University Belfast的一名研究人员用模拟太阳训练人工智能（AI），揭示了真实望远镜观测中隐藏的磁场模式，为一场长期存在的科学争论带来新的线索。"
+                "x": "据Science报道，由HHMI旗下Janelia Research Campus牵头的多机构团队，将果蝇连接组接入一个虚拟重建其肌肉和感觉器官的身体，并于本月早些时候在神经科学学会（Society for Neuroscience）年会上展示了该模型。"
               },
               {
                 "t": "p",
-                "x": "AI显示，一个看似宁静的区域（quiet-Sun）中的弱磁场主要沿太阳表面分布，而不是指向表面内部或外部。另一项采用成熟方法的独立分析也支持这一发现。"
+                "x": "由于连接组无法反映神经冲动的时序，也无法说明哪些细胞对某种行为至关重要，Janelia的研究人员一直在构建与真实神经系统布线完全相同的AI模型，并用活果蝇执行的任务来训练它们。这具虚拟身体依据一只雌性果蝇的显微图像构建，拥有由66个关节相连的67个身体部位，在物理模拟器中运行；其96块腿部肌肉各自连接到驱动它的运动神经元。"
               },
               {
                 "t": "p",
-                "x": "这项研究由Queen’s数学与物理学院讲师Dr Ryan J. Campbell主导，发表于Astronomy & Astrophysics。观测数据来自由Max Planck Institute for Solar System Research牵头的球载太阳观测台Sunrise III，该观测台于2024年七月升空。"
+                "x": "在机器学习以及果蝇运动视频、神经记录等数据的引导下，指示虚拟果蝇向左或向右走时，会激活与活果蝇中所见相似的神经元；而开启这些神经元，正在行走的数字果蝇便会转向。贾斯汀·埃利斯-乔伊斯（Justin Ellis-Joyce）说：“这让我感到惊叹。”"
               },
               {
                 "t": "p",
-                "x": "支撑ChatGPT等AI系统的技术学习的是词语之间的联系；这里，类似的方法学习的是不同颜色阳光之间的联系。训练完成后，这一AI在一台游戏PC上约四秒就分析完整个数据集，而在超级计算机上用成熟方法完成同样的任务需要数小时乃至数天。"
-              },
-              {
-                "t": "p",
-                "x": "“要让这些方法值得信赖，还有更多工作要做，”Dr Campbell说。“我们还需要了解AI何时会出错，以及它在与训练样例不同的观测上表现如何。”"
+                "x": "这些结果尚未经过同行评审，Ellis-Joyce也承认，模型的预测几乎肯定有时会出错。这项研究有助于解释动物为何能如此灵巧地运动，并为机器人设计提供参考。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IA entrenada con un Sol simulado\nlee el magnetismo solar real",
-          "body": "Una IA leyó datos de Sunrise III en unos cuatro segundos y halló campos quiet-Sun mayormente paralelos a la superficie.",
-          "mini_headline": "La IA revela el magnetismo solar oculto",
+          "headline": "Un cerebro digital de mosca\ncamina en un cuerpo virtual",
+          "body": "Janelia conectó el conectoma de la mosca a un cuerpo virtual y lo mostró en SfN, aún sin revisión por pares.",
+          "mini_headline": "Un cerebro digital de mosca camina",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d3ku2up3znex6l.cloudfront.net/public/sitereview_listing/60/01/02/1fd61_b4ef.jpg?c=9394"
+                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
               },
               {
                 "t": "p",
-                "x": "Un investigador de Queen’s University Belfast entrenó inteligencia artificial (AI) con un Sol simulado para descubrir patrones magnéticos ocultos en observaciones reales de telescopio, lo que arroja nueva luz sobre un largo debate científico."
+                "x": "Un equipo de varias instituciones liderado por el Janelia Research Campus del HHMI conectó el conectoma de la mosca de la fruta a una recreación virtual de sus músculos y órganos sensoriales, y presentó el modelo en la reunión anual de la Society for Neuroscience a principios de este mes, informó Science."
               },
               {
                 "t": "p",
-                "x": "La IA reveló que los campos magnéticos débiles de una región aparentemente tranquila (quiet-Sun) se extendían sobre todo a lo largo de la superficie del Sol, en lugar de apuntar hacia dentro o hacia fuera de ella. Un análisis independiente con un método establecido respaldó el hallazgo."
+                "x": "Como un conectoma no recoge el momento de los impulsos nerviosos ni qué células importan para una conducta, los investigadores de Janelia han construido modelos de AI cableados exactamente como un sistema nervioso real y los han entrenado en tareas que realiza una mosca viva. El cuerpo virtual, creado a partir de imágenes de microscopio de una mosca hembra, tiene 67 partes unidas por 66 articulaciones y funciona en un simulador físico; cada uno de sus 96 músculos de las patas se conectó a las neuronas motoras que lo activan."
               },
               {
                 "t": "p",
-                "x": "Dr Ryan J. Campbell, profesor de la School of Mathematics and Physics de Queen’s, dirigió el trabajo, publicado en Astronomy & Astrophysics. Las observaciones procedían de Sunrise III, un observatorio solar transportado en globo y dirigido por el Max Planck Institute for Solar System Research, que voló en julio de 2024."
+                "x": "Con la guía del aprendizaje automático y de datos como vídeos de moscas en movimiento y registros neuronales, ordenar a la mosca virtual que caminara a la izquierda o a la derecha activó neuronas parecidas a las observadas en moscas vivas, y al encender esas neuronas la mosca digital cambió de dirección mientras caminaba. “Eso, para mí, fue asombroso”, dijo Justin Ellis-Joyce."
               },
               {
                 "t": "p",
-                "x": "La tecnología que sustenta sistemas de IA como ChatGPT aprende conexiones entre palabras; aquí, un enfoque similar aprendió conexiones entre distintos colores de la luz solar. Una vez entrenada, la IA analizó todo el conjunto de datos en unos cuatro segundos en un PC para videojuegos, una tarea que llevaría horas o días con un método establecido en un superordenador."
-              },
-              {
-                "t": "p",
-                "x": "“Queda más trabajo por hacer para que estos métodos sean fiables”, dice Dr Campbell. “También necesitamos entender cuándo se equivoca la IA y qué tan bien funciona con observaciones distintas de los ejemplos con los que aprendió”."
+                "x": "Los resultados aún no han pasado una revisión por pares, y Ellis-Joyce reconoció que las predicciones del modelo casi con certeza fallarán a veces. El trabajo podría ayudar a explicar cómo se mueven los animales con tanta destreza y orientar el diseño de robots."
               }
             ]
           }
@@ -757,15 +637,15 @@
       }
     },
     {
-      "id": "cambridge-khanmigo-tutor-rct",
-      "source_lang": "ko",
+      "id": "tianjin-halide-electrolyte-ai",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "고난도 수학 학습지도\n인간 교사가 AI 앞서",
-      "body": "인간 교사에게 배운 학생은 AI 튜터 이용자보다 문제를 덜 어렵게 느꼈다.",
-      "mini_headline": "수학 지도, 인간 교사가 AI 앞서",
+      "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
+      "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
+      "mini_headline": "AI가 찾은 고속 전해질",
       "tool": "Science",
-      "source": "동아사이언스 (DongA Science)",
-      "url": "https://www.dongascience.com/news/81125",
+      "source": "EurekAlert! (Tianjin University / KeAi)",
+      "url": "https://www.eurekalert.org/news-releases/1153743",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -773,385 +653,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-            "cap": "고난도 수학 문제를 공부하는 학생이 느끼는 어려움을 덜어주는 데는 인간 교사가 인공지능(AI) 튜터보다 강점을 보인다는 연구결과가 나왔다. 게티이미지뱅크 제공"
+            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+            "cap": "그래픽 초록"
           },
           {
             "t": "p",
-            "x": "영국 BBC는 28일(현지시간) 영국 케임브리지대 교육학부 연구팀의 연구결과를 소개했다. 논문은 11월 13일(현지시간) '영국 교육공학 저널'에 공개됐다."
+            "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 엮은 데이터 기반 워크플로가 여기저기 흩어진 할라이드 고체전해질(HSSE) 문헌에서 설계 규칙과 신소재를 끌어낼 수 있다. 연구진은 이온 전도도를 좌우하는 핵심 특성으로 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 짚었고, 이 기준으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 찾아냈다."
           },
           {
             "t": "p",
-            "x": "연구팀은 16~18세 학생 160명을 인간 교사, 생성형 AI 튜터, 인터넷 검색의 도움을 받는 세 집단으로 무작위 배정하고, 자료가 불완전한 학생을 제외한 149명의 결과를 분석했다. 학생들은 20분씩 두 차례에 걸쳐 에이레벨(A-level) 범위를 넘는 수학 문제 8개를 풀었다."
+            "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로가 100편 넘는 논문에서 HSSE 기록 수백 건을 뽑아내자, ML 회귀 모델이 금속 도핑 Li–Ta–O–Cl 조성을 걸러 Al을 가장 유망한 도펀트로 꼽았다."
           },
           {
             "t": "p",
-            "x": "AI 튜터로는 칸아카데미의 '칸미고 라이트(Khanmigo Lite)'를 사용했다. 인터넷 검색 집단은 AI 보조 기능을 끈 검색엔진 '덕덕고'를 이용했다."
-          },
-          {
-            "t": "p",
-            "x": "인간 교사 집단은 두 차례 모두 평균 문제 풀이 시도 횟수가 가장 많고 체감 난도는 가장 낮았다. 체감 난도는 5점 척도에서 2.06점에서 1.67점으로 낮아졌다. 두 번째 단계에서 AI 집단은 더 많은 노력을 기울였다고 응답하면서도 문제를 더 어렵게 느꼈다."
-          },
-          {
-            "t": "p",
-            "x": "스트레스를 느꼈다는 비율은 인간 교사 집단이 5.8%로 가장 낮았고 AI 집단은 19.2%, 인터넷 검색 집단은 32%였다. 다만 연구팀은 이 차이의 통계적 유의성을 별도로 검증하지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "이번 연구는 정답률이나 성적 향상을 측정하지 않았고, 실험에 사용한 AI는 2024년 11월부터 2025년 7월 사이의 버전이다."
+            "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았다. Ni90 전고체전지에서는 긴 수명과 고로딩 셀을 뒷받침했다. 빠른 이온 이동의 열쇠는 비정질 구조로 보인다. 실제로 쓰기 전에 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 따져 봐야 한다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "고난도 수학 학습지도\n인간 교사가 AI 앞서",
-          "body": "인간 교사에게 배운 학생은 AI 튜터 이용자보다 문제를 덜 어렵게 느꼈다.",
-          "mini_headline": "수학 지도, 인간 교사가 AI 앞서",
+        "en": {
+          "headline": "AI-guided design finds\na fast solid electrolyte",
+          "body": "Tianjin researchers used LLM text mining and machine learning to find a fast, long-cycling halide solid electrolyte.",
+          "mini_headline": "AI finds a fast electrolyte",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "고난도 수학 문제를 공부하는 학생이 느끼는 어려움을 덜어주는 데는 인간 교사가 인공지능(AI) 튜터보다 강점을 보인다는 연구결과가 나왔다. 게티이미지뱅크 제공"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "Graphical abstract"
               },
               {
                 "t": "p",
-                "x": "영국 BBC는 28일(현지시간) 영국 케임브리지대 교육학부 연구팀의 연구결과를 소개했다. 논문은 11월 13일(현지시간) '영국 교육공학 저널'에 공개됐다."
+                "x": "A data-driven workflow that combines large language models (LLMs) and machine learning (ML) can turn scattered halide solid-state electrolyte (HSSE) literature into design rules and new materials. Researchers identified cationic potential, lithium content and cationic charge density as key features governing ionic conductivity, guiding the discovery of LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
               },
               {
                 "t": "p",
-                "x": "연구팀은 16~18세 학생 160명을 인간 교사, 생성형 AI 튜터, 인터넷 검색의 도움을 받는 세 집단으로 무작위 배정하고, 자료가 불완전한 학생을 제외한 149명의 결과를 분석했다. 학생들은 20분씩 두 차례에 걸쳐 에이레벨(A-level) 범위를 넘는 수학 문제 8개를 풀었다."
+                "x": "Researchers at Tianjin University, with the Institute of Chemistry, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences, published the study in eScience. The workflow extracted hundreds of HSSE records from more than 100 research articles; an ML regression model screened metal-doped Li–Ta–O–Cl compositions and identified Al as the most promising dopant."
               },
               {
                 "t": "p",
-                "x": "AI 튜터로는 칸아카데미의 '칸미고 라이트(Khanmigo Lite)'를 사용했다. 인터넷 검색 집단은 AI 보조 기능을 끈 검색엔진 '덕덕고'를 이용했다."
-              },
-              {
-                "t": "p",
-                "x": "인간 교사 집단은 두 차례 모두 평균 문제 풀이 시도 횟수가 가장 많고 체감 난도는 가장 낮았다. 체감 난도는 5점 척도에서 2.06점에서 1.67점으로 낮아졌다. 두 번째 단계에서 AI 집단은 더 많은 노력을 기울였다고 응답하면서도 문제를 더 어렵게 느꼈다."
-              },
-              {
-                "t": "p",
-                "x": "스트레스를 느꼈다는 비율은 인간 교사 집단이 5.8%로 가장 낮았고 AI 집단은 19.2%, 인터넷 검색 집단은 32%였다. 다만 연구팀은 이 차이의 통계적 유의성을 별도로 검증하지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "이번 연구는 정답률이나 성적 향상을 측정하지 않았고, 실험에 사용한 AI는 2024년 11월부터 2025년 7월 사이의 버전이다."
+                "x": "LTAOC delivered high room-temperature ionic conductivity and lower activation energy than undoped LiTaO₀.₅Cl₅, and in Ni90 all-solid-state batteries supported long cycling and high-loading cells. Its amorphous structure appears central to fast ion transport. Before deployment, researchers will need to assess scalability, cost, moisture stability, interfacial compatibility and manufacturing."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Human teachers outdo AI\nin coaching advanced math",
-          "body": "Students taught by human teachers found the problems less difficult than those who used an AI tutor.",
-          "mini_headline": "Human teachers outdo AI in math tutoring",
+        "ko": {
+          "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
+          "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
+          "mini_headline": "AI가 찾은 고속 전해질",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "A study has found that human teachers have an edge over artificial intelligence (AI) tutors in easing the difficulty students feel when studying advanced math problems. Courtesy of Getty Images Bank"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "그래픽 초록"
               },
               {
                 "t": "p",
-                "x": "The UK's BBC on the 28th (local time) reported on a study by a research team at the University of Cambridge's Faculty of Education. The paper was published on November 13 (local time) in the British Journal of Educational Technology."
+                "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 엮은 데이터 기반 워크플로가 여기저기 흩어진 할라이드 고체전해질(HSSE) 문헌에서 설계 규칙과 신소재를 끌어낼 수 있다. 연구진은 이온 전도도를 좌우하는 핵심 특성으로 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 짚었고, 이 기준으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 찾아냈다."
               },
               {
                 "t": "p",
-                "x": "The team randomly assigned 160 students aged 16 to 18 to three groups helped by a human teacher, a generative AI tutor or internet search, and analyzed results from 149 students after excluding those with incomplete data. The students solved 8 math problems beyond the A-level syllabus over two 20-minute sessions."
+                "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로가 100편 넘는 논문에서 HSSE 기록 수백 건을 뽑아내자, ML 회귀 모델이 금속 도핑 Li–Ta–O–Cl 조성을 걸러 Al을 가장 유망한 도펀트로 꼽았다."
               },
               {
                 "t": "p",
-                "x": "For the AI tutor, the team used Khan Academy's 'Khanmigo Lite'. The internet search group used the search engine DuckDuckGo with its AI assistant features turned off."
-              },
-              {
-                "t": "p",
-                "x": "In both sessions, the human teacher group made the most attempts at the problems on average and reported the lowest perceived difficulty, which fell from 2.06 to 1.67 on a 5-point scale. In the second session, the AI group said it had put in more effort yet found the problems harder."
-              },
-              {
-                "t": "p",
-                "x": "The share of students who said they felt stressed was lowest in the human teacher group at 5.8%, compared with 19.2% in the AI group and 32% in the internet search group. The team did not separately test whether these differences were statistically significant."
-              },
-              {
-                "t": "p",
-                "x": "The study did not measure accuracy or improvement in grades, and the AI used in the experiment was the version from between November 2024 and July 2025."
+                "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았다. Ni90 전고체전지에서는 긴 수명과 고로딩 셀을 뒷받침했다. 빠른 이온 이동의 열쇠는 비정질 구조로 보인다. 실제로 쓰기 전에 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 따져 봐야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "難しい数学の学習指導\n人間の教師がAIに勝る",
-          "body": "人間の教師に学んだ生徒は、AIチューターの利用者より問題を難しく感じなかった。",
-          "mini_headline": "数学指導、人間の教師がAIに勝る",
+          "headline": "AI-guided設計で\n高速固体電解質を発見",
+          "body": "TianjinのチームがLLMと機械学習で高速・長寿命のハロゲン化物固体電解質を見つけた。",
+          "mini_headline": "AIが高速電解質を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "難しい数学の問題に取り組む生徒が感じる難しさを和らげる点では、人間の教師が人工知能(AI)チューターより優れているとの研究結果が出た。ゲッティイメージバンク提供"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "グラフィカルアブストラクト"
               },
               {
                 "t": "p",
-                "x": "英BBCは28日(現地時間)、英ケンブリッジ大学教育学部の研究チームによる研究結果を紹介した。論文は11月13日(現地時間)、『英国教育工学ジャーナル(British Journal of Educational Technology)』に掲載された。"
+                "x": "大規模言語モデル（LLMs）と機械学習（ML）を組み合わせたデータ駆動型のワークフローにより、散在するハロゲン化物固体電解質（HSSE）の文献を設計指針と新材料に変えられる。研究者らは陽イオンポテンシャル、リチウム含有量、陽イオン電荷密度をイオン伝導度を左右する主要な特徴として特定し、それを手がかりにLiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)を発見した。"
               },
               {
                 "t": "p",
-                "x": "研究チームは16〜18歳の生徒160人を、人間の教師、生成AIチューター、インターネット検索の助けを受ける三つのグループに無作為に割り当て、データが不完全な生徒を除く149人の結果を分析した。生徒は20分ずつ二回にわたり、A-levelの範囲を超える数学の問題8問を解いた。"
+                "x": "Tianjin Universityの研究者は、中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）および中国科学院大学（University of Chinese Academy of Sciences）と共同で、この研究をeScienceに発表した。ワークフローは100本を超える論文から数百件のHSSEデータを抽出し、ML回帰モデルが金属をドープしたLi–Ta–O–Cl組成をスクリーニングして、Alを最も有望なドーパントと特定した。"
               },
               {
                 "t": "p",
-                "x": "AIチューターにはカーン・アカデミーの「Khanmigo Lite」を使った。インターネット検索グループは、AIアシスタント機能をオフにした検索エンジン「DuckDuckGo」を利用した。"
-              },
-              {
-                "t": "p",
-                "x": "人間の教師グループは二回とも平均の解答試行回数が最も多く、体感難度は最も低かった。体感難度は5点満点の尺度で2.06点から1.67点に下がった。二回目の段階では、AIグループはより多くの努力をしたと答えながらも、問題をより難しく感じていた。"
-              },
-              {
-                "t": "p",
-                "x": "ストレスを感じたと答えた割合は人間の教師グループが5.8%と最も低く、AIグループは19.2%、インターネット検索グループは32%だった。ただし研究チームは、この差の統計的有意性を別途検証していない。"
-              },
-              {
-                "t": "p",
-                "x": "今回の研究は正答率や成績の向上を測定しておらず、実験に使ったAIは2024年11月から2025年7月の間のバージョンだ。"
+                "x": "LTAOCは、ドープしていないLiTaO₀.₅Cl₅より室温イオン伝導度が高く活性化エネルギーが低かった。Ni90全固体電池では長期サイクルと高負荷セルを支えた。非晶質構造が速いイオン輸送の鍵とみられる。実用化の前に、研究者はスケーラビリティ、コスト、耐湿性、界面適合性、製造性を評価する必要がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "高难度数学辅导\n人类教师胜过AI",
-          "body": "接受人类教师辅导的学生比使用AI辅导工具的学生觉得题目没那么难。",
-          "mini_headline": "数学辅导,人类教师胜过AI",
+          "headline": "AI-guided设计\n找到快速固态电解质",
+          "body": "Tianjin研究人员借助LLM文本挖掘和机器学习，找到快速长循环卤化物固态电解质。",
+          "mini_headline": "AI找到快速电解质",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "研究发现,在缓解学生学习高难度数学题时感受到的困难方面,人类教师比人工智能(AI)辅导工具更具优势。盖蒂图片库提供"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "图文摘要"
               },
               {
                 "t": "p",
-                "x": "英国BBC 28日(当地时间)介绍了英国剑桥大学教育学院研究团队的研究成果。论文于11月13日(当地时间)发表在《英国教育技术杂志》上。"
+                "x": "一种结合大语言模型（LLMs）与机器学习（ML）的数据驱动工作流程，可将零散的卤化物固态电解质（HSSE）文献转化为设计规则和新材料。研究人员确定阳离子势、锂含量和阳离子电荷密度是决定离子电导率的关键特征，并据此发现了LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)。"
               },
               {
                 "t": "p",
-                "x": "研究团队将160名16~18岁的学生随机分为分别借助人类教师、生成式AI辅导工具和互联网搜索的三组,排除数据不完整的学生后分析了149人的结果。学生们分两次、每次20分钟,解答了8道超出A-level范围的数学题。"
+                "x": "天津大学（Tianjin University）的研究人员与中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）、中国科学院大学（University of Chinese Academy of Sciences）合作，在eScience上发表了这项研究。该工作流程从100多篇研究论文中提取了数百条HSSE记录；一个ML回归模型筛选了金属掺杂的Li–Ta–O–Cl组分，确定Al为最有前景的掺杂剂。"
               },
               {
                 "t": "p",
-                "x": "AI辅导工具采用的是可汗学院的“Khanmigo Lite”。互联网搜索组使用的是关闭了AI辅助功能的搜索引擎“DuckDuckGo”。"
-              },
-              {
-                "t": "p",
-                "x": "人类教师组在两轮中的平均解题尝试次数都最多,体感难度都最低。在5分制量表上,体感难度从2.06分降至1.67分。在第二阶段,AI组表示付出了更多努力,却觉得题目更难。"
-              },
-              {
-                "t": "p",
-                "x": "表示感到压力的比例,人类教师组最低,为5.8%,AI组为19.2%,互联网搜索组为32%。不过,研究团队没有另行检验这些差异的统计显著性。"
-              },
-              {
-                "t": "p",
-                "x": "该研究没有测量正确率或成绩提升,实验所用AI为2024年11月至2025年7月期间的版本。"
+                "x": "与未掺杂的LiTaO₀.₅Cl₅相比，LTAOC具有更高的室温离子电导率和更低的活化能，并在Ni90全固态电池中支撑了长循环和高负载电池。其非晶结构似乎是快速离子传输的关键。在投入应用之前，研究人员还需评估其可扩展性、成本、耐湿稳定性、界面兼容性和制造工艺。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Docentes humanos superan a\nla AI en matemáticas avanzadas",
-          "body": "Los alumnos guiados por docentes humanos encontraron los problemas menos difíciles que quienes usaron un tutor de AI.",
-          "mini_headline": "Docentes humanos superan a la AI en matemáticas",
+          "headline": "Un diseño AI-guided halla\nun electrolito sólido rápido",
+          "body": "Un equipo de Tianjin halló con LLM y aprendizaje automático un electrolito sólido de haluro rápido y duradero.",
+          "mini_headline": "La AI halla un electrolito rápido",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "Un estudio concluye que los docentes humanos superan a los tutores de inteligencia artificial (AI) a la hora de aliviar la dificultad que sienten los alumnos al estudiar problemas de matemáticas avanzadas. Cortesía de Getty Images Bank"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "Resumen gráfico"
               },
               {
                 "t": "p",
-                "x": "La BBC británica presentó el día 28 (hora local) los resultados de un estudio de un equipo de la Facultad de Educación de la Universidad de Cambridge. El artículo se publicó el 13 de noviembre (hora local) en el British Journal of Educational Technology."
+                "x": "Un flujo de trabajo basado en datos que combina grandes modelos de lenguaje (LLMs) y aprendizaje automático (ML) puede convertir la literatura dispersa sobre electrolitos sólidos de haluro (HSSE) en reglas de diseño y nuevos materiales. Los investigadores identificaron el potencial catiónico, el contenido de litio y la densidad de carga catiónica como rasgos clave de la conductividad iónica, lo que guió el descubrimiento de LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
               },
               {
                 "t": "p",
-                "x": "El equipo asignó al azar a 160 estudiantes de 16 a 18 años a tres grupos que recibían ayuda de un docente humano, de un tutor de AI generativa o de búsquedas en internet, y analizó los resultados de 149 tras excluir a quienes tenían datos incompletos. Los estudiantes resolvieron 8 problemas de matemáticas que superaban el temario de A-level en dos sesiones de 20 minutos."
+                "x": "Investigadores de la Tianjin University, junto con el Institute of Chemistry, Chinese Academy of Sciences, y la University of Chinese Academy of Sciences, publicaron el estudio en eScience. El flujo de trabajo extrajo cientos de registros de HSSE de más de 100 artículos científicos; un modelo de regresión de ML evaluó composiciones Li–Ta–O–Cl dopadas con metales e identificó el Al como el dopante más prometedor."
               },
               {
                 "t": "p",
-                "x": "Como tutor de AI se utilizó 'Khanmigo Lite', de Khan Academy. El grupo de búsqueda en internet usó el buscador DuckDuckGo con las funciones de asistencia por AI desactivadas."
-              },
-              {
-                "t": "p",
-                "x": "El grupo con docente humano registró en ambas sesiones el mayor número medio de intentos y la menor dificultad percibida, que bajó de 2.06 a 1.67 puntos en una escala de 5 puntos. En la segunda fase, el grupo de AI afirmó haberse esforzado más, pero encontró los problemas más difíciles."
-              },
-              {
-                "t": "p",
-                "x": "El porcentaje de quienes dijeron sentir estrés fue el más bajo en el grupo con docente humano, con un 5.8%, frente al 19.2% del grupo de AI y el 32% del grupo de búsqueda en internet. No obstante, el equipo no comprobó por separado la significación estadística de estas diferencias."
-              },
-              {
-                "t": "p",
-                "x": "El estudio no midió la tasa de aciertos ni la mejora de las calificaciones, y la AI utilizada en el experimento corresponde a la versión de entre noviembre de 2024 y julio de 2025."
+                "x": "LTAOC ofreció una alta conductividad iónica a temperatura ambiente y una energía de activación menor que el LiTaO₀.₅Cl₅ sin dopar, y en baterías de estado sólido Ni90 permitió ciclos largos y celdas de alta carga. Su estructura amorfa parece clave para el transporte rápido de iones. Antes de su uso, los investigadores deberán evaluar la escalabilidad, el coste, la estabilidad frente a la humedad, la compatibilidad interfacial y la fabricación."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Human teachers outdo AI\nin coaching advanced math",
-          "body": "Students taught by human teachers found the problems less difficult than those who used an AI tutor.",
-          "mini_headline": "Human teachers outdo AI in math tutoring",
+        "ko": {
+          "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
+          "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
+          "mini_headline": "AI가 찾은 고속 전해질",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "A study has found that human teachers have an edge over artificial intelligence (AI) tutors in easing the difficulty students feel when studying advanced math problems. Courtesy of Getty Images Bank"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "그래픽 초록"
               },
               {
                 "t": "p",
-                "x": "The UK's BBC on the 28th (local time) reported on a study by a research team at the University of Cambridge's Faculty of Education. The paper was published on November 13 (local time) in the British Journal of Educational Technology."
+                "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 결합한 데이터 기반 워크플로가 흩어져 있던 할라이드 고체전해질(HSSE) 문헌을 설계 규칙과 신소재로 바꿀 수 있다. 연구진은 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 이온 전도도를 좌우하는 핵심 특성으로 찾아냈고, 이를 바탕으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 발견했다."
               },
               {
                 "t": "p",
-                "x": "The team randomly assigned 160 students aged 16 to 18 to three groups helped by a human teacher, a generative AI tutor or internet search, and analyzed results from 149 students after excluding those with incomplete data. The students solved 8 math problems beyond the A-level syllabus over two 20-minute sessions."
+                "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로는 100편이 넘는 논문에서 수백 건의 HSSE 기록을 추출했고, ML 회귀 모델이 금속을 도핑한 Li–Ta–O–Cl 조성을 선별해 Al을 가장 유망한 도펀트로 꼽았다."
               },
               {
                 "t": "p",
-                "x": "For the AI tutor, the team used Khan Academy's 'Khanmigo Lite'. The internet search group used the search engine DuckDuckGo with its AI assistant features turned off."
-              },
-              {
-                "t": "p",
-                "x": "In both sessions, the human teacher group made the most attempts at the problems on average and reported the lowest perceived difficulty, which fell from 2.06 to 1.67 on a 5-point scale. In the second session, the AI group said it had put in more effort yet found the problems harder."
-              },
-              {
-                "t": "p",
-                "x": "The share of students who said they felt stressed was lowest in the human teacher group at 5.8%, compared with 19.2% in the AI group and 32% in the internet search group. The team did not separately test whether these differences were statistically significant."
-              },
-              {
-                "t": "p",
-                "x": "The study did not measure accuracy or improvement in grades, and the AI used in the experiment was the version from between November 2024 and July 2025."
+                "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았으며, Ni90 전고체전지에서 긴 수명과 고로딩 셀을 뒷받침했다. 비정질 구조가 빠른 이온 이동의 핵심으로 보인다. 실제 적용에 앞서 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 평가해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "難しい数学の学習指導\n人間の教師がAIに勝る",
-          "body": "人間の教師に学んだ生徒は、AIチューターの利用者より問題を難しく感じなかった。",
-          "mini_headline": "数学指導、人間の教師がAIに勝る",
+          "headline": "AI-guided設計で\n高速固体電解質を発見",
+          "body": "TianjinのチームがLLMと機械学習で高速・長寿命のハロゲン化物固体電解質を見つけた。",
+          "mini_headline": "AIが高速電解質を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "難しい数学の問題に取り組む生徒が感じる難しさを和らげる点では、人間の教師が人工知能(AI)チューターより優れているとの研究結果が出た。ゲッティイメージバンク提供"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "グラフィカルアブストラクト"
               },
               {
                 "t": "p",
-                "x": "英BBCは28日(現地時間)、英ケンブリッジ大学教育学部の研究チームによる研究結果を紹介した。論文は11月13日(現地時間)、『英国教育工学ジャーナル(British Journal of Educational Technology)』に掲載された。"
+                "x": "大規模言語モデル（LLMs）と機械学習（ML）を組み合わせたデータ駆動型のワークフローにより、散在するハロゲン化物固体電解質（HSSE）の文献を設計指針と新材料に変えられる。研究者らは陽イオンポテンシャル、リチウム含有量、陽イオン電荷密度をイオン伝導度を左右する主要な特徴として特定し、それを手がかりにLiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)を発見した。"
               },
               {
                 "t": "p",
-                "x": "研究チームは16〜18歳の生徒160人を、人間の教師、生成AIチューター、インターネット検索の助けを受ける三つのグループに無作為に割り当て、データが不完全な生徒を除く149人の結果を分析した。生徒は20分ずつ二回にわたり、A-levelの範囲を超える数学の問題8問を解いた。"
+                "x": "Tianjin Universityの研究者は、中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）および中国科学院大学（University of Chinese Academy of Sciences）と共同で、この研究をeScienceに発表した。ワークフローは100本を超える論文から数百件のHSSEデータを抽出し、ML回帰モデルが金属をドープしたLi–Ta–O–Cl組成をスクリーニングして、Alを最も有望なドーパントと特定した。"
               },
               {
                 "t": "p",
-                "x": "AIチューターにはカーン・アカデミーの「Khanmigo Lite」を使った。インターネット検索グループは、AIアシスタント機能をオフにした検索エンジン「DuckDuckGo」を利用した。"
-              },
-              {
-                "t": "p",
-                "x": "人間の教師グループは二回とも平均の解答試行回数が最も多く、体感難度は最も低かった。体感難度は5点満点の尺度で2.06点から1.67点に下がった。二回目の段階では、AIグループはより多くの努力をしたと答えながらも、問題をより難しく感じていた。"
-              },
-              {
-                "t": "p",
-                "x": "ストレスを感じたと答えた割合は人間の教師グループが5.8%と最も低く、AIグループは19.2%、インターネット検索グループは32%だった。ただし研究チームは、この差の統計的有意性を別途検証していない。"
-              },
-              {
-                "t": "p",
-                "x": "今回の研究は正答率や成績の向上を測定しておらず、実験に使ったAIは2024年11月から2025年7月の間のバージョンだ。"
+                "x": "LTAOCは、ドープしていないLiTaO₀.₅Cl₅より室温イオン伝導度が高く活性化エネルギーが低かった。Ni90全固体電池では長期サイクルと高負荷セルを支えた。非晶質構造が速いイオン輸送の鍵とみられる。実用化の前に、研究者はスケーラビリティ、コスト、耐湿性、界面適合性、製造性を評価する必要がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "高难度数学辅导\n人类教师胜过AI",
-          "body": "接受人类教师辅导的学生比使用AI辅导工具的学生觉得题目没那么难。",
-          "mini_headline": "数学辅导,人类教师胜过AI",
+          "headline": "AI-guided设计\n找到快速固态电解质",
+          "body": "Tianjin研究人员借助LLM文本挖掘和机器学习，找到快速长循环卤化物固态电解质。",
+          "mini_headline": "AI找到快速电解质",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "研究发现,在缓解学生学习高难度数学题时感受到的困难方面,人类教师比人工智能(AI)辅导工具更具优势。盖蒂图片库提供"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "图文摘要"
               },
               {
                 "t": "p",
-                "x": "英国BBC 28日(当地时间)介绍了英国剑桥大学教育学院研究团队的研究成果。论文于11月13日(当地时间)发表在《英国教育技术杂志》上。"
+                "x": "一种结合大语言模型（LLMs）与机器学习（ML）的数据驱动工作流程，可将零散的卤化物固态电解质（HSSE）文献转化为设计规则和新材料。研究人员确定阳离子势、锂含量和阳离子电荷密度是决定离子电导率的关键特征，并据此发现了LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)。"
               },
               {
                 "t": "p",
-                "x": "研究团队将160名16~18岁的学生随机分为分别借助人类教师、生成式AI辅导工具和互联网搜索的三组,排除数据不完整的学生后分析了149人的结果。学生们分两次、每次20分钟,解答了8道超出A-level范围的数学题。"
+                "x": "天津大学（Tianjin University）的研究人员与中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）、中国科学院大学（University of Chinese Academy of Sciences）合作，在eScience上发表了这项研究。该工作流程从100多篇研究论文中提取了数百条HSSE记录；一个ML回归模型筛选了金属掺杂的Li–Ta–O–Cl组分，确定Al为最有前景的掺杂剂。"
               },
               {
                 "t": "p",
-                "x": "AI辅导工具采用的是可汗学院的“Khanmigo Lite”。互联网搜索组使用的是关闭了AI辅助功能的搜索引擎“DuckDuckGo”。"
-              },
-              {
-                "t": "p",
-                "x": "人类教师组在两轮中的平均解题尝试次数都最多,体感难度都最低。在5分制量表上,体感难度从2.06分降至1.67分。在第二阶段,AI组表示付出了更多努力,却觉得题目更难。"
-              },
-              {
-                "t": "p",
-                "x": "表示感到压力的比例,人类教师组最低,为5.8%,AI组为19.2%,互联网搜索组为32%。不过,研究团队没有另行检验这些差异的统计显著性。"
-              },
-              {
-                "t": "p",
-                "x": "该研究没有测量正确率或成绩提升,实验所用AI为2024年11月至2025年7月期间的版本。"
+                "x": "与未掺杂的LiTaO₀.₅Cl₅相比，LTAOC具有更高的室温离子电导率和更低的活化能，并在Ni90全固态电池中支撑了长循环和高负载电池。其非晶结构似乎是快速离子传输的关键。在投入应用之前，研究人员还需评估其可扩展性、成本、耐湿稳定性、界面兼容性和制造工艺。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Docentes humanos superan a\nla AI en matemáticas avanzadas",
-          "body": "Los alumnos guiados por docentes humanos encontraron los problemas menos difíciles que quienes usaron un tutor de AI.",
-          "mini_headline": "Docentes humanos superan a la AI en matemáticas",
+          "headline": "Un diseño AI-guided halla\nun electrolito sólido rápido",
+          "body": "Un equipo de Tianjin halló con LLM y aprendizaje automático un electrolito sólido de haluro rápido y duradero.",
+          "mini_headline": "La AI halla un electrolito rápido",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2025/12/8f725c07cc9e8da8da1c9e6bf3f10ee2.jpg",
-                "cap": "Un estudio concluye que los docentes humanos superan a los tutores de inteligencia artificial (AI) a la hora de aliviar la dificultad que sienten los alumnos al estudiar problemas de matemáticas avanzadas. Cortesía de Getty Images Bank"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+                "cap": "Resumen gráfico"
               },
               {
                 "t": "p",
-                "x": "La BBC británica presentó el día 28 (hora local) los resultados de un estudio de un equipo de la Facultad de Educación de la Universidad de Cambridge. El artículo se publicó el 13 de noviembre (hora local) en el British Journal of Educational Technology."
+                "x": "Un flujo de trabajo basado en datos que combina grandes modelos de lenguaje (LLMs) y aprendizaje automático (ML) puede convertir la literatura dispersa sobre electrolitos sólidos de haluro (HSSE) en reglas de diseño y nuevos materiales. Los investigadores identificaron el potencial catiónico, el contenido de litio y la densidad de carga catiónica como rasgos clave de la conductividad iónica, lo que guió el descubrimiento de LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
               },
               {
                 "t": "p",
-                "x": "El equipo asignó al azar a 160 estudiantes de 16 a 18 años a tres grupos que recibían ayuda de un docente humano, de un tutor de AI generativa o de búsquedas en internet, y analizó los resultados de 149 tras excluir a quienes tenían datos incompletos. Los estudiantes resolvieron 8 problemas de matemáticas que superaban el temario de A-level en dos sesiones de 20 minutos."
+                "x": "Investigadores de la Tianjin University, junto con el Institute of Chemistry, Chinese Academy of Sciences, y la University of Chinese Academy of Sciences, publicaron el estudio en eScience. El flujo de trabajo extrajo cientos de registros de HSSE de más de 100 artículos científicos; un modelo de regresión de ML evaluó composiciones Li–Ta–O–Cl dopadas con metales e identificó el Al como el dopante más prometedor."
               },
               {
                 "t": "p",
-                "x": "Como tutor de AI se utilizó 'Khanmigo Lite', de Khan Academy. El grupo de búsqueda en internet usó el buscador DuckDuckGo con las funciones de asistencia por AI desactivadas."
-              },
-              {
-                "t": "p",
-                "x": "El grupo con docente humano registró en ambas sesiones el mayor número medio de intentos y la menor dificultad percibida, que bajó de 2.06 a 1.67 puntos en una escala de 5 puntos. En la segunda fase, el grupo de AI afirmó haberse esforzado más, pero encontró los problemas más difíciles."
-              },
-              {
-                "t": "p",
-                "x": "El porcentaje de quienes dijeron sentir estrés fue el más bajo en el grupo con docente humano, con un 5.8%, frente al 19.2% del grupo de AI y el 32% del grupo de búsqueda en internet. No obstante, el equipo no comprobó por separado la significación estadística de estas diferencias."
-              },
-              {
-                "t": "p",
-                "x": "El estudio no midió la tasa de aciertos ni la mejora de las calificaciones, y la AI utilizada en el experimento corresponde a la versión de entre noviembre de 2024 y julio de 2025."
+                "x": "LTAOC ofreció una alta conductividad iónica a temperatura ambiente y una energía de activación menor que el LiTaO₀.₅Cl₅ sin dopar, y en baterías de estado sólido Ni90 permitió ciclos largos y celdas de alta carga. Su estructura amorfa parece clave para el transporte rápido de iones. Antes de su uso, los investigadores deberán evaluar la escalabilidad, el coste, la estabilidad frente a la humedad, la compatibilidad interfacial y la fabricación."
               }
             ]
           }
@@ -1159,15 +919,15 @@
       }
     },
     {
-      "id": "pspb-ai-advice-distrust-gap",
+      "id": "mit-correlation-neglect-teams",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 불신해도\nAI 조언은 따른다",
-      "body": "세 실험 참가자는 인간 조언자가 낫다면서도 AI 조언을 비슷하게 따랐다.",
-      "mini_headline": "AI 불신해도 의존은 그대로",
+      "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
+      "body": "MIT 모델이 상관관계 무시로 human-AI 팀 속 AI 조수의 득실을 가린다.",
+      "mini_headline": "AI가 팀을 돕는 조건",
       "tool": "Science",
-      "source": "Phys.org (City St George's, University of London)",
-      "url": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1175,179 +935,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-            "cap": "사진: Pexels의 Monstera Production"
+            "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+            "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤의 의사들은 미심쩍어하거나 들뜬 표정이다."
           },
           {
             "t": "p",
-            "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 사람들이 금융 조언을 얼마나 받아들이는지 살핀 세 연구에서 1,250명이 넘는 참가자를 모았다."
+            "x": "AI 비서가 아무리 뛰어나도 AI가 자기가 이미 아는 내용을 되풀이한다는 걸 사람이 알아채지 못하면 의사결정은 더 정확해지지 않는다. MIT의 새 연구에 따르면 이런 오해는 오히려 팀 성과를 끌어내릴 수 있다."
           },
           {
             "t": "p",
-            "x": "참가자들은 AI보다 인간 조언자를 선호했지만 실제로는 AI와 인간 조언자의 조언을 비슷하게 받아들였다."
+            "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 어떻게 함께 결과를 정하는지 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시와 모델에 대한 과잉·과소 신뢰다. 상관관계 무시란 AI의 정보가 자기 정보와 얼마나 겹치는지 모른 채 같은 근거를 두 번 세는 현상이다. 상관관계 무시와 정보 중복이 크면 팀은 사람이나 AI 혼자일 때보다 성과가 나빴고, 어느 정도 과소 신뢰하면 이를 상쇄할 수 있었다."
           },
           {
             "t": "p",
-            "x": "AI를 덜 믿는 참가자일수록 인간을 더 선호했다. 그렇다고 AI 조언에 덜 기대지는 않았다. AI를 싫어하는 마음만으로는 남의 이익을 앞세운 조언을 걸러내기 어려울 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 그 분야에서도 사람들이 선호하는 학습 양식은 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
+            "x": "참가자가 AI 도움을 받거나 받지 않고 물리, 수학, 도덕 문제를 푼 사례 연구에서 참가자들은 대체로 AI를 덜 활용했다. 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 연구 결과는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Distrust of AI does not stop\npeople from following it",
-          "body": "In three experiments, people said they preferred human advisers yet followed AI and human advice about equally.",
-          "mini_headline": "Distrust of AI doesn't stop reliance",
+          "headline": "A model predicts when\nAI helps human teams",
+          "body": "An MIT model uses correlation neglect to predict when an AI assistant helps or hurts a human-AI team's accuracy.",
+          "mini_headline": "When AI helps a team",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "Credit: Monstera Production from Pexels"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "An AI doctor has an “AI” chip for a head. Suspicious and excited doctors react in background."
               },
               {
                 "t": "p",
-                "x": "Constanza Musso and Dr Andreas Kappes of City St George's, University of London recruited over 1,250 participants across three studies of financial advice-taking."
+                "x": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s performance, a new MIT study finds."
               },
               {
                 "t": "p",
-                "x": "Participants preferred human over AI advisers, yet used advice from AI and human advisers to a similar degree."
+                "x": "The researchers built a modeling framework capturing how human behavioral biases and an AI model’s mechanisms jointly determine the outcome. It focuses on correlation neglect — when the human is unaware how much the AI’s information overlaps their own, double-counting shared evidence — and on over- or under-trust in the model. When correlation neglect and overlap are high, the team performs worse than either alone; some undertrust can counteract it."
               },
               {
                 "t": "p",
-                "x": "The less participants trust AI, the more they prefer humans, but lower trust did not reduce how much they relied on AI advice. Disliking AI may therefore offer little protection against advice that serves interests other than their own."
-              },
-              {
-                "t": "p",
-                "x": "The authors compare the gap to learning-styles research, where people's preferred learning styles do not matter for their learning. The study, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence,\" appears in Personality and Social Psychology Bulletin."
+                "x": "In a case study where participants answered physics, math and moral questions with and without AI, participants generally underutilized AI, and calibrating their trust boosted team performance by 2.6 percentage points. The research will be presented at the Conference on Neural Information Processing Systems."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 불신해도\nAI 조언은 따른다",
-          "body": "세 실험 참가자는 인간 조언자가 낫다면서도 AI 조언을 비슷하게 따랐다.",
-          "mini_headline": "AI 불신해도 의존은 그대로",
+          "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
+          "body": "MIT 모델이 상관관계 무시로 human-AI 팀 속 AI 조수의 득실을 가린다.",
+          "mini_headline": "AI가 팀을 돕는 조건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "사진: Pexels의 Monstera Production"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤의 의사들은 미심쩍어하거나 들뜬 표정이다."
               },
               {
                 "t": "p",
-                "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 사람들이 금융 조언을 얼마나 받아들이는지 살핀 세 연구에서 1,250명이 넘는 참가자를 모았다."
+                "x": "AI 비서가 아무리 뛰어나도 AI가 자기가 이미 아는 내용을 되풀이한다는 걸 사람이 알아채지 못하면 의사결정은 더 정확해지지 않는다. MIT의 새 연구에 따르면 이런 오해는 오히려 팀 성과를 끌어내릴 수 있다."
               },
               {
                 "t": "p",
-                "x": "참가자들은 AI보다 인간 조언자를 선호했지만 실제로는 AI와 인간 조언자의 조언을 비슷하게 받아들였다."
+                "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 어떻게 함께 결과를 정하는지 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시와 모델에 대한 과잉·과소 신뢰다. 상관관계 무시란 AI의 정보가 자기 정보와 얼마나 겹치는지 모른 채 같은 근거를 두 번 세는 현상이다. 상관관계 무시와 정보 중복이 크면 팀은 사람이나 AI 혼자일 때보다 성과가 나빴고, 어느 정도 과소 신뢰하면 이를 상쇄할 수 있었다."
               },
               {
                 "t": "p",
-                "x": "AI를 덜 믿는 참가자일수록 인간을 더 선호했다. 그렇다고 AI 조언에 덜 기대지는 않았다. AI를 싫어하는 마음만으로는 남의 이익을 앞세운 조언을 걸러내기 어려울 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 그 분야에서도 사람들이 선호하는 학습 양식은 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
+                "x": "참가자가 AI 도움을 받거나 받지 않고 물리, 수학, 도덕 문제를 푼 사례 연구에서 참가자들은 대체로 AI를 덜 활용했다. 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 연구 결과는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIを信用しなくても\n人はその助言に従う",
-          "body": "三つの実験で、人々は人間の助言者を好むと答えつつ、AIと人間の助言に同程度従った。",
-          "mini_headline": "AI不信でも依存は減らない",
+          "headline": "AIが人間のチームを\n助ける時を予測",
+          "body": "MITモデルは相関無視を軸に、AIがhuman-AIチームに益か害かを予測する。",
+          "mini_headline": "AIがチームを助けるとき",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "写真:Monstera Production(Pexels)"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "頭が「AI」チップになったAI医師。背景では医師たちが疑わしげに、あるいは興奮して反応している。"
               },
               {
                 "t": "p",
-                "x": "City St George's, University of LondonのConstanza Musso氏とアンドレアス・カッペス博士(Dr Andreas Kappes)は、金融アドバイスの受け入れに関する三つの研究で1,250人を超える参加者を集めた。"
+                "x": "どれほど有能なAIアシスタントでも、人間がAIは自分がすでに知っていることを伝えているだけだと気づかなければ、意思決定者の精度は上がらない。むしろこの誤解はチームの成績を下げうると、MITの新しい研究が示した。"
               },
               {
                 "t": "p",
-                "x": "参加者はAIより人間の助言者を好んだが、AIと人間の助言者からの助言を同程度に活用した。"
+                "x": "研究者らは、人間の行動バイアスとAIモデルの仕組みが組み合わさって結果を決める過程を捉えるモデリングの枠組みを構築した。焦点は、AIの情報が自分の情報とどれだけ重なるかに気づかず共有された証拠を二重に数えてしまう「相関の無視」と、モデルへの過信や不信だ。相関の無視と重なりが大きいと、チームは人間単独やAI単独よりも成績が悪くなり、ある程度の不信がそれを打ち消しうる。"
               },
               {
                 "t": "p",
-                "x": "参加者はAIを信頼しないほど人間を好んだが、信頼が低くてもAIの助言に頼る度合いは下がらなかった。そのため、AIを嫌うだけでは、自分以外の利益にかなう助言から身を守る効果はほとんどない可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "著者らはこのずれを学習スタイルの研究になぞらえる。この分野では、人々が好む学習スタイルは実際の学習に影響しない。研究「Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence」は『Personality and Social Psychology Bulletin』に掲載された。"
+                "x": "参加者がAIあり・なしで物理、数学、道徳の問題に答えた事例研究では、参加者は全般にAIを十分に活用しておらず、信頼を較正するとチームの成績は2.6ポイント向上した。この研究は神経情報処理システム会議（Conference on Neural Information Processing Systems）で発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "不信任AI的人\n照样听从AI建议",
-          "body": "三项实验显示,人们自称更喜欢人类顾问,却以相近程度采纳AI和人类的建议。",
-          "mini_headline": "不信任AI,依赖却未减少",
+          "headline": "预测AI何时能\n帮到人类团队",
+          "body": "MIT模型借助相关性忽视，预测AI助手何时提升或损害human-AI团队的准确度。",
+          "mini_headline": "AI何时能帮到团队",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "图片来源:Monstera Production / Pexels"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "一位AI医生的头部是一枚“AI”芯片，背景中的医生们或怀疑或兴奋地作出反应。"
               },
               {
                 "t": "p",
-                "x": "伦敦大学城市圣乔治学院(City St George's, University of London)的Constanza Musso和安德烈亚斯·卡佩斯博士(Dr Andreas Kappes)在三项关于采纳理财建议的研究中招募了1,250多名参与者。"
+                "x": "即便是最强大的AI助手，如果人类没有意识到AI告诉他们的是自己已知的信息，也无法提高人类决策者的准确度。MIT的一项新研究发现，这种误解甚至会损害团队表现。"
               },
               {
                 "t": "p",
-                "x": "参与者更偏好人类顾问而非AI顾问,但对AI和人类顾问建议的采纳程度相近。"
+                "x": "研究人员构建了一个建模框架，刻画人类的行为偏差与AI模型的机制如何共同决定结果。其重点是相关性忽视——人类不清楚AI的信息与自己的信息有多少重叠，从而重复计算共同证据——以及对模型的过度信任或信任不足。当相关性忽视和信息重叠都很高时，团队表现比任何一方单独行动都差；一定程度的信任不足可以抵消这一点。"
               },
               {
                 "t": "p",
-                "x": "参与者越不信任AI,就越偏好人类,但较低的信任并没有减少他们对AI建议的依赖。因此,厌恶AI可能难以防范那些服务于他人利益而非自身利益的建议。"
-              },
-              {
-                "t": "p",
-                "x": "作者将这一落差与学习风格研究相类比:在那类研究中,人们偏好的学习风格对其学习并无影响。这项题为“Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence”的研究发表在《Personality and Social Psychology Bulletin》上。"
+                "x": "在一项案例研究中，参与者在有无AI辅助的情况下回答物理、数学和道德问题，他们总体上未充分利用AI，而校准信任后团队表现提升了2.6个百分点。该研究将在神经信息处理系统大会（Conference on Neural Information Processing Systems）上发表。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Desconfiar de la AI no impide\nseguir sus consejos",
-          "body": "En tres experimentos, la gente dijo preferir asesores humanos, pero siguió casi por igual consejos de AI y humanos.",
-          "mini_headline": "Desconfiar de la AI no reduce la dependencia",
+          "headline": "Un modelo predice cuándo la\nAI ayuda a equipos humanos",
+          "body": "Un modelo del MIT basado en la desatención a la correlación predice si una AI ayuda o perjudica a un equipo human-AI.",
+          "mini_headline": "Cuándo la AI ayuda a un equipo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "Crédito: Monstera Production en Pexels"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "Un médico de AI tiene por cabeza un chip con la palabra “AI”. Al fondo, médicos recelosos y entusiasmados reaccionan."
               },
               {
                 "t": "p",
-                "x": "Constanza Musso y el Dr Andreas Kappes, de City St George's, University of London, reclutaron a más de 1,250 participantes en tres estudios sobre la aceptación de consejos financieros."
+                "x": "Ni el asistente de AI más capaz mejorará la precisión de quien toma una decisión si esa persona no se da cuenta de que la AI le está diciendo algo que ya sabe. De hecho, este malentendido puede perjudicar el rendimiento del equipo, según un nuevo estudio del MIT."
               },
               {
                 "t": "p",
-                "x": "Los participantes preferían a los asesores humanos frente a los de AI, pero usaron los consejos de unos y otros en un grado similar."
+                "x": "Los investigadores crearon un marco de modelado que capta cómo los sesgos de conducta humanos y los mecanismos de un modelo de AI determinan conjuntamente el resultado. Se centra en la desatención a la correlación —cuando la persona no sabe cuánto se solapa la información de la AI con la suya y cuenta dos veces la evidencia compartida— y en el exceso o la falta de confianza en el modelo. Cuando la desatención a la correlación y el solapamiento son altos, el equipo rinde peor que cualquiera de las partes por separado; cierta desconfianza puede contrarrestarlo."
               },
               {
                 "t": "p",
-                "x": "Cuanto menos confiaban los participantes en la AI, más preferían a los humanos, pero esa menor confianza no redujo cuánto se apoyaban en los consejos de la AI. Por ello, el rechazo a la AI puede ofrecer poca protección frente a consejos que sirven a intereses ajenos a los propios."
-              },
-              {
-                "t": "p",
-                "x": "Los autores comparan esta brecha con la investigación sobre estilos de aprendizaje, en la que los estilos preferidos por las personas no influyen en su aprendizaje. El estudio, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\", se publica en Personality and Social Psychology Bulletin."
+                "x": "En un estudio de caso en el que los participantes respondieron preguntas de física, matemáticas y moral con y sin AI, los participantes en general infrautilizaron la AI, y calibrar su confianza mejoró el rendimiento del equipo en 2.6 puntos porcentuales. La investigación se presentará en la Conference on Neural Information Processing Systems."
               }
             ]
           }
@@ -1355,125 +1091,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 불신해도\nAI 조언은 따른다",
-          "body": "세 실험 참가자들은 인간 조언자를 선호한다고 했지만 AI 조언도 비슷하게 따랐다.",
-          "mini_headline": "AI 불신해도 의존은 그대로",
+          "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
+          "body": "MIT 모델이 상관관계 무시로 AI 조수의 human-AI 팀 득실을 예측한다.",
+          "mini_headline": "AI가 팀을 돕는 조건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "사진: Pexels의 Monstera Production"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤에서 의사들이 의심스러워하거나 들뜬 표정으로 반응한다."
               },
               {
                 "t": "p",
-                "x": "City St George's, University of London의 콘스탄사 무소(Constanza Musso)와 안드레아스 카페스 박사(Dr Andreas Kappes)는 금융 조언 수용을 다룬 세 연구에서 1,250명이 넘는 참가자를 모집했다."
+                "x": "아무리 뛰어난 AI 비서라도 사람이 AI가 자신이 이미 아는 것을 말해 주고 있다는 사실을 깨닫지 못하면 의사결정의 정확도를 높이지 못한다. 오히려 이런 오해는 팀의 성과를 떨어뜨릴 수 있다고 MIT의 새 연구가 밝혔다."
               },
               {
                 "t": "p",
-                "x": "참가자들은 AI보다 인간 조언자를 선호했지만, AI와 인간 조언자의 조언을 비슷한 정도로 활용했다."
+                "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 함께 결과를 결정하는 과정을 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시, 즉 AI의 정보가 자신의 정보와 얼마나 겹치는지 모른 채 공유된 근거를 이중으로 계산하는 현상과, 모델에 대한 과잉 신뢰나 과소 신뢰다. 상관관계 무시와 정보 중복이 클 때 팀은 사람이나 AI 단독보다 못한 성과를 냈고, 어느 정도의 과소 신뢰는 이를 상쇄할 수 있었다."
               },
               {
                 "t": "p",
-                "x": "참가자들은 AI를 덜 신뢰할수록 인간을 더 선호했지만, 신뢰가 낮다고 해서 AI 조언에 기대는 정도가 줄지는 않았다. 따라서 AI를 싫어하는 것만으로는 자신이 아닌 다른 쪽의 이익을 위한 조언을 막기 어려울 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 이 격차를 학습 양식 연구에 빗댄다. 이 분야 연구에서는 사람들이 선호하는 학습 양식이 실제 학습에 영향을 주지 않았다. 논문 \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\"는 학술지 Personality and Social Psychology Bulletin에 실렸다."
+                "x": "참가자들이 AI의 도움을 받거나 받지 않고 물리, 수학, 도덕 문제에 답한 사례 연구에서 참가자들은 대체로 AI를 덜 활용했고, 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 이 연구는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIを信用しなくても\n人はその助言に従う",
-          "body": "三つの実験で、人々は人間の助言者を好むと答えつつ、AIと人間の助言に同程度従った。",
-          "mini_headline": "AI不信でも依存は減らない",
+          "headline": "AIが人間のチームを\n助ける時を予測",
+          "body": "MITモデルは相関無視を軸に、AIがhuman-AIチームに益か害かを予測する。",
+          "mini_headline": "AIがチームを助けるとき",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "写真:Monstera Production(Pexels)"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "頭が「AI」チップになったAI医師。背景では医師たちが疑わしげに、あるいは興奮して反応している。"
               },
               {
                 "t": "p",
-                "x": "City St George's, University of LondonのConstanza Musso氏とアンドレアス・カッペス博士(Dr Andreas Kappes)は、金融アドバイスの受け入れに関する三つの研究で1,250人を超える参加者を集めた。"
+                "x": "どれほど有能なAIアシスタントでも、人間がAIは自分がすでに知っていることを伝えているだけだと気づかなければ、意思決定者の精度は上がらない。むしろこの誤解はチームの成績を下げうると、MITの新しい研究が示した。"
               },
               {
                 "t": "p",
-                "x": "参加者はAIより人間の助言者を好んだが、AIと人間の助言者からの助言を同程度に活用した。"
+                "x": "研究者らは、人間の行動バイアスとAIモデルの仕組みが組み合わさって結果を決める過程を捉えるモデリングの枠組みを構築した。焦点は、AIの情報が自分の情報とどれだけ重なるかに気づかず共有された証拠を二重に数えてしまう「相関の無視」と、モデルへの過信や不信だ。相関の無視と重なりが大きいと、チームは人間単独やAI単独よりも成績が悪くなり、ある程度の不信がそれを打ち消しうる。"
               },
               {
                 "t": "p",
-                "x": "参加者はAIを信頼しないほど人間を好んだが、信頼が低くてもAIの助言に頼る度合いは下がらなかった。そのため、AIを嫌うだけでは、自分以外の利益にかなう助言から身を守る効果はほとんどない可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "著者らはこのずれを学習スタイルの研究になぞらえる。この分野では、人々が好む学習スタイルは実際の学習に影響しない。研究「Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence」は『Personality and Social Psychology Bulletin』に掲載された。"
+                "x": "参加者がAIあり・なしで物理、数学、道徳の問題に答えた事例研究では、参加者は全般にAIを十分に活用しておらず、信頼を較正するとチームの成績は2.6ポイント向上した。この研究は神経情報処理システム会議（Conference on Neural Information Processing Systems）で発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "不信任AI的人\n照样听从AI建议",
-          "body": "三项实验显示,人们自称更喜欢人类顾问,却以相近程度采纳AI和人类的建议。",
-          "mini_headline": "不信任AI,依赖却未减少",
+          "headline": "预测AI何时能\n帮到人类团队",
+          "body": "MIT模型借助相关性忽视，预测AI助手何时提升或损害human-AI团队的准确度。",
+          "mini_headline": "AI何时能帮到团队",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "图片来源:Monstera Production / Pexels"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "一位AI医生的头部是一枚“AI”芯片，背景中的医生们或怀疑或兴奋地作出反应。"
               },
               {
                 "t": "p",
-                "x": "伦敦大学城市圣乔治学院(City St George's, University of London)的Constanza Musso和安德烈亚斯·卡佩斯博士(Dr Andreas Kappes)在三项关于采纳理财建议的研究中招募了1,250多名参与者。"
+                "x": "即便是最强大的AI助手，如果人类没有意识到AI告诉他们的是自己已知的信息，也无法提高人类决策者的准确度。MIT的一项新研究发现，这种误解甚至会损害团队表现。"
               },
               {
                 "t": "p",
-                "x": "参与者更偏好人类顾问而非AI顾问,但对AI和人类顾问建议的采纳程度相近。"
+                "x": "研究人员构建了一个建模框架，刻画人类的行为偏差与AI模型的机制如何共同决定结果。其重点是相关性忽视——人类不清楚AI的信息与自己的信息有多少重叠，从而重复计算共同证据——以及对模型的过度信任或信任不足。当相关性忽视和信息重叠都很高时，团队表现比任何一方单独行动都差；一定程度的信任不足可以抵消这一点。"
               },
               {
                 "t": "p",
-                "x": "参与者越不信任AI,就越偏好人类,但较低的信任并没有减少他们对AI建议的依赖。因此,厌恶AI可能难以防范那些服务于他人利益而非自身利益的建议。"
-              },
-              {
-                "t": "p",
-                "x": "作者将这一落差与学习风格研究相类比:在那类研究中,人们偏好的学习风格对其学习并无影响。这项题为“Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence”的研究发表在《Personality and Social Psychology Bulletin》上。"
+                "x": "在一项案例研究中，参与者在有无AI辅助的情况下回答物理、数学和道德问题，他们总体上未充分利用AI，而校准信任后团队表现提升了2.6个百分点。该研究将在神经信息处理系统大会（Conference on Neural Information Processing Systems）上发表。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Desconfiar de la AI no impide\nseguir sus consejos",
-          "body": "En tres experimentos, la gente dijo preferir asesores humanos, pero siguió casi por igual consejos de AI y humanos.",
-          "mini_headline": "Desconfiar de la AI no reduce la dependencia",
+          "headline": "Un modelo predice cuándo la\nAI ayuda a equipos humanos",
+          "body": "Un modelo del MIT basado en la desatención a la correlación predice si una AI ayuda o perjudica a un equipo human-AI.",
+          "mini_headline": "Cuándo la AI ayuda a un equipo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/not-interested.jpg",
-                "cap": "Crédito: Monstera Production en Pexels"
+                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+                "cap": "Un médico de AI tiene por cabeza un chip con la palabra “AI”. Al fondo, médicos recelosos y entusiasmados reaccionan."
               },
               {
                 "t": "p",
-                "x": "Constanza Musso y el Dr Andreas Kappes, de City St George's, University of London, reclutaron a más de 1,250 participantes en tres estudios sobre la aceptación de consejos financieros."
+                "x": "Ni el asistente de AI más capaz mejorará la precisión de quien toma una decisión si esa persona no se da cuenta de que la AI le está diciendo algo que ya sabe. De hecho, este malentendido puede perjudicar el rendimiento del equipo, según un nuevo estudio del MIT."
               },
               {
                 "t": "p",
-                "x": "Los participantes preferían a los asesores humanos frente a los de AI, pero usaron los consejos de unos y otros en un grado similar."
+                "x": "Los investigadores crearon un marco de modelado que capta cómo los sesgos de conducta humanos y los mecanismos de un modelo de AI determinan conjuntamente el resultado. Se centra en la desatención a la correlación —cuando la persona no sabe cuánto se solapa la información de la AI con la suya y cuenta dos veces la evidencia compartida— y en el exceso o la falta de confianza en el modelo. Cuando la desatención a la correlación y el solapamiento son altos, el equipo rinde peor que cualquiera de las partes por separado; cierta desconfianza puede contrarrestarlo."
               },
               {
                 "t": "p",
-                "x": "Cuanto menos confiaban los participantes en la AI, más preferían a los humanos, pero esa menor confianza no redujo cuánto se apoyaban en los consejos de la AI. Por ello, el rechazo a la AI puede ofrecer poca protección frente a consejos que sirven a intereses ajenos a los propios."
-              },
-              {
-                "t": "p",
-                "x": "Los autores comparan esta brecha con la investigación sobre estilos de aprendizaje, en la que los estilos preferidos por las personas no influyen en su aprendizaje. El estudio, \"Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter AI Influence\", se publica en Personality and Social Psychology Bulletin."
+                "x": "En un estudio de caso en el que los participantes respondieron preguntas de física, matemáticas y moral con y sin AI, los participantes en general infrautilizaron la AI, y calibrar su confianza mejoró el rendimiento del equipo en 2.6 puntos porcentuales. La investigación se presentará en la Conference on Neural Information Processing Systems."
               }
             ]
           }
@@ -1481,15 +1201,15 @@
       }
     },
     {
-      "id": "fraunhofer-quantum-nn-crossover",
-      "source_lang": "en",
+      "id": "krict-kaist-spectra-structure-ai",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
-      "body": "Fraunhofer IKS는 상태 준비·판독 부담에 양자 이점이 사라진다고 봤다.",
-      "mini_headline": "양자 학습, 우위 잃어",
+      "headline": "미지 화합물 구조 찾는\nAI 성능 3배 향상",
+      "body": "화학연·KAIST AI가 분광 데이터로 미지 화합물 구조 식별률을 45%로 높였다.",
+      "mini_headline": "미지 물질 구조 AI 3배",
       "tool": "Science",
-      "source": "Quantum Computing Report",
-      "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
+      "source": "동아사이언스 (DongA Science)",
+      "url": "https://www.dongascience.com/news/81136",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -1497,305 +1217,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-            "cap": "신경망 학습용 고전-양자 하이브리드 파이프라인."
+            "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+            "cap": "나경석 화학AI연구팀장, 한국과학기술원(KAIST) 산업및시스템공학과 박찬영 교수"
           },
           {
             "t": "p",
-            "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기로 대규모 신경망 학습을 가속할 수 있는지 엔드투엔드 오류 내성(fault-tolerant) 자원 추정으로 따져 발표했다."
+            "x": "인공지능(AI)이 분석 데이터만 보고 미지 화학물질의 원자구조를 식별하고 물질 특성을 파악하는 기술이 개발됐다. 미지 원자구조를 식별하는 성능은 45%로 기존 기술 대비 3배 넘게 향상됐다."
           },
           {
             "t": "p",
-            "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기를 앞섰다."
+            "x": "한국화학연구원 나경석 화학AI연구팀장과 박찬영 KAIST 교수 공동연구팀은 분석 데이터를 활용해 원자구조의 진동 특성을 재현해 미지 물질의 원자구조를 찾아내는 AI 기술을 개발하고, 연구결과를 12월 초 국제 AI 학술대회 '뉴립스(NeurIPS) 2026'에서 발표할 예정이다."
           },
           {
             "t": "p",
-            "x": "문제는 나머지 단계다. 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전 기울기 전처리까지 넣으면 실용 파이프라인 전체의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만 해도 풀이기 실행 시간이 r^5 log d로 늘어나고 가중치 희소성이 d^(1/5)보다 빨리 커지면 교차점은 아예 없어진다."
+            "x": "자율실험실에서 새로 합성된 물질은 원자구조를 모르는 ‘미지 시료’라 적외선, 라만 스펙트럼, 회절 이미지 등 간접적인 분석 데이터만 얻을 수 있다. 연구팀의 AI 모델은 라만 스펙트럼을 토대로 유사한 진동 특성을 보이는 분자 구조 후보를 여럿 작성한 뒤 회절 이미지나 적외선 데이터와 교차검증해 가장 가능성이 높은 구조를 찾는다."
           },
           {
             "t": "p",
-            "x": "연구진은 실용적인 양자 강화 머신러닝에는 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론 내렸다."
+            "x": "약 4000만 개 분자 후보 가운데 구조 식별 성능은 45%로 기존 12% 대비 3배 넘게 향상됐고, 찾아낸 구조를 활용한 분자 특성 예측 성능은 96%로 기존 61% 대비 약 57% 개선됐다. 신약, 촉매, 배터리 등 신물질을 반복 합성·평가하는 분야에서 활용될 전망이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Quantum neural-net training\nloses its edge end to end",
-          "body": "Fraunhofer IKS and Munich researchers find state preparation, readout and gradient overheads erase the quantum edge.",
-          "mini_headline": "Quantum training loses its edge",
+        "ko": {
+          "headline": "미지 화합물 구조 찾는\nAI 성능 3배 향상",
+          "body": "화학연·KAIST AI가 분광 데이터로 미지 화합물 구조 식별률을 45%로 높였다.",
+          "mini_headline": "미지 물질 구조 AI 3배",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "Hybrid classical-quantum pipeline for training neural networks."
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "나경석 화학AI연구팀장, 한국과학기술원(KAIST) 산업및시스템공학과 박찬영 교수"
               },
               {
                 "t": "p",
-                "x": "Researchers from the Fraunhofer Institute for Cognitive Systems IKS, the Technical University of Munich, and Ludwig-Maximilian University have published an end-to-end fault-tolerant resource estimate of whether quantum linear-system solvers can accelerate the training of large-scale neural networks."
+                "x": "인공지능(AI)이 분석 데이터만 보고 미지 화학물질의 원자구조를 식별하고 물질 특성을 파악하는 기술이 개발됐다. 미지 원자구조를 식별하는 성능은 45%로 기존 기술 대비 3배 넘게 향상됐다."
               },
               {
                 "t": "p",
-                "x": "Reassessing a Carleman-linearized stochastic gradient descent (SGD) proposal across three benchmarking tiers, the study finds that an isolated quantum solver core (HHL) outperforms classical linear solvers at modest dimensions."
+                "x": "한국화학연구원 나경석 화학AI연구팀장과 박찬영 KAIST 교수 공동연구팀은 분석 데이터를 활용해 원자구조의 진동 특성을 재현해 미지 물질의 원자구조를 찾아내는 AI 기술을 개발하고, 연구결과를 12월 초 국제 AI 학술대회 '뉴립스(NeurIPS) 2026'에서 발표할 예정이다."
               },
               {
                 "t": "p",
-                "x": "But state preparation, Clifford classical-shadow readout and classical gradient preprocessing push practical full-pipeline crossover points beyond 10^20 model parameters and 10^19 seconds of compute time. Readout alone shifts solver runtime to r^5 log d, eliminating any crossover whenever weight sparsity scales faster than d^(1/5)."
+                "x": "자율실험실에서 새로 합성된 물질은 원자구조를 모르는 ‘미지 시료’라 적외선, 라만 스펙트럼, 회절 이미지 등 간접적인 분석 데이터만 얻을 수 있다. 연구팀의 AI 모델은 라만 스펙트럼을 토대로 유사한 진동 특성을 보이는 분자 구조 후보를 여럿 작성한 뒤 회절 이미지나 적외선 데이터와 교차검증해 가장 가능성이 높은 구조를 찾는다."
               },
               {
                 "t": "p",
-                "x": "The study concludes that practical quantum-enhanced machine learning requires structured, oracle-accessible loss representations, lower-overhead readout protocols beyond state tomography, and distributed quantum parallelization."
+                "x": "약 4000만 개 분자 후보 가운데 구조 식별 성능은 45%로 기존 12% 대비 3배 넘게 향상됐고, 찾아낸 구조를 활용한 분자 특성 예측 성능은 96%로 기존 61% 대비 약 57% 개선됐다. 신약, 촉매, 배터리 등 신물질을 반복 합성·평가하는 분야에서 활용될 전망이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
-          "body": "Fraunhofer IKS는 상태 준비·판독 부담에 양자 이점이 사라진다고 봤다.",
-          "mini_headline": "양자 학습, 우위 잃어",
+        "en": {
+          "headline": "AI that finds unknown compound\nstructures gets 3 times better",
+          "body": "KAIST and a Korean chemistry institute built an AI that identifies unknown structures from spectra 45% of the time.",
+          "mini_headline": "Unknown-structure AI, 3 times better",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "신경망 학습용 고전-양자 하이브리드 파이프라인."
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "Na Kyung-seok, head of the Chemical AI Research Team, and Professor Park Chan-young of the Department of Industrial and Systems Engineering at the Korea Advanced Institute of Science and Technology (KAIST)"
               },
               {
                 "t": "p",
-                "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기로 대규모 신경망 학습을 가속할 수 있는지 엔드투엔드 오류 내성(fault-tolerant) 자원 추정으로 따져 발표했다."
+                "x": "A technology has been developed that lets artificial intelligence (AI) identify the atomic structure of unknown chemicals and determine their properties from analytical data alone. Its performance in identifying unknown atomic structures reached 45%, more than 3 times that of existing technology."
               },
               {
                 "t": "p",
-                "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기를 앞섰다."
+                "x": "A joint team led by Na Kyung-seok, head of the Chemical AI Research Team at the Korea Research Institute of Chemical Technology, and KAIST Professor Park Chan-young developed an AI technology that finds the atomic structure of unknown substances by reproducing the vibrational characteristics of atomic structures from analytical data. The team plans to present the results in early December at the international AI conference NeurIPS 2026."
               },
               {
                 "t": "p",
-                "x": "문제는 나머지 단계다. 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전 기울기 전처리까지 넣으면 실용 파이프라인 전체의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만 해도 풀이기 실행 시간이 r^5 log d로 늘어나고 가중치 희소성이 d^(1/5)보다 빨리 커지면 교차점은 아예 없어진다."
+                "x": "Materials newly synthesized in autonomous labs are ‘unknown samples’ whose atomic structure is not known, so only indirect analytical data such as infrared and Raman spectra and diffraction images can be obtained. The team’s AI model drafts several candidate molecular structures with similar vibrational characteristics based on the Raman spectrum, then cross-checks them against diffraction images or infrared data to find the most likely structure."
               },
               {
                 "t": "p",
-                "x": "연구진은 실용적인 양자 강화 머신러닝에는 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론 내렸다."
+                "x": "Among about 40 million candidate molecules, structure identification performance reached 45%, more than 3 times the previous 12%, and molecular property prediction using the identified structures reached 96%, an improvement of about 57% over the previous 61%. The technology is expected to be used in fields that repeatedly synthesize and evaluate new materials, such as new drugs, catalysts and batteries."
               }
             ]
           }
         },
         "ja": {
-          "headline": "量子ニューラルネット学習\n全工程では優位を失う",
-          "body": "Fraunhofer IKSは、状態準備や読み出し、勾配の負荷が量子優位を消すと示した。",
-          "mini_headline": "量子学習は優位を失う",
+          "headline": "未知化合物の構造を探す\nAIの性能が3倍に",
+          "body": "韓国化学研究院とKAISTのAIが分光データで未知化合物の構造識別率を45%に高めた。",
+          "mini_headline": "未知物質の構造AIが3倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "ニューラルネットワーク学習のための古典・量子ハイブリッドパイプライン。"
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "ナ・ギョンソク化学AI研究チーム長、韓国科学技術院（KAIST）産業・システム工学科のパク・チャニョン教授"
               },
               {
                 "t": "p",
-                "x": "Fraunhofer Institute for Cognitive Systems IKS、ミュンヘン工科大学(Technical University of Munich)、ルートヴィヒ・マクシミリアン大学(Ludwig-Maximilian University)の研究者らは、量子線形方程式ソルバーが大規模ニューラルネットワークの学習を加速できるかについて、誤り耐性を前提としたエンドツーエンドのリソース見積もりを発表した。"
+                "x": "人工知能（AI）が分析データだけを見て未知の化学物質の原子構造を識別し、物質の特性を把握する技術が開発された。未知の原子構造を識別する性能は45%で、既存技術の3倍以上に向上した。"
               },
               {
                 "t": "p",
-                "x": "研究は、Carleman-linearized(カーレマン線形化)確率的勾配降下法(SGD)の提案を三段階のベンチマークで再評価し、量子ソルバーの中核(HHL)単体では、中程度の次元で古典的な線形ソルバーを上回ることを確認した。"
+                "x": "韓国化学研究院のナ・ギョンソク化学AI研究チーム長とパク・チャニョンKAIST教授の共同研究チームは、分析データを用いて原子構造の振動特性を再現し、未知物質の原子構造を突き止めるAI技術を開発した。研究成果は12月上旬、国際AI学術会議「NeurIPS 2026」で発表する予定だ。"
               },
               {
                 "t": "p",
-                "x": "しかし、状態準備、Clifford古典シャドウ(classical-shadow)読み出し、古典的な勾配前処理を含めると、実用的なパイプライン全体の交差点はモデルパラメーター10^20個、計算時間10^19秒を超える。読み出しだけでもソルバーの実行時間はr^5 log dとなり、重みのスパース性がd^(1/5)より速く増える場合は交差点そのものがなくなる。"
+                "x": "自律実験室で新たに合成された物質は原子構造がわからない「未知試料」であるため、赤外線やラマンスペクトル、回折画像といった間接的な分析データしか得られない。研究チームのAIモデルは、ラマンスペクトルをもとに似た振動特性を示す分子構造の候補を複数作成し、回折画像や赤外線データと照合して最も可能性の高い構造を見つける。"
               },
               {
                 "t": "p",
-                "x": "研究は、実用的な量子強化機械学習には、構造化されオラクルでアクセス可能な損失表現、状態トモグラフィーを超える低オーバーヘッドの読み出しプロトコル、分散型の量子並列化が必要だと結論づけた。"
+                "x": "約4000万個の分子候補のうち構造識別性能は45%と、従来の12%から3倍以上に向上し、見つけた構造を用いた分子特性の予測性能は96%と、従来の61%から約57%改善した。新薬、触媒、電池など、新物質の合成と評価を繰り返す分野での活用が見込まれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "量子神经网络训练\n全流程看优势消失",
-          "body": "Fraunhofer IKS与慕尼黑研究人员发现,态制备、读出和梯度开销抵消了量子优势。",
-          "mini_headline": "量子训练失去优势",
+          "headline": "寻找未知化合物结构的\nAI性能提升3倍",
+          "body": "韩国化学研究院与KAIST的AI利用光谱数据，将未知化合物结构识别率提高到45%。",
+          "mini_headline": "未知物质结构AI提升3倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "用于训练神经网络的经典-量子混合流程。"
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "化学AI研究组组长Na Kyung-seok、韩国科学技术院（KAIST）产业与系统工程系教授Park Chan-young"
               },
               {
                 "t": "p",
-                "x": "来自Fraunhofer Institute for Cognitive Systems IKS、慕尼黑工业大学(Technical University of Munich)和路德维希-马克西米利安大学(Ludwig-Maximilian University)的研究人员发布了一项端到端容错资源估算,评估量子线性系统求解器能否加速大规模神经网络的训练。"
+                "x": "一项让人工智能（AI）仅凭分析数据就能识别未知化学物质原子结构并掌握其特性的技术已经问世。其识别未知原子结构的性能达到45%，比现有技术提高了3倍以上。"
               },
               {
                 "t": "p",
-                "x": "该研究在三个基准测试层级上重新评估了一项Carleman-linearized(卡莱曼线性化)随机梯度下降(SGD)方案,发现单独的量子求解器核心(HHL)在中等维度下优于经典线性求解器。"
+                "x": "韩国化学研究院化学AI研究组组长Na Kyung-seok与KAIST教授Park Chan-young的联合研究团队开发出一项AI技术，利用分析数据重现原子结构的振动特性，从而找出未知物质的原子结构。研究成果计划于12月初在国际AI学术会议“NeurIPS 2026”上发表。"
               },
               {
                 "t": "p",
-                "x": "但态制备、Clifford经典影子(classical-shadow)读出和经典梯度预处理,使实用的全流程交叉点被推到10^20个模型参数和10^19秒计算时间以上。仅读出一项就使求解器运行时间变为r^5 log d;只要权重稀疏度的增长快于d^(1/5),交叉点便不复存在。"
+                "x": "在自主实验室中新合成的物质是原子结构未知的“未知样品”，只能获得红外、拉曼光谱、衍射图像等间接分析数据。该团队的AI模型以拉曼光谱为基础，生成多个具有相似振动特性的分子结构候选，再与衍射图像或红外数据交叉验证，找出可能性最高的结构。"
               },
               {
                 "t": "p",
-                "x": "研究得出结论:实用的量子增强机器学习需要结构化、可通过预言机访问的损失表示,超越态层析的低开销读出协议,以及分布式量子并行化。"
+                "x": "在约4000万个分子候选中，结构识别性能达到45%，比此前的12%提高了3倍以上；利用所找到结构进行的分子特性预测性能达到96%，比此前的61%改善约57%。该技术有望应用于新药、催化剂、电池等需要反复合成与评估新物质的领域。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El entrenamiento cuántico de\nredes pierde su ventaja global",
-          "body": "Equipos de Fraunhofer IKS y Munich hallan que preparar estados, leer y calcular gradientes anula la ventaja cuántica.",
-          "mini_headline": "El entrenamiento cuántico pierde su ventaja",
+          "headline": "Una AI que halla estructuras\ndesconocidas mejora 3 veces",
+          "body": "Una AI de KAIST y un instituto químico coreano eleva al 45% la identificación de estructuras desconocidas.",
+          "mini_headline": "AI de estructuras desconocidas, 3 veces mejor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "Flujo híbrido clásico-cuántico para entrenar redes neuronales."
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "Na Kyung-seok, jefe del Equipo de Investigación de AI Química, y el profesor Park Chan-young, del Departamento de Ingeniería Industrial y de Sistemas del Instituto Avanzado de Ciencia y Tecnología de Corea (KAIST)"
               },
               {
                 "t": "p",
-                "x": "Investigadores del Fraunhofer Institute for Cognitive Systems IKS, la Technical University of Munich y la Ludwig-Maximilian University han publicado una estimación de recursos de extremo a extremo y tolerante a fallos sobre si los resolvedores cuánticos de sistemas lineales pueden acelerar el entrenamiento de redes neuronales a gran escala."
+                "x": "Se ha desarrollado una tecnología que permite a la inteligencia artificial (AI) identificar la estructura atómica de sustancias químicas desconocidas y determinar sus propiedades solo a partir de datos analíticos. Su rendimiento al identificar estructuras atómicas desconocidas alcanzó el 45%, más de 3 veces el de la tecnología existente."
               },
               {
                 "t": "p",
-                "x": "Al reevaluar una propuesta de descenso de gradiente estocástico (SGD) Carleman-linearized (con linealización de Carleman) en tres niveles de evaluación comparativa, el estudio concluye que un núcleo de resolución cuántica aislado (HHL) supera a los resolvedores lineales clásicos en dimensiones moderadas."
+                "x": "Un equipo conjunto dirigido por Na Kyung-seok, jefe del Equipo de Investigación de AI Química del Instituto Coreano de Investigación en Tecnología Química, y el profesor de KAIST Park Chan-young desarrolló una tecnología de AI que encuentra la estructura atómica de sustancias desconocidas reproduciendo las características vibracionales de las estructuras atómicas a partir de datos analíticos. El equipo prevé presentar los resultados a principios de diciembre en la conferencia internacional de AI NeurIPS 2026."
               },
               {
                 "t": "p",
-                "x": "Pero la preparación de estados, la lectura mediante sombras clásicas de Clifford (classical-shadow) y el preprocesamiento clásico de gradientes llevan los puntos de cruce prácticos del flujo completo más allá de 10^20 parámetros de modelo y 10^19 segundos de cómputo. Solo la lectura eleva el tiempo de ejecución del resolvedor a r^5 log d, lo que elimina cualquier punto de cruce siempre que la dispersión de los pesos crezca más rápido que d^(1/5)."
+                "x": "Los materiales recién sintetizados en laboratorios autónomos son ‘muestras desconocidas’ cuya estructura atómica se ignora, por lo que solo se pueden obtener datos analíticos indirectos como espectros infrarrojos y Raman o imágenes de difracción. El modelo de AI del equipo genera varias estructuras moleculares candidatas con características vibracionales similares a partir del espectro Raman y luego las contrasta con imágenes de difracción o datos infrarrojos para hallar la estructura más probable."
               },
               {
                 "t": "p",
-                "x": "El estudio concluye que un aprendizaje automático cuántico práctico requiere representaciones de pérdida estructuradas y accesibles mediante oráculo, protocolos de lectura con menor sobrecarga que vayan más allá de la tomografía de estados y paralelización cuántica distribuida."
+                "x": "Entre unos 40 millones de moléculas candidatas, el rendimiento en identificación de estructuras alcanzó el 45%, más de 3 veces el 12% anterior, y la predicción de propiedades moleculares con las estructuras halladas llegó al 96%, una mejora de alrededor del 57% frente al 61% anterior. Se espera que se aplique en campos que sintetizan y evalúan repetidamente nuevos materiales, como fármacos, catalizadores y baterías."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "양자 신경망 학습\n전 과정에선 우위 잃는다",
-          "body": "Fraunhofer IKS는 상태 준비·판독 부담이 양자 이점을 지운다고 봤다.",
-          "mini_headline": "양자 학습, 우위 잃어",
+        "en": {
+          "headline": "AI that finds unknown compound\nstructures gets 3 times better",
+          "body": "KAIST and a Korean chemistry institute built an AI that identifies unknown structures from spectra 45% of the time.",
+          "mini_headline": "Unknown-structure AI, 3 times better",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "신경망 학습을 위한 고전-양자 하이브리드 파이프라인."
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "Na Kyung-seok, head of the Chemical AI Research Team, and Professor Park Chan-young of the Department of Industrial and Systems Engineering at the Korea Advanced Institute of Science and Technology (KAIST)"
               },
               {
                 "t": "p",
-                "x": "프라운호퍼 인지시스템연구소(Fraunhofer Institute for Cognitive Systems IKS), 뮌헨공대(Technical University of Munich), 루트비히막시밀리안대(Ludwig-Maximilian University) 연구진이 양자 선형계 풀이기가 대규모 신경망 학습을 가속할 수 있는지를 따진 엔드투엔드 오류 내성(fault-tolerant) 자원 추정을 발표했다."
+                "x": "A technology has been developed that lets artificial intelligence (AI) identify the atomic structure of unknown chemicals and determine their properties from analytical data alone. Its performance in identifying unknown atomic structures reached 45%, more than 3 times that of existing technology."
               },
               {
                 "t": "p",
-                "x": "연구진은 Carleman-linearized(카를레만 선형화) 확률적 경사 하강법(SGD) 제안을 세 단계 벤치마크로 다시 평가했다. 그 결과 양자 풀이기 핵심(HHL)만 떼어 보면 중간 규모 차원에서 고전 선형 풀이기보다 성능이 앞섰다."
+                "x": "A joint team led by Na Kyung-seok, head of the Chemical AI Research Team at the Korea Research Institute of Chemical Technology, and KAIST Professor Park Chan-young developed an AI technology that finds the atomic structure of unknown substances by reproducing the vibrational characteristics of atomic structures from analytical data. The team plans to present the results in early December at the international AI conference NeurIPS 2026."
               },
               {
                 "t": "p",
-                "x": "하지만 상태 준비, Clifford 고전 그림자(classical-shadow) 판독, 고전적 기울기 전처리까지 포함하면 실용적인 전체 파이프라인의 교차점은 모델 매개변수 10^20개, 계산 시간 10^19초 너머로 밀려난다. 판독만으로도 풀이기 실행 시간이 r^5 log d로 늘어나, 가중치 희소성이 d^(1/5)보다 빠르게 커지면 교차점이 아예 사라진다."
+                "x": "Materials newly synthesized in autonomous labs are ‘unknown samples’ whose atomic structure is not known, so only indirect analytical data such as infrared and Raman spectra and diffraction images can be obtained. The team’s AI model drafts several candidate molecular structures with similar vibrational characteristics based on the Raman spectrum, then cross-checks them against diffraction images or infrared data to find the most likely structure."
               },
               {
                 "t": "p",
-                "x": "연구진은 실용적인 양자 강화 머신러닝을 위해 구조화되고 오라클로 접근 가능한 손실 표현, 상태 단층촬영을 넘어서는 저부담 판독 프로토콜, 분산 양자 병렬화가 필요하다고 결론지었다."
+                "x": "Among about 40 million candidate molecules, structure identification performance reached 45%, more than 3 times the previous 12%, and molecular property prediction using the identified structures reached 96%, an improvement of about 57% over the previous 61%. The technology is expected to be used in fields that repeatedly synthesize and evaluate new materials, such as new drugs, catalysts and batteries."
               }
             ]
           }
         },
         "ja": {
-          "headline": "量子ニューラルネット学習\n全工程では優位を失う",
-          "body": "Fraunhofer IKSは、状態準備や読み出し、勾配の負荷が量子優位を消すと示した。",
-          "mini_headline": "量子学習は優位を失う",
+          "headline": "未知化合物の構造を探す\nAIの性能が3倍に",
+          "body": "韓国化学研究院とKAISTのAIが分光データで未知化合物の構造識別率を45%に高めた。",
+          "mini_headline": "未知物質の構造AIが3倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "ニューラルネットワーク学習のための古典・量子ハイブリッドパイプライン。"
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "ナ・ギョンソク化学AI研究チーム長、韓国科学技術院（KAIST）産業・システム工学科のパク・チャニョン教授"
               },
               {
                 "t": "p",
-                "x": "Fraunhofer Institute for Cognitive Systems IKS、ミュンヘン工科大学(Technical University of Munich)、ルートヴィヒ・マクシミリアン大学(Ludwig-Maximilian University)の研究者らは、量子線形方程式ソルバーが大規模ニューラルネットワークの学習を加速できるかについて、誤り耐性を前提としたエンドツーエンドのリソース見積もりを発表した。"
+                "x": "人工知能（AI）が分析データだけを見て未知の化学物質の原子構造を識別し、物質の特性を把握する技術が開発された。未知の原子構造を識別する性能は45%で、既存技術の3倍以上に向上した。"
               },
               {
                 "t": "p",
-                "x": "研究は、Carleman-linearized(カーレマン線形化)確率的勾配降下法(SGD)の提案を三段階のベンチマークで再評価し、量子ソルバーの中核(HHL)単体では、中程度の次元で古典的な線形ソルバーを上回ることを確認した。"
+                "x": "韓国化学研究院のナ・ギョンソク化学AI研究チーム長とパク・チャニョンKAIST教授の共同研究チームは、分析データを用いて原子構造の振動特性を再現し、未知物質の原子構造を突き止めるAI技術を開発した。研究成果は12月上旬、国際AI学術会議「NeurIPS 2026」で発表する予定だ。"
               },
               {
                 "t": "p",
-                "x": "しかし、状態準備、Clifford古典シャドウ(classical-shadow)読み出し、古典的な勾配前処理を含めると、実用的なパイプライン全体の交差点はモデルパラメーター10^20個、計算時間10^19秒を超える。読み出しだけでもソルバーの実行時間はr^5 log dとなり、重みのスパース性がd^(1/5)より速く増える場合は交差点そのものがなくなる。"
+                "x": "自律実験室で新たに合成された物質は原子構造がわからない「未知試料」であるため、赤外線やラマンスペクトル、回折画像といった間接的な分析データしか得られない。研究チームのAIモデルは、ラマンスペクトルをもとに似た振動特性を示す分子構造の候補を複数作成し、回折画像や赤外線データと照合して最も可能性の高い構造を見つける。"
               },
               {
                 "t": "p",
-                "x": "研究は、実用的な量子強化機械学習には、構造化されオラクルでアクセス可能な損失表現、状態トモグラフィーを超える低オーバーヘッドの読み出しプロトコル、分散型の量子並列化が必要だと結論づけた。"
+                "x": "約4000万個の分子候補のうち構造識別性能は45%と、従来の12%から3倍以上に向上し、見つけた構造を用いた分子特性の予測性能は96%と、従来の61%から約57%改善した。新薬、触媒、電池など、新物質の合成と評価を繰り返す分野での活用が見込まれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "量子神经网络训练\n全流程看优势消失",
-          "body": "Fraunhofer IKS与慕尼黑研究人员发现,态制备、读出和梯度开销抵消了量子优势。",
-          "mini_headline": "量子训练失去优势",
+          "headline": "寻找未知化合物结构的\nAI性能提升3倍",
+          "body": "韩国化学研究院与KAIST的AI利用光谱数据，将未知化合物结构识别率提高到45%。",
+          "mini_headline": "未知物质结构AI提升3倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "用于训练神经网络的经典-量子混合流程。"
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "化学AI研究组组长Na Kyung-seok、韩国科学技术院（KAIST）产业与系统工程系教授Park Chan-young"
               },
               {
                 "t": "p",
-                "x": "来自Fraunhofer Institute for Cognitive Systems IKS、慕尼黑工业大学(Technical University of Munich)和路德维希-马克西米利安大学(Ludwig-Maximilian University)的研究人员发布了一项端到端容错资源估算,评估量子线性系统求解器能否加速大规模神经网络的训练。"
+                "x": "一项让人工智能（AI）仅凭分析数据就能识别未知化学物质原子结构并掌握其特性的技术已经问世。其识别未知原子结构的性能达到45%，比现有技术提高了3倍以上。"
               },
               {
                 "t": "p",
-                "x": "该研究在三个基准测试层级上重新评估了一项Carleman-linearized(卡莱曼线性化)随机梯度下降(SGD)方案,发现单独的量子求解器核心(HHL)在中等维度下优于经典线性求解器。"
+                "x": "韩国化学研究院化学AI研究组组长Na Kyung-seok与KAIST教授Park Chan-young的联合研究团队开发出一项AI技术，利用分析数据重现原子结构的振动特性，从而找出未知物质的原子结构。研究成果计划于12月初在国际AI学术会议“NeurIPS 2026”上发表。"
               },
               {
                 "t": "p",
-                "x": "但态制备、Clifford经典影子(classical-shadow)读出和经典梯度预处理,使实用的全流程交叉点被推到10^20个模型参数和10^19秒计算时间以上。仅读出一项就使求解器运行时间变为r^5 log d;只要权重稀疏度的增长快于d^(1/5),交叉点便不复存在。"
+                "x": "在自主实验室中新合成的物质是原子结构未知的“未知样品”，只能获得红外、拉曼光谱、衍射图像等间接分析数据。该团队的AI模型以拉曼光谱为基础，生成多个具有相似振动特性的分子结构候选，再与衍射图像或红外数据交叉验证，找出可能性最高的结构。"
               },
               {
                 "t": "p",
-                "x": "研究得出结论:实用的量子增强机器学习需要结构化、可通过预言机访问的损失表示,超越态层析的低开销读出协议,以及分布式量子并行化。"
+                "x": "在约4000万个分子候选中，结构识别性能达到45%，比此前的12%提高了3倍以上；利用所找到结构进行的分子特性预测性能达到96%，比此前的61%改善约57%。该技术有望应用于新药、催化剂、电池等需要反复合成与评估新物质的领域。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El entrenamiento cuántico de\nredes pierde su ventaja global",
-          "body": "Equipos de Fraunhofer IKS y Munich hallan que preparar estados, leer y calcular gradientes anula la ventaja cuántica.",
-          "mini_headline": "El entrenamiento cuántico pierde su ventaja",
+          "headline": "Una AI que halla estructuras\ndesconocidas mejora 3 veces",
+          "body": "Una AI de KAIST y un instituto químico coreano eleva al 45% la identificación de estructuras desconocidas.",
+          "mini_headline": "AI de estructuras desconocidas, 3 veces mejor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-220.png",
-                "cap": "Flujo híbrido clásico-cuántico para entrenar redes neuronales."
+                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+                "cap": "Na Kyung-seok, jefe del Equipo de Investigación de AI Química, y el profesor Park Chan-young, del Departamento de Ingeniería Industrial y de Sistemas del Instituto Avanzado de Ciencia y Tecnología de Corea (KAIST)"
               },
               {
                 "t": "p",
-                "x": "Investigadores del Fraunhofer Institute for Cognitive Systems IKS, la Technical University of Munich y la Ludwig-Maximilian University han publicado una estimación de recursos de extremo a extremo y tolerante a fallos sobre si los resolvedores cuánticos de sistemas lineales pueden acelerar el entrenamiento de redes neuronales a gran escala."
+                "x": "Se ha desarrollado una tecnología que permite a la inteligencia artificial (AI) identificar la estructura atómica de sustancias químicas desconocidas y determinar sus propiedades solo a partir de datos analíticos. Su rendimiento al identificar estructuras atómicas desconocidas alcanzó el 45%, más de 3 veces el de la tecnología existente."
               },
               {
                 "t": "p",
-                "x": "Al reevaluar una propuesta de descenso de gradiente estocástico (SGD) Carleman-linearized (con linealización de Carleman) en tres niveles de evaluación comparativa, el estudio concluye que un núcleo de resolución cuántica aislado (HHL) supera a los resolvedores lineales clásicos en dimensiones moderadas."
+                "x": "Un equipo conjunto dirigido por Na Kyung-seok, jefe del Equipo de Investigación de AI Química del Instituto Coreano de Investigación en Tecnología Química, y el profesor de KAIST Park Chan-young desarrolló una tecnología de AI que encuentra la estructura atómica de sustancias desconocidas reproduciendo las características vibracionales de las estructuras atómicas a partir de datos analíticos. El equipo prevé presentar los resultados a principios de diciembre en la conferencia internacional de AI NeurIPS 2026."
               },
               {
                 "t": "p",
-                "x": "Pero la preparación de estados, la lectura mediante sombras clásicas de Clifford (classical-shadow) y el preprocesamiento clásico de gradientes llevan los puntos de cruce prácticos del flujo completo más allá de 10^20 parámetros de modelo y 10^19 segundos de cómputo. Solo la lectura eleva el tiempo de ejecución del resolvedor a r^5 log d, lo que elimina cualquier punto de cruce siempre que la dispersión de los pesos crezca más rápido que d^(1/5)."
+                "x": "Los materiales recién sintetizados en laboratorios autónomos son ‘muestras desconocidas’ cuya estructura atómica se ignora, por lo que solo se pueden obtener datos analíticos indirectos como espectros infrarrojos y Raman o imágenes de difracción. El modelo de AI del equipo genera varias estructuras moleculares candidatas con características vibracionales similares a partir del espectro Raman y luego las contrasta con imágenes de difracción o datos infrarrojos para hallar la estructura más probable."
               },
               {
                 "t": "p",
-                "x": "El estudio concluye que un aprendizaje automático cuántico práctico requiere representaciones de pérdida estructuradas y accesibles mediante oráculo, protocolos de lectura con menor sobrecarga que vayan más allá de la tomografía de estados y paralelización cuántica distribuida."
+                "x": "Entre unos 40 millones de moléculas candidatas, el rendimiento en identificación de estructuras alcanzó el 45%, más de 3 veces el 12% anterior, y la predicción de propiedades moleculares con las estructuras halladas llegó al 96%, una mejora de alrededor del 57% frente al 61% anterior. Se espera que se aplique en campos que sintetizan y evalúan repetidamente nuevos materiales, como fármacos, catalizadores y baterías."
               }
             ]
           }

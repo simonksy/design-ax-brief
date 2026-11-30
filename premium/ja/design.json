@@ -14397,6 +14397,158 @@
           "x": "Nano BananaやChatGPT Imagesのような画像モデルは今もグリッチを生み、フォントに基づく一貫性のないテキストを描き、本質的に平面的だ。説明用の図、編集可能なポスター、UIコンポーネント、ビジュアライゼーション、ゲームアセットには、コード駆動の画像のほうが有望に見える。写実表現は依然として専用の画像モデルの領域だ。Willisonはこれを「bitter lesson(苦い教訓)」の別の変種と呼ぶ。"
         }
       ]
+    },
+    "design/maxon-c4d-2027-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "b_26a6SvZKA"
+        },
+        {
+          "t": "p",
+          "x": "MaxonがCinema 4D 2027.1をリリースした。今回のアップデートで、Maxonの新しいクラウドベースのアセットレビュー兼generative-AIプラットフォームであるMaxon Plusにソフトウェア内からアクセスできる。Maxonはまた、サードパーティーのAIツールをパイプラインに組み込みたいスタジオ向けに、Cinema 4Dの新たなヘッドレスAgenticライセンスも投入した。macOSでは実験的機能Open in Spatial Previewがシーンを Apple Vision Proへ送る。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Maxon Reviewではウェブリンクでモデルを共有し、コメント、テキスト、手描きの注釈、ボイスメモを受け取れる。アップロードのたびに新しいバージョンとして保存される。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Model Generatorはテキストプロンプトや参照画像から3Dモデルを生成し、Texture Generatorは単一のポリゴンオブジェクトにテクスチャを付けてRedshift OpenPBRマテリアルを適用する。generative-AI機能はサードパーティーのプロバイダーが提供し、クレジットを消費する。Maxon Plusの料金は$10/monthから$60/monthだ。伝統的にAI-scepticalなMaxonのユーザー層のオンラインでの反応は、あまり好意的ではない。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Agenticライセンスは、Cinema 4D 2026.4で導入されたMCPサーバー経由のタスクを、別のコンピューター上のヘッドレスインスタンスに任せる。価格は個人向け$49/month、チーム向け$93.50/monthで、Cinema 4D本体は$109/monthまたは$839/yearである。"
+        }
+      ]
+    },
+    "design/meshy-agent-printable-toy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
+          "cap": "同社によると、Meshyのエージェントは印刷前に自転車に乗るペリカンのおもちゃを検証する。"
+        },
+        {
+          "t": "p",
+          "x": "Meshyは月曜日、短い説明文を可動部品付きの3Dモデルに変換し、印刷の準備まで行うAIエージェントをリリースしたと発表した。アプリはApple独自チップ搭載のMacs向けにオープンベータで提供されており、Windows版も予定されている。"
+        },
+        {
+          "t": "p",
+          "x": "多くのAI 3Dツールが生み出すのは、動かすことも分解することもできない一体の塊だ。Meshyのエージェントは物体の外観を生成した後、無料の3DモデリングソフトであるBlenderでコードを書き、歯車や関節をミリ単位で組み立てる。"
+        },
+        {
+          "t": "p",
+          "x": "次に、モデルをプリンター用の命令に変換するソフトであるユーザーのスライサーを操作する。プリンターとフィラメントを確認し、大きすぎる部品を分割し、色を合わせ、印刷設定を行う。プリンターに何かを送る前には、いったん止まって確認を求める。"
+        },
+        {
+          "t": "p",
+          "x": "どちらのプログラムもユーザーのコンピューター上で動き、ブラウザベースのツールでは制御できないため、エージェントもそこで動作する。Adobeも同様の路線を取り、外部のエージェントがユーザー自身のコンピューター上でPhotoshopファイルを編集できるようにする計画だ。Meshyはこの手法を「vibe creating」と呼ぶ。アプリを説明するだけで作るvibe codingにちなんだ名だ。"
+        },
+        {
+          "t": "p",
+          "x": "Meshy自身のデモでは、社員がペダルをこぐ脚付きで自転車に乗るペリカンを作るよう依頼した。エージェントは六枚のプリントプレートにわたる45個の部品と、11ステップの組み立てガイドを生成した。Meshyによると、ほとんどの部品は一度で組み合わさったという。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーには依然として3DプリンターとBlenderのインストールが必要だ。モデルの生成には有料のMeshyプランのクレジットを使い、エージェントはそれを消費する前に一時停止する。"
+        },
+        {
+          "t": "p",
+          "x": "Meshyは7月、$1.5B の評価額で$400M 近くを調達した。AIエージェントを3D分野に持ち込む動きはほかにもあり、Robloxのアシスタントは今やゲームの計画、構築、テストを自力でこなせる。"
+        }
+      ]
+    },
+    "design/aws-quick-agent-docs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
+          "cap": "カラフルな幾何学的キャラクターに囲まれたAWS Quickのテキストロゴ"
+        },
+        {
+          "t": "p",
+          "x": "AWSは、Quick Docs、Quick Sheets、Quick Slidesを発表する。人とエージェントがクラウド上で初稿から最終版まで共同作業できるよう設計された、AI-nativeなドキュメント、スプレッドシート、プレゼンテーションだ。エージェントはデータを最新に保ち、コメントを残したり返信したりし、変更履歴付きの編集を行える。Quickには専用のカーソルがあり、従業員はエージェントがどこで作業しているかを確認できる。Quick Sheetsは500以上の主要なスプレッドシート関数に対応する。"
+        },
+        {
+          "t": "p",
+          "x": "Quick Docsは12月から顧客向けにプレビュー提供される。Quick Docsを支える技術は、すでに毎月150,000人以上のAmazon社員が利用している。Quick SheetsとQuick Slidesは2027年1月にプレビュー提供される予定だ。"
+        },
+        {
+          "t": "video",
+          "yt": "-BF2-EIoPgI"
+        },
+        {
+          "t": "p",
+          "x": "本日プレビュー公開された新しい業界カタログは、自動車、金融サービス、法務、ライフサイエンス、石油・ガス、電力・公益事業、通信向けに特化したコネクター、エージェント、スキル、プラグインを提供する。"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
+          "cap": "AWS Quickの業界コネクターのロゴ。"
+        },
+        {
+          "t": "p",
+          "x": "2027年に向け、AWSとHPは、クラウドとデバイスで処理を分担するハイブリッドAIにより、一部のHP AI PCsでQuickを使えるようにする取り組みを進めている。QuickにはKiroとの連携、プロアクティブ機能、音声モードも加わる。"
+        }
+      ]
+    },
+    "design/hyperbaroque-ai-aesthetic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+          "cap": "（画像クレジット：@sute_aca_ via X）"
+        },
+        {
+          "t": "p",
+          "x": "荒涼としたAI slopの中から、意外な文化運動が生まれた。slopmaxxingのアートスタイル、Hyperbaroqueである。過剰な刺激に満ちたマキシマリズムを特徴とし、AI slopの台頭に対する冷笑的な反応としてソーシャルメディア上に現れた。"
+        },
+        {
+          "t": "p",
+          "x": "このトレンドはXで最初に現れ、脈絡のないイメージ、ネオン照明、漢字のレタリング、誇張されたデザインによって緩やかに定義される。端的に言えば、金ぴかの感覚過負荷だ。Instagramユーザーのantimemoria_____がこの言葉を生み出し、「バロック（Baroque）に似ているが、バロックとは違い、カトリック教会（Catholic Church）の最後の断末魔から生まれたものではない」と定義した。有名なアルバムカバーや著名人、映画を吐き気がするほどマキシマルなAI slopに変えたポップカルチャーのポスター制作によく使われる。"
+        },
+        {
+          "t": "p",
+          "x": "プロンプトひとつでAIがほぼ何でも作り出せる世界で、Hyperbaroqueは歯止めのない過剰さがもたらす不快感への反応だ。筆者のNatalie Fearは、これを芸術運動ではなく抗議、つまりslopコンテンツへの中指として見るべきだと主張する。そしてHyperbaroqueのような「運動」が、human-madeのアートがAIよりはるかに優れていることを証明するだけに終わることを期待している。"
+        }
+      ]
+    },
+    "design/design-select-primitive-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
+        },
+        {
+          "t": "p",
+          "x": "PRはネイティブの<select>を装飾し直してドロップダウンを追加するか、ボタンとdivの選択肢リスト、useStateのopenフラグを自前で組む。リポジトリにはすでにtrigger、listbox、typeahead、キーボード操作のパターンまで配線済みのSelectプリミティブがある。自作のlistboxは矢印キーで移動せず、aria-activedescendantも設定しない。"
+        },
+        {
+          "t": "p",
+          "x": "私は自作のドロップダウンを、軽量なselectではなく未完成のコンポーネントとして扱うようになった。チュートリアルの\"custom select\"の例は、ボタンとマップしたリスト、click-outsideリスナーでできている。モデルはcomponents/Selectを見つけなくてもそれを書けてしまう。"
+        },
+        {
+          "t": "p",
+          "x": "シンプルなSelectのルールはこうだ。新しい単一選択フィールドのドロップダウンには既存のSelectプリミティブを使う。デザインシステムのtriggerを装うためにネイティブのselectを装飾し直さない。機能ファイル内でbutton-and-divのlistboxを作らない。新しいサイズやmulti-selectは、storyを伴うプリミティブの変更とする。ユーザーがリストにない値を入力できるなら、それはSelectではなく既存のComboboxだ。"
+        },
+        {
+          "t": "p",
+          "x": "プロンプトに入れる内容はこうだ。「この単一選択フィールドには既存のSelectプリミティブを使うこと。ネイティブのselectを装飾し直さず、このファイルでdivのlistboxを作らないこと。キーボード移動とtrigger/listboxの関係はプリミティブに任せること。」既存のSelectの使用例を一つ貼り付ける。レビューでは、diffの中から生の<select>、プリミティブではないrole=\"listbox\"、自作メニューを囲むuseStateのopenフラグを探す。"
+        }
+      ]
     }
   }
 }

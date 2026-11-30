@@ -6223,6 +6223,114 @@
           "x": "骨減少症サブグループ(n=35,358)では、モデルの10年AUROCは0.779で、BMD併用FRAXの0.659を上回り、この優位性は骨折の種類やBMDカテゴリーを問わず一貫していた。ただし全参加者が骨密度検査に紹介された患者であるため、絶対リスクや症例発見の推定には、選別されていない通常の胸部撮影集団での前向き評価が必要だ。"
         }
       ]
+    },
+    "medicine/ge-sonic-dl-2d-fda": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+        },
+        {
+          "t": "p",
+          "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+        }
+      ]
+    },
+    "medicine/mhra-trial-protocol-checker": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "治験依頼者とその代理人は、このAI-poweredのツールを使い、提出前に計画書の草案を点検して、追加情報要求（Requests for Further Information、RFIs）につながりかねない問題を確認できる。"
+        },
+        {
+          "t": "p",
+          "x": "このツールは、よくある四つの臨床領域でRFIsの原因となりうる点を確認する。臨床上の緊急時の盲検解除、適格基準、避妊に関する要件、そして有害事象と重篤な有害事象の記録・報告である。"
+        },
+        {
+          "t": "p",
+          "x": "Clinical Trial Protocol Checkerは現在、管理された段階的展開の一環として、限られた数の組織と個人のみが利用できる。計画書、プロンプト、モデル出力は30日後に削除され、データはUKで保存・処理され、提出された計画書がAIモデルの学習に使われることはない。"
+        }
+      ]
+    },
+    "medicine/parp-ovarian-histopath-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+          "cap": "Fig. 1: 病理スライド画像からがんの進行または死亡のリスクを予測するグラフニューラルネットワーク手法の概要。"
+        },
+        {
+          "t": "p",
+          "x": "PARP阻害薬（PARPi）は高異型度漿液性卵管・卵巣がん（HGSOC）の治療を一変させたが、現在の予測バイオマーカーは精度、拡張性、入手しやすさに欠ける。本研究では、通常のヘマトキシリン・エオジン（H&E）染色スライドからPARPiへの反応を直接推定するAIフレームワークを提示する。"
+        },
+        {
+          "t": "p",
+          "x": "白金製剤–タキサン系化学療法への反応を代替エンドポイントとし、白金製剤–タキサン系で治療された患者519人で学習させ、計3,905人からなる二つの独立コホートで検証した。モデルは全生存期間に基づいて患者をリスク群に層別化した。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+          "cap": "Fig. 3: PARPiコホートにおけるAI予測（AI-predicted）リスク群別のKaplan Meier曲線。"
+        },
+        {
+          "t": "p",
+          "x": "一次治療でniraparibを投与されたBRCA-wildtype患者118人の独立コホートに適用すると、モデルのリスク予測は臨床的共変量とは独立して無増悪生存期間および全生存期間と関連していた。"
+        }
+      ]
+    },
+    "medicine/deephealth-prostate-mri-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+          "cap": "前立腺領域を赤く強調したX-ray骨盤画像"
+        },
+        {
+          "t": "p",
+          "x": "AI支援で読影した前立腺MRIは、がん検出を16%近く改善し、患者属性、撮像装置、放射線科医の経験レベルの違いを超えて病変描出のばらつきを減らした。RadNetと子会社DeepHealthのチームが11月30日にRSNA年次総会で発表した研究による。"
+        },
+        {
+          "t": "p",
+          "x": "盲検・完全交差型の多読影者研究で、対象は前立腺MRI検査247件。専門医資格を持つ十二人の放射線科医が、全検査をAIあり・なしの両方で読影した。平均AUC-LROCは0.626から0.724に上昇し、読影者12人全員が4.6%から33.6%の幅で向上した。"
+        },
+        {
+          "t": "p",
+          "x": "読影者間のセグメンテーション一致度は、DSC中央値0.465から1.000へと115%急上昇した。筆頭著者のJohn Melnick, MDは「おそらく見落としていたであろう病変の約八つに一つをAIが助けてくれる」と語った。後ろ向きの読影者研究であり、実臨床での検証が必要だと結論づけている。"
+        }
+      ]
+    },
+    "medicine/medicine-kmle-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/547046",
+          "cap": "保健福祉部の鄭銀敬長官。写真=保健福祉部"
+        },
+        {
+          "t": "p",
+          "x": "人工知能（AI）を使った試験不正をめぐる論争が、医師国家試験にまで広がっている。政府は電波探知機やガウン型の全身ついたてなどを導入し、保健医療人国家試験の管理強化に乗り出した。保健福祉部の鄭銀敬長官は28日、ソウルの龍山鉄道高校で行われた第54回歯科技工士国家試験の会場を訪れ、スマート機器による不正防止対策の実施状況を点検した。"
+        },
+        {
+          "t": "p",
+          "x": "医師国試の保健医薬関係法規科目の満点者が4年前の20人から最近137人に増えたとの報道とともに、一部の学生がAIを使って不正をした可能性が指摘されている。国試院は満点者数の増加は認めつつも、試験の難易度や受験者数などさまざまな要因を考慮すべきだとして、AIを使った不正を疑うのは難しいとの立場を示した。"
+        },
+        {
+          "t": "p",
+          "x": "保健福祉部は28日に実施された1・2級救急救命士、歯科技工士、義肢装具士など4種の国家試験から強化策を適用した。全国9つの市・道、23の試験場で約4000人が受験した。主な対策は電子機器の完全回収、電波探知機の配置・運用、受験者への無作為の電話確認、ガウン型全身ついたての試験導入である。背景には最近の主要国家試験でスマートグラスや超小型カメラなどの先端機器を使った不正が摘発されたことがあり、医師国試でのAI不正の摘発事例は別途示さなかった。"
+        },
+        {
+          "t": "p",
+          "x": "鄭長官は来年初めの医師・韓医師・看護師など主要国家試験を前に、「試験結果を精密に分析して不正が疑われる事例を徹底的に調査し、摘発時には厳正に処理するなど、事後管理体制を隙なく稼働させてほしい」と求めた。"
+        }
+      ]
     }
   }
 }

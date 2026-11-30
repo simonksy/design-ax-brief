@@ -14039,6 +14039,142 @@
           "x": "The Protectorは$120で予約注文でき、U.S.(米国)居住者には12月18日までの配送が約束されている。購入は注文ごとに五台までに制限される。"
         }
       ]
+    },
+    "gadgets/tensor-g6-gemini-nano-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "テックアナリストのMax Weinbachが合成テストではなくGoogle AI Edge Galleryアプリで行った実使用ベンチマークで、GoogleのPixel 11 Pro XLとXiaomiの18 Pro Maxの間に、オンデバイスAI性能の大きな差が浮かび上がった。PixelはTPU上で\"Gemini Nano 4 Fast\"（Gemma 4 E2B）と\"Gemini Nano 4 Full\"（Gemma 4 E4B）の両方を使えるが、XiaomiはSnapdragon 8 Elite Extreme Gen 6のNPU上で\"Fast\"版に限られる。"
+        },
+        {
+          "t": "p",
+          "x": "両機はAICoreアプリで出力上限8,000トークンと同一に設定し、同じプロンプトを与えた。Tensor G6（TPU）は毎秒69.8トークン（1,047トークン）を生成し、入力は毎秒63.7トークン、最初のトークンまで47 ms、合計15,086 msだった。Snapdragon 8 Elite Extreme Gen 6（NPU）は毎秒50.7トークン（921トークン）、入力35.6、179 ms、19,226 msにとどまった。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Nadeem Sarwar / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "追加テストでは、AppleのA20 Proが~145 tok/sで首位に立ち、Tensor G6が~80 tok/s、Snapdragon 8 Elite Extreme Gen 6が~48 tok/s、MediaTek Dimensity 9600 Proが~23 tok/sと続いた。"
+        }
+      ]
+    },
+    "gadgets/motorola-qira-21-phones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+          "cap": "motorola signature 27、motorola razr fold"
+        },
+        {
+          "t": "p",
+          "x": "Motorolaは九月、Android 17とともにQiraをより多くのスマートフォンに展開すると発表していた。今回、ブラジルのニュースルームへの投稿で、デバイス横断型AIアシスタントQiraに対応する21機種のリストを公開した。2024年に発売された機種もいくつか含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "リストに含まれるのは、Motorola SignatureとSignature 27、Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro、50 Ultra、そしてRazr 70、70 Ultra、60、60 Ultra、50、50 Ultra、Razr Foldだ。Moto Gシリーズは入っていないが、他の市場では対象機種が多少異なる可能性がある。"
+        },
+        {
+          "t": "p",
+          "x": "MotorolaとLenovoがCES 2026で発表したQiraは、MotorolaとLenovoのデバイス間で作業の続きを引き継げるほか、会話の録音・文字起こし・要約・翻訳、画像や壁紙の生成、見逃した通知の要約ができる。Android 17へのアップグレード後にQiraを紹介する通知が届き、配信は段階的に進む。"
+        }
+      ]
+    },
+    "gadgets/meta-glasses-dutch-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Reutersによると、オランダの消費者団体とデジタル権利団体が、MetaのAI-powered Ray-Ban眼鏡のオランダ国内での販売差し止めを裁判所に求めた。他人に気づかれずに撮影でき、欧州のプライバシー法に違反するとの主張である。"
+        },
+        {
+          "t": "p",
+          "x": "ConsumentenbondとOfflimitsは、Metaに対し無断撮影の防止、撮影映像のAIモデル学習への利用停止、懸念が解消されるまでの販売停止を求めている。被告ごとに1日€100,000、上限€100 millionの制裁金も請求した。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+          "cap": "Andy Boxall / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Offlimitsの弁護士は更衣室、病院、プール、ホテルの客室、遊び場を例に挙げた。Metaは録画表示ランプが周囲に知らせると説明し、欧州の法に反して欧州の映像を処理したりAIモデルの学習に使ったりしていないと否定した。EssilorLuxotticaは販売禁止を過剰だとした。"
+        },
+        {
+          "t": "p",
+          "x": "ドイツの消費者連盟もMetaとRay-Banに対する法的措置を表明している。オランダの裁判所は十二月中旬（mid-December）に判断を示す見通しで、それまで眼鏡の販売は続く。"
+        }
+      ]
+    },
+    "gadgets/openai-apple-countersuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+          "cap": "OpenAI vs Apple"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIは金曜日、Appleを相手取って反訴を起こし、営業秘密の窃取を訴えた。OpenAIによると、Apple出身の\"Employee X\"はOpenAIに採用された後、半年で退職してAppleに戻り、その際に未発表のOpenAI製品少なくとも一つのデバイス設計や製造結果を含む機密ファイルを個人アカウントに送ったとされる。OpenAIは、彼がAppleの要請でApple幹部に自社のハードウェア計画を説明したと主張している。"
+        },
+        {
+          "t": "p",
+          "x": "Appleは\"impede OpenAI's independent access to critical manufacturing services and talent\"ため、サプライヤーにOpenAI向けの作業を制限するよう圧力をかけたとされる。あるメーカーはOpenAIの作業継続を断り、別のメーカーはAppleの反対を受けてOpenAIの作業を陽極酸化工程の夜間シフトに移した。"
+        },
+        {
+          "t": "p",
+          "x": "先に提訴したのはAppleで、七月に社員のChang LiuとTang Tanが新たなAIハードウェア開発のために営業秘密を盗んだとしてOpenAIを訴えていた。OpenAIは、営業秘密の不正使用、サプライヤー契約への不法な干渉、雇用制限の不法な執行について救済を求めている。"
+        }
+      ]
+    },
+    "gadgets/lenovo-lecoo-ai-display": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+          "cap": "96Whのバッテリーにより、24.5インチのFHD画面で約四〜五時間の動画再生ができる。"
+        },
+        {
+          "t": "p",
+          "x": "Lenovoは中国でLecoo AI Portable Smart Displayを発売した。内蔵バッテリーで動く24.5インチの画面で、ノートパソコンやデスクトップにつないで外部モニターとしても使える。希望小売価格はCNY 1,799（約$269）で、早期購入者はCNY 1,599（約$239）で入手できる。"
+        },
+        {
+          "t": "p",
+          "x": "パネルは解像度1920 x 1080、リフレッシュレート75HzのVAパネルで、ピーク輝度は350 nits、sRGB色域の92%をカバーする。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lenovoは96Whのバッテリーを搭載し、動画の連続再生時間を四〜五時間としている。重さは4.8kgである。10Wスピーカー二基が独立した低音用振動板と組み合わさり、合計20Wのステレオ音声を出す。"
+        },
+        {
+          "t": "p",
+          "x": "画面はLenovoのAIOS 3.0のカスタム版で動き、機能を七つのスマートシナリオにまとめている。デジタルアバターアシスタントとの基本的な対話、音声・映像エンターテインメント、機器の操作、未就学児向け教育、AIによる創作などである。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+          "cap": "音声・方言検索はAIOS 3.0上で動き、HDMIポートでノートパソコンのセカンドスクリーンとしても使える。"
+        },
+        {
+          "t": "p",
+          "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
+        }
+      ]
     }
   }
 }

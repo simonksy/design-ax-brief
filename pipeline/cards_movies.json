@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "movies",
   "cards": [
     {
-      "id": "gods-gifts-oscar-vfx-entry",
+      "id": "mckellen-deepfake-open-letter",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 영화, 이번엔\nVFX 부문 도전",
-      "body": "애니 명단에서 빠진 AI 영화가 VFX 포함 General Entry에도 출품했다.",
-      "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
+      "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
+      "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
+      "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
       "tool": "Movies",
-      "source": "Screen Daily",
-      "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,385 +19,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-            "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
+            "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+            "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
           },
           {
             "t": "p",
-            "x": "Academy가 장편 애니메이션 부문 자격 미달로 판정하자, YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가 입장을 밝혔다."
+            "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부를 향해 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy 앞으로 낸 공개서한에 서명했다. TV와 영화 속 디지털 복제물은 여전히 큰 뉴스거리다."
           },
           {
             "t": "p",
-            "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정상 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
+            "x": "Equity가 제작사 단체 Pact와 새로 맺은 협약의 중심에는 AI가 있다. 디지털 복제물을 만들고 쓰는 일에 대한 보호는 네 갈래 AI 조항 중 하나로 들어갔지만, Equity는 “디지털 복제물 삭제”를 보장하는 계약 조항까지는 얻어내지 못했다. 영국 배우들은 지난해 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
           },
           {
             "t": "p",
-            "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 잡아 두었다. 시상식 자격용 상영은 12월 4일부터다."
+            "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 이어 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”며 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 예로 들었다."
           },
           {
             "t": "p",
-            "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
-          },
-          {
-            "t": "p",
-            "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
-          },
-          {
-            "t": "p",
-            "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
+            "x": "서명자 명단에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson과 Equity 사무총장 Paul W Fleming도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI film 'Gods Don't Give Gifts'\nnow tries the VFX route",
-          "body": "Left off the animated list, the AI-rendered film was also submitted through Oscars General Entry, which covers VFX.",
-          "mini_headline": "AI film tries\nthe Oscar VFX route",
+          "headline": "McKellen, Winslet urge UK\nto curb AI deepfakes",
+          "body": "Ian McKellen, Kate Winslet and other UK actors urged the government to end malicious AI deepfakes.",
+          "mini_headline": "UK actors target AI deepfakes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "‘Gods Don’t Give Gifts’ (Source: AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "L to R: Ian McKellen, Kate Winslet, Brian Cox"
               },
               {
                 "t": "p",
-                "x": "The producer of AI-rendered sci-fi animation Gods Don’t Give Gifts, directed by YouTuber Gossip Goblin aka Zack London, has responded after the Academy deemed the film ineligible for its animated feature category."
+                "x": "Huge stars like Ian McKellen, Kate Winslet and Brian Cox have pressed the UK government to introduce “personality rights” and end AI firms’ “industrial-scale theft of artistic works.” The trio signed an open letter to Culture Secretary Lisa Nandy alongside the likes of Olivia Colman, Judi Dench and Naomie Harris as the issue of digital replicas in TV and film remains in the headlines."
               },
               {
                 "t": "p",
-                "x": "Gods Don’t Give Gifts was not among the Academy’s list of 38 eligible animated features this week. The Academy’s definition of an animated film under the 99th Awards rules state that “characters or objects are given the illusion of life by having movement created for them, by any human means”."
+                "x": "Equity’s new deal with producer trade body Pact makes AI a cornerstone. Protections for creation and use of digital replicas is one of four AI prongs, although Equity failed to negotiate contractual protections for “digital replica deletion.” Last year, British actors voted overwhelmingly to refuse digital scans on set."
               },
               {
                 "t": "p",
-                "x": "Edward Saatchi of Fable Studios and London have planned a January 22, 2027, US release with an awards-qualifying run starting on December 4."
+                "x": "The letter calls on the government “to urgently introduce ‘personality rights’ to combat unauthorised and malicious artificial intelligence-generated digital replicas.” It says “lifelike digital replicas can be generated by anyone and made to do anything. Currently, there are no protections in place,” pointing to replicas undermining performers’ livelihoods, abusive sexualised videos of women and ‘deepfakes’ of politicians."
               },
               {
                 "t": "p",
-                "x": "“It’s up to the Academy where AI fits – that’s a debate that will last way beyond Gods Don’t Give Gifts – but we respect their decisions and we’re excited for people to be able to watch the film and be moved emotionally in the cinema,” Saatchi said. “An audience coming together in the cinema, being moved by a film made by skilled artists – that’s the most important thing.”"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi added, “We’ve submitted for the Oscar’s General Entry as well as for Animation. General Entry includes VFX so it will be up to the Academy both this year and beyond to decide if AI movies fit in animation, in VFX, as their own category – it’s going to be a great debate in the years to come.”"
-              },
-              {
-                "t": "p",
-                "x": "AGC International screened the feature for AFM buyers and fans of the director’s work last month. London said, “AI was a tool to help us tell our story at scale, while still being able to maintain our core artistic vision without having to compromise or answer to other parties.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI 영화, 이번엔\nVFX 부문 도전",
-          "body": "애니 명단에서 빠진 AI 영화가 VFX 포함 General Entry에도 출품했다.",
-          "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
-              },
-              {
-                "t": "p",
-                "x": "Academy가 장편 애니메이션 부문 자격 미달로 판정하자, YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가 입장을 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정상 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
-              },
-              {
-                "t": "p",
-                "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 잡아 두었다. 시상식 자격용 상영은 12월 4일부터다."
-              },
-              {
-                "t": "p",
-                "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
-              },
-              {
-                "t": "p",
-                "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
+                "x": "Signatories include Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson and Equity general secretary Paul W Fleming."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI映画、今度は\nVFX部門に挑む",
-          "body": "アニメ部門の候補から漏れたAI映画が、VFXを含むGeneral Entryにも応募した。",
-          "mini_headline": "AI映画、オスカーのVFX部門へ",
+          "headline": "McKellenらUK俳優\nAIディープフェイク規制要求",
+          "body": "Ian McKellenとKate WinsletらがAIディープフェイク根絶を求めた。",
+          "mini_headline": "UK俳優、AIディープフェイクに対抗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "『Gods Don’t Give Gifts』(出典:AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "左から Ian McKellen、Kate Winslet、Brian Cox"
               },
               {
                 "t": "p",
-                "x": "YouTuberのGossip Goblin(別名Zack London)が監督したAI-renderedのSFアニメーション『Gods Don’t Give Gifts』のプロデューサーが、Academyが本作を長編アニメーション部門の対象外と判断したことを受けて反応を示した。"
+                "x": "Ian McKellen、Kate Winslet、Brian Coxといった大物俳優が、UK政府に対し「パーソナリティ権」の導入と、AI企業による「芸術作品の産業規模の窃盗」をやめさせるよう迫った。三人はOlivia Colman、Judi Dench、Naomie Harrisらとともに、Lisa Nandy文化相宛ての公開書簡に署名した。TVや映画におけるデジタルレプリカの問題は、引き続き大きく報じられている。"
               },
               {
                 "t": "p",
-                "x": "『Gods Don’t Give Gifts』は、今週Academyが発表した対象長編アニメーション38本のリストに入らなかった。第99回の規定におけるAcademyのアニメーション映画の定義は、「人間によるあらゆる手段で動きを作り出すことで、キャラクターや物体に生命の幻影が与えられる」ものである。"
+                "x": "Equityが制作会社の業界団体Pactと結んだ新協定は、AIを柱に据えている。デジタルレプリカの作成と使用に関する保護は、AIに関する四つの柱の一つだ。ただしEquityは「デジタルレプリカの削除」に関する契約上の保護は勝ち取れなかった。昨年、英国の俳優たちは撮影現場でのデジタルスキャン拒否を圧倒的多数で可決している。"
               },
               {
                 "t": "p",
-                "x": "Fable StudiosのEdward SaatchiとLondonは、2027年1月22日のUS公開を予定しており、賞の資格を得るための上映を12月4日から始める。"
+                "x": "書簡は政府に対し「無許可で悪意ある人工知能生成のデジタルレプリカに対抗するため、『パーソナリティ権』を早急に導入する」よう求めている。「本物そっくりのデジタルレプリカは誰でも作れ、何でもさせることができる。現時点で保護策は何もない」とし、俳優の生計を脅かすレプリカ、女性を性的に貶める悪質な動画、政治家の「ディープフェイク」を例に挙げた。"
               },
               {
                 "t": "p",
-                "x": "「AIがどこに位置づけられるかはAcademyが決めることだ。それは『Gods Don’t Give Gifts』をはるかに超えて続く議論になる。だが私たちはその決定を尊重しているし、人々が映画館でこの作品を観て心を動かされることを楽しみにしている」とSaatchiは語った。「熟練したアーティストが作った映画に、映画館に集まった観客が心を動かされる。それが何より大切だ」"
-              },
-              {
-                "t": "p",
-                "x": "Saatchiはさらに「AnimationだけでなくOscar’s General Entryにも応募した。General EntryにはVFXが含まれるので、AI映画がアニメーションに入るのか、VFXに入るのか、独自の部門になるのかは、今年もその先もAcademyが決めることになる。今後何年にもわたる大きな議論になるだろう」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "AGC Internationalは先月、AFMのバイヤーと監督のファンに向けて本作を上映した。Londonは「AIは私たちの物語を大きなスケールで語るための道具であり、それでいて妥協したり他者の意向に従ったりすることなく、核となる芸術的ビジョンを保つことができた」と述べた。"
+                "x": "署名者にはCate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson、Equity書記長のPaul W Flemingらが名を連ねる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI电影改走\n奥斯卡VFX路线",
-          "body": "这部AI影片落选动画名单后，也通过涵盖VFX的奥斯卡General Entry提交参评。",
-          "mini_headline": "AI电影试水奥斯卡VFX路线",
+          "headline": "McKellen等UK演员\n吁政府遏制AI深度伪造",
+          "body": "Ian McKellen、Kate Winslet等UK演员敦促政府终结恶意AI深度伪造。",
+          "mini_headline": "UK演员剑指AI深度伪造",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "左起：Ian McKellen、Kate Winslet、Brian Cox"
               },
               {
                 "t": "p",
-                "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
+                "x": "Ian McKellen、Kate Winslet、Brian Cox等大牌明星敦促UK政府引入“人格权”，并终止AI公司“对艺术作品的工业规模盗窃”。三人与Olivia Colman、Judi Dench、Naomie Harris等人一道，在致文化大臣Lisa Nandy的公开信上签名。TV和电影中的数字复制人问题仍是舆论焦点。"
               },
               {
                 "t": "p",
-                "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
+                "x": "Equity与制片行业组织Pact达成的新协议把AI作为核心内容。数字复制人的创建与使用保护是AI相关四项条款之一，不过Equity未能争取到针对“数字复制人删除”的合同保护。去年，英国演员以压倒性多数投票拒绝在片场接受数字扫描。"
               },
               {
                 "t": "p",
-                "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
+                "x": "公开信呼吁政府“紧急引入‘人格权’，以打击未经授权、恶意的人工智能生成数字复制人”。信中写道：“任何人都能生成逼真的数字复制人，并让它做任何事。目前没有任何保护措施。”信中列举了损害表演者生计的复制人、针对女性的性侮辱视频以及政客的‘深度伪造’。"
               },
               {
                 "t": "p",
-                "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
-              },
-              {
-                "t": "p",
-                "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
+                "x": "签名者还包括Cate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson以及Equity总书记Paul W Fleming。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Filme AI 'Gods Don't Give Gifts'\nprueba ahora la vía de los VFX",
-          "body": "Fuera de la lista de animación, el filme AI-rendered también se presentó a la Oscars General Entry, que abarca VFX.",
-          "mini_headline": "Un filme AI busca la vía VFX del Oscar",
+          "headline": "McKellen y Winslet piden frenar\nlos deepfakes de AI en UK",
+          "body": "Ian McKellen, Kate Winslet y otros actores de UK pidieron al Gobierno acabar con los deepfakes maliciosos de AI.",
+          "mini_headline": "Actores de UK contra los deepfakes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "‘Gods Don’t Give Gifts’ (Fuente: AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "De izquierda a derecha: Ian McKellen, Kate Winslet, Brian Cox"
               },
               {
                 "t": "p",
-                "x": "El productor de Gods Don’t Give Gifts, animación de ciencia ficción AI-rendered dirigida por el YouTuber Gossip Goblin, alias Zack London, respondió después de que la Academy declarara la película no elegible para su categoría de largometraje de animación."
+                "x": "Grandes estrellas como Ian McKellen, Kate Winslet y Brian Cox han presionado al Gobierno de UK para que introduzca “derechos de la personalidad” y ponga fin al “robo a escala industrial de obras artísticas” por parte de las empresas de AI. Los tres firmaron una carta abierta a la ministra de Cultura, Lisa Nandy, junto a figuras como Olivia Colman, Judi Dench y Naomie Harris, mientras el tema de las réplicas digitales en TV y cine sigue en los titulares."
               },
               {
                 "t": "p",
-                "x": "Gods Don’t Give Gifts no figuró esta semana en la lista de la Academy de 38 largometrajes de animación elegibles. La definición de película animada de la Academy según las reglas de la 99.ª edición de los premios establece que “a los personajes u objetos se les da la ilusión de vida al crearles movimiento, por cualquier medio humano”."
+                "x": "El nuevo acuerdo de Equity con la patronal de productores Pact convierte la AI en un pilar. La protección en la creación y el uso de réplicas digitales es uno de los cuatro ejes sobre AI, aunque Equity no logró negociar protecciones contractuales para la “eliminación de réplicas digitales”. El año pasado, los actores británicos votaron de forma abrumadora rechazar los escaneos digitales en el rodaje."
               },
               {
                 "t": "p",
-                "x": "Edward Saatchi, de Fable Studios, y London han previsto un estreno en US el 22 de enero de 2027, con un pase de calificación para premios a partir del 4 de diciembre."
+                "x": "La carta pide al Gobierno “introducir con urgencia ‘derechos de la personalidad’ para combatir las réplicas digitales no autorizadas y maliciosas generadas por inteligencia artificial”. Afirma que “cualquiera puede generar réplicas digitales realistas y hacer que hagan cualquier cosa. Actualmente no existe ninguna protección”, y señala réplicas que socavan el sustento de los intérpretes, videos sexualizados abusivos de mujeres y ‘deepfakes’ de políticos."
               },
               {
                 "t": "p",
-                "x": "“Corresponde a la Academy decidir dónde encaja la AI —es un debate que irá mucho más allá de Gods Don’t Give Gifts—, pero respetamos sus decisiones y nos ilusiona que la gente pueda ver la película y emocionarse en el cine”, dijo Saatchi. “Un público reunido en el cine, conmovido por una película hecha por artistas cualificados: eso es lo más importante”."
+                "x": "Entre los firmantes figuran Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson y el secretario general de Equity, Paul W Fleming."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
+          "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
+          "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
               },
               {
                 "t": "p",
-                "x": "Saatchi añadió: “Hemos presentado la película a la Oscar’s General Entry y también a Animation. General Entry incluye VFX, así que corresponderá a la Academy, este año y en adelante, decidir si las películas de AI encajan en animación, en VFX o en una categoría propia; será un gran debate en los próximos años”."
+                "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부를 향해 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy 앞으로 낸 공개서한에 서명했다. TV와 영화 속 디지털 복제물은 여전히 큰 뉴스거리다."
               },
               {
                 "t": "p",
-                "x": "AGC International proyectó el largometraje el mes pasado para compradores del AFM y seguidores del trabajo del director. London dijo: “La AI fue una herramienta que nos ayudó a contar nuestra historia a gran escala, sin dejar de mantener nuestra visión artística esencial y sin tener que hacer concesiones ni rendir cuentas a terceros”."
+                "x": "Equity가 제작사 단체 Pact와 새로 맺은 협약의 중심에는 AI가 있다. 디지털 복제물을 만들고 쓰는 일에 대한 보호는 네 갈래 AI 조항 중 하나로 들어갔지만, Equity는 “디지털 복제물 삭제”를 보장하는 계약 조항까지는 얻어내지 못했다. 영국 배우들은 지난해 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
+              },
+              {
+                "t": "p",
+                "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 이어 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”며 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 예로 들었다."
+              },
+              {
+                "t": "p",
+                "x": "서명자 명단에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson과 Equity 사무총장 Paul W Fleming도 있다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 영화, 이번엔\nVFX 부문 도전",
-          "body": "애니 명단서 빠진 AI 영화가 VFX 포함 General Entry로도 출품했다.",
-          "mini_headline": "AI 영화, 오스카 VFX 부문 도전",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
-              },
-              {
-                "t": "p",
-                "x": "YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가, Academy가 이 작품을 장편 애니메이션 부문 자격 미달로 판정한 데 대해 입장을 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정에 따르면 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
-              },
-              {
-                "t": "p",
-                "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 계획하고 있으며, 시상식 자격을 얻기 위한 상영은 12월 4일부터 시작한다."
-              },
-              {
-                "t": "p",
-                "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
-              },
-              {
-                "t": "p",
-                "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들을 대상으로 이 작품을 상영했다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "AI映画、今度は\nVFX部門に挑む",
-          "body": "アニメ部門の候補から漏れたAI映画が、VFXを含むGeneral Entryにも応募した。",
-          "mini_headline": "AI映画、オスカーのVFX部門へ",
+          "headline": "McKellenらUK俳優\nAIディープフェイク規制要求",
+          "body": "Ian McKellenとKate WinsletらがAIディープフェイク根絶を求めた。",
+          "mini_headline": "UK俳優、AIディープフェイクに対抗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "『Gods Don’t Give Gifts』(出典:AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "左から Ian McKellen、Kate Winslet、Brian Cox"
               },
               {
                 "t": "p",
-                "x": "YouTuberのGossip Goblin(別名Zack London)が監督したAI-renderedのSFアニメーション『Gods Don’t Give Gifts』のプロデューサーが、Academyが本作を長編アニメーション部門の対象外と判断したことを受けて反応を示した。"
+                "x": "Ian McKellen、Kate Winslet、Brian Coxといった大物俳優が、UK政府に対し「パーソナリティ権」の導入と、AI企業による「芸術作品の産業規模の窃盗」をやめさせるよう迫った。三人はOlivia Colman、Judi Dench、Naomie Harrisらとともに、Lisa Nandy文化相宛ての公開書簡に署名した。TVや映画におけるデジタルレプリカの問題は、引き続き大きく報じられている。"
               },
               {
                 "t": "p",
-                "x": "『Gods Don’t Give Gifts』は、今週Academyが発表した対象長編アニメーション38本のリストに入らなかった。第99回の規定におけるAcademyのアニメーション映画の定義は、「人間によるあらゆる手段で動きを作り出すことで、キャラクターや物体に生命の幻影が与えられる」ものである。"
+                "x": "Equityが制作会社の業界団体Pactと結んだ新協定は、AIを柱に据えている。デジタルレプリカの作成と使用に関する保護は、AIに関する四つの柱の一つだ。ただしEquityは「デジタルレプリカの削除」に関する契約上の保護は勝ち取れなかった。昨年、英国の俳優たちは撮影現場でのデジタルスキャン拒否を圧倒的多数で可決している。"
               },
               {
                 "t": "p",
-                "x": "Fable StudiosのEdward SaatchiとLondonは、2027年1月22日のUS公開を予定しており、賞の資格を得るための上映を12月4日から始める。"
+                "x": "書簡は政府に対し「無許可で悪意ある人工知能生成のデジタルレプリカに対抗するため、『パーソナリティ権』を早急に導入する」よう求めている。「本物そっくりのデジタルレプリカは誰でも作れ、何でもさせることができる。現時点で保護策は何もない」とし、俳優の生計を脅かすレプリカ、女性を性的に貶める悪質な動画、政治家の「ディープフェイク」を例に挙げた。"
               },
               {
                 "t": "p",
-                "x": "「AIがどこに位置づけられるかはAcademyが決めることだ。それは『Gods Don’t Give Gifts』をはるかに超えて続く議論になる。だが私たちはその決定を尊重しているし、人々が映画館でこの作品を観て心を動かされることを楽しみにしている」とSaatchiは語った。「熟練したアーティストが作った映画に、映画館に集まった観客が心を動かされる。それが何より大切だ」"
-              },
-              {
-                "t": "p",
-                "x": "Saatchiはさらに「AnimationだけでなくOscar’s General Entryにも応募した。General EntryにはVFXが含まれるので、AI映画がアニメーションに入るのか、VFXに入るのか、独自の部門になるのかは、今年もその先もAcademyが決めることになる。今後何年にもわたる大きな議論になるだろう」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "AGC Internationalは先月、AFMのバイヤーと監督のファンに向けて本作を上映した。Londonは「AIは私たちの物語を大きなスケールで語るための道具であり、それでいて妥協したり他者の意向に従ったりすることなく、核となる芸術的ビジョンを保つことができた」と述べた。"
+                "x": "署名者にはCate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson、Equity書記長のPaul W Flemingらが名を連ねる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI电影改走\n奥斯卡VFX路线",
-          "body": "这部AI影片落选动画名单后，也通过涵盖VFX的奥斯卡General Entry提交参评。",
-          "mini_headline": "AI电影试水奥斯卡VFX路线",
+          "headline": "McKellen等UK演员\n吁政府遏制AI深度伪造",
+          "body": "Ian McKellen、Kate Winslet等UK演员敦促政府终结恶意AI深度伪造。",
+          "mini_headline": "UK演员剑指AI深度伪造",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "左起：Ian McKellen、Kate Winslet、Brian Cox"
               },
               {
                 "t": "p",
-                "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
+                "x": "Ian McKellen、Kate Winslet、Brian Cox等大牌明星敦促UK政府引入“人格权”，并终止AI公司“对艺术作品的工业规模盗窃”。三人与Olivia Colman、Judi Dench、Naomie Harris等人一道，在致文化大臣Lisa Nandy的公开信上签名。TV和电影中的数字复制人问题仍是舆论焦点。"
               },
               {
                 "t": "p",
-                "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
+                "x": "Equity与制片行业组织Pact达成的新协议把AI作为核心内容。数字复制人的创建与使用保护是AI相关四项条款之一，不过Equity未能争取到针对“数字复制人删除”的合同保护。去年，英国演员以压倒性多数投票拒绝在片场接受数字扫描。"
               },
               {
                 "t": "p",
-                "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
+                "x": "公开信呼吁政府“紧急引入‘人格权’，以打击未经授权、恶意的人工智能生成数字复制人”。信中写道：“任何人都能生成逼真的数字复制人，并让它做任何事。目前没有任何保护措施。”信中列举了损害表演者生计的复制人、针对女性的性侮辱视频以及政客的‘深度伪造’。"
               },
               {
                 "t": "p",
-                "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
-              },
-              {
-                "t": "p",
-                "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
+                "x": "签名者还包括Cate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson以及Equity总书记Paul W Fleming。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Filme AI 'Gods Don't Give Gifts'\nprueba ahora la vía de los VFX",
-          "body": "Fuera de la lista de animación, el filme AI-rendered también se presentó a la Oscars General Entry, que abarca VFX.",
-          "mini_headline": "Un filme AI busca la vía VFX del Oscar",
+          "headline": "McKellen y Winslet piden frenar\nlos deepfakes de AI en UK",
+          "body": "Ian McKellen, Kate Winslet y otros actores de UK pidieron al Gobierno acabar con los deepfakes maliciosos de AI.",
+          "mini_headline": "Actores de UK contra los deepfakes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-                "cap": "‘Gods Don’t Give Gifts’ (Fuente: AGC)"
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "De izquierda a derecha: Ian McKellen, Kate Winslet, Brian Cox"
               },
               {
                 "t": "p",
-                "x": "El productor de Gods Don’t Give Gifts, animación de ciencia ficción AI-rendered dirigida por el YouTuber Gossip Goblin, alias Zack London, respondió después de que la Academy declarara la película no elegible para su categoría de largometraje de animación."
+                "x": "Grandes estrellas como Ian McKellen, Kate Winslet y Brian Cox han presionado al Gobierno de UK para que introduzca “derechos de la personalidad” y ponga fin al “robo a escala industrial de obras artísticas” por parte de las empresas de AI. Los tres firmaron una carta abierta a la ministra de Cultura, Lisa Nandy, junto a figuras como Olivia Colman, Judi Dench y Naomie Harris, mientras el tema de las réplicas digitales en TV y cine sigue en los titulares."
               },
               {
                 "t": "p",
-                "x": "Gods Don’t Give Gifts no figuró esta semana en la lista de la Academy de 38 largometrajes de animación elegibles. La definición de película animada de la Academy según las reglas de la 99.ª edición de los premios establece que “a los personajes u objetos se les da la ilusión de vida al crearles movimiento, por cualquier medio humano”."
+                "x": "El nuevo acuerdo de Equity con la patronal de productores Pact convierte la AI en un pilar. La protección en la creación y el uso de réplicas digitales es uno de los cuatro ejes sobre AI, aunque Equity no logró negociar protecciones contractuales para la “eliminación de réplicas digitales”. El año pasado, los actores británicos votaron de forma abrumadora rechazar los escaneos digitales en el rodaje."
               },
               {
                 "t": "p",
-                "x": "Edward Saatchi, de Fable Studios, y London han previsto un estreno en US el 22 de enero de 2027, con un pase de calificación para premios a partir del 4 de diciembre."
+                "x": "La carta pide al Gobierno “introducir con urgencia ‘derechos de la personalidad’ para combatir las réplicas digitales no autorizadas y maliciosas generadas por inteligencia artificial”. Afirma que “cualquiera puede generar réplicas digitales realistas y hacer que hagan cualquier cosa. Actualmente no existe ninguna protección”, y señala réplicas que socavan el sustento de los intérpretes, videos sexualizados abusivos de mujeres y ‘deepfakes’ de políticos."
               },
               {
                 "t": "p",
-                "x": "“Corresponde a la Academy decidir dónde encaja la AI —es un debate que irá mucho más allá de Gods Don’t Give Gifts—, pero respetamos sus decisiones y nos ilusiona que la gente pueda ver la película y emocionarse en el cine”, dijo Saatchi. “Un público reunido en el cine, conmovido por una película hecha por artistas cualificados: eso es lo más importante”."
+                "x": "Entre los firmantes figuran Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson y el secretario general de Equity, Paul W Fleming."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
+          "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
+          "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+                "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
               },
               {
                 "t": "p",
-                "x": "Saatchi añadió: “Hemos presentado la película a la Oscar’s General Entry y también a Animation. General Entry incluye VFX, así que corresponderá a la Academy, este año y en adelante, decidir si las películas de AI encajan en animación, en VFX o en una categoría propia; será un gran debate en los próximos años”."
+                "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부에 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy에게 보내는 공개서한에 서명했다. TV와 영화 속 디지털 복제물 문제는 여전히 주요 뉴스로 다뤄지고 있다."
               },
               {
                 "t": "p",
-                "x": "AGC International proyectó el largometraje el mes pasado para compradores del AFM y seguidores del trabajo del director. London dijo: “La AI fue una herramienta que nos ayudó a contar nuestra historia a gran escala, sin dejar de mantener nuestra visión artística esencial y sin tener que hacer concesiones ni rendir cuentas a terceros”."
+                "x": "Equity가 제작사 단체 Pact와 맺은 새 협약은 AI를 핵심 축으로 삼는다. 디지털 복제물의 생성과 사용에 대한 보호는 네 갈래 AI 조항 가운데 하나지만, Equity는 “디지털 복제물 삭제”에 대한 계약상 보호를 얻어내지 못했다. 지난해 영국 배우들은 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
+              },
+              {
+                "t": "p",
+                "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 서한은 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”고 지적하며, 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 사례로 들었다."
+              },
+              {
+                "t": "p",
+                "x": "서명자에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson, 그리고 Equity 사무총장 Paul W Fleming도 이름을 올렸다."
               }
             ]
           }
@@ -405,15 +325,15 @@
       }
     },
     {
-      "id": "broadcast-tech-awards-ai-2026",
+      "id": "fincher-pitt-digital-double",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Broadcast Tech\nWuornos·ITV 수상",
-      "body": "Arrow Media의 Wuornos 다큐와 ITV 자막검색이 AI 활용상을 탔다.",
-      "mini_headline": "Broadcast 시상식, AI 수상작 발표",
+      "headline": "Fincher가 공개한\nAI-added Pitt",
+      "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
+      "mini_headline": "Fincher의 디지털 Brad Pitt",
       "tool": "Movies",
-      "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -421,445 +341,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-            "cap": "Broadcast Tech Innovation Awards"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+            "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
           },
           {
             "t": "p",
-            "x": "Broadcast Tech Innovation Awards 2026 수상작은 11월 26일 London의 The Brewery 갈라 디너에서 공개됐다. Simon Brodkin이 진행한 이 자리에 제작·후반 작업·방송 업계 사람 400명이 모였다."
+            "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에 AI를 어떻게 썼는지 밝히며 업계 회의론자들 앞에서 이 방식을 옹호했다. The Telegraph 인터뷰에서 그는 배우 전원이 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 했다. Scott Caan과 Brad Pitt가 해변을 걷는 장면은 그렇게 나왔다. 정작 그 자리에 있던 배우는 아무도 없었다."
           },
           {
             "t": "p",
-            "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-            "cap": "Unmasking a Monster: Aileen Wuornos"
+            "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 설명했다. AI는 주로 배우들의 가발을 더 자연스럽게 다듬고 살짝 어긋난 시선을 바로잡는 데 쓴다고 했다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
           },
           {
             "t": "p",
-            "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-            "cap": "Subtitle-based Semantic Search - ITV"
+            "x": "Benjamin Button에서 Brad Pitt를 젊게 되돌리느라 삼 년과 $35 million을 쏟았던 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡길 가능성도 일축했다. “그런 일은 일어나지 않을 것이다.”"
           },
           {
             "t": "p",
-            "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
-          },
-          {
-            "t": "p",
-            "x": "그 밖에도 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
+            "x": "영화는 지금 Imax에서 상영 중이고 Netflix에는 Dec. 23에 공개된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Broadcast Tech awards honour\nWuornos doc and ITV search",
-          "body": "Arrow Media's Wuornos doc won Best Use of AI (Creative); ITV's subtitle-based archive search won Workflow.",
-          "mini_headline": "Broadcast awards\nname AI winners",
+          "headline": "Fincher reveals AI-added\nBrad Pitt in Cliff Booth",
+          "body": "David Fincher says a digital double put Brad Pitt into a Cliff Booth scene, while AI also fixed wigs and eye lines.",
+          "mini_headline": "Fincher's digital Brad Pitt",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' behind the scenes. Netflix"
               },
               {
                 "t": "p",
-                "x": "The winners of the Broadcast Tech Innovation Awards 2026 were revealed on 26 November at a gala dinner held at The Brewery, London, hosted by Simon Brodkin, with 400 attendees from across the production, post-production and broadcast sectors."
+                "x": "David Fincher is explaining his AI use in The Further Mis-Adventures of Cliff Booth, his Netflix sequel to Once Upon a Time … in Hollywood, and defending the practice from industry skeptics. He told The Telegraph all the actors underwent full-body scans to create digital versions of themselves, which resulted in a sequence where Scott Caan and Brad Pitt walk along a beach, yet neither actor was really there."
               },
               {
                 "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Judges: “A great example of a tool that has been applied successfully in a business - bringing operational gains as well as preserving creative nuance.”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
+                "x": "“We didn’t have them available when we were shooting that sequence, so we shot the background without them, put them into a surface scan and captured their gait as they walked down the beach,” Fincher said. He added he’s largely using AI for making actors’ wigs look more natural and adjusting eye lines when they look a bit off. “I’m fixing things you may never be aware of.”"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “A great example of how generative AI can be used to augment and amplify human performance and artistry.”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
+                "x": "Recalling the three years and $35 million spent de-aging Brad Pitt on Benjamin Button, he said: “There are no sliders that allow me to change performance. The behavior is sacred.” Handing camera decisions to “a laptop”? “It’s not going to happen.”"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “Instead of crunching through hours of video, simply asking the subtitles is a clever and affordable way into the archive.”"
-              },
-              {
-                "t": "p",
-                "x": "Other winners included BBC Sport, Pixotope & MediaCity Studios’ FIFA World Cup 2026 Studio (Best Studio Build), Sky’s Clean Energy Solution (Best Innovation Project and Best Sustainability Initiative), Untold Studios for Remarkably Bright Creatures (Excellence in VFX) and Marie Nichols of Bumblebee (Post Producer of the Year)."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Broadcast Tech\nWuornosとITVに栄冠",
-          "body": "Arrow MediaのWuornos作とITVの字幕検索がAI活用賞を受賞した。",
-          "mini_headline": "Broadcast賞、AI部門の受賞作",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
-              },
-              {
-                "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026の受賞者が11月26日、LondonのThe Breweryで開かれたガラディナーで発表された。司会はSimon Brodkinが務め、制作、ポストプロダクション、放送の各分野から400人が出席した。"
-              },
-              {
-                "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios。審査員評:「ビジネスにうまく適用されたツールの好例だ。運用面での効果をもたらしつつ、クリエイティブなニュアンスも保っている」"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media。「生成AIが人間の演技と芸術性を補い、増幅するためにどう使えるかを示す好例だ」"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV。「何時間もの映像を処理する代わりに、字幕に問いかけるだけで済む。アーカイブに入るための賢く手頃な方法だ」"
-              },
-              {
-                "t": "p",
-                "x": "ほかに、BBC Sport、Pixotope & MediaCity StudiosのFIFA World Cup 2026 Studio(Best Studio Build)、SkyのClean Energy Solution(Best Innovation ProjectとBest Sustainability Initiative)、Remarkably Bright CreaturesのUntold Studios(Excellence in VFX)、BumblebeeのMarie Nichols(Post Producer of the Year)が受賞した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Broadcast Tech\n表彰Wuornos与ITV",
-          "body": "Arrow Media的Wuornos纪录片与ITV字幕检索均获AI应用奖。",
-          "mini_headline": "Broadcast奖揭晓AI获奖者",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
-              },
-              {
-                "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026获奖名单于11月26日在London The Brewery举行的晚宴上揭晓。晚宴由Simon Brodkin主持，来自制作、后期制作和广播行业的400名嘉宾出席。"
-              },
-              {
-                "t": "p",
-                "x": "Best AI Tool：SFRM File[less] Editorial Match - Yahoo Studios。评委评语：“这是一个成功应用于业务的工具的绝佳范例——既带来运营收益，又保留了创作上的细微之处。”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Creative)：Unmasking a Monster: Aileen Wuornos - Arrow Media。“这是生成式AI如何用于增强和放大人类表演与艺术性的绝佳范例。”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Workflow)：Subtitle-based Semantic Search - ITV。“无需逐一处理数小时的视频，只需检索字幕，这是进入档案库的一种巧妙且经济的方式。”"
-              },
-              {
-                "t": "p",
-                "x": "其他获奖者包括BBC Sport、Pixotope & MediaCity Studios的FIFA World Cup 2026 Studio(Best Studio Build)、Sky的Clean Energy Solution(Best Innovation Project和Best Sustainability Initiative)、凭Remarkably Bright Creatures获奖的Untold Studios(Excellence in VFX)，以及Bumblebee的Marie Nichols(Post Producer of the Year)。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Los Broadcast Tech premian al\ndoc de Wuornos y al buscador ITV",
-          "body": "El doc de Wuornos de Arrow Media ganó Best Use of AI (Creative) y la búsqueda por subtítulos de ITV, Workflow.",
-          "mini_headline": "Los premios Broadcast nombran ganadores de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
-              },
-              {
-                "t": "p",
-                "x": "Los ganadores de los Broadcast Tech Innovation Awards 2026 se dieron a conocer el 26 de noviembre en una cena de gala celebrada en The Brewery, en London, presentada por Simon Brodkin, con 400 asistentes de los sectores de producción, posproducción y emisión."
-              },
-              {
-                "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Jurado: “Un gran ejemplo de una herramienta aplicada con éxito en una empresa, que aporta beneficios operativos y a la vez preserva el matiz creativo”."
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “Un gran ejemplo de cómo la AI generativa puede usarse para aumentar y amplificar la interpretación y el arte humanos”."
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “En lugar de procesar horas de vídeo, basta con consultar los subtítulos: una forma ingeniosa y asequible de entrar en el archivo”."
-              },
-              {
-                "t": "p",
-                "x": "Entre otros ganadores figuran el FIFA World Cup 2026 Studio de BBC Sport, Pixotope & MediaCity Studios (Best Studio Build), la Clean Energy Solution de Sky (Best Innovation Project y Best Sustainability Initiative), Untold Studios por Remarkably Bright Creatures (Excellence in VFX) y Marie Nichols, de Bumblebee (Post Producer of the Year)."
+                "x": "The film is screening in Imax with a Netflix release set for Dec. 23."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Broadcast Tech\nWuornos·ITV 수상",
-          "body": "Arrow Media의 Wuornos 다큐와 ITV 자막검색이 AI 활용상을 탔다.",
-          "mini_headline": "Broadcast 시상식, AI 수상작 발표",
+          "headline": "Fincher가 공개한\nAI-added Pitt",
+          "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
+          "mini_headline": "Fincher의 디지털 Brad Pitt",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
               },
               {
                 "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026 수상작은 11월 26일 London의 The Brewery 갈라 디너에서 공개됐다. Simon Brodkin이 진행한 이 자리에 제작·후반 작업·방송 업계 사람 400명이 모였다."
+                "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에 AI를 어떻게 썼는지 밝히며 업계 회의론자들 앞에서 이 방식을 옹호했다. The Telegraph 인터뷰에서 그는 배우 전원이 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 했다. Scott Caan과 Brad Pitt가 해변을 걷는 장면은 그렇게 나왔다. 정작 그 자리에 있던 배우는 아무도 없었다."
               },
               {
                 "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
+                "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 설명했다. AI는 주로 배우들의 가발을 더 자연스럽게 다듬고 살짝 어긋난 시선을 바로잡는 데 쓴다고 했다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
               },
+              {
+                "t": "p",
+                "x": "Benjamin Button에서 Brad Pitt를 젊게 되돌리느라 삼 년과 $35 million을 쏟았던 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡길 가능성도 일축했다. “그런 일은 일어나지 않을 것이다.”"
+              },
+              {
+                "t": "p",
+                "x": "영화는 지금 Imax에서 상영 중이고 Netflix에는 Dec. 23에 공개된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Fincherが明かす\nAI-addedのPitt",
+          "body": "Fincherはデジタルダブルで Pittを場面に加え、AIでかつらや目線も直したと語った。",
+          "mini_headline": "FincherのデジタルBrad Pitt",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' の舞台裏。Netflix"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
+                "x": "David Fincherは、Once Upon a Time … in HollywoodのNetflix続編The Further Mis-Adventures of Cliff BoothでのAI活用について説明し、業界の懐疑派に対してその手法を擁護している。The Telegraphに対し、全俳優が全身スキャンを受けて自分のデジタル版を作ったと語った。その結果、Scott CaanとBrad Pittが浜辺を歩くシーンが生まれたが、実際にはどちらの俳優もその場にいなかった。"
               },
+              {
+                "t": "p",
+                "x": "「あのシーンの撮影時は2人の都合がつかなかったので、2人抜きで背景を撮り、サーフェススキャンに取り込んで、浜辺を歩く歩き方をキャプチャーした」とFincherは語った。AIは主に俳優のかつらをより自然に見せることや、目線が少しずれたときの調整に使っているという。「誰も気づかないようなところを直している」"
+              },
+              {
+                "t": "p",
+                "x": "Benjamin ButtonでBrad Pittを若返らせるのに三年と$35 millionを費やしたことを振り返り、彼はこう述べた。「演技を変えられるスライダーなど存在しない。演技は神聖なものだ」。カメラの判断を「ノートパソコン」に委ねるのか。「そんなことは起こらない」"
+              },
+              {
+                "t": "p",
+                "x": "本作はImaxで上映中で、Netflixでの配信はDec. 23の予定だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Fincher披露\nAI-added的Pitt",
+          "body": "Fincher称以数字替身将Pitt放进Cliff Booth场景，AI还修正假发和视线。",
+          "mini_headline": "Fincher的数字版Brad Pitt",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' 幕后。Netflix"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
+                "x": "David Fincher正在解释他在The Further Mis-Adventures of Cliff Booth中对AI的使用，并为这种做法回应业内的质疑者。该片是他为Once Upon a Time … in Hollywood拍摄的Netflix续集。他告诉The Telegraph，所有演员都接受了全身扫描，制作出各自的数字版本，由此完成了一段Scott Caan和Brad Pitt沿海滩行走的戏，而两位演员其实都不在现场。"
               },
               {
                 "t": "p",
-                "x": "그 밖에도 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
+                "x": "“拍那场戏时他们俩都没空，所以我们先拍了没有他们的背景，再把他们放进表面扫描，捕捉他们沿海滩行走的步态，”Fincher说。他补充说，AI主要用来让演员的假发看起来更自然，以及在视线略有偏差时进行调整。“我在修正那些你可能永远不会察觉的东西。”"
+              },
+              {
+                "t": "p",
+                "x": "回忆起在Benjamin Button中花了三年和$35 million为Brad Pitt做减龄处理，他说：“没有任何滑块能让我改变表演。表演是神圣的。”把摄影机的决定交给“一台笔记本电脑”？“这不会发生。”"
+              },
+              {
+                "t": "p",
+                "x": "该片正在Imax上映，Netflix定于Dec. 23上线。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Fincher revela a Brad Pitt\nAI-added en Cliff Booth",
+          "body": "Fincher dice que un doble digital puso a Brad Pitt en una escena de Cliff Booth y que la AI ajustó pelucas y miradas.",
+          "mini_headline": "El Brad Pitt digital de Fincher",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "Detrás de cámaras de 'The Further Mis-Adventures of Cliff Booth'. Netflix"
+              },
+              {
+                "t": "p",
+                "x": "David Fincher explica cómo usó la AI en The Further Mis-Adventures of Cliff Booth, su secuela para Netflix de Once Upon a Time … in Hollywood, y defiende la práctica ante los escépticos de la industria. Contó a The Telegraph que todos los actores se sometieron a escaneos de cuerpo completo para crear versiones digitales de sí mismos, lo que dio lugar a una secuencia en la que Scott Caan y Brad Pitt caminan por una playa, aunque ninguno de los dos estuvo realmente allí."
+              },
+              {
+                "t": "p",
+                "x": "“No los teníamos disponibles cuando rodamos esa secuencia, así que filmamos el fondo sin ellos, los pasamos por un escaneo de superficie y capturamos su forma de andar mientras caminaban por la playa”, dijo Fincher. Añadió que usa la AI sobre todo para que las pelucas de los actores parezcan más naturales y para ajustar las miradas cuando se desvían un poco. “Estoy arreglando cosas de las que quizá nunca te des cuenta”."
+              },
+              {
+                "t": "p",
+                "x": "Al recordar los tres años y los $35 million dedicados a rejuvenecer a Brad Pitt en Benjamin Button, afirmó: “No hay controles deslizantes que me permitan cambiar una interpretación. La conducta es sagrada”. ¿Dejar las decisiones de cámara en manos de “un portátil”? “Eso no va a pasar”."
+              },
+              {
+                "t": "p",
+                "x": "La película se proyecta en Imax y su estreno en Netflix está previsto para el Dec. 23."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "Broadcast Tech\nWuornosとITVに栄冠",
-          "body": "Arrow MediaのWuornos作とITVの字幕検索がAI活用賞を受賞した。",
-          "mini_headline": "Broadcast賞、AI部門の受賞作",
+        "ko": {
+          "headline": "Fincher가 공개한\nAI-added Pitt",
+          "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
+          "mini_headline": "Fincher의 디지털 Brad Pitt",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
               },
               {
                 "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026の受賞者が11月26日、LondonのThe Breweryで開かれたガラディナーで発表された。司会はSimon Brodkinが務め、制作、ポストプロダクション、放送の各分野から400人が出席した。"
+                "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에서 AI를 어떻게 썼는지 설명하며, 업계 회의론자들에 맞서 이 방식을 옹호하고 있다. 그는 The Telegraph에 모든 배우가 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 말했다. 그 결과 Scott Caan과 Brad Pitt가 해변을 걷는 장면이 나왔지만, 실제로 그 자리에 있던 배우는 아무도 없었다."
               },
               {
                 "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios。審査員評:「ビジネスにうまく適用されたツールの好例だ。運用面での効果をもたらしつつ、クリエイティブなニュアンスも保っている」"
+                "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 말했다. 그는 AI를 주로 배우들의 가발을 더 자연스럽게 보이게 하고, 시선이 조금 어긋날 때 이를 바로잡는 데 쓴다고 덧붙였다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
               },
+              {
+                "t": "p",
+                "x": "Benjamin Button에서 Brad Pitt를 젊게 만드는 데 삼 년과 $35 million을 들였던 일을 떠올리며 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡기는 일은? “그런 일은 일어나지 않을 것이다.”"
+              },
+              {
+                "t": "p",
+                "x": "영화는 Imax에서 상영 중이며 Netflix 공개는 Dec. 23로 잡혀 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Fincherが明かす\nAI-addedのPitt",
+          "body": "Fincherはデジタルダブルで Pittを場面に加え、AIでかつらや目線も直したと語った。",
+          "mini_headline": "FincherのデジタルBrad Pitt",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' の舞台裏。Netflix"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media。「生成AIが人間の演技と芸術性を補い、増幅するためにどう使えるかを示す好例だ」"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
+                "x": "David Fincherは、Once Upon a Time … in HollywoodのNetflix続編The Further Mis-Adventures of Cliff BoothでのAI活用について説明し、業界の懐疑派に対してその手法を擁護している。The Telegraphに対し、全俳優が全身スキャンを受けて自分のデジタル版を作ったと語った。その結果、Scott CaanとBrad Pittが浜辺を歩くシーンが生まれたが、実際にはどちらの俳優もその場にいなかった。"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV。「何時間もの映像を処理する代わりに、字幕に問いかけるだけで済む。アーカイブに入るための賢く手頃な方法だ」"
+                "x": "「あのシーンの撮影時は2人の都合がつかなかったので、2人抜きで背景を撮り、サーフェススキャンに取り込んで、浜辺を歩く歩き方をキャプチャーした」とFincherは語った。AIは主に俳優のかつらをより自然に見せることや、目線が少しずれたときの調整に使っているという。「誰も気づかないようなところを直している」"
               },
               {
                 "t": "p",
-                "x": "ほかに、BBC Sport、Pixotope & MediaCity StudiosのFIFA World Cup 2026 Studio(Best Studio Build)、SkyのClean Energy Solution(Best Innovation ProjectとBest Sustainability Initiative)、Remarkably Bright CreaturesのUntold Studios(Excellence in VFX)、BumblebeeのMarie Nichols(Post Producer of the Year)が受賞した。"
+                "x": "Benjamin ButtonでBrad Pittを若返らせるのに三年と$35 millionを費やしたことを振り返り、彼はこう述べた。「演技を変えられるスライダーなど存在しない。演技は神聖なものだ」。カメラの判断を「ノートパソコン」に委ねるのか。「そんなことは起こらない」"
+              },
+              {
+                "t": "p",
+                "x": "本作はImaxで上映中で、Netflixでの配信はDec. 23の予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Broadcast Tech\n表彰Wuornos与ITV",
-          "body": "Arrow Media的Wuornos纪录片与ITV字幕检索均获AI应用奖。",
-          "mini_headline": "Broadcast奖揭晓AI获奖者",
+          "headline": "Fincher披露\nAI-added的Pitt",
+          "body": "Fincher称以数字替身将Pitt放进Cliff Booth场景，AI还修正假发和视线。",
+          "mini_headline": "Fincher的数字版Brad Pitt",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "'The Further Mis-Adventures of Cliff Booth' 幕后。Netflix"
               },
               {
                 "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026获奖名单于11月26日在London The Brewery举行的晚宴上揭晓。晚宴由Simon Brodkin主持，来自制作、后期制作和广播行业的400名嘉宾出席。"
+                "x": "David Fincher正在解释他在The Further Mis-Adventures of Cliff Booth中对AI的使用，并为这种做法回应业内的质疑者。该片是他为Once Upon a Time … in Hollywood拍摄的Netflix续集。他告诉The Telegraph，所有演员都接受了全身扫描，制作出各自的数字版本，由此完成了一段Scott Caan和Brad Pitt沿海滩行走的戏，而两位演员其实都不在现场。"
               },
               {
                 "t": "p",
-                "x": "Best AI Tool：SFRM File[less] Editorial Match - Yahoo Studios。评委评语：“这是一个成功应用于业务的工具的绝佳范例——既带来运营收益，又保留了创作上的细微之处。”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
+                "x": "“拍那场戏时他们俩都没空，所以我们先拍了没有他们的背景，再把他们放进表面扫描，捕捉他们沿海滩行走的步态，”Fincher说。他补充说，AI主要用来让演员的假发看起来更自然，以及在视线略有偏差时进行调整。“我在修正那些你可能永远不会察觉的东西。”"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Creative)：Unmasking a Monster: Aileen Wuornos - Arrow Media。“这是生成式AI如何用于增强和放大人类表演与艺术性的绝佳范例。”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
+                "x": "回忆起在Benjamin Button中花了三年和$35 million为Brad Pitt做减龄处理，他说：“没有任何滑块能让我改变表演。表演是神圣的。”把摄影机的决定交给“一台笔记本电脑”？“这不会发生。”"
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Workflow)：Subtitle-based Semantic Search - ITV。“无需逐一处理数小时的视频，只需检索字幕，这是进入档案库的一种巧妙且经济的方式。”"
-              },
-              {
-                "t": "p",
-                "x": "其他获奖者包括BBC Sport、Pixotope & MediaCity Studios的FIFA World Cup 2026 Studio(Best Studio Build)、Sky的Clean Energy Solution(Best Innovation Project和Best Sustainability Initiative)、凭Remarkably Bright Creatures获奖的Untold Studios(Excellence in VFX)，以及Bumblebee的Marie Nichols(Post Producer of the Year)。"
+                "x": "该片正在Imax上映，Netflix定于Dec. 23上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los Broadcast Tech premian al\ndoc de Wuornos y al buscador ITV",
-          "body": "El doc de Wuornos de Arrow Media ganó Best Use of AI (Creative) y la búsqueda por subtítulos de ITV, Workflow.",
-          "mini_headline": "Los premios Broadcast nombran ganadores de AI",
+          "headline": "Fincher revela a Brad Pitt\nAI-added en Cliff Booth",
+          "body": "Fincher dice que un doble digital puso a Brad Pitt en una escena de Cliff Booth y que la AI ajustó pelucas y miradas.",
+          "mini_headline": "El Brad Pitt digital de Fincher",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+                "cap": "Detrás de cámaras de 'The Further Mis-Adventures of Cliff Booth'. Netflix"
               },
               {
                 "t": "p",
-                "x": "Los ganadores de los Broadcast Tech Innovation Awards 2026 se dieron a conocer el 26 de noviembre en una cena de gala celebrada en The Brewery, en London, presentada por Simon Brodkin, con 400 asistentes de los sectores de producción, posproducción y emisión."
+                "x": "David Fincher explica cómo usó la AI en The Further Mis-Adventures of Cliff Booth, su secuela para Netflix de Once Upon a Time … in Hollywood, y defiende la práctica ante los escépticos de la industria. Contó a The Telegraph que todos los actores se sometieron a escaneos de cuerpo completo para crear versiones digitales de sí mismos, lo que dio lugar a una secuencia en la que Scott Caan y Brad Pitt caminan por una playa, aunque ninguno de los dos estuvo realmente allí."
               },
               {
                 "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. Jurado: “Un gran ejemplo de una herramienta aplicada con éxito en una empresa, que aporta beneficios operativos y a la vez preserva el matiz creativo”."
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
+                "x": "“No los teníamos disponibles cuando rodamos esa secuencia, así que filmamos el fondo sin ellos, los pasamos por un escaneo de superficie y capturamos su forma de andar mientras caminaban por la playa”, dijo Fincher. Añadió que usa la AI sobre todo para que las pelucas de los actores parezcan más naturales y para ajustar las miradas cuando se desvían un poco. “Estoy arreglando cosas de las que quizá nunca te des cuenta”."
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “Un gran ejemplo de cómo la AI generativa puede usarse para aumentar y amplificar la interpretación y el arte humanos”."
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
+                "x": "Al recordar los tres años y los $35 million dedicados a rejuvenecer a Brad Pitt en Benjamin Button, afirmó: “No hay controles deslizantes que me permitan cambiar una interpretación. La conducta es sagrada”. ¿Dejar las decisiones de cámara en manos de “un portátil”? “Eso no va a pasar”."
               },
               {
                 "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “En lugar de procesar horas de vídeo, basta con consultar los subtítulos: una forma ingeniosa y asequible de entrar en el archivo”."
-              },
-              {
-                "t": "p",
-                "x": "Entre otros ganadores figuran el FIFA World Cup 2026 Studio de BBC Sport, Pixotope & MediaCity Studios (Best Studio Build), la Clean Energy Solution de Sky (Best Innovation Project y Best Sustainability Initiative), Untold Studios por Remarkably Bright Creatures (Excellence in VFX) y Marie Nichols, de Bumblebee (Post Producer of the Year)."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Broadcast Tech\nWuornos·ITV 수상",
-          "body": "Arrow Media의 Wuornos 다큐·ITV 자막검색이 AI 활용상을 받았다.",
-          "mini_headline": "Broadcast 시상식, AI 수상작 발표",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-                "cap": "Broadcast Tech Innovation Awards"
-              },
-              {
-                "t": "p",
-                "x": "Broadcast Tech Innovation Awards 2026 수상작이 11월 26일 London의 The Brewery에서 열린 갈라 디너에서 발표됐다. 진행은 Simon Brodkin이 맡았고, 제작·후반 작업·방송 업계 전반에서 400명이 참석했다."
-              },
-              {
-                "t": "p",
-                "x": "Best AI Tool: SFRM File[less] Editorial Match - Yahoo Studios. 심사위원 평: “비즈니스에 성공적으로 적용된 도구의 훌륭한 사례다. 운영상의 이점을 가져오면서 창의적 뉘앙스도 지켜냈다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/1/9/1493219_unmasking_monster_tempd3e225_178932.jpg",
-                "cap": "Unmasking a Monster: Aileen Wuornos"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Creative): Unmasking a Monster: Aileen Wuornos - Arrow Media. “생성형 AI가 인간의 연기와 예술성을 보강하고 증폭하는 데 어떻게 쓰일 수 있는지 보여주는 훌륭한 사례다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/780xany/2/2/1/1493221_subtitlebasedsemanticsearch_448385.jpg",
-                "cap": "Subtitle-based Semantic Search - ITV"
-              },
-              {
-                "t": "p",
-                "x": "Best Use of AI (Workflow): Subtitle-based Semantic Search - ITV. “몇 시간 분량의 영상을 일일이 훑는 대신 자막에 묻기만 하면 된다. 아카이브로 들어가는 영리하고 저렴한 방법이다.”"
-              },
-              {
-                "t": "p",
-                "x": "이 밖에 BBC Sport, Pixotope & MediaCity Studios의 FIFA World Cup 2026 Studio(Best Studio Build), Sky의 Clean Energy Solution(Best Innovation Project 및 Best Sustainability Initiative), Remarkably Bright Creatures로 수상한 Untold Studios(Excellence in VFX), Bumblebee의 Marie Nichols(Post Producer of the Year)가 상을 받았다."
+                "x": "La película se proyecta en Imax y su estreno en Netflix está previsto para el Dec. 23."
               }
             ]
           }
@@ -867,213 +647,231 @@
       }
     },
     {
-      "id": "topview-t1-seedance-probe",
+      "id": "anderson-ai-editing-tools-test",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Topview T1 정체는\nSeedance 2.5?",
-      "body": "Curious Refuge 비교 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
-      "mini_headline": "Topview T1, 실은 Seedance 재포장?",
+      "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
+      "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 써 봤다.",
+      "mini_headline": "AI 편집 도구 실전 테스트",
       "tool": "Movies",
-      "source": "Curious Refuge",
-      "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw",
+      "source": "ProVideo Coalition",
+      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "V0iq6EPfHmw"
+            "t": "img",
+            "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+            "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
           },
           {
             "t": "p",
-            "x": "새 AI 영상 생성기 Topview T1을 두고 말이 많다. Seedance 2.5보다 나을 수도 있다는 평까지 나온다. Curious Refuge는 Topview를 다른 여러 모델과 견주며 한 가지를 따져본다. Topview T1은 그저 Seedance 2.5 720p를 업스케일해 Topview 자체 생성물처럼 겉만 바꾼 것인가?"
+            "x": "Iain Anderson은 새로 나온 AI-assisted 편집 도구 여러 개에 똑같은 실제 작업을 맡기고 결과물을 자기 편집본과 견줘 봤다. 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰였고, 오디오는 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 양호하게 녹음돼 있었다. Claude Code나 OpenAI의 Codex를 쓰는 도구도, Qwen 같은 로컬 오픈소스 모델을 쓰는 도구도 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+            "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
           },
           {
             "t": "p",
-            "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 흡사했다. T1의 머리카락은 저해상도 클립처럼 부드러워서 1080p보다는 720p Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 시험했다."
+            "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 뽑고 화자들을 잇는 흐름을 짠다. 가장 좋은 답변들로 90초짜리 컷을 만들어 달라고 하자 타임라인은 나왔지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 다음 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로 돌리자 싱크가 정확한 FCP-ready 컷다운이 나왔다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+            "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
           },
           {
             "t": "p",
-            "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%였다. Seedance 생성물 두 개끼리 비교한 점수와 정확히 같다(Kling 54%, Happy Horse 49%, Wan 21%)."
-          },
-          {
-            "t": "p",
-            "x": "메타데이터상 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 적혀 있지만 T1 출력물은 그 칸이 비어 있다. 둘 다 145프레임, 6.08초였다."
-          },
-          {
-            "t": "p",
-            "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
+            "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense에 Resolve와 Premiere 베타의 NLE MCPs까지 언급한다. 결론은 AI가 사람 편집자의 일을 대신해 주리라 기대하지 말라는 것. 다만 준비 작업이나 클립 찾기, 첫 컷 단계에서는 도움을 받을 만하다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Topview T1 may be a rebadged\nSeedance 2.5, tests suggest",
-          "body": "Curious Refuge found matching voices, the same Dafoe lookalike and an identical 145-frame count in both exports.",
-          "mini_headline": "Topview T1 may be\na rebadged Seedance",
+          "headline": "Testing AI editing tools\non real interview footage",
+          "body": "Iain Anderson tests whether tools driven by Claude Code, Codex or local Qwen models can cut down real interviews.",
+          "mini_headline": "AI editing tools, tested",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "If your target is FCP then you can export keywords as well as timelines"
               },
               {
                 "t": "p",
-                "x": "So many people have been talking about this new AI video generator, Topview T1, and a lot of people are saying it might be better than Seedance 2.5. Curious Refuge compares Topview against a handful of other models to answer one question: is Topview T1 just Seedance 2.5 720p upscaled and reskinned as Topview’s own generations?"
+                "x": "Iain Anderson throws the same real job — multi-participant interviews shot on two GH7s, with good audio split across a Røde Wireless Pro and a DJI Mic Mini 2 — at a batch of new AI-assisted editing tools, judging their output against his own edits. Some use Claude Code or OpenAI’s Codex, others local open-source models like Qwen."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assist’s main window (redacted for client privacy)"
               },
               {
                 "t": "p",
-                "x": "Using the same image and prompt, the T1 and Seedance 2.5 studio clips had an almost identical voice and very similar music. T1’s hair looked soft like a lower-resolution clip, closer to Seedance at 720p than at 1080p. Kling 4.0, Wan 3.0 and Happy Horse were also tested."
+                "x": "Doza Assist analyzes locally, extracts soundbites and builds connected arcs across speakers; asked for a 90-second cut of the best answers, it built a timeline but “didn’t really pick the best clips.” Cutler syncs raw clips into multicams, transcribes locally and uses your Claude or OpenAI plan to edit — with ChatGPT Plus it produced FCP-ready cutdowns with accurate sync."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "A prompt for Cutler — this actually worked pretty well"
               },
               {
                 "t": "p",
-                "x": "In the “Willem Dafoe test”, an older man at a diner counter, a Dafoe lookalike showed up in both. An audio analysis scored T1 at 87% against Seedance 2.5 — exactly what two Seedance generations scored against each other (Kling 54%, Happy Horse 49%, Wan 21%)."
-              },
-              {
-                "t": "p",
-                "x": "Metadata: the Seedance file lists BytePlus ModelArk 1.0 as the generator, while the T1 export leaves that field blank; both came in at 145 frames and 6.08 seconds."
-              },
-              {
-                "t": "p",
-                "x": "Verdict: “We think Topview T1 is a reskin of Seedance 2.5 that upscales lower-resolution footage to 1080p.”"
+                "x": "He also notes SIFTfcp, PowerCut, Doza Cuts, Multirough and StorySense, and NLE MCPs in Resolve and the Premiere beta. Verdict: don’t expect AI to do a human editor’s job, but help with setup, finding clips and a first cut is valuable."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Topview T1 정체는\nSeedance 2.5?",
-          "body": "Curious Refuge 비교 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
-          "mini_headline": "Topview T1, 실은 Seedance 재포장?",
+          "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
+          "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 써 봤다.",
+          "mini_headline": "AI 편집 도구 실전 테스트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
               },
               {
                 "t": "p",
-                "x": "새 AI 영상 생성기 Topview T1을 두고 말이 많다. Seedance 2.5보다 나을 수도 있다는 평까지 나온다. Curious Refuge는 Topview를 다른 여러 모델과 견주며 한 가지를 따져본다. Topview T1은 그저 Seedance 2.5 720p를 업스케일해 Topview 자체 생성물처럼 겉만 바꾼 것인가?"
+                "x": "Iain Anderson은 새로 나온 AI-assisted 편집 도구 여러 개에 똑같은 실제 작업을 맡기고 결과물을 자기 편집본과 견줘 봤다. 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰였고, 오디오는 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 양호하게 녹음돼 있었다. Claude Code나 OpenAI의 Codex를 쓰는 도구도, Qwen 같은 로컬 오픈소스 모델을 쓰는 도구도 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
               },
               {
                 "t": "p",
-                "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 흡사했다. T1의 머리카락은 저해상도 클립처럼 부드러워서 1080p보다는 720p Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 시험했다."
+                "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 뽑고 화자들을 잇는 흐름을 짠다. 가장 좋은 답변들로 90초짜리 컷을 만들어 달라고 하자 타임라인은 나왔지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 다음 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로 돌리자 싱크가 정확한 FCP-ready 컷다운이 나왔다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
               },
               {
                 "t": "p",
-                "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%였다. Seedance 생성물 두 개끼리 비교한 점수와 정확히 같다(Kling 54%, Happy Horse 49%, Wan 21%)."
-              },
-              {
-                "t": "p",
-                "x": "메타데이터상 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 적혀 있지만 T1 출력물은 그 칸이 비어 있다. 둘 다 145프레임, 6.08초였다."
-              },
-              {
-                "t": "p",
-                "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
+                "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense에 Resolve와 Premiere 베타의 NLE MCPs까지 언급한다. 결론은 AI가 사람 편집자의 일을 대신해 주리라 기대하지 말라는 것. 다만 준비 작업이나 클립 찾기, 첫 컷 단계에서는 도움을 받을 만하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Topview T1の正体は\nSeedance 2.5か",
-          "body": "Curious Refugeの検証で、音声もDafoe似の人物も145フレームも一致した。",
-          "mini_headline": "Topview T1はSeedanceの看板替えか",
+          "headline": "AI編集ツールを\n実際の取材映像で検証",
+          "body": "Iain AndersonがClaude Code・Codex・Qwen系ツールを試した。",
+          "mini_headline": "AI編集ツールを検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "FCP向けなら、タイムラインに加えてキーワードも書き出せる"
               },
               {
                 "t": "p",
-                "x": "新しいAI動画生成ツールTopview T1が大きな話題となり、Seedance 2.5より優れているのではという声も多い。Curious RefugeはTopviewをほかのいくつかのモデルと比較し、一つの問いに答えようとする。Topview T1は、Seedance 2.5の720pをアップスケールしてTopview独自の生成物に見せかけただけなのか。"
+                "x": "Iain Andersonは、同じ実案件を新しいAI-assisted編集ツール群に任せ、その出力を自身の編集と比べた。素材はGH7s二台で撮影した複数人のインタビューで、良質な音声はRøde Wireless ProとDJI Mic Mini 2に分かれて収録されている。Claude CodeやOpenAIのCodexを使うツールもあれば、Qwenのようなローカルのオープンソースモデルを使うものもある。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assistのメインウィンドウ（クライアントのプライバシー保護のため一部伏せ字）"
               },
               {
                 "t": "p",
-                "x": "同じ画像とプロンプトを使うと、T1とSeedance 2.5のスタジオクリップは声がほぼ同一で、音楽も非常によく似ていた。T1の髪は低解像度クリップのように柔らかく見え、1080pより720pのSeedanceに近かった。Kling 4.0、Wan 3.0、Happy Horseもテストした。"
+                "x": "Doza Assistはローカルで解析し、サウンドバイトを抽出して話者をまたぐつながった流れを組み立てる。ベストな回答で90秒のカットを作るよう頼むとタイムラインは組んだが、「ベストなクリップを選べたとは言いがたい」。Cutlerは素材クリップをマルチカムに同期し、ローカルで文字起こしを行い、ユーザーのClaudeまたはOpenAIのプランで編集する。ChatGPT Plusでは、同期の正確なFCP-readyのカットダウンができあがった。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Cutler用のプロンプト。実際かなりうまくいった"
               },
               {
                 "t": "p",
-                "x": "ダイナーのカウンターにいる年配の男性を描く「Willem Dafoe test」では、両方にDafoeそっくりの人物が現れた。音声分析ではT1はSeedance 2.5に対して87%を記録し、これはSeedanceの生成物二つ同士を比べたスコアとまったく同じだった(Kling 54%、Happy Horse 49%、Wan 21%)。"
-              },
-              {
-                "t": "p",
-                "x": "メタデータを見ると、Seedanceのファイルには生成元としてBytePlus ModelArk 1.0が記載されているが、T1の書き出しファイルではその欄が空白だった。どちらも145フレーム、6.08秒だった。"
-              },
-              {
-                "t": "p",
-                "x": "結論:「Topview T1は、低解像度の映像を1080pにアップスケールするSeedance 2.5のリスキンだと考える」"
+                "x": "ほかにSIFTfcp、PowerCut、Doza Cuts、Multirough、StorySense、さらにResolveとPremiereベータのNLE MCPsにも触れている。結論として、人間の編集者の仕事をAIに期待すべきではないが、準備作業、クリップ探し、ファーストカットの手助けには価値がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Topview T1或为\nSeedance 2.5换皮",
-          "body": "Curious Refuge发现两段视频声音一致、都出现Dafoe长相者且同为145帧。",
-          "mini_headline": "Topview T1或为Seedance换皮",
+          "headline": "AI剪辑工具\n实测真实采访素材",
+          "body": "Iain Anderson实测Claude Code、Codex、Qwen驱动的剪辑工具。",
+          "mini_headline": "AI剪辑工具实测",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "如果目标是FCP，除了时间线还可以导出关键词"
               },
               {
                 "t": "p",
-                "x": "很多人都在谈论新的AI视频生成器Topview T1，不少人说它可能比Seedance 2.5更好。Curious Refuge将Topview与其他几款模型进行比较，试图回答一个问题：Topview T1是否只是把Seedance 2.5的720p画面放大，再换皮成Topview自己的生成结果？"
+                "x": "Iain Anderson把同一项真实工作——用两台GH7s拍摄的多人访谈，优质音频分录在Røde Wireless Pro和DJI Mic Mini 2上——交给一批新的AI-assisted剪辑工具，并将它们的输出与自己的剪辑对比。其中一些使用Claude Code或OpenAI的Codex，另一些使用Qwen等本地开源模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assist主窗口（为保护客户隐私已做遮挡）"
               },
               {
                 "t": "p",
-                "x": "使用相同的图像和提示词，T1与Seedance 2.5的工作室片段声音几乎一模一样，音乐也非常相似。T1的头发看起来像低分辨率片段那样柔和，更接近720p而非1080p的Seedance。Kling 4.0、Wan 3.0和Happy Horse也参与了测试。"
+                "x": "Doza Assist在本地分析，提取原声片段，并在多位发言者之间串起连贯的叙事线；当被要求用最佳回答剪出90秒片段时，它生成了时间线，但“并没有真正挑出最好的片段”。Cutler将原始片段同步为多机位，在本地转录，并调用用户的Claude或OpenAI套餐进行剪辑——配合ChatGPT Plus，它生成了同步准确、FCP-ready的精简版本。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "给Cutler的提示词——实际效果相当不错"
               },
               {
                 "t": "p",
-                "x": "在“Willem Dafoe test”(一位坐在餐馆柜台前的老人)中，两者都出现了一个长得像Dafoe的人。音频分析显示，T1与Seedance 2.5的相似度为87%，与两段Seedance生成结果互相比较的得分完全相同(Kling 54%、Happy Horse 49%、Wan 21%)。"
-              },
-              {
-                "t": "p",
-                "x": "元数据方面，Seedance文件将BytePlus ModelArk 1.0列为生成器，而T1导出文件的该字段为空；两者均为145帧、6.08秒。"
-              },
-              {
-                "t": "p",
-                "x": "结论：“我们认为Topview T1是Seedance 2.5的换皮版本，会把低分辨率画面放大到1080p。”"
+                "x": "他还提到了SIFTfcp、PowerCut、Doza Cuts、Multirough和StorySense，以及Resolve和Premiere测试版中的NLE MCPs。结论：别指望AI取代人类剪辑师的工作，但它在前期准备、查找片段和初剪上的帮助很有价值。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Topview T1 sería un Seedance 2.5\ncon otra marca, según pruebas",
-          "body": "Curious Refuge halló voces coincidentes, el mismo doble de Dafoe y 145 fotogramas idénticos en ambas exportaciones.",
-          "mini_headline": "Topview T1, ¿un Seedance con otra marca?",
+          "headline": "Herramientas de edición con AI\na prueba con entrevistas reales",
+          "body": "Iain Anderson prueba si herramientas con Claude Code, Codex o modelos Qwen locales pueden editar entrevistas reales.",
+          "mini_headline": "Herramientas de edición con AI, a prueba",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "Si tu destino es FCP, puedes exportar palabras clave además de líneas de tiempo"
               },
               {
                 "t": "p",
-                "x": "Mucha gente habla de este nuevo generador de vídeo con AI, Topview T1, y muchos dicen que podría ser mejor que Seedance 2.5. Curious Refuge compara Topview con un puñado de otros modelos para responder a una pregunta: ¿es Topview T1 simplemente Seedance 2.5 a 720p reescalado y maquillado como generaciones propias de Topview?"
+                "x": "Iain Anderson somete el mismo trabajo real —entrevistas con varios participantes grabadas con dos GH7s, con buen audio repartido entre un Røde Wireless Pro y un DJI Mic Mini 2— a una serie de nuevas herramientas de edición AI-assisted, y compara sus resultados con sus propias ediciones. Algunas usan Claude Code o Codex de OpenAI; otras, modelos locales de código abierto como Qwen."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Ventana principal de Doza Assist (con datos ocultos por privacidad del cliente)"
               },
               {
                 "t": "p",
-                "x": "Con la misma imagen y el mismo prompt, los clips de estudio de T1 y Seedance 2.5 tenían una voz casi idéntica y una música muy parecida. El pelo en T1 se veía suave, como en un clip de menor resolución, más cercano a Seedance a 720p que a 1080p. También se probaron Kling 4.0, Wan 3.0 y Happy Horse."
+                "x": "Doza Assist analiza en local, extrae declaraciones y construye arcos conectados entre los distintos hablantes; al pedirle un corte de 90 segundos con las mejores respuestas, armó una línea de tiempo pero “no eligió realmente los mejores clips”. Cutler sincroniza los clips en bruto en multicámaras, transcribe en local y usa tu plan de Claude u OpenAI para editar; con ChatGPT Plus generó versiones reducidas FCP-ready con sincronización precisa."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Un prompt para Cutler: en realidad funcionó bastante bien"
               },
               {
                 "t": "p",
-                "x": "En el “Willem Dafoe test”, un hombre mayor en la barra de una cafetería, apareció un doble de Dafoe en ambos. Un análisis de audio dio a T1 un 87% frente a Seedance 2.5, exactamente lo que obtuvieron dos generaciones de Seedance comparadas entre sí (Kling 54%, Happy Horse 49%, Wan 21%)."
-              },
-              {
-                "t": "p",
-                "x": "Metadatos: el archivo de Seedance indica BytePlus ModelArk 1.0 como generador, mientras que la exportación de T1 deja ese campo en blanco; ambos tenían 145 fotogramas y 6.08 segundos."
-              },
-              {
-                "t": "p",
-                "x": "Veredicto: “Creemos que Topview T1 es un reskin de Seedance 2.5 que reescala metraje de menor resolución a 1080p”."
+                "x": "También menciona SIFTfcp, PowerCut, Doza Cuts, Multirough y StorySense, además de los NLE MCPs en Resolve y en la beta de Premiere. Veredicto: no hay que esperar que la AI haga el trabajo de un editor humano, pero su ayuda con la preparación, la búsqueda de clips y un primer corte resulta valiosa."
               }
             ]
           }
@@ -1081,137 +879,903 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Topview T1 정체는\nSeedance 2.5?",
-          "body": "Curious Refuge 검증 결과 음성·Dafoe 닮은꼴·145프레임이 같았다.",
-          "mini_headline": "Topview T1, 실은 Seedance 재포장?",
+          "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
+          "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 점검했다.",
+          "mini_headline": "AI 편집 도구 실전 테스트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
               },
               {
                 "t": "p",
-                "x": "새 AI 영상 생성기 Topview T1을 두고 많은 사람이 이야기하고 있고, Seedance 2.5보다 나을 수도 있다는 말도 많다. Curious Refuge는 Topview를 여러 다른 모델과 비교해 한 가지 질문에 답한다. Topview T1은 그저 Seedance 2.5 720p를 업스케일하고 Topview 자체 생성물처럼 겉모습만 바꾼 것인가?"
+                "x": "Iain Anderson은 같은 실제 작업을 새로 나온 AI-assisted 편집 도구 여러 개에 맡기고, 결과물을 자신의 편집본과 비교했다. 작업 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰로, 양호한 오디오가 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 녹음됐다. 일부 도구는 Claude Code나 OpenAI의 Codex를, 다른 도구는 Qwen 같은 로컬 오픈소스 모델을 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
               },
               {
                 "t": "p",
-                "x": "같은 이미지와 프롬프트로 만든 T1과 Seedance 2.5의 스튜디오 클립은 목소리가 거의 같았고 음악도 매우 비슷했다. T1의 머리카락은 저해상도 클립처럼 부드럽게 보여, 1080p보다는 720p의 Seedance에 가까웠다. Kling 4.0, Wan 3.0, Happy Horse도 함께 테스트했다."
+                "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 추출하고 화자들을 잇는 흐름을 구성한다. 최고의 답변으로 90초짜리 컷을 요청하자 타임라인은 만들었지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 뒤, 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로는 싱크가 정확한 FCP-ready 컷다운을 만들어 냈다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
               },
               {
                 "t": "p",
-                "x": "식당 카운터에 앉은 노인을 그린 “Willem Dafoe test”에서는 두 결과물 모두에 Dafoe를 닮은 인물이 나왔다. 오디오 분석에서 T1은 Seedance 2.5 대비 87%를 기록했는데, 이는 Seedance 생성물 두 개를 서로 비교한 점수와 정확히 같았다(Kling 54%, Happy Horse 49%, Wan 21%)."
-              },
-              {
-                "t": "p",
-                "x": "메타데이터를 보면 Seedance 파일에는 생성기로 BytePlus ModelArk 1.0이 기재돼 있지만, T1 출력물은 해당 항목이 비어 있다. 둘 다 145프레임, 6.08초였다."
-              },
-              {
-                "t": "p",
-                "x": "결론은 이렇다. “Topview T1은 저해상도 영상을 1080p로 업스케일하는 Seedance 2.5의 리스킨이라고 본다.”"
+                "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense, 그리고 Resolve와 Premiere 베타의 NLE MCPs도 언급한다. 결론은 AI가 사람 편집자의 일을 대신하리라 기대하지 말라는 것이다. 다만 준비 작업, 클립 찾기, 첫 컷에 대한 도움은 가치가 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Topview T1の正体は\nSeedance 2.5か",
-          "body": "Curious Refugeの検証で、音声もDafoe似の人物も145フレームも一致した。",
-          "mini_headline": "Topview T1はSeedanceの看板替えか",
+          "headline": "AI編集ツールを\n実際の取材映像で検証",
+          "body": "Iain AndersonがClaude Code・Codex・Qwen系ツールを試した。",
+          "mini_headline": "AI編集ツールを検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "FCP向けなら、タイムラインに加えてキーワードも書き出せる"
               },
               {
                 "t": "p",
-                "x": "新しいAI動画生成ツールTopview T1が大きな話題となり、Seedance 2.5より優れているのではという声も多い。Curious RefugeはTopviewをほかのいくつかのモデルと比較し、一つの問いに答えようとする。Topview T1は、Seedance 2.5の720pをアップスケールしてTopview独自の生成物に見せかけただけなのか。"
+                "x": "Iain Andersonは、同じ実案件を新しいAI-assisted編集ツール群に任せ、その出力を自身の編集と比べた。素材はGH7s二台で撮影した複数人のインタビューで、良質な音声はRøde Wireless ProとDJI Mic Mini 2に分かれて収録されている。Claude CodeやOpenAIのCodexを使うツールもあれば、Qwenのようなローカルのオープンソースモデルを使うものもある。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assistのメインウィンドウ（クライアントのプライバシー保護のため一部伏せ字）"
               },
               {
                 "t": "p",
-                "x": "同じ画像とプロンプトを使うと、T1とSeedance 2.5のスタジオクリップは声がほぼ同一で、音楽も非常によく似ていた。T1の髪は低解像度クリップのように柔らかく見え、1080pより720pのSeedanceに近かった。Kling 4.0、Wan 3.0、Happy Horseもテストした。"
+                "x": "Doza Assistはローカルで解析し、サウンドバイトを抽出して話者をまたぐつながった流れを組み立てる。ベストな回答で90秒のカットを作るよう頼むとタイムラインは組んだが、「ベストなクリップを選べたとは言いがたい」。Cutlerは素材クリップをマルチカムに同期し、ローカルで文字起こしを行い、ユーザーのClaudeまたはOpenAIのプランで編集する。ChatGPT Plusでは、同期の正確なFCP-readyのカットダウンができあがった。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Cutler用のプロンプト。実際かなりうまくいった"
               },
               {
                 "t": "p",
-                "x": "ダイナーのカウンターにいる年配の男性を描く「Willem Dafoe test」では、両方にDafoeそっくりの人物が現れた。音声分析ではT1はSeedance 2.5に対して87%を記録し、これはSeedanceの生成物二つ同士を比べたスコアとまったく同じだった(Kling 54%、Happy Horse 49%、Wan 21%)。"
-              },
-              {
-                "t": "p",
-                "x": "メタデータを見ると、Seedanceのファイルには生成元としてBytePlus ModelArk 1.0が記載されているが、T1の書き出しファイルではその欄が空白だった。どちらも145フレーム、6.08秒だった。"
-              },
-              {
-                "t": "p",
-                "x": "結論:「Topview T1は、低解像度の映像を1080pにアップスケールするSeedance 2.5のリスキンだと考える」"
+                "x": "ほかにSIFTfcp、PowerCut、Doza Cuts、Multirough、StorySense、さらにResolveとPremiereベータのNLE MCPsにも触れている。結論として、人間の編集者の仕事をAIに期待すべきではないが、準備作業、クリップ探し、ファーストカットの手助けには価値がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Topview T1或为\nSeedance 2.5换皮",
-          "body": "Curious Refuge发现两段视频声音一致、都出现Dafoe长相者且同为145帧。",
-          "mini_headline": "Topview T1或为Seedance换皮",
+          "headline": "AI剪辑工具\n实测真实采访素材",
+          "body": "Iain Anderson实测Claude Code、Codex、Qwen驱动的剪辑工具。",
+          "mini_headline": "AI剪辑工具实测",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "如果目标是FCP，除了时间线还可以导出关键词"
               },
               {
                 "t": "p",
-                "x": "很多人都在谈论新的AI视频生成器Topview T1，不少人说它可能比Seedance 2.5更好。Curious Refuge将Topview与其他几款模型进行比较，试图回答一个问题：Topview T1是否只是把Seedance 2.5的720p画面放大，再换皮成Topview自己的生成结果？"
+                "x": "Iain Anderson把同一项真实工作——用两台GH7s拍摄的多人访谈，优质音频分录在Røde Wireless Pro和DJI Mic Mini 2上——交给一批新的AI-assisted剪辑工具，并将它们的输出与自己的剪辑对比。其中一些使用Claude Code或OpenAI的Codex，另一些使用Qwen等本地开源模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Doza Assist主窗口（为保护客户隐私已做遮挡）"
               },
               {
                 "t": "p",
-                "x": "使用相同的图像和提示词，T1与Seedance 2.5的工作室片段声音几乎一模一样，音乐也非常相似。T1的头发看起来像低分辨率片段那样柔和，更接近720p而非1080p的Seedance。Kling 4.0、Wan 3.0和Happy Horse也参与了测试。"
+                "x": "Doza Assist在本地分析，提取原声片段，并在多位发言者之间串起连贯的叙事线；当被要求用最佳回答剪出90秒片段时，它生成了时间线，但“并没有真正挑出最好的片段”。Cutler将原始片段同步为多机位，在本地转录，并调用用户的Claude或OpenAI套餐进行剪辑——配合ChatGPT Plus，它生成了同步准确、FCP-ready的精简版本。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "给Cutler的提示词——实际效果相当不错"
               },
               {
                 "t": "p",
-                "x": "在“Willem Dafoe test”(一位坐在餐馆柜台前的老人)中，两者都出现了一个长得像Dafoe的人。音频分析显示，T1与Seedance 2.5的相似度为87%，与两段Seedance生成结果互相比较的得分完全相同(Kling 54%、Happy Horse 49%、Wan 21%)。"
-              },
-              {
-                "t": "p",
-                "x": "元数据方面，Seedance文件将BytePlus ModelArk 1.0列为生成器，而T1导出文件的该字段为空；两者均为145帧、6.08秒。"
-              },
-              {
-                "t": "p",
-                "x": "结论：“我们认为Topview T1是Seedance 2.5的换皮版本，会把低分辨率画面放大到1080p。”"
+                "x": "他还提到了SIFTfcp、PowerCut、Doza Cuts、Multirough和StorySense，以及Resolve和Premiere测试版中的NLE MCPs。结论：别指望AI取代人类剪辑师的工作，但它在前期准备、查找片段和初剪上的帮助很有价值。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Topview T1 sería un Seedance 2.5\ncon otra marca, según pruebas",
-          "body": "Curious Refuge halló voces coincidentes, el mismo doble de Dafoe y 145 fotogramas idénticos en ambas exportaciones.",
-          "mini_headline": "Topview T1, ¿un Seedance con otra marca?",
+          "headline": "Herramientas de edición con AI\na prueba con entrevistas reales",
+          "body": "Iain Anderson prueba si herramientas con Claude Code, Codex o modelos Qwen locales pueden editar entrevistas reales.",
+          "mini_headline": "Herramientas de edición con AI, a prueba",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "V0iq6EPfHmw"
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+                "cap": "Si tu destino es FCP, puedes exportar palabras clave además de líneas de tiempo"
               },
               {
                 "t": "p",
-                "x": "Mucha gente habla de este nuevo generador de vídeo con AI, Topview T1, y muchos dicen que podría ser mejor que Seedance 2.5. Curious Refuge compara Topview con un puñado de otros modelos para responder a una pregunta: ¿es Topview T1 simplemente Seedance 2.5 a 720p reescalado y maquillado como generaciones propias de Topview?"
+                "x": "Iain Anderson somete el mismo trabajo real —entrevistas con varios participantes grabadas con dos GH7s, con buen audio repartido entre un Røde Wireless Pro y un DJI Mic Mini 2— a una serie de nuevas herramientas de edición AI-assisted, y compara sus resultados con sus propias ediciones. Algunas usan Claude Code o Codex de OpenAI; otras, modelos locales de código abierto como Qwen."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+                "cap": "Ventana principal de Doza Assist (con datos ocultos por privacidad del cliente)"
               },
               {
                 "t": "p",
-                "x": "Con la misma imagen y el mismo prompt, los clips de estudio de T1 y Seedance 2.5 tenían una voz casi idéntica y una música muy parecida. El pelo en T1 se veía suave, como en un clip de menor resolución, más cercano a Seedance a 720p que a 1080p. También se probaron Kling 4.0, Wan 3.0 y Happy Horse."
+                "x": "Doza Assist analiza en local, extrae declaraciones y construye arcos conectados entre los distintos hablantes; al pedirle un corte de 90 segundos con las mejores respuestas, armó una línea de tiempo pero “no eligió realmente los mejores clips”. Cutler sincroniza los clips en bruto en multicámaras, transcribe en local y usa tu plan de Claude u OpenAI para editar; con ChatGPT Plus generó versiones reducidas FCP-ready con sincronización precisa."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+                "cap": "Un prompt para Cutler: en realidad funcionó bastante bien"
               },
               {
                 "t": "p",
-                "x": "En el “Willem Dafoe test”, un hombre mayor en la barra de una cafetería, apareció un doble de Dafoe en ambos. Un análisis de audio dio a T1 un 87% frente a Seedance 2.5, exactamente lo que obtuvieron dos generaciones de Seedance comparadas entre sí (Kling 54%, Happy Horse 49%, Wan 21%)."
+                "x": "También menciona SIFTfcp, PowerCut, Doza Cuts, Multirough y StorySense, además de los NLE MCPs en Resolve y en la beta de Premiere. Veredicto: no hay que esperar que la AI haga el trabajo de un editor humano, pero su ayuda con la preparación, la búsqueda de clips y un primer corte resulta valiosa."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "vizrt-gaussian-splat-engine",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
+      "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
+      "mini_headline": "Vizrt, Gaussian Splatting 도입",
+      "tool": "Movies",
+      "source": "postPerspective",
+      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+          },
+          {
+            "t": "p",
+            "x": "시각적 스토리텔링용 AI 플랫폼 Vizrt가 Viz Engine 5.6에 Gaussian Splatting을 통합한다고 발표했다. 실사 수준의 환경을 캡처해 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 넣을 수 있게 된다."
+          },
+          {
+            "t": "p",
+            "x": "가상 스튜디오 구성, 인터랙티브 증강현실(AR) 그래픽 같은 몰입형 환경의 선택지도 넓어진다. 실제 장소나 공간을 처음부터 다시 만들 필요 없이 Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션 장면에 가져오면 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+          },
+          {
+            "t": "p",
+            "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt 수석 프로덕트 매니저 Niki Whittle은 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Gaussian Splatting은 지금 Viz Engine 5.6의 새 라이선스 기능으로 쓸 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 넣는데, 트래킹 카메라가 움직여도 원근감과 시차가 그대로 유지된다. 증강현실 비주얼을 쓰는 장면이라면 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상에 더 자연스럽게 녹아든다."
+          },
+          {
+            "t": "p",
+            "x": "Viz Artist 5.6에는 Template Library도 새로 들어갔다. 디자이너는 Vizrt가 만들어 둔 장면 모음에서 출발해 맞춤형 그래픽이나 복잡한 가상 장면을 꾸릴 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Vizrt adds Gaussian\nSplatting to Viz Engine",
+          "body": "Viz Engine 5.6 lets broadcasters capture real locations as Gaussian splats and use them as real-time virtual sets.",
+          "mini_headline": "Vizrt adds Gaussian Splatting",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "Metadatos: el archivo de Seedance indica BytePlus ModelArk 1.0 como generador, mientras que la exportación de T1 deja ese campo en blanco; ambos tenían 145 fotogramas y 6.08 segundos."
+                "x": "Vizrt, an AI platform for visual storytelling, has announced the integration of Viz Engine 5.6 with Gaussian Splatting. This allows for the capture of photorealistic environments directly into the real-time 3D graphics rendering and compositing engine."
               },
               {
                 "t": "p",
-                "x": "Veredicto: “Creemos que Topview T1 es un reskin de Seedance 2.5 que reescala metraje de menor resolución a 1080p”."
+                "x": "This creates more options for immersive environments, including virtual studio setups and interactive augmented reality (AR) graphics. Rather than rebuilding real-world locations or spaces from scratch, 3D scenes can be reconstructed using Gaussian Splatting and brought into a scene for use in virtual production."
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“From live sports to news and entertainment shows, talent can be inserted seamlessly into any environment. By enabling capture instead of modelling, using Gaussian Splatting with the Vizrt platform means broadcasters and productions can bring their ideas into a virtual space faster – without losing visual precision,” says Niki Whittle, Principal Product Manager at Vizrt."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting is available now in Viz Engine 5.6 as a new licensed feature."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting inserts set extensions and backdrops as still images; perspective and parallax are maintained under a moving tracked camera. For scenes with augmented reality visuals, the location or space captured enables the AR elements to blend with real-world footage more naturally."
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6 also introduces the Template Library, giving designers access to a collection of scenes created by Vizrt to use as a starting point for personalized graphics or complex virtual scenes."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
+          "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
+          "mini_headline": "Vizrt, Gaussian Splatting 도입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "시각적 스토리텔링용 AI 플랫폼 Vizrt가 Viz Engine 5.6에 Gaussian Splatting을 통합한다고 발표했다. 실사 수준의 환경을 캡처해 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 넣을 수 있게 된다."
+              },
+              {
+                "t": "p",
+                "x": "가상 스튜디오 구성, 인터랙티브 증강현실(AR) 그래픽 같은 몰입형 환경의 선택지도 넓어진다. 실제 장소나 공간을 처음부터 다시 만들 필요 없이 Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션 장면에 가져오면 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt 수석 프로덕트 매니저 Niki Whittle은 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting은 지금 Viz Engine 5.6의 새 라이선스 기능으로 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 넣는데, 트래킹 카메라가 움직여도 원근감과 시차가 그대로 유지된다. 증강현실 비주얼을 쓰는 장면이라면 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상에 더 자연스럽게 녹아든다."
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6에는 Template Library도 새로 들어갔다. 디자이너는 Vizrt가 만들어 둔 장면 모음에서 출발해 맞춤형 그래픽이나 복잡한 가상 장면을 꾸릴 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Vizrt、エンジンに\nガウシアンスプラッティング",
+          "body": "Viz Engine 5.6は現場をGaussian splatsで仮想セット化する。",
+          "mini_headline": "Vizrt、Gaussian Splattingを導入",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "ビジュアルストーリーテリング向けAIプラットフォームのVizrtは、Viz Engine 5.6とGaussian Splattingの統合を発表した。これにより、フォトリアルな環境をリアルタイム3Dグラフィックスのレンダリング・合成エンジンへ直接取り込めるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "これにより、バーチャルスタジオの構築やインタラクティブな拡張現実（AR）グラフィックスなど、没入型環境の選択肢が広がる。現実の場所や空間を一から作り直す代わりに、Gaussian Splattingで3Dシーンを再構築し、バーチャルプロダクション用のシーンに取り込める。"
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "「スポーツ中継からニュース、エンターテインメント番組まで、出演者をどんな環境にも違和感なく配置できる。モデリングではなくキャプチャを可能にすることで、VizrtのプラットフォームでGaussian Splattingを使えば、放送局や制作チームは視覚的な精度を損なうことなく、アイデアをより速く仮想空間に持ち込める」と、VizrtのプリンシパルプロダクトマネージャーであるNiki Whittleは語る。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splattingは、新たなライセンス機能としてViz Engine 5.6で既に利用できる。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splattingはセットエクステンションや背景を静止画として挿入し、トラッキングされたカメラが動いても遠近感と視差は保たれる。拡張現実のビジュアルを使うシーンでは、キャプチャした場所や空間によってAR要素が実写映像により自然になじむ。"
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6ではTemplate Libraryも導入された。デザイナーはVizrtが制作したシーン集を、パーソナライズしたグラフィックスや複雑な仮想シーンの出発点として使える。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Vizrt为渲染引擎\n加入高斯泼溅技术",
+          "body": "Viz Engine 5.6可将实景捕捉为Gaussian splats用作虚拟布景。",
+          "mini_headline": "Vizrt引入Gaussian Splatting",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "视觉叙事AI平台Vizrt宣布，Viz Engine 5.6已集成Gaussian Splatting。这样就能把照片级逼真的环境直接捕捉进这款实时3D图形渲染与合成引擎。"
+              },
+              {
+                "t": "p",
+                "x": "这为沉浸式环境带来了更多选择，包括虚拟演播室搭建和交互式增强现实（AR）图形。无需从零重建真实世界中的地点或空间，可以用Gaussian Splatting重建3D场景，并将其带入场景用于虚拟制作。"
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“从体育直播到新闻和综艺节目，出镜人员都能无缝置入任何环境。由于可以用捕捉代替建模，在Vizrt平台上使用Gaussian Splatting，意味着广播机构和制作团队能更快地把创意带入虚拟空间，而不损失视觉精度。”Vizrt首席产品经理Niki Whittle说。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting现已作为一项新的授权功能在Viz Engine 5.6中提供。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting会把布景延伸和背景作为静态图像插入；在跟踪摄像机移动时，透视和视差依然保持。对于带有增强现实视觉效果的场景，所捕捉的地点或空间能让AR元素与实拍画面更自然地融合。"
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6还推出了Template Library，设计师可以使用Vizrt制作的一系列场景，作为个性化图形或复杂虚拟场景的起点。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Vizrt suma Gaussian Splatting\na Viz Engine",
+          "body": "Viz Engine 5.6 deja a las cadenas capturar lugares reales como Gaussian splats y usarlos como decorados virtuales.",
+          "mini_headline": "Vizrt incorpora Gaussian Splatting",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Vizrt, una plataforma de AI para la narración visual, ha anunciado la integración de Viz Engine 5.6 con Gaussian Splatting. Esto permite capturar entornos fotorrealistas directamente en el motor de renderizado y composición de gráficos 3D en tiempo real."
+              },
+              {
+                "t": "p",
+                "x": "Esto abre más opciones para entornos inmersivos, como montajes de estudios virtuales y gráficos interactivos de realidad aumentada (AR). En lugar de reconstruir desde cero ubicaciones o espacios del mundo real, las escenas 3D pueden reconstruirse con Gaussian Splatting e incorporarse a una escena para su uso en producción virtual."
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“Desde el deporte en directo hasta los informativos y los programas de entretenimiento, el talento puede insertarse sin fisuras en cualquier entorno. Al permitir capturar en lugar de modelar, usar Gaussian Splatting con la plataforma de Vizrt significa que las cadenas y las producciones pueden llevar sus ideas a un espacio virtual más rápido, sin perder precisión visual”, afirma Niki Whittle, Principal Product Manager de Vizrt."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting ya está disponible en Viz Engine 5.6 como nueva función con licencia."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting inserta extensiones de decorado y fondos como imágenes fijas; la perspectiva y el paralaje se mantienen con una cámara con seguimiento en movimiento. En escenas con elementos visuales de realidad aumentada, el lugar o espacio capturado permite que los elementos AR se integren de forma más natural con las imágenes reales."
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6 también incorpora Template Library, que da a los diseñadores acceso a una colección de escenas creadas por Vizrt para usar como punto de partida de gráficos personalizados o escenas virtuales complejas."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
+          "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
+          "mini_headline": "Vizrt, Gaussian Splatting 도입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "시각적 스토리텔링을 위한 AI 플랫폼 Vizrt가 Viz Engine 5.6과 Gaussian Splatting의 통합을 발표했다. 이를 통해 실사 수준의 환경을 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 캡처해 넣을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이로써 가상 스튜디오 구성과 인터랙티브 증강현실(AR) 그래픽 등 몰입형 환경의 선택지가 넓어진다. 실제 장소나 공간을 처음부터 다시 만드는 대신, Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션용 장면에 가져올 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt의 수석 프로덕트 매니저 Niki Whittle은 말한다."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting은 현재 Viz Engine 5.6에서 새 라이선스 기능으로 제공된다."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 삽입하며, 트래킹되는 카메라가 움직여도 원근감과 시차가 유지된다. 증강현실 비주얼이 들어간 장면에서는 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상과 더 자연스럽게 어우러진다."
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6은 Template Library도 새로 선보인다. 디자이너는 Vizrt가 만든 장면 모음을 맞춤형 그래픽이나 복잡한 가상 장면의 출발점으로 활용할 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Vizrt、エンジンに\nガウシアンスプラッティング",
+          "body": "Viz Engine 5.6は現場をGaussian splatsで仮想セット化する。",
+          "mini_headline": "Vizrt、Gaussian Splattingを導入",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "ビジュアルストーリーテリング向けAIプラットフォームのVizrtは、Viz Engine 5.6とGaussian Splattingの統合を発表した。これにより、フォトリアルな環境をリアルタイム3Dグラフィックスのレンダリング・合成エンジンへ直接取り込めるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "これにより、バーチャルスタジオの構築やインタラクティブな拡張現実（AR）グラフィックスなど、没入型環境の選択肢が広がる。現実の場所や空間を一から作り直す代わりに、Gaussian Splattingで3Dシーンを再構築し、バーチャルプロダクション用のシーンに取り込める。"
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "「スポーツ中継からニュース、エンターテインメント番組まで、出演者をどんな環境にも違和感なく配置できる。モデリングではなくキャプチャを可能にすることで、VizrtのプラットフォームでGaussian Splattingを使えば、放送局や制作チームは視覚的な精度を損なうことなく、アイデアをより速く仮想空間に持ち込める」と、VizrtのプリンシパルプロダクトマネージャーであるNiki Whittleは語る。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splattingは、新たなライセンス機能としてViz Engine 5.6で既に利用できる。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splattingはセットエクステンションや背景を静止画として挿入し、トラッキングされたカメラが動いても遠近感と視差は保たれる。拡張現実のビジュアルを使うシーンでは、キャプチャした場所や空間によってAR要素が実写映像により自然になじむ。"
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6ではTemplate Libraryも導入された。デザイナーはVizrtが制作したシーン集を、パーソナライズしたグラフィックスや複雑な仮想シーンの出発点として使える。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Vizrt为渲染引擎\n加入高斯泼溅技术",
+          "body": "Viz Engine 5.6可将实景捕捉为Gaussian splats用作虚拟布景。",
+          "mini_headline": "Vizrt引入Gaussian Splatting",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "视觉叙事AI平台Vizrt宣布，Viz Engine 5.6已集成Gaussian Splatting。这样就能把照片级逼真的环境直接捕捉进这款实时3D图形渲染与合成引擎。"
+              },
+              {
+                "t": "p",
+                "x": "这为沉浸式环境带来了更多选择，包括虚拟演播室搭建和交互式增强现实（AR）图形。无需从零重建真实世界中的地点或空间，可以用Gaussian Splatting重建3D场景，并将其带入场景用于虚拟制作。"
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“从体育直播到新闻和综艺节目，出镜人员都能无缝置入任何环境。由于可以用捕捉代替建模，在Vizrt平台上使用Gaussian Splatting，意味着广播机构和制作团队能更快地把创意带入虚拟空间，而不损失视觉精度。”Vizrt首席产品经理Niki Whittle说。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting现已作为一项新的授权功能在Viz Engine 5.6中提供。"
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting会把布景延伸和背景作为静态图像插入；在跟踪摄像机移动时，透视和视差依然保持。对于带有增强现实视觉效果的场景，所捕捉的地点或空间能让AR元素与实拍画面更自然地融合。"
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6还推出了Template Library，设计师可以使用Vizrt制作的一系列场景，作为个性化图形或复杂虚拟场景的起点。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Vizrt suma Gaussian Splatting\na Viz Engine",
+          "body": "Viz Engine 5.6 deja a las cadenas capturar lugares reales como Gaussian splats y usarlos como decorados virtuales.",
+          "mini_headline": "Vizrt incorpora Gaussian Splatting",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Vizrt, una plataforma de AI para la narración visual, ha anunciado la integración de Viz Engine 5.6 con Gaussian Splatting. Esto permite capturar entornos fotorrealistas directamente en el motor de renderizado y composición de gráficos 3D en tiempo real."
+              },
+              {
+                "t": "p",
+                "x": "Esto abre más opciones para entornos inmersivos, como montajes de estudios virtuales y gráficos interactivos de realidad aumentada (AR). En lugar de reconstruir desde cero ubicaciones o espacios del mundo real, las escenas 3D pueden reconstruirse con Gaussian Splatting e incorporarse a una escena para su uso en producción virtual."
+              },
+              {
+                "t": "img",
+                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“Desde el deporte en directo hasta los informativos y los programas de entretenimiento, el talento puede insertarse sin fisuras en cualquier entorno. Al permitir capturar en lugar de modelar, usar Gaussian Splatting con la plataforma de Vizrt significa que las cadenas y las producciones pueden llevar sus ideas a un espacio virtual más rápido, sin perder precisión visual”, afirma Niki Whittle, Principal Product Manager de Vizrt."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting ya está disponible en Viz Engine 5.6 como nueva función con licencia."
+              },
+              {
+                "t": "p",
+                "x": "Gaussian Splatting inserta extensiones de decorado y fondos como imágenes fijas; la perspectiva y el paralaje se mantienen con una cámara con seguimiento en movimiento. En escenas con elementos visuales de realidad aumentada, el lugar o espacio capturado permite que los elementos AR se integren de forma más natural con las imágenes reales."
+              },
+              {
+                "t": "p",
+                "x": "Viz Artist 5.6 también incorpora Template Library, que da a los diseñadores acceso a una colección de escenas creadas por Vizrt para usar como punto de partida de gráficos personalizados o escenas virtuales complejas."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "jaff-mnc-ai-microdrama",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 마이크로드라마\n아직은 사람 손으로",
+      "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
+      "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+      "tool": "Movies",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+            "cap": "JAFF AI 패널"
+          },
+          {
+            "t": "p",
+            "x": "AI로 마이크로드라마를 더 빨리 만들 수는 있어도 주도권은 여전히 사람이 쥐어야 한다고 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 입을 모았다. 자리에는 MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi, MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "Wahyudi는 AI가 아직 일관성이 떨어진다며 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 했다. 이어 단계마다 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 보여 줬다."
+          },
+          {
+            "t": "p",
+            "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 설명했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
+          },
+          {
+            "t": "p",
+            "x": "Tanoesoedibjo에 따르면 May 2026에 나온 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘었고, 인도네시아 이용자 비중은 15%가 안 된다. 플랫폼에서 AI 콘텐츠 반응도 아주 좋다. V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 함께 출범했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI microdramas still\nneed human hands",
+          "body": "At JAFF Market, MNC Digital Entertainment said its AI microdramas run under 100% human-controlled supervision.",
+          "mini_headline": "AI microdramas need humans",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFF AI panel"
+              },
+              {
+                "t": "p",
+                "x": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta. Thaleb Wahyudi, head of AI production at MNC Digital Entertainment, was joined by Clarissa Tanoesoedibjo, CEO of MNC’s microdrama app V+Short, and Jessica Wowor, head of content operations at CapCut Indonesia."
+              },
+              {
+                "t": "p",
+                "x": "AI still lacks consistency, Wahyudi said, which is why “all the production we do is 100% under human-controlled supervision.” He walked the audience through his workflow for AI content, with people involved at every stage."
+              },
+              {
+                "t": "p",
+                "x": "“Our platform has over 85 AI tools designed to help our creators,” Wowor said. “Creative control must ultimately remain in human hands.”"
+              },
+              {
+                "t": "p",
+                "x": "V+Short, launched in May 2026, passed 10 million downloads in six months, Tanoesoedibjo said; Indonesian users make up less than 15% of its base. AI content performs really well on the platform, and V+Short and CapCut have launched V+Short x CapCut: AI Story Lab, a microdrama story development program."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI 마이크로드라마\n아직은 사람 손으로",
+          "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
+          "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFF AI 패널"
+              },
+              {
+                "t": "p",
+                "x": "AI로 마이크로드라마를 더 빨리 만들 수는 있어도 주도권은 여전히 사람이 쥐어야 한다고 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 입을 모았다. 자리에는 MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi, MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "Wahyudi는 AI가 아직 일관성이 떨어진다며 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 했다. 이어 단계마다 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 보여 줬다."
+              },
+              {
+                "t": "p",
+                "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 설명했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjo에 따르면 May 2026에 나온 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘었고, 인도네시아 이용자 비중은 15%가 안 된다. 플랫폼에서 AI 콘텐츠 반응도 아주 좋다. V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 함께 출범했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIマイクロドラマにも\nやはり人の手が必要",
+          "body": "MNCはJAFF Marketで、AI制作は100%人間の監督下にあると述べた。",
+          "mini_headline": "AIマイクロドラマには人間が必要",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFFのAIパネル"
+              },
+              {
+                "t": "p",
+                "x": "AIはマイクロドラマの制作を速められるが、主導権は今も人が握り続けなければならない。インドネシアのメディアグループMNCと、ByteDanceの動画編集アプリCapCutの幹部が、YogyakartaのJAFF Marketでこう語った。登壇したのはMNC Digital EntertainmentのAI制作責任者Thaleb Wahyudi、MNCのマイクロドラマアプリV+ShortのCEOであるClarissa Tanoesoedibjo、CapCut Indonesiaのコンテンツ運営責任者Jessica Woworだ。"
+              },
+              {
+                "t": "p",
+                "x": "AIにはまだ一貫性が欠けているとWahyudiは述べ、だからこそ「我々の制作はすべて100%、人間が管理する監督の下で行っている」と語った。彼は、あらゆる段階に人が関わるAIコンテンツのワークフローを聴衆に説明した。"
+              },
+              {
+                "t": "p",
+                "x": "「当社のプラットフォームには、クリエイターを支援するAIツールが85以上ある」とWoworは述べた。「創作のコントロールは最終的に人の手に残るべきだ」"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjoによると、May 2026に始まったV+Shortは半年で10 million ダウンロードを突破し、インドネシアのユーザーは全体の15%未満だという。同プラットフォームではAIコンテンツの反応が非常によく、V+ShortとCapCutはマイクロドラマのストーリー開発プログラム「V+Short x CapCut: AI Story Lab」を立ち上げた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI微短剧\n仍需人工把关",
+          "body": "MNC在JAFF Market表示，其AI微短剧制作100%由人工监督。",
+          "mini_headline": "AI微短剧离不开人",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFF AI论坛"
+              },
+              {
+                "t": "p",
+                "x": "印尼媒体集团MNC和ByteDance旗下视频剪辑应用CapCut的高管在Yogyakarta举行的JAFF Market上表示，AI可以加快微短剧制作，但仍须由人来掌控。与会的有MNC Digital Entertainment的AI制作负责人Thaleb Wahyudi、MNC旗下微短剧应用V+Short的CEO Clarissa Tanoesoedibjo，以及CapCut Indonesia内容运营负责人Jessica Wowor。"
+              },
+              {
+                "t": "p",
+                "x": "Wahyudi说，AI仍然缺乏一致性，因此“我们所有的制作都100%处于人工控制的监督之下”。他向观众介绍了自己的AI内容工作流程，每个环节都有人参与。"
+              },
+              {
+                "t": "p",
+                "x": "“我们的平台有超过85款旨在帮助创作者的AI工具，”Wowor说，“创作的控制权最终必须留在人的手中。”"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjo表示，May 2026上线的V+Short在六个月内下载量突破10 million，印尼用户占比不到15%。AI内容在该平台表现非常好，V+Short与CapCut还推出了微短剧故事开发项目V+Short x CapCut: AI Story Lab。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los microdramas con AI aún\nnecesitan manos humanas",
+          "body": "En JAFF Market, MNC Digital Entertainment dijo que sus microdramas con AI se hacen bajo supervisión 100% humana.",
+          "mini_headline": "Los microdramas con AI necesitan personas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "Panel de AI en JAFF"
+              },
+              {
+                "t": "p",
+                "x": "La AI puede acelerar la producción de microdramas, pero las personas deben seguir al mando, afirmaron en JAFF Market, en Yogyakarta, directivos del grupo de medios indonesio MNC y de CapCut, la app de edición de video de ByteDance. Thaleb Wahyudi, jefe de producción con AI en MNC Digital Entertainment, estuvo acompañado por Clarissa Tanoesoedibjo, CEO de V+Short, la app de microdramas de MNC, y por Jessica Wowor, responsable de operaciones de contenido en CapCut Indonesia."
+              },
+              {
+                "t": "p",
+                "x": "La AI todavía carece de consistencia, dijo Wahyudi, y por eso “toda la producción que hacemos está 100% bajo supervisión controlada por humanos”. Mostró al público su flujo de trabajo para contenido con AI, con personas involucradas en cada etapa."
+              },
+              {
+                "t": "p",
+                "x": "“Nuestra plataforma tiene más de 85 herramientas de AI diseñadas para ayudar a nuestros creadores”, dijo Wowor. “El control creativo debe quedar, en última instancia, en manos humanas”."
+              },
+              {
+                "t": "p",
+                "x": "V+Short, lanzada en mayo de 2026, superó los 10 millones de descargas en seis meses, según Tanoesoedibjo; los usuarios indonesios representan menos del 15% de su base. El contenido con AI funciona muy bien en la plataforma, y V+Short y CapCut han lanzado V+Short x CapCut: AI Story Lab, un programa de desarrollo de historias de microdramas."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI 마이크로드라마\n여전히 사람 손 필요",
+          "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
+          "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFF AI 패널"
+              },
+              {
+                "t": "p",
+                "x": "AI는 마이크로드라마 제작 속도를 높일 수 있지만 여전히 사람이 주도권을 쥐어야 한다고, 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 말했다. MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi와 함께 MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 자리했다."
+              },
+              {
+                "t": "p",
+                "x": "Wahyudi는 AI가 아직 일관성이 부족하다며, 그래서 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 말했다. 그는 모든 단계에 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 소개했다."
+              },
+              {
+                "t": "p",
+                "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 말했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjo에 따르면 May 2026에 출시된 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘겼고, 인도네시아 이용자는 전체의 15% 미만이다. 플랫폼에서 AI 콘텐츠의 반응이 매우 좋으며, V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 출범했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIマイクロドラマにも\nやはり人の手が必要",
+          "body": "MNCはJAFF Marketで、AI制作は100%人間の監督下にあると述べた。",
+          "mini_headline": "AIマイクロドラマには人間が必要",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFFのAIパネル"
+              },
+              {
+                "t": "p",
+                "x": "AIはマイクロドラマの制作を速められるが、主導権は今も人が握り続けなければならない。インドネシアのメディアグループMNCと、ByteDanceの動画編集アプリCapCutの幹部が、YogyakartaのJAFF Marketでこう語った。登壇したのはMNC Digital EntertainmentのAI制作責任者Thaleb Wahyudi、MNCのマイクロドラマアプリV+ShortのCEOであるClarissa Tanoesoedibjo、CapCut Indonesiaのコンテンツ運営責任者Jessica Woworだ。"
+              },
+              {
+                "t": "p",
+                "x": "AIにはまだ一貫性が欠けているとWahyudiは述べ、だからこそ「我々の制作はすべて100%、人間が管理する監督の下で行っている」と語った。彼は、あらゆる段階に人が関わるAIコンテンツのワークフローを聴衆に説明した。"
+              },
+              {
+                "t": "p",
+                "x": "「当社のプラットフォームには、クリエイターを支援するAIツールが85以上ある」とWoworは述べた。「創作のコントロールは最終的に人の手に残るべきだ」"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjoによると、May 2026に始まったV+Shortは半年で10 million ダウンロードを突破し、インドネシアのユーザーは全体の15%未満だという。同プラットフォームではAIコンテンツの反応が非常によく、V+ShortとCapCutはマイクロドラマのストーリー開発プログラム「V+Short x CapCut: AI Story Lab」を立ち上げた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI微短剧\n仍需人工把关",
+          "body": "MNC在JAFF Market表示，其AI微短剧制作100%由人工监督。",
+          "mini_headline": "AI微短剧离不开人",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "JAFF AI论坛"
+              },
+              {
+                "t": "p",
+                "x": "印尼媒体集团MNC和ByteDance旗下视频剪辑应用CapCut的高管在Yogyakarta举行的JAFF Market上表示，AI可以加快微短剧制作，但仍须由人来掌控。与会的有MNC Digital Entertainment的AI制作负责人Thaleb Wahyudi、MNC旗下微短剧应用V+Short的CEO Clarissa Tanoesoedibjo，以及CapCut Indonesia内容运营负责人Jessica Wowor。"
+              },
+              {
+                "t": "p",
+                "x": "Wahyudi说，AI仍然缺乏一致性，因此“我们所有的制作都100%处于人工控制的监督之下”。他向观众介绍了自己的AI内容工作流程，每个环节都有人参与。"
+              },
+              {
+                "t": "p",
+                "x": "“我们的平台有超过85款旨在帮助创作者的AI工具，”Wowor说，“创作的控制权最终必须留在人的手中。”"
+              },
+              {
+                "t": "p",
+                "x": "Tanoesoedibjo表示，May 2026上线的V+Short在六个月内下载量突破10 million，印尼用户占比不到15%。AI内容在该平台表现非常好，V+Short与CapCut还推出了微短剧故事开发项目V+Short x CapCut: AI Story Lab。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los microdramas con AI aún\nnecesitan manos humanas",
+          "body": "En JAFF Market, MNC Digital Entertainment dijo que sus microdramas con AI se hacen bajo supervisión 100% humana.",
+          "mini_headline": "Los microdramas con AI necesitan personas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+                "cap": "Panel de AI en JAFF"
+              },
+              {
+                "t": "p",
+                "x": "La AI puede acelerar la producción de microdramas, pero las personas deben seguir al mando, afirmaron en JAFF Market, en Yogyakarta, directivos del grupo de medios indonesio MNC y de CapCut, la app de edición de video de ByteDance. Thaleb Wahyudi, jefe de producción con AI en MNC Digital Entertainment, estuvo acompañado por Clarissa Tanoesoedibjo, CEO de V+Short, la app de microdramas de MNC, y por Jessica Wowor, responsable de operaciones de contenido en CapCut Indonesia."
+              },
+              {
+                "t": "p",
+                "x": "La AI todavía carece de consistencia, dijo Wahyudi, y por eso “toda la producción que hacemos está 100% bajo supervisión controlada por humanos”. Mostró al público su flujo de trabajo para contenido con AI, con personas involucradas en cada etapa."
+              },
+              {
+                "t": "p",
+                "x": "“Nuestra plataforma tiene más de 85 herramientas de AI diseñadas para ayudar a nuestros creadores”, dijo Wowor. “El control creativo debe quedar, en última instancia, en manos humanas”."
+              },
+              {
+                "t": "p",
+                "x": "V+Short, lanzada en mayo de 2026, superó los 10 millones de descargas en seis meses, según Tanoesoedibjo; los usuarios indonesios representan menos del 15% de su base. El contenido con AI funciona muy bien en la plataforma, y V+Short y CapCut han lanzado V+Short x CapCut: AI Story Lab, un programa de desarrollo de historias de microdramas."
               }
             ]
           }

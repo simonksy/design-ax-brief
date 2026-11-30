@@ -14488,6 +14488,142 @@
           "x": "The Protector puede reservarse por $120, con entrega prometida a residentes de U.S. antes del 18 de diciembre. Cada pedido está limitado a cinco unidades."
         }
       ]
+    },
+    "gadgets/tensor-g6-gemini-nano-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "Una prueba de rendimiento real del analista tecnológico Max Weinbach, hecha con la app Google AI Edge Gallery en lugar de pruebas sintéticas, revela una diferencia notable de rendimiento de AI en el dispositivo entre el Pixel 11 Pro XL de Google y el 18 Pro Max de Xiaomi. El Pixel ofrece tanto \"Gemini Nano 4 Fast\" (Gemma 4 E2B) como \"Gemini Nano 4 Full\" (Gemma 4 E4B) en su TPU, mientras que el Xiaomi se limita a la variante \"Fast\" en la NPU del Snapdragon 8 Elite Extreme Gen 6."
+        },
+        {
+          "t": "p",
+          "x": "Ambos dispositivos se configuraron de forma idéntica en la app AICore, con un límite de salida de 8,000 tokens, y recibieron el mismo prompt. El Tensor G6 (TPU) generó 69.8 tokens por segundo (1,047 tokens), con una entrada de 63.7 tokens por segundo, 47 ms hasta el primer token y 15,086 ms en total. El Snapdragon 8 Elite Extreme Gen 6 (NPU) logró 50.7 tokens por segundo (921 tokens), 35.6 de entrada, 179 ms y 19,226 ms."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Nadeem Sarwar / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "En pruebas adicionales, el A20 Pro de Apple quedó primero con ~145 tok/s, seguido del Tensor G6 con ~80 tok/s, el Snapdragon 8 Elite Extreme Gen 6 con ~48 tok/s y el MediaTek Dimensity 9600 Pro con ~23 tok/s."
+        }
+      ]
+    },
+    "gadgets/motorola-qira-21-phones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+          "cap": "motorola signature 27 y motorola razr fold"
+        },
+        {
+          "t": "p",
+          "x": "Motorola anunció en septiembre que llevaría Qira a más smartphones con Android 17. Ahora, en una publicación de su sala de prensa de Brasil, ha difundido una lista de 21 teléfonos compatibles con su asistente de AI multidispositivo, entre ellos varios lanzados en 2024."
+        },
+        {
+          "t": "p",
+          "x": "La lista incluye los Motorola Signature y Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro y 50 Ultra; y Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold. La serie Moto G no figura, aunque otros mercados podrían recibir una selección algo distinta."
+        },
+        {
+          "t": "p",
+          "x": "Presentado por Motorola y Lenovo en CES 2026, Qira permite retomar lo que se estaba haciendo entre dispositivos Motorola y Lenovo, y puede grabar, transcribir, resumir y traducir conversaciones, generar imágenes y fondos de pantalla, y resumir notificaciones perdidas. Los usuarios reciben una notificación que presenta Qira tras actualizar a Android 17; el despliegue es gradual."
+        }
+      ]
+    },
+    "gadgets/meta-glasses-dutch-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Según Reuters, grupos neerlandeses de consumidores y de derechos digitales han pedido a un tribunal que detenga la venta en los Países Bajos de las gafas Ray-Ban AI-powered de Meta, al argumentar que permiten grabar a otras personas sin que lo sepan y vulneran las leyes europeas de privacidad."
+        },
+        {
+          "t": "p",
+          "x": "Consumentenbond y Offlimits quieren que Meta impida las grabaciones encubiertas, deje de usar las imágenes captadas para entrenar modelos de AI y suspenda las ventas hasta atender sus preocupaciones; piden sanciones de €100,000 por día para cada demandado, con un tope de €100 million."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+          "cap": "Andy Boxall / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "La abogada de Offlimits citó probadores, hospitales, piscinas, habitaciones de hotel y parques infantiles. Meta afirma que una luz indicadora de grabación alerta a las personas y negó procesar imágenes europeas o usarlas para entrenar modelos de AI en contra de las leyes europeas; EssilorLuxottica calificó de desproporcionada una prohibición de venta."
+        },
+        {
+          "t": "p",
+          "x": "La federación de consumidores de Alemania también ha anunciado acciones legales contra Meta y Ray-Ban. Se espera que el tribunal neerlandés se pronuncie a mediados de diciembre (mid-December); hasta entonces, las gafas siguen a la venta."
+        }
+      ]
+    },
+    "gadgets/openai-apple-countersuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+          "cap": "OpenAI vs Apple"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI presentó el viernes una contrademanda contra Apple en la que acusa a la empresa de Cupertino de robo de secretos comerciales. Según OpenAI, un antiguo trabajador de Apple, \"Employee X\", fue contratado por OpenAI y se marchó a los seis meses para volver a Apple, y presuntamente envió archivos confidenciales a cuentas personales, entre ellos diseños de dispositivos y resultados de fabricación de al menos un producto de OpenAI no lanzado. OpenAI afirma que, a petición de Apple, informó a altos cargos de Apple sobre sus planes de hardware."
+        },
+        {
+          "t": "p",
+          "x": "Apple habría presionado a sus proveedores para limitar el trabajo para OpenAI con el fin de \"impede OpenAI's independent access to critical manufacturing services and talent\". Un fabricante se negó a seguir trabajando para OpenAI; otro trasladó ese trabajo a un turno nocturno de un proceso de anodizado después de que Apple se opusiera."
+        },
+        {
+          "t": "p",
+          "x": "Apple demandó primero a OpenAI en julio, acusando a los empleados Chang Liu y Tang Tan de robar secretos comerciales para desarrollar nuevo hardware de AI. OpenAI pide reparación por la apropiación indebida de sus secretos comerciales, la interferencia ilícita en contratos con proveedores y la aplicación ilícita de restricciones laborales."
+        }
+      ]
+    },
+    "gadgets/lenovo-lecoo-ai-display": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+          "cap": "Una celda de 96Wh mantiene la pantalla FHD de 24.5 pulgadas en funcionamiento durante unas cuatro a cinco horas de video."
+        },
+        {
+          "t": "p",
+          "x": "Lenovo ha lanzado en China la Lecoo AI Portable Smart Display, una pantalla de 24.5 pulgadas que funciona con batería interna y que también puede conectarse a un portátil o a un equipo de escritorio como monitor externo. Tiene un precio de venta sugerido de CNY 1,799 (unos $269), mientras que los primeros compradores pueden conseguirla por CNY 1,599 (unos $239)."
+        },
+        {
+          "t": "p",
+          "x": "La pantalla usa un panel VA con resolución de 1920 x 1080 y frecuencia de actualización de 75Hz, alcanza un brillo máximo de 350 nits y cubre el 92% de la gama de color sRGB."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo incorporó una batería de 96Wh con una autonomía declarada de cuatro a cinco horas de reproducción continua de video. El equipo pesa 4.8kg. Dos altavoces de 10W funcionan junto a un diafragma de graves independiente para ofrecer sonido estéreo con una potencia combinada de 20W."
+        },
+        {
+          "t": "p",
+          "x": "La pantalla ejecuta una versión personalizada de AIOS 3.0 de Lenovo, que agrupa sus funciones en siete escenarios inteligentes, entre ellos la interacción básica con un asistente de avatar digital, el entretenimiento de audio y video, el control de dispositivos, la educación preescolar y la creación con AI."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+          "cap": "La búsqueda por voz y por dialecto funciona sobre AIOS 3.0, y un puerto HDMI permite que un portátil la use como segunda pantalla."
+        },
+        {
+          "t": "p",
+          "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
+        }
+      ]
     }
   }
 }

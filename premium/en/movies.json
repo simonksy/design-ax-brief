@@ -13307,6 +13307,156 @@
           "x": "Each user receives 50 Flow credits daily. Creating a 10-second clip costs 10 credits at 360p resolution or 30 credits at 720p. Subscribers can upscale a 360p draft to 1080p, or even 4K with the Ultra plan. Google adds a SynthID watermark to all outputs, and plans to retire older Flow models, including Omni Flash 1.1, on December 5."
         }
       ]
+    },
+    "movies/fincher-pitt-digital-double": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+          "cap": "'The Further Mis-Adventures of Cliff Booth' behind the scenes. Netflix"
+        },
+        {
+          "t": "p",
+          "x": "David Fincher is explaining his AI use in The Further Mis-Adventures of Cliff Booth, his Netflix sequel to Once Upon a Time … in Hollywood, and defending the practice from industry skeptics. He told The Telegraph all the actors underwent full-body scans to create digital versions of themselves, which resulted in a sequence where Scott Caan and Brad Pitt walk along a beach, yet neither actor was really there."
+        },
+        {
+          "t": "p",
+          "x": "“We didn’t have them available when we were shooting that sequence, so we shot the background without them, put them into a surface scan and captured their gait as they walked down the beach,” Fincher said. He added he’s largely using AI for making actors’ wigs look more natural and adjusting eye lines when they look a bit off. “I’m fixing things you may never be aware of.”"
+        },
+        {
+          "t": "p",
+          "x": "Recalling the three years and $35 million spent de-aging Brad Pitt on Benjamin Button, he said: “There are no sliders that allow me to change performance. The behavior is sacred.” Handing camera decisions to “a laptop”? “It’s not going to happen.”"
+        },
+        {
+          "t": "p",
+          "x": "The film is screening in Imax with a Netflix release set for Dec. 23."
+        }
+      ]
+    },
+    "movies/anderson-ai-editing-tools-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+          "cap": "If your target is FCP then you can export keywords as well as timelines"
+        },
+        {
+          "t": "p",
+          "x": "Iain Anderson throws the same real job — multi-participant interviews shot on two GH7s, with good audio split across a Røde Wireless Pro and a DJI Mic Mini 2 — at a batch of new AI-assisted editing tools, judging their output against his own edits. Some use Claude Code or OpenAI’s Codex, others local open-source models like Qwen."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+          "cap": "Doza Assist’s main window (redacted for client privacy)"
+        },
+        {
+          "t": "p",
+          "x": "Doza Assist analyzes locally, extracts soundbites and builds connected arcs across speakers; asked for a 90-second cut of the best answers, it built a timeline but “didn’t really pick the best clips.” Cutler syncs raw clips into multicams, transcribes locally and uses your Claude or OpenAI plan to edit — with ChatGPT Plus it produced FCP-ready cutdowns with accurate sync."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+          "cap": "A prompt for Cutler — this actually worked pretty well"
+        },
+        {
+          "t": "p",
+          "x": "He also notes SIFTfcp, PowerCut, Doza Cuts, Multirough and StorySense, and NLE MCPs in Resolve and the Premiere beta. Verdict: don’t expect AI to do a human editor’s job, but help with setup, finding clips and a first cut is valuable."
+        }
+      ]
+    },
+    "movies/vizrt-gaussian-splat-engine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Vizrt, an AI platform for visual storytelling, has announced the integration of Viz Engine 5.6 with Gaussian Splatting. This allows for the capture of photorealistic environments directly into the real-time 3D graphics rendering and compositing engine."
+        },
+        {
+          "t": "p",
+          "x": "This creates more options for immersive environments, including virtual studio setups and interactive augmented reality (AR) graphics. Rather than rebuilding real-world locations or spaces from scratch, 3D scenes can be reconstructed using Gaussian Splatting and brought into a scene for use in virtual production."
+        },
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“From live sports to news and entertainment shows, talent can be inserted seamlessly into any environment. By enabling capture instead of modelling, using Gaussian Splatting with the Vizrt platform means broadcasters and productions can bring their ideas into a virtual space faster – without losing visual precision,” says Niki Whittle, Principal Product Manager at Vizrt."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting is available now in Viz Engine 5.6 as a new licensed feature."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting inserts set extensions and backdrops as still images; perspective and parallax are maintained under a moving tracked camera. For scenes with augmented reality visuals, the location or space captured enables the AR elements to blend with real-world footage more naturally."
+        },
+        {
+          "t": "p",
+          "x": "Viz Artist 5.6 also introduces the Template Library, giving designers access to a collection of scenes created by Vizrt to use as a starting point for personalized graphics or complex virtual scenes."
+        }
+      ]
+    },
+    "movies/jaff-mnc-ai-microdrama": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+          "cap": "JAFF AI panel"
+        },
+        {
+          "t": "p",
+          "x": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta. Thaleb Wahyudi, head of AI production at MNC Digital Entertainment, was joined by Clarissa Tanoesoedibjo, CEO of MNC’s microdrama app V+Short, and Jessica Wowor, head of content operations at CapCut Indonesia."
+        },
+        {
+          "t": "p",
+          "x": "AI still lacks consistency, Wahyudi said, which is why “all the production we do is 100% under human-controlled supervision.” He walked the audience through his workflow for AI content, with people involved at every stage."
+        },
+        {
+          "t": "p",
+          "x": "“Our platform has over 85 AI tools designed to help our creators,” Wowor said. “Creative control must ultimately remain in human hands.”"
+        },
+        {
+          "t": "p",
+          "x": "V+Short, launched in May 2026, passed 10 million downloads in six months, Tanoesoedibjo said; Indonesian users make up less than 15% of its base. AI content performs really well on the platform, and V+Short and CapCut have launched V+Short x CapCut: AI Story Lab, a microdrama story development program."
+        }
+      ]
+    },
+    "movies/gods-gifts-oscar-vfx-entry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+          "cap": "‘Gods Don’t Give Gifts’ (Source: AGC)"
+        },
+        {
+          "t": "p",
+          "x": "The producer of AI-rendered sci-fi animation Gods Don’t Give Gifts, directed by YouTuber Gossip Goblin aka Zack London, has responded after the Academy deemed the film ineligible for its animated feature category."
+        },
+        {
+          "t": "p",
+          "x": "Gods Don’t Give Gifts was not among the Academy’s list of 38 eligible animated features this week. The Academy’s definition of an animated film under the 99th Awards rules state that “characters or objects are given the illusion of life by having movement created for them, by any human means”."
+        },
+        {
+          "t": "p",
+          "x": "Edward Saatchi of Fable Studios and London have planned a January 22, 2027, US release with an awards-qualifying run starting on December 4."
+        },
+        {
+          "t": "p",
+          "x": "“It’s up to the Academy where AI fits – that’s a debate that will last way beyond Gods Don’t Give Gifts – but we respect their decisions and we’re excited for people to be able to watch the film and be moved emotionally in the cinema,” Saatchi said. “An audience coming together in the cinema, being moved by a film made by skilled artists – that’s the most important thing.”"
+        },
+        {
+          "t": "p",
+          "x": "Saatchi added, “We’ve submitted for the Oscar’s General Entry as well as for Animation. General Entry includes VFX so it will be up to the Academy both this year and beyond to decide if AI movies fit in animation, in VFX, as their own category – it’s going to be a great debate in the years to come.”"
+        },
+        {
+          "t": "p",
+          "x": "AGC International screened the feature for AFM buyers and fans of the director’s work last month. London said, “AI was a tool to help us tell our story at scale, while still being able to maintain our core artistic vision without having to compromise or answer to other parties.”"
+        }
+      ]
     }
   }
 }

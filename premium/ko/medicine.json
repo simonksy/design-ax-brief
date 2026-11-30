@@ -6223,6 +6223,114 @@
           "x": "골감소증 하위군(n=35,358)에서도 모델의 10년 AUROC는 0.779로, BMD를 포함한 FRAX(0.659)보다 높았다. 이 우위는 골절 유형과 BMD 범주를 가리지 않고 일관됐다. 다만 참가자가 모두 골밀도 검사를 의뢰받은 환자였던 만큼, 절대 위험과 환자 발견 추정치는 선별되지 않은 일반 흉부 촬영 집단에서 전향적으로 다시 따져 봐야 한다."
         }
       ]
+    },
+    "medicine/ge-sonic-dl-2d-fda": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+        },
+        {
+          "t": "p",
+          "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+        }
+      ]
+    },
+    "medicine/mhra-trial-protocol-checker": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 미리 점검할 수 있다. 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 만한 문제를 먼저 걸러내는 셈이다."
+        },
+        {
+          "t": "p",
+          "x": "도구는 흔한 임상 영역 네 곳에서 RFIs를 부르기 쉬운 요소를 살핀다. 임상 응급 상황의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례·중대한 이상사례의 기록과 보고다."
+        },
+        {
+          "t": "p",
+          "x": "Clinical Trial Protocol Checker는 지금 통제된 단계적 도입 중이라 일부 기관과 개인만 쓸 수 있다. 계획서와 프롬프트, 모델 출력은 30일 뒤 삭제된다. 데이터는 UK에서 저장·처리되며 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
+        }
+      ]
+    },
+    "medicine/parp-ovarian-histopath-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+          "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행·사망 위험을 예측하는 그래프 신경망 접근법 개요."
+        },
+        {
+          "t": "p",
+          "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았다. 하지만 지금 쓰는 예측 바이오마커는 정확성과 확장성, 접근성이 모두 모자라다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 곧바로 추론하는 AI 프레임워크를 내놨다."
+        },
+        {
+          "t": "p",
+          "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 이 치료를 받은 환자 519명으로 모델을 학습시켰고, 총 3,905명 규모의 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+          "cap": "Fig. 3: PARPi 코호트의 AI 예측(AI-predicted) 위험군별 Kaplan Meier 곡선."
+        },
+        {
+          "t": "p",
+          "x": "일차 치료로 niraparib을 쓴 BRCA-wildtype 환자 118명의 독립 코호트에 적용하자 모델의 위험 예측은 임상 공변량과 상관없이 무진행 생존·전체 생존과 연관됐다."
+        }
+      ]
+    },
+    "medicine/deephealth-prostate-mri-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+          "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
+        },
+        {
+          "t": "p",
+          "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
+        },
+        {
+          "t": "p",
+          "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
+        },
+        {
+          "t": "p",
+          "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
+        }
+      ]
+    },
+    "medicine/medicine-kmle-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/547046",
+          "cap": "보건복지부 정은경 장관. 사진=보건복지부"
+        },
+        {
+          "t": "p",
+          "x": "인공지능(AI)을 활용한 시험 부정행위 논란이 의사 국가시험으로 번지고 있다. 정부가 전파탐지기와 가운형 전신 가리개 등을 도입하며 보건의료인 국가시험 관리 강화에 나섰다. 보건복지부 정은경 장관은 28일 서울 용산철도고등학교에서 치러진 제54회 치과기공사 국가시험 현장을 방문해 스마트기기 부정행위 방지 대책의 이행 상황을 점검했다."
+        },
+        {
+          "t": "p",
+          "x": "최근 의사국시 보건의약관계법규 과목 만점자가 4년 전 20명에서 최근 137명으로 늘었다는 보도와 함께 일부 학생들이 AI를 활용한 부정행위 가능성이 제기되고 있다. 국시원은 만점자 수 증가는 인정하면서도, 시험 난이도와 응시자 수 등 다양한 요인을 고려해야 한다며 AI 활용 부정행위를 의심하기는 어렵다는 입장을 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "복지부는 28일 시행된 1·2급 응급구조사, 치과기공사, 의지·보조기기사 등 4종의 국가시험부터 강화된 대책을 적용했다. 전국 9개 시·도, 23개 시험장에서 약 4000명이 응시했다. 주요 대책은 전자기기 완전 수거, 전파탐지기 비치·운용, 응시자 무작위 전화연락 확인, 가운형 전신 가리개 시범 도입이다. 배경은 최근 주요 국가시험에서 스마트안경과 초소형 카메라 등 첨단기기를 이용한 부정행위가 적발됐다는 점이며, 의사국시의 AI 부정행위 적발 사례를 별도로 제시하지는 않았다."
+        },
+        {
+          "t": "p",
+          "x": "정 장관은 내년 초 의사·한의사·간호사 등 주요 국가시험을 앞두고 “시험 결과를 정밀 분석하여 부정행위 의심 사례를 철저히 조사하고, 적발 시 엄정하게 처리하는 등 사후 관리 체계를 빈틈없이 가동해 달라”고 당부했다."
+        }
+      ]
     }
   }
 }

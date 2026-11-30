@@ -19709,6 +19709,142 @@
           "x": "The Protector는 $120에 사전 주문을 받고, U.S.(미국) 거주자에게는 12월 18일까지 배송을 약속한다. 주문당 다섯 개까지만 살 수 있다."
         }
       ]
+    },
+    "gadgets/tensor-g6-gemini-nano-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 실사용 벤치마크를 돌렸더니 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max의 온디바이스 AI 성능 격차가 컸다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 돌린다."
+        },
+        {
+          "t": "p",
+          "x": "두 기기는 AICore 앱에서 출력 한도를 8,000토큰으로 똑같이 맞추고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 뽑아냈고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Nadeem Sarwar / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위였다. Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
+        }
+      ]
+    },
+    "gadgets/motorola-qira-21-phones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+          "cap": "motorola signature 27, motorola razr fold"
+        },
+        {
+          "t": "p",
+          "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에는 브라질 뉴스룸 게시물로 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종을 공개했다. 2024년에 나온 모델도 여럿 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌다. 다만 시장마다 대상 기종은 조금 다를 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 가게 해 준다. 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약도 지원한다. Android 17로 업그레이드하면 Qira 소개 알림이 뜨고, 배포는 단계적으로 이뤄진다."
+        }
+      ]
+    },
+    "gadgets/meta-glasses-dutch-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 Meta의 AI-powered Ray-Ban 안경을 네덜란드에서 팔지 못하게 해 달라고 법원에 요청했다. 이 안경으로 남을 몰래 찍을 수 있고 유럽 개인정보 보호법에도 어긋난다는 주장이다."
+        },
+        {
+          "t": "p",
+          "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 찍은 영상을 AI 모델 학습에 쓰지 말고 우려가 풀릴 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+          "cap": "Andy Boxall / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 반박했다. 유럽 법을 어기고 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장도 부인했다. EssilorLuxottica는 판매 금지가 지나치다는 입장이다."
+        },
+        {
+          "t": "p",
+          "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원 결정은 십이월 중순(mid-December)께 나온다. 그때까지 판매는 이어진다."
+        }
+      ]
+    },
+    "gadgets/openai-apple-countersuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+          "cap": "OpenAI vs Apple"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI가 금요일 Apple에 맞소송을 내며 영업비밀 탈취를 문제 삼았다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보냈다고 한다. OpenAI는 그가 Apple 요청으로 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
+        },
+        {
+          "t": "p",
+          "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박했다고 한다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
+        },
+        {
+          "t": "p",
+          "x": "앞서 칠월에는 Apple이 먼저 OpenAI를 고소했다. 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어를 만들려고 영업비밀을 훔쳤다는 주장이었다. OpenAI는 영업비밀 유용, 공급사 계약 불법 간섭, 고용 제한의 불법 집행을 들어 구제를 청구했다."
+        }
+      ]
+    },
+    "gadgets/lenovo-lecoo-ai-display": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+          "cap": "96Wh 배터리 덕에 24.5인치 FHD 화면으로 영상을 약 네다섯 시간 볼 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 배터리를 내장한 24.5인치 화면으로, 노트북이나 데스크톱에 연결하면 외장 모니터로도 쓴다. 권장 소비자가는 CNY 1,799(약 $269)이고 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "디스플레이는 1920 x 1080 해상도에 75Hz 주사율의 VA 패널이다. 최대 밝기는 350 nits, 색역은 sRGB의 92%다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo는 96Wh 배터리를 넣고 연속 영상 재생 시간을 네다섯 시간으로 잡았다. 무게는 4.8kg이다. 10W 스피커 두 개에 별도 저음 진동판이 붙어 합계 20W 스테레오 사운드를 낸다."
+        },
+        {
+          "t": "p",
+          "x": "운영체제는 Lenovo AIOS 3.0 맞춤 버전이고, 기능은 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와 나누는 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+          "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트로 연결하면 노트북 보조 화면으로도 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명만으로 영화와 시리즈를 찾고 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았다. 중국 밖 판매 계획도 발표하지 않았다."
+        }
+      ]
     }
   }
 }

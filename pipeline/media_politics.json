@@ -1,30 +1,31 @@
 {
- "date": "2026-11-30",
- "section": "politics",
- "media": [
-  {
-   "id": "politics-australia-dutyofcare",
-   "type": "image",
-   "src": "pipeline/media/politics-australia-dutyofcare.jpg"
-  },
-  {
-   "id": "eu-ombudsman-ai-standards",
-   "type": "svg"
-  },
-  {
-   "id": "leics-pcc-ai-meme",
-   "type": "image",
-   "src": "pipeline/media/leics-pcc-ai-meme.jpg"
-  },
-  {
-   "id": "donghae-gs-aidc",
-   "type": "image",
-   "src": "pipeline/media/donghae-gs-aidc.jpg"
-  },
-  {
-   "id": "lausd-google-ai-summaries",
-   "type": "image",
-   "src": "pipeline/media/lausd-google-ai-summaries.jpg"
-  }
- ]
+  "date": "2026-12-01",
+  "section": "politics",
+  "media": [
+    {
+      "id": "politics-eu-aiact-dec2-bans",
+      "type": "image",
+      "src": "pipeline/media/politics-eu-aiact-dec2-bans.jpg"
+    },
+    {
+      "id": "politics-eu-match-act-dutch",
+      "type": "image",
+      "src": "pipeline/media/politics-eu-match-act-dutch.jpg"
+    },
+    {
+      "id": "burnham-ai-cabinet-committee",
+      "type": "image",
+      "src": "pipeline/media/burnham-ai-cabinet-committee.jpg"
+    },
+    {
+      "id": "openai-india-copyright-overseas",
+      "type": "image",
+      "src": "pipeline/media/openai-india-copyright-overseas.jpg"
+    },
+    {
+      "id": "csat-ai-cheating-10yr-ban",
+      "type": "image",
+      "src": "pipeline/media/csat-ai-cheating-10yr-ban.jpg"
+    }
+  ]
 }

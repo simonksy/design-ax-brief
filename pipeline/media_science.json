@@ -1,30 +1,7 @@
-{
- "date": "2026-11-30",
- "section": "science",
- "media": [
-  {
-   "id": "gpt6-astra-physics-49of50",
-   "type": "image",
-   "src": "pipeline/media/gpt6-astra-physics-49of50.jpg"
-  },
-  {
-   "id": "sunrise3-quiet-sun-magnetism-ai",
-   "type": "image",
-   "src": "pipeline/media/sunrise3-quiet-sun-magnetism-ai.jpg"
-  },
-  {
-   "id": "cambridge-khanmigo-tutor-rct",
-   "type": "image",
-   "src": "pipeline/media/cambridge-khanmigo-tutor-rct.jpg"
-  },
-  {
-   "id": "pspb-ai-advice-distrust-gap",
-   "type": "image",
-   "src": "pipeline/media/pspb-ai-advice-distrust-gap.jpg"
-  },
-  {
-   "id": "fraunhofer-quantum-nn-crossover",
-   "type": "svg"
-  }
- ]
-}
+{"date":"2026-12-01","section":"science","media":[
+{"id":"nature-pubkey-crypto-rumour","type":"image","src":"pipeline/media/nature-pubkey-crypto-rumour.jpg"},
+{"id":"janelia-connectome-virtual-fly","type":"image","src":"pipeline/media/janelia-connectome-virtual-fly.jpg"},
+{"id":"tianjin-halide-electrolyte-ai","type":"image","src":"pipeline/media/tianjin-halide-electrolyte-ai.jpg"},
+{"id":"mit-correlation-neglect-teams","type":"image","src":"pipeline/media/mit-correlation-neglect-teams.jpg"},
+{"id":"krict-kaist-spectra-structure-ai","type":"svg"}
+]}

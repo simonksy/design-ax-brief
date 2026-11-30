@@ -12905,6 +12905,156 @@
           "x": "各ユーザーには毎日50 Flow クレジットが付与される。10秒のクリップを作るには、360p 解像度で10 クレジット、720p で30 クレジットかかる。加入者は 360p の下書きを 1080p に、Ultra プランなら 4K までアップスケールできる。Google はすべての出力に SynthID の透かしを入れ、Omni Flash 1.1 を含む旧 Flow モデルを12月5日に終了する予定だ。"
         }
       ]
+    },
+    "movies/fincher-pitt-digital-double": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+          "cap": "'The Further Mis-Adventures of Cliff Booth' の舞台裏。Netflix"
+        },
+        {
+          "t": "p",
+          "x": "David Fincherは、Once Upon a Time … in HollywoodのNetflix続編The Further Mis-Adventures of Cliff BoothでのAI活用について説明し、業界の懐疑派に対してその手法を擁護している。The Telegraphに対し、全俳優が全身スキャンを受けて自分のデジタル版を作ったと語った。その結果、Scott CaanとBrad Pittが浜辺を歩くシーンが生まれたが、実際にはどちらの俳優もその場にいなかった。"
+        },
+        {
+          "t": "p",
+          "x": "「あのシーンの撮影時は2人の都合がつかなかったので、2人抜きで背景を撮り、サーフェススキャンに取り込んで、浜辺を歩く歩き方をキャプチャーした」とFincherは語った。AIは主に俳優のかつらをより自然に見せることや、目線が少しずれたときの調整に使っているという。「誰も気づかないようなところを直している」"
+        },
+        {
+          "t": "p",
+          "x": "Benjamin ButtonでBrad Pittを若返らせるのに三年と$35 millionを費やしたことを振り返り、彼はこう述べた。「演技を変えられるスライダーなど存在しない。演技は神聖なものだ」。カメラの判断を「ノートパソコン」に委ねるのか。「そんなことは起こらない」"
+        },
+        {
+          "t": "p",
+          "x": "本作はImaxで上映中で、Netflixでの配信はDec. 23の予定だ。"
+        }
+      ]
+    },
+    "movies/anderson-ai-editing-tools-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+          "cap": "FCP向けなら、タイムラインに加えてキーワードも書き出せる"
+        },
+        {
+          "t": "p",
+          "x": "Iain Andersonは、同じ実案件を新しいAI-assisted編集ツール群に任せ、その出力を自身の編集と比べた。素材はGH7s二台で撮影した複数人のインタビューで、良質な音声はRøde Wireless ProとDJI Mic Mini 2に分かれて収録されている。Claude CodeやOpenAIのCodexを使うツールもあれば、Qwenのようなローカルのオープンソースモデルを使うものもある。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+          "cap": "Doza Assistのメインウィンドウ（クライアントのプライバシー保護のため一部伏せ字）"
+        },
+        {
+          "t": "p",
+          "x": "Doza Assistはローカルで解析し、サウンドバイトを抽出して話者をまたぐつながった流れを組み立てる。ベストな回答で90秒のカットを作るよう頼むとタイムラインは組んだが、「ベストなクリップを選べたとは言いがたい」。Cutlerは素材クリップをマルチカムに同期し、ローカルで文字起こしを行い、ユーザーのClaudeまたはOpenAIのプランで編集する。ChatGPT Plusでは、同期の正確なFCP-readyのカットダウンができあがった。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+          "cap": "Cutler用のプロンプト。実際かなりうまくいった"
+        },
+        {
+          "t": "p",
+          "x": "ほかにSIFTfcp、PowerCut、Doza Cuts、Multirough、StorySense、さらにResolveとPremiereベータのNLE MCPsにも触れている。結論として、人間の編集者の仕事をAIに期待すべきではないが、準備作業、クリップ探し、ファーストカットの手助けには価値がある。"
+        }
+      ]
+    },
+    "movies/vizrt-gaussian-splat-engine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ビジュアルストーリーテリング向けAIプラットフォームのVizrtは、Viz Engine 5.6とGaussian Splattingの統合を発表した。これにより、フォトリアルな環境をリアルタイム3Dグラフィックスのレンダリング・合成エンジンへ直接取り込めるようになる。"
+        },
+        {
+          "t": "p",
+          "x": "これにより、バーチャルスタジオの構築やインタラクティブな拡張現実（AR）グラフィックスなど、没入型環境の選択肢が広がる。現実の場所や空間を一から作り直す代わりに、Gaussian Splattingで3Dシーンを再構築し、バーチャルプロダクション用のシーンに取り込める。"
+        },
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+        },
+        {
+          "t": "p",
+          "x": "「スポーツ中継からニュース、エンターテインメント番組まで、出演者をどんな環境にも違和感なく配置できる。モデリングではなくキャプチャを可能にすることで、VizrtのプラットフォームでGaussian Splattingを使えば、放送局や制作チームは視覚的な精度を損なうことなく、アイデアをより速く仮想空間に持ち込める」と、VizrtのプリンシパルプロダクトマネージャーであるNiki Whittleは語る。"
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splattingは、新たなライセンス機能としてViz Engine 5.6で既に利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splattingはセットエクステンションや背景を静止画として挿入し、トラッキングされたカメラが動いても遠近感と視差は保たれる。拡張現実のビジュアルを使うシーンでは、キャプチャした場所や空間によってAR要素が実写映像により自然になじむ。"
+        },
+        {
+          "t": "p",
+          "x": "Viz Artist 5.6ではTemplate Libraryも導入された。デザイナーはVizrtが制作したシーン集を、パーソナライズしたグラフィックスや複雑な仮想シーンの出発点として使える。"
+        }
+      ]
+    },
+    "movies/jaff-mnc-ai-microdrama": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+          "cap": "JAFFのAIパネル"
+        },
+        {
+          "t": "p",
+          "x": "AIはマイクロドラマの制作を速められるが、主導権は今も人が握り続けなければならない。インドネシアのメディアグループMNCと、ByteDanceの動画編集アプリCapCutの幹部が、YogyakartaのJAFF Marketでこう語った。登壇したのはMNC Digital EntertainmentのAI制作責任者Thaleb Wahyudi、MNCのマイクロドラマアプリV+ShortのCEOであるClarissa Tanoesoedibjo、CapCut Indonesiaのコンテンツ運営責任者Jessica Woworだ。"
+        },
+        {
+          "t": "p",
+          "x": "AIにはまだ一貫性が欠けているとWahyudiは述べ、だからこそ「我々の制作はすべて100%、人間が管理する監督の下で行っている」と語った。彼は、あらゆる段階に人が関わるAIコンテンツのワークフローを聴衆に説明した。"
+        },
+        {
+          "t": "p",
+          "x": "「当社のプラットフォームには、クリエイターを支援するAIツールが85以上ある」とWoworは述べた。「創作のコントロールは最終的に人の手に残るべきだ」"
+        },
+        {
+          "t": "p",
+          "x": "Tanoesoedibjoによると、May 2026に始まったV+Shortは半年で10 million ダウンロードを突破し、インドネシアのユーザーは全体の15%未満だという。同プラットフォームではAIコンテンツの反応が非常によく、V+ShortとCapCutはマイクロドラマのストーリー開発プログラム「V+Short x CapCut: AI Story Lab」を立ち上げた。"
+        }
+      ]
+    },
+    "movies/gods-gifts-oscar-vfx-entry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+          "cap": "『Gods Don’t Give Gifts』(出典:AGC)"
+        },
+        {
+          "t": "p",
+          "x": "YouTuberのGossip Goblin(別名Zack London)が監督したAI-renderedのSFアニメーション『Gods Don’t Give Gifts』のプロデューサーが、Academyが本作を長編アニメーション部門の対象外と判断したことを受けて反応を示した。"
+        },
+        {
+          "t": "p",
+          "x": "『Gods Don’t Give Gifts』は、今週Academyが発表した対象長編アニメーション38本のリストに入らなかった。第99回の規定におけるAcademyのアニメーション映画の定義は、「人間によるあらゆる手段で動きを作り出すことで、キャラクターや物体に生命の幻影が与えられる」ものである。"
+        },
+        {
+          "t": "p",
+          "x": "Fable StudiosのEdward SaatchiとLondonは、2027年1月22日のUS公開を予定しており、賞の資格を得るための上映を12月4日から始める。"
+        },
+        {
+          "t": "p",
+          "x": "「AIがどこに位置づけられるかはAcademyが決めることだ。それは『Gods Don’t Give Gifts』をはるかに超えて続く議論になる。だが私たちはその決定を尊重しているし、人々が映画館でこの作品を観て心を動かされることを楽しみにしている」とSaatchiは語った。「熟練したアーティストが作った映画に、映画館に集まった観客が心を動かされる。それが何より大切だ」"
+        },
+        {
+          "t": "p",
+          "x": "Saatchiはさらに「AnimationだけでなくOscar’s General Entryにも応募した。General EntryにはVFXが含まれるので、AI映画がアニメーションに入るのか、VFXに入るのか、独自の部門になるのかは、今年もその先もAcademyが決めることになる。今後何年にもわたる大きな議論になるだろう」と付け加えた。"
+        },
+        {
+          "t": "p",
+          "x": "AGC Internationalは先月、AFMのバイヤーと監督のファンに向けて本作を上映した。Londonは「AIは私たちの物語を大きなスケールで語るための道具であり、それでいて妥協したり他者の意向に従ったりすることなく、核となる芸術的ビジョンを保つことができた」と述べた。"
+        }
+      ]
     }
   }
 }

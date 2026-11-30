@@ -14270,6 +14270,158 @@
           "x": "Image models such as Nano Banana and ChatGPT Images still produce glitches, render text without font-based consistency and are inherently flat. For explanatory diagrams, editable posters, UI components, visualizations and game assets, code-driven images feel like a better bet; photorealism remains the place for dedicated image models. Willison calls it another variant of the bitter lesson."
         }
       ]
+    },
+    "design/maxon-c4d-2027-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "b_26a6SvZKA"
+        },
+        {
+          "t": "p",
+          "x": "Maxon has released Cinema 4D 2027.1. The update makes it possible to access Maxon Plus, Maxon’s new cloud-based asset review and generative AI platform, within the software. Maxon has also launched new headless Agentic licenses of Cinema 4D, aimed at studios looking to incorporate third-party AI tools into their pipelines. On macOS, experimental Open in Spatial Preview sends the scene to Apple Vision Pro."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Maxon Review lets users share models via a web link for comments, text, drawn annotations and voice notes, with every upload saved as a new version."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Model Generator generates a 3D model from a text prompt or reference image; Texture Generator textures a single polygonal object and applies a Redshift OpenPBR material. The generative AI features are supplied by third-party providers and consume credits; Maxon Plus costs $10/month to $60/month. Online response from Maxon’s historically AI-sceptical user base hasn’t been terribly kind."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Agentic licenses delegate tasks driven through the MCP server, introduced in Cinema 4D 2026.4, to a headless instance on a separate computer. They cost $49/month for individuals and $93.50/month for teams; Cinema 4D itself costs $109/month or $839/year."
+        }
+      ]
+    },
+    "design/meshy-agent-printable-toy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
+          "cap": "Meshy’s agent tests a pelican-on-a-bike toy before printing, according to the company."
+        },
+        {
+          "t": "p",
+          "x": "Meshy has released an AI agent that turns a short description into a 3D model with moving parts and readies it for printing, the company said on Monday. The app is in open beta for Macs with Apple’s own chips, with a Windows version coming."
+        },
+        {
+          "t": "p",
+          "x": "Most AI 3D tools produce a single solid shape that cannot move or come apart. Meshy’s agent generates the look of an object, then writes code in Blender, a free 3D modelling program, to build gears and joints to the millimetre."
+        },
+        {
+          "t": "p",
+          "x": "It then works the user’s slicer, the software that turns a model into instructions for a printer. It checks the printer and filament, splits parts that are too big, matches colours and sets the print settings. It stops and asks before anything is sent to the printer."
+        },
+        {
+          "t": "p",
+          "x": "Both programs run on the user’s computer, which a browser-based tool cannot control, so the agent runs there too. Adobe is taking a similar route, with plans to let outside agents edit Photoshop files on users’ own computers. Meshy calls the approach “vibe creating”, a nod to vibe coding, where people build apps by describing them."
+        },
+        {
+          "t": "p",
+          "x": "In Meshy’s own demo, a staff member asked it to make a pelican ride a bike, with pedalling legs. The agent produced 45 parts on six print plates and an 11-step assembly guide. Meshy says most parts fit first time."
+        },
+        {
+          "t": "p",
+          "x": "Users still need a 3D printer and Blender installed. Generating models uses credits from a paid Meshy plan, and the agent pauses before spending them."
+        },
+        {
+          "t": "p",
+          "x": "Meshy raised nearly $400M in July at a $1.5B valuation. Others are also pushing AI agents into 3D: Roblox’s assistant can now plan, build and test games on its own."
+        }
+      ]
+    },
+    "design/aws-quick-agent-docs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
+          "cap": "AWS Quick text logo surrounded by colorful geometric characters"
+        },
+        {
+          "t": "p",
+          "x": "AWS is introducing Quick Docs, Quick Sheets, and Quick Slides, AI-native documents, spreadsheets, and presentations built for people and agents to work together in the cloud from first draft to final version. Agents can keep data up to date, leave comments or respond to them, and make tracked edits; Quick has its own cursor, so employees can see where agents are working. Quick Sheets supports more than 500 popular spreadsheet functions."
+        },
+        {
+          "t": "p",
+          "x": "Quick Docs will be available in preview for customers starting in December. The technology behind Quick Docs is already used by more than 150,000 Amazon employees each month. Quick Sheets and Quick Slides will be available in preview in January 2027."
+        },
+        {
+          "t": "video",
+          "yt": "-BF2-EIoPgI"
+        },
+        {
+          "t": "p",
+          "x": "A new industry catalog, available today in preview, offers specialized connectors, agents, skills, and plugins for automotive, financial services, legal, life sciences, oil and gas, power and utilities, and telco."
+        },
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
+          "cap": "Logos of industry connectors AWS Quick."
+        },
+        {
+          "t": "p",
+          "x": "In 2027, AWS and HP are working to make Quick available on select HP AI PCs with hybrid AI that splits work between the cloud and the device. Quick also adds a connection to Kiro, proactive capabilities, and voice mode."
+        }
+      ]
+    },
+    "design/hyperbaroque-ai-aesthetic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+          "cap": "(Image credit: @sute_aca_ via X)"
+        },
+        {
+          "t": "p",
+          "x": "Out of the bleakness of AI slop has emerged an unlikely cultural movement – the slopmaxxing art style of Hyperbaroque. Defined by its overstimulating maximalism, it has emerged on socials as a cynical response to the rise of AI slop."
+        },
+        {
+          "t": "p",
+          "x": "The trend first emerged on X, loosely defined by its nonsensical imagery, neon lighting, Chinese lettering and hyperbolic design – simply put, it's gilded sensory overload. Instagram user antimemoria_____ coined the term, defining it as \"similar to the Baroque, but unlike the Baroque, it does not arise from the last death throes of the Catholic Church.\" It is often used to create pop culture posters, transforming famous album covers, public figures and films into nauseating maximalist AI slop."
+        },
+        {
+          "t": "p",
+          "x": "In a world where AI can create almost anything from a mere prompt, Hyperbaroque is a reaction to the discomfort of unfettered excess. Writer Natalie Fear argues it shouldn't be seen as an art movement, but rather a protest – a middle finger to slop content – and remains hopeful that 'movements' like Hyperbaroque will only serve to prove that human-made art is far superior to AI."
+        }
+      ]
+    },
+    "design/design-select-primitive-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
+        },
+        {
+          "t": "p",
+          "x": "The PR adds a dropdown by restyling a native <select>, or it builds a button plus a div list of options and a useState open flag. The repo already has a Select primitive with a trigger, a listbox, typeahead, and the keyboard pattern already wired. The homemade listbox does not move with the arrow keys or set aria-activedescendant."
+        },
+        {
+          "t": "p",
+          "x": "I've started treating a homemade dropdown as an incomplete component, not as a lighter select. A tutorial \"custom select\" example is a button, a mapped list, and a click-outside listener. The model can write that without finding components/Select."
+        },
+        {
+          "t": "p",
+          "x": "A simple Select policy: new single-choice field dropdowns use the existing Select primitive; do not restyle a native select to fake the design-system trigger; do not build a button-and-div listbox in a feature file; a new size or multi-select is a primitive change, with a story. If the user can type a value that is not in the list, that is the existing Combobox, not Select."
+        },
+        {
+          "t": "p",
+          "x": "What to put in the prompt: \"Use the existing Select primitive for this single-choice field. Do not restyle a native select, and do not build a div listbox in this file. Keep keyboard movement and the trigger/listbox relationship on the primitive.\" Paste one existing Select usage. In review, search the diff for a raw <select>, a role=\"listbox\" that is not the primitive, and a useState open flag around a homemade menu."
+        }
+      ]
     }
   }
 }

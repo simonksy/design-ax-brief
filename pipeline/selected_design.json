@@ -1,102 +1,102 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "design",
   "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
-      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
-      "source": "DEV Community",
-      "category": "tokens",
-      "tool": "Design Tokens",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "published_iso": "2026-11-29T14:35:37Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png",
-      "excerpt": "A design-system practice note for coding agents: when generating a dropdown, point them at the repo's Select primitive so they don't restyle a native select or hand-roll a listbox that breaks keyboard and ARIA behaviour. Part of a series on agent component reuse.",
-      "rationale": "Directly actionable design-system rule for agent-generated UI (accessibility of selects); new topic in the series, distinct from the 11-24 spacing-scale post."
-    },
-    {
-      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "source": "designboom",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "published_iso": "2026-11-28T08:45:43Z",
-      "og_image": "https://www.designboom.com/twitterimages/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-1200-1-1.jpg",
-      "excerpt": "A Harvard GSD team (Lilith Yu, Jiayue Chloe Ni, Yanchen Shen) built a 3D-printed, radio-style shared household device with tactile dials and an e-ink display. Agents write its scripts with Claude's SDK, ElevenLabs voices the hosts and Deepgram transcribes call-ins.",
-      "rationale": "Working industrial/interaction design prototype for screenless agentic AI; the only physical-product design story in the pool and a fresh outlet."
-    },
-    {
-      "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
-      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
-      "source": "UX Collective",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "published_iso": "2026-11-28T11:46:43Z",
-      "og_image": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png",
-      "excerpt": "A product designer sets out a human-led design process that cut Claude's generated code per section by up to 16x (97%) and, by their account, improved design quality. A first-person workflow case.",
-      "rationale": "Concrete, measurable designer-led process for working with Claude Code; a workflow case with numbers, not an essay."
-    },
-    {
-      "title": "Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)",
-      "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
-      "source": "DEV Community",
-      "category": "figma",
-      "tool": "Figma",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "published_iso": "2026-11-29T14:51:07Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png",
-      "excerpt": "An indie developer explains that vision models misread spacing, tracking and colours from UI screenshots, and built a 64KB Shadow-DOM inspector that extracts clean utility classes to hand to Cursor, Claude Code and v0 instead. Partly promotes the author's own tool.",
-      "rationale": "Practical handoff insight (structured DOM beats screenshots as agent reference); writer should frame the tool as the author's own."
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
+      "title": "Otoy releases OctaneRender 2027.1",
+      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
+      "source": "CG Channel",
       "category": "render",
       "tool": "KeyShot",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-      "excerpt": "Hugging Face runs Lightricks' open LTX-2.5 audio-video model through diffusers on AWS Trainium3, producing a 10-second 2048x1024 clip with sound in about 22 seconds. It chains shots by first and last frames so short films stay consistent, though clips cap at 20 seconds.",
-      "rationale": "Primary-source technical guide to an open audio-video model pipeline with a reusable shot-chaining technique; covers the render category."
+      "published_iso": "2026-11-30T15:49:00Z",
+      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg",
+      "excerpt": "OctaneRender 2027.1 adds a neural rendering mode built on NVIDIA DLSS 4.5 ray reconstruction for near noise-free interactive renders at low sample counts, AI upscaling, SDF-to-mesh baking, a Physical Optics material and an MCP server so third-party AI tools can drive the standalone renderer.",
+      "rationale": "Follow-up to the 09-27 alpha card: the final 2027.1 release now ships, with neural rendering and an MCP server that lets AI agents drive the renderer. Directly changes 3D/product-viz workflows."
+    },
+    {
+      "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+      "source": "CG Channel",
+      "category": "render",
+      "tool": "KeyShot",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "published_iso": "2026-11-30T04:30:00Z",
+      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg",
+      "excerpt": "Cinema 4D 2027.1 plugs into Maxon Plus, Maxon's new cloud generative-AI platform (AI Model Generator, Texture Generator, Maxon Review), and adds headless 'Agentic' licenses for studios wiring third-party AI tools into pipelines, plus experimental Vision Pro spatial preview.",
+      "rationale": "Follow-up to the 11-24 Maxon Plus/agentic-licence announcement: the shipped C4D 2027.1 release now carries those features in the app itself, plus a Vision Pro spatial preview. Picked over the ZBrush 2027.1 release from the same Maxon push (same cluster, so one only)."
+    },
+    {
+      "title": "Meshy's AI agent turns a sentence into a 3D-printable toy with moving parts",
+      "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
+      "source": "The Next Web",
+      "category": "cad",
+      "tool": "Text-to-CAD",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "published_iso": "2026-11-30T17:43:51Z",
+      "og_image": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
+      "excerpt": "Meshy's new desktop AI agent builds articulated 3D models with working gears and joints in Blender, then sets up the print in the user's slicer; it is in open beta for Macs.",
+      "rationale": "New product launch (open beta): a text-to-3D agent that goes from a prompt to an articulated, printable model in Blender and the slicer. A concrete text-to-CAD step for product designers."
+    },
+    {
+      "title": "AWS Quick's new AI-native productivity tools transform how work gets done",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "About Amazon",
+      "category": "workflow",
+      "tool": "AI Workflow",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "published_iso": "2026-11-30T08:01:16Z",
+      "og_image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-ne",
+      "excerpt": "AWS launches AI-native Docs, Sheets and Slides inside AWS Quick, where agents actively build and edit documents and decks alongside people, plus industry-specific capabilities and hybrid AI on HP AI PCs; rollout starts in December.",
+      "rationale": "Primary-source launch of agent-built Slides and Docs, a new competitor to Copilot and Workspace for presentation work. Chosen over the TechCrunch write-up of the same event."
+    },
+    {
+      "title": "What is Hyperbaroque, the 'AI slop' trend that might actually be art?",
+      "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+      "source": "Creative Bloq",
+      "category": "figma",
+      "tool": "Figma",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "published_iso": "2026-11-30T13:00:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+      "excerpt": "Creative Bloq examines Hyperbaroque, a maximalist generative-AI aesthetic spreading online, and asks whether AI could be responsible for the next major artistic movement.",
+      "rationale": "A new visual-culture trend (a named generative-AI aesthetic) that designers will meet in briefs and moodboards. A fresh topic, distinct from the ArtStation policy and AI-poster stories already published, and it brings in a third outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h": {
+      "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.cgchannel.com/2026/09/otoy-releases-octanerender-2027-1-in-alpha/",
+        "new_action": "Final (non-alpha) OctaneRender 2027.1 release shipped 2026-11-30 with DLSS 4.5 neural rendering mode, AI upscaling and an MCP server."
+      },
+      "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
+        "new_action": "Cinema 4D 2027.1 software release shipped with in-app Maxon Plus AI Model/Texture Generator integration, headless Agentic licences and experimental Vision Pro spatial preview."
+      },
+      "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts": {
         "verdict": "new",
-        "nearest": "https://dev.to/sherotree/pin-agent-spacing-to-the-existing-spacing-scale-no-magic-margin-or-padding-values-2je7",
+        "nearest": "https://80.lv/articles/meshy-wants-ai-to-feel-less-like-a-prompt-and-more-like-a-creative-partner",
         "new_action": ""
       },
-      "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/": {
+      "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
         "new_action": ""
       },
-      "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f": {
+      "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art": {
         "verdict": "new",
-        "nearest": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "new_action": ""
-      },
-      "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh": {
-        "verdict": "new",
-        "nearest": "https://dev.to/heynstudio/i-ran-the-same-claude-design-request-4-times-only-the-reference-hand-off-changed-4fnb",
-        "new_action": ""
-      },
-      "https://huggingface.co/blog/video-trainium3": {
-        "verdict": "new",
-        "nearest": "https://higgsfield.ai/blog/higgsfield-magi-2",
+        "nearest": "https://www.creativebloq.com/news/is-artstations-new-ai-art-policy-good-enough",
         "new_action": ""
       }
     },
-    "note": "Dropped per binding curator brief: #1 Android Create My Widget (= gadgets 09-26), #2 Samsung Recompose (assigned elsewhere), #3 JEPA world models (AI research, not design), #15 Tripo AI G-STAR (Tripo ran many times). Skipped on quality/relevance: #5 and #6 UX Collective essays (opinion; also outlet cap), #8 DEV '8 tools' listicle (related to 11-28 behavio1 agent-UI story, and DEV cap of 2), #12 Watchland (unreleased, off-list), #13 Karpathy Claude Code map (weak design angle), #14 Papercraft skill (aggregator source), #16 Android Police vibe-coded tasks app (consumer prompt-to-app, weak design angle). Outlets: DEV x2, designboom, UX Collective, Hugging Face. Could not exact-grep published_urls.json across sections (Read-only tools); orchestrator should confirm 'LTX-2.5' and 'radio ga ga' are not in another section's archive."
+    "note": "Dropped per binding brief: #11 Fraimic (gadgets only), #10 Cursor/SpaceXSI Grok Build (M&A business), #7 ChatGPT optical-illusion ad critique (advertising opinion). Same-story drops: #3 ZBrush 2027.1 (same Maxon Plus cluster c0 as #1; only one allowed), #9 TechCrunch AWS Quick (same event as #8; kept primary About Amazon). #5 SimScale/NVIDIA dropped: a press release continuing the 11-16 Engineering AI Blueprint / 09-17 Onshape-agent story with usage stats only, no new release. Skipped on quality: #12 DEV cost-consent agent (same topic as the 11-02 uxdesign cost-controls card and the 08-03 dev.to show-price-before-render post), #13 button-vs-prompt essay (evergreen), #14 Casa Pedra DESIGN.md (Spanish personal case, no og_image, DESIGN.md theme already carded several times). Outlets: CG Channel x2, The Next Web, About Amazon, Creative Bloq. Categories: render x2 (second accent #eb367f), cad, workflow, figma. Note for the orchestrator: Meshy (TNW) is not on the domain whitelist, and the curator cannot grep across sections, so please confirm that 'Meshy', 'AWS Quick Docs/Slides' and 'Hyperbaroque' are not in another section's archive."
   }
 }

@@ -1,18 +1,84 @@
 {
   "section": "marketing",
-  "now_iso": "2026-11-29T22:01:05Z",
+  "now_iso": "2026-11-30T22:00:35Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Shopify's president puts AI agent sales up 3.3x as Black Friday opens",
-      "url": "https://ppc.land/shopifys-president-puts-ai-agent-sales-up-3-3x-as-black-friday-opens/",
-      "source": "PPC Land",
+      "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
+      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
+      "source": "AdExchanger",
+      "published_iso": "2026-11-30T07:00:01+00:00",
+      "excerpt": "OpenAI ads leads tell AdExchanger the 'orchestrator' LLM picks ChatGPT ads by user value first, then advertiser value; with personalization on it draws on memory of past chats, and ads can appear in conversations with no direct purchase intent. Note: orchestrator itself carded 11-24; new here is the memory-based selection and no-intent serving detail.",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2022/08/robot-comic-e1781757528159.jpg",
       "category": "marketing",
-      "published_iso": "2026-11-29T08:09:17+01:00",
-      "excerpt": "Shopify president Harley Finkelstein said on Black Friday that sales from AI shopping agents (Meta Muse, Instinct, OpenAI Dots) were up about 3.3x year over year, with stores running 27,000 orders a minute. The 3.3x figure was a live reading with no stated base.",
-      "og_image": "https://ppc.land/content/images/2026/11/shopify-ai-agent-sales-3-3x-black-friday-robot-butlers-tiny-shop-big-box-store.jpg",
       "history_match": {
-        "score": 0.193,
+        "score": 0.283,
+        "date": "2026-11-18",
+        "url": "https://www.searchenginejournal.com/chatgpt-purchase-intent-us-panel/597857/",
+        "title": "6.9% Of ChatGPT Conversations Showed Purchase Intent In U.S. Panel",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Creatify turns Wix store products into AI video ads for TikTok and Reels",
+      "url": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels/",
+      "source": "PPC Land",
+      "published_iso": "2026-11-30T21:11:38+00:00",
+      "excerpt": "Creatify Video Ads launched in the Wix App Market, letting Wix Stores merchants turn catalog products into short AI video ads with 1,500-plus AI avatars for TikTok, Reels and YouTube Shorts; free tier of 10 credits a month, paid plans $10-$66.",
+      "og_image": "https://ppc.land/content/images/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.208,
+        "date": "2026-11-11",
+        "url": "https://www.socialmediatoday.com/news/tiktok-updates-its-ai-video-ad-tools/874209/",
+        "title": "TikTok updates its AI video ad tools",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Canada's Competition Bureau says AI pricing alone breaks no competition law",
+      "url": "https://ppc.land/canadas-competition-bureau-says-ai-pricing-alone-breaks-no-competition-law/",
+      "source": "PPC Land",
+      "published_iso": "2026-11-30T21:23:25+00:00",
+      "excerpt": "Competition Bureau officials told a Commons committee that setting prices with algorithms or AI is not illegal in itself; the Bureau will act only on price-fixing, rival coordination, market-power abuse or deceptive marketing. Note: remarks were delivered Nov 23; article published Nov 30.",
+      "og_image": "https://ppc.land/content/images/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "AI 에이전트로 티켓·체험단 선점?…형평성 논란에 플랫폼 '빗장'",
+      "url": "https://www.etnews.com/20261130000307",
+      "source": "전자신문",
+      "published_iso": "2026-11-30T15:39:00+09:00",
+      "excerpt": "예약·결제를 대행하는 AI 에이전트가 상품 체험단 응모와 티켓 선점에 쓰이자 무신사가 체험단 접속에 봇 판별 절차를 추가하는 등 플랫폼들이 AI 에이전트 차단에 나섰다.",
+      "og_image": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png",
+      "category": "marketing"
+    },
+    {
+      "title": "Black Friday’s Biggest Spenders Let AI Lead the Way",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/",
+      "source": "PYMNTS",
+      "published_iso": "2026-11-30T20:48:21+00:00",
+      "excerpt": "PYMNTS Intelligence surveyed 2,387 US consumers Nov 27-28: shoppers who used AI for all or most Black Friday purchases expect to spend $2,044 this holiday season, 46% more than average; 47% of heavy AI shoppers spent more than last Black Friday.",
+      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Black-Friday-AI-shopping-1.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.268,
+        "date": "2026-11-30",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "band": "related"
+      }
+    },
+    {
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "source": "Google Blog",
+      "published_iso": "2026-11-30T19:00:00+00:00",
+      "excerpt": "Google shares Black Friday insights from Search and the Gemini app: shoppers used AI to research, compare and weigh tradeoffs, asking conversational gift queries; Search interest for 'deals' hit a 5-year high on Nov 27.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.225,
         "date": "2026-11-25",
         "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
         "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
@@ -20,74 +86,83 @@
       }
     },
     {
-      "title": "Google adds the UK, Canada and Australia to its AI checkout terms",
-      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
-      "source": "PPC Land",
+      "title": "Brands Are Outsourcing the Hard Thinking Behind Creativity to AI",
+      "url": "https://www.adweek.com/creativity/brands-are-outsourcing-the-hard-thinking-behind-creativity-to-ai/",
+      "source": "ADWEEK",
+      "published_iso": "2026-11-30T06:00:00-05:00",
+      "excerpt": "Dior's holiday ad 'Night in Color' drew backlash over suspected AI use (wrong finger counts, warped lettering), which LVMH denied; Gucci, McDonald's and REI faced similar scrutiny. Opinion column.",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/11/DiorHoliday2026.png?w=600&h=315&crop=1",
+      "category": "marketing"
+    },
+    {
+      "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
+      "url": "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+      "source": "ADWEEK",
+      "published_iso": "2026-11-30T06:00:00-05:00",
+      "excerpt": "Adobe runs its first non-product brand campaign in five years aimed at students and non-designers, and AWS rebrands around 'a builder in everyone', as AI tools widen who enterprise software sells to. Newsletter analysis.",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2183147109.jpg?w=600&h=315&crop=1",
+      "category": "marketing"
+    },
+    {
+      "title": "Media Buying Briefing: How indie Space & Time is reshaping media teams around AI",
+      "url": "https://digiday.com/media-buying/media-buying-briefing-how-indie-space-time-is-reshaping-media-teams-around-ai/",
+      "source": "Digiday",
+      "published_iso": "2026-11-30T05:01:00+00:00",
+      "excerpt": "UK agency Space & Time (£50M billings) spent a year retraining its 50 media buyers out of channel specialisms to work across channels with its AI insights platform Ignition.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp",
+      "category": "marketing"
+    },
+    {
+      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled",
+      "url": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
+      "source": "Search Engine Journal",
+      "published_iso": "2026-11-30T20:00:19+00:00",
+      "excerpt": "Column reconciling Alphabet's 10-Q (avg CPC +4%) with small advertisers who say AI-written answers push search ads down the page and costs tripled, some shifting budget to Bing, Tubi and others. Contributor column.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/growth-arrows-featured-598148-1600x840-1.webp",
+      "category": "marketing"
+    },
+    {
+      "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
+      "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
+      "source": "Search Engine Journal",
+      "published_iso": "2026-11-30T13:00:48+00:00",
+      "excerpt": "BrightEdge data: AI agent activity on tracked sites rose from about a third of human organic search in Aug 2025 to 88% by April 2026, with agents expected to pass human visits by end of 2026. Vendor-authored (BrightEdge CTO).",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-shopping-cart-featured-598647-1600x840-1.webp",
       "category": "marketing",
-      "published_iso": "2026-11-29T09:37:19+01:00",
-      "excerpt": "Google expanded the terms of service for its Universal Commerce Protocol checkout in AI Mode and the Gemini app from the US to Canada, Australia and the UK. Merchants in the new countries still have no start date, and Google's onboarding pages leave the UK out.",
-      "og_image": "https://ppc.land/content/images/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
       "history_match": {
-        "score": 0.335,
-        "date": "2026-11-07",
-        "url": "https://www.searchenginejournal.com/google-brings-ucp-direct-checkout-to-ai-mode-in-canada/595882/",
-        "title": "Google Brings UCP Direct Checkout To AI Mode In Canada",
+        "score": 0.167,
+        "date": "2026-11-03",
+        "url": "https://ppc.land/checkout-appears-in-25-of-ai-agent-sessions-vs-15-for-humans-clarity-finds/",
+        "title": "Checkout appears in 25% of AI agent sessions vs 15% for humans, Clarity finds",
         "band": "related"
       }
     },
     {
-      "title": "Google's automated campaigns break 10x more often since August, PPC lead says",
-      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
-      "source": "PPC Land",
+      "title": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work",
+      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "source": "Salesforce",
+      "published_iso": "2026-11-30T13:00:00+00:00",
+      "excerpt": "A Salesforce plugin for AWS's agentic work platform Quick launches in beta and AWS agents come into Slack, letting teams pull CRM data and act without switching apps. Enterprise-workflow angle; sales tie is indirect.",
+      "og_image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/11/824_1126_T18_Salesforce-and-AWS-are-leading-the-future-of-enterprise-software-with-new-AI-skills-and-agents_a_v1_111626.jpg",
       "category": "marketing",
-      "published_iso": "2026-11-29T09:18:09+01:00",
-      "excerpt": "A performance marketing lead says his Performance Max campaigns failed about five times in a month, up from one or two a quarter, as spend slid from Shopping into Display and YouTube. He ties it to Google's August 17 Smart Bidding change for budget-limited tCPA/tROAS campaigns, but the post shows timing, not cause.",
-      "og_image": "https://ppc.land/content/images/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg"
-    },
-    {
-      "title": "AI가 바꾼 美 블프…매장 방문 줄고 온라인 매출 11% 급증(종합)",
-      "url": "https://www.news1.kr/world/international-economy/6369344",
-      "source": "뉴스1",
-      "category": "marketing",
-      "published_iso": "2026-11-29T09:10:15+09:00",
-      "excerpt": "어도비 애널리틱스 집계로 美 블랙프라이데이 온라인 매출은 131억달러로 11.1% 늘었고, AI 도구 경유 소매 사이트 유입은 전년 대비 두 배가 됐다. AI 경유 쇼핑객의 구매 전환율은 다른 경로보다 68% 높았다(전년 38%).",
-      "og_image": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg"
-    },
-    {
-      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "source": "The Decoder",
-      "category": "marketing",
-      "published_iso": "2026-11-29T11:12:57+00:00",
-      "excerpt": "Stripe and Link data show Black Friday was the busiest day yet for AI shopping agents: transaction volume rose 36% over the previous record and spending nearly doubled week over week. One-third of agent shoppers used an AI agent for the first time. (Off-list: no allowed-domain outlet carried Stripe's measured data.)",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
       "history_match": {
-        "score": 0.204,
-        "date": "2026-11-27",
-        "url": "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/",
-        "title": "In Graphic Detail: How shoppers are adopting AI for product research ahead of Black Friday",
+        "score": 0.331,
+        "date": "2026-11-18",
+        "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+        "title": "Salesforce and Microsoft Announce Copilotforce, Bringing Salesforce Customer Context and Sales Workflows to Microsoft Copilot",
         "band": "related"
       }
-    },
-    {
-      "title": "장보기 '3분 컷' AI 비서, 지갑 맡겨도 될까…사고 나면 누구 탓?",
-      "url": "https://www.news1.kr/finance/bank/6364776",
-      "source": "뉴스1",
-      "category": "marketing",
-      "published_iso": "2026-11-30T05:50:00+09:00",
-      "excerpt": "AI 비서 '피클'이 쿠팡 상품 검색부터 결제 직전까지 3분 만에 처리하는 가운데 BC카드가 피클과 MOU를 맺었고, 카드업계는 5년 안 에이전틱 페이 상용화를 내다봤다. 오결제 책임·개인정보 우려에 금융위가 내달 논의한다.",
-      "og_image": "https://i3n.news1.kr/system/photos/2026/11/24/8230985/high.jpg"
     }
   ],
   "dedup": {
-    "dropped": 2,
-    "kept": 6,
+    "dropped": 3,
+    "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 3,
+    "review": 6,
     "same_story_pairs": []
   },
   "history_digest": [
@@ -790,6 +865,26 @@
       "date": "2026-11-29",
       "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
       "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Google adds the UK, Canada and Australia to its AI checkout terms",
+      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Google's automated campaigns break 10x more often since August, PPC lead says",
+      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "AI가 바꾼 美 블프…매장 방문 줄고 온라인 매출 11% 급증(종합)",
+      "url": "https://www.news1.kr/world/international-economy/6369344"
     }
   ]
 }

@@ -12497,6 +12497,156 @@
           "x": "每位用户每天获得50个Flow积分。生成一段10秒片段在360p分辨率下需10个积分，在720p下需30个积分。订阅用户可将360p草稿提升至1080p，使用Ultra套餐甚至可提升至4K。Google为所有输出添加SynthID水印，并计划于12月5日停用包括Omni Flash 1.1在内的旧版Flow模型。"
         }
       ]
+    },
+    "movies/fincher-pitt-digital-double": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+          "cap": "'The Further Mis-Adventures of Cliff Booth' 幕后。Netflix"
+        },
+        {
+          "t": "p",
+          "x": "David Fincher正在解释他在The Further Mis-Adventures of Cliff Booth中对AI的使用，并为这种做法回应业内的质疑者。该片是他为Once Upon a Time … in Hollywood拍摄的Netflix续集。他告诉The Telegraph，所有演员都接受了全身扫描，制作出各自的数字版本，由此完成了一段Scott Caan和Brad Pitt沿海滩行走的戏，而两位演员其实都不在现场。"
+        },
+        {
+          "t": "p",
+          "x": "“拍那场戏时他们俩都没空，所以我们先拍了没有他们的背景，再把他们放进表面扫描，捕捉他们沿海滩行走的步态，”Fincher说。他补充说，AI主要用来让演员的假发看起来更自然，以及在视线略有偏差时进行调整。“我在修正那些你可能永远不会察觉的东西。”"
+        },
+        {
+          "t": "p",
+          "x": "回忆起在Benjamin Button中花了三年和$35 million为Brad Pitt做减龄处理，他说：“没有任何滑块能让我改变表演。表演是神圣的。”把摄影机的决定交给“一台笔记本电脑”？“这不会发生。”"
+        },
+        {
+          "t": "p",
+          "x": "该片正在Imax上映，Netflix定于Dec. 23上线。"
+        }
+      ]
+    },
+    "movies/anderson-ai-editing-tools-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+          "cap": "如果目标是FCP，除了时间线还可以导出关键词"
+        },
+        {
+          "t": "p",
+          "x": "Iain Anderson把同一项真实工作——用两台GH7s拍摄的多人访谈，优质音频分录在Røde Wireless Pro和DJI Mic Mini 2上——交给一批新的AI-assisted剪辑工具，并将它们的输出与自己的剪辑对比。其中一些使用Claude Code或OpenAI的Codex，另一些使用Qwen等本地开源模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+          "cap": "Doza Assist主窗口（为保护客户隐私已做遮挡）"
+        },
+        {
+          "t": "p",
+          "x": "Doza Assist在本地分析，提取原声片段，并在多位发言者之间串起连贯的叙事线；当被要求用最佳回答剪出90秒片段时，它生成了时间线，但“并没有真正挑出最好的片段”。Cutler将原始片段同步为多机位，在本地转录，并调用用户的Claude或OpenAI套餐进行剪辑——配合ChatGPT Plus，它生成了同步准确、FCP-ready的精简版本。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+          "cap": "给Cutler的提示词——实际效果相当不错"
+        },
+        {
+          "t": "p",
+          "x": "他还提到了SIFTfcp、PowerCut、Doza Cuts、Multirough和StorySense，以及Resolve和Premiere测试版中的NLE MCPs。结论：别指望AI取代人类剪辑师的工作，但它在前期准备、查找片段和初剪上的帮助很有价值。"
+        }
+      ]
+    },
+    "movies/vizrt-gaussian-splat-engine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "视觉叙事AI平台Vizrt宣布，Viz Engine 5.6已集成Gaussian Splatting。这样就能把照片级逼真的环境直接捕捉进这款实时3D图形渲染与合成引擎。"
+        },
+        {
+          "t": "p",
+          "x": "这为沉浸式环境带来了更多选择，包括虚拟演播室搭建和交互式增强现实（AR）图形。无需从零重建真实世界中的地点或空间，可以用Gaussian Splatting重建3D场景，并将其带入场景用于虚拟制作。"
+        },
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“从体育直播到新闻和综艺节目，出镜人员都能无缝置入任何环境。由于可以用捕捉代替建模，在Vizrt平台上使用Gaussian Splatting，意味着广播机构和制作团队能更快地把创意带入虚拟空间，而不损失视觉精度。”Vizrt首席产品经理Niki Whittle说。"
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting现已作为一项新的授权功能在Viz Engine 5.6中提供。"
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting会把布景延伸和背景作为静态图像插入；在跟踪摄像机移动时，透视和视差依然保持。对于带有增强现实视觉效果的场景，所捕捉的地点或空间能让AR元素与实拍画面更自然地融合。"
+        },
+        {
+          "t": "p",
+          "x": "Viz Artist 5.6还推出了Template Library，设计师可以使用Vizrt制作的一系列场景，作为个性化图形或复杂虚拟场景的起点。"
+        }
+      ]
+    },
+    "movies/jaff-mnc-ai-microdrama": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+          "cap": "JAFF AI论坛"
+        },
+        {
+          "t": "p",
+          "x": "印尼媒体集团MNC和ByteDance旗下视频剪辑应用CapCut的高管在Yogyakarta举行的JAFF Market上表示，AI可以加快微短剧制作，但仍须由人来掌控。与会的有MNC Digital Entertainment的AI制作负责人Thaleb Wahyudi、MNC旗下微短剧应用V+Short的CEO Clarissa Tanoesoedibjo，以及CapCut Indonesia内容运营负责人Jessica Wowor。"
+        },
+        {
+          "t": "p",
+          "x": "Wahyudi说，AI仍然缺乏一致性，因此“我们所有的制作都100%处于人工控制的监督之下”。他向观众介绍了自己的AI内容工作流程，每个环节都有人参与。"
+        },
+        {
+          "t": "p",
+          "x": "“我们的平台有超过85款旨在帮助创作者的AI工具，”Wowor说，“创作的控制权最终必须留在人的手中。”"
+        },
+        {
+          "t": "p",
+          "x": "Tanoesoedibjo表示，May 2026上线的V+Short在六个月内下载量突破10 million，印尼用户占比不到15%。AI内容在该平台表现非常好，V+Short与CapCut还推出了微短剧故事开发项目V+Short x CapCut: AI Story Lab。"
+        }
+      ]
+    },
+    "movies/gods-gifts-oscar-vfx-entry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+          "cap": "《Gods Don’t Give Gifts》(来源:AGC)"
+        },
+        {
+          "t": "p",
+          "x": "由YouTuber Gossip Goblin(又名Zack London)执导的AI-rendered科幻动画《Gods Don’t Give Gifts》被Academy判定不符合动画长片类别的参评资格，该片制片人对此作出回应。"
+        },
+        {
+          "t": "p",
+          "x": "《Gods Don’t Give Gifts》未出现在Academy本周公布的38部符合资格的动画长片名单中。根据第99届颁奖规则，Academy对动画电影的定义是：“通过任何人工手段为角色或物体创造动作，使其呈现出生命的幻觉”。"
+        },
+        {
+          "t": "p",
+          "x": "Fable Studios的Edward Saatchi与London计划于2027年1月22日在US上映，并从12月4日起进行冲奖资格放映。"
+        },
+        {
+          "t": "p",
+          "x": "“AI该归入哪里由Academy决定——这场争论将远远超出《Gods Don’t Give Gifts》本身——但我们尊重他们的决定，也很期待观众能在影院观看这部电影并为之动容，”Saatchi说。“观众齐聚影院，被一部由技艺精湛的艺术家创作的电影打动——这才是最重要的。”"
+        },
+        {
+          "t": "p",
+          "x": "Saatchi补充道：“我们除了提交Animation，也提交了Oscar’s General Entry。General Entry包含VFX，因此今年及以后，AI电影应归入动画、VFX还是自成一类，都将由Academy来决定——这将是未来几年的一场大辩论。”"
+        },
+        {
+          "t": "p",
+          "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
+        }
+      ]
     }
   }
 }

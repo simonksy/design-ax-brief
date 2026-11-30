@@ -12978,6 +12978,130 @@
           "x": "Mientras que las simulaciones cuánticas convencionales siguen el material solo durante periodos muy cortos, el método rastrea cómo se mueven los electrones entre átomos durante más de mil veces más tiempo, sin una pérdida significativa de precisión. \"Fenómenos en la superficie del óxido de titanio que antes solo podíamos observar pueden explicarse ahora por primera vez\", dice Reticcioli."
         }
       ]
+    },
+    "science/janelia-connectome-virtual-fly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo de varias instituciones liderado por el Janelia Research Campus del HHMI conectó el conectoma de la mosca de la fruta a una recreación virtual de sus músculos y órganos sensoriales, y presentó el modelo en la reunión anual de la Society for Neuroscience a principios de este mes, informó Science."
+        },
+        {
+          "t": "p",
+          "x": "Como un conectoma no recoge el momento de los impulsos nerviosos ni qué células importan para una conducta, los investigadores de Janelia han construido modelos de AI cableados exactamente como un sistema nervioso real y los han entrenado en tareas que realiza una mosca viva. El cuerpo virtual, creado a partir de imágenes de microscopio de una mosca hembra, tiene 67 partes unidas por 66 articulaciones y funciona en un simulador físico; cada uno de sus 96 músculos de las patas se conectó a las neuronas motoras que lo activan."
+        },
+        {
+          "t": "p",
+          "x": "Con la guía del aprendizaje automático y de datos como vídeos de moscas en movimiento y registros neuronales, ordenar a la mosca virtual que caminara a la izquierda o a la derecha activó neuronas parecidas a las observadas en moscas vivas, y al encender esas neuronas la mosca digital cambió de dirección mientras caminaba. “Eso, para mí, fue asombroso”, dijo Justin Ellis-Joyce."
+        },
+        {
+          "t": "p",
+          "x": "Los resultados aún no han pasado una revisión por pares, y Ellis-Joyce reconoció que las predicciones del modelo casi con certeza fallarán a veces. El trabajo podría ayudar a explicar cómo se mueven los animales con tanta destreza y orientar el diseño de robots."
+        }
+      ]
+    },
+    "science/tianjin-halide-electrolyte-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+          "cap": "Resumen gráfico"
+        },
+        {
+          "t": "p",
+          "x": "Un flujo de trabajo basado en datos que combina grandes modelos de lenguaje (LLMs) y aprendizaje automático (ML) puede convertir la literatura dispersa sobre electrolitos sólidos de haluro (HSSE) en reglas de diseño y nuevos materiales. Los investigadores identificaron el potencial catiónico, el contenido de litio y la densidad de carga catiónica como rasgos clave de la conductividad iónica, lo que guió el descubrimiento de LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de la Tianjin University, junto con el Institute of Chemistry, Chinese Academy of Sciences, y la University of Chinese Academy of Sciences, publicaron el estudio en eScience. El flujo de trabajo extrajo cientos de registros de HSSE de más de 100 artículos científicos; un modelo de regresión de ML evaluó composiciones Li–Ta–O–Cl dopadas con metales e identificó el Al como el dopante más prometedor."
+        },
+        {
+          "t": "p",
+          "x": "LTAOC ofreció una alta conductividad iónica a temperatura ambiente y una energía de activación menor que el LiTaO₀.₅Cl₅ sin dopar, y en baterías de estado sólido Ni90 permitió ciclos largos y celdas de alta carga. Su estructura amorfa parece clave para el transporte rápido de iones. Antes de su uso, los investigadores deberán evaluar la escalabilidad, el coste, la estabilidad frente a la humedad, la compatibilidad interfacial y la fabricación."
+        }
+      ]
+    },
+    "science/mit-correlation-neglect-teams": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+          "cap": "Un médico de AI tiene por cabeza un chip con la palabra “AI”. Al fondo, médicos recelosos y entusiasmados reaccionan."
+        },
+        {
+          "t": "p",
+          "x": "Ni el asistente de AI más capaz mejorará la precisión de quien toma una decisión si esa persona no se da cuenta de que la AI le está diciendo algo que ya sabe. De hecho, este malentendido puede perjudicar el rendimiento del equipo, según un nuevo estudio del MIT."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores crearon un marco de modelado que capta cómo los sesgos de conducta humanos y los mecanismos de un modelo de AI determinan conjuntamente el resultado. Se centra en la desatención a la correlación —cuando la persona no sabe cuánto se solapa la información de la AI con la suya y cuenta dos veces la evidencia compartida— y en el exceso o la falta de confianza en el modelo. Cuando la desatención a la correlación y el solapamiento son altos, el equipo rinde peor que cualquiera de las partes por separado; cierta desconfianza puede contrarrestarlo."
+        },
+        {
+          "t": "p",
+          "x": "En un estudio de caso en el que los participantes respondieron preguntas de física, matemáticas y moral con y sin AI, los participantes en general infrautilizaron la AI, y calibrar su confianza mejoró el rendimiento del equipo en 2.6 puntos porcentuales. La investigación se presentará en la Conference on Neural Information Processing Systems."
+        }
+      ]
+    },
+    "science/krict-kaist-spectra-structure-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+          "cap": "Na Kyung-seok, jefe del Equipo de Investigación de AI Química, y el profesor Park Chan-young, del Departamento de Ingeniería Industrial y de Sistemas del Instituto Avanzado de Ciencia y Tecnología de Corea (KAIST)"
+        },
+        {
+          "t": "p",
+          "x": "Se ha desarrollado una tecnología que permite a la inteligencia artificial (AI) identificar la estructura atómica de sustancias químicas desconocidas y determinar sus propiedades solo a partir de datos analíticos. Su rendimiento al identificar estructuras atómicas desconocidas alcanzó el 45%, más de 3 veces el de la tecnología existente."
+        },
+        {
+          "t": "p",
+          "x": "Un equipo conjunto dirigido por Na Kyung-seok, jefe del Equipo de Investigación de AI Química del Instituto Coreano de Investigación en Tecnología Química, y el profesor de KAIST Park Chan-young desarrolló una tecnología de AI que encuentra la estructura atómica de sustancias desconocidas reproduciendo las características vibracionales de las estructuras atómicas a partir de datos analíticos. El equipo prevé presentar los resultados a principios de diciembre en la conferencia internacional de AI NeurIPS 2026."
+        },
+        {
+          "t": "p",
+          "x": "Los materiales recién sintetizados en laboratorios autónomos son ‘muestras desconocidas’ cuya estructura atómica se ignora, por lo que solo se pueden obtener datos analíticos indirectos como espectros infrarrojos y Raman o imágenes de difracción. El modelo de AI del equipo genera varias estructuras moleculares candidatas con características vibracionales similares a partir del espectro Raman y luego las contrasta con imágenes de difracción o datos infrarrojos para hallar la estructura más probable."
+        },
+        {
+          "t": "p",
+          "x": "Entre unos 40 millones de moléculas candidatas, el rendimiento en identificación de estructuras alcanzó el 45%, más de 3 veces el 12% anterior, y la predicción de propiedades moleculares con las estructuras halladas llegó al 96%, una mejora de alrededor del 57% frente al 61% anterior. Se espera que se aplique en campos que sintetizan y evalúan repetidamente nuevos materiales, como fármacos, catalizadores y baterías."
+        }
+      ]
+    },
+    "science/gpt6-astra-physics-49of50": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+          "cap": "La inteligencia artificial (AI) ha resuelto uno tras otro problemas que incluso a los expertos en física teórica les llevan mucho tiempo. Cortesía de Getty Images Bank"
+        },
+        {
+          "t": "p",
+          "x": "Según informó el diario estadounidense The New York Times (NYT) el día 28 (hora local), el profesor Suvrat Raju, del Centro Internacional de Ciencias Teóricas (ICTS) de la India, el investigador de Google DeepMind Praneeth Netrapalli y otros colegas publicaron en octubre en el repositorio de preprints arXiv un estudio en el que resolvieron 49 de 50 problemas difíciles de física teórica con el modelo de AI 'GPT-6-Astra' de OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "El equipo reunió problemas aportados por expertos en física clásica, teoría cuántica de campos, mecánica estadística, gravedad y cosmología, entre otras áreas. Los mejores expertos suelen resolverlos en menos de un día, pero a los investigadores de campos cercanos les llevaría mucho más tiempo. No se incluyeron problemas abiertos que exigieran descubrir nuevas leyes físicas."
+        },
+        {
+          "t": "p",
+          "x": "A la AI no se le dieron pistas de soluciones humanas, pero se le permitió buscar en la literatura y escribir código para los cálculos. En estas condiciones, Astra acertó el 98% y 'Opus 5.5' de Anthropic, el 92%. El coste medio de uso de Astra por problema fue inferior a 3 dólares."
+        },
+        {
+          "t": "p",
+          "x": "Al principio, el equipo creyó que Astra había fallado varios problemas, pero al revisarlos de nuevo con los expertos que los plantearon descubrió sutiles errores de cálculo en las respuestas originales. Cuando los expertos corrigieron las respuestas, se confirmó que los resultados de la AI eran correctos."
+        },
+        {
+          "t": "p",
+          "x": "Christopher Herzog, profesor del King's College London, en el Reino Unido, pidió a ChatGPT y Claude que eligieran un tema de física teórica de altas energías y escribieran un artículo, y ambas AI completaron un borrador en pocas horas. Sin embargo, comprobar los cálculos y pulir el texto llevó unas 2 semanas."
+        },
+        {
+          "t": "p",
+          "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
+        }
+      ]
     }
   }
 }

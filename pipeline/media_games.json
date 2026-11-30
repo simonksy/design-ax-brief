@@ -1,31 +1,34 @@
 {
- "date": "2026-11-30",
- "section": "games",
- "media": [
-  {
-   "id": "arm-nikki-neural-upscaling",
-   "type": "image",
-   "src": "pipeline/media/arm-nikki-neural-upscaling.png"
-  },
-  {
-   "id": "aws-agentic-arcade-3d",
-   "type": "image",
-   "src": "pipeline/media/aws-agentic-arcade-3d.png"
-  },
-  {
-   "id": "ginuwine-sony-beatemup",
-   "type": "image",
-   "src": "pipeline/media/ginuwine-sony-beatemup.jpg"
-  },
-  {
-   "id": "boston-gta-duckboats",
-   "type": "image",
-   "src": "pipeline/media/boston-gta-duckboats.jpg"
-  },
-  {
-   "id": "crack-gstar-sponsor",
-   "type": "image",
-   "src": "pipeline/media/crack-gstar-sponsor.jpg"
-  }
- ]
+  "date": "2026-12-01",
+  "section": "games",
+  "media": [
+    {
+      "id": "unity-spark-closed-beta",
+      "type": "video",
+      "src": "pipeline/media/unity-spark-closed-beta.mp4",
+      "poster": "pipeline/media/unity-spark-closed-beta.jpg"
+    },
+    {
+      "id": "roblox-mcp-playtest-capture",
+      "type": "video",
+      "src": "pipeline/media/roblox-mcp-playtest-capture.mp4",
+      "poster": "pipeline/media/roblox-mcp-playtest-capture.jpg"
+    },
+    {
+      "id": "kataris-ai-novel-launch",
+      "type": "image",
+      "src": "pipeline/media/kataris-ai-novel-launch.jpg"
+    },
+    {
+      "id": "kim2091-rtx-remix-llm",
+      "type": "video",
+      "src": "pipeline/media/kim2091-rtx-remix-llm.mp4",
+      "poster": "pipeline/media/kim2091-rtx-remix-llm.jpg"
+    },
+    {
+      "id": "arkadium-ai-reasoning-bench",
+      "type": "image",
+      "src": "pipeline/media/arkadium-ai-reasoning-bench.jpg"
+    }
+  ]
 }

@@ -18108,6 +18108,157 @@
           "x": "Epic은 Movie Render Graph의 그래프 플래트닝이 일부 상황에서 약 30배 빨라진다고 밝혔다. Unreal Engine 5.9는 아직 프리뷰라 Epic은 프로덕션에 쓰지 말라고 권한다."
         }
       ]
+    },
+    "games/roblox-mcp-playtest-capture": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 도구가 새로 들어왔다. 에이전트가 처음부터 끝까지 맡는 작업이 그만큼 늘어난다. 움직이는 화면으로 자기 작업을 확인하고 끝나면 저장하며, 도구가 걸림돌이 되면 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구를 쓰기 시작한다."
+        },
+        {
+          "t": "p",
+          "x": "screen_capture는 이제 플레이테스트 도중 영상을 녹화한다. 에이전트가 움직임을 직접 보는 셈이다. 플레이테스트 자동화와 묶으면 에이전트가 플레이하고 녹화하고 고친 뒤 다시 녹화해 결과를 확인한다. 기본값은 여전히 비용이 훨씬 적은 스크린샷이다. 영상은 정지 화면으로 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 찍는다."
+        },
+        {
+          "t": "video",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+        },
+        {
+          "t": "p",
+          "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시까지 하지는 않아서 사용자가 게시하기 전에는 플레이어 눈에 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+        },
+        {
+          "t": "p",
+          "x": "submit_feedback은 무엇이 잘못됐고 어떻게 했으면 더 나았을지 짧은 보고서로 정리해 Studio 팀에 보낸다. 소스 코드나 개인정보, 자격 증명은 보고서에 절대 담기지 않는다. 다음 단계로 Roblox는 게시 기능을 비롯해 훨씬 많은 Studio APIs를 MCP Server에 연다."
+        }
+      ]
+    },
+    "games/kataris-ai-novel-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Katarite가 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 즐길 수 있고 일본어와 번체 중국어를 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "AI가 대답하는 캐릭터와 대화를 나누며 이야기를 끌어가는 노벨 게임이다. 정해진 선택지 대신 플레이어가 자기 말로 등장인물에게 말을 걸거나 행동한다. 대화 중에 한 약속이나 거짓말, 놓친 단서 등이 이후 인간관계와 이야기 흐름을 바꾼다고 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+        },
+        {
+          "t": "p",
+          "x": "엔딩에 이르면 그동안 만난 캐릭터가 카드로 바뀌어 「만남」 페이지에 올라가고, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터용 기능도 있다. 세계관과 규칙, 등장인물 등을 정해 두면 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+        },
+        {
+          "t": "p",
+          "x": "기본 플레이는 무료로, 하루 정해진 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버·골드·블랙 3가지 플랜이고 플랜별로 채팅 티켓과 이미지 생성 티켓 등이 주어진다."
+        }
+      ]
+    },
+    "games/kim2091-rtx-remix-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Kim2091이라는 이름으로도 활동하는 Sparkles는 공식 RTX Remix Discord 관리자다. Fallout: New Vegas와 Fallout 4의 RTX Remix 모드를 만들었다. AI 모델 훈련에도 밝아 업스케일링과 복원 전용 모델 28개를 훈련했고, RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
+        },
+        {
+          "t": "video",
+          "yt": "rfcLBXQsZQM"
+        },
+        {
+          "t": "p",
+          "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박에 시달린다. 한 친구는 2년을 들여 모드를 만들었는데, 바이브코딩으로 약 2주 만에 완성된 모드에 커뮤니티의 관심을 빼앗겼다."
+        }
+      ]
+    },
+    "games/arkadium-ai-reasoning-bench": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Arkadium CEO Kenny Rosenblatt는 GamesBeat Next 2026에서 회사가 MIT, Harvard와 함께 인간 인지를 일곱 가지 영역으로 정의했다고 밝혔다. 이어 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했고, 게임마다 인지 영역을 하나씩 맡겼다. 모델이 수마다 남긴 추론을 보면 좋은 수인지 나쁜 수인지, “어이없는 수”인지가 드러났다. Arkadium은 “최초의 인지 리더보드”를 내놓는다."
+        },
+        {
+          "t": "p",
+          "x": "물리 추론과 공간 추론, 전략적 의사결정에서는 모든 모델이 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞대결을 벌였다. 결승에서 Brock Lesnar를 맡은 Claude가 ChatGPT 6 Astra의 Roman Reigns를 꺾었지만, 이어 John Cena로 나선 사람에게는 졌다."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt가 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
+        }
+      ]
+    },
+    "games/arm-nikki-neural-upscaling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0을 내놓으면서 게임에 Neural Super Sampling(NSS)을 넣었다. NSS는 모바일용으로 만든 AI-powered 그래픽 업스케일링 엔진이다. GPU 렌더링 부담은 줄이고 고해상도 이미지는 정밀하게 재구성한다."
+        },
+        {
+          "t": "p",
+          "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 신경망 그래픽 작업만 맡는 전용 신경망 가속기(NX)를 갖춘 GPU다. NX는 Vulkan용 개방형 ML 확장으로 셰이더 코어와 메모리를 함께 쓰고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+          "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
+        },
+        {
+          "t": "p",
+          "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB짜리 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+          "cap": "Arm Neural Graphics Development Kit 구성 요소"
+        },
+        {
+          "t": "p",
+          "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이 키트로 모델을 자기 게임의 아트 스타일에 맞게 미세 조정하면 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+          "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
+        },
+        {
+          "t": "p",
+          "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
+        }
+      ]
     }
   }
 }

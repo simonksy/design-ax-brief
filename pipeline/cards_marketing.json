@@ -1,179 +1,173 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "marketing",
   "cards": [
     {
-      "id": "stripe-agent-blackfriday-record",
+      "id": "creatify-wix-video-ads",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Black Friday에\nAI 쇼핑 에이전트 신기록",
-      "body": "Stripe 집계로 AI 에이전트 거래가 직전 기록보다 36% 많았다.",
-      "mini_headline": "Black Friday 에이전트 신기록",
+      "headline": "Creatify가 Wix\n상품을 AI 영상 광고로",
+      "body": "Wix 상품을 TikTok·YouTube Shorts용 AI 광고로 바꿔 준다.",
+      "mini_headline": "Wix 상품이 AI 영상 광고로",
       "tool": "Marketing",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-            "cap": ""
+            "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+            "cap": "Creatify가 Wix 스토어에 AI 영상 광고를 들여왔다. 무료 요금제는 월 10크레딧, $66짜리 Max는 최대 730크레딧이다"
           },
           {
             "t": "p",
-            "x": "Black Friday는 AI 쇼핑 에이전트가 가장 바쁘게 움직인 날로 기록됐다. Stripe 직원 Ernie Tedeschi가 Stripe와 Link 데이터를 근거로 쓴 글에 따르면 거래량은 이전 기록보다 36% 많았다. 지출은 직전 금요일보다 95% 늘어 거의 두 배가 됐다. 구매 건수는 71%, 이용자 수는 49% 늘었다. 쇼핑객의 삼분의 일은 AI 에이전트를 이번에 처음 써 봤다. 지출 비중은 소매가 가장 컸고 10월 평균의 두 배였다. 구매 금액은 $1에서 $10,000 이상까지 폭이 넓었다."
-          },
-          {
-            "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-            "cap": "Stripe 데이터로 본 분야별 에이전트 커머스 지출(왼쪽)과 소매 지출 내역(오른쪽)."
+            "x": "Creatify는 2026년 11월 30일 Wix App Market에 Creatify Video Ads를 내놓았다. Wix Stores 판매자는 스토어 상품으로 TikTok, Reels, YouTube Shorts에 올릴 짧은 영상 광고를 만들 수 있다. Wix 검증을 거친 앱이며 전 세계에서 영어로 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "Stripe는 절대 매출액도, 전체 e-commerce에서 차지하는 비중도 밝히지 않았다. 실제 규모는 아직 작을 가능성이 크다. 대형 플랫폼도 AI 에이전트를 어떻게 다룰지 고심 중이다. Amazon은 Meta의 쇼핑 에이전트 Muse를 막았고 Perplexity의 Comet 에이전트가 자사 플랫폼에서 무단으로 구매했다며 Perplexity를 고소했다. Meta와 Amazon은 지금 Muse 복귀를 놓고 협상 중이다. Google은 개방형 표준 쪽에 무게를 싣고 e-commerce AI 에이전트용 Universal Commerce Protocol을 내놓았다."
+            "x": "판매자가 상품을 고르고 영상 스타일을 정하면 Creatify가 상품 이미지와 정보로 스크립트를 쓰고 영상을 만든다. UGC-style 광고로 뽑을 수도, 장면마다 손볼 수 있는 멀티신 영상으로 뽑을 수도 있다. 완성본은 사이트 Media Manager에 저장된다. 상위 요금제에서는 AI 아바타를 1,500개 넘게 쓸 수 있다. 캠페인 설정은 여전히 플랫폼마다 자체 도구에서 해야 한다."
+          },
+          {
+            "t": "p",
+            "x": "Wix App Market 목록에 올라온 요금제는 네 가지다. Free(10크레딧, 워터마크), Standard(55크레딧, 월 $10.00), Pro(280크레딧, 월 $38.00), Max(730크레딧, 월 $66.00)다. 영상 한 편에 크레딧이 몇 개 드는지는 발표문에도 목록에도 나오지 않는다. 아바타 광고에 AI 표시를 어떻게 할지도 발표문은 언급하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI shopping agents set\na Black Friday record",
-          "body": "Stripe says AI agent transactions ran 36% above its prior record, and a third of agent shoppers were first-timers.",
-          "mini_headline": "Agents' record Black Friday",
+          "headline": "Creatify turns Wix products\ninto short AI video ads",
+          "body": "Wix Stores merchants can now turn catalog products into short AI video ads for TikTok, Reels and YouTube Shorts.",
+          "mini_headline": "Wix products become AI video ads",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify brings AI video ads to Wix stores: 10 free credits a month, up to 730 on the $66 Max tier"
               },
               {
                 "t": "p",
-                "x": "Black Friday was the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes, citing Stripe and Link data. Spending nearly doubled from the previous Friday, up 95 percent. Purchases rose 71 percent, and the number of users grew 49 percent. One-third of shoppers used an AI agent for the first time. Retail accounted for the largest share of spending, at twice the October average, with purchases ranging from $1 to more than $10,000."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Agentic commerce by spending category (left) and breakdown of retail spending (right), from Stripe data."
+                "x": "Creatify released Creatify Video Ads in the Wix App Market on November 30, 2026, letting merchants on Wix Stores turn store products into short video ads for TikTok, Reels and YouTube Shorts. The app is verified by Wix and available worldwide in English."
               },
               {
                 "t": "p",
-                "x": "Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low. Large platforms are also wrestling with how to handle AI agents. Amazon blocked Meta's shopping agent Muse and sued Perplexity because its Comet agent made unauthorized purchases on the platform. Meta and Amazon are now negotiating Muse's return. Google is betting on open standards and has unveiled the Universal Commerce Protocol for AI agents in e-commerce."
+                "x": "A merchant selects a product, chooses a video style, and Creatify uses the product images and details to write a script and generate the video — UGC-style ads or multi-scene videos editable scene by scene. Finished videos are saved to the site's Media Manager. Higher plans include more than 1,500 AI avatars. Campaign setup still happens in each platform's own tools."
+              },
+              {
+                "t": "p",
+                "x": "The Wix App Market listing shows four tiers: Free (10 credits, watermark), Standard (55 credits, $10.00 a month), Pro (280 credits, $38.00 a month) and Max (730 credits, $66.00 a month). Neither the release nor the listing says how many credits one video uses, and the release does not address AI labeling of avatar ads."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Black Friday에\nAI 쇼핑 에이전트 신기록",
-          "body": "Stripe 집계로 AI 에이전트 거래가 직전 기록보다 36% 많았다.",
-          "mini_headline": "Black Friday 에이전트 신기록",
+          "headline": "Creatify가 Wix\n상품을 AI 영상 광고로",
+          "body": "Wix 상품을 TikTok·YouTube Shorts용 AI 광고로 바꿔 준다.",
+          "mini_headline": "Wix 상품이 AI 영상 광고로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify가 Wix 스토어에 AI 영상 광고를 들여왔다. 무료 요금제는 월 10크레딧, $66짜리 Max는 최대 730크레딧이다"
               },
               {
                 "t": "p",
-                "x": "Black Friday는 AI 쇼핑 에이전트가 가장 바쁘게 움직인 날로 기록됐다. Stripe 직원 Ernie Tedeschi가 Stripe와 Link 데이터를 근거로 쓴 글에 따르면 거래량은 이전 기록보다 36% 많았다. 지출은 직전 금요일보다 95% 늘어 거의 두 배가 됐다. 구매 건수는 71%, 이용자 수는 49% 늘었다. 쇼핑객의 삼분의 일은 AI 에이전트를 이번에 처음 써 봤다. 지출 비중은 소매가 가장 컸고 10월 평균의 두 배였다. 구매 금액은 $1에서 $10,000 이상까지 폭이 넓었다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Stripe 데이터로 본 분야별 에이전트 커머스 지출(왼쪽)과 소매 지출 내역(오른쪽)."
+                "x": "Creatify는 2026년 11월 30일 Wix App Market에 Creatify Video Ads를 내놓았다. Wix Stores 판매자는 스토어 상품으로 TikTok, Reels, YouTube Shorts에 올릴 짧은 영상 광고를 만들 수 있다. Wix 검증을 거친 앱이며 전 세계에서 영어로 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Stripe는 절대 매출액도, 전체 e-commerce에서 차지하는 비중도 밝히지 않았다. 실제 규모는 아직 작을 가능성이 크다. 대형 플랫폼도 AI 에이전트를 어떻게 다룰지 고심 중이다. Amazon은 Meta의 쇼핑 에이전트 Muse를 막았고 Perplexity의 Comet 에이전트가 자사 플랫폼에서 무단으로 구매했다며 Perplexity를 고소했다. Meta와 Amazon은 지금 Muse 복귀를 놓고 협상 중이다. Google은 개방형 표준 쪽에 무게를 싣고 e-commerce AI 에이전트용 Universal Commerce Protocol을 내놓았다."
+                "x": "판매자가 상품을 고르고 영상 스타일을 정하면 Creatify가 상품 이미지와 정보로 스크립트를 쓰고 영상을 만든다. UGC-style 광고로 뽑을 수도, 장면마다 손볼 수 있는 멀티신 영상으로 뽑을 수도 있다. 완성본은 사이트 Media Manager에 저장된다. 상위 요금제에서는 AI 아바타를 1,500개 넘게 쓸 수 있다. 캠페인 설정은 여전히 플랫폼마다 자체 도구에서 해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "Wix App Market 목록에 올라온 요금제는 네 가지다. Free(10크레딧, 워터마크), Standard(55크레딧, 월 $10.00), Pro(280크레딧, 월 $38.00), Max(730크레딧, 월 $66.00)다. 영상 한 편에 크레딧이 몇 개 드는지는 발표문에도 목록에도 나오지 않는다. 아바타 광고에 AI 표시를 어떻게 할지도 발표문은 언급하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Black Fridayで\nAI買い物エージェントが記録",
-          "body": "Stripeによると、AIエージェント取引は従来の記録を36%上回った。",
-          "mini_headline": "Black Friday エージェント最高記録",
+          "headline": "CreatifyがWix\n商品をAI動画広告に",
+          "body": "Wix出店者は商品をTikTokやYouTube Shorts用のAI広告にできる。",
+          "mini_headline": "Wix商品がAI動画広告に",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "CreatifyがWixストアにAI動画広告を導入。無料は月10クレジット、$66のMaxプランは最大730クレジット"
               },
               {
                 "t": "p",
-                "x": "Black FridayはAIショッピングエージェントにとって過去最も忙しい日となった。Stripe社員のErnie TedeschiはStripeとLinkのデータを引用し、取引量が従来の記録より36%増えたと書いている。支出は前週の金曜日からほぼ倍増し、95%増えた。購入件数は71%、利用者数は49%増加した。買い物客の三分の一はAIエージェントを初めて使った。支出で最大の割合を占めたのは小売で、10月平均の二倍に達し、購入額は$1から$10,000超まで幅があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Stripeのデータによる、支出カテゴリー別のエージェントコマース（左）と小売支出の内訳（右）。"
+                "x": "Creatifyは2026年11月30日、Wix App MarketでCreatify Video Adsを公開した。Wix Storesの出店者は、ストアの商品をTikTok、Reels、YouTube Shorts向けの短い動画広告に変えられる。アプリはWixの認証を受けており、英語で世界中に提供されている。"
               },
               {
                 "t": "p",
-                "x": "Stripeは絶対的な売上高やe-commerce全体に占める割合を公表しておらず、実際の規模はまだ小さいとみられる。大手プラットフォームもAIエージェントの扱いに苦慮している。AmazonはMetaのショッピングエージェントMuseをブロックし、PerplexityのCometエージェントがプラットフォーム上で無断購入をしたとしてPerplexityを提訴した。MetaとAmazonは現在、Museの復帰を交渉している。Googleはオープン標準に賭け、e-commerce向けAIエージェントのためのUniversal Commerce Protocolを発表した。"
+                "x": "出店者が商品を選び、動画スタイルを決めると、Creatifyが商品画像と詳細情報をもとに台本を書き、動画を生成する。形式はUGC-styleの広告か、シーンごとに編集できる複数シーンの動画だ。完成した動画はサイトのMedia Managerに保存される。上位プランには1,500体を超えるAIアバターが含まれる。キャンペーン設定は引き続き各プラットフォーム自身のツールで行う。"
+              },
+              {
+                "t": "p",
+                "x": "Wix App Marketの掲載情報には四つのプランが並ぶ。Free(10クレジット、透かし入り)、Standard(55クレジット、月$10.00)、Pro(280クレジット、月$38.00)、Max(730クレジット、月$66.00)だ。動画一本に何クレジット使うかはリリースにも掲載情報にも記載がなく、リリースはアバター広告のAI表示にも触れていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI购物智能体创下\nBlack Friday纪录",
-          "body": "Stripe称，AI智能体交易额比此前纪录高出36%，三分之一的购物者为首次使用。",
-          "mini_headline": "Black Friday智能体创纪录",
+          "headline": "Creatify把Wix商品\n变成AI短视频广告",
+          "body": "Wix商家可把商品做成TikTok和YouTube Shorts的AI短视频广告。",
+          "mini_headline": "Wix商品变身AI视频广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify为Wix商店带来AI视频广告：每月10个免费额度，$66的Max档最多730个"
               },
               {
                 "t": "p",
-                "x": "Black Friday是AI购物智能体迄今最繁忙的一天。Stripe员工Ernie Tedeschi援引Stripe和Link的数据写道，交易量比此前纪录增长36%。支出较前一个周五几乎翻倍，增幅为95%。购买次数增长71%，用户数增长49%。三分之一的购物者首次使用AI智能体。零售在支出中占比最大，是10月平均水平的两倍，购买金额从$1到超过$10,000不等。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "基于Stripe数据，按支出类别划分的智能体商务（左）及零售支出细分（右）。"
+                "x": "Creatify于2026年11月30日在Wix App Market上线Creatify Video Ads，让Wix Stores商家把店内商品做成适用于TikTok、Reels和YouTube Shorts的短视频广告。该应用已通过Wix认证，以英文版面向全球提供。"
               },
               {
                 "t": "p",
-                "x": "Stripe没有公布绝对营收或在整体e-commerce中所占份额，实际规模可能仍然较小。大型平台也在为如何应对AI智能体而苦恼。Amazon屏蔽了Meta的购物智能体Muse，并因Perplexity的Comet智能体在其平台上进行未经授权的购买而起诉Perplexity。Meta和Amazon目前正就Muse的回归进行谈判。Google押注开放标准，推出了面向e-commerce领域AI智能体的Universal Commerce Protocol。"
+                "x": "商家选择商品和视频风格后，Creatify会根据商品图片和详情撰写脚本并生成视频，形式包括UGC-style广告或可逐个场景编辑的多场景视频。成品视频保存在网站的Media Manager中。更高档位的套餐包含1,500多个AI虚拟形象。广告活动的设置仍需在各平台自己的工具中完成。"
+              },
+              {
+                "t": "p",
+                "x": "Wix App Market页面列出四个档位：Free（10个额度，带水印）、Standard（55个额度，每月$10.00）、Pro（280个额度，每月$38.00）和Max（730个额度，每月$66.00）。发布稿和页面都没有说明一条视频消耗多少额度，发布稿也未提及虚拟形象广告的AI标识问题。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agentes de compra con AI\nbaten récord en Black Friday",
-          "body": "Según Stripe, las transacciones de agentes de AI superaron en 36% su récord previo y un tercio eran nuevos usuarios.",
-          "mini_headline": "Récord de agentes en Black Friday",
+          "headline": "Creatify convierte productos\nde Wix en videoanuncios AI",
+          "body": "Los comercios de Wix Stores pueden convertir productos en anuncios AI cortos para TikTok, Reels y YouTube Shorts.",
+          "mini_headline": "Productos de Wix, en anuncios AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify lleva anuncios de video AI a las tiendas Wix: 10 créditos gratis al mes y hasta 730 en el plan Max de $66"
               },
               {
                 "t": "p",
-                "x": "El Black Friday fue el día de mayor actividad hasta ahora para los agentes de compra con AI. El volumen de transacciones subió un 36% respecto al récord anterior, escribe Ernie Tedeschi, empleado de Stripe, citando datos de Stripe y Link. El gasto casi se duplicó frente al viernes anterior, con un alza del 95%. Las compras aumentaron un 71% y el número de usuarios creció un 49%. Un tercio de los compradores usó un agente de AI por primera vez. El comercio minorista concentró la mayor parte del gasto, el doble del promedio de octubre, con compras de entre $1 y más de $10,000."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Comercio agéntico por categoría de gasto (izquierda) y desglose del gasto minorista (derecha), según datos de Stripe."
+                "x": "Creatify lanzó Creatify Video Ads en el Wix App Market el 30 de noviembre de 2026, lo que permite a los comercios de Wix Stores convertir los productos de su tienda en anuncios de video cortos para TikTok, Reels y YouTube Shorts. La aplicación está verificada por Wix y disponible en todo el mundo en inglés."
               },
               {
                 "t": "p",
-                "x": "Stripe no informa ingresos absolutos ni una cuota del e-commerce total, y es probable que el volumen real siga siendo bajo. Las grandes plataformas también debaten cómo tratar a los agentes de AI. Amazon bloqueó a Muse, el agente de compras de Meta, y demandó a Perplexity porque su agente Comet hizo compras no autorizadas en la plataforma. Meta y Amazon negocian ahora el regreso de Muse. Google apuesta por estándares abiertos y presentó el Universal Commerce Protocol para agentes de AI en el e-commerce."
+                "x": "El comerciante elige un producto y un estilo de video, y Creatify usa las imágenes y los datos del producto para escribir un guion y generar el video: anuncios UGC-style o videos de varias escenas editables escena por escena. Los videos terminados se guardan en el Media Manager del sitio. Los planes superiores incluyen más de 1500 avatares AI. La configuración de las campañas sigue haciéndose en las herramientas propias de cada plataforma."
+              },
+              {
+                "t": "p",
+                "x": "La ficha del Wix App Market muestra cuatro planes: Free (10 créditos, marca de agua), Standard (55 créditos, $10.00 al mes), Pro (280 créditos, $38.00 al mes) y Max (730 créditos, $66.00 al mes). Ni el anuncio ni la ficha indican cuántos créditos consume un video, y el anuncio no aborda el etiquetado AI de los anuncios con avatares."
               }
             ]
           }
@@ -181,113 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Black Friday에\nAI 쇼핑 에이전트 신기록",
-          "body": "Stripe 집계로 AI 에이전트 거래가 직전 기록보다 36% 많았다.",
-          "mini_headline": "Black Friday 에이전트 신기록",
+          "headline": "Creatify가 Wix\n상품을 AI 영상 광고로",
+          "body": "Wix 상품이 TikTok·YouTube Shorts용 AI 광고가 된다.",
+          "mini_headline": "Wix 상품이 AI 영상 광고로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify가 Wix 스토어에 AI 영상 광고를 들여왔다. 무료로 월 10크레딧, $66 Max 요금제는 최대 730크레딧이다"
               },
               {
                 "t": "p",
-                "x": "Black Friday는 AI 쇼핑 에이전트에게 지금까지 가장 바쁜 날이었다. Stripe 직원 Ernie Tedeschi는 Stripe와 Link 데이터를 인용해 거래량이 이전 기록보다 36% 늘었다고 썼다. 지출은 직전 금요일보다 거의 두 배로 늘어 95% 증가했다. 구매 건수는 71%, 이용자 수는 49% 늘었다. 쇼핑객의 삼분의 일은 AI 에이전트를 처음 써 봤다. 지출 비중이 가장 큰 분야는 소매로 10월 평균의 두 배였고, 구매 금액은 $1부터 $10,000 이상까지 다양했다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Stripe 데이터로 본 지출 분야별 에이전트 커머스(왼쪽)와 소매 지출 세부 내역(오른쪽)."
+                "x": "Creatify는 2026년 11월 30일 Wix App Market에 Creatify Video Ads를 내놓았다. Wix Stores 판매자는 스토어 상품을 TikTok, Reels, YouTube Shorts용 짧은 영상 광고로 만들 수 있다. 앱은 Wix의 검증을 거쳤고 전 세계에 영어로 제공된다."
               },
               {
                 "t": "p",
-                "x": "Stripe는 절대 매출액이나 전체 e-commerce에서 차지하는 비중은 공개하지 않았고, 실제 규모는 아직 작을 가능성이 크다. 대형 플랫폼들도 AI 에이전트를 어떻게 다룰지 고심하고 있다. Amazon은 Meta의 쇼핑 에이전트 Muse를 차단했고, Perplexity의 Comet 에이전트가 플랫폼에서 무단 구매를 했다며 Perplexity를 고소했다. Meta와 Amazon은 현재 Muse 복귀를 협상하고 있다. Google은 개방형 표준에 무게를 두고 e-commerce용 AI 에이전트를 위한 Universal Commerce Protocol을 공개했다."
+                "x": "판매자가 상품을 고르고 영상 스타일을 정하면 Creatify가 상품 이미지와 정보로 스크립트를 쓰고 영상을 만든다. 결과물은 UGC-style 광고나 장면별로 편집할 수 있는 멀티신 영상이다. 완성된 영상은 사이트의 Media Manager에 저장된다. 상위 요금제에는 1,500개가 넘는 AI 아바타가 들어 있다. 캠페인 설정은 여전히 각 플랫폼의 자체 도구에서 한다."
+              },
+              {
+                "t": "p",
+                "x": "Wix App Market 목록에는 네 가지 요금제가 있다. Free(10크레딧, 워터마크), Standard(55크레딧, 월 $10.00), Pro(280크레딧, 월 $38.00), Max(730크레딧, 월 $66.00)다. 발표문과 목록 모두 영상 한 편에 크레딧이 얼마나 드는지 밝히지 않았고, 발표문은 아바타 광고의 AI 표시 문제를 다루지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Black Fridayで\nAI買い物エージェントが記録",
-          "body": "Stripeによると、AIエージェント取引は従来の記録を36%上回った。",
-          "mini_headline": "Black Friday エージェント最高記録",
+          "headline": "CreatifyがWix\n商品をAI動画広告に",
+          "body": "Wix出店者は商品をTikTokやYouTube Shorts用のAI広告にできる。",
+          "mini_headline": "Wix商品がAI動画広告に",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "CreatifyがWixストアにAI動画広告を導入。無料は月10クレジット、$66のMaxプランは最大730クレジット"
               },
               {
                 "t": "p",
-                "x": "Black FridayはAIショッピングエージェントにとって過去最も忙しい日となった。Stripe社員のErnie TedeschiはStripeとLinkのデータを引用し、取引量が従来の記録より36%増えたと書いている。支出は前週の金曜日からほぼ倍増し、95%増えた。購入件数は71%、利用者数は49%増加した。買い物客の三分の一はAIエージェントを初めて使った。支出で最大の割合を占めたのは小売で、10月平均の二倍に達し、購入額は$1から$10,000超まで幅があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Stripeのデータによる、支出カテゴリー別のエージェントコマース（左）と小売支出の内訳（右）。"
+                "x": "Creatifyは2026年11月30日、Wix App MarketでCreatify Video Adsを公開した。Wix Storesの出店者は、ストアの商品をTikTok、Reels、YouTube Shorts向けの短い動画広告に変えられる。アプリはWixの認証を受けており、英語で世界中に提供されている。"
               },
               {
                 "t": "p",
-                "x": "Stripeは絶対的な売上高やe-commerce全体に占める割合を公表しておらず、実際の規模はまだ小さいとみられる。大手プラットフォームもAIエージェントの扱いに苦慮している。AmazonはMetaのショッピングエージェントMuseをブロックし、PerplexityのCometエージェントがプラットフォーム上で無断購入をしたとしてPerplexityを提訴した。MetaとAmazonは現在、Museの復帰を交渉している。Googleはオープン標準に賭け、e-commerce向けAIエージェントのためのUniversal Commerce Protocolを発表した。"
+                "x": "出店者が商品を選び、動画スタイルを決めると、Creatifyが商品画像と詳細情報をもとに台本を書き、動画を生成する。形式はUGC-styleの広告か、シーンごとに編集できる複数シーンの動画だ。完成した動画はサイトのMedia Managerに保存される。上位プランには1,500体を超えるAIアバターが含まれる。キャンペーン設定は引き続き各プラットフォーム自身のツールで行う。"
+              },
+              {
+                "t": "p",
+                "x": "Wix App Marketの掲載情報には四つのプランが並ぶ。Free(10クレジット、透かし入り)、Standard(55クレジット、月$10.00)、Pro(280クレジット、月$38.00)、Max(730クレジット、月$66.00)だ。動画一本に何クレジット使うかはリリースにも掲載情報にも記載がなく、リリースはアバター広告のAI表示にも触れていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI购物智能体创下\nBlack Friday纪录",
-          "body": "Stripe称，AI智能体交易额比此前纪录高出36%，三分之一的购物者为首次使用。",
-          "mini_headline": "Black Friday智能体创纪录",
+          "headline": "Creatify把Wix商品\n变成AI短视频广告",
+          "body": "Wix商家可把商品做成TikTok和YouTube Shorts的AI短视频广告。",
+          "mini_headline": "Wix商品变身AI视频广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify为Wix商店带来AI视频广告：每月10个免费额度，$66的Max档最多730个"
               },
               {
                 "t": "p",
-                "x": "Black Friday是AI购物智能体迄今最繁忙的一天。Stripe员工Ernie Tedeschi援引Stripe和Link的数据写道，交易量比此前纪录增长36%。支出较前一个周五几乎翻倍，增幅为95%。购买次数增长71%，用户数增长49%。三分之一的购物者首次使用AI智能体。零售在支出中占比最大，是10月平均水平的两倍，购买金额从$1到超过$10,000不等。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "基于Stripe数据，按支出类别划分的智能体商务（左）及零售支出细分（右）。"
+                "x": "Creatify于2026年11月30日在Wix App Market上线Creatify Video Ads，让Wix Stores商家把店内商品做成适用于TikTok、Reels和YouTube Shorts的短视频广告。该应用已通过Wix认证，以英文版面向全球提供。"
               },
               {
                 "t": "p",
-                "x": "Stripe没有公布绝对营收或在整体e-commerce中所占份额，实际规模可能仍然较小。大型平台也在为如何应对AI智能体而苦恼。Amazon屏蔽了Meta的购物智能体Muse，并因Perplexity的Comet智能体在其平台上进行未经授权的购买而起诉Perplexity。Meta和Amazon目前正就Muse的回归进行谈判。Google押注开放标准，推出了面向e-commerce领域AI智能体的Universal Commerce Protocol。"
+                "x": "商家选择商品和视频风格后，Creatify会根据商品图片和详情撰写脚本并生成视频，形式包括UGC-style广告或可逐个场景编辑的多场景视频。成品视频保存在网站的Media Manager中。更高档位的套餐包含1,500多个AI虚拟形象。广告活动的设置仍需在各平台自己的工具中完成。"
+              },
+              {
+                "t": "p",
+                "x": "Wix App Market页面列出四个档位：Free（10个额度，带水印）、Standard（55个额度，每月$10.00）、Pro（280个额度，每月$38.00）和Max（730个额度，每月$66.00）。发布稿和页面都没有说明一条视频消耗多少额度，发布稿也未提及虚拟形象广告的AI标识问题。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agentes de compra con AI\nbaten récord en Black Friday",
-          "body": "Según Stripe, las transacciones de agentes de AI superaron en 36% su récord previo y un tercio eran nuevos usuarios.",
-          "mini_headline": "Récord de agentes en Black Friday",
+          "headline": "Creatify convierte productos\nde Wix en videoanuncios AI",
+          "body": "Los comercios de Wix Stores pueden convertir productos en anuncios AI cortos para TikTok, Reels y YouTube Shorts.",
+          "mini_headline": "Productos de Wix, en anuncios AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-                "cap": ""
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/creatify-wix-ai-video-ads-product-to-reel-machine-mannequin-avatars.jpg",
+                "cap": "Creatify lleva anuncios de video AI a las tiendas Wix: 10 créditos gratis al mes y hasta 730 en el plan Max de $66"
               },
               {
                 "t": "p",
-                "x": "El Black Friday fue el día de mayor actividad hasta ahora para los agentes de compra con AI. El volumen de transacciones subió un 36% respecto al récord anterior, escribe Ernie Tedeschi, empleado de Stripe, citando datos de Stripe y Link. El gasto casi se duplicó frente al viernes anterior, con un alza del 95%. Las compras aumentaron un 71% y el número de usuarios creció un 49%. Un tercio de los compradores usó un agente de AI por primera vez. El comercio minorista concentró la mayor parte del gasto, el doble del promedio de octubre, con compras de entre $1 y más de $10,000."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
-                "cap": "Comercio agéntico por categoría de gasto (izquierda) y desglose del gasto minorista (derecha), según datos de Stripe."
+                "x": "Creatify lanzó Creatify Video Ads en el Wix App Market el 30 de noviembre de 2026, lo que permite a los comercios de Wix Stores convertir los productos de su tienda en anuncios de video cortos para TikTok, Reels y YouTube Shorts. La aplicación está verificada por Wix y disponible en todo el mundo en inglés."
               },
               {
                 "t": "p",
-                "x": "Stripe no informa ingresos absolutos ni una cuota del e-commerce total, y es probable que el volumen real siga siendo bajo. Las grandes plataformas también debaten cómo tratar a los agentes de AI. Amazon bloqueó a Muse, el agente de compras de Meta, y demandó a Perplexity porque su agente Comet hizo compras no autorizadas en la plataforma. Meta y Amazon negocian ahora el regreso de Muse. Google apuesta por estándares abiertos y presentó el Universal Commerce Protocol para agentes de AI en el e-commerce."
+                "x": "El comerciante elige un producto y un estilo de video, y Creatify usa las imágenes y los datos del producto para escribir un guion y generar el video: anuncios UGC-style o videos de varias escenas editables escena por escena. Los videos terminados se guardan en el Media Manager del sitio. Los planes superiores incluyen más de 1500 avatares AI. La configuración de las campañas sigue haciéndose en las herramientas propias de cada plataforma."
+              },
+              {
+                "t": "p",
+                "x": "La ficha del Wix App Market muestra cuatro planes: Free (10 créditos, marca de agua), Standard (55 créditos, $10.00 al mes), Pro (280 créditos, $38.00 al mes) y Max (730 créditos, $66.00 al mes). Ni el anuncio ni la ficha indican cuántos créditos consume un video, y el anuncio no aborda el etiquetado AI de los anuncios con avatares."
               }
             ]
           }
@@ -295,857 +285,921 @@
       }
     },
     {
-      "id": "adobe-blackfriday-ai-referral",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "블프 AI 유입 두 배\n전환율도 68% 높아",
-      "body": "어도비 집계로 AI 경유 쇼핑객의 구매 전환율은 다른 경로보다 68% 높았다.",
-      "mini_headline": "AI 쇼핑 전환율 68%",
-      "tool": "Marketing",
-      "source": "뉴스1",
-      "url": "https://www.news1.kr/world/international-economy/6369344",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-            "cap": "블랙프라이데이인 27일(현지시간) 미국 뉴욕의 베스트바이 매장에서 한 쇼핑객이 스마트 기기를 살펴보고 있다."
-          },
-          {
-            "t": "p",
-            "x": "인공지능(AI)이 미국 최대 쇼핑 행사인 블랙프라이데이의 풍경을 바꾸고 있다. 오프라인 매장 방문은 줄었지만 온라인 매출은 두 자릿수 증가율을 기록했다. 고물가에 가격 비교와 할인 혜택을 찾는 소비자가 늘면서 AI를 활용한 쇼핑과 선구매 후결제 서비스도 주목받고 있다."
-          },
-          {
-            "t": "p",
-            "x": "28일(현지시간) 로이터통신과 뉴욕포스트에 따르면 어도비 애널리틱스가 집계한 올해 블랙프라이데이 미국 온라인 매출은 131억달러로 지난해보다 11.1% 증가하며 사상 최대를 기록했다."
-          },
-          {
-            "t": "p",
-            "x": "반면 미국 소매점 방문 건수는 약 9억3000만건으로 전년 대비 2.2% 감소했다."
-          },
-          {
-            "t": "p",
-            "x": "AI 활용 쇼핑객 구매 전환율 68% 높아"
-          },
-          {
-            "t": "p",
-            "x": "올해 블프 쇼핑에서 두드러진 변화는 AI 활용이다. AI 도구를 통해 미국 소매업체 웹사이트에 유입된 트래픽은 지난해 블랙프라이데이보다 100% 증가했다."
-          },
-          {
-            "t": "p",
-            "x": "AI를 활용한 소비자는 실제 상품을 구매할 가능성도 더 높은 것으로 나타났다."
-          },
-          {
-            "t": "p",
-            "x": "AI를 통해 소매업체 웹사이트에 접속한 소비자의 구매 전환율은 다른 경로로 접속한 소비자보다 68% 높았다. 지난해 38%였던 격차가 1년 만에 30%포인트 확대됐다."
-          },
-          {
-            "t": "p",
-            "x": "할인 행사에 대한 소비자들의 경계심도 높아지고 있다. 금융정보업체 월렛허브에 따르면 블랙프라이데이 할인 상품의 약 38%는 평소 판매가격과 비교해 실질적인 할인 혜택이 없는 것으로 조사됐다."
-          },
-          {
-            "t": "p",
-            "x": "고물가에 할인 대상을 꼼꼼하게 따져야 하는 소비자들에게 AI가 새로운 쇼핑 도구로 자리 잡고 있는 것이다."
-          },
-          {
-            "t": "p",
-            "x": "시장조사업체 세일즈포스는 올해 사이버위크(24~30일) 전 세계 온라인 매출이 3570억달러에 달할 것으로 전망했다. 이 가운데 AI 모델과 에이전트의 영향을 받은 매출은 758억달러로 지난해보다 13% 증가할 것으로 예상했다."
-          },
-          {
-            "t": "p",
-            "x": "사이버먼데이 매출 151억달러 전망…후불결제도 증가"
-          },
-          {
-            "t": "p",
-            "x": "온라인 쇼핑 열기는 추수감사절 연휴 직후인 오는 30일 사이버먼데이까지 이어질 전망이다."
-          },
-          {
-            "t": "p",
-            "x": "어도비는 사이버먼데이 미국 온라인 매출이 전년 대비 6.2% 증가한 151억달러로 사상 최대를 기록할 것으로 예상했다."
-          },
-          {
-            "t": "p",
-            "x": "상품을 먼저 구매하고 대금을 나중에 나눠 내는 선구매 후결제(BNPL) 서비스 이용도 늘어날 전망이다."
-          },
-          {
-            "t": "p",
-            "x": "사이버먼데이 당일 BNPL을 통한 온라인 결제액은 10억9000만달러로 지난해보다 5.3% 증가할 것으로 예상됐다. 2년 연속 10억달러를 웃도는 규모다."
-          },
-          {
-            "t": "p",
-            "x": "올해 11~12월 연말 쇼핑 시즌 전체 BNPL 결제액은 지난해보다 6.6% 증가한 213억달러에 달할 전망이다."
-          },
-          {
-            "t": "p",
-            "x": "추수감사절부터 사이버먼데이까지 닷새간 미국 온라인 매출은 475억달러로 지난해보다 7.4% 증가할 것으로 어도비는 예상했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "블프 AI 유입 두 배\n전환율도 68% 높아",
-          "body": "어도비 집계로 AI 경유 쇼핑객의 구매 전환율은 다른 경로보다 68% 높았다.",
-          "mini_headline": "AI 쇼핑 전환율 68%",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "블랙프라이데이인 27일(현지시간) 미국 뉴욕의 베스트바이 매장에서 한 쇼핑객이 스마트 기기를 살펴보고 있다."
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)이 미국 최대 쇼핑 행사인 블랙프라이데이의 풍경을 바꾸고 있다. 오프라인 매장 방문은 줄었지만 온라인 매출은 두 자릿수 증가율을 기록했다. 고물가에 가격 비교와 할인 혜택을 찾는 소비자가 늘면서 AI를 활용한 쇼핑과 선구매 후결제 서비스도 주목받고 있다."
-              },
-              {
-                "t": "p",
-                "x": "28일(현지시간) 로이터통신과 뉴욕포스트에 따르면 어도비 애널리틱스가 집계한 올해 블랙프라이데이 미국 온라인 매출은 131억달러로 지난해보다 11.1% 증가하며 사상 최대를 기록했다."
-              },
-              {
-                "t": "p",
-                "x": "반면 미국 소매점 방문 건수는 약 9억3000만건으로 전년 대비 2.2% 감소했다."
-              },
-              {
-                "t": "p",
-                "x": "AI 활용 쇼핑객 구매 전환율 68% 높아"
-              },
-              {
-                "t": "p",
-                "x": "올해 블프 쇼핑에서 두드러진 변화는 AI 활용이다. AI 도구를 통해 미국 소매업체 웹사이트에 유입된 트래픽은 지난해 블랙프라이데이보다 100% 증가했다."
-              },
-              {
-                "t": "p",
-                "x": "AI를 활용한 소비자는 실제 상품을 구매할 가능성도 더 높은 것으로 나타났다."
-              },
-              {
-                "t": "p",
-                "x": "AI를 통해 소매업체 웹사이트에 접속한 소비자의 구매 전환율은 다른 경로로 접속한 소비자보다 68% 높았다. 지난해 38%였던 격차가 1년 만에 30%포인트 확대됐다."
-              },
-              {
-                "t": "p",
-                "x": "할인 행사에 대한 소비자들의 경계심도 높아지고 있다. 금융정보업체 월렛허브에 따르면 블랙프라이데이 할인 상품의 약 38%는 평소 판매가격과 비교해 실질적인 할인 혜택이 없는 것으로 조사됐다."
-              },
-              {
-                "t": "p",
-                "x": "고물가에 할인 대상을 꼼꼼하게 따져야 하는 소비자들에게 AI가 새로운 쇼핑 도구로 자리 잡고 있는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "시장조사업체 세일즈포스는 올해 사이버위크(24~30일) 전 세계 온라인 매출이 3570억달러에 달할 것으로 전망했다. 이 가운데 AI 모델과 에이전트의 영향을 받은 매출은 758억달러로 지난해보다 13% 증가할 것으로 예상했다."
-              },
-              {
-                "t": "p",
-                "x": "사이버먼데이 매출 151억달러 전망…후불결제도 증가"
-              },
-              {
-                "t": "p",
-                "x": "온라인 쇼핑 열기는 추수감사절 연휴 직후인 오는 30일 사이버먼데이까지 이어질 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "어도비는 사이버먼데이 미국 온라인 매출이 전년 대비 6.2% 증가한 151억달러로 사상 최대를 기록할 것으로 예상했다."
-              },
-              {
-                "t": "p",
-                "x": "상품을 먼저 구매하고 대금을 나중에 나눠 내는 선구매 후결제(BNPL) 서비스 이용도 늘어날 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "사이버먼데이 당일 BNPL을 통한 온라인 결제액은 10억9000만달러로 지난해보다 5.3% 증가할 것으로 예상됐다. 2년 연속 10억달러를 웃도는 규모다."
-              },
-              {
-                "t": "p",
-                "x": "올해 11~12월 연말 쇼핑 시즌 전체 BNPL 결제액은 지난해보다 6.6% 증가한 213억달러에 달할 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "추수감사절부터 사이버먼데이까지 닷새간 미국 온라인 매출은 475억달러로 지난해보다 7.4% 증가할 것으로 어도비는 예상했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI経由の流入が倍増\n転換率も68%高く",
-          "body": "Adobeの集計では、AI経由の買い物客の購入転換率は他経路より68%高かった。",
-          "mini_headline": "AI経由の転換率68%高",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "ブラックフライデーの27日（現地時間）、米ニューヨークのBest Buy店舗でスマートデバイスを見る買い物客。"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）が米国最大のショッピングイベントであるブラックフライデーの光景を変えている。実店舗への来店は減ったが、オンライン売上は二桁の伸びを記録した。物価高で価格比較や割引を求める消費者が増え、AIを活用した買い物や後払いサービスも注目を集めている。"
-              },
-              {
-                "t": "p",
-                "x": "28日（現地時間）のReutersとNew York Postによると、Adobe Analyticsが集計した今年のブラックフライデーの米国オンライン売上は131億ドルで、前年比11.1%増と過去最高を記録した。"
-              },
-              {
-                "t": "p",
-                "x": "一方、米国の小売店への来店件数は約9億3000万件で、前年比2.2%減少した。"
-              },
-              {
-                "t": "p",
-                "x": "AI活用の買い物客、購入転換率68%高く"
-              },
-              {
-                "t": "p",
-                "x": "今年のブラックフライデーの買い物で目立った変化はAIの活用だ。AIツールを通じて米国の小売サイトに流入したトラフィックは、昨年のブラックフライデーより100%増えた。"
-              },
-              {
-                "t": "p",
-                "x": "AIを活用した消費者は、実際に商品を購入する可能性も高いことがわかった。"
-              },
-              {
-                "t": "p",
-                "x": "AI経由で小売サイトにアクセスした消費者の購入転換率は、他の経路から来た消費者より68%高かった。昨年38%だった差は1年で30%ポイント広がった。"
-              },
-              {
-                "t": "p",
-                "x": "セールに対する消費者の警戒感も高まっている。金融情報会社WalletHubによると、ブラックフライデーのセール品の約38%は通常の販売価格と比べて実質的な割引がなかった。"
-              },
-              {
-                "t": "p",
-                "x": "物価高で値引き対象を丹念に見極める必要がある消費者にとって、AIが新たな買い物ツールとして定着しつつあるのだ。"
-              },
-              {
-                "t": "p",
-                "x": "市場調査会社Salesforceは、今年のサイバーウィーク（24~30日）の世界のオンライン売上が3570億ドルに達すると予測した。このうちAIモデルとエージェントの影響を受けた売上は758億ドルで、前年より13%増える見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "サイバーマンデー売上151億ドル予想…後払いも増加"
-              },
-              {
-                "t": "p",
-                "x": "オンラインショッピングの熱気は、感謝祭連休直後の30日のサイバーマンデーまで続く見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは、サイバーマンデーの米国オンライン売上が前年比6.2%増の151億ドルと過去最高になると予想した。"
-              },
-              {
-                "t": "p",
-                "x": "商品を先に購入し、代金を後で分割して支払う後払い（BNPL）サービスの利用も増える見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "サイバーマンデー当日のBNPLによるオンライン決済額は10億9000万ドルで、前年より5.3%増えると予想された。2年連続で10億ドルを上回る規模だ。"
-              },
-              {
-                "t": "p",
-                "x": "今年11~12月の年末商戦全体のBNPL決済額は、前年比6.6%増の213億ドルに達する見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは、感謝祭からサイバーマンデーまでの五日間の米国オンライン売上が475億ドルと、前年より7.4%増えると予想した。"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Black Friday AI traffic doubles\nConversion rate 68% higher",
-          "body": "Adobe data shows shoppers arriving via AI converted at a rate 68% higher than those from other channels.",
-          "mini_headline": "AI shopping conversion 68% higher",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "A shopper looks at smart devices at a Best Buy store in New York, U.S., on Black Friday, the 27th (local time)."
-              },
-              {
-                "t": "p",
-                "x": "Artificial intelligence (AI) is changing the landscape of Black Friday, the biggest shopping event in the U.S. Visits to physical stores fell, but online sales posted double-digit growth. As more consumers hunt for price comparisons and discounts amid high prices, AI-assisted shopping and buy now, pay later services are also drawing attention."
-              },
-              {
-                "t": "p",
-                "x": "According to Reuters and the New York Post on the 28th (local time), U.S. online sales on Black Friday this year, as tallied by Adobe Analytics, reached a record 131억달러, up 11.1% from last year."
-              },
-              {
-                "t": "p",
-                "x": "U.S. retail store visits, by contrast, fell 2.2% from a year earlier to about 9억3000만."
-              },
-              {
-                "t": "p",
-                "x": "Purchase conversion rate 68% higher for shoppers using AI"
-              },
-              {
-                "t": "p",
-                "x": "The standout change in this year's Black Friday shopping was the use of AI. Traffic to U.S. retailer websites via AI tools rose 100% from last year's Black Friday."
-              },
-              {
-                "t": "p",
-                "x": "Consumers who used AI were also more likely to actually buy products."
-              },
-              {
-                "t": "p",
-                "x": "Consumers who reached retailer websites through AI had a purchase conversion rate 68% higher than those who arrived through other channels. The gap, 38% last year, widened by 30% points in 1 year."
-              },
-              {
-                "t": "p",
-                "x": "Consumers are also growing more wary of sales events. According to financial information company WalletHub, about 38% of Black Friday deals offered no real discount compared with their usual selling prices."
-              },
-              {
-                "t": "p",
-                "x": "For consumers who must scrutinize deals carefully amid high prices, AI is becoming a new shopping tool."
-              },
-              {
-                "t": "p",
-                "x": "Market research firm Salesforce forecast that global online sales during this year's Cyber Week (24~30) would reach 3570억달러. Of that, it expects sales influenced by AI models and agents to total 758억달러, up 13% from last year."
-              },
-              {
-                "t": "p",
-                "x": "Cyber Monday sales forecast at 151억달러… buy now, pay later also rising"
-              },
-              {
-                "t": "p",
-                "x": "The online shopping rush is expected to continue through Cyber Monday on the 30th, right after the Thanksgiving holiday."
-              },
-              {
-                "t": "p",
-                "x": "Adobe expects U.S. online sales on Cyber Monday to hit a record 151억달러, up 6.2% from a year earlier."
-              },
-              {
-                "t": "p",
-                "x": "Use of buy now, pay later (BNPL) services, which let shoppers buy products first and pay in installments later, is also expected to grow."
-              },
-              {
-                "t": "p",
-                "x": "Online payments via BNPL on Cyber Monday itself are expected to reach 10억9000만달러, up 5.3% from last year. That would top 10억달러 for 2 consecutive years."
-              },
-              {
-                "t": "p",
-                "x": "BNPL payments for the whole November–December holiday shopping season this year are expected to reach 213억달러, up 6.6% from last year."
-              },
-              {
-                "t": "p",
-                "x": "Adobe expects U.S. online sales over the five days from Thanksgiving to Cyber Monday to reach 475억달러, up 7.4% from last year."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "黑色星期五AI流量翻倍\n转化率也高出68%",
-          "body": "Adobe数据显示，经由AI进入的购物者购买转化率比其他渠道高68%。",
-          "mini_headline": "AI购物转化率高68%",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "黑色星期五当天27日（当地时间），一名购物者在美国纽约的Best Buy门店查看智能设备。"
-              },
-              {
-                "t": "p",
-                "x": "人工智能（AI）正在改变美国最大购物活动黑色星期五的面貌。实体店客流减少，但线上销售额实现两位数增长。高物价下，寻求比价和折扣的消费者增多，借助AI购物以及先买后付服务也备受关注。"
-              },
-              {
-                "t": "p",
-                "x": "据Reuters和New York Post 28日（当地时间）报道，Adobe Analytics统计显示，今年黑色星期五美国线上销售额为131亿美元，比去年增长11.1%，创历史新高。"
-              },
-              {
-                "t": "p",
-                "x": "相比之下，美国零售门店客流约为9亿3000万人次，同比下降2.2%。"
-              },
-              {
-                "t": "p",
-                "x": "借助AI的购物者购买转化率高出68%"
-              },
-              {
-                "t": "p",
-                "x": "今年黑色星期五购物最显著的变化是AI的运用。通过AI工具进入美国零售商网站的流量比去年黑色星期五增长100%。"
-              },
-              {
-                "t": "p",
-                "x": "使用AI的消费者实际购买商品的可能性也更高。"
-              },
-              {
-                "t": "p",
-                "x": "通过AI访问零售商网站的消费者，购买转化率比通过其他渠道访问的消费者高68%。去年为38%的差距在1年内扩大了30%（百分点）。"
-              },
-              {
-                "t": "p",
-                "x": "消费者对促销活动的警惕也在上升。据金融信息公司WalletHub调查，约38%的黑色星期五折扣商品与平时售价相比并无实质优惠。"
-              },
-              {
-                "t": "p",
-                "x": "对于在高物价下必须仔细甄别折扣的消费者来说，AI正成为新的购物工具。"
-              },
-              {
-                "t": "p",
-                "x": "市场调研公司Salesforce预测，今年网络周（24~30日）全球线上销售额将达3570亿美元，其中受AI模型和智能体影响的销售额为758亿美元，比去年增长13%。"
-              },
-              {
-                "t": "p",
-                "x": "网络星期一销售额预计151亿美元…先买后付也将增长"
-              },
-              {
-                "t": "p",
-                "x": "线上购物热潮预计将持续到感恩节假期之后的30日网络星期一。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe预计，网络星期一美国线上销售额将同比增长6.2%至151亿美元，创历史新高。"
-              },
-              {
-                "t": "p",
-                "x": "先购买商品、之后分期付款的先买后付（BNPL）服务使用量预计也将增加。"
-              },
-              {
-                "t": "p",
-                "x": "网络星期一当天通过BNPL的线上支付额预计为10亿9000万美元，比去年增长5.3%，连续2年超过10亿美元。"
-              },
-              {
-                "t": "p",
-                "x": "今年11~12月整个年末购物季的BNPL支付额预计比去年增长6.6%，达到213亿美元。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe预计，从感恩节到网络星期一的五天里，美国线上销售额将达475亿美元，比去年增长7.4%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tráfico vía AI se duplica\ncon conversión 68% mayor",
-          "body": "Según Adobe, los compradores que llegaron vía AI convirtieron un 68% más que los de otros canales.",
-          "mini_headline": "Conversión con AI: 68% más",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "Un comprador observa dispositivos inteligentes en una tienda Best Buy de Nueva York, Estados Unidos, el 27 (hora local), día de Black Friday."
-              },
-              {
-                "t": "p",
-                "x": "La inteligencia artificial (AI) está cambiando el panorama del Black Friday, el mayor evento de compras de Estados Unidos. Las visitas a tiendas físicas bajaron, pero las ventas en línea crecieron a doble dígito. Con precios altos, más consumidores buscan comparar precios y descuentos, y las compras con AI y los servicios de compra ahora y pago después también ganan atención."
-              },
-              {
-                "t": "p",
-                "x": "Según Reuters y New York Post el 28 (hora local), las ventas en línea de Estados Unidos en el Black Friday de este año, medidas por Adobe Analytics, alcanzaron un récord de 131억달러, un 11.1% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "En cambio, las visitas a tiendas minoristas de Estados Unidos fueron unas 9억3000만, un 2.2% menos que el año anterior."
-              },
-              {
-                "t": "p",
-                "x": "Compradores con AI: tasa de conversión un 68% mayor"
-              },
-              {
-                "t": "p",
-                "x": "El cambio más visible en las compras de este Black Friday fue el uso de AI. El tráfico que llegó a sitios web de minoristas de Estados Unidos a través de herramientas de AI aumentó un 100% frente al Black Friday del año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Los consumidores que usaron AI también mostraron mayor probabilidad de comprar realmente."
-              },
-              {
-                "t": "p",
-                "x": "La tasa de conversión de los consumidores que accedieron a sitios de minoristas a través de AI fue un 68% mayor que la de quienes llegaron por otras vías. La brecha, que el año pasado era del 38%, se amplió en 30% (puntos porcentuales) en 1 año."
-              },
-              {
-                "t": "p",
-                "x": "Los consumidores también desconfían cada vez más de las rebajas. Según la firma de información financiera WalletHub, cerca del 38% de los productos en oferta de Black Friday no ofrecía un descuento real frente a su precio habitual."
-              },
-              {
-                "t": "p",
-                "x": "Para los consumidores que, con precios altos, deben examinar con cuidado cada oferta, la AI se está consolidando como una nueva herramienta de compra."
-              },
-              {
-                "t": "p",
-                "x": "La consultora Salesforce prevé que las ventas en línea mundiales de la Cyber Week de este año (24~30) alcancen 3570억달러. De ese total, estima que 758억달러 corresponderán a ventas influidas por modelos y agentes de AI, un 13% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Cyber Monday: ventas previstas de 151억달러… también crece el pago aplazado"
-              },
-              {
-                "t": "p",
-                "x": "El auge de las compras en línea seguirá hasta el Cyber Monday del día 30, justo después de las fiestas de Acción de Gracias."
-              },
-              {
-                "t": "p",
-                "x": "Adobe prevé que las ventas en línea de Estados Unidos en el Cyber Monday alcancen un récord de 151억달러, un 6.2% más que el año anterior."
-              },
-              {
-                "t": "p",
-                "x": "También se espera que crezca el uso de los servicios de compra ahora y pago después (BNPL), que permiten comprar primero y pagar a plazos más tarde."
-              },
-              {
-                "t": "p",
-                "x": "Los pagos en línea mediante BNPL el propio Cyber Monday llegarían a 10억9000만달러, un 5.3% más que el año pasado, y superarían los 10억달러 por 2 años consecutivos."
-              },
-              {
-                "t": "p",
-                "x": "Para toda la temporada de compras de fin de año de noviembre y diciembre, los pagos con BNPL alcanzarían 213억달러, un 6.6% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Adobe prevé que las ventas en línea de Estados Unidos en los cinco días que van de Acción de Gracias al Cyber Monday sumen 475억달러, un 7.4% más que el año pasado."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ja": {
-          "headline": "AI経由の流入が倍増\n転換率も68%高く",
-          "body": "Adobeの集計では、AI経由の買い物客の購入転換率は他経路より68%高かった。",
-          "mini_headline": "AI経由の転換率68%高",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "ブラックフライデーの27日（現地時間）、米ニューヨークのBest Buy店舗でスマートデバイスを見る買い物客。"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）が米国最大のショッピングイベントであるブラックフライデーの光景を変えている。実店舗への来店は減ったが、オンライン売上は二桁の伸びを記録した。物価高で価格比較や割引を求める消費者が増え、AIを活用した買い物や後払いサービスも注目を集めている。"
-              },
-              {
-                "t": "p",
-                "x": "28日（現地時間）のReutersとNew York Postによると、Adobe Analyticsが集計した今年のブラックフライデーの米国オンライン売上は131億ドルで、前年比11.1%増と過去最高を記録した。"
-              },
-              {
-                "t": "p",
-                "x": "一方、米国の小売店への来店件数は約9億3000万件で、前年比2.2%減少した。"
-              },
-              {
-                "t": "p",
-                "x": "AI活用の買い物客、購入転換率68%高く"
-              },
-              {
-                "t": "p",
-                "x": "今年のブラックフライデーの買い物で目立った変化はAIの活用だ。AIツールを通じて米国の小売サイトに流入したトラフィックは、昨年のブラックフライデーより100%増えた。"
-              },
-              {
-                "t": "p",
-                "x": "AIを活用した消費者は、実際に商品を購入する可能性も高いことがわかった。"
-              },
-              {
-                "t": "p",
-                "x": "AI経由で小売サイトにアクセスした消費者の購入転換率は、他の経路から来た消費者より68%高かった。昨年38%だった差は1年で30%ポイント広がった。"
-              },
-              {
-                "t": "p",
-                "x": "セールに対する消費者の警戒感も高まっている。金融情報会社WalletHubによると、ブラックフライデーのセール品の約38%は通常の販売価格と比べて実質的な割引がなかった。"
-              },
-              {
-                "t": "p",
-                "x": "物価高で値引き対象を丹念に見極める必要がある消費者にとって、AIが新たな買い物ツールとして定着しつつあるのだ。"
-              },
-              {
-                "t": "p",
-                "x": "市場調査会社Salesforceは、今年のサイバーウィーク（24~30日）の世界のオンライン売上が3570億ドルに達すると予測した。このうちAIモデルとエージェントの影響を受けた売上は758億ドルで、前年より13%増える見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "サイバーマンデー売上151億ドル予想…後払いも増加"
-              },
-              {
-                "t": "p",
-                "x": "オンラインショッピングの熱気は、感謝祭連休直後の30日のサイバーマンデーまで続く見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは、サイバーマンデーの米国オンライン売上が前年比6.2%増の151億ドルと過去最高になると予想した。"
-              },
-              {
-                "t": "p",
-                "x": "商品を先に購入し、代金を後で分割して支払う後払い（BNPL）サービスの利用も増える見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "サイバーマンデー当日のBNPLによるオンライン決済額は10億9000万ドルで、前年より5.3%増えると予想された。2年連続で10億ドルを上回る規模だ。"
-              },
-              {
-                "t": "p",
-                "x": "今年11~12月の年末商戦全体のBNPL決済額は、前年比6.6%増の213億ドルに達する見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは、感謝祭からサイバーマンデーまでの五日間の米国オンライン売上が475億ドルと、前年より7.4%増えると予想した。"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Black Friday AI traffic doubles\nConversion rate 68% higher",
-          "body": "Adobe data shows shoppers arriving via AI converted at a rate 68% higher than those from other channels.",
-          "mini_headline": "AI shopping conversion 68% higher",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "A shopper looks at smart devices at a Best Buy store in New York, U.S., on Black Friday, the 27th (local time)."
-              },
-              {
-                "t": "p",
-                "x": "Artificial intelligence (AI) is changing the landscape of Black Friday, the biggest shopping event in the U.S. Visits to physical stores fell, but online sales posted double-digit growth. As more consumers hunt for price comparisons and discounts amid high prices, AI-assisted shopping and buy now, pay later services are also drawing attention."
-              },
-              {
-                "t": "p",
-                "x": "According to Reuters and the New York Post on the 28th (local time), U.S. online sales on Black Friday this year, as tallied by Adobe Analytics, reached a record 131억달러, up 11.1% from last year."
-              },
-              {
-                "t": "p",
-                "x": "U.S. retail store visits, by contrast, fell 2.2% from a year earlier to about 9억3000만."
-              },
-              {
-                "t": "p",
-                "x": "Purchase conversion rate 68% higher for shoppers using AI"
-              },
-              {
-                "t": "p",
-                "x": "The standout change in this year's Black Friday shopping was the use of AI. Traffic to U.S. retailer websites via AI tools rose 100% from last year's Black Friday."
-              },
-              {
-                "t": "p",
-                "x": "Consumers who used AI were also more likely to actually buy products."
-              },
-              {
-                "t": "p",
-                "x": "Consumers who reached retailer websites through AI had a purchase conversion rate 68% higher than those who arrived through other channels. The gap, 38% last year, widened by 30% points in 1 year."
-              },
-              {
-                "t": "p",
-                "x": "Consumers are also growing more wary of sales events. According to financial information company WalletHub, about 38% of Black Friday deals offered no real discount compared with their usual selling prices."
-              },
-              {
-                "t": "p",
-                "x": "For consumers who must scrutinize deals carefully amid high prices, AI is becoming a new shopping tool."
-              },
-              {
-                "t": "p",
-                "x": "Market research firm Salesforce forecast that global online sales during this year's Cyber Week (24~30) would reach 3570억달러. Of that, it expects sales influenced by AI models and agents to total 758억달러, up 13% from last year."
-              },
-              {
-                "t": "p",
-                "x": "Cyber Monday sales forecast at 151억달러… buy now, pay later also rising"
-              },
-              {
-                "t": "p",
-                "x": "The online shopping rush is expected to continue through Cyber Monday on the 30th, right after the Thanksgiving holiday."
-              },
-              {
-                "t": "p",
-                "x": "Adobe expects U.S. online sales on Cyber Monday to hit a record 151억달러, up 6.2% from a year earlier."
-              },
-              {
-                "t": "p",
-                "x": "Use of buy now, pay later (BNPL) services, which let shoppers buy products first and pay in installments later, is also expected to grow."
-              },
-              {
-                "t": "p",
-                "x": "Online payments via BNPL on Cyber Monday itself are expected to reach 10억9000만달러, up 5.3% from last year. That would top 10억달러 for 2 consecutive years."
-              },
-              {
-                "t": "p",
-                "x": "BNPL payments for the whole November–December holiday shopping season this year are expected to reach 213억달러, up 6.6% from last year."
-              },
-              {
-                "t": "p",
-                "x": "Adobe expects U.S. online sales over the five days from Thanksgiving to Cyber Monday to reach 475억달러, up 7.4% from last year."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "黑色星期五AI流量翻倍\n转化率也高出68%",
-          "body": "Adobe数据显示，经由AI进入的购物者购买转化率比其他渠道高68%。",
-          "mini_headline": "AI购物转化率高68%",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "黑色星期五当天27日（当地时间），一名购物者在美国纽约的Best Buy门店查看智能设备。"
-              },
-              {
-                "t": "p",
-                "x": "人工智能（AI）正在改变美国最大购物活动黑色星期五的面貌。实体店客流减少，但线上销售额实现两位数增长。高物价下，寻求比价和折扣的消费者增多，借助AI购物以及先买后付服务也备受关注。"
-              },
-              {
-                "t": "p",
-                "x": "据Reuters和New York Post 28日（当地时间）报道，Adobe Analytics统计显示，今年黑色星期五美国线上销售额为131亿美元，比去年增长11.1%，创历史新高。"
-              },
-              {
-                "t": "p",
-                "x": "相比之下，美国零售门店客流约为9亿3000万人次，同比下降2.2%。"
-              },
-              {
-                "t": "p",
-                "x": "借助AI的购物者购买转化率高出68%"
-              },
-              {
-                "t": "p",
-                "x": "今年黑色星期五购物最显著的变化是AI的运用。通过AI工具进入美国零售商网站的流量比去年黑色星期五增长100%。"
-              },
-              {
-                "t": "p",
-                "x": "使用AI的消费者实际购买商品的可能性也更高。"
-              },
-              {
-                "t": "p",
-                "x": "通过AI访问零售商网站的消费者，购买转化率比通过其他渠道访问的消费者高68%。去年为38%的差距在1年内扩大了30%（百分点）。"
-              },
-              {
-                "t": "p",
-                "x": "消费者对促销活动的警惕也在上升。据金融信息公司WalletHub调查，约38%的黑色星期五折扣商品与平时售价相比并无实质优惠。"
-              },
-              {
-                "t": "p",
-                "x": "对于在高物价下必须仔细甄别折扣的消费者来说，AI正成为新的购物工具。"
-              },
-              {
-                "t": "p",
-                "x": "市场调研公司Salesforce预测，今年网络周（24~30日）全球线上销售额将达3570亿美元，其中受AI模型和智能体影响的销售额为758亿美元，比去年增长13%。"
-              },
-              {
-                "t": "p",
-                "x": "网络星期一销售额预计151亿美元…先买后付也将增长"
-              },
-              {
-                "t": "p",
-                "x": "线上购物热潮预计将持续到感恩节假期之后的30日网络星期一。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe预计，网络星期一美国线上销售额将同比增长6.2%至151亿美元，创历史新高。"
-              },
-              {
-                "t": "p",
-                "x": "先购买商品、之后分期付款的先买后付（BNPL）服务使用量预计也将增加。"
-              },
-              {
-                "t": "p",
-                "x": "网络星期一当天通过BNPL的线上支付额预计为10亿9000万美元，比去年增长5.3%，连续2年超过10亿美元。"
-              },
-              {
-                "t": "p",
-                "x": "今年11~12月整个年末购物季的BNPL支付额预计比去年增长6.6%，达到213亿美元。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe预计，从感恩节到网络星期一的五天里，美国线上销售额将达475亿美元，比去年增长7.4%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tráfico vía AI se duplica\ncon conversión 68% mayor",
-          "body": "Según Adobe, los compradores que llegaron vía AI convirtieron un 68% más que los de otros canales.",
-          "mini_headline": "Conversión con AI: 68% más",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i3n.news1.kr/system/photos/2026/11/29/8237875/high.jpg",
-                "cap": "Un comprador observa dispositivos inteligentes en una tienda Best Buy de Nueva York, Estados Unidos, el 27 (hora local), día de Black Friday."
-              },
-              {
-                "t": "p",
-                "x": "La inteligencia artificial (AI) está cambiando el panorama del Black Friday, el mayor evento de compras de Estados Unidos. Las visitas a tiendas físicas bajaron, pero las ventas en línea crecieron a doble dígito. Con precios altos, más consumidores buscan comparar precios y descuentos, y las compras con AI y los servicios de compra ahora y pago después también ganan atención."
-              },
-              {
-                "t": "p",
-                "x": "Según Reuters y New York Post el 28 (hora local), las ventas en línea de Estados Unidos en el Black Friday de este año, medidas por Adobe Analytics, alcanzaron un récord de 131억달러, un 11.1% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "En cambio, las visitas a tiendas minoristas de Estados Unidos fueron unas 9억3000만, un 2.2% menos que el año anterior."
-              },
-              {
-                "t": "p",
-                "x": "Compradores con AI: tasa de conversión un 68% mayor"
-              },
-              {
-                "t": "p",
-                "x": "El cambio más visible en las compras de este Black Friday fue el uso de AI. El tráfico que llegó a sitios web de minoristas de Estados Unidos a través de herramientas de AI aumentó un 100% frente al Black Friday del año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Los consumidores que usaron AI también mostraron mayor probabilidad de comprar realmente."
-              },
-              {
-                "t": "p",
-                "x": "La tasa de conversión de los consumidores que accedieron a sitios de minoristas a través de AI fue un 68% mayor que la de quienes llegaron por otras vías. La brecha, que el año pasado era del 38%, se amplió en 30% (puntos porcentuales) en 1 año."
-              },
-              {
-                "t": "p",
-                "x": "Los consumidores también desconfían cada vez más de las rebajas. Según la firma de información financiera WalletHub, cerca del 38% de los productos en oferta de Black Friday no ofrecía un descuento real frente a su precio habitual."
-              },
-              {
-                "t": "p",
-                "x": "Para los consumidores que, con precios altos, deben examinar con cuidado cada oferta, la AI se está consolidando como una nueva herramienta de compra."
-              },
-              {
-                "t": "p",
-                "x": "La consultora Salesforce prevé que las ventas en línea mundiales de la Cyber Week de este año (24~30) alcancen 3570억달러. De ese total, estima que 758억달러 corresponderán a ventas influidas por modelos y agentes de AI, un 13% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Cyber Monday: ventas previstas de 151억달러… también crece el pago aplazado"
-              },
-              {
-                "t": "p",
-                "x": "El auge de las compras en línea seguirá hasta el Cyber Monday del día 30, justo después de las fiestas de Acción de Gracias."
-              },
-              {
-                "t": "p",
-                "x": "Adobe prevé que las ventas en línea de Estados Unidos en el Cyber Monday alcancen un récord de 151억달러, un 6.2% más que el año anterior."
-              },
-              {
-                "t": "p",
-                "x": "También se espera que crezca el uso de los servicios de compra ahora y pago después (BNPL), que permiten comprar primero y pagar a plazos más tarde."
-              },
-              {
-                "t": "p",
-                "x": "Los pagos en línea mediante BNPL el propio Cyber Monday llegarían a 10억9000만달러, un 5.3% más que el año pasado, y superarían los 10억달러 por 2 años consecutivos."
-              },
-              {
-                "t": "p",
-                "x": "Para toda la temporada de compras de fin de año de noviembre y diciembre, los pagos con BNPL alcanzarían 213억달러, un 6.6% más que el año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Adobe prevé que las ventas en línea de Estados Unidos en los cinco días que van de Acción de Gracias al Cyber Monday sumen 475억달러, un 7.4% más que el año pasado."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "google-ucp-uk-australia-terms",
+      "id": "marketing-canada-ai-pricing-bureau",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google AI 결제약관\nUK·호주로 확대",
-      "body": "Google AI Mode 결제약관이 캐나다·호주·UK로 넓어졌지만 개시일은 없다.",
-      "mini_headline": "AI 결제 약관 UK 확대",
+      "headline": "캐나다 \"AI 가격 책정\n자체는 경쟁법 위반 아냐\"",
+      "body": "캐나다 경쟁국은 MPs에게 AI 가격 책정은 합법, 담합·기만은 불법이라고 밝혔다.",
+      "mini_headline": "캐나다 \"AI 가격 책정 자체는 합법\"",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
+      "url": "https://ppc.land/canadas-competition-bureau-says-ai-pricing-alone-breaks-no-competition-law/",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+            "cap": "캐나다 경쟁국은 AI 가격 책정만으로 법을 어기는 건 아니라고 했다. 넘지 말아야 할 선은 경쟁사 간 데이터 공유다"
+          },
+          {
+            "t": "p",
+            "x": "2026년 11월 23일 캐나다 경쟁국(Competition Bureau) 관계자들은 하원 정보접근·프라이버시·윤리 상임위원회(ETHI)에서 알고리즘 가격 책정이 \"그 자체로 경쟁법(Competition Act)에 반하지 않는다\"고 말했다. 새 조사나 지침, 입법 발표는 없었다."
+          },
+          {
+            "t": "p",
+            "x": "Mike Hollingworth 부국장 대행에 따르면 경쟁국이 나서는 경우는 따로 있다. 기술이 가격 담합 등 반경쟁적 공조를 돕거나, 시장 지배력을 굳히거나, 경쟁자를 밀어내거나, 기만적 마케팅 관행을 뒷받침할 때다. 경쟁국은 가격을 규제하는 기관이 아니라는 설명도 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "경쟁국이 다룬 관련 사건 두 건도 모두 가격 책정 도구 공유가 얽힌 경우였다. 임대주택 소프트웨어(RealPage, Yardi) 조사는 2025년 11월 위반 사실 없이 끝났고, 2026년 9월에는 주유소 가격 책정 업체 Kalibrate와 동의 합의를 맺었다. Philippe Dufresne 프라이버시 커미셔너는 같은 회의에서 개인 맞춤형 알고리즘 가격 책정을 두고 탐색적 의견 수렴에 들어간다고 발표했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Canada says AI pricing alone\nbreaks no competition law",
+          "body": "Canada's Competition Bureau told MPs AI pricing is legal on its own, but collusion and deceptive marketing are not.",
+          "mini_headline": "Canada: AI pricing alone is legal",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "AI pricing alone breaks no law, Canada's Competition Bureau says; shared rival data is the red line"
+              },
+              {
+                "t": "p",
+                "x": "On November 23, 2026, Competition Bureau officials told the House of Commons Standing Committee on Access to Information, Privacy and Ethics (ETHI) that algorithmic pricing is \"not, in itself, contrary to the Competition Act.\" The remarks announced no new investigation, guidance or legislation."
+              },
+              {
+                "t": "p",
+                "x": "Mike Hollingworth, Acting Deputy Commissioner, said the Bureau will act where technology is used to facilitate price-fixing or other anti-competitive coordination, entrench market power, exclude rivals, or support deceptive marketing practices. He said the Bureau is not a price regulator."
+              },
+              {
+                "t": "p",
+                "x": "The Bureau's two related cases involved shared pricing tools: a rental-housing software probe (RealPage and Yardi) closed in November 2025 without finding a breach, and a September 2026 consent agreement with gas-pricing firm Kalibrate. Privacy Commissioner Philippe Dufresne, at the same meeting, announced an exploratory consultation on personalized algorithmic pricing."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "캐나다 \"AI 가격 책정\n자체는 경쟁법 위반 아냐\"",
+          "body": "캐나다 경쟁국은 MPs에게 AI 가격 책정은 합법, 담합·기만은 불법이라고 밝혔다.",
+          "mini_headline": "캐나다 \"AI 가격 책정 자체는 합법\"",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "캐나다 경쟁국은 AI 가격 책정만으로 법을 어기는 건 아니라고 했다. 넘지 말아야 할 선은 경쟁사 간 데이터 공유다"
+              },
+              {
+                "t": "p",
+                "x": "2026년 11월 23일 캐나다 경쟁국(Competition Bureau) 관계자들은 하원 정보접근·프라이버시·윤리 상임위원회(ETHI)에서 알고리즘 가격 책정이 \"그 자체로 경쟁법(Competition Act)에 반하지 않는다\"고 말했다. 새 조사나 지침, 입법 발표는 없었다."
+              },
+              {
+                "t": "p",
+                "x": "Mike Hollingworth 부국장 대행에 따르면 경쟁국이 나서는 경우는 따로 있다. 기술이 가격 담합 등 반경쟁적 공조를 돕거나, 시장 지배력을 굳히거나, 경쟁자를 밀어내거나, 기만적 마케팅 관행을 뒷받침할 때다. 경쟁국은 가격을 규제하는 기관이 아니라는 설명도 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "경쟁국이 다룬 관련 사건 두 건도 모두 가격 책정 도구 공유가 얽힌 경우였다. 임대주택 소프트웨어(RealPage, Yardi) 조사는 2025년 11월 위반 사실 없이 끝났고, 2026년 9월에는 주유소 가격 책정 업체 Kalibrate와 동의 합의를 맺었다. Philippe Dufresne 프라이버시 커미셔너는 같은 회의에서 개인 맞춤형 알고리즘 가격 책정을 두고 탐색적 의견 수렴에 들어간다고 발표했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "カナダ「AI価格設定\n自体は競争法に違反せず」",
+          "body": "カナダ競争局はMPsに対し、AI価格設定自体は合法だが談合や欺瞞的販促は違法だと述べた。",
+          "mini_headline": "カナダ「AI価格設定自体は合法」",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "AI価格設定だけでは違法ではないとカナダ競争局。競合とのデータ共有が一線だ"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月23日、カナダ競争局(Competition Bureau)の担当者は下院の情報アクセス・プライバシー・倫理常任委員会(ETHI)で、アルゴリズムによる価格設定は「それ自体では競争法(Competition Act)に反しない」と述べた。新たな調査、指針、立法の発表はなかった。"
+              },
+              {
+                "t": "p",
+                "x": "副長官代行のMike Hollingworth氏は、価格カルテルなど反競争的な協調の手助け、市場支配力の固定化、競合の排除、欺瞞的なマーケティング慣行の支援に技術が使われる場合、競争局は対処すると述べた。競争局は価格規制機関ではないとも語った。"
+              },
+              {
+                "t": "p",
+                "x": "競争局が扱った関連案件二件は、いずれも価格設定ツールの共有に関わる。賃貸住宅ソフトウェアの調査(RealPageとYardi)は2025年11月に違反を認定せずに終了し、2026年9月にはガソリン価格設定企業Kalibrateと同意協定を結んだ。同じ会合で、プライバシー・コミッショナーのPhilippe Dufresne氏は、個人向けアルゴリズム価格設定に関する探索的な意見募集を発表した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "加拿大：AI定价本身\n并不违反竞争法",
+          "body": "加拿大竞争局对MPs表示，AI定价本身合法，但串通和欺骗性营销违法。",
+          "mini_headline": "加拿大：AI定价本身合法",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "加拿大竞争局称，单靠AI定价并不违法；共享竞争对手数据才是红线"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月23日，加拿大竞争局（Competition Bureau）官员在众议院信息公开、隐私与伦理常设委员会（ETHI）上表示，算法定价“本身并不违反《竞争法》（Competition Act）”。此次发言未宣布新的调查、指引或立法。"
+              },
+              {
+                "t": "p",
+                "x": "代理副专员Mike Hollingworth表示，如果技术被用于协助价格操纵或其他反竞争协同、巩固市场支配地位、排挤竞争对手或支持欺骗性营销行为，竞争局将采取行动。他说，竞争局不是价格监管机构。"
+              },
+              {
+                "t": "p",
+                "x": "竞争局处理过的两起相关案件都涉及共享定价工具：针对租赁住房软件（RealPage和Yardi）的调查于2025年11月结束，未发现违法行为；2026年9月，竞争局与加油站定价公司Kalibrate达成同意协议。隐私专员Philippe Dufresne在同一会议上宣布，将就个性化算法定价开展探索性咨询。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Canadá: fijar precios con AI\nno viola la ley de competencia",
+          "body": "La Oficina de Competencia de Canadá dijo a los MPs que fijar precios con AI es legal, pero no la colusión ni el engaño.",
+          "mini_headline": "Canadá: precios con AI, legales",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "Fijar precios con AI no infringe la ley por sí solo, dice la Competition Bureau de Canadá; compartir datos de rivales es el límite"
+              },
+              {
+                "t": "p",
+                "x": "El 23 de noviembre de 2026, funcionarios de la Competition Bureau dijeron al Comité Permanente de Acceso a la Información, Privacidad y Ética (ETHI) de la Cámara de los Comunes que la fijación algorítmica de precios \"no es, en sí misma, contraria a la Competition Act\". Las declaraciones no anunciaron nuevas investigaciones, guías ni leyes."
+              },
+              {
+                "t": "p",
+                "x": "Mike Hollingworth, subcomisionado interino, dijo que la Oficina actuará cuando la tecnología se use para facilitar la fijación de precios u otra coordinación anticompetitiva, afianzar el poder de mercado, excluir a rivales o respaldar prácticas de marketing engañosas. Añadió que la Oficina no es un regulador de precios."
+              },
+              {
+                "t": "p",
+                "x": "Los dos casos relacionados de la Oficina involucraban herramientas de precios compartidas: una investigación sobre software de alquiler de vivienda (RealPage y Yardi), cerrada en noviembre de 2025 sin hallar infracción, y un acuerdo de consentimiento de septiembre de 2026 con Kalibrate, empresa de precios de combustible. En la misma reunión, el comisionado de Privacidad, Philippe Dufresne, anunció una consulta exploratoria sobre la fijación algorítmica de precios personalizada."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "캐나다 \"AI 가격 책정\n자체는 경쟁법 위반 아냐\"",
+          "body": "캐나다 경쟁국이 MPs에게 AI 가격 책정은 합법, 담합·기만은 불법이라 했다.",
+          "mini_headline": "캐나다 \"AI 가격 책정 자체는 합법\"",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "캐나다 경쟁국은 AI 가격 책정만으로는 법 위반이 아니라고 밝혔다. 경쟁사 데이터 공유가 레드라인이다"
+              },
+              {
+                "t": "p",
+                "x": "2026년 11월 23일 캐나다 경쟁국(Competition Bureau) 관계자들은 하원 정보접근·프라이버시·윤리 상임위원회(ETHI)에서 알고리즘 가격 책정이 \"그 자체로 경쟁법(Competition Act)에 반하지 않는다\"고 말했다. 새 조사나 지침, 입법을 발표하지는 않았다."
+              },
+              {
+                "t": "p",
+                "x": "Mike Hollingworth 부국장 대행은 기술이 가격 담합이나 그 밖의 반경쟁적 공조를 돕거나, 시장 지배력을 굳히거나, 경쟁자를 배제하거나, 기만적 마케팅 관행을 뒷받침하는 데 쓰이면 경쟁국이 조치한다고 말했다. 그는 경쟁국이 가격 규제 기관은 아니라고 했다."
+              },
+              {
+                "t": "p",
+                "x": "경쟁국이 다룬 관련 사건 두 건은 모두 가격 책정 도구 공유와 얽혀 있었다. 임대주택 소프트웨어 조사(RealPage, Yardi)는 2025년 11월 위반 사실을 찾지 못한 채 종결됐고, 2026년 9월에는 주유소 가격 책정 업체 Kalibrate와 동의 합의를 맺었다. 같은 회의에서 Philippe Dufresne 프라이버시 커미셔너는 개인 맞춤형 알고리즘 가격 책정에 관한 탐색적 의견 수렴을 시작한다고 발표했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "カナダ「AI価格設定\n自体は競争法に違反せず」",
+          "body": "カナダ競争局はMPsに対し、AI価格設定自体は合法だが談合や欺瞞的販促は違法だと述べた。",
+          "mini_headline": "カナダ「AI価格設定自体は合法」",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "AI価格設定だけでは違法ではないとカナダ競争局。競合とのデータ共有が一線だ"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月23日、カナダ競争局(Competition Bureau)の担当者は下院の情報アクセス・プライバシー・倫理常任委員会(ETHI)で、アルゴリズムによる価格設定は「それ自体では競争法(Competition Act)に反しない」と述べた。新たな調査、指針、立法の発表はなかった。"
+              },
+              {
+                "t": "p",
+                "x": "副長官代行のMike Hollingworth氏は、価格カルテルなど反競争的な協調の手助け、市場支配力の固定化、競合の排除、欺瞞的なマーケティング慣行の支援に技術が使われる場合、競争局は対処すると述べた。競争局は価格規制機関ではないとも語った。"
+              },
+              {
+                "t": "p",
+                "x": "競争局が扱った関連案件二件は、いずれも価格設定ツールの共有に関わる。賃貸住宅ソフトウェアの調査(RealPageとYardi)は2025年11月に違反を認定せずに終了し、2026年9月にはガソリン価格設定企業Kalibrateと同意協定を結んだ。同じ会合で、プライバシー・コミッショナーのPhilippe Dufresne氏は、個人向けアルゴリズム価格設定に関する探索的な意見募集を発表した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "加拿大：AI定价本身\n并不违反竞争法",
+          "body": "加拿大竞争局对MPs表示，AI定价本身合法，但串通和欺骗性营销违法。",
+          "mini_headline": "加拿大：AI定价本身合法",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "加拿大竞争局称，单靠AI定价并不违法；共享竞争对手数据才是红线"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月23日，加拿大竞争局（Competition Bureau）官员在众议院信息公开、隐私与伦理常设委员会（ETHI）上表示，算法定价“本身并不违反《竞争法》（Competition Act）”。此次发言未宣布新的调查、指引或立法。"
+              },
+              {
+                "t": "p",
+                "x": "代理副专员Mike Hollingworth表示，如果技术被用于协助价格操纵或其他反竞争协同、巩固市场支配地位、排挤竞争对手或支持欺骗性营销行为，竞争局将采取行动。他说，竞争局不是价格监管机构。"
+              },
+              {
+                "t": "p",
+                "x": "竞争局处理过的两起相关案件都涉及共享定价工具：针对租赁住房软件（RealPage和Yardi）的调查于2025年11月结束，未发现违法行为；2026年9月，竞争局与加油站定价公司Kalibrate达成同意协议。隐私专员Philippe Dufresne在同一会议上宣布，将就个性化算法定价开展探索性咨询。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Canadá: fijar precios con AI\nno viola la ley de competencia",
+          "body": "La Oficina de Competencia de Canadá dijo a los MPs que fijar precios con AI es legal, pero no la colusión ni el engaño.",
+          "mini_headline": "Canadá: precios con AI, legales",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+                "cap": "Fijar precios con AI no infringe la ley por sí solo, dice la Competition Bureau de Canadá; compartir datos de rivales es el límite"
+              },
+              {
+                "t": "p",
+                "x": "El 23 de noviembre de 2026, funcionarios de la Competition Bureau dijeron al Comité Permanente de Acceso a la Información, Privacidad y Ética (ETHI) de la Cámara de los Comunes que la fijación algorítmica de precios \"no es, en sí misma, contraria a la Competition Act\". Las declaraciones no anunciaron nuevas investigaciones, guías ni leyes."
+              },
+              {
+                "t": "p",
+                "x": "Mike Hollingworth, subcomisionado interino, dijo que la Oficina actuará cuando la tecnología se use para facilitar la fijación de precios u otra coordinación anticompetitiva, afianzar el poder de mercado, excluir a rivales o respaldar prácticas de marketing engañosas. Añadió que la Oficina no es un regulador de precios."
+              },
+              {
+                "t": "p",
+                "x": "Los dos casos relacionados de la Oficina involucraban herramientas de precios compartidas: una investigación sobre software de alquiler de vivienda (RealPage y Yardi), cerrada en noviembre de 2025 sin hallar infracción, y un acuerdo de consentimiento de septiembre de 2026 con Kalibrate, empresa de precios de combustible. En la misma reunión, el comisionado de Privacidad, Philippe Dufresne, anunció una consulta exploratoria sobre la fijación algorítmica de precios personalizada."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "musinsa-ai-agent-botcheck",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "체험단 노린 AI 에이전트\n플랫폼이 빗장 걸었다",
+      "body": "무신사가 체험단에 봇 판별을 넣는 등 플랫폼이 AI 에이전트 차단에 나섰다.",
+      "mini_headline": "AI 에이전트에 빗장",
+      "tool": "Marketing",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261130000307",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+          },
+          {
+            "t": "p",
+            "x": "플랫폼 기업들이 예약·결제를 대행하는 인공지능(AI) 에이전트의 한정된 소비 기회 선점에 제동을 걸고 나섰다. 무신사는 최근 AI 에이전트 등이 상품 체험단에 신청하지 못하도록 체험단 웹사이트 접속 과정에 봇(Bot) 판별 보안 절차를 추가하고, 신청을 모바일 앱 전용으로 전환했다."
+          },
+          {
+            "t": "p",
+            "x": "올해 초 AI 에이전트 오픈클로로 KTX 취소표 확보를 자동화한 사례가 나왔고, 최근 피클은 매진 좌석 취소표 예매 대행 기능을 제공했다. 코레일은 AI 에이전트의 원격 브라우저 접속을 매크로·미허가 도구로 감지해 차단하며, 차단이 누적되면 멤버십 계정이 영구 정지될 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+          },
+          {
+            "t": "p",
+            "x": "국내 플랫폼 상당수에선 아직 길이 열려 있다. 피클은 네이버에서 별도 본인인증이나 캡차 없이 네 번의 클릭만으로 팝업스토어를 예약했다. 라인야후는 기준을 정해 외부 AI 에이전트 접속을 허용하고, 쿠팡은 다음 달 4일부터 사전 서면 승인 등을 받은 경우에만 접근을 허용한다."
+          },
+          {
+            "t": "p",
+            "x": "이성엽 고려대 기술경영전문대학원 교수는 \"AI 에이전트 이용 범위와 차단 여부에 대한 검토가 필요하다\"고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "체험단 노린 AI 에이전트\n플랫폼이 빗장 걸었다",
+          "body": "무신사가 체험단에 봇 판별을 넣는 등 플랫폼이 AI 에이전트 차단에 나섰다.",
+          "mini_headline": "AI 에이전트에 빗장",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "플랫폼 기업들이 예약·결제를 대행하는 인공지능(AI) 에이전트의 한정된 소비 기회 선점에 제동을 걸고 나섰다. 무신사는 최근 AI 에이전트 등이 상품 체험단에 신청하지 못하도록 체험단 웹사이트 접속 과정에 봇(Bot) 판별 보안 절차를 추가하고, 신청을 모바일 앱 전용으로 전환했다."
+              },
+              {
+                "t": "p",
+                "x": "올해 초 AI 에이전트 오픈클로로 KTX 취소표 확보를 자동화한 사례가 나왔고, 최근 피클은 매진 좌석 취소표 예매 대행 기능을 제공했다. 코레일은 AI 에이전트의 원격 브라우저 접속을 매크로·미허가 도구로 감지해 차단하며, 차단이 누적되면 멤버십 계정이 영구 정지될 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "국내 플랫폼 상당수에선 아직 길이 열려 있다. 피클은 네이버에서 별도 본인인증이나 캡차 없이 네 번의 클릭만으로 팝업스토어를 예약했다. 라인야후는 기준을 정해 외부 AI 에이전트 접속을 허용하고, 쿠팡은 다음 달 4일부터 사전 서면 승인 등을 받은 경우에만 접근을 허용한다."
+              },
+              {
+                "t": "p",
+                "x": "이성엽 고려대 기술경영전문대학원 교수는 \"AI 에이전트 이용 범위와 차단 여부에 대한 검토가 필요하다\"고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "AI agents chased trial perks;\nplatforms are locking them out",
+          "body": "Musinsa added bot checks to its product-trial site as platforms move to block AI agents.",
+          "mini_headline": "Platforms lock out AI agents",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Platform companies are moving to stop artificial intelligence (AI) agents, which handle bookings and payments for users, from grabbing limited consumer opportunities first. Musinsa recently added a security check that detects bots (Bot) to the access process for its product-trial website, so that AI agents and similar tools cannot apply, and switched applications to its mobile app only."
+              },
+              {
+                "t": "p",
+                "x": "Earlier this year, a case emerged of using the AI agent OpenClaw to automate securing cancelled KTX tickets, and Pickle recently offered a feature that books cancelled tickets for sold-out seats on users' behalf. Korail detects remote-browser access by AI agents as macros or unauthorized tools and blocks it; repeated blocks can lead to a membership account being permanently suspended."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Many domestic platforms are still open. Pickle booked a pop-up store on Naver in just four clicks, with no separate identity verification or captcha. LINE Yahoo allows access by external AI agents under set criteria, and Coupang will allow access from the 4th of next month only with prior written approval, among other conditions."
+              },
+              {
+                "t": "p",
+                "x": "Lee Sung-yeop, a professor at Korea University's Graduate School of Management of Technology, said, \"A review is needed of the scope of AI agent use and whether to block them.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "モニター狙うAIエージェント\nプラットフォームが締め出し",
+          "body": "Musinsaがモニター募集にボット判別を入れるなど、各社がAIエージェント遮断に動いた。",
+          "mini_headline": "AIエージェントに締め出し",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "プラットフォーム企業が、予約や決済を代行する人工知能(AI)エージェントによる限られた消費機会の先取りに歯止めをかけ始めた。Musinsaは最近、AIエージェントなどが商品モニターに応募できないよう、モニター募集サイトへの接続過程にボット(Bot)判別のセキュリティ手続きを加え、応募をモバイルアプリ限定に切り替えた。"
+              },
+              {
+                "t": "p",
+                "x": "今年初めにはAIエージェントのOpenClawでKTXのキャンセル券確保を自動化した事例が現れ、最近はPickleが売り切れ席のキャンセル券予約を代行する機能を提供した。KorailはAIエージェントによるリモートブラウザー接続をマクロや未許可ツールとして検知して遮断しており、遮断が重なると会員アカウントが永久停止される場合がある。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "国内プラットフォームの多くでは、まだ道が開いている。PickleはNaverで、別途の本人認証やCAPTCHAなしに、わずか四回のクリックでポップアップストアを予約した。LINEヤフーは基準を定めて外部AIエージェントの接続を認めており、Coupangは来月4日から、事前の書面承認などを得た場合に限ってアクセスを認める。"
+              },
+              {
+                "t": "p",
+                "x": "高麗大学技術経営専門大学院のイ・ソンヨプ教授は「AIエージェントの利用範囲と遮断の可否について検討が必要だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI代理盯上体验名额\n平台开始设卡",
+          "body": "Musinsa在体验活动中加入机器人识别，各平台纷纷开始拦截AI代理。",
+          "mini_headline": "平台拦截AI代理",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "平台企业开始遏制代办预订和支付的人工智能（AI）代理抢占有限的消费机会。Musinsa近期在体验团网站的访问流程中加入机器人（Bot）识别安全程序，防止AI代理等报名商品体验团，并将报名改为仅限移动应用。"
+              },
+              {
+                "t": "p",
+                "x": "今年初出现了用AI代理OpenClaw自动抢KTX退票的案例，近期Pickle还推出了代订售罄座位退票的功能。Korail会将AI代理的远程浏览器访问识别为宏或未经许可的工具并加以拦截，拦截累积后会员账号可能被永久停用。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "不少韩国国内平台仍然敞开大门。Pickle在Naver上无需另行身份验证或验证码，只点击四次就预约了快闪店。LINE Yahoo按设定标准允许外部AI代理访问，Coupang则从下月4日起，仅在获得事先书面批准等情况下才允许访问。"
+              },
+              {
+                "t": "p",
+                "x": "高丽大学技术经营专门研究生院教授Lee Sung-yeop表示：“需要对AI代理的使用范围及是否拦截进行审视。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las plataformas cierran el paso\na los agentes de AI",
+          "body": "Musinsa añadió detección de bots a sus pruebas de producto y otras plataformas también frenan a los agentes de AI.",
+          "mini_headline": "Freno a los agentes de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Las empresas de plataformas empiezan a impedir que los agentes de inteligencia artificial (AI), que gestionan reservas y pagos, acaparen oportunidades de consumo limitadas. Musinsa añadió hace poco un control de seguridad de detección de bots (Bot) en el acceso a su web de pruebas de producto, para que los agentes de AI no puedan inscribirse, y pasó las solicitudes exclusivamente a su aplicación móvil."
+              },
+              {
+                "t": "p",
+                "x": "A principios de este año se conoció un caso en que se automatizó la obtención de billetes cancelados del KTX con el agente de AI OpenClaw, y hace poco Pickle ofreció una función que reserva billetes cancelados de asientos agotados en nombre del usuario. Korail detecta como macros o herramientas no autorizadas los accesos de agentes de AI mediante navegadores remotos y los bloquea; si los bloqueos se acumulan, la cuenta de membresía puede suspenderse de forma permanente."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "En muchas plataformas del país el camino sigue abierto. Pickle reservó una tienda pop-up en Naver con solo cuatro clics, sin verificación de identidad adicional ni captcha. LINE Yahoo permite el acceso de agentes de AI externos según criterios definidos, y Coupang solo permitirá el acceso a partir del día 4 del próximo mes a quienes obtengan, entre otros requisitos, una autorización previa por escrito."
+              },
+              {
+                "t": "p",
+                "x": "Lee Sung-yeop, profesor de la Escuela de Posgrado en Gestión de la Tecnología de la Universidad de Corea, dijo: \"Hace falta revisar el alcance del uso de los agentes de AI y si deben bloquearse\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "AI agents chased trial perks;\nplatforms are locking them out",
+          "body": "Musinsa added bot checks to its product-trial site as platforms move to block AI agents.",
+          "mini_headline": "Platforms lock out AI agents",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Platform companies are moving to stop artificial intelligence (AI) agents, which handle bookings and payments for users, from grabbing limited consumer opportunities first. Musinsa recently added a security check that detects bots (Bot) to the access process for its product-trial website, so that AI agents and similar tools cannot apply, and switched applications to its mobile app only."
+              },
+              {
+                "t": "p",
+                "x": "Earlier this year, a case emerged of using the AI agent OpenClaw to automate securing cancelled KTX tickets, and Pickle recently offered a feature that books cancelled tickets for sold-out seats on users' behalf. Korail detects remote-browser access by AI agents as macros or unauthorized tools and blocks it; repeated blocks can lead to a membership account being permanently suspended."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Many domestic platforms are still open. Pickle booked a pop-up store on Naver in just four clicks, with no separate identity verification or captcha. LINE Yahoo allows access by external AI agents under set criteria, and Coupang will allow access from the 4th of next month only with prior written approval, among other conditions."
+              },
+              {
+                "t": "p",
+                "x": "Lee Sung-yeop, a professor at Korea University's Graduate School of Management of Technology, said, \"A review is needed of the scope of AI agent use and whether to block them.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "モニター狙うAIエージェント\nプラットフォームが締め出し",
+          "body": "Musinsaがモニター募集にボット判別を入れるなど、各社がAIエージェント遮断に動いた。",
+          "mini_headline": "AIエージェントに締め出し",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "プラットフォーム企業が、予約や決済を代行する人工知能(AI)エージェントによる限られた消費機会の先取りに歯止めをかけ始めた。Musinsaは最近、AIエージェントなどが商品モニターに応募できないよう、モニター募集サイトへの接続過程にボット(Bot)判別のセキュリティ手続きを加え、応募をモバイルアプリ限定に切り替えた。"
+              },
+              {
+                "t": "p",
+                "x": "今年初めにはAIエージェントのOpenClawでKTXのキャンセル券確保を自動化した事例が現れ、最近はPickleが売り切れ席のキャンセル券予約を代行する機能を提供した。KorailはAIエージェントによるリモートブラウザー接続をマクロや未許可ツールとして検知して遮断しており、遮断が重なると会員アカウントが永久停止される場合がある。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "国内プラットフォームの多くでは、まだ道が開いている。PickleはNaverで、別途の本人認証やCAPTCHAなしに、わずか四回のクリックでポップアップストアを予約した。LINEヤフーは基準を定めて外部AIエージェントの接続を認めており、Coupangは来月4日から、事前の書面承認などを得た場合に限ってアクセスを認める。"
+              },
+              {
+                "t": "p",
+                "x": "高麗大学技術経営専門大学院のイ・ソンヨプ教授は「AIエージェントの利用範囲と遮断の可否について検討が必要だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI代理盯上体验名额\n平台开始设卡",
+          "body": "Musinsa在体验活动中加入机器人识别，各平台纷纷开始拦截AI代理。",
+          "mini_headline": "平台拦截AI代理",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "平台企业开始遏制代办预订和支付的人工智能（AI）代理抢占有限的消费机会。Musinsa近期在体验团网站的访问流程中加入机器人（Bot）识别安全程序，防止AI代理等报名商品体验团，并将报名改为仅限移动应用。"
+              },
+              {
+                "t": "p",
+                "x": "今年初出现了用AI代理OpenClaw自动抢KTX退票的案例，近期Pickle还推出了代订售罄座位退票的功能。Korail会将AI代理的远程浏览器访问识别为宏或未经许可的工具并加以拦截，拦截累积后会员账号可能被永久停用。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "不少韩国国内平台仍然敞开大门。Pickle在Naver上无需另行身份验证或验证码，只点击四次就预约了快闪店。LINE Yahoo按设定标准允许外部AI代理访问，Coupang则从下月4日起，仅在获得事先书面批准等情况下才允许访问。"
+              },
+              {
+                "t": "p",
+                "x": "高丽大学技术经营专门研究生院教授Lee Sung-yeop表示：“需要对AI代理的使用范围及是否拦截进行审视。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las plataformas cierran el paso\na los agentes de AI",
+          "body": "Musinsa añadió detección de bots a sus pruebas de producto y otras plataformas también frenan a los agentes de AI.",
+          "mini_headline": "Freno a los agentes de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Las empresas de plataformas empiezan a impedir que los agentes de inteligencia artificial (AI), que gestionan reservas y pagos, acaparen oportunidades de consumo limitadas. Musinsa añadió hace poco un control de seguridad de detección de bots (Bot) en el acceso a su web de pruebas de producto, para que los agentes de AI no puedan inscribirse, y pasó las solicitudes exclusivamente a su aplicación móvil."
+              },
+              {
+                "t": "p",
+                "x": "A principios de este año se conoció un caso en que se automatizó la obtención de billetes cancelados del KTX con el agente de AI OpenClaw, y hace poco Pickle ofreció una función que reserva billetes cancelados de asientos agotados en nombre del usuario. Korail detecta como macros o herramientas no autorizadas los accesos de agentes de AI mediante navegadores remotos y los bloquea; si los bloqueos se acumulan, la cuenta de membresía puede suspenderse de forma permanente."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "En muchas plataformas del país el camino sigue abierto. Pickle reservó una tienda pop-up en Naver con solo cuatro clics, sin verificación de identidad adicional ni captcha. LINE Yahoo permite el acceso de agentes de AI externos según criterios definidos, y Coupang solo permitirá el acceso a partir del día 4 del próximo mes a quienes obtengan, entre otros requisitos, una autorización previa por escrito."
+              },
+              {
+                "t": "p",
+                "x": "Lee Sung-yeop, profesor de la Escuela de Posgrado en Gestión de la Tecnología de la Universidad de Corea, dijo: \"Hace falta revisar el alcance del uso de los agentes de AI y si deben bloquearse\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "google-blackfriday-ai-shopping-2026",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Black Friday\n쇼핑, AI로 찾고 비교",
+      "body": "쇼핑객은 Search·Gemini로 비교했고 '할인' 검색은 5년 새 최고였다.",
+      "mini_headline": "Black Friday 쇼핑객, AI 활용",
+      "tool": "Marketing",
+      "source": "Google Blog",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+          },
+          {
+            "t": "p",
+            "x": "Google에서 이뤄지는 쇼핑은 하루 10억 회(1 billion)가 넘는다. Google이 공개한 이번 Black Friday의 Google Search와 Gemini 앱 인사이트를 보면, 쇼핑객들은 연말 개인 쇼핑 도우미를 둔 것처럼 기술을 써서 살 물건을 알아보고 비교하고 구상했다."
+          },
+          {
+            "t": "p",
+            "x": "11월 27일 \"deals\"(할인) Search 관심도는 5년 만에 최고치를 찍었다. 소비자들은 번거로운 상품 조사를 AI에 맡겨 선택지를 비교하고 리뷰를 훑고 장단점을 따졌다. 키워드에 더해 실제로 말하듯 묻는 질문도 많았다. \"푸어오버 커피를 좋아하고 피클볼을 치며 온갖 기기를 이미 다 가진 아빠를 위한 $75 이하 선물\" 같은 식이다."
+          },
+          {
+            "t": "p",
+            "x": "\"same day pickup\"(당일 픽업) 관심은 전년보다 110% 늘었고, \"is the mall open\"(쇼핑몰 영업 여부) 검색도 1.5배 넘게(+64%) 많아졌다. 상위 카테고리는 의류와 가전이었고, 인기 상품으로는 PlayStation 5와 Nintendo Switch 2가 꼽혔다. Google은 소매업체에 브랜드 상품 정보가 정확할수록 AI가 매장과 살 준비가 된 쇼핑객을 더 쉽게 이어 준다고 강조했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Black Friday shoppers used AI\nto research and compare",
+          "body": "Google says shoppers used Search and Gemini to compare options, as Search interest in 'deals' hit a five-year high.",
+          "mini_headline": "Black Friday shoppers used AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "People shop across Google more than 1 billion times a day. Google shared insights from this Black Friday across Google Search and the Gemini app that reveal a shopper using technology to research, compare, and brainstorm purchases — much like a personal holiday shopper."
+              },
+              {
+                "t": "p",
+                "x": "While Search interest for \"deals\" hit a 5-year high on November 27, consumers let AI handle the heavy lifting of product research, using it to compare options, understand reviews, and weigh tradeoffs. Alongside keywords, people asked questions the way they actually talk, like \"gift under $75 for a dad who loves pour-over coffee, plays pickleball, and already owns every gadget.\""
+              },
+              {
+                "t": "p",
+                "x": "Interest in \"same day pickup\" grew by 110% year over year, and searches for \"is the mall open\" increased over 1.5x (+64%). Apparel and consumer electronics topped the categories, with PlayStation 5 and Nintendo Switch 2 among the top products. Google's takeaway for retailers: the more accurate brands' product info is, the easier it is for AI to connect stores with shoppers who are ready to buy."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Black Friday\n쇼핑, AI로 찾고 비교",
+          "body": "쇼핑객은 Search·Gemini로 비교했고 '할인' 검색은 5년 새 최고였다.",
+          "mini_headline": "Black Friday 쇼핑객, AI 활용",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "Google에서 이뤄지는 쇼핑은 하루 10억 회(1 billion)가 넘는다. Google이 공개한 이번 Black Friday의 Google Search와 Gemini 앱 인사이트를 보면, 쇼핑객들은 연말 개인 쇼핑 도우미를 둔 것처럼 기술을 써서 살 물건을 알아보고 비교하고 구상했다."
+              },
+              {
+                "t": "p",
+                "x": "11월 27일 \"deals\"(할인) Search 관심도는 5년 만에 최고치를 찍었다. 소비자들은 번거로운 상품 조사를 AI에 맡겨 선택지를 비교하고 리뷰를 훑고 장단점을 따졌다. 키워드에 더해 실제로 말하듯 묻는 질문도 많았다. \"푸어오버 커피를 좋아하고 피클볼을 치며 온갖 기기를 이미 다 가진 아빠를 위한 $75 이하 선물\" 같은 식이다."
+              },
+              {
+                "t": "p",
+                "x": "\"same day pickup\"(당일 픽업) 관심은 전년보다 110% 늘었고, \"is the mall open\"(쇼핑몰 영업 여부) 검색도 1.5배 넘게(+64%) 많아졌다. 상위 카테고리는 의류와 가전이었고, 인기 상품으로는 PlayStation 5와 Nintendo Switch 2가 꼽혔다. Google은 소매업체에 브랜드 상품 정보가 정확할수록 AI가 매장과 살 준비가 된 쇼핑객을 더 쉽게 이어 준다고 강조했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Black Friday\n買い物はAIで調べ比較",
+          "body": "買い物客はSearchとGeminiで比較し、「deals」検索は5年ぶりの高水準だった。",
+          "mini_headline": "Black Friday、買い物客はAI活用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "人々がGoogle上で買い物をする回数は、一日10億回(1 billion)を超える。Googleは今年のBlack FridayについてGoogle SearchとGeminiアプリから得た知見を公表した。そこには、専属のホリデーショッパーのように技術を使って購入品を調べ、比較し、アイデアを練る買い物客の姿が表れている。"
+              },
+              {
+                "t": "p",
+                "x": "11月27日に「deals」のSearch関心度が5年ぶりの高水準に達する一方、消費者は商品リサーチの手間をAIに任せ、選択肢の比較やレビューの理解、トレードオフの検討に使った。人々はキーワードに加え、「ハンドドリップコーヒーが好きでピックルボールをして、ガジェットは全部持っている父親への$75以下のギフト」のように、普段の話し言葉で質問した。"
+              },
+              {
+                "t": "p",
+                "x": "「same day pickup」への関心は前年比110%増え、「is the mall open」の検索は1.5倍超(+64%)に増えた。カテゴリーではアパレルと家電が上位を占め、人気商品にはPlayStation 5とNintendo Switch 2が入った。Googleが小売業者に示した教訓は、ブランドの商品情報が正確なほど、AIが店舗と購入意欲の高い買い物客を結びつけやすくなるということだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Black Friday：\n购物者用AI调研比价",
+          "body": "Google称购物者用Search和Gemini比价，“deals”搜索热度创5年新高。",
+          "mini_headline": "Black Friday购物者用上AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "人们每天在Google上购物超过10亿次（1 billion）。Google分享了今年Black Friday期间来自Google Search和Gemini应用的洞察，显示购物者借助技术调研、比较和构思购买，就像有了一位私人节日采购助理。"
+              },
+              {
+                "t": "p",
+                "x": "11月27日，“deals”的Search搜索热度创下5年新高，与此同时，消费者把产品调研的繁重工作交给AI，用它比较选项、理解评论、权衡取舍。除了关键词，人们还像平常说话一样提问，例如“给一位爱喝手冲咖啡、打匹克球、各种小玩意儿都已齐全的爸爸挑一份$75以内的礼物”。"
+              },
+              {
+                "t": "p",
+                "x": "“same day pickup”的关注度同比增长110%，“is the mall open”的搜索量达到原来的1.5倍以上（+64%）。服装和消费电子位居品类前列，PlayStation 5和Nintendo Switch 2跻身热门商品。Google给零售商的结论是：品牌的产品信息越准确，AI就越容易把门店与准备下单的购物者连接起来。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "En Black Friday, los compradores\nusaron AI para buscar y comparar",
+          "body": "Según Google, los compradores usaron Search y Gemini para comparar y 'deals' tocó su máximo en cinco años.",
+          "mini_headline": "Compradores de Black Friday usaron AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "La gente compra en Google más de mil millones (1 billion) de veces al día. Google compartió datos de este Black Friday en Google Search y la app Gemini que muestran a un comprador que usa la tecnología para investigar, comparar y pensar sus compras, casi como un asistente personal de compras navideñas."
+              },
+              {
+                "t": "p",
+                "x": "Mientras el interés en Search por \"deals\" alcanzaba el 27 de noviembre su máximo en 5 años, los consumidores dejaron en manos de la AI el trabajo pesado de investigar productos: la usaron para comparar opciones, entender reseñas y sopesar ventajas y desventajas. Además de palabras clave, la gente hizo preguntas tal como habla, por ejemplo: \"regalo de menos de $75 para un papá al que le encanta el café pour-over, juega pickleball y ya tiene todos los aparatos\"."
+              },
+              {
+                "t": "p",
+                "x": "El interés por \"same day pickup\" creció un 110% interanual, y las búsquedas de \"is the mall open\" aumentaron más de 1.5x (+64%). Ropa y electrónica de consumo encabezaron las categorías, con PlayStation 5 y Nintendo Switch 2 entre los productos principales. La conclusión de Google para los minoristas: cuanto más precisa sea la información de producto de las marcas, más fácil será para la AI conectar las tiendas con compradores listos para comprar."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Black Friday\n쇼핑, AI로 찾고 비교",
+          "body": "쇼핑객은 Search·Gemini로 비교했고, '할인' 검색은 5년 새 최고였다.",
+          "mini_headline": "Black Friday 쇼핑객, AI 활용",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "사람들은 Google에서 하루 10억 회(1 billion) 넘게 쇼핑한다. Google은 이번 Black Friday의 Google Search와 Gemini 앱 인사이트를 공개했는데, 쇼핑객이 개인 연말 쇼핑 도우미를 두듯 기술로 구매를 조사하고 비교하고 구상하는 모습이 드러났다."
+              },
+              {
+                "t": "p",
+                "x": "11월 27일 \"deals\"(할인)에 대한 Search 관심도가 5년 만에 최고치를 찍은 가운데, 소비자들은 상품 조사의 수고를 AI에 맡겨 선택지를 비교하고 리뷰를 파악하고 장단점을 따졌다. 사람들은 키워드와 함께 실제로 말하듯 질문했다. \"푸어오버 커피를 좋아하고 피클볼을 치며 온갖 기기를 이미 다 가진 아빠를 위한 $75 이하 선물\" 같은 식이다."
+              },
+              {
+                "t": "p",
+                "x": "\"same day pickup\"(당일 픽업) 관심은 전년 대비 110% 늘었고, \"is the mall open\"(쇼핑몰 영업 여부) 검색은 1.5배 넘게(+64%) 증가했다. 의류와 가전이 상위 카테고리를 차지했고, 인기 상품에는 PlayStation 5와 Nintendo Switch 2가 꼽혔다. Google이 소매업체에 건넨 메시지는 브랜드의 상품 정보가 정확할수록 AI가 매장과 구매 준비가 된 쇼핑객을 더 쉽게 연결한다는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Black Friday\n買い物はAIで調べ比較",
+          "body": "買い物客はSearchとGeminiで比較し、「deals」検索は5年ぶりの高水準だった。",
+          "mini_headline": "Black Friday、買い物客はAI活用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "人々がGoogle上で買い物をする回数は、一日10億回(1 billion)を超える。Googleは今年のBlack FridayについてGoogle SearchとGeminiアプリから得た知見を公表した。そこには、専属のホリデーショッパーのように技術を使って購入品を調べ、比較し、アイデアを練る買い物客の姿が表れている。"
+              },
+              {
+                "t": "p",
+                "x": "11月27日に「deals」のSearch関心度が5年ぶりの高水準に達する一方、消費者は商品リサーチの手間をAIに任せ、選択肢の比較やレビューの理解、トレードオフの検討に使った。人々はキーワードに加え、「ハンドドリップコーヒーが好きでピックルボールをして、ガジェットは全部持っている父親への$75以下のギフト」のように、普段の話し言葉で質問した。"
+              },
+              {
+                "t": "p",
+                "x": "「same day pickup」への関心は前年比110%増え、「is the mall open」の検索は1.5倍超(+64%)に増えた。カテゴリーではアパレルと家電が上位を占め、人気商品にはPlayStation 5とNintendo Switch 2が入った。Googleが小売業者に示した教訓は、ブランドの商品情報が正確なほど、AIが店舗と購入意欲の高い買い物客を結びつけやすくなるということだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Black Friday：\n购物者用AI调研比价",
+          "body": "Google称购物者用Search和Gemini比价，“deals”搜索热度创5年新高。",
+          "mini_headline": "Black Friday购物者用上AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "人们每天在Google上购物超过10亿次（1 billion）。Google分享了今年Black Friday期间来自Google Search和Gemini应用的洞察，显示购物者借助技术调研、比较和构思购买，就像有了一位私人节日采购助理。"
+              },
+              {
+                "t": "p",
+                "x": "11月27日，“deals”的Search搜索热度创下5年新高，与此同时，消费者把产品调研的繁重工作交给AI，用它比较选项、理解评论、权衡取舍。除了关键词，人们还像平常说话一样提问，例如“给一位爱喝手冲咖啡、打匹克球、各种小玩意儿都已齐全的爸爸挑一份$75以内的礼物”。"
+              },
+              {
+                "t": "p",
+                "x": "“same day pickup”的关注度同比增长110%，“is the mall open”的搜索量达到原来的1.5倍以上（+64%）。服装和消费电子位居品类前列，PlayStation 5和Nintendo Switch 2跻身热门商品。Google给零售商的结论是：品牌的产品信息越准确，AI就越容易把门店与准备下单的购物者连接起来。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "En Black Friday, los compradores\nusaron AI para buscar y comparar",
+          "body": "Según Google, los compradores usaron Search y Gemini para comparar y 'deals' tocó su máximo en cinco años.",
+          "mini_headline": "Compradores de Black Friday usaron AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "La gente compra en Google más de mil millones (1 billion) de veces al día. Google compartió datos de este Black Friday en Google Search y la app Gemini que muestran a un comprador que usa la tecnología para investigar, comparar y pensar sus compras, casi como un asistente personal de compras navideñas."
+              },
+              {
+                "t": "p",
+                "x": "Mientras el interés en Search por \"deals\" alcanzaba el 27 de noviembre su máximo en 5 años, los consumidores dejaron en manos de la AI el trabajo pesado de investigar productos: la usaron para comparar opciones, entender reseñas y sopesar ventajas y desventajas. Además de palabras clave, la gente hizo preguntas tal como habla, por ejemplo: \"regalo de menos de $75 para un papá al que le encanta el café pour-over, juega pickleball y ya tiene todos los aparatos\"."
+              },
+              {
+                "t": "p",
+                "x": "El interés por \"same day pickup\" creció un 110% interanual, y las búsquedas de \"is the mall open\" aumentaron más de 1.5x (+64%). Ropa y electrónica de consumo encabezaron las categorías, con PlayStation 5 y Nintendo Switch 2 entre los productos principales. La conclusión de Google para los minoristas: cuanto más precisa sea la información de producto de las marcas, más fácil será para la AI conectar las tiendas con compradores listos para comprar."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "space-time-ignition-buyers",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Space & Time\nAI로 미디어팀 재편",
+      "body": "Space & Time은 AI 플랫폼을 앞세워 바이어 50명을 재교육한다.",
+      "mini_headline": "Space & Time의 AI 미디어팀",
+      "tool": "Marketing",
+      "source": "Digiday",
+      "url": "https://digiday.com/media-buying/media-buying-briefing-how-indie-space-time-is-reshaping-media-teams-around-ai/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1153,155 +1207,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-            "cap": "Google AI 결제 약관에 이제 UK·캐나다·호주가 들어갔지만 Buy 버튼에는 날짜가 없다"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
           },
           {
             "t": "p",
-            "x": "Google Merchant Center 페이지 제목이 “(US only)”로 끝나던 데서 “Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)”로 바뀌었다. 페이지에 날짜는 없지만 한 모니터링 서비스가 2026년 11월 21일 이 변경을 잡아냈다. 이 결제 기능을 쓰면 쇼핑객은 AI Mode와 Gemini 앱 안에서 소매업체 상품을 살 수 있다. 판매 주체(seller of record)는 그대로 소매업체다."
+            "x": "영국(U.K.) 독립 에이전시 Space & Time은 직원이 약 130명이고 연간 미디어 집행액은 £50m ($65m)다. U.K. 사무소 다섯 곳에 50명 규모의 미디어 바잉 팀을 둔다. 바이어 대부분은 검색, 유료 소셜, 프로그래매틱 중 한 채널을 맡던 전문가였다."
           },
           {
             "t": "p",
-            "x": "UK가 적힌 곳은 약관 페이지뿐이다. About 페이지는 미국·캐나다·호주에서 자격을 갖춘 상품을 다룬다. 온보딩 페이지에는 통합 기능이 U.S.에서 출시 중이고 호주와 캐나다가 “내년”에 뒤따른다고 적혀 있다. Google은 5월 20일 Google Marketing Live에서 결제 기능을 캐나다와 호주에 “앞으로 몇 달 안에” 들이고 UK는 그다음이라고 했다."
+            "x": "다른 에이전시들처럼 이곳도 미디어 클라이언트의 공백과 기회를 짚어 주는 AI 인사이트 플랫폼 'Ignition'을 만들었다. 다만 직원이 교육을 받아야 이를 실행으로 옮길 수 있다. 2025년 8월 Heather Connearn 매니징 디렉터와 Bethan Gibson 미디어 비즈니스 디렉터는 팀을 크로스채널로 운영하기로 했다. 재교육은 올해 1월 클라이언트 팀 두 곳에서 시작해 4월부터 넓어졌다. 남은 전문가들도 지금 재교육을 받는 중이며 봄까지 마칠 예정이다."
           },
           {
             "t": "p",
-            "x": "판매자는 양호한 상태의 Merchant Center 계정과 Google Pay and Wallet Console 계정이 있어야 하고 UCP 개발자 가이드도 구현해야 한다. 결제 기능은 “현재 일부 판매자에게만 제공”된다."
+            "x": "Connearn은 해고나 미디어팀 축소는 없었다고 했다. 그래도 재교육을 마친 바이어 가운데 일부는 아직 예전 채널 쪽으로 기운다. 그는 \"전문성이 중요한 곳에서는 전문성이 계속 살아 있어야 한다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google extends AI checkout\nterms to UK and Australia",
-          "body": "Google's AI Mode checkout terms now cover Canada, Australia and the UK, but merchants there still lack a start date.",
-          "mini_headline": "AI checkout terms reach UK",
+          "headline": "Space & Time rebuilds its\nmedia team around AI",
+          "body": "Space & Time is retraining its 50 media buyers to work across channels, backed by its AI insights platform Ignition.",
+          "mini_headline": "Space & Time's AI media team",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Google's AI checkout terms now cover the UK, Canada and Australia, yet the Buy button has no date"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "Google's Merchant Center page \"Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)\" replaced a title that ended \"(US only).\" The page shows no date; a monitor flagged the change on November 21, 2026. The checkout lets shoppers buy from retailers inside AI Mode and the Gemini app, with the retailer remaining the seller of record."
+                "x": "U.K. independent agency Space & Time, which employs around 130 people and handles £50 million ($65 million) a year in media billings, has a media-buying team of 50 across five U.K. offices. Most of those buyers were channel specialists in search, paid social or programmatic."
               },
               {
                 "t": "p",
-                "x": "Only the terms page names the UK. The About page covers products with eligibility in the United States, Canada, and Australia, and the onboarding page says the integration is rolling out in the U.S., with Australia and Canada to follow \"next year.\" At Google Marketing Live on May 20, Google said checkout would reach Canada and Australia \"in the coming months,\" with the UK later."
+                "x": "Like many agencies, it developed an AI insights platform, 'Ignition', to identify gaps or opportunities for media clients — but staff can only act on that if they're trained to. In August 2025, managing director Heather Connearn and media business director Bethan Gibson decided the team should work cross-channel. Retraining began this January across two client teams and was scaled out from April; remaining specialists are being retrained now, with completion expected by spring."
               },
               {
                 "t": "p",
-                "x": "Merchants need a Merchant Center account in good standing, the UCP developer guide implementation, and a Google Pay and Wallet Console account; checkout is \"available for select merchants at this time.\""
+                "x": "The agency hasn't laid off any staff or cut its media team, Connearn said, though some retrained buyers still lean toward their old channels. \"Where specialism is important, it should continue to live,\" she said."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google AI 결제약관\nUK·호주로 확대",
-          "body": "Google AI Mode 결제약관이 캐나다·호주·UK로 넓어졌지만 개시일은 없다.",
-          "mini_headline": "AI 결제 약관 UK 확대",
+          "headline": "Space & Time\nAI로 미디어팀 재편",
+          "body": "Space & Time은 AI 플랫폼을 앞세워 바이어 50명을 재교육한다.",
+          "mini_headline": "Space & Time의 AI 미디어팀",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Google AI 결제 약관에 이제 UK·캐나다·호주가 들어갔지만 Buy 버튼에는 날짜가 없다"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "Google Merchant Center 페이지 제목이 “(US only)”로 끝나던 데서 “Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)”로 바뀌었다. 페이지에 날짜는 없지만 한 모니터링 서비스가 2026년 11월 21일 이 변경을 잡아냈다. 이 결제 기능을 쓰면 쇼핑객은 AI Mode와 Gemini 앱 안에서 소매업체 상품을 살 수 있다. 판매 주체(seller of record)는 그대로 소매업체다."
+                "x": "영국(U.K.) 독립 에이전시 Space & Time은 직원이 약 130명이고 연간 미디어 집행액은 £50m ($65m)다. U.K. 사무소 다섯 곳에 50명 규모의 미디어 바잉 팀을 둔다. 바이어 대부분은 검색, 유료 소셜, 프로그래매틱 중 한 채널을 맡던 전문가였다."
               },
               {
                 "t": "p",
-                "x": "UK가 적힌 곳은 약관 페이지뿐이다. About 페이지는 미국·캐나다·호주에서 자격을 갖춘 상품을 다룬다. 온보딩 페이지에는 통합 기능이 U.S.에서 출시 중이고 호주와 캐나다가 “내년”에 뒤따른다고 적혀 있다. Google은 5월 20일 Google Marketing Live에서 결제 기능을 캐나다와 호주에 “앞으로 몇 달 안에” 들이고 UK는 그다음이라고 했다."
+                "x": "다른 에이전시들처럼 이곳도 미디어 클라이언트의 공백과 기회를 짚어 주는 AI 인사이트 플랫폼 'Ignition'을 만들었다. 다만 직원이 교육을 받아야 이를 실행으로 옮길 수 있다. 2025년 8월 Heather Connearn 매니징 디렉터와 Bethan Gibson 미디어 비즈니스 디렉터는 팀을 크로스채널로 운영하기로 했다. 재교육은 올해 1월 클라이언트 팀 두 곳에서 시작해 4월부터 넓어졌다. 남은 전문가들도 지금 재교육을 받는 중이며 봄까지 마칠 예정이다."
               },
               {
                 "t": "p",
-                "x": "판매자는 양호한 상태의 Merchant Center 계정과 Google Pay and Wallet Console 계정이 있어야 하고 UCP 개발자 가이드도 구현해야 한다. 결제 기능은 “현재 일부 판매자에게만 제공”된다."
+                "x": "Connearn은 해고나 미디어팀 축소는 없었다고 했다. 그래도 재교육을 마친 바이어 가운데 일부는 아직 예전 채널 쪽으로 기운다. 그는 \"전문성이 중요한 곳에서는 전문성이 계속 살아 있어야 한다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI決済規約を\nUKと豪州に拡大",
-          "body": "GoogleのAI Mode決済規約はカナダ・豪州・UKに広がったが、開始日は未定だ。",
-          "mini_headline": "AI決済規約がUKにも",
+          "headline": "Space & Time\nAI軸にメディア部門刷新",
+          "body": "Space & TimeはAIを支えにバイヤー50人をチャネル横断型へ再教育中だ。",
+          "mini_headline": "Space & TimeのAIメディアチーム",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "GoogleのAI決済規約はUK、カナダ、オーストラリアにも広がったが、Buyボタンには日付がない"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "GoogleのMerchant Centerのページ「Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)」は、「(US only)」で終わっていた旧タイトルを置き換えた。ページに日付はなく、ある監視サービスが2026年11月21日に変更を検知した。この決済機能では、買い物客がAI ModeとGeminiアプリ内で小売業者から購入でき、販売責任者（seller of record）は小売業者のままだ。"
+                "x": "U.K.の独立系エージェンシーSpace & Timeは従業員約130人、年間メディア取扱高£50m ($65m) で、U.K.国内の五つの拠点に50人のメディアバイイングチームを抱える。バイヤーの多くは検索、有料ソーシャル、プログラマティックといったチャネルの専門家だった。"
               },
               {
                 "t": "p",
-                "x": "UKを明記しているのは規約ページだけだ。Aboutページは米国、カナダ、オーストラリアで対象となる商品を扱い、オンボーディングページは統合がU.S.で展開中で、オーストラリアとカナダは「来年」続くとしている。Googleは5月20日のGoogle Marketing Liveで、決済機能はカナダとオーストラリアに「今後数カ月以内に」導入され、UKはその後になると述べた。"
+                "x": "多くのエージェンシーと同様、同社もメディアクライアントの課題や機会を見つけるAIインサイトプラットフォーム「Ignition」を開発したが、スタッフが訓練を受けていなければ活用できない。2025年8月、マネージングディレクターのHeather Connearn氏とメディアビジネスディレクターのBethan Gibson氏は、チームをチャネル横断で動かすと決めた。再教育は今年1月に二つのクライアントチームで始まり、4月から拡大した。残る専門家は現在再教育中で、春までに完了する見込みだ。"
               },
               {
                 "t": "p",
-                "x": "販売者には、良好な状態のMerchant Centerアカウント、UCP開発者ガイドに沿った実装、Google Pay and Wallet Consoleアカウントが必要で、決済機能は「現時点では一部の販売者のみ利用可能」だ。"
+                "x": "Connearn氏によれば、同社は人員削減もメディアチームの縮小も行っていないが、再教育を受けたバイヤーの一部は今も元のチャネルに傾きがちだという。「専門性が重要な場面では、専門性は生き続けるべきだ」と同氏は語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google将AI结账条款\n扩至UK和澳大利亚",
-          "body": "Google AI Mode结账条款已覆盖加拿大、澳大利亚和UK，但商家仍无启用日期。",
-          "mini_headline": "AI结账条款扩至UK",
+          "headline": "Space & Time\n围绕AI重组媒体团队",
+          "body": "Space & Time借助AI平台Ignition，培训50名媒介采购跨渠道工作。",
+          "mini_headline": "Space & Time的AI媒介团队",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Google的AI结账条款现已覆盖UK、加拿大和澳大利亚，但Buy按钮仍没有日期"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "Google Merchant Center页面“Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)”取代了原先以“(US only)”结尾的标题。该页面未标注日期；一款监测工具于2026年11月21日发现了这一变化。该结账功能让购物者可在AI Mode和Gemini应用内向零售商购买商品，零售商仍是登记卖方（seller of record）。"
+                "x": "U.K.独立代理商Space & Time约有130名员工，年媒介承揽额为£50m ($65m)，在U.K.的五个办公室设有50人的媒介购买团队。这些采购人员大多是搜索、付费社交或程序化购买等单一渠道的专家。"
               },
               {
                 "t": "p",
-                "x": "只有条款页面提到了UK。About页面涵盖在美国、加拿大和澳大利亚具备资格的商品，入驻页面则称该集成正在U.S.推出，澳大利亚和加拿大将于“明年”跟进。Google在5月20日的Google Marketing Live上表示，结账功能将“在未来几个月内”登陆加拿大和澳大利亚，UK随后。"
+                "x": "和许多代理商一样，它开发了AI洞察平台“Ignition”，用于为媒介客户发现缺口或机会，但员工只有接受培训才能据此行动。2025年8月，董事总经理Heather Connearn与媒介业务总监Bethan Gibson决定让团队跨渠道工作。再培训于今年1月在两个客户团队中启动，4月起推广；其余专家正在接受再培训，预计春季前完成。"
               },
               {
                 "t": "p",
-                "x": "商家需要一个信誉良好的Merchant Center账户、按照UCP开发者指南完成接入，以及一个Google Pay and Wallet Console账户；结账功能“目前仅面向部分商家开放”。"
+                "x": "Connearn表示，公司没有裁员，也没有缩减媒介团队，不过部分接受再培训的采购人员仍偏向原来的渠道。她说：“在专业化重要的地方，专业化应当继续存在。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google extiende sus términos\nde pago con AI a UK y Australia",
-          "body": "Los términos de pago de AI Mode de Google cubren ya Canadá, Australia y UK, aunque sin fecha de inicio.",
-          "mini_headline": "Términos de pago con AI llegan a UK",
+          "headline": "Space & Time rehace su equipo\nde medios en torno a la AI",
+          "body": "Space & Time reentrena a sus 50 compradores de medios para operar en varios canales con su plataforma AI Ignition.",
+          "mini_headline": "El equipo AI de Space & Time",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Los términos de pago con AI de Google ya cubren UK, Canadá y Australia, pero el botón Buy no tiene fecha"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "La página de Merchant Center de Google «Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)» sustituyó a un título que terminaba en «(US only)». La página no muestra fecha; un servicio de monitoreo detectó el cambio el 21 de noviembre de 2026. El sistema de pago permite a los compradores adquirir productos de minoristas dentro de AI Mode y la app Gemini, y el minorista sigue siendo el vendedor registrado (seller of record)."
+                "x": "La agencia independiente Space & Time, del U.K., con unos 130 empleados y £50m ($65m) anuales en inversión de medios gestionada, tiene un equipo de compra de medios de 50 personas repartido en cinco oficinas del U.K. La mayoría de esos compradores eran especialistas en un canal: búsqueda, social de pago o programática."
               },
               {
                 "t": "p",
-                "x": "Solo la página de términos menciona UK. La página About abarca productos con elegibilidad en Estados Unidos, Canadá y Australia, y la página de incorporación indica que la integración se está desplegando en U.S., con Australia y Canadá «el próximo año». En Google Marketing Live, el 20 de mayo, Google dijo que el pago llegaría a Canadá y Australia «en los próximos meses» y a UK más adelante."
+                "x": "Como muchas agencias, desarrolló una plataforma de insights con AI, 'Ignition', para detectar carencias u oportunidades para sus clientes de medios, pero el personal solo puede actuar sobre ello si recibe formación. En agosto de 2025, la directora general Heather Connearn y la directora de negocio de medios Bethan Gibson decidieron que el equipo debía trabajar de forma multicanal. La reconversión empezó en enero de este año con dos equipos de clientes y se amplió a partir de abril; los especialistas restantes se están formando ahora y se prevé terminar en primavera."
               },
               {
                 "t": "p",
-                "x": "Los comercios necesitan una cuenta de Merchant Center en regla, implementar la guía para desarrolladores de UCP y una cuenta de Google Pay and Wallet Console; el pago está «disponible para comercios seleccionados por ahora»."
+                "x": "La agencia no ha despedido a nadie ni ha recortado su equipo de medios, dijo Connearn, aunque algunos compradores reconvertidos aún se inclinan por sus canales anteriores. \"Donde la especialización es importante, debe seguir viva\", afirmó."
               }
             ]
           }
@@ -1309,391 +1357,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google AI 결제약관\nUK·호주로 확대",
-          "body": "Google AI Mode 결제약관이 캐나다·호주·UK로 늘었지만 개시일은 없다.",
-          "mini_headline": "AI 결제 약관 UK 확대",
+          "headline": "Space & Time\nAI로 미디어팀 재편",
+          "body": "Space & Time은 AI 플랫폼을 앞세워 바이어 50명을 재교육한다.",
+          "mini_headline": "Space & Time의 AI 미디어팀",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Google의 AI 결제 약관이 이제 UK·캐나다·호주를 포함하지만, Buy 버튼에는 날짜가 없다"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "Google Merchant Center 페이지 “Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)”가 “(US only)”로 끝나던 기존 제목을 대체했다. 페이지에는 날짜가 없고, 한 모니터링 서비스가 2026년 11월 21일 변경을 포착했다. 이 결제 기능은 쇼핑객이 AI Mode와 Gemini 앱 안에서 소매업체 상품을 살 수 있게 하며, 판매 주체(seller of record)는 소매업체로 남는다."
+                "x": "영국(U.K.) 독립 에이전시 Space & Time은 직원 약 130명에 연간 미디어 집행액 £50m ($65m) 규모로, U.K. 사무소 다섯 곳에 50명 규모의 미디어 바잉 팀을 두고 있다. 바이어 대부분은 검색, 유료 소셜, 프로그래매틱 가운데 한 채널을 맡는 전문가였다."
               },
               {
                 "t": "p",
-                "x": "UK를 명시한 곳은 약관 페이지뿐이다. About 페이지는 미국·캐나다·호주에서 자격을 갖춘 상품을 다루고, 온보딩 페이지는 통합 기능이 U.S.에서 출시 중이며 호주와 캐나다는 “내년”에 뒤따른다고 밝힌다. Google은 5월 20일 Google Marketing Live에서 결제 기능이 캐나다와 호주에 “앞으로 몇 달 안에” 도입되고 UK는 그 뒤라고 말했다."
+                "x": "여러 에이전시처럼 이곳도 미디어 클라이언트의 공백이나 기회를 찾아내는 AI 인사이트 플랫폼 'Ignition'을 개발했지만, 직원이 이를 실행에 옮기려면 교육을 받아야 한다. 2025년 8월 Heather Connearn 매니징 디렉터와 Bethan Gibson 미디어 비즈니스 디렉터는 팀이 크로스채널로 일해야 한다고 결정했다. 재교육은 올해 1월 두 클라이언트 팀에서 시작해 4월부터 확대됐고, 남은 전문가들은 지금 재교육을 받고 있으며 봄까지 마칠 예정이다."
               },
               {
                 "t": "p",
-                "x": "판매자는 양호한 상태의 Merchant Center 계정, UCP 개발자 가이드 구현, Google Pay and Wallet Console 계정을 갖춰야 하며, 결제 기능은 “현재 일부 판매자에게만 제공”된다."
+                "x": "Connearn은 회사가 인력을 해고하거나 미디어팀을 줄이지 않았다고 말했다. 다만 재교육을 받은 일부 바이어는 여전히 예전 채널 쪽으로 기운다. 그는 \"전문성이 중요한 곳에서는 전문성이 계속 살아 있어야 한다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI決済規約を\nUKと豪州に拡大",
-          "body": "GoogleのAI Mode決済規約はカナダ・豪州・UKに広がったが、開始日は未定だ。",
-          "mini_headline": "AI決済規約がUKにも",
+          "headline": "Space & Time\nAI軸にメディア部門刷新",
+          "body": "Space & TimeはAIを支えにバイヤー50人をチャネル横断型へ再教育中だ。",
+          "mini_headline": "Space & TimeのAIメディアチーム",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "GoogleのAI決済規約はUK、カナダ、オーストラリアにも広がったが、Buyボタンには日付がない"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "GoogleのMerchant Centerのページ「Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)」は、「(US only)」で終わっていた旧タイトルを置き換えた。ページに日付はなく、ある監視サービスが2026年11月21日に変更を検知した。この決済機能では、買い物客がAI ModeとGeminiアプリ内で小売業者から購入でき、販売責任者（seller of record）は小売業者のままだ。"
+                "x": "U.K.の独立系エージェンシーSpace & Timeは従業員約130人、年間メディア取扱高£50m ($65m) で、U.K.国内の五つの拠点に50人のメディアバイイングチームを抱える。バイヤーの多くは検索、有料ソーシャル、プログラマティックといったチャネルの専門家だった。"
               },
               {
                 "t": "p",
-                "x": "UKを明記しているのは規約ページだけだ。Aboutページは米国、カナダ、オーストラリアで対象となる商品を扱い、オンボーディングページは統合がU.S.で展開中で、オーストラリアとカナダは「来年」続くとしている。Googleは5月20日のGoogle Marketing Liveで、決済機能はカナダとオーストラリアに「今後数カ月以内に」導入され、UKはその後になると述べた。"
+                "x": "多くのエージェンシーと同様、同社もメディアクライアントの課題や機会を見つけるAIインサイトプラットフォーム「Ignition」を開発したが、スタッフが訓練を受けていなければ活用できない。2025年8月、マネージングディレクターのHeather Connearn氏とメディアビジネスディレクターのBethan Gibson氏は、チームをチャネル横断で動かすと決めた。再教育は今年1月に二つのクライアントチームで始まり、4月から拡大した。残る専門家は現在再教育中で、春までに完了する見込みだ。"
               },
               {
                 "t": "p",
-                "x": "販売者には、良好な状態のMerchant Centerアカウント、UCP開発者ガイドに沿った実装、Google Pay and Wallet Consoleアカウントが必要で、決済機能は「現時点では一部の販売者のみ利用可能」だ。"
+                "x": "Connearn氏によれば、同社は人員削減もメディアチームの縮小も行っていないが、再教育を受けたバイヤーの一部は今も元のチャネルに傾きがちだという。「専門性が重要な場面では、専門性は生き続けるべきだ」と同氏は語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google将AI结账条款\n扩至UK和澳大利亚",
-          "body": "Google AI Mode结账条款已覆盖加拿大、澳大利亚和UK，但商家仍无启用日期。",
-          "mini_headline": "AI结账条款扩至UK",
+          "headline": "Space & Time\n围绕AI重组媒体团队",
+          "body": "Space & Time借助AI平台Ignition，培训50名媒介采购跨渠道工作。",
+          "mini_headline": "Space & Time的AI媒介团队",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Google的AI结账条款现已覆盖UK、加拿大和澳大利亚，但Buy按钮仍没有日期"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "Google Merchant Center页面“Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)”取代了原先以“(US only)”结尾的标题。该页面未标注日期；一款监测工具于2026年11月21日发现了这一变化。该结账功能让购物者可在AI Mode和Gemini应用内向零售商购买商品，零售商仍是登记卖方（seller of record）。"
+                "x": "U.K.独立代理商Space & Time约有130名员工，年媒介承揽额为£50m ($65m)，在U.K.的五个办公室设有50人的媒介购买团队。这些采购人员大多是搜索、付费社交或程序化购买等单一渠道的专家。"
               },
               {
                 "t": "p",
-                "x": "只有条款页面提到了UK。About页面涵盖在美国、加拿大和澳大利亚具备资格的商品，入驻页面则称该集成正在U.S.推出，澳大利亚和加拿大将于“明年”跟进。Google在5月20日的Google Marketing Live上表示，结账功能将“在未来几个月内”登陆加拿大和澳大利亚，UK随后。"
+                "x": "和许多代理商一样，它开发了AI洞察平台“Ignition”，用于为媒介客户发现缺口或机会，但员工只有接受培训才能据此行动。2025年8月，董事总经理Heather Connearn与媒介业务总监Bethan Gibson决定让团队跨渠道工作。再培训于今年1月在两个客户团队中启动，4月起推广；其余专家正在接受再培训，预计春季前完成。"
               },
               {
                 "t": "p",
-                "x": "商家需要一个信誉良好的Merchant Center账户、按照UCP开发者指南完成接入，以及一个Google Pay and Wallet Console账户；结账功能“目前仅面向部分商家开放”。"
+                "x": "Connearn表示，公司没有裁员，也没有缩减媒介团队，不过部分接受再培训的采购人员仍偏向原来的渠道。她说：“在专业化重要的地方，专业化应当继续存在。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google extiende sus términos\nde pago con AI a UK y Australia",
-          "body": "Los términos de pago de AI Mode de Google cubren ya Canadá, Australia y UK, aunque sin fecha de inicio.",
-          "mini_headline": "Términos de pago con AI llegan a UK",
+          "headline": "Space & Time rehace su equipo\nde medios en torno a la AI",
+          "body": "Space & Time reentrena a sus 50 compradores de medios para operar en varios canales con su plataforma AI Ignition.",
+          "mini_headline": "El equipo AI de Space & Time",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-ucp-ai-checkout-terms-uk-canada-australia-contract-scroll-four-shop-doors-one-open.jpg",
-                "cap": "Los términos de pago con AI de Google ya cubren UK, Canadá y Australia, pero el botón Buy no tiene fecha"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
               },
               {
                 "t": "p",
-                "x": "La página de Merchant Center de Google «Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)» sustituyó a un título que terminaba en «(US only)». La página no muestra fecha; un servicio de monitoreo detectó el cambio el 21 de noviembre de 2026. El sistema de pago permite a los compradores adquirir productos de minoristas dentro de AI Mode y la app Gemini, y el minorista sigue siendo el vendedor registrado (seller of record)."
+                "x": "La agencia independiente Space & Time, del U.K., con unos 130 empleados y £50m ($65m) anuales en inversión de medios gestionada, tiene un equipo de compra de medios de 50 personas repartido en cinco oficinas del U.K. La mayoría de esos compradores eran especialistas en un canal: búsqueda, social de pago o programática."
               },
               {
                 "t": "p",
-                "x": "Solo la página de términos menciona UK. La página About abarca productos con elegibilidad en Estados Unidos, Canadá y Australia, y la página de incorporación indica que la integración se está desplegando en U.S., con Australia y Canadá «el próximo año». En Google Marketing Live, el 20 de mayo, Google dijo que el pago llegaría a Canadá y Australia «en los próximos meses» y a UK más adelante."
+                "x": "Como muchas agencias, desarrolló una plataforma de insights con AI, 'Ignition', para detectar carencias u oportunidades para sus clientes de medios, pero el personal solo puede actuar sobre ello si recibe formación. En agosto de 2025, la directora general Heather Connearn y la directora de negocio de medios Bethan Gibson decidieron que el equipo debía trabajar de forma multicanal. La reconversión empezó en enero de este año con dos equipos de clientes y se amplió a partir de abril; los especialistas restantes se están formando ahora y se prevé terminar en primavera."
               },
               {
                 "t": "p",
-                "x": "Los comercios necesitan una cuenta de Merchant Center en regla, implementar la guía para desarrolladores de UCP y una cuenta de Google Pay and Wallet Console; el pago está «disponible para comercios seleccionados por ahora»."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "pmax-failures-august-bidding",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Performance\nMax 실패 열배(PPC)",
-      "body": "PPC 담당자가 Performance Max 실패를 Google 변경과 엮었다.",
-      "mini_headline": "PMax 실패 열 배",
-      "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-            "cap": "PPC 책임자 말로는 Google의 8월 17일 변경 뒤 Performance Max가 한 달에 5번 고장 나 10x 늘었다"
-          },
-          {
-            "t": "p",
-            "x": "퍼포먼스 마케팅 책임자 Benjamin Wenner는 Google이 2026년 8월 17일 입찰 방식을 바꾼 뒤로 자기 Performance Max 캠페인이 훨씬 자주 실패한다고 말한다. 11월 9일 LinkedIn 게시물에서는 “이전: 분기당 캠페인 1-2개. 지난달에만: 5개.”라고 적고, 이를 “실패율이 대략 10x 뛴 것”이라고 표현했다."
-          },
-          {
-            "t": "p",
-            "x": "이번 변경은 Target CPA나 Target ROAS를 쓰는 예산 제한 캠페인에 적용된다. Wenner는 “깨끗한 피드, 제대로 된 전환 추적, 안정적인 예산”을 갖췄는데도 지출이 “갑자기 Shopping에서 Display와 YouTube로 옮겨 갔다”며 다시 Standard Shopping을 권한다. 이유는 “Standard Shopping은 고장 나면 어디서 문제가 생겼는지 정확히 보이기 때문”이다."
-          },
-          {
-            "t": "p",
-            "x": "게시물에는 계정명도, 성과 수치도, 캠페인 수도 없다. 8월 변경이 실패 원인이라는 근거도, 실패한 캠페인이 예산 제한 상태였는지나 목표값을 썼는지도 보여 주지 않는다. Google은 이 스레드에 답하지 않았다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Performance Max failures\nrise tenfold, PPC lead says",
-          "body": "A PPC lead ties five Performance Max failures in one month to Google's August bidding change, though only by timing.",
-          "mini_headline": "PMax failures up tenfold",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "Performance Max broke 5 times in a month after Google's August 17 change, up 10x, a PPC lead says"
-              },
-              {
-                "t": "p",
-                "x": "Benjamin Wenner, a performance marketing lead, says his Performance Max campaigns have failed far more often since Google's August 17, 2026 bidding change. In a November 9 LinkedIn post he wrote: \"Before: 1-2 campaigns a quarter. Last month alone: 5.\" He calls this \"roughly a 10x jump in failure rate.\""
-              },
-              {
-                "t": "p",
-                "x": "The change covers budget-limited campaigns using Target CPA or Target ROAS. Wenner says spend \"suddenly shifted out of Shopping into Display and YouTube\" despite \"Clean feeds, proper conversion tracking, stable budgets,\" and he is recommending Standard Shopping again: \"Because when Standard Shopping breaks, you see exactly where.\""
-              },
-              {
-                "t": "p",
-                "x": "The post gives no account names, performance figures or campaign count, and does not show that the August change caused the failures, or whether the failing campaigns were budget-limited or used targets. Google did not respond in the thread."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Performance\nMax失敗十倍 PPC担当談",
-          "body": "PPC担当者がPerformance Max不具合をGoogleの8月変更と結びつけた。",
-          "mini_headline": "PMax不具合が十倍に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "PPC担当者によると、Performance MaxはGoogleの8月17日の変更後、ひと月に5回不具合を起こし、10xに増えた"
-              },
-              {
-                "t": "p",
-                "x": "パフォーマンスマーケティング責任者のBenjamin Wennerは、Googleが2026年8月17日に入札を変更して以来、自身のPerformance Maxキャンペーンの失敗がはるかに増えたと話す。11月9日のLinkedIn投稿では「以前：四半期に1-2キャンペーン。先月だけで：5。」と書き、これを「失敗率がおよそ10xに跳ね上がった」と表現した。"
-              },
-              {
-                "t": "p",
-                "x": "この変更はTarget CPAまたはTarget ROASを使う予算制限付きキャンペーンが対象だ。Wennerによると、「クリーンなフィード、適切なコンバージョン計測、安定した予算」にもかかわらず、支出が「突然ShoppingからDisplayとYouTubeに移った」。彼は再びStandard Shoppingを勧めている。「Standard Shoppingなら、壊れたときにどこが壊れたか正確に分かるからだ」。"
-              },
-              {
-                "t": "p",
-                "x": "投稿にはアカウント名、成果の数値、キャンペーン数が示されておらず、8月の変更が失敗の原因であることも、失敗したキャンペーンが予算制限付きだったか目標値を使っていたかも示していない。Googleはスレッドで回答していない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Performance\nMax失灵十倍，PPC主管称",
-          "body": "PPC主管把Performance Max五次故障归于Google 8月调整，仅凭时间点。",
-          "mini_headline": "PMax故障增至十倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "一位PPC主管称，Google 8月17日调整后，Performance Max一个月内出错5次，增至10x"
-              },
-              {
-                "t": "p",
-                "x": "效果营销主管Benjamin Wenner表示，自Google于2026年8月17日调整出价以来，他的Performance Max广告系列失灵频率大幅上升。他在11月9日的LinkedIn帖子中写道：“之前：每季度1-2个广告系列。仅上个月：5个。”他称这“大约是失败率10x的跃升”。"
-              },
-              {
-                "t": "p",
-                "x": "此次调整针对使用Target CPA或Target ROAS且受预算限制的广告系列。Wenner说，尽管“信息流干净、转化跟踪得当、预算稳定”，支出仍“突然从Shopping转向Display和YouTube”。他再次推荐Standard Shopping：“因为Standard Shopping出问题时，你能确切看到问题在哪里。”"
-              },
-              {
-                "t": "p",
-                "x": "该帖子没有给出账户名称、效果数据或广告系列数量，也没有证明8月的调整导致了这些故障，或说明出错的广告系列是否受预算限制、是否使用了目标值。Google未在该讨论串中回应。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Fallos de Performance Max\nse decuplican, según experto PPC",
-          "body": "Un responsable de PPC vincula cinco fallos mensuales de Performance Max al cambio de pujas de Google, solo por fechas.",
-          "mini_headline": "Fallos de PMax, por diez",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "Performance Max falló 5 veces en un mes tras el cambio de Google del 17 de agosto, 10x más, según un responsable de PPC"
-              },
-              {
-                "t": "p",
-                "x": "Benjamin Wenner, responsable de marketing de resultados, afirma que sus campañas de Performance Max fallan con mucha más frecuencia desde el cambio de pujas de Google del 17 de agosto de 2026. En una publicación de LinkedIn del 9 de noviembre escribió: «Antes: 1-2 campañas por trimestre. Solo el mes pasado: 5». Lo describe como «un salto de aproximadamente 10x en la tasa de fallos»."
-              },
-              {
-                "t": "p",
-                "x": "El cambio afecta a campañas con presupuesto limitado que usan Target CPA o Target ROAS. Wenner dice que el gasto «pasó de repente de Shopping a Display y YouTube» pese a contar con «feeds limpios, seguimiento de conversiones adecuado y presupuestos estables», y vuelve a recomendar Standard Shopping: «Porque cuando Standard Shopping falla, ves exactamente dónde»."
-              },
-              {
-                "t": "p",
-                "x": "La publicación no incluye nombres de cuentas, cifras de rendimiento ni número de campañas, y no demuestra que el cambio de agosto causara los fallos, ni si las campañas afectadas tenían presupuesto limitado o usaban objetivos. Google no respondió en el hilo."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Performance\nMax 실패 열배(PPC)",
-          "body": "PPC 담당자가 Performance Max 실패를 Google 변경과 엮었다.",
-          "mini_headline": "PMax 실패 열 배",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "PPC 책임자 말로는 Google의 8월 17일 변경 뒤 Performance Max가 한 달에 5번 고장 나 10x 늘었다"
-              },
-              {
-                "t": "p",
-                "x": "퍼포먼스 마케팅 책임자 Benjamin Wenner는 Google이 2026년 8월 17일 입찰 방식을 바꾼 뒤로 자기 Performance Max 캠페인이 훨씬 자주 실패한다고 말한다. 11월 9일 LinkedIn 게시물에서는 “이전: 분기당 캠페인 1-2개. 지난달에만: 5개.”라고 적고, 이를 “실패율이 대략 10x 뛴 것”이라고 표현했다."
-              },
-              {
-                "t": "p",
-                "x": "이번 변경은 Target CPA나 Target ROAS를 쓰는 예산 제한 캠페인에 적용된다. Wenner는 “깨끗한 피드, 제대로 된 전환 추적, 안정적인 예산”을 갖췄는데도 지출이 “갑자기 Shopping에서 Display와 YouTube로 옮겨 갔다”며 다시 Standard Shopping을 권한다. 이유는 “Standard Shopping은 고장 나면 어디서 문제가 생겼는지 정확히 보이기 때문”이다."
-              },
-              {
-                "t": "p",
-                "x": "게시물에는 계정명도, 성과 수치도, 캠페인 수도 없다. 8월 변경이 실패 원인이라는 근거도, 실패한 캠페인이 예산 제한 상태였는지나 목표값을 썼는지도 보여 주지 않는다. Google은 이 스레드에 답하지 않았다."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ja": {
-          "headline": "Performance\nMax失敗十倍 PPC担当談",
-          "body": "PPC担当者がPerformance Max不具合をGoogleの8月変更と結びつけた。",
-          "mini_headline": "PMax不具合が十倍に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "PPC担当者によると、Performance MaxはGoogleの8月17日の変更後、ひと月に5回不具合を起こし、10xに増えた"
-              },
-              {
-                "t": "p",
-                "x": "パフォーマンスマーケティング責任者のBenjamin Wennerは、Googleが2026年8月17日に入札を変更して以来、自身のPerformance Maxキャンペーンの失敗がはるかに増えたと話す。11月9日のLinkedIn投稿では「以前：四半期に1-2キャンペーン。先月だけで：5。」と書き、これを「失敗率がおよそ10xに跳ね上がった」と表現した。"
-              },
-              {
-                "t": "p",
-                "x": "この変更はTarget CPAまたはTarget ROASを使う予算制限付きキャンペーンが対象だ。Wennerによると、「クリーンなフィード、適切なコンバージョン計測、安定した予算」にもかかわらず、支出が「突然ShoppingからDisplayとYouTubeに移った」。彼は再びStandard Shoppingを勧めている。「Standard Shoppingなら、壊れたときにどこが壊れたか正確に分かるからだ」。"
-              },
-              {
-                "t": "p",
-                "x": "投稿にはアカウント名、成果の数値、キャンペーン数が示されておらず、8月の変更が失敗の原因であることも、失敗したキャンペーンが予算制限付きだったか目標値を使っていたかも示していない。Googleはスレッドで回答していない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Performance\nMax失灵十倍，PPC主管称",
-          "body": "PPC主管把Performance Max五次故障归于Google 8月调整，仅凭时间点。",
-          "mini_headline": "PMax故障增至十倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "一位PPC主管称，Google 8月17日调整后，Performance Max一个月内出错5次，增至10x"
-              },
-              {
-                "t": "p",
-                "x": "效果营销主管Benjamin Wenner表示，自Google于2026年8月17日调整出价以来，他的Performance Max广告系列失灵频率大幅上升。他在11月9日的LinkedIn帖子中写道：“之前：每季度1-2个广告系列。仅上个月：5个。”他称这“大约是失败率10x的跃升”。"
-              },
-              {
-                "t": "p",
-                "x": "此次调整针对使用Target CPA或Target ROAS且受预算限制的广告系列。Wenner说，尽管“信息流干净、转化跟踪得当、预算稳定”，支出仍“突然从Shopping转向Display和YouTube”。他再次推荐Standard Shopping：“因为Standard Shopping出问题时，你能确切看到问题在哪里。”"
-              },
-              {
-                "t": "p",
-                "x": "该帖子没有给出账户名称、效果数据或广告系列数量，也没有证明8月的调整导致了这些故障，或说明出错的广告系列是否受预算限制、是否使用了目标值。Google未在该讨论串中回应。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Fallos de Performance Max\nse decuplican, según experto PPC",
-          "body": "Un responsable de PPC vincula cinco fallos mensuales de Performance Max al cambio de pujas de Google, solo por fechas.",
-          "mini_headline": "Fallos de PMax, por diez",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "Performance Max falló 5 veces en un mes tras el cambio de Google del 17 de agosto, 10x más, según un responsable de PPC"
-              },
-              {
-                "t": "p",
-                "x": "Benjamin Wenner, responsable de marketing de resultados, afirma que sus campañas de Performance Max fallan con mucha más frecuencia desde el cambio de pujas de Google del 17 de agosto de 2026. En una publicación de LinkedIn del 9 de noviembre escribió: «Antes: 1-2 campañas por trimestre. Solo el mes pasado: 5». Lo describe como «un salto de aproximadamente 10x en la tasa de fallos»."
-              },
-              {
-                "t": "p",
-                "x": "El cambio afecta a campañas con presupuesto limitado que usan Target CPA o Target ROAS. Wenner dice que el gasto «pasó de repente de Shopping a Display y YouTube» pese a contar con «feeds limpios, seguimiento de conversiones adecuado y presupuestos estables», y vuelve a recomendar Standard Shopping: «Porque cuando Standard Shopping falla, ves exactamente dónde»."
-              },
-              {
-                "t": "p",
-                "x": "La publicación no incluye nombres de cuentas, cifras de rendimiento ni número de campañas, y no demuestra que el cambio de agosto causara los fallos, ni si las campañas afectadas tenían presupuesto limitado o usaban objetivos. Google no respondió en el hilo."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Performance\nMax 실패 열배(PPC)",
-          "body": "PPC 담당자가 Performance Max 실패를 Google 변경과 엮었다.",
-          "mini_headline": "PMax 실패 열 배",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/11/google-performance-max-10x-failures-black-box-machine-spend-to-billboard-tv-glass-cash-register.jpg",
-                "cap": "PPC 책임자에 따르면 Performance Max는 Google의 8월 17일 변경 이후 한 달에 5번 고장 나 10x 늘었다"
-              },
-              {
-                "t": "p",
-                "x": "퍼포먼스 마케팅 책임자 Benjamin Wenner는 Google의 2026년 8월 17일 입찰 변경 이후 자신의 Performance Max 캠페인이 훨씬 자주 실패한다고 말한다. 그는 11월 9일 LinkedIn 게시물에서 “이전: 분기당 캠페인 1-2개. 지난달에만: 5개.”라고 썼다. 그는 이를 “실패율이 대략 10x 뛴 것”이라고 부른다."
-              },
-              {
-                "t": "p",
-                "x": "이번 변경은 Target CPA나 Target ROAS를 쓰는 예산 제한 캠페인에 적용된다. Wenner는 “깨끗한 피드, 제대로 된 전환 추적, 안정적인 예산”에도 지출이 “갑자기 Shopping에서 Display와 YouTube로 옮겨 갔다”고 말하며, 다시 Standard Shopping을 권하고 있다. “Standard Shopping은 고장 나면 어디서 문제가 생겼는지 정확히 보이기 때문”이라는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "게시물에는 계정명, 성과 수치, 캠페인 수가 없고, 8월 변경이 실패의 원인이라는 점이나 실패한 캠페인이 예산 제한 상태였는지, 목표값을 썼는지도 보여 주지 않는다. Google은 해당 스레드에 답하지 않았다."
+                "x": "La agencia no ha despedido a nadie ni ha recortado su equipo de medios, dijo Connearn, aunque algunos compradores reconvertidos aún se inclinan por sus canales anteriores. \"Donde la especialización es importante, debe seguir viva\", afirmó."
               }
             ]
           }

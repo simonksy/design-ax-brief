@@ -18166,6 +18166,156 @@
           "x": "사용자는 매일 50 Flow 크레딧을 받는다. 10초 클립 하나를 만들려면 360p에서 10 크레딧, 720p에서 30 크레딧이 든다. 구독자는 360p 초안을 1080p로 올릴 수 있고, Ultra 요금제라면 4K 화질까지 업스케일된다. Google은 결과물마다 SynthID 워터마크를 넣는다. Omni Flash 1.1을 비롯한 이전 Flow 모델은 12월 5일에 종료할 계획이다."
         }
       ]
+    },
+    "movies/fincher-pitt-digital-double": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+          "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
+        },
+        {
+          "t": "p",
+          "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에 AI를 어떻게 썼는지 밝히며 업계 회의론자들 앞에서 이 방식을 옹호했다. The Telegraph 인터뷰에서 그는 배우 전원이 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 했다. Scott Caan과 Brad Pitt가 해변을 걷는 장면은 그렇게 나왔다. 정작 그 자리에 있던 배우는 아무도 없었다."
+        },
+        {
+          "t": "p",
+          "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 설명했다. AI는 주로 배우들의 가발을 더 자연스럽게 다듬고 살짝 어긋난 시선을 바로잡는 데 쓴다고 했다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
+        },
+        {
+          "t": "p",
+          "x": "Benjamin Button에서 Brad Pitt를 젊게 되돌리느라 삼 년과 $35 million을 쏟았던 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡길 가능성도 일축했다. “그런 일은 일어나지 않을 것이다.”"
+        },
+        {
+          "t": "p",
+          "x": "영화는 지금 Imax에서 상영 중이고 Netflix에는 Dec. 23에 공개된다."
+        }
+      ]
+    },
+    "movies/anderson-ai-editing-tools-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+          "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
+        },
+        {
+          "t": "p",
+          "x": "Iain Anderson은 새로 나온 AI-assisted 편집 도구 여러 개에 똑같은 실제 작업을 맡기고 결과물을 자기 편집본과 견줘 봤다. 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰였고, 오디오는 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 양호하게 녹음돼 있었다. Claude Code나 OpenAI의 Codex를 쓰는 도구도, Qwen 같은 로컬 오픈소스 모델을 쓰는 도구도 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+          "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
+        },
+        {
+          "t": "p",
+          "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 뽑고 화자들을 잇는 흐름을 짠다. 가장 좋은 답변들로 90초짜리 컷을 만들어 달라고 하자 타임라인은 나왔지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 다음 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로 돌리자 싱크가 정확한 FCP-ready 컷다운이 나왔다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+          "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
+        },
+        {
+          "t": "p",
+          "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense에 Resolve와 Premiere 베타의 NLE MCPs까지 언급한다. 결론은 AI가 사람 편집자의 일을 대신해 주리라 기대하지 말라는 것. 다만 준비 작업이나 클립 찾기, 첫 컷 단계에서는 도움을 받을 만하다."
+        }
+      ]
+    },
+    "movies/vizrt-gaussian-splat-engine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "시각적 스토리텔링용 AI 플랫폼 Vizrt가 Viz Engine 5.6에 Gaussian Splatting을 통합한다고 발표했다. 실사 수준의 환경을 캡처해 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 넣을 수 있게 된다."
+        },
+        {
+          "t": "p",
+          "x": "가상 스튜디오 구성, 인터랙티브 증강현실(AR) 그래픽 같은 몰입형 환경의 선택지도 넓어진다. 실제 장소나 공간을 처음부터 다시 만들 필요 없이 Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션 장면에 가져오면 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt 수석 프로덕트 매니저 Niki Whittle은 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting은 지금 Viz Engine 5.6의 새 라이선스 기능으로 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 넣는데, 트래킹 카메라가 움직여도 원근감과 시차가 그대로 유지된다. 증강현실 비주얼을 쓰는 장면이라면 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상에 더 자연스럽게 녹아든다."
+        },
+        {
+          "t": "p",
+          "x": "Viz Artist 5.6에는 Template Library도 새로 들어갔다. 디자이너는 Vizrt가 만들어 둔 장면 모음에서 출발해 맞춤형 그래픽이나 복잡한 가상 장면을 꾸릴 수 있다."
+        }
+      ]
+    },
+    "movies/jaff-mnc-ai-microdrama": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+          "cap": "JAFF AI 패널"
+        },
+        {
+          "t": "p",
+          "x": "AI로 마이크로드라마를 더 빨리 만들 수는 있어도 주도권은 여전히 사람이 쥐어야 한다고 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 입을 모았다. 자리에는 MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi, MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "Wahyudi는 AI가 아직 일관성이 떨어진다며 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 했다. 이어 단계마다 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 보여 줬다."
+        },
+        {
+          "t": "p",
+          "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 설명했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
+        },
+        {
+          "t": "p",
+          "x": "Tanoesoedibjo에 따르면 May 2026에 나온 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘었고, 인도네시아 이용자 비중은 15%가 안 된다. 플랫폼에서 AI 콘텐츠 반응도 아주 좋다. V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 함께 출범했다."
+        }
+      ]
+    },
+    "movies/gods-gifts-oscar-vfx-entry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+          "cap": "‘Gods Don’t Give Gifts’ (출처: AGC)"
+        },
+        {
+          "t": "p",
+          "x": "Academy가 장편 애니메이션 부문 자격 미달로 판정하자, YouTuber Gossip Goblin(일명 Zack London)이 연출한 AI-rendered SF 애니메이션 Gods Don’t Give Gifts의 프로듀서가 입장을 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Gods Don’t Give Gifts는 이번 주 Academy가 발표한 출품 자격 장편 애니메이션 38편 명단에 들지 못했다. 제99회 시상식 규정상 Academy가 정의하는 애니메이션 영화는 “어떤 인간적 수단으로든 움직임을 만들어 줌으로써 캐릭터나 사물에 생명의 환영을 부여하는” 작품이다."
+        },
+        {
+          "t": "p",
+          "x": "Fable Studios의 Edward Saatchi와 London은 2027년 1월 22일 US 개봉을 잡아 두었다. 시상식 자격용 상영은 12월 4일부터다."
+        },
+        {
+          "t": "p",
+          "x": "“AI가 어디에 들어맞는지는 Academy가 정할 일입니다. Gods Don’t Give Gifts를 훨씬 넘어 오래 이어질 논쟁이죠. 하지만 우리는 그 결정을 존중하고, 사람들이 극장에서 이 영화를 보며 감정적으로 움직이게 될 것에 설렙니다.” Saatchi의 말이다. “숙련된 아티스트들이 만든 영화를 보러 극장에 함께 모인 관객이 감동받는 것, 그게 가장 중요합니다.”"
+        },
+        {
+          "t": "p",
+          "x": "Saatchi는 이렇게 덧붙였다. “Animation뿐 아니라 Oscar’s General Entry에도 출품했습니다. General Entry에는 VFX가 포함되니, AI 영화가 애니메이션에 맞는지, VFX에 맞는지, 아니면 별도 부문이 될지는 올해는 물론 앞으로도 Academy가 결정하게 될 겁니다. 앞으로 몇 년간 대단한 논쟁이 될 거예요.”"
+        },
+        {
+          "t": "p",
+          "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
+        }
+      ]
     }
   }
 }

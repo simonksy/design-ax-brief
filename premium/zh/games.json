@@ -13288,6 +13288,157 @@
           "x": "Epic表示，在部分场景下，Movie Render Graph执行图展平的速度现在快了约30倍。Unreal Engine 5.9仍处于预览阶段，不建议用于正式制作。"
         }
       ]
+    },
+    "games/roblox-mcp-playtest-capture": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Studio MCP Server新增了三款工具：screen_capture、save_place和submit_feedback。这些更新让智能体能从头到尾承担更多任务：它可以在动态画面中检查自己的成果，完成后保存，并在工具碍事时告诉我们。通过MCP访问你的场景的智能体会自动开始使用这些工具。"
+        },
+        {
+          "t": "p",
+          "x": "screen_capture现在可在试玩测试中录制视频，让智能体亲眼看到动态效果。配合试玩自动化，智能体可以试玩、录制、修复，再录制一次确认修复。由于成本低得多，截图仍是默认方式；只有在静止画面看不出问题，或你要求录制时，它才会录制视频。"
+        },
+        {
+          "t": "video",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+        },
+        {
+          "t": "p",
+          "x": "save_place会保存你的场景，效果等同于按下Ctrl+S。它从不发布，所以在你发布之前玩家看不到任何变化。智能体可以为每次保存添加备注，例如“为PlayerController添加二段跳”。"
+        },
+        {
+          "t": "img",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+        },
+        {
+          "t": "p",
+          "x": "submit_feedback让智能体向Studio团队发送简短报告：哪里出了问题，怎样会更好。报告绝不包含源代码、个人信息或凭据。下一步，Roblox将向MCP Server开放更多Studio APIs，包括发布功能。"
+        }
+      ]
+    },
+    "games/kataris-ai-novel-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Katarite于今天（2026年11月30日）上线了AI对话型小说游戏《Kataris》（カタリス）。游戏可通过智能手机应用（iOS / Android）和浏览器游玩，支持日语和繁体中文。"
+        },
+        {
+          "t": "p",
+          "x": "本作是一款通过与由AI回应的角色对话来推进故事的小说游戏。玩家不受固定选项束缚，可以用自己的话与登场角色交谈或采取行动。据称，对话中许下的承诺、说过的谎言以及遗漏的线索等，都会影响之后的人际关系和剧情发展。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+        },
+        {
+          "t": "p",
+          "x": "迎来结局后，遇到的角色会变成卡片出现在“相遇”页面，还可以作为伙伴带入其他剧本。面向创作者，游戏还提供了一套机制，可设定世界观、规则和登场角色等，制作随玩家话语改变走向的故事。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+        },
+        {
+          "t": "p",
+          "x": "游戏基本免费，每天可游玩一定次数的剧本。付费会员分为白银、黄金和黑色3种方案，根据方案可获得聊天券和图像生成券等。"
+        }
+      ]
+    },
+    "games/kim2091-rtx-remix-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sparkles（又名Kim2091）是官方RTX Remix Discord的管理员，也是Fallout: New Vegas和Fallout 4 RTX Remix模组的作者。她是AI模型训练专家（已训练28个专用于放大和修复的模型），还打造了RTX Remix Plus分支和名为Numos的新云系统。"
+        },
+        {
+          "t": "video",
+          "yt": "rfcLBXQsZQM"
+        },
+        {
+          "t": "p",
+          "x": "“胜任的基于LLM（LLM-based）的编程出现后，社区在游戏兼容性和Remix开发两方面的开发速度都提升了100倍。”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "“虽然我在自己的工作中也使用LLM辅助，但并非纯粹的氛围编程。我清楚自己在做什么。”但“LLMs已经到了引导它们的人实际上无需理解自己在做什么的地步”，由此出现了“大量几乎无法运行的‘粗制’模组和程序”，给模组作者带来巨大压力。一位朋友花了两年做一个模组，结果一个靠氛围编程在约两周内完成的模组夺走了社区的关注。"
+        }
+      ]
+    },
+    "games/arkadium-ai-reasoning-bench": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在GamesBeat Next 2026上，Arkadium CEO Kenny Rosenblatt表示，公司与MIT和Harvard合作确定了人类认知的七个领域，随后用旗下100多款休闲游戏组成的游戏库测评AI基础模型，并将每款游戏对应到一个认知领域。模型逐步给出的推理显示了每一步是好棋、坏棋还是“昏招”。Arkadium正在发布“首个认知排行榜”。"
+        },
+        {
+          "t": "p",
+          "x": "所有模型在物理推理、空间推理和战略决策上都表现吃力。在Take-Two的WWE游戏中，模型彼此对战：扮演Brock Lesnar的Claude在决赛中击败了ChatGPT 6 Astra操控的Roman Reigns，随后输给了一名操控John Cena的人类玩家。"
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“这些LLMs目前在实时方面并不出色，它们擅长回合制。”Rosenblatt说，“我认为在手术室或空中交通管制中信任AI之前，我们应该先了解这一点。”"
+        }
+      ]
+    },
+    "games/arm-nikki-neural-upscaling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
+        },
+        {
+          "t": "p",
+          "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+          "cap": "Arm GPU与NX神经加速器的协同工作方式"
+        },
+        {
+          "t": "p",
+          "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+          "cap": "Arm Neural Graphics Development Kit的组成部分"
+        },
+        {
+          "t": "p",
+          "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+          "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
+        },
+        {
+          "t": "p",
+          "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
+        }
+      ]
     }
   }
 }

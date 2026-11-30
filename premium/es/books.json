@@ -12256,6 +12256,137 @@
           "x": "El objetivo es empezar por los principales idiomas, como el inglés, el japonés y el chino, y ampliar el alcance de la traducción hasta 170 idiomas mediante modelos de AI. Los creadores también podrán reducir el desfase entre la publicación nacional y la extranjera, y llegar a la vez a lectores de varios países con una sola obra."
         }
       ]
+    },
+    "books/books-norway-ki-labelling": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
+          "cap": "Anne Schiøtz, directora de Bokhandlerforeningen; Hedda Kongtorp, jefa de marketing de ARK, y Caroline Heitmann, directora de marketing e información de Norli."
+        },
+        {
+          "t": "p",
+          "x": "Bokhandlerforeningen, ARK y Norli han elaborado una propuesta de guía sobre cómo etiquetar los libros cuando se ha usado IA (KI) en su producción."
+        },
+        {
+          "t": "p",
+          "x": "ARK, Norli y Bokhandlerforeningen proponen etiquetar los libros con texto, ilustraciones, cubiertas o traducciones KI-generert (generados con IA). El objetivo es un sistema de etiquetado común para el sector del libro."
+        }
+      ]
+    },
+    "books/books-rowohlt-orelien-cancel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+        },
+        {
+          "t": "p",
+          "x": "Rowohlt Verlag finalmente no publicará la novela „Es war das oder sterben“ de Thélyson Orélien, prevista originalmente para su programa de primavera. La editorial comunicó esta decisión."
+        },
+        {
+          "t": "p",
+          "x": "El contexto: tras la publicación de la edición francesa, Orélien fue acusado de haber escrito su novela \"C'était ça ou mourir\" con ayuda de KI (IA) generativa. Además, hay acusaciones de plagio contra textos anteriores del autor."
+        },
+        {
+          "t": "p",
+          "x": "La editorial canadiense original, Les Éditions du Boréal, puso fin a la colaboración. Según la editorial, un análisis encargado y otras informaciones indican que se utilizó KI en el proceso de escritura. Orélien ha admitido parte de las acusaciones, pero no está claro cuánta KI intervino realmente."
+        },
+        {
+          "t": "p",
+          "x": "Rowohlt justifica la decisión con su responsabilidad de proteger los logros artísticos. La escritura literaria sigue vinculada a la labor creativa de autoras y autores. Un uso no declarado de KI generativa socava esa atribución."
+        },
+        {
+          "t": "p",
+          "x": "Al mismo tiempo, la Rowohlt-Verlegerin (editora) Nicola Bartels condenó con dureza los ataques masivos y aparentemente racistas contra Orélien. Para el sector, Bartels considera imprescindible la transparencia. Solo así seguirá siendo viable la colaboración basada en la confianza entre autores y editorial."
+        }
+      ]
+    },
+    "books/books-mangaka-noai-declarations": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+        },
+        {
+          "t": "p",
+          "x": "«Todos los mangakas profesionales usan AI desde hace tiempo». Cuando esa frase apareció en X, el mangaka Yosshii (@dmyosshie), residente en la prefectura de Toyama, respondió: «No creo que de verdad “todos la usen”. Yo no la uso en ninguna fase y conozco a muchos autores que tampoco»."
+        },
+        {
+          "t": "p",
+          "x": "A raíz de esta publicación, en X se sucedieron las declaraciones de los propios mangakas de que no la usan. Tsukushi Ogura, responsable de obras como «La dama sospechada por el noble», publicó 2 días después: «No la uso en absoluto. ¿Existe siquiera una redacción que vea bien que un mangaka profesional la use?». Varios autores en distintas situaciones, desde quienes dibujan sus originales de forma totalmente analógica hasta quienes usan Clip Studio solo para colorear, añadieron igualmente que no la usan."
+        },
+        {
+          "t": "p",
+          "x": "Por su parte, Kyuri Yamada, autor de «AI no Idenshi», afirmó: «Soy mangaka y uso AI habitualmente», y defendió que el entrenamiento y la generación o publicación son cuestiones distintas que deben considerarse por separado."
+        },
+        {
+          "t": "p",
+          "x": "De fondo está la «Declaración conjunta sobre la creación y los derechos en la era de la AI generativa», publicada el 31 de octubre de 2025 por 19 organizaciones en total: 17 editoriales, entre ellas Kodansha y Shogakukan, y 2 entidades, la Asociación de Mangakas de Japón y la Asociación de Animación de Japón. La declaración pide a las empresas de AI, entre otras cosas, obtener el permiso de los titulares de derechos tanto en la fase de entrenamiento como en la de generación y publicación."
+        }
+      ]
+    },
+    "books/books-elsevier-librarian-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
+          "cap": "Fotografía: Michal Balog en Unsplash."
+        },
+        {
+          "t": "p",
+          "x": "Un estudio de Elsevier concluye que el 83% de los bibliotecarios académicos considera la AI el mayor motor de cambio en la investigación, pero el 81% señala el mal uso de la AI como la principal amenaza para el registro académico."
+        },
+        {
+          "t": "p",
+          "x": "Basado en las aportaciones de 1100 bibliotecarios académicos de 88 países, junto con entrevistas a investigadores y responsables académicos, el informe Librarian of the Future de Elsevier muestra una profesión que aprovecha la AI y que, a la vez, prevé un papel mayor en ayudar a las instituciones a gestionar sus riesgos."
+        },
+        {
+          "t": "p",
+          "x": "Casi todos (95%) prevén que la demanda de apoyo en AI aumente en los próximos cinco años, mientras que el 82% cree que los bibliotecarios deberían liderar iniciativas de alfabetización en AI para investigadores y el 76% opina que deberían participar en la gobernanza de la AI. Sin embargo, solo el 30% afirma que su institución ha implantado una política de AI."
+        },
+        {
+          "t": "p",
+          "x": "Ann Gabriel, vicepresidenta sénior de Global Strategic Networks en Elsevier, afirmó: «A medida que la AI transforma la forma en que se descubre, se realiza y se evalúa la investigación, los bibliotecarios aportan una combinación única de conocimientos técnicos, criterio ético y relaciones de confianza en toda su institución»."
+        },
+        {
+          "t": "p",
+          "x": "Más de tres cuartas partes (76%) esperan que la colaboración entre la biblioteca y otros departamentos aumente en los próximos cinco años, junto con una creciente demanda de conocimientos en acceso abierto, gestión de datos de investigación e integridad de la investigación."
+        }
+      ]
+    },
+    "books/books-nielsen-deeplearning-pulled": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
+          "cap": "Pantalla del libro en línea ‘Redes neuronales y aprendizaje profundo’, que Michael Nielsen, investigador del Astera Institute, ofreció gratis durante 13 años, antes de su retirada (izquierda), y el aviso que publicó tras retirarlo el día 27 (hora local). Captura de su página web"
+        },
+        {
+          "t": "p",
+          "x": "El físico cuántico Michael Nielsen, investigador del Astera Institute, retiró el día 27 (hora local) de su página web el libro en línea ‘Redes neuronales y aprendizaje profundo’, considerado por desarrolladores de todo el mundo una introducción al aprendizaje profundo. Lo hizo 13 años después de publicarlo de forma gratuita."
+        },
+        {
+          "t": "p",
+          "x": "En el aviso de retirada que dejó en su página, Nielsen explicó que las empresas líderes de inteligencia artificial (AI), aun conociendo los riesgos catastróficos, “están poniendo en peligro a toda la humanidad”, y que “no quiero contribuir ni un poco a formar a las personas que ayudarán a esto”."
+        },
+        {
+          "t": "p",
+          "x": "El libro es un manual práctico en el que se aprende escribiendo código. Desde el primer capítulo, el lector crea un programa que reconoce dígitos escritos a mano y así aprende los principios del aprendizaje profundo, con el que la AI aprende de los datos. Según Nielsen, el cofundador de OpenAI Greg Brockman y el cofundador de Anthropic Chris Olah también señalaron este libro como su punto de entrada a la AI."
+        },
+        {
+          "t": "p",
+          "x": "Nielsen, exprofesor de Física de la Universidad de Queensland (Australia), es un reconocido académico coautor de ‘Computación cuántica e información cuántica’, el manual de referencia de la computación cuántica, con más de 7만7000 citas acumuladas. Cuando escribió el libro de aprendizaje profundo en 2011~2015, preveía que la inteligencia artificial general (AGI) no llegaría hasta dentro de varias décadas. Pero concluyó que, por la competencia ‘extremadamente temeraria’ entre las empresas líderes, la AI ha avanzado mucho más rápido de lo previsto y a la humanidad le falta tiempo para prepararse."
+        },
+        {
+          "t": "p",
+          "x": "Nielsen señaló a Anthropic: “En todas las empresas líderes se repite el patrón de asumir compromisos importantes y luego revocarlos”. En 2023, Anthropic se comprometió públicamente a detener el entrenamiento de modelos si no lograba salvaguardas acordes con la capacidad de la AI, pero en febrero de este año eliminó esa cláusula al revisar su ‘Política de Escalado Responsable’. Entonces, el cofundador Jared Kaplan explicó que no tenía sentido comprometerse a parar en solitario mientras la competencia avanzaba."
+        },
+        {
+          "t": "p",
+          "x": "Nielsen lo criticó: “Los compromisos que Anthropic asuma en adelante deben verse como ‘teatro de seguridad’”. Sobre Dario Amodei, director ejecutivo (CEO) de Anthropic, que ha defendido que las empresas que priorizan la seguridad deben liderar el desarrollo, ironizó: “Es como alguien que vende cerillas y cree que debería ser el jefe de bomberos”."
+        }
+      ]
     }
   }
 }

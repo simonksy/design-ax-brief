@@ -12892,6 +12892,156 @@
           "x": "Cada usuario recibe 50 créditos de Flow al día. Crear un clip de 10 segundos cuesta 10 créditos en resolución 360p o 30 créditos en 720p. Los suscriptores pueden escalar un borrador de 360p a 1080p, o incluso a 4K con el plan Ultra. Google añade una marca de agua SynthID a todos los resultados y planea retirar los modelos anteriores de Flow, incluido Omni Flash 1.1, el 5 de diciembre."
         }
       ]
+    },
+    "movies/fincher-pitt-digital-double": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+          "cap": "Detrás de cámaras de 'The Further Mis-Adventures of Cliff Booth'. Netflix"
+        },
+        {
+          "t": "p",
+          "x": "David Fincher explica cómo usó la AI en The Further Mis-Adventures of Cliff Booth, su secuela para Netflix de Once Upon a Time … in Hollywood, y defiende la práctica ante los escépticos de la industria. Contó a The Telegraph que todos los actores se sometieron a escaneos de cuerpo completo para crear versiones digitales de sí mismos, lo que dio lugar a una secuencia en la que Scott Caan y Brad Pitt caminan por una playa, aunque ninguno de los dos estuvo realmente allí."
+        },
+        {
+          "t": "p",
+          "x": "“No los teníamos disponibles cuando rodamos esa secuencia, así que filmamos el fondo sin ellos, los pasamos por un escaneo de superficie y capturamos su forma de andar mientras caminaban por la playa”, dijo Fincher. Añadió que usa la AI sobre todo para que las pelucas de los actores parezcan más naturales y para ajustar las miradas cuando se desvían un poco. “Estoy arreglando cosas de las que quizá nunca te des cuenta”."
+        },
+        {
+          "t": "p",
+          "x": "Al recordar los tres años y los $35 million dedicados a rejuvenecer a Brad Pitt en Benjamin Button, afirmó: “No hay controles deslizantes que me permitan cambiar una interpretación. La conducta es sagrada”. ¿Dejar las decisiones de cámara en manos de “un portátil”? “Eso no va a pasar”."
+        },
+        {
+          "t": "p",
+          "x": "La película se proyecta en Imax y su estreno en Netflix está previsto para el Dec. 23."
+        }
+      ]
+    },
+    "movies/anderson-ai-editing-tools-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+          "cap": "Si tu destino es FCP, puedes exportar palabras clave además de líneas de tiempo"
+        },
+        {
+          "t": "p",
+          "x": "Iain Anderson somete el mismo trabajo real —entrevistas con varios participantes grabadas con dos GH7s, con buen audio repartido entre un Røde Wireless Pro y un DJI Mic Mini 2— a una serie de nuevas herramientas de edición AI-assisted, y compara sus resultados con sus propias ediciones. Algunas usan Claude Code o Codex de OpenAI; otras, modelos locales de código abierto como Qwen."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
+          "cap": "Ventana principal de Doza Assist (con datos ocultos por privacidad del cliente)"
+        },
+        {
+          "t": "p",
+          "x": "Doza Assist analiza en local, extrae declaraciones y construye arcos conectados entre los distintos hablantes; al pedirle un corte de 90 segundos con las mejores respuestas, armó una línea de tiempo pero “no eligió realmente los mejores clips”. Cutler sincroniza los clips en bruto en multicámaras, transcribe en local y usa tu plan de Claude u OpenAI para editar; con ChatGPT Plus generó versiones reducidas FCP-ready con sincronización precisa."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
+          "cap": "Un prompt para Cutler: en realidad funcionó bastante bien"
+        },
+        {
+          "t": "p",
+          "x": "También menciona SIFTfcp, PowerCut, Doza Cuts, Multirough y StorySense, además de los NLE MCPs en Resolve y en la beta de Premiere. Veredicto: no hay que esperar que la AI haga el trabajo de un editor humano, pero su ayuda con la preparación, la búsqueda de clips y un primer corte resulta valiosa."
+        }
+      ]
+    },
+    "movies/vizrt-gaussian-splat-engine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Vizrt, una plataforma de AI para la narración visual, ha anunciado la integración de Viz Engine 5.6 con Gaussian Splatting. Esto permite capturar entornos fotorrealistas directamente en el motor de renderizado y composición de gráficos 3D en tiempo real."
+        },
+        {
+          "t": "p",
+          "x": "Esto abre más opciones para entornos inmersivos, como montajes de estudios virtuales y gráficos interactivos de realidad aumentada (AR). En lugar de reconstruir desde cero ubicaciones o espacios del mundo real, las escenas 3D pueden reconstruirse con Gaussian Splatting e incorporarse a una escena para su uso en producción virtual."
+        },
+        {
+          "t": "img",
+          "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“Desde el deporte en directo hasta los informativos y los programas de entretenimiento, el talento puede insertarse sin fisuras en cualquier entorno. Al permitir capturar en lugar de modelar, usar Gaussian Splatting con la plataforma de Vizrt significa que las cadenas y las producciones pueden llevar sus ideas a un espacio virtual más rápido, sin perder precisión visual”, afirma Niki Whittle, Principal Product Manager de Vizrt."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting ya está disponible en Viz Engine 5.6 como nueva función con licencia."
+        },
+        {
+          "t": "p",
+          "x": "Gaussian Splatting inserta extensiones de decorado y fondos como imágenes fijas; la perspectiva y el paralaje se mantienen con una cámara con seguimiento en movimiento. En escenas con elementos visuales de realidad aumentada, el lugar o espacio capturado permite que los elementos AR se integren de forma más natural con las imágenes reales."
+        },
+        {
+          "t": "p",
+          "x": "Viz Artist 5.6 también incorpora Template Library, que da a los diseñadores acceso a una colección de escenas creadas por Vizrt para usar como punto de partida de gráficos personalizados o escenas virtuales complejas."
+        }
+      ]
+    },
+    "movies/jaff-mnc-ai-microdrama": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+          "cap": "Panel de AI en JAFF"
+        },
+        {
+          "t": "p",
+          "x": "La AI puede acelerar la producción de microdramas, pero las personas deben seguir al mando, afirmaron en JAFF Market, en Yogyakarta, directivos del grupo de medios indonesio MNC y de CapCut, la app de edición de video de ByteDance. Thaleb Wahyudi, jefe de producción con AI en MNC Digital Entertainment, estuvo acompañado por Clarissa Tanoesoedibjo, CEO de V+Short, la app de microdramas de MNC, y por Jessica Wowor, responsable de operaciones de contenido en CapCut Indonesia."
+        },
+        {
+          "t": "p",
+          "x": "La AI todavía carece de consistencia, dijo Wahyudi, y por eso “toda la producción que hacemos está 100% bajo supervisión controlada por humanos”. Mostró al público su flujo de trabajo para contenido con AI, con personas involucradas en cada etapa."
+        },
+        {
+          "t": "p",
+          "x": "“Nuestra plataforma tiene más de 85 herramientas de AI diseñadas para ayudar a nuestros creadores”, dijo Wowor. “El control creativo debe quedar, en última instancia, en manos humanas”."
+        },
+        {
+          "t": "p",
+          "x": "V+Short, lanzada en mayo de 2026, superó los 10 millones de descargas en seis meses, según Tanoesoedibjo; los usuarios indonesios representan menos del 15% de su base. El contenido con AI funciona muy bien en la plataforma, y V+Short y CapCut han lanzado V+Short x CapCut: AI Story Lab, un programa de desarrollo de historias de microdramas."
+        }
+      ]
+    },
+    "movies/gods-gifts-oscar-vfx-entry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
+          "cap": "‘Gods Don’t Give Gifts’ (Fuente: AGC)"
+        },
+        {
+          "t": "p",
+          "x": "El productor de Gods Don’t Give Gifts, animación de ciencia ficción AI-rendered dirigida por el YouTuber Gossip Goblin, alias Zack London, respondió después de que la Academy declarara la película no elegible para su categoría de largometraje de animación."
+        },
+        {
+          "t": "p",
+          "x": "Gods Don’t Give Gifts no figuró esta semana en la lista de la Academy de 38 largometrajes de animación elegibles. La definición de película animada de la Academy según las reglas de la 99.ª edición de los premios establece que “a los personajes u objetos se les da la ilusión de vida al crearles movimiento, por cualquier medio humano”."
+        },
+        {
+          "t": "p",
+          "x": "Edward Saatchi, de Fable Studios, y London han previsto un estreno en US el 22 de enero de 2027, con un pase de calificación para premios a partir del 4 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "“Corresponde a la Academy decidir dónde encaja la AI —es un debate que irá mucho más allá de Gods Don’t Give Gifts—, pero respetamos sus decisiones y nos ilusiona que la gente pueda ver la película y emocionarse en el cine”, dijo Saatchi. “Un público reunido en el cine, conmovido por una película hecha por artistas cualificados: eso es lo más importante”."
+        },
+        {
+          "t": "p",
+          "x": "Saatchi añadió: “Hemos presentado la película a la Oscar’s General Entry y también a Animation. General Entry incluye VFX, así que corresponderá a la Academy, este año y en adelante, decidir si las películas de AI encajan en animación, en VFX o en una categoría propia; será un gran debate en los próximos años”."
+        },
+        {
+          "t": "p",
+          "x": "AGC International proyectó el largometraje el mes pasado para compradores del AFM y seguidores del trabajo del director. London dijo: “La AI fue una herramienta que nos ayudó a contar nuestra historia a gran escala, sin dejar de mantener nuestra visión artística esencial y sin tener que hacer concesiones ni rendir cuentas a terceros”."
+        }
+      ]
     }
   }
 }

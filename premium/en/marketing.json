@@ -6887,6 +6887,117 @@
           "x": "The case covers gas bought since November 23, 2022 outside California, and the suit says each extra cent costs drivers over $1.2bn a year. The overcharge figures are extrapolated from a German study rather than measured at US stations. None of the allegations has been tested in court, the defendants' responses are not yet due, and Kalibrate has said publicly that it does not share data between customers."
         }
       ]
+    },
+    "marketing/marketing-canada-ai-pricing-bureau": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/canada-competition-bureau-algorithmic-pricing-shared-data-scissors-gas-stations.jpg",
+          "cap": "AI pricing alone breaks no law, Canada's Competition Bureau says; shared rival data is the red line"
+        },
+        {
+          "t": "p",
+          "x": "On November 23, 2026, Competition Bureau officials told the House of Commons Standing Committee on Access to Information, Privacy and Ethics (ETHI) that algorithmic pricing is \"not, in itself, contrary to the Competition Act.\" The remarks announced no new investigation, guidance or legislation."
+        },
+        {
+          "t": "p",
+          "x": "Mike Hollingworth, Acting Deputy Commissioner, said the Bureau will act where technology is used to facilitate price-fixing or other anti-competitive coordination, entrench market power, exclude rivals, or support deceptive marketing practices. He said the Bureau is not a price regulator."
+        },
+        {
+          "t": "p",
+          "x": "The Bureau's two related cases involved shared pricing tools: a rental-housing software probe (RealPage and Yardi) closed in November 2025 without finding a breach, and a September 2026 consent agreement with gas-pricing firm Kalibrate. Privacy Commissioner Philippe Dufresne, at the same meeting, announced an exploratory consultation on personalized algorithmic pricing."
+        }
+      ]
+    },
+    "marketing/musinsa-ai-agent-botcheck": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.924c9a2bf4b44c6c8558b3d73cdc77d7_P1.png"
+        },
+        {
+          "t": "p",
+          "x": "Platform companies are moving to stop artificial intelligence (AI) agents, which handle bookings and payments for users, from grabbing limited consumer opportunities first. Musinsa recently added a security check that detects bots (Bot) to the access process for its product-trial website, so that AI agents and similar tools cannot apply, and switched applications to its mobile app only."
+        },
+        {
+          "t": "p",
+          "x": "Earlier this year, a case emerged of using the AI agent OpenClaw to automate securing cancelled KTX tickets, and Pickle recently offered a feature that books cancelled tickets for sold-out seats on users' behalf. Korail detects remote-browser access by AI agents as macros or unauthorized tools and blocks it; repeated blocks can lead to a membership account being permanently suspended."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.cb4a40e15e634e4ca674b64ffca5e530_P1.png"
+        },
+        {
+          "t": "p",
+          "x": "Many domestic platforms are still open. Pickle booked a pop-up store on Naver in just four clicks, with no separate identity verification or captcha. LINE Yahoo allows access by external AI agents under set criteria, and Coupang will allow access from the 4th of next month only with prior written approval, among other conditions."
+        },
+        {
+          "t": "p",
+          "x": "Lee Sung-yeop, a professor at Korea University's Graduate School of Management of Technology, said, \"A review is needed of the scope of AI agent use and whether to block them.\""
+        }
+      ]
+    },
+    "marketing/google-blackfriday-ai-shopping-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_hero.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "People shop across Google more than 1 billion times a day. Google shared insights from this Black Friday across Google Search and the Gemini app that reveal a shopper using technology to research, compare, and brainstorm purchases — much like a personal holiday shopper."
+        },
+        {
+          "t": "p",
+          "x": "While Search interest for \"deals\" hit a 5-year high on November 27, consumers let AI handle the heavy lifting of product research, using it to compare options, understand reviews, and weigh tradeoffs. Alongside keywords, people asked questions the way they actually talk, like \"gift under $75 for a dad who loves pour-over coffee, plays pickleball, and already owns every gadget.\""
+        },
+        {
+          "t": "p",
+          "x": "Interest in \"same day pickup\" grew by 110% year over year, and searches for \"is the mall open\" increased over 1.5x (+64%). Apparel and consumer electronics topped the categories, with PlayStation 5 and Nintendo Switch 2 among the top products. Google's takeaway for retailers: the more accurate brands' product info is, the easier it is for AI to connect stores with shoppers who are ready to buy."
+        }
+      ]
+    },
+    "marketing/space-time-ignition-buyers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-generation-digiday.webp"
+        },
+        {
+          "t": "p",
+          "x": "U.K. independent agency Space & Time, which employs around 130 people and handles £50 million ($65 million) a year in media billings, has a media-buying team of 50 across five U.K. offices. Most of those buyers were channel specialists in search, paid social or programmatic."
+        },
+        {
+          "t": "p",
+          "x": "Like many agencies, it developed an AI insights platform, 'Ignition', to identify gaps or opportunities for media clients — but staff can only act on that if they're trained to. In August 2025, managing director Heather Connearn and media business director Bethan Gibson decided the team should work cross-channel. Retraining began this January across two client teams and was scaled out from April; remaining specialists are being retrained now, with completion expected by spring."
+        },
+        {
+          "t": "p",
+          "x": "The agency hasn't laid off any staff or cut its media team, Connearn said, though some retrained buyers still lean toward their old channels. \"Where specialism is important, it should continue to live,\" she said."
+        }
+      ]
+    },
+    "marketing/stripe-agent-blackfriday-record": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Black Friday was the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes, citing Stripe and Link data. Spending nearly doubled from the previous Friday, up 95 percent. Purchases rose 71 percent, and the number of users grew 49 percent. One-third of shoppers used an AI agent for the first time. Retail accounted for the largest share of spending, at twice the October average, with purchases ranging from $1 to more than $10,000."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/11/agentic_share_black_frieday_stripe.jpg",
+          "cap": "Agentic commerce by spending category (left) and breakdown of retail spending (right), from Stripe data."
+        },
+        {
+          "t": "p",
+          "x": "Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low. Large platforms are also wrestling with how to handle AI agents. Amazon blocked Meta's shopping agent Muse and sued Perplexity because its Comet agent made unauthorized purchases on the platform. Meta and Amazon are now negotiating Muse's return. Google is betting on open standards and has unveiled the Universal Commerce Protocol for AI agents in e-commerce."
+        }
+      ]
     }
   }
 }

@@ -13700,6 +13700,142 @@
           "x": "The Protector可以$120预订，承诺在12月18日前送达U.S.（美国）居民。每笔订单限购五台。"
         }
       ]
+    },
+    "gadgets/tensor-g6-gemini-nano-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Google"
+        },
+        {
+          "t": "p",
+          "x": "科技分析师Max Weinbach用Google AI Edge Gallery应用而非合成测试做了一次实际基准测试，结果显示Google Pixel 11 Pro XL与Xiaomi 18 Pro Max之间存在明显的端侧AI性能差距。Pixel在TPU上同时提供\"Gemini Nano 4 Fast\"（Gemma 4 E2B）和\"Gemini Nano 4 Full\"（Gemma 4 E4B），而Xiaomi只能在Snapdragon 8 Elite Extreme Gen 6的NPU上运行\"Fast\"版本。"
+        },
+        {
+          "t": "p",
+          "x": "两台设备在AICore应用中设置完全相同，输出上限为8,000个token，并使用同一提示词。Tensor G6（TPU）每秒生成69.8个token（共1,047个），输入速度为每秒63.7个token，首个token耗时47 ms，总耗时15,086 ms。Snapdragon 8 Elite Extreme Gen 6（NPU）为每秒50.7个token（共921个），输入35.6，179 ms，19,226 ms。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Nadeem Sarwar / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "在进一步测试中，Apple A20 Pro以~145 tok/s居首，其后依次是Tensor G6（~80 tok/s）、Snapdragon 8 Elite Extreme Gen 6（~48 tok/s）和MediaTek Dimensity 9600 Pro（~23 tok/s）。"
+        }
+      ]
+    },
+    "gadgets/motorola-qira-21-phones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+          "cap": "motorola signature 27、motorola razr fold"
+        },
+        {
+          "t": "p",
+          "x": "Motorola曾在九月宣布，将随Android 17把Qira带到更多智能手机上。如今，它在巴西新闻中心发文，公布了支持这款跨设备AI助手的21款手机名单，其中包括数款2024年发布的机型。"
+        },
+        {
+          "t": "p",
+          "x": "名单包括Motorola Signature和Signature 27；Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro和50 Ultra；以及Razr 70、70 Ultra、60、60 Ultra、50、50 Ultra和Razr Fold。Moto G系列不在其列，不过其他市场的机型名单可能略有不同。"
+        },
+        {
+          "t": "p",
+          "x": "Qira由Motorola和Lenovo在CES 2026上推出，可让用户在Motorola与Lenovo设备之间接续未完成的工作，还能录制、转写、总结和翻译对话，生成图片和壁纸，并汇总错过的通知。用户升级到Android 17后会收到介绍Qira的通知，推送将逐步进行。"
+        }
+      ]
+    },
+    "gadgets/meta-glasses-dutch-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "据Reuters报道，荷兰消费者和数字权利团体已请求法院叫停Meta的AI-powered Ray-Ban眼镜在荷兰的销售，理由是这款眼镜能让人在他人不知情的情况下录像，并违反欧洲隐私法。"
+        },
+        {
+          "t": "p",
+          "x": "Consumentenbond和Offlimits要求Meta防止偷拍、停止用拍摄的影像训练AI模型，并在回应其关切之前暂停销售；他们还要求对每名被告按每天€100,000处罚，上限为€100 million。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+          "cap": "Andy Boxall / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Offlimits的律师列举了更衣室、医院、游泳池、酒店客房和游乐场。Meta表示录像指示灯会提醒周围的人，并否认违反欧洲法律处理欧洲影像或将其用于训练AI模型；EssilorLuxottica称禁售措施过当。"
+        },
+        {
+          "t": "p",
+          "x": "德国消费者联合会也已宣布对Meta和Ray-Ban采取法律行动。荷兰法院预计在十二月中旬（mid-December）作出裁决，在此之前这款眼镜仍在销售。"
+        }
+      ]
+    },
+    "gadgets/openai-apple-countersuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+          "cap": "OpenAI vs Apple"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI周五对Apple提起反诉，指控这家库比蒂诺公司窃取商业机密。据OpenAI称，前Apple员工\"Employee X\"受聘于OpenAI，六个月后离职重返Apple，据称曾将机密文件发送至个人账户，其中包括至少一款未发布OpenAI产品的设备设计和制造结果。OpenAI称，他应Apple要求向Apple高层介绍了OpenAI的硬件计划。"
+        },
+        {
+          "t": "p",
+          "x": "据称Apple向供应商施压，要求限制为OpenAI提供的服务，以\"impede OpenAI's independent access to critical manufacturing services and talent\"。一家制造商拒绝继续承接OpenAI的业务；另一家在Apple反对后，把OpenAI的业务挪到了阳极氧化工序的夜班。"
+        },
+        {
+          "t": "p",
+          "x": "Apple于七月率先起诉OpenAI，指控员工Chang Liu和Tang Tan窃取商业机密以开发新的AI硬件。OpenAI请求法院就其商业机密被盗用、供应商合同遭非法干涉以及雇佣限制被非法执行给予救济。"
+        }
+      ]
+    },
+    "gadgets/lenovo-lecoo-ai-display": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
+          "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
+        },
+        {
+          "t": "p",
+          "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
+        },
+        {
+          "t": "p",
+          "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
+          "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+        },
+        {
+          "t": "p",
+          "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
+        }
+      ]
     }
   }
 }
