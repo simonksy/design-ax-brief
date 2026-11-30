@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "AI가 먼저 고르는 소재 후보",
+    "date": "2026.12.01",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조(Phys.org 2건은 봇 차단으로 11-26·11-28 enrichment 원문 요약으로 확인): 천여 개·300개+, 케이지 30개·10,000배+, 학습 시간 약 95%, 논문 100편+·Al 도펀트·Ni90 확인. Tianjin 건은 EurekAlert 게재일 11.29로 고침(카드는 12-01). 사진은 메탈렌 한 장만 남기고 나머지는 stat.",
+    "sources": [
+      "Phys.org — Stabilizing atomically thin metals with sandwich structures: Machine learning expands the search (2026.11.26)",
+      "Phys.org — AI helps chemists design the next generation of artificial enzymes (2026.11.28)",
+      "Tech Xplore — Frozen language model helps predict materials properties with roughly 95% less training time (2026.11.28)",
+      "EurekAlert! — AI-guided design yields a fast halide solid electrolyte for long-life all-solid-state batteries (2026.11.29)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 11.26~11.29",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "박막금속",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.28",
+          "t": "케이지 촉매",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.28",
+          "t": "물성 예측",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.29",
+          "t": "고체전해질",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "소재 연구에서 AI가 실험보다 먼저 후보를 추려 낸다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "실험보다 먼저,\nAI가 후보를 고른다",
+      "body": "한 건씩 보면 서로 다른 소재 논문이다. 박막금속·촉매·물성 예측·전해질까지 나흘 새 AI가 후보부터 골랐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "천여 개 중\n300개가 남았다",
+      "body": "Jyväskylä 연구진은 ML로 메탈렌 샌드위치 천여 개를 살펴 안정 구조 300개 이상을 찾고 데이터셋을 공개했다.",
+      "foot": "2026.11.26",
+      "_src": "https://phys.org/news/2026-11-stabilizing-atomically-thin-metals-sandwich.html",
+      "_id": "jyvaskyla-metallene-ml-screen",
+      "media": "pipeline/media/jyvaskyla-metallene-ml-screen.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "촉매 30개,\nML로 순위 매기다",
+      "body": "버밍엄·에든버러·옥스퍼드 팀이 용액에서 바로 조립한 팔라듐 케이지 30개의 반응 속도를 ML로 읽었다.",
+      "foot": "2026.11.28",
+      "_src": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+      "_id": "birmingham-cage-catalysts",
+      "stat_top": "케이지 촉매 30개",
+      "stat_arrow": "가장 강한 것과 가장 약한 것의 활성 차이",
+      "stat_bottom": "10,000배+",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "물성 예측,\n일반 PC로",
+      "body": "ZEBRA-Prop은 동결한 MatBERT 임베딩을 작은 신경망으로 묶어 밴드갭·형성 에너지 같은 물성을 예측한다.",
+      "foot": "2026.11.28",
+      "_src": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
+      "_id": "zebra-prop-matbert",
+      "stat_top": "LLM-Prop 대비",
+      "stat_arrow": "ZEBRA-Prop 학습 시간",
+      "stat_bottom": "약 95% 단축",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "문헌에서 뽑아\n전해질을 찾다",
+      "body": "LLM이 논문에서 뽑은 기록으로 ML이 Al 도핑을 골랐다. LTAOC는 Ni90 전고체전지에서 긴 수명을 냈다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.eurekalert.org/news-releases/1153743",
+      "_id": "tianjin-halide-electrolyte-ai",
+      "stat_top": "논문 100편+",
+      "stat_arrow": "LLM 추출 → ML이 고른 도펀트",
+      "stat_bottom": "Al 도핑 LTAOC",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

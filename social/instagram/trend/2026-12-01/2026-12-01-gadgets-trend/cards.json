@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "issue": "폰 AI, 문을 누가 여나",
+    "date": "2026.12.01",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(ColorOS 11.29→11.27, S27 11.28→11.27, ChatGPT 11.29→11.28, Qira 12.01→11.30), 시간순으로 ColorOS·S27 순서 바꿈. Rs 289~959·크레딧 2만~10만·X 게시물 출처, AI 버전 20271·30+·Galaxy AI Premium, 1.2026.328·useDotAsAssistant, 21종·2024년 기기·Moto G 제외 확인.",
+    "sources": [
+      "Android Authority — Here's how much OnePlus could charge you for using ColorOS 17's AI features (2026.11.27)",
+      "Android Authority — Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27 (2026.11.27)",
+      "Digital Trends — ChatGPT on Android looks ready to move from chatting to doing things for you (2026.11.28)",
+      "Android Authority — Motorola confirms 21 phones that support Qira with Android 17 (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 가젯 · 11.27~11.30",
+      "thread": [
+        {
+          "d": "11.27",
+          "t": "AI 요금제",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.27",
+          "t": "S27 잠금",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.28",
+          "t": "기본 비서",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.30",
+          "t": "21종 지원",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "폰 AI는 제조사가 기종과 요금으로 문을 나누는 사이, ChatGPT가 기본 비서 자리를 넘본다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "폰 AI,\n문을 누가 여나",
+      "body": "한 건씩 보면 유출 코드와 요금표다. 꿰어 보면 제조사는 기종·요금으로 AI를 나누고, ChatGPT는 비서 자리를 넘본다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "headline": "AI 기능에\n월 요금표",
+      "body": "X 게시물에 따르면 Oppo가 인도에서 ColorOS 17 AI 요금제 셋을 냈다. 월 Rs 289~959에 크레딧 2만~10만이다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "_id": "coloros17-ai-subscription-oneplus",
+      "media": "pipeline/media/coloros17-ai-subscription-oneplus.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "headline": "새 AI는\nS27부터",
+      "body": "One UI 9.5 코드는 AI 기능 30여 개를 S27용 버전 20271에만 연다. 일부는 유료 Galaxy AI Premium 몫이다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "_id": "s27-oneui95-ai-teardown",
+      "media": "pipeline/media/s27-oneui95-ai-teardown.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.28",
+      "headline": "ChatGPT도\n비서 자리를",
+      "body": "Android ChatGPT 코드에 통화·문자·화면 읽기 권한이 숨었다. useDotAsAssistant는 기본 비서를 가리킨다.",
+      "foot": "2026.11.28",
+      "_src": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "_id": "chatgpt-android-agent-teardown",
+      "media": "pipeline/media/chatgpt-android-agent-teardown.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.30",
+      "headline": "Motorola는\n2024년 폰까지",
+      "body": "Motorola는 Android 17과 함께 AI 비서 Qira를 받을 폰 21종을 밝혔다. 2024년 기종도 드나 Moto G는 빠졌다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
+      "_id": "motorola-qira-21-phones",
+      "media": "pipeline/media/motorola-qira-21-phones.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

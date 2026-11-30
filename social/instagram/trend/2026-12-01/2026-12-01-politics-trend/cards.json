@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "issue": "AI 합성물, 선거판의 도구로",
+    "date": "2026.12.01",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "원문 5건 대조(12-01): 게재일을 원문 기준으로 고침(Guardian 11.26, ABC AM 11.26 07:10 AEDT, BBC 영상 11.26 업로드, BBC 레스터 11.27). Taipei Times는 NYT 인용 Vanderbilt 연구, 2028 총선·빅토리아주 노동당 AI 광고는 ABC 원문, 패널 '부적절'·지침 거부·'미해결'은 BBC 확인. 레스터 사진은 논란의 밈 원본이라 stat으로, 호주 사진은 무관한 ChatGPT 일러스트라 stat으로, BBC 영상은 인물 식별이 불확실해 quote로 바꿈. 가해·피해 정당을 한쪽으로 몰지 않게 PP·빅토리아 노동당·Reform UK·보수당 모두 출처 귀속으로만 적음.",
+    "sources": [
+      "Taipei Times — China-aligned AI personas target local elections: report (2026.11.26)",
+      "The Guardian — Spain's People's party criticised over AI video of Pedro Sánchez in Morocco shirt (2026.11.26)",
+      "ABC AM — Parliamentary inquiry pushes for ban on election AI deepfakes (2026.11.26)",
+      "BBC News — MP says her likeness used in deepfake AI porn (2026.11.26)",
+      "BBC News — AI meme complaint upheld against police boss (2026.11.27)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 정치 · 11.26~11.27",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "대만 선거",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.26",
+          "t": "산체스 영상",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.26",
+          "t": "호주 의회",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.26",
+          "t": "의원 피해",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.27",
+          "t": "AI 밈 징계",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "AI 합성물이 선거판 곳곳에 쓰이고, 규칙은 사건 뒤에 따라온다",
+      "eyebrow": "흐름 · 정치",
+      "headline": "AI 합성물,\n선거판의 도구로",
+      "body": "한 건씩 보면 한 나라의 소동이다. 이틀 새 네 나라에서 외부 개입·정당 영상·피해·징계로 같은 질문이 나왔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "선거 앞, 숨어든\nAI 페르소나",
+      "body": "NYT가 전한 Vanderbilt대 연구: 친중 AI 계정이 몇 달간 비정치 글로 신뢰를 쌓은 뒤 선거 직전 정치 글을 섞었다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.taipeitimes.com/News/front/archives/2026/11/26/2003868404",
+      "_id": "taiwan-ai-persona-vanderbilt",
+      "media": "pipeline/media/taiwan-ai-persona-vanderbilt.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "합성 영상,\n정당이 직접",
+      "body": "스페인 국민당(PP)이 산체스 총리 영상을 AI로 바꿔 모로코 유니폼을 입혔다. AI 표기가 없어 EU 의무 위반 지적이 나왔다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt",
+      "_id": "spain-pp-sanchez-ai-video",
+      "video": "pipeline/media/spain-pp-sanchez-ai-video.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.26",
+      "headline": "광고 속 딥페이크,\n금지 검토",
+      "body": "호주 초당적 의회 위원회가 정치 광고 딥페이크 금지를 위한 선거법 검토를 권고했다. 빅토리아주 노동당 AI 광고가 예로 꼽혔다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
+      "_id": "politics-au-deepfake-inquiry",
+      "stat_top": "정치 광고 딥페이크",
+      "stat_arrow": "무소속 Kate Chaney 의원이 바라는 시점",
+      "stat_bottom": "2028 총선 전 금지",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.11.26",
+      "headline": "표적이 된\n정치인 자신",
+      "body": "영국 보수당 Mims Davies 의원은 자신의 얼굴이 AI 딥페이크 음란물에 쓰였다고 BBC에 밝혔다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.bbc.co.uk/news/videos/c6x289n79vx1o",
+      "_id": "politics-mims-davies-deepfake",
+      "quote": "여성들이\n공직의 길을\n꺼리게 될 것",
+      "quote_by": "Mims Davies 의원 · BBC 요약"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "headline": "판정은 나왔지만\n해결은 없다",
+      "body": "레스터셔 패널은 Reform UK 소속 Matthews PCC의 AI 밈 프로필 사용이 부적절했다고 봤다. 그는 판정을 거부했다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.bbc.co.uk/news/articles/ckjwj6gd7903o",
+      "_id": "leics-pcc-ai-meme",
+      "stat_top": "패널 판정: 부적절",
+      "stat_arrow": "Matthews, 권고 지침 이행 거부",
+      "stat_bottom": "민원 '미해결'",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

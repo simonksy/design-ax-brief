@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "issue": "게임 엔진, 에이전트에 문 열다",
+    "date": "2026.12.01",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Wccftech 11.29→11.22, Unity 블로그 11.29→11.23, AWS 11.30→11.27 PT, Unity YouTube 12.01→11.30 PT). AllToolsets 기본 활성·MCP, 프리팹 단위 내려받기, re:Invent 2026·사람이 결정, 12월 2일 비공개 베타 확인. 사진은 UE 한 장만, Unity는 stat, AWS는 원문 결론 인용 quote.",
+    "sources": [
+      "Wccftech — Unreal Engine 5.9 Preview 2 Brings Browser-Based Gaming To Blueprint-Only Projects, Enables AI Workflows By Default And Improves Rendering (2026.11.22)",
+      "Unity Blog — Unity Asset Store and CLI: Let Your AI Agent Find and Add Assets (2026.11.23)",
+      "AWS for Games Blog — Agentic Arcade: Building playable 3D games with an agentic pipeline on AWS (2026.11.27)",
+      "Unity (YouTube) — Unity Spark Closed Beta starts Dec 2nd (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 게임 · 11.22~11.30",
+      "thread": [
+        {
+          "d": "11.22",
+          "t": "UE 5.9",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.23",
+          "t": "에셋",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.27",
+          "t": "AWS",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.30",
+          "t": "Spark",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "게임 엔진이 AI 에이전트를 제작 도구 안으로 들인다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "게임 엔진,\n에이전트에 문 열다",
+      "body": "한 건씩은 기능 업데이트다. 꿰어 보면 Unreal·Unity·AWS가 여드레 사이 잇따라 AI 에이전트에게 제작 도구를 열었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.22",
+      "headline": "Unreal, 에이전트\n도구를 기본으로",
+      "body": "UE 5.9 Preview 2가 AllToolsets를 기본으로 켰다. AI 에이전트가 Blueprint 편집·에셋 관리·디버깅을 바로 맡는다.",
+      "foot": "2026.11.22",
+      "_src": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+      "_id": "ue59-preview2-alltoolsets",
+      "media": "pipeline/media/ue59-preview2-alltoolsets.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.23",
+      "headline": "Unity, 에셋 고르기도\n에이전트에게",
+      "body": "Unity CLI로 에이전트가 Asset Store에서 에셋을 찾아 프로젝트에 넣는다. 팩 통째가 아니라 프리팹 하나만 받는다.",
+      "foot": "2026.11.23",
+      "_src": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "_id": "unity-cli-assetstore-agents",
+      "stat_top": "에셋 팩 통째로",
+      "stat_arrow": "에이전트가 받는 단위",
+      "stat_bottom": "프리팹 하나",
+      "stat_strike": true
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.27",
+      "headline": "AWS, 에이전트 팀이\n3D 게임을",
+      "body": "re:Invent 2026 Agentic Arcade. 에이전트가 2D 이미지를 3D 모델·애니메이션 캐릭터로 만들고 결정은 관람객이 한다.",
+      "foot": "2026.11.27",
+      "_src": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
+      "_id": "aws-agentic-arcade-3d",
+      "quote": "에이전트는 에셋을 만들고\n검수하고 움직이게 한다.\n무엇을 낼지는 사람이 정한다",
+      "quote_by": "AWS for Games 블로그"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.30",
+      "headline": "Unity Spark,\n브라우저에서 게임을",
+      "body": "Unity의 AI 게임 제작 도구 Spark. 실력과 상관없이 브라우저에서 게임을 만들고 공유한다. 비공개 베타는 12월 2일.",
+      "foot": "2026.11.30",
+      "_src": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+      "_id": "unity-spark-closed-beta",
+      "video": "pipeline/media/unity-spark-closed-beta.mp4"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

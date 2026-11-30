@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI 썼나, 누가 가리나",
+    "date": "2026.12.01",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 4건 대조, 날짜를 원문 게재일로 고침(Cayman 11.29→11.26, Samtiden 12.01→11.27, Bookseller 11.28→11.27, shiritomo 12.01→11.30 JST). 11-27 회차('AI 없음', 증명할 차례)의 후속이라 겹치는 id 없음. Cayman 기사는 처음 실은 사진이 회수된 책이 아니었다고 정정했으므로 사진을 쓰지 않고 stat으로, Samtiden은 유료라 첫 문단(지침안) 범위만, Bookseller도 유료라 리드(Pangram witch hunts·대화 요구) 범위만 썼다. 만화가 인용·19개 단체 공동성명(2025.10.31) 확인.",
+    "sources": [
+      "Cayman News Service — Local books pulled from schools over AI pics (2026.11.26)",
+      "Samtiden — Bokhandlerne vil ha merking av KI-bruk i bøker (2026.11.27)",
+      "The Bookseller — Sarah Wynn-Williams warns 'AI witch hunts' are unsustainable in publishing (2026.11.27)",
+      "shiritomo — 『みんな使ってる』ってことはないと思います――漫画家たちが相次いで生成AI不使用を宣言 (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 출판 · 11.26~11.30",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "학교 회수",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.27",
+          "t": "서점 표시",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.27",
+          "t": "탐지 경고",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.30",
+          "t": "작가 선언",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "AI를 썼는지 가리는 일을 정부·서점·탐지기·작가 본인이 제각각 떠맡고 있다",
+      "eyebrow": "흐름 · 출판",
+      "headline": "AI 썼나,\n누가 가리나",
+      "body": "한 건씩 보면 각자의 소동이다. 닷새 사이 교육부·서점·탐지기·작가 본인이 따로따로 AI 사용을 가리고 있었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.26",
+      "headline": "민원이 가렸다,\n학교서 회수",
+      "body": "AI 그림이 국가 영웅을 왜곡했다는 공식 민원에 Cayman 교육부가 기증된 향토책을 학교에서 거뒀다.",
+      "foot": "2026.11.26",
+      "_src": "https://caymannewsservice.com/2026/11/local-books-pulled-from-schools-over-ai-pics/",
+      "_id": "cayman-heritage-books-ai",
+      "stat_top": "향토책 속 AI 그림",
+      "stat_arrow": "영웅을 왜곡했다는 공식 민원",
+      "stat_bottom": "학교서 회수",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "headline": "서점이 정하는\nAI 표시법",
+      "body": "노르웨이 서점협회와 ARK·Norli가 책을 만들 때 KI(AI)를 썼다면 어떻게 표시할지 지침안을 냈다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315",
+      "_id": "books-norway-ki-labelling",
+      "stat_top": "책 제작에 KI 사용",
+      "stat_arrow": "서점협회·ARK·Norli 지침안",
+      "stat_bottom": "표시한다",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "headline": "탐지기 마녀사냥은\n오래 못 간다",
+      "body": "'Careless People' 작가 Wynn-Williams가 Pangram 마녀사냥을 경계하며 출판사·정부·업계에 대화를 청했다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing",
+      "_id": "books-wynnwilliams-pangram",
+      "media": "pipeline/media/books-wynnwilliams-pangram.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "결국 작가가\n스스로 밝힌다",
+      "body": "'프로 만화가는 다 AI를 쓴다'는 X 글에 일본 만화가들이 잇따라 생성형 AI를 안 쓴다고 직접 밝혔다.",
+      "foot": "2026.11.30",
+      "_src": "https://hashout.jp/ai/15108/",
+      "_id": "books-mangaka-noai-declarations",
+      "quote": "'다 쓴다'는\n아닐 겁니다.\n저는 전 공정에서 안 써요",
+      "quote_by": "만화가 よっしー · X 게시물"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

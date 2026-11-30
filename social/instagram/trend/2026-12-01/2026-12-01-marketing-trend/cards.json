@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "광고 구매,\n에이전트 손으로",
+    "date": "2026.12.01",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 curl로 대조, 게재일은 JSON-LD 기준: BI 11.25·PPC Land 11.25·11.27·11.29·Digiday 11.30(UTC) — 아카이브 날짜(11.26·11.26·11.28·11.30·12.01)는 수집일이라 eyebrow·foot·thread를 원문 날짜로 고침. 확인: Reddit Max MCP 서버·에이전트 간 구매 내년 시험(Jen Wong); Amazon Ads MCP 12월 8일 2026-07-28 버전 지원·선택·구버전 종료일 없음, Claude·ChatGPT·Kiro 연결; ICO 51쪽 보고서(11.13)·'책임 이전 불가' 인용; Wenner 분기 1~2건→지난달 5건·약 10배, 하루 10~500유로, Standard Shopping 복귀(원인 연결은 시점뿐이라 본문에 단서); Space & Time 바이어 50명·5개 사무소·1월 재교육 시작·감원 없음·봄 완료 예상. 11.30 세트(Muse)·11.28 세트(쇼핑 책임)와 겹치지 않는 광고 구매 쪽 전선. 사진은 Reddit Jen Wong 1장만, 나머지 stat·quote.",
+    "sources": [
+      "Business Insider — Reddit Ad Growth Plans Hinge on Search, Shopping, and AI Agents (2026.11.25)",
+      "PPC Land — AI agents linked to Amazon Ads get an optional upgrade on December 8 (2026.11.25)",
+      "PPC Land — Advertisers stay responsible when AI agents run campaigns, UK's ICO says (2026.11.27)",
+      "PPC Land — Google's automated campaigns break 10x more often since August, PPC lead says (2026.11.29)",
+      "Digiday — Media Buying Briefing: How indie Space & Time is reshaping media teams around AI (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 11.25~11.30",
+      "thread": [
+        {
+          "d": "11.25",
+          "t": "Reddit",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.25",
+          "t": "Amazon",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.27",
+          "t": "ICO",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.29",
+          "t": "PMax",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.30",
+          "t": "에이전시",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "광고 구매는 에이전트에게 넘어가도, 책임과 판단은 사람에게 남는다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "광고 구매,\n에이전트 손으로",
+      "body": "한 건씩 보면 플랫폼 기능 소식이다. 엿새 새 문이 열렸고, 책임은 광고주에 남았고, 자동화는 삐걱였고, 사람은 다시 배웠다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.25",
+      "headline": "Reddit도\n에이전트 구매로",
+      "body": "COO Jen Wong은 내년 자동 구매 플랫폼 Reddit Max에서 MCP 서버와 에이전트 간 광고 구매를 시험한다고 했다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.businessinsider.com/reddit-ad-growth-plans-search-shopping-ai-agents-2026-11",
+      "_id": "reddit-max-agent-buying",
+      "media": "pipeline/media/reddit-max-agent-buying.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.25",
+      "headline": "Amazon 광고,\n비서가 집행한다",
+      "body": "Claude·ChatGPT가 캠페인을 만들고 보고서를 뽑는 Amazon Ads MCP. 12월 8일 새 버전을 받지만 갱신은 선택이다.",
+      "foot": "2026.11.25",
+      "_src": "https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/",
+      "_id": "amazon-ads-mcp-dec8",
+      "stat_top": "MCP 2026-07-28",
+      "stat_arrow": "12월 8일부터 지원",
+      "stat_bottom": "갱신은 선택",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.27",
+      "headline": "맡겨도 책임은\n광고주 몫",
+      "body": "UK ICO는 51쪽 보고서에서 LLM·에이전트가 새 규칙을 만들진 않는다고 봤다. 캠페인을 맡긴 회사가 그대로 답한다.",
+      "foot": "2026.11.27",
+      "_src": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+      "_id": "ico-adtech-agent-accountability",
+      "quote": "에이전트에게 맡겨도\n책임은\n넘길 수 없다",
+      "quote_by": "UK ICO · AdTech 3.0 보고서"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "자동 캠페인,\n고장이 잦아졌다",
+      "body": "8월 Google 입찰 변경 뒤 PMax 고장이 잦아졌다며 PPC 담당자가 Standard Shopping으로 돌아간다. 인과는 시점뿐.",
+      "foot": "2026.11.29",
+      "_src": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+      "_id": "pmax-failures-august-bidding",
+      "stat_top": "전엔 분기 1~2건",
+      "stat_arrow": "지난 한 달 PMax 고장",
+      "stat_bottom": "5건",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.11.30",
+      "headline": "도구가 바뀌자\n바이어가 배운다",
+      "body": "UK 에이전시 Space & Time은 AI 플랫폼 Ignition에 맞춰 채널별 바이어를 전 채널형으로 다시 가르친다. 감원은 없다.",
+      "foot": "2026.11.30",
+      "_src": "https://digiday.com/media-buying/media-buying-briefing-how-indie-space-time-is-reshaping-media-teams-around-ai/",
+      "_id": "space-time-ignition-buyers",
+      "stat_top": "채널별 전문가",
+      "stat_arrow": "전 채널형으로 다시 배우는 바이어",
+      "stat_bottom": "50명",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
