@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "issue": "AI 3D, 고치는 파일로",
+    "date": "2026.12.01",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 5건 대조(AEC Magazine·전자신문·DEVELOP3D·3Druck.com·The Next Web): 게재일 11.25/11.26/11.27/11.28/11.30(UTC) 확인. DWG·DXF·DGN·새 버전 저장, 자연어·JPG/PNG 도면→피처 히스토리·STEP, SolidWorks·NX 네이티브·Nearly 70%, MCP로 Claude Code/Desktop이 생성·편집·측정, 부품 45개·출력판 6장·조립 11단계·출력 전 확인 모두 확인. 고침: THEIA 인용을 원문('PDF 같다… Word 문서에 해당하는 것')에 맞춰 '같다'로, FundaCAD 본문을 단계별 타임라인 수정·STEP/STL/3MF로 바꾸고 MCP는 stat으로. 사진: 2장 Nomic 제품 이미지, 3장은 전시장 인파 사진(출처 표기 없음) 대신 같은 기사의 지스타3D 제품 화면(src/)으로, 5장은 개인 GitHub 스크린샷이라 stat으로 바꿈. 6장 Meshy는 stat 유지하고 '그래서' 문장으로 닫음.",
+    "sources": [
+      "AEC Magazine — Nomic extends AI agents into CAD drafting and BIM (2026.11.25)",
+      "전자신문 — 모두솔루션, 'SMATEC 2026'서 지스타3D 자연어·이미지 기반 3D 모델링 선보여 (2026.11.26)",
+      "DEVELOP3D — THEIA update automates 3D models (2026.11.27)",
+      "3Druck.com — FundaCAD: Freie parametrische CAD-Software für den 3D-Druck mit Rust-Engine und MCP-Schnittstelle (2026.11.28)",
+      "The Next Web — Meshy's AI agent turns a sentence into a 3D-printable toy with moving parts (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 디자인 · 11.25~11.30",
+      "thread": [
+        {
+          "d": "11.25",
+          "t": "CAD 제도",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "11.26",
+          "t": "피처 이력",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "11.27",
+          "t": "도면 복원",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "11.28",
+          "t": "MCP 연결",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "11.30",
+          "t": "출력까지",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "AI가 만든 3D가 보기만 하는 모양에서 고치고 출력하는 설계 파일로 바뀐다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "AI 3D, 이제\n고칠 수 있게",
+      "body": "하나씩 보면 CAD 툴 업데이트다. 엿새 새 다섯 건이 모두 보기만 하는 모양 대신 고치고 뽑는 파일을 내놨다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.25",
+      "headline": "말로 시키면\nCAD 도면이",
+      "body": "Nomic 에이전트가 말로 받은 요청을 고칠 수 있는 DWG·DXF·DGN 도면으로 그린다. 수정본은 새 버전으로 남는다.",
+      "foot": "2026.11.25",
+      "_src": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
+      "_id": "nomic-cad-drafting-agent",
+      "media": "pipeline/media/nomic-cad-drafting-agent.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "도면 이미지가\n고치는 3D로",
+      "body": "모두솔루션의 지스타3D는 말이나 도면 이미지로 피처 히스토리가 살아 있는 3D를 만들고 STEP으로 내보낸다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.etnews.com/20261126000198",
+      "_id": "gstar3d-cloud-cad",
+      "media": "src/gstar3d-cloud-edit.png"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.27",
+      "headline": "굳은 3D 말고\n고치는 3D",
+      "body": "THEIA는 2D 도면을 SolidWorks·NX 형식 3D로 되살린다. 첫 복원에 치수가 다 맞는 모델이 70%에 가깝다.",
+      "foot": "2026.11.27",
+      "_src": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+      "_id": "theia-drawing-to-cad",
+      "quote": "굳은 3D 모델은 PDF 같다.\n이제 THEIA는\nWord 문서를 건넨다",
+      "quote_by": "Paul Guillaumot · Spare Parts 3D CPO"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "Claude가 CAD를\n직접 만진다",
+      "body": "3D 프린팅용 오픈소스 CAD. 작업 단계가 타임라인에 남아 아무 단계나 고치면 모델이 다시 계산된다.",
+      "foot": "2026.11.28",
+      "_src": "https://3druck.com/programme/fundacad-cad-software-rust-mcp-54166368/",
+      "_id": "fundacad-mcp-cad",
+      "stat_top": "Claude Code·Desktop",
+      "stat_arrow": "내장 MCP 서버로 연결",
+      "stat_bottom": "만들고 고치고 잰다",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.11.30",
+      "headline": "한 문장이\n움직이는 장난감",
+      "body": "Meshy 에이전트가 Blender로 기어·관절을 짜고 슬라이서까지 맞춘다. AI 3D가 화면을 나와 손에 잡힌다.",
+      "foot": "2026.11.30",
+      "_src": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
+      "_id": "meshy-agent-printable-toy",
+      "stat_top": "자전거 타는 펠리컨",
+      "stat_arrow": "출력판 6장 · 조립 11단계",
+      "stat_bottom": "부품 45개",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
