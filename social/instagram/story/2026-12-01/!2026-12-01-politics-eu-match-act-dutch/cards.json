@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "issue": "EU 5개국, 미국 칩 장비 법안 반대에 네덜란드 편",
+    "date": "2026.11.30",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "Politico Europe 원문(2026.11.30 16:37 UTC 게재) 대조. 11월 30일(월) EU 통상장관회의에서 독일·프랑스·벨기에·포르투갈·스웨덴 5개국이 네덜란드 반대 입장을 지지(비공개 회의, 소식통 4명 전언). 의장국 아일랜드도 회원국을 대표해 우려 표명. 셰프초비치 인용('Controls between allies must be agreed — not imposed…', 'no leakage… equal footing')과 슈르츠마 인용('preferably without this act being approved in Congress') 원문 확인. 150일은 법안 원문 H.R. 8170(2026.04.02 하원 발의, govinfo) §(c)(2) 'By the date that is 150 days after the date of the enactment'로 확인 — 미달 시 미국 통제를 해당국 장비로 확대; 1회 90일 연장 면제 조항 있음(카드엔 미기재). ASML 장비 최대 4억 달러, 자이스·트룸프는 기사 기준. 수정안(정비 허가 자동 거부 삭제, 면제 문턱 완화)·연말 국방 패키지 편입 시도는 Politico 보도로 귀속. 정정: 초안 날짜 12.01 → 기사 게재일 11.30, 장관 표기 '시외르트 시외르츠마' → 네덜란드어 발음 '슈르트 슈르츠마'. 초안 썸네일(pipeline/media/politics-eu-match-act-dutch.jpg)은 Politico og:image인 Getty 사진(GettyImages-2301068333)이라 버리고 전 장 stat·quote.",
+    "sources": [
+      "Politico Europe — EU countries rally behind Dutch in opposing US chip export bill (2026.11.30)",
+      "U.S. Congress — H.R. 8170 MATCH Act, introduced text (govinfo, 2026.12.01 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "네덜란드 혼자",
+      "stat_arrow": "EU 통상장관회의를 거치며",
+      "stat_bottom": "5개국이 지지",
+      "stat_strike": false,
+      "eyebrow": "AI × 정책 · 2026.11.30",
+      "headline": "미국 칩 법안에 EU 반발",
+      "body": "중국행 칩 장비 통제를 동맹에도 따르게 하는 미국 MATCH 법안. 독일·프랑스 등 5개국이 네덜란드 편에 섰다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "동맹국 자체 통제",
+      "stat_arrow": "150일 안에 못 맞추면",
+      "stat_bottom": "미국이 직접 통제",
+      "stat_strike": false,
+      "eyebrow": "법안이 뭘 요구하나",
+      "headline": "150일 안에 맞춰라",
+      "body": "첨단 칩 장비의 대중국 판매·정비 규제를 미국 수준으로 맞추라는 것. 못 하면 미 상무부가 통제를 넓힌다.",
+      "foot": "2026.11.30",
+      "n": 2
+    },
+    {
+      "kind": "quote",
+      "quote": "동맹 사이의 통제는 합의할 일이지,\n강요할 일이 아니다.",
+      "quote_by": "마로시 셰프초비치 · EU 통상 집행위원",
+      "eyebrow": "EU는 뭐라 했나",
+      "headline": "강요 말고 합의로",
+      "body": "EU의 수출 통제는 잘 작동하고 새는 곳도 없다며, 미국과 대등한 대화로 조율하자고 했다.",
+      "foot": "2026.11.30",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "ASML 노광장비",
+      "stat_arrow": "한 대 값이",
+      "stat_bottom": "최대 4억 달러",
+      "stat_strike": false,
+      "eyebrow": "왜 네덜란드인가",
+      "headline": "ASML이 걸려 있다",
+      "body": "네덜란드에는 ASML이, 독일에는 핵심 협력사 자이스(광학)와 트룸프(레이저)가 있다.",
+      "foot": "2026.11.30",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "가능하면 이 법안이 의회를\n통과하지 않는 쪽으로 풀자.",
+      "quote_by": "슈르트 슈르츠마 · 네덜란드 통상장관",
+      "eyebrow": "그래서 지금",
+      "headline": "법 대신 협상으로",
+      "body": "미 하원은 수위를 낮춘 수정안을 연말 국방 패키지에 실으려 한다. 공은 미 의회로 넘어갔다.",
+      "foot": "2026.11.30",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "issue": "Rowohlt, 생성형 AI 의혹 소설 독일어판 접어",
+    "date": "2026.11.23",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "Börsenblatt 'Die Nachlese' 주간 정리(datePublished 2026-11-23T08:10+01:00) 원문 대조 — 날짜 초안 12.01 → 11.23. 같은 글의 도서관 일요일 개장·Osiander·Bertelsmann 등 다른 소식은 모두 뺐다. 원출판사 쪽은 Noovo(2026.10.21) 기사로 교차 확인: Boréal이 외부 분석을 맡겼고 '일부 문서 메타데이터에서 AI 표식의 흔적'이 나왔으며, 재쇄 중단·이후 책 출간 안 함·협업 종료. 프랑스어 원제 'C'était ça ou mourir', 독일어 가제 'Es war das oder sterben'(euronews DE·Börsenblatt 일치). Goncourt 선정 목록 제외(Noovo·검색 결과 9.25). 정정: Börsenblatt의 'Orélien이 일부 혐의 인정'은 AI가 아니라 이전 글 표절 인정이고, AI 사용은 부인(Noovo) — 그렇게 풀어 씀. 초안 5번 '한편 …' 장은 Bartels의 인종차별 공격 규탄 발언으로, 같은 사건 안의 발언이라 맥락을 붙여 결론 장으로 다시 씀. Rowohlt 결정·이유·Bartels 발언은 Rowohlt 보도자료 원문을 찾지 못해 Börsenblatt 전언으로 귀속(간접화법 요약). 초안 썸네일(pipeline/media/books-rowohlt-orelien-cancel.jpg)은 Börsenblatt 팟캐스트 'Die Nachlese' 홍보 이미지(매체 로고·출연자 사진)라 버리고 전 장 stat·quote.",
+    "sources": [
+      "Börsenblatt — KI-Einsatz? Rowohlt veröffentlicht Orélien nicht ++ Sonntagsöffnung ++ Osiander öffnet Spielwarenladen (2026.11.23)",
+      "Noovo — C'était ça ou mourir et IA: les Éditions du Boréal coupent les ponts avec Thélyson Orélien (2026.10.21)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "독일어판 출간 예정",
+      "stat_arrow": "생성형 AI 집필 의혹 끝에",
+      "stat_bottom": "출간 철회",
+      "stat_strike": false,
+      "eyebrow": "AI × 책 · 2026.11.23",
+      "headline": "Rowohlt, 소설을 접다",
+      "body": "독일 Rowohlt가 출간 목록에 올렸던 Thélyson Orélien의 소설을 내지 않기로 했다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "Goncourt 선정 목록",
+      "stat_arrow": "AI로 썼다는 의혹이 번지자",
+      "stat_bottom": "목록에서 제외",
+      "stat_strike": false,
+      "eyebrow": "무슨 의혹인가",
+      "headline": "원작부터 흔들렸다",
+      "body": "프랑스어 원작 『C'était ça ou mourir』에 AI 집필 의혹이, 예전 글엔 표절 의혹이 겹쳤다.",
+      "foot": "2026.11.23",
+      "n": 2
+    },
+    {
+      "kind": "quote",
+      "quote": "일부 문서의 메타데이터에서\nAI 표식의 흔적이 드러났다.",
+      "quote_by": "Les Éditions du Boréal · 10월 21일 성명",
+      "eyebrow": "원출판사는",
+      "headline": "Boréal이 먼저 끊었다",
+      "body": "캐나다 원출판사는 외부 분석을 맡긴 뒤 협업을 끝냈다. 재쇄도, 그의 다음 책도 없다.",
+      "foot": "2026.11.23",
+      "n": 3
+    },
+    {
+      "kind": "quote",
+      "quote": "밝히지 않고 생성형 AI를 쓰면\n작품이 저자의 것이라는 전제가 무너진다.",
+      "quote_by": "Rowohlt · 결정 이유 (Börsenblatt 전언)",
+      "eyebrow": "왜 접었나",
+      "headline": "숨긴 AI가 문제다",
+      "body": "Orélien은 예전 글 표절만 인정했다. AI로 썼다는 의혹은 부인하고, 얼마나 썼는지도 밝혀지지 않았다.",
+      "foot": "2026.11.23",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "투명성이 있어야\n저자와 출판사의 신뢰가 버틴다.",
+      "quote_by": "Nicola Bartels · Rowohlt 발행인 (Börsenblatt 전언)",
+      "eyebrow": "그래서 남는 것",
+      "headline": "이제 AI는 밝혀야 한다",
+      "body": "Bartels는 Orélien을 향한 인종차별적 공격도 규탄했다. 사실을 따지는 논쟁과 익명 공격은 다르다는 것이다.",
+      "foot": "2026.11.23",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
