@@ -1,5 +1,31 @@
-{"date":"2026-11-30","section":"movies","media":[
-{"id":"gods-gifts-oscar-vfx-entry","type":"image","src":"pipeline/media/gods-gifts-oscar-vfx-entry.jpg"},
-{"id":"broadcast-tech-awards-ai-2026","type":"image","src":"pipeline/media/broadcast-tech-awards-ai-2026.jpg"},
-{"id":"topview-t1-seedance-probe","type":"video","src":"pipeline/media/topview-t1-seedance-probe.mp4","poster":"pipeline/media/topview-t1-seedance-probe.jpg"}
-]}
+{
+  "date": "2026-12-01",
+  "section": "movies",
+  "media": [
+    {
+      "id": "mckellen-deepfake-open-letter",
+      "type": "image",
+      "src": "pipeline/media/mckellen-deepfake-open-letter.jpg"
+    },
+    {
+      "id": "fincher-pitt-digital-double",
+      "type": "image",
+      "src": "pipeline/media/fincher-pitt-digital-double.jpg"
+    },
+    {
+      "id": "anderson-ai-editing-tools-test",
+      "type": "image",
+      "src": "pipeline/media/anderson-ai-editing-tools-test.png"
+    },
+    {
+      "id": "vizrt-gaussian-splat-engine",
+      "type": "image",
+      "src": "pipeline/media/vizrt-gaussian-splat-engine.jpg"
+    },
+    {
+      "id": "jaff-mnc-ai-microdrama",
+      "type": "image",
+      "src": "pipeline/media/jaff-mnc-ai-microdrama.jpg"
+    }
+  ]
+}

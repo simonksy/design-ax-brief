@@ -6223,6 +6223,114 @@
           "x": "In the osteopenia subgroup (n=35,358), the model achieved a 10-year AUROC of 0.779 versus 0.659 for FRAX with BMD, an advantage consistent across fracture types and BMD categories. Because all participants had been referred for densitometry, absolute-risk and case-finding estimates require prospective evaluation in an unselected routine-radiography population."
         }
       ]
+    },
+    "medicine/ge-sonic-dl-2d-fda": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+        },
+        {
+          "t": "p",
+          "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+        }
+      ]
+    },
+    "medicine/mhra-trial-protocol-checker": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Clinical Trial sponsors and their representatives can use this AI-powered tool to check their draft protocols for potential issues that could lead to Requests for Further Information (RFIs) prior to submission."
+        },
+        {
+          "t": "p",
+          "x": "The tool checks for possible causes of RFIs in four common clinical areas: unblinding in case of clinical emergency; eligibility criteria; contraceptive requirements; and adverse event and serious adverse event recording and reporting."
+        },
+        {
+          "t": "p",
+          "x": "The Clinical Trial Protocol Checker is currently available to a limited number of organisations and individuals as part of a controlled roll-out. Protocols, prompts and model outputs are deleted after 30 days, data is stored and processed in the UK, and submitted protocols will not be used for any AI model training."
+        }
+      ]
+    },
+    "medicine/parp-ovarian-histopath-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+          "cap": "Fig. 1: Overview of our graph neural network approach to predict risk of cancer progression or death from histopathology slide images."
+        },
+        {
+          "t": "p",
+          "x": "PARP inhibitors (PARPi) have transformed the treatment of high-grade serous tubo-ovarian cancer (HGSOC), but current predictive biomarkers lack accuracy, scalability, and availability. Here, we present an AI framework that infers PARPi response directly from routine hematoxylin and eosin (H&E)-stained slides."
+        },
+        {
+          "t": "p",
+          "x": "Using platinum–taxane chemotherapy response as a surrogate endpoint, we train on 519 platinum–taxane-treated patients and validate in two independent cohorts comprising 3,905 patients, where the model stratifies patients into risk groups based on overall survival."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+          "cap": "Fig. 3: Kaplan Meier curves associated with AI-predicted risk groups in the PARPi cohort."
+        },
+        {
+          "t": "p",
+          "x": "Applied to an independent cohort of 118 BRCA-wildtype patients receiving first-line niraparib, the model's risk predictions are associated with progression-free and overall survival, independent of clinical covariates."
+        }
+      ]
+    },
+    "medicine/deephealth-prostate-mri-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+          "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
+        },
+        {
+          "t": "p",
+          "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
+        },
+        {
+          "t": "p",
+          "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
+        },
+        {
+          "t": "p",
+          "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
+        }
+      ]
+    },
+    "medicine/medicine-kmle-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/547046",
+          "cap": "Minister of Health and Welfare Jeong Eun-kyeong. Photo: Ministry of Health and Welfare"
+        },
+        {
+          "t": "p",
+          "x": "Controversy over exam cheating using artificial intelligence (AI) is spreading to the national medical licensing exam. The government has moved to tighten management of national exams for health professionals, introducing radio-wave detectors and gown-style full-body screens, among other measures. Minister of Health and Welfare Jeong Eun-kyeong visited the site of the 54th national dental technician exam, held on the 28th at Yongsan Railroad High School in Seoul, to check how measures against cheating with smart devices are being carried out."
+        },
+        {
+          "t": "p",
+          "x": "Reports say the number of perfect scorers in the health and medical law subject of the medical licensing exam has risen from 20 people 4 years ago to 137 recently, and the possibility that some students cheated using AI has been raised. The Korea Health Personnel Licensing Examination Institute acknowledged the rise in perfect scorers but said various factors such as exam difficulty and the number of examinees must be considered, and that it is hard to suspect cheating with AI."
+        },
+        {
+          "t": "p",
+          "x": "The ministry applied the strengthened measures starting with 4 types of national exams held on the 28th, including level 1 and 2 emergency medical technician, dental technician, and prosthetist-orthotist exams. About 4000 people sat the exams at 23 sites in 9 cities and provinces nationwide. The main measures are full collection of electronic devices, placement and operation of radio-wave detectors, random phone-call checks on examinees, and a pilot of gown-style full-body screens. The ministry cited recent cases in major national exams where cheating with advanced devices such as smart glasses and micro cameras was caught, but did not present any separate case of AI cheating detected in the medical licensing exam."
+        },
+        {
+          "t": "p",
+          "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
+        }
+      ]
     }
   }
 }

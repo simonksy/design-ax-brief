@@ -6223,6 +6223,114 @@
           "x": "在骨量减少亚组（n=35,358）中，模型的10年AUROC为0.779，结合BMD的FRAX为0.659，这一优势在不同骨折类型和BMD类别中均保持一致。由于所有参与者均为转诊接受骨密度检查的患者，绝对风险和病例发现的估计仍需在未经筛选的常规胸片人群中进行前瞻性评估。"
         }
       ]
+    },
+    "medicine/ge-sonic-dl-2d-fda": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+        },
+        {
+          "t": "p",
+          "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+        }
+      ]
+    },
+    "medicine/mhra-trial-protocol-checker": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "临床试验申办方及其代表可使用这款AI-powered工具，在提交前检查方案草稿中可能导致补充信息要求（Requests for Further Information，RFIs）的潜在问题。"
+        },
+        {
+          "t": "p",
+          "x": "该工具针对四个常见临床领域检查可能引发RFIs的原因：临床紧急情况下的揭盲；入选标准；避孕要求；以及不良事件和严重不良事件的记录与报告。"
+        },
+        {
+          "t": "p",
+          "x": "Clinical Trial Protocol Checker目前作为受控推广的一部分，仅向有限数量的机构和个人开放。方案、提示词和模型输出将在30天后删除，数据在UK存储和处理，提交的方案不会用于任何AI模型训练。"
+        }
+      ]
+    },
+    "medicine/parp-ovarian-histopath-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+          "cap": "Fig. 1: 基于组织病理切片图像预测癌症进展或死亡风险的图神经网络方法概览。"
+        },
+        {
+          "t": "p",
+          "x": "PARP抑制剂（PARPi）改变了高级别浆液性输卵管-卵巢癌（HGSOC）的治疗格局，但现有预测性生物标志物在准确性、可扩展性和可及性方面均有不足。我们提出一个AI框架，可直接从常规苏木精-伊红（H&E）染色切片推断PARPi疗效。"
+        },
+        {
+          "t": "p",
+          "x": "以铂类–紫杉烷化疗反应作为替代终点，我们在519名接受铂类–紫杉烷治疗的患者中训练模型，并在共计3,905名患者的两个独立队列中验证，模型依据总生存期将患者分为不同风险组。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+          "cap": "Fig. 3: PARPi队列中AI预测（AI-predicted）风险组对应的Kaplan Meier曲线。"
+        },
+        {
+          "t": "p",
+          "x": "在118名接受一线niraparib治疗的BRCA-wildtype患者组成的独立队列中，模型的风险预测与无进展生存期和总生存期相关，且独立于临床协变量。"
+        }
+      ]
+    },
+    "medicine/deephealth-prostate-mri-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+          "cap": "以红色突出前列腺区域的X-ray骨盆影像"
+        },
+        {
+          "t": "p",
+          "x": "RadNet及其子公司DeepHealth的团队于11月30日在RSNA年会上发表的研究显示，借助AI判读前列腺MRI，可将癌症检出率提升近16%，并在不同患者人群、影像设备和放射科医生经验水平之间减少病灶勾画的差异。"
+        },
+        {
+          "t": "p",
+          "x": "这项盲法、完全交叉的多读者研究纳入247例前列腺MRI检查；十二名获得委员会认证的放射科医生分别在使用和不使用AI的情况下判读了全部检查。平均AUC-LROC从0.626升至0.724，12名读者全部有所提升，增幅在4.6%至33.6%之间。"
+        },
+        {
+          "t": "p",
+          "x": "读者间分割一致性大幅提升115%，DSC中位数从0.465升至1.000。第一作者John Melnick, MD表示：“AI大约能帮我发现八分之一我可能会漏掉的病灶。”他总结称，这项回顾性读者研究仍需真实世界验证。"
+        }
+      ]
+    },
+    "medicine/medicine-kmle-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/547046",
+          "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
+        },
+        {
+          "t": "p",
+          "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
+        },
+        {
+          "t": "p",
+          "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
+        },
+        {
+          "t": "p",
+          "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+        },
+        {
+          "t": "p",
+          "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
+        }
+      ]
     }
   }
 }

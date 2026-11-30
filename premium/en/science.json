@@ -13228,6 +13228,130 @@
           "x": "While conventional quantum-mechanical simulations follow the material only for very short periods, the method tracks how electrons move between atoms over a thousand times longer, with no significant loss of accuracy. \"Phenomena on the surface of titanium oxide that we could previously only observe can now be explained for the first time,\" says Reticcioli."
         }
       ]
+    },
+    "science/janelia-connectome-virtual-fly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "A multi-institution team led by HHMI’s Janelia Research Campus plugged the fruit fly’s connectome into a virtual re-creation of its muscles and sensory organs, and presented the model at the annual Society for Neuroscience meeting earlier this month, Science reported."
+        },
+        {
+          "t": "p",
+          "x": "Because a connectome doesn’t capture the timing of nerve impulses or which cells matter for a behavior, Janelia researchers have been building AI models wired exactly like a real nervous system and training them on tasks a living fly performs. The virtual body, built from microscope images of a female fly, has 67 body parts linked by 66 joints and runs in a physics simulator; each of its 96 leg muscles was hooked up to the motor neurons that trigger it."
+        },
+        {
+          "t": "p",
+          "x": "Guided by machine learning and data such as video of flies in motion and neural recordings, instructing the virtual fly to walk left or right sparked activity in neurons resembling those seen in living flies — and switching on those neurons made the walking digital fly veer. “That, to me, was amazing,” said Justin Ellis-Joyce."
+        },
+        {
+          "t": "p",
+          "x": "The results have yet to be peer reviewed, and Ellis-Joyce acknowledged that the model’s predictions will almost certainly be wrong at times. The work could help explain how animals move so deftly and inform robot design."
+        }
+      ]
+    },
+    "science/tianjin-halide-electrolyte-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
+          "cap": "Graphical abstract"
+        },
+        {
+          "t": "p",
+          "x": "A data-driven workflow that combines large language models (LLMs) and machine learning (ML) can turn scattered halide solid-state electrolyte (HSSE) literature into design rules and new materials. Researchers identified cationic potential, lithium content and cationic charge density as key features governing ionic conductivity, guiding the discovery of LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
+        },
+        {
+          "t": "p",
+          "x": "Researchers at Tianjin University, with the Institute of Chemistry, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences, published the study in eScience. The workflow extracted hundreds of HSSE records from more than 100 research articles; an ML regression model screened metal-doped Li–Ta–O–Cl compositions and identified Al as the most promising dopant."
+        },
+        {
+          "t": "p",
+          "x": "LTAOC delivered high room-temperature ionic conductivity and lower activation energy than undoped LiTaO₀.₅Cl₅, and in Ni90 all-solid-state batteries supported long cycling and high-loading cells. Its amorphous structure appears central to fast ion transport. Before deployment, researchers will need to assess scalability, cost, moisture stability, interfacial compatibility and manufacturing."
+        }
+      ]
+    },
+    "science/mit-correlation-neglect-teams": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
+          "cap": "An AI doctor has an “AI” chip for a head. Suspicious and excited doctors react in background."
+        },
+        {
+          "t": "p",
+          "x": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s performance, a new MIT study finds."
+        },
+        {
+          "t": "p",
+          "x": "The researchers built a modeling framework capturing how human behavioral biases and an AI model’s mechanisms jointly determine the outcome. It focuses on correlation neglect — when the human is unaware how much the AI’s information overlaps their own, double-counting shared evidence — and on over- or under-trust in the model. When correlation neglect and overlap are high, the team performs worse than either alone; some undertrust can counteract it."
+        },
+        {
+          "t": "p",
+          "x": "In a case study where participants answered physics, math and moral questions with and without AI, participants generally underutilized AI, and calibrating their trust boosted team performance by 2.6 percentage points. The research will be presented at the Conference on Neural Information Processing Systems."
+        }
+      ]
+    },
+    "science/krict-kaist-spectra-structure-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
+          "cap": "Na Kyung-seok, head of the Chemical AI Research Team, and Professor Park Chan-young of the Department of Industrial and Systems Engineering at the Korea Advanced Institute of Science and Technology (KAIST)"
+        },
+        {
+          "t": "p",
+          "x": "A technology has been developed that lets artificial intelligence (AI) identify the atomic structure of unknown chemicals and determine their properties from analytical data alone. Its performance in identifying unknown atomic structures reached 45%, more than 3 times that of existing technology."
+        },
+        {
+          "t": "p",
+          "x": "A joint team led by Na Kyung-seok, head of the Chemical AI Research Team at the Korea Research Institute of Chemical Technology, and KAIST Professor Park Chan-young developed an AI technology that finds the atomic structure of unknown substances by reproducing the vibrational characteristics of atomic structures from analytical data. The team plans to present the results in early December at the international AI conference NeurIPS 2026."
+        },
+        {
+          "t": "p",
+          "x": "Materials newly synthesized in autonomous labs are ‘unknown samples’ whose atomic structure is not known, so only indirect analytical data such as infrared and Raman spectra and diffraction images can be obtained. The team’s AI model drafts several candidate molecular structures with similar vibrational characteristics based on the Raman spectrum, then cross-checks them against diffraction images or infrared data to find the most likely structure."
+        },
+        {
+          "t": "p",
+          "x": "Among about 40 million candidate molecules, structure identification performance reached 45%, more than 3 times the previous 12%, and molecular property prediction using the identified structures reached 96%, an improvement of about 57% over the previous 61%. The technology is expected to be used in fields that repeatedly synthesize and evaluate new materials, such as new drugs, catalysts and batteries."
+        }
+      ]
+    },
+    "science/gpt6-astra-physics-49of50": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg",
+          "cap": "Artificial intelligence (AI) has solved one problem after another that take even theoretical physics experts considerable time. Courtesy of Getty Images Bank"
+        },
+        {
+          "t": "p",
+          "x": "The American newspaper The New York Times (NYT) reported on the 28th (local time) that Professor Suvrat Raju of the International Centre for Theoretical Sciences (ICTS) in India, Google DeepMind researcher Praneeth Netrapalli and colleagues used OpenAI's AI model 'GPT-6-Astra' to solve 49 of 50 difficult theoretical physics problems, and posted the results in October on the preprint site arXiv."
+        },
+        {
+          "t": "p",
+          "x": "The team gathered problems contributed by experts in classical physics, quantum field theory, statistical mechanics, gravity and cosmology, and other fields. Top experts can usually solve them within a day, but researchers in adjacent fields would need much longer. Open problems that require discovering new physical laws were not included."
+        },
+        {
+          "t": "p",
+          "x": "The AI was given no hints from human solutions but was allowed to search the literature and write code for calculations. Under these conditions, Astra scored 98% and Anthropic's 'Opus 5.5' scored 92%. Astra's average cost per problem was under $3."
+        },
+        {
+          "t": "p",
+          "x": "The team initially judged that Astra had got several problems wrong, but on reviewing them again with the experts who set them, it found subtle calculation errors in the original answers. Once the experts corrected the answers, the AI's results were confirmed to be correct."
+        },
+        {
+          "t": "p",
+          "x": "Professor Christopher Herzog of King's College London asked ChatGPT and Claude to pick a topic in theoretical high-energy physics and write a paper, and both AIs finished drafts within a few hours. Checking the calculations and polishing the text, however, took about 2 weeks."
+        },
+        {
+          "t": "p",
+          "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
+        }
+      ]
     }
   }
 }

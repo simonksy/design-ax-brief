@@ -1,31 +1,31 @@
 {
- "date": "2026-11-30",
- "section": "books",
- "media": [
-  {
-   "id": "books-nielsen-deeplearning-pulled",
-   "type": "image",
-   "src": "pipeline/media/books-nielsen-deeplearning-pulled.jpg"
-  },
-  {
-   "id": "knuth-taocp-errata-pause",
-   "type": "image",
-   "src": "pipeline/media/knuth-taocp-errata-pause.jpg"
-  },
-  {
-   "id": "gigachat-gogol-dead-souls",
-   "type": "image",
-   "src": "pipeline/media/gigachat-gogol-dead-souls.jpg"
-  },
-  {
-   "id": "khan-korea-journals-ai-retract",
-   "type": "image",
-   "src": "pipeline/media/khan-korea-journals-ai-retract.jpg"
-  },
-  {
-   "id": "delhi-hc-dabus-authorship",
-   "type": "image",
-   "src": "pipeline/media/delhi-hc-dabus-authorship.jpg"
-  }
- ]
+  "date": "2026-12-01",
+  "section": "books",
+  "media": [
+    {
+      "id": "books-hoshi-award-ends",
+      "type": "image",
+      "src": "pipeline/media/books-hoshi-award-ends.jpg"
+    },
+    {
+      "id": "books-norway-ki-labelling",
+      "type": "image",
+      "src": "pipeline/media/books-norway-ki-labelling.jpg"
+    },
+    {
+      "id": "books-rowohlt-orelien-cancel",
+      "type": "image",
+      "src": "pipeline/media/books-rowohlt-orelien-cancel.jpg"
+    },
+    {
+      "id": "books-mangaka-noai-declarations",
+      "type": "image",
+      "src": "pipeline/media/books-mangaka-noai-declarations.png"
+    },
+    {
+      "id": "books-elsevier-librarian-survey",
+      "type": "image",
+      "src": "pipeline/media/books-elsevier-librarian-survey.jpg"
+    }
+  ]
 }

@@ -1,101 +1,101 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "games",
   "items": [
     {
-      "title": "Arm and Infinity Nikki bring neural upscaling to mobile gaming",
-      "url": "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-",
-      "source": "Arm Community Blog",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "og_image": null,
-      "excerpt": "Infinity Nikki's mobile Ver.3.0 update (Nov 27) is the first commercial game to ship Arm Neural Super Sampling, a ~150KB neural upscaler that sharpens fabric and accessory detail while cutting GPU load; Arm also offers an open Unreal plugin, pretrained models and training tools.",
+      "title": "Unity Spark closed beta starts December 2",
+      "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+      "source": "Unity (YouTube)",
+      "published_iso": "2026-11-30T10:08:57-08:00",
+      "og_image": "https://i.ytimg.com/vi/xhs35yTpNl8/maxresdefault.jpg",
+      "excerpt": "Unity says Spark, its browser-based AI-assisted way to make and share games at any skill level, opens a closed beta on December 2, with a waitlist now live. This is the formal access step after the October Asset Store and 11-27 Annotate coverage.",
       "category": "games",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "First commercial shipment of Arm Neural Super Sampling on mobile, with an open Unreal plugin and training tools devs can adopt now; primary source."
+      "rationale": "Follow-up with a concrete new action: Unity's AI game-creation platform opens closed beta on Dec 2 with a live waitlist. Primary source, and readers can sign up now."
     },
     {
-      "title": "Agentic Arcade: Building playable 3D games with an agentic pipeline on AWS",
-      "url": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
-      "source": "AWS Game Tech Blog",
-      "published_iso": "2026-11-27T13:45:00-08:00",
-      "og_image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
-      "excerpt": "AWS details Agentic Arcade, an agentic pipeline on AWS that builds playable 3D games from prompts while keeping human designers in control of creative decisions, ahead of re:Invent 2026.",
+      "title": "Studio MCP Server Updates: Video Capture, save_place, and submit_feedback",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
+      "source": "Roblox Developer Forum",
+      "published_iso": "2026-11-20T22:40:41+00:00",
+      "og_image": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png",
+      "excerpt": "Roblox added three Studio MCP Server tools so AI agents can finish more of a task end to end. screen_capture now records playtest video so agents can check motion and timing, save_place saves their work, and submit_feedback reports tool problems.",
       "category": "games",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "New reference architecture from AWS for prompt-to-playable 3D games with human-in-the-loop design control; actionable for studio pipelines."
+      "rationale": "Shipped agent tooling in Roblox Studio (playtest video capture, save, feedback) that creators can use right away. Primary source."
     },
     {
-      "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony",
-      "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
-      "source": "Kotaku",
-      "published_iso": "2026-11-28T22:26:42+00:00",
-      "og_image": "https://kotaku.com/app/uploads/2026/11/ginuwineai-1200x675.jpg",
-      "excerpt": "Ginuwine released My Ride: The Ginuwine Story, a free AI-made browser beat-em-up in which fans help the R&B singer break into Sony and steal back his master recordings.",
+      "title": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始",
+      "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
+      "source": "4Gamer.net",
+      "published_iso": "2026-11-30T17:12:51+09:00",
+      "og_image": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg",
+      "excerpt": "Katarite launched Kataris on November 30 for PC, iOS and Android. It is an AI conversational novel game where players type their own words to characters, not just preset choices, and so change how the story unfolds. Paid memberships sell chat and image-generation tickets.",
       "category": "games",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "A recording artist shipping an AI-built browser game as protest/promo; fresh release, assigned to games by the orchestrator (music must not pick it)."
+      "rationale": "New commercial launch of an AI-driven narrative game with free-text dialogue and a ticket-based monetization model. A new design pattern, and it launched today."
     },
     {
-      "title": "Boston man makes his own GTA where you can steal Duck Boats and grab Dunkin'",
-      "url": "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/",
-      "source": "Dexerto",
-      "published_iso": "2026-11-29T21:11:42.000Z",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-      "excerpt": "A software engineer built a playable Boston-set GTA-style game using AI coding tools and real-world map data, letting players steal Duck Boats and grab Dunkin'.",
+      "title": "Fallout 4 and New Vegas RTX Remix Modder Kim2091 Says LLMs Accelerated Development \"100-Fold,\" but Vibecoded \"Slop\" Mods Are Putting Immense Pressure on Modders",
+      "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
+      "source": "Wccftech",
+      "published_iso": "2026-11-30T21:30:00+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg",
+      "excerpt": "Kim2091, an RTX Remix Discord admin who has trained 28 upscaling and restoration models, says LLM-based coding sped up Remix compatibility and tool work about 100-fold, through her Remix Plus fork and Numos cloud system. She also says low-effort vibe-coded mods are swamping modders.",
       "category": "games",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Concrete new example of a solo dev using AI coding tools plus real map data to build an open-world city game; freshest item in the pool."
+      "rationale": "Practitioner account with concrete tools (Remix Plus fork, Numos, 28 trained restoration models) and both the speedup and the slop downside of AI in modding."
     },
     {
-      "title": "AI character-chat service Crack is G-STAR 2026's main sponsor; its Japan lead on creator revenue share and not reading conversations",
-      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
-      "source": "4Gamer.net",
-      "published_iso": "2026-11-27T07:00:00+09:00",
-      "og_image": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-      "excerpt": "AI character-chat service Crack became G-STAR 2026's first non-game main sponsor; its Japan lead discusses creator revenue sharing and a policy of not reading conversation contents.",
+      "title": "Using WWE to evaluate how good AI models are at human reasoning | Arkadium's Kenny Rosenblatt",
+      "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
+      "source": "GamesBeat",
+      "published_iso": "2026-11-30T15:30:00+00:00",
+      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg",
+      "excerpt": "Arkadium worked with MIT and Harvard to benchmark foundation AI models across seven human cognitive areas. It ran the models against its library of 100+ casual games and showed each model's move-by-move reasoning, rating moves as good, bad or bonehead.",
       "category": "games",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "AI character chat displacing games as G-STAR's headline sponsor, plus concrete creator-revenue and privacy policies; distinct outlet and angle."
+      "rationale": "New benchmark that uses 100+ casual games to grade AI model reasoning move by move, built with MIT and Harvard. A new use of game libraries as evaluation tools."
     }
   ],
   "dedup": {
     "checks": {
-      "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-": {
+      "https://www.youtube.com/watch?v=xhs35yTpNl8": {
+        "verdict": "follow-up",
+        "nearest": "https://www.youtube.com/watch?v=QmX2VKa1_24",
+        "new_action": "Unity Spark closed beta opens December 2 with a public waitlist (new access milestone; earlier cards covered the Annotate feature 11-27 and the Synty acquisition 11-18)"
+      },
+      "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177": {
         "verdict": "new",
-        "nearest": "https://wccftech.com/apex-neural-rendering-challenges-nvidia-dlss-with-up-to-2-4x-faster-frame-generation-62-lower-vram-usage-and-broad-gpu-support/",
+        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
         "new_action": ""
       },
-      "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/": {
+      "https://www.4gamer.net/games/044/G104423/20261130018/": {
         "verdict": "new",
-        "nearest": "https://pandaily.com/kimi-game-development-creative-solution-k3-1-kimi-code-work-unity-unreal-engine-blender-20-hours",
+        "nearest": "https://www.4gamer.net/games/059/G105923/20261118013/",
         "new_action": ""
       },
-      "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584": {
+      "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/": {
         "verdict": "new",
-        "nearest": "https://www.gamesradar.com/games/action/stellar-blade-blood-rain-is-handmade-from-start-to-finish-after-ai-music-video-backlash-shift-up-boss-says-but-uh-the-devs-are-still-using-ai/",
+        "nearest": "https://www.ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene",
         "new_action": ""
       },
-      "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/": {
+      "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/": {
         "verdict": "new",
-        "nearest": "https://wccftech.com/claude-fable-5-2-builds-playable-gears-of-war-e-day-clone-from-three-line-prompt-but-estimated-cost-reaches-15000/",
-        "new_action": ""
-      },
-      "https://www.4gamer.net/games/999/G999904/20261121004/": {
-        "verdict": "new",
-        "nearest": "https://www.inews24.com/view/2021644",
+        "nearest": "https://gamesbeat.com/playgama-launches-ai-game-index-to-rank-coding-agents-by-real-player-engagement/",
         "new_action": ""
       }
     },
-    "note": "Dropped: Tencent Hy3D 3.6 (TechNode) - ran 11-28 in design (binding cross-section rule). 4Gamer GDC survey column - analysis of the GDC State of the Industry report already carded 11-13. GamesRadar Sweeney/Ubisoft - commentary on Ubisoft's AI push (carded 11-20, 11-26) and Sweeney AI spat (11-09); no new action. Roblox 'How AI Powers Our Builders' - 11-20 corporate explainer, evergreen. GIGABYTE team fired - layoffs, AI incidental. GamesBeat Alex Xu chat and Mobidictum Rogue Duck interview - evergreen interviews. Dexerto Lucia AI girlfriends - lower priority, and would make 2 Dexerto picks. Outlets: 5 distinct."
+    "note": "Dropped #9 Game*Spark GTA6 'zero genAI': a resurfaced old Zelnick statement (binding brief; games-gta6-no-genai 08-28). Dropped #5 AUTOMATON GTA6 Claude-refusal: follow-up of 11-02 'Anthropic tells Claude to stop remaking video games' and 11-25 GTA 6 recomp crackdown; it adds user reports of the existing rule being enforced, with no new decision or release, so it is treated as the same story. Not picked on merit: #7 Entity CEO (business/opinion), #8 Supercell Paananen (exec opinion), #10 Rogue Duck interview (evergreen interview). Cross-section check relied on the orchestrator's binding archive scan (the only games flags were Unity Spark and GTA6). Outlets: 5 distinct, 1 card each."
   }
 }

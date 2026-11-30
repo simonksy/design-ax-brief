@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "gadgets",
   "cards": [
     {
-      "id": "lenovo-lecoo-ai-display",
+      "id": "gadgets-fraimic-eink-frame",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
-      "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 내놨다.",
-      "mini_headline": "Lecoo 배터리 스마트 화면",
+      "headline": "Fraimic AI 액자\n구독료 없이 그린다",
+      "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 그리고 명화도 잘 어울린다.",
+      "mini_headline": "Fraimic, 구독 없는 AI 아트",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,257 +19,269 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-            "cap": "96Wh 배터리 덕에 24.5인치 FHD 화면으로 영상을 약 네다섯 시간 볼 수 있다."
+            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+            "cap": "Fraimic AI 캔버스"
           },
           {
             "t": "p",
-            "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 배터리를 내장한 24.5인치 화면으로, 노트북이나 데스크톱에 연결하면 외장 모니터로도 쓴다. 권장 소비자가는 CNY 1,799(약 $269)이고 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "디스플레이는 1920 x 1080 해상도에 75Hz 주사율의 VA 패널이다. 최대 밝기는 350 nits, 색역은 sRGB의 92%다."
+            "x": "CES에서 특히 눈길을 끈 기기가 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독료를 받지 않는다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+            "cap": "Fraimic AI 캔버스"
           },
           {
             "t": "p",
-            "x": "Lenovo는 96Wh 배터리를 넣고 연속 영상 재생 시간을 네다섯 시간으로 잡았다. 무게는 4.8kg이다. 10W 스피커 두 개에 별도 저음 진동판이 붙어 합계 20W 스테레오 사운드를 낸다."
-          },
-          {
-            "t": "p",
-            "x": "운영체제는 Lenovo AIOS 3.0 맞춤 버전이고, 기능은 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와 나누는 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이다."
+            "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누른 채 화풍까지 넣어 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧제다. 해마다 무료 크레딧 100개가 다시 채워지고 이미지 한 장에 하나씩 든다. 더 사려면 크레딧당 12~20센트를 내야 한다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-            "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트로 연결하면 노트북 보조 화면으로도 쓴다."
+            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+            "cap": "Fraimic AI 캔버스"
           },
           {
             "t": "p",
-            "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명만으로 영화와 시리즈를 찾고 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았다. 중국 밖 판매 계획도 발표하지 않았다."
+            "x": "E Ink 화면은 종이처럼 보인다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 쓰면 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+            "cap": "Fraimic AI 캔버스"
+          },
+          {
+            "t": "p",
+            "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독료가 없으니 Fraimic 캔버스는 충분히 끌린다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A battery-powered Lecoo screen\nthat doubles as a monitor",
-          "body": "Lenovo's Lecoo launched a 24.5-inch portable display in China with an AI avatar and plot-based show search.",
-          "mini_headline": "Lecoo's battery smart screen",
+          "headline": "Fraimic makes AI art frames\nwork without a subscription",
+          "body": "The Fraimic E Ink frame turns prompts into AI artwork without a subscription and works well for classic art.",
+          "mini_headline": "Fraimic AI art, no subscription",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "A 96Wh cell keeps the 24.5-inch FHD screen running for roughly four to five hours of video."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AI canvas"
               },
               {
                 "t": "p",
-                "x": "Lenovo has launched the Lecoo AI Portable Smart Display in China, a 24.5-inch screen that runs on an internal battery and can also connect to a laptop or desktop as an external monitor. It carries a suggested retail price of CNY 1,799 (about $269), while early buyers can get it for CNY 1,599 (about $239)."
-              },
-              {
-                "t": "p",
-                "x": "The display uses a VA panel with a 1920 x 1080 resolution and a 75Hz refresh rate, reaching 350 nits of peak brightness and covering 92% of the sRGB color gamut."
+                "x": "One device that caught a lot of attention at CES was the Fraimic E Ink canvas: a picture frame that displays art or images of your choice, with a \"Voice-to-Vision\" AI creation mode. Unlike rival products, the AI generation doesn't require a subscription. The 13.3-inch \"Standard Canvas\" in a 14 x 18-inch frame costs $349; a 31.5-inch version in a 24 x 36-inch frame costs $1,199."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AI canvas"
               },
               {
                 "t": "p",
-                "x": "Lenovo fitted a 96Wh battery that it rates for four to five hours of continuous video playback. The unit weighs 4.8kg. Two 10W speakers work with a separate bass diaphragm to deliver stereo sound at a combined 20W."
-              },
-              {
-                "t": "p",
-                "x": "The screen runs a customized version of Lenovo's AIOS 3.0, which groups its features into seven smart scenarios, including basic interaction with a digital avatar assistant, audio and video entertainment, device control, preschool education, and AI creation."
+                "x": "The Standard Canvas uses E Ink's Spectra 6 at 1,600 x 1,200 and claims \"multi-year\" battery life. Tap the matte, describe what you want including artistic style, and less than a minute later (via OpenAI) you'll have your image. AI generation runs on credits: 100 free credits that replenish every year, one per image, with top-ups at 12 to 20 cents per credit."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "Voice and dialect search run on AIOS 3.0, and an HDMI port lets a laptop use it as a second screen."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AI canvas"
               },
               {
                 "t": "p",
-                "x": "The built-in AI search finds films and series by title, actor, character, a line of dialogue, or a description of the plot, and it can recognize regional Chinese dialects. Lenovo has not disclosed the processor, memory, storage, or Wi-Fi specifications, and has announced no plans to sell the device outside China."
+                "x": "The E Ink display gives a paper-like experience; viewed from the couch you wouldn't know it was a digital rendering, though the six-color palette can reveal its limits. Via an API, tools like Tesserae and Home Assistant can automate the canvas. Rival SwitchBot Art Frame 2 needs a $4 per month subscription for AI, and Bloomin8 charges $10 a month."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AI canvas"
+              },
+              {
+                "t": "p",
+                "x": "An E Ink display works surprisingly well for artwork, but stick to the masterpieces. AI results are unpredictable and can burn through free credits, but the lack of a subscription makes Fraimic's canvas more appealing."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
-          "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 내놨다.",
-          "mini_headline": "Lecoo 배터리 스마트 화면",
+          "headline": "Fraimic AI 액자\n구독료 없이 그린다",
+          "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 그리고 명화도 잘 어울린다.",
+          "mini_headline": "Fraimic, 구독 없는 AI 아트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Wh 배터리 덕에 24.5인치 FHD 화면으로 영상을 약 네다섯 시간 볼 수 있다."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 배터리를 내장한 24.5인치 화면으로, 노트북이나 데스크톱에 연결하면 외장 모니터로도 쓴다. 권장 소비자가는 CNY 1,799(약 $269)이고 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "디스플레이는 1920 x 1080 해상도에 75Hz 주사율의 VA 패널이다. 최대 밝기는 350 nits, 색역은 sRGB의 92%다."
+                "x": "CES에서 특히 눈길을 끈 기기가 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독료를 받지 않는다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "Lenovo는 96Wh 배터리를 넣고 연속 영상 재생 시간을 네다섯 시간으로 잡았다. 무게는 4.8kg이다. 10W 스피커 두 개에 별도 저음 진동판이 붙어 합계 20W 스테레오 사운드를 낸다."
-              },
-              {
-                "t": "p",
-                "x": "운영체제는 Lenovo AIOS 3.0 맞춤 버전이고, 기능은 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와 나누는 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이다."
+                "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누른 채 화풍까지 넣어 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧제다. 해마다 무료 크레딧 100개가 다시 채워지고 이미지 한 장에 하나씩 든다. 더 사려면 크레딧당 12~20센트를 내야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트로 연결하면 노트북 보조 화면으로도 쓴다."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명만으로 영화와 시리즈를 찾고 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았다. 중국 밖 판매 계획도 발표하지 않았다."
+                "x": "E Ink 화면은 종이처럼 보인다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 쓰면 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AI 캔버스"
+              },
+              {
+                "t": "p",
+                "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독료가 없으니 Fraimic 캔버스는 충분히 끌린다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "電池内蔵のLecoo画面\nモニターにもなる",
-          "body": "LenovoのLecooがAIアバター搭載の24.5インチ携帯画面を中国で発売した。",
-          "mini_headline": "Lecooのバッテリー式スマート画面",
+          "headline": "FraimicのAI額縁\nサブスク不要で動く",
+          "body": "Fraimic E Ink額縁はサブスクなしでAIアートを生成し、名画の表示にも向く。",
+          "mini_headline": "Fraimic、サブスク不要のAIアート",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Whのバッテリーにより、24.5インチのFHD画面で約四〜五時間の動画再生ができる。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "Lenovoは中国でLecoo AI Portable Smart Displayを発売した。内蔵バッテリーで動く24.5インチの画面で、ノートパソコンやデスクトップにつないで外部モニターとしても使える。希望小売価格はCNY 1,799（約$269）で、早期購入者はCNY 1,599（約$239）で入手できる。"
-              },
-              {
-                "t": "p",
-                "x": "パネルは解像度1920 x 1080、リフレッシュレート75HzのVAパネルで、ピーク輝度は350 nits、sRGB色域の92%をカバーする。"
+                "x": "CESで大きな注目を集めた機器の一つが、Fraimic E Inkキャンバスだ。好きなアートや画像を表示するフォトフレームで、\"Voice-to-Vision\"というAI生成モードを備える。競合製品と違い、AI生成にサブスクリプションは要らない。14 x 18インチの額に収めた13.3インチの\"Standard Canvas\"は$349、24 x 36インチの額に収めた31.5インチ版は$1,199である。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "Lenovoは96Whのバッテリーを搭載し、動画の連続再生時間を四〜五時間としている。重さは4.8kgである。10Wスピーカー二基が独立した低音用振動板と組み合わさり、合計20Wのステレオ音声を出す。"
-              },
-              {
-                "t": "p",
-                "x": "画面はLenovoのAIOS 3.0のカスタム版で動き、機能を七つのスマートシナリオにまとめている。デジタルアバターアシスタントとの基本的な対話、音声・映像エンターテインメント、機器の操作、未就学児向け教育、AIによる創作などである。"
+                "x": "Standard Canvasは解像度1,600 x 1,200のE Ink Spectra 6を採用し、\"multi-year\"のバッテリー寿命をうたう。マットをタップし、画風も含めて欲しい絵を話すと、1分足らずで（OpenAI経由で）画像ができあがる。AI生成はクレジット制で、毎年補充される無料クレジット100個が付き、画像一枚につき一つを消費する。追加購入は1クレジットあたり12〜20セントだ。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "音声・方言検索はAIOS 3.0上で動き、HDMIポートでノートパソコンのセカンドスクリーンとしても使える。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
+                "x": "E Inkディスプレイは紙のような見え方をする。ソファから眺めればデジタル表示だとは気づかないが、六色のパレットが限界を見せることもある。APIを通じて、TesseraeやHome Assistantなどのツールでキャンバスを自動化できる。競合のSwitchBot Art Frame 2はAI利用に月$4のサブスクリプションが必要で、Bloomin8は月$10を課す。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AIキャンバス"
+              },
+              {
+                "t": "p",
+                "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "电池供电的Lecoo屏幕\n也能当显示器用",
-          "body": "Lenovo旗下Lecoo在中国推出24.5英寸便携显示屏，配备AI虚拟形象和剧情搜索。",
-          "mini_headline": "Lecoo电池智能屏",
+          "headline": "Fraimic AI画框\n无需订阅即可使用",
+          "body": "Fraimic E Ink画框无需订阅即可把提示词变成AI画作，展示经典名画效果也不错。",
+          "mini_headline": "Fraimic AI艺术，无需订阅",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
-              },
-              {
-                "t": "p",
-                "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
+                "x": "CES上备受关注的设备之一是Fraimic E Ink画布：这是一款可显示用户自选艺术作品或图片的画框，并带有\"Voice-to-Vision\" AI创作模式。与竞品不同，它的AI生成无需订阅。装在14 x 18英寸画框中的13.3英寸\"Standard Canvas\"售价$349；装在24 x 36英寸画框中的31.5英寸版本售价$1,199。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
-              },
-              {
-                "t": "p",
-                "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+                "x": "Standard Canvas采用分辨率为1,600 x 1,200的E Ink Spectra 6屏幕，号称电池续航\"multi-year\"。轻触卡纸，说出想要的画面和艺术风格，不到一分钟（借助OpenAI）就能得到图像。AI生成按积分计费：每年补充100个免费积分，每张图片消耗一个，额外购买每个积分12至20美分。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
+                "x": "E Ink显示屏带来类似纸张的观感；坐在沙发上看，几乎看不出是数字画面，不过六色调色板有时会暴露其局限。通过API，Tesserae和Home Assistant等工具可以自动控制画布。竞品SwitchBot Art Frame 2使用AI需每月$4的订阅，Bloomin8则每月收费$10。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AI画布"
+              },
+              {
+                "t": "p",
+                "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una pantalla Lecoo con batería\nque también sirve de monitor",
-          "body": "Lecoo, de Lenovo, lanzó en China una pantalla portátil de 24.5 pulgadas con avatar de AI y búsqueda por trama.",
-          "mini_headline": "La pantalla inteligente con batería de Lecoo",
+          "headline": "Fraimic hace marcos de arte AI\nque funcionan sin suscripción",
+          "body": "El marco E Ink de Fraimic convierte prompts en arte con AI sin suscripción y funciona bien con el arte clásico.",
+          "mini_headline": "Fraimic: arte AI sin suscripción",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "Una celda de 96Wh mantiene la pantalla FHD de 24.5 pulgadas en funcionamiento durante unas cuatro a cinco horas de video."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "Lenovo ha lanzado en China la Lecoo AI Portable Smart Display, una pantalla de 24.5 pulgadas que funciona con batería interna y que también puede conectarse a un portátil o a un equipo de escritorio como monitor externo. Tiene un precio de venta sugerido de CNY 1,799 (unos $269), mientras que los primeros compradores pueden conseguirla por CNY 1,599 (unos $239)."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla usa un panel VA con resolución de 1920 x 1080 y frecuencia de actualización de 75Hz, alcanza un brillo máximo de 350 nits y cubre el 92% de la gama de color sRGB."
+                "x": "Uno de los dispositivos que más atención atrajeron en CES fue el lienzo Fraimic E Ink: un marco que muestra arte o imágenes a elección del usuario, con un modo de creación con AI llamado \"Voice-to-Vision\". A diferencia de los productos rivales, la generación con AI no requiere suscripción. El \"Standard Canvas\" de 13.3 pulgadas en un marco de 14 x 18 pulgadas cuesta $349; una versión de 31.5 pulgadas en un marco de 24 x 36 pulgadas cuesta $1,199."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "Lenovo incorporó una batería de 96Wh con una autonomía declarada de cuatro a cinco horas de reproducción continua de video. El equipo pesa 4.8kg. Dos altavoces de 10W funcionan junto a un diafragma de graves independiente para ofrecer sonido estéreo con una potencia combinada de 20W."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla ejecuta una versión personalizada de AIOS 3.0 de Lenovo, que agrupa sus funciones en siete escenarios inteligentes, entre ellos la interacción básica con un asistente de avatar digital, el entretenimiento de audio y video, el control de dispositivos, la educación preescolar y la creación con AI."
+                "x": "El Standard Canvas usa una pantalla E Ink Spectra 6 de 1,600 x 1,200 y promete una batería de duración \"multi-year\". Basta con tocar el paspartú y describir lo que se desea, estilo artístico incluido, para obtener la imagen en menos de un minuto (a través de OpenAI). La generación con AI funciona con créditos: 100 créditos gratuitos que se renuevan cada año, uno por imagen, y recargas de 12 a 20 centavos por crédito."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "La búsqueda por voz y por dialecto funciona sobre AIOS 3.0, y un puerto HDMI permite que un portátil la use como segunda pantalla."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
+                "x": "La pantalla E Ink ofrece una experiencia similar al papel; vista desde el sofá, nadie diría que es una imagen digital, aunque la paleta de seis colores puede revelar sus límites. Mediante una API, herramientas como Tesserae y Home Assistant pueden automatizar el lienzo. El rival SwitchBot Art Frame 2 exige una suscripción de $4 al mes para la AI, y Bloomin8 cobra $10 al mes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Lienzo Fraimic AI"
+              },
+              {
+                "t": "p",
+                "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
               }
             ]
           }
@@ -277,177 +289,185 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Lecoo 배터리 화면\n모니터로도 쓴다",
-          "body": "Lenovo Lecoo가 AI 아바타를 단 24.5인치 휴대 화면을 중국에 냈다.",
-          "mini_headline": "Lecoo 배터리 스마트 화면",
+          "headline": "Fraimic AI 액자\n구독료 없이 그린다",
+          "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 만들고 명화에도 어울린다.",
+          "mini_headline": "Fraimic, 구독 없는 AI 아트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Wh 배터리로 24.5인치 FHD 화면에서 영상을 약 네다섯 시간 볼 수 있다."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "Lenovo가 중국에서 Lecoo AI Portable Smart Display를 출시했다. 내장 배터리로 작동하는 24.5인치 화면으로, 노트북이나 데스크톱에 연결해 외장 모니터로도 쓸 수 있다. 권장 소비자가는 CNY 1,799(약 $269)이며, 얼리 구매자는 CNY 1,599(약 $239)에 살 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "디스플레이는 해상도 1920 x 1080, 주사율 75Hz의 VA 패널을 쓰며, 최대 밝기 350 nits에 sRGB 색역의 92%를 지원한다."
+                "x": "CES에서 큰 관심을 모은 기기 중 하나는 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독이 필요 없다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "Lenovo는 96Wh 배터리를 넣었고, 연속 영상 재생 시간을 네다섯 시간으로 제시했다. 무게는 4.8kg이다. 10W 스피커 두 개가 별도의 저음 진동판과 함께 합계 20W 스테레오 사운드를 낸다."
-              },
-              {
-                "t": "p",
-                "x": "화면은 Lenovo AIOS 3.0의 맞춤 버전으로 구동되며, 기능을 일곱 가지 스마트 시나리오로 묶었다. 디지털 아바타 비서와의 기본 상호작용, 오디오·비디오 엔터테인먼트, 기기 제어, 미취학 아동 교육, AI 창작 등이 여기에 들어간다."
+                "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누르고 화풍까지 포함해 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧으로 돌아간다. 매년 다시 채워지는 무료 크레딧 100개가 주어지고 이미지 한 장에 하나씩 쓰며, 추가 구매는 크레딧당 12~20센트다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "음성·방언 검색은 AIOS 3.0에서 돌아가고, HDMI 포트를 통해 노트북의 보조 화면으로도 쓸 수 있다."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AI 캔버스"
               },
               {
                 "t": "p",
-                "x": "내장 AI 검색은 제목, 배우, 등장인물, 대사 한 줄, 줄거리 설명으로 영화와 시리즈를 찾고, 중국 지역 방언도 알아듣는다. Lenovo는 프로세서, 메모리, 저장 공간, Wi-Fi 사양을 공개하지 않았고, 중국 밖 판매 계획도 발표하지 않았다."
+                "x": "E Ink 디스플레이는 종이 같은 느낌을 준다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 통해 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AI 캔버스"
+              },
+              {
+                "t": "p",
+                "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독이 없다는 점이 Fraimic 캔버스의 매력을 높인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "電池内蔵のLecoo画面\nモニターにもなる",
-          "body": "LenovoのLecooがAIアバター搭載の24.5インチ携帯画面を中国で発売した。",
-          "mini_headline": "Lecooのバッテリー式スマート画面",
+          "headline": "FraimicのAI額縁\nサブスク不要で動く",
+          "body": "Fraimic E Ink額縁はサブスクなしでAIアートを生成し、名画の表示にも向く。",
+          "mini_headline": "Fraimic、サブスク不要のAIアート",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Whのバッテリーにより、24.5インチのFHD画面で約四〜五時間の動画再生ができる。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "Lenovoは中国でLecoo AI Portable Smart Displayを発売した。内蔵バッテリーで動く24.5インチの画面で、ノートパソコンやデスクトップにつないで外部モニターとしても使える。希望小売価格はCNY 1,799（約$269）で、早期購入者はCNY 1,599（約$239）で入手できる。"
-              },
-              {
-                "t": "p",
-                "x": "パネルは解像度1920 x 1080、リフレッシュレート75HzのVAパネルで、ピーク輝度は350 nits、sRGB色域の92%をカバーする。"
+                "x": "CESで大きな注目を集めた機器の一つが、Fraimic E Inkキャンバスだ。好きなアートや画像を表示するフォトフレームで、\"Voice-to-Vision\"というAI生成モードを備える。競合製品と違い、AI生成にサブスクリプションは要らない。14 x 18インチの額に収めた13.3インチの\"Standard Canvas\"は$349、24 x 36インチの額に収めた31.5インチ版は$1,199である。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "Lenovoは96Whのバッテリーを搭載し、動画の連続再生時間を四〜五時間としている。重さは4.8kgである。10Wスピーカー二基が独立した低音用振動板と組み合わさり、合計20Wのステレオ音声を出す。"
-              },
-              {
-                "t": "p",
-                "x": "画面はLenovoのAIOS 3.0のカスタム版で動き、機能を七つのスマートシナリオにまとめている。デジタルアバターアシスタントとの基本的な対話、音声・映像エンターテインメント、機器の操作、未就学児向け教育、AIによる創作などである。"
+                "x": "Standard Canvasは解像度1,600 x 1,200のE Ink Spectra 6を採用し、\"multi-year\"のバッテリー寿命をうたう。マットをタップし、画風も含めて欲しい絵を話すと、1分足らずで（OpenAI経由で）画像ができあがる。AI生成はクレジット制で、毎年補充される無料クレジット100個が付き、画像一枚につき一つを消費する。追加購入は1クレジットあたり12〜20セントだ。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "音声・方言検索はAIOS 3.0上で動き、HDMIポートでノートパソコンのセカンドスクリーンとしても使える。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AIキャンバス"
               },
               {
                 "t": "p",
-                "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
+                "x": "E Inkディスプレイは紙のような見え方をする。ソファから眺めればデジタル表示だとは気づかないが、六色のパレットが限界を見せることもある。APIを通じて、TesseraeやHome Assistantなどのツールでキャンバスを自動化できる。競合のSwitchBot Art Frame 2はAI利用に月$4のサブスクリプションが必要で、Bloomin8は月$10を課す。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AIキャンバス"
+              },
+              {
+                "t": "p",
+                "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "电池供电的Lecoo屏幕\n也能当显示器用",
-          "body": "Lenovo旗下Lecoo在中国推出24.5英寸便携显示屏，配备AI虚拟形象和剧情搜索。",
-          "mini_headline": "Lecoo电池智能屏",
+          "headline": "Fraimic AI画框\n无需订阅即可使用",
+          "body": "Fraimic E Ink画框无需订阅即可把提示词变成AI画作，展示经典名画效果也不错。",
+          "mini_headline": "Fraimic AI艺术，无需订阅",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "96Wh电池让这块24.5英寸FHD屏幕可播放视频约四到五小时。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "Lenovo在中国推出Lecoo AI Portable Smart Display，这款24.5英寸屏幕由内置电池供电，也可连接笔记本或台式机作为外接显示器使用。建议零售价为CNY 1,799（约$269），早期购买者可以CNY 1,599（约$239）入手。"
-              },
-              {
-                "t": "p",
-                "x": "该屏幕采用VA面板，分辨率1920 x 1080，刷新率75Hz，峰值亮度350 nits，覆盖92%的sRGB色域。"
+                "x": "CES上备受关注的设备之一是Fraimic E Ink画布：这是一款可显示用户自选艺术作品或图片的画框，并带有\"Voice-to-Vision\" AI创作模式。与竞品不同，它的AI生成无需订阅。装在14 x 18英寸画框中的13.3英寸\"Standard Canvas\"售价$349；装在24 x 36英寸画框中的31.5英寸版本售价$1,199。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "Lenovo为其配备96Wh电池，官方称可连续播放视频四到五小时。整机重4.8kg。两个10W扬声器配合独立低音振膜，合计输出20W立体声。"
-              },
-              {
-                "t": "p",
-                "x": "屏幕运行定制版Lenovo AIOS 3.0，功能分为七大智能场景，包括与数字人助手的基础交互、影音娱乐、设备控制、学前教育以及AI创作。"
+                "x": "Standard Canvas采用分辨率为1,600 x 1,200的E Ink Spectra 6屏幕，号称电池续航\"multi-year\"。轻触卡纸，说出想要的画面和艺术风格，不到一分钟（借助OpenAI）就能得到图像。AI生成按积分计费：每年补充100个免费积分，每张图片消耗一个，额外购买每个积分12至20美分。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "语音和方言搜索基于AIOS 3.0运行，借助HDMI接口，笔记本可将其用作副屏。"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Fraimic AI画布"
               },
               {
                 "t": "p",
-                "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
+                "x": "E Ink显示屏带来类似纸张的观感；坐在沙发上看，几乎看不出是数字画面，不过六色调色板有时会暴露其局限。通过API，Tesserae和Home Assistant等工具可以自动控制画布。竞品SwitchBot Art Frame 2使用AI需每月$4的订阅，Bloomin8则每月收费$10。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Fraimic AI画布"
+              },
+              {
+                "t": "p",
+                "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una pantalla Lecoo con batería\nque también sirve de monitor",
-          "body": "Lecoo, de Lenovo, lanzó en China una pantalla portátil de 24.5 pulgadas con avatar de AI y búsqueda por trama.",
-          "mini_headline": "La pantalla inteligente con batería de Lecoo",
+          "headline": "Fraimic hace marcos de arte AI\nque funcionan sin suscripción",
+          "body": "El marco E Ink de Fraimic convierte prompts en arte con AI sin suscripción y funciona bien con el arte clásico.",
+          "mini_headline": "Fraimic: arte AI sin suscripción",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/5/csm_lenovo-lecoo-ai-smart-display-featured_203ced7d67.jpg",
-                "cap": "Una celda de 96Wh mantiene la pantalla FHD de 24.5 pulgadas en funcionamiento durante unas cuatro a cinco horas de video."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "Lenovo ha lanzado en China la Lecoo AI Portable Smart Display, una pantalla de 24.5 pulgadas que funciona con batería interna y que también puede conectarse a un portátil o a un equipo de escritorio como monitor externo. Tiene un precio de venta sugerido de CNY 1,799 (unos $269), mientras que los primeros compradores pueden conseguirla por CNY 1,599 (unos $239)."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla usa un panel VA con resolución de 1920 x 1080 y frecuencia de actualización de 75Hz, alcanza un brillo máximo de 350 nits y cubre el 92% de la gama de color sRGB."
+                "x": "Uno de los dispositivos que más atención atrajeron en CES fue el lienzo Fraimic E Ink: un marco que muestra arte o imágenes a elección del usuario, con un modo de creación con AI llamado \"Voice-to-Vision\". A diferencia de los productos rivales, la generación con AI no requiere suscripción. El \"Standard Canvas\" de 13.3 pulgadas en un marco de 14 x 18 pulgadas cuesta $349; una versión de 31.5 pulgadas en un marco de 24 x 36 pulgadas cuesta $1,199."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/a/csm_lecoo-in-article-3-display-speakers_f48b8775dc.jpg"
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "Lenovo incorporó una batería de 96Wh con una autonomía declarada de cuatro a cinco horas de reproducción continua de video. El equipo pesa 4.8kg. Dos altavoces de 10W funcionan junto a un diafragma de graves independiente para ofrecer sonido estéreo con una potencia combinada de 20W."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla ejecuta una versión personalizada de AIOS 3.0 de Lenovo, que agrupa sus funciones en siete escenarios inteligentes, entre ellos la interacción básica con un asistente de avatar digital, el entretenimiento de audio y video, el control de dispositivos, la educación preescolar y la creación con AI."
+                "x": "El Standard Canvas usa una pantalla E Ink Spectra 6 de 1,600 x 1,200 y promete una batería de duración \"multi-year\". Basta con tocar el paspartú y describir lo que se desea, estilo artístico incluido, para obtener la imagen en menos de un minuto (a través de OpenAI). La generación con AI funciona con créditos: 100 créditos gratuitos que se renuevan cada año, uno por imagen, y recargas de 12 a 20 centavos por crédito."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/4/csm_lecoo-in-article-2-aios-scenes_8751b8649b.jpg",
-                "cap": "La búsqueda por voz y por dialecto funciona sobre AIOS 3.0, y un puerto HDMI permite que un portátil la use como segunda pantalla."
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+                "cap": "Lienzo Fraimic AI"
               },
               {
                 "t": "p",
-                "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
+                "x": "La pantalla E Ink ofrece una experiencia similar al papel; vista desde el sofá, nadie diría que es una imagen digital, aunque la paleta de seis colores puede revelar sus límites. Mediante una API, herramientas como Tesserae y Home Assistant pueden automatizar el lienzo. El rival SwitchBot Art Frame 2 exige una suscripción de $4 al mes para la AI, y Bloomin8 cobra $10 al mes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+                "cap": "Lienzo Fraimic AI"
+              },
+              {
+                "t": "p",
+                "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
               }
             ]
           }
@@ -455,15 +475,15 @@
       }
     },
     {
-      "id": "bodypark-atom-ai-camera",
+      "id": "tensor-g6-gemini-nano-test",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
-      "body": "자석으로 붙이는 AI 카메라가 772개 운동을 추적하지만 실시간 피드백은 약하다.",
-      "mini_headline": "BodyPark Atom AI 카메라 리뷰",
+      "headline": "Tensor G6가\nSnapdragon 제쳤다",
+      "body": "G6 TPU가 Gemini Nano 4 Fast로 Qualcomm NPU를 꺾었다.",
+      "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -471,263 +491,185 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-            "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+            "cap": "Google"
           },
           {
             "t": "p",
-            "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커에 네트워크 연결까지 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리하므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하다. 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
+            "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 실사용 벤치마크를 돌렸더니 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max의 온디바이스 AI 성능 격차가 컸다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 돌린다."
+          },
+          {
+            "t": "p",
+            "x": "두 기기는 AICore 앱에서 출력 한도를 8,000토큰으로 똑같이 맞추고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 뽑아냈고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-            "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+            "cap": "Nadeem Sarwar / Digital Trends"
           },
           {
             "t": "p",
-            "x": "카메라가 사용자를 찍어 머리와 각 관절을 식별한다. 세트가 끝날 때마다 종합 리포트를 만들 수 있는데, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 들어간다."
-          },
-          {
-            "t": "p",
-            "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대했다. 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-            "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
-          },
-          {
-            "t": "p",
-            "x": "Atom은 개인 맞춤 훈련 계획을 짤 때 AI에 크게 기대지만, 만들어진 계획을 직접 고칠 수는 없다. 10월 16일 기준 앱에 있는 운동은 총 1,006개였고, 그중 772개가 능동형 AI 추적을 지원했다."
-          },
-          {
-            "t": "p",
-            "x": "Atom 가격은 $239다. $299 번들을 고르면 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 기본 기능은 제대로 작동하지만, 가장 약한 부분은 구체적인 실시간 피드백이다."
+            "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위였다. Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "BodyPark Atom counts reps\nbut lags on live feedback",
-          "body": "The magnetic-mount AI camera tracks form across 772 exercises and drafts plans, but its live feedback is weak.",
-          "mini_headline": "BodyPark Atom AI camera review",
+          "headline": "Tensor G6 outpaces Snapdragon\nat on-device Gemini Nano",
+          "body": "A side-by-side AICore test running Gemini Nano 4 Fast shows Tensor G6's TPU clearly faster than Qualcomm's NPU.",
+          "mini_headline": "Tensor G6 beats Snapdragon on AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "The BodyPark Atom is a small digital workout partner"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "The BodyPark Atom is a small gadget with a display, camera, microphone, speaker, and network connectivity. It records and assesses your form and guides you through your workout. Because data is processed in the manufacturer's cloud, a Wi-Fi connection or smartphone hotspot is required, and the magnetic back makes it easy to attach the Atom to a rack."
+                "x": "A real-world benchmark by tech analyst Max Weinbach highlights a substantial on-device AI performance gap between Google's Pixel 11 Pro XL and Xiaomi's 18 Pro Max, using the Google AI Edge Gallery app instead of synthetic tests. The Pixel offers both \"Gemini Nano 4 Fast\" (Gemma 4 E2B) and \"Gemini Nano 4 Full\" (Gemma 4 E4B) on its TPU, while the Xiaomi is limited to the \"Fast\" variant on the Snapdragon 8 Elite Extreme Gen 6's NPU."
+              },
+              {
+                "t": "p",
+                "x": "Both devices were configured identically in the AICore app with an 8,000-token output limit and given the same prompt. Tensor G6 (TPU) generated 69.8 tokens per second (1,047 tokens), input at 63.7 tokens per second, 47 ms time-to-first-token and 15,086 ms total. Snapdragon 8 Elite Extreme Gen 6 (NPU) managed 50.7 tokens per second (921 tokens), 35.6 input, 179 ms and 19,226 ms."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "The workout analysis works very well overall"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "A camera films you and identifies your head and individual joints. You can generate a comprehensive report for each set, complete with recorded video and optional motion-path overlays, plus graphs for vertical and horizontal motion."
-              },
-              {
-                "t": "p",
-                "x": "Live feedback was not entirely convincing in testing: the Atom tends to be overly lenient, for example failing to flag when you do not lower the bar far enough toward your chest during a bench press, and there is very little you can configure."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "You can also generate a training plan through the graphical interface"
-              },
-              {
-                "t": "p",
-                "x": "The Atom relies heavily on AI to generate personalized training plans, though a generated plan cannot be edited manually. The app listed 1,006 exercises in total as of October 16, with 772 supporting active AI tracking."
-              },
-              {
-                "t": "p",
-                "x": "The Atom costs $239; a $299 bundle adds the Tripod Dock, a tripod, a Pocket Bag, and 12 months of Pro membership. Verdict: it basically works, but is weakest when it comes to concrete live feedback."
+                "x": "In further testing, Apple's A20 Pro came on top with ~145 tok/s, followed by Tensor G6 at ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6 at ~48 tok/s and MediaTek Dimensity 9600 Pro at ~23 tok/s."
               }
             ]
           }
         },
         "ko": {
-          "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
-          "body": "자석으로 붙이는 AI 카메라가 772개 운동을 추적하지만 실시간 피드백은 약하다.",
-          "mini_headline": "BodyPark Atom AI 카메라 리뷰",
+          "headline": "Tensor G6가\nSnapdragon 제쳤다",
+          "body": "G6 TPU가 Gemini Nano 4 Fast로 Qualcomm NPU를 꺾었다.",
+          "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커에 네트워크 연결까지 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리하므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하다. 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
+                "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 실사용 벤치마크를 돌렸더니 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max의 온디바이스 AI 성능 격차가 컸다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 돌린다."
+              },
+              {
+                "t": "p",
+                "x": "두 기기는 AICore 앱에서 출력 한도를 8,000토큰으로 똑같이 맞추고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 뽑아냈고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "카메라가 사용자를 찍어 머리와 각 관절을 식별한다. 세트가 끝날 때마다 종합 리포트를 만들 수 있는데, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 들어간다."
-              },
-              {
-                "t": "p",
-                "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대했다. 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
-              },
-              {
-                "t": "p",
-                "x": "Atom은 개인 맞춤 훈련 계획을 짤 때 AI에 크게 기대지만, 만들어진 계획을 직접 고칠 수는 없다. 10월 16일 기준 앱에 있는 운동은 총 1,006개였고, 그중 772개가 능동형 AI 추적을 지원했다."
-              },
-              {
-                "t": "p",
-                "x": "Atom 가격은 $239다. $299 번들을 고르면 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 기본 기능은 제대로 작동하지만, 가장 약한 부분은 구체적인 실시간 피드백이다."
+                "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위였다. Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "BodyPark Atom\n回数は数えるが即時指導は弱い",
-          "body": "マグネット装着のAIカメラは772種目のフォームを追跡し計画も作るが、即時の指摘は弱い。",
-          "mini_headline": "BodyPark Atom AIカメラレビュー",
+          "headline": "Tensor G6が\nSnapdragonに勝つ",
+          "body": "Gemini Nano 4 Fastで、Tensor G6のTPUが他社NPUより速い。",
+          "mini_headline": "Tensor G6、AIでSnapdragonを上回る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atomは小さなデジタル運動パートナーだ"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atomは、ディスプレイ、カメラ、マイク、スピーカー、ネットワーク接続を備えた小型ガジェットだ。フォームを記録・評価し、ワークアウトを案内する。データはメーカーのクラウドで処理されるため、Wi-Fi接続かスマートフォンのテザリングが必要で、背面がマグネットなのでAtomをラックに簡単に取り付けられる。"
+                "x": "テックアナリストのMax Weinbachが合成テストではなくGoogle AI Edge Galleryアプリで行った実使用ベンチマークで、GoogleのPixel 11 Pro XLとXiaomiの18 Pro Maxの間に、オンデバイスAI性能の大きな差が浮かび上がった。PixelはTPU上で\"Gemini Nano 4 Fast\"（Gemma 4 E2B）と\"Gemini Nano 4 Full\"（Gemma 4 E4B）の両方を使えるが、XiaomiはSnapdragon 8 Elite Extreme Gen 6のNPU上で\"Fast\"版に限られる。"
+              },
+              {
+                "t": "p",
+                "x": "両機はAICoreアプリで出力上限8,000トークンと同一に設定し、同じプロンプトを与えた。Tensor G6（TPU）は毎秒69.8トークン（1,047トークン）を生成し、入力は毎秒63.7トークン、最初のトークンまで47 ms、合計15,086 msだった。Snapdragon 8 Elite Extreme Gen 6（NPU）は毎秒50.7トークン（921トークン）、入力35.6、179 ms、19,226 msにとどまった。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "ワークアウト分析は全体として非常によく機能する"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "カメラがユーザーを撮影し、頭部と各関節を識別する。セットごとに包括的なレポートを作成でき、録画映像と任意の動作軌跡オーバーレイ、垂直・水平方向の動きのグラフが含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "テストでは、リアルタイムのフィードバックは十分に納得できるものではなかった。Atomは判定が甘くなりがちで、たとえばベンチプレスでバーを胸まで十分に下ろさなくても指摘しなかった。設定できる項目もごくわずかだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "グラフィカルなインターフェースからトレーニング計画も作成できる"
-              },
-              {
-                "t": "p",
-                "x": "Atomはパーソナライズされたトレーニングプランの生成をAIに大きく頼っているが、生成されたプランは手動で編集できない。アプリには10月16日時点で計1,006種目が登録され、そのうち772種目がAIによるアクティブなトラッキングに対応していた。"
-              },
-              {
-                "t": "p",
-                "x": "Atomの価格は$239で、$299のバンドルにはTripod Dock、三脚、Pocket Bag、12か月分のProメンバーシップが付く。結論として、基本的には機能するが、具体的なリアルタイムのフィードバックが最大の弱点である。"
+                "x": "追加テストでは、AppleのA20 Proが~145 tok/sで首位に立ち、Tensor G6が~80 tok/s、Snapdragon 8 Elite Extreme Gen 6が~48 tok/s、MediaTek Dimensity 9600 Proが~23 tok/sと続いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "BodyPark Atom\n能计次数，实时反馈偏弱",
-          "body": "这款磁吸式AI摄像头可追踪772种动作姿态并生成计划，但实时反馈偏弱。",
-          "mini_headline": "BodyPark Atom AI摄像头评测",
+          "headline": "Tensor G6端侧AI\n胜过Snapdragon",
+          "body": "Gemini Nano 4 Fast实测中，G6的TPU明显快于Qualcomm NPU。",
+          "mini_headline": "Tensor G6 AI性能胜过Snapdragon",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atom是一款小巧的数字健身伙伴"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atom是一款配备显示屏、摄像头、麦克风、扬声器和网络连接功能的小型设备，可记录并评估你的动作姿态，指导你完成训练。由于数据在厂商云端处理，需要Wi-Fi连接或智能手机热点；背部的磁吸设计让Atom可以轻松吸附在训练架上。"
+                "x": "科技分析师Max Weinbach用Google AI Edge Gallery应用而非合成测试做了一次实际基准测试，结果显示Google Pixel 11 Pro XL与Xiaomi 18 Pro Max之间存在明显的端侧AI性能差距。Pixel在TPU上同时提供\"Gemini Nano 4 Fast\"（Gemma 4 E2B）和\"Gemini Nano 4 Full\"（Gemma 4 E4B），而Xiaomi只能在Snapdragon 8 Elite Extreme Gen 6的NPU上运行\"Fast\"版本。"
+              },
+              {
+                "t": "p",
+                "x": "两台设备在AICore应用中设置完全相同，输出上限为8,000个token，并使用同一提示词。Tensor G6（TPU）每秒生成69.8个token（共1,047个），输入速度为每秒63.7个token，首个token耗时47 ms，总耗时15,086 ms。Snapdragon 8 Elite Extreme Gen 6（NPU）为每秒50.7个token（共921个），输入35.6，179 ms，19,226 ms。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "训练分析整体表现非常出色"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "摄像头拍摄用户并识别头部和各个关节。每组训练都可生成一份完整报告，包含录制视频、可选的运动轨迹叠加层，以及垂直和水平运动曲线图。"
-              },
-              {
-                "t": "p",
-                "x": "测试中，实时反馈并不完全令人信服：Atom往往过于宽松，例如卧推时杠铃没有充分下放到胸前也不会提示，而且可供设置的选项非常少。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "也可以通过图形界面生成训练计划"
-              },
-              {
-                "t": "p",
-                "x": "Atom在生成个性化训练计划时高度依赖AI，但生成的计划无法手动编辑。截至10月16日，应用共收录1,006种动作，其中772种支持主动AI追踪。"
-              },
-              {
-                "t": "p",
-                "x": "Atom售价$239；$299套装另含Tripod Dock、三脚架、Pocket Bag以及12个月Pro会员。结论：基本可用，但最弱的一环是具体的实时反馈。"
+                "x": "在进一步测试中，Apple A20 Pro以~145 tok/s居首，其后依次是Tensor G6（~80 tok/s）、Snapdragon 8 Elite Extreme Gen 6（~48 tok/s）和MediaTek Dimensity 9600 Pro（~23 tok/s）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "BodyPark Atom cuenta movimientos\npero flaquea en la guía en vivo",
-          "body": "La cámara magnética con AI sigue la técnica en 772 ejercicios y crea planes, pero su guía en vivo es débil.",
-          "mini_headline": "Análisis de la cámara con AI BodyPark Atom",
+          "headline": "Tensor G6 supera a Snapdragon\ncon Gemini Nano en local",
+          "body": "Una prueba en AICore con Gemini Nano 4 Fast muestra que la TPU del Tensor G6 es más rápida que la NPU de Qualcomm.",
+          "mini_headline": "Tensor G6 supera a Snapdragon en AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "El BodyPark Atom es un pequeño compañero digital de entrenamiento"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "El BodyPark Atom es un pequeño dispositivo con pantalla, cámara, micrófono, altavoz y conectividad de red. Graba y evalúa tu técnica y te guía durante el entrenamiento. Como los datos se procesan en la nube del fabricante, necesita conexión Wi-Fi o un punto de acceso del teléfono, y su parte trasera magnética facilita fijar el Atom a un rack."
+                "x": "Una prueba de rendimiento real del analista tecnológico Max Weinbach, hecha con la app Google AI Edge Gallery en lugar de pruebas sintéticas, revela una diferencia notable de rendimiento de AI en el dispositivo entre el Pixel 11 Pro XL de Google y el 18 Pro Max de Xiaomi. El Pixel ofrece tanto \"Gemini Nano 4 Fast\" (Gemma 4 E2B) como \"Gemini Nano 4 Full\" (Gemma 4 E4B) en su TPU, mientras que el Xiaomi se limita a la variante \"Fast\" en la NPU del Snapdragon 8 Elite Extreme Gen 6."
+              },
+              {
+                "t": "p",
+                "x": "Ambos dispositivos se configuraron de forma idéntica en la app AICore, con un límite de salida de 8,000 tokens, y recibieron el mismo prompt. El Tensor G6 (TPU) generó 69.8 tokens por segundo (1,047 tokens), con una entrada de 63.7 tokens por segundo, 47 ms hasta el primer token y 15,086 ms en total. El Snapdragon 8 Elite Extreme Gen 6 (NPU) logró 50.7 tokens por segundo (921 tokens), 35.6 de entrada, 179 ms y 19,226 ms."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "El análisis del entrenamiento funciona muy bien en general"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Una cámara te graba e identifica tu cabeza y cada articulación. Puedes generar un informe completo de cada serie, con el video grabado y superposiciones opcionales de la trayectoria del movimiento, además de gráficos del movimiento vertical y horizontal."
-              },
-              {
-                "t": "p",
-                "x": "En las pruebas, la guía en vivo no resultó del todo convincente: el Atom tiende a ser demasiado permisivo y, por ejemplo, no avisa cuando no bajas la barra lo suficiente hacia el pecho en un press de banca; además, hay muy poco que se pueda configurar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "También puedes generar un plan de entrenamiento desde la interfaz gráfica"
-              },
-              {
-                "t": "p",
-                "x": "El Atom depende en gran medida de la AI para generar planes de entrenamiento personalizados, aunque un plan generado no se puede editar manualmente. Al 16 de octubre, la app incluía 1,006 ejercicios en total, de los cuales 772 admitían seguimiento activo con AI."
-              },
-              {
-                "t": "p",
-                "x": "El Atom cuesta $239; un paquete de $299 añade el Tripod Dock, un trípode, una Pocket Bag y 12 meses de membresía Pro. Veredicto: en lo básico funciona, pero su punto más débil es la guía concreta en vivo."
+                "x": "En pruebas adicionales, el A20 Pro de Apple quedó primero con ~145 tok/s, seguido del Tensor G6 con ~80 tok/s, el Snapdragon 8 Elite Extreme Gen 6 con ~48 tok/s y el MediaTek Dimensity 9600 Pro con ~23 tok/s."
               }
             ]
           }
@@ -735,181 +677,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "BodyPark Atom\n횟수는 세도 피드백은 약해",
-          "body": "자석으로 붙이는 AI 카메라로 772개 운동을 추적하지만 실시간 피드백은 약하다.",
-          "mini_headline": "BodyPark Atom AI 카메라 리뷰",
+          "headline": "Tensor G6가\nSnapdragon 제쳤다",
+          "body": "Gemini Nano 4 Fast서 G6 TPU가 Qualcomm NPU 제쳤다.",
+          "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atom은 작은 디지털 운동 파트너다"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atom은 디스플레이, 카메라, 마이크, 스피커, 네트워크 연결 기능을 갖춘 작은 기기다. 사용자의 자세를 기록·평가하고 운동 과정을 안내한다. 데이터는 제조사 클라우드에서 처리되므로 Wi-Fi 연결이나 스마트폰 핫스팟이 필요하며, 뒷면이 자석이라 Atom을 랙에 쉽게 붙일 수 있다."
+                "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 진행한 실사용 벤치마크에서 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max 사이의 온디바이스 AI 성능 차이가 크게 드러났다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "두 기기는 AICore 앱에서 출력 한도 8,000토큰으로 똑같이 설정하고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 생성했고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "운동 분석은 전반적으로 매우 잘 작동한다"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "카메라가 사용자를 촬영해 머리와 각 관절을 식별한다. 세트마다 종합 리포트를 만들 수 있으며, 녹화 영상과 선택형 동작 경로 오버레이, 수직·수평 움직임 그래프가 함께 담긴다."
-              },
-              {
-                "t": "p",
-                "x": "테스트에서 실시간 피드백은 썩 설득력이 없었다. Atom은 지나치게 관대한 편이어서, 예컨대 벤치프레스에서 바를 가슴 쪽으로 충분히 내리지 않아도 지적하지 않았고, 사용자가 설정할 수 있는 항목도 거의 없다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "그래픽 인터페이스로 훈련 계획도 만들 수 있다"
-              },
-              {
-                "t": "p",
-                "x": "Atom은 개인 맞춤 훈련 계획을 만드는 데 AI에 크게 의존하지만, 생성된 계획은 직접 수정할 수 없다. 앱에는 10월 16일 기준 총 1,006개 운동이 있었고, 그중 772개가 능동형 AI 추적을 지원했다."
-              },
-              {
-                "t": "p",
-                "x": "Atom 가격은 $239이며, $299 번들에는 Tripod Dock, 삼각대, Pocket Bag, 12개월 Pro 멤버십이 추가된다. 결론적으로 기본 기능은 작동하지만, 구체적인 실시간 피드백이 가장 약하다."
+                "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위에 올랐고, Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "BodyPark Atom\n回数は数えるが即時指導は弱い",
-          "body": "マグネット装着のAIカメラは772種目のフォームを追跡し計画も作るが、即時の指摘は弱い。",
-          "mini_headline": "BodyPark Atom AIカメラレビュー",
+          "headline": "Tensor G6が\nSnapdragonに勝つ",
+          "body": "Gemini Nano 4 Fastで、Tensor G6のTPUが他社NPUより速い。",
+          "mini_headline": "Tensor G6、AIでSnapdragonを上回る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atomは小さなデジタル運動パートナーだ"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atomは、ディスプレイ、カメラ、マイク、スピーカー、ネットワーク接続を備えた小型ガジェットだ。フォームを記録・評価し、ワークアウトを案内する。データはメーカーのクラウドで処理されるため、Wi-Fi接続かスマートフォンのテザリングが必要で、背面がマグネットなのでAtomをラックに簡単に取り付けられる。"
+                "x": "テックアナリストのMax Weinbachが合成テストではなくGoogle AI Edge Galleryアプリで行った実使用ベンチマークで、GoogleのPixel 11 Pro XLとXiaomiの18 Pro Maxの間に、オンデバイスAI性能の大きな差が浮かび上がった。PixelはTPU上で\"Gemini Nano 4 Fast\"（Gemma 4 E2B）と\"Gemini Nano 4 Full\"（Gemma 4 E4B）の両方を使えるが、XiaomiはSnapdragon 8 Elite Extreme Gen 6のNPU上で\"Fast\"版に限られる。"
+              },
+              {
+                "t": "p",
+                "x": "両機はAICoreアプリで出力上限8,000トークンと同一に設定し、同じプロンプトを与えた。Tensor G6（TPU）は毎秒69.8トークン（1,047トークン）を生成し、入力は毎秒63.7トークン、最初のトークンまで47 ms、合計15,086 msだった。Snapdragon 8 Elite Extreme Gen 6（NPU）は毎秒50.7トークン（921トークン）、入力35.6、179 ms、19,226 msにとどまった。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "ワークアウト分析は全体として非常によく機能する"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "カメラがユーザーを撮影し、頭部と各関節を識別する。セットごとに包括的なレポートを作成でき、録画映像と任意の動作軌跡オーバーレイ、垂直・水平方向の動きのグラフが含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "テストでは、リアルタイムのフィードバックは十分に納得できるものではなかった。Atomは判定が甘くなりがちで、たとえばベンチプレスでバーを胸まで十分に下ろさなくても指摘しなかった。設定できる項目もごくわずかだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "グラフィカルなインターフェースからトレーニング計画も作成できる"
-              },
-              {
-                "t": "p",
-                "x": "Atomはパーソナライズされたトレーニングプランの生成をAIに大きく頼っているが、生成されたプランは手動で編集できない。アプリには10月16日時点で計1,006種目が登録され、そのうち772種目がAIによるアクティブなトラッキングに対応していた。"
-              },
-              {
-                "t": "p",
-                "x": "Atomの価格は$239で、$299のバンドルにはTripod Dock、三脚、Pocket Bag、12か月分のProメンバーシップが付く。結論として、基本的には機能するが、具体的なリアルタイムのフィードバックが最大の弱点である。"
+                "x": "追加テストでは、AppleのA20 Proが~145 tok/sで首位に立ち、Tensor G6が~80 tok/s、Snapdragon 8 Elite Extreme Gen 6が~48 tok/s、MediaTek Dimensity 9600 Proが~23 tok/sと続いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "BodyPark Atom\n能计次数，实时反馈偏弱",
-          "body": "这款磁吸式AI摄像头可追踪772种动作姿态并生成计划，但实时反馈偏弱。",
-          "mini_headline": "BodyPark Atom AI摄像头评测",
+          "headline": "Tensor G6端侧AI\n胜过Snapdragon",
+          "body": "Gemini Nano 4 Fast实测中，G6的TPU明显快于Qualcomm NPU。",
+          "mini_headline": "Tensor G6 AI性能胜过Snapdragon",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "BodyPark Atom是一款小巧的数字健身伙伴"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "BodyPark Atom是一款配备显示屏、摄像头、麦克风、扬声器和网络连接功能的小型设备，可记录并评估你的动作姿态，指导你完成训练。由于数据在厂商云端处理，需要Wi-Fi连接或智能手机热点；背部的磁吸设计让Atom可以轻松吸附在训练架上。"
+                "x": "科技分析师Max Weinbach用Google AI Edge Gallery应用而非合成测试做了一次实际基准测试，结果显示Google Pixel 11 Pro XL与Xiaomi 18 Pro Max之间存在明显的端侧AI性能差距。Pixel在TPU上同时提供\"Gemini Nano 4 Fast\"（Gemma 4 E2B）和\"Gemini Nano 4 Full\"（Gemma 4 E4B），而Xiaomi只能在Snapdragon 8 Elite Extreme Gen 6的NPU上运行\"Fast\"版本。"
+              },
+              {
+                "t": "p",
+                "x": "两台设备在AICore应用中设置完全相同，输出上限为8,000个token，并使用同一提示词。Tensor G6（TPU）每秒生成69.8个token（共1,047个），输入速度为每秒63.7个token，首个token耗时47 ms，总耗时15,086 ms。Snapdragon 8 Elite Extreme Gen 6（NPU）为每秒50.7个token（共921个），输入35.6，179 ms，19,226 ms。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "训练分析整体表现非常出色"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "摄像头拍摄用户并识别头部和各个关节。每组训练都可生成一份完整报告，包含录制视频、可选的运动轨迹叠加层，以及垂直和水平运动曲线图。"
-              },
-              {
-                "t": "p",
-                "x": "测试中，实时反馈并不完全令人信服：Atom往往过于宽松，例如卧推时杠铃没有充分下放到胸前也不会提示，而且可供设置的选项非常少。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "也可以通过图形界面生成训练计划"
-              },
-              {
-                "t": "p",
-                "x": "Atom在生成个性化训练计划时高度依赖AI，但生成的计划无法手动编辑。截至10月16日，应用共收录1,006种动作，其中772种支持主动AI追踪。"
-              },
-              {
-                "t": "p",
-                "x": "Atom售价$239；$299套装另含Tripod Dock、三脚架、Pocket Bag以及12个月Pro会员。结论：基本可用，但最弱的一环是具体的实时反馈。"
+                "x": "在进一步测试中，Apple A20 Pro以~145 tok/s居首，其后依次是Tensor G6（~80 tok/s）、Snapdragon 8 Elite Extreme Gen 6（~48 tok/s）和MediaTek Dimensity 9600 Pro（~23 tok/s）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "BodyPark Atom cuenta movimientos\npero flaquea en la guía en vivo",
-          "body": "La cámara magnética con AI sigue la técnica en 772 ejercicios y crea planes, pero su guía en vivo es débil.",
-          "mini_headline": "Análisis de la cámara con AI BodyPark Atom",
+          "headline": "Tensor G6 supera a Snapdragon\ncon Gemini Nano en local",
+          "body": "Una prueba en AICore con Gemini Nano 4 Fast muestra que la TPU del Tensor G6 es más rápida que la NPU de Qualcomm.",
+          "mini_headline": "Tensor G6 supera a Snapdragon en AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/7/c/csm_BodyParkAtom005_ed662cd86d.jpg",
-                "cap": "El BodyPark Atom es un pequeño compañero digital de entrenamiento"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Google"
               },
               {
                 "t": "p",
-                "x": "El BodyPark Atom es un pequeño dispositivo con pantalla, cámara, micrófono, altavoz y conectividad de red. Graba y evalúa tu técnica y te guía durante el entrenamiento. Como los datos se procesan en la nube del fabricante, necesita conexión Wi-Fi o un punto de acceso del teléfono, y su parte trasera magnética facilita fijar el Atom a un rack."
+                "x": "Una prueba de rendimiento real del analista tecnológico Max Weinbach, hecha con la app Google AI Edge Gallery en lugar de pruebas sintéticas, revela una diferencia notable de rendimiento de AI en el dispositivo entre el Pixel 11 Pro XL de Google y el 18 Pro Max de Xiaomi. El Pixel ofrece tanto \"Gemini Nano 4 Fast\" (Gemma 4 E2B) como \"Gemini Nano 4 Full\" (Gemma 4 E4B) en su TPU, mientras que el Xiaomi se limita a la variante \"Fast\" en la NPU del Snapdragon 8 Elite Extreme Gen 6."
+              },
+              {
+                "t": "p",
+                "x": "Ambos dispositivos se configuraron de forma idéntica en la app AICore, con un límite de salida de 8,000 tokens, y recibieron el mismo prompt. El Tensor G6 (TPU) generó 69.8 tokens por segundo (1,047 tokens), con una entrada de 63.7 tokens por segundo, 47 ms hasta el primer token y 15,086 ms en total. El Snapdragon 8 Elite Extreme Gen 6 (NPU) logró 50.7 tokens por segundo (921 tokens), 35.6 de entrada, 179 ms y 19,226 ms."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/6/5/csm_BodyParkAtomApp037_efa8d3fb80.jpg",
-                "cap": "El análisis del entrenamiento funciona muy bien en general"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Nadeem Sarwar / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Una cámara te graba e identifica tu cabeza y cada articulación. Puedes generar un informe completo de cada serie, con el video grabado y superposiciones opcionales de la trayectoria del movimiento, además de gráficos del movimiento vertical y horizontal."
-              },
-              {
-                "t": "p",
-                "x": "En las pruebas, la guía en vivo no resultó del todo convincente: el Atom tiende a ser demasiado permisivo y, por ejemplo, no avisa cuando no bajas la barra lo suficiente hacia el pecho en un press de banca; además, hay muy poco que se pueda configurar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/a/csm_BodyParkAtomApp020_da3d7ed81e.jpg",
-                "cap": "También puedes generar un plan de entrenamiento desde la interfaz gráfica"
-              },
-              {
-                "t": "p",
-                "x": "El Atom depende en gran medida de la AI para generar planes de entrenamiento personalizados, aunque un plan generado no se puede editar manualmente. Al 16 de octubre, la app incluía 1,006 ejercicios en total, de los cuales 772 admitían seguimiento activo con AI."
-              },
-              {
-                "t": "p",
-                "x": "El Atom cuesta $239; un paquete de $299 añade el Tripod Dock, un trípode, una Pocket Bag y 12 meses de membresía Pro. Veredicto: en lo básico funciona, pero su punto más débil es la guía concreta en vivo."
+                "x": "En pruebas adicionales, el A20 Pro de Apple quedó primero con ~145 tok/s, seguido del Tensor G6 con ~80 tok/s, el Snapdragon 8 Elite Extreme Gen 6 con ~48 tok/s y el MediaTek Dimensity 9600 Pro con ~23 tok/s."
               }
             ]
           }
@@ -917,15 +807,15 @@
       }
     },
     {
-      "id": "ai-notetaking-earbuds-explainer",
+      "id": "motorola-qira-21-phones",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
-      "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 팔기 시작했다.",
-      "mini_headline": "AI 필기 이어버드의 작동 원리",
+      "headline": "Android 17과 함께\nQira 받는 폰 21종",
+      "body": "Motorola AI 비서 Qira가 Android 17과 함께 폰 21종에 온다.",
+      "mini_headline": "Motorola 폰 21종에 Qira",
       "tool": "Gadgets",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
       "accent": "#f5a623",
       "motif": "headset",
       "full": {
@@ -933,263 +823,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-            "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+            "cap": "motorola signature 27, motorola razr fold"
           },
           {
             "t": "p",
-            "x": "Plaud와 Anker가 나란히 AI-generated 전사 기능을 갖춘 이어버드형 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음하는 방식은 몇 군데 중요하게 다르다."
+            "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에는 브라질 뉴스룸 게시물로 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종을 공개했다. 2024년에 나온 모델도 여럿 들어갔다."
           },
           {
             "t": "p",
-            "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 들어 있다. 충전 케이스 마이크로 오디오를 녹음하면 Anker가 전사하고 요약해 Soundcore 앱에 띄워준다. 영상 통화나 전화 통화 오디오는 녹음하지 못한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-            "cap": "테이블 위에 놓인 Plaud One 케이스."
+            "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌다. 다만 시장마다 대상 기종은 조금 다를 수 있다."
           },
           {
             "t": "p",
-            "x": "Plaud One은 충전 케이스 마이크와 이어버드 내장 마이크를 오디오 소스로 함께 쓴다. 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 낀 채 녹음하면 된다."
-          },
-          {
-            "t": "p",
-            "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델을 쓰지 않고 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰 없이도 쓸 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-            "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
-          },
-          {
-            "t": "p",
-            "x": "Anker의 무료 Starter Plan은 24개월간 매달 120분 전사를 제공하고, Plaud의 Starter Plan에는 매달 300분이 들어 있다. 동의 없는 녹음은 여전히 걱정거리이고, 법적 책임은 착용자가 진다."
+            "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 가게 해 준다. 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약도 지원한다. Android 17로 업그레이드하면 Qira 소개 알림이 뜨고, 배포는 단계적으로 이뤄진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "How AI note-taking earbuds\nturn talk into transcripts",
-          "body": "Plaud and Anker sell earbud-shaped AI recorders, and Anker puts its note-taker mic in the charging case.",
-          "mini_headline": "How AI note-taking earbuds work",
+          "headline": "Motorola lists 21 phones\ngetting Qira with Android 17",
+          "body": "Qira, Motorola's AI assistant, comes with Android 17 to 21 Signature, Edge and Razr phones but skips every Moto G.",
+          "mini_headline": "21 Motorola phones get Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "A woman wearing the Soundcore Liberty 5 Pro Max."
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27 motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Both Plaud and Anker have started exploring earbud-shaped devices that offer access to AI-generated transcriptions. How these devices convert your audio into text is the same, but how they record does differ in some key ways."
+                "x": "Motorola announced in September that it was bringing Qira to more smartphones with Android 17. Now, in a post on its Brazilian newsroom, it has published a list of 21 phones that support its cross-device AI assistant, including several that launched in 2024."
               },
               {
                 "t": "p",
-                "x": "Anker's Soundcore Liberty 5 Pro Max has an AI Note-Taker that uses a microphone in the charging case to record audio that Anker then transcribes, summarizes and displays in the Soundcore app. It can't capture audio from video calls and phone calls."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "The Plaud One case on a table."
+                "x": "The list covers the Motorola Signature and Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro and 50 Ultra; and Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra and Razr Fold. The Moto G series is missing, though other markets could get a slightly different selection."
               },
               {
                 "t": "p",
-                "x": "The Plaud One combines two audio sources: the microphones on the charging case and those built into the earbuds, so you can set the case on a table for a meeting or wear the earbuds to capture a video call."
-              },
-              {
-                "t": "p",
-                "x": "Rather than local models like OpenAI's Whisper, both transfer recordings to the cloud to be transcribed. The Plaud One supports 4G LTE, so it doesn't need a smartphone."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Someone holding the Plaud One charging case next to a smartphone displaying the Plaud app."
-              },
-              {
-                "t": "p",
-                "x": "Anker's free Starter Plan covers 120 minutes of transcription per month for 24 months; Plaud's Starter Plan includes 300 minutes per month. Recording without consent remains a concern, putting the legal burden on the person wearing them."
+                "x": "Introduced by Motorola and Lenovo at CES 2026, Qira lets you pick up where you left off across Motorola and Lenovo devices, and can record, transcribe, summarize and translate conversations, generate images and wallpapers, and summarize missed notifications. Owners get a notification introducing Qira after upgrading to Android 17; the rollout is gradual."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
-          "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 팔기 시작했다.",
-          "mini_headline": "AI 필기 이어버드의 작동 원리",
+          "headline": "Android 17과 함께\nQira 받는 폰 21종",
+          "body": "Motorola AI 비서 Qira가 Android 17과 함께 폰 21종에 온다.",
+          "mini_headline": "Motorola 폰 21종에 Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27, motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud와 Anker가 나란히 AI-generated 전사 기능을 갖춘 이어버드형 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음하는 방식은 몇 군데 중요하게 다르다."
+                "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에는 브라질 뉴스룸 게시물로 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종을 공개했다. 2024년에 나온 모델도 여럿 들어갔다."
               },
               {
                 "t": "p",
-                "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 들어 있다. 충전 케이스 마이크로 오디오를 녹음하면 Anker가 전사하고 요약해 Soundcore 앱에 띄워준다. 영상 통화나 전화 통화 오디오는 녹음하지 못한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "테이블 위에 놓인 Plaud One 케이스."
+                "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌다. 다만 시장마다 대상 기종은 조금 다를 수 있다."
               },
               {
                 "t": "p",
-                "x": "Plaud One은 충전 케이스 마이크와 이어버드 내장 마이크를 오디오 소스로 함께 쓴다. 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 낀 채 녹음하면 된다."
-              },
-              {
-                "t": "p",
-                "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델을 쓰지 않고 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰 없이도 쓸 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
-              },
-              {
-                "t": "p",
-                "x": "Anker의 무료 Starter Plan은 24개월간 매달 120분 전사를 제공하고, Plaud의 Starter Plan에는 매달 300분이 들어 있다. 동의 없는 녹음은 여전히 걱정거리이고, 법적 책임은 착용자가 진다."
+                "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 가게 해 준다. 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약도 지원한다. Android 17로 업그레이드하면 Qira 소개 알림이 뜨고, 배포는 단계적으로 이뤄진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI議事録イヤホンは\n会話をどう文字にするか",
-          "body": "PlaudとAnkerがイヤホン型AIレコーダーを売り、Ankerはケースにマイクを置く。",
-          "mini_headline": "AI議事録イヤホンの仕組み",
+          "headline": "Android 17で\nQira対応の21機種",
+          "body": "MotorolaのAI QiraがAndroid 17で21機種に搭載される。",
+          "mini_headline": "Motorola 21機種にQira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Soundcore Liberty 5 Pro Maxを装着した女性。"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27、motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "PlaudとAnkerはいずれも、AI-generatedの文字起こしを利用できるイヤホン型デバイスに取り組み始めている。音声をテキストに変換する仕組みは同じだが、録音の方法にはいくつか重要な違いがある。"
+                "x": "Motorolaは九月、Android 17とともにQiraをより多くのスマートフォンに展開すると発表していた。今回、ブラジルのニュースルームへの投稿で、デバイス横断型AIアシスタントQiraに対応する21機種のリストを公開した。2024年に発売された機種もいくつか含まれる。"
               },
               {
                 "t": "p",
-                "x": "AnkerのSoundcore Liberty 5 Pro Maxには「AI Note-Taker」があり、充電ケースのマイクで音声を録音し、Ankerがそれを文字起こし・要約してSoundcoreアプリに表示する。ビデオ通話や電話の音声は録音できない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "テーブルに置かれたPlaud Oneのケース。"
+                "x": "リストに含まれるのは、Motorola SignatureとSignature 27、Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro、50 Ultra、そしてRazr 70、70 Ultra、60、60 Ultra、50、50 Ultra、Razr Foldだ。Moto Gシリーズは入っていないが、他の市場では対象機種が多少異なる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "Plaud Oneは、充電ケースのマイクとイヤホン内蔵のマイクという二つの音声ソースを組み合わせる。会議ではケースをテーブルに置き、ビデオ通話ではイヤホンを装着して録音できる。"
-              },
-              {
-                "t": "p",
-                "x": "どちらもOpenAIのWhisperのようなローカルモデルではなく、録音をクラウドに送って文字起こしする。Plaud Oneは4G LTEに対応しているため、スマートフォンを必要としない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Plaudアプリを表示したスマートフォンの横でPlaud Oneの充電ケースを持つ人。"
-              },
-              {
-                "t": "p",
-                "x": "Ankerの無料Starter Planは24か月間、毎月120分の文字起こしを提供し、PlaudのStarter Planには毎月300分が含まれる。同意なき録音は依然として懸念材料で、法的な責任は装着する本人が負うことになる。"
+                "x": "MotorolaとLenovoがCES 2026で発表したQiraは、MotorolaとLenovoのデバイス間で作業の続きを引き継げるほか、会話の録音・文字起こし・要約・翻訳、画像や壁紙の生成、見逃した通知の要約ができる。Android 17へのアップグレード後にQiraを紹介する通知が届き、配信は段階的に進む。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI记录耳机如何\n把对话变成文字",
-          "body": "Plaud和Anker推出耳机形态的AI录音设备，Anker把记录麦克风放在充电盒里。",
-          "mini_headline": "AI记录耳机的工作原理",
+          "headline": "Android 17推送\nQira覆盖21款手机",
+          "body": "Motorola AI助手Qira随Android 17登陆21款机型，Moto G缺席。",
+          "mini_headline": "21款Motorola手机获Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "一位佩戴Soundcore Liberty 5 Pro Max的女性。"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27、motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud和Anker都已开始探索耳机形态的设备，提供AI-generated转写功能。这些设备把音频转换成文字的方式相同，但录音方式在几个关键方面有所不同。"
+                "x": "Motorola曾在九月宣布，将随Android 17把Qira带到更多智能手机上。如今，它在巴西新闻中心发文，公布了支持这款跨设备AI助手的21款手机名单，其中包括数款2024年发布的机型。"
               },
               {
                 "t": "p",
-                "x": "Anker的Soundcore Liberty 5 Pro Max配有AI Note-Taker，通过充电盒中的麦克风录音，再由Anker完成转写和摘要，并在Soundcore应用中显示。它无法录制视频通话和电话通话的音频。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "放在桌上的Plaud One充电盒。"
+                "x": "名单包括Motorola Signature和Signature 27；Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro和50 Ultra；以及Razr 70、70 Ultra、60、60 Ultra、50、50 Ultra和Razr Fold。Moto G系列不在其列，不过其他市场的机型名单可能略有不同。"
               },
               {
                 "t": "p",
-                "x": "Plaud One结合了两种音频来源：充电盒上的麦克风和耳机内置的麦克风。因此开会时可以把充电盒放在桌上，视频通话时则可以戴上耳机录音。"
-              },
-              {
-                "t": "p",
-                "x": "两者都没有采用OpenAI的Whisper这类本地模型，而是把录音上传到云端转写。Plaud One支持4G LTE，因此无需智能手机。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "有人手持Plaud One充电盒，旁边的智能手机显示着Plaud应用。"
-              },
-              {
-                "t": "p",
-                "x": "Anker的免费Starter Plan在24个月内每月提供120分钟转写，Plaud的Starter Plan每月包含300分钟。未经同意的录音仍是隐患，法律责任落在佩戴者身上。"
+                "x": "Qira由Motorola和Lenovo在CES 2026上推出，可让用户在Motorola与Lenovo设备之间接续未完成的工作，还能录制、转写、总结和翻译对话，生成图片和壁纸，并汇总错过的通知。用户升级到Android 17后会收到介绍Qira的通知，推送将逐步进行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cómo los auriculares con AI\nconvierten la charla en texto",
-          "body": "Plaud y Anker venden grabadoras con AI con forma de auriculares, y Anker pone el micrófono en el estuche de carga.",
-          "mini_headline": "Cómo funcionan los auriculares que toman notas con AI",
+          "headline": "Motorola enumera 21 teléfonos\nque tendrán Qira con Android 17",
+          "body": "Qira, asistente de AI de Motorola, llega con Android 17 a 21 teléfonos Signature, Edge y Razr, pero no a los Moto G.",
+          "mini_headline": "21 teléfonos Motorola reciben Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Una mujer con los Soundcore Liberty 5 Pro Max."
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27 y motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud y Anker han empezado a explorar dispositivos con forma de auriculares que dan acceso a transcripciones generadas por AI (AI-generated). La forma en que convierten el audio en texto es la misma, pero su manera de grabar difiere en algunos aspectos clave."
+                "x": "Motorola anunció en septiembre que llevaría Qira a más smartphones con Android 17. Ahora, en una publicación de su sala de prensa de Brasil, ha difundido una lista de 21 teléfonos compatibles con su asistente de AI multidispositivo, entre ellos varios lanzados en 2024."
               },
               {
                 "t": "p",
-                "x": "El Soundcore Liberty 5 Pro Max de Anker incluye un AI Note-Taker que usa un micrófono del estuche de carga para grabar audio que Anker luego transcribe, resume y muestra en la app Soundcore. No puede captar el audio de videollamadas ni de llamadas telefónicas."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "El estuche del Plaud One sobre una mesa."
+                "x": "La lista incluye los Motorola Signature y Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro y 50 Ultra; y Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold. La serie Moto G no figura, aunque otros mercados podrían recibir una selección algo distinta."
               },
               {
                 "t": "p",
-                "x": "El Plaud One combina dos fuentes de audio, los micrófonos del estuche de carga y los integrados en los auriculares, de modo que se puede dejar el estuche sobre la mesa en una reunión o llevar los auriculares puestos para captar una videollamada."
-              },
-              {
-                "t": "p",
-                "x": "En lugar de modelos locales como Whisper de OpenAI, ambos envían las grabaciones a la nube para transcribirlas. El Plaud One es compatible con 4G LTE, así que no necesita un smartphone."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Una persona sostiene el estuche de carga del Plaud One junto a un smartphone que muestra la app de Plaud."
-              },
-              {
-                "t": "p",
-                "x": "El Starter Plan gratuito de Anker cubre 120 minutos de transcripción al mes durante 24 meses; el Starter Plan de Plaud incluye 300 minutos al mes. Grabar sin consentimiento sigue siendo motivo de preocupación, y la carga legal recae en quien los lleva puestos."
+                "x": "Presentado por Motorola y Lenovo en CES 2026, Qira permite retomar lo que se estaba haciendo entre dispositivos Motorola y Lenovo, y puede grabar, transcribir, resumir y traducir conversaciones, generar imágenes y fondos de pantalla, y resumir notificaciones perdidas. Los usuarios reciben una notificación que presenta Qira tras actualizar a Android 17; el despliegue es gradual."
               }
             ]
           }
@@ -1197,181 +979,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 필기 이어버드는\n어떻게 대화를 받아적나",
-          "body": "Plaud와 Anker가 이어버드 모양의 AI 녹음기를 판매하고 있다.",
-          "mini_headline": "AI 필기 이어버드의 작동 원리",
+          "headline": "Android 17과 함께\nQira 받는 폰 21종",
+          "body": "Motorola AI 비서 Qira는 Android 17로 21종에 온다.",
+          "mini_headline": "Motorola 폰 21종에 Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Soundcore Liberty 5 Pro Max를 착용한 여성."
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27, motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud와 Anker 모두 AI-generated 전사 기능을 제공하는 이어버드 형태의 기기를 내놓기 시작했다. 오디오를 텍스트로 바꾸는 방식은 같지만, 녹음 방식에는 몇 가지 중요한 차이가 있다."
+                "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에 브라질 뉴스룸 게시물을 통해 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종의 목록을 공개했으며, 여기에는 2024년에 출시된 모델도 여럿 포함됐다."
               },
               {
                 "t": "p",
-                "x": "Anker의 Soundcore Liberty 5 Pro Max에는 AI Note-Taker가 있다. 충전 케이스의 마이크로 오디오를 녹음하면 Anker가 이를 전사·요약해 Soundcore 앱에 보여준다. 영상 통화와 전화 통화의 오디오는 녹음할 수 없다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "테이블 위에 놓인 Plaud One 케이스."
+                "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌지만, 다른 시장에서는 대상 기종이 조금 다를 수 있다."
               },
               {
                 "t": "p",
-                "x": "Plaud One은 충전 케이스의 마이크와 이어버드에 내장된 마이크, 두 가지 오디오 소스를 함께 쓴다. 그래서 회의 때는 케이스를 테이블에 올려두고, 영상 통화 때는 이어버드를 착용해 녹음할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "두 제품 모두 OpenAI의 Whisper 같은 로컬 모델 대신 녹음 파일을 클라우드로 보내 전사한다. Plaud One은 4G LTE를 지원해 스마트폰이 없어도 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Plaud 앱이 켜진 스마트폰 옆에서 Plaud One 충전 케이스를 들고 있는 모습."
-              },
-              {
-                "t": "p",
-                "x": "Anker의 무료 Starter Plan은 24개월 동안 매달 120분의 전사를 제공하고, Plaud의 Starter Plan은 매달 300분을 포함한다. 동의 없는 녹음은 여전히 우려 사항이며, 법적 책임은 착용자에게 돌아간다."
+                "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 갈 수 있게 해 주고, 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약 기능을 제공한다. Android 17로 업그레이드하면 Qira를 소개하는 알림이 뜨며, 배포는 단계적으로 진행된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI議事録イヤホンは\n会話をどう文字にするか",
-          "body": "PlaudとAnkerがイヤホン型AIレコーダーを売り、Ankerはケースにマイクを置く。",
-          "mini_headline": "AI議事録イヤホンの仕組み",
+          "headline": "Android 17で\nQira対応の21機種",
+          "body": "MotorolaのAI QiraがAndroid 17で21機種に搭載される。",
+          "mini_headline": "Motorola 21機種にQira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Soundcore Liberty 5 Pro Maxを装着した女性。"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27、motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "PlaudとAnkerはいずれも、AI-generatedの文字起こしを利用できるイヤホン型デバイスに取り組み始めている。音声をテキストに変換する仕組みは同じだが、録音の方法にはいくつか重要な違いがある。"
+                "x": "Motorolaは九月、Android 17とともにQiraをより多くのスマートフォンに展開すると発表していた。今回、ブラジルのニュースルームへの投稿で、デバイス横断型AIアシスタントQiraに対応する21機種のリストを公開した。2024年に発売された機種もいくつか含まれる。"
               },
               {
                 "t": "p",
-                "x": "AnkerのSoundcore Liberty 5 Pro Maxには「AI Note-Taker」があり、充電ケースのマイクで音声を録音し、Ankerがそれを文字起こし・要約してSoundcoreアプリに表示する。ビデオ通話や電話の音声は録音できない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "テーブルに置かれたPlaud Oneのケース。"
+                "x": "リストに含まれるのは、Motorola SignatureとSignature 27、Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro、50 Ultra、そしてRazr 70、70 Ultra、60、60 Ultra、50、50 Ultra、Razr Foldだ。Moto Gシリーズは入っていないが、他の市場では対象機種が多少異なる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "Plaud Oneは、充電ケースのマイクとイヤホン内蔵のマイクという二つの音声ソースを組み合わせる。会議ではケースをテーブルに置き、ビデオ通話ではイヤホンを装着して録音できる。"
-              },
-              {
-                "t": "p",
-                "x": "どちらもOpenAIのWhisperのようなローカルモデルではなく、録音をクラウドに送って文字起こしする。Plaud Oneは4G LTEに対応しているため、スマートフォンを必要としない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Plaudアプリを表示したスマートフォンの横でPlaud Oneの充電ケースを持つ人。"
-              },
-              {
-                "t": "p",
-                "x": "Ankerの無料Starter Planは24か月間、毎月120分の文字起こしを提供し、PlaudのStarter Planには毎月300分が含まれる。同意なき録音は依然として懸念材料で、法的な責任は装着する本人が負うことになる。"
+                "x": "MotorolaとLenovoがCES 2026で発表したQiraは、MotorolaとLenovoのデバイス間で作業の続きを引き継げるほか、会話の録音・文字起こし・要約・翻訳、画像や壁紙の生成、見逃した通知の要約ができる。Android 17へのアップグレード後にQiraを紹介する通知が届き、配信は段階的に進む。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI记录耳机如何\n把对话变成文字",
-          "body": "Plaud和Anker推出耳机形态的AI录音设备，Anker把记录麦克风放在充电盒里。",
-          "mini_headline": "AI记录耳机的工作原理",
+          "headline": "Android 17推送\nQira覆盖21款手机",
+          "body": "Motorola AI助手Qira随Android 17登陆21款机型，Moto G缺席。",
+          "mini_headline": "21款Motorola手机获Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "一位佩戴Soundcore Liberty 5 Pro Max的女性。"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27、motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud和Anker都已开始探索耳机形态的设备，提供AI-generated转写功能。这些设备把音频转换成文字的方式相同，但录音方式在几个关键方面有所不同。"
+                "x": "Motorola曾在九月宣布，将随Android 17把Qira带到更多智能手机上。如今，它在巴西新闻中心发文，公布了支持这款跨设备AI助手的21款手机名单，其中包括数款2024年发布的机型。"
               },
               {
                 "t": "p",
-                "x": "Anker的Soundcore Liberty 5 Pro Max配有AI Note-Taker，通过充电盒中的麦克风录音，再由Anker完成转写和摘要，并在Soundcore应用中显示。它无法录制视频通话和电话通话的音频。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "放在桌上的Plaud One充电盒。"
+                "x": "名单包括Motorola Signature和Signature 27；Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro和50 Ultra；以及Razr 70、70 Ultra、60、60 Ultra、50、50 Ultra和Razr Fold。Moto G系列不在其列，不过其他市场的机型名单可能略有不同。"
               },
               {
                 "t": "p",
-                "x": "Plaud One结合了两种音频来源：充电盒上的麦克风和耳机内置的麦克风。因此开会时可以把充电盒放在桌上，视频通话时则可以戴上耳机录音。"
-              },
-              {
-                "t": "p",
-                "x": "两者都没有采用OpenAI的Whisper这类本地模型，而是把录音上传到云端转写。Plaud One支持4G LTE，因此无需智能手机。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "有人手持Plaud One充电盒，旁边的智能手机显示着Plaud应用。"
-              },
-              {
-                "t": "p",
-                "x": "Anker的免费Starter Plan在24个月内每月提供120分钟转写，Plaud的Starter Plan每月包含300分钟。未经同意的录音仍是隐患，法律责任落在佩戴者身上。"
+                "x": "Qira由Motorola和Lenovo在CES 2026上推出，可让用户在Motorola与Lenovo设备之间接续未完成的工作，还能录制、转写、总结和翻译对话，生成图片和壁纸，并汇总错过的通知。用户升级到Android 17后会收到介绍Qira的通知，推送将逐步进行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cómo los auriculares con AI\nconvierten la charla en texto",
-          "body": "Plaud y Anker venden grabadoras con AI con forma de auriculares, y Anker pone el micrófono en el estuche de carga.",
-          "mini_headline": "Cómo funcionan los auriculares que toman notas con AI",
+          "headline": "Motorola enumera 21 teléfonos\nque tendrán Qira con Android 17",
+          "body": "Qira, asistente de AI de Motorola, llega con Android 17 a 21 teléfonos Signature, Edge y Razr, pero no a los Moto G.",
+          "mini_headline": "21 teléfonos Motorola reciben Qira",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/intro-1795201670.jpg",
-                "cap": "Una mujer con los Soundcore Liberty 5 Pro Max."
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+                "cap": "motorola signature 27 y motorola razr fold"
               },
               {
                 "t": "p",
-                "x": "Plaud y Anker han empezado a explorar dispositivos con forma de auriculares que dan acceso a transcripciones generadas por AI (AI-generated). La forma en que convierten el audio en texto es la misma, pero su manera de grabar difiere en algunos aspectos clave."
+                "x": "Motorola anunció en septiembre que llevaría Qira a más smartphones con Android 17. Ahora, en una publicación de su sala de prensa de Brasil, ha difundido una lista de 21 teléfonos compatibles con su asistente de AI multidispositivo, entre ellos varios lanzados en 2024."
               },
               {
                 "t": "p",
-                "x": "El Soundcore Liberty 5 Pro Max de Anker incluye un AI Note-Taker que usa un micrófono del estuche de carga para grabar audio que Anker luego transcribe, resume y muestra en la app Soundcore. No puede captar el audio de videollamadas ni de llamadas telefónicas."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-recorded-1795201672.jpg",
-                "cap": "El estuche del Plaud One sobre una mesa."
+                "x": "La lista incluye los Motorola Signature y Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro y 50 Ultra; y Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold. La serie Moto G no figura, aunque otros mercados podrían recibir una selección algo distinta."
               },
               {
                 "t": "p",
-                "x": "El Plaud One combina dos fuentes de audio, los micrófonos del estuche de carga y los integrados en los auriculares, de modo que se puede dejar el estuche sobre la mesa en una reunión o llevar los auriculares puestos para captar una videollamada."
-              },
-              {
-                "t": "p",
-                "x": "En lugar de modelos locales como Whisper de OpenAI, ambos envían las grabaciones a la nube para transcribirlas. El Plaud One es compatible con 4G LTE, así que no necesita un smartphone."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/where-audio-is-being-transcribed-and-more-1795201673.jpg",
-                "cap": "Una persona sostiene el estuche de carga del Plaud One junto a un smartphone que muestra la app de Plaud."
-              },
-              {
-                "t": "p",
-                "x": "El Starter Plan gratuito de Anker cubre 120 minutos de transcripción al mes durante 24 meses; el Starter Plan de Plaud incluye 300 minutos al mes. Grabar sin consentimiento sigue siendo motivo de preocupación, y la carga legal recae en quien los lleva puestos."
+                "x": "Presentado por Motorola y Lenovo en CES 2026, Qira permite retomar lo que se estaba haciendo entre dispositivos Motorola y Lenovo, y puede grabar, transcribir, resumir y traducir conversaciones, generar imágenes y fondos de pantalla, y resumir notificaciones perdidas. Los usuarios reciben una notificación que presenta Qira tras actualizar a Android 17; el despliegue es gradual."
               }
             ]
           }
@@ -1379,15 +1089,15 @@
       }
     },
     {
-      "id": "mac-mini-local-ai-guide",
+      "id": "meta-glasses-dutch-lawsuit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
-      "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
-      "mini_headline": "로컬 AI용 Mac mini",
+      "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
+      "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
+      "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
       "tool": "Gadgets",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
       "accent": "#eb367f",
       "motif": "headset",
       "full": {
@@ -1395,179 +1105,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-            "cap": "Apple Mac mini를 손에 든 사람."
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+            "cap": "Meta"
           },
           {
             "t": "p",
-            "x": "로컬 AI 모델을 쓰면 데이터를 더 잘 통제할 수 있지만, 대형 모델에서는 메모리 용량이 큰 병목이 되기 쉽다. Apple Silicon Macs는 통합 메모리 구조를 쓰고, Mac mini는 16GB ~ 64GB 구성으로 나와 일반 데스크톱 GPUs보다 큰 AI 모델을 담을 수 있다."
+            "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 Meta의 AI-powered Ray-Ban 안경을 네덜란드에서 팔지 못하게 해 달라고 법원에 요청했다. 이 안경으로 남을 몰래 찍을 수 있고 유럽 개인정보 보호법에도 어긋난다는 주장이다."
           },
           {
             "t": "p",
-            "x": "M5 Pro Mac mini는 통합 메모리를 최대 64GB까지 넣을 수 있고, Nvidia RTX 5080의 VRAM은 16GB다. 그런데 Llama 2 7B (Q4_0)로 돌린 llama.cpp 벤치마크에서는 M5 Pro Mac mini가 초당 약 67토큰, RTX 5080이 약 185토큰을 생성했다."
+            "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 찍은 영상을 AI 모델 학습에 쓰지 말고 우려가 풀릴 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
+          },
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+            "cap": "Andy Boxall / Digital Trends"
           },
           {
             "t": "p",
-            "x": "Apple이 밝힌 M5 Pro Mac mini의 최대 소비 전력은 145W다. RTX 5080은 GPU 하나만으로 360W를 쓴다. 로컬 AI 서버를 쉬지 않고 돌리려면 Mac mini 쪽이 매력적일 수 있다."
+            "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 반박했다. 유럽 법을 어기고 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장도 부인했다. EssilorLuxottica는 판매 금지가 지나치다는 입장이다."
           },
           {
             "t": "p",
-            "x": "통합 메모리는 나중에 늘릴 수 없으니 돌릴 모델 크기에 맞춰 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분하겠지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 단 데스크톱 PC가 낫다."
+            "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원 결정은 십이월 중순(mid-December)께 나온다. 그때까지 판매는 이어진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Is the Mac mini the right\nbox for local AI models",
-          "body": "With up to 64GB of unified memory, the Mac mini can hold larger models than desktop GPUs, trading peak speed for value.",
-          "mini_headline": "Mac mini for local AI",
+          "headline": "Dutch groups sue to halt\nMeta's Ray-Ban AI glasses",
+          "body": "Dutch rights groups sued to halt sales of Meta's Ray-Ban AI glasses, citing covert recording and AI training risks.",
+          "mini_headline": "Dutch suit targets Meta glasses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "A person holding an Apple Mac mini in their hand."
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Local AI models can provide greater control over your data, but memory capacity can be a major bottleneck when working with large models. Apple Silicon Macs incorporate a unified memory architecture, and with the Mac mini offering configurations between 16GB and 64GB, they can accommodate larger AI models than conventional desktop GPUs."
+                "x": "According to Reuters, Dutch consumer and digital rights groups have asked a court to halt sales of Meta's AI-powered Ray-Ban glasses in the Netherlands, arguing they let people record others without their knowledge and violate European privacy laws."
               },
               {
                 "t": "p",
-                "x": "An M5 Pro Mac mini offers up to 64GB of unified memory, compared to 16GB of VRAM on an Nvidia RTX 5080. But in a llama.cpp benchmark using Llama 2 7B (Q4_0), the M5 Pro Mac mini generated around 67 tokens per second, compared to an approximate 185 tokens on the RTX 5080."
+                "x": "Consumentenbond and Offlimits want Meta to prevent covert recording, stop using captured footage to train AI models, and suspend sales until it addresses their concerns, seeking penalties of €100,000 per day for each defendant, capped at €100 million."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple rates the M5 Pro Mac mini's maximum power consumption at 145W, compared to the RTX 5080's 360W for the GPU alone, which can make it appealing for running local AI servers around the clock."
+                "x": "Offlimits' lawyer cited changing rooms, hospitals, swimming pools, hotel rooms and playgrounds. Meta says a recording indicator light alerts people and denied processing European footage or using it to train AI models in violation of European laws; EssilorLuxottica called a sales ban disproportionate."
               },
               {
                 "t": "p",
-                "x": "Unified memory locks you out of future upgrades, so choose a configuration that matches the model sizes you plan to run. Tools like LMstudio and Ollama support Apple Silicon natively. For modest needs a Mac mini could be all you need; for training models or serving multiple agents, a desktop PC with an Nvidia GPU is more appropriate."
+                "x": "Germany's consumer federation has also announced legal action against Meta and Ray-Ban. The Dutch court is expected to issue a decision in mid-December; until then, the glasses remain on sale."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
-          "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
-          "mini_headline": "로컬 AI용 Mac mini",
+          "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
+          "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
+          "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Apple Mac mini를 손에 든 사람."
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "로컬 AI 모델을 쓰면 데이터를 더 잘 통제할 수 있지만, 대형 모델에서는 메모리 용량이 큰 병목이 되기 쉽다. Apple Silicon Macs는 통합 메모리 구조를 쓰고, Mac mini는 16GB ~ 64GB 구성으로 나와 일반 데스크톱 GPUs보다 큰 AI 모델을 담을 수 있다."
+                "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 Meta의 AI-powered Ray-Ban 안경을 네덜란드에서 팔지 못하게 해 달라고 법원에 요청했다. 이 안경으로 남을 몰래 찍을 수 있고 유럽 개인정보 보호법에도 어긋난다는 주장이다."
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac mini는 통합 메모리를 최대 64GB까지 넣을 수 있고, Nvidia RTX 5080의 VRAM은 16GB다. 그런데 Llama 2 7B (Q4_0)로 돌린 llama.cpp 벤치마크에서는 M5 Pro Mac mini가 초당 약 67토큰, RTX 5080이 약 185토큰을 생성했다."
+                "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 찍은 영상을 AI 모델 학습에 쓰지 말고 우려가 풀릴 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple이 밝힌 M5 Pro Mac mini의 최대 소비 전력은 145W다. RTX 5080은 GPU 하나만으로 360W를 쓴다. 로컬 AI 서버를 쉬지 않고 돌리려면 Mac mini 쪽이 매력적일 수 있다."
+                "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 반박했다. 유럽 법을 어기고 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장도 부인했다. EssilorLuxottica는 판매 금지가 지나치다는 입장이다."
               },
               {
                 "t": "p",
-                "x": "통합 메모리는 나중에 늘릴 수 없으니 돌릴 모델 크기에 맞춰 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분하겠지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 단 데스크톱 PC가 낫다."
+                "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원 결정은 십이월 중순(mid-December)께 나온다. 그때까지 판매는 이어진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mac miniは\nローカルAIに向くか",
-          "body": "最大64GB 統合メモリのMac miniはデスクトップGPUsより大型モデルを扱える。",
-          "mini_headline": "ローカルAI向けのMac mini",
+          "headline": "オランダ団体がMetaの\nRay-Ban販売停止を提訴",
+          "body": "オランダの団体が無断撮影とAI学習の懸念からMetaのAI眼鏡の販売停止を求め提訴した。",
+          "mini_headline": "オランダで訴訟、Meta眼鏡が標的に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Apple Mac miniを手に持つ人。"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "ローカルAIモデルはデータをより細かく管理できる一方、大規模モデルを扱う際にはメモリ容量が大きなボトルネックになりうる。Apple Silicon Macsはユニファイドメモリ構造を採用しており、Mac miniは16GB から64GB までの構成を用意しているため、従来のデスクトップGPUsより大きなAIモデルを収められる。"
+                "x": "Reutersによると、オランダの消費者団体とデジタル権利団体が、MetaのAI-powered Ray-Ban眼鏡のオランダ国内での販売差し止めを裁判所に求めた。他人に気づかれずに撮影でき、欧州のプライバシー法に違反するとの主張である。"
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac miniは最大64GB のユニファイドメモリを搭載できるのに対し、Nvidia RTX 5080は16GB VRAMにとどまる。ただしLlama 2 7B (Q4_0)を使ったllama.cppのベンチマークでは、M5 Pro Mac miniが毎秒約67トークンを生成したのに対し、RTX 5080は約185トークンだった。"
+                "x": "ConsumentenbondとOfflimitsは、Metaに対し無断撮影の防止、撮影映像のAIモデル学習への利用停止、懸念が解消されるまでの販売停止を求めている。被告ごとに1日€100,000、上限€100 millionの制裁金も請求した。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "AppleはM5 Pro Mac miniの最大消費電力を145Wとしており、RTX 5080はGPU単体で360Wに達する。このため、ローカルAIサーバーを常時稼働させる用途では魅力的になりうる。"
+                "x": "Offlimitsの弁護士は更衣室、病院、プール、ホテルの客室、遊び場を例に挙げた。Metaは録画表示ランプが周囲に知らせると説明し、欧州の法に反して欧州の映像を処理したりAIモデルの学習に使ったりしていないと否定した。EssilorLuxotticaは販売禁止を過剰だとした。"
               },
               {
                 "t": "p",
-                "x": "ユニファイドメモリは後から増設できないため、動かす予定のモデルサイズに合った構成を選ぶ必要がある。LMstudioやOllamaといったツールはApple Siliconにネイティブ対応している。用途が控えめならMac miniで十分かもしれないが、モデルの学習や複数エージェントの運用には、Nvidia GPUを積んだデスクトップPCの方が適している。"
+                "x": "ドイツの消費者連盟もMetaとRay-Banに対する法的措置を表明している。オランダの裁判所は十二月中旬（mid-December）に判断を示す見通しで、それまで眼鏡の販売は続く。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mac mini适合跑\n本地AI模型吗",
-          "body": "Mac mini最高配64GB 统一内存，可容纳比桌面GPUs更大的模型。",
-          "mini_headline": "用于本地AI的Mac mini",
+          "headline": "荷兰团体诉请叫停Meta\nRay-Ban AI眼镜",
+          "body": "荷兰权益团体以偷拍和AI训练风险为由，起诉要求停售Meta的Ray-Ban AI眼镜。",
+          "mini_headline": "荷兰诉讼矛头指向Meta眼镜",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "一个人手里拿着Apple Mac mini。"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "本地AI模型能让你更好地掌控自己的数据，但处理大型模型时，内存容量可能成为主要瓶颈。Apple Silicon Macs采用统一内存架构，而Mac mini提供16GB 到64GB 的配置，因此能容纳比传统桌面GPUs更大的AI模型。"
+                "x": "据Reuters报道，荷兰消费者和数字权利团体已请求法院叫停Meta的AI-powered Ray-Ban眼镜在荷兰的销售，理由是这款眼镜能让人在他人不知情的情况下录像，并违反欧洲隐私法。"
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac mini最高提供64GB 统一内存，而Nvidia RTX 5080仅有16GB VRAM。不过，在使用Llama 2 7B (Q4_0)的llama.cpp基准测试中，M5 Pro Mac mini每秒生成约67个词元，RTX 5080则约为185个。"
+                "x": "Consumentenbond和Offlimits要求Meta防止偷拍、停止用拍摄的影像训练AI模型，并在回应其关切之前暂停销售；他们还要求对每名被告按每天€100,000处罚，上限为€100 million。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple标称M5 Pro Mac mini的最大功耗为145W，而RTX 5080仅GPU一项就达360W，因此用它全天候运行本地AI服务器颇具吸引力。"
+                "x": "Offlimits的律师列举了更衣室、医院、游泳池、酒店客房和游乐场。Meta表示录像指示灯会提醒周围的人，并否认违反欧洲法律处理欧洲影像或将其用于训练AI模型；EssilorLuxottica称禁售措施过当。"
               },
               {
                 "t": "p",
-                "x": "统一内存无法在日后升级，因此要选择与计划运行的模型规模相匹配的配置。LMstudio和Ollama等工具原生支持Apple Silicon。如果需求不高，Mac mini可能就够用；若要训练模型或同时服务多个智能体，配备Nvidia GPU的台式PC更合适。"
+                "x": "德国消费者联合会也已宣布对Meta和Ray-Ban采取法律行动。荷兰法院预计在十二月中旬（mid-December）作出裁决，在此之前这款眼镜仍在销售。"
               }
             ]
           }
         },
         "es": {
-          "headline": "¿Es el Mac mini la máquina\nidónea para la AI local?",
-          "body": "Con hasta 64GB de memoria unificada, el Mac mini admite modelos más grandes que las GPUs de escritorio.",
-          "mini_headline": "El Mac mini para AI local",
+          "headline": "Grupos neerlandeses demandan\nfrenar las Ray-Ban AI de Meta",
+          "body": "Grupos neerlandeses demandaron para frenar la venta de las Ray-Ban de Meta por grabación oculta y entrenamiento de AI.",
+          "mini_headline": "Demanda neerlandesa contra las gafas de Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Una persona sostiene un Apple Mac mini en la mano."
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Los modelos de AI locales ofrecen más control sobre los datos, pero la capacidad de memoria puede ser un cuello de botella importante al trabajar con modelos grandes. Los Macs con Apple Silicon incorporan una arquitectura de memoria unificada y, con configuraciones del Mac mini de entre 16GB y 64GB, pueden alojar modelos de AI más grandes que las GPUs de escritorio convencionales."
+                "x": "Según Reuters, grupos neerlandeses de consumidores y de derechos digitales han pedido a un tribunal que detenga la venta en los Países Bajos de las gafas Ray-Ban AI-powered de Meta, al argumentar que permiten grabar a otras personas sin que lo sepan y vulneran las leyes europeas de privacidad."
               },
               {
                 "t": "p",
-                "x": "Un M5 Pro Mac mini ofrece hasta 64GB de memoria unificada, frente a los 16GB de VRAM de una Nvidia RTX 5080. Sin embargo, en una prueba de llama.cpp con Llama 2 7B (Q4_0), el M5 Pro Mac mini generó unos 67 tokens por segundo, frente a aproximadamente 185 tokens de la RTX 5080."
+                "x": "Consumentenbond y Offlimits quieren que Meta impida las grabaciones encubiertas, deje de usar las imágenes captadas para entrenar modelos de AI y suspenda las ventas hasta atender sus preocupaciones; piden sanciones de €100,000 por día para cada demandado, con un tope de €100 million."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple fija el consumo máximo del M5 Pro Mac mini en 145W, frente a los 360W de la RTX 5080 solo para la GPU, lo que puede hacerlo atractivo para mantener servidores de AI locales funcionando de forma continua."
+                "x": "La abogada de Offlimits citó probadores, hospitales, piscinas, habitaciones de hotel y parques infantiles. Meta afirma que una luz indicadora de grabación alerta a las personas y negó procesar imágenes europeas o usarlas para entrenar modelos de AI en contra de las leyes europeas; EssilorLuxottica calificó de desproporcionada una prohibición de venta."
               },
               {
                 "t": "p",
-                "x": "La memoria unificada impide ampliaciones futuras, así que conviene elegir una configuración acorde con el tamaño de los modelos que se piensa ejecutar. Herramientas como LMstudio y Ollama son compatibles de forma nativa con Apple Silicon. Para necesidades modestas, un Mac mini puede bastar; para entrenar modelos o atender a varios agentes, es más adecuado un PC de escritorio con una GPU de Nvidia."
+                "x": "La federación de consumidores de Alemania también ha anunciado acciones legales contra Meta y Ray-Ban. Se espera que el tribunal neerlandés se pronuncie a mediados de diciembre (mid-December); hasta entonces, las gafas siguen a la venta."
               }
             ]
           }
@@ -1575,125 +1315,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mac mini는\n로컬 AI에 맞는 기기일까",
-          "body": "최대 64GB 메모리의 Mac mini는 데스크톱 GPUs보다 큰 모델을 담는다.",
-          "mini_headline": "로컬 AI용 Mac mini",
+          "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
+          "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
+          "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Apple Mac mini를 손에 든 사람."
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "로컬 AI 모델은 데이터를 더 잘 통제할 수 있게 해주지만, 대형 모델을 다룰 때는 메모리 용량이 큰 병목이 될 수 있다. Apple Silicon Macs는 통합 메모리 구조를 채택했고, Mac mini는 16GB ~ 64GB 구성을 제공해 일반 데스크톱 GPUs보다 큰 AI 모델을 수용할 수 있다."
+                "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 법원에 Meta의 AI-powered Ray-Ban 안경의 네덜란드 내 판매를 중지해 달라고 요청했다. 이 안경으로 다른 사람을 본인 모르게 촬영할 수 있고, 유럽 개인정보 보호법에도 어긋난다는 주장이다."
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac mini는 최대 64GB 통합 메모리를 제공하는 반면, Nvidia RTX 5080은 16GB VRAM을 갖췄다. 하지만 Llama 2 7B (Q4_0)를 사용한 llama.cpp 벤치마크에서 M5 Pro Mac mini는 초당 약 67토큰을 생성했고, RTX 5080은 약 185토큰을 생성했다."
+                "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 촬영된 영상을 AI 모델 학습에 쓰지 말며, 우려가 해소될 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple은 M5 Pro Mac mini의 최대 소비 전력을 145W로 제시했다. RTX 5080은 GPU 단독으로 360W를 쓰므로, Mac mini는 로컬 AI 서버를 쉬지 않고 돌리기에 매력적일 수 있다."
+                "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 밝히고, 유럽 법을 어겨 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장을 부인했다. EssilorLuxottica는 판매 금지가 과도하다고 했다."
               },
               {
                 "t": "p",
-                "x": "통합 메모리는 나중에 업그레이드할 수 없으므로 돌릴 모델 크기에 맞는 구성을 골라야 한다. LMstudio와 Ollama 같은 도구는 Apple Silicon을 기본 지원한다. 요구가 크지 않다면 Mac mini로 충분할 수 있지만, 모델 학습이나 여러 에이전트 서빙에는 Nvidia GPU를 갖춘 데스크톱 PC가 더 적합하다."
+                "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원의 결정은 십이월 중순(mid-December)께 나올 전망이며, 그때까지 안경은 계속 판매된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mac miniは\nローカルAIに向くか",
-          "body": "最大64GB 統合メモリのMac miniはデスクトップGPUsより大型モデルを扱える。",
-          "mini_headline": "ローカルAI向けのMac mini",
+          "headline": "オランダ団体がMetaの\nRay-Ban販売停止を提訴",
+          "body": "オランダの団体が無断撮影とAI学習の懸念からMetaのAI眼鏡の販売停止を求め提訴した。",
+          "mini_headline": "オランダで訴訟、Meta眼鏡が標的に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Apple Mac miniを手に持つ人。"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "ローカルAIモデルはデータをより細かく管理できる一方、大規模モデルを扱う際にはメモリ容量が大きなボトルネックになりうる。Apple Silicon Macsはユニファイドメモリ構造を採用しており、Mac miniは16GB から64GB までの構成を用意しているため、従来のデスクトップGPUsより大きなAIモデルを収められる。"
+                "x": "Reutersによると、オランダの消費者団体とデジタル権利団体が、MetaのAI-powered Ray-Ban眼鏡のオランダ国内での販売差し止めを裁判所に求めた。他人に気づかれずに撮影でき、欧州のプライバシー法に違反するとの主張である。"
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac miniは最大64GB のユニファイドメモリを搭載できるのに対し、Nvidia RTX 5080は16GB VRAMにとどまる。ただしLlama 2 7B (Q4_0)を使ったllama.cppのベンチマークでは、M5 Pro Mac miniが毎秒約67トークンを生成したのに対し、RTX 5080は約185トークンだった。"
+                "x": "ConsumentenbondとOfflimitsは、Metaに対し無断撮影の防止、撮影映像のAIモデル学習への利用停止、懸念が解消されるまでの販売停止を求めている。被告ごとに1日€100,000、上限€100 millionの制裁金も請求した。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "AppleはM5 Pro Mac miniの最大消費電力を145Wとしており、RTX 5080はGPU単体で360Wに達する。このため、ローカルAIサーバーを常時稼働させる用途では魅力的になりうる。"
+                "x": "Offlimitsの弁護士は更衣室、病院、プール、ホテルの客室、遊び場を例に挙げた。Metaは録画表示ランプが周囲に知らせると説明し、欧州の法に反して欧州の映像を処理したりAIモデルの学習に使ったりしていないと否定した。EssilorLuxotticaは販売禁止を過剰だとした。"
               },
               {
                 "t": "p",
-                "x": "ユニファイドメモリは後から増設できないため、動かす予定のモデルサイズに合った構成を選ぶ必要がある。LMstudioやOllamaといったツールはApple Siliconにネイティブ対応している。用途が控えめならMac miniで十分かもしれないが、モデルの学習や複数エージェントの運用には、Nvidia GPUを積んだデスクトップPCの方が適している。"
+                "x": "ドイツの消費者連盟もMetaとRay-Banに対する法的措置を表明している。オランダの裁判所は十二月中旬（mid-December）に判断を示す見通しで、それまで眼鏡の販売は続く。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mac mini适合跑\n本地AI模型吗",
-          "body": "Mac mini最高配64GB 统一内存，可容纳比桌面GPUs更大的模型。",
-          "mini_headline": "用于本地AI的Mac mini",
+          "headline": "荷兰团体诉请叫停Meta\nRay-Ban AI眼镜",
+          "body": "荷兰权益团体以偷拍和AI训练风险为由，起诉要求停售Meta的Ray-Ban AI眼镜。",
+          "mini_headline": "荷兰诉讼矛头指向Meta眼镜",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "一个人手里拿着Apple Mac mini。"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "本地AI模型能让你更好地掌控自己的数据，但处理大型模型时，内存容量可能成为主要瓶颈。Apple Silicon Macs采用统一内存架构，而Mac mini提供16GB 到64GB 的配置，因此能容纳比传统桌面GPUs更大的AI模型。"
+                "x": "据Reuters报道，荷兰消费者和数字权利团体已请求法院叫停Meta的AI-powered Ray-Ban眼镜在荷兰的销售，理由是这款眼镜能让人在他人不知情的情况下录像，并违反欧洲隐私法。"
               },
               {
                 "t": "p",
-                "x": "M5 Pro Mac mini最高提供64GB 统一内存，而Nvidia RTX 5080仅有16GB VRAM。不过，在使用Llama 2 7B (Q4_0)的llama.cpp基准测试中，M5 Pro Mac mini每秒生成约67个词元，RTX 5080则约为185个。"
+                "x": "Consumentenbond和Offlimits要求Meta防止偷拍、停止用拍摄的影像训练AI模型，并在回应其关切之前暂停销售；他们还要求对每名被告按每天€100,000处罚，上限为€100 million。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple标称M5 Pro Mac mini的最大功耗为145W，而RTX 5080仅GPU一项就达360W，因此用它全天候运行本地AI服务器颇具吸引力。"
+                "x": "Offlimits的律师列举了更衣室、医院、游泳池、酒店客房和游乐场。Meta表示录像指示灯会提醒周围的人，并否认违反欧洲法律处理欧洲影像或将其用于训练AI模型；EssilorLuxottica称禁售措施过当。"
               },
               {
                 "t": "p",
-                "x": "统一内存无法在日后升级，因此要选择与计划运行的模型规模相匹配的配置。LMstudio和Ollama等工具原生支持Apple Silicon。如果需求不高，Mac mini可能就够用；若要训练模型或同时服务多个智能体，配备Nvidia GPU的台式PC更合适。"
+                "x": "德国消费者联合会也已宣布对Meta和Ray-Ban采取法律行动。荷兰法院预计在十二月中旬（mid-December）作出裁决，在此之前这款眼镜仍在销售。"
               }
             ]
           }
         },
         "es": {
-          "headline": "¿Es el Mac mini la máquina\nidónea para la AI local?",
-          "body": "Con hasta 64GB de memoria unificada, el Mac mini admite modelos más grandes que las GPUs de escritorio.",
-          "mini_headline": "El Mac mini para AI local",
+          "headline": "Grupos neerlandeses demandan\nfrenar las Ray-Ban AI de Meta",
+          "body": "Grupos neerlandeses demandaron para frenar la venta de las Ray-Ban de Meta por grabación oculta y entrenamiento de AI.",
+          "mini_headline": "Demanda neerlandesa contra las gafas de Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/intro-1795533843.jpg",
-                "cap": "Una persona sostiene un Apple Mac mini en la mano."
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Los modelos de AI locales ofrecen más control sobre los datos, pero la capacidad de memoria puede ser un cuello de botella importante al trabajar con modelos grandes. Los Macs con Apple Silicon incorporan una arquitectura de memoria unificada y, con configuraciones del Mac mini de entre 16GB y 64GB, pueden alojar modelos de AI más grandes que las GPUs de escritorio convencionales."
+                "x": "Según Reuters, grupos neerlandeses de consumidores y de derechos digitales han pedido a un tribunal que detenga la venta en los Países Bajos de las gafas Ray-Ban AI-powered de Meta, al argumentar que permiten grabar a otras personas sin que lo sepan y vulneran las leyes europeas de privacidad."
               },
               {
                 "t": "p",
-                "x": "Un M5 Pro Mac mini ofrece hasta 64GB de memoria unificada, frente a los 16GB de VRAM de una Nvidia RTX 5080. Sin embargo, en una prueba de llama.cpp con Llama 2 7B (Q4_0), el M5 Pro Mac mini generó unos 67 tokens por segundo, frente a aproximadamente 185 tokens de la RTX 5080."
+                "x": "Consumentenbond y Offlimits quieren que Meta impida las grabaciones encubiertas, deje de usar las imágenes captadas para entrenar modelos de AI y suspenda las ventas hasta atender sus preocupaciones; piden sanciones de €100,000 por día para cada demandado, con un tope de €100 million."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
+                "cap": "Andy Boxall / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Apple fija el consumo máximo del M5 Pro Mac mini en 145W, frente a los 360W de la RTX 5080 solo para la GPU, lo que puede hacerlo atractivo para mantener servidores de AI locales funcionando de forma continua."
+                "x": "La abogada de Offlimits citó probadores, hospitales, piscinas, habitaciones de hotel y parques infantiles. Meta afirma que una luz indicadora de grabación alerta a las personas y negó procesar imágenes europeas o usarlas para entrenar modelos de AI en contra de las leyes europeas; EssilorLuxottica calificó de desproporcionada una prohibición de venta."
               },
               {
                 "t": "p",
-                "x": "La memoria unificada impide ampliaciones futuras, así que conviene elegir una configuración acorde con el tamaño de los modelos que se piensa ejecutar. Herramientas como LMstudio y Ollama son compatibles de forma nativa con Apple Silicon. Para necesidades modestas, un Mac mini puede bastar; para entrenar modelos o atender a varios agentes, es más adecuado un PC de escritorio con una GPU de Nvidia."
+                "x": "La federación de consumidores de Alemania también ha anunciado acciones legales contra Meta y Ray-Ban. Se espera que el tribunal neerlandés se pronuncie a mediados de diciembre (mid-December); hasta entonces, las gafas siguen a la venta."
               }
             ]
           }
@@ -1701,15 +1461,15 @@
       }
     },
     {
-      "id": "angry-miao-cyberboard-ai",
+      "id": "openai-apple-countersuit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Angry Miao가 낸\nCyberboard AI",
-      "body": "전사 기능과 PC-setting 음성 명령을 담았고 Kickstarter로만 판다.",
-      "mini_headline": "Cyberboard AI 음성 키보드",
+      "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
+      "body": "OpenAI는 Apple이 전 직원으로 설계를 빼내고 공급사를 압박했다고 주장했다.",
+      "mini_headline": "OpenAI, Apple에 맞소송",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1717,263 +1477,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-            "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 따온 강렬한 외관으로 눈길을 끈다."
+            "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+            "cap": "OpenAI vs Apple"
           },
           {
             "t": "p",
-            "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당에 내놨다. 200-LED 매트릭스에 Tesla Cybertruck에서 영감을 얻은 사이버펑크풍 알루미늄 케이스를 얹은 제품이었다. 이번에는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-            "cap": "주요 기능과 사양 일부."
+            "x": "OpenAI가 금요일 Apple에 맞소송을 내며 영업비밀 탈취를 문제 삼았다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보냈다고 한다. OpenAI는 그가 Apple 요청으로 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
           },
           {
             "t": "p",
-            "x": "10,000 mAh 배터리를 넣었고 최대 5와트 Qi 무선 충전을 지원한다. 연결은 Bluetooth, 2.4 GHz, USB-C로 한다. 75% 배열의 ANSI 레이아웃 전용이며 스위치는 핫스왑이 된다."
+            "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박했다고 한다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
           },
           {
             "t": "p",
-            "x": "마이크와 스테레오 스피커도 내장했다. 전사에 쓸 수 있고, 내장 AI에 음성으로 명령해 키보드 설정과 PC 전반의 설정을 바꾸게 할 예정이다."
-          },
-          {
-            "t": "p",
-            "x": "지금은 Kickstarter 캠페인에 후원해야만 살 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이고 배송비 $45가 붙는다. 배송은 2027년 2월에 시작할 예정이다."
-          },
-          {
-            "t": "video",
-            "yt": "rxYmq5dcHuw"
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-            "cap": "내장 AI로 사용자가 설정을 바꿀 수 있다."
+            "x": "앞서 칠월에는 Apple이 먼저 OpenAI를 고소했다. 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어를 만들려고 영업비밀을 훔쳤다는 주장이었다. OpenAI는 영업비밀 유용, 공급사 계약 불법 간섭, 고용 제한의 불법 집행을 들어 구제를 청구했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Angry Miao's Cyberboard AI\nadds voice to the keyboard",
-          "body": "Built-in mics and speakers bring voice transcription and PC-setting commands, though it is sold only via Kickstarter.",
-          "mini_headline": "Cyberboard AI voice keyboard",
+          "headline": "OpenAI countersues Apple\nover AI hardware secrets",
+          "body": "OpenAI's countersuit says Apple got unreleased OpenAI device designs via an ex-employee and pressured suppliers.",
+          "mini_headline": "OpenAI countersues Apple",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "The Cyberboard AI is designed to stand out with a striking look inspired by cyberpunk and the Cybertruck."
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao launched the first Cyberboard back in 2020 at a price equivalent to around $380, with a 200-LED matrix and a cyberpunk-style aluminum case inspired by Tesla's Cybertruck. Now the company plans to launch the \"Cyberboard AI\", which pairs the original design with a multicolored anodized aluminum case and AI features."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "A look at some of the features and specifications."
+                "x": "OpenAI on Friday filed a countersuit against Apple, accusing the Cupertino company of trade secret theft. According to OpenAI, former Apple worker \"Employee X\" was hired at OpenAI then left after six months to return to Apple, allegedly sending confidential files to personal accounts, including device designs and manufacturing results of at least one unreleased OpenAI product. OpenAI claims he briefed senior Apple personnel on its hardware plans at Apple's request."
               },
               {
                 "t": "p",
-                "x": "It has a 10,000 mAh battery, supports up to 5 watts of Qi wireless charging, and connects via Bluetooth, 2.4 GHz or USB-C. It has a 75% form factor and comes exclusively in the ANSI layout, with hot-swappable switches."
+                "x": "Apple allegedly pressured its suppliers to limit work for OpenAI to \"impede OpenAI's independent access to critical manufacturing services and talent.\" One manufacturer declined to continue OpenAI work; another moved it onto a nighttime shift of an anodizing process after Apple objected."
               },
               {
                 "t": "p",
-                "x": "The keyboard also has built-in microphones and stereo speakers. It can be used for transcription, and the built-in AI is intended to let users change both keyboard and general PC settings with voice commands."
-              },
-              {
-                "t": "p",
-                "x": "For now, it is only available by backing the Kickstarter campaign. The white version costs the equivalent of around $850, the \"Vision\" design around $900, plus $45 shipping. Shipping is expected to start in February 2027."
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "Built-in AI is meant to let users adjust settings."
+                "x": "Apple first sued OpenAI in July, accusing employees Chang Liu and Tang Tan of stealing trade secrets to develop new AI hardware. OpenAI asks for relief for misappropriation of its trade secrets, unlawful interference with supplier contracts, and unlawful enforcement of employment restrictions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Angry Miao가 낸\nCyberboard AI",
-          "body": "전사 기능과 PC-setting 음성 명령을 담았고 Kickstarter로만 판다.",
-          "mini_headline": "Cyberboard AI 음성 키보드",
+          "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
+          "body": "OpenAI는 Apple이 전 직원으로 설계를 빼내고 공급사를 압박했다고 주장했다.",
+          "mini_headline": "OpenAI, Apple에 맞소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 따온 강렬한 외관으로 눈길을 끈다."
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당에 내놨다. 200-LED 매트릭스에 Tesla Cybertruck에서 영감을 얻은 사이버펑크풍 알루미늄 케이스를 얹은 제품이었다. 이번에는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "주요 기능과 사양 일부."
+                "x": "OpenAI가 금요일 Apple에 맞소송을 내며 영업비밀 탈취를 문제 삼았다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보냈다고 한다. OpenAI는 그가 Apple 요청으로 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "10,000 mAh 배터리를 넣었고 최대 5와트 Qi 무선 충전을 지원한다. 연결은 Bluetooth, 2.4 GHz, USB-C로 한다. 75% 배열의 ANSI 레이아웃 전용이며 스위치는 핫스왑이 된다."
+                "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박했다고 한다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
               },
               {
                 "t": "p",
-                "x": "마이크와 스테레오 스피커도 내장했다. 전사에 쓸 수 있고, 내장 AI에 음성으로 명령해 키보드 설정과 PC 전반의 설정을 바꾸게 할 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "지금은 Kickstarter 캠페인에 후원해야만 살 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이고 배송비 $45가 붙는다. 배송은 2027년 2월에 시작할 예정이다."
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "내장 AI로 사용자가 설정을 바꿀 수 있다."
+                "x": "앞서 칠월에는 Apple이 먼저 OpenAI를 고소했다. 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어를 만들려고 영업비밀을 훔쳤다는 주장이었다. OpenAI는 영업비밀 유용, 공급사 계약 불법 간섭, 고용 제한의 불법 집행을 들어 구제를 청구했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Angry Miaoの新作\nCyberboard AI",
-          "body": "文字起こしとPC-setting音声操作に対応し、Kickstarterのみで販売する。",
-          "mini_headline": "Cyberboard AI音声キーボード",
+          "headline": "OpenAI、Appleを\nAI機器の機密で逆提訴",
+          "body": "OpenAIは、Appleが元社員経由で未発表の設計を得て供給元に圧力をかけたと反訴した。",
+          "mini_headline": "OpenAI、Appleを反訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AIは、サイバーパンクとCybertruckに着想を得た目を引く外観で存在感を放つよう設計されている。"
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miaoは2020年に初代Cyberboardを約$380相当の価格で発売した。200-LEDのマトリクスと、TeslaのCybertruckに着想を得たサイバーパンク風のアルミケースを備えていた。同社は今回、オリジナルのデザインに多色アルマイト加工のアルミケースとAI機能を組み合わせた「Cyberboard AI」を投入する計画だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "主な機能と仕様の一部。"
+                "x": "OpenAIは金曜日、Appleを相手取って反訴を起こし、営業秘密の窃取を訴えた。OpenAIによると、Apple出身の\"Employee X\"はOpenAIに採用された後、半年で退職してAppleに戻り、その際に未発表のOpenAI製品少なくとも一つのデバイス設計や製造結果を含む機密ファイルを個人アカウントに送ったとされる。OpenAIは、彼がAppleの要請でApple幹部に自社のハードウェア計画を説明したと主張している。"
               },
               {
                 "t": "p",
-                "x": "10,000 mAhのバッテリーを搭載し、最大5ワットのQiワイヤレス充電に対応、Bluetooth、2.4 GHz、USB-Cで接続できる。75%のフォームファクターで、ANSI配列のみの展開となり、スイッチはホットスワップに対応する。"
+                "x": "Appleは\"impede OpenAI's independent access to critical manufacturing services and talent\"ため、サプライヤーにOpenAI向けの作業を制限するよう圧力をかけたとされる。あるメーカーはOpenAIの作業継続を断り、別のメーカーはAppleの反対を受けてOpenAIの作業を陽極酸化工程の夜間シフトに移した。"
               },
               {
                 "t": "p",
-                "x": "キーボードにはマイクとステレオスピーカーも内蔵されている。文字起こしに使えるほか、内蔵AIにより、キーボードとPC全般の設定を音声コマンドで変更できるようにする狙いだ。"
-              },
-              {
-                "t": "p",
-                "x": "現時点では、Kickstarterキャンペーンを支援する形でしか入手できない。ホワイト版は約$850相当、「Vision」デザインは約$900相当で、別途送料$45がかかる。出荷は2027年2月に始まる見込みだ。"
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "内蔵AIで設定を調整できるようにする。"
+                "x": "先に提訴したのはAppleで、七月に社員のChang LiuとTang Tanが新たなAIハードウェア開発のために営業秘密を盗んだとしてOpenAIを訴えていた。OpenAIは、営業秘密の不正使用、サプライヤー契約への不法な干渉、雇用制限の不法な執行について救済を求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Angry Miao推出\nCyberboard AI",
-          "body": "内置麦克风，支持转写和PC-setting语音指令，仅在Kickstarter发售。",
-          "mini_headline": "Cyberboard AI语音键盘",
+          "headline": "OpenAI反诉Apple\n指其窃取AI硬件机密",
+          "body": "OpenAI反诉称，Apple经前员工获取其未发布设备设计，并向供应商施压。",
+          "mini_headline": "OpenAI反诉Apple",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AI以受赛博朋克和Cybertruck启发的醒目外观脱颖而出。"
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao早在2020年就推出了首款Cyberboard，售价约合$380，配备200-LED点阵和受Tesla Cybertruck启发的赛博朋克风铝制外壳。如今该公司计划推出“Cyberboard AI”，在原有设计基础上加入多彩阳极氧化铝外壳和AI功能。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "部分功能与规格一览。"
+                "x": "OpenAI周五对Apple提起反诉，指控这家库比蒂诺公司窃取商业机密。据OpenAI称，前Apple员工\"Employee X\"受聘于OpenAI，六个月后离职重返Apple，据称曾将机密文件发送至个人账户，其中包括至少一款未发布OpenAI产品的设备设计和制造结果。OpenAI称，他应Apple要求向Apple高层介绍了OpenAI的硬件计划。"
               },
               {
                 "t": "p",
-                "x": "它配备10,000 mAh电池，支持最高5瓦的Qi无线充电，可通过Bluetooth、2.4 GHz或USB-C连接。采用75%配列，仅提供ANSI布局，支持热插拔轴体。"
+                "x": "据称Apple向供应商施压，要求限制为OpenAI提供的服务，以\"impede OpenAI's independent access to critical manufacturing services and talent\"。一家制造商拒绝继续承接OpenAI的业务；另一家在Apple反对后，把OpenAI的业务挪到了阳极氧化工序的夜班。"
               },
               {
                 "t": "p",
-                "x": "键盘还内置麦克风和立体声扬声器，可用于语音转写；内置AI旨在让用户通过语音指令更改键盘及PC的整体设置。"
-              },
-              {
-                "t": "p",
-                "x": "目前只能通过支持Kickstarter众筹活动购买。白色版约合$850，“Vision”设计约合$900，另加$45运费。预计2027年2月开始发货。"
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "内置AI旨在让用户调整设置。"
+                "x": "Apple于七月率先起诉OpenAI，指控员工Chang Liu和Tang Tan窃取商业机密以开发新的AI硬件。OpenAI请求法院就其商业机密被盗用、供应商合同遭非法干涉以及雇佣限制被非法执行给予救济。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Angry Miao suma voz al teclado\ncon el Cyberboard AI",
-          "body": "Micrófonos y altavoces integrados permiten transcribir y dar órdenes PC-setting, pero solo se vende en Kickstarter.",
-          "mini_headline": "Teclado con voz Cyberboard AI",
+          "headline": "OpenAI contrademanda a Apple\npor secretos de hardware de AI",
+          "body": "Según la contrademanda de OpenAI, Apple obtuvo diseños inéditos de OpenAI vía un exempleado y presionó a proveedores.",
+          "mini_headline": "OpenAI contrademanda a Apple",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "El Cyberboard AI está diseñado para destacar con un aspecto llamativo inspirado en el cyberpunk y en el Cybertruck."
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao lanzó el primer Cyberboard en 2020 a un precio equivalente a unos $380, con una matriz de 200-LED y una carcasa de aluminio de estilo cyberpunk inspirada en el Cybertruck de Tesla. Ahora la empresa prevé lanzar el \"Cyberboard AI\", que combina el diseño original con una carcasa de aluminio anodizado multicolor y funciones de AI."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "Un vistazo a algunas de sus funciones y especificaciones."
+                "x": "OpenAI presentó el viernes una contrademanda contra Apple en la que acusa a la empresa de Cupertino de robo de secretos comerciales. Según OpenAI, un antiguo trabajador de Apple, \"Employee X\", fue contratado por OpenAI y se marchó a los seis meses para volver a Apple, y presuntamente envió archivos confidenciales a cuentas personales, entre ellos diseños de dispositivos y resultados de fabricación de al menos un producto de OpenAI no lanzado. OpenAI afirma que, a petición de Apple, informó a altos cargos de Apple sobre sus planes de hardware."
               },
               {
                 "t": "p",
-                "x": "Tiene una batería de 10,000 mAh, admite carga inalámbrica Qi de hasta 5 vatios y se conecta por Bluetooth, 2.4 GHz o USB-C. Usa un formato del 75%, se ofrece solo con distribución ANSI y tiene interruptores intercambiables en caliente."
+                "x": "Apple habría presionado a sus proveedores para limitar el trabajo para OpenAI con el fin de \"impede OpenAI's independent access to critical manufacturing services and talent\". Un fabricante se negó a seguir trabajando para OpenAI; otro trasladó ese trabajo a un turno nocturno de un proceso de anodizado después de que Apple se opusiera."
               },
               {
                 "t": "p",
-                "x": "El teclado también incorpora micrófonos y altavoces estéreo. Puede usarse para transcribir, y la AI integrada pretende permitir a los usuarios cambiar con comandos de voz tanto la configuración del teclado como la del PC en general."
-              },
-              {
-                "t": "p",
-                "x": "Por ahora solo puede conseguirse apoyando la campaña de Kickstarter. La versión blanca cuesta el equivalente a unos $850 y el diseño \"Vision\" unos $900, más $45 de envío. Se espera que los envíos comiencen en febrero de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "La AI integrada está pensada para que los usuarios ajusten la configuración."
+                "x": "Apple demandó primero a OpenAI en julio, acusando a los empleados Chang Liu y Tang Tan de robar secretos comerciales para desarrollar nuevo hardware de AI. OpenAI pide reparación por la apropiación indebida de sus secretos comerciales, la interferencia ilícita en contratos con proveedores y la aplicación ilícita de restricciones laborales."
               }
             ]
           }
@@ -1981,181 +1633,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Angry Miao가 낸\nCyberboard AI",
-          "body": "전사와 PC-setting 음성 명령을 갖췄고 Kickstarter로만 판다.",
-          "mini_headline": "Cyberboard AI 음성 키보드",
+          "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
+          "body": "OpenAI는 Apple이 전 직원으로 설계를 얻고 공급사를 압박했다고 밝혔다.",
+          "mini_headline": "OpenAI, Apple에 맞소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AI는 사이버펑크와 Cybertruck에서 영감을 받은 강렬한 외관으로 눈길을 끌도록 디자인됐다."
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao는 2020년 첫 Cyberboard를 약 $380 상당의 가격에 출시했다. 200-LED 매트릭스와 Tesla Cybertruck에서 영감을 받은 사이버펑크풍 알루미늄 케이스를 갖춘 제품이었다. 이제 회사는 원래 디자인에 다색 아노다이징 알루미늄 케이스와 AI 기능을 더한 \"Cyberboard AI\"를 내놓을 계획이다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "주요 기능과 사양 일부."
+                "x": "OpenAI는 금요일 Apple을 상대로 맞소송을 내고 영업비밀 탈취 혐의를 제기했다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보낸 것으로 알려졌다. OpenAI는 그가 Apple의 요청에 따라 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "10,000 mAh 배터리를 탑재하고 최대 5와트 Qi 무선 충전을 지원하며, Bluetooth, 2.4 GHz, USB-C로 연결된다. 75% 배열에 ANSI 레이아웃 전용이며, 핫스왑 스위치를 지원한다."
+                "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박한 것으로 알려졌다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
               },
               {
                 "t": "p",
-                "x": "키보드에는 마이크와 스테레오 스피커도 내장됐다. 전사에 쓸 수 있고, 내장 AI로 키보드 설정과 PC 전반의 설정을 음성 명령으로 바꿀 수 있게 할 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "현재로서는 Kickstarter 캠페인 후원으로만 구매할 수 있다. 화이트 버전은 약 $850, \"Vision\" 디자인은 약 $900 상당이며 배송비 $45가 추가된다. 배송은 2027년 2월 시작될 예정이다."
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "내장 AI로 사용자가 설정을 조정할 수 있게 한다."
+                "x": "앞서 칠월 Apple이 먼저 OpenAI를 고소하며, 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어 개발을 위해 영업비밀을 훔쳤다고 주장했다. OpenAI는 영업비밀 유용, 공급사 계약에 대한 불법 간섭, 고용 제한의 불법 집행에 대한 구제를 요청했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Angry Miaoの新作\nCyberboard AI",
-          "body": "文字起こしとPC-setting音声操作に対応し、Kickstarterのみで販売する。",
-          "mini_headline": "Cyberboard AI音声キーボード",
+          "headline": "OpenAI、Appleを\nAI機器の機密で逆提訴",
+          "body": "OpenAIは、Appleが元社員経由で未発表の設計を得て供給元に圧力をかけたと反訴した。",
+          "mini_headline": "OpenAI、Appleを反訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AIは、サイバーパンクとCybertruckに着想を得た目を引く外観で存在感を放つよう設計されている。"
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miaoは2020年に初代Cyberboardを約$380相当の価格で発売した。200-LEDのマトリクスと、TeslaのCybertruckに着想を得たサイバーパンク風のアルミケースを備えていた。同社は今回、オリジナルのデザインに多色アルマイト加工のアルミケースとAI機能を組み合わせた「Cyberboard AI」を投入する計画だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "主な機能と仕様の一部。"
+                "x": "OpenAIは金曜日、Appleを相手取って反訴を起こし、営業秘密の窃取を訴えた。OpenAIによると、Apple出身の\"Employee X\"はOpenAIに採用された後、半年で退職してAppleに戻り、その際に未発表のOpenAI製品少なくとも一つのデバイス設計や製造結果を含む機密ファイルを個人アカウントに送ったとされる。OpenAIは、彼がAppleの要請でApple幹部に自社のハードウェア計画を説明したと主張している。"
               },
               {
                 "t": "p",
-                "x": "10,000 mAhのバッテリーを搭載し、最大5ワットのQiワイヤレス充電に対応、Bluetooth、2.4 GHz、USB-Cで接続できる。75%のフォームファクターで、ANSI配列のみの展開となり、スイッチはホットスワップに対応する。"
+                "x": "Appleは\"impede OpenAI's independent access to critical manufacturing services and talent\"ため、サプライヤーにOpenAI向けの作業を制限するよう圧力をかけたとされる。あるメーカーはOpenAIの作業継続を断り、別のメーカーはAppleの反対を受けてOpenAIの作業を陽極酸化工程の夜間シフトに移した。"
               },
               {
                 "t": "p",
-                "x": "キーボードにはマイクとステレオスピーカーも内蔵されている。文字起こしに使えるほか、内蔵AIにより、キーボードとPC全般の設定を音声コマンドで変更できるようにする狙いだ。"
-              },
-              {
-                "t": "p",
-                "x": "現時点では、Kickstarterキャンペーンを支援する形でしか入手できない。ホワイト版は約$850相当、「Vision」デザインは約$900相当で、別途送料$45がかかる。出荷は2027年2月に始まる見込みだ。"
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "内蔵AIで設定を調整できるようにする。"
+                "x": "先に提訴したのはAppleで、七月に社員のChang LiuとTang Tanが新たなAIハードウェア開発のために営業秘密を盗んだとしてOpenAIを訴えていた。OpenAIは、営業秘密の不正使用、サプライヤー契約への不法な干渉、雇用制限の不法な執行について救済を求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Angry Miao推出\nCyberboard AI",
-          "body": "内置麦克风，支持转写和PC-setting语音指令，仅在Kickstarter发售。",
-          "mini_headline": "Cyberboard AI语音键盘",
+          "headline": "OpenAI反诉Apple\n指其窃取AI硬件机密",
+          "body": "OpenAI反诉称，Apple经前员工获取其未发布设备设计，并向供应商施压。",
+          "mini_headline": "OpenAI反诉Apple",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "Cyberboard AI以受赛博朋克和Cybertruck启发的醒目外观脱颖而出。"
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao早在2020年就推出了首款Cyberboard，售价约合$380，配备200-LED点阵和受Tesla Cybertruck启发的赛博朋克风铝制外壳。如今该公司计划推出“Cyberboard AI”，在原有设计基础上加入多彩阳极氧化铝外壳和AI功能。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "部分功能与规格一览。"
+                "x": "OpenAI周五对Apple提起反诉，指控这家库比蒂诺公司窃取商业机密。据OpenAI称，前Apple员工\"Employee X\"受聘于OpenAI，六个月后离职重返Apple，据称曾将机密文件发送至个人账户，其中包括至少一款未发布OpenAI产品的设备设计和制造结果。OpenAI称，他应Apple要求向Apple高层介绍了OpenAI的硬件计划。"
               },
               {
                 "t": "p",
-                "x": "它配备10,000 mAh电池，支持最高5瓦的Qi无线充电，可通过Bluetooth、2.4 GHz或USB-C连接。采用75%配列，仅提供ANSI布局，支持热插拔轴体。"
+                "x": "据称Apple向供应商施压，要求限制为OpenAI提供的服务，以\"impede OpenAI's independent access to critical manufacturing services and talent\"。一家制造商拒绝继续承接OpenAI的业务；另一家在Apple反对后，把OpenAI的业务挪到了阳极氧化工序的夜班。"
               },
               {
                 "t": "p",
-                "x": "键盘还内置麦克风和立体声扬声器，可用于语音转写；内置AI旨在让用户通过语音指令更改键盘及PC的整体设置。"
-              },
-              {
-                "t": "p",
-                "x": "目前只能通过支持Kickstarter众筹活动购买。白色版约合$850，“Vision”设计约合$900，另加$45运费。预计2027年2月开始发货。"
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "内置AI旨在让用户调整设置。"
+                "x": "Apple于七月率先起诉OpenAI，指控员工Chang Liu和Tang Tan窃取商业机密以开发新的AI硬件。OpenAI请求法院就其商业机密被盗用、供应商合同遭非法干涉以及雇佣限制被非法执行给予救济。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Angry Miao suma voz al teclado\ncon el Cyberboard AI",
-          "body": "Micrófonos y altavoces integrados permiten transcribir y dar órdenes PC-setting, pero solo se vende en Kickstarter.",
-          "mini_headline": "Teclado con voz Cyberboard AI",
+          "headline": "OpenAI contrademanda a Apple\npor secretos de hardware de AI",
+          "body": "Según la contrademanda de OpenAI, Apple obtuvo diseños inéditos de OpenAI vía un exempleado y presionó a proveedores.",
+          "mini_headline": "OpenAI contrademanda a Apple",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/f/2/csm_Cyberboard-Teaser_ae9f97c971.jpg",
-                "cap": "El Cyberboard AI está diseñado para destacar con un aspecto llamativo inspirado en el cyberpunk y en el Cybertruck."
+                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+                "cap": "OpenAI vs Apple"
               },
               {
                 "t": "p",
-                "x": "Angry Miao lanzó el primer Cyberboard en 2020 a un precio equivalente a unos $380, con una matriz de 200-LED y una carcasa de aluminio de estilo cyberpunk inspirada en el Cybertruck de Tesla. Ahora la empresa prevé lanzar el \"Cyberboard AI\", que combina el diseño original con una carcasa de aluminio anodizado multicolor y funciones de AI."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Cyberboard-Specs_acb7759df5.jpg",
-                "cap": "Un vistazo a algunas de sus funciones y especificaciones."
+                "x": "OpenAI presentó el viernes una contrademanda contra Apple en la que acusa a la empresa de Cupertino de robo de secretos comerciales. Según OpenAI, un antiguo trabajador de Apple, \"Employee X\", fue contratado por OpenAI y se marchó a los seis meses para volver a Apple, y presuntamente envió archivos confidenciales a cuentas personales, entre ellos diseños de dispositivos y resultados de fabricación de al menos un producto de OpenAI no lanzado. OpenAI afirma que, a petición de Apple, informó a altos cargos de Apple sobre sus planes de hardware."
               },
               {
                 "t": "p",
-                "x": "Tiene una batería de 10,000 mAh, admite carga inalámbrica Qi de hasta 5 vatios y se conecta por Bluetooth, 2.4 GHz o USB-C. Usa un formato del 75%, se ofrece solo con distribución ANSI y tiene interruptores intercambiables en caliente."
+                "x": "Apple habría presionado a sus proveedores para limitar el trabajo para OpenAI con el fin de \"impede OpenAI's independent access to critical manufacturing services and talent\". Un fabricante se negó a seguir trabajando para OpenAI; otro trasladó ese trabajo a un turno nocturno de un proceso de anodizado después de que Apple se opusiera."
               },
               {
                 "t": "p",
-                "x": "El teclado también incorpora micrófonos y altavoces estéreo. Puede usarse para transcribir, y la AI integrada pretende permitir a los usuarios cambiar con comandos de voz tanto la configuración del teclado como la del PC en general."
-              },
-              {
-                "t": "p",
-                "x": "Por ahora solo puede conseguirse apoyando la campaña de Kickstarter. La versión blanca cuesta el equivalente a unos $850 y el diseño \"Vision\" unos $900, más $45 de envío. Se espera que los envíos comiencen en febrero de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "rxYmq5dcHuw"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_Cyberboard-Spracheingabe_92c44615c0.jpg",
-                "cap": "La AI integrada está pensada para que los usuarios ajusten la configuración."
+                "x": "Apple demandó primero a OpenAI en julio, acusando a los empleados Chang Liu y Tang Tan de robar secretos comerciales para desarrollar nuevo hardware de AI. OpenAI pide reparación por la apropiación indebida de sus secretos comerciales, la interferencia ilícita en contratos con proveedores y la aplicación ilícita de restricciones laborales."
               }
             ]
           }

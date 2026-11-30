@@ -12168,6 +12168,136 @@
           "x": "想了解MPC Sample已有的定制固件、效果和其他改装，可以看看Loopop的这段视频。"
         }
       ]
+    },
+    "music/komca-ai-trust-hearing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+          "cap": "韩国音著协会长Lee Si-ha发表讲话"
+        },
+        {
+          "t": "p",
+          "x": "韩国音乐著作权协会（音著协）30日在首尔汝矣岛一家酒店举行会员公听会，讨论制定AI辅助音乐的信托标准，并公布了针对572名会员的事前问卷结果。46.9%的人表示“曾在音乐创作中使用AI”，26.3%表示“尚未使用但有意使用”，合计达73.2%。81.5%认为应尽快制定登记与管理标准；认为应登记、管理“由人作词作曲、AI仅作辅助工具的歌曲”的回答最多，占59.3%。"
+        },
+        {
+          "t": "img",
+          "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+          "cap": "韩国音乐著作权协会会员问卷调查结果"
+        },
+        {
+          "t": "p",
+          "x": "目前AI辅助音乐没有登记标准，登记被搁置，也无法获得著作权使用费分配。音著协8月公布的“人类实质性、主导性参与即可进行信托登记”标准，在文化体育观光部发出公文后被全面撤回，但外界预计新标准草案也不会脱离这一大框架。"
+        },
+        {
+          "t": "p",
+          "x": "Lee Si-ha会长表示：“如果（AI的使用）无法阻止，那就把它拉到明处加以管理。”音著协正在研究先依据申报与担保进行登记、再用检测技术筛出疑似使用AI歌曲的方案；同时正与SUNO进行授权谈判，若在训练补偿费上的分歧无法缩小，也考虑提起诉讼。"
+        }
+      ]
+    },
+    "music/namas-30pct-ai-rule": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+          "cap": "艺术司司长M’kariko Amagulu"
+        },
+        {
+          "t": "p",
+          "x": "纳米比亚教育、创新、青年、体育、艺术与文化部证实，人工智能生成内容超过30%的参赛作品将被取消2027年Namibia Annual Music Awards（NAMAs）的参赛资格。"
+        },
+        {
+          "t": "p",
+          "x": "艺术司司长M’kariko Amagulu表示，主办方希望优先考虑人类创作的音乐，因此将使用检测工具筛查参赛作品中的AI内容。她说：“在本届评奖周期中，被认定AI-generated内容超过30%的参赛作品将不予考虑。”她还表示，政策将随技术和行业惯例的变化而重新审视。"
+        },
+        {
+          "t": "p",
+          "x": "资深音乐人Big Ben认为强硬立场为时过早：“AI只是一种工具。”他还质疑AI-detection软件的准确性。"
+        },
+        {
+          "t": "p",
+          "x": "说唱歌手Lioness支持这一限制，但认为30%已经偏高：“AI占10%左右还可以。”"
+        }
+      ]
+    },
+    "music/raina-ai-song-contest-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "组合rAIna于周日在曼谷举行的2026 AI Song Contest中，凭借用人工智能改编17世纪咏叹调的作品《gAIze》夺冠。该作品以11.2分赢得评审投票，并获得公众投票8.1分，总分19.3分。Hiroyuki Nakamura凭《Maai》以18.6分位列第二，DARYNKA凭《Light, Code and Impulses》以18.1分位列第三。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+          "cap": "最终得分"
+        },
+        {
+          "t": "p",
+          "x": "该组合以Claudio Monteverdi歌剧《L’Arianna》（1608年首演）中的《Lasciatemi morire》为基础创作了《gAIze》。在University of Miami Frost School of Music任教的歌手Raina Murnak将这首咏叹调录了数十遍，供团队用她的声音训练AI模型。随着作品推进，模型对她声音的改变越来越大，整场表演以声乐课的形式呈现，并穿插AI-generated的演唱点评。"
+        },
+        {
+          "t": "p",
+          "x": "主办方表示，本届大赛共收到365件参赛作品，是去年的两倍多；评审审阅了60件半决赛作品，选出14件决赛作品。"
+        },
+        {
+          "t": "video",
+          "yt": "V61bChNyQAM"
+        }
+      ]
+    },
+    "music/songsculpt-plan-song-gen": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "现有的长篇歌曲生成系统大多采用提示词条件范式，各类异构的音乐控制信号纠缠在自由形式的提示词中，使细粒度的音乐决策难以在生成前被明确地组织、检查和修改。"
+        },
+        {
+          "t": "p",
+          "x": "SongSculpt是一个规划条件框架，它首先将用户指令转换为Structured Temporal Plan，把控制信号拆解为结构化的全局属性和随时间演变的段落级规划。该规划通过分段规划落地、按音轨分解的实现以及边界感知的过渡建模融入自回归生成，同时由SAMP-DPO执行段落感知的多粒度偏好优化。"
+        },
+        {
+          "t": "p",
+          "x": "实验表明，SongSculpt在客观评测和人类偏好研究中均稳定优于最先进的开源歌曲生成模型。"
+        }
+      ]
+    },
+    "music/meomuru-inkigayo-first-win": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+          "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
+        },
+        {
+          "t": "p",
+          "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
+        },
+        {
+          "t": "p",
+          "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
+        },
+        {
+          "t": "p",
+          "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
+        },
+        {
+          "t": "p",
+          "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
+        },
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+          "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
+        },
+        {
+          "t": "p",
+          "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
+        }
+      ]
     }
   }
 }

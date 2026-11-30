@@ -1,112 +1,144 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-11-29T22:01:05Z",
+  "now_iso": "2026-11-30T22:00:35Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "How do AI note-taking earbuds work?",
-      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+      "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
       "source": "Engadget",
+      "published_iso": "2026-11-30T19:00:00+00:00",
+      "excerpt": "Engadget reviews Fraimic, an E Ink wall frame that generates artwork with AI from prompts and displays it without a subscription; it works surprisingly well for classic artwork.",
+      "og_image": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg",
       "category": "gadgets",
-      "published_iso": "2026-11-29T21:00:00Z",
-      "excerpt": "Explainer on earbud-shaped AI recorders from Plaud and Anker: Anker's Soundcore Liberty 5 Pro Max puts an AI Note-Taker mic in the charging case, and some models produce transcripts without a smartphone.",
-      "og_image": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg",
       "history_match": {
-        "score": 0.202,
-        "date": "2026-11-13",
-        "url": "https://www.digitaltrends.com/computing/anker-soundcore-work-typeless-ai-dictation/",
-        "title": "Anker’s tiny AI recorder gets voice dictation support with Typeless",
+        "score": 0.317,
+        "date": "2026-11-20",
+        "url": "https://www.notebookcheck.net/Successor-to-well-reviewed-Switchbot-AI-Art-Frame-unveiled-with-upgraded-features-for-art-and-photo-lovers.1452825.0.html",
+        "title": "Successor to well-reviewed Switchbot AI Art Frame unveiled with upgraded features for art and photo lovers",
         "band": "related"
       }
     },
     {
-      "title": "Is the Mac mini a good pick for local AI?",
-      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
-      "source": "Engadget",
-      "category": "gadgets",
-      "published_iso": "2026-11-29T19:45:00Z",
-      "excerpt": "Engadget weighs the Mac mini as a local-LLM box: 16-64GB unified memory configurations can hold larger models than typical desktop GPUs, trading peak speed for bang-for-buck on-device AI.",
-      "og_image": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg",
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-11-11",
-        "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
-        "title": "Apple has new Mac app coming to make running local AI models easy",
-        "band": "related"
-      }
+      "title": "Tensor G6 finally proves it's better than Snapdragon at something",
+      "url": "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-30T04:08:57-08:00",
+      "excerpt": "A side-by-side test using Google's AICore shows a clear on-device AI speed gap between Tensor G6's TPU and Qualcomm's NPU when running Gemini Nano 4 Fast.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C630&ssl=1",
+      "category": "gadgets"
     },
     {
-      "title": "BodyPark Atom review: AI camera tracks your reps and analyzes lifting form",
-      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
-      "source": "Notebookcheck",
-      "category": "gadgets",
-      "published_iso": "2026-11-29T08:30:00Z",
-      "excerpt": "Hands-on review of the BodyPark Atom, a magnetic-mount AI workout camera that counts reps, analyzes form and motion paths across 772 AI-tracked exercises and generates training plans via a language model; live feedback is its weak spot.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/BodyParkAtom005.jpg"
-    },
-    {
-      "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
-      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
-      "source": "Notebookcheck",
-      "category": "gadgets",
-      "published_iso": "2026-11-29T12:21:00Z",
-      "excerpt": "Lenovo's Lecoo sub-brand launched the AI Portable Smart Display in China (CNY 1,799, ~$269): a 24.5-inch battery-powered screen with a digital-avatar assistant, AI search that finds shows by plot description or dialogue and understands regional dialects.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-lecoo-ai-smart-display-featured.jpg"
-    },
-    {
-      "title": "Cyberboard AI: A keyboard inspired by Tesla's Cybertruck with voice input and AI features",
-      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
-      "source": "Notebookcheck",
-      "category": "gadgets",
-      "published_iso": "2026-11-28T11:05:00Z",
-      "excerpt": "Angry Miao's Cyberboard AI adds built-in mics, speakers and AI to its LED keyboard: voice transcription and voice commands that change keyboard and PC settings. Available only via Kickstarter for now (crowdfunding).",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Cyberboard-Teaser.jpg"
-    },
-    {
-      "title": "The Roborock Saros 20 Flow is an expensive robot vacuum that's almost worth every penny",
-      "url": "https://www.androidauthority.com/roborock-saros-20-flow-review-3733113/",
+      "title": "Motorola confirms 21 phones that support Qira with Android 17",
+      "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
       "source": "Android Authority",
+      "published_iso": "2026-11-30T09:14:11+00:00",
+      "excerpt": "Motorola published the list of 21 Signature, Edge and Razr phones that will get its Qira AI assistant with Android 17; no Moto G models are included.",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
       "category": "gadgets",
-      "published_iso": "2026-11-27T11:00:19Z",
-      "excerpt": "Review of Roborock's ultra-premium Saros 20 Flow: 36,000Pa suction, roller mop, AI dirt detection and AI obstacle recognition, with the app using AI to set suction, water and cleaning sequence per room.",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/roborock-saros-20-flow-review-5.jpg"
-    },
-    {
-      "title": "Apple's new 'HomeView' is exactly the home product I've been waiting for",
-      "url": "https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for/",
-      "source": "9to5Mac",
-      "category": "gadgets",
-      "published_iso": "2026-11-27T16:14:17Z",
-      "excerpt": "A month with Apple's HomeView smart display: 9to5Mac calls it the fall's best new product but says Siri AI is 'about 60% of what Alexa+ is' for conversational voice prompts.",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-facetime.jpg?quality=82&strip=all&resize=1200,628",
       "history_match": {
-        "score": 0.21,
-        "date": "2026-11-07",
-        "url": "https://9to5mac.com/2026/11/05/homeview-will-support-third-party-ai-chatbots-suggests-code/",
-        "title": "HomeView will support third-party AI chatbots, suggests code",
+        "score": 0.214,
+        "date": "2026-11-06",
+        "url": "https://9to5google.com/2026/11/05/motorola-signature-27-gemini-intelligence-features/",
+        "title": "Motorola Signature 27 gets Pixel's Gemini Intelligence features with Rambler, Create My Widget",
         "band": "related"
       }
     },
     {
-      "title": "Apple Faces Korean Regulator Review Over iPhone 16 AI Advertising",
-      "url": "https://www.macrumors.com/2026/11/26/apple-korea-regulator-iphone-16-ai-advertising/",
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
       "source": "MacRumors",
+      "published_iso": "2026-11-30T20:31:46+00:00",
+      "excerpt": "OpenAI filed a countersuit alleging a former Apple employee took device designs and manufacturing results of at least one unreleased OpenAI hardware product back to Apple, and that Apple pressured suppliers. Legal story about OpenAI's AI device program.",
+      "og_image": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
       "category": "gadgets",
-      "published_iso": "2026-11-26T11:19:46Z",
-      "excerpt": "South Korea's Fair Trade Commission referred Apple and Apple Korea for review, alleging iPhone 16 ads promised Apple Intelligence features (Genmoji, Siri personal context) that arrived in Korea up to ~18 months late.",
-      "og_image": "https://images.macrumors.com/t/rq6uND0A8DlsVKCHk_zNpVeueFg=/2632x/article-new/2024/09/iphone-16-apple-intelligence.jpg"
+      "history_match": {
+        "score": 0.16,
+        "date": "2026-11-14",
+        "url": "https://www.macrumors.com/2026/11/11/apple-smart-glasses-mentioned-by-suppliers/",
+        "title": "Rumored Apple Smart Glasses Mentioned in Supplier's Earnings Briefing",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Why Even Realities is walking a different line on smart glasses and winning (interview)",
+      "url": "https://www.digitaltrends.com/wearables/interview-even-realities-ceo-will-wang-smart-glasses-camera-ai-privacy-risks/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-29T04:51:56-08:00",
+      "excerpt": "Even Realities CEO Will Wang explains why its G2 AI glasses skip a camera entirely, arguing it removes hyper-personal privacy concerns as camera glasses face bans.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/person-wearing-even-realities-g2-glasses.jpg?resize=1200%2C630&ssl=1",
+      "category": "gadgets",
+      "history_match": {
+        "score": 0.171,
+        "date": "2026-11-17",
+        "url": "https://www.tomsguide.com/computing/smart-glasses/i-tested-the-halliday-g2-ai-smart-glasses-and-they-turned-me-into-a-walking-cheat-sheet-but-everyone-could-tell",
+        "title": "I tested the Halliday G2 AI smart glasses and they turned me into a walking 'cheat sheet' — but everyone could tell",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Meta is staring at a smart glasses ban in another country over privacy fears",
+      "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-26T11:36:46-08:00",
+      "excerpt": "Dutch consumer and digital rights groups sued to halt sales of Meta's Ray-Ban AI glasses over covert recording and AI training concerns.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C630&ssl=1",
+      "category": "gadgets",
+      "history_match": {
+        "score": 0.258,
+        "date": "2026-11-27",
+        "url": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
+        "title": "Ray-Ban and Oakley Meta AI glasses are coming to SA",
+        "band": "related"
+      }
+    },
+    {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "source": "WIRED",
+      "published_iso": "2026-11-29T11:00:00.000Z",
+      "excerpt": "From the US to Australia, businesses, courts and other institutions are restricting AI camera glasses like Ray-Ban Meta; WIRED maps where the bans are.",
+      "og_image": "https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/191:100/w_1280,c_limit/Security_Here%E2%80%99s%20Every",
+      "category": "gadgets",
+      "history_match": {
+        "score": 0.234,
+        "date": "2026-11-27",
+        "url": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
+        "title": "Ray-Ban and Oakley Meta AI glasses are coming to SA",
+        "band": "related"
+      }
+    },
+    {
+      "title": "HMD launches affordable Android smartphone with 5,000mAh battery for ~$108",
+      "url": "https://www.notebookcheck.net/HMD-launches-affordable-Android-smartphone-with-5-000mAh-battery-for-108.1462244.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-11-29T00:08:00+01:00",
+      "excerpt": "HMD launched the Rise in India (about $108, Android 16 Go) with a built-in AI assistant supporting 22 languages. AI is a secondary feature.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/hmd-rise-smartphone.jpg",
+      "category": "gadgets"
     }
   ],
-  "notes": "Thin weekend + Cyber Monday: ~40 feeds harvested (+Google News RSS 23 queries, 2 WebSearch). Prefer-11-29 rule relaxed to 11-26..11-29 to fill. Caveats for curator: Cyberboard=crowdfunding (max 1); BodyPark=AI camera (max 1); Roborock=robot vacuum review (max 1); 2 Engadget explainers; AI earbuds explainer touches recorder cap. Dropped: OpenAI-Apple countersuit (passed over 11-29), Samsung humanoid CES (humanoid 0), Wired Meta glasses crackdown + Even Realities interview (glasses 0), TC Granola date-recording (software), TC smart lenses (no AI), Verge MPC vibe-coding (AI peripheral), Dyson R3/Alexa Tablet/VoicePad (already published lines), Notebookcheck AI-memory shipment slump + Gorgon Point (outlet cap / AI only in name), etnews telecom spending (fails AI-headline test).",
+  "notes": "Thin post-Cyber-Monday news day. Dropped: Protector/watermark pin (ran 11-29), Sharp Simple Smartphone 8 (ran 11-28), NY AI toy ban (ran), Samsung humanoid/Unitree (humanoids 0), Apple Watch Siri Recap beta-code (firmware teardown 0), UK smart-glasses ban + XREAL AURA review + Roborock Saros review + Alexa Tablet review (AI not substantive in body), Meta glasses Korea recall (overheating, not AI), Samsung/Gentle Monster eyewear preorders (0 until Dec 10), SwitchBot KATA Friends mini (only off-list aggregator source).",
   "dedup": {
     "dropped": 0,
-    "kept": 8,
+    "kept": 9,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
-    "dropped": [],
-    "review": 3,
+    "dropped": [
+      {
+        "url": "https://www.notebookcheck.net/Obsbot-launches-new-Tail-Air-2-and-Tail-2-ADV-AI-PTZ-cameras-with-1-inch-sensor-and-21x-zoom.1457569.0.html",
+        "title": "Obsbot launches new Tail Air 2 and Tail 2 ADV AI PTZ cameras with 1-inch sensor and 21x zoom",
+        "match": {
+          "score": 0.531,
+          "date": "2026-11-23",
+          "url": "https://www.digitalcameraworld.com/tech/webcams/obsbots-new-ai-ptz-cameras-could-make-camera-operators-redundant-and-its-got-a-1-inch-sensor",
+          "title": "Obsbot's new AI PTZ cameras could make camera operators redundant"
+        }
+      }
+    ],
+    "review": 6,
     "same_story_pairs": []
   },
   "history_digest": [
@@ -799,6 +831,31 @@
       "date": "2026-11-29",
       "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
       "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "How do AI note-taking earbuds work?",
+      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Is the Mac mini a good pick for local AI?",
+      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "BodyPark Atom review: AI camera tracks your reps and analyzes lifting form",
+      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Cyberboard AI: A keyboard inspired by Tesla's Cybertruck with voice input and AI features",
+      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
+      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html"
     }
   ]
 }

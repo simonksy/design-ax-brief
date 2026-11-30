@@ -14107,6 +14107,158 @@
           "x": "Los modelos de imagen como Nano Banana y ChatGPT Images todavía producen fallos, renderizan texto sin la coherencia que da una fuente tipográfica y son planos por naturaleza. Para diagramas explicativos, pósteres editables, componentes de UI, visualizaciones y recursos para juegos, las imágenes generadas con código parecen una mejor apuesta; el fotorrealismo sigue siendo terreno de los modelos de imagen dedicados. Willison lo llama otra variante de la “bitter lesson” (la lección amarga)."
         }
       ]
+    },
+    "design/maxon-c4d-2027-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "b_26a6SvZKA"
+        },
+        {
+          "t": "p",
+          "x": "Maxon ha lanzado Cinema 4D 2027.1. La actualización permite acceder desde el propio software a Maxon Plus, la nueva plataforma en la nube de Maxon para revisión de assets y AI generativa. Maxon también ha lanzado nuevas licencias Agentic headless de Cinema 4D, dirigidas a estudios que quieren incorporar herramientas de AI de terceros en sus pipelines. En macOS, la función experimental Open in Spatial Preview envía la escena a Apple Vision Pro."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Maxon Review permite compartir modelos mediante un enlace web para recibir comentarios, texto, anotaciones dibujadas y notas de voz, y cada subida se guarda como una nueva versión."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Model Generator genera un modelo 3D a partir de un prompt de texto o una imagen de referencia; Texture Generator texturiza un único objeto poligonal y le aplica un material Redshift OpenPBR. Las funciones de AI generativa las suministran proveedores externos y consumen créditos; Maxon Plus cuesta entre $10 y $60 al mes. La reacción en línea de la base de usuarios de Maxon, históricamente AI-sceptical, no ha sido muy amable."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Las licencias Agentic delegan las tareas gestionadas a través del servidor MCP, introducido en Cinema 4D 2026.4, a una instancia headless en una máquina independiente. Cuestan $49 al mes para particulares y $93.50 al mes para equipos; Cinema 4D en sí cuesta $109 al mes o $839 al año."
+        }
+      ]
+    },
+    "design/meshy-agent-printable-toy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
+          "cap": "Según la empresa, el agente de Meshy prueba un juguete de un pelícano en bicicleta antes de imprimirlo."
+        },
+        {
+          "t": "p",
+          "x": "Meshy ha lanzado un agente de AI que convierte una breve descripción en un modelo 3D con piezas móviles y lo deja listo para imprimir, según anunció la empresa el lunes. La aplicación está en beta abierta para Macs con chips propios de Apple, y llegará una versión para Windows."
+        },
+        {
+          "t": "p",
+          "x": "La mayoría de las herramientas de AI para 3D producen una única forma sólida que no puede moverse ni desmontarse. El agente de Meshy genera el aspecto de un objeto y luego escribe código en Blender, un programa gratuito de modelado 3D, para construir engranajes y articulaciones al milímetro."
+        },
+        {
+          "t": "p",
+          "x": "Después maneja el laminador del usuario, el software que convierte un modelo en instrucciones para la impresora. Comprueba la impresora y el filamento, divide las piezas demasiado grandes, ajusta los colores y define los parámetros de impresión. Se detiene y pregunta antes de enviar nada a la impresora."
+        },
+        {
+          "t": "p",
+          "x": "Ambos programas se ejecutan en el equipo del usuario, que una herramienta basada en navegador no puede controlar, así que el agente también se ejecuta allí. Adobe sigue un camino similar, con planes para que agentes externos editen archivos de Photoshop en los equipos de los propios usuarios. Meshy llama a este enfoque “vibe creating”, en alusión al vibe coding, en el que la gente crea aplicaciones describiéndolas."
+        },
+        {
+          "t": "p",
+          "x": "En la demostración de Meshy, un empleado le pidió que hiciera un pelícano montando en bicicleta, con piernas que pedalean. El agente produjo 45 piezas en seis placas de impresión y una guía de montaje de 11 pasos. Meshy afirma que la mayoría de las piezas encajaron a la primera."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios siguen necesitando una impresora 3D y tener Blender instalado. Generar modelos consume créditos de un plan de pago de Meshy, y el agente se detiene antes de gastarlos."
+        },
+        {
+          "t": "p",
+          "x": "Meshy recaudó casi $400M en julio con una valoración de $1.5B. Otras empresas también llevan los agentes de AI al 3D: el asistente de Roblox ya puede planificar, construir y probar juegos por sí solo."
+        }
+      ]
+    },
+    "design/aws-quick-agent-docs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
+          "cap": "Logotipo de texto de AWS Quick rodeado de personajes geométricos de colores"
+        },
+        {
+          "t": "p",
+          "x": "AWS presenta Quick Docs, Quick Sheets y Quick Slides, documentos, hojas de cálculo y presentaciones AI-native creados para que personas y agentes trabajen juntos en la nube desde el primer borrador hasta la versión final. Los agentes pueden mantener los datos actualizados, dejar comentarios o responderlos y hacer ediciones con control de cambios; Quick tiene su propio cursor, así que los empleados pueden ver dónde trabajan los agentes. Quick Sheets admite más de 500 funciones de hoja de cálculo habituales."
+        },
+        {
+          "t": "p",
+          "x": "Quick Docs estará disponible en versión preliminar para los clientes a partir de diciembre. La tecnología en la que se basa Quick Docs ya la usan cada mes más de 150,000 empleados de Amazon. Quick Sheets y Quick Slides estarán disponibles en versión preliminar en enero de 2027."
+        },
+        {
+          "t": "video",
+          "yt": "-BF2-EIoPgI"
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo catálogo sectorial, disponible desde hoy en versión preliminar, ofrece conectores, agentes, skills y plugins especializados para automoción, servicios financieros, sector legal, ciencias de la vida, petróleo y gas, energía y servicios públicos, y telecomunicaciones."
+        },
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
+          "cap": "Logotipos de los conectores sectoriales de AWS Quick."
+        },
+        {
+          "t": "p",
+          "x": "En 2027, AWS y HP trabajan para que Quick esté disponible en algunos HP AI PCs con AI híbrida que reparte el trabajo entre la nube y el dispositivo. Quick también suma una conexión con Kiro, funciones proactivas y un modo de voz."
+        }
+      ]
+    },
+    "design/hyperbaroque-ai-aesthetic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+          "cap": "(Crédito de la imagen: @sute_aca_ vía X)"
+        },
+        {
+          "t": "p",
+          "x": "De la desolación del AI slop ha surgido un movimiento cultural inesperado: el estilo artístico slopmaxxing del Hyperbaroque. Definido por su maximalismo sobreestimulante, ha aparecido en redes sociales como una respuesta cínica al auge del AI slop."
+        },
+        {
+          "t": "p",
+          "x": "La tendencia surgió primero en X y se define vagamente por sus imágenes sin sentido, su iluminación de neón, sus caracteres chinos y su diseño hiperbólico; dicho de forma sencilla, es una sobrecarga sensorial dorada. El usuario de Instagram antimemoria_____ acuñó el término y lo definió como “similar al Barroco, pero, a diferencia del Barroco, no surge de los últimos estertores de la Iglesia católica”. Suele usarse para crear pósteres de cultura pop, que transforman portadas de álbumes famosos, figuras públicas y películas en un AI slop maximalista y nauseabundo."
+        },
+        {
+          "t": "p",
+          "x": "En un mundo donde la AI puede crear casi cualquier cosa a partir de un simple prompt, Hyperbaroque es una reacción a la incomodidad del exceso desenfrenado. La autora Natalie Fear sostiene que no debería verse como un movimiento artístico, sino como una protesta –un dedo medio al contenido slop– y mantiene la esperanza de que “movimientos” como Hyperbaroque solo sirvan para demostrar que el arte hecho por humanos es muy superior a la AI."
+        }
+      ]
+    },
+    "design/design-select-primitive-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
+        },
+        {
+          "t": "p",
+          "x": "El PR añade un desplegable reestilizando un <select> nativo, o construye un botón más una lista de opciones en div y un indicador open con useState. El repositorio ya tiene un primitivo Select con trigger, listbox, typeahead y el patrón de teclado ya conectados. El listbox casero no se mueve con las flechas ni establece aria-activedescendant."
+        },
+        {
+          "t": "p",
+          "x": "He empezado a tratar un desplegable casero como un componente incompleto, no como un select más ligero. Un ejemplo de tutorial de \"custom select\" es un botón, una lista mapeada y un listener click-outside. El modelo puede escribir eso sin encontrar components/Select."
+        },
+        {
+          "t": "p",
+          "x": "Una política simple para Select: los nuevos desplegables de campo de opción única usan el primitivo Select existente; no se reestiliza un select nativo para imitar el trigger del sistema de diseño; no se construye un listbox button-and-div en un archivo de funcionalidad; un nuevo tamaño o un multi-select es un cambio del primitivo, con una story. Si el usuario puede escribir un valor que no está en la lista, eso es el Combobox existente, no Select."
+        },
+        {
+          "t": "p",
+          "x": "Qué poner en el prompt: \"Usa el primitivo Select existente para este campo de opción única. No reestilices un select nativo y no construyas un listbox de div en este archivo. Mantén el movimiento con teclado y la relación trigger/listbox en el primitivo.\" Pega un uso existente de Select. En la revisión, busca en el diff un <select> sin más, un role=\"listbox\" que no sea el primitivo y un indicador open con useState alrededor de un menú casero."
+        }
+      ]
     }
   }
 }

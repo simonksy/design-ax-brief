@@ -1,232 +1,209 @@
 {
   "section": "design",
-  "now_iso": "2026-11-29T22:01:05Z",
+  "now_iso": "2026-11-30T22:00:35Z",
   "window_hours": 72,
-  "generated_by": "librarian",
-  "notes": "Thanksgiving/Cyber Monday lull: vendor feeds (Figma, Vercel, OpenAI, Anthropic, Google, DeepMind, Cursor, Claude, NVIDIA, AWS, UploadVR, Smashing, Storybook, Autodesk, develop3d beyond THEIA) have no fresh AI design items. cgchannel fresh items (OctaneStudio+, KIRI 4.4) are sponsored 'Article by' posts and were rejected; Maya 2027.3 is dated 11-19 (stale). Kling Image 4.0 is dated 11-17/18 (stale). Rejected as dup or noise: Samsung humanoid (already published), BOT VFX (published in movies), Embo funding, Rocket shutdown, Programa (no AI), Adobe Robinson interview (carded 11-29), UX Collective solo designer (carded 11-28). The cad and vr categories have no on-list fresh items.",
   "items": [
     {
-      "title": "Android's DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "category": "figma",
-      "published_iso": "2026-11-27T14:00:00Z",
-      "excerpt": "Hands-on with Google's Create My Widget, the Gemini Intelligence beta now rolling out to Pixel phones, which generates custom home-screen widgets from a text prompt; the reviewer couldn't get a live bus-arrival widget but built several others. Follow-up: gadgets carded the Play Store listing 2026-09-26.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "on_list_domain": true,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
+      "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+      "source": "CG Channel",
       "category": "render",
-      "published_iso": "2026-11-28T18:54:58Z",
-      "excerpt": "Code in the One UI 9.5 beta Photo Editor points to 'Recompose', which uses a Spatial Core depth map to turn a photo into a 3D scene so users can change its perspective, with generative AI in the cloud filling the gaps. It is an unreleased APK find, and the story could also land in gadgets.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-      "on_list_domain": true,
-      "freshness": "FRESH"
+      "published_iso": "2026-11-30T04:30:00Z",
+      "excerpt": "Cinema 4D 2027.1 plugs into Maxon Plus, Maxon's new cloud generative-AI platform (AI Model Generator, Texture Generator, Maxon Review), and adds headless 'Agentic' licenses for studios wiring third-party AI tools into pipelines, plus experimental Vision Pro spatial preview.",
+      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg",
+      "history_match": {
+        "score": 0.412,
+        "date": "2026-11-24",
+        "url": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
+        "title": "Every 3D artist should have an AI assistant, Maxon says as it launches new tools and agentic licences",
+        "band": "likely-repeat"
+      },
+      "cluster": "c0"
     },
     {
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+      "title": "Otoy releases OctaneRender 2027.1",
+      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
+      "source": "CG Channel",
+      "category": "render",
+      "published_iso": "2026-11-30T15:49:00Z",
+      "excerpt": "OctaneRender 2027.1 adds a neural rendering mode built on NVIDIA DLSS 4.5 ray reconstruction for near noise-free interactive renders at low sample counts, AI upscaling, SDF-to-mesh baking, a Physical Optics material and an MCP server so third-party AI tools can drive the standalone renderer.",
+      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
+    },
+    {
+      "title": "Maxon releases ZBrush 2027.1 with links to Maxon Plus",
+      "url": "https://www.cgchannel.com/2026/11/maxon-releases-zbrush-2027-1-with-links-to-maxon-plus/",
+      "source": "CG Channel",
+      "category": "render",
+      "published_iso": "2026-11-30T04:00:00Z",
+      "excerpt": "Desktop and iPad editions of ZBrush now connect to Maxon Plus, Maxon's new cloud-based asset review and generative AI platform, bringing AI model and texture generation into the sculpting workflow.",
+      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg",
+      "history_match": {
+        "score": 0.346,
+        "date": "2026-11-24",
+        "url": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
+        "title": "Every 3D artist should have an AI assistant, Maxon says as it launches new tools and agentic licences",
+        "band": "related"
+      },
+      "cluster": "c0"
+    },
+    {
+      "title": "Meshy's AI agent turns a sentence into a 3D-printable toy with moving parts",
+      "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
+      "source": "The Next Web",
+      "category": "cad",
+      "published_iso": "2026-11-30T17:43:51Z",
+      "excerpt": "Meshy's new desktop AI agent builds articulated 3D models with working gears and joints in Blender, then sets up the print in the user's slicer; it is in open beta for Macs. (Off-list outlet: no allowed cad domain carried it.)",
+      "og_image": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg"
+    },
+    {
+      "title": "SimScale advances agentic engineering with NVIDIA technology",
+      "url": "https://www.engineering.com/simscale-advances-agentic-engineering-with-nvidia-technology/",
+      "source": "Engineering.com",
+      "category": "cad",
+      "published_iso": "2026-11-30T11:10:04Z",
+      "excerpt": "SimScale says 900,000+ engineers now have its long-running Engineering AI agent (also running inside PTC Onshape), which reads raw CAD, sets up, runs and interprets simulations unattended; ~20k agent-run simulations and ~10% of CAD operations on the platform are now agentic. Press release.",
+      "og_image": "https://www.engineering.com/wp-content/uploads/2026/11/SimScale-Nvidia-Colabboration-1.jpg",
+      "history_match": {
+        "score": 0.323,
+        "date": "2026-11-16",
+        "url": "https://www.engineering.com/simscale-launches-engineering-ai-blueprint/",
+        "title": "SimScale launches Engineering AI Blueprint",
+        "band": "related"
+      }
+    },
+    {
+      "title": "What is Hyperbaroque, the 'AI slop' trend that might actually be art?",
+      "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+      "source": "Creative Bloq",
+      "category": "render",
+      "published_iso": "2026-11-30T13:00:00Z",
+      "excerpt": "Creative Bloq examines Hyperbaroque, a maximalist generative-AI aesthetic spreading online, and asks whether AI could be responsible for the next major artistic movement.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+      "history_match": {
+        "score": 0.157,
+        "date": "2026-11-12",
+        "url": "https://www.creativebloq.com/news/is-artstations-new-ai-art-policy-good-enough",
+        "title": "Is ArtStation's new AI art policy good enough?",
+        "band": "related"
+      }
+    },
+    {
+      "title": "ChatGPT's optical illusion ads give the wrong message about AI",
+      "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-11-30T08:00:00Z",
+      "excerpt": "Design critique of OpenAI's new optical-illusion ChatGPT ad campaign, arguing it promotes the worst aspect of generative AI. (Possible marketing-section overlap.)",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/uMYHU2TaWYQZqbx3WKsejJ-1920-80.jpg",
+      "history_match": {
+        "score": 0.157,
+        "date": "2026-11-05",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
+        "title": "ChatGPT will now make you animated GIFs",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AWS Quick's new AI-native productivity tools transform how work gets done",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "About Amazon",
+      "category": "workflow",
+      "published_iso": "2026-11-30T08:01:16Z",
+      "excerpt": "AWS launches AI-native Docs, Sheets and Slides inside AWS Quick, where agents actively build and edit documents and decks alongside people, plus industry-specific capabilities and hybrid AI on HP AI PCs; rollout starts in December.",
+      "og_image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-ne",
+      "history_match": {
+        "score": 0.165,
+        "date": "2026-11-06",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
+        "title": "Transform a quick drawing into a live app with Gemini.",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "category": "workflow",
+      "published_iso": "2026-11-30T13:47:50Z",
+      "excerpt": "TechCrunch on AWS Quick's new Docs, Sheets and Slides, where the Quick agents play an active role in drafting and formatting, positioned against Microsoft 365 Copilot and Google Workspace. Same event as the About Amazon item.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
+    },
+    {
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
       "source": "The Decoder",
-      "category": "vr",
-      "published_iso": "2026-11-27T16:58:56Z",
-      "excerpt": "Three new papers from Meta and LeCun's startup AMI Labs report progress with JEPA world models, which learn cause and effect internally, on robot planning and related tasks. Concept and research coverage, not a tool launch.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/lecun_wireframe-1200x670.png",
-      "on_list_domain": true,
-      "freshness": "FRESH"
+      "category": "figma",
+      "published_iso": "2026-11-30T20:00:35Z",
+      "excerpt": "Cursor and xAI's coding tools merge under the new Grok Build brand; the desktop app gets a rewritten Agents Window, multiplayer projects and computer use. Product change for design-engineers using Cursor (strip compute-expansion business angle).",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
     },
     {
-      "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
-      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-11-28T11:46:43Z",
-      "excerpt": "A product designer sets out a human-led design process that cut Claude's generated code per section by up to 16x (97%) and, by their account, improved design quality. A first-person workflow case.",
-      "og_image": "https://miro.medium.com/v2/resize:fit:1000/1*dHHsYcvh0MxbGbGYTVo0dg.png",
-      "on_list_domain": true,
-      "freshness": "FRESH",
-      "history_match": {
-        "score": 0.161,
-        "date": "2026-11-28",
-        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "title": "Your coding agent keeps writing the same UI. Give it real components instead",
-        "band": "related"
-      }
-    },
-    {
-      "title": "The end of the interface is the beginning of design",
-      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-11-27T12:29:24Z",
-      "excerpt": "An essay arguing that AI already builds interfaces without designers and that users' agents, not users, will soon be the ones reading interfaces, so design and DesignOps must go back to problem-solving. Opinion piece (the brief deprioritizes essays). Published time comes from the Medium canonical page because uxdesign.cc is behind Cloudflare.",
-      "og_image": "https://cdn-images-1.medium.com/max/1023/0*-RIc5HEqKgisO7V-",
-      "on_list_domain": true,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "What working with AI is doing to us",
-      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-11-28T11:48:02Z",
-      "excerpt": "UX Collective launches 'Humankind', an experimental essay series by designers on what AI is changing inside the people doing design work. It succeeds the outlet's year-end State of UX. Opinion series.",
-      "og_image": "https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png",
-      "on_list_domain": true,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
+      "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+      "source": "Engadget",
       "category": "render",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "Hugging Face runs Lightricks' open LTX-2.5 audio-video model through diffusers on AWS Trainium3, producing a 10-second 2048x1024 clip with sound in about 22 seconds. It chains shots by first and last frames so short films stay consistent, though clips cap at 20 seconds.",
-      "og_image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-      "on_list_domain": true,
-      "freshness": "FRESH",
+      "published_iso": "2026-11-30T19:00:00Z",
+      "excerpt": "Engadget reviews Fraimic, an E Ink frame that generates and displays AI artwork without a subscription; works surprisingly well for artwork but best with masterpieces. Likely gadgets overlap.",
+      "og_image": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg"
+    },
+    {
+      "title": "Designing an agent that names the price before it spends",
+      "url": "https://dev.to/endframe/designing-an-agent-that-names-the-price-before-it-spends-1pep",
+      "source": "DEV Community",
+      "category": "workflow",
+      "published_iso": "2026-11-30T17:16:10Z",
+      "excerpt": "Design notes on End Frame's video agent: it shows the price of every paid generation step, waits for a yes, and logs spending per video, model and day -- an agentic-UX pattern for cost consent.",
+      "og_image": null,
       "history_match": {
-        "score": 0.191,
-        "date": "2026-11-26",
-        "url": "https://higgsfield.ai/blog/higgsfield-magi-2",
-        "title": "Meet MAGI-2: Sand AI's New Video Model With Built-In Sound, Exclusively on Higgsfield",
+        "score": 0.16,
+        "date": "2026-11-02",
+        "url": "https://uxdesign.cc/how-to-design-transparent-ai-cost-controls-a44fd52b9104",
+        "title": "How to design transparent AI cost controls",
         "band": "related"
       }
     },
     {
-      "title": "8 Tools To Give Your Coding Agent Design Taste",
-      "url": "https://dev.to/sourabh_upreti_c745f69224/8-tools-to-give-your-coding-agent-design-taste-3hno",
+      "title": "When Is a Button Better Than a Prompt?",
+      "url": "https://dev.to/davidvela/when-is-a-button-better-than-a-prompt-4f7n",
       "source": "DEV Community",
       "category": "figma",
-      "published_iso": "2026-11-27T07:12:06Z",
-      "excerpt": "A roundup of design agents, skills and inspiration galleries meant to stop Claude Code, Cursor and Codex producing the same generic site for every prompt. Listicle.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkww7bxnn5cti73vm7hnf.png",
-      "on_list_domain": true,
-      "freshness": "FRESH",
+      "published_iso": "2026-11-30T09:01:27Z",
+      "excerpt": "Essay on when natural-language prompts beat well-designed controls in AI products and vice versa: prompts make new tasks easier to express, buttons make familiar ones faster.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbo2dney0o5fq96drhvmo.png",
       "history_match": {
-        "score": 0.266,
-        "date": "2026-11-28",
-        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "title": "Your coding agent keeps writing the same UI. Give it real components instead",
+        "score": 0.181,
+        "date": "2026-11-20",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
+        "title": "Canva adds an AI 'off' button",
         "band": "related"
       }
     },
     {
-      "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
-      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
-      "source": "DEV Community",
-      "category": "tokens",
-      "published_iso": "2026-11-29T14:35:37Z",
-      "excerpt": "A design-system practice note for coding agents: when generating a dropdown, point them at the repo's Select primitive so they don't restyle a native select or hand-roll a listbox that breaks keyboard and ARIA behaviour. Part of a series on agent component reuse.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png",
-      "on_list_domain": true,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)",
-      "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh",
+      "title": "Cómo diseñé una web con vídeo ligado al scroll para una casa (Casa Pedra) con IA y un DESIGN.md",
+      "url": "https://dev.to/enercoruna/como-disene-una-web-con-video-ligado-al-scroll-para-una-casa-casa-pedra-con-ia-y-un-designmd-314j",
       "source": "DEV Community",
       "category": "figma",
-      "published_iso": "2026-11-29T14:51:07Z",
-      "excerpt": "An indie developer explains that vision models misread spacing, tracking and colours from UI screenshots, and built a 64KB Shadow-DOM inspector that extracts clean utility classes to hand to Cursor, Claude Code and v0 instead. Partly promotes the author's own tool.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchyaayesvtp7rivaf1l6.png",
-      "on_list_domain": true,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "source": "designboom",
-      "category": "workflow",
-      "published_iso": "2026-11-28T08:45:43Z",
-      "excerpt": "A Harvard GSD team (Lilith Yu, Jiayue Chloe Ni, Yanchen Shen) built a 3D-printed, radio-style shared household device with tactile dials and an e-ink display. Agents write its scripts with Claude's SDK, ElevenLabs voices the hosts and Deepgram transcribes call-ins. A working design prototype. Off-list domain, used because no on-list industrial-design or AI item was fresh.",
-      "og_image": "https://www.designboom.com/twitterimages/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-1200-1-1.jpg",
-      "on_list_domain": false,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "This app uses AI to let users create custom Wear OS watchfaces",
-      "url": "https://www.androidheadlines.com/2026/11/this-app-uses-ai-to-let-users-create-custom-wear-os-watchfaces.html",
-      "source": "Android Headlines",
-      "category": "figma",
-      "published_iso": "2026-11-27T21:52:38Z",
-      "excerpt": "Watchland is an upcoming Wear OS watchface app whose main feature is generating custom watchfaces with AI from user prompts. Off-list domain. Not yet released.",
-      "og_image": "https://www.androidheadlines.com/wp-content/uploads/2026/08/Google-Pixel-Watch-5-Review-AH-10.jpg",
-      "on_list_domain": false,
-      "freshness": "FRESH",
-      "history_match": {
-        "score": 0.164,
-        "date": "2026-11-07",
-        "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-        "title": "Meta's Muse AI can create custom 'spaces' for the version of the app you need right now",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-      "url": "https://thenewstack.io/karpathy-claude-code-map/",
-      "source": "The New Stack",
-      "category": "workflow",
-      "published_iso": "2026-11-28T15:30:00Z",
-      "excerpt": "Karpathy had Claude Code build a Civilization-style map of the US from 31 datasets in seven hours, and the result raises questions about verifying long agent runs (it left out some states). The data-visualization angle is weak. Off-list domain.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-scaled.jpg",
-      "on_list_domain": false,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "Papercraft Agent Skill: 1,400 Stars for Pop-Up Paper Style",
-      "url": "https://explainx.ai/blog/papercraft-agent-skill-pop-up-paper-style-games-three-js-github-trending-2026",
-      "source": "explainx.ai",
-      "category": "render",
-      "published_iso": "2026-11-29T00:00:00Z",
-      "excerpt": "xikhar/papercraft is an MIT-licensed agent skill that teaches coding agents a pop-up paper visual style for three.js games, pages and Reels, and it is trending on GitHub with about 1,400 stars. Aggregator source, off-list. The primary source would be the GitHub repo.",
-      "og_image": "https://explainx.ai/images/blog-library/cheatsheet-folded-card-green-edge.webp",
-      "on_list_domain": false,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "트리포 AI, 3D 콘텐츠 제작 자동화 기술 공개…한국 시장 확대 추진",
-      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028099",
-      "source": "내외경제TV",
-      "category": "render",
-      "published_iso": "2026-11-27T17:28:17+09:00",
-      "excerpt": "Tripo AI showed Korean game developers at G-STAR 2026 its tools for automating 3D content production, from 3D model generation through to animation, and said it plans to expand in Korea. Off-list domain. The story could also land in games.",
-      "og_image": "https://cdn.nbntv.co.kr/news/photo/202611/4028099_303534_584.jpg",
-      "on_list_domain": false,
-      "freshness": "FRESH"
-    },
-    {
-      "title": "I built a feature-rich Google Tasks rival using Gemini; it blew my mind",
-      "url": "https://www.androidpolice.com/built-feature-rich-google-tasks-rival-using-gemini-results-surprised-me/",
-      "source": "Android Police",
-      "category": "figma",
-      "published_iso": "2026-11-29T18:24:10Z",
-      "excerpt": "A first-person vibe-coding test: the writer used Gemini to build a to-do app with the features Google Tasks lacks. Consumer prompt-to-app story, off-list domain.",
-      "og_image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/creating-google-tasks-rival-using-gemini.jpg?w=1600&h=900&fit=crop",
-      "on_list_domain": false,
-      "freshness": "FRESH",
-      "history_match": {
-        "score": 0.177,
-        "date": "2026-11-10",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio/",
-        "title": "Developers can now build with Google Maps Platform in AI Studio",
-        "band": "related"
-      }
+      "published_iso": "2026-11-30T16:41:40Z",
+      "excerpt": "A designer built a scroll-linked 4K-video real-estate site (Casa Pedra) with AI coding agents steered by a single DESIGN.md rules file. Spanish-language case write-up.",
+      "og_image": null
     }
   ],
   "dedup": {
-    "dropped": 0,
-    "kept": 16,
+    "dropped": 2,
+    "kept": 14,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 5,
-    "same_story_pairs": []
+    "review": 8,
+    "same_story_pairs": [
+      [
+        "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+        "https://www.cgchannel.com/2026/11/maxon-releases-zbrush-2027-1-with-links-to-maxon-plus/",
+        0.402
+      ]
+    ]
   },
   "history_digest": [
     {
@@ -928,6 +905,31 @@
       "date": "2026-11-29",
       "title": "Convert text in flat images into editable text layers | Photoshop Beta Update",
       "url": "https://www.youtube.com/watch?v=X3Ez51hs8sM"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)",
+      "url": "https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
+      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
     }
   ]
 }

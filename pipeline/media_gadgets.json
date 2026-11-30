@@ -1,32 +1,31 @@
 {
- "date": "2026-11-30",
- "section": "gadgets",
- "media": [
-  {
-   "id": "lenovo-lecoo-ai-display",
-   "type": "image",
-   "src": "pipeline/media/lenovo-lecoo-ai-display.jpg"
-  },
-  {
-   "id": "bodypark-atom-ai-camera",
-   "type": "image",
-   "src": "pipeline/media/bodypark-atom-ai-camera.jpg"
-  },
-  {
-   "id": "ai-notetaking-earbuds-explainer",
-   "type": "image",
-   "src": "pipeline/media/ai-notetaking-earbuds-explainer.jpg"
-  },
-  {
-   "id": "mac-mini-local-ai-guide",
-   "type": "image",
-   "src": "pipeline/media/mac-mini-local-ai-guide.jpg"
-  },
-  {
-   "id": "angry-miao-cyberboard-ai",
-   "type": "video",
-   "src": "pipeline/media/angry-miao-cyberboard-ai.mp4",
-   "poster": "pipeline/media/angry-miao-cyberboard-ai.jpg"
-  }
- ]
+  "date": "2026-12-01",
+  "section": "gadgets",
+  "media": [
+    {
+      "id": "gadgets-fraimic-eink-frame",
+      "type": "image",
+      "src": "pipeline/media/gadgets-fraimic-eink-frame.jpg"
+    },
+    {
+      "id": "tensor-g6-gemini-nano-test",
+      "type": "image",
+      "src": "pipeline/media/tensor-g6-gemini-nano-test.jpg"
+    },
+    {
+      "id": "motorola-qira-21-phones",
+      "type": "image",
+      "src": "pipeline/media/motorola-qira-21-phones.jpg"
+    },
+    {
+      "id": "meta-glasses-dutch-lawsuit",
+      "type": "image",
+      "src": "pipeline/media/meta-glasses-dutch-lawsuit.jpg"
+    },
+    {
+      "id": "openai-apple-countersuit",
+      "type": "image",
+      "src": "pipeline/media/openai-apple-countersuit.jpg"
+    }
+  ]
 }

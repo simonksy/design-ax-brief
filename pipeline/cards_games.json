@@ -1,281 +1,167 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "games",
   "cards": [
     {
-      "id": "arm-nikki-neural-upscaling",
+      "id": "unity-spark-closed-beta",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
-      "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
-      "mini_headline": "Infinity Nikki에 Arm 업스케일링",
+      "headline": "Unity Spark\n12월 2일 비공개 베타",
+      "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타에 들어간다.",
+      "mini_headline": "Unity Spark 베타 시작",
       "tool": "Games",
-      "source": "Arm Community Blog",
-      "url": "https://developer.arm.com/community/arm-community-blogs/b/mobile-graphics-and-gaming-blog/posts/arm-and-infinity-nikki-bring-neural-upscaling-to-mobile-gaming-",
+      "source": "Unity (YouTube)",
+      "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0을 내놓으면서 게임에 Neural Super Sampling(NSS)을 넣었다. NSS는 모바일용으로 만든 AI-powered 그래픽 업스케일링 엔진이다. GPU 렌더링 부담은 줄이고 고해상도 이미지는 정밀하게 재구성한다."
+            "t": "video",
+            "yt": "xhs35yTpNl8"
           },
           {
             "t": "p",
-            "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 신경망 그래픽 작업만 맡는 전용 신경망 가속기(NX)를 갖춘 GPU다. NX는 Vulkan용 개방형 ML 확장으로 셰이더 코어와 메모리를 함께 쓰고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
-          },
-          {
-            "t": "img",
-            "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-            "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
+            "x": "수십억 명이 게임을 즐기지만 직접 만들어 본 사람은 극소수다. 우리는 이걸 바꾸고 싶다."
           },
           {
             "t": "p",
-            "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB짜리 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
-          },
-          {
-            "t": "img",
-            "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-            "cap": "Arm Neural Graphics Development Kit 구성 요소"
+            "x": "Unity Spark는 실력과 상관없이 누구나 브라우저에서 바로 게임을 만들고 공유하는 새 방식이다."
           },
           {
             "t": "p",
-            "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이 키트로 모델을 자기 게임의 아트 스타일에 맞게 미세 조정하면 된다."
-          },
-          {
-            "t": "img",
-            "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-            "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
-          },
-          {
-            "t": "p",
-            "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
+            "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Infinity Nikki ships Arm\nneural upscaling on mobile",
-          "body": "Infinity Nikki's version 3.0 update brings Arm Neural Super Sampling, an AI upscaler, to mobile players.",
-          "mini_headline": "Infinity Nikki gets\nArm upscaling",
+          "headline": "Unity Spark opens\nclosed beta Dec 2",
+          "body": "Unity's browser-based AI-assisted game maker Spark opens a closed beta on December 2, with a waitlist live now.",
+          "mini_headline": "Unity Spark beta opens",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm and Infinity Nikki have partnered to bring Neural Super Sampling (NSS) to the game with the launch of version 3.0 on November 27. Designed for mobile, NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering workload."
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm introduced the Mali G2-Ultra NX GPU in September 2026, featuring a dedicated neural accelerator (NX) for neural graphics workloads. Through open ML extensions for Vulkan, NX shares memory with shader cores and participates in unified scheduling within the frame budget."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "How the Arm GPU and NX neural accelerator work together"
+                "x": "Billions of people play games. Very few ever make one. We want to change that."
               },
               {
                 "t": "p",
-                "x": "As Arm's first open source neural graphics technology, NSS renders scenes at a lower resolution, then uses a lightweight kernel prediction network (KPN) of approximately 150 KB to reconstruct high-quality images. It offers three presets: Quality, Balanced and Performance."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Components of the Arm Neural Graphics Development Kit"
+                "x": "Unity Spark is a new way to make and share games right in your browser, whatever your skill level."
               },
               {
                 "t": "p",
-                "x": "Arm's open Neural Graphics Development Kit includes an Unreal Engine plugin, an engine-agnostic SDK, PC-based Vulkan emulation, open pretrained NSS models and the Model Gym training toolkit, so developers can fine-tune models for their own game's art style."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Belt weave and metal ornament with Arm NSS upscaling"
-              },
-              {
-                "t": "p",
-                "x": "In Infinity Nikki, NSS reduces jagged edges, flicker and blur on fabric weaves, sequins and accessories, and substantially reduces GPU demands, freeing compute for frame-rate stability, richer visuals and power management."
+                "x": "Closed beta starts Dec 2nd. Join the waitlist."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
-          "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
-          "mini_headline": "Infinity Nikki에 Arm 업스케일링",
+          "headline": "Unity Spark\n12월 2일 비공개 베타",
+          "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타에 들어간다.",
+          "mini_headline": "Unity Spark 베타 시작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0을 내놓으면서 게임에 Neural Super Sampling(NSS)을 넣었다. NSS는 모바일용으로 만든 AI-powered 그래픽 업스케일링 엔진이다. GPU 렌더링 부담은 줄이고 고해상도 이미지는 정밀하게 재구성한다."
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 신경망 그래픽 작업만 맡는 전용 신경망 가속기(NX)를 갖춘 GPU다. NX는 Vulkan용 개방형 ML 확장으로 셰이더 코어와 메모리를 함께 쓰고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
+                "x": "수십억 명이 게임을 즐기지만 직접 만들어 본 사람은 극소수다. 우리는 이걸 바꾸고 싶다."
               },
               {
                 "t": "p",
-                "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB짜리 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kit 구성 요소"
+                "x": "Unity Spark는 실력과 상관없이 누구나 브라우저에서 바로 게임을 만들고 공유하는 새 방식이다."
               },
               {
                 "t": "p",
-                "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이 키트로 모델을 자기 게임의 아트 스타일에 맞게 미세 조정하면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
-              },
-              {
-                "t": "p",
-                "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
+                "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Infinity Nikki\nモバイル版にArm超解像",
-          "body": "Infinity Nikki 3.0がArmのAI超解像NSSをモバイルに導入した。",
-          "mini_headline": "Infinity NikkiにArm超解像",
+          "headline": "Unity Spark\n12月2日にクローズドβ",
+          "body": "UnityのAI-assistedツールSparkが12月2日にクローズドβを開始する。",
+          "mini_headline": "Unity Sparkのβ開始",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "ArmとInfinity Nikkiが提携し、11月27日のバージョン3.0公開に合わせてNeural Super Sampling（NSS）をゲームに導入した。モバイル向けに設計されたNSSはAI-poweredのグラフィックアップスケーリングエンジンで、GPUのレンダリング負荷を抑えながら精細な高解像度画像を再構成する。"
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Armは2026年9月、ニューラルグラフィックス処理専用のニューラルアクセラレーター（NX）を備えたMali G2-Ultra NX GPUを発表した。NXはVulkan向けのオープンなML拡張を通じてシェーダーコアとメモリを共有し、フレーム予算内の統合スケジューリングに加わる。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPUとNXニューラルアクセラレーターの連携の仕組み"
+                "x": "何十億もの人がゲームを遊ぶが、ゲームを作ったことがある人はごく一部だ。私たちはそれを変えたい。"
               },
               {
                 "t": "p",
-                "x": "Arm初のオープンソースのニューラルグラフィックス技術であるNSSは、シーンを低い解像度でレンダリングした後、約150 KBの軽量なカーネル予測ネットワーク（KPN）で高品質な画像を再構成する。プリセットはQuality、Balanced、Performanceの三つだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kitの構成要素"
+                "x": "Unity Sparkは、スキルを問わずブラウザ上でゲームを作り、共有できる新しい方法だ。"
               },
               {
                 "t": "p",
-                "x": "ArmのオープンなNeural Graphics Development Kitには、Unreal Engineプラグイン、エンジンを問わないSDK、PC-basedのVulkanエミュレーション、事前学習済みのオープンなNSSモデル、学習ツールキットModel Gymが含まれる。開発者は自分のゲームのアートスタイルに合わせてモデルを微調整できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Arm NSSでアップスケーリングしたベルトの織り目と金属の装飾"
-              },
-              {
-                "t": "p",
-                "x": "Infinity NikkiではNSSが生地の織り目やスパンコール、アクセサリーに出るジャギー、ちらつき、ぼやけを抑える。GPU負荷も大きく下がり、浮いた演算資源をフレームレートの安定、より豊かな映像、電力管理に回せる。"
+                "x": "クローズドベータは12月2日に始まる。ウェイトリストに登録しよう。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Infinity Nikki\n移动端用上Arm超分",
-          "body": "Infinity Nikki 3.0更新为移动端玩家带来Arm的AI超分辨率技术NSS。",
-          "mini_headline": "Infinity Nikki用上Arm超分",
+          "headline": "Unity Spark\n12月2日开启封闭测试",
+          "body": "Unity的AI-assisted浏览器游戏制作工具Spark将于12月2日开启封闭测试。",
+          "mini_headline": "Unity Spark开启测试",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPU与NX神经加速器的协同工作方式"
+                "x": "数十亿人在玩游戏，却很少有人亲手做过一款。我们想改变这一点。"
               },
               {
                 "t": "p",
-                "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kit的组成部分"
+                "x": "Unity Spark是一种在浏览器中直接制作和分享游戏的新方式，无论你的水平如何。"
               },
               {
                 "t": "p",
-                "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
-              },
-              {
-                "t": "p",
-                "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
+                "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Infinity Nikki estrena en móvil\nel escalado neuronal de Arm",
-          "body": "La actualización 3.0 de Infinity Nikki lleva Arm Neural Super Sampling, un escalador con AI, a jugadores móviles.",
-          "mini_headline": "Infinity Nikki recibe el escalado de Arm",
+          "headline": "Unity Spark abre su beta\ncerrada el 2 de diciembre",
+          "body": "Spark, el creador de juegos AI-assisted de Unity para navegador, abre una beta cerrada el 2 de diciembre.",
+          "mini_headline": "Unity Spark abre su beta",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm e Infinity Nikki se han asociado para llevar Neural Super Sampling (NSS) al juego con el lanzamiento de la versión 3.0 el 27 de noviembre. Diseñado para móviles, NSS es un motor de escalado gráfico AI-powered que reconstruye imágenes detalladas de alta resolución mientras reduce la carga de renderizado de la GPU."
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm presentó la GPU Mali G2-Ultra NX en septiembre de 2026, con un acelerador neuronal dedicado (NX) para cargas de gráficos neuronales. Mediante extensiones ML abiertas para Vulkan, NX comparte memoria con los núcleos de sombreado y participa en una planificación unificada dentro del presupuesto de cada fotograma."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Cómo funcionan juntos la GPU de Arm y el acelerador neuronal NX"
+                "x": "Miles de millones de personas juegan videojuegos. Muy pocas llegan a crear uno. Queremos cambiar eso."
               },
               {
                 "t": "p",
-                "x": "Como primera tecnología de gráficos neuronales de código abierto de Arm, NSS renderiza las escenas a menor resolución y luego usa una red ligera de predicción de kernels (KPN) de unos 150 KB para reconstruir imágenes de alta calidad. Ofrece tres preajustes: Quality, Balanced y Performance."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Componentes del Arm Neural Graphics Development Kit"
+                "x": "Unity Spark es una nueva forma de crear y compartir juegos directamente en el navegador, sea cual sea tu nivel."
               },
               {
                 "t": "p",
-                "x": "El Neural Graphics Development Kit abierto de Arm incluye un plugin para Unreal Engine, un SDK independiente del motor, emulación de Vulkan PC-based, modelos NSS preentrenados abiertos y el kit de entrenamiento Model Gym, para que los desarrolladores ajusten los modelos al estilo artístico de su juego."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Tejido del cinturón y adorno metálico con escalado Arm NSS"
-              },
-              {
-                "t": "p",
-                "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
+                "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
               }
             ]
           }
@@ -283,181 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Infinity Nikki\n모바일에 Arm 업스케일링",
-          "body": "Infinity Nikki 3.0에 Arm의 AI 업스케일러 NSS가 들어갔다.",
-          "mini_headline": "Infinity Nikki에 Arm 업스케일링",
+          "headline": "Unity Spark\n12월 2일 비공개 베타",
+          "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타를 연다.",
+          "mini_headline": "Unity Spark 베타 시작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm과 Infinity Nikki가 손잡고 11월 27일 버전 3.0 출시와 함께 게임에 Neural Super Sampling(NSS)을 도입했다. 모바일용으로 설계된 NSS는 AI-powered 그래픽 업스케일링 엔진으로, GPU 렌더링 부담을 줄이면서 정밀한 고해상도 이미지를 재구성한다."
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm은 2026년 9월 Mali G2-Ultra NX GPU를 선보였다. 이 GPU는 신경망 그래픽 작업을 위한 전용 신경망 가속기(NX)를 갖췄다. NX는 Vulkan용 개방형 ML 확장을 통해 셰이더 코어와 메모리를 공유하고, 프레임 예산 안에서 통합 스케줄링에 참여한다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPU와 NX 신경망 가속기가 함께 작동하는 방식"
+                "x": "수십억 명이 게임을 즐기지만, 게임을 직접 만들어 본 사람은 극소수다. 우리는 이를 바꾸고 싶다."
               },
               {
                 "t": "p",
-                "x": "Arm의 첫 오픈소스 신경망 그래픽 기술인 NSS는 장면을 낮은 해상도로 렌더링한 뒤 약 150 KB 크기의 경량 커널 예측 네트워크(KPN)로 고품질 이미지를 재구성한다. 프리셋은 Quality, Balanced, Performance 세 가지다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kit 구성 요소"
+                "x": "Unity Spark는 실력과 상관없이 브라우저에서 바로 게임을 만들고 공유하는 새로운 방법이다."
               },
               {
                 "t": "p",
-                "x": "Arm의 개방형 Neural Graphics Development Kit에는 Unreal Engine 플러그인, 엔진에 구애받지 않는 SDK, PC-based Vulkan 에뮬레이션, 사전 학습된 공개 NSS 모델, 학습 툴킷 Model Gym이 들어 있다. 개발자는 이를 활용해 자기 게임의 아트 스타일에 맞춰 모델을 미세 조정할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Arm NSS 업스케일링을 적용한 벨트 직조와 금속 장식"
-              },
-              {
-                "t": "p",
-                "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 낮춰, 남는 연산 자원을 프레임 레이트 안정, 더 풍부한 그래픽, 전력 관리에 돌릴 수 있다."
+                "x": "비공개 베타는 12월 2일 시작된다. 대기자 명단에 등록하라."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Infinity Nikki\nモバイル版にArm超解像",
-          "body": "Infinity Nikki 3.0がArmのAI超解像NSSをモバイルに導入した。",
-          "mini_headline": "Infinity NikkiにArm超解像",
+          "headline": "Unity Spark\n12月2日にクローズドβ",
+          "body": "UnityのAI-assistedツールSparkが12月2日にクローズドβを開始する。",
+          "mini_headline": "Unity Sparkのβ開始",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "ArmとInfinity Nikkiが提携し、11月27日のバージョン3.0公開に合わせてNeural Super Sampling（NSS）をゲームに導入した。モバイル向けに設計されたNSSはAI-poweredのグラフィックアップスケーリングエンジンで、GPUのレンダリング負荷を抑えながら精細な高解像度画像を再構成する。"
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Armは2026年9月、ニューラルグラフィックス処理専用のニューラルアクセラレーター（NX）を備えたMali G2-Ultra NX GPUを発表した。NXはVulkan向けのオープンなML拡張を通じてシェーダーコアとメモリを共有し、フレーム予算内の統合スケジューリングに加わる。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPUとNXニューラルアクセラレーターの連携の仕組み"
+                "x": "何十億もの人がゲームを遊ぶが、ゲームを作ったことがある人はごく一部だ。私たちはそれを変えたい。"
               },
               {
                 "t": "p",
-                "x": "Arm初のオープンソースのニューラルグラフィックス技術であるNSSは、シーンを低い解像度でレンダリングした後、約150 KBの軽量なカーネル予測ネットワーク（KPN）で高品質な画像を再構成する。プリセットはQuality、Balanced、Performanceの三つだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kitの構成要素"
+                "x": "Unity Sparkは、スキルを問わずブラウザ上でゲームを作り、共有できる新しい方法だ。"
               },
               {
                 "t": "p",
-                "x": "ArmのオープンなNeural Graphics Development Kitには、Unreal Engineプラグイン、エンジンを問わないSDK、PC-basedのVulkanエミュレーション、事前学習済みのオープンなNSSモデル、学習ツールキットModel Gymが含まれる。開発者は自分のゲームのアートスタイルに合わせてモデルを微調整できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Arm NSSでアップスケーリングしたベルトの織り目と金属の装飾"
-              },
-              {
-                "t": "p",
-                "x": "Infinity NikkiではNSSが生地の織り目やスパンコール、アクセサリーに出るジャギー、ちらつき、ぼやけを抑える。GPU負荷も大きく下がり、浮いた演算資源をフレームレートの安定、より豊かな映像、電力管理に回せる。"
+                "x": "クローズドベータは12月2日に始まる。ウェイトリストに登録しよう。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Infinity Nikki\n移动端用上Arm超分",
-          "body": "Infinity Nikki 3.0更新为移动端玩家带来Arm的AI超分辨率技术NSS。",
-          "mini_headline": "Infinity Nikki用上Arm超分",
+          "headline": "Unity Spark\n12月2日开启封闭测试",
+          "body": "Unity的AI-assisted浏览器游戏制作工具Spark将于12月2日开启封闭测试。",
+          "mini_headline": "Unity Spark开启测试",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm与Infinity Nikki合作，随11月27日推出的3.0版本将Neural Super Sampling（NSS）引入游戏。NSS专为移动端设计，是一款AI-powered图形超分辨率引擎，可在降低GPU渲染负载的同时重建细节丰富的高分辨率画面。"
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm于2026年9月发布Mali G2-Ultra NX GPU，配备面向神经图形负载的专用神经加速器（NX）。借助面向Vulkan的开放ML扩展，NX与着色器核心共享内存，并在帧预算内参与统一调度。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Arm GPU与NX神经加速器的协同工作方式"
+                "x": "数十亿人在玩游戏，却很少有人亲手做过一款。我们想改变这一点。"
               },
               {
                 "t": "p",
-                "x": "NSS是Arm首个开源神经图形技术，先以较低分辨率渲染场景，再用约150 KB的轻量级核预测网络（KPN）重建高质量画面。它提供Quality、Balanced和Performance三种预设。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Arm Neural Graphics Development Kit的组成部分"
+                "x": "Unity Spark是一种在浏览器中直接制作和分享游戏的新方式，无论你的水平如何。"
               },
               {
                 "t": "p",
-                "x": "Arm开放的Neural Graphics Development Kit包含Unreal Engine插件、与引擎无关的SDK、PC-based Vulkan模拟、开放的预训练NSS模型以及Model Gym训练工具包，开发者可按自家游戏的美术风格微调模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "经Arm NSS超分处理的腰带编织纹理与金属饰件"
-              },
-              {
-                "t": "p",
-                "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
+                "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Infinity Nikki estrena en móvil\nel escalado neuronal de Arm",
-          "body": "La actualización 3.0 de Infinity Nikki lleva Arm Neural Super Sampling, un escalador con AI, a jugadores móviles.",
-          "mini_headline": "Infinity Nikki recibe el escalado de Arm",
+          "headline": "Unity Spark abre su beta\ncerrada el 2 de diciembre",
+          "body": "Spark, el creador de juegos AI-assisted de Unity para navegador, abre una beta cerrada el 2 de diciembre.",
+          "mini_headline": "Unity Spark abre su beta",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Arm e Infinity Nikki se han asociado para llevar Neural Super Sampling (NSS) al juego con el lanzamiento de la versión 3.0 el 27 de noviembre. Diseñado para móviles, NSS es un motor de escalado gráfico AI-powered que reconstruye imágenes detalladas de alta resolución mientras reduce la carga de renderizado de la GPU."
+                "t": "video",
+                "yt": "xhs35yTpNl8"
               },
               {
                 "t": "p",
-                "x": "Arm presentó la GPU Mali G2-Ultra NX en septiembre de 2026, con un acelerador neuronal dedicado (NX) para cargas de gráficos neuronales. Mediante extensiones ML abiertas para Vulkan, NX comparte memoria con los núcleos de sombreado y participa en una planificación unificada dentro del presupuesto de cada fotograma."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
-                "cap": "Cómo funcionan juntos la GPU de Arm y el acelerador neuronal NX"
+                "x": "Miles de millones de personas juegan videojuegos. Muy pocas llegan a crear uno. Queremos cambiar eso."
               },
               {
                 "t": "p",
-                "x": "Como primera tecnología de gráficos neuronales de código abierto de Arm, NSS renderiza las escenas a menor resolución y luego usa una red ligera de predicción de kernels (KPN) de unos 150 KB para reconstruir imágenes de alta calidad. Ofrece tres preajustes: Quality, Balanced y Performance."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
-                "cap": "Componentes del Arm Neural Graphics Development Kit"
+                "x": "Unity Spark es una nueva forma de crear y compartir juegos directamente en el navegador, sea cual sea tu nivel."
               },
               {
                 "t": "p",
-                "x": "El Neural Graphics Development Kit abierto de Arm incluye un plugin para Unreal Engine, un SDK independiente del motor, emulación de Vulkan PC-based, modelos NSS preentrenados abiertos y el kit de entrenamiento Model Gym, para que los desarrolladores ajusten los modelos al estilo artístico de su juego."
-              },
-              {
-                "t": "img",
-                "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
-                "cap": "Tejido del cinturón y adorno metálico con escalado Arm NSS"
-              },
-              {
-                "t": "p",
-                "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
+                "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
               }
             ]
           }
@@ -465,15 +275,15 @@
       }
     },
     {
-      "id": "aws-agentic-arcade-3d",
+      "id": "roblox-mcp-playtest-capture",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AWS Agentic\nArcade로 3D 게임",
-      "body": "Agentic Arcade에선 프롬프트로 3D 게임을 만들고 결정은 사람이 내린다.",
-      "mini_headline": "AWS 에이전트가 만드는 3D 게임",
+      "headline": "Roblox MCP로\n에이전트가 테스트 녹화",
+      "body": "Roblox Studio MCP에서 AI 에이전트가 플레이테스트를 영상으로 남긴다.",
+      "mini_headline": "Roblox 에이전트가 플레이테스트 녹화",
       "tool": "Games",
-      "source": "AWS Game Tech Blog",
-      "url": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
+      "source": "Roblox Developer Forum",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -481,263 +291,197 @@
         "blocks": [
           {
             "t": "p",
-            "x": "Agentic Arcade는 사람의 창의성을 가운데 두고 AI로 게임을 만드는 법을 직접 해 보는 자리다. 지난해 데모는 여섯 나라 행사에 나왔고, 참가자들이 만든 게임은 2,500개가 넘는다."
+            "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 도구가 새로 들어왔다. 에이전트가 처음부터 끝까지 맡는 작업이 그만큼 늘어난다. 움직이는 화면으로 자기 작업을 확인하고 끝나면 저장하며, 도구가 걸림돌이 되면 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구를 쓰기 시작한다."
           },
           {
             "t": "p",
-            "x": "올해 버전은 AWS re:Invent 2026에서 처음 공개된다. 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 함께 일하지만 결정은 모두 참가자 몫이다."
+            "x": "screen_capture는 이제 플레이테스트 도중 영상을 녹화한다. 에이전트가 움직임을 직접 보는 셈이다. 플레이테스트 자동화와 묶으면 에이전트가 플레이하고 녹화하고 고친 뒤 다시 녹화해 결과를 확인한다. 기본값은 여전히 비용이 훨씬 적은 스크린샷이다. 영상은 정지 화면으로 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 찍는다."
+          },
+          {
+            "t": "video",
+            "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+          },
+          {
+            "t": "p",
+            "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시까지 하지는 않아서 사용자가 게시하기 전에는 플레이어 눈에 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
           },
           {
             "t": "img",
-            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-            "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
+            "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
           },
           {
             "t": "p",
-            "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 붙는다. 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 한다. 커버 아트와 사운드트랙까지 정하면 아케이드 기계에서 게임을 직접 돌려 본다."
-          },
-          {
-            "t": "img",
-            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-            "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
-          },
-          {
-            "t": "p",
-            "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 이미지와 모델은 검토 에이전트가 하나하나 확인한다. 같은 모델은 NVIDIA DGX Spark 머신에서 로컬로 돌아간다."
-          },
-          {
-            "t": "img",
-            "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-            "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
-          },
-          {
-            "t": "p",
-            "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
+            "x": "submit_feedback은 무엇이 잘못됐고 어떻게 했으면 더 나았을지 짧은 보고서로 정리해 Studio 팀에 보낸다. 소스 코드나 개인정보, 자격 증명은 보고서에 절대 담기지 않는다. 다음 단계로 Roblox는 게시 기능을 비롯해 훨씬 많은 Studio APIs를 MCP Server에 연다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AWS Agentic Arcade turns\nprompts into 3D games",
-          "body": "AWS's Agentic Arcade builds playable 3D games from prompts while leaving creative decisions to human designers.",
-          "mini_headline": "AWS agents\nbuild 3D games",
+          "headline": "Roblox Studio MCP lets agents\nrecord playtest video",
+          "body": "Roblox's Studio MCP Server now lets AI agents record playtest video, save their place and report tool problems.",
+          "mini_headline": "Roblox agents record playtests",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade is a hands-on way to explore how to use AI in game production while keeping human creativity front and center. Last year's demo appeared at events in six countries, and attendees built more than 2,500 games."
+                "x": "The Studio MCP Server has three new tools: screen_capture, save_place, and submit_feedback. These updates let your agent take more of a task from start to finish. It can check its own work in motion, save when it’s done, and tell us when a tool gets in its way. Agents accessing your place through MCP will automatically start using these tools."
               },
               {
                 "t": "p",
-                "x": "This year's edition, debuting at AWS re:Invent 2026, has attendees carry their game on an NFC coin through four zones: Build, Play, Grow and Talk. A crew of AI agents works with them in each zone, and the attendee makes every decision."
+                "x": "screen_capture can now record video during a playtest, so the agent can see motion for itself. Paired with playtest automation, the agent can play, record, fix, and record again to confirm the fix. Screenshots are still the default because they’re much cheaper; it only records video when the issue can’t be seen in still frames, or when you ask for a recording."
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place saves your place, the same as pressing Ctrl+S. It never publishes, so players don’t see anything until you publish. The agent can add a note to each save, like “Added double jump to PlayerController.”"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "Agentic Arcade 2.0 at re:Invent 2026 (rendered visualization)"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "In Build, four agents — Kaze, Hana, Tetsu and Rai — help plan the idea, pick a hero and rival from AI-generated 3D models, choose cover art and a soundtrack, and play the game on an arcade machine."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "Asset pipeline showcasing the creation of an animated 3D character"
-              },
-              {
-                "t": "p",
-                "x": "The asset pipeline uses Claude Sonnet 5.5 on Amazon Bedrock to write prompts, Qwen-Image for images, Hunyuan3D 2.1 for 3D models and SkinTokens for rigging. A review agent checks each image and model, and NVIDIA DGX Spark machines run the same models locally."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "Zone 2 kart racer game on an arcade machine"
-              },
-              {
-                "t": "p",
-                "x": "Agents do the heavy lifting, such as generating, reviewing, rigging and animating assets. People stay in control, choosing, rerolling and deciding what ships."
+                "x": "submit_feedback lets your agent send a short report to the Studio team: what went wrong and what would have worked better. Reports never include source code, personal information, or credentials. Next up, Roblox is opening many more Studio APIs to the MCP Server, including the ability to publish."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AWS Agentic\nArcade로 3D 게임",
-          "body": "Agentic Arcade에선 프롬프트로 3D 게임을 만들고 결정은 사람이 내린다.",
-          "mini_headline": "AWS 에이전트가 만드는 3D 게임",
+          "headline": "Roblox MCP로\n에이전트가 테스트 녹화",
+          "body": "Roblox Studio MCP에서 AI 에이전트가 플레이테스트를 영상으로 남긴다.",
+          "mini_headline": "Roblox 에이전트가 플레이테스트 녹화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade는 사람의 창의성을 가운데 두고 AI로 게임을 만드는 법을 직접 해 보는 자리다. 지난해 데모는 여섯 나라 행사에 나왔고, 참가자들이 만든 게임은 2,500개가 넘는다."
+                "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 도구가 새로 들어왔다. 에이전트가 처음부터 끝까지 맡는 작업이 그만큼 늘어난다. 움직이는 화면으로 자기 작업을 확인하고 끝나면 저장하며, 도구가 걸림돌이 되면 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구를 쓰기 시작한다."
               },
               {
                 "t": "p",
-                "x": "올해 버전은 AWS re:Invent 2026에서 처음 공개된다. 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 함께 일하지만 결정은 모두 참가자 몫이다."
+                "x": "screen_capture는 이제 플레이테스트 도중 영상을 녹화한다. 에이전트가 움직임을 직접 보는 셈이다. 플레이테스트 자동화와 묶으면 에이전트가 플레이하고 녹화하고 고친 뒤 다시 녹화해 결과를 확인한다. 기본값은 여전히 비용이 훨씬 적은 스크린샷이다. 영상은 정지 화면으로 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 찍는다."
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시까지 하지는 않아서 사용자가 게시하기 전에는 플레이어 눈에 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 붙는다. 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 한다. 커버 아트와 사운드트랙까지 정하면 아케이드 기계에서 게임을 직접 돌려 본다."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
-              },
-              {
-                "t": "p",
-                "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 이미지와 모델은 검토 에이전트가 하나하나 확인한다. 같은 모델은 NVIDIA DGX Spark 머신에서 로컬로 돌아간다."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
-              },
-              {
-                "t": "p",
-                "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
+                "x": "submit_feedback은 무엇이 잘못됐고 어떻게 했으면 더 나았을지 짧은 보고서로 정리해 Studio 팀에 보낸다. 소스 코드나 개인정보, 자격 증명은 보고서에 절대 담기지 않는다. 다음 단계로 Roblox는 게시 기능을 비롯해 훨씬 많은 Studio APIs를 MCP Server에 연다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AWS Agentic\nArcadeが3Dゲーム生成",
-          "body": "AWSのAgentic Arcadeはプロンプトから3Dゲームを作り、判断は人に委ねる。",
-          "mini_headline": "AWSのエージェントが3Dゲーム制作",
+          "headline": "Roblox MCP、\nエージェントがテスト録画",
+          "body": "Roblox Studio MCPでAIエージェントがプレイテスト動画を録画できる。",
+          "mini_headline": "Robloxエージェントが試遊を録画",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcadeは、人間の創造性を中心に据えたまま、ゲーム制作にAIをどう使うかを実際に体験できる場だ。昨年のデモは六か国のイベントに登場し、参加者は2,500本を超えるゲームを作った。"
+                "x": "Studio MCP Serverに、screen_capture、save_place、submit_feedbackの3つの新ツールが加わった。これにより、エージェントはタスクの始めから終わりまでをより多く担えるようになる。自分の作業を動きの中で確認し、終われば保存し、ツールが妨げになれば私たちに伝えられる。MCP経由でプレイスにアクセスするエージェントは、自動的にこれらのツールを使い始める。"
               },
               {
                 "t": "p",
-                "x": "AWS re:Invent 2026でデビューする今年版では、参加者が自分のゲームをNFCコインに入れて、Build、Play、Grow、Talkの四つのゾーンを巡る。各ゾーンではAIエージェントのチームが参加者と共に作業し、すべての判断は参加者が下す。"
+                "x": "screen_captureはプレイテスト中に動画を録画できるようになり、エージェントが自ら動きを確認できる。プレイテストの自動化と組み合わせれば、プレイし、録画し、修正し、再び録画して修正を確かめられる。コストがはるかに低いため既定はスクリーンショットのままで、静止画では問題が見えない場合か、ユーザーが録画を求めた場合にのみ動画を録画する。"
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_placeはCtrl+Sを押したのと同じようにプレイスを保存する。公開は一切行わないため、ユーザーが公開するまでプレイヤーには何も見えない。エージェントは保存ごとに「PlayerControllerにダブルジャンプを追加」のようなメモを付けられる。"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026のAgentic Arcade 2.0（レンダリングによる可視化）"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "Buildでは、Kaze、Hana、Tetsu、Raiの四体のエージェントが、アイデアの企画、AI-generatedの3Dモデルからの主人公とライバルの選択、カバーアートとサウンドトラックの決定を手伝い、アーケード筐体でゲームをプレイさせる。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "アニメーション付き3Dキャラクターの制作を示すアセットパイプライン"
-              },
-              {
-                "t": "p",
-                "x": "アセットパイプラインでは、プロンプト作成にAmazon Bedrock上のClaude Sonnet 5.5、画像にQwen-Image、3DモデルにHunyuan3D 2.1、リギングにSkinTokensを使う。レビュー用エージェントが画像とモデルを一つひとつ確認し、NVIDIA DGX Sparkマシンが同じモデルをローカルで動かす。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "アーケード筐体で動くZone 2のカートレースゲーム"
-              },
-              {
-                "t": "p",
-                "x": "生成、レビュー、リギング、アニメーションといった重い作業はエージェントが担う。何を選び、何をやり直し、何を出すかは人間が決める。"
+                "x": "submit_feedbackは、何がうまくいかず、何があればうまくいったかを短いレポートにしてStudioチームへ送る。レポートにソースコード、個人情報、認証情報が含まれることはない。Robloxは次に、公開機能を含む多数のStudio APIsをMCP Serverに開放する予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AWS Agentic\nArcade把提示变3D游戏",
-          "body": "AWS的Agentic Arcade根据提示生成可玩3D游戏，创意决定交给人类设计师。",
-          "mini_headline": "AWS智能体打造3D游戏",
+          "headline": "Roblox MCP\n让智能体录制试玩视频",
+          "body": "Roblox Studio MCP让AI智能体可录制试玩视频、保存场景并反馈问题。",
+          "mini_headline": "Roblox智能体录制试玩",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade让人亲手探索如何在游戏制作中运用AI，同时把人的创造力放在核心位置。去年的演示亮相六个国家的活动，参与者做出了2,500多款游戏。"
+                "x": "Studio MCP Server新增了三款工具：screen_capture、save_place和submit_feedback。这些更新让智能体能从头到尾承担更多任务：它可以在动态画面中检查自己的成果，完成后保存，并在工具碍事时告诉我们。通过MCP访问你的场景的智能体会自动开始使用这些工具。"
               },
               {
                 "t": "p",
-                "x": "今年的版本在AWS re:Invent 2026首次亮相，参与者把自己的游戏存在NFC硬币里，依次走过Build、Play、Grow和Talk四个区域。每个区域都有一组AI智能体与参与者协作，所有决定都由参与者做出。"
+                "x": "screen_capture现在可在试玩测试中录制视频，让智能体亲眼看到动态效果。配合试玩自动化，智能体可以试玩、录制、修复，再录制一次确认修复。由于成本低得多，截图仍是默认方式；只有在静止画面看不出问题，或你要求录制时，它才会录制视频。"
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place会保存你的场景，效果等同于按下Ctrl+S。它从不发布，所以在你发布之前玩家看不到任何变化。智能体可以为每次保存添加备注，例如“为PlayerController添加二段跳”。"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026上的Agentic Arcade 2.0（渲染效果图）"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "在Build区，Kaze、Hana、Tetsu和Rai四个智能体帮助参与者构思创意，从AI-generated 3D模型中挑选主角和对手，选定封面图和配乐，并在街机上试玩游戏。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "展示动画3D角色制作过程的资产管线"
-              },
-              {
-                "t": "p",
-                "x": "资产管线用Amazon Bedrock上的Claude Sonnet 5.5撰写提示词，用Qwen-Image生成图像，用Hunyuan3D 2.1生成3D模型，用SkinTokens完成绑定。一个审核智能体逐一检查每张图像和每个模型，NVIDIA DGX Spark机器则在本地运行同样的模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "街机上的Zone 2卡丁车竞速游戏"
-              },
-              {
-                "t": "p",
-                "x": "生成、审核、绑定和制作动画等繁重工作由智能体承担。选择什么、重新生成什么、最终发布什么，仍由人掌控。"
+                "x": "submit_feedback让智能体向Studio团队发送简短报告：哪里出了问题，怎样会更好。报告绝不包含源代码、个人信息或凭据。下一步，Roblox将向MCP Server开放更多Studio APIs，包括发布功能。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AWS Agentic Arcade convierte\nprompts en juegos 3D",
-          "body": "Agentic Arcade de AWS crea juegos 3D jugables desde prompts y deja las decisiones creativas a diseñadores humanos.",
-          "mini_headline": "Agentes de AWS crean juegos 3D",
+          "headline": "Roblox Studio MCP deja a agentes\ngrabar video de pruebas de juego",
+          "body": "El Studio MCP Server de Roblox deja que agentes de IA graben video de pruebas, guarden su lugar y reporten fallos.",
+          "mini_headline": "Agentes de Roblox graban pruebas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade es una forma práctica de explorar cómo usar la AI en la producción de juegos sin quitarle el protagonismo a la creatividad humana. La demo del año pasado se presentó en eventos de seis países y los asistentes crearon más de 2,500 juegos."
+                "x": "El Studio MCP Server suma tres herramientas nuevas: screen_capture, save_place y submit_feedback. Con ellas, tu agente puede encargarse de una mayor parte de una tarea de principio a fin: comprobar su propio trabajo en movimiento, guardar al terminar y avisarnos cuando una herramienta le estorba. Los agentes que accedan a tu lugar mediante MCP empezarán a usarlas automáticamente."
               },
               {
                 "t": "p",
-                "x": "La edición de este año, que debuta en AWS re:Invent 2026, hace que los asistentes lleven su juego en una moneda NFC por cuatro zonas: Build, Play, Grow y Talk. En cada zona trabaja con ellos un equipo de agentes de AI, y el asistente toma todas las decisiones."
+                "x": "screen_capture ahora puede grabar video durante una prueba de juego, para que el agente vea el movimiento por sí mismo. Combinado con la automatización de pruebas, el agente puede jugar, grabar, corregir y volver a grabar para confirmar la corrección. Las capturas de pantalla siguen siendo la opción predeterminada porque son mucho más baratas; solo graba video cuando el problema no se ve en imágenes fijas o cuando pides una grabación."
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place guarda tu lugar, igual que pulsar Ctrl+S. Nunca publica, así que los jugadores no ven nada hasta que publiques. El agente puede añadir una nota a cada guardado, como “Se añadió doble salto a PlayerController.”"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "Agentic Arcade 2.0 en re:Invent 2026 (visualización renderizada)"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "En Build, cuatro agentes —Kaze, Hana, Tetsu y Rai— ayudan a planear la idea, elegir un héroe y un rival entre modelos 3D AI-generated, escoger la portada y la banda sonora, y jugar en una máquina arcade."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "Canal de assets que muestra la creación de un personaje 3D animado"
-              },
-              {
-                "t": "p",
-                "x": "El canal de assets usa Claude Sonnet 5.5 en Amazon Bedrock para escribir prompts, Qwen-Image para imágenes, Hunyuan3D 2.1 para modelos 3D y SkinTokens para el rigging. Un agente revisor comprueba cada imagen y modelo, y máquinas NVIDIA DGX Spark ejecutan los mismos modelos en local."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "Juego de carreras de karts de la Zone 2 en una máquina arcade"
-              },
-              {
-                "t": "p",
-                "x": "Los agentes hacen el trabajo pesado, como generar, revisar, riggear y animar los assets. Las personas mantienen el control: eligen, vuelven a generar y deciden qué se publica."
+                "x": "submit_feedback permite que tu agente envíe un breve informe al equipo de Studio: qué salió mal y qué habría funcionado mejor. Los informes nunca incluyen código fuente, información personal ni credenciales. Como siguiente paso, Roblox abrirá muchas más APIs de Studio al MCP Server, incluida la capacidad de publicar."
               }
             ]
           }
@@ -745,181 +489,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AWS Agentic\nArcade로 3D 게임",
-          "body": "Agentic Arcade는 프롬프트로 3D 게임을 만들고 결정은 사람이 한다.",
-          "mini_headline": "AWS 에이전트가 만드는 3D 게임",
+          "headline": "Roblox MCP에서\n에이전트 테스트 녹화",
+          "body": "Roblox Studio MCP로 AI 에이전트가 플레이테스트 영상을 녹화한다.",
+          "mini_headline": "Roblox 에이전트, 플레이테스트 녹화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade는 사람의 창의성을 중심에 둔 채 게임 제작에 AI를 활용하는 법을 직접 체험해 보는 자리다. 지난해 데모는 여섯 나라의 행사에 등장했고, 참가자들은 게임을 2,500개 넘게 만들었다."
+                "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 가지 도구가 새로 추가됐다. 이번 업데이트로 에이전트가 작업을 처음부터 끝까지 더 많이 맡을 수 있다. 움직이는 화면으로 자기 작업을 확인하고, 끝나면 저장하며, 도구가 방해가 될 때는 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구들을 쓰기 시작한다."
               },
               {
                 "t": "p",
-                "x": "AWS re:Invent 2026에서 처음 선보이는 올해 버전에서 참가자는 자기 게임을 NFC 코인에 담아 Build, Play, Grow, Talk 네 구역을 돈다. 구역마다 AI 에이전트 팀이 참가자와 함께 일하고, 모든 결정은 참가자가 내린다."
+                "x": "screen_capture는 이제 플레이테스트 중 영상을 녹화할 수 있어, 에이전트가 움직임을 직접 볼 수 있다. 플레이테스트 자동화와 함께 쓰면 에이전트가 플레이하고, 녹화하고, 수정한 뒤 다시 녹화해 수정 결과를 확인한다. 비용이 훨씬 적은 스크린샷이 여전히 기본값이며, 정지 화면으로는 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 영상을 녹화한다."
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시는 하지 않으므로 사용자가 게시하기 전까지 플레이어에게는 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026의 Agentic Arcade 2.0(렌더링 시각화)"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "Build 구역에서는 Kaze, Hana, Tetsu, Rai 네 에이전트가 아이디어 기획을 돕고, AI-generated 3D 모델 가운데 주인공과 라이벌을 고르게 하고, 커버 아트와 사운드트랙을 정한 뒤 아케이드 기계에서 게임을 해 보게 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "애니메이션 3D 캐릭터 제작 과정을 보여 주는 에셋 파이프라인"
-              },
-              {
-                "t": "p",
-                "x": "에셋 파이프라인은 프롬프트 작성에 Amazon Bedrock의 Claude Sonnet 5.5를, 이미지에 Qwen-Image를, 3D 모델에 Hunyuan3D 2.1을, 리깅에 SkinTokens를 쓴다. 검토 에이전트가 이미지와 모델을 하나하나 확인하고, NVIDIA DGX Spark 머신이 같은 모델을 로컬에서 돌린다."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "아케이드 기계에서 돌아가는 Zone 2 카트 레이싱 게임"
-              },
-              {
-                "t": "p",
-                "x": "생성, 검토, 리깅, 애니메이션처럼 품이 드는 일은 에이전트가 맡는다. 무엇을 고르고, 무엇을 다시 돌리고, 무엇을 내보낼지는 사람이 정한다."
+                "x": "submit_feedback은 무엇이 잘못됐고 무엇이 더 나았을지 담은 짧은 보고서를 Studio 팀에 보낸다. 보고서에는 소스 코드, 개인정보, 자격 증명이 절대 포함되지 않는다. Roblox는 다음 단계로 게시 기능을 포함해 훨씬 많은 Studio APIs를 MCP Server에 개방한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AWS Agentic\nArcadeが3Dゲーム生成",
-          "body": "AWSのAgentic Arcadeはプロンプトから3Dゲームを作り、判断は人に委ねる。",
-          "mini_headline": "AWSのエージェントが3Dゲーム制作",
+          "headline": "Roblox MCP、\nエージェントがテスト録画",
+          "body": "Roblox Studio MCPでAIエージェントがプレイテスト動画を録画できる。",
+          "mini_headline": "Robloxエージェントが試遊を録画",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcadeは、人間の創造性を中心に据えたまま、ゲーム制作にAIをどう使うかを実際に体験できる場だ。昨年のデモは六か国のイベントに登場し、参加者は2,500本を超えるゲームを作った。"
+                "x": "Studio MCP Serverに、screen_capture、save_place、submit_feedbackの3つの新ツールが加わった。これにより、エージェントはタスクの始めから終わりまでをより多く担えるようになる。自分の作業を動きの中で確認し、終われば保存し、ツールが妨げになれば私たちに伝えられる。MCP経由でプレイスにアクセスするエージェントは、自動的にこれらのツールを使い始める。"
               },
               {
                 "t": "p",
-                "x": "AWS re:Invent 2026でデビューする今年版では、参加者が自分のゲームをNFCコインに入れて、Build、Play、Grow、Talkの四つのゾーンを巡る。各ゾーンではAIエージェントのチームが参加者と共に作業し、すべての判断は参加者が下す。"
+                "x": "screen_captureはプレイテスト中に動画を録画できるようになり、エージェントが自ら動きを確認できる。プレイテストの自動化と組み合わせれば、プレイし、録画し、修正し、再び録画して修正を確かめられる。コストがはるかに低いため既定はスクリーンショットのままで、静止画では問題が見えない場合か、ユーザーが録画を求めた場合にのみ動画を録画する。"
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_placeはCtrl+Sを押したのと同じようにプレイスを保存する。公開は一切行わないため、ユーザーが公開するまでプレイヤーには何も見えない。エージェントは保存ごとに「PlayerControllerにダブルジャンプを追加」のようなメモを付けられる。"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026のAgentic Arcade 2.0（レンダリングによる可視化）"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "Buildでは、Kaze、Hana、Tetsu、Raiの四体のエージェントが、アイデアの企画、AI-generatedの3Dモデルからの主人公とライバルの選択、カバーアートとサウンドトラックの決定を手伝い、アーケード筐体でゲームをプレイさせる。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "アニメーション付き3Dキャラクターの制作を示すアセットパイプライン"
-              },
-              {
-                "t": "p",
-                "x": "アセットパイプラインでは、プロンプト作成にAmazon Bedrock上のClaude Sonnet 5.5、画像にQwen-Image、3DモデルにHunyuan3D 2.1、リギングにSkinTokensを使う。レビュー用エージェントが画像とモデルを一つひとつ確認し、NVIDIA DGX Sparkマシンが同じモデルをローカルで動かす。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "アーケード筐体で動くZone 2のカートレースゲーム"
-              },
-              {
-                "t": "p",
-                "x": "生成、レビュー、リギング、アニメーションといった重い作業はエージェントが担う。何を選び、何をやり直し、何を出すかは人間が決める。"
+                "x": "submit_feedbackは、何がうまくいかず、何があればうまくいったかを短いレポートにしてStudioチームへ送る。レポートにソースコード、個人情報、認証情報が含まれることはない。Robloxは次に、公開機能を含む多数のStudio APIsをMCP Serverに開放する予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AWS Agentic\nArcade把提示变3D游戏",
-          "body": "AWS的Agentic Arcade根据提示生成可玩3D游戏，创意决定交给人类设计师。",
-          "mini_headline": "AWS智能体打造3D游戏",
+          "headline": "Roblox MCP\n让智能体录制试玩视频",
+          "body": "Roblox Studio MCP让AI智能体可录制试玩视频、保存场景并反馈问题。",
+          "mini_headline": "Roblox智能体录制试玩",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade让人亲手探索如何在游戏制作中运用AI，同时把人的创造力放在核心位置。去年的演示亮相六个国家的活动，参与者做出了2,500多款游戏。"
+                "x": "Studio MCP Server新增了三款工具：screen_capture、save_place和submit_feedback。这些更新让智能体能从头到尾承担更多任务：它可以在动态画面中检查自己的成果，完成后保存，并在工具碍事时告诉我们。通过MCP访问你的场景的智能体会自动开始使用这些工具。"
               },
               {
                 "t": "p",
-                "x": "今年的版本在AWS re:Invent 2026首次亮相，参与者把自己的游戏存在NFC硬币里，依次走过Build、Play、Grow和Talk四个区域。每个区域都有一组AI智能体与参与者协作，所有决定都由参与者做出。"
+                "x": "screen_capture现在可在试玩测试中录制视频，让智能体亲眼看到动态效果。配合试玩自动化，智能体可以试玩、录制、修复，再录制一次确认修复。由于成本低得多，截图仍是默认方式；只有在静止画面看不出问题，或你要求录制时，它才会录制视频。"
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place会保存你的场景，效果等同于按下Ctrl+S。它从不发布，所以在你发布之前玩家看不到任何变化。智能体可以为每次保存添加备注，例如“为PlayerController添加二段跳”。"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "re:Invent 2026上的Agentic Arcade 2.0（渲染效果图）"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "在Build区，Kaze、Hana、Tetsu和Rai四个智能体帮助参与者构思创意，从AI-generated 3D模型中挑选主角和对手，选定封面图和配乐，并在街机上试玩游戏。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "展示动画3D角色制作过程的资产管线"
-              },
-              {
-                "t": "p",
-                "x": "资产管线用Amazon Bedrock上的Claude Sonnet 5.5撰写提示词，用Qwen-Image生成图像，用Hunyuan3D 2.1生成3D模型，用SkinTokens完成绑定。一个审核智能体逐一检查每张图像和每个模型，NVIDIA DGX Spark机器则在本地运行同样的模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "街机上的Zone 2卡丁车竞速游戏"
-              },
-              {
-                "t": "p",
-                "x": "生成、审核、绑定和制作动画等繁重工作由智能体承担。选择什么、重新生成什么、最终发布什么，仍由人掌控。"
+                "x": "submit_feedback让智能体向Studio团队发送简短报告：哪里出了问题，怎样会更好。报告绝不包含源代码、个人信息或凭据。下一步，Roblox将向MCP Server开放更多Studio APIs，包括发布功能。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AWS Agentic Arcade convierte\nprompts en juegos 3D",
-          "body": "Agentic Arcade de AWS crea juegos 3D jugables desde prompts y deja las decisiones creativas a diseñadores humanos.",
-          "mini_headline": "Agentes de AWS crean juegos 3D",
+          "headline": "Roblox Studio MCP deja a agentes\ngrabar video de pruebas de juego",
+          "body": "El Studio MCP Server de Roblox deja que agentes de IA graben video de pruebas, guarden su lugar y reporten fallos.",
+          "mini_headline": "Agentes de Roblox graban pruebas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Agentic Arcade es una forma práctica de explorar cómo usar la AI en la producción de juegos sin quitarle el protagonismo a la creatividad humana. La demo del año pasado se presentó en eventos de seis países y los asistentes crearon más de 2,500 juegos."
+                "x": "El Studio MCP Server suma tres herramientas nuevas: screen_capture, save_place y submit_feedback. Con ellas, tu agente puede encargarse de una mayor parte de una tarea de principio a fin: comprobar su propio trabajo en movimiento, guardar al terminar y avisarnos cuando una herramienta le estorba. Los agentes que accedan a tu lugar mediante MCP empezarán a usarlas automáticamente."
               },
               {
                 "t": "p",
-                "x": "La edición de este año, que debuta en AWS re:Invent 2026, hace que los asistentes lleven su juego en una moneda NFC por cuatro zonas: Build, Play, Grow y Talk. En cada zona trabaja con ellos un equipo de agentes de AI, y el asistente toma todas las decisiones."
+                "x": "screen_capture ahora puede grabar video durante una prueba de juego, para que el agente vea el movimiento por sí mismo. Combinado con la automatización de pruebas, el agente puede jugar, grabar, corregir y volver a grabar para confirmar la corrección. Las capturas de pantalla siguen siendo la opción predeterminada porque son mucho más baratas; solo graba video cuando el problema no se ve en imágenes fijas o cuando pides una grabación."
+              },
+              {
+                "t": "video",
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+              },
+              {
+                "t": "p",
+                "x": "save_place guarda tu lugar, igual que pulsar Ctrl+S. Nunca publica, así que los jugadores no ven nada hasta que publiques. El agente puede añadir una nota a cada guardado, como “Se añadió doble salto a PlayerController.”"
               },
               {
                 "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-Image-1.png",
-                "cap": "Agentic Arcade 2.0 en re:Invent 2026 (visualización renderizada)"
+                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
               },
               {
                 "t": "p",
-                "x": "En Build, cuatro agentes —Kaze, Hana, Tetsu y Rai— ayudan a planear la idea, elegir un héroe y un rival entre modelos 3D AI-generated, escoger la portada y la banda sonora, y jugar en una máquina arcade."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/AA-imge-4.png",
-                "cap": "Canal de assets que muestra la creación de un personaje 3D animado"
-              },
-              {
-                "t": "p",
-                "x": "El canal de assets usa Claude Sonnet 5.5 en Amazon Bedrock para escribir prompts, Qwen-Image para imágenes, Hunyuan3D 2.1 para modelos 3D y SkinTokens para el rigging. Un agente revisor comprueba cada imagen y modelo, y máquinas NVIDIA DGX Spark ejecutan los mismos modelos en local."
-              },
-              {
-                "t": "img",
-                "src": "https://d2908q01vomqb2.cloudfront.net/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/2026/11/27/Arcade-machine-%E2%80%93-Vale-Karts.png",
-                "cap": "Juego de carreras de karts de la Zone 2 en una máquina arcade"
-              },
-              {
-                "t": "p",
-                "x": "Los agentes hacen el trabajo pesado, como generar, revisar, riggear y animar los assets. Las personas mantienen el control: eligen, vuelven a generar y deciden qué se publica."
+                "x": "submit_feedback permite que tu agente envíe un breve informe al equipo de Studio: qué salió mal y qué habría funcionado mejor. Los informes nunca incluyen código fuente, información personal ni credenciales. Como siguiente paso, Roblox abrirá muchas más APIs de Studio al MCP Server, incluida la capacidad de publicar."
               }
             ]
           }
@@ -927,15 +627,15 @@
       }
     },
     {
-      "id": "ginuwine-sony-beatemup",
-      "source_lang": "en",
+      "id": "kataris-ai-novel-launch",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
-      "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
-      "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
+      "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
+      "body": "새로 나온 카타리스는 직접 입력한 말에 따라 이야기가 갈리는 AI 노벨 게임이다.",
+      "mini_headline": "AI 노벨 「카타리스」 출시",
       "tool": "Games",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
+      "source": "4Gamer.net",
+      "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
@@ -943,265 +643,375 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-            "cap": "My Ride: The Ginuwine Story Game"
+            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
           },
           {
             "t": "p",
-            "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라는 글과 함께 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 적었다."
+            "x": "Katarite가 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 즐길 수 있고 일본어와 번체 중국어를 지원한다."
           },
           {
             "t": "p",
-            "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격하고 마스터 테이프를 되찾는다. 장르는 beat-em-up 격투로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 중간중간 녹음 스튜디오에 들러 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울리기도 한다."
+            "x": "AI가 대답하는 캐릭터와 대화를 나누며 이야기를 끌어가는 노벨 게임이다. 정해진 선택지 대신 플레이어가 자기 말로 등장인물에게 말을 걸거나 행동한다. 대화 중에 한 약속이나 거짓말, 놓친 단서 등이 이후 인간관계와 이야기 흐름을 바꾼다고 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
           },
           {
             "t": "p",
-            "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 고맙다고 했다. 제작자는 거리낌 없이 AI로 게임을 만들었다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 잘 지키지 못한다. 어디를 봐도 갓 생긴 빗물 웅덩이투성이고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 것처럼 보인다."
+            "x": "엔딩에 이르면 그동안 만난 캐릭터가 카드로 바뀌어 「만남」 페이지에 올라가고, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터용 기능도 있다. 세계관과 규칙, 등장인물 등을 정해 두면 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+          },
+          {
+            "t": "p",
+            "x": "기본 플레이는 무료로, 하루 정해진 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버·골드·블랙 3가지 플랜이고 플랜별로 채팅 티켓과 이미지 생성 티켓 등이 주어진다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Ginuwine releases an AI-made\nbeat-em-up about Sony",
-          "body": "Ginuwine's AI-made beat-em-up has players raid Sony Music's headquarters to recover his master tapes.",
-          "mini_headline": "Ginuwine's AI game\ntakes on Sony",
+        "ja": {
+          "headline": "自由入力で進むAIノベル\n「カタリス」が配信開始",
+          "body": "配信開始したカタリスは、自由に入力した言葉で物語の展開が変わるAIノベルゲームだ。",
+          "mini_headline": "AIノベル「カタリス」配信",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90s R&B sensation Ginuwine just dropped his own AI-developed game about robbing Sony. “yall play my game this weekend while you wait for me,” he posted, “the premise is to get my masters back from my label and live free and get what’s owed to me after over 30 years let’s see how far you make it”"
+                "x": "Katariteは本日（2026年11月30日），AI対話型ノベルゲーム「カタリス（Kataris）」の配信を開始した。スマートフォンアプリ（iOS / Android）とブラウザでプレイ可能で，日本語と繁体字中国語に対応している。"
               },
               {
                 "t": "p",
-                "x": "In My Ride: The Ginuwine Story Game, you play as the musician as he raids Sony Music’s headquarters to recover the master tapes. A beat-em-up brawler, you’ll punch and kick security guards as sirens blare out. In between, you’ll hang out in the recording studio with AI-made likenesses of Missy Elliott, Timbaland, Magoo, Static Major and Aaliyah."
+                "x": "本作は，AIが応答するキャラクターとの会話を通じて，物語を進めていくノベルゲームだ。決められた選択肢に縛られず，プレイヤー自身の言葉で登場人物に話しかけたり，行動を起こしたりできる。会話のなかで交わした約束やついた嘘，見落とした手がかりなどが，その後の人間関係やストーリー展開に影響を及ぼすという。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine thanked Anderson Westfield for creating the game, who unabashedly did so using AI. As is often the case, what is rendered struggles with object permanence: everything is covered in fresh rain puddles, and Ginuwine’s avatar seems to hover a few inches off the ground."
+                "x": "エンディングを迎えると，出会ったキャラクターがカードとなり「出会い」ページに登場し，別のシナリオにパートナーとして同行させることも可能だ。クリエイター向けには，世界観やルール，登場人物などを設定し，プレイヤーの言葉によって展開が変化する物語を制作できる仕組みも用意されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "基本プレイ無料で，毎日一定回数までシナリオを遊べる。有料のメンバーシップにはシルバー，ゴールド，ブラックの3種類のプランがあり，プランに応じてチャットチケットや画像生成チケットなどを受け取れる。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "AI novel game Kataris launches\nwith free-text player input",
+          "body": "Newly launched Kataris is an AI novel game in which the words players freely type change how the story unfolds.",
+          "mini_headline": "AI novel Kataris launches",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Katarite launched the AI conversational novel game Kataris (カタリス) today (November 30, 2026). It can be played through smartphone apps (iOS / Android) and in the browser, and supports Japanese and Traditional Chinese."
+              },
+              {
+                "t": "p",
+                "x": "The game is a novel in which the story advances through conversations with characters who respond via AI. Rather than being bound to fixed choices, players can speak to characters and take actions in their own words. Promises made, lies told and clues overlooked during conversations reportedly affect later relationships and how the story develops."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+              },
+              {
+                "t": "p",
+                "x": "On reaching an ending, the characters a player met become cards that appear on the “Encounters” page, and they can be brought along as partners in other scenarios. For creators, there is also a system for building stories whose development changes with players' words, by setting a world, rules, characters and more."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "The game is free to play, with scenarios playable up to a set number of times each day. Paid membership comes in three plans, Silver, Gold and Black, and depending on the plan, members receive chat tickets, image generation tickets and other items."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
-          "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
-          "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
+          "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
+          "body": "새로 나온 카타리스는 직접 입력한 말에 따라 이야기가 갈리는 AI 노벨 게임이다.",
+          "mini_headline": "AI 노벨 「카타리스」 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라는 글과 함께 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 적었다."
+                "x": "Katarite가 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 즐길 수 있고 일본어와 번체 중국어를 지원한다."
               },
               {
                 "t": "p",
-                "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격하고 마스터 테이프를 되찾는다. 장르는 beat-em-up 격투로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 중간중간 녹음 스튜디오에 들러 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울리기도 한다."
+                "x": "AI가 대답하는 캐릭터와 대화를 나누며 이야기를 끌어가는 노벨 게임이다. 정해진 선택지 대신 플레이어가 자기 말로 등장인물에게 말을 걸거나 행동한다. 대화 중에 한 약속이나 거짓말, 놓친 단서 등이 이후 인간관계와 이야기 흐름을 바꾼다고 한다."
               },
-              {
-                "t": "p",
-                "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 고맙다고 했다. 제작자는 거리낌 없이 AI로 게임을 만들었다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 잘 지키지 못한다. 어디를 봐도 갓 생긴 빗물 웅덩이투성이고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 것처럼 보인다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GinuwineがSony\nを襲うAI-made新作",
-          "body": "GinuwineのAI-made格闘ゲームはSony Music本社からマスターを奪還する。",
-          "mini_headline": "GinuwineのAIゲーム、Sonyに挑む",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "'90sのR&BスターGinuwineが、Sonyから奪うことをテーマにした自作のAI-developedゲームを公開した。「俺を待つ間、今週末は俺のゲームをやってくれ」と彼は投稿し、「設定は、レーベルから俺のマスターを取り戻して自由に生き、30年以上経った今、俺に支払われるべきものを手にすることだ。どこまで行けるか見てみよう」と続けた。"
+                "x": "엔딩에 이르면 그동안 만난 캐릭터가 카드로 바뀌어 「만남」 페이지에 올라가고, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터용 기능도 있다. 세계관과 규칙, 등장인물 등을 정해 두면 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
               },
               {
                 "t": "p",
-                "x": "My Ride: The Ginuwine Story Gameでは、プレイヤーはこのミュージシャンとなり、マスターテープを取り戻すためSony Music本社を襲撃する。beat-em-upの格闘ゲームで、サイレンが鳴り響くなか警備員を殴り、蹴り倒す。その合間には、レコーディングスタジオでMissy Elliott、Timbaland、Magoo、Static Major、AaliyahのAI-madeの分身と過ごす。"
-              },
-              {
-                "t": "p",
-                "x": "Ginuwineはゲームを制作したAnderson Westfieldに感謝を述べた。Westfieldは臆面もなくAIを使って制作した。よくあることだが、描画された世界は物体の永続性を保てていない。あらゆる場所が雨上がりの水たまりに覆われ、Ginuwineのアバターは地面から数インチ浮いているように見える。"
+                "x": "기본 플레이는 무료로, 하루 정해진 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버·골드·블랙 3가지 플랜이고 플랜별로 채팅 티켓과 이미지 생성 티켓 등이 주어진다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Ginuwine袭击Sony\nAI-made清版格斗游戏",
-          "body": "Ginuwine的AI-made清版游戏让玩家突袭Sony Music总部夺回母带。",
-          "mini_headline": "Ginuwine的AI游戏挑战Sony",
+          "headline": "自由输入推进的AI小说\n《Kataris》正式上线",
+          "body": "已上线的Kataris是一款AI小说游戏，玩家自由输入的话语会改变剧情走向。",
+          "mini_headline": "AI小说《Kataris》上线",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90s R&B巨星Ginuwine刚刚推出了一款以抢劫Sony为题材、由AI-developed的自制游戏。“等我的时候，这个周末大家来玩我的游戏，”他发帖称，“玩法就是从我的唱片公司拿回我的母带，自由地活着，拿回30多年来欠我的东西，看看你们能走多远”"
+                "x": "Katarite于今天（2026年11月30日）上线了AI对话型小说游戏《Kataris》（カタリス）。游戏可通过智能手机应用（iOS / Android）和浏览器游玩，支持日语和繁体中文。"
               },
               {
                 "t": "p",
-                "x": "在My Ride: The Ginuwine Story Game中，玩家扮演这位音乐人，突袭Sony Music总部夺回母带。这是一款beat-em-up清版格斗游戏，玩家要在刺耳的警报声中拳打脚踢保安。关卡之间，玩家会在录音室里与Missy Elliott、Timbaland、Magoo、Static Major和Aaliyah的AI-made形象相处。"
+                "x": "本作是一款通过与由AI回应的角色对话来推进故事的小说游戏。玩家不受固定选项束缚，可以用自己的话与登场角色交谈或采取行动。据称，对话中许下的承诺、说过的谎言以及遗漏的线索等，都会影响之后的人际关系和剧情发展。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine感谢Anderson Westfield制作了这款游戏，后者毫不讳言自己使用了AI。和常见情况一样，渲染出的画面难以保持物体恒存性：到处都是刚下过雨的水坑，Ginuwine的形象似乎悬浮在离地几英寸的地方。"
+                "x": "迎来结局后，遇到的角色会变成卡片出现在“相遇”页面，还可以作为伙伴带入其他剧本。面向创作者，游戏还提供了一套机制，可设定世界观、规则和登场角色等，制作随玩家话语改变走向的故事。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "游戏基本免费，每天可游玩一定次数的剧本。付费会员分为白银、黄金和黑色3种方案，根据方案可获得聊天券和图像生成券等。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ginuwine lanza un beat-em-up\nAI-made contra Sony",
-          "body": "El beat-em-up AI-made de Ginuwine lleva a asaltar la sede de Sony Music para recuperar sus cintas maestras.",
-          "mini_headline": "El juego de IA de Ginuwine\nse enfrenta a Sony",
+          "headline": "Kataris, novela con IA guiada\npor texto libre, ya disponible",
+          "body": "Ya disponible, Kataris es un juego de novela con IA en el que tus palabras libres cambian el rumbo de la historia.",
+          "mini_headline": "Llega la novela con IA Kataris",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine, estrella del R&B de los '90s, acaba de lanzar su propio juego AI-developed sobre robar a Sony. “jueguen mi juego este fin de semana mientras me esperan”, publicó, “la premisa es recuperar mis masters de mi sello, vivir libre y conseguir lo que me deben después de más de 30 años, veamos hasta dónde llegan”"
+                "x": "Katarite lanzó hoy (30 de noviembre de 2026) Kataris (カタリス), un juego de novela conversacional con IA. Se puede jugar en apps para smartphone (iOS / Android) y en el navegador, y está disponible en japonés y chino tradicional."
               },
               {
                 "t": "p",
-                "x": "En My Ride: The Ginuwine Story Game, el jugador controla al músico mientras asalta la sede de Sony Music para recuperar las cintas maestras. Es un beat-em-up en el que se golpea y patea a guardias de seguridad mientras suenan las sirenas. Entre una fase y otra, se pasa el rato en el estudio de grabación con réplicas AI-made de Missy Elliott, Timbaland, Magoo, Static Major y Aaliyah."
+                "x": "El juego es una novela en la que la historia avanza mediante conversaciones con personajes que responden con IA. Sin estar atado a opciones predefinidas, el jugador puede hablar con los personajes y actuar con sus propias palabras. Según se indica, las promesas hechas, las mentiras dichas y las pistas pasadas por alto en las conversaciones influyen después en las relaciones y en el desarrollo de la historia."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine agradeció a Anderson Westfield la creación del juego, que este hizo sin reparos con AI. Como suele ocurrir, lo que se renderiza tiene problemas con la permanencia de los objetos: todo está cubierto de charcos de lluvia recientes y el avatar de Ginuwine parece flotar a unas pulgadas del suelo."
+                "x": "Al llegar a un final, los personajes conocidos se convierten en cartas que aparecen en la página «Encuentros» y pueden acompañar al jugador como compañeros en otros escenarios. Para creadores, también hay un sistema para construir historias cuyo desarrollo cambia según las palabras del jugador, definiendo el mundo, las reglas, los personajes y otros elementos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Es gratuito en su modalidad básica y permite jugar escenarios hasta un número fijo de veces al día. La membresía de pago ofrece tres planes (Plata, Oro y Negro) y, según el plan, se reciben tickets de chat, tickets de generación de imágenes y otros."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Ginuwine의 Sony\n습격 AI-made 게임",
-          "body": "Ginuwine의 AI-made 게임은 Sony Music에서 마스터를 되찾는다.",
-          "mini_headline": "Ginuwine의 AI 게임, Sony를 겨누다",
+        "en": {
+          "headline": "AI novel game Kataris launches\nwith free-text player input",
+          "body": "Newly launched Kataris is an AI novel game in which the words players freely type change how the story unfolds.",
+          "mini_headline": "AI novel Kataris launches",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90s R&B 스타 Ginuwine이 Sony를 터는 내용의 AI-developed 게임을 직접 내놨다. 그는 “내가 올 때까지 이번 주말엔 내 게임 해봐”라고 올리며 “설정은 레이블에서 내 마스터를 되찾고 자유롭게 살면서 30년 넘게 받지 못한 몫을 받는 거다. 얼마나 멀리 가는지 보자”고 썼다."
+                "x": "Katarite launched the AI conversational novel game Kataris (カタリス) today (November 30, 2026). It can be played through smartphone apps (iOS / Android) and in the browser, and supports Japanese and Traditional Chinese."
               },
               {
                 "t": "p",
-                "x": "My Ride: The Ginuwine Story Game에서 플레이어는 이 뮤지션이 되어 Sony Music 본사를 습격해 마스터 테이프를 되찾는다. beat-em-up 격투 게임으로, 사이렌이 울리는 가운데 경비원을 주먹과 발로 쓰러뜨린다. 그 사이에는 녹음 스튜디오에서 Missy Elliott, Timbaland, Magoo, Static Major, Aaliyah의 AI-made 분신과 어울린다."
+                "x": "The game is a novel in which the story advances through conversations with characters who respond via AI. Rather than being bound to fixed choices, players can speak to characters and take actions in their own words. Promises made, lies told and clues overlooked during conversations reportedly affect later relationships and how the story develops."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine은 게임을 만든 Anderson Westfield에게 감사를 전했는데, 그는 거리낌 없이 AI로 게임을 제작했다. 흔히 그렇듯 렌더링된 화면은 사물의 지속성을 제대로 유지하지 못한다. 모든 곳이 막 생긴 빗물 웅덩이로 덮여 있고, Ginuwine의 아바타는 땅에서 몇 인치 떠 있는 듯 보인다."
+                "x": "On reaching an ending, the characters a player met become cards that appear on the “Encounters” page, and they can be brought along as partners in other scenarios. For creators, there is also a system for building stories whose development changes with players' words, by setting a world, rules, characters and more."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "The game is free to play, with scenarios playable up to a set number of times each day. Paid membership comes in three plans, Silver, Gold and Black, and depending on the plan, members receive chat tickets, image generation tickets and other items."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "GinuwineがSony\nを襲うAI-made新作",
-          "body": "GinuwineのAI-made格闘ゲームはSony Music本社からマスターを奪還する。",
-          "mini_headline": "GinuwineのAIゲーム、Sonyに挑む",
+        "ko": {
+          "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
+          "body": "출시된 카타리스는 자유롭게 입력한 말로 이야기 전개가 바뀌는 AI 노벨 게임이다.",
+          "mini_headline": "AI 노벨 「카타리스」 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90sのR&BスターGinuwineが、Sonyから奪うことをテーマにした自作のAI-developedゲームを公開した。「俺を待つ間、今週末は俺のゲームをやってくれ」と彼は投稿し、「設定は、レーベルから俺のマスターを取り戻して自由に生き、30年以上経った今、俺に支払われるべきものを手にすることだ。どこまで行けるか見てみよう」と続けた。"
+                "x": "Katarite는 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」의 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 플레이할 수 있으며, 일본어와 번체 중국어를 지원한다."
               },
               {
                 "t": "p",
-                "x": "My Ride: The Ginuwine Story Gameでは、プレイヤーはこのミュージシャンとなり、マスターテープを取り戻すためSony Music本社を襲撃する。beat-em-upの格闘ゲームで、サイレンが鳴り響くなか警備員を殴り、蹴り倒す。その合間には、レコーディングスタジオでMissy Elliott、Timbaland、Magoo、Static Major、AaliyahのAI-madeの分身と過ごす。"
+                "x": "이 작품은 AI가 응답하는 캐릭터와 대화하며 이야기를 진행하는 노벨 게임이다. 정해진 선택지에 얽매이지 않고 플레이어 자신의 말로 등장인물에게 말을 걸거나 행동할 수 있다. 대화 중 나눈 약속이나 한 거짓말, 놓친 단서 등이 이후의 인간관계와 스토리 전개에 영향을 미친다고 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwineはゲームを制作したAnderson Westfieldに感謝を述べた。Westfieldは臆面もなくAIを使って制作した。よくあることだが、描画された世界は物体の永続性を保てていない。あらゆる場所が雨上がりの水たまりに覆われ、Ginuwineのアバターは地面から数インチ浮いているように見える。"
+                "x": "엔딩을 맞으면 만난 캐릭터가 카드가 되어 「만남」 페이지에 등장하며, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터를 위해서는 세계관과 규칙, 등장인물 등을 설정해 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있는 기능도 마련돼 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "기본 플레이는 무료이며, 매일 일정 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버, 골드, 블랙 3가지 플랜이 있으며, 플랜에 따라 채팅 티켓과 이미지 생성 티켓 등을 받을 수 있다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Ginuwine袭击Sony\nAI-made清版格斗游戏",
-          "body": "Ginuwine的AI-made清版游戏让玩家突袭Sony Music总部夺回母带。",
-          "mini_headline": "Ginuwine的AI游戏挑战Sony",
+          "headline": "自由输入推进的AI小说\n《Kataris》正式上线",
+          "body": "已上线的Kataris是一款AI小说游戏，玩家自由输入的话语会改变剧情走向。",
+          "mini_headline": "AI小说《Kataris》上线",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "'90s R&B巨星Ginuwine刚刚推出了一款以抢劫Sony为题材、由AI-developed的自制游戏。“等我的时候，这个周末大家来玩我的游戏，”他发帖称，“玩法就是从我的唱片公司拿回我的母带，自由地活着，拿回30多年来欠我的东西，看看你们能走多远”"
+                "x": "Katarite于今天（2026年11月30日）上线了AI对话型小说游戏《Kataris》（カタリス）。游戏可通过智能手机应用（iOS / Android）和浏览器游玩，支持日语和繁体中文。"
               },
               {
                 "t": "p",
-                "x": "在My Ride: The Ginuwine Story Game中，玩家扮演这位音乐人，突袭Sony Music总部夺回母带。这是一款beat-em-up清版格斗游戏，玩家要在刺耳的警报声中拳打脚踢保安。关卡之间，玩家会在录音室里与Missy Elliott、Timbaland、Magoo、Static Major和Aaliyah的AI-made形象相处。"
+                "x": "本作是一款通过与由AI回应的角色对话来推进故事的小说游戏。玩家不受固定选项束缚，可以用自己的话与登场角色交谈或采取行动。据称，对话中许下的承诺、说过的谎言以及遗漏的线索等，都会影响之后的人际关系和剧情发展。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine感谢Anderson Westfield制作了这款游戏，后者毫不讳言自己使用了AI。和常见情况一样，渲染出的画面难以保持物体恒存性：到处都是刚下过雨的水坑，Ginuwine的形象似乎悬浮在离地几英寸的地方。"
+                "x": "迎来结局后，遇到的角色会变成卡片出现在“相遇”页面，还可以作为伙伴带入其他剧本。面向创作者，游戏还提供了一套机制，可设定世界观、规则和登场角色等，制作随玩家话语改变走向的故事。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "游戏基本免费，每天可游玩一定次数的剧本。付费会员分为白银、黄金和黑色3种方案，根据方案可获得聊天券和图像生成券等。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ginuwine lanza un beat-em-up\nAI-made contra Sony",
-          "body": "El beat-em-up AI-made de Ginuwine lleva a asaltar la sede de Sony Music para recuperar sus cintas maestras.",
-          "mini_headline": "El juego de IA de Ginuwine\nse enfrenta a Sony",
+          "headline": "Kataris, novela con IA guiada\npor texto libre, ya disponible",
+          "body": "Ya disponible, Kataris es un juego de novela con IA en el que tus palabras libres cambian el rumbo de la historia.",
+          "mini_headline": "Llega la novela con IA Kataris",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/11/ginuwineai.jpg",
-                "cap": "My Ride: The Ginuwine Story Game"
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine, estrella del R&B de los '90s, acaba de lanzar su propio juego AI-developed sobre robar a Sony. “jueguen mi juego este fin de semana mientras me esperan”, publicó, “la premisa es recuperar mis masters de mi sello, vivir libre y conseguir lo que me deben después de más de 30 años, veamos hasta dónde llegan”"
+                "x": "Katarite lanzó hoy (30 de noviembre de 2026) Kataris (カタリス), un juego de novela conversacional con IA. Se puede jugar en apps para smartphone (iOS / Android) y en el navegador, y está disponible en japonés y chino tradicional."
               },
               {
                 "t": "p",
-                "x": "En My Ride: The Ginuwine Story Game, el jugador controla al músico mientras asalta la sede de Sony Music para recuperar las cintas maestras. Es un beat-em-up en el que se golpea y patea a guardias de seguridad mientras suenan las sirenas. Entre una fase y otra, se pasa el rato en el estudio de grabación con réplicas AI-made de Missy Elliott, Timbaland, Magoo, Static Major y Aaliyah."
+                "x": "El juego es una novela en la que la historia avanza mediante conversaciones con personajes que responden con IA. Sin estar atado a opciones predefinidas, el jugador puede hablar con los personajes y actuar con sus propias palabras. Según se indica, las promesas hechas, las mentiras dichas y las pistas pasadas por alto en las conversaciones influyen después en las relaciones y en el desarrollo de la historia."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
               },
               {
                 "t": "p",
-                "x": "Ginuwine agradeció a Anderson Westfield la creación del juego, que este hizo sin reparos con AI. Como suele ocurrir, lo que se renderiza tiene problemas con la permanencia de los objetos: todo está cubierto de charcos de lluvia recientes y el avatar de Ginuwine parece flotar a unas pulgadas del suelo."
+                "x": "Al llegar a un final, los personajes conocidos se convierten en cartas que aparecen en la página «Encuentros» y pueden acompañar al jugador como compañeros en otros escenarios. Para creadores, también hay un sistema para construir historias cuyo desarrollo cambia según las palabras del jugador, definiendo el mundo, las reglas, los personajes y otros elementos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Es gratuito en su modalidad básica y permite jugar escenarios hasta un número fijo de veces al día. La membresía de pago ofrece tres planes (Plata, Oro y Negro) y, según el plan, se reciben tickets de chat, tickets de generación de imágenes y otros."
               }
             ]
           }
@@ -1209,249 +1019,213 @@
       }
     },
     {
-      "id": "boston-gta-duckboats",
+      "id": "kim2091-rtx-remix-llm",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
-      "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
-      "mini_headline": "AI로 만든 Boston판 GTA",
+      "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
+      "body": "Kim2091은 LLM 덕에 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
+      "mini_headline": "모더 작업, LLMs로 100배 빨라져",
       "tool": "Games",
-      "source": "Dexerto",
-      "url": "https://www.dexerto.com/gta/boston-man-makes-his-own-gta-where-you-can-steal-duck-boats-and-grab-dunkin-3432042/",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-            "cap": "Grand Theft Allston / Sam McGrail"
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
           },
           {
             "t": "p",
-            "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현하고, 그 도시를 배경으로 직접 플레이하는 Grand Theft Auto를 만들었다."
+            "x": "Kim2091이라는 이름으로도 활동하는 Sparkles는 공식 RTX Remix Discord 관리자다. Fallout: New Vegas와 Fallout 4의 RTX Remix 모드를 만들었다. AI 모델 훈련에도 밝아 업스케일링과 복원 전용 모델 28개를 훈련했고, RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
+          },
+          {
+            "t": "video",
+            "yt": "rfcLBXQsZQM"
           },
           {
             "t": "p",
-            "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음엔 친구와 가족끼리 즐기려고 재미 삼아 벌인 프로젝트였다."
-          },
-          {
-            "t": "p",
-            "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했다. 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치거나 Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려갈 수도 있다. 야생 칠면조와 마주치기도 한다."
+            "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
           },
           {
             "t": "img",
-            "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-            "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
           },
           {
             "t": "p",
-            "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 받아 개발을 이어가는 중이다. 이웃 도시를 지도에 넣고 지역 대학도 더 자세히 재현할 계획이다."
+            "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박에 시달린다. 한 친구는 2년을 들여 모드를 만들었는데, 바이브코딩으로 약 2주 만에 완성된 모드에 커뮤니티의 관심을 빼앗겼다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A Boston engineer builds\nhis own GTA with AI",
-          "body": "A software engineer used AI coding tools and real map data to build a playable GTA-style game set in Boston.",
-          "mini_headline": "A Boston GTA,\nbuilt with AI",
+          "headline": "RTX Remix modder says LLMs\nmade work 100 times faster",
+          "body": "Kim2091 says LLM coding sped up RTX Remix community work about 100-fold, while vibe-coded slop mods pressure modders.",
+          "mini_headline": "Modder: LLMs 100x faster",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "A software engineer has created his own playable version of Grand Theft Auto set in Boston, using AI and real-world map data to recreate the city."
+                "x": "Sparkles, also known as Kim2091, is an administrator of the official RTX Remix Discord and the modder behind the Fallout: New Vegas and Fallout 4 RTX Remix mods. An expert trainer of AI models (she's trained 28 models dedicated to upscaling and restoration), she's also behind the RTX Remix Plus fork and a new cloud system called Numos."
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail began developing Grand Theft Allston in the weeks leading up to GTA 6’s release, initially intending it as a fun project for friends and family."
-              },
-              {
-                "t": "p",
-                "x": "McGrail used AI coding agents and publicly available geographical data to recreate Boston’s streets, parks, waterways, and buildings, even incorporating live weather and flight data. “I built it with a team of AI coding agents doing all the heavy lifting,” McGrail told WBZ News Radio."
-              },
-              {
-                "t": "p",
-                "x": "The game features recognizable landmarks such as Fenway Park and the Prudential Center. Players can also steal Boston Duck Tours boats, visit Dunkin’ Donuts, ride down the city’s infamous “cop slide”, and encounter wild turkeys."
+                "x": "“The advent of competent LLM-based coding allowed development within the community to accelerate 100-fold on both the game compatibility side and the Remix development side.”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston is available to play for free through a web browser."
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrail’s wife shared the game on Reddit, jokingly pitching it as GTA 7. By November 25, as many as 4,500 people had explored his virtual Boston. McGrail continues to develop the game based on player feedback, with plans to expand its map to include neighboring cities and more detailed recreations of local universities."
+                "x": "“Even though I use LLM assistance in my own work, it's not purely vibecoded. I understand what I'm building.” But “LLMs have reached the point where the people guiding them don't actually have to understand what they're making,” leaving “a whole lot of ‘slop’ mods and programs that barely work” and immense pressure on modders. A friend spent two years on a mod, only for a vibecoded one to be completed in about two weeks and get the community's attention."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
-          "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
-          "mini_headline": "AI로 만든 Boston판 GTA",
+          "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
+          "body": "Kim2091은 LLM 덕에 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
+          "mini_headline": "모더 작업, LLMs로 100배 빨라져",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현하고, 그 도시를 배경으로 직접 플레이하는 Grand Theft Auto를 만들었다."
+                "x": "Kim2091이라는 이름으로도 활동하는 Sparkles는 공식 RTX Remix Discord 관리자다. Fallout: New Vegas와 Fallout 4의 RTX Remix 모드를 만들었다. AI 모델 훈련에도 밝아 업스케일링과 복원 전용 모델 28개를 훈련했고, RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음엔 친구와 가족끼리 즐기려고 재미 삼아 벌인 프로젝트였다."
-              },
-              {
-                "t": "p",
-                "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했다. 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치거나 Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려갈 수도 있다. 야생 칠면조와 마주치기도 한다."
+                "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 받아 개발을 이어가는 중이다. 이웃 도시를 지도에 넣고 지역 대학도 더 자세히 재현할 계획이다."
+                "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박에 시달린다. 한 친구는 2년을 들여 모드를 만들었는데, 바이브코딩으로 약 2주 만에 완성된 모드에 커뮤니티의 관심을 빼앗겼다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bostonの技術者が\nAIで自作したGTA",
-          "body": "技術者がAIツールと実在の地図データでBoston版GTA-styleゲームを作った。",
-          "mini_headline": "AIで作ったBoston版GTA",
+          "headline": "RTX Remixモッダー\nLLMsで作業が100倍速く",
+          "body": "Kim2091はLLMでRTX Remixの作業が約100倍速くなったと語った。",
+          "mini_headline": "モッダー「LLMsで100倍速く」",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "あるソフトウェアエンジニアが、AIと実在の地図データでBostonの街を再現し、同市を舞台にしたプレイ可能なGrand Theft Autoを自作した。"
+                "x": "Kim2091の名でも知られるSparklesは、公式RTX Remix Discordの管理者であり、Fallout: New VegasとFallout 4のRTX Remix MODを手がけたモッダーだ。AIモデルの訓練に長け（アップスケーリングと修復専用のモデルを28個訓練している）、RTX Remix PlusフォークやNumosという新しいクラウドシステムも手がけている。"
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrailはGTA 6の発売を数週間後に控えた時期にGrand Theft Allstonの開発を始めた。当初は友人や家族向けの遊びのプロジェクトのつもりだった。"
-              },
-              {
-                "t": "p",
-                "x": "McGrailはAIコーディングエージェントと公開されている地理データを使い、Bostonの通りや公園、水路、建物を再現したうえ、リアルタイムの天気やフライトのデータまで取り込んだ。「面倒な作業はすべてAIコーディングエージェントのチームに任せて作った」とMcGrailはWBZ News Radioに語った。"
-              },
-              {
-                "t": "p",
-                "x": "ゲームにはFenway ParkやPrudential Centerといったおなじみの名所が登場する。プレイヤーはBoston Duck Toursのボートを盗んだり、Dunkin’ Donutsに立ち寄ったり、悪名高い「cop slide」を滑り降りたり、野生の七面鳥に出くわしたりもできる。"
+                "x": "「有能なLLMベース（LLM-based）のコーディングが登場したことで、コミュニティ内の開発はゲーム互換性とRemix開発の両面で100倍加速した」"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allstonはウェブブラウザで無料でプレイできる。"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrailの妻がRedditでゲームを共有し、冗談交じりにGTA 7として紹介した。11月25日までに最大4,500人が彼の仮想Bostonを訪れた。McGrailはプレイヤーの意見をもとに開発を続けており、マップを近隣都市に広げ、地元の大学をより細かく再現する計画だ。"
+                "x": "「自分の作業でもLLMの支援を使っているが、純粋なバイブコーディングではない。自分が何を作っているかは理解している」。だが「LLMsは、それを操る人が自分の作っているものを実際には理解しなくてもよい段階に達した」ため、「ほとんど動かない『スロップ』MODやプログラムが大量に」生まれ、モッダーには大きな圧力がかかっている。ある友人は2年かけてMODを作ったが、バイブコーディングで約2週間で完成したMODがコミュニティの注目を集めてしまったという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Boston工程师\n用AI打造自己的GTA",
-          "body": "软件工程师用AI编程工具和真实地图数据做出以Boston为背景的GTA-style游戏。",
-          "mini_headline": "AI打造的Boston版GTA",
+          "headline": "RTX Remix模组作者：\nLLMs让工作快了100倍",
+          "body": "Kim2091称LLM编程让RTX Remix社区开发提速约100倍，粗制模组也带来压力。",
+          "mini_headline": "模组作者：LLMs提速100倍",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "一位软件工程师借助AI和真实地图数据重现了Boston，打造出以这座城市为背景、可以游玩的Grand Theft Auto。"
+                "x": "Sparkles（又名Kim2091）是官方RTX Remix Discord的管理员，也是Fallout: New Vegas和Fallout 4 RTX Remix模组的作者。她是AI模型训练专家（已训练28个专用于放大和修复的模型），还打造了RTX Remix Plus分支和名为Numos的新云系统。"
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail在GTA 6发售前几周开始开发Grand Theft Allston，起初只是想给亲友做个好玩的项目。"
-              },
-              {
-                "t": "p",
-                "x": "McGrail用AI编程智能体和公开地理数据重现了Boston的街道、公园、水道和建筑，甚至接入了实时天气和航班数据。“我是靠一组AI编程智能体包揽所有繁重工作做出来的，”McGrail对WBZ News Radio说。"
-              },
-              {
-                "t": "p",
-                "x": "游戏中有Fenway Park和Prudential Center等知名地标。玩家还可以偷走Boston Duck Tours的游船、光顾Dunkin’ Donuts、从城里臭名昭著的“cop slide”上滑下，还会遇到野火鸡。"
+                "x": "“胜任的基于LLM（LLM-based）的编程出现后，社区在游戏兼容性和Remix开发两方面的开发速度都提升了100倍。”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston可通过网页浏览器免费游玩。"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrail的妻子把游戏分享到Reddit上，开玩笑地称之为GTA 7。截至11月25日，已有多达4,500人探索了他打造的虚拟Boston。McGrail正根据玩家反馈继续开发，计划把地图扩展到周边城市，并更细致地重现当地大学。"
+                "x": "“虽然我在自己的工作中也使用LLM辅助，但并非纯粹的氛围编程。我清楚自己在做什么。”但“LLMs已经到了引导它们的人实际上无需理解自己在做什么的地步”，由此出现了“大量几乎无法运行的‘粗制’模组和程序”，给模组作者带来巨大压力。一位朋友花了两年做一个模组，结果一个靠氛围编程在约两周内完成的模组夺走了社区的关注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un ingeniero de Boston crea\nsu propio GTA con AI",
-          "body": "Un ingeniero usó herramientas de código con AI y mapas reales para crear un juego GTA-style jugable en Boston.",
-          "mini_headline": "Un GTA de Boston hecho con AI",
+          "headline": "Modder de RTX Remix: los LLMs\naceleran 100 veces su trabajo",
+          "body": "Kim2091 dice que el código con LLM aceleró unas 100 veces RTX Remix, pero los mods basura presionan a los modders.",
+          "mini_headline": "Modder: LLMs, 100 veces más rápido",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "Un ingeniero de software ha creado su propia versión jugable de Grand Theft Auto ambientada en Boston, con AI y datos cartográficos reales para recrear la ciudad."
+                "x": "Sparkles, también conocida como Kim2091, es administradora del Discord oficial de RTX Remix y la modder detrás de los mods RTX Remix de Fallout: New Vegas y Fallout 4. Experta en entrenar modelos de IA (ha entrenado 28 modelos dedicados al escalado y la restauración), también está detrás del fork RTX Remix Plus y de un nuevo sistema en la nube llamado Numos."
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail empezó a desarrollar Grand Theft Allston en las semanas previas al lanzamiento de GTA 6, en principio como un proyecto divertido para amigos y familia."
-              },
-              {
-                "t": "p",
-                "x": "McGrail usó agentes de programación con AI y datos geográficos públicos para recrear las calles, parques, vías fluviales y edificios de Boston, e incluso incorporó datos meteorológicos y de vuelos en tiempo real. “Lo construí con un equipo de agentes de programación con AI que hicieron todo el trabajo pesado”, dijo McGrail a WBZ News Radio."
-              },
-              {
-                "t": "p",
-                "x": "El juego incluye lugares reconocibles como Fenway Park y el Prudential Center. Los jugadores también pueden robar barcos de Boston Duck Tours, visitar Dunkin’ Donuts, bajar por el famoso “cop slide” de la ciudad y toparse con pavos salvajes."
+                "x": "“La llegada de una programación competente basada en LLM (LLM-based) permitió que el desarrollo dentro de la comunidad se acelerara 100 veces, tanto en la compatibilidad de juegos como en el desarrollo de Remix.”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston se puede jugar gratis en un navegador web."
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "La esposa de McGrail compartió el juego en Reddit y lo presentó en broma como GTA 7. Para el 25 de noviembre, hasta 4,500 personas habían recorrido su Boston virtual. McGrail sigue desarrollando el juego a partir de los comentarios de los jugadores y planea ampliar el mapa a ciudades vecinas y recrear con más detalle las universidades locales."
+                "x": "“Aunque uso asistencia de LLM en mi propio trabajo, no está hecho puramente con vibe coding. Entiendo lo que estoy construyendo.” Pero “los LLMs han llegado al punto en que quienes los guían no necesitan entender realmente lo que están haciendo”, lo que deja “un montón de mods y programas ‘basura’ que apenas funcionan” y una presión enorme sobre los modders. Un amigo dedicó dos años a un mod, y uno hecho con vibe coding se completó en unas dos semanas y se llevó la atención de la comunidad."
               }
             ]
           }
@@ -1459,161 +1233,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Boston 엔지니어가\nAI로 직접 만든 GTA",
-          "body": "엔지니어가 AI와 지도 데이터로 Boston판 GTA-style 게임을 만들었다.",
-          "mini_headline": "AI로 만든 Boston판 GTA",
+          "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
+          "body": "Kim2091은 LLM으로 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
+          "mini_headline": "모더: LLMs로 100배 빨라져",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "한 소프트웨어 엔지니어가 AI와 실제 지도 데이터로 Boston을 재현해, 이 도시를 배경으로 직접 플레이할 수 있는 Grand Theft Auto를 만들었다."
+                "x": "Kim2091로도 알려진 Sparkles는 공식 RTX Remix Discord의 관리자이자 Fallout: New Vegas와 Fallout 4 RTX Remix 모드를 만든 모더다. AI 모델 훈련 전문가로(업스케일링과 복원 전용 모델 28개를 훈련했다), RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail은 GTA 6 출시를 몇 주 앞두고 Grand Theft Allston 개발을 시작했다. 처음에는 친구와 가족을 위한 재미 삼은 프로젝트였다."
-              },
-              {
-                "t": "p",
-                "x": "McGrail은 AI 코딩 에이전트와 공개된 지리 데이터로 Boston의 거리와 공원, 수로, 건물을 재현했고, 실시간 날씨와 항공편 데이터까지 넣었다. 그는 WBZ News Radio에 “힘든 일은 전부 AI 코딩 에이전트 팀이 맡아서 만들었다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "게임에는 Fenway Park와 Prudential Center 같은 익숙한 명소가 나온다. 플레이어는 Boston Duck Tours 보트를 훔치고, Dunkin’ Donuts에 들르고, 악명 높은 “cop slide”를 타고 내려가고, 야생 칠면조와 마주칠 수도 있다."
+                "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston은 웹 브라우저에서 무료로 즐길 수 있다."
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrail의 아내가 Reddit에 게임을 공유하며 농담 삼아 GTA 7이라고 소개했다. 11월 25일까지 최대 4,500명이 그의 가상 Boston을 둘러봤다. McGrail은 플레이어 의견을 반영해 개발을 이어가고 있으며, 이웃 도시를 지도에 추가하고 지역 대학을 더 자세히 재현할 계획이다."
+                "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박을 받고 있다. 한 친구는 2년을 들여 모드를 만들었지만, 바이브코딩으로 약 2주 만에 완성된 모드가 커뮤니티의 관심을 가져갔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bostonの技術者が\nAIで自作したGTA",
-          "body": "技術者がAIツールと実在の地図データでBoston版GTA-styleゲームを作った。",
-          "mini_headline": "AIで作ったBoston版GTA",
+          "headline": "RTX Remixモッダー\nLLMsで作業が100倍速く",
+          "body": "Kim2091はLLMでRTX Remixの作業が約100倍速くなったと語った。",
+          "mini_headline": "モッダー「LLMsで100倍速く」",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "あるソフトウェアエンジニアが、AIと実在の地図データでBostonの街を再現し、同市を舞台にしたプレイ可能なGrand Theft Autoを自作した。"
+                "x": "Kim2091の名でも知られるSparklesは、公式RTX Remix Discordの管理者であり、Fallout: New VegasとFallout 4のRTX Remix MODを手がけたモッダーだ。AIモデルの訓練に長け（アップスケーリングと修復専用のモデルを28個訓練している）、RTX Remix PlusフォークやNumosという新しいクラウドシステムも手がけている。"
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrailはGTA 6の発売を数週間後に控えた時期にGrand Theft Allstonの開発を始めた。当初は友人や家族向けの遊びのプロジェクトのつもりだった。"
-              },
-              {
-                "t": "p",
-                "x": "McGrailはAIコーディングエージェントと公開されている地理データを使い、Bostonの通りや公園、水路、建物を再現したうえ、リアルタイムの天気やフライトのデータまで取り込んだ。「面倒な作業はすべてAIコーディングエージェントのチームに任せて作った」とMcGrailはWBZ News Radioに語った。"
-              },
-              {
-                "t": "p",
-                "x": "ゲームにはFenway ParkやPrudential Centerといったおなじみの名所が登場する。プレイヤーはBoston Duck Toursのボートを盗んだり、Dunkin’ Donutsに立ち寄ったり、悪名高い「cop slide」を滑り降りたり、野生の七面鳥に出くわしたりもできる。"
+                "x": "「有能なLLMベース（LLM-based）のコーディングが登場したことで、コミュニティ内の開発はゲーム互換性とRemix開発の両面で100倍加速した」"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allstonはウェブブラウザで無料でプレイできる。"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrailの妻がRedditでゲームを共有し、冗談交じりにGTA 7として紹介した。11月25日までに最大4,500人が彼の仮想Bostonを訪れた。McGrailはプレイヤーの意見をもとに開発を続けており、マップを近隣都市に広げ、地元の大学をより細かく再現する計画だ。"
+                "x": "「自分の作業でもLLMの支援を使っているが、純粋なバイブコーディングではない。自分が何を作っているかは理解している」。だが「LLMsは、それを操る人が自分の作っているものを実際には理解しなくてもよい段階に達した」ため、「ほとんど動かない『スロップ』MODやプログラムが大量に」生まれ、モッダーには大きな圧力がかかっている。ある友人は2年かけてMODを作ったが、バイブコーディングで約2週間で完成したMODがコミュニティの注目を集めてしまったという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Boston工程师\n用AI打造自己的GTA",
-          "body": "软件工程师用AI编程工具和真实地图数据做出以Boston为背景的GTA-style游戏。",
-          "mini_headline": "AI打造的Boston版GTA",
+          "headline": "RTX Remix模组作者：\nLLMs让工作快了100倍",
+          "body": "Kim2091称LLM编程让RTX Remix社区开发提速约100倍，粗制模组也带来压力。",
+          "mini_headline": "模组作者：LLMs提速100倍",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "一位软件工程师借助AI和真实地图数据重现了Boston，打造出以这座城市为背景、可以游玩的Grand Theft Auto。"
+                "x": "Sparkles（又名Kim2091）是官方RTX Remix Discord的管理员，也是Fallout: New Vegas和Fallout 4 RTX Remix模组的作者。她是AI模型训练专家（已训练28个专用于放大和修复的模型），还打造了RTX Remix Plus分支和名为Numos的新云系统。"
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail在GTA 6发售前几周开始开发Grand Theft Allston，起初只是想给亲友做个好玩的项目。"
-              },
-              {
-                "t": "p",
-                "x": "McGrail用AI编程智能体和公开地理数据重现了Boston的街道、公园、水道和建筑，甚至接入了实时天气和航班数据。“我是靠一组AI编程智能体包揽所有繁重工作做出来的，”McGrail对WBZ News Radio说。"
-              },
-              {
-                "t": "p",
-                "x": "游戏中有Fenway Park和Prudential Center等知名地标。玩家还可以偷走Boston Duck Tours的游船、光顾Dunkin’ Donuts、从城里臭名昭著的“cop slide”上滑下，还会遇到野火鸡。"
+                "x": "“胜任的基于LLM（LLM-based）的编程出现后，社区在游戏兼容性和Remix开发两方面的开发速度都提升了100倍。”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston可通过网页浏览器免费游玩。"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "McGrail的妻子把游戏分享到Reddit上，开玩笑地称之为GTA 7。截至11月25日，已有多达4,500人探索了他打造的虚拟Boston。McGrail正根据玩家反馈继续开发，计划把地图扩展到周边城市，并更细致地重现当地大学。"
+                "x": "“虽然我在自己的工作中也使用LLM辅助，但并非纯粹的氛围编程。我清楚自己在做什么。”但“LLMs已经到了引导它们的人实际上无需理解自己在做什么的地步”，由此出现了“大量几乎无法运行的‘粗制’模组和程序”，给模组作者带来巨大压力。一位朋友花了两年做一个模组，结果一个靠氛围编程在约两周内完成的模组夺走了社区的关注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un ingeniero de Boston crea\nsu propio GTA con AI",
-          "body": "Un ingeniero usó herramientas de código con AI y mapas reales para crear un juego GTA-style jugable en Boston.",
-          "mini_headline": "Un GTA de Boston hecho con AI",
+          "headline": "Modder de RTX Remix: los LLMs\naceleran 100 veces su trabajo",
+          "body": "Kim2091 dice que el código con LLM aceleró unas 100 veces RTX Remix, pero los mods basura presionan a los modders.",
+          "mini_headline": "Modder: LLMs, 100 veces más rápido",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-2.jpg",
-                "cap": "Grand Theft Allston / Sam McGrail"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
               },
               {
                 "t": "p",
-                "x": "Un ingeniero de software ha creado su propia versión jugable de Grand Theft Auto ambientada en Boston, con AI y datos cartográficos reales para recrear la ciudad."
+                "x": "Sparkles, también conocida como Kim2091, es administradora del Discord oficial de RTX Remix y la modder detrás de los mods RTX Remix de Fallout: New Vegas y Fallout 4. Experta en entrenar modelos de IA (ha entrenado 28 modelos dedicados al escalado y la restauración), también está detrás del fork RTX Remix Plus y de un nuevo sistema en la nube llamado Numos."
+              },
+              {
+                "t": "video",
+                "yt": "rfcLBXQsZQM"
               },
               {
                 "t": "p",
-                "x": "Sam McGrail empezó a desarrollar Grand Theft Allston en las semanas previas al lanzamiento de GTA 6, en principio como un proyecto divertido para amigos y familia."
-              },
-              {
-                "t": "p",
-                "x": "McGrail usó agentes de programación con AI y datos geográficos públicos para recrear las calles, parques, vías fluviales y edificios de Boston, e incluso incorporó datos meteorológicos y de vuelos en tiempo real. “Lo construí con un equipo de agentes de programación con AI que hicieron todo el trabajo pesado”, dijo McGrail a WBZ News Radio."
-              },
-              {
-                "t": "p",
-                "x": "El juego incluye lugares reconocibles como Fenway Park y el Prudential Center. Los jugadores también pueden robar barcos de Boston Duck Tours, visitar Dunkin’ Donuts, bajar por el famoso “cop slide” de la ciudad y toparse con pavos salvajes."
+                "x": "“La llegada de una programación competente basada en LLM (LLM-based) permitió que el desarrollo dentro de la comunidad se acelerara 100 veces, tanto en la compatibilidad de juegos como en el desarrollo de Remix.”"
               },
               {
                 "t": "img",
-                "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/29/gta-boston-1024x449.jpg",
-                "cap": "Grand Theft Allston se puede jugar gratis en un navegador web."
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
               },
               {
                 "t": "p",
-                "x": "La esposa de McGrail compartió el juego en Reddit y lo presentó en broma como GTA 7. Para el 25 de noviembre, hasta 4,500 personas habían recorrido su Boston virtual. McGrail sigue desarrollando el juego a partir de los comentarios de los jugadores y planea ampliar el mapa a ciudades vecinas y recrear con más detalle las universidades locales."
+                "x": "“Aunque uso asistencia de LLM en mi propio trabajo, no está hecho puramente con vibe coding. Entiendo lo que estoy construyendo.” Pero “los LLMs han llegado al punto en que quienes los guían no necesitan entender realmente lo que están haciendo”, lo que deja “un montón de mods y programas ‘basura’ que apenas funcionan” y una presión enorme sobre los modders. Un amigo dedicó dos años a un mod, y uno hecho con vibe coding se completó en unas dos semanas y se llevó la atención de la comunidad."
               }
             ]
           }
@@ -1621,421 +1371,311 @@
       }
     },
     {
-      "id": "crack-gstar-sponsor",
-      "source_lang": "ja",
+      "id": "arkadium-ai-reasoning-bench",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
-      "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
-      "mini_headline": "Crack, G-STAR의 얼굴로",
+      "headline": "Arkadium, AI를\n게임 100+개로 채점",
+      "body": "Arkadium이 캐주얼 게임 100+개를 동원해 AI 모델의 추론력을 채점했다.",
+      "mini_headline": "Arkadium 게임으로 AI 채점",
       "tool": "Games",
-      "source": "4Gamer.net",
-      "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+      "source": "GamesBeat",
+      "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+          },
+          {
             "t": "p",
-            "x": "「G-STAR 2026」의 메인 스폰서는 AI 캐릭터 채팅 서비스 「Crack」이다. 그동안 한국 대형 게임사들이 맡아 온 자리를 게임 기업이 아닌 곳이 맡은 건 올해가 처음이다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
+            "x": "Arkadium CEO Kenny Rosenblatt는 GamesBeat Next 2026에서 회사가 MIT, Harvard와 함께 인간 인지를 일곱 가지 영역으로 정의했다고 밝혔다. 이어 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했고, 게임마다 인지 영역을 하나씩 맡겼다. 모델이 수마다 남긴 추론을 보면 좋은 수인지 나쁜 수인지, “어이없는 수”인지가 드러났다. Arkadium은 “최초의 인지 리더보드”를 내놓는다."
+          },
+          {
+            "t": "p",
+            "x": "물리 추론과 공간 추론, 전략적 의사결정에서는 모든 모델이 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞대결을 벌였다. 결승에서 Brock Lesnar를 맡은 Claude가 ChatGPT 6 Astra의 Roman Reigns를 꺾었지만, 이어 John Cena로 나선 사람에게는 졌다."
           },
           {
             "t": "img",
-            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-            "cap": ""
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
           },
           {
             "t": "p",
-            "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이는 한국, 일본, 미국을 합친 매출이 14~15배로 늘었다고 밝혔다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-            "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
-          },
-          {
-            "t": "p",
-            "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들이고, 일시금에 더해 수익 일부를 나눠 준다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
-          },
-          {
-            "t": "p",
-            "x": "대화 내용은 암호화해 저장하며, 운영 측은 원칙적으로 내용을 보지 않는다. 뒤에서 돌아가는 건 외부 LLM인데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로만 작동하고, 중간에 더 싼 모델로 바뀌지 않는다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-            "cap": ""
+            "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt가 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "AIチャットCrackが\nG-STARメインスポンサー",
-          "body": "AIキャラチャットCrackが非ゲーム企業で初めてG-STARのメインスポンサーを務めた。",
-          "mini_headline": "Crackが\nG-STARの顔に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "「G-STAR 2026」では，これまで韓国の大手ゲーム会社が担ってきたメインスポンサーを，今年はゲーム企業以外では初めて，AIキャラクターチャットサービスの「Crack」が務めている。Crackは日本では「キャラぷ」，アメリカでは「OOC」というサービス名で展開されている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "サービスを展開するのは韓国の生成AIスタートアップのWrtn Technologies。日本法人代表の増田良平氏によれば，韓国，日本，アメリカの売り上げを合わせると14〜15倍になったという。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "リートンテクノロジーズジャパン 日本法人代表 増田良平氏"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷでは二次創作をすべてNGにし，公開作品は毎日全量チェックしている。「キャラぷオリジナル」ではユーザーが作ったものを買い取り，一時金に加えて収益の一部を支払う。上限は1キャラ（シリーズ含む）につき1億円だ。"
-              },
-              {
-                "t": "p",
-                "x": "会話の内容は暗号化して保存し，運営が中身を見ることは基本的にない。裏では外部のLLMを使っており，各社のLLMは学習しないようになっているという。チャットモードを選ぶと決められたモデルで動き，途中で安いモデルに切り替わることはない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "AI chat service Crack becomes\nG-STAR main sponsor",
-          "body": "AI character chat service Crack became the first non-game company to serve as G-STAR's main sponsor.",
-          "mini_headline": "Crack becomes the face of G-STAR",
+          "headline": "Arkadium grades AI reasoning\nwith 100+ casual games",
+          "body": "Arkadium mapped seven cognitive areas with MIT and Harvard, then graded AI models on its 100+ casual games.",
+          "mini_headline": "Arkadium games grade AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "At “G-STAR 2026,” the main sponsor role long held by major Korean game companies went this year, for the first time to a company outside the game industry, to the AI character chat service “Crack.” Crack operates under the name “キャラぷ” (Kyarapu) in Japan and “OOC” in the United States."
+                "x": "At GamesBeat Next 2026, Arkadium CEO Kenny Rosenblatt said the company worked with MIT and Harvard to identify seven areas of human cognition, then measured AI foundation models against its library of over 100 casual games, mapping each game to a cognitive area. The models' move-by-move reasoning showed whether each move was good, bad or “a bonehead move.” Arkadium is announcing “the first cognitive leaderboard.”"
+              },
+              {
+                "t": "p",
+                "x": "All of the models struggled with physical reasoning, spatial reasoning, and strategic decision making. With Take-Two's WWE game, models fought each other: Claude, as Brock Lesnar, beat ChatGPT 6 Astra's Roman Reigns in the final, then lost to a human playing John Cena."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "The service is run by Wrtn Technologies, a Korean generative AI startup. According to Ryohei Masuda, head of the Japanese subsidiary, combined sales across Korea, Japan and the United States have grown 14 to 15 times."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Ryohei Masuda, head of Wrtn Technologies Japan"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ treats all derivative works as NG and checks every published work in full each day. Through “キャラぷ Original,” it buys characters made by users, paying a lump sum plus a share of revenue. The cap is 1億円 (one hundred million yen) for 1 character, series included."
-              },
-              {
-                "t": "p",
-                "x": "Conversations are stored encrypted, and as a rule the operator does not look at their content. Behind the scenes it uses an external LLM, and each provider's LLM is reportedly set not to learn from the data. Once a chat mode is chosen, it runs on the designated model and never switches to a cheaper one midway."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“These LLMs currently today, they're not great at real time. They're good at turn-based,” Rosenblatt said. “I think we should know before we trust AI in an operating room or in air traffic control.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
-          "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
-          "mini_headline": "Crack, G-STAR의 얼굴로",
+          "headline": "Arkadium, AI를\n게임 100+개로 채점",
+          "body": "Arkadium이 캐주얼 게임 100+개를 동원해 AI 모델의 추론력을 채점했다.",
+          "mini_headline": "Arkadium 게임으로 AI 채점",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "「G-STAR 2026」의 메인 스폰서는 AI 캐릭터 채팅 서비스 「Crack」이다. 그동안 한국 대형 게임사들이 맡아 온 자리를 게임 기업이 아닌 곳이 맡은 건 올해가 처음이다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
+                "x": "Arkadium CEO Kenny Rosenblatt는 GamesBeat Next 2026에서 회사가 MIT, Harvard와 함께 인간 인지를 일곱 가지 영역으로 정의했다고 밝혔다. 이어 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했고, 게임마다 인지 영역을 하나씩 맡겼다. 모델이 수마다 남긴 추론을 보면 좋은 수인지 나쁜 수인지, “어이없는 수”인지가 드러났다. Arkadium은 “최초의 인지 리더보드”를 내놓는다."
+              },
+              {
+                "t": "p",
+                "x": "물리 추론과 공간 추론, 전략적 의사결정에서는 모든 모델이 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞대결을 벌였다. 결승에서 Brock Lesnar를 맡은 Claude가 ChatGPT 6 Astra의 Roman Reigns를 꺾었지만, 이어 John Cena로 나선 사람에게는 졌다."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이는 한국, 일본, 미국을 합친 매출이 14~15배로 늘었다고 밝혔다."
+                "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt가 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Arkadium、AI推論を\nゲーム100本超で採点",
+          "body": "Arkadiumは100本超のカジュアルゲームでAIモデルの推論を採点した。",
+          "mini_headline": "ArkadiumのゲームでAIを採点",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "GamesBeat Next 2026で、ArkadiumのCEOであるKenny Rosenblattは、同社がMITおよびHarvardと協力して人間の認知の7つの領域を特定し、100本を超える自社のカジュアルゲームのライブラリでAI基盤モデルを測定したと語った。各ゲームは認知領域の一つに対応づけられている。モデルが一手ごとに示す推論から、各手が良い手か、悪い手か、「間抜けな一手」かがわかった。Arkadiumは「初の認知リーダーボード」を発表する。"
+              },
+              {
+                "t": "p",
+                "x": "すべてのモデルが物理的推論、空間的推論、戦略的意思決定に苦戦した。Take-TwoのWWEゲームではモデル同士が対戦し、Brock Lesnarを演じたClaudeが決勝でChatGPT 6 AstraのRoman Reignsを破ったが、その後John Cenaを操作する人間に敗れた。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들이고, 일시금에 더해 수익 일부를 나눠 준다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
-              },
-              {
-                "t": "p",
-                "x": "대화 내용은 암호화해 저장하며, 운영 측은 원칙적으로 내용을 보지 않는다. 뒤에서 돌아가는 건 외부 LLM인데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로만 작동하고, 중간에 더 싼 모델로 바뀌지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "「今のLLMsはリアルタイムが得意ではない。ターン制には強い」とRosenblattは述べた。「手術室や航空管制でAIを信頼する前に、それを知っておくべきだと思う」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI聊天Crack\n任G-STAR主赞助商",
-          "body": "AI角色聊天Crack成为首个担任G-STAR主赞助商的非游戏企业。",
-          "mini_headline": "Crack成为G-STAR门面",
+          "headline": "Arkadium用100+款\n休闲游戏评测AI推理",
+          "body": "Arkadium与MIT和Harvard划定七个认知领域，再用100多款休闲游戏评测AI。",
+          "mini_headline": "Arkadium用游戏评测AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "在「G-STAR 2026」上，以往一直由韩国大型游戏公司担任的主赞助商，今年首次由非游戏企业——AI角色聊天服务「Crack」担任。Crack在日本以「キャラぷ」、在美国以「OOC」的服务名运营。"
+                "x": "在GamesBeat Next 2026上，Arkadium CEO Kenny Rosenblatt表示，公司与MIT和Harvard合作确定了人类认知的七个领域，随后用旗下100多款休闲游戏组成的游戏库测评AI基础模型，并将每款游戏对应到一个认知领域。模型逐步给出的推理显示了每一步是好棋、坏棋还是“昏招”。Arkadium正在发布“首个认知排行榜”。"
+              },
+              {
+                "t": "p",
+                "x": "所有模型在物理推理、空间推理和战略决策上都表现吃力。在Take-Two的WWE游戏中，模型彼此对战：扮演Brock Lesnar的Claude在决赛中击败了ChatGPT 6 Astra操控的Roman Reigns，随后输给了一名操控John Cena的人类玩家。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "运营该服务的是韩国生成式AI初创公司Wrtn Technologies。据日本法人代表增田良平介绍，韩国、日本、美国的销售额合计增长到了14至15倍。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Wrtn Technologies日本法人代表 增田良平"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ禁止一切二次创作（NG），并每天对所有公开作品进行全面检查。「キャラぷ原创」会收购用户创作的角色，除一次性费用外还支付部分收益，上限为每1个角色（含系列）1亿日元。"
-              },
-              {
-                "t": "p",
-                "x": "对话内容加密保存，运营方原则上不会查看。后台使用外部LLM，据称各家LLM都设置为不进行学习。选择聊天模式后，会以指定模型运行，中途不会切换到更便宜的模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“这些LLMs目前在实时方面并不出色，它们擅长回合制。”Rosenblatt说，“我认为在手术室或空中交通管制中信任AI之前，我们应该先了解这一点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Crack, chat de AI, patrocinador\nprincipal de G-STAR",
-          "body": "Crack, chat de personajes con AI, fue la primera empresa no dedicada a juegos en ser patrocinador principal de G-STAR.",
-          "mini_headline": "Crack, la cara de G-STAR",
+          "headline": "Arkadium evalúa el razonamiento\nde IA con más de 100 juegos",
+          "body": "Arkadium definió siete áreas cognitivas con el MIT y Harvard y evaluó modelos de IA en sus más de 100 juegos casuales.",
+          "mini_headline": "Los juegos de Arkadium evalúan a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "En «G-STAR 2026», el patrocinio principal, que hasta ahora ocupaban grandes empresas coreanas de videojuegos, recae este año por primera vez en una compañía ajena al sector: el servicio de chat de personajes con AI «Crack». En Japón, Crack opera con el nombre «キャラぷ» (Kyarapu) y en Estados Unidos como «OOC»."
+                "x": "En GamesBeat Next 2026, el CEO de Arkadium, Kenny Rosenblatt, dijo que la compañía trabajó con el MIT y Harvard para identificar siete áreas de la cognición humana y luego midió modelos fundacionales de IA con su biblioteca de más de 100 juegos casuales, asignando cada juego a un área cognitiva. El razonamiento jugada a jugada de los modelos mostraba si cada movimiento era bueno, malo o “una jugada de tonto”. Arkadium anuncia “la primera tabla de clasificación cognitiva”."
+              },
+              {
+                "t": "p",
+                "x": "Todos los modelos tuvieron dificultades con el razonamiento físico, el razonamiento espacial y la toma de decisiones estratégicas. Con el juego de WWE de Take-Two, los modelos se enfrentaron entre sí: Claude, como Brock Lesnar, venció en la final al Roman Reigns de ChatGPT 6 Astra y luego perdió contra un humano que jugaba con John Cena."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "El servicio lo gestiona Wrtn Technologies, una startup coreana de AI generativa. Según Ryohei Masuda, representante de la filial japonesa, las ventas combinadas de Corea, Japón y Estados Unidos se han multiplicado por 14 a 15."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Ryohei Masuda, representante de Wrtn Technologies Japan"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ considera NG todas las obras derivadas y revisa a diario la totalidad de las obras publicadas. Con «キャラぷ Original», compra personajes creados por los usuarios y paga un importe único más una parte de los ingresos, con un tope de 1億円 (cien millones de yenes) por 1 personaje, series incluidas."
-              },
-              {
-                "t": "p",
-                "x": "El contenido de las conversaciones se guarda cifrado y, en principio, el operador no lo ve. Por detrás usa un LLM externo, y el LLM de cada proveedor está configurado para no aprender de esos datos. Al elegir un modo de chat, funciona con el modelo asignado y nunca cambia a uno más barato a mitad de camino."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“Estos LLMs, a día de hoy, no son buenos en tiempo real. Son buenos en juegos por turnos”, dijo Rosenblatt. “Creo que deberíamos saberlo antes de confiar en la IA en un quirófano o en el control del tráfico aéreo”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI chat service Crack becomes\nG-STAR main sponsor",
-          "body": "AI character chat service Crack became the first non-game company to serve as G-STAR's main sponsor.",
-          "mini_headline": "Crack becomes the face of G-STAR",
+        "ko": {
+          "headline": "Arkadium, AI를\n게임 100+개로 채점",
+          "body": "Arkadium은 캐주얼 게임 100+개로 AI 모델의 추론력을 채점했다.",
+          "mini_headline": "Arkadium 게임으로 AI 채점",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "At “G-STAR 2026,” the main sponsor role long held by major Korean game companies went this year, for the first time to a company outside the game industry, to the AI character chat service “Crack.” Crack operates under the name “キャラぷ” (Kyarapu) in Japan and “OOC” in the United States."
+                "x": "GamesBeat Next 2026에서 Arkadium CEO Kenny Rosenblatt는 회사가 MIT, Harvard와 함께 인간 인지의 일곱 가지 영역을 정의한 뒤, 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했으며 게임마다 인지 영역을 하나씩 대응시켰다고 말했다. 모델이 한 수마다 남긴 추론을 보면 각 수가 좋은 수인지, 나쁜 수인지, “어이없는 수”인지 드러났다. Arkadium은 “최초의 인지 리더보드”를 발표한다."
+              },
+              {
+                "t": "p",
+                "x": "모든 모델이 물리적 추론, 공간 추론, 전략적 의사결정에서 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞붙었다. Brock Lesnar를 맡은 Claude가 결승에서 ChatGPT 6 Astra의 Roman Reigns를 이겼지만, 이후 John Cena를 플레이한 사람에게 졌다."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "The service is run by Wrtn Technologies, a Korean generative AI startup. According to Ryohei Masuda, head of the Japanese subsidiary, combined sales across Korea, Japan and the United States have grown 14 to 15 times."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Ryohei Masuda, head of Wrtn Technologies Japan"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ treats all derivative works as NG and checks every published work in full each day. Through “キャラぷ Original,” it buys characters made by users, paying a lump sum plus a share of revenue. The cap is 1億円 (one hundred million yen) for 1 character, series included."
-              },
-              {
-                "t": "p",
-                "x": "Conversations are stored encrypted, and as a rule the operator does not look at their content. Behind the scenes it uses an external LLM, and each provider's LLM is reportedly set not to learn from the data. Once a chat mode is chosen, it runs on the designated model and never switches to a cheaper one midway."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt는 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 채팅 Crack,\nG-STAR 메인 스폰서",
-          "body": "AI 캐릭터 채팅 Crack이 비게임사 최초로 G-STAR 메인 스폰서를 맡았다.",
-          "mini_headline": "Crack, G-STAR의 얼굴로",
+        "ja": {
+          "headline": "Arkadium、AI推論を\nゲーム100本超で採点",
+          "body": "Arkadiumは100本超のカジュアルゲームでAIモデルの推論を採点した。",
+          "mini_headline": "ArkadiumのゲームでAIを採点",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "「G-STAR 2026」에서는 그동안 한국 대형 게임사들이 맡아 온 메인 스폰서를 올해 게임 기업이 아닌 곳으로는 처음으로 AI 캐릭터 채팅 서비스 「Crack」이 맡았다. Crack은 일본에서는 「キャラぷ(캬라푸)」, 미국에서는 「OOC」라는 이름으로 서비스된다."
+                "x": "GamesBeat Next 2026で、ArkadiumのCEOであるKenny Rosenblattは、同社がMITおよびHarvardと協力して人間の認知の7つの領域を特定し、100本を超える自社のカジュアルゲームのライブラリでAI基盤モデルを測定したと語った。各ゲームは認知領域の一つに対応づけられている。モデルが一手ごとに示す推論から、各手が良い手か、悪い手か、「間抜けな一手」かがわかった。Arkadiumは「初の認知リーダーボード」を発表する。"
+              },
+              {
+                "t": "p",
+                "x": "すべてのモデルが物理的推論、空間的推論、戦略的意思決定に苦戦した。Take-TwoのWWEゲームではモデル同士が対戦し、Brock Lesnarを演じたClaudeが決勝でChatGPT 6 AstraのRoman Reignsを破ったが、その後John Cenaを操作する人間に敗れた。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "서비스를 운영하는 곳은 한국 생성 AI 스타트업 Wrtn Technologies다. 일본 법인 대표 마스다 료헤이에 따르면 한국, 일본, 미국 매출을 합치면 14~15배로 늘었다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "뤼튼테크놀로지스 재팬 일본 법인 대표 마스다 료헤이"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ는 이차 창작을 모두 NG로 정하고, 공개 작품을 매일 전수 검사한다. 「キャラぷ 오리지널」은 사용자가 만든 캐릭터를 사들여 일시금과 함께 수익 일부를 지급한다. 상한은 캐릭터 1개(시리즈 포함)당 1억 엔이다."
-              },
-              {
-                "t": "p",
-                "x": "대화 내용은 암호화해 저장하며, 운영 측이 내용을 보는 일은 원칙적으로 없다. 뒤에서는 외부 LLM을 쓰는데, 각 회사의 LLM은 학습하지 않도록 설정돼 있다고 한다. 채팅 모드를 고르면 정해진 모델로 작동하고, 도중에 더 싼 모델로 바뀌는 일은 없다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "「今のLLMsはリアルタイムが得意ではない。ターン制には強い」とRosenblattは述べた。「手術室や航空管制でAIを信頼する前に、それを知っておくべきだと思う」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI聊天Crack\n任G-STAR主赞助商",
-          "body": "AI角色聊天Crack成为首个担任G-STAR主赞助商的非游戏企业。",
-          "mini_headline": "Crack成为G-STAR门面",
+          "headline": "Arkadium用100+款\n休闲游戏评测AI推理",
+          "body": "Arkadium与MIT和Harvard划定七个认知领域，再用100多款休闲游戏评测AI。",
+          "mini_headline": "Arkadium用游戏评测AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "在「G-STAR 2026」上，以往一直由韩国大型游戏公司担任的主赞助商，今年首次由非游戏企业——AI角色聊天服务「Crack」担任。Crack在日本以「キャラぷ」、在美国以「OOC」的服务名运营。"
+                "x": "在GamesBeat Next 2026上，Arkadium CEO Kenny Rosenblatt表示，公司与MIT和Harvard合作确定了人类认知的七个领域，随后用旗下100多款休闲游戏组成的游戏库测评AI基础模型，并将每款游戏对应到一个认知领域。模型逐步给出的推理显示了每一步是好棋、坏棋还是“昏招”。Arkadium正在发布“首个认知排行榜”。"
+              },
+              {
+                "t": "p",
+                "x": "所有模型在物理推理、空间推理和战略决策上都表现吃力。在Take-Two的WWE游戏中，模型彼此对战：扮演Brock Lesnar的Claude在决赛中击败了ChatGPT 6 Astra操控的Roman Reigns，随后输给了一名操控John Cena的人类玩家。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "运营该服务的是韩国生成式AI初创公司Wrtn Technologies。据日本法人代表增田良平介绍，韩国、日本、美国的销售额合计增长到了14至15倍。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Wrtn Technologies日本法人代表 增田良平"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ禁止一切二次创作（NG），并每天对所有公开作品进行全面检查。「キャラぷ原创」会收购用户创作的角色，除一次性费用外还支付部分收益，上限为每1个角色（含系列）1亿日元。"
-              },
-              {
-                "t": "p",
-                "x": "对话内容加密保存，运营方原则上不会查看。后台使用外部LLM，据称各家LLM都设置为不进行学习。选择聊天模式后，会以指定模型运行，中途不会切换到更便宜的模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“这些LLMs目前在实时方面并不出色，它们擅长回合制。”Rosenblatt说，“我认为在手术室或空中交通管制中信任AI之前，我们应该先了解这一点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Crack, chat de AI, patrocinador\nprincipal de G-STAR",
-          "body": "Crack, chat de personajes con AI, fue la primera empresa no dedicada a juegos en ser patrocinador principal de G-STAR.",
-          "mini_headline": "Crack, la cara de G-STAR",
+          "headline": "Arkadium evalúa el razonamiento\nde IA con más de 100 juegos",
+          "body": "Arkadium definió siete áreas cognitivas con el MIT y Harvard y evaluó modelos de IA en sus más de 100 juegos casuales.",
+          "mini_headline": "Los juegos de Arkadium evalúan a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+              },
+              {
                 "t": "p",
-                "x": "En «G-STAR 2026», el patrocinio principal, que hasta ahora ocupaban grandes empresas coreanas de videojuegos, recae este año por primera vez en una compañía ajena al sector: el servicio de chat de personajes con AI «Crack». En Japón, Crack opera con el nombre «キャラぷ» (Kyarapu) y en Estados Unidos como «OOC»."
+                "x": "En GamesBeat Next 2026, el CEO de Arkadium, Kenny Rosenblatt, dijo que la compañía trabajó con el MIT y Harvard para identificar siete áreas de la cognición humana y luego midió modelos fundacionales de IA con su biblioteca de más de 100 juegos casuales, asignando cada juego a un área cognitiva. El razonamiento jugada a jugada de los modelos mostraba si cada movimiento era bueno, malo o “una jugada de tonto”. Arkadium anuncia “la primera tabla de clasificación cognitiva”."
+              },
+              {
+                "t": "p",
+                "x": "Todos los modelos tuvieron dificultades con el razonamiento físico, el razonamiento espacial y la toma de decisiones estratégicas. Con el juego de WWE de Take-Two, los modelos se enfrentaron entre sí: Claude, como Brock Lesnar, venció en la final al Roman Reigns de ChatGPT 6 Astra y luego perdió contra un humano que jugaba con John Cena."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/003.jpg",
-                "cap": ""
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "El servicio lo gestiona Wrtn Technologies, una startup coreana de AI generativa. Según Ryohei Masuda, representante de la filial japonesa, las ventas combinadas de Corea, Japón y Estados Unidos se han multiplicado por 14 a 15."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/001.jpg",
-                "cap": "Ryohei Masuda, representante de Wrtn Technologies Japan"
-              },
-              {
-                "t": "p",
-                "x": "キャラぷ considera NG todas las obras derivadas y revisa a diario la totalidad de las obras publicadas. Con «キャラぷ Original», compra personajes creados por los usuarios y paga un importe único más una parte de los ingresos, con un tope de 1億円 (cien millones de yenes) por 1 personaje, series incluidas."
-              },
-              {
-                "t": "p",
-                "x": "El contenido de las conversaciones se guarda cifrado y, en principio, el operador no lo ve. Por detrás usa un LLM externo, y el LLM de cada proveedor está configurado para no aprender de esos datos. Al elegir un modo de chat, funciona con el modelo asignado y nunca cambia a uno más barato a mitad de camino."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/999/G999904/20261121004/SS/019.jpg",
-                "cap": ""
+                "x": "“Estos LLMs, a día de hoy, no son buenos en tiempo real. Son buenos en juegos por turnos”, dijo Rosenblatt. “Creo que deberíamos saberlo antes de confiar en la IA en un quirófano o en el control del tráfico aéreo”."
               }
             ]
           }

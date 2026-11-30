@@ -1,106 +1,96 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "movies",
   "items": [
     {
-      "rank": 1,
+      "title": "McKellen, Winslet & Cox Sign Open Letter Against AI Deepfakes",
+      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
+      "source": "Deadline",
+      "published_iso": "2026-11-30T12:22:10+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+      "excerpt": "Ian McKellen, Kate Winslet, Brian Cox, Olivia Colman, Cate Blanchett and other UK actors sign an open letter urging the UK government to end malicious AI deepfakes and 'industrial-scale theft' of performers' art.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Producer of AI-rendered 'Gods Don't Give Gifts' responds after Academy animation ruling",
-      "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
-      "source": "Screen Daily",
-      "published_iso": "2026-11-25T21:13:00+00:00",
-      "og_image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-      "excerpt": "After the Academy left the AI-rendered feature off its 38-title animated list, producer Edward Saatchi says they 'respect the decision' and have also submitted it via Oscars General Entry (which covers VFX), so the Academy must decide whether AI films belong in animation, VFX or a new category. No formal appeal filed; US release Jan 22, 2027, qualifying run from Dec 4.",
-      "rationale": "Follow-up with a concrete new step: the film was re-submitted through Oscars General Entry, forcing the Academy to decide where AI-rendered films are eligible."
+      "rationale": "New, high-profile collective action by top UK actors pressing the government on deepfakes and performer likeness rights; distinct from the Equity-Pact deal and NO FAKES Act cards."
     },
     {
-      "rank": 2,
+      "title": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to 'Cliff Booth' Scene",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-11-30T14:53:45+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
+      "excerpt": "Fincher details AI use on Netflix's 'The Further Mis-Adventures of Cliff Booth' and reveals Brad Pitt was digitally added to a scene via a digital double; AI also adjusted wigs and eye lines.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "title": "Broadcast Tech Innovation Awards 2026: The Winners & Judges' Comments (Best Use of AI: Arrow Media 'Unmasking a Monster', ITV subtitle semantic search)",
-      "url": "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article",
-      "source": "Broadcast",
-      "published_iso": "2026-11-27T08:00:00+00:00",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-      "excerpt": "Best Use of AI (Creative) went to Arrow Media's 'Unmasking a Monster: Aileen Wuornos' ('generative AI used to augment and amplify human performance'), and Best Use of AI (Workflow) to ITV's subtitle-based semantic archive search. Award results; the Wuornos AI mask doc was carded 10-01, so the new hook is the win.",
-      "rationale": "New award results naming which creative and workflow uses of AI the UK broadcast industry rewards, including ITV's subtitle-based archive search."
+      "rationale": "Follow-up with a concrete new disclosure: a Brad Pitt digital double and shot-level AI fixes, beyond the 11-22 general defense; THR chosen over Variety (same cluster c0) for outlet spread."
     },
     {
-      "rank": 3,
+      "title": "AI-Assisted Editing Tools",
+      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/",
+      "source": "ProVideo Coalition",
+      "published_iso": "2026-11-30T07:25:39-08:00",
+      "og_image": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
+      "excerpt": "Iain Anderson tests AI-assisted editing tools on real multi-camera interview footage - some driven by Claude Code or OpenAI Codex, others by local Qwen models - to see whether they can organize footage and cut down interviews for working editors.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "We Found a Wild AI Video Conspiracy... (Is Topview T1 a reskinned Seedance 2.5?)",
-      "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw",
-      "source": "Curious Refuge",
-      "published_iso": "2026-11-19T22:43:00+00:00",
-      "og_image": "https://i.ytimg.com/vi/V0iq6EPfHmw/maxresdefault.jpg",
-      "excerpt": "Curious Refuge tests the new Topview T1 video generator against other models and argues it may be Seedance 2.5 720p upscaled and rebranded: matching voices/music, the same Willem Dafoe lookalike for an identical prompt, and telling export metadata. Investigative, non-tutorial angle; Topview Film Studio was carded 11-20.",
-      "rationale": "Practical buyer-beware test for filmmakers choosing a video model: evidence a 'new' generator may be a rebranded Seedance 2.5."
-    }
-  ],
-  "picks": [
-    {
-      "rank": 1,
-      "tool": "Movies",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "title": "Producer of AI-rendered 'Gods Don't Give Gifts' responds after Academy animation ruling",
-      "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
-      "source": "Screen Daily",
-      "published_iso": "2026-11-25T21:13:00+00:00",
-      "og_image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/480xAny/1/5/8/1493158_still19_880038_crop.jpg",
-      "excerpt": "After the Academy left the AI-rendered feature off its 38-title animated list, producer Edward Saatchi says they 'respect the decision' and have also submitted it via Oscars General Entry (which covers VFX), so the Academy must decide whether AI films belong in animation, VFX or a new category. No formal appeal filed; US release Jan 22, 2027, qualifying run from Dec 4.",
-      "rationale": "Follow-up with a concrete new step: the film was re-submitted through Oscars General Entry, forcing the Academy to decide where AI-rendered films are eligible."
+      "rationale": "Most actionable item: hands-on test of agent-driven and local-model editing tools on real interview footage, useful to working editors tomorrow."
     },
     {
-      "rank": 2,
+      "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
+      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+      "source": "postPerspective",
+      "published_iso": "2026-11-30T21:36:49+00:00",
+      "og_image": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg",
+      "excerpt": "Vizrt integrates Gaussian Splatting into Viz Engine 5.6, letting broadcasters and virtual productions capture photorealistic real-world locations and use them as real-time virtual environments.",
       "tool": "Movies",
-      "accent": "#f5a623",
+      "accent": "#2ec5c5",
       "motif": "frame",
-      "title": "Broadcast Tech Innovation Awards 2026: The Winners & Judges' Comments (Best Use of AI: Arrow Media 'Unmasking a Monster', ITV subtitle semantic search)",
-      "url": "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article",
-      "source": "Broadcast",
-      "published_iso": "2026-11-27T08:00:00+00:00",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/2/3/8/1493238_broadcasttechinnovationawards2025_136868.jpg",
-      "excerpt": "Best Use of AI (Creative) went to Arrow Media's 'Unmasking a Monster: Aileen Wuornos' ('generative AI used to augment and amplify human performance'), and Best Use of AI (Workflow) to ITV's subtitle-based semantic archive search. Award results; the Wuornos AI mask doc was carded 10-01, so the new hook is the win.",
-      "rationale": "New award results naming which creative and workflow uses of AI the UK broadcast industry rewards, including ITV's subtitle-based archive search."
+      "rationale": "New shipping tool release (Viz Engine 5.6) bringing neural Gaussian-splat capture into real-time virtual production."
     },
     {
-      "rank": 3,
+      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
+      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+      "source": "Variety",
+      "published_iso": "2026-11-30T08:32:31+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+      "excerpt": "At JAFF Market, MNC Digital Entertainment walked through its AI microdrama workflow under '100% human-controlled supervision'; V+Short tops 10 million downloads and CapCut cites 85+ AI tools for creators.",
       "tool": "Movies",
-      "accent": "#7928ca",
+      "accent": "#eb367f",
       "motif": "frame",
-      "title": "We Found a Wild AI Video Conspiracy... (Is Topview T1 a reskinned Seedance 2.5?)",
-      "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw",
-      "source": "Curious Refuge",
-      "published_iso": "2026-11-19T22:43:00+00:00",
-      "og_image": "https://i.ytimg.com/vi/V0iq6EPfHmw/maxresdefault.jpg",
-      "excerpt": "Curious Refuge tests the new Topview T1 video generator against other models and argues it may be Seedance 2.5 720p upscaled and rebranded: matching voices/music, the same Willem Dafoe lookalike for an identical prompt, and telling export metadata. Investigative, non-tutorial angle; Topview Film Studio was carded 11-20.",
-      "rationale": "Practical buyer-beware test for filmmakers choosing a video model: evidence a 'new' generator may be a rebranded Seedance 2.5."
+      "rationale": "Concrete Indonesian AI microdrama production workflow and platform numbers from JAFF Market; new region and event versus prior microdrama cards."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article": {
-        "verdict": "follow-up",
-        "nearest": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
-        "new_action": "Producer Edward Saatchi submitted the film through the Oscars General Entry route (covers VFX) after the 11-24 animated-feature ineligibility ruling; the 11-24 card reported only the ruling."
+      "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/": {
+        "verdict": "new",
+        "nearest": "https://variety.com/2026/biz/news/caa-bryan-lourd-congress-no-fakes-act-ai-deepfakes-1236954989/",
+        "new_action": ""
       },
-      "https://www.broadcastnow.co.uk/tech/broadcast-tech-innovation-awards-2026-the-winners-and-judges-comments/5222806.article": {
+      "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/": {
+        "verdict": "follow-up",
+        "nearest": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
+        "new_action": "Fincher discloses a Brad Pitt digital double was added to a scene and details shot-level AI fixes (wigs, eye lines) - new disclosure beyond the 11-22 defense."
+      },
+      "https://www.provideocoalition.com/ai-assisted-editing-tools/": {
+        "verdict": "new",
+        "nearest": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
+        "new_action": ""
+      },
+      "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.youtube.com/watch?v=V0iq6EPfHmw": {
+      "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=sh4bkvZQ1WE",
+        "nearest": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
         "new_action": ""
       }
     },
-    "note": "Only 3 picks: the pool had 9 items and the rest were duplicates or too weak to carry a card. Dropped as duplicates (same as the 11-29 run): Yonhap 정통사극 (AKR20261127167100005) is a trend piece built on KBS '문무' AI battle scenes, the same running story as movies 11-13 sports.khan 202611122200006 (and 11-02 news1 6337749), with no new action. Definition Magazine Adobe Premiere/After Effects is a hands-on recap of Adobe announcements already carded 11-11 (redsharknews adobe-max-2026-premiere-color-mode-mcp) and 11-18/11-13 Adobe items. CNN Laika/Wildwood is a director-opinion piece; Laika ran 10-24 and the brief flags it as opinion. Not picked on merit: CES 2027 by-the-numbers (K-EnterTech, weak preview), Hudson AI dubbing (K-EnterTech, 11-19, saturated dubbing angle), India AI talent mission panel (Variety, skilling/policy panel, weak hook, related to the 11-25 IFFI card). Topview T1 is a different product from 11-20 awn topview-film-studio (per curator brief) and an investigative test, not a launch repeat. Broadcast awards: the Wuornos AI doc was carded 10-01 (not in 30-day digest), but the award win is a new event. Cross-section caveat: I could not exact-grep pipeline/published_urls.json (Read-only tools), so the orchestrator should confirm 'Topview T1', 'Gods Don't Give Gifts' and 'Broadcast Tech Innovation Awards' did not run in another section."
+    "note": "Dropped: #1 Variety Fincher (same cluster c0 as the THR pick; kept one). #6 AWN EBS gen-AI block (= movies 11-26 yna EBS slate; binding brief). #8 CG Channel OctaneRender 2027.1 (assigned to design only; binding brief). #10 Broadcast Equity opinion (commentary on the Equity-Pact deal carded 11-17; no new action). Not picked on merit: #5 Ventana Sur 10 takes (AI only one of ten takes), #11 Liz Watts Q&A (AI incidental), #12 Luc Besson 'Furious Five' (off-whitelist outlet, no og_image, 11-26 date)."
   }
 }

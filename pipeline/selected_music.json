@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "music",
   "items": [
     {
@@ -8,27 +8,27 @@
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
-      "url": "https://www.newsis.com/view/NISX20261130_0003887891",
-      "source": "Newsis",
-      "published_iso": "2026-11-30T05:50:47+09:00",
-      "og_image": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-      "excerpt": "생성형 AI로 제작한 머무르(MEOMURU)의 '꿈꾸던 어른이 되었나요?'가 11월 29일 SBS '인기가요'에서 총점 4997점으로 1위에 올라, AI 활용곡이 지상파 음악 순위 프로그램 정상에 오른 첫 사례가 됐다. 무대에 설 가수가 없어 앙코르도 없었다.",
-      "rationale": "Follow-up with a new concrete milestone: the first AI-assisted track to win a terrestrial TV music show (SBS Inkigayo, 11-29), beyond the Melon #1 carded 11-14."
+      "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
+      "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
+      "source": "Variety",
+      "published_iso": "2026-11-30T17:32:26+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=563&crop=1",
+      "excerpt": "The AI Music Rights Organization (AIMRO), founded by music-business veterans, proposes an alternative to ASCAP and BMI where creators of AI-assisted music can register songs and collect royalties under a new AI licensing model.",
+      "rationale": "New organisation launch: a dedicated PRO-style body for registering AI-assisted songs and collecting royalties, which affects how creators who use AI get paid."
     },
     {
       "rank": 2,
       "category": "music",
       "tool": "Music",
-      "accent": "#3b6bff",
+      "accent": "#0070f3",
       "motif": "sphere",
-      "title": "AnalogX Unveils Neural Network-Based Program Equalizer 'AX-H2 Program Equaliser'",
-      "url": "https://mixing.co.kr/en/44857",
-      "source": "MIXING (mixing.co.kr)",
-      "published_iso": "2026-11-29T09:35:53+09:00",
-      "og_image": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-      "excerpt": "AnalogX has unveiled the AX-H2 Program Equaliser, a program EQ whose analog behaviour is modelled with a neural network rather than conventional circuit emulation.",
-      "rationale": "New plugin release: a neural-modelled program EQ that producers can use in a mix right away."
+      "title": "음악창작자 73% \"AI 썼거나 쓸 것\"…음저협 \"양지서 관리하자\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130119051005",
+      "source": "연합뉴스",
+      "published_iso": "2026-11-30T17:16:04+09:00",
+      "og_image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+      "excerpt": "한국음악저작권협회가 11월 30일 AI 활용 음악 신탁기준 회원 공청회를 열고 회원 설문(73%가 AI를 썼거나 쓸 의향) 결과와 함께 AI 활용곡 등록·관리 기준 정비 방향을 제시했다. 인간의 실질적 창작 기여를 기준으로 양지에서 관리하자는 취지다.",
+      "rationale": "KOMCA's proposed trust/registration standard for AI-assisted songs plus member survey data; it sets the rules for Korean songwriters registering AI-assisted works."
     },
     {
       "rank": 3,
@@ -36,13 +36,13 @@
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
-      "url": "https://arxiv.org/abs/2611.33247",
-      "source": "arXiv",
-      "published_iso": "2026-11-24T16:02:05Z",
-      "og_image": null,
-      "excerpt": "Commercial diarizers find only one or two speakers in songs by 4-8 member groups; this work builds a benchmark and a lead-vocal-isolation pipeline that assigns each lyric line of a K-pop-style song to the member who sings it.",
-      "rationale": "New benchmark and method for working out which member sings each line in K-pop group songs, useful for line-distribution analysis and crediting."
+      "title": "NAMAs to disqualify music with over 30% AI",
+      "url": "https://www.namibian.com.na/namas-to-disqualify-music-with-over-30-ai/",
+      "source": "The Namibian",
+      "published_iso": "2026-11-29T14:53:35+02:00",
+      "og_image": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+      "excerpt": "Entries containing more than 30% AI-generated content will be disqualified from the 2027 Namibia Annual Music Awards — a concrete awards-eligibility rule on AI music.",
+      "rationale": "A concrete, quantified awards-eligibility threshold for AI content (30%), a new rule rather than commentary."
     },
     {
       "rank": 4,
@@ -50,38 +50,57 @@
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "IteraSong: LLM-Guided Iterative Symbolic Music Creation in a Web DAW",
-      "url": "https://arxiv.org/abs/2611.29225",
+      "title": "rAIna Wins 2026 AI Song Contest With 'gAIze'",
+      "url": "https://escxtra.com/2026/11/29/raina-wins-2026-ai-song-contest-with-gaize/",
+      "source": "ESCXTRA",
+      "published_iso": "2026-11-29T23:48:34+01:00",
+      "og_image": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1",
+      "excerpt": "rAIna won the 2026 AI Song Contest in Bangkok with 'gAIze', reworking Monteverdi's 1608 aria 'Lasciatemi morire' via an AI model trained on singer Raina Murnak's voice that alters her voice progressively, staged as a voice lesson with AI-generated critiques.",
+      "rationale": "Result of the 2026 AI Song Contest: a creative use case where the singer trains a model on her own voice and transforms it on stage."
+    },
+    {
+      "rank": 5,
+      "category": "music",
+      "tool": "Music",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "title": "SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning",
+      "url": "https://arxiv.org/abs/2611.37668",
       "source": "arXiv",
-      "published_iso": "2026-11-22T04:57:00Z",
+      "published_iso": "2026-11-27T16:06:00+00:00",
       "og_image": null,
-      "excerpt": "A web DAW where an LLM supports a generate-audition-edit-refine loop for symbolic music, instead of one-shot generation of isolated outputs.",
-      "rationale": "Workflow-oriented research: an LLM co-creation loop inside a DAW (generate, audition, edit, refine) rather than one-shot generation."
+      "excerpt": "Instead of entangling musical controls in a free-form prompt, SongSculpt has users build an explicit structured temporal plan that can be inspected and revised before long-form song generation, giving fine-grained section-level control.",
+      "rationale": "Control-oriented research: users edit an explicit section-by-section plan instead of a single prompt, which points to more steerable song-generation tools."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.newsis.com/view/NISX20261130_0003887891": {
-        "verdict": "follow-up",
-        "nearest": "https://www.yna.co.kr/view/AKR20261113157000005",
-        "new_action": "First AI-assisted song to take #1 on a terrestrial TV music show (SBS Inkigayo, 2026-11-29, 4997 points); the prior card covered the Melon Top 100 #1."
-      },
-      "https://mixing.co.kr/en/44857": {
+      "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.musicbusinessworldwide.com/11m-backed-ai-startup-sonilo-founded-by-tiktok-veterans-inks-licensing-deal-with-symphonic-to-train-its-model-on-opted-in-indie-recordings/",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.33247": {
+      "https://www.yna.co.kr/view/AKR20261130119051005": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.yna.co.kr/view/AKR20261124048100005",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.29225": {
+      "https://www.namibian.com.na/namas-to-disqualify-music-with-over-30-ai/": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2611.13834",
+        "nearest": "https://www.bigissue.com/culture/music/ai-composers-ivors-awards/",
+        "new_action": ""
+      },
+      "https://escxtra.com/2026/11/29/raina-wins-2026-ai-song-contest-with-gaize/": {
+        "verdict": "new",
+        "nearest": "https://variety.com/2026/music/features/inside-first-ai-music-awards-sonic-intelligence-academy-1236947847/",
+        "new_action": ""
+      },
+      "https://arxiv.org/abs/2611.37668": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2611.29225",
         "new_action": ""
       }
     },
-    "note": "Dropped: Newsis MEOMURU revenue piece (NISX20261127_0003885547), same story as pick #1 (at most one per brief). Ginuwine AI game (Consequence), assigned to games by the orchestrator. CMU + Music Ally Australia Joint Select Committee AI/copyright report, same story already published in books 11-26 (australia-ai-committee-optout), so cross-section duplicate. 김하온 AI / GIST (aitimes.kr), follow-up of music 11-22 newsis NISX20261120_0003877136 with no new release (method details plus 7M views only). Not picked: 엄인호 interview (yna), an opinion piece that is weak and not news. Beat This! Live (arXiv 2611.34277), fresh and distinct, but dropped under the max-2-per-outlet guard because arXiv already has 2 picks. Only 4 picks because the post-Thanksgiving pool is thin; not padded."
+    "note": "Dropped: Newsis KOMCA hearing (NISX20261130_0003889199), same event as the Yonhap pick (cluster c1). CMU and The Music Network items on ARIA vs the Australian Joint Select Committee on AI report: the report was already published in books on 11-26 (booksandpublishing.com.au 'industry responds to Joint Select Committee on AI report'), and music dropped it as a cross-section duplicate on 11-30 as well. ARIA pushback alone is a reaction, not a new action. MBW Suno/MiniMax: an op-ed about Suno Visuals, which was carded 11-18, so not new. Not picked: MusicSTAR (arXiv), skipped to keep arXiv at 1 and similar to SongSculpt. MusicListenBench (arXiv), a weaker benchmark. Bands.com (Metal Injection), an Instagram announcement of an unshipped 2027 platform. AIMRO is distinct from the Sonilo licensing deal (11-19): it is a new rights organisation, not a training-data deal. KOMCA's hearing is a different body and event from the 11-26 대음협 statement and the 11-24 government training-data standards hearing. Could not grep published_urls.json cross-section (too large for Read); all picks are dated 11-27 to 11-30 with distinct key terms (AIMRO, 음저협 공청회, NAMAs, AI Song Contest, SongSculpt), so the orchestrator should run the archive key-term scan."
   }
 }

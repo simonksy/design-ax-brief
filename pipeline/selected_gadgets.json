@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "gadgets",
   "items": [
     {
@@ -7,95 +7,95 @@
       "accent": "#ff5a4d",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
-      "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-11-29T12:21:00Z",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-lecoo-ai-smart-display-featured.jpg",
-      "excerpt": "Lenovo's Lecoo sub-brand launched the AI Portable Smart Display in China (CNY 1,799, ~$269): a 24.5-inch battery-powered screen with a digital-avatar assistant, AI search that finds shows by plot description or dialogue and understands regional dialects.",
-      "rationale": "Fresh product launch with concrete AI features (plot/dialogue search, avatar assistant) and pricing; new form factor between smart display and portable monitor."
+      "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+      "source": "Engadget",
+      "published_iso": "2026-11-30T19:00:00+00:00",
+      "og_image": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg",
+      "excerpt": "Engadget reviews Fraimic, an E Ink wall frame that generates artwork with AI from prompts and displays it without a subscription; it works surprisingly well for classic artwork.",
+      "rationale": "Freshest hands-on verdict in the pool: a subscription-free, prompt-driven E Ink art frame. It is a different product from the 11-20 SwitchBot frame, and the orchestrator assigned it to gadgets only."
     },
     {
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
       "category": "gadgets",
-      "title": "BodyPark Atom review: AI camera tracks your reps and analyzes lifting form",
-      "url": "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-11-29T08:30:00Z",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/BodyParkAtom005.jpg",
-      "excerpt": "Hands-on review of the BodyPark Atom, a magnetic-mount AI workout camera that counts reps, analyzes form and motion paths across 772 AI-tracked exercises and generates training plans via a language model; live feedback is its weak spot.",
-      "rationale": "Hands-on verdict on a not-yet-carded AI fitness camera with specific numbers (772 exercises) and an honest weakness; adds a fitness category to the spread."
+      "title": "Tensor G6 finally proves it's better than Snapdragon at something",
+      "url": "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-30T04:08:57-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "A side-by-side test using Google's AICore shows a clear on-device AI speed gap between Tensor G6's TPU and Qualcomm's NPU when running Gemini Nano 4 Fast.",
+      "rationale": "Concrete on-device AI benchmark (Gemini Nano 4 Fast, Tensor G6 TPU vs Snapdragon NPU) that matters for phone buying decisions. Nothing like it has been carded."
     },
     {
       "tool": "Gadgets",
       "accent": "#f5a623",
       "motif": "headset",
       "category": "gadgets",
-      "title": "How do AI note-taking earbuds work?",
-      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-      "source": "Engadget",
-      "published_iso": "2026-11-29T21:00:00Z",
-      "og_image": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg",
-      "excerpt": "Explainer on earbud-shaped AI recorders from Plaud and Anker: Anker's Soundcore Liberty 5 Pro Max puts an AI Note-Taker mic in the charging case, and some models produce transcripts without a smartphone.",
-      "rationale": "Practical explainer on a growing gadget category (earbud-form AI recorders, case-mounted mic, phone-free transcription); distinct from the 11-13 Anker Typeless dictation update."
+      "title": "Motorola confirms 21 phones that support Qira with Android 17",
+      "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
+      "source": "Android Authority",
+      "published_iso": "2026-11-30T09:14:11+00:00",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
+      "excerpt": "Motorola published the list of 21 Signature, Edge and Razr phones that will get its Qira AI assistant with Android 17; no Moto G models are included.",
+      "rationale": "Official device-support list for Motorola's Qira assistant, so owners can check whether their phone qualifies. This is a different announcement from the 11-06 Signature 27 Gemini-features card."
     },
     {
       "tool": "Gadgets",
       "accent": "#eb367f",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Is the Mac mini a good pick for local AI?",
-      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
-      "source": "Engadget",
-      "published_iso": "2026-11-29T19:45:00Z",
-      "og_image": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg",
-      "excerpt": "Engadget weighs the Mac mini as a local-LLM box: 16-64GB unified memory configurations can hold larger models than typical desktop GPUs, trading peak speed for bang-for-buck on-device AI.",
-      "rationale": "Actionable buying guidance for running local models (unified memory vs GPU VRAM trade-off); different from the 11-11 Apple local-model app report."
+      "title": "Meta is staring at a smart glasses ban in another country over privacy fears",
+      "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
+      "source": "Digital Trends",
+      "published_iso": "2026-11-26T11:36:46-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "Dutch consumer and digital rights groups sued to halt sales of Meta's Ray-Ban AI glasses over covert recording and AI training concerns.",
+      "rationale": "Follow-up with a new filing: Dutch consumer and digital-rights groups sued to stop sales of Meta's AI glasses. The 11-24 card covered only the Dutch DPA's advice to consumers."
     },
     {
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Cyberboard AI: A keyboard inspired by Tesla's Cybertruck with voice input and AI features",
-      "url": "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-11-28T11:05:00Z",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Cyberboard-Teaser.jpg",
-      "excerpt": "Angry Miao's Cyberboard AI adds built-in mics, speakers and AI to its LED keyboard: voice transcription and voice commands that change keyboard and PC settings. Available only via Kickstarter for now (crowdfunding).",
-      "rationale": "New product announcement: a keyboard with built-in mics and speakers for voice transcription and AI commands; a different product from the 11-23 SecondBrain VoicePad. Crowdfunding-only, so the copy must say so."
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "source": "MacRumors",
+      "published_iso": "2026-11-30T20:31:46+00:00",
+      "og_image": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
+      "excerpt": "OpenAI filed a countersuit alleging a former Apple employee took device designs and manufacturing results of at least one unreleased OpenAI hardware product back to Apple, and that Apple pressured suppliers. Legal story about OpenAI's AI device program.",
+      "rationale": "New court filing that centres on OpenAI's unreleased AI hardware and its supply chain. It was assigned to gadgets only, and the thin pool leaves it as the best fifth pick after the two weak items were dropped."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html": {
+      "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/": {
+        "verdict": "new",
+        "nearest": "https://www.notebookcheck.net/Successor-to-well-reviewed-Switchbot-AI-Art-Frame-unveiled-with-upgraded-features-for-art-and-photo-lovers.1452825.0.html",
+        "new_action": ""
+      },
+      "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html": {
+      "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://9to5google.com/2026/11/05/motorola-signature-27-gemini-intelligence-features/",
         "new_action": ""
       },
-      "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/": {
-        "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/computing/anker-soundcore-work-typeless-ai-dictation/",
-        "new_action": ""
+      "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/": {
+        "verdict": "follow-up",
+        "nearest": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
+        "new_action": "Dutch consumer and digital-rights groups filed a lawsuit to halt sales of Meta's Ray-Ban AI glasses. The 11-24 card covered only the Dutch DPA's advisory."
       },
-      "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/": {
+      "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/": {
         "verdict": "new",
-        "nearest": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
-        "new_action": ""
-      },
-      "https://www.notebookcheck.net/Cyberboard-AI-A-keyboard-inspired-by-Tesla-s-Cybertruck-with-voice-input-and-AI-features.1462235.0.html": {
-        "verdict": "new",
-        "nearest": "https://www.notebookcheck.net/SecondBrain-VoicePad-Compact-AI-controls-and-dictation-for-your-desk.1456759.0.html",
+        "nearest": "https://www.digitaltrends.com/phones/openai-smartphone-foxconn-assembly-report/",
         "new_action": ""
       }
     },
-    "note": "Pool was 8. Removed the MacRumors KFTC/Apple Intelligence ad review: a cross-section duplicate, since politics ran the same KFTC review on 2026-11-27 (apple-siri-kftc-ad-probe, etnews 20261126000303). Replaced it with Notebookcheck's Cyberboard AI. OUTLET CAP RELAXED to 3 for Notebookcheck because the pool was thin, on the coordinator's authorisation; the final 5 come from only 2 outlets (Notebookcheck 3, Engadget 2), under the usual aim of 3 or more. Cyberboard has no history_match; its nearest card is the 11-23 SecondBrain VoicePad, a different product. Also dropped as duplicates: the 9to5Mac HomeView opinion (fifth HomeView piece after 10-14/10-20/11-07/11-13, no new release) and the Android Authority Roborock Saros 20 Flow review (Saros 20 carded 07-15; a review of an already-carded product). Engadget earbuds explainer (tagged related to 11-13 Anker Typeless) covers the whole category, not the Typeless update, so it is new. Mac mini (tagged related to 11-11 Apple local-model app) is buying advice, not the app report, so it is new."
+    "note": "Pool of 8, no URL repeats. Meta smart-glasses ban story (#6/#7) appears once: kept the Digital Trends Dutch lawsuit as a follow-up (new action is the filing). Dropped WIRED #7 'global crackdown guide' because it summarises the same running ban story with no new event, overlapping the 11-18 Engadget ban list and the 11-24 Dutch DPA card. Dropped #5 Even Realities CEO interview: it is commentary, and it would have been a third Digital Trends card (cap 2). Dropped #8 HMD Rise: AI is incidental. Fraimic (#1) went to gadgets per the binding assignment, so design must not run it. The OpenAI/Apple countersuit (#4) went to gadgets only per the binding assignment, so politics must not run it. Its history_match (11-14 MacRumors Apple glasses) is unrelated; the nearest card is the 11-20 OpenAI phone production report. If the original Apple v. OpenAI suit was carded in any section, treat this as a follow-up whose new action is OpenAI's counterclaim filing. I could not grep published_urls.json because I have Read-only tools, so the orchestrator should confirm cross-section via its archive scan. Outlets in the final 5: Engadget 1, Digital Trends 2, Android Authority 1, MacRumors 1."
   }
 }

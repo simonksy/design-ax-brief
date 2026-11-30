@@ -12406,6 +12406,136 @@
           "x": "Para ver algunos de los firmwares personalizados, efectos y otros mods ya disponibles para el MPC Sample, conviene ver este video de Loopop."
         }
       ]
+    },
+    "music/komca-ai-trust-hearing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+          "cap": "Lee Si-ha, presidente de KOMCA, en su presentación"
+        },
+        {
+          "t": "p",
+          "x": "La Asociación de Derechos de Autor Musicales de Corea (KOMCA) presentó el día 30 los resultados de una encuesta previa a 572 socios durante una audiencia pública para socios, celebrada en un hotel de Yeouido, en Seúl, para fijar criterios de gestión fiduciaria de la música creada con AI. El 46.9% respondió que “ha usado AI para crear música” y el 26.3% que “aún no, pero piensa usarla”, lo que suma un 73.2%. El 81.5% pidió establecer con urgencia criterios de registro y gestión, y la respuesta más frecuente, con un 59.3%, fue que deben registrarse y gestionarse ‘las canciones con letra y música de personas en las que la AI se usó como herramienta auxiliar’."
+        },
+        {
+          "t": "img",
+          "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+          "cap": "Resultados de la encuesta a socios de KOMCA"
+        },
+        {
+          "t": "p",
+          "x": "Actualmente la música creada con AI carece de criterios de registro, por lo que su registro queda en suspenso y no puede recibir reparto de derechos de autor. El criterio que KOMCA anunció en agosto, según el cual ‘es posible el registro fiduciario si las personas participan de forma sustancial y protagonista’, se retiró por completo tras un oficio del Ministerio de Cultura, Deportes y Turismo, pero se prevé que el nuevo borrador no se aparte de ese marco general."
+        },
+        {
+          "t": "p",
+          "x": "El presidente Lee Si-ha dijo: “Si no podemos impedir (el uso de AI), saquémoslo a la luz y gestionémoslo”. KOMCA estudia un registro basado en declaración y garantía, seguido de tecnología de detección para filtrar canciones sospechosas de usar AI; además negocia una licencia con SUNO y contempla acciones legales si no se reducen las diferencias sobre la compensación por entrenamiento."
+        }
+      ]
+    },
+    "music/namas-30pct-ai-rule": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+          "cap": "La directora de Artes M’kariko Amagulu"
+        },
+        {
+          "t": "p",
+          "x": "Las obras con más del 30% de contenido generado por inteligencia artificial quedarán descalificadas de los Namibia Annual Music Awards (NAMAs) 2027, confirmó el Ministerio de Educación, Innovación, Juventud, Deporte, Artes y Cultura."
+        },
+        {
+          "t": "p",
+          "x": "La directora de Artes, M’kariko Amagulu, afirma que los premios usarán una herramienta de detección para revisar la presencia de AI en las candidaturas, ya que los organizadores buscan priorizar la música hecha por personas. “En el ciclo actual de los premios, no se considerarán las obras en las que se detecte más del 30% de contenido AI-generated”, dice, y añade que la política se revisará a medida que cambien la tecnología y las prácticas de la industria."
+        },
+        {
+          "t": "p",
+          "x": "El veterano músico Big Ben considera prematura una postura tan dura: “La AI es simplemente una herramienta”. También cuestiona la precisión del software de AI-detection."
+        },
+        {
+          "t": "p",
+          "x": "La rapera Lioness apoya la restricción, pero dice que un 30% ya es alto: “Algo como un 10% de AI está bien”."
+        }
+      ]
+    },
+    "music/raina-ai-song-contest-2026": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "El grupo rAIna ganó el domingo en Bangkok el AI Song Contest 2026 con “gAIze”, una pieza que usó inteligencia artificial para reelaborar un aria del siglo 17. Ganó la votación del jurado con 11.2 puntos y recibió 8.1 puntos del público, para un total de 19.3. Hiroyuki Nakamura quedó segundo con 18.6 puntos por “Maai”, y DARYNKA tercera con 18.1 por “Light, Code and Impulses”."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+          "cap": "Puntuaciones finales"
+        },
+        {
+          "t": "p",
+          "x": "El grupo construyó “gAIze” a partir de “Lasciatemi morire”, de la ópera “L’Arianna” de Claudio Monteverdi, estrenada en 1608. La cantante Raina Murnak, profesora en la Frost School of Music de la University of Miami, grabó decenas de tomas del aria para que el equipo pudiera entrenar un modelo de AI con su voz. El modelo alteraba su voz cada vez más a medida que avanzaba la pieza, escenificada como una clase de canto con críticas AI-generated sobre su interpretación."
+        },
+        {
+          "t": "p",
+          "x": "Los organizadores dijeron que el concurso recibió 365 candidaturas, más del doble que el año pasado; el jurado revisó 60 semifinalistas y eligió 14 finalistas."
+        },
+        {
+          "t": "video",
+          "yt": "V61bChNyQAM"
+        }
+      ]
+    },
+    "music/songsculpt-plan-song-gen": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los sistemas actuales de generación de canciones largas usan sobre todo un paradigma condicionado por prompts, en el que señales heterogéneas de control musical quedan entrelazadas dentro de prompts libres, lo que dificulta organizar, revisar y corregir de forma explícita las decisiones musicales detalladas antes de la generación."
+        },
+        {
+          "t": "p",
+          "x": "SongSculpt, un marco condicionado por planes, transforma primero las instrucciones del usuario en un Structured Temporal Plan que separa las señales de control en atributos globales estructurados y planes por segmento que evolucionan en el tiempo. El plan se integra en la generación autorregresiva mediante anclaje del plan por segmentos, realización factorizada por pistas y modelado de transiciones consciente de los límites, mientras SAMP-DPO realiza una optimización de preferencias multigranular y consciente de los segmentos."
+        },
+        {
+          "t": "p",
+          "x": "Los experimentos muestran que SongSculpt supera de forma constante a los modelos de generación de canciones de código abierto más avanzados, tanto en evaluaciones objetivas como en estudios de preferencia humana."
+        }
+      ]
+    },
+    "music/meomuru-inkigayo-first-win": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
+          "cap": "Portada de '¿Me he convertido en el adulto que soñaba?', éxito de MEOMURU, el proyecto de AI del equipo de producción Glorywave. (Foto = cortesía de Glorywave)"
+        },
+        {
+          "t": "p",
+          "x": "Una canción creada con tecnología de inteligencia artificial (AI) generativa ha alcanzado por primera vez el n.º 1 en un programa de listas musicales de la televisión abierta del país."
+        },
+        {
+          "t": "p",
+          "x": "Según la industria musical el día 30, '¿Me he convertido en el adulto que soñaba?', del proyecto musical MEOMURU, se situó en lo más alto de la última semana de noviembre en 'Inkigayo' de SBS TV, emitido el día anterior, con un total de 4997 puntos. Superó a las otras candidatas al n.º 1, 'Te voy a arrestar' del grupo ILLIT (4834 puntos) y 'Angel Bite' de TOMORROW X TOGETHER (TXT) (4720 puntos)."
+        },
+        {
+          "t": "p",
+          "x": "MEOMURU obtuvo 0 puntos en álbumes, redes sociales y votación por app en directo, y solo 1 punto en la votación previa de los espectadores, pero acumuló 4883 puntos (113 en emisión) en la categoría de música digital, que supone el 50% de la puntuación total, y dio la vuelta al resultado solo con sus cifras de escucha, sin métricas de fandom. Al no haber un cantante real, la emisión terminó con una breve felicitación de los MC, sin discurso de agradecimiento ni actuación de encore."
+        },
+        {
+          "t": "p",
+          "x": "Publicada el 23 de junio, la canción fue concebida y escrita por Glorywave, un equipo de producción formado por los compositores Lee Yong-seok y Choi Sung-hyuk, y su melodía, arreglos y voz se crearon con la AI de generación musical 'Suno'. Se difundió de boca en boca en plataformas de vídeo corto y conectó con la generación 3040, entre otros públicos. Tras alcanzar el n.º 1 del 'Top 100' de Melon, la mayor plataforma musical del país, el día 13, encabezó 7 categorías de Circle Chart."
+        },
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
+          "cap": "MEOMURU en el n.º 1. (Foto = captura de 'Inkigayo' de SBS TV)"
+        },
+        {
+          "t": "p",
+          "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
+        }
+      ]
     }
   }
 }

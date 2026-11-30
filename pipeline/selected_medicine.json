@@ -1,158 +1,158 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "medicine",
   "items": [
     {
-      "url": "https://www.medigatenews.com/news/2483378747",
-      "title": "의사국시도 'AI 치팅' 의심…복지부, 시험장 내 전파탐지기·전신 가리개 도입",
-      "source": "메디게이트뉴스",
+      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+      "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
+      "source": "MedPage Today",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-30T05:41:00+09:00",
-      "og_image": "https://medigatenews.com/file/news/547046",
-      "excerpt": "의사국시 법규 과목 만점자가 20명에서 137명으로 늘며 AI 부정행위 의혹이 커지자, 보건복지부가 11월 28일 국가시험부터 전파탐지기·전자기기 완전 수거·가운형 전신 가리개를 도입하고 내년 초 의사·간호사 국시 결과 정밀 분석을 지시했다.",
-      "rationale": "Freshest item and a concrete regulator action: the health ministry changed how Korea's medical licensing exams are run after a surge in perfect scores raised suspicions of AI-assisted cheating."
+      "published_iso": "2026-11-30T17:00:00-05:00",
+      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+      "excerpt": "An Annals of Internal Medicine study of 10 consumer AI skin-cancer apps found melanoma sensitivity ranging from 0% to 100%; none met both 90% sensitivity and 80% specificity thresholds, so the authors warn against relying on them as standalone screening or triage tools.",
+      "rationale": "Patient-facing safety finding: none of the 10 consumer skin-cancer apps tested met basic accuracy thresholds. This directly shapes what clinicians tell patients."
     },
     {
-      "url": "https://www.medigatenews.com/news/1756037983",
-      "title": "서울대병원, 심박출량 추정 AI 'NiCONet' 제조인증 획득",
-      "source": "메디게이트뉴스",
+      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
+      "title": "GE HealthCare wins FDA clearance for Sonic DL 2D deep-learning MRI acceleration",
+      "source": "GE HealthCare",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-11-29T12:38:00+09:00",
-      "og_image": "https://medigatenews.com/file/news/546988",
-      "excerpt": "서울대병원 전주기의료기기연구센터의 AI 소프트웨어 NiCONet이 식약처 2등급 디지털 의료기기 제조인증을 받았다. 심전도와 광용적맥파만으로 일회박출량·심박출량을 비침습적으로 추정하며, 국내 유통과 진료 현장 사용이 가능해졌다.",
-      "rationale": "MFDS class-2 certification clears a non-invasive AI that estimates cardiac output from ECG and PPG for clinical use, a new device approval."
+      "published_iso": "2026-11-30T13:00:00Z",
+      "og_image": null,
+      "excerpt": "At RSNA 2026, GE HealthCare announced FDA 510(k) clearance of Sonic DL for 2D, extending its deep-learning MR reconstruction to about 85% of routine exams with up to 73% shorter 2D scans (86% for 3D/cardiac cine); a comprehensive knee exam can take as little as 241 seconds.",
+      "rationale": "A new FDA 510(k) clearance, from the primary source, that extends deep-learning MRI acceleration to most routine exams. It changes scan times in everyday practice."
     },
     {
-      "url": "https://www.dailypharm.com/user/news/345117",
-      "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
-      "source": "데일리팜",
+      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+      "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
+      "source": "MHRA (GOV.UK)",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-27T12:03:44+09:00",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-      "excerpt": "식약처의 의약품 허가·심사 지원 AI 심사 보조시스템이 '심비(SIMBI)'라는 이름으로 12월 2일 오송에서 정식 출범한다. 당초 11월 초 공개 예정이었으나 내부 검증 강화로 한 달가량 늦어졌다.",
-      "rationale": "Follow-up to the 11-09 preview card, now with an official regulator release: the system has a name (SIMBI) and a fixed Dec 2 launch date, after a month's delay for internal validation."
+      "published_iso": "2026-11-30T09:00:01Z",
+      "og_image": null,
+      "excerpt": "The MHRA published an AI-powered Clinical Trial Protocol Checker that sponsors can use to scan draft protocols for issues likely to trigger Requests for Further Information before submission.",
+      "rationale": "A regulator-released AI tool that trial sponsors can use before submission. It is a new MHRA action, separate from the AI Airlock and the 11-22 paperwork guidance."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
-      "title": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
-      "source": "PR Newswire (RADPAIR)",
+      "url": "https://www.nature.com/articles/s41467-026-79239-5",
+      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
+      "source": "Nature Communications",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-11-29T15:00:00Z",
-      "og_image": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=facebook",
-      "excerpt": "At RSNA 2026, RADPAIR said Fujifilm Healthcare Americas will embed its RADPAIR Genesis agentic AI reporting platform natively in Synapse PACS, so radiologists get AI-drafted, voice-driven reports inside the viewer.",
-      "rationale": "A new partnership announcement that puts agentic AI report drafting inside a major PACS used by radiologists. The 11-25 STAT card was a general feature on draft reports, not this deal. Picked over DeepHealth (only one of the two)."
+      "published_iso": "2026-11-30T10:03:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+      "excerpt": "An AI framework infers PARP-inhibitor response directly from routine H&E slides in high-grade serous ovarian cancer: trained on 519 patients, validated in two independent cohorts of 3,905, and its risk scores tracked progression-free and overall survival in 118 BRCA-wildtype patients on first-line niraparib.",
+      "rationale": "Peer-reviewed treatment-selection AI for a named cancer and drug class, validated on large external cohorts. Adds pathology to an imaging-heavy day."
     },
     {
-      "url": "https://www.nature.com/articles/s41598-026-79553-4",
-      "title": "Explainable rule-based artificial intelligence for restricted antimicrobial stewardship in a second-level Ecuadorian hospital: a 13-month implementation evaluation of IA-PROA",
-      "source": "Scientific Reports (Nature)",
+      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+      "title": "RSNA: Prostate MRI AI boosts cancer detection",
+      "source": "AuntMinnie",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-28T00:00:00Z",
-      "og_image": null,
-      "excerpt": "A 13-month real-world evaluation of IA-PROA, an explainable rule-based AI for restricted-antibiotic stewardship, at an Ecuadorian hospital without continuous infectious-disease coverage or integrated e-prescribing.",
-      "rationale": "Peer-reviewed 13-month real-world deployment of an explainable AI for antibiotic stewardship at a resource-limited hospital. Patient-safety work in clinical use, from a fourth outlet."
+      "published_iso": "2026-11-30T20:59:56Z",
+      "og_image": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=400",
+      "excerpt": "In a blinded multi-reader study presented Nov. 30 at RSNA, RadNet/DeepHealth's prostate MRI AI raised cancer detection by nearly 16% and reduced variability in lesion delineation across patient demographics, scanner types and reader experience.",
+      "rationale": "New RSNA multi-reader evidence that prostate MRI AI raises detection by about 16%. This is a different study and product from the 11-16 Quibim/Microsoft network card."
     }
   ],
   "picks": [
     {
-      "url": "https://www.medigatenews.com/news/2483378747",
-      "title": "의사국시도 'AI 치팅' 의심…복지부, 시험장 내 전파탐지기·전신 가리개 도입",
-      "source": "메디게이트뉴스",
+      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+      "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
+      "source": "MedPage Today",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-30T05:41:00+09:00",
-      "og_image": "https://medigatenews.com/file/news/547046",
-      "excerpt": "의사국시 법규 과목 만점자가 20명에서 137명으로 늘며 AI 부정행위 의혹이 커지자, 보건복지부가 11월 28일 국가시험부터 전파탐지기·전자기기 완전 수거·가운형 전신 가리개를 도입하고 내년 초 의사·간호사 국시 결과 정밀 분석을 지시했다.",
-      "rationale": "Freshest item and a concrete regulator action: the health ministry changed how Korea's medical licensing exams are run after a surge in perfect scores raised suspicions of AI-assisted cheating."
+      "published_iso": "2026-11-30T17:00:00-05:00",
+      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+      "excerpt": "An Annals of Internal Medicine study of 10 consumer AI skin-cancer apps found melanoma sensitivity ranging from 0% to 100%; none met both 90% sensitivity and 80% specificity thresholds, so the authors warn against relying on them as standalone screening or triage tools.",
+      "rationale": "Patient-facing safety finding: none of the 10 consumer skin-cancer apps tested met basic accuracy thresholds. This directly shapes what clinicians tell patients."
     },
     {
-      "url": "https://www.medigatenews.com/news/1756037983",
-      "title": "서울대병원, 심박출량 추정 AI 'NiCONet' 제조인증 획득",
-      "source": "메디게이트뉴스",
+      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
+      "title": "GE HealthCare wins FDA clearance for Sonic DL 2D deep-learning MRI acceleration",
+      "source": "GE HealthCare",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-11-29T12:38:00+09:00",
-      "og_image": "https://medigatenews.com/file/news/546988",
-      "excerpt": "서울대병원 전주기의료기기연구센터의 AI 소프트웨어 NiCONet이 식약처 2등급 디지털 의료기기 제조인증을 받았다. 심전도와 광용적맥파만으로 일회박출량·심박출량을 비침습적으로 추정하며, 국내 유통과 진료 현장 사용이 가능해졌다.",
-      "rationale": "MFDS class-2 certification clears a non-invasive AI that estimates cardiac output from ECG and PPG for clinical use, a new device approval."
+      "published_iso": "2026-11-30T13:00:00Z",
+      "og_image": null,
+      "excerpt": "At RSNA 2026, GE HealthCare announced FDA 510(k) clearance of Sonic DL for 2D, extending its deep-learning MR reconstruction to about 85% of routine exams with up to 73% shorter 2D scans (86% for 3D/cardiac cine); a comprehensive knee exam can take as little as 241 seconds.",
+      "rationale": "A new FDA 510(k) clearance, from the primary source, that extends deep-learning MRI acceleration to most routine exams. It changes scan times in everyday practice."
     },
     {
-      "url": "https://www.dailypharm.com/user/news/345117",
-      "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
-      "source": "데일리팜",
+      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+      "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
+      "source": "MHRA (GOV.UK)",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-27T12:03:44+09:00",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-      "excerpt": "식약처의 의약품 허가·심사 지원 AI 심사 보조시스템이 '심비(SIMBI)'라는 이름으로 12월 2일 오송에서 정식 출범한다. 당초 11월 초 공개 예정이었으나 내부 검증 강화로 한 달가량 늦어졌다.",
-      "rationale": "Follow-up to the 11-09 preview card, now with an official regulator release: the system has a name (SIMBI) and a fixed Dec 2 launch date, after a month's delay for internal validation."
+      "published_iso": "2026-11-30T09:00:01Z",
+      "og_image": null,
+      "excerpt": "The MHRA published an AI-powered Clinical Trial Protocol Checker that sponsors can use to scan draft protocols for issues likely to trigger Requests for Further Information before submission.",
+      "rationale": "A regulator-released AI tool that trial sponsors can use before submission. It is a new MHRA action, separate from the AI Airlock and the 11-22 paperwork guidance."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
-      "title": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
-      "source": "PR Newswire (RADPAIR)",
+      "url": "https://www.nature.com/articles/s41467-026-79239-5",
+      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
+      "source": "Nature Communications",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-11-29T15:00:00Z",
-      "og_image": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=facebook",
-      "excerpt": "At RSNA 2026, RADPAIR said Fujifilm Healthcare Americas will embed its RADPAIR Genesis agentic AI reporting platform natively in Synapse PACS, so radiologists get AI-drafted, voice-driven reports inside the viewer.",
-      "rationale": "A new partnership announcement that puts agentic AI report drafting inside a major PACS used by radiologists. The 11-25 STAT card was a general feature on draft reports, not this deal. Picked over DeepHealth (only one of the two)."
+      "published_iso": "2026-11-30T10:03:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+      "excerpt": "An AI framework infers PARP-inhibitor response directly from routine H&E slides in high-grade serous ovarian cancer: trained on 519 patients, validated in two independent cohorts of 3,905, and its risk scores tracked progression-free and overall survival in 118 BRCA-wildtype patients on first-line niraparib.",
+      "rationale": "Peer-reviewed treatment-selection AI for a named cancer and drug class, validated on large external cohorts. Adds pathology to an imaging-heavy day."
     },
     {
-      "url": "https://www.nature.com/articles/s41598-026-79553-4",
-      "title": "Explainable rule-based artificial intelligence for restricted antimicrobial stewardship in a second-level Ecuadorian hospital: a 13-month implementation evaluation of IA-PROA",
-      "source": "Scientific Reports (Nature)",
+      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+      "title": "RSNA: Prostate MRI AI boosts cancer detection",
+      "source": "AuntMinnie",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-28T00:00:00Z",
-      "og_image": null,
-      "excerpt": "A 13-month real-world evaluation of IA-PROA, an explainable rule-based AI for restricted-antibiotic stewardship, at an Ecuadorian hospital without continuous infectious-disease coverage or integrated e-prescribing.",
-      "rationale": "Peer-reviewed 13-month real-world deployment of an explainable AI for antibiotic stewardship at a resource-limited hospital. Patient-safety work in clinical use, from a fourth outlet."
+      "published_iso": "2026-11-30T20:59:56Z",
+      "og_image": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=400",
+      "excerpt": "In a blinded multi-reader study presented Nov. 30 at RSNA, RadNet/DeepHealth's prostate MRI AI raised cancer detection by nearly 16% and reduced variability in lesion delineation across patient demographics, scanner types and reader experience.",
+      "rationale": "New RSNA multi-reader evidence that prostate MRI AI raises detection by about 16%. This is a different study and product from the 11-16 Quibim/Microsoft network card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.medigatenews.com/news/2483378747": {
+      "https://www.medpagetoday.com/hematologyoncology/skincancer/124083": {
+        "verdict": "new",
+        "nearest": "https://clpmag.com/disease-states/cancer/melanoma/fda-breakthrough-designation-cleo-skin-ai-dermatopathology/",
+        "new_action": ""
+      },
+      "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology": {
+        "verdict": "new",
+        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16541813/ge-healthcare-gehc-gets-fda-clearance-for-feeding-tube-ai-on-mobile-xray",
+        "new_action": ""
+      },
+      "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker": {
+        "verdict": "new",
+        "nearest": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
+        "new_action": ""
+      },
+      "https://www.nature.com/articles/s41467-026-79239-5": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.medigatenews.com/news/1756037983": {
+      "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection": {
         "verdict": "new",
-        "nearest": "https://medigatenews.com/news/1981314083",
-        "new_action": ""
-      },
-      "https://www.dailypharm.com/user/news/345117": {
-        "verdict": "follow-up",
-        "nearest": "https://www.dailypharm.com/user/news/344134",
-        "new_action": "MFDS officially names its AI drug-review assistant 'SIMBI' and sets the formal launch for Dec 2 in Osong, about a month later than planned because of extra internal validation. The 11-09 card was only a preview saying it would be unveiled in December."
-      },
-      "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html": {
-        "verdict": "new",
-        "nearest": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/",
-        "new_action": ""
-      },
-      "https://www.nature.com/articles/s41598-026-79553-4": {
-        "verdict": "new",
-        "nearest": "https://informatics.bmj.com/lookup/doi/10.1136/bmjhci-2026-102418",
+        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16425030/quibim-quibims-prostate-mri-ai-joins-microsoft-imaging-ai-network",
         "new_action": ""
       }
     },
-    "note": "Pool of 15. Skipped per the binding brief: ORIDTP peptides (peptide design, classifier risk and closer to science); the AI fake doctor/pharmacist ad ban (ran in marketing 11-10/11-20/11-25); Subtle Medical RSNA PR (follow-up of the 11-23 gadolinium card with no new clearance or release). Passed over, not duplicates: DeepHealth RSNA demo (only one of RADPAIR/DeepHealth allowed, and RADPAIR is a concrete new partnership); KaiHealth Vita Embryo hospital rollout (would have been a 3rd Medigate pick, over the per-outlet cap of 2); Yale PSMA-PET survival (same RSNA molecular-imaging preview series as the 11-19 Pluvicto card, too close to call new); SENTINEL-AI NHS monitoring (may be the same programme as the 11-15 £200k NHS monitoring card); Innovaccer + Grok Voice (vendor integration); npj perspective on agent oversight (commentary); Recursion REC-4881 (off-list outlet, Phase 3 design agreement only). Outlets: Medigate 2, Dailypharm 1, PR Newswire 1, Nature 1. Cross-section: no binding assignment touches these picks. I could not exact-grep published_urls.json (no grep tool, file too large to read in full), so the orchestrator should grep it for the 5 URLs and for '국시', 'NiCONet', '심비/SIMBI', 'RADPAIR' and 'IA-PROA' before roll. The medical-exam AI-cheating story is the most likely to have also run in politics."
+    "note": "Pool of 10, all fresh (11-25 to 11-30), and story_dedup removed nothing. Skipped per the binding brief: #10 ORIDTP peptides (closer to science, and classifier risk). Checked against history_match and not duplicates: #3 prostate MRI (a RadNet/DeepHealth reader study, not the 11-16 Quibim/Microsoft network news), #6 MHRA protocol checker (the 'related' tag only matched the word 'protocol' in the 11-11 MRI protocoling card), #2 body-shape risk model (a different study from the 11-28 ICU chest-CT body-composition paper) and #7 Qure.ai (new FDA clearances, a different company from the 11-21 RevealDx card). Passed over on score or diversity, not as duplicates: #2 body shape (would make a third imaging study), #7 Qure.ai (vendor PR on PR Newswire, and the day is already imaging-heavy), #4 LLM exam-prep (medical education, not clinical care), #9 KaiHealth Vita Embryo hospital rollout (a single-hospital adoption). Outlets: MedPage, GE HealthCare, GOV.UK/MHRA, Nature Communications, AuntMinnie (5 distinct). Cross-section: no binding assignment touches these picks. I could not exact-grep published_urls.json (no grep tool, file too large to read in full), so the orchestrator should grep for the 5 URLs and for 'Sonic DL', 'Protocol Checker', 'skin cancer app', 'PARP' and 'DeepHealth prostate' before roll."
   }
 }

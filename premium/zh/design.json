@@ -14011,6 +14011,158 @@
           "x": "Nano Banana和ChatGPT Images等图像模型仍会出现瑕疵，渲染文字缺乏基于字体的一致性，而且本质上是扁平的。对于说明性图表、可编辑海报、UI组件、可视化和游戏素材，代码驱动的图像似乎更可取；照片级写实仍是专用图像模型的领地。Willison称之为“bitter lesson（苦涩的教训）”的又一变体。"
         }
       ]
+    },
+    "design/maxon-c4d-2027-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "b_26a6SvZKA"
+        },
+        {
+          "t": "p",
+          "x": "Maxon发布了Cinema 4D 2027.1。此次更新让用户可以在软件内访问Maxon Plus，即Maxon新推出的云端资产审阅与generative-AI平台。Maxon还推出了Cinema 4D新的无头Agentic许可，面向希望将第三方AI工具纳入制作管线的工作室。在macOS上，实验性功能Open in Spatial Preview可将场景发送到Apple Vision Pro。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Maxon Review让用户通过网页链接分享模型，收集评论、文字、手绘批注和语音留言，每次上传都会保存为新版本。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Model Generator可根据文本提示或参考图像生成3D模型；Texture Generator为单个多边形对象添加纹理，并应用Redshift OpenPBR材质。generative-AI功能由第三方提供商提供并消耗点数；Maxon Plus的价格为$10/month至$60/month。一向持AI-sceptical态度的Maxon用户群在网上的反应并不太友好。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Agentic许可将通过Cinema 4D 2026.4引入的MCP服务器驱动的任务，交给另一台计算机上的无头实例执行。个人版价格为$49/month，团队版为$93.50/month；Cinema 4D本身为$109/month或$839/year。"
+        }
+      ]
+    },
+    "design/meshy-agent-printable-toy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
+          "cap": "据该公司介绍，Meshy的智能体会在打印前测试一只骑自行车的鹈鹕玩具。"
+        },
+        {
+          "t": "p",
+          "x": "Meshy周一表示，已发布一款AI智能体，可将简短描述转化为带活动部件的3D模型，并为打印做好准备。该应用目前面向搭载Apple自研芯片的Macs开放公测，Windows版本即将推出。"
+        },
+        {
+          "t": "p",
+          "x": "大多数AI 3D工具只能生成一个无法活动、也无法拆分的整体。Meshy的智能体先生成物体外观，再在免费3D建模软件Blender中编写代码，以毫米级精度构建齿轮和关节。"
+        },
+        {
+          "t": "p",
+          "x": "接着，它会操作用户的切片软件，即把模型转换为打印机指令的软件。它会检查打印机和耗材，拆分过大的部件，匹配颜色并设定打印参数。在向打印机发送任何内容之前，它会暂停并征求确认。"
+        },
+        {
+          "t": "p",
+          "x": "这两个程序都运行在用户的电脑上，基于浏览器的工具无法控制它们，因此智能体也在本地运行。Adobe也在走类似路线，计划让外部智能体在用户自己的电脑上编辑Photoshop文件。Meshy把这种方式称为“vibe creating”，呼应了通过描述来构建应用的vibe coding。"
+        },
+        {
+          "t": "p",
+          "x": "在Meshy自己的演示中，一名员工让它做一只骑自行车、双腿会踩踏板的鹈鹕。智能体生成了分布在六块打印板上的45个零件，以及一份11步组装指南。Meshy称大多数零件一次就能装配到位。"
+        },
+        {
+          "t": "p",
+          "x": "用户仍需拥有3D打印机并安装Blender。生成模型会消耗付费Meshy套餐中的点数，智能体在花费点数前会先暂停。"
+        },
+        {
+          "t": "p",
+          "x": "Meshy于7月以$1.5B 估值融资近$400M 。其他公司也在把AI智能体推向3D领域：Roblox的助手如今已能自主规划、构建和测试游戏。"
+        }
+      ]
+    },
+    "design/aws-quick-agent-docs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
+          "cap": "被彩色几何角色环绕的AWS Quick文字标志"
+        },
+        {
+          "t": "p",
+          "x": "AWS推出Quick Docs、Quick Sheets和Quick Slides，这是一套AI-native文档、电子表格和演示文稿，专为人与智能体在云端从初稿到定稿协同工作而打造。智能体可以保持数据实时更新、留下或回复评论，并进行可追踪的修订；Quick有自己的光标，员工可以看到智能体正在何处工作。Quick Sheets支持500多个常用电子表格函数。"
+        },
+        {
+          "t": "p",
+          "x": "Quick Docs将从12月起向客户提供预览版。Quick Docs背后的技术目前每月已有超过150,000名Amazon员工在使用。Quick Sheets和Quick Slides将于2027年1月推出预览版。"
+        },
+        {
+          "t": "video",
+          "yt": "-BF2-EIoPgI"
+        },
+        {
+          "t": "p",
+          "x": "今天以预览形式推出的全新行业目录，为汽车、金融服务、法律、生命科学、石油天然气、电力与公用事业以及电信行业提供专门的连接器、智能体、技能和插件。"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
+          "cap": "AWS Quick行业连接器标志。"
+        },
+        {
+          "t": "p",
+          "x": "2027年，AWS与HP将合作，借助在云端与设备之间分配任务的混合AI，让Quick可在部分HP AI PCs上使用。Quick还新增了与Kiro的连接、主动式功能和语音模式。"
+        }
+      ]
+    },
+    "design/hyperbaroque-ai-aesthetic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+          "cap": "（图片来源：@sute_aca_ via X）"
+        },
+        {
+          "t": "p",
+          "x": "在荒凉的AI slop之中，竟诞生了一场意想不到的文化运动——slopmaxxing艺术风格Hyperbaroque。它以过度刺激的极繁主义为特征，作为对AI slop泛滥的一种讽刺性回应在社交媒体上兴起。"
+        },
+        {
+          "t": "p",
+          "x": "这一潮流最早出现在X上，大致以荒诞的图像、霓虹灯光、中文字样和夸张的设计为特征——简单说，就是镀金的感官过载。Instagram用户antimemoria_____创造了这个词，并将其定义为“类似巴洛克（Baroque），但与巴洛克不同，它并非源自天主教会（Catholic Church）最后的垂死挣扎”。它常被用来制作流行文化海报，把知名专辑封面、公众人物和电影变成令人反胃的极繁AI slop。"
+        },
+        {
+          "t": "p",
+          "x": "在AI仅凭一条提示就几乎能创造任何东西的世界里，Hyperbaroque是对毫无节制的过剩所带来的不适的反应。作者Natalie Fear认为，它不应被视为一场艺术运动，而是一种抗议——对slop内容竖起的中指；她也希望像Hyperbaroque这样的“运动”最终只会证明human-made艺术远胜于AI。"
+        }
+      ]
+    },
+    "design/design-select-primitive-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdweyi7bwtldtvowskwaw.png"
+        },
+        {
+          "t": "p",
+          "x": "PR要么通过重新设置原生<select>的样式来添加下拉框，要么自建一个按钮加div选项列表，再配一个useState的open标志。仓库里早已有Select原语，trigger、listbox、typeahead和键盘交互模式都已接好。自制的listbox不能用方向键移动，也不会设置aria-activedescendant。"
+        },
+        {
+          "t": "p",
+          "x": "我开始把自制下拉框视为不完整的组件，而不是更轻量的select。教程里的\"custom select\"示例就是一个按钮、一个映射出来的列表和一个click-outside监听器。模型不用找到components/Select也能写出这些。"
+        },
+        {
+          "t": "p",
+          "x": "一条简单的Select规则：新的单选字段下拉框使用现有的Select原语；不要为了仿造设计系统的trigger而重设原生select的样式；不要在功能文件里搭建button-and-div式listbox；新尺寸或multi-select属于原语层面的改动，并要配一个story。如果用户可以输入列表中没有的值，那就是现有的Combobox，而不是Select。"
+        },
+        {
+          "t": "p",
+          "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
+        }
+      ]
     }
   }
 }

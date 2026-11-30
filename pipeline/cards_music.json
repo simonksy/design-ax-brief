@@ -1,413 +1,323 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "music",
   "cards": [
     {
-      "id": "meomuru-inkigayo-first-win",
-      "source_lang": "ko",
+      "id": "aimro-ai-royalty-model",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 활용곡 머무르\n지상파 음방 첫 1위",
-      "body": "AI로 만든 머무르의 곡이 SBS '인기가요'에서 4997점으로 1위에 올랐다.",
-      "mini_headline": "AI곡 첫 음방 1위",
+      "headline": "AI-assisted 음악\n권리단체 AIMRO 제안",
+      "body": "AIMRO는 AI-assisted 곡 등록·정산을 맡는 ASCAP·BMI 대안이다.",
+      "mini_headline": "AIMRO, AI 음악 저작권료 모델 제시",
       "tool": "Music",
-      "source": "Newsis",
-      "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+      "source": "Variety",
+      "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-            "cap": "프로듀싱팀 '글로리웨이브'의 AI 프로젝트 '머무르'의 히트곡 '꿈꾸던 어른이 되었나요?' 커버. (사진 = 글로리웨이브 제공)"
+            "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+            "cap": "AIMRO 로고와 경영진"
           },
           {
             "t": "p",
-            "x": "생성형 인공지능(AI) 기술을 활용해 제작한 노래가 국내 지상파 음악 순위 프로그램에서 처음으로 1위를 차지했다."
+            "x": "AI Music Rights Organization(AIMRO)은 AI 음악 창작자가 곡을 등록하고 저작권료를 받도록 돕는 단체로, ASCAP·BMI 같은 기존 퍼블리싱 단체를 대신할 새 선택지다. Stone Temple Pilots의 개인 매니저였던 Steve Stewart, 음악 퍼블리싱 경력이 있는 Joe Berman 등 업계 베테랑들이 5월에 세웠다. AI 도구로 곡을 만드는 이들이 그 트랙으로 수익을 내게 하는 게 목표다."
           },
           {
             "t": "p",
-            "x": "30일 가요계에 따르면, 음악 프로젝트 '머무르(MEOMURU)'의 '꿈꾸던 어른이 되었나요?'는 전날 방송된 SBS TV '인기가요'에서 총점 4997점으로 11월 마지막 주 정상에 올랐다. 함께 1위 후보에 오른 그룹 '아일릿'의 '체포하겠어'(4834점)와 '투모로우바이투게더'(TXT)의 '앤젤 바이트'(4720점)를 제친 결과다."
+            "x": "Stewart는 “새로운 창작자들이 받는 대우와, 업계의 낡은 징수 방식이 낳은 비효율을 떠안던 사람들 사이에 큰 격차가 보였다”고 말했다."
           },
           {
             "t": "p",
-            "x": "머무르는 음반·소셜미디어·실시간 앱 투표에서 모두 0점을 기록하고 시청자 사전투표에서 1점을 얻는 데 그쳤으나, 전체 배점의 50%를 차지하는 온라인 음원 부문에서 4883점(온에어 113점)을 쓸어 담으며 팬덤 지표 없이 순수 음원 성적만으로 판을 뒤집었다. 실존 가수가 없는 탓에 이날 방송은 별도의 수상 소감이나 앙코르 무대 없이 MC들의 짧은 축하 인사로 마무리됐다."
+            "x": "AIMRO 요금제는 두 가지다. 트랙만 등록하는 무료 요금제가 있고, 월 $9.99 요금제를 쓰면 콘텐츠를 직접 라이선싱하고 Apple Music·Spotify 등에 무제한 배포할 수 있다. 라이선싱과 저작권료 징수 기술은 Word Collections가 맡고, 트랙은 창작자 ID를 생체 인증하는 블록체인에 등록된다."
           },
           {
             "t": "p",
-            "x": "지난 6월23일 발매된 이 곡은 작곡가 이용석·최성혁으로 구성된 프로듀싱팀 '글로리웨이브'가 기획과 작사를 맡고, 음악 생성 AI '수노(Suno)'로 멜로디와 편곡·보컬을 구현했다. 숏폼 플랫폼을 통해 3040 세대 등의 공감을 얻으며 입소문을 탔다. 지난 13일 국내 최대 음원 플랫폼 멜론 '톱100' 1위를 기록한 데 이어 써클차트 7개 부문 정상을 휩쓸었다."
-          },
-          {
-            "t": "img",
-            "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-            "cap": "머무르 1위. (사진 = SBS TV '인기가요' 캡처)"
-          },
-          {
-            "t": "p",
-            "x": "AI 음악의 지상파 음악방송 1위를 계기로 가요계 안팎에서는 실존 가수와의 형평성을 고려한 방송 순위 집계 기준 마련과 저작권 제도 정비가 시급하다는 목소리가 커지고 있다."
+            "x": "업계가 Suno·Udio 같은 AI 생성기를 축으로 인프라를 쌓고 SZA와 Jack Antonoff 같은 아티스트가 이런 모델을 비판하는 와중에 AIMRO가 나왔다. Stewart는 ASCAP과 BMI를 “요지부동”이라고 부르며 “우리는 기반 권리 관리 시스템의 곡괭이와 삽”이라고 말했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 활용곡 머무르\n지상파 음방 첫 1위",
-          "body": "AI로 만든 머무르의 곡이 SBS '인기가요'에서 4997점으로 1위에 올랐다.",
-          "mini_headline": "AI곡 첫 음방 1위",
+        "en": {
+          "headline": "AIMRO proposes a rights body\nfor AI-assisted music",
+          "body": "AIMRO would let creators of AI-assisted music register songs and collect royalties, an alternative to ASCAP and BMI.",
+          "mini_headline": "AIMRO pitches AI music royalties",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "프로듀싱팀 '글로리웨이브'의 AI 프로젝트 '머무르'의 히트곡 '꿈꾸던 어른이 되었나요?' 커버. (사진 = 글로리웨이브 제공)"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMRO logo and execs"
               },
               {
                 "t": "p",
-                "x": "생성형 인공지능(AI) 기술을 활용해 제작한 노래가 국내 지상파 음악 순위 프로그램에서 처음으로 1위를 차지했다."
+                "x": "The AI Music Rights Organization (AIMRO) is a new alternative to publishing companies including ASCAP and BMI for AI music creators to register their songs and collect royalties. Launched in May by music industry veterans Steve Stewart, a former personal manager for Stone Temple Pilots, and Joe Berman, who’s worked in music publishing, it aims to let those using AI tools to generate tunes turn those tracks into revenue-generating opportunities."
               },
               {
                 "t": "p",
-                "x": "30일 가요계에 따르면, 음악 프로젝트 '머무르(MEOMURU)'의 '꿈꾸던 어른이 되었나요?'는 전날 방송된 SBS TV '인기가요'에서 총점 4997점으로 11월 마지막 주 정상에 올랐다. 함께 1위 후보에 오른 그룹 '아일릿'의 '체포하겠어'(4834점)와 '투모로우바이투게더'(TXT)의 '앤젤 바이트'(4720점)를 제친 결과다."
+                "x": "“We saw a huge gap in the way that new creators are being treated versus people that were having the inefficiencies hit them from the old collection mechanisms in the industry,” Stewart said."
               },
               {
                 "t": "p",
-                "x": "머무르는 음반·소셜미디어·실시간 앱 투표에서 모두 0점을 기록하고 시청자 사전투표에서 1점을 얻는 데 그쳤으나, 전체 배점의 50%를 차지하는 온라인 음원 부문에서 4883점(온에어 113점)을 쓸어 담으며 팬덤 지표 없이 순수 음원 성적만으로 판을 뒤집었다. 실존 가수가 없는 탓에 이날 방송은 별도의 수상 소감이나 앙코르 무대 없이 MC들의 짧은 축하 인사로 마무리됐다."
+                "x": "Users can access AIMRO through two tiers: a free one to register tracks and a $9.99 monthly tier that adds the ability to actively license content and unlimited distribution to services including Apple Music and Spotify. The licensing and royalty collection technology is backed by Word Collections, and tracks are registered on a blockchain that verifies the creator ID biometrically."
               },
               {
                 "t": "p",
-                "x": "지난 6월23일 발매된 이 곡은 작곡가 이용석·최성혁으로 구성된 프로듀싱팀 '글로리웨이브'가 기획과 작사를 맡고, 음악 생성 AI '수노(Suno)'로 멜로디와 편곡·보컬을 구현했다. 숏폼 플랫폼을 통해 3040 세대 등의 공감을 얻으며 입소문을 탔다. 지난 13일 국내 최대 음원 플랫폼 멜론 '톱100' 1위를 기록한 데 이어 써클차트 7개 부문 정상을 휩쓸었다."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "머무르 1위. (사진 = SBS TV '인기가요' 캡처)"
-              },
-              {
-                "t": "p",
-                "x": "AI 음악의 지상파 음악방송 1위를 계기로 가요계 안팎에서는 실존 가수와의 형평성을 고려한 방송 순위 집계 기준 마련과 저작권 제도 정비가 시급하다는 목소리가 커지고 있다."
+                "x": "AIMRO arrives as the industry builds infrastructure around AI generators such as Suno and Udio, while artists such as SZA and Jack Antonoff have criticized the models. Stewart called ASCAP and BMI “immovable”: “We’re the picks and shovels of the underlying rights management system.”"
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI-assisted MEOMURU song gets\nfirst No. 1 on broadcast TV",
-          "body": "An AI-made song by MEOMURU took No. 1 on SBS's 'Inkigayo' with 4997 points.",
-          "mini_headline": "AI song's first music show No. 1",
+        "ko": {
+          "headline": "AI-assisted 음악\n권리단체 AIMRO 제안",
+          "body": "AIMRO는 AI-assisted 곡 등록·정산을 맡는 ASCAP·BMI 대안이다.",
+          "mini_headline": "AIMRO, AI 음악 저작권료 모델 제시",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "Cover of 'Have I Become the Adult I Dreamed Of?', the hit by MEOMURU, an AI project from producing team Glorywave. (Photo = provided by Glorywave)"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMRO 로고와 경영진"
               },
               {
                 "t": "p",
-                "x": "A song made with generative artificial intelligence (AI) technology has reached No. 1 on a domestic terrestrial music ranking program for the first time."
+                "x": "AI Music Rights Organization(AIMRO)은 AI 음악 창작자가 곡을 등록하고 저작권료를 받도록 돕는 단체로, ASCAP·BMI 같은 기존 퍼블리싱 단체를 대신할 새 선택지다. Stone Temple Pilots의 개인 매니저였던 Steve Stewart, 음악 퍼블리싱 경력이 있는 Joe Berman 등 업계 베테랑들이 5월에 세웠다. AI 도구로 곡을 만드는 이들이 그 트랙으로 수익을 내게 하는 게 목표다."
               },
               {
                 "t": "p",
-                "x": "According to the music industry on the 30th, 'Have I Become the Adult I Dreamed Of?' by the music project MEOMURU topped the last week of November on SBS TV's 'Inkigayo', aired the previous day, with a total of 4997 points. It beat fellow No. 1 candidates 'I'll Arrest You' by the group ILLIT (4834 points) and 'Angel Bite' by TOMORROW X TOGETHER (TXT) (4720 points)."
+                "x": "Stewart는 “새로운 창작자들이 받는 대우와, 업계의 낡은 징수 방식이 낳은 비효율을 떠안던 사람들 사이에 큰 격차가 보였다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "MEOMURU scored 0 points in album, social media and live app voting, and only 1 point in the viewers' pre-vote, but swept 4883 points (113 on-air points) in the online digital music category, which makes up 50% of the total score, turning the result on streaming performance alone without any fandom metrics. With no real singer, the broadcast ended with brief congratulations from the MCs, without an acceptance speech or encore stage."
+                "x": "AIMRO 요금제는 두 가지다. 트랙만 등록하는 무료 요금제가 있고, 월 $9.99 요금제를 쓰면 콘텐츠를 직접 라이선싱하고 Apple Music·Spotify 등에 무제한 배포할 수 있다. 라이선싱과 저작권료 징수 기술은 Word Collections가 맡고, 트랙은 창작자 ID를 생체 인증하는 블록체인에 등록된다."
               },
               {
                 "t": "p",
-                "x": "Released on June 23, the song was planned and written by Glorywave, a producing team of composers Lee Yong-seok and Choi Sung-hyuk, with the melody, arrangement and vocals created using the music-generation AI 'Suno'. It spread by word of mouth on short-form platforms, resonating with the 3040 generation, among others. After reaching No. 1 on the 'Top 100' of Melon, Korea's largest music platform, on the 13th, it went on to top 7 categories of the Circle Chart."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU at No. 1. (Photo = SBS TV 'Inkigayo' screen capture)"
-              },
-              {
-                "t": "p",
-                "x": "With AI music taking No. 1 on a terrestrial music show, voices inside and outside the music industry are growing louder that broadcast ranking criteria accounting for fairness to real singers, and an overhaul of the copyright system, are urgently needed."
+                "x": "업계가 Suno·Udio 같은 AI 생성기를 축으로 인프라를 쌓고 SZA와 Jack Antonoff 같은 아티스트가 이런 모델을 비판하는 와중에 AIMRO가 나왔다. Stewart는 ASCAP과 BMI를 “요지부동”이라고 부르며 “우리는 기반 권리 관리 시스템의 곡괭이와 삽”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI活用曲のMEOMURU\n地上波音楽番組で初の1位",
-          "body": "AIで作ったMEOMURUの曲が、SBS『人気歌謡』で4997点を獲得し1位となった。",
-          "mini_headline": "AI曲が初の音楽番組1位",
+          "headline": "AI-assisted音楽の\n権利団体をAIMROが提案",
+          "body": "AIMROはAI-assisted楽曲の登録と印税徴収を担うASCAP・BMIの代替案だ。",
+          "mini_headline": "AIMRO、AI音楽の印税モデルを提示",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "プロデュースチーム「グローリーウェーブ」のAIプロジェクト「MEOMURU」のヒット曲『夢見た大人になれましたか？』のジャケット。（写真＝グローリーウェーブ提供）"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMROのロゴと幹部"
               },
               {
                 "t": "p",
-                "x": "生成AI（人工知能）技術を活用して制作された楽曲が、韓国の地上波音楽ランキング番組で初めて1位を獲得した。"
+                "x": "AI Music Rights Organization(AIMRO)は、AI音楽のクリエイターが楽曲を登録して印税を受け取れるようにする、ASCAPやBMIなどの出版団体に代わる新たな選択肢である。Stone Temple Pilotsの元パーソナルマネージャーSteve Stewartと、音楽出版に携わってきたJoe Bermanという音楽業界のベテランが5月に立ち上げた。AIツールで曲を生成する人々が、そのトラックを収益につなげられるようにすることを目指す。"
               },
               {
                 "t": "p",
-                "x": "30日の歌謡界によると、音楽プロジェクト「MEOMURU」の『夢見た大人になれましたか？』は、前日に放送されたSBS TV『人気歌謡』で総合4997点を獲得し、11月最終週の首位に立った。ともに1位候補に挙がったグループILLITの『逮捕しちゃう』（4834点）とTOMORROW X TOGETHER（TXT）の『エンジェル・バイト』（4720点）を抑えた結果だ。"
+                "x": "「新しいクリエイターの扱われ方と、業界の古い徴収の仕組みによる非効率をこうむってきた人々との間に、大きな隔たりがあると感じた」とStewartは語った。"
               },
               {
                 "t": "p",
-                "x": "MEOMURUはアルバム・SNS・リアルタイムアプリ投票でいずれも0点、視聴者事前投票でも1点にとどまったが、全体配点の50%を占めるオンライン音源部門で4883点（オンエア113点）を稼ぎ、ファンダム指標なしに純粋な音源成績だけで形勢を覆した。実在の歌手がいないため、この日の放送は受賞コメントやアンコールステージもなく、MCたちの短い祝福の言葉で締めくくられた。"
+                "x": "AIMROには二つのプランがある。トラックを登録する無料プランと、コンテンツを能動的にライセンスする機能やApple Music、Spotifyなどへの無制限配信が加わる月額$9.99のプランだ。ライセンスと印税徴収の技術はWord Collectionsが支え、トラックはクリエイターIDを生体認証で確認するブロックチェーンに登録される。"
               },
               {
                 "t": "p",
-                "x": "6月23日にリリースされたこの曲は、作曲家イ・ヨンソクとチェ・ソンヒョクからなるプロデュースチーム「グローリーウェーブ」が企画と作詞を担い、音楽生成AI「Suno」でメロディー、編曲、ボーカルを生み出した。ショート動画プラットフォームを通じて3040世代などの共感を集め、口コミで広がった。13日に韓国最大の音源プラットフォームMelonの「Top 100」で1位を記録したのに続き、サークルチャートの7部門で首位を独占した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURUの1位。（写真＝SBS TV『人気歌謡』キャプチャー）"
-              },
-              {
-                "t": "p",
-                "x": "AI音楽が地上波音楽番組で1位を取ったことを機に、歌謡界の内外では、実在の歌手との公平性を考慮した放送ランキングの集計基準づくりと著作権制度の整備が急務だとの声が高まっている。"
+                "x": "AIMROが登場したのは、業界がSunoやUdioといったAI生成ツールを軸にインフラを整える一方、SZAやJack Antonoffらアーティストがこうしたモデルを批判しているさなかだ。StewartはASCAPとBMIを「動かない」と評し、「我々は権利管理システムを下支えするツルハシとシャベルだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MEOMURU的AI歌曲\n首登无线台打歌节目1位",
-          "body": "MEOMURU用AI制作的歌曲在SBS《人气歌谣》中以4997分获得第1名。",
-          "mini_headline": "AI歌曲首获打歌节目第1名",
+          "headline": "AI-assisted音乐\nAIMRO提议设权利机构",
+          "body": "AIMRO是ASCAP和BMI的替代，让AI-assisted音乐创作者登记歌曲、收取版税。",
+          "mini_headline": "AIMRO推出AI音乐版税模式",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMRO标志与高管"
               },
               {
                 "t": "p",
-                "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
+                "x": "AI Music Rights Organization（AIMRO）是一家新机构，为AI音乐创作者提供登记歌曲、收取版税的渠道，可替代ASCAP、BMI等版权管理公司。它由音乐行业资深人士Steve Stewart（曾任Stone Temple Pilots的私人经纪人）与从事过音乐出版的Joe Berman于5月创立，目标是让用AI工具生成曲子的人把这些作品变成创收机会。"
               },
               {
                 "t": "p",
-                "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
+                "x": "Stewart表示：“我们看到，新创作者受到的待遇，与那些承受行业旧有收费机制低效之苦的人之间，存在巨大落差。”"
               },
               {
                 "t": "p",
-                "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
+                "x": "用户可通过两档方案使用AIMRO：免费档可登记曲目；每月$9.99的付费档增加主动授权内容的功能，并可无限量分发至Apple Music、Spotify等平台。授权与版税收取技术由Word Collections支持，曲目登记在以生物识别验证创作者ID的区块链上。"
               },
               {
                 "t": "p",
-                "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
-              },
-              {
-                "t": "p",
-                "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
+                "x": "AIMRO问世之际，业界正围绕Suno、Udio等AI生成工具搭建基础设施，而SZA、Jack Antonoff等艺人则批评这些模型。Stewart称ASCAP和BMI“一成不变”，并说：“我们是底层版权管理体系的镐和铲。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Primer n.º 1 en TV abierta\npara un tema con AI: MEOMURU",
-          "body": "Una canción de MEOMURU creada con AI llegó al n.º 1 en 'Inkigayo' de SBS con 4997 puntos.",
-          "mini_headline": "Primer n.º 1 de una canción AI",
+          "headline": "AIMRO propone una entidad de\nderechos para música AI-assisted",
+          "body": "AIMRO permitiría a creadores de música AI-assisted registrar temas y cobrar regalías, una alternativa a ASCAP y BMI.",
+          "mini_headline": "AIMRO propone regalías para la música con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "Portada de '¿Me he convertido en el adulto que soñaba?', éxito de MEOMURU, el proyecto de AI del equipo de producción Glorywave. (Foto = cortesía de Glorywave)"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "Logotipo y directivos de AIMRO"
               },
               {
                 "t": "p",
-                "x": "Una canción creada con tecnología de inteligencia artificial (AI) generativa ha alcanzado por primera vez el n.º 1 en un programa de listas musicales de la televisión abierta del país."
+                "x": "La AI Music Rights Organization (AIMRO) es una nueva alternativa a entidades editoras como ASCAP y BMI para que los creadores de música con AI registren sus canciones y cobren regalías. Lanzada en mayo por los veteranos de la industria musical Steve Stewart, exmánager personal de Stone Temple Pilots, y Joe Berman, que ha trabajado en edición musical, busca que quienes usan herramientas de AI para generar temas conviertan esas pistas en oportunidades de ingresos."
               },
               {
                 "t": "p",
-                "x": "Según la industria musical el día 30, '¿Me he convertido en el adulto que soñaba?', del proyecto musical MEOMURU, se situó en lo más alto de la última semana de noviembre en 'Inkigayo' de SBS TV, emitido el día anterior, con un total de 4997 puntos. Superó a las otras candidatas al n.º 1, 'Te voy a arrestar' del grupo ILLIT (4834 puntos) y 'Angel Bite' de TOMORROW X TOGETHER (TXT) (4720 puntos)."
+                "x": "“Vimos una enorme brecha entre el trato que reciben los nuevos creadores y el de quienes sufrían las ineficiencias de los viejos mecanismos de recaudación de la industria”, dijo Stewart."
               },
               {
                 "t": "p",
-                "x": "MEOMURU obtuvo 0 puntos en álbumes, redes sociales y votación por app en directo, y solo 1 punto en la votación previa de los espectadores, pero acumuló 4883 puntos (113 en emisión) en la categoría de música digital, que supone el 50% de la puntuación total, y dio la vuelta al resultado solo con sus cifras de escucha, sin métricas de fandom. Al no haber un cantante real, la emisión terminó con una breve felicitación de los MC, sin discurso de agradecimiento ni actuación de encore."
+                "x": "Los usuarios pueden acceder a AIMRO mediante dos niveles: uno gratuito para registrar pistas y otro de $9.99 al mes que añade la posibilidad de licenciar contenido de forma activa y la distribución ilimitada a servicios como Apple Music y Spotify. La tecnología de licencias y recaudación de regalías está respaldada por Word Collections, y las pistas se registran en una blockchain que verifica biométricamente el ID del creador."
               },
               {
                 "t": "p",
-                "x": "Publicada el 23 de junio, la canción fue concebida y escrita por Glorywave, un equipo de producción formado por los compositores Lee Yong-seok y Choi Sung-hyuk, y su melodía, arreglos y voz se crearon con la AI de generación musical 'Suno'. Se difundió de boca en boca en plataformas de vídeo corto y conectó con la generación 3040, entre otros públicos. Tras alcanzar el n.º 1 del 'Top 100' de Melon, la mayor plataforma musical del país, el día 13, encabezó 7 categorías de Circle Chart."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU en el n.º 1. (Foto = captura de 'Inkigayo' de SBS TV)"
-              },
-              {
-                "t": "p",
-                "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
+                "x": "AIMRO llega mientras la industria construye infraestructura en torno a generadores de AI como Suno y Udio, y artistas como SZA y Jack Antonoff han criticado esos modelos. Stewart calificó a ASCAP y BMI de “inamovibles”: “Somos los picos y las palas del sistema de gestión de derechos subyacente”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI-assisted MEOMURU song gets\nfirst No. 1 on broadcast TV",
-          "body": "An AI-made song by MEOMURU took No. 1 on SBS's 'Inkigayo' with 4997 points.",
-          "mini_headline": "AI song's first music show No. 1",
+        "ko": {
+          "headline": "AI-assisted 음악\n권리단체 AIMRO 제안",
+          "body": "AIMRO는 AI-assisted 곡을 등록·정산하는 ASCAP·BMI 대안이다.",
+          "mini_headline": "AIMRO, AI 음악 저작권료 모델 제시",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "Cover of 'Have I Become the Adult I Dreamed Of?', the hit by MEOMURU, an AI project from producing team Glorywave. (Photo = provided by Glorywave)"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMRO 로고와 경영진"
               },
               {
                 "t": "p",
-                "x": "A song made with generative artificial intelligence (AI) technology has reached No. 1 on a domestic terrestrial music ranking program for the first time."
+                "x": "AI Music Rights Organization(AIMRO)은 AI 음악 창작자가 곡을 등록하고 저작권료를 받을 수 있게 하는 단체로, ASCAP·BMI 같은 기존 퍼블리싱 단체의 새 대안이다. Stone Temple Pilots의 개인 매니저 출신 Steve Stewart와 음악 퍼블리싱 경력의 Joe Berman 등 음악 업계 베테랑이 5월에 출범시켰으며, AI 도구로 곡을 만드는 이들이 그 트랙으로 수익을 올릴 수 있게 하는 것이 목표다."
               },
               {
                 "t": "p",
-                "x": "According to the music industry on the 30th, 'Have I Become the Adult I Dreamed Of?' by the music project MEOMURU topped the last week of November on SBS TV's 'Inkigayo', aired the previous day, with a total of 4997 points. It beat fellow No. 1 candidates 'I'll Arrest You' by the group ILLIT (4834 points) and 'Angel Bite' by TOMORROW X TOGETHER (TXT) (4720 points)."
+                "x": "Stewart는 “새로운 창작자들이 받는 대우와, 업계의 낡은 징수 방식이 낳은 비효율을 떠안던 사람들 사이에 큰 격차가 보였다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "MEOMURU scored 0 points in album, social media and live app voting, and only 1 point in the viewers' pre-vote, but swept 4883 points (113 on-air points) in the online digital music category, which makes up 50% of the total score, turning the result on streaming performance alone without any fandom metrics. With no real singer, the broadcast ended with brief congratulations from the MCs, without an acceptance speech or encore stage."
+                "x": "AIMRO는 두 가지 요금제로 이용할 수 있다. 트랙을 등록하는 무료 요금제와, 콘텐츠를 직접 라이선싱하고 Apple Music·Spotify 등으로 무제한 배포할 수 있는 월 $9.99 요금제다. 라이선싱과 저작권료 징수 기술은 Word Collections가 뒷받침하며, 트랙은 창작자 ID를 생체 인증하는 블록체인에 등록된다."
               },
               {
                 "t": "p",
-                "x": "Released on June 23, the song was planned and written by Glorywave, a producing team of composers Lee Yong-seok and Choi Sung-hyuk, with the melody, arrangement and vocals created using the music-generation AI 'Suno'. It spread by word of mouth on short-form platforms, resonating with the 3040 generation, among others. After reaching No. 1 on the 'Top 100' of Melon, Korea's largest music platform, on the 13th, it went on to top 7 categories of the Circle Chart."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU at No. 1. (Photo = SBS TV 'Inkigayo' screen capture)"
-              },
-              {
-                "t": "p",
-                "x": "With AI music taking No. 1 on a terrestrial music show, voices inside and outside the music industry are growing louder that broadcast ranking criteria accounting for fairness to real singers, and an overhaul of the copyright system, are urgently needed."
+                "x": "AIMRO는 업계가 Suno·Udio 같은 AI 생성기를 중심으로 인프라를 구축하고, SZA와 Jack Antonoff 같은 아티스트가 이런 모델을 비판하는 가운데 등장했다. Stewart는 ASCAP과 BMI를 “요지부동”이라 부르며 “우리는 기반 권리 관리 시스템의 곡괭이와 삽”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI活用曲のMEOMURU\n地上波音楽番組で初の1位",
-          "body": "AIで作ったMEOMURUの曲が、SBS『人気歌謡』で4997点を獲得し1位となった。",
-          "mini_headline": "AI曲が初の音楽番組1位",
+          "headline": "AI-assisted音楽の\n権利団体をAIMROが提案",
+          "body": "AIMROはAI-assisted楽曲の登録と印税徴収を担うASCAP・BMIの代替案だ。",
+          "mini_headline": "AIMRO、AI音楽の印税モデルを提示",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "プロデュースチーム「グローリーウェーブ」のAIプロジェクト「MEOMURU」のヒット曲『夢見た大人になれましたか？』のジャケット。（写真＝グローリーウェーブ提供）"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMROのロゴと幹部"
               },
               {
                 "t": "p",
-                "x": "生成AI（人工知能）技術を活用して制作された楽曲が、韓国の地上波音楽ランキング番組で初めて1位を獲得した。"
+                "x": "AI Music Rights Organization(AIMRO)は、AI音楽のクリエイターが楽曲を登録して印税を受け取れるようにする、ASCAPやBMIなどの出版団体に代わる新たな選択肢である。Stone Temple Pilotsの元パーソナルマネージャーSteve Stewartと、音楽出版に携わってきたJoe Bermanという音楽業界のベテランが5月に立ち上げた。AIツールで曲を生成する人々が、そのトラックを収益につなげられるようにすることを目指す。"
               },
               {
                 "t": "p",
-                "x": "30日の歌謡界によると、音楽プロジェクト「MEOMURU」の『夢見た大人になれましたか？』は、前日に放送されたSBS TV『人気歌謡』で総合4997点を獲得し、11月最終週の首位に立った。ともに1位候補に挙がったグループILLITの『逮捕しちゃう』（4834点）とTOMORROW X TOGETHER（TXT）の『エンジェル・バイト』（4720点）を抑えた結果だ。"
+                "x": "「新しいクリエイターの扱われ方と、業界の古い徴収の仕組みによる非効率をこうむってきた人々との間に、大きな隔たりがあると感じた」とStewartは語った。"
               },
               {
                 "t": "p",
-                "x": "MEOMURUはアルバム・SNS・リアルタイムアプリ投票でいずれも0点、視聴者事前投票でも1点にとどまったが、全体配点の50%を占めるオンライン音源部門で4883点（オンエア113点）を稼ぎ、ファンダム指標なしに純粋な音源成績だけで形勢を覆した。実在の歌手がいないため、この日の放送は受賞コメントやアンコールステージもなく、MCたちの短い祝福の言葉で締めくくられた。"
+                "x": "AIMROには二つのプランがある。トラックを登録する無料プランと、コンテンツを能動的にライセンスする機能やApple Music、Spotifyなどへの無制限配信が加わる月額$9.99のプランだ。ライセンスと印税徴収の技術はWord Collectionsが支え、トラックはクリエイターIDを生体認証で確認するブロックチェーンに登録される。"
               },
               {
                 "t": "p",
-                "x": "6月23日にリリースされたこの曲は、作曲家イ・ヨンソクとチェ・ソンヒョクからなるプロデュースチーム「グローリーウェーブ」が企画と作詞を担い、音楽生成AI「Suno」でメロディー、編曲、ボーカルを生み出した。ショート動画プラットフォームを通じて3040世代などの共感を集め、口コミで広がった。13日に韓国最大の音源プラットフォームMelonの「Top 100」で1位を記録したのに続き、サークルチャートの7部門で首位を独占した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURUの1位。（写真＝SBS TV『人気歌謡』キャプチャー）"
-              },
-              {
-                "t": "p",
-                "x": "AI音楽が地上波音楽番組で1位を取ったことを機に、歌謡界の内外では、実在の歌手との公平性を考慮した放送ランキングの集計基準づくりと著作権制度の整備が急務だとの声が高まっている。"
+                "x": "AIMROが登場したのは、業界がSunoやUdioといったAI生成ツールを軸にインフラを整える一方、SZAやJack Antonoffらアーティストがこうしたモデルを批判しているさなかだ。StewartはASCAPとBMIを「動かない」と評し、「我々は権利管理システムを下支えするツルハシとシャベルだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MEOMURU的AI歌曲\n首登无线台打歌节目1位",
-          "body": "MEOMURU用AI制作的歌曲在SBS《人气歌谣》中以4997分获得第1名。",
-          "mini_headline": "AI歌曲首获打歌节目第1名",
+          "headline": "AI-assisted音乐\nAIMRO提议设权利机构",
+          "body": "AIMRO是ASCAP和BMI的替代，让AI-assisted音乐创作者登记歌曲、收取版税。",
+          "mini_headline": "AIMRO推出AI音乐版税模式",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "制作团队“Glorywave”旗下AI项目“MEOMURU”的热门歌曲《我成为梦想中的大人了吗？》封面。（图片=Glorywave提供）"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "AIMRO标志与高管"
               },
               {
                 "t": "p",
-                "x": "一首利用生成式人工智能（AI）技术制作的歌曲，首次在韩国无线电视台音乐排行节目中夺得第1名。"
+                "x": "AI Music Rights Organization（AIMRO）是一家新机构，为AI音乐创作者提供登记歌曲、收取版税的渠道，可替代ASCAP、BMI等版权管理公司。它由音乐行业资深人士Steve Stewart（曾任Stone Temple Pilots的私人经纪人）与从事过音乐出版的Joe Berman于5月创立，目标是让用AI工具生成曲子的人把这些作品变成创收机会。"
               },
               {
                 "t": "p",
-                "x": "据韩国歌谣界30日消息，音乐项目“MEOMURU”的《我成为梦想中的大人了吗？》在前一天播出的SBS TV《人气歌谣》中以总分4997分登上11月最后一周的榜首，击败了同为第1名候选的组合ILLIT的《逮捕你》（4834分）和TOMORROW X TOGETHER（TXT）的《Angel Bite》（4720分）。"
+                "x": "Stewart表示：“我们看到，新创作者受到的待遇，与那些承受行业旧有收费机制低效之苦的人之间，存在巨大落差。”"
               },
               {
                 "t": "p",
-                "x": "MEOMURU在专辑、社交媒体和实时App投票中均为0分，观众预投票也仅得1分，但在占总分50%的线上音源部分拿下4883分（On Air 113分），在没有粉丝指标的情况下，仅凭纯音源成绩扭转了局面。由于没有真人歌手，当天节目没有获奖感言或安可舞台，仅以MC们简短的祝贺收尾。"
+                "x": "用户可通过两档方案使用AIMRO：免费档可登记曲目；每月$9.99的付费档增加主动授权内容的功能，并可无限量分发至Apple Music、Spotify等平台。授权与版税收取技术由Word Collections支持，曲目登记在以生物识别验证创作者ID的区块链上。"
               },
               {
                 "t": "p",
-                "x": "这首歌于6月23日发行，由作曲家Lee Yong-seok与Choi Sung-hyuk组成的制作团队“Glorywave”负责策划与作词，并用音乐生成AI“Suno”完成旋律、编曲和人声。歌曲通过短视频平台引发3040世代等群体的共鸣，口碑逐渐扩散。13日登上韩国最大音源平台Melon“Top 100”榜首后，又包揽Circle Chart 7个部门的冠军。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU获得第1名。（图片=SBS TV《人气歌谣》截图）"
-              },
-              {
-                "t": "p",
-                "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
+                "x": "AIMRO问世之际，业界正围绕Suno、Udio等AI生成工具搭建基础设施，而SZA、Jack Antonoff等艺人则批评这些模型。Stewart称ASCAP和BMI“一成不变”，并说：“我们是底层版权管理体系的镐和铲。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Primer n.º 1 en TV abierta\npara un tema con AI: MEOMURU",
-          "body": "Una canción de MEOMURU creada con AI llegó al n.º 1 en 'Inkigayo' de SBS con 4997 puntos.",
-          "mini_headline": "Primer n.º 1 de una canción AI",
+          "headline": "AIMRO propone una entidad de\nderechos para música AI-assisted",
+          "body": "AIMRO permitiría a creadores de música AI-assisted registrar temas y cobrar regalías, una alternativa a ASCAP y BMI.",
+          "mini_headline": "AIMRO propone regalías para la música con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/11/04/NISI20261104_0002282465_web.jpg",
-                "cap": "Portada de '¿Me he convertido en el adulto que soñaba?', éxito de MEOMURU, el proyecto de AI del equipo de producción Glorywave. (Foto = cortesía de Glorywave)"
+                "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+                "cap": "Logotipo y directivos de AIMRO"
               },
               {
                 "t": "p",
-                "x": "Una canción creada con tecnología de inteligencia artificial (AI) generativa ha alcanzado por primera vez el n.º 1 en un programa de listas musicales de la televisión abierta del país."
+                "x": "La AI Music Rights Organization (AIMRO) es una nueva alternativa a entidades editoras como ASCAP y BMI para que los creadores de música con AI registren sus canciones y cobren regalías. Lanzada en mayo por los veteranos de la industria musical Steve Stewart, exmánager personal de Stone Temple Pilots, y Joe Berman, que ha trabajado en edición musical, busca que quienes usan herramientas de AI para generar temas conviertan esas pistas en oportunidades de ingresos."
               },
               {
                 "t": "p",
-                "x": "Según la industria musical el día 30, '¿Me he convertido en el adulto que soñaba?', del proyecto musical MEOMURU, se situó en lo más alto de la última semana de noviembre en 'Inkigayo' de SBS TV, emitido el día anterior, con un total de 4997 puntos. Superó a las otras candidatas al n.º 1, 'Te voy a arrestar' del grupo ILLIT (4834 puntos) y 'Angel Bite' de TOMORROW X TOGETHER (TXT) (4720 puntos)."
+                "x": "“Vimos una enorme brecha entre el trato que reciben los nuevos creadores y el de quienes sufrían las ineficiencias de los viejos mecanismos de recaudación de la industria”, dijo Stewart."
               },
               {
                 "t": "p",
-                "x": "MEOMURU obtuvo 0 puntos en álbumes, redes sociales y votación por app en directo, y solo 1 punto en la votación previa de los espectadores, pero acumuló 4883 puntos (113 en emisión) en la categoría de música digital, que supone el 50% de la puntuación total, y dio la vuelta al resultado solo con sus cifras de escucha, sin métricas de fandom. Al no haber un cantante real, la emisión terminó con una breve felicitación de los MC, sin discurso de agradecimiento ni actuación de encore."
+                "x": "Los usuarios pueden acceder a AIMRO mediante dos niveles: uno gratuito para registrar pistas y otro de $9.99 al mes que añade la posibilidad de licenciar contenido de forma activa y la distribución ilimitada a servicios como Apple Music y Spotify. La tecnología de licencias y recaudación de regalías está respaldada por Word Collections, y las pistas se registran en una blockchain que verifica biométricamente el ID del creador."
               },
               {
                 "t": "p",
-                "x": "Publicada el 23 de junio, la canción fue concebida y escrita por Glorywave, un equipo de producción formado por los compositores Lee Yong-seok y Choi Sung-hyuk, y su melodía, arreglos y voz se crearon con la AI de generación musical 'Suno'. Se difundió de boca en boca en plataformas de vídeo corto y conectó con la generación 3040, entre otros públicos. Tras alcanzar el n.º 1 del 'Top 100' de Melon, la mayor plataforma musical del país, el día 13, encabezó 7 categorías de Circle Chart."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2026/11/30/NISI20261130_0002305502_web.jpg",
-                "cap": "MEOMURU en el n.º 1. (Foto = captura de 'Inkigayo' de SBS TV)"
-              },
-              {
-                "t": "p",
-                "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
+                "x": "AIMRO llega mientras la industria construye infraestructura en torno a generadores de AI como Suno y Udio, y artistas como SZA y Jack Antonoff han criticado esos modelos. Stewart calificó a ASCAP y BMI de “inamovibles”: “Somos los picos y las palas del sistema de gestión de derechos subyacente”."
               }
             ]
           }
@@ -415,361 +325,331 @@
       }
     },
     {
-      "id": "analogx-ax-h2-neural-eq",
-      "source_lang": "en",
+      "id": "komca-ai-trust-hearing",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
-      "body": "AnalogX가 1950s EQs 감성 AX-H2를 HQ 2 신경망으로 모델링했다.",
-      "mini_headline": "AnalogX 신경망 프로그램 EQ",
+      "headline": "음저협 AI 활용곡\n양지서 관리한다",
+      "body": "음저협은 인간의 실질적 창작 기여를 기준으로 AI 활용곡을 관리하자고 제안했다.",
+      "mini_headline": "창작자 73% AI 썼거나 쓸 것",
       "tool": "Music",
-      "source": "MIXING (mixing.co.kr)",
-      "url": "https://mixing.co.kr/en/44857",
-      "accent": "#3b6bff",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130119051005",
+      "accent": "#0070f3",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-            "cap": "AX-H2 Program Equaliser"
+            "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+            "cap": "발표하는 이시하 음저협 회장"
           },
           {
             "t": "p",
-            "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+            "x": "한국음악저작권협회(음저협)는 30일 서울 여의도의 한 호텔에서 열린 AI 활용 음악 신탁 기준 마련을 위한 회원 공청회에서 회원 572명 대상 사전 설문 결과를 공개했다. 46.9%가 \"음악 창작에 AI를 활용한 적이 있다\", 26.3%가 \"아직 없지만 활용할 생각이 있다\"고 답해 73.2%에 달했다. 81.5%는 등록·관리 기준을 서둘러 마련해야 한다고 했고, '사람이 작사·작곡하고 AI는 보조 도구로 쓴 곡'을 등록·관리해야 한다는 응답이 59.3%로 가장 많았다."
+          },
+          {
+            "t": "img",
+            "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+            "cap": "한국음악저작권협회 회원 설문조사 결과"
           },
           {
             "t": "p",
-            "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 착안한 플러그인이다."
+            "x": "현재 AI 활용 음악은 등록 기준이 없어 등록이 유보되고 저작권료를 분배받을 수 없다. 음저협이 8월 발표한 '인간이 실질적이고 주도적으로 참여하면 신탁 등록 가능' 기준은 문화체육관광부 공문 이후 전면 철회됐지만, 새 기준안도 이 큰 틀에서 벗어나지 않을 것으로 관측된다."
           },
           {
             "t": "p",
-            "x": "모델링에는 AnalogX의 최신 자체 기술인 HQ 2 신경망을 썼다. 회사는 고역의 자연스러운 공기감과 저역의 무게감을 끌어내려 했다고 밝혔다. GPU 가속도 지원한다."
-          },
-          {
-            "t": "p",
-            "x": "제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있고, 14일 무료 체험판도 제공된다."
-          },
-          {
-            "t": "p",
-            "x": "자세한 내용은 AnalogX 웹사이트에 나와 있다."
+            "x": "이시하 회장은 \"(AI 활용을) 막을 수 없다면 양지로 끌어내 관리하자\"고 말했다. 음저협은 신고·보증 기반 등록 뒤 탐지 기술로 AI 활용 의심곡을 걸러내는 방안을 검토 중이며, 수노(SUNO)와 라이센싱 협상을 진행 중이고 학습 보상료 이견이 좁혀지지 않으면 소송도 고려하고 있다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AnalogX models a program EQ\nwith a neural network",
-          "body": "AnalogX's AX-H2 Program Equaliser, inspired by 1950s passive EQs, is modelled with its HQ 2 neural network.",
-          "mini_headline": "AnalogX neural program EQ",
+        "ko": {
+          "headline": "음저협 AI 활용곡\n양지서 관리한다",
+          "body": "음저협은 인간의 실질적 창작 기여를 기준으로 AI 활용곡을 관리하자고 제안했다.",
+          "mini_headline": "창작자 73% AI 썼거나 쓸 것",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "발표하는 이시하 음저협 회장"
               },
               {
                 "t": "p",
-                "x": "AnalogX has unveiled a neural network-based program equalizer, the 'AX-H2 Program Equaliser'."
+                "x": "한국음악저작권협회(음저협)는 30일 서울 여의도의 한 호텔에서 열린 AI 활용 음악 신탁 기준 마련을 위한 회원 공청회에서 회원 572명 대상 사전 설문 결과를 공개했다. 46.9%가 \"음악 창작에 AI를 활용한 적이 있다\", 26.3%가 \"아직 없지만 활용할 생각이 있다\"고 답해 73.2%에 달했다. 81.5%는 등록·관리 기준을 서둘러 마련해야 한다고 했고, '사람이 작사·작곡하고 AI는 보조 도구로 쓴 곡'을 등록·관리해야 한다는 응답이 59.3%로 가장 많았다."
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "한국음악저작권협회 회원 설문조사 결과"
               },
               {
                 "t": "p",
-                "x": "AX-H2 is a plugin inspired by classic 1950s passive equalizer designs."
+                "x": "현재 AI 활용 음악은 등록 기준이 없어 등록이 유보되고 저작권료를 분배받을 수 없다. 음저협이 8월 발표한 '인간이 실질적이고 주도적으로 참여하면 신탁 등록 가능' 기준은 문화체육관광부 공문 이후 전면 철회됐지만, 새 기준안도 이 큰 틀에서 벗어나지 않을 것으로 관측된다."
               },
               {
                 "t": "p",
-                "x": "AnalogX modeled the plugin with its own latest HQ 2 neural network technology. The company says the goal is to bring out natural high-end air and low-end weight. It is designed to support GPU acceleration."
-              },
-              {
-                "t": "p",
-                "x": "The manufacturer's product page currently lists AX-H2 Program Equaliser beta v1.0.10 in VST3 and AU formats. A 14-day free trial version is also available."
-              },
-              {
-                "t": "p",
-                "x": "For more details, visit the AnalogX website."
+                "x": "이시하 회장은 \"(AI 활용을) 막을 수 없다면 양지로 끌어내 관리하자\"고 말했다. 음저협은 신고·보증 기반 등록 뒤 탐지 기술로 AI 활용 의심곡을 걸러내는 방안을 검토 중이며, 수노(SUNO)와 라이센싱 협상을 진행 중이고 학습 보상료 이견이 좁혀지지 않으면 소송도 고려하고 있다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
-          "body": "AnalogX가 1950s EQs 감성 AX-H2를 HQ 2 신경망으로 모델링했다.",
-          "mini_headline": "AnalogX 신경망 프로그램 EQ",
+        "en": {
+          "headline": "KOMCA wants AI-assisted songs\nmanaged in the open",
+          "body": "KOMCA proposed managing AI-assisted songs based on substantial human creative contribution.",
+          "mini_headline": "73% of creators have used or plan to use AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "KOMCA chairman Lee Si-ha presenting"
               },
               {
                 "t": "p",
-                "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+                "x": "The Korea Music Copyright Association (KOMCA) on the 30th released the results of a preliminary survey of 572 members at a members’ public hearing on setting trust standards for AI-assisted music, held at a hotel in Yeouido, Seoul. 46.9% said they “have used AI in creating music” and 26.3% said they “haven’t yet but intend to,” a combined 73.2%. 81.5% said registration and management standards should be set quickly, and the most common response, at 59.3%, was that ‘songs written and composed by people, with AI used as an assistive tool’ should be registered and managed."
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "Results of the KOMCA member survey"
               },
               {
                 "t": "p",
-                "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 착안한 플러그인이다."
+                "x": "AI-assisted music currently has no registration standard, so its registration is on hold and it cannot receive royalty distributions. The standard KOMCA announced in August, that ‘trust registration is possible if humans participate substantially and in a leading role,’ was fully withdrawn after an official letter from the Ministry of Culture, Sports and Tourism, but the new draft is expected to stay within this broad framework."
               },
               {
                 "t": "p",
-                "x": "모델링에는 AnalogX의 최신 자체 기술인 HQ 2 신경망을 썼다. 회사는 고역의 자연스러운 공기감과 저역의 무게감을 끌어내려 했다고 밝혔다. GPU 가속도 지원한다."
-              },
-              {
-                "t": "p",
-                "x": "제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있고, 14일 무료 체험판도 제공된다."
-              },
-              {
-                "t": "p",
-                "x": "자세한 내용은 AnalogX 웹사이트에 나와 있다."
+                "x": "Chairman Lee Si-ha said, “If we can’t stop (AI use), let’s bring it into the open and manage it.” KOMCA is considering registration based on self-reporting and guarantees, followed by detection technology to filter out songs suspected of AI use. It is negotiating a license with SUNO and is also considering a lawsuit if differences over training compensation are not narrowed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AnalogXがプログラム\nEQをニューラル再現",
-          "body": "AnalogXのAX-H2は1950s型パッシブEQsを手本にHQ 2でモデル化した。",
-          "mini_headline": "AnalogXのニューラルプログラムEQ",
+          "headline": "韓国音著協、AI活用曲\n表舞台で管理へ",
+          "body": "音著協は人間の実質的な創作寄与を基準にAI活用曲を管理するよう提案した。",
+          "mini_headline": "クリエイターの73%がAIを使用・使用予定",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "発表するイ・シハ音著協会長"
               },
               {
                 "t": "p",
-                "x": "AnalogXは、ニューラルネットワークを基盤とするプログラムイコライザー「AX-H2 Program Equaliser」を発表した。"
+                "x": "韓国音楽著作権協会(音著協)は30日、ソウル・汝矣島のホテルで開いたAI活用音楽の信託基準づくりに向けた会員公聴会で、会員572人を対象にした事前アンケートの結果を公表した。46.9%が「音楽創作にAIを活用したことがある」、26.3%が「まだないが活用するつもりだ」と答え、計73.2%に達した。81.5%は登録・管理基準を急いで整えるべきだとし、「人が作詞・作曲し、AIは補助ツールとして使った曲」を登録・管理すべきだとの回答が59.3%で最も多かった。"
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "韓国音楽著作権協会の会員アンケート結果"
               },
               {
                 "t": "p",
-                "x": "AX-H2は、1950sのクラシックなパッシブイコライザー設計に着想を得たプラグインである。"
+                "x": "現在、AI活用音楽には登録基準がなく、登録は保留され著作権料の分配も受けられない。音著協が8月に発表した「人間が実質的かつ主導的に関与すれば信託登録可能」とする基準は、文化体育観光部の公文を受けて全面撤回されたが、新たな基準案もこの大枠からは外れないとみられる。"
               },
               {
                 "t": "p",
-                "x": "AnalogXは自社の最新技術であるHQ 2 ニューラルネットワークでこのプラグインをモデリングした。同社によると、自然な高域の空気感と低域の重みを引き出すことが狙いだという。GPUアクセラレーションに対応するよう設計されている。"
-              },
-              {
-                "t": "p",
-                "x": "メーカーの製品ページには現在、AX-H2 Program Equaliser beta v1.0.10がVST3およびAU形式で掲載されている。14日間の無料試用版も用意されている。"
-              },
-              {
-                "t": "p",
-                "x": "詳細はAnalogXのウェブサイトで確認できる。"
+                "x": "イ・シハ会長は「(AI活用を)止められないなら、表に引き出して管理しよう」と述べた。音著協は申告・保証に基づく登録の後、検出技術でAI活用が疑われる曲をふるい分ける案を検討しており、SUNOとライセンス交渉を進めている。学習補償料をめぐる溝が縮まらなければ訴訟も視野に入れている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AnalogX用神经网络\n建模程序EQ",
-          "body": "AnalogX的AX-H2借鉴1950s被动式EQs，以HQ 2神经网络建模。",
-          "mini_headline": "AnalogX神经网络程序EQ",
+          "headline": "韩国音著协拟将\nAI辅助歌曲纳入阳光管理",
+          "body": "音著协提议以人类的实质性创作贡献为标准，对AI辅助歌曲进行管理。",
+          "mini_headline": "73%创作者已用或将用AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "韩国音著协会长Lee Si-ha发表讲话"
               },
               {
                 "t": "p",
-                "x": "AnalogX发布了基于神经网络的程序均衡器“AX-H2 Program Equaliser”。"
+                "x": "韩国音乐著作权协会（音著协）30日在首尔汝矣岛一家酒店举行会员公听会，讨论制定AI辅助音乐的信托标准，并公布了针对572名会员的事前问卷结果。46.9%的人表示“曾在音乐创作中使用AI”，26.3%表示“尚未使用但有意使用”，合计达73.2%。81.5%认为应尽快制定登记与管理标准；认为应登记、管理“由人作词作曲、AI仅作辅助工具的歌曲”的回答最多，占59.3%。"
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "韩国音乐著作权协会会员问卷调查结果"
               },
               {
                 "t": "p",
-                "x": "AX-H2是一款插件，灵感来自1950s经典被动式均衡器设计。"
+                "x": "目前AI辅助音乐没有登记标准，登记被搁置，也无法获得著作权使用费分配。音著协8月公布的“人类实质性、主导性参与即可进行信托登记”标准，在文化体育观光部发出公文后被全面撤回，但外界预计新标准草案也不会脱离这一大框架。"
               },
               {
                 "t": "p",
-                "x": "AnalogX使用自家最新的HQ 2神经网络技术对该插件进行建模。该公司表示，目标是呈现自然的高频空气感和低频厚重感。该插件设计为支持GPU加速。"
-              },
-              {
-                "t": "p",
-                "x": "制造商的产品页面目前列出了AX-H2 Program Equaliser beta v1.0.10，提供VST3和AU格式，另有14天免费试用版。"
-              },
-              {
-                "t": "p",
-                "x": "更多详情请访问AnalogX网站。"
+                "x": "Lee Si-ha会长表示：“如果（AI的使用）无法阻止，那就把它拉到明处加以管理。”音著协正在研究先依据申报与担保进行登记、再用检测技术筛出疑似使用AI歌曲的方案；同时正与SUNO进行授权谈判，若在训练补偿费上的分歧无法缩小，也考虑提起诉讼。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AnalogX modela un EQ de programa\ncon una red neuronal",
-          "body": "El AX-H2 Program Equaliser de AnalogX, inspirado en EQs pasivos de los 1950s, se modela con su red neuronal HQ 2.",
-          "mini_headline": "EQ de programa neuronal de AnalogX",
+          "headline": "KOMCA quiere sacar a la luz\ny gestionar la música con AI",
+          "body": "KOMCA propuso gestionar las canciones hechas con AI según la contribución creativa sustancial del ser humano.",
+          "mini_headline": "El 73% de los creadores usó o usará AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "Lee Si-ha, presidente de KOMCA, en su presentación"
               },
               {
                 "t": "p",
-                "x": "AnalogX ha presentado un ecualizador de programa basado en redes neuronales, el 'AX-H2 Program Equaliser'."
+                "x": "La Asociación de Derechos de Autor Musicales de Corea (KOMCA) presentó el día 30 los resultados de una encuesta previa a 572 socios durante una audiencia pública para socios, celebrada en un hotel de Yeouido, en Seúl, para fijar criterios de gestión fiduciaria de la música creada con AI. El 46.9% respondió que “ha usado AI para crear música” y el 26.3% que “aún no, pero piensa usarla”, lo que suma un 73.2%. El 81.5% pidió establecer con urgencia criterios de registro y gestión, y la respuesta más frecuente, con un 59.3%, fue que deben registrarse y gestionarse ‘las canciones con letra y música de personas en las que la AI se usó como herramienta auxiliar’."
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "Resultados de la encuesta a socios de KOMCA"
               },
               {
                 "t": "p",
-                "x": "AX-H2 es un plugin inspirado en los diseños clásicos de ecualizadores pasivos de los 1950s."
+                "x": "Actualmente la música creada con AI carece de criterios de registro, por lo que su registro queda en suspenso y no puede recibir reparto de derechos de autor. El criterio que KOMCA anunció en agosto, según el cual ‘es posible el registro fiduciario si las personas participan de forma sustancial y protagonista’, se retiró por completo tras un oficio del Ministerio de Cultura, Deportes y Turismo, pero se prevé que el nuevo borrador no se aparte de ese marco general."
               },
               {
                 "t": "p",
-                "x": "AnalogX modeló el plugin con su propia tecnología de red neuronal más reciente, HQ 2. Según la compañía, el objetivo es aportar un aire natural en los agudos y peso en los graves. Está diseñado para admitir aceleración por GPU."
-              },
-              {
-                "t": "p",
-                "x": "La página del producto del fabricante incluye actualmente AX-H2 Program Equaliser beta v1.0.10 en formatos VST3 y AU. También hay disponible una versión de prueba gratuita de 14 días."
-              },
-              {
-                "t": "p",
-                "x": "Para más información, visite el sitio web de AnalogX."
+                "x": "El presidente Lee Si-ha dijo: “Si no podemos impedir (el uso de AI), saquémoslo a la luz y gestionémoslo”. KOMCA estudia un registro basado en declaración y garantía, seguido de tecnología de detección para filtrar canciones sospechosas de usar AI; además negocia una licencia con SUNO y contempla acciones legales si no se reducen las diferencias sobre la compensación por entrenamiento."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AnalogX, 신경망으로\n프로그램 EQ 모델링",
-          "body": "AnalogX가 1950s EQs풍 AX-H2를 HQ 2 신경망으로 모델링했다.",
-          "mini_headline": "AnalogX 신경망 프로그램 EQ",
+        "en": {
+          "headline": "KOMCA wants AI-assisted songs\nmanaged in the open",
+          "body": "KOMCA proposed managing AI-assisted songs based on substantial human creative contribution.",
+          "mini_headline": "73% of creators have used or plan to use AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "KOMCA chairman Lee Si-ha presenting"
               },
               {
                 "t": "p",
-                "x": "AnalogX가 신경망 기반 프로그램 이퀄라이저 'AX-H2 Program Equaliser'를 공개했다."
+                "x": "The Korea Music Copyright Association (KOMCA) on the 30th released the results of a preliminary survey of 572 members at a members’ public hearing on setting trust standards for AI-assisted music, held at a hotel in Yeouido, Seoul. 46.9% said they “have used AI in creating music” and 26.3% said they “haven’t yet but intend to,” a combined 73.2%. 81.5% said registration and management standards should be set quickly, and the most common response, at 59.3%, was that ‘songs written and composed by people, with AI used as an assistive tool’ should be registered and managed."
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "Results of the KOMCA member survey"
               },
               {
                 "t": "p",
-                "x": "AX-H2는 1950s 클래식 패시브 이퀄라이저 설계에서 영감을 받은 플러그인이다."
+                "x": "AI-assisted music currently has no registration standard, so its registration is on hold and it cannot receive royalty distributions. The standard KOMCA announced in August, that ‘trust registration is possible if humans participate substantially and in a leading role,’ was fully withdrawn after an official letter from the Ministry of Culture, Sports and Tourism, but the new draft is expected to stay within this broad framework."
               },
               {
                 "t": "p",
-                "x": "AnalogX는 자체 최신 HQ 2 신경망 기술로 이 플러그인을 모델링했다. 회사는 자연스러운 고역의 공기감과 저역의 무게감을 끌어내는 것이 목표라고 밝혔다. GPU 가속을 지원하도록 설계됐다."
-              },
-              {
-                "t": "p",
-                "x": "제조사 제품 페이지에는 현재 AX-H2 Program Equaliser beta v1.0.10이 VST3와 AU 포맷으로 올라와 있다. 14일 무료 체험판도 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "자세한 내용은 AnalogX 웹사이트에서 확인할 수 있다."
+                "x": "Chairman Lee Si-ha said, “If we can’t stop (AI use), let’s bring it into the open and manage it.” KOMCA is considering registration based on self-reporting and guarantees, followed by detection technology to filter out songs suspected of AI use. It is negotiating a license with SUNO and is also considering a lawsuit if differences over training compensation are not narrowed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AnalogXがプログラム\nEQをニューラル再現",
-          "body": "AnalogXのAX-H2は1950s型パッシブEQsを手本にHQ 2でモデル化した。",
-          "mini_headline": "AnalogXのニューラルプログラムEQ",
+          "headline": "韓国音著協、AI活用曲\n表舞台で管理へ",
+          "body": "音著協は人間の実質的な創作寄与を基準にAI活用曲を管理するよう提案した。",
+          "mini_headline": "クリエイターの73%がAIを使用・使用予定",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "発表するイ・シハ音著協会長"
               },
               {
                 "t": "p",
-                "x": "AnalogXは、ニューラルネットワークを基盤とするプログラムイコライザー「AX-H2 Program Equaliser」を発表した。"
+                "x": "韓国音楽著作権協会(音著協)は30日、ソウル・汝矣島のホテルで開いたAI活用音楽の信託基準づくりに向けた会員公聴会で、会員572人を対象にした事前アンケートの結果を公表した。46.9%が「音楽創作にAIを活用したことがある」、26.3%が「まだないが活用するつもりだ」と答え、計73.2%に達した。81.5%は登録・管理基準を急いで整えるべきだとし、「人が作詞・作曲し、AIは補助ツールとして使った曲」を登録・管理すべきだとの回答が59.3%で最も多かった。"
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "韓国音楽著作権協会の会員アンケート結果"
               },
               {
                 "t": "p",
-                "x": "AX-H2は、1950sのクラシックなパッシブイコライザー設計に着想を得たプラグインである。"
+                "x": "現在、AI活用音楽には登録基準がなく、登録は保留され著作権料の分配も受けられない。音著協が8月に発表した「人間が実質的かつ主導的に関与すれば信託登録可能」とする基準は、文化体育観光部の公文を受けて全面撤回されたが、新たな基準案もこの大枠からは外れないとみられる。"
               },
               {
                 "t": "p",
-                "x": "AnalogXは自社の最新技術であるHQ 2 ニューラルネットワークでこのプラグインをモデリングした。同社によると、自然な高域の空気感と低域の重みを引き出すことが狙いだという。GPUアクセラレーションに対応するよう設計されている。"
-              },
-              {
-                "t": "p",
-                "x": "メーカーの製品ページには現在、AX-H2 Program Equaliser beta v1.0.10がVST3およびAU形式で掲載されている。14日間の無料試用版も用意されている。"
-              },
-              {
-                "t": "p",
-                "x": "詳細はAnalogXのウェブサイトで確認できる。"
+                "x": "イ・シハ会長は「(AI活用を)止められないなら、表に引き出して管理しよう」と述べた。音著協は申告・保証に基づく登録の後、検出技術でAI活用が疑われる曲をふるい分ける案を検討しており、SUNOとライセンス交渉を進めている。学習補償料をめぐる溝が縮まらなければ訴訟も視野に入れている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AnalogX用神经网络\n建模程序EQ",
-          "body": "AnalogX的AX-H2借鉴1950s被动式EQs，以HQ 2神经网络建模。",
-          "mini_headline": "AnalogX神经网络程序EQ",
+          "headline": "韩国音著协拟将\nAI辅助歌曲纳入阳光管理",
+          "body": "音著协提议以人类的实质性创作贡献为标准，对AI辅助歌曲进行管理。",
+          "mini_headline": "73%创作者已用或将用AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "韩国音著协会长Lee Si-ha发表讲话"
               },
               {
                 "t": "p",
-                "x": "AnalogX发布了基于神经网络的程序均衡器“AX-H2 Program Equaliser”。"
+                "x": "韩国音乐著作权协会（音著协）30日在首尔汝矣岛一家酒店举行会员公听会，讨论制定AI辅助音乐的信托标准，并公布了针对572名会员的事前问卷结果。46.9%的人表示“曾在音乐创作中使用AI”，26.3%表示“尚未使用但有意使用”，合计达73.2%。81.5%认为应尽快制定登记与管理标准；认为应登记、管理“由人作词作曲、AI仅作辅助工具的歌曲”的回答最多，占59.3%。"
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "韩国音乐著作权协会会员问卷调查结果"
               },
               {
                 "t": "p",
-                "x": "AX-H2是一款插件，灵感来自1950s经典被动式均衡器设计。"
+                "x": "目前AI辅助音乐没有登记标准，登记被搁置，也无法获得著作权使用费分配。音著协8月公布的“人类实质性、主导性参与即可进行信托登记”标准，在文化体育观光部发出公文后被全面撤回，但外界预计新标准草案也不会脱离这一大框架。"
               },
               {
                 "t": "p",
-                "x": "AnalogX使用自家最新的HQ 2神经网络技术对该插件进行建模。该公司表示，目标是呈现自然的高频空气感和低频厚重感。该插件设计为支持GPU加速。"
-              },
-              {
-                "t": "p",
-                "x": "制造商的产品页面目前列出了AX-H2 Program Equaliser beta v1.0.10，提供VST3和AU格式，另有14天免费试用版。"
-              },
-              {
-                "t": "p",
-                "x": "更多详情请访问AnalogX网站。"
+                "x": "Lee Si-ha会长表示：“如果（AI的使用）无法阻止，那就把它拉到明处加以管理。”音著协正在研究先依据申报与担保进行登记、再用检测技术筛出疑似使用AI歌曲的方案；同时正与SUNO进行授权谈判，若在训练补偿费上的分歧无法缩小，也考虑提起诉讼。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AnalogX modela un EQ de programa\ncon una red neuronal",
-          "body": "El AX-H2 Program Equaliser de AnalogX, inspirado en EQs pasivos de los 1950s, se modela con su red neuronal HQ 2.",
-          "mini_headline": "EQ de programa neuronal de AnalogX",
+          "headline": "KOMCA quiere sacar a la luz\ny gestionar la música con AI",
+          "body": "KOMCA propuso gestionar las canciones hechas con AI según la contribución creativa sustancial del ser humano.",
+          "mini_headline": "El 73% de los creadores usó o usará AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/11/img-1795911497390-6c4b9143b5a35a78.webp",
-                "cap": "AX-H2 Program Equaliser"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017020001300_P4.jpg",
+                "cap": "Lee Si-ha, presidente de KOMCA, en su presentación"
               },
               {
                 "t": "p",
-                "x": "AnalogX ha presentado un ecualizador de programa basado en redes neuronales, el 'AX-H2 Program Equaliser'."
+                "x": "La Asociación de Derechos de Autor Musicales de Corea (KOMCA) presentó el día 30 los resultados de una encuesta previa a 572 socios durante una audiencia pública para socios, celebrada en un hotel de Yeouido, en Seúl, para fijar criterios de gestión fiduciaria de la música creada con AI. El 46.9% respondió que “ha usado AI para crear música” y el 26.3% que “aún no, pero piensa usarla”, lo que suma un 73.2%. El 81.5% pidió establecer con urgencia criterios de registro y gestión, y la respuesta más frecuente, con un 59.3%, fue que deben registrarse y gestionarse ‘las canciones con letra y música de personas en las que la AI se usó como herramienta auxiliar’."
+              },
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130119051005_05_i_P4.jpg",
+                "cap": "Resultados de la encuesta a socios de KOMCA"
               },
               {
                 "t": "p",
-                "x": "AX-H2 es un plugin inspirado en los diseños clásicos de ecualizadores pasivos de los 1950s."
+                "x": "Actualmente la música creada con AI carece de criterios de registro, por lo que su registro queda en suspenso y no puede recibir reparto de derechos de autor. El criterio que KOMCA anunció en agosto, según el cual ‘es posible el registro fiduciario si las personas participan de forma sustancial y protagonista’, se retiró por completo tras un oficio del Ministerio de Cultura, Deportes y Turismo, pero se prevé que el nuevo borrador no se aparte de ese marco general."
               },
               {
                 "t": "p",
-                "x": "AnalogX modeló el plugin con su propia tecnología de red neuronal más reciente, HQ 2. Según la compañía, el objetivo es aportar un aire natural en los agudos y peso en los graves. Está diseñado para admitir aceleración por GPU."
-              },
-              {
-                "t": "p",
-                "x": "La página del producto del fabricante incluye actualmente AX-H2 Program Equaliser beta v1.0.10 en formatos VST3 y AU. También hay disponible una versión de prueba gratuita de 14 días."
-              },
-              {
-                "t": "p",
-                "x": "Para más información, visite el sitio web de AnalogX."
+                "x": "El presidente Lee Si-ha dijo: “Si no podemos impedir (el uso de AI), saquémoslo a la luz y gestionémoslo”. KOMCA estudia un registro basado en declaración y garantía, seguido de tecnología de detección para filtrar canciones sospechosas de usar AI; además negocia una licencia con SUNO y contempla acciones legales si no se reducen las diferencias sobre la compensación por entrenamiento."
               }
             ]
           }
@@ -777,141 +657,195 @@
       }
     },
     {
-      "id": "kpop-singer-diarization-bench",
+      "id": "namas-30pct-ai-rule",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
-      "body": "새 벤치마크와 리드 보컬 분리로 다인조 팝 곡의 가사 줄을 가수별로 묶는다.",
-      "mini_headline": "K-pop 소절별 가수 분리",
+      "headline": "나미비아 NAMAs\nAI 30% 넘는 곡 배제",
+      "body": "2027 NAMAs는 AI-generated 비중이 30%를 넘는 곡을 실격시킨다.",
+      "mini_headline": "NAMAs, AI 비중 30%로 제한",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.33247",
+      "source": "The Namibian",
+      "url": "https://www.namibian.com.na/namas-to-disqualify-music-with-over-30-ai/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "다인조 팝 그룹 팬들은 곡마다 줄별로 부르는 멤버를 한 줄씩 표기한다. 그런데 음성용 화자 분리 기술은 노래에 그대로 먹히지 않는다. 상용 화자 분리 도구로 네 명에서 여덟 명 규모 그룹의 노래를 돌리면 화자는 한두 명만 잡힌다. 논문이 다루는 과제는 줄 단위 가수 분리다. 곡과 가사 줄별 타이밍만 주어지면 그룹 사전 정보 없이 줄을 가수별로 묶어야 한다."
+            "t": "img",
+            "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+            "cap": "M’kariko Amagulu 예술국장"
           },
           {
             "t": "p",
-            "x": "연구진은 크라우드 주석을 독립 주석자가 검증해 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 이뤄졌다. 처음 보는 가수를 평가하려고 IdolSongsJp 코퍼스의 줄 라벨도 새로 달았다."
+            "x": "교육·혁신·청년·스포츠·예술·문화부가 2027 Namibia Annual Music Awards(NAMAs)에서 인공지능 생성 콘텐츠가 30%를 넘는 출품작을 실격 처리한다고 확인했다."
           },
           {
             "t": "p",
-            "x": "카라오케 분리기로 리드 보컬을 떼어 내고, 노래에 맞춘 화자 임베딩과 학습 없이 쓰는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 묶었다. 그러자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 올랐다. 단일 요인 중에서는 리드 분리 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 오디오가 적어 성문을 얻기 힘든 짧은 줄에 몰려 있다."
+            "x": "M’kariko Amagulu 예술국장은 주최 측이 사람이 만든 음악을 우선하는 만큼 탐지 도구로 출품작의 AI 콘텐츠를 걸러내겠다고 말했다. 그는 “이번 시상 주기에서는 AI-generated 콘텐츠가 30%를 넘는 것으로 확인된 출품작은 심사하지 않는다”며 기술과 업계 관행이 바뀌면 정책을 다시 들여다보겠다고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "베테랑 음악가 Big Ben은 강경한 입장이 시기상조라며 “AI는 그저 도구일 뿐”이라고 했다. AI-detection 소프트웨어의 정확성에도 의문을 던졌다."
+          },
+          {
+            "t": "p",
+            "x": "래퍼 Lioness는 제한에는 찬성했지만 30%도 이미 높다며 “AI 비중 10% 정도면 괜찮다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Who sings which line\nin a K-pop group song",
-          "body": "A new benchmark and lead-vocal isolation pipeline group each lyric line of multi-member pop songs by singer.",
-          "mini_headline": "K-pop line diarization",
+          "headline": "Namibia's NAMAs to bar songs\nwith over 30% AI content",
+          "body": "Entries with more than 30% AI-generated content will be disqualified from the 2027 Namibia Annual Music Awards.",
+          "mini_headline": "NAMAs cap AI at 30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Fans of multi-member pop groups annotate songs line by line with the member who sings each line, but speech diarization does not transfer: a commercial diarizer finds one or two speakers in songs by groups of four to eight. The paper studies line-level singer diarization — given a song and its lyric-line timings, group the lines by singer with no prior knowledge of the group."
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "Arts director M’kariko Amagulu"
               },
               {
                 "t": "p",
-                "x": "It releases ColorCoded-SD, a benchmark of 43 K-pop songs (1,740 lines, 3-8 singers per song) built from crowd annotations verified by independent annotators, and derives line labels for the IdolSongsJp corpus for evaluation on unseen singers."
+                "x": "Entries containing more than 30% artificial intelligence-generated content will be disqualified from the 2027 Namibia Annual Music Awards (NAMAs), the Ministry of Education, Innovation, Youth, Sport, Arts and Culture confirmed."
               },
               {
                 "t": "p",
-                "x": "Combining lead-vocal isolation with a karaoke separator, singing-adapted speaker embeddings and two training-free song-level decoders (a sticky Viterbi pass over line order and unsupervised linking of a group's songs) improves B-cubed F1 over the standard pipeline by +0.058 on ColorCoded-SD (p=0.001) and +0.066 on IdolSongsJp (p=0.003). Isolating the lead is the largest single factor (+0.04 to +0.06); remaining errors concentrate on short lines that carry too little audio for a voiceprint."
+                "x": "Arts director M’kariko Amagulu says the awards will use a detection tool to screen submissions for AI content, as organisers aim to prioritise music made by humans. “For the current awards cycle, entries identified as containing more than 30% AI-generated content will not be considered,” she says, adding that the policy will be reviewed as technology and industry practices change."
+              },
+              {
+                "t": "p",
+                "x": "Veteran musician Big Ben calls a hardline stance premature: “AI is simply a tool.” He also questions the accuracy of AI-detection software."
+              },
+              {
+                "t": "p",
+                "x": "Rapper Lioness supports the restriction but says 30% is already high: “Something like a 10% in AI is okay.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
-          "body": "새 벤치마크와 리드 보컬 분리로 다인조 팝 곡의 가사 줄을 가수별로 묶는다.",
-          "mini_headline": "K-pop 소절별 가수 분리",
+          "headline": "나미비아 NAMAs\nAI 30% 넘는 곡 배제",
+          "body": "2027 NAMAs는 AI-generated 비중이 30%를 넘는 곡을 실격시킨다.",
+          "mini_headline": "NAMAs, AI 비중 30%로 제한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "다인조 팝 그룹 팬들은 곡마다 줄별로 부르는 멤버를 한 줄씩 표기한다. 그런데 음성용 화자 분리 기술은 노래에 그대로 먹히지 않는다. 상용 화자 분리 도구로 네 명에서 여덟 명 규모 그룹의 노래를 돌리면 화자는 한두 명만 잡힌다. 논문이 다루는 과제는 줄 단위 가수 분리다. 곡과 가사 줄별 타이밍만 주어지면 그룹 사전 정보 없이 줄을 가수별로 묶어야 한다."
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "M’kariko Amagulu 예술국장"
               },
               {
                 "t": "p",
-                "x": "연구진은 크라우드 주석을 독립 주석자가 검증해 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 이뤄졌다. 처음 보는 가수를 평가하려고 IdolSongsJp 코퍼스의 줄 라벨도 새로 달았다."
+                "x": "교육·혁신·청년·스포츠·예술·문화부가 2027 Namibia Annual Music Awards(NAMAs)에서 인공지능 생성 콘텐츠가 30%를 넘는 출품작을 실격 처리한다고 확인했다."
               },
               {
                 "t": "p",
-                "x": "카라오케 분리기로 리드 보컬을 떼어 내고, 노래에 맞춘 화자 임베딩과 학습 없이 쓰는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 묶었다. 그러자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 올랐다. 단일 요인 중에서는 리드 분리 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 오디오가 적어 성문을 얻기 힘든 짧은 줄에 몰려 있다."
+                "x": "M’kariko Amagulu 예술국장은 주최 측이 사람이 만든 음악을 우선하는 만큼 탐지 도구로 출품작의 AI 콘텐츠를 걸러내겠다고 말했다. 그는 “이번 시상 주기에서는 AI-generated 콘텐츠가 30%를 넘는 것으로 확인된 출품작은 심사하지 않는다”며 기술과 업계 관행이 바뀌면 정책을 다시 들여다보겠다고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "베테랑 음악가 Big Ben은 강경한 입장이 시기상조라며 “AI는 그저 도구일 뿐”이라고 했다. AI-detection 소프트웨어의 정확성에도 의문을 던졌다."
+              },
+              {
+                "t": "p",
+                "x": "래퍼 Lioness는 제한에는 찬성했지만 30%도 이미 높다며 “AI 비중 10% 정도면 괜찮다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "K-popグループ曲で\n誰がどのパートを歌うか",
-          "body": "新ベンチマークとリードボーカル分離手法が、多人数ポップ曲の歌詞を行ごとに歌手別に分ける。",
-          "mini_headline": "K-popの歌唱パート識別",
+          "headline": "ナミビアのNAMAs\nAI比率30%超の曲を除外",
+          "body": "2027年のNAMAsでは、AI-generatedの内容が30%を超える作品は失格となる。",
+          "mini_headline": "NAMAs、AI比率の上限は30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "多人数ポップグループのファンは、各行を歌うメンバーを1行ずつ曲に書き込んでいるが、音声の話者ダイアライゼーションはそのままでは通用しない。市販のダイアライザーは、四人から八人のグループの曲で話者を一人か二人しか見つけられない。論文が扱うのは行単位の歌手ダイアライゼーションだ。曲と歌詞の行ごとのタイミングが与えられたとき、グループに関する事前知識なしに行を歌手ごとにまとめる。"
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "M’kariko Amagulu芸術局長"
               },
               {
                 "t": "p",
-                "x": "論文は、独立したアノテーターが検証したクラウドアノテーションから作ったベンチマークColorCoded-SDを公開した。43 K-pop曲(1,740行、1曲あたり3-8人の歌手)で構成される。未知の歌手での評価に向け、IdolSongsJpコーパスの行ラベルも作成した。"
+                "x": "教育・イノベーション・青年・スポーツ・芸術・文化省は、人工知能による生成コンテンツが30%を超える応募作品を2027 Namibia Annual Music Awards(NAMAs)で失格とすることを確認した。"
               },
               {
                 "t": "p",
-                "x": "カラオケ分離器を使ったリードボーカル分離、歌唱に適応させた話者埋め込み、学習不要の曲単位デコーダー二種(行の順序に沿うsticky Viterbiパスと、グループの曲同士の教師なしリンク)を組み合わせると、B-cubed F1は標準パイプラインに比べColorCoded-SDで+0.058(p=0.001)、IdolSongsJpで+0.066(p=0.003)向上した。単独で最も効いたのはリードの分離だ(+0.04から+0.06)。残る誤りは、声紋を取るには音声が少なすぎる短い行に集中している。"
+                "x": "芸術局長のM’kariko Amagulu氏によると、主催者は人間が作った音楽を優先する方針で、検出ツールを使って応募作品のAIコンテンツを審査する。「今回の授賞サイクルでは、AI-generatedコンテンツが30%を超えると判定された応募作品は審査対象外とする」と述べ、技術や業界慣行の変化に応じて方針を見直すと付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ベテラン音楽家のBig Ben氏は、強硬な姿勢は時期尚早だとして「AIは単なる道具にすぎない」と語る。AI-detectionソフトウェアの精度にも疑問を呈した。"
+              },
+              {
+                "t": "p",
+                "x": "ラッパーのLioness氏は制限を支持しつつも、30%はすでに高いと指摘し、「AIは10%程度なら問題ない」と話す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "K-pop团体歌曲中\n哪句由谁来唱",
-          "body": "一项新基准与主唱分离流程，按演唱者为多人流行歌曲的每行歌词分组。",
-          "mini_headline": "K-pop逐句歌手识别",
+          "headline": "纳米比亚NAMAs\n拒收AI占比超30%作品",
+          "body": "2027年NAMAs将取消AI-generated内容超过30%的参赛作品资格。",
+          "mini_headline": "NAMAs将AI占比上限定为30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "多人流行团体的粉丝会逐行标注歌曲中每一句由哪位成员演唱，但语音说话人日志技术无法直接迁移：一款商用说话人日志工具在四到八人团体的歌曲中只能找出一两个说话人。论文研究的是行级歌手日志——给定一首歌及其歌词逐行时间，在不了解该团体的前提下按歌手将各行分组。"
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "艺术司司长M’kariko Amagulu"
               },
               {
                 "t": "p",
-                "x": "论文发布了基准ColorCoded-SD，由43 K-pop歌曲构成（1,740行，每首3-8位歌手），基于经独立标注者核验的众包标注建成；并为IdolSongsJp语料库生成了行标签，用于在未见过的歌手上评估。"
+                "x": "纳米比亚教育、创新、青年、体育、艺术与文化部证实，人工智能生成内容超过30%的参赛作品将被取消2027年Namibia Annual Music Awards（NAMAs）的参赛资格。"
               },
               {
                 "t": "p",
-                "x": "将借助卡拉OK分离器的主唱分离、适配歌唱的说话人嵌入，以及两种无需训练的歌曲级解码器（沿行顺序的sticky Viterbi过程，以及对同一团体歌曲的无监督关联）结合后，B-cubed F1较标准流程在ColorCoded-SD上提高+0.058（p=0.001），在IdolSongsJp上提高+0.066（p=0.003）。分离主唱是影响最大的单一因素（+0.04至+0.06）；剩余错误集中在音频过少、不足以提取声纹的短句上。"
+                "x": "艺术司司长M’kariko Amagulu表示，主办方希望优先考虑人类创作的音乐，因此将使用检测工具筛查参赛作品中的AI内容。她说：“在本届评奖周期中，被认定AI-generated内容超过30%的参赛作品将不予考虑。”她还表示，政策将随技术和行业惯例的变化而重新审视。"
+              },
+              {
+                "t": "p",
+                "x": "资深音乐人Big Ben认为强硬立场为时过早：“AI只是一种工具。”他还质疑AI-detection软件的准确性。"
+              },
+              {
+                "t": "p",
+                "x": "说唱歌手Lioness支持这一限制，但认为30%已经偏高：“AI占10%左右还可以。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Quién canta cada línea\nen una canción grupal de K-pop",
-          "body": "Un nuevo benchmark y un método que aísla la voz principal agrupan por cantante cada línea de canciones pop grupales.",
-          "mini_headline": "Diarización por líneas en K-pop",
+          "headline": "Los NAMAs de Namibia vetarán\ntemas con más de 30% de AI",
+          "body": "Las obras con más del 30% de contenido AI-generated quedarán descalificadas de los Namibia Annual Music Awards 2027.",
+          "mini_headline": "Los NAMAs limitan la AI al 30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los fans de los grupos pop de varios miembros anotan las canciones línea a línea con el miembro que canta cada una, pero la diarización del habla no se traslada: un diarizador comercial encuentra uno o dos hablantes en canciones de grupos de cuatro a ocho integrantes. El artículo estudia la diarización de cantantes por línea: dada una canción y los tiempos de cada línea de la letra, agrupar las líneas por cantante sin conocimiento previo del grupo."
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "La directora de Artes M’kariko Amagulu"
               },
               {
                 "t": "p",
-                "x": "Publica ColorCoded-SD, un benchmark de canciones: 43 K-pop, con 1,740 líneas y de 3-8 cantantes por canción, creado a partir de anotaciones colectivas verificadas por anotadores independientes, y deriva etiquetas de línea para el corpus IdolSongsJp para evaluar con cantantes no vistos."
+                "x": "Las obras con más del 30% de contenido generado por inteligencia artificial quedarán descalificadas de los Namibia Annual Music Awards (NAMAs) 2027, confirmó el Ministerio de Educación, Innovación, Juventud, Deporte, Artes y Cultura."
               },
               {
                 "t": "p",
-                "x": "Combinar el aislamiento de la voz principal con un separador de karaoke, embeddings de hablante adaptados al canto y dos decodificadores a nivel de canción que no requieren entrenamiento (una pasada sticky Viterbi sobre el orden de las líneas y la vinculación no supervisada de las canciones de un grupo) mejora el B-cubed F1 frente al pipeline estándar en +0.058 en ColorCoded-SD (p=0.001) y en +0.066 en IdolSongsJp (p=0.003). Aislar la voz principal es el factor individual de mayor peso (de +0.04 a +0.06); los errores restantes se concentran en líneas cortas con demasiado poco audio para una huella de voz."
+                "x": "La directora de Artes, M’kariko Amagulu, afirma que los premios usarán una herramienta de detección para revisar la presencia de AI en las candidaturas, ya que los organizadores buscan priorizar la música hecha por personas. “En el ciclo actual de los premios, no se considerarán las obras en las que se detecte más del 30% de contenido AI-generated”, dice, y añade que la política se revisará a medida que cambien la tecnología y las prácticas de la industria."
+              },
+              {
+                "t": "p",
+                "x": "El veterano músico Big Ben considera prematura una postura tan dura: “La AI es simplemente una herramienta”. También cuestiona la precisión del software de AI-detection."
+              },
+              {
+                "t": "p",
+                "x": "La rapera Lioness apoya la restricción, pero dice que un 30% ya es alto: “Algo como un 10% de AI está bien”."
               }
             ]
           }
@@ -919,89 +853,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "K-pop 그룹 곡에서\n누가 어느 소절 부르나",
-          "body": "새 벤치마크와 리드 보컬 분리 기법이 다인조 팝 곡 가사 줄을 가수별로 묶는다.",
-          "mini_headline": "K-pop 소절별 가수 분리",
+          "headline": "나미비아 NAMAs\nAI 30% 넘는 곡 배제",
+          "body": "2027 NAMAs는 AI-generated 비중 30% 초과 곡을 실격 처리한다.",
+          "mini_headline": "NAMAs, AI 비중 30%로 제한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "다인조 팝 그룹 팬들은 곡마다 각 줄을 부르는 멤버를 한 줄씩 표기하지만, 음성 화자 분리 기술은 그대로 통하지 않는다. 상용 화자 분리 도구는 네 명에서 여덟 명으로 이뤄진 그룹의 노래에서 화자를 한두 명만 찾아낸다. 논문은 줄 단위 가수 분리를 다룬다. 곡과 가사 줄별 타이밍이 주어지면 그룹에 대한 사전 정보 없이 줄을 가수별로 묶는 과제다."
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "M’kariko Amagulu 예술국장"
               },
               {
                 "t": "p",
-                "x": "논문은 독립 주석자가 검증한 크라우드 주석으로 만든 벤치마크 ColorCoded-SD를 공개했다. 43 K-pop 곡(1,740줄, 곡당 3-8명)으로 구성된다. 처음 보는 가수에 대한 평가를 위해 IdolSongsJp 코퍼스의 줄 라벨도 만들었다."
+                "x": "교육·혁신·청년·스포츠·예술·문화부는 인공지능 생성 콘텐츠가 30%를 넘는 출품작을 2027 Namibia Annual Music Awards(NAMAs)에서 실격 처리한다고 확인했다."
               },
               {
                 "t": "p",
-                "x": "카라오케 분리기를 이용한 리드 보컬 분리, 노래에 맞춘 화자 임베딩, 학습이 필요 없는 곡 단위 디코더 두 가지(줄 순서를 따르는 sticky Viterbi 패스와 한 그룹 곡들의 비지도 연결)를 결합하자 B-cubed F1이 표준 파이프라인보다 ColorCoded-SD에서 +0.058(p=0.001), IdolSongsJp에서 +0.066(p=0.003) 높아졌다. 단일 요인으로는 리드 분리의 효과가 가장 컸다(+0.04에서 +0.06). 남은 오류는 성문을 얻기에는 오디오가 너무 적은 짧은 줄에 몰려 있다."
+                "x": "M’kariko Amagulu 예술국장은 주최 측이 사람이 만든 음악을 우선하려는 만큼, 탐지 도구로 출품작의 AI 콘텐츠를 걸러낼 것이라고 말했다. 그는 “이번 시상 주기에서는 AI-generated 콘텐츠가 30%를 넘는 것으로 확인된 출품작은 심사하지 않는다”며, 기술과 업계 관행이 바뀌면 정책을 재검토하겠다고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "베테랑 음악가 Big Ben은 강경한 입장이 시기상조라며 “AI는 그저 도구일 뿐”이라고 말했다. 그는 AI-detection 소프트웨어의 정확성에도 의문을 제기했다."
+              },
+              {
+                "t": "p",
+                "x": "래퍼 Lioness는 제한에 찬성하면서도 30%는 이미 높다며 “AI 비중 10% 정도면 괜찮다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "K-popグループ曲で\n誰がどのパートを歌うか",
-          "body": "新ベンチマークとリードボーカル分離手法が、多人数ポップ曲の歌詞を行ごとに歌手別に分ける。",
-          "mini_headline": "K-popの歌唱パート識別",
+          "headline": "ナミビアのNAMAs\nAI比率30%超の曲を除外",
+          "body": "2027年のNAMAsでは、AI-generatedの内容が30%を超える作品は失格となる。",
+          "mini_headline": "NAMAs、AI比率の上限は30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "多人数ポップグループのファンは、各行を歌うメンバーを1行ずつ曲に書き込んでいるが、音声の話者ダイアライゼーションはそのままでは通用しない。市販のダイアライザーは、四人から八人のグループの曲で話者を一人か二人しか見つけられない。論文が扱うのは行単位の歌手ダイアライゼーションだ。曲と歌詞の行ごとのタイミングが与えられたとき、グループに関する事前知識なしに行を歌手ごとにまとめる。"
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "M’kariko Amagulu芸術局長"
               },
               {
                 "t": "p",
-                "x": "論文は、独立したアノテーターが検証したクラウドアノテーションから作ったベンチマークColorCoded-SDを公開した。43 K-pop曲(1,740行、1曲あたり3-8人の歌手)で構成される。未知の歌手での評価に向け、IdolSongsJpコーパスの行ラベルも作成した。"
+                "x": "教育・イノベーション・青年・スポーツ・芸術・文化省は、人工知能による生成コンテンツが30%を超える応募作品を2027 Namibia Annual Music Awards(NAMAs)で失格とすることを確認した。"
               },
               {
                 "t": "p",
-                "x": "カラオケ分離器を使ったリードボーカル分離、歌唱に適応させた話者埋め込み、学習不要の曲単位デコーダー二種(行の順序に沿うsticky Viterbiパスと、グループの曲同士の教師なしリンク)を組み合わせると、B-cubed F1は標準パイプラインに比べColorCoded-SDで+0.058(p=0.001)、IdolSongsJpで+0.066(p=0.003)向上した。単独で最も効いたのはリードの分離だ(+0.04から+0.06)。残る誤りは、声紋を取るには音声が少なすぎる短い行に集中している。"
+                "x": "芸術局長のM’kariko Amagulu氏によると、主催者は人間が作った音楽を優先する方針で、検出ツールを使って応募作品のAIコンテンツを審査する。「今回の授賞サイクルでは、AI-generatedコンテンツが30%を超えると判定された応募作品は審査対象外とする」と述べ、技術や業界慣行の変化に応じて方針を見直すと付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ベテラン音楽家のBig Ben氏は、強硬な姿勢は時期尚早だとして「AIは単なる道具にすぎない」と語る。AI-detectionソフトウェアの精度にも疑問を呈した。"
+              },
+              {
+                "t": "p",
+                "x": "ラッパーのLioness氏は制限を支持しつつも、30%はすでに高いと指摘し、「AIは10%程度なら問題ない」と話す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "K-pop团体歌曲中\n哪句由谁来唱",
-          "body": "一项新基准与主唱分离流程，按演唱者为多人流行歌曲的每行歌词分组。",
-          "mini_headline": "K-pop逐句歌手识别",
+          "headline": "纳米比亚NAMAs\n拒收AI占比超30%作品",
+          "body": "2027年NAMAs将取消AI-generated内容超过30%的参赛作品资格。",
+          "mini_headline": "NAMAs将AI占比上限定为30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "多人流行团体的粉丝会逐行标注歌曲中每一句由哪位成员演唱，但语音说话人日志技术无法直接迁移：一款商用说话人日志工具在四到八人团体的歌曲中只能找出一两个说话人。论文研究的是行级歌手日志——给定一首歌及其歌词逐行时间，在不了解该团体的前提下按歌手将各行分组。"
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "艺术司司长M’kariko Amagulu"
               },
               {
                 "t": "p",
-                "x": "论文发布了基准ColorCoded-SD，由43 K-pop歌曲构成（1,740行，每首3-8位歌手），基于经独立标注者核验的众包标注建成；并为IdolSongsJp语料库生成了行标签，用于在未见过的歌手上评估。"
+                "x": "纳米比亚教育、创新、青年、体育、艺术与文化部证实，人工智能生成内容超过30%的参赛作品将被取消2027年Namibia Annual Music Awards（NAMAs）的参赛资格。"
               },
               {
                 "t": "p",
-                "x": "将借助卡拉OK分离器的主唱分离、适配歌唱的说话人嵌入，以及两种无需训练的歌曲级解码器（沿行顺序的sticky Viterbi过程，以及对同一团体歌曲的无监督关联）结合后，B-cubed F1较标准流程在ColorCoded-SD上提高+0.058（p=0.001），在IdolSongsJp上提高+0.066（p=0.003）。分离主唱是影响最大的单一因素（+0.04至+0.06）；剩余错误集中在音频过少、不足以提取声纹的短句上。"
+                "x": "艺术司司长M’kariko Amagulu表示，主办方希望优先考虑人类创作的音乐，因此将使用检测工具筛查参赛作品中的AI内容。她说：“在本届评奖周期中，被认定AI-generated内容超过30%的参赛作品将不予考虑。”她还表示，政策将随技术和行业惯例的变化而重新审视。"
+              },
+              {
+                "t": "p",
+                "x": "资深音乐人Big Ben认为强硬立场为时过早：“AI只是一种工具。”他还质疑AI-detection软件的准确性。"
+              },
+              {
+                "t": "p",
+                "x": "说唱歌手Lioness支持这一限制，但认为30%已经偏高：“AI占10%左右还可以。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Quién canta cada línea\nen una canción grupal de K-pop",
-          "body": "Un nuevo benchmark y un método que aísla la voz principal agrupan por cantante cada línea de canciones pop grupales.",
-          "mini_headline": "Diarización por líneas en K-pop",
+          "headline": "Los NAMAs de Namibia vetarán\ntemas con más de 30% de AI",
+          "body": "Las obras con más del 30% de contenido AI-generated quedarán descalificadas de los Namibia Annual Music Awards 2027.",
+          "mini_headline": "Los NAMAs limitan la AI al 30%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los fans de los grupos pop de varios miembros anotan las canciones línea a línea con el miembro que canta cada una, pero la diarización del habla no se traslada: un diarizador comercial encuentra uno o dos hablantes en canciones de grupos de cuatro a ocho integrantes. El artículo estudia la diarización de cantantes por línea: dada una canción y los tiempos de cada línea de la letra, agrupar las líneas por cantante sin conocimiento previo del grupo."
+                "t": "img",
+                "src": "https://www.namibian.com.na/wp-content/uploads/2026/11/5-11.jpg",
+                "cap": "La directora de Artes M’kariko Amagulu"
               },
               {
                 "t": "p",
-                "x": "Publica ColorCoded-SD, un benchmark de canciones: 43 K-pop, con 1,740 líneas y de 3-8 cantantes por canción, creado a partir de anotaciones colectivas verificadas por anotadores independientes, y deriva etiquetas de línea para el corpus IdolSongsJp para evaluar con cantantes no vistos."
+                "x": "Las obras con más del 30% de contenido generado por inteligencia artificial quedarán descalificadas de los Namibia Annual Music Awards (NAMAs) 2027, confirmó el Ministerio de Educación, Innovación, Juventud, Deporte, Artes y Cultura."
               },
               {
                 "t": "p",
-                "x": "Combinar el aislamiento de la voz principal con un separador de karaoke, embeddings de hablante adaptados al canto y dos decodificadores a nivel de canción que no requieren entrenamiento (una pasada sticky Viterbi sobre el orden de las líneas y la vinculación no supervisada de las canciones de un grupo) mejora el B-cubed F1 frente al pipeline estándar en +0.058 en ColorCoded-SD (p=0.001) y en +0.066 en IdolSongsJp (p=0.003). Aislar la voz principal es el factor individual de mayor peso (de +0.04 a +0.06); los errores restantes se concentran en líneas cortas con demasiado poco audio para una huella de voz."
+                "x": "La directora de Artes, M’kariko Amagulu, afirma que los premios usarán una herramienta de detección para revisar la presencia de AI en las candidaturas, ya que los organizadores buscan priorizar la música hecha por personas. “En el ciclo actual de los premios, no se considerarán las obras en las que se detecte más del 30% de contenido AI-generated”, dice, y añade que la política se revisará a medida que cambien la tecnología y las prácticas de la industria."
+              },
+              {
+                "t": "p",
+                "x": "El veterano músico Big Ben considera prematura una postura tan dura: “La AI es simplemente una herramienta”. También cuestiona la precisión del software de AI-detection."
+              },
+              {
+                "t": "p",
+                "x": "La rapera Lioness apoya la restricción, pero dice que un 30% ya es alto: “Algo como un 10% de AI está bien”."
               }
             ]
           }
@@ -1009,171 +979,219 @@
       }
     },
     {
-      "id": "iterasong-llm-web-daw",
+      "id": "raina-ai-song-contest-2026",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "IteraSong, LLM\n품은 웹 DAW",
-      "body": "IteraSong은 LLM으로 기호 음악을 만들고 듣고 고치는 반복 작업을 돕는다.",
-      "mini_headline": "IteraSong LLM 웹 DAW",
+      "headline": "rAIna, AI 송 대회\n몬테베르디 아리아로 우승",
+      "body": "rAIna의 'gAIze'는 가수 목소리를 익힌 AI로 1608년 아리아를 바꿨다.",
+      "mini_headline": "rAIna, AI Song Contest 우승",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.29225",
+      "source": "ESCXTRA",
+      "url": "https://escxtra.com/2026/11/29/raina-wins-2026-ai-song-contest-with-gaize/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "XZaHHms5Kl0"
+            "t": "img",
+            "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
           },
           {
             "t": "p",
-            "x": "음악 창작은 원래 반복 작업이지만, 많은 기호 음악 생성 시스템은 여전히 결과물을 하나씩 만들거나 다시 생성하는 데 그친다. IteraSong은 LLM-guided 방식으로 기호 음악을 거듭 다듬어 가는 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)이다. 한 번에 결과를 내는 생성 시스템과 달리 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 돌린다."
+            "x": "그룹 rAIna가 일요일 방콕에서 열린 2026 AI Song Contest에서 17세기 아리아를 인공지능으로 재해석한 “gAIze”로 우승했다. 심사위원 투표에서 최고점인 11.2점을 받았고 대중 투표 8.1점을 더해 합계 19.3점을 얻었다. Hiroyuki Nakamura가 “Maai”로 18.6점을 받아 뒤를 이었고, DARYNKA가 “Light, Code and Impulses”로 18.1점을 받아 세 번째에 올랐다."
           },
           {
             "t": "img",
-            "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-            "cap": "Figure 1: Web DAW에서 첫 초안을 만들고 곡을 반복 편집하는 IteraSong 전체 구조."
+            "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+            "cap": "최종 점수"
           },
           {
             "t": "p",
-            "x": "사용자는 라벨이 모두 붙은 팝 초안에서 출발해 자연어 지시로 조금씩 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑한다. 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고 결정적 편집과 생성적 편집을 적용하며, 변경 사항을 실시간으로 실행 취소/다시 실행할 수 있다."
+            "x": "그룹은 1608년 초연된 Claudio Monteverdi의 오페라 “L’Arianna” 가운데 “Lasciatemi morire”를 토대로 “gAIze”를 만들었다. University of Miami Frost School of Music에서 가르치는 가수 Raina Murnak은 팀이 자신의 목소리로 AI 모델을 학습시키도록 이 아리아를 수십 번 녹음했다. 곡이 흐를수록 모델이 그의 목소리를 점점 크게 바꿔 놓았고, 공연은 AI-generated 연주 평가가 곁들여진 발성 레슨처럼 꾸며졌다."
+          },
+          {
+            "t": "p",
+            "x": "주최 측에 따르면 올해 출품작은 365개로 작년의 두 배가 넘었고, 심사위원단은 준결선 진출작 60개를 검토해 결선 진출작 14개를 골랐다."
+          },
+          {
+            "t": "video",
+            "yt": "V61bChNyQAM"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "IteraSong brings an LLM\ninto a web-based DAW",
-          "body": "IteraSong lets an LLM support a generate, audition, edit and refine loop for symbolic music instead of one-shot output.",
-          "mini_headline": "IteraSong LLM web DAW",
+          "headline": "rAIna wins AI Song Contest\nwith a reworked Monteverdi aria",
+          "body": "rAIna's 'gAIze' reworks a 1608 Monteverdi aria through an AI model trained on singer Raina Murnak's own voice.",
+          "mini_headline": "rAIna wins AI Song Contest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Music creation is inherently iterative, yet many symbolic generation systems still center on producing or regenerating isolated outputs. We present IteraSong, an interactive web-based Digital Audio Workstation (DAW) for LLM-guided iterative symbolic music creation. Unlike one-shot generation systems, IteraSong supports a generate-audition-edit-refine loop over a persistent multi-track project."
+                "x": "The group rAIna won the 2026 AI Song Contest on Sunday in Bangkok with “gAIze,” a piece that used artificial intelligence to rework a 17th-century aria. It won the jury vote with 11.2 points and received 8.1 points from the public, for a total of 19.3. Hiroyuki Nakamura finished second with 18.6 points for “Maai,” and DARYNKA third with 18.1 for “Light, Code and Impulses.”"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1: Overall IteraSong architecture for initial draft generation and iterative song editing in the Web DAW."
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "Final scores"
               },
               {
                 "t": "p",
-                "x": "Users initialize a fully labeled pop draft, then progressively refine it through natural-language instructions. The LLM maps requests to a hierarchical action space of editing primitives exposed via Model Context Protocol (MCP) tools, spanning global, track, section, and bar/note scopes. The demo enables attendees to edit multi-track compositions in natural language, apply deterministic and generative edits, and undo/redo changes in real time."
+                "x": "The group built “gAIze” around “Lasciatemi morire” from Claudio Monteverdi’s opera “L’Arianna,” which premiered in 1608. Singer Raina Murnak, who teaches at the University of Miami’s Frost School of Music, recorded dozens of takes of the aria so the team could train an AI model on her voice. The model altered her voice more as the piece progressed, staged as a voice lesson with AI-generated critiques of her performance."
+              },
+              {
+                "t": "p",
+                "x": "Organizers said the contest received 365 entries, more than twice last year’s total; the jury reviewed 60 semifinalists and selected 14 finalists."
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "ko": {
-          "headline": "IteraSong, LLM\n품은 웹 DAW",
-          "body": "IteraSong은 LLM으로 기호 음악을 만들고 듣고 고치는 반복 작업을 돕는다.",
-          "mini_headline": "IteraSong LLM 웹 DAW",
+          "headline": "rAIna, AI 송 대회\n몬테베르디 아리아로 우승",
+          "body": "rAIna의 'gAIze'는 가수 목소리를 익힌 AI로 1608년 아리아를 바꿨다.",
+          "mini_headline": "rAIna, AI Song Contest 우승",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "음악 창작은 원래 반복 작업이지만, 많은 기호 음악 생성 시스템은 여전히 결과물을 하나씩 만들거나 다시 생성하는 데 그친다. IteraSong은 LLM-guided 방식으로 기호 음악을 거듭 다듬어 가는 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)이다. 한 번에 결과를 내는 생성 시스템과 달리 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 돌린다."
+                "x": "그룹 rAIna가 일요일 방콕에서 열린 2026 AI Song Contest에서 17세기 아리아를 인공지능으로 재해석한 “gAIze”로 우승했다. 심사위원 투표에서 최고점인 11.2점을 받았고 대중 투표 8.1점을 더해 합계 19.3점을 얻었다. Hiroyuki Nakamura가 “Maai”로 18.6점을 받아 뒤를 이었고, DARYNKA가 “Light, Code and Impulses”로 18.1점을 받아 세 번째에 올랐다."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1: Web DAW에서 첫 초안을 만들고 곡을 반복 편집하는 IteraSong 전체 구조."
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "최종 점수"
               },
               {
                 "t": "p",
-                "x": "사용자는 라벨이 모두 붙은 팝 초안에서 출발해 자연어 지시로 조금씩 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑한다. 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고 결정적 편집과 생성적 편집을 적용하며, 변경 사항을 실시간으로 실행 취소/다시 실행할 수 있다."
+                "x": "그룹은 1608년 초연된 Claudio Monteverdi의 오페라 “L’Arianna” 가운데 “Lasciatemi morire”를 토대로 “gAIze”를 만들었다. University of Miami Frost School of Music에서 가르치는 가수 Raina Murnak은 팀이 자신의 목소리로 AI 모델을 학습시키도록 이 아리아를 수십 번 녹음했다. 곡이 흐를수록 모델이 그의 목소리를 점점 크게 바꿔 놓았고, 공연은 AI-generated 연주 평가가 곁들여진 발성 레슨처럼 꾸며졌다."
+              },
+              {
+                "t": "p",
+                "x": "주최 측에 따르면 올해 출품작은 365개로 작년의 두 배가 넘었고, 심사위원단은 준결선 진출작 60개를 검토해 결선 진출작 14개를 골랐다."
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "ja": {
-          "headline": "IteraSong、LLMを\nウェブDAWに統合",
-          "body": "IteraSongはLLMで記号音楽の生成・試聴・編集・改良の反復を支える。",
-          "mini_headline": "IteraSongのLLM搭載ウェブDAW",
+          "headline": "AIソングコンテスト\nrAIna、古典アリアで優勝",
+          "body": "rAInaの「gAIze」は歌手の声を学んだAIで1608年のアリアを作り替えた。",
+          "mini_headline": "rAInaがAI Song Contestで優勝",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "音楽制作は本質的に反復的な作業だが、多くの記号音楽生成システムはいまだに個別の出力の生成や再生成が中心である。本研究では、LLM-guidedな反復的記号音楽制作のための、インタラクティブなウェブベースのデジタル・オーディオ・ワークステーション（Digital Audio Workstation、DAW）であるIteraSongを提示する。一発生成型のシステムと異なり、IteraSongは永続的なマルチトラックプロジェクト上で生成・試聴・編集・改良のループを支える。"
+                "x": "グループrAInaは日曜日にバンコクで開かれた2026 AI Song Contestで、人工知能を使って17世紀のアリアを再構成した「gAIze」で優勝した。審査員投票では11.2点でトップとなり、一般投票で8.1点を得て合計19.3点だった。Hiroyuki Nakamuraが「Maai」で18.6点を獲得して二位、DARYNKAが「Light, Code and Impulses」で18.1点を獲得して三位となった。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1：Web DAWにおける初期ドラフト生成と反復的な楽曲編集のためのIteraSong全体アーキテクチャ。"
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "最終得点"
               },
               {
                 "t": "p",
-                "x": "ユーザーは完全にラベル付けされたポップスのドラフトを初期化し、自然言語の指示で段階的に洗練させる。LLMはリクエストを、Model Context Protocol（MCP）ツールとして公開された編集プリミティブの階層的な行動空間に対応付ける。この空間はグローバル、トラック、セクション、小節/音符の各スコープにわたる。デモでは参加者が自然言語でマルチトラック曲を編集し、決定的・生成的な編集を適用し、変更をリアルタイムで元に戻す/やり直すことができる。"
+                "x": "グループは、1608年に初演されたClaudio Monteverdiのオペラ「L’Arianna」の「Lasciatemi morire」をもとに「gAIze」を制作した。University of MiamiのFrost School of Musicで教える歌手Raina Murnakは、チームが彼女の声でAIモデルを学習できるよう、このアリアを何十テイクも録音した。曲が進むにつれてモデルは彼女の声をより大きく変化させ、パフォーマンスはAI-generatedの講評が入るボイスレッスンとして演出された。"
+              },
+              {
+                "t": "p",
+                "x": "主催者によると、応募は前年の二倍以上となる365作品に上り、審査員は準決勝進出の60作品を審査して14作品を決勝に選んだ。"
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IteraSong把LLM\n引入网页版DAW",
-          "body": "IteraSong借助LLM，为符号音乐提供生成、试听、编辑与打磨的循环。",
-          "mini_headline": "IteraSong LLM网页DAW",
+          "headline": "rAIna摘得AI歌曲赛冠军\n改编蒙特威尔第咏叹调",
+          "body": "rAIna的《gAIze》用以歌手本人声音训练的AI模型，改编1608年蒙特威尔第咏叹调。",
+          "mini_headline": "rAIna赢得AI Song Contest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "音乐创作本质上是反复迭代的过程，但许多符号音乐生成系统仍以生成或重新生成孤立的输出为中心。我们推出IteraSong，一款用于LLM-guided迭代式符号音乐创作的交互式网页数字音频工作站（Digital Audio Workstation，DAW）。与一次性生成系统不同，IteraSong在持久的多轨项目上支持“生成-试听-编辑-打磨”循环。"
+                "x": "组合rAIna于周日在曼谷举行的2026 AI Song Contest中，凭借用人工智能改编17世纪咏叹调的作品《gAIze》夺冠。该作品以11.2分赢得评审投票，并获得公众投票8.1分，总分19.3分。Hiroyuki Nakamura凭《Maai》以18.6分位列第二，DARYNKA凭《Light, Code and Impulses》以18.1分位列第三。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1：IteraSong在Web DAW中进行初稿生成与迭代式歌曲编辑的整体架构。"
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "最终得分"
               },
               {
                 "t": "p",
-                "x": "用户先初始化一份完整标注的流行歌曲草稿，再通过自然语言指令逐步打磨。LLM将请求映射到由Model Context Protocol（MCP）工具提供的编辑原语所构成的分层动作空间，涵盖全局、音轨、段落以及小节/音符等范围。演示让参与者能够用自然语言编辑多轨作品，应用确定性和生成式编辑，并实时撤销/重做更改。"
+                "x": "该组合以Claudio Monteverdi歌剧《L’Arianna》（1608年首演）中的《Lasciatemi morire》为基础创作了《gAIze》。在University of Miami Frost School of Music任教的歌手Raina Murnak将这首咏叹调录了数十遍，供团队用她的声音训练AI模型。随着作品推进，模型对她声音的改变越来越大，整场表演以声乐课的形式呈现，并穿插AI-generated的演唱点评。"
+              },
+              {
+                "t": "p",
+                "x": "主办方表示，本届大赛共收到365件参赛作品，是去年的两倍多；评审审阅了60件半决赛作品，选出14件决赛作品。"
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "es": {
-          "headline": "IteraSong integra un LLM\nen una DAW basada en la web",
-          "body": "IteraSong usa un LLM para un ciclo de generar, escuchar, editar y refinar música simbólica, no de un solo intento.",
-          "mini_headline": "IteraSong: DAW web con LLM",
+          "headline": "rAIna gana el AI Song Contest\ncon una versión de Monteverdi",
+          "body": "'gAIze', de rAIna, reelabora un aria de Monteverdi de 1608 con una AI entrenada con la voz de Raina Murnak.",
+          "mini_headline": "rAIna gana el AI Song Contest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "La creación musical es iterativa por naturaleza, pero muchos sistemas de generación simbólica siguen centrados en producir o regenerar resultados aislados. Presentamos IteraSong, una estación de trabajo de audio digital (Digital Audio Workstation, DAW) interactiva y basada en la web para la creación iterativa de música simbólica LLM-guided, es decir, guiada por un LLM. A diferencia de los sistemas de generación de un solo intento, IteraSong admite un ciclo de generar, escuchar, editar y refinar sobre un proyecto multipista persistente."
+                "x": "El grupo rAIna ganó el domingo en Bangkok el AI Song Contest 2026 con “gAIze”, una pieza que usó inteligencia artificial para reelaborar un aria del siglo 17. Ganó la votación del jurado con 11.2 puntos y recibió 8.1 puntos del público, para un total de 19.3. Hiroyuki Nakamura quedó segundo con 18.6 puntos por “Maai”, y DARYNKA tercera con 18.1 por “Light, Code and Impulses”."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1: arquitectura general de IteraSong para la generación del borrador inicial y la edición iterativa de canciones en la Web DAW."
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "Puntuaciones finales"
               },
               {
                 "t": "p",
-                "x": "Los usuarios inicializan un borrador pop totalmente etiquetado y luego lo refinan progresivamente mediante instrucciones en lenguaje natural. El LLM asigna las solicitudes a un espacio de acciones jerárquico de primitivas de edición expuestas mediante herramientas de Model Context Protocol (MCP), que abarca los ámbitos global, de pista, de sección y de compás/nota. La demo permite a los asistentes editar composiciones multipista en lenguaje natural, aplicar ediciones deterministas y generativas, y deshacer/rehacer cambios en tiempo real."
+                "x": "El grupo construyó “gAIze” a partir de “Lasciatemi morire”, de la ópera “L’Arianna” de Claudio Monteverdi, estrenada en 1608. La cantante Raina Murnak, profesora en la Frost School of Music de la University of Miami, grabó decenas de tomas del aria para que el equipo pudiera entrenar un modelo de AI con su voz. El modelo alteraba su voz cada vez más a medida que avanzaba la pieza, escenificada como una clase de canto con críticas AI-generated sobre su interpretación."
+              },
+              {
+                "t": "p",
+                "x": "Los organizadores dijeron que el concurso recibió 365 candidaturas, más del doble que el año pasado; el jurado revisó 60 semifinalistas y eligió 14 finalistas."
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
@@ -1181,109 +1199,373 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "IteraSong은 웹\nDAW에 LLM 결합",
-          "body": "IteraSong은 LLM으로 기호 음악의 생성·청취·편집·다듬기 반복을 돕는다.",
-          "mini_headline": "IteraSong LLM 웹 DAW",
+          "headline": "rAIna, AI 송 대회\n몬테베르디 아리아로 우승",
+          "body": "rAIna의 'gAIze'는 가수 목소리를 익힌 AI로 1608년 아리아를 바꿨다.",
+          "mini_headline": "rAIna, AI Song Contest 우승",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "음악 창작은 본질적으로 반복적인 작업이지만, 많은 기호 음악 생성 시스템은 여전히 개별 결과물을 만들거나 다시 생성하는 데 머문다. 우리는 LLM-guided 방식의 반복적 기호 음악 창작을 위한 인터랙티브 웹 기반 디지털 오디오 워크스테이션(Digital Audio Workstation, DAW)인 IteraSong을 소개한다. 한 번에 결과를 내는 생성 시스템과 달리, IteraSong은 지속되는 멀티트랙 프로젝트 위에서 생성-청취-편집-다듬기 루프를 지원한다."
+                "x": "그룹 rAIna가 일요일 방콕에서 열린 2026 AI Song Contest에서 인공지능으로 17세기 아리아를 재해석한 “gAIze”로 우승했다. 심사위원 투표에서 11.2점으로 가장 높은 점수를 받았고, 대중 투표에서 8.1점을 받아 합계 19.3점을 기록했다. Hiroyuki Nakamura가 “Maai”로 18.6점을 받아 두 번째, DARYNKA가 “Light, Code and Impulses”로 18.1점을 받아 세 번째였다."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1: Web DAW에서 초기 초안 생성과 반복적 곡 편집을 수행하는 IteraSong 전체 구조."
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "최종 점수"
               },
               {
                 "t": "p",
-                "x": "사용자는 라벨이 모두 붙은 팝 초안으로 시작한 뒤 자연어 지시로 점차 다듬는다. LLM은 요청을 Model Context Protocol(MCP) 도구로 노출된 편집 기본 동작의 계층적 행동 공간에 매핑하며, 이 공간은 전체, 트랙, 섹션, 마디/음표 범위를 아우른다. 데모 참가자는 멀티트랙 곡을 자연어로 편집하고, 결정적 편집과 생성적 편집을 적용하며, 변경을 실시간으로 실행 취소/다시 실행할 수 있다."
+                "x": "그룹은 1608년 초연된 Claudio Monteverdi의 오페라 “L’Arianna” 중 “Lasciatemi morire”를 바탕으로 “gAIze”를 만들었다. University of Miami Frost School of Music에서 가르치는 가수 Raina Murnak은 팀이 자신의 목소리로 AI 모델을 학습시킬 수 있도록 이 아리아를 수십 차례 녹음했다. 곡이 진행될수록 모델은 그의 목소리를 더 크게 바꿨고, 공연은 AI-generated 연주 평가가 곁들여진 발성 레슨 형식으로 연출됐다."
+              },
+              {
+                "t": "p",
+                "x": "주최 측은 이번 대회에 작년의 두 배가 넘는 365개 작품이 출품됐으며, 심사위원단이 준결선 진출작 60개를 검토해 결선 진출작 14개를 선정했다고 밝혔다."
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "ja": {
-          "headline": "IteraSong、LLMを\nウェブDAWに統合",
-          "body": "IteraSongはLLMで記号音楽の生成・試聴・編集・改良の反復を支える。",
-          "mini_headline": "IteraSongのLLM搭載ウェブDAW",
+          "headline": "AIソングコンテスト\nrAIna、古典アリアで優勝",
+          "body": "rAInaの「gAIze」は歌手の声を学んだAIで1608年のアリアを作り替えた。",
+          "mini_headline": "rAInaがAI Song Contestで優勝",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "音楽制作は本質的に反復的な作業だが、多くの記号音楽生成システムはいまだに個別の出力の生成や再生成が中心である。本研究では、LLM-guidedな反復的記号音楽制作のための、インタラクティブなウェブベースのデジタル・オーディオ・ワークステーション（Digital Audio Workstation、DAW）であるIteraSongを提示する。一発生成型のシステムと異なり、IteraSongは永続的なマルチトラックプロジェクト上で生成・試聴・編集・改良のループを支える。"
+                "x": "グループrAInaは日曜日にバンコクで開かれた2026 AI Song Contestで、人工知能を使って17世紀のアリアを再構成した「gAIze」で優勝した。審査員投票では11.2点でトップとなり、一般投票で8.1点を得て合計19.3点だった。Hiroyuki Nakamuraが「Maai」で18.6点を獲得して二位、DARYNKAが「Light, Code and Impulses」で18.1点を獲得して三位となった。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1：Web DAWにおける初期ドラフト生成と反復的な楽曲編集のためのIteraSong全体アーキテクチャ。"
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "最終得点"
               },
               {
                 "t": "p",
-                "x": "ユーザーは完全にラベル付けされたポップスのドラフトを初期化し、自然言語の指示で段階的に洗練させる。LLMはリクエストを、Model Context Protocol（MCP）ツールとして公開された編集プリミティブの階層的な行動空間に対応付ける。この空間はグローバル、トラック、セクション、小節/音符の各スコープにわたる。デモでは参加者が自然言語でマルチトラック曲を編集し、決定的・生成的な編集を適用し、変更をリアルタイムで元に戻す/やり直すことができる。"
+                "x": "グループは、1608年に初演されたClaudio Monteverdiのオペラ「L’Arianna」の「Lasciatemi morire」をもとに「gAIze」を制作した。University of MiamiのFrost School of Musicで教える歌手Raina Murnakは、チームが彼女の声でAIモデルを学習できるよう、このアリアを何十テイクも録音した。曲が進むにつれてモデルは彼女の声をより大きく変化させ、パフォーマンスはAI-generatedの講評が入るボイスレッスンとして演出された。"
+              },
+              {
+                "t": "p",
+                "x": "主催者によると、応募は前年の二倍以上となる365作品に上り、審査員は準決勝進出の60作品を審査して14作品を決勝に選んだ。"
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IteraSong把LLM\n引入网页版DAW",
-          "body": "IteraSong借助LLM，为符号音乐提供生成、试听、编辑与打磨的循环。",
-          "mini_headline": "IteraSong LLM网页DAW",
+          "headline": "rAIna摘得AI歌曲赛冠军\n改编蒙特威尔第咏叹调",
+          "body": "rAIna的《gAIze》用以歌手本人声音训练的AI模型，改编1608年蒙特威尔第咏叹调。",
+          "mini_headline": "rAIna赢得AI Song Contest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "音乐创作本质上是反复迭代的过程，但许多符号音乐生成系统仍以生成或重新生成孤立的输出为中心。我们推出IteraSong，一款用于LLM-guided迭代式符号音乐创作的交互式网页数字音频工作站（Digital Audio Workstation，DAW）。与一次性生成系统不同，IteraSong在持久的多轨项目上支持“生成-试听-编辑-打磨”循环。"
+                "x": "组合rAIna于周日在曼谷举行的2026 AI Song Contest中，凭借用人工智能改编17世纪咏叹调的作品《gAIze》夺冠。该作品以11.2分赢得评审投票，并获得公众投票8.1分，总分19.3分。Hiroyuki Nakamura凭《Maai》以18.6分位列第二，DARYNKA凭《Light, Code and Impulses》以18.1分位列第三。"
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1：IteraSong在Web DAW中进行初稿生成与迭代式歌曲编辑的整体架构。"
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "最终得分"
               },
               {
                 "t": "p",
-                "x": "用户先初始化一份完整标注的流行歌曲草稿，再通过自然语言指令逐步打磨。LLM将请求映射到由Model Context Protocol（MCP）工具提供的编辑原语所构成的分层动作空间，涵盖全局、音轨、段落以及小节/音符等范围。演示让参与者能够用自然语言编辑多轨作品，应用确定性和生成式编辑，并实时撤销/重做更改。"
+                "x": "该组合以Claudio Monteverdi歌剧《L’Arianna》（1608年首演）中的《Lasciatemi morire》为基础创作了《gAIze》。在University of Miami Frost School of Music任教的歌手Raina Murnak将这首咏叹调录了数十遍，供团队用她的声音训练AI模型。随着作品推进，模型对她声音的改变越来越大，整场表演以声乐课的形式呈现，并穿插AI-generated的演唱点评。"
+              },
+              {
+                "t": "p",
+                "x": "主办方表示，本届大赛共收到365件参赛作品，是去年的两倍多；评审审阅了60件半决赛作品，选出14件决赛作品。"
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
               }
             ]
           }
         },
         "es": {
-          "headline": "IteraSong integra un LLM\nen una DAW basada en la web",
-          "body": "IteraSong usa un LLM para un ciclo de generar, escuchar, editar y refinar música simbólica, no de un solo intento.",
-          "mini_headline": "IteraSong: DAW web con LLM",
+          "headline": "rAIna gana el AI Song Contest\ncon una versión de Monteverdi",
+          "body": "'gAIze', de rAIna, reelabora un aria de Monteverdi de 1608 con una AI entrenada con la voz de Raina Murnak.",
+          "mini_headline": "rAIna gana el AI Song Contest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "XZaHHms5Kl0"
+                "t": "img",
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-2026-winners.jpg?fit=885%2C529&ssl=1"
               },
               {
                 "t": "p",
-                "x": "La creación musical es iterativa por naturaleza, pero muchos sistemas de generación simbólica siguen centrados en producir o regenerar resultados aislados. Presentamos IteraSong, una estación de trabajo de audio digital (Digital Audio Workstation, DAW) interactiva y basada en la web para la creación iterativa de música simbólica LLM-guided, es decir, guiada por un LLM. A diferencia de los sistemas de generación de un solo intento, IteraSong admite un ciclo de generar, escuchar, editar y refinar sobre un proyecto multipista persistente."
+                "x": "El grupo rAIna ganó el domingo en Bangkok el AI Song Contest 2026 con “gAIze”, una pieza que usó inteligencia artificial para reelaborar un aria del siglo 17. Ganó la votación del jurado con 11.2 puntos y recibió 8.1 puntos del público, para un total de 19.3. Hiroyuki Nakamura quedó segundo con 18.6 puntos por “Maai”, y DARYNKA tercera con 18.1 por “Light, Code and Impulses”."
               },
               {
                 "t": "img",
-                "src": "https://arxiv.org/html/2611.29225v1/fig1_system_v2.3_cropped.png",
-                "cap": "Figure 1: arquitectura general de IteraSong para la generación del borrador inicial y la edición iterativa de canciones en la Web DAW."
+                "src": "https://i0.wp.com/escxtra.com/wp-content/uploads/ai-song-contest-final-score-after-televote-2026.jpg?ssl=1",
+                "cap": "Puntuaciones finales"
               },
               {
                 "t": "p",
-                "x": "Los usuarios inicializan un borrador pop totalmente etiquetado y luego lo refinan progresivamente mediante instrucciones en lenguaje natural. El LLM asigna las solicitudes a un espacio de acciones jerárquico de primitivas de edición expuestas mediante herramientas de Model Context Protocol (MCP), que abarca los ámbitos global, de pista, de sección y de compás/nota. La demo permite a los asistentes editar composiciones multipista en lenguaje natural, aplicar ediciones deterministas y generativas, y deshacer/rehacer cambios en tiempo real."
+                "x": "El grupo construyó “gAIze” a partir de “Lasciatemi morire”, de la ópera “L’Arianna” de Claudio Monteverdi, estrenada en 1608. La cantante Raina Murnak, profesora en la Frost School of Music de la University of Miami, grabó decenas de tomas del aria para que el equipo pudiera entrenar un modelo de AI con su voz. El modelo alteraba su voz cada vez más a medida que avanzaba la pieza, escenificada como una clase de canto con críticas AI-generated sobre su interpretación."
+              },
+              {
+                "t": "p",
+                "x": "Los organizadores dijeron que el concurso recibió 365 candidaturas, más del doble que el año pasado; el jurado revisó 60 semifinalistas y eligió 14 finalistas."
+              },
+              {
+                "t": "video",
+                "yt": "V61bChNyQAM"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "songsculpt-plan-song-gen",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "SongSculpt는\n프롬프트를 구간별 설계로",
+      "body": "SongSculpt는 자유형 프롬프트를 구간별 계획으로 바꿔 긴 곡 생성을 이끈다.",
+      "mini_headline": "SongSculpt, 곡 구조를 먼저 설계한다",
+      "tool": "Music",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.37668",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "기존 장편 곡 생성 시스템은 대개 프롬프트 조건화 방식을 쓴다. 성격이 다른 음악 제어 신호가 자유 형식 프롬프트 하나에 뒤섞이다 보니, 세밀한 음악적 결정을 생성 전에 따로 정리하고 점검하고 고치기가 어렵다."
+          },
+          {
+            "t": "p",
+            "x": "계획 조건화 프레임워크인 SongSculpt는 사용자 지시를 먼저 Structured Temporal Plan으로 바꾼다. 제어 신호는 구조화된 전역 속성과 시간에 따라 달라지는 구간 단위 계획으로 나뉜다. 이 계획은 구간별 계획 그라운딩, 트랙 분해 구현, 경계를 고려한 전환 모델링을 거쳐 자기회귀 생성에 반영되고, SAMP-DPO가 구간을 고려한 다중 단위 선호 최적화를 맡는다."
+          },
+          {
+            "t": "p",
+            "x": "실험에서 SongSculpt는 객관적 평가와 인간 선호도 평가 모두 최신 오픈소스 곡 생성 모델을 일관되게 앞섰다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "SongSculpt turns prompts into\nsection-by-section song plans",
+          "body": "SongSculpt turns free-form prompts into a structured section-by-section plan that guides long-form song generation.",
+          "mini_headline": "SongSculpt plans songs",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Existing long-form song generation systems mostly use a prompt-conditioned paradigm, where heterogeneous musical control signals remain entangled within free-form prompts, making fine-grained musical decisions difficult to explicitly organize, inspect, and revise before generation."
+              },
+              {
+                "t": "p",
+                "x": "SongSculpt, a plan-conditioned framework, first transforms user instructions into a Structured Temporal Plan that disentangles control signals into structured global attributes and temporally evolving segment-level plans. The plan is grounded into autoregressive generation through segment-wise plan grounding, track-factorized realization, and boundary-aware transition modeling, while SAMP-DPO performs segment-aware multi-granularity preference optimization."
+              },
+              {
+                "t": "p",
+                "x": "Experiments show SongSculpt consistently outperforms state-of-the-art open-source song generation models in both objective evaluations and human preference studies."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "SongSculpt는\n프롬프트를 구간별 설계로",
+          "body": "SongSculpt는 자유형 프롬프트를 구간별 계획으로 바꿔 긴 곡 생성을 이끈다.",
+          "mini_headline": "SongSculpt, 곡 구조를 먼저 설계한다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "기존 장편 곡 생성 시스템은 대개 프롬프트 조건화 방식을 쓴다. 성격이 다른 음악 제어 신호가 자유 형식 프롬프트 하나에 뒤섞이다 보니, 세밀한 음악적 결정을 생성 전에 따로 정리하고 점검하고 고치기가 어렵다."
+              },
+              {
+                "t": "p",
+                "x": "계획 조건화 프레임워크인 SongSculpt는 사용자 지시를 먼저 Structured Temporal Plan으로 바꾼다. 제어 신호는 구조화된 전역 속성과 시간에 따라 달라지는 구간 단위 계획으로 나뉜다. 이 계획은 구간별 계획 그라운딩, 트랙 분해 구현, 경계를 고려한 전환 모델링을 거쳐 자기회귀 생성에 반영되고, SAMP-DPO가 구간을 고려한 다중 단위 선호 최적화를 맡는다."
+              },
+              {
+                "t": "p",
+                "x": "실험에서 SongSculpt는 객관적 평가와 인간 선호도 평가 모두 최신 오픈소스 곡 생성 모델을 일관되게 앞섰다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SongSculpt、\n指示を区間別の設計図に",
+          "body": "SongSculptは自由形式のプロンプトを区間ごとの構造化計画に変え、長尺曲の生成を導く。",
+          "mini_headline": "SongSculpt、曲を設計してから生成",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "既存の長尺曲生成システムの多くはプロンプト条件付けの枠組みを用いており、異なる種類の音楽制御信号が自由形式のプロンプト内で絡み合ったままになる。そのため、細かな音楽的判断を生成前に明示的に整理・確認・修正することが難しい。"
+              },
+              {
+                "t": "p",
+                "x": "計画条件付けのフレームワークであるSongSculptは、まずユーザーの指示をStructured Temporal Planに変換し、制御信号を構造化されたグローバル属性と、時間とともに変化するセグメント単位の計画に分離する。計画はセグメント単位のプラングラウンディング、トラック分解による実現、境界を考慮した遷移モデリングを通じて自己回帰生成に反映され、SAMP-DPOがセグメントを考慮した多粒度の選好最適化を行う。"
+              },
+              {
+                "t": "p",
+                "x": "実験では、SongSculptが客観評価と人間による選好調査の両方で、最先端のオープンソース楽曲生成モデルを一貫して上回った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "SongSculpt把提示词\n变成分段歌曲规划",
+          "body": "SongSculpt将自由形式提示词转为分段的结构化规划，以指导长篇歌曲生成。",
+          "mini_headline": "SongSculpt为歌曲做规划",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "现有的长篇歌曲生成系统大多采用提示词条件范式，各类异构的音乐控制信号纠缠在自由形式的提示词中，使细粒度的音乐决策难以在生成前被明确地组织、检查和修改。"
+              },
+              {
+                "t": "p",
+                "x": "SongSculpt是一个规划条件框架，它首先将用户指令转换为Structured Temporal Plan，把控制信号拆解为结构化的全局属性和随时间演变的段落级规划。该规划通过分段规划落地、按音轨分解的实现以及边界感知的过渡建模融入自回归生成，同时由SAMP-DPO执行段落感知的多粒度偏好优化。"
+              },
+              {
+                "t": "p",
+                "x": "实验表明，SongSculpt在客观评测和人类偏好研究中均稳定优于最先进的开源歌曲生成模型。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "SongSculpt convierte prompts en\nplanes de canción por secciones",
+          "body": "SongSculpt convierte prompts libres en un plan estructurado por secciones que guía la generación de canciones largas.",
+          "mini_headline": "SongSculpt planifica canciones",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Los sistemas actuales de generación de canciones largas usan sobre todo un paradigma condicionado por prompts, en el que señales heterogéneas de control musical quedan entrelazadas dentro de prompts libres, lo que dificulta organizar, revisar y corregir de forma explícita las decisiones musicales detalladas antes de la generación."
+              },
+              {
+                "t": "p",
+                "x": "SongSculpt, un marco condicionado por planes, transforma primero las instrucciones del usuario en un Structured Temporal Plan que separa las señales de control en atributos globales estructurados y planes por segmento que evolucionan en el tiempo. El plan se integra en la generación autorregresiva mediante anclaje del plan por segmentos, realización factorizada por pistas y modelado de transiciones consciente de los límites, mientras SAMP-DPO realiza una optimización de preferencias multigranular y consciente de los segmentos."
+              },
+              {
+                "t": "p",
+                "x": "Los experimentos muestran que SongSculpt supera de forma constante a los modelos de generación de canciones de código abierto más avanzados, tanto en evaluaciones objetivas como en estudios de preferencia humana."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "SongSculpt는\n프롬프트를 구간별 설계로",
+          "body": "SongSculpt는 자유형 프롬프트를 구간별 계획으로 바꿔 긴 곡 생성을 이끈다.",
+          "mini_headline": "SongSculpt, 곡 구조를 먼저 설계한다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "기존 장편 곡 생성 시스템은 대부분 프롬프트 조건화 방식을 쓴다. 이 방식에서는 이질적인 음악 제어 신호가 자유 형식 프롬프트 안에 뒤엉켜 있어, 생성 전에 세밀한 음악적 결정을 명시적으로 정리하고 점검하고 수정하기 어렵다."
+              },
+              {
+                "t": "p",
+                "x": "계획 조건화 프레임워크인 SongSculpt는 먼저 사용자 지시를 Structured Temporal Plan으로 바꿔, 제어 신호를 구조화된 전역 속성과 시간에 따라 변하는 구간 단위 계획으로 분리한다. 이 계획은 구간별 계획 그라운딩, 트랙 분해 구현, 경계를 고려한 전환 모델링을 거쳐 자기회귀 생성에 반영되며, SAMP-DPO는 구간을 고려한 다중 단위 선호 최적화를 수행한다."
+              },
+              {
+                "t": "p",
+                "x": "실험 결과 SongSculpt는 객관적 평가와 인간 선호도 평가 모두에서 최신 오픈소스 곡 생성 모델을 일관되게 앞섰다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SongSculpt、\n指示を区間別の設計図に",
+          "body": "SongSculptは自由形式のプロンプトを区間ごとの構造化計画に変え、長尺曲の生成を導く。",
+          "mini_headline": "SongSculpt、曲を設計してから生成",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "既存の長尺曲生成システムの多くはプロンプト条件付けの枠組みを用いており、異なる種類の音楽制御信号が自由形式のプロンプト内で絡み合ったままになる。そのため、細かな音楽的判断を生成前に明示的に整理・確認・修正することが難しい。"
+              },
+              {
+                "t": "p",
+                "x": "計画条件付けのフレームワークであるSongSculptは、まずユーザーの指示をStructured Temporal Planに変換し、制御信号を構造化されたグローバル属性と、時間とともに変化するセグメント単位の計画に分離する。計画はセグメント単位のプラングラウンディング、トラック分解による実現、境界を考慮した遷移モデリングを通じて自己回帰生成に反映され、SAMP-DPOがセグメントを考慮した多粒度の選好最適化を行う。"
+              },
+              {
+                "t": "p",
+                "x": "実験では、SongSculptが客観評価と人間による選好調査の両方で、最先端のオープンソース楽曲生成モデルを一貫して上回った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "SongSculpt把提示词\n变成分段歌曲规划",
+          "body": "SongSculpt将自由形式提示词转为分段的结构化规划，以指导长篇歌曲生成。",
+          "mini_headline": "SongSculpt为歌曲做规划",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "现有的长篇歌曲生成系统大多采用提示词条件范式，各类异构的音乐控制信号纠缠在自由形式的提示词中，使细粒度的音乐决策难以在生成前被明确地组织、检查和修改。"
+              },
+              {
+                "t": "p",
+                "x": "SongSculpt是一个规划条件框架，它首先将用户指令转换为Structured Temporal Plan，把控制信号拆解为结构化的全局属性和随时间演变的段落级规划。该规划通过分段规划落地、按音轨分解的实现以及边界感知的过渡建模融入自回归生成，同时由SAMP-DPO执行段落感知的多粒度偏好优化。"
+              },
+              {
+                "t": "p",
+                "x": "实验表明，SongSculpt在客观评测和人类偏好研究中均稳定优于最先进的开源歌曲生成模型。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "SongSculpt convierte prompts en\nplanes de canción por secciones",
+          "body": "SongSculpt convierte prompts libres en un plan estructurado por secciones que guía la generación de canciones largas.",
+          "mini_headline": "SongSculpt planifica canciones",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Los sistemas actuales de generación de canciones largas usan sobre todo un paradigma condicionado por prompts, en el que señales heterogéneas de control musical quedan entrelazadas dentro de prompts libres, lo que dificulta organizar, revisar y corregir de forma explícita las decisiones musicales detalladas antes de la generación."
+              },
+              {
+                "t": "p",
+                "x": "SongSculpt, un marco condicionado por planes, transforma primero las instrucciones del usuario en un Structured Temporal Plan que separa las señales de control en atributos globales estructurados y planes por segmento que evolucionan en el tiempo. El plan se integra en la generación autorregresiva mediante anclaje del plan por segmentos, realización factorizada por pistas y modelado de transiciones consciente de los límites, mientras SAMP-DPO realiza una optimización de preferencias multigranular y consciente de los segmentos."
+              },
+              {
+                "t": "p",
+                "x": "Los experimentos muestran que SongSculpt supera de forma constante a los modelos de generación de canciones de código abierto más avanzados, tanto en evaluaciones objetivas como en estudios de preferencia humana."
               }
             ]
           }

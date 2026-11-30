@@ -1,6 +1,31 @@
-{"date":"2026-11-30","section":"marketing","media":[
-{"id":"stripe-agent-blackfriday-record","type":"image","src":"pipeline/media/stripe-agent-blackfriday-record.png"},
-{"id":"adobe-blackfriday-ai-referral","type":"image","src":"pipeline/media/adobe-blackfriday-ai-referral.jpg"},
-{"id":"google-ucp-uk-australia-terms","type":"image","src":"pipeline/media/google-ucp-uk-australia-terms.jpg"},
-{"id":"pmax-failures-august-bidding","type":"image","src":"pipeline/media/pmax-failures-august-bidding.jpg"}
-]}
+{
+  "date": "2026-12-01",
+  "section": "marketing",
+  "media": [
+    {
+      "id": "creatify-wix-video-ads",
+      "type": "image",
+      "src": "pipeline/media/creatify-wix-video-ads.jpg"
+    },
+    {
+      "id": "marketing-canada-ai-pricing-bureau",
+      "type": "image",
+      "src": "pipeline/media/marketing-canada-ai-pricing-bureau.jpg"
+    },
+    {
+      "id": "musinsa-ai-agent-botcheck",
+      "type": "image",
+      "src": "pipeline/media/musinsa-ai-agent-botcheck.png"
+    },
+    {
+      "id": "google-blackfriday-ai-shopping-2026",
+      "type": "image",
+      "src": "pipeline/media/google-blackfriday-ai-shopping-2026.png"
+    },
+    {
+      "id": "space-time-ignition-buyers",
+      "type": "image",
+      "src": "pipeline/media/space-time-ignition-buyers.jpg"
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-australia-dutyofcare",
+      "id": "politics-eu-aiact-dec2-bans",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "호주 디지털 주의의무법\nAI 챗봇 업체도 대상",
-      "body": "AI 챗봇도 재가 12개월 뒤 소송 대상이 되고 벌금은 세계 매출 최대 5%다.",
-      "mini_headline": "호주 AI 주의의무법",
+      "headline": "EU AI Act 금지\n12월 2일부터 확대",
+      "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예도 끝낸다.",
+      "mini_headline": "EU AI Act 금지 확대",
       "tool": "Politics",
-      "source": "Digital Watch Observatory",
-      "url": "https://dig.watch/updates/australia-digital-duty-of-care-passes-parliament",
+      "source": "Telecompaper",
+      "url": "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
@@ -19,173 +19,101 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+            "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
           },
           {
             "t": "p",
-            "x": "호주 의회는 2026년 11월 25일 Online Safety Amendment (Digital Duty of Care) Bill을 통과시켰다. 심각한 온라인 피해에 대응할 책임을 온라인 서비스에 지우는 새 틀이다. 소셜미디어 플랫폼, 게임, 앱, AI 챗봇 같은 서비스가 적용 대상이다."
-          },
-          {
-            "t": "p",
-            "x": "18세 미만 이용자를 유해한 콘텐츠·행위·기능에서 보호할 구체적 의무도 생긴다. 사적 소권 조항에 따라 의무 위반으로 손실이나 피해를 본 개인이나 집단은 사업자에게 소송을 걸 수 있다. 의무를 어긴 사업자는 전 세계 매출의 최대 5% 또는 A$109.2 million 중 더 큰 금액을 벌금으로 문다."
-          },
-          {
-            "t": "p",
-            "x": "‘My Feed, My Way’ 제도도 들어갔다. 소셜미디어 플랫폼은 16세 이상 이용자가 개인화 피드와 본인이 팔로하는 계정의 콘텐츠를 보여주는 피드 가운데 하나를 고르게 해야 한다. 법안은 Online Safety Act 2021을 개정하고 eSafety Commissioner의 권한을 넓혔으며, 누디파이(nudify) 앱과 웹사이트 대응책도 담았다."
-          },
-          {
-            "t": "p",
-            "x": "Digital Duty of Care 조항은 국왕 재가(Royal Assent) 후 12개월이 지나면 시행된다. AI 챗봇까지 묶이면서 온라인 안전 규제는 AI-generated 콘텐츠를 만드는 서비스로 범위가 넓어진다."
+            "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행이 늘어나고 AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시 전환 기간도 끝난다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Australia's duty of care law\nreaches AI chatbot providers",
-          "body": "Covered providers, AI chatbots included, can be sued 12 months after Royal Assent and fined up to 5% of global revenue.",
-          "mini_headline": "Australia's AI duty of care law",
+          "headline": "EU AI Act widens bans\nfrom 2 December",
+          "body": "From 2 December the EU AI Act bans more practices and ends the grace period for labelling AI-generated content.",
+          "mini_headline": "EU AI Act widens bans",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "Australia’s Parliament passed the Online Safety Amendment (Digital Duty of Care) Bill on 25 November 2026, which establishes a new framework requiring online services to take responsibility for addressing serious online harms. The legislation covers services such as social media platforms, games, apps and AI chatbots."
-              },
-              {
-                "t": "p",
-                "x": "Services will also have specific obligations to protect people under 18 from harmful content, conduct and features. A private right of action allows individuals or groups to bring a claim against a provider in court if a breach of the duty has caused them loss or damage. Providers that breach the duty may face penalties of up to 5% of their global turnover or A$109.2 million, whichever amount is higher."
-              },
-              {
-                "t": "p",
-                "x": "The ‘My Feed, My Way’ initiative requires social media platforms to offer users over 16 a choice between personalised feeds and feeds showing content from accounts they choose to follow. The Bill amends the Online Safety Act 2021 and expands the powers of the eSafety Commissioner, including measures to address nudify apps and websites."
-              },
-              {
-                "t": "p",
-                "x": "The Digital Duty of Care provisions will take effect 12 months after Royal Assent. The inclusion of AI chatbots extends the scope of online safety regulation to services that produce AI-generated content."
+                "x": "Additional provisions under the EU's Artificial Intelligence Act (AI Act) will begin on 02 December. These include an expansion of the list of prohibited AI practices and the conclusion of the transition period regarding the technical labeling of AI-generated content."
               }
             ]
           }
         },
         "ko": {
-          "headline": "호주 디지털 주의의무법\nAI 챗봇 업체도 대상",
-          "body": "AI 챗봇도 재가 12개월 뒤 소송 대상이 되고 벌금은 세계 매출 최대 5%다.",
-          "mini_headline": "호주 AI 주의의무법",
+          "headline": "EU AI Act 금지\n12월 2일부터 확대",
+          "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예도 끝낸다.",
+          "mini_headline": "EU AI Act 금지 확대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "호주 의회는 2026년 11월 25일 Online Safety Amendment (Digital Duty of Care) Bill을 통과시켰다. 심각한 온라인 피해에 대응할 책임을 온라인 서비스에 지우는 새 틀이다. 소셜미디어 플랫폼, 게임, 앱, AI 챗봇 같은 서비스가 적용 대상이다."
-              },
-              {
-                "t": "p",
-                "x": "18세 미만 이용자를 유해한 콘텐츠·행위·기능에서 보호할 구체적 의무도 생긴다. 사적 소권 조항에 따라 의무 위반으로 손실이나 피해를 본 개인이나 집단은 사업자에게 소송을 걸 수 있다. 의무를 어긴 사업자는 전 세계 매출의 최대 5% 또는 A$109.2 million 중 더 큰 금액을 벌금으로 문다."
-              },
-              {
-                "t": "p",
-                "x": "‘My Feed, My Way’ 제도도 들어갔다. 소셜미디어 플랫폼은 16세 이상 이용자가 개인화 피드와 본인이 팔로하는 계정의 콘텐츠를 보여주는 피드 가운데 하나를 고르게 해야 한다. 법안은 Online Safety Act 2021을 개정하고 eSafety Commissioner의 권한을 넓혔으며, 누디파이(nudify) 앱과 웹사이트 대응책도 담았다."
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Care 조항은 국왕 재가(Royal Assent) 후 12개월이 지나면 시행된다. AI 챗봇까지 묶이면서 온라인 안전 규제는 AI-generated 콘텐츠를 만드는 서비스로 범위가 넓어진다."
+                "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행이 늘어나고 AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시 전환 기간도 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪デジタル注意義務法\nAIチャットボットも対象",
-          "body": "AIチャットボットも裁可から12か月後に提訴可能となり、罰金は世界売上高の最大5%だ。",
-          "mini_headline": "豪州のAI注意義務法",
+          "headline": "EU AI Act\n12月2日から禁止拡大",
+          "body": "12月2日からEU AI Actの禁止が広がり、AI-generatedの表示猶予も終わる。",
+          "mini_headline": "EU AI Actが禁止を拡大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "オーストラリア議会は2026年11月25日、Online Safety Amendment (Digital Duty of Care) Billを可決した。オンラインサービスに深刻なオンライン上の害への対応責任を負わせる新たな枠組みを定める法律で、ソーシャルメディア、ゲーム、アプリ、AIチャットボットなどのサービスが対象となる。"
-              },
-              {
-                "t": "p",
-                "x": "サービスには、18歳未満の利用者を有害なコンテンツや行為、機能から守る具体的な義務も課される。私的訴権により、義務違反で損失や損害を受けた個人や団体は事業者を相手取り裁判所に訴えを起こせる。義務に違反した事業者には、世界売上高の最大5%かA$109.2 millionのいずれか高い額の罰金が科される可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "「My Feed, My Way」制度は、ソーシャルメディアに対し、16歳以上の利用者がパーソナライズされたフィードと、自らフォローするアカウントの投稿を表示するフィードを選べるようにすることを求める。法案はOnline Safety Act 2021を改正し、ヌーディファイ(nudify)アプリやウェブサイトへの対策を含め、eSafety Commissionerの権限を拡大する。"
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Careの規定は国王裁可(Royal Assent)の12か月後に施行される。AIチャットボットを対象に含めたことで、オンライン安全規制の範囲はAI-generatedコンテンツを生み出すサービスにまで広がる。"
+                "x": "EUの人工知能法(Artificial Intelligence Act、AI Act)の追加規定が12月2日に始まる。禁止されるAI慣行のリストが拡大され、AI-generatedコンテンツ(AI生成コンテンツ)の技術的な表示に関する移行期間も終了する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳洲数字注意义务法\n覆盖AI聊天机器人",
-          "body": "AI聊天机器人提供商在御准12个月后可被起诉，最高罚全球营收的5%。",
-          "mini_headline": "澳洲AI注意义务法",
+          "headline": "EU AI Act\n12月2日起扩大禁令",
+          "body": "12月2日起EU AI Act扩大禁止范围，并结束AI-generated内容标注宽限期。",
+          "mini_headline": "EU AI Act扩大禁令",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "澳大利亚议会于2026年11月25日通过Online Safety Amendment (Digital Duty of Care) Bill，建立新框架，要求在线服务承担应对严重网络危害的责任。该法适用于社交媒体平台、游戏、应用程序和AI聊天机器人等服务。"
-              },
-              {
-                "t": "p",
-                "x": "这些服务还须履行具体义务，保护18岁以下用户免受有害内容、行为和功能的影响。根据私人诉权，若违反该义务给个人或群体造成损失或损害，他们可向法院起诉服务提供商。违反义务的提供商可能面临最高为其全球营业额5%或A$109.2 million的罚款，以较高者为准。"
-              },
-              {
-                "t": "p",
-                "x": "“My Feed, My Way”措施要求社交媒体平台让16岁以上用户在个性化信息流与显示其关注账号内容的信息流之间自行选择。该法案修订Online Safety Act 2021，并扩大eSafety Commissioner的权力，包括针对nudify（“一键脱衣”）应用和网站的措施。"
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Care条款将在御准（Royal Assent）12个月后生效。将AI聊天机器人纳入其中，使网络安全监管范围扩展到产生AI-generated内容的服务。"
+                "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ley australiana de diligencia\nalcanza a los chatbots de AI",
-          "body": "Los chatbots de AI podrán ser demandados 12 meses tras la sanción real, con multas de hasta 5% de ingresos globales.",
-          "mini_headline": "La ley australiana de deber de cuidado y la AI",
+          "headline": "EU AI Act amplía prohibiciones\ndesde el 2 de diciembre",
+          "body": "Desde el 2 de diciembre, la EU AI Act veta más prácticas y cierra la prórroga para etiquetar contenido AI-generated.",
+          "mini_headline": "La EU AI Act amplía prohibiciones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "El Parlamento de Australia aprobó el 25 de noviembre de 2026 el Online Safety Amendment (Digital Duty of Care) Bill, que establece un nuevo marco que obliga a los servicios en línea a responsabilizarse de abordar daños graves en internet. La ley abarca servicios como plataformas de redes sociales, juegos, aplicaciones y chatbots de AI."
-              },
-              {
-                "t": "p",
-                "x": "Los servicios también tendrán obligaciones específicas de proteger a los menores de 18 años frente a contenidos, conductas y funciones dañinas. Un derecho de acción privada permite a personas o grupos demandar a un proveedor ante los tribunales si el incumplimiento del deber les ha causado pérdidas o daños. Los proveedores que incumplan el deber podrán enfrentar sanciones de hasta el 5% de su facturación global o A$109.2 million, la cantidad que resulte mayor."
-              },
-              {
-                "t": "p",
-                "x": "La iniciativa ‘My Feed, My Way’ exige a las plataformas de redes sociales ofrecer a los usuarios mayores de 16 años la opción entre feeds personalizados y feeds con contenido de las cuentas que deciden seguir. El proyecto modifica la Online Safety Act 2021 y amplía las facultades del eSafety Commissioner, incluidas medidas contra las aplicaciones y sitios web de tipo nudify."
-              },
-              {
-                "t": "p",
-                "x": "Las disposiciones del Digital Duty of Care entrarán en vigor 12 meses después de la sanción real (Royal Assent). La inclusión de los chatbots de AI extiende el alcance de la regulación de seguridad en línea a los servicios que producen contenido AI-generated."
+                "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
               }
             ]
           }
@@ -193,121 +121,73 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "호주 디지털 주의의무법\nAI 챗봇 업체도 적용",
-          "body": "AI 챗봇도 재가 12개월 뒤 피소될 수 있고 세계 매출 최대 5% 벌금을 문다.",
-          "mini_headline": "호주 AI 주의의무법",
+          "headline": "EU AI Act 금지\n12월 2일부터 확대",
+          "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예를 끝낸다.",
+          "mini_headline": "EU AI Act 금지 확대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "호주 의회는 2026년 11월 25일 Online Safety Amendment (Digital Duty of Care) Bill을 통과시켰다. 온라인 서비스가 심각한 온라인 피해에 대응할 책임을 지도록 하는 새 틀을 세우는 법이다. 적용 대상은 소셜미디어 플랫폼, 게임, 앱, AI 챗봇 같은 서비스다."
-              },
-              {
-                "t": "p",
-                "x": "서비스는 18세 미만 이용자를 유해한 콘텐츠·행위·기능으로부터 보호할 구체적 의무도 진다. 사적 소권에 따라 의무 위반으로 손실이나 피해를 본 개인이나 집단은 사업자를 상대로 법원에 소를 제기할 수 있다. 의무를 어긴 사업자는 전 세계 매출의 최대 5% 또는 A$109.2 million 가운데 더 큰 금액을 벌금으로 물 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "‘My Feed, My Way’ 제도에 따라 소셜미디어 플랫폼은 16세 이상 이용자가 개인화 피드와 본인이 팔로하는 계정의 콘텐츠를 보여주는 피드 가운데 하나를 고를 수 있게 해야 한다. 이 법안은 Online Safety Act 2021을 개정하고 eSafety Commissioner의 권한을 넓히며, 누디파이(nudify) 앱과 웹사이트 대응 조치도 담았다."
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Care 조항은 국왕 재가(Royal Assent) 12개월 뒤 시행된다. AI 챗봇이 포함되면서 온라인 안전 규제의 범위가 AI-generated 콘텐츠를 만드는 서비스로 넓어진다."
+                "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행 목록이 늘어나고, AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시에 관한 전환 기간도 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪デジタル注意義務法\nAIチャットボットも対象",
-          "body": "AIチャットボットも裁可から12か月後に提訴可能となり、罰金は世界売上高の最大5%だ。",
-          "mini_headline": "豪州のAI注意義務法",
+          "headline": "EU AI Act\n12月2日から禁止拡大",
+          "body": "12月2日からEU AI Actの禁止が広がり、AI-generatedの表示猶予も終わる。",
+          "mini_headline": "EU AI Actが禁止を拡大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "オーストラリア議会は2026年11月25日、Online Safety Amendment (Digital Duty of Care) Billを可決した。オンラインサービスに深刻なオンライン上の害への対応責任を負わせる新たな枠組みを定める法律で、ソーシャルメディア、ゲーム、アプリ、AIチャットボットなどのサービスが対象となる。"
-              },
-              {
-                "t": "p",
-                "x": "サービスには、18歳未満の利用者を有害なコンテンツや行為、機能から守る具体的な義務も課される。私的訴権により、義務違反で損失や損害を受けた個人や団体は事業者を相手取り裁判所に訴えを起こせる。義務に違反した事業者には、世界売上高の最大5%かA$109.2 millionのいずれか高い額の罰金が科される可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "「My Feed, My Way」制度は、ソーシャルメディアに対し、16歳以上の利用者がパーソナライズされたフィードと、自らフォローするアカウントの投稿を表示するフィードを選べるようにすることを求める。法案はOnline Safety Act 2021を改正し、ヌーディファイ(nudify)アプリやウェブサイトへの対策を含め、eSafety Commissionerの権限を拡大する。"
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Careの規定は国王裁可(Royal Assent)の12か月後に施行される。AIチャットボットを対象に含めたことで、オンライン安全規制の範囲はAI-generatedコンテンツを生み出すサービスにまで広がる。"
+                "x": "EUの人工知能法(Artificial Intelligence Act、AI Act)の追加規定が12月2日に始まる。禁止されるAI慣行のリストが拡大され、AI-generatedコンテンツ(AI生成コンテンツ)の技術的な表示に関する移行期間も終了する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳洲数字注意义务法\n覆盖AI聊天机器人",
-          "body": "AI聊天机器人提供商在御准12个月后可被起诉，最高罚全球营收的5%。",
-          "mini_headline": "澳洲AI注意义务法",
+          "headline": "EU AI Act\n12月2日起扩大禁令",
+          "body": "12月2日起EU AI Act扩大禁止范围，并结束AI-generated内容标注宽限期。",
+          "mini_headline": "EU AI Act扩大禁令",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "澳大利亚议会于2026年11月25日通过Online Safety Amendment (Digital Duty of Care) Bill，建立新框架，要求在线服务承担应对严重网络危害的责任。该法适用于社交媒体平台、游戏、应用程序和AI聊天机器人等服务。"
-              },
-              {
-                "t": "p",
-                "x": "这些服务还须履行具体义务，保护18岁以下用户免受有害内容、行为和功能的影响。根据私人诉权，若违反该义务给个人或群体造成损失或损害，他们可向法院起诉服务提供商。违反义务的提供商可能面临最高为其全球营业额5%或A$109.2 million的罚款，以较高者为准。"
-              },
-              {
-                "t": "p",
-                "x": "“My Feed, My Way”措施要求社交媒体平台让16岁以上用户在个性化信息流与显示其关注账号内容的信息流之间自行选择。该法案修订Online Safety Act 2021，并扩大eSafety Commissioner的权力，包括针对nudify（“一键脱衣”）应用和网站的措施。"
-              },
-              {
-                "t": "p",
-                "x": "Digital Duty of Care条款将在御准（Royal Assent）12个月后生效。将AI聊天机器人纳入其中，使网络安全监管范围扩展到产生AI-generated内容的服务。"
+                "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ley australiana de diligencia\nalcanza a los chatbots de AI",
-          "body": "Los chatbots de AI podrán ser demandados 12 meses tras la sanción real, con multas de hasta 5% de ingresos globales.",
-          "mini_headline": "La ley australiana de deber de cuidado y la AI",
+          "headline": "EU AI Act amplía prohibiciones\ndesde el 2 de diciembre",
+          "body": "Desde el 2 de diciembre, la EU AI Act veta más prácticas y cierra la prórroga para etiquetar contenido AI-generated.",
+          "mini_headline": "La EU AI Act amplía prohibiciones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/flag-australia-1024x683.jpg"
+                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
               },
               {
                 "t": "p",
-                "x": "El Parlamento de Australia aprobó el 25 de noviembre de 2026 el Online Safety Amendment (Digital Duty of Care) Bill, que establece un nuevo marco que obliga a los servicios en línea a responsabilizarse de abordar daños graves en internet. La ley abarca servicios como plataformas de redes sociales, juegos, aplicaciones y chatbots de AI."
-              },
-              {
-                "t": "p",
-                "x": "Los servicios también tendrán obligaciones específicas de proteger a los menores de 18 años frente a contenidos, conductas y funciones dañinas. Un derecho de acción privada permite a personas o grupos demandar a un proveedor ante los tribunales si el incumplimiento del deber les ha causado pérdidas o daños. Los proveedores que incumplan el deber podrán enfrentar sanciones de hasta el 5% de su facturación global o A$109.2 million, la cantidad que resulte mayor."
-              },
-              {
-                "t": "p",
-                "x": "La iniciativa ‘My Feed, My Way’ exige a las plataformas de redes sociales ofrecer a los usuarios mayores de 16 años la opción entre feeds personalizados y feeds con contenido de las cuentas que deciden seguir. El proyecto modifica la Online Safety Act 2021 y amplía las facultades del eSafety Commissioner, incluidas medidas contra las aplicaciones y sitios web de tipo nudify."
-              },
-              {
-                "t": "p",
-                "x": "Las disposiciones del Digital Duty of Care entrarán en vigor 12 meses después de la sanción real (Royal Assent). La inclusión de los chatbots de AI extiende el alcance de la regulación de seguridad en línea a los servicios que producen contenido AI-generated."
+                "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
               }
             ]
           }
@@ -315,15 +195,15 @@
       }
     },
     {
-      "id": "eu-ombudsman-ai-standards",
+      "id": "politics-eu-match-act-dutch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU 옴부즈맨, 집행위에\n표준 제정 공개 요구",
-      "body": "옴부즈맨은 업계 전문가가 비공개로 쓰는 AI Act 표준의 투명성을 요구했다.",
-      "mini_headline": "옴부즈맨, 표준 공개 압박",
+      "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
+      "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드 편에 섰다.",
+      "mini_headline": "EU, 칩 문제로 네덜란드 지지",
       "tool": "Politics",
-      "source": "Euractiv (Rapporteur)",
-      "url": "https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/",
+      "source": "POLITICO Europe",
+      "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -331,179 +211,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-            "cap": "Jacob Wackerhausen via Getty Images"
+            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+            "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하는 모습. | Pool photo by Clemens Bilan/Getty Images"
           },
           {
             "t": "p",
-            "x": "EU 투명성 감시기구(Ombudsman)가 금요일 공식 요청을 내고 European Commission(유럽연합 집행위원회)에 유럽 표준 제정(standards-writing) 과정을 더 투명하게 하라고 요구했다. 기술 표준은 EU의 AI Act 등 EU 규정에서 핵심 역할을 맡는 일이 많다. 법률은 EU 기관이 어느 정도 공개적으로 초안을 쓰지만, 표준은 업계 전문가들이 비공개로 만든다."
+            "x": "중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 EU 국가들도 따르라는 미국(U.S.) 의회 법안에 유럽의 반발이 거세지고 있다. 비공개 논의 내용을 아는 네 명에 따르면 월요일 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 법안에 반대하는 네덜란드 정부 편에 섰다."
           },
           {
             "t": "p",
-            "x": "Teresa Anjinho 옴부즈맨(Ombudswoman)은 표준 제정에 참여하는 기관들이 기술 규범 협상 회의의 안건과 회의록을 공개하도록 집행위가 독려해야 한다고 밝혔다. 이런 회의에 참석하는 “이해관계자 범주” 통계를 공개하라고 집행위가 CEN과 CENELEC에 요청하기를 바란다는 뜻도 전했다."
+            "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
           },
           {
             "t": "p",
-            "x": "집행위는 이들 기관이 민간 단체라 영향력이 제한적이라고 주장해 왔다. 하지만 Anjinho는 집행위에 “자신이 쓸 수 있는 계약상·재정상 수단을 활용하라”고 권고했다. 표준 기관에 주는 보조금에 조건을 붙이라는 주문이다. 그는 시민사회 단체들이 EU AI 규정의 표준을 문제 삼아 민원을 내자 지난해 9월 조사에 들어갔다."
+            "x": "법안은 미국(U.S.)의 동맹국에 150일 안에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준으로 맞추거나 그 방향으로 진전을 보이라고 요구한다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안에 다시 힘이 실렸다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 돌리며 연례 국방 법안에 넣으려 한다."
           },
           {
             "t": "p",
-            "x": "AI Act 표준 작업은 올해 CEN-CENELEC에서 어느 정도 진척됐지만, 기술 규범 상당수는 아직 확정과 거리가 멀다."
+            "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상으로 풀자고 촉구하면서 가능하면 “이 법안이 의회에서 통과되지 않는 방식”이면 좋겠다고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "EU Ombudsman asks Commission to\nopen up standards-writing",
-          "body": "The Ombudsman seeks openness in the standards under the AI Act, which industry experts draft behind closed doors.",
-          "mini_headline": "Ombudsman presses on standards",
+          "headline": "EU backs Dutch against\nUS chip export bill",
+          "body": "Five EU states backed the Netherlands against the US MATCH Act, which would extend chip-tool export curbs to EU firms.",
+          "mini_headline": "EU backs Dutch on chips",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "A demonstration of how to place a microchip into a testing device at the IHP Leibnitz Institute for Innovative Microelectronics in Frankfurt. | Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "The EU’s transparency watchdog asked the European Commission to shine more light into European standards-writing in a formal request published on Friday. Technical standards often play a key role within EU rules, including the bloc’s AI Act. But unlike laws that EU institutions draft, more or less publicly, standards are penned by industry experts behind closed doors."
+                "x": "European resistance is building against a U.S. congressional bill that would require EU countries to abide by Washington's restrictions on exports of chipmaking equipment to China. At a meeting of EU trade ministers on Monday, Germany and France, along with Belgium, Portugal and Sweden all backed The Hague's opposition to the legislation, according to four people with knowledge of the closed-door discussions."
               },
               {
                 "t": "p",
-                "x": "The Commission should encourage organisations involved in standards-writing to publish agendas and minutes of meetings in which technical norms are negotiated, Ombudswoman Teresa Anjinho said. She also wants the Commission to ask CEN and CENELEC to publish statistics on the “categories of stakeholders” that attend these meetings."
+                "x": "“Controls between allies must be agreed — not imposed. We have serious concerns about the MATCH Act as currently discussed,” EU trade chief Maroš Šefčovič told reporters. The Netherlands is home to ASML; Germany is home to two of its key suppliers, Zeiss and Trumpf."
               },
               {
                 "t": "p",
-                "x": "The Commission has argued that it only has limited influence over the bodies because they are private entities. But Anjinho has encouraged it to “use the contractual and financial means at its disposal” – specifically by attaching conditions to the financial grants it doles out to the standards bodies. She started her inquiry in September last year after a complaint by civil society organisations about standards for the EU’s AI rules."
+                "x": "The legislation would give U.S. allies 150 days to align their restrictions on sales and servicing of advanced chipmaking equipment to China with Washington's, or show progress toward doing so. It gained fresh impetus following revelations of sales by Nvidia to clients suspected of acting as fronts for Chinese buyers. House lawmakers are circulating revised texts, alongside the AI OVERWATCH Act, to include in an annual defense package."
               },
               {
                 "t": "p",
-                "x": "The ongoing work to lay down AI Act standards made some progress in CEN-CENELEC this year, though many technical norms remain far from being confirmed."
+                "x": "Dutch Trade Minister Sjoerd Sjoerdsma appealed for a negotiated solution, preferably “without this act being approved in Congress.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "EU 옴부즈맨, 집행위에\n표준 제정 공개 요구",
-          "body": "옴부즈맨은 업계 전문가가 비공개로 쓰는 AI Act 표준의 투명성을 요구했다.",
-          "mini_headline": "옴부즈맨, 표준 공개 압박",
+          "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
+          "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드 편에 섰다.",
+          "mini_headline": "EU, 칩 문제로 네덜란드 지지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하는 모습. | Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EU 투명성 감시기구(Ombudsman)가 금요일 공식 요청을 내고 European Commission(유럽연합 집행위원회)에 유럽 표준 제정(standards-writing) 과정을 더 투명하게 하라고 요구했다. 기술 표준은 EU의 AI Act 등 EU 규정에서 핵심 역할을 맡는 일이 많다. 법률은 EU 기관이 어느 정도 공개적으로 초안을 쓰지만, 표준은 업계 전문가들이 비공개로 만든다."
+                "x": "중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 EU 국가들도 따르라는 미국(U.S.) 의회 법안에 유럽의 반발이 거세지고 있다. 비공개 논의 내용을 아는 네 명에 따르면 월요일 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 법안에 반대하는 네덜란드 정부 편에 섰다."
               },
               {
                 "t": "p",
-                "x": "Teresa Anjinho 옴부즈맨(Ombudswoman)은 표준 제정에 참여하는 기관들이 기술 규범 협상 회의의 안건과 회의록을 공개하도록 집행위가 독려해야 한다고 밝혔다. 이런 회의에 참석하는 “이해관계자 범주” 통계를 공개하라고 집행위가 CEN과 CENELEC에 요청하기를 바란다는 뜻도 전했다."
+                "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
               },
               {
                 "t": "p",
-                "x": "집행위는 이들 기관이 민간 단체라 영향력이 제한적이라고 주장해 왔다. 하지만 Anjinho는 집행위에 “자신이 쓸 수 있는 계약상·재정상 수단을 활용하라”고 권고했다. 표준 기관에 주는 보조금에 조건을 붙이라는 주문이다. 그는 시민사회 단체들이 EU AI 규정의 표준을 문제 삼아 민원을 내자 지난해 9월 조사에 들어갔다."
+                "x": "법안은 미국(U.S.)의 동맹국에 150일 안에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준으로 맞추거나 그 방향으로 진전을 보이라고 요구한다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안에 다시 힘이 실렸다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 돌리며 연례 국방 법안에 넣으려 한다."
               },
               {
                 "t": "p",
-                "x": "AI Act 표준 작업은 올해 CEN-CENELEC에서 어느 정도 진척됐지만, 기술 규범 상당수는 아직 확정과 거리가 멀다."
+                "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상으로 풀자고 촉구하면서 가능하면 “이 법안이 의회에서 통과되지 않는 방식”이면 좋겠다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EUオンブズマンが欧州委に\n標準策定の公開を要求",
-          "body": "オンブズマンは業界専門家が非公開で作るAI Actの標準に透明性を求めている。",
-          "mini_headline": "オンブズマン、標準策定に圧力",
+          "headline": "EUがオランダを支持\nUS半導体輸出法案に反対",
+          "body": "EUの五か国が、US MATCH Actに反対するオランダを支持した。",
+          "mini_headline": "EU、半導体でオランダ支持",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "フランクフルトのIHPライプニッツ革新的マイクロエレクトロニクス研究所で、マイクロチップを試験装置に装着する方法が実演されている。| Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EUの透明性監視機関(Ombudsman)は金曜日に公表した正式な要請で、European Commission(欧州委員会)に対し、欧州の標準策定(standards-writing)にもっと光を当てるよう求めた。技術標準はEUのAI Actを含むEU規則の中で重要な役割を果たすことが多い。だが、EUの機関がおおむね公開で起草する法律とは異なり、標準は業界の専門家が非公開の場で書き上げる。"
+                "x": "中国向け半導体製造装置の輸出に対する米国(U.S.)の規制にEU諸国も従うよう求める米国(U.S.)議会の法案に、欧州で反発が広がっている。非公開の協議を知る四人の関係者によると、月曜日のEU通商相会合で、ドイツとフランスに加え、ベルギー、ポルトガル、スウェーデンがそろって法案に反対するオランダ政府の立場を支持した。"
               },
               {
                 "t": "p",
-                "x": "Teresa Anjinhoオンブズマン(Ombudswoman)は、欧州委は標準策定に関わる組織に対し、技術規範を交渉する会議の議題と議事録を公開するよう促すべきだと述べた。また、CENとCENELECにこうした会議に出席する「利害関係者のカテゴリー」に関する統計を公表するよう求めることも欧州委に望んでいる。"
+                "x": "EUのマロシュ・シェフチョビッチ通商担当委員は記者団に「同盟国間の規制は押し付けではなく合意によるべきだ。現在議論されているMATCH Actには重大な懸念がある」と述べた。オランダにはASMLが、ドイツにはその主要サプライヤーであるZeissとTrumpfの二社がある。"
               },
               {
                 "t": "p",
-                "x": "欧州委は、これらの機関は民間組織であるため影響力は限られると主張してきた。しかしAnjinhoは「自らが持つ契約上・財政上の手段を活用する」よう促した。具体的には、標準化機関に交付する助成金に条件を付けることである。Anjinhoは、EUのAI規則の標準をめぐる市民社会団体の苦情を受け、昨年9月に調査を始めた。"
+                "x": "法案は米国(U.S.)の同盟国に対し、先端半導体製造装置の中国向け販売・保守に関する規制を米国に合わせるか、その方向への進展を示すまで150日の猶予を与える。Nvidiaが中国の買い手の隠れみのと疑われる顧客に販売していたことが明らかになり、法案は新たな勢いを得た。下院議員らはAI OVERWATCH Actとともに修正案を回覧し、年次国防法案に盛り込もうとしている。"
               },
               {
                 "t": "p",
-                "x": "AI Actの標準策定作業は今年CEN-CENELECで一定の進展を見せたが、多くの技術規範は確定にはほど遠い。"
+                "x": "オランダのシュールト・シュールツマ貿易相は交渉による解決を求め、できれば「この法案が議会で承認されることなく」決着させたいと訴えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU监察员敦促欧委会\n公开标准制定过程",
-          "body": "监察员要求AI Act框架下由业界专家闭门起草的标准提高透明度。",
-          "mini_headline": "监察员施压标准制定",
+          "headline": "EU力挺荷兰\n反对US芯片出口法案",
+          "body": "EU五国支持荷兰反对US MATCH Act，该法案将把芯片设备出口管制延伸至EU企业。",
+          "mini_headline": "EU在芯片问题上力挺荷兰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "在法兰克福IHP莱布尼茨创新微电子研究所，工作人员演示如何将微芯片放入测试设备。| Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EU透明度监督机构（Ombudsman）周五发布正式请求，要求European Commission（欧盟委员会）让欧洲标准制定（standards-writing）过程更加透明。技术标准常在EU规则中发挥关键作用，包括EU的AI Act。但与EU机构多少以公开方式起草的法律不同，标准是由业界专家闭门撰写的。"
+                "x": "一项要求EU国家遵守美国(U.S.)对华芯片制造设备出口限制的美国(U.S.)国会法案，正在欧洲引发越来越多的抵制。据四名了解闭门讨论的人士透露，在周一的EU贸易部长会议上，德国和法国以及比利时、葡萄牙和瑞典都支持荷兰政府反对该立法的立场。"
               },
               {
                 "t": "p",
-                "x": "监察员（Ombudswoman）Teresa Anjinho表示，欧委会应鼓励参与标准制定的组织公布技术规范谈判会议的议程和会议纪要。她还希望欧委会要求CEN和CENELEC公布出席这些会议的“利益相关方类别”统计数据。"
+                "x": "EU贸易事务负责人马罗什·谢夫乔维奇对记者表示：“盟友之间的管制必须经过协商一致，而不是强加于人。我们对目前讨论中的MATCH Act深感担忧。”荷兰是ASML的所在地，德国则拥有其两家关键供应商Zeiss和Trumpf。"
               },
               {
                 "t": "p",
-                "x": "欧委会辩称，这些机构属于私营实体，因此其影响力有限。但Anjinho鼓励欧委会“利用其掌握的合同和财务手段”，具体而言，就是为其向标准机构发放的资助附加条件。她在公民社会组织就EU人工智能规则的标准提出投诉后，于去年9月启动调查。"
+                "x": "该法案将给予美国(U.S.)盟友150天时间，使其对华销售和维护先进芯片制造设备的限制与美国保持一致，或展示取得的进展。在Nvidia被曝向涉嫌充当中国买家幌子的客户销售产品后，该法案获得新的推动力。众议院议员正在传阅修订文本，连同AI OVERWATCH Act一起，准备纳入年度国防法案。"
               },
               {
                 "t": "p",
-                "x": "制定AI Act标准的工作今年在CEN-CENELEC取得了一些进展，但许多技术规范距离最终确定仍很遥远。"
+                "x": "荷兰贸易大臣斯朱尔德·斯朱尔兹马呼吁通过谈判解决问题，最好是“不让该法案在国会获得通过”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Defensor del Pueblo de la EU\npide abrir la creación de normas",
-          "body": "El Ombudsman pide transparencia en las normas de la AI Act, que redactan expertos del sector a puerta cerrada.",
-          "mini_headline": "El Ombudsman presiona sobre las normas",
+          "headline": "La EU respalda a Países Bajos\ncontra la ley de chips de US",
+          "body": "Cinco Estados de la EU apoyaron a Países Bajos contra la US MATCH Act, que extendería controles de chips a la EU.",
+          "mini_headline": "La EU apoya a Países Bajos en chips",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "Demostración de cómo colocar un microchip en un dispositivo de prueba en el IHP Leibniz Institute for Innovative Microelectronics de Fráncfort. | Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "El organismo de control de la transparencia de la EU (Ombudsman) pidió a la European Commission (Comisión Europea), en una solicitud formal publicada el viernes, que arroje más luz sobre la elaboración de normas europeas (standards-writing). Las normas técnicas suelen desempeñar un papel clave en las reglas de la EU, incluida la AI Act del bloque. Pero, a diferencia de las leyes que redactan las instituciones de la EU de forma más o menos pública, las normas las escriben expertos del sector a puerta cerrada."
+                "x": "Crece en Europa la resistencia a un proyecto de ley del Congreso de U.S. que obligaría a los países de la EU a acatar las restricciones de Washington a la exportación de equipos de fabricación de chips a China. En una reunión de ministros de Comercio de la EU celebrada el lunes, Alemania y Francia, junto con Bélgica, Portugal y Suecia, respaldaron la oposición de La Haya a la ley, según cuatro personas al tanto de las conversaciones a puerta cerrada."
               },
               {
                 "t": "p",
-                "x": "La Comisión debería animar a las organizaciones que participan en la elaboración de normas a publicar las agendas y actas de las reuniones en las que se negocian las normas técnicas, afirmó la Defensora del Pueblo (Ombudswoman) Teresa Anjinho. También quiere que la Comisión pida a CEN y CENELEC que publiquen estadísticas sobre las “categorías de partes interesadas” que asisten a esas reuniones."
+                "x": "“Los controles entre aliados deben acordarse, no imponerse. Tenemos serias dudas sobre la MATCH Act tal como se discute actualmente”, dijo a los periodistas el responsable de Comercio de la EU, Maroš Šefčovič. Países Bajos es la sede de ASML; Alemania alberga a dos de sus proveedores clave, Zeiss y Trumpf."
               },
               {
                 "t": "p",
-                "x": "La Comisión ha sostenido que solo tiene una influencia limitada sobre esos organismos porque son entidades privadas. Pero Anjinho la ha animado a “usar los medios contractuales y financieros a su disposición”, en concreto, imponiendo condiciones a las subvenciones que concede a los organismos de normalización. Anjinho abrió su investigación en septiembre del año pasado tras una queja de organizaciones de la sociedad civil sobre las normas para las reglas de AI de la EU."
+                "x": "La ley daría a los aliados de U.S. 150 días para alinear con las de Washington sus restricciones a la venta y el mantenimiento de equipos avanzados de fabricación de chips en China, o para demostrar avances en esa dirección. Cobró nuevo impulso tras revelarse ventas de Nvidia a clientes sospechosos de actuar como pantalla de compradores chinos. Los legisladores de la Cámara de Representantes hacen circular textos revisados, junto con la AI OVERWATCH Act, para incluirlos en un paquete anual de defensa."
               },
               {
                 "t": "p",
-                "x": "El trabajo en curso para fijar las normas de la AI Act avanzó algo este año en CEN-CENELEC, aunque muchas normas técnicas siguen lejos de confirmarse."
+                "x": "El ministro neerlandés de Comercio, Sjoerd Sjoerdsma, pidió una solución negociada, preferiblemente “sin que esta ley sea aprobada en el Congreso”."
               }
             ]
           }
@@ -511,125 +391,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "EU 옴부즈맨, 집행위에\n표준 제정 공개 요구",
-          "body": "옴부즈맨은 업계 전문가들이 비공개로 만드는 AI Act 표준의 투명성을 요구한다.",
-          "mini_headline": "옴부즈맨, 표준 공개 압박",
+          "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
+          "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드를 지지했다.",
+          "mini_headline": "EU, 칩 문제로 네덜란드 지지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하고 있다. | Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EU의 투명성 감시기구(Ombudsman)가 금요일 공개한 공식 요청에서 European Commission(유럽연합 집행위원회)에 유럽 표준 제정(standards-writing) 과정을 더 투명하게 하라고 요구했다. 기술 표준은 EU의 AI Act를 비롯한 EU 규정에서 핵심 역할을 하는 경우가 많다. 그러나 EU 기관이 어느 정도 공개적으로 초안을 만드는 법률과 달리, 표준은 업계 전문가들이 비공개로 작성한다."
+                "x": "EU 국가들에 중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 따르도록 요구하는 미국(U.S.) 의회 법안에 유럽의 반발이 커지고 있다. 비공개 논의 내용을 아는 네 명에 따르면, 월요일 열린 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 이 법안에 반대하는 네덜란드 정부의 입장을 지지했다."
               },
               {
                 "t": "p",
-                "x": "Teresa Anjinho 옴부즈맨(Ombudswoman)은 집행위가 표준 제정에 참여하는 기관들에 기술 규범을 협상하는 회의의 안건과 회의록을 공개하도록 독려해야 한다고 밝혔다. 그는 또 집행위가 CEN과 CENELEC에 이런 회의에 참석하는 “이해관계자 범주”에 관한 통계를 공개하도록 요청하기를 바란다."
+                "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이 있고, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
               },
               {
                 "t": "p",
-                "x": "집행위는 이들 기관이 민간 단체여서 영향력이 제한적이라고 주장해 왔다. 그러나 Anjinho는 집행위에 “자신이 쓸 수 있는 계약상·재정상 수단을 활용하라”고 권고했다. 구체적으로는 표준 기관에 지급하는 보조금에 조건을 붙이라는 것이다. 그는 EU AI 규정의 표준을 두고 시민사회 단체들이 민원을 제기한 뒤 지난해 9월 조사에 착수했다."
+                "x": "법안은 미국(U.S.)의 동맹국에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준에 맞추거나 그 방향으로 진전을 보이도록 150일의 시한을 준다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안은 새로 힘을 얻었다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 회람하며 연례 국방 법안에 넣으려 하고 있다."
               },
               {
                 "t": "p",
-                "x": "AI Act 표준을 마련하는 작업은 올해 CEN-CENELEC에서 일부 진전을 보였지만, 많은 기술 규범은 아직 확정과 거리가 멀다."
+                "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상을 통한 해법을 촉구하며, 되도록 “이 법안이 의회에서 통과되지 않는 방식”이기를 바란다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EUオンブズマンが欧州委に\n標準策定の公開を要求",
-          "body": "オンブズマンは業界専門家が非公開で作るAI Actの標準に透明性を求めている。",
-          "mini_headline": "オンブズマン、標準策定に圧力",
+          "headline": "EUがオランダを支持\nUS半導体輸出法案に反対",
+          "body": "EUの五か国が、US MATCH Actに反対するオランダを支持した。",
+          "mini_headline": "EU、半導体でオランダ支持",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "フランクフルトのIHPライプニッツ革新的マイクロエレクトロニクス研究所で、マイクロチップを試験装置に装着する方法が実演されている。| Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EUの透明性監視機関(Ombudsman)は金曜日に公表した正式な要請で、European Commission(欧州委員会)に対し、欧州の標準策定(standards-writing)にもっと光を当てるよう求めた。技術標準はEUのAI Actを含むEU規則の中で重要な役割を果たすことが多い。だが、EUの機関がおおむね公開で起草する法律とは異なり、標準は業界の専門家が非公開の場で書き上げる。"
+                "x": "中国向け半導体製造装置の輸出に対する米国(U.S.)の規制にEU諸国も従うよう求める米国(U.S.)議会の法案に、欧州で反発が広がっている。非公開の協議を知る四人の関係者によると、月曜日のEU通商相会合で、ドイツとフランスに加え、ベルギー、ポルトガル、スウェーデンがそろって法案に反対するオランダ政府の立場を支持した。"
               },
               {
                 "t": "p",
-                "x": "Teresa Anjinhoオンブズマン(Ombudswoman)は、欧州委は標準策定に関わる組織に対し、技術規範を交渉する会議の議題と議事録を公開するよう促すべきだと述べた。また、CENとCENELECにこうした会議に出席する「利害関係者のカテゴリー」に関する統計を公表するよう求めることも欧州委に望んでいる。"
+                "x": "EUのマロシュ・シェフチョビッチ通商担当委員は記者団に「同盟国間の規制は押し付けではなく合意によるべきだ。現在議論されているMATCH Actには重大な懸念がある」と述べた。オランダにはASMLが、ドイツにはその主要サプライヤーであるZeissとTrumpfの二社がある。"
               },
               {
                 "t": "p",
-                "x": "欧州委は、これらの機関は民間組織であるため影響力は限られると主張してきた。しかしAnjinhoは「自らが持つ契約上・財政上の手段を活用する」よう促した。具体的には、標準化機関に交付する助成金に条件を付けることである。Anjinhoは、EUのAI規則の標準をめぐる市民社会団体の苦情を受け、昨年9月に調査を始めた。"
+                "x": "法案は米国(U.S.)の同盟国に対し、先端半導体製造装置の中国向け販売・保守に関する規制を米国に合わせるか、その方向への進展を示すまで150日の猶予を与える。Nvidiaが中国の買い手の隠れみのと疑われる顧客に販売していたことが明らかになり、法案は新たな勢いを得た。下院議員らはAI OVERWATCH Actとともに修正案を回覧し、年次国防法案に盛り込もうとしている。"
               },
               {
                 "t": "p",
-                "x": "AI Actの標準策定作業は今年CEN-CENELECで一定の進展を見せたが、多くの技術規範は確定にはほど遠い。"
+                "x": "オランダのシュールト・シュールツマ貿易相は交渉による解決を求め、できれば「この法案が議会で承認されることなく」決着させたいと訴えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU监察员敦促欧委会\n公开标准制定过程",
-          "body": "监察员要求AI Act框架下由业界专家闭门起草的标准提高透明度。",
-          "mini_headline": "监察员施压标准制定",
+          "headline": "EU力挺荷兰\n反对US芯片出口法案",
+          "body": "EU五国支持荷兰反对US MATCH Act，该法案将把芯片设备出口管制延伸至EU企业。",
+          "mini_headline": "EU在芯片问题上力挺荷兰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "在法兰克福IHP莱布尼茨创新微电子研究所，工作人员演示如何将微芯片放入测试设备。| Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "EU透明度监督机构（Ombudsman）周五发布正式请求，要求European Commission（欧盟委员会）让欧洲标准制定（standards-writing）过程更加透明。技术标准常在EU规则中发挥关键作用，包括EU的AI Act。但与EU机构多少以公开方式起草的法律不同，标准是由业界专家闭门撰写的。"
+                "x": "一项要求EU国家遵守美国(U.S.)对华芯片制造设备出口限制的美国(U.S.)国会法案，正在欧洲引发越来越多的抵制。据四名了解闭门讨论的人士透露，在周一的EU贸易部长会议上，德国和法国以及比利时、葡萄牙和瑞典都支持荷兰政府反对该立法的立场。"
               },
               {
                 "t": "p",
-                "x": "监察员（Ombudswoman）Teresa Anjinho表示，欧委会应鼓励参与标准制定的组织公布技术规范谈判会议的议程和会议纪要。她还希望欧委会要求CEN和CENELEC公布出席这些会议的“利益相关方类别”统计数据。"
+                "x": "EU贸易事务负责人马罗什·谢夫乔维奇对记者表示：“盟友之间的管制必须经过协商一致，而不是强加于人。我们对目前讨论中的MATCH Act深感担忧。”荷兰是ASML的所在地，德国则拥有其两家关键供应商Zeiss和Trumpf。"
               },
               {
                 "t": "p",
-                "x": "欧委会辩称，这些机构属于私营实体，因此其影响力有限。但Anjinho鼓励欧委会“利用其掌握的合同和财务手段”，具体而言，就是为其向标准机构发放的资助附加条件。她在公民社会组织就EU人工智能规则的标准提出投诉后，于去年9月启动调查。"
+                "x": "该法案将给予美国(U.S.)盟友150天时间，使其对华销售和维护先进芯片制造设备的限制与美国保持一致，或展示取得的进展。在Nvidia被曝向涉嫌充当中国买家幌子的客户销售产品后，该法案获得新的推动力。众议院议员正在传阅修订文本，连同AI OVERWATCH Act一起，准备纳入年度国防法案。"
               },
               {
                 "t": "p",
-                "x": "制定AI Act标准的工作今年在CEN-CENELEC取得了一些进展，但许多技术规范距离最终确定仍很遥远。"
+                "x": "荷兰贸易大臣斯朱尔德·斯朱尔兹马呼吁通过谈判解决问题，最好是“不让该法案在国会获得通过”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Defensor del Pueblo de la EU\npide abrir la creación de normas",
-          "body": "El Ombudsman pide transparencia en las normas de la AI Act, que redactan expertos del sector a puerta cerrada.",
-          "mini_headline": "El Ombudsman presiona sobre las normas",
+          "headline": "La EU respalda a Países Bajos\ncontra la ley de chips de US",
+          "body": "Cinco Estados de la EU apoyaron a Países Bajos contra la US MATCH Act, que extendería controles de chips a la EU.",
+          "mini_headline": "La EU apoya a Países Bajos en chips",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1650555018-1182x788.jpg",
-                "cap": "Jacob Wackerhausen via Getty Images"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
+                "cap": "Demostración de cómo colocar un microchip en un dispositivo de prueba en el IHP Leibniz Institute for Innovative Microelectronics de Fráncfort. | Pool photo by Clemens Bilan/Getty Images"
               },
               {
                 "t": "p",
-                "x": "El organismo de control de la transparencia de la EU (Ombudsman) pidió a la European Commission (Comisión Europea), en una solicitud formal publicada el viernes, que arroje más luz sobre la elaboración de normas europeas (standards-writing). Las normas técnicas suelen desempeñar un papel clave en las reglas de la EU, incluida la AI Act del bloque. Pero, a diferencia de las leyes que redactan las instituciones de la EU de forma más o menos pública, las normas las escriben expertos del sector a puerta cerrada."
+                "x": "Crece en Europa la resistencia a un proyecto de ley del Congreso de U.S. que obligaría a los países de la EU a acatar las restricciones de Washington a la exportación de equipos de fabricación de chips a China. En una reunión de ministros de Comercio de la EU celebrada el lunes, Alemania y Francia, junto con Bélgica, Portugal y Suecia, respaldaron la oposición de La Haya a la ley, según cuatro personas al tanto de las conversaciones a puerta cerrada."
               },
               {
                 "t": "p",
-                "x": "La Comisión debería animar a las organizaciones que participan en la elaboración de normas a publicar las agendas y actas de las reuniones en las que se negocian las normas técnicas, afirmó la Defensora del Pueblo (Ombudswoman) Teresa Anjinho. También quiere que la Comisión pida a CEN y CENELEC que publiquen estadísticas sobre las “categorías de partes interesadas” que asisten a esas reuniones."
+                "x": "“Los controles entre aliados deben acordarse, no imponerse. Tenemos serias dudas sobre la MATCH Act tal como se discute actualmente”, dijo a los periodistas el responsable de Comercio de la EU, Maroš Šefčovič. Países Bajos es la sede de ASML; Alemania alberga a dos de sus proveedores clave, Zeiss y Trumpf."
               },
               {
                 "t": "p",
-                "x": "La Comisión ha sostenido que solo tiene una influencia limitada sobre esos organismos porque son entidades privadas. Pero Anjinho la ha animado a “usar los medios contractuales y financieros a su disposición”, en concreto, imponiendo condiciones a las subvenciones que concede a los organismos de normalización. Anjinho abrió su investigación en septiembre del año pasado tras una queja de organizaciones de la sociedad civil sobre las normas para las reglas de AI de la EU."
+                "x": "La ley daría a los aliados de U.S. 150 días para alinear con las de Washington sus restricciones a la venta y el mantenimiento de equipos avanzados de fabricación de chips en China, o para demostrar avances en esa dirección. Cobró nuevo impulso tras revelarse ventas de Nvidia a clientes sospechosos de actuar como pantalla de compradores chinos. Los legisladores de la Cámara de Representantes hacen circular textos revisados, junto con la AI OVERWATCH Act, para incluirlos en un paquete anual de defensa."
               },
               {
                 "t": "p",
-                "x": "El trabajo en curso para fijar las normas de la AI Act avanzó algo este año en CEN-CENELEC, aunque muchas normas técnicas siguen lejos de confirmarse."
+                "x": "El ministro neerlandés de Comercio, Sjoerd Sjoerdsma, pidió una solución negociada, preferiblemente “sin que esta ley sea aprobada en el Congreso”."
               }
             ]
           }
@@ -637,15 +517,15 @@
       }
     },
     {
-      "id": "leics-pcc-ai-meme",
+      "id": "burnham-ai-cabinet-committee",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "레스터셔 PCC AI 밈\n패널, 민원 받아들여",
-      "body": "Reform UK의 Matthews는 AI-generated 밈 판정을 거부했다.",
-      "mini_headline": "AI 밈 민원 인정",
+      "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
+      "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회 신설을 MPs에게 밝혔다.",
+      "mini_headline": "번햄, AI 위원회 신설",
       "tool": "Politics",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwj6gd7903o",
+      "source": "POLITICO Europe",
+      "url": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -653,209 +533,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-            "cap": "Rupert Matthews가 X에 올린 이미지"
+            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+            "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마치고 취재진 앞에서 발언하고 있다. | Sean Gallup/Getty Images"
           },
           {
             "t": "p",
-            "x": "경찰범죄위원(police and crime commissioner)이 소셜미디어에 올린 AI 밈을 두고 제기된 민원이 인정됐다. Rupert Matthews는 이 밈이 인종 혐오 범죄일 수 있다는 의혹으로 경찰행동독립사무국(Independent Office for Police Conduct, IOPC)에 회부됐다. IOPC는 그가 형사 범죄를 저질렀다는 “징후가 없다”고 보고 사안을 경찰범죄패널 민원위원회로 넘겼다. 위원회는 금요일 판단 결과를 공개했다."
+            "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술로 바뀌는 “전환점”에 와 있다고 말했다. 자신이 위원장을 맡는 내각위원회를 새로 만들고 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 논의하는 “중요한 회의”를 소집한다고도 밝혔다."
           },
           {
             "t": "p",
-            "x": "Reform UK 소속 정치인인 그는 결과를 받아들이지 않겠다고 했다. 보고서에 따르면 이 이미지가 “차별적이고 모욕적인 표현이 담긴 AI-generated 온라인 자료와 연관이 있다”는 신고가 들어왔다."
-          },
-          {
-            "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-            "cap": "Matthews는 2021년부터 Leicestershire(레스터셔) PCC를 맡아 왔다"
+            "x": "번햄은 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 영국(U.K.) AI Security Institute(AI 안전연구소)에서 받았다고 했다. 월요일 공개된 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있고 이것이 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
           },
           {
             "t": "p",
-            "x": "지방의원 다섯 명으로 꾸려진 패널은 Matthews가 “그 이미지가 무엇을 나타내는지 알고 있었다”고 결론지었다. “이미지 사용은 전적으로 부적절했으며, 심각한 판단력 부족을 드러냈다”는 지적도 덧붙였다. Matthews가 개인이 운영하는 소셜미디어 계정에 관한 권고 지침을 따르지 않겠다고 하자 민원은 “미해결”로 기록됐다."
-          },
-          {
-            "t": "p",
-            "x": "Matthews는 이번 결론이 “증거가 뒷받침하는 범위를 훨씬 넘어선다”고 반박했다."
+            "x": "영국(U.K.)은 G20 의장국 인계에 네 가지 원칙을 가져간다고 번햄은 말했다. 모든 단계의 통제, 투명성, 독립적 검증, 공익을 위한 AI다. 지난주 노동연금부 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”며 긴급 조사도 지시했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Panel upholds AI meme complaint\nagainst Leicestershire PCC",
-          "body": "Reform UK's Rupert Matthews, who posted the AI-generated meme on X, says he does not accept the panel's findings.",
-          "mini_headline": "AI meme complaint upheld",
+          "headline": "Burnham sets up cabinet\ncommittee on AI",
+          "body": "UK PM Burnham told MPs he will create an AI cabinet committee after a warning letter from the AI Security Institute.",
+          "mini_headline": "Burnham forms AI committee",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews posted the image on X"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "British Prime Minister Andy Burnham speaks to the media following an EU-UK Summit on November 20, 2026 in Brussels. | Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "A complaint about an AI meme posted by a police and crime commissioner on social media has been upheld. Rupert Matthews was referred to the Independent Office for Police Conduct (IOPC) relating to an allegation that a meme may have been a racial hate crime. The IOPC concluded there was \"no indication\" he had committed a criminal offence and returned the matter to a police and crime panel complaints committee, which published its findings on Friday."
+                "x": "AI is at a “tipping point” of becoming a technology that creates significant harm, Andy Burnham told the House of Commons Liaison Committee on Monday. The prime minister said he will create a new cabinet committee, chaired by himself, and that King Charles III will convene an “important session” on AI principles on Friday."
               },
               {
                 "t": "p",
-                "x": "The Reform UK politician said he did not accept the findings. The report said the image was reported to have an \"association with AI-generated online material containing discriminatory and abusive language\"."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews has been Leicestershire's PCC since 2021"
+                "x": "Burnham said he received a letter from the U.K. AI Security Institute stating AI capabilities will outpace the ability to oversee and control the tech. The letter, published Monday, warns that AI labs are already using their own AI to build the next generations of model, which could lead to “recursive self improvement.”"
               },
               {
                 "t": "p",
-                "x": "The panel, made up of five councillors, concluded Matthews \"knew what the image represented\". \"The use of the image was wholly inappropriate, demonstrated a serious lack of judgement,\" the panel added. Matthews said he would not implement the recommended guidance on personally operated social media accounts, so the complaint was recorded as \"unresolved\"."
-              },
-              {
-                "t": "p",
-                "x": "Matthews said the conclusions reached \"go way beyond what the evidence supports\"."
+                "x": "Burnham said the U.K. will take four principles into the G20 presidency handover: control at every level, transparency, independent verification, and AI for good. He also said the “speed and nature” of last week's cyber incident at the Department for Work and Pensions “does indicate that this was an attack enabled using AI tools,” and ordered an urgent investigation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "레스터셔 PCC AI 밈\n패널, 민원 받아들여",
-          "body": "Reform UK의 Matthews는 AI-generated 밈 판정을 거부했다.",
-          "mini_headline": "AI 밈 민원 인정",
+          "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
+          "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회 신설을 MPs에게 밝혔다.",
+          "mini_headline": "번햄, AI 위원회 신설",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews가 X에 올린 이미지"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마치고 취재진 앞에서 발언하고 있다. | Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "경찰범죄위원(police and crime commissioner)이 소셜미디어에 올린 AI 밈을 두고 제기된 민원이 인정됐다. Rupert Matthews는 이 밈이 인종 혐오 범죄일 수 있다는 의혹으로 경찰행동독립사무국(Independent Office for Police Conduct, IOPC)에 회부됐다. IOPC는 그가 형사 범죄를 저질렀다는 “징후가 없다”고 보고 사안을 경찰범죄패널 민원위원회로 넘겼다. 위원회는 금요일 판단 결과를 공개했다."
+                "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술로 바뀌는 “전환점”에 와 있다고 말했다. 자신이 위원장을 맡는 내각위원회를 새로 만들고 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 논의하는 “중요한 회의”를 소집한다고도 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Reform UK 소속 정치인인 그는 결과를 받아들이지 않겠다고 했다. 보고서에 따르면 이 이미지가 “차별적이고 모욕적인 표현이 담긴 AI-generated 온라인 자료와 연관이 있다”는 신고가 들어왔다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews는 2021년부터 Leicestershire(레스터셔) PCC를 맡아 왔다"
+                "x": "번햄은 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 영국(U.K.) AI Security Institute(AI 안전연구소)에서 받았다고 했다. 월요일 공개된 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있고 이것이 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
               },
               {
                 "t": "p",
-                "x": "지방의원 다섯 명으로 꾸려진 패널은 Matthews가 “그 이미지가 무엇을 나타내는지 알고 있었다”고 결론지었다. “이미지 사용은 전적으로 부적절했으며, 심각한 판단력 부족을 드러냈다”는 지적도 덧붙였다. Matthews가 개인이 운영하는 소셜미디어 계정에 관한 권고 지침을 따르지 않겠다고 하자 민원은 “미해결”로 기록됐다."
-              },
-              {
-                "t": "p",
-                "x": "Matthews는 이번 결론이 “증거가 뒷받침하는 범위를 훨씬 넘어선다”고 반박했다."
+                "x": "영국(U.K.)은 G20 의장국 인계에 네 가지 원칙을 가져간다고 번햄은 말했다. 모든 단계의 통제, 투명성, 독립적 검증, 공익을 위한 AI다. 지난주 노동연금부 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”며 긴급 조사도 지시했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "レスターシャーPCCの\nAIミーム苦情を認定",
-          "body": "Reform UKのMatthewsはX投稿のAI-generatedミーム判断を拒んだ。",
-          "mini_headline": "AIミーム苦情を認定",
+          "headline": "バーナム首相、AI\n閣僚委員会を設置",
+          "body": "UK PMのバーナム氏は警告書簡を受け、AI閣僚委員会を設けるとMPsに述べた。",
+          "mini_headline": "バーナム氏、AI委員会を設置",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert MatthewsはXに画像を投稿した"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "2026年11月20日、ブリュッセルでのEU-UK首脳会議後に報道陣に話すアンディ・バーナム英首相。| Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "警察・犯罪コミッショナー(police and crime commissioner)がソーシャルメディアに投稿したAIミームをめぐる苦情が認められた。Rupert Matthewsは、ミームが人種的ヘイトクライムに当たる可能性があるとの申し立てに関連し、警察行動独立局(Independent Office for Police Conduct、IOPC)に付託されていた。IOPCは同氏が刑事犯罪を犯した「兆候はない」と結論づけ、案件を警察・犯罪パネルの苦情委員会に差し戻した。委員会は金曜日に判断を公表した。"
+                "x": "アンディ・バーナム首相は月曜日、下院連絡委員会で、AIは重大な害をもたらす技術になる「転換点」にあると述べた。首相は自らが議長を務める新たな閣僚委員会を設置し、国王チャールズ3世(Charles III)が金曜日にAIの原則に関する「重要な会合」を招集すると明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Reform UKの政治家である同氏は、判断を受け入れないと述べた。報告書によると、この画像には「差別的で侮辱的な言葉を含むAI-generatedのオンライン素材との関連」があるとの指摘が寄せられていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthewsは2021年からLeicestershire(レスターシャー)のPCCを務めている"
+                "x": "バーナム氏は、英国(U.K.)のAI Security Institute(AI安全研究所)から、AIの能力がこの技術を監督・制御する能力を上回るとする書簡を受け取ったと述べた。月曜日に公表された書簡は、AI研究機関がすでに自社のAIを使って次世代モデルを構築しており、「再帰的な自己改善」につながりかねないと警告している。"
               },
               {
                 "t": "p",
-                "x": "五人の地方議員で構成されるパネルは、Matthewsが「画像が何を表しているかを知っていた」と結論づけた。パネルはさらに「画像の使用はまったく不適切で、深刻な判断力の欠如を示した」と付け加えた。Matthewsが個人で運用するソーシャルメディアアカウントに関する推奨指針を実行しないと述べたため、苦情は「未解決」として記録された。"
-              },
-              {
-                "t": "p",
-                "x": "Matthewsは、結論は「証拠が裏付ける範囲をはるかに超えている」と述べた。"
+                "x": "バーナム氏は、英国(U.K.)がG20議長国の引き継ぎに四つの原則を持ち込むと述べた。あらゆる段階での制御、透明性、独立した検証、そして善のためのAIである。また、先週の雇用年金省でのサイバー事案の「速さと性質」は「AIツールを使った攻撃だったことを示している」とし、緊急調査を命じた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "莱斯特郡PCC的AI梗图\n投诉获小组认定",
-          "body": "在X上发布AI-generated梗图的Reform UK Matthews称不接受裁定。",
-          "mini_headline": "AI梗图投诉获认定",
+          "headline": "英首相伯纳姆\n设立AI内阁委员会",
+          "body": "UK PM伯纳姆对MPs表示，在收到AI安全研究所警告信后，将设立AI内阁委员会。",
+          "mini_headline": "伯纳姆组建AI委员会",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews在X上发布了这张图片"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "2026年11月20日，英国首相安迪·伯纳姆在布鲁塞尔出席EU-UK峰会后向媒体发表讲话。| Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "一名警察与犯罪专员（police and crime commissioner）在社交媒体上发布的AI梗图遭到投诉，该投诉已获认定。Rupert Matthews因一项指控被移交独立警察行为办公室（Independent Office for Police Conduct，IOPC），该指控称这张梗图可能构成种族仇恨犯罪。IOPC认定“没有迹象”表明他犯有刑事罪行，并将此事退回警察与犯罪小组投诉委员会，该委员会于周五公布了调查结果。"
+                "x": "安迪·伯纳姆周一在下议院联络委员会上表示，AI正处于成为造成重大危害的技术的“临界点”。这位首相说，他将设立一个由自己担任主席的新内阁委员会，国王查尔斯三世(Charles III)将于周五召集一场关于AI原则的“重要会议”。"
               },
               {
                 "t": "p",
-                "x": "这位Reform UK政治人物表示不接受调查结果。报告称，有人反映该图片“与含有歧视性和侮辱性语言的AI-generated网络素材存在关联”。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews自2021年起担任Leicestershire（莱斯特郡）PCC"
+                "x": "伯纳姆说，他收到了英国(U.K.) AI Security Institute(AI安全研究所)的一封信，信中指出AI能力将超过监督和控制这项技术的能力。这封周一公布的信警告说，AI实验室已在用自己的AI构建下一代模型，这可能导致“递归式自我改进”。"
               },
               {
                 "t": "p",
-                "x": "由五名地方议员组成的小组认定，Matthews“知道这张图片代表什么”。小组还表示：“使用这张图片完全不恰当，显示出严重缺乏判断力。”Matthews表示不会执行有关个人运营社交媒体账号的建议指引，因此该投诉被记录为“未解决”。"
-              },
-              {
-                "t": "p",
-                "x": "Matthews称，相关结论“远远超出了证据所能支持的范围”。"
+                "x": "伯纳姆说，英国(U.K.)将把四项原则带入G20主席国交接：各个层面的控制、透明度、独立核查以及AI向善。他还表示，上周工作与养老金部网络事件的“速度和性质”“确实表明这是一次借助AI工具实施的攻击”，并下令紧急调查。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Avalan queja por un meme de AI\ncontra el PCC de Leicestershire",
-          "body": "Rupert Matthews, de Reform UK, que publicó el meme AI-generated en X, dice que no acepta las conclusiones del panel.",
-          "mini_headline": "Avalan queja por meme de AI",
+          "headline": "Burnham crea un comité\nde gabinete sobre AI",
+          "body": "El PM de UK, Burnham, anunció a los MPs un comité de gabinete sobre AI tras un aviso del AI Security Institute.",
+          "mini_headline": "Burnham forma un comité de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews publicó la imagen en X"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "El primer ministro británico, Andy Burnham, habla con los medios tras una cumbre EU-UK el 20 de noviembre de 2026 en Bruselas. | Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "Se ha dado por fundada una queja sobre un meme de AI que un comisionado de policía y delincuencia (police and crime commissioner) publicó en redes sociales. Rupert Matthews fue remitido a la Independent Office for Police Conduct (IOPC) por una denuncia según la cual un meme podía constituir un delito de odio racial. La IOPC concluyó que no había “ningún indicio” de que hubiera cometido un delito y devolvió el asunto a un comité de quejas del panel de policía y delincuencia, que publicó sus conclusiones el viernes."
+                "x": "La AI está en un “punto de inflexión” para convertirse en una tecnología que causa daños significativos, dijo Andy Burnham el lunes ante el Comité de Enlace de la Cámara de los Comunes. El primer ministro anunció que creará un nuevo comité de gabinete presidido por él mismo y que el rey Charles III convocará el viernes una “sesión importante” sobre principios de AI."
               },
               {
                 "t": "p",
-                "x": "El político de Reform UK dijo que no aceptaba las conclusiones. El informe señaló que se había denunciado que la imagen tenía una “asociación con material en línea AI-generated que contiene lenguaje discriminatorio y abusivo”."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews es el PCC de Leicestershire desde 2021"
+                "x": "Burnham dijo que recibió una carta del AI Security Institute de U.K. según la cual las capacidades de la AI superarán la capacidad de supervisar y controlar la tecnología. La carta, publicada el lunes, advierte que los laboratorios de AI ya usan su propia AI para construir las siguientes generaciones de modelos, lo que podría llevar a una “automejora recursiva”."
               },
               {
                 "t": "p",
-                "x": "El panel, formado por cinco concejales, concluyó que Matthews “sabía lo que representaba la imagen”. “El uso de la imagen fue totalmente inapropiado y demostró una grave falta de criterio”, añadió el panel. Matthews dijo que no aplicaría la orientación recomendada sobre las cuentas de redes sociales gestionadas personalmente, por lo que la queja quedó registrada como “no resuelta”."
-              },
-              {
-                "t": "p",
-                "x": "Matthews afirmó que las conclusiones alcanzadas “van mucho más allá de lo que respaldan las pruebas”."
+                "x": "Burnham afirmó que U.K. llevará cuatro principios al traspaso de la presidencia del G20: control en todos los niveles, transparencia, verificación independiente y AI para el bien. También dijo que la “velocidad y naturaleza” del incidente cibernético de la semana pasada en el Departamento de Trabajo y Pensiones “sí indica que fue un ataque facilitado con herramientas de AI”, y ordenó una investigación urgente."
               }
             ]
           }
@@ -863,145 +689,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "레스터셔 PCC의 AI 밈\n민원, 패널이 받아들여",
-          "body": "Reform UK의 Matthews는 AI-generated 밈 판정에 불복했다.",
-          "mini_headline": "AI 밈 민원 인정",
+          "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
+          "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회를 만들겠다고 MPs에게 밝혔다.",
+          "mini_headline": "번햄, AI 위원회 신설",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews가 X에 올린 이미지"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마친 뒤 언론에 발언하고 있다. | Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "경찰범죄위원(police and crime commissioner)이 소셜미디어에 올린 AI 밈에 대한 민원이 인정됐다. Rupert Matthews는 해당 밈이 인종 혐오 범죄일 수 있다는 의혹과 관련해 경찰행동독립사무국(Independent Office for Police Conduct, IOPC)에 회부됐다. IOPC는 그가 형사 범죄를 저질렀다는 “징후가 없다”고 결론 내리고 사안을 경찰범죄패널 민원위원회로 돌려보냈으며, 위원회는 금요일 판단 결과를 공개했다."
+                "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술이 되는 “전환점”에 와 있다고 말했다. 그는 자신이 위원장을 맡는 새 내각위원회를 만들 것이며, 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 다루는 “중요한 회의”를 소집한다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Reform UK 소속 정치인인 그는 판단 결과를 받아들이지 않는다고 말했다. 보고서는 이 이미지가 “차별적이고 모욕적인 표현이 담긴 AI-generated 온라인 자료와 연관이 있다”는 신고가 있었다고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews는 2021년부터 Leicestershire(레스터셔) PCC를 맡고 있다"
+                "x": "번햄은 영국(U.K.) AI Security Institute(AI 안전연구소)로부터 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 받았다고 말했다. 월요일 공개된 이 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있으며, 이는 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
               },
               {
                 "t": "p",
-                "x": "지방의원 다섯 명으로 구성된 패널은 Matthews가 “그 이미지가 무엇을 나타내는지 알고 있었다”고 결론지었다. 패널은 “이미지 사용은 전적으로 부적절했으며, 심각한 판단력 부족을 드러냈다”고 덧붙였다. Matthews가 개인이 운영하는 소셜미디어 계정에 관한 권고 지침을 이행하지 않겠다고 밝히면서 민원은 “미해결”로 기록됐다."
-              },
-              {
-                "t": "p",
-                "x": "Matthews는 이번 결론이 “증거가 뒷받침하는 범위를 훨씬 넘어선다”고 말했다."
+                "x": "번햄은 영국(U.K.)이 G20 의장국 인계에 네 가지 원칙을 가져가겠다고 했다. 모든 단계의 통제, 투명성, 독립적 검증, 그리고 공익을 위한 AI다. 그는 지난주 노동연금부에서 일어난 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”고 말하고 긴급 조사를 지시했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "レスターシャーPCCの\nAIミーム苦情を認定",
-          "body": "Reform UKのMatthewsはX投稿のAI-generatedミーム判断を拒んだ。",
-          "mini_headline": "AIミーム苦情を認定",
+          "headline": "バーナム首相、AI\n閣僚委員会を設置",
+          "body": "UK PMのバーナム氏は警告書簡を受け、AI閣僚委員会を設けるとMPsに述べた。",
+          "mini_headline": "バーナム氏、AI委員会を設置",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert MatthewsはXに画像を投稿した"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "2026年11月20日、ブリュッセルでのEU-UK首脳会議後に報道陣に話すアンディ・バーナム英首相。| Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "警察・犯罪コミッショナー(police and crime commissioner)がソーシャルメディアに投稿したAIミームをめぐる苦情が認められた。Rupert Matthewsは、ミームが人種的ヘイトクライムに当たる可能性があるとの申し立てに関連し、警察行動独立局(Independent Office for Police Conduct、IOPC)に付託されていた。IOPCは同氏が刑事犯罪を犯した「兆候はない」と結論づけ、案件を警察・犯罪パネルの苦情委員会に差し戻した。委員会は金曜日に判断を公表した。"
+                "x": "アンディ・バーナム首相は月曜日、下院連絡委員会で、AIは重大な害をもたらす技術になる「転換点」にあると述べた。首相は自らが議長を務める新たな閣僚委員会を設置し、国王チャールズ3世(Charles III)が金曜日にAIの原則に関する「重要な会合」を招集すると明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Reform UKの政治家である同氏は、判断を受け入れないと述べた。報告書によると、この画像には「差別的で侮辱的な言葉を含むAI-generatedのオンライン素材との関連」があるとの指摘が寄せられていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthewsは2021年からLeicestershire(レスターシャー)のPCCを務めている"
+                "x": "バーナム氏は、英国(U.K.)のAI Security Institute(AI安全研究所)から、AIの能力がこの技術を監督・制御する能力を上回るとする書簡を受け取ったと述べた。月曜日に公表された書簡は、AI研究機関がすでに自社のAIを使って次世代モデルを構築しており、「再帰的な自己改善」につながりかねないと警告している。"
               },
               {
                 "t": "p",
-                "x": "五人の地方議員で構成されるパネルは、Matthewsが「画像が何を表しているかを知っていた」と結論づけた。パネルはさらに「画像の使用はまったく不適切で、深刻な判断力の欠如を示した」と付け加えた。Matthewsが個人で運用するソーシャルメディアアカウントに関する推奨指針を実行しないと述べたため、苦情は「未解決」として記録された。"
-              },
-              {
-                "t": "p",
-                "x": "Matthewsは、結論は「証拠が裏付ける範囲をはるかに超えている」と述べた。"
+                "x": "バーナム氏は、英国(U.K.)がG20議長国の引き継ぎに四つの原則を持ち込むと述べた。あらゆる段階での制御、透明性、独立した検証、そして善のためのAIである。また、先週の雇用年金省でのサイバー事案の「速さと性質」は「AIツールを使った攻撃だったことを示している」とし、緊急調査を命じた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "莱斯特郡PCC的AI梗图\n投诉获小组认定",
-          "body": "在X上发布AI-generated梗图的Reform UK Matthews称不接受裁定。",
-          "mini_headline": "AI梗图投诉获认定",
+          "headline": "英首相伯纳姆\n设立AI内阁委员会",
+          "body": "UK PM伯纳姆对MPs表示，在收到AI安全研究所警告信后，将设立AI内阁委员会。",
+          "mini_headline": "伯纳姆组建AI委员会",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews在X上发布了这张图片"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "2026年11月20日，英国首相安迪·伯纳姆在布鲁塞尔出席EU-UK峰会后向媒体发表讲话。| Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "一名警察与犯罪专员（police and crime commissioner）在社交媒体上发布的AI梗图遭到投诉，该投诉已获认定。Rupert Matthews因一项指控被移交独立警察行为办公室（Independent Office for Police Conduct，IOPC），该指控称这张梗图可能构成种族仇恨犯罪。IOPC认定“没有迹象”表明他犯有刑事罪行，并将此事退回警察与犯罪小组投诉委员会，该委员会于周五公布了调查结果。"
+                "x": "安迪·伯纳姆周一在下议院联络委员会上表示，AI正处于成为造成重大危害的技术的“临界点”。这位首相说，他将设立一个由自己担任主席的新内阁委员会，国王查尔斯三世(Charles III)将于周五召集一场关于AI原则的“重要会议”。"
               },
               {
                 "t": "p",
-                "x": "这位Reform UK政治人物表示不接受调查结果。报告称，有人反映该图片“与含有歧视性和侮辱性语言的AI-generated网络素材存在关联”。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews自2021年起担任Leicestershire（莱斯特郡）PCC"
+                "x": "伯纳姆说，他收到了英国(U.K.) AI Security Institute(AI安全研究所)的一封信，信中指出AI能力将超过监督和控制这项技术的能力。这封周一公布的信警告说，AI实验室已在用自己的AI构建下一代模型，这可能导致“递归式自我改进”。"
               },
               {
                 "t": "p",
-                "x": "由五名地方议员组成的小组认定，Matthews“知道这张图片代表什么”。小组还表示：“使用这张图片完全不恰当，显示出严重缺乏判断力。”Matthews表示不会执行有关个人运营社交媒体账号的建议指引，因此该投诉被记录为“未解决”。"
-              },
-              {
-                "t": "p",
-                "x": "Matthews称，相关结论“远远超出了证据所能支持的范围”。"
+                "x": "伯纳姆说，英国(U.K.)将把四项原则带入G20主席国交接：各个层面的控制、透明度、独立核查以及AI向善。他还表示，上周工作与养老金部网络事件的“速度和性质”“确实表明这是一次借助AI工具实施的攻击”，并下令紧急调查。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Avalan queja por un meme de AI\ncontra el PCC de Leicestershire",
-          "body": "Rupert Matthews, de Reform UK, que publicó el meme AI-generated en X, dice que no acepta las conclusiones del panel.",
-          "mini_headline": "Avalan queja por meme de AI",
+          "headline": "Burnham crea un comité\nde gabinete sobre AI",
+          "body": "El PM de UK, Burnham, anunció a los MPs un comité de gabinete sobre AI tras un aviso del AI Security Institute.",
+          "mini_headline": "Burnham forma un comité de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/50cc/live/14020300-ea77-11f1-a828-d384c0290f6b.jpg",
-                "cap": "Rupert Matthews publicó la imagen en X"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
+                "cap": "El primer ministro británico, Andy Burnham, habla con los medios tras una cumbre EU-UK el 20 de noviembre de 2026 en Bruselas. | Sean Gallup/Getty Images"
               },
               {
                 "t": "p",
-                "x": "Se ha dado por fundada una queja sobre un meme de AI que un comisionado de policía y delincuencia (police and crime commissioner) publicó en redes sociales. Rupert Matthews fue remitido a la Independent Office for Police Conduct (IOPC) por una denuncia según la cual un meme podía constituir un delito de odio racial. La IOPC concluyó que no había “ningún indicio” de que hubiera cometido un delito y devolvió el asunto a un comité de quejas del panel de policía y delincuencia, que publicó sus conclusiones el viernes."
+                "x": "La AI está en un “punto de inflexión” para convertirse en una tecnología que causa daños significativos, dijo Andy Burnham el lunes ante el Comité de Enlace de la Cámara de los Comunes. El primer ministro anunció que creará un nuevo comité de gabinete presidido por él mismo y que el rey Charles III convocará el viernes una “sesión importante” sobre principios de AI."
               },
               {
                 "t": "p",
-                "x": "El político de Reform UK dijo que no aceptaba las conclusiones. El informe señaló que se había denunciado que la imagen tenía una “asociación con material en línea AI-generated que contiene lenguaje discriminatorio y abusivo”."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/ff16/live/8b2c5190-ea65-11f1-ad88-915444d789fa.jpg",
-                "cap": "Matthews es el PCC de Leicestershire desde 2021"
+                "x": "Burnham dijo que recibió una carta del AI Security Institute de U.K. según la cual las capacidades de la AI superarán la capacidad de supervisar y controlar la tecnología. La carta, publicada el lunes, advierte que los laboratorios de AI ya usan su propia AI para construir las siguientes generaciones de modelos, lo que podría llevar a una “automejora recursiva”."
               },
               {
                 "t": "p",
-                "x": "El panel, formado por cinco concejales, concluyó que Matthews “sabía lo que representaba la imagen”. “El uso de la imagen fue totalmente inapropiado y demostró una grave falta de criterio”, añadió el panel. Matthews dijo que no aplicaría la orientación recomendada sobre las cuentas de redes sociales gestionadas personalmente, por lo que la queja quedó registrada como “no resuelta”."
-              },
-              {
-                "t": "p",
-                "x": "Matthews afirmó que las conclusiones alcanzadas “van mucho más allá de lo que respaldan las pruebas”."
+                "x": "Burnham afirmó que U.K. llevará cuatro principios al traspaso de la presidencia del G20: control en todos los niveles, transparencia, verificación independiente y AI para el bien. También dijo que la “velocidad y naturaleza” del incidente cibernético de la semana pasada en el Departamento de Trabajo y Pensiones “sí indica que fue un ataque facilitado con herramientas de AI”, y ordenó una investigación urgente."
               }
             ]
           }
@@ -1009,15 +799,15 @@
       }
     },
     {
-      "id": "donghae-gs-aidc",
-      "source_lang": "ko",
+      "id": "openai-india-copyright-overseas",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "동해서 첫\nGW급 AIDC 착공",
-      "body": "과기정통부는 내년 3월 시행되는 AIDC 특별법에 맞춘 지원책을 내놨다.",
-      "mini_headline": "동해 첫 GW급 AIDC",
+      "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
+      "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
+      "mini_headline": "OpenAI 대 인도 저작권법",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261128028800017",
+      "source": "Reuters (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -1025,755 +815,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-            "cap": "메가프로젝트 정책 발표하는 배경훈 부총리"
+            "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+            "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
           },
           {
             "t": "p",
-            "x": "(서울=연합뉴스) 권하영 기자 = 정부가 추진하는 메가프로젝트 일환으로 강원도 동해에서 첫 기가와트(GW)급 인공지능 데이터센터(AIDC) 건설 공사가 시작됐다."
+            "x": "OpenAI가 해외 서버에서 진행된 AI 학습에는 인도 저작권법을 적용할 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들을 인도 언론사 소송에 노출시킬 수 있는 판단에 맞선 것이다."
           },
           {
             "t": "p",
-            "x": "정부는 동해 AI 데이터센터 착공을 시작으로 대규모 AI 데이터센터 구축을 위한 제도적 기반을 마련하는 한편, 관련 기술 국산화와 전후방 산업 육성에도 속도를 낼 방침이다."
+            "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 낸 소송의 7월 판결 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것이 연구 목적 공정 이용 예외로 보호된다고 하면서도 콘텐츠가 인도에서 접근됐으므로 인도 저작권법이 적용된다고 봤다."
           },
           {
             "t": "p",
-            "x": "과학기술정보통신부는 28일 강원도 동해시 북평제2산업단지 내 '동해 GS AI 데이터센터 착공식' 개최 사실과 이 같은 AIDC 지원 계획을 발표했다."
+            "x": "OpenAI는 서류에 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 적었다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되니 인도법이 적용된다고 맞섰다. 이번 항소로 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”가 가려질 것이라는 게 ANI의 입장이다."
           },
           {
             "t": "p",
-            "x": "이날 착공한 데이터센터는 올해 6월 29일 '3대 메가프로젝트 국민보고회'에서 GS가 공개한 2.4GW 규모의 AIDC 구축 계획 중 1단계 사업에 해당한다. 1.2GW 규모로 조성되는 이 데이터센터는 2028년부터 순차적으로 완공돼 2029년 준공·가동을 목표로 한다."
-          },
-          {
-            "t": "p",
-            "x": "GS는 풍부한 전력 생산 기반과 해수를 활용한 냉각 방안 검토 가능성 등을 근거로 강원 동해안을 대규모 AIDC에 적합한 입지로 판단했다고 설명했다."
-          },
-          {
-            "t": "p",
-            "x": "정부는 지방정부가 신속한 인허가를, 중앙정부가 제도적 기반 마련과 전후방 산업 육성을 각각 맡아 메가프로젝트에 포함된 AIDC 구축을 지원한다는 방침이다."
-          },
-          {
-            "t": "p",
-            "x": "과기정통부는 내년 3월 시행되는 '인공지능 데이터센터 산업 진흥에 관한 특별법'의 위임 사항을 구체화하기 위해 이달 20일 하위 법령을 입법 예고했다."
-          },
-          {
-            "t": "p",
-            "x": "하위 법령에는 특별법상 특례·지원 대상이 되는 AIDC의 범위를 명확히 하고, 인허가 일괄 처리 체계를 마련하는 내용이 담겼다."
-          },
-          {
-            "t": "p",
-            "x": "비수도권 AIDC의 전력계통 영향평가 면제 범위를 50㎿로 정하고, 주차장·충전시설·미술작품 등 시설물 설치 의무 완화 기준과 AIDC 특구 지정 근거도 포함됐다."
-          },
-          {
-            "t": "img",
-            "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-            "cap": "이재명 대통령, 3대 메가프로젝트 국민보고회"
-          },
-          {
-            "t": "p",
-            "x": "과기정통부는 다음 달 9일 공개토론회를 열고 30일까지 의견을 수렴할 예정이다."
-          },
-          {
-            "t": "p",
-            "x": "내년에는 AIDC 전후방 산업 육성을 위한 기술 개발과 대규모 실증 테스트베드를 포함한 클러스터 조성 사업도 새롭게 추진한다. 현재 10% 수준인 AIDC 관련 설루션의 국산화율을 높이고, 국산화에서 실증·수출로 이어지는 산업 생태계를 조성해 글로벌 AI 인프라 수요에 대응한다는 구상이다."
-          },
-          {
-            "t": "p",
-            "x": "이를 위해 내년 상반기 중 연구개발(R&D) 과제 수행 기관·기업과 클러스터 조성 대상 지역을 공모할 계획이다."
-          },
-          {
-            "t": "p",
-            "x": "GS는 이날 AIDC 구축·운영 과정에서 지역 일자리를 창출하고 미래 산업을 육성하기 위한 지역 상생 계획도 발표했다."
-          },
-          {
-            "t": "p",
-            "x": "배경훈 부총리 겸 과기정통부 장관은 \"AI 데이터센터는 AI 강국으로 도약하기 위한 AI 시대의 핵심 인프라\"라며 \"동해 GS AIDC가 계획대로 구축돼 메가프로젝트의 대표적 지역 상생 모범 사례로 자리매김할 수 있도록 긴밀히 협력해 나가겠다\"고 말했다."
+            "x": "ANI 지분 26%를 가진 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일로 잡혀 있다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "동해서 첫\nGW급 AIDC 착공",
-          "body": "과기정통부는 내년 3월 시행되는 AIDC 특별법에 맞춘 지원책을 내놨다.",
-          "mini_headline": "동해 첫 GW급 AIDC",
+        "en": {
+          "headline": "OpenAI says Indian law\ncan't reach overseas training",
+          "body": "OpenAI asked an Indian court to rule that India's copyright law cannot reach AI training done on servers abroad.",
+          "mini_headline": "OpenAI vs Indian copyright",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "메가프로젝트 정책 발표하는 배경훈 부총리"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "Visitors crowd a stall of OpenAI at Bharat Mandapam, one of the venues for AI Impact Summit, in New Delhi, India, February 17, 2026. REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(서울=연합뉴스) 권하영 기자 = 정부가 추진하는 메가프로젝트 일환으로 강원도 동해에서 첫 기가와트(GW)급 인공지능 데이터센터(AIDC) 건설 공사가 시작됐다."
+                "x": "OpenAI has asked an Indian court to rule that the country's copyright law cannot cover AI training done on servers abroad, challenging a finding that could expose global AI firms to lawsuits from Indian publishers."
               },
               {
                 "t": "p",
-                "x": "정부는 동해 AI 데이터센터 착공을 시작으로 대규모 AI 데이터센터 구축을 위한 제도적 기반을 마련하는 한편, 관련 기술 국산화와 전후방 산업 육성에도 속도를 낼 방침이다."
+                "x": "The company's November 21 filing at the Delhi High Court challenges part of a July ruling in a lawsuit brought by domestic news agency ANI. The judge held then that OpenAI's use of ANI's content to train ChatGPT was protected by a fair-dealing exemption for research, but that Indian copyright law applied because the content was accessed from India."
               },
               {
                 "t": "p",
-                "x": "과학기술정보통신부는 28일 강원도 동해시 북평제2산업단지 내 '동해 GS AI 데이터센터 착공식' 개최 사실과 이 같은 AIDC 지원 계획을 발표했다."
+                "x": "“The training claim admittedly concerns acts occurring entirely outside the territory of India,” OpenAI said in the filing. ANI said OpenAI's training starts with taking content from ANI's website in India, so Indian law applies. The appeal will test “whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research,” ANI said."
               },
               {
                 "t": "p",
-                "x": "이날 착공한 데이터센터는 올해 6월 29일 '3대 메가프로젝트 국민보고회'에서 GS가 공개한 2.4GW 규모의 AIDC 구축 계획 중 1단계 사업에 해당한다. 1.2GW 규모로 조성되는 이 데이터센터는 2028년부터 순차적으로 완공돼 2029년 준공·가동을 목표로 한다."
-              },
-              {
-                "t": "p",
-                "x": "GS는 풍부한 전력 생산 기반과 해수를 활용한 냉각 방안 검토 가능성 등을 근거로 강원 동해안을 대규모 AIDC에 적합한 입지로 판단했다고 설명했다."
-              },
-              {
-                "t": "p",
-                "x": "정부는 지방정부가 신속한 인허가를, 중앙정부가 제도적 기반 마련과 전후방 산업 육성을 각각 맡아 메가프로젝트에 포함된 AIDC 구축을 지원한다는 방침이다."
-              },
-              {
-                "t": "p",
-                "x": "과기정통부는 내년 3월 시행되는 '인공지능 데이터센터 산업 진흥에 관한 특별법'의 위임 사항을 구체화하기 위해 이달 20일 하위 법령을 입법 예고했다."
-              },
-              {
-                "t": "p",
-                "x": "하위 법령에는 특별법상 특례·지원 대상이 되는 AIDC의 범위를 명확히 하고, 인허가 일괄 처리 체계를 마련하는 내용이 담겼다."
-              },
-              {
-                "t": "p",
-                "x": "비수도권 AIDC의 전력계통 영향평가 면제 범위를 50㎿로 정하고, 주차장·충전시설·미술작품 등 시설물 설치 의무 완화 기준과 AIDC 특구 지정 근거도 포함됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "이재명 대통령, 3대 메가프로젝트 국민보고회"
-              },
-              {
-                "t": "p",
-                "x": "과기정통부는 다음 달 9일 공개토론회를 열고 30일까지 의견을 수렴할 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "내년에는 AIDC 전후방 산업 육성을 위한 기술 개발과 대규모 실증 테스트베드를 포함한 클러스터 조성 사업도 새롭게 추진한다. 현재 10% 수준인 AIDC 관련 설루션의 국산화율을 높이고, 국산화에서 실증·수출로 이어지는 산업 생태계를 조성해 글로벌 AI 인프라 수요에 대응한다는 구상이다."
-              },
-              {
-                "t": "p",
-                "x": "이를 위해 내년 상반기 중 연구개발(R&D) 과제 수행 기관·기업과 클러스터 조성 대상 지역을 공모할 계획이다."
-              },
-              {
-                "t": "p",
-                "x": "GS는 이날 AIDC 구축·운영 과정에서 지역 일자리를 창출하고 미래 산업을 육성하기 위한 지역 상생 계획도 발표했다."
-              },
-              {
-                "t": "p",
-                "x": "배경훈 부총리 겸 과기정통부 장관은 \"AI 데이터센터는 AI 강국으로 도약하기 위한 AI 시대의 핵심 인프라\"라며 \"동해 GS AIDC가 계획대로 구축돼 메가프로젝트의 대표적 지역 상생 모범 사례로 자리매김할 수 있도록 긴밀히 협력해 나가겠다\"고 말했다."
+                "x": "Reuters, which holds a 26% interest in ANI, has said it is not involved in the Indian agency's business practices or operations. The appeal is due to be heard on December 5."
               }
             ]
           }
         },
-        "en": {
-          "headline": "First GW-scale AIDC breaks\nground in Donghae",
-          "body": "The science ministry unveiled support measures aligned with the AIDC special act that takes effect next March.",
-          "mini_headline": "Donghae's first GW-scale AIDC",
+        "ko": {
+          "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
+          "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
+          "mini_headline": "OpenAI 대 인도 저작권법",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "Deputy Prime Minister Bae Kyung-hoon announcing megaproject policy"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(Seoul=Yonhap News) Reporter Kwon Ha-young = Construction has begun in Donghae, Gangwon Province, on the first gigawatt (GW)-class artificial intelligence data center (AIDC), as part of the megaprojects the government is pursuing."
+                "x": "OpenAI가 해외 서버에서 진행된 AI 학습에는 인도 저작권법을 적용할 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들을 인도 언론사 소송에 노출시킬 수 있는 판단에 맞선 것이다."
               },
               {
                 "t": "p",
-                "x": "Starting with the groundbreaking of the Donghae AI data center, the government plans to lay the institutional groundwork for building large-scale AI data centers while also speeding up the localization of related technology and the fostering of upstream and downstream industries."
+                "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 낸 소송의 7월 판결 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것이 연구 목적 공정 이용 예외로 보호된다고 하면서도 콘텐츠가 인도에서 접근됐으므로 인도 저작권법이 적용된다고 봤다."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Science and ICT announced on the 28th that it held the 'Donghae GS AI Data Center groundbreaking ceremony' at Bukpyeong No. 2 Industrial Complex in Donghae, Gangwon Province, and unveiled these AIDC support plans."
+                "x": "OpenAI는 서류에 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 적었다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되니 인도법이 적용된다고 맞섰다. 이번 항소로 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”가 가려질 것이라는 게 ANI의 입장이다."
               },
               {
                 "t": "p",
-                "x": "The data center that broke ground that day is phase 1 of the 2.4GW AIDC plan GS unveiled at the 'national report meeting on the 3 major megaprojects' on June 29 this year. Built at a 1.2GW scale, the data center will be completed in stages from 2028, with full completion and operation targeted for 2029."
-              },
-              {
-                "t": "p",
-                "x": "GS explained that it judged the Gangwon east coast to be a suitable site for a large-scale AIDC, citing its abundant power generation base and the possibility of considering cooling methods that use seawater."
-              },
-              {
-                "t": "p",
-                "x": "Under the government's plan, local governments will handle fast permitting while the central government lays the institutional groundwork and fosters upstream and downstream industries, together supporting the AIDC construction included in the megaprojects."
-              },
-              {
-                "t": "p",
-                "x": "To specify the matters delegated by the 'Special Act on the Promotion of the Artificial Intelligence Data Center Industry,' which takes effect in March next year, the Ministry of Science and ICT issued a legislative notice for its subordinate regulations on the 20th of this month."
-              },
-              {
-                "t": "p",
-                "x": "The subordinate regulations clarify the scope of AIDC facilities eligible for special exemptions and support under the special act, and set up a system for processing permits in a single batch."
-              },
-              {
-                "t": "p",
-                "x": "They also set the exemption threshold for power grid impact assessments for AIDC facilities outside the Seoul metropolitan area at 50㎿, and include criteria for easing obligations to install facilities such as parking lots, charging facilities and artworks, as well as a legal basis for designating AIDC special zones."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "President Lee Jae-myung at the national report meeting on the 3 major megaprojects"
-              },
-              {
-                "t": "p",
-                "x": "The Ministry of Science and ICT plans to hold a public forum on the 9th of next month and collect opinions until the 30th."
-              },
-              {
-                "t": "p",
-                "x": "Next year, it will also launch a new cluster-building project, including technology development and a large-scale demonstration testbed, to foster upstream and downstream AIDC industries. The plan is to raise the localization rate of AIDC-related solutions, currently around 10%, and build an industrial ecosystem running from localization to demonstration and export to meet global demand for AI infrastructure."
-              },
-              {
-                "t": "p",
-                "x": "To this end, it plans to invite applications in the first half of next year from institutions and companies to carry out research and development (R&D) projects, and from regions to host the clusters."
-              },
-              {
-                "t": "p",
-                "x": "GS also announced a regional co-prosperity plan that day to create local jobs and foster future industries in the course of building and operating the AIDC."
-              },
-              {
-                "t": "p",
-                "x": "Deputy Prime Minister and Minister of Science and ICT Bae Kyung-hoon said, \"AI data centers are the core infrastructure of the AI era for leaping forward as an AI powerhouse,\" adding, \"We will cooperate closely so that the Donghae GS AIDC is built as planned and becomes a representative model of regional co-prosperity among the megaprojects.\""
+                "x": "ANI 지분 26%를 가진 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일로 잡혀 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "東海市で初の\nGW級AIDC着工",
-          "body": "科技情報通信部は来年3月施行のAIDC特別法に合わせた支援策を打ち出した。",
-          "mini_headline": "東海初のGW級AIDC",
+          "headline": "OpenAI、海外学習に\nインド法及ばずと主張",
+          "body": "OpenAIは、海外サーバーでのAI学習にインド著作権法は及ばないとの判断を裁判所に求めた。",
+          "mini_headline": "OpenAI対インド著作権法",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "メガプロジェクト政策を発表するペ・ギョンフン副首相"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026年2月17日、インド・ニューデリーで、AI Impact Summitの会場の一つであるバーラト・マンダパムのOpenAIブースに詰めかける来場者。REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(ソウル=聯合ニュース)クォン・ハヨン記者=政府が推進するメガプロジェクトの一環として、江原道東海市で初のギガワット(GW)級人工知能データセンター(AIDC)の建設工事が始まった。"
+                "x": "OpenAIは、海外のサーバーで行われたAI学習にはインドの著作権法は及ばないとの判断をインドの裁判所に求めた。世界のAI企業がインドの出版社から訴えられかねない判断に異議を唱えるものだ。"
               },
               {
                 "t": "p",
-                "x": "政府は東海AIデータセンターの着工を皮切りに、大規模AIデータセンター構築に向けた制度的基盤を整えると同時に、関連技術の国産化と前後方産業の育成も加速させる方針だ。"
+                "x": "同社が11月21日にデリー高等裁判所に提出した書面は、国内通信社ANIが起こした訴訟での7月の判決の一部を争うものだ。当時、裁判官は、OpenAIがANIのコンテンツをChatGPTの学習に使ったことは研究目的の公正取引の例外で保護されるとしつつ、コンテンツがインドからアクセスされたためインドの著作権法が適用されると判断した。"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部は28日、江原道東海市の北坪第2産業団地で「東海GS AIデータセンター着工式」を開いたことと、こうしたAIDC支援計画を発表した。"
+                "x": "OpenAIは書面で「学習に関する請求は、明らかに完全にインド領外で行われた行為に関するものだ」と述べた。ANIは、OpenAIの学習はインドにあるANIのウェブサイトからコンテンツを取得することから始まるため、インド法が適用されると主張する。ANIは、控訴審は「数十億ドルを稼ぐ企業が、私的利用と研究のための公正取引の例外に隠れられるかどうか」を問うものになると述べた。"
               },
               {
                 "t": "p",
-                "x": "この日着工したデータセンターは、今年6月29日の「3大メガプロジェクト国民報告会」でGSが公表した2.4GW規模のAIDC構築計画のうち第1段階の事業にあたる。1.2GW規模で造成されるこのデータセンターは、2028年から順次完成し、2029年の竣工・稼働を目指す。"
-              },
-              {
-                "t": "p",
-                "x": "GSは、豊富な電力生産基盤と海水を活用した冷却方式の検討可能性などを根拠に、江原道の東海岸を大規模AIDCに適した立地と判断したと説明した。"
-              },
-              {
-                "t": "p",
-                "x": "政府は、地方政府が迅速な許認可を、中央政府が制度的基盤の整備と前後方産業の育成をそれぞれ担い、メガプロジェクトに含まれるAIDC構築を支援する方針だ。"
-              },
-              {
-                "t": "p",
-                "x": "科学技術情報通信部は、来年3月に施行される「人工知能データセンター産業振興に関する特別法」の委任事項を具体化するため、今月20日に下位法令を立法予告した。"
-              },
-              {
-                "t": "p",
-                "x": "下位法令には、特別法上の特例・支援対象となるAIDCの範囲を明確にし、許認可の一括処理体制を整える内容が盛り込まれた。"
-              },
-              {
-                "t": "p",
-                "x": "首都圏以外のAIDCに対する電力系統影響評価の免除範囲を50㎿とし、駐車場・充電施設・美術作品などの施設設置義務の緩和基準と、AIDC特区指定の根拠も含まれた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "李在明大統領、3大メガプロジェクト国民報告会"
-              },
-              {
-                "t": "p",
-                "x": "科学技術情報通信部は来月9日に公開討論会を開き、30日まで意見を募る予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "来年にはAIDCの前後方産業育成に向けた技術開発と、大規模実証テストベッドを含むクラスター造成事業も新たに推進する。現在10%水準にとどまるAIDC関連ソリューションの国産化率を高め、国産化から実証・輸出へとつながる産業エコシステムを築き、世界のAIインフラ需要に対応する構想だ。"
-              },
-              {
-                "t": "p",
-                "x": "そのため、来年上半期中に研究開発(R&D)課題を担う機関・企業とクラスター造成の対象地域を公募する計画だ。"
-              },
-              {
-                "t": "p",
-                "x": "GSはこの日、AIDCの構築・運営の過程で地域の雇用を創出し、未来産業を育成するための地域共生計画も発表した。"
-              },
-              {
-                "t": "p",
-                "x": "ペ・ギョンフン副首相兼科学技術情報通信部長官は「AIデータセンターはAI強国へ飛躍するためのAI時代の中核インフラだ」とし、「東海GS AIDCが計画通りに構築され、メガプロジェクトを代表する地域共生の模範事例として定着できるよう緊密に協力していく」と述べた。"
+                "x": "ANIの株式26%を保有するReutersは、同通信社の事業慣行や運営には関与していないとしている。控訴審は12月5日に審理される予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "东海市首个\nGW级AIDC开工",
-          "body": "科技信息通信部推出配合明年3月施行的AIDC特别法的支持措施。",
-          "mini_headline": "东海首个GW级AIDC",
+          "headline": "OpenAI：印度法律\n管不到境外训练",
+          "body": "OpenAI请求印度法院裁定，印度版权法不适用于在境外服务器上进行的AI训练。",
+          "mini_headline": "OpenAI对阵印度版权法",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "副总理Bae Kyung-hoon发布超大型项目政策"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026年2月17日，在印度新德里AI Impact Summit的会场之一巴拉特曼达帕姆，参观者挤满OpenAI的展台。REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "（首尔=韩联社）记者Kwon Ha-young = 作为政府推进的超大型项目之一，首个吉瓦（GW）级人工智能数据中心（AIDC）在江原道东海市开工建设。"
+                "x": "OpenAI已请求印度法院裁定，该国版权法不能管辖在境外服务器上进行的AI训练，以此挑战一项可能让全球AI企业面临印度出版商诉讼的认定。"
               },
               {
                 "t": "p",
-                "x": "政府将以东海AI数据中心开工为起点，为建设大规模AI数据中心奠定制度基础，同时加快相关技术国产化和上下游产业培育。"
+                "x": "该公司11月21日向德里高等法院提交的文件，针对的是印度本土通讯社ANI所提起诉讼中7月判决的部分内容。法官当时认为，OpenAI使用ANI的内容训练ChatGPT受研究用途的合理使用例外保护，但由于内容是从印度境内访问的，因此适用印度版权法。"
               },
               {
                 "t": "p",
-                "x": "科学技术信息通信部28日宣布，在江原道东海市北坪第2产业园区举行了“东海GS AI数据中心开工仪式”，并公布了上述AIDC支持计划。"
+                "x": "OpenAI在文件中称：“训练相关诉求公认涉及的完全是发生在印度领土之外的行为。”ANI则表示，OpenAI的训练始于从ANI位于印度的网站获取内容，因此适用印度法律。ANI说，此次上诉将检验“一家赚取数十亿美元的公司能否躲在私人使用和研究的合理使用例外背后”。"
               },
               {
                 "t": "p",
-                "x": "当天开工的数据中心是GS今年6月29日在“3大超大型项目国民报告会”上公布的2.4GW规模AIDC建设计划中的第1阶段项目。该数据中心规模为1.2GW，将从2028年起陆续竣工，目标是2029年全面建成并投入运营。"
-              },
-              {
-                "t": "p",
-                "x": "GS表示，基于丰富的电力生产基础以及可考虑利用海水冷却等因素，判断江原道东海岸适合建设大规模AIDC。"
-              },
-              {
-                "t": "p",
-                "x": "政府的方针是由地方政府负责快速审批，中央政府负责完善制度基础和培育上下游产业，共同支持纳入超大型项目的AIDC建设。"
-              },
-              {
-                "t": "p",
-                "x": "为细化将于明年3月施行的《人工智能数据中心产业振兴特别法》的授权事项，科学技术信息通信部于本月20日对下位法令进行了立法预告。"
-              },
-              {
-                "t": "p",
-                "x": "下位法令明确了可适用特别法特例和支持的AIDC范围，并建立了许可一并处理体系。"
-              },
-              {
-                "t": "p",
-                "x": "法令还将非首都圈AIDC的电网影响评估豁免范围定为50㎿，并纳入了放宽停车场、充电设施、艺术品等设施设置义务的标准，以及指定AIDC特区的依据。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "李在明总统出席3大超大型项目国民报告会"
-              },
-              {
-                "t": "p",
-                "x": "科学技术信息通信部计划于下月9日举行公开讨论会，并在30日前征集意见。"
-              },
-              {
-                "t": "p",
-                "x": "明年还将新推进集群建设项目，包括为培育AIDC上下游产业而开展的技术开发和大规模实证测试平台。设想是提高目前约10%的AIDC相关解决方案国产化率，构建从国产化到实证、出口的产业生态系统，以应对全球AI基础设施需求。"
-              },
-              {
-                "t": "p",
-                "x": "为此，计划在明年上半年公开征集研发（R&D）课题承担机构和企业以及集群建设对象地区。"
-              },
-              {
-                "t": "p",
-                "x": "GS当天还公布了地区共赢计划，将在AIDC建设和运营过程中创造当地就业并培育未来产业。"
-              },
-              {
-                "t": "p",
-                "x": "副总理兼科学技术信息通信部长官Bae Kyung-hoon表示：“AI数据中心是迈向AI强国的AI时代核心基础设施。”他还说：“我们将紧密合作，使东海GS AIDC按计划建成，成为超大型项目中具有代表性的地区共赢典范。”"
+                "x": "持有ANI 26%股份的Reuters表示，其并不参与这家印度通讯社的业务实践或运营。上诉案定于12月5日审理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arranca en Donghae el primer\nAIDC de escala GW",
-          "body": "El Ministerio de Ciencia presentó apoyos para la ley especial de AIDC que entrará en vigor el próximo marzo.",
-          "mini_headline": "Primer AIDC de escala GW en Donghae",
+          "headline": "OpenAI: la ley india no llega\nal entrenamiento en el exterior",
+          "body": "OpenAI pidió a un tribunal indio que excluya de su ley de copyright el entrenamiento de AI en servidores extranjeros.",
+          "mini_headline": "OpenAI frente al copyright indio",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "El viceprimer ministro Bae Kyung-hoon presenta la política de megaproyectos"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "Visitantes llenan un estand de OpenAI en Bharat Mandapam, una de las sedes de la AI Impact Summit, en Nueva Delhi, India, el 17 de febrero de 2026. REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(Seúl=Yonhap) Kwon Ha-young, periodista = Como parte de los megaproyectos que impulsa el Gobierno, comenzaron en Donghae, provincia de Gangwon, las obras del primer centro de datos de inteligencia artificial (AIDC) de escala de gigavatios (GW)."
+                "x": "OpenAI ha pedido a un tribunal indio que dictamine que la ley de derechos de autor del país no puede abarcar el entrenamiento de AI realizado en servidores en el extranjero, en un desafío a una conclusión que podría exponer a las empresas globales de AI a demandas de editores indios."
               },
               {
                 "t": "p",
-                "x": "A partir del inicio de las obras del centro de datos de AI de Donghae, el Gobierno prevé sentar las bases institucionales para construir centros de datos de AI a gran escala y, al mismo tiempo, acelerar la localización de la tecnología relacionada y el fomento de las industrias de la cadena de valor."
+                "x": "El escrito presentado por la compañía el 21 de noviembre ante el Tribunal Superior de Delhi impugna parte de un fallo de julio en una demanda de la agencia de noticias nacional ANI. El juez sostuvo entonces que el uso por OpenAI del contenido de ANI para entrenar ChatGPT estaba protegido por una excepción de uso legítimo para investigación, pero que la ley india de derechos de autor era aplicable porque al contenido se accedió desde India."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Ciencia y TIC anunció el día 28 la celebración de la 'ceremonia de inicio de obras del centro de datos GS AI de Donghae' en el Complejo Industrial Bukpyeong 2 de Donghae, provincia de Gangwon, junto con este plan de apoyo a los AIDC."
+                "x": "“La reclamación sobre el entrenamiento concierne, como se admite, a actos ocurridos íntegramente fuera del territorio de India”, dijo OpenAI en el escrito. ANI sostuvo que el entrenamiento de OpenAI empieza con la toma de contenido del sitio web de ANI en India, por lo que se aplica la ley india. La apelación pondrá a prueba “si una corporación que gana miles de millones de dólares puede ampararse en la excepción de uso legítimo para uso privado e investigación”, dijo ANI."
               },
               {
                 "t": "p",
-                "x": "El centro de datos cuyas obras empezaron ese día corresponde a la fase 1 del plan de AIDC de 2.4GW que GS presentó el 29 de junio de este año en la 'reunión de informe nacional sobre los 3 grandes megaproyectos'. Con una escala de 1.2GW, el centro se completará por etapas a partir de 2028, con el objetivo de concluir su construcción y entrar en operación en 2029."
-              },
-              {
-                "t": "p",
-                "x": "GS explicó que consideró la costa este de Gangwon un emplazamiento adecuado para un AIDC a gran escala por su abundante base de generación eléctrica y la posibilidad de estudiar sistemas de refrigeración con agua de mar."
-              },
-              {
-                "t": "p",
-                "x": "El Gobierno prevé apoyar la construcción de los AIDC incluidos en los megaproyectos con un reparto de funciones: los gobiernos locales se encargarán de agilizar los permisos y el Gobierno central, de sentar las bases institucionales y fomentar las industrias de la cadena de valor."
-              },
-              {
-                "t": "p",
-                "x": "Para concretar las cuestiones delegadas por la 'Ley Especial de Promoción de la Industria de Centros de Datos de Inteligencia Artificial', que entrará en vigor en marzo del próximo año, el Ministerio de Ciencia y TIC publicó el día 20 de este mes el aviso legislativo de sus normas de desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "Las normas de desarrollo precisan el alcance de los AIDC que pueden acogerse a las excepciones y ayudas de la ley especial y establecen un sistema de tramitación conjunta de permisos."
-              },
-              {
-                "t": "p",
-                "x": "También fijan en 50㎿ el umbral de exención de la evaluación de impacto en la red eléctrica para los AIDC fuera del área metropolitana de Seúl, e incluyen criterios para flexibilizar la obligación de instalar estacionamientos, puntos de recarga u obras de arte, así como la base para designar zonas especiales de AIDC."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "El presidente Lee Jae-myung en la reunión de informe nacional sobre los 3 grandes megaproyectos"
-              },
-              {
-                "t": "p",
-                "x": "El ministerio celebrará un foro público el día 9 del próximo mes y recogerá opiniones hasta el día 30."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año también impulsará un nuevo proyecto de creación de clústeres que incluye desarrollo tecnológico y un banco de pruebas de demostración a gran escala para fomentar las industrias de la cadena de valor de los AIDC. La idea es elevar la tasa de localización de las soluciones relacionadas con los AIDC, que hoy ronda el 10%, y crear un ecosistema industrial que vaya de la localización a la demostración y la exportación para responder a la demanda mundial de infraestructura de AI."
-              },
-              {
-                "t": "p",
-                "x": "Para ello, en el primer semestre del próximo año convocará a instituciones y empresas para ejecutar proyectos de investigación y desarrollo (R&D) y a las regiones candidatas a albergar los clústeres."
-              },
-              {
-                "t": "p",
-                "x": "GS presentó ese mismo día un plan de cooperación regional para crear empleo local y fomentar industrias del futuro durante la construcción y operación del AIDC."
-              },
-              {
-                "t": "p",
-                "x": "El viceprimer ministro y ministro de Ciencia y TIC, Bae Kyung-hoon, afirmó: “Los centros de datos de AI son la infraestructura clave de la era de la AI para dar el salto a potencia en AI”, y añadió: “Cooperaremos estrechamente para que el AIDC GS de Donghae se construya según lo previsto y se consolide como un modelo representativo de cooperación regional entre los megaproyectos”."
+                "x": "Reuters, que posee una participación del 26% en ANI, ha dicho que no interviene en las prácticas comerciales ni en las operaciones de la agencia india. La apelación se verá el 5 de diciembre."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "First GW-scale AIDC breaks\nground in Donghae",
-          "body": "The science ministry unveiled support measures aligned with the AIDC special act that takes effect next March.",
-          "mini_headline": "Donghae's first GW-scale AIDC",
+        "ko": {
+          "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
+          "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
+          "mini_headline": "OpenAI 대 인도 저작권법",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "Deputy Prime Minister Bae Kyung-hoon announcing megaproject policy"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(Seoul=Yonhap News) Reporter Kwon Ha-young = Construction has begun in Donghae, Gangwon Province, on the first gigawatt (GW)-class artificial intelligence data center (AIDC), as part of the megaprojects the government is pursuing."
+                "x": "OpenAI가 해외 서버에서 이뤄진 AI 학습에는 인도 저작권법이 적용될 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들이 인도 언론사들의 소송에 노출될 수 있는 판단에 맞선 것이다."
               },
               {
                 "t": "p",
-                "x": "Starting with the groundbreaking of the Donghae AI data center, the government plans to lay the institutional groundwork for building large-scale AI data centers while also speeding up the localization of related technology and the fostering of upstream and downstream industries."
+                "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 제기한 소송에서 나온 7월 판결의 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것은 연구 목적의 공정 이용 예외로 보호된다고 봤지만, 콘텐츠가 인도에서 접근됐기 때문에 인도 저작권법이 적용된다고 판단했다."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Science and ICT announced on the 28th that it held the 'Donghae GS AI Data Center groundbreaking ceremony' at Bukpyeong No. 2 Industrial Complex in Donghae, Gangwon Province, and unveiled these AIDC support plans."
+                "x": "OpenAI는 서류에서 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 밝혔다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되므로 인도법이 적용된다고 주장했다. ANI는 이번 항소가 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”를 가리게 될 것이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "The data center that broke ground that day is phase 1 of the 2.4GW AIDC plan GS unveiled at the 'national report meeting on the 3 major megaprojects' on June 29 this year. Built at a 1.2GW scale, the data center will be completed in stages from 2028, with full completion and operation targeted for 2029."
-              },
-              {
-                "t": "p",
-                "x": "GS explained that it judged the Gangwon east coast to be a suitable site for a large-scale AIDC, citing its abundant power generation base and the possibility of considering cooling methods that use seawater."
-              },
-              {
-                "t": "p",
-                "x": "Under the government's plan, local governments will handle fast permitting while the central government lays the institutional groundwork and fosters upstream and downstream industries, together supporting the AIDC construction included in the megaprojects."
-              },
-              {
-                "t": "p",
-                "x": "To specify the matters delegated by the 'Special Act on the Promotion of the Artificial Intelligence Data Center Industry,' which takes effect in March next year, the Ministry of Science and ICT issued a legislative notice for its subordinate regulations on the 20th of this month."
-              },
-              {
-                "t": "p",
-                "x": "The subordinate regulations clarify the scope of AIDC facilities eligible for special exemptions and support under the special act, and set up a system for processing permits in a single batch."
-              },
-              {
-                "t": "p",
-                "x": "They also set the exemption threshold for power grid impact assessments for AIDC facilities outside the Seoul metropolitan area at 50㎿, and include criteria for easing obligations to install facilities such as parking lots, charging facilities and artworks, as well as a legal basis for designating AIDC special zones."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "President Lee Jae-myung at the national report meeting on the 3 major megaprojects"
-              },
-              {
-                "t": "p",
-                "x": "The Ministry of Science and ICT plans to hold a public forum on the 9th of next month and collect opinions until the 30th."
-              },
-              {
-                "t": "p",
-                "x": "Next year, it will also launch a new cluster-building project, including technology development and a large-scale demonstration testbed, to foster upstream and downstream AIDC industries. The plan is to raise the localization rate of AIDC-related solutions, currently around 10%, and build an industrial ecosystem running from localization to demonstration and export to meet global demand for AI infrastructure."
-              },
-              {
-                "t": "p",
-                "x": "To this end, it plans to invite applications in the first half of next year from institutions and companies to carry out research and development (R&D) projects, and from regions to host the clusters."
-              },
-              {
-                "t": "p",
-                "x": "GS also announced a regional co-prosperity plan that day to create local jobs and foster future industries in the course of building and operating the AIDC."
-              },
-              {
-                "t": "p",
-                "x": "Deputy Prime Minister and Minister of Science and ICT Bae Kyung-hoon said, \"AI data centers are the core infrastructure of the AI era for leaping forward as an AI powerhouse,\" adding, \"We will cooperate closely so that the Donghae GS AIDC is built as planned and becomes a representative model of regional co-prosperity among the megaprojects.\""
+                "x": "ANI 지분 26%를 보유한 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일 열릴 예정이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "東海市で初の\nGW級AIDC着工",
-          "body": "科技情報通信部は来年3月施行のAIDC特別法に合わせた支援策を打ち出した。",
-          "mini_headline": "東海初のGW級AIDC",
+          "headline": "OpenAI、海外学習に\nインド法及ばずと主張",
+          "body": "OpenAIは、海外サーバーでのAI学習にインド著作権法は及ばないとの判断を裁判所に求めた。",
+          "mini_headline": "OpenAI対インド著作権法",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "メガプロジェクト政策を発表するペ・ギョンフン副首相"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026年2月17日、インド・ニューデリーで、AI Impact Summitの会場の一つであるバーラト・マンダパムのOpenAIブースに詰めかける来場者。REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(ソウル=聯合ニュース)クォン・ハヨン記者=政府が推進するメガプロジェクトの一環として、江原道東海市で初のギガワット(GW)級人工知能データセンター(AIDC)の建設工事が始まった。"
+                "x": "OpenAIは、海外のサーバーで行われたAI学習にはインドの著作権法は及ばないとの判断をインドの裁判所に求めた。世界のAI企業がインドの出版社から訴えられかねない判断に異議を唱えるものだ。"
               },
               {
                 "t": "p",
-                "x": "政府は東海AIデータセンターの着工を皮切りに、大規模AIデータセンター構築に向けた制度的基盤を整えると同時に、関連技術の国産化と前後方産業の育成も加速させる方針だ。"
+                "x": "同社が11月21日にデリー高等裁判所に提出した書面は、国内通信社ANIが起こした訴訟での7月の判決の一部を争うものだ。当時、裁判官は、OpenAIがANIのコンテンツをChatGPTの学習に使ったことは研究目的の公正取引の例外で保護されるとしつつ、コンテンツがインドからアクセスされたためインドの著作権法が適用されると判断した。"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部は28日、江原道東海市の北坪第2産業団地で「東海GS AIデータセンター着工式」を開いたことと、こうしたAIDC支援計画を発表した。"
+                "x": "OpenAIは書面で「学習に関する請求は、明らかに完全にインド領外で行われた行為に関するものだ」と述べた。ANIは、OpenAIの学習はインドにあるANIのウェブサイトからコンテンツを取得することから始まるため、インド法が適用されると主張する。ANIは、控訴審は「数十億ドルを稼ぐ企業が、私的利用と研究のための公正取引の例外に隠れられるかどうか」を問うものになると述べた。"
               },
               {
                 "t": "p",
-                "x": "この日着工したデータセンターは、今年6月29日の「3大メガプロジェクト国民報告会」でGSが公表した2.4GW規模のAIDC構築計画のうち第1段階の事業にあたる。1.2GW規模で造成されるこのデータセンターは、2028年から順次完成し、2029年の竣工・稼働を目指す。"
-              },
-              {
-                "t": "p",
-                "x": "GSは、豊富な電力生産基盤と海水を活用した冷却方式の検討可能性などを根拠に、江原道の東海岸を大規模AIDCに適した立地と判断したと説明した。"
-              },
-              {
-                "t": "p",
-                "x": "政府は、地方政府が迅速な許認可を、中央政府が制度的基盤の整備と前後方産業の育成をそれぞれ担い、メガプロジェクトに含まれるAIDC構築を支援する方針だ。"
-              },
-              {
-                "t": "p",
-                "x": "科学技術情報通信部は、来年3月に施行される「人工知能データセンター産業振興に関する特別法」の委任事項を具体化するため、今月20日に下位法令を立法予告した。"
-              },
-              {
-                "t": "p",
-                "x": "下位法令には、特別法上の特例・支援対象となるAIDCの範囲を明確にし、許認可の一括処理体制を整える内容が盛り込まれた。"
-              },
-              {
-                "t": "p",
-                "x": "首都圏以外のAIDCに対する電力系統影響評価の免除範囲を50㎿とし、駐車場・充電施設・美術作品などの施設設置義務の緩和基準と、AIDC特区指定の根拠も含まれた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "李在明大統領、3大メガプロジェクト国民報告会"
-              },
-              {
-                "t": "p",
-                "x": "科学技術情報通信部は来月9日に公開討論会を開き、30日まで意見を募る予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "来年にはAIDCの前後方産業育成に向けた技術開発と、大規模実証テストベッドを含むクラスター造成事業も新たに推進する。現在10%水準にとどまるAIDC関連ソリューションの国産化率を高め、国産化から実証・輸出へとつながる産業エコシステムを築き、世界のAIインフラ需要に対応する構想だ。"
-              },
-              {
-                "t": "p",
-                "x": "そのため、来年上半期中に研究開発(R&D)課題を担う機関・企業とクラスター造成の対象地域を公募する計画だ。"
-              },
-              {
-                "t": "p",
-                "x": "GSはこの日、AIDCの構築・運営の過程で地域の雇用を創出し、未来産業を育成するための地域共生計画も発表した。"
-              },
-              {
-                "t": "p",
-                "x": "ペ・ギョンフン副首相兼科学技術情報通信部長官は「AIデータセンターはAI強国へ飛躍するためのAI時代の中核インフラだ」とし、「東海GS AIDCが計画通りに構築され、メガプロジェクトを代表する地域共生の模範事例として定着できるよう緊密に協力していく」と述べた。"
+                "x": "ANIの株式26%を保有するReutersは、同通信社の事業慣行や運営には関与していないとしている。控訴審は12月5日に審理される予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "东海市首个\nGW级AIDC开工",
-          "body": "科技信息通信部推出配合明年3月施行的AIDC特别法的支持措施。",
-          "mini_headline": "东海首个GW级AIDC",
+          "headline": "OpenAI：印度法律\n管不到境外训练",
+          "body": "OpenAI请求印度法院裁定，印度版权法不适用于在境外服务器上进行的AI训练。",
+          "mini_headline": "OpenAI对阵印度版权法",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "副总理Bae Kyung-hoon发布超大型项目政策"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "2026年2月17日，在印度新德里AI Impact Summit的会场之一巴拉特曼达帕姆，参观者挤满OpenAI的展台。REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "（首尔=韩联社）记者Kwon Ha-young = 作为政府推进的超大型项目之一，首个吉瓦（GW）级人工智能数据中心（AIDC）在江原道东海市开工建设。"
+                "x": "OpenAI已请求印度法院裁定，该国版权法不能管辖在境外服务器上进行的AI训练，以此挑战一项可能让全球AI企业面临印度出版商诉讼的认定。"
               },
               {
                 "t": "p",
-                "x": "政府将以东海AI数据中心开工为起点，为建设大规模AI数据中心奠定制度基础，同时加快相关技术国产化和上下游产业培育。"
+                "x": "该公司11月21日向德里高等法院提交的文件，针对的是印度本土通讯社ANI所提起诉讼中7月判决的部分内容。法官当时认为，OpenAI使用ANI的内容训练ChatGPT受研究用途的合理使用例外保护，但由于内容是从印度境内访问的，因此适用印度版权法。"
               },
               {
                 "t": "p",
-                "x": "科学技术信息通信部28日宣布，在江原道东海市北坪第2产业园区举行了“东海GS AI数据中心开工仪式”，并公布了上述AIDC支持计划。"
+                "x": "OpenAI在文件中称：“训练相关诉求公认涉及的完全是发生在印度领土之外的行为。”ANI则表示，OpenAI的训练始于从ANI位于印度的网站获取内容，因此适用印度法律。ANI说，此次上诉将检验“一家赚取数十亿美元的公司能否躲在私人使用和研究的合理使用例外背后”。"
               },
               {
                 "t": "p",
-                "x": "当天开工的数据中心是GS今年6月29日在“3大超大型项目国民报告会”上公布的2.4GW规模AIDC建设计划中的第1阶段项目。该数据中心规模为1.2GW，将从2028年起陆续竣工，目标是2029年全面建成并投入运营。"
-              },
-              {
-                "t": "p",
-                "x": "GS表示，基于丰富的电力生产基础以及可考虑利用海水冷却等因素，判断江原道东海岸适合建设大规模AIDC。"
-              },
-              {
-                "t": "p",
-                "x": "政府的方针是由地方政府负责快速审批，中央政府负责完善制度基础和培育上下游产业，共同支持纳入超大型项目的AIDC建设。"
-              },
-              {
-                "t": "p",
-                "x": "为细化将于明年3月施行的《人工智能数据中心产业振兴特别法》的授权事项，科学技术信息通信部于本月20日对下位法令进行了立法预告。"
-              },
-              {
-                "t": "p",
-                "x": "下位法令明确了可适用特别法特例和支持的AIDC范围，并建立了许可一并处理体系。"
-              },
-              {
-                "t": "p",
-                "x": "法令还将非首都圈AIDC的电网影响评估豁免范围定为50㎿，并纳入了放宽停车场、充电设施、艺术品等设施设置义务的标准，以及指定AIDC特区的依据。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "李在明总统出席3大超大型项目国民报告会"
-              },
-              {
-                "t": "p",
-                "x": "科学技术信息通信部计划于下月9日举行公开讨论会，并在30日前征集意见。"
-              },
-              {
-                "t": "p",
-                "x": "明年还将新推进集群建设项目，包括为培育AIDC上下游产业而开展的技术开发和大规模实证测试平台。设想是提高目前约10%的AIDC相关解决方案国产化率，构建从国产化到实证、出口的产业生态系统，以应对全球AI基础设施需求。"
-              },
-              {
-                "t": "p",
-                "x": "为此，计划在明年上半年公开征集研发（R&D）课题承担机构和企业以及集群建设对象地区。"
-              },
-              {
-                "t": "p",
-                "x": "GS当天还公布了地区共赢计划，将在AIDC建设和运营过程中创造当地就业并培育未来产业。"
-              },
-              {
-                "t": "p",
-                "x": "副总理兼科学技术信息通信部长官Bae Kyung-hoon表示：“AI数据中心是迈向AI强国的AI时代核心基础设施。”他还说：“我们将紧密合作，使东海GS AIDC按计划建成，成为超大型项目中具有代表性的地区共赢典范。”"
+                "x": "持有ANI 26%股份的Reuters表示，其并不参与这家印度通讯社的业务实践或运营。上诉案定于12月5日审理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arranca en Donghae el primer\nAIDC de escala GW",
-          "body": "El Ministerio de Ciencia presentó apoyos para la ley especial de AIDC que entrará en vigor el próximo marzo.",
-          "mini_headline": "Primer AIDC de escala GW en Donghae",
+          "headline": "OpenAI: la ley india no llega\nal entrenamiento en el exterior",
+          "body": "OpenAI pidió a un tribunal indio que excluya de su ley de copyright el entrenamiento de AI en servidores extranjeros.",
+          "mini_headline": "OpenAI frente al copyright indio",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062912100001300_P4.jpg",
-                "cap": "El viceprimer ministro Bae Kyung-hoon presenta la política de megaproyectos"
+                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
+                "cap": "Visitantes llenan un estand de OpenAI en Bharat Mandapam, una de las sedes de la AI Impact Summit, en Nueva Delhi, India, el 17 de febrero de 2026. REUTERS/Bhawika Chhabra/File Photo"
               },
               {
                 "t": "p",
-                "x": "(Seúl=Yonhap) Kwon Ha-young, periodista = Como parte de los megaproyectos que impulsa el Gobierno, comenzaron en Donghae, provincia de Gangwon, las obras del primer centro de datos de inteligencia artificial (AIDC) de escala de gigavatios (GW)."
+                "x": "OpenAI ha pedido a un tribunal indio que dictamine que la ley de derechos de autor del país no puede abarcar el entrenamiento de AI realizado en servidores en el extranjero, en un desafío a una conclusión que podría exponer a las empresas globales de AI a demandas de editores indios."
               },
               {
                 "t": "p",
-                "x": "A partir del inicio de las obras del centro de datos de AI de Donghae, el Gobierno prevé sentar las bases institucionales para construir centros de datos de AI a gran escala y, al mismo tiempo, acelerar la localización de la tecnología relacionada y el fomento de las industrias de la cadena de valor."
+                "x": "El escrito presentado por la compañía el 21 de noviembre ante el Tribunal Superior de Delhi impugna parte de un fallo de julio en una demanda de la agencia de noticias nacional ANI. El juez sostuvo entonces que el uso por OpenAI del contenido de ANI para entrenar ChatGPT estaba protegido por una excepción de uso legítimo para investigación, pero que la ley india de derechos de autor era aplicable porque al contenido se accedió desde India."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Ciencia y TIC anunció el día 28 la celebración de la 'ceremonia de inicio de obras del centro de datos GS AI de Donghae' en el Complejo Industrial Bukpyeong 2 de Donghae, provincia de Gangwon, junto con este plan de apoyo a los AIDC."
+                "x": "“La reclamación sobre el entrenamiento concierne, como se admite, a actos ocurridos íntegramente fuera del territorio de India”, dijo OpenAI en el escrito. ANI sostuvo que el entrenamiento de OpenAI empieza con la toma de contenido del sitio web de ANI en India, por lo que se aplica la ley india. La apelación pondrá a prueba “si una corporación que gana miles de millones de dólares puede ampararse en la excepción de uso legítimo para uso privado e investigación”, dijo ANI."
               },
               {
                 "t": "p",
-                "x": "El centro de datos cuyas obras empezaron ese día corresponde a la fase 1 del plan de AIDC de 2.4GW que GS presentó el 29 de junio de este año en la 'reunión de informe nacional sobre los 3 grandes megaproyectos'. Con una escala de 1.2GW, el centro se completará por etapas a partir de 2028, con el objetivo de concluir su construcción y entrar en operación en 2029."
-              },
-              {
-                "t": "p",
-                "x": "GS explicó que consideró la costa este de Gangwon un emplazamiento adecuado para un AIDC a gran escala por su abundante base de generación eléctrica y la posibilidad de estudiar sistemas de refrigeración con agua de mar."
-              },
-              {
-                "t": "p",
-                "x": "El Gobierno prevé apoyar la construcción de los AIDC incluidos en los megaproyectos con un reparto de funciones: los gobiernos locales se encargarán de agilizar los permisos y el Gobierno central, de sentar las bases institucionales y fomentar las industrias de la cadena de valor."
-              },
-              {
-                "t": "p",
-                "x": "Para concretar las cuestiones delegadas por la 'Ley Especial de Promoción de la Industria de Centros de Datos de Inteligencia Artificial', que entrará en vigor en marzo del próximo año, el Ministerio de Ciencia y TIC publicó el día 20 de este mes el aviso legislativo de sus normas de desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "Las normas de desarrollo precisan el alcance de los AIDC que pueden acogerse a las excepciones y ayudas de la ley especial y establecen un sistema de tramitación conjunta de permisos."
-              },
-              {
-                "t": "p",
-                "x": "También fijan en 50㎿ el umbral de exención de la evaluación de impacto en la red eléctrica para los AIDC fuera del área metropolitana de Seúl, e incluyen criterios para flexibilizar la obligación de instalar estacionamientos, puntos de recarga u obras de arte, así como la base para designar zonas especiales de AIDC."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/06/29/PYH2026062910830001300_P4.jpg",
-                "cap": "El presidente Lee Jae-myung en la reunión de informe nacional sobre los 3 grandes megaproyectos"
-              },
-              {
-                "t": "p",
-                "x": "El ministerio celebrará un foro público el día 9 del próximo mes y recogerá opiniones hasta el día 30."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año también impulsará un nuevo proyecto de creación de clústeres que incluye desarrollo tecnológico y un banco de pruebas de demostración a gran escala para fomentar las industrias de la cadena de valor de los AIDC. La idea es elevar la tasa de localización de las soluciones relacionadas con los AIDC, que hoy ronda el 10%, y crear un ecosistema industrial que vaya de la localización a la demostración y la exportación para responder a la demanda mundial de infraestructura de AI."
-              },
-              {
-                "t": "p",
-                "x": "Para ello, en el primer semestre del próximo año convocará a instituciones y empresas para ejecutar proyectos de investigación y desarrollo (R&D) y a las regiones candidatas a albergar los clústeres."
-              },
-              {
-                "t": "p",
-                "x": "GS presentó ese mismo día un plan de cooperación regional para crear empleo local y fomentar industrias del futuro durante la construcción y operación del AIDC."
-              },
-              {
-                "t": "p",
-                "x": "El viceprimer ministro y ministro de Ciencia y TIC, Bae Kyung-hoon, afirmó: “Los centros de datos de AI son la infraestructura clave de la era de la AI para dar el salto a potencia en AI”, y añadió: “Cooperaremos estrechamente para que el AIDC GS de Donghae se construya según lo previsto y se consolide como un modelo representativo de cooperación regional entre los megaproyectos”."
+                "x": "Reuters, que posee una participación del 26% en ANI, ha dicho que no interviene en las prácticas comerciales ni en las operaciones de la agencia india. La apelación se verá el 5 de diciembre."
               }
             ]
           }
@@ -1781,465 +1121,225 @@
       }
     },
     {
-      "id": "lausd-google-ai-summaries",
+      "id": "csat-ai-cheating-10yr-ban",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "LA 교육구, 학생 기기의\n구글 AI 요약 껐다",
-      "body": "구글이 AI 기능 완전 제거를 거부하자 교육구는 검색엔진 교체까지 거론했다.",
-      "mini_headline": "LA 교육구, 구글 AI 차단",
+      "headline": "수능 부정행위 응시 제한\n10년 법안 소위 통과",
+      "body": "AI 부정행위 우려가 커지자 교육위 소위가 수능 응시 제한 10년 법안을 의결했다.",
+      "mini_headline": "수능 부정 10년 제한",
       "tool": "Politics",
-      "source": "연합뉴스 (AP)",
-      "url": "https://www.yna.co.kr/view/AKR20261128023900075",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130084951001",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-            "cap": "LA통합교육구"
+            "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+            "cap": "30일 국회에서 열린 교육위원회 제2차 법안심사소위원회에서 고민정 소위원장이 회의시작을 알리며 의사봉을 두드리고 있다."
           },
           {
             "t": "p",
-            "x": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 학교에서 인공지능(AI) 사용을 두고 빅테크 기업 구글과 교육 당국 간의 갈등이 깊어지고 있다."
+            "x": "대학수학능력시험(수능)에서 부정행위를 한 수험생의 응시 자격 정지 기간을 현행 1년에서 10년으로 상향하는 내용의 고등교육법 개정안이 30일 국회 교육위원회 법안심사소위원회를 통과했다. 개정안은 2027학년도 수능 시험일 이후(시험일 포함) 부정행위가 적발된 사람부터 적용하도록 했다."
           },
           {
             "t": "p",
-            "x": "AP통신은 27일(현지시간) 미국 로스앤젤레스 통합교육구(LAUSD)가 교내에서 사용하는 노트북 등 학습 기기에서 구글의 AI 요약 기능을 비활성화했다고 보도했다."
-          },
-          {
-            "t": "p",
-            "x": "LAUSD는 관할하는 학생 수만 50만 명에 달하는 미국에서 두 번째로 큰 교육구다."
-          },
-          {
-            "t": "p",
-            "x": "LAUSD는 지난 16일 공식적인 발표 없이 학생용 노트북 등에서 AI 요약 기능을 비활성화했다. 정확한 과정은 공개되지 않았지만, 제삼자 도구를 활용한 것으로 보인다고 AP는 설명했다."
+            "x": "시험시간 중 전자·통신기기를 사용해 시험문제나 답안을 촬영 또는 전송하거나 답안 작성에 필요한 정보를 주고받는 행위를 제재 대상으로 신설했다. 인공지능(AI)을 이용해 답안 작성에 필요한 정보를 얻는 경우도 포함된다. 대리 응시, 시험문제 유출·취득 행위도 응시 자격이 10년간 제한된다."
           },
           {
             "t": "img",
-            "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+            "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+            "cap": "2027학년도 수능이 치러진 지난 19일 서울 영등포구 여의도여자고등학교에서 한 수험생의 책상 위에 안경과 전자기기가 놓여 있다."
           },
           {
             "t": "p",
-            "x": "미성년자의 AI 노출은 그간 구글과 교육 당국이 첨예하게 맞부딪혀 온 지점이다."
+            "x": "통신 기기 단순 '소지' 등의 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다. 신고 포상금 제도의 법률적 근거도 마련했고, 감독관이 민원·소송 대상이 된 경우 법률 상담 등 지원을 의무화했다."
           },
           {
             "t": "p",
-            "x": "구글은 지난 8월 초·중·고등학교는 물론 유치원에서도 쓰이는 학습 시스템 구글 클래스룸에 AI모델인 제미나이 챗봇 기능을 활성화했다가 반대에 부딪혔다."
-          },
-          {
-            "t": "p",
-            "x": "LAUSD와 뉴욕시 교육구는 9월 학생들의 생성형 AI 사용에 문제가 있다고 보고, AI 정책을 마련할 때까지 이를 1년간 중단한다는 조치를 발표했다. 뉴욕에서는 모든 초등학생과 중학생이 생성형 AI를 쓸 수 없게 됐고, LA에서도 유치원부터 고등학교까지 학습 기기에서 AI 사용이 금지됐다."
-          },
-          {
-            "t": "p",
-            "x": "제미나이만큼 문제가 된 것은 구글 검색 후 최상단에 등장하는 AI 요약 기능이다. 생성형 AI가 검색 결과를 종합해 요약 답변을 제시하는 형식이다."
-          },
-          {
-            "t": "img",
-            "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-            "cap": "구글"
-          },
-          {
-            "t": "p",
-            "x": "구글은 처음에는 검색 엔진에서 AI 기능을 빼는 것은 불가능하다는 입장을 고수했다."
-          },
-          {
-            "t": "p",
-            "x": "이후 논란이 커지자 제미나이 등 AI 도구를 기본 상태에서는 비활성화하도록 하겠다고 밝혔다. 하지만 AI 기능을 완전히 제거할 수는 없도록 했다."
-          },
-          {
-            "t": "p",
-            "x": "크리스 필립스 구글 교육부문 부사장은 뉴욕타임스(NYT)에 \"검색과 AI는 깊이 통합돼 있다\"며 \"학교가 AI를 금지하면 학생들은 검색 기능 자체를 이용할 수 없게 될 것\"이라고 설명했다."
-          },
-          {
-            "t": "p",
-            "x": "이 같은 상황에서 학교들은 다른 인터넷 검색 엔진을 도입하는 방안까지 고려했다."
-          },
-          {
-            "t": "p",
-            "x": "잭 켈라닉 LAUSD 최고정보책임자(CIO)는 최근 학생용 학습 기기에서 구글의 AI 모드를 비활성화했다며 \"우리에게는 선택권이 있다. 하룻밤 만에 기본 검색엔진을 바꿀 수도 있다\"고 말했다."
+            "x": "국회에는 올해 수능을 앞두고 AI를 활용한 부정행위에 대한 우려가 커지자 응시 자격 제한 기간을 상향하자는 법안이 잇달아 발의됐다. 정부도 지난 17일 10년 응시 제한을 추진하겠다고 한 바 있다."
           }
         ]
       },
       "text": {
         "ko": {
-          "headline": "LA 교육구, 학생 기기의\n구글 AI 요약 껐다",
-          "body": "구글이 AI 기능 완전 제거를 거부하자 교육구는 검색엔진 교체까지 거론했다.",
-          "mini_headline": "LA 교육구, 구글 AI 차단",
+          "headline": "수능 부정행위 응시 제한\n10년 법안 소위 통과",
+          "body": "AI 부정행위 우려가 커지자 교육위 소위가 수능 응시 제한 10년 법안을 의결했다.",
+          "mini_headline": "수능 부정 10년 제한",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA통합교육구"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "30일 국회에서 열린 교육위원회 제2차 법안심사소위원회에서 고민정 소위원장이 회의시작을 알리며 의사봉을 두드리고 있다."
               },
               {
                 "t": "p",
-                "x": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 학교에서 인공지능(AI) 사용을 두고 빅테크 기업 구글과 교육 당국 간의 갈등이 깊어지고 있다."
+                "x": "대학수학능력시험(수능)에서 부정행위를 한 수험생의 응시 자격 정지 기간을 현행 1년에서 10년으로 상향하는 내용의 고등교육법 개정안이 30일 국회 교육위원회 법안심사소위원회를 통과했다. 개정안은 2027학년도 수능 시험일 이후(시험일 포함) 부정행위가 적발된 사람부터 적용하도록 했다."
               },
               {
                 "t": "p",
-                "x": "AP통신은 27일(현지시간) 미국 로스앤젤레스 통합교육구(LAUSD)가 교내에서 사용하는 노트북 등 학습 기기에서 구글의 AI 요약 기능을 비활성화했다고 보도했다."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD는 관할하는 학생 수만 50만 명에 달하는 미국에서 두 번째로 큰 교육구다."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD는 지난 16일 공식적인 발표 없이 학생용 노트북 등에서 AI 요약 기능을 비활성화했다. 정확한 과정은 공개되지 않았지만, 제삼자 도구를 활용한 것으로 보인다고 AP는 설명했다."
+                "x": "시험시간 중 전자·통신기기를 사용해 시험문제나 답안을 촬영 또는 전송하거나 답안 작성에 필요한 정보를 주고받는 행위를 제재 대상으로 신설했다. 인공지능(AI)을 이용해 답안 작성에 필요한 정보를 얻는 경우도 포함된다. 대리 응시, 시험문제 유출·취득 행위도 응시 자격이 10년간 제한된다."
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "2027학년도 수능이 치러진 지난 19일 서울 영등포구 여의도여자고등학교에서 한 수험생의 책상 위에 안경과 전자기기가 놓여 있다."
               },
               {
                 "t": "p",
-                "x": "미성년자의 AI 노출은 그간 구글과 교육 당국이 첨예하게 맞부딪혀 온 지점이다."
+                "x": "통신 기기 단순 '소지' 등의 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다. 신고 포상금 제도의 법률적 근거도 마련했고, 감독관이 민원·소송 대상이 된 경우 법률 상담 등 지원을 의무화했다."
               },
               {
                 "t": "p",
-                "x": "구글은 지난 8월 초·중·고등학교는 물론 유치원에서도 쓰이는 학습 시스템 구글 클래스룸에 AI모델인 제미나이 챗봇 기능을 활성화했다가 반대에 부딪혔다."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD와 뉴욕시 교육구는 9월 학생들의 생성형 AI 사용에 문제가 있다고 보고, AI 정책을 마련할 때까지 이를 1년간 중단한다는 조치를 발표했다. 뉴욕에서는 모든 초등학생과 중학생이 생성형 AI를 쓸 수 없게 됐고, LA에서도 유치원부터 고등학교까지 학습 기기에서 AI 사용이 금지됐다."
-              },
-              {
-                "t": "p",
-                "x": "제미나이만큼 문제가 된 것은 구글 검색 후 최상단에 등장하는 AI 요약 기능이다. 생성형 AI가 검색 결과를 종합해 요약 답변을 제시하는 형식이다."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "구글"
-              },
-              {
-                "t": "p",
-                "x": "구글은 처음에는 검색 엔진에서 AI 기능을 빼는 것은 불가능하다는 입장을 고수했다."
-              },
-              {
-                "t": "p",
-                "x": "이후 논란이 커지자 제미나이 등 AI 도구를 기본 상태에서는 비활성화하도록 하겠다고 밝혔다. 하지만 AI 기능을 완전히 제거할 수는 없도록 했다."
-              },
-              {
-                "t": "p",
-                "x": "크리스 필립스 구글 교육부문 부사장은 뉴욕타임스(NYT)에 \"검색과 AI는 깊이 통합돼 있다\"며 \"학교가 AI를 금지하면 학생들은 검색 기능 자체를 이용할 수 없게 될 것\"이라고 설명했다."
-              },
-              {
-                "t": "p",
-                "x": "이 같은 상황에서 학교들은 다른 인터넷 검색 엔진을 도입하는 방안까지 고려했다."
-              },
-              {
-                "t": "p",
-                "x": "잭 켈라닉 LAUSD 최고정보책임자(CIO)는 최근 학생용 학습 기기에서 구글의 AI 모드를 비활성화했다며 \"우리에게는 선택권이 있다. 하룻밤 만에 기본 검색엔진을 바꿀 수도 있다\"고 말했다."
+                "x": "국회에는 올해 수능을 앞두고 AI를 활용한 부정행위에 대한 우려가 커지자 응시 자격 제한 기간을 상향하자는 법안이 잇달아 발의됐다. 정부도 지난 17일 10년 응시 제한을 추진하겠다고 한 바 있다."
               }
             ]
           }
         },
         "en": {
-          "headline": "LA schools switch off Google\nAI summaries on student devices",
-          "body": "After Google refused to fully remove AI features, the district even floated switching search engines.",
-          "mini_headline": "LA district blocks Google AI",
+          "headline": "10-year exam ban for cheaters\nclears Assembly subcommittee",
+          "body": "Amid concerns over AI cheating, a National Assembly education subcommittee approved a bill for a 10-year exam ban.",
+          "mini_headline": "10-year exam ban for cheaters",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA Unified School District"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "Subcommittee chair Ko Min-jung bangs the gavel to open the 2nd bill review subcommittee meeting of the Education Committee at the National Assembly on the 30th."
               },
               {
                 "t": "p",
-                "x": "(Los Angeles=Yonhap News) Correspondent Kim Kyung-yoon = Conflict between Big Tech company Google and education authorities over the use of artificial intelligence (AI) in American schools is deepening."
+                "x": "An amendment to the Higher Education Act that raises the suspension of eligibility for test-takers caught cheating on the College Scholastic Ability Test (suneung) from the current 1 year to 10 years passed the National Assembly Education Committee's bill review subcommittee on the 30th. The amendment applies to those caught cheating on or after the date of the suneung for the 2027 academic year."
               },
               {
                 "t": "p",
-                "x": "The AP reported on the 27th (local time) that the Los Angeles Unified School District (LAUSD) had disabled Google's AI summary feature on learning devices such as laptops used in its schools."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD is the second-largest school district in the United States, with half a million (50만) students under its jurisdiction."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD disabled the AI summary feature on student laptops and other devices on the 16th without any official announcement. The exact process was not disclosed, but it appears a third-party tool was used, the AP said."
+                "x": "It newly makes punishable the use of electronic or communication devices during the exam to photograph or transmit questions or answers, or to exchange information needed to write answers. Using artificial intelligence (AI) to obtain information needed to write answers is also covered. Proxy test-taking and leaking or obtaining exam questions likewise carry a 10-year ban on eligibility."
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "Glasses and an electronic device lie on a test-taker's desk at Yeouido Girls' High School in Yeongdeungpo-gu, Seoul, on the 19th, when the suneung for the 2027 academic year was held."
               },
               {
                 "t": "p",
-                "x": "Minors' exposure to AI has long been a point of sharp conflict between Google and education authorities."
+                "x": "In cases such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year. The amendment also provides a legal basis for a reward system for reporting, and requires support such as legal counseling for proctors who become the target of complaints or lawsuits."
               },
               {
                 "t": "p",
-                "x": "In August, Google activated the chatbot feature of its AI model Gemini in Google Classroom, a learning system used in elementary, middle and high schools as well as kindergartens, and ran into opposition."
-              },
-              {
-                "t": "p",
-                "x": "In September, LAUSD and the New York City school district judged students' use of generative AI to be problematic and announced a one-year suspension until AI policies are in place. In New York, no elementary or middle school student can use generative AI, and in LA, AI use on learning devices was banned from kindergarten through high school."
-              },
-              {
-                "t": "p",
-                "x": "As contentious as Gemini is the AI summary feature that appears at the very top after a Google search. In this format, generative AI synthesizes search results and presents a summarized answer."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Google initially held to the position that removing AI features from its search engine was impossible."
-              },
-              {
-                "t": "p",
-                "x": "As the controversy grew, it later said it would make AI tools such as Gemini disabled by default. However, it did not allow AI features to be removed completely."
-              },
-              {
-                "t": "p",
-                "x": "Chris Phillips, Google's vice president for education, told The New York Times (NYT), \"Search and AI are deeply integrated,\" explaining, \"If schools ban AI, students will not be able to use the search function itself.\""
-              },
-              {
-                "t": "p",
-                "x": "Against this backdrop, schools even considered adopting other internet search engines."
-              },
-              {
-                "t": "p",
-                "x": "Jack Kelanic, LAUSD's chief information officer (CIO), said the district recently disabled Google's AI Mode on student learning devices, adding, \"We have choices. We could change the default search engine overnight.\""
+                "x": "Ahead of this year's suneung, bills to lengthen the eligibility ban were introduced one after another in the National Assembly as concerns grew over cheating using AI. The government also said on the 17th that it would pursue a 10-year ban."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LA学区、生徒端末の\nグーグルのAI要約停止",
-          "body": "グーグルがAI機能の完全削除を拒むと、学区は検索エンジンの切り替えまで口にした。",
-          "mini_headline": "LA学区、グーグルAIを遮断",
+          "headline": "修能不正で受験制限10年\n法案が小委員会を通過",
+          "body": "AI不正への懸念が強まる中、教育委の小委員会が修能の受験制限を10年とする法案を可決した。",
+          "mini_headline": "修能不正に10年制限",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA統合学区"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "30日、国会で開かれた教育委員会第2次法案審査小委員会で、高旼廷(コ・ミンジョン)小委員長が会議の開始を告げて議事棒をたたいている。"
               },
               {
                 "t": "p",
-                "x": "(ロサンゼルス=聯合ニュース)キム・ギョンユン特派員=米国の学校での人工知能(AI)利用をめぐり、ビッグテック企業のグーグルと教育当局の対立が深まっている。"
+                "x": "大学修学能力試験(修能)で不正行為をした受験生の受験資格停止期間を現行の1年から10年に引き上げる高等教育法改正案が、30日に国会教育委員会の法案審査小委員会を通過した。改正案は2027年度修能の試験日以降(試験日を含む)に不正が発覚した者から適用する。"
               },
               {
                 "t": "p",
-                "x": "AP通信は27日(現地時間)、米ロサンゼルス統合学区(LAUSD)が校内で使うノートパソコンなどの学習端末でグーグルのAI要約機能を無効化したと報じた。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDは管轄する生徒数だけで50万人に上る、米国で二番目に大きい学区だ。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDは16日、公式発表なしに生徒用ノートパソコンなどでAI要約機能を無効化した。正確な手順は明らかにされていないが、サードパーティー製ツールを使ったとみられるとAPは説明した。"
+                "x": "試験時間中に電子・通信機器を使って試験問題や答案を撮影・送信したり、答案作成に必要な情報をやり取りしたりする行為を制裁対象に新設した。人工知能(AI)を使って答案作成に必要な情報を得る場合も含まれる。替え玉受験や試験問題の流出・入手も受験資格が10年間制限される。"
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "2027年度修能が行われた19日、ソウル・永登浦区の汝矣島女子高校で、受験生の机の上に眼鏡と電子機器が置かれている。"
               },
               {
                 "t": "p",
-                "x": "未成年者のAIへの接触は、これまでグーグルと教育当局が鋭く対立してきた点だ。"
+                "x": "通信機器の単なる「所持」などの場合は、その年度の試験を無効とし、受験資格を1年停止する。通報報奨金制度の法的根拠も設け、監督官が苦情や訴訟の対象になった場合の法律相談などの支援を義務化した。"
               },
               {
                 "t": "p",
-                "x": "グーグルは8月、小・中・高校だけでなく幼稚園でも使われる学習システム「Google Classroom」で、AIモデル「Gemini」のチャットボット機能を有効化したが、反発を受けた。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDとニューヨーク市の学区は9月、生徒の生成AI利用に問題があるとして、AI方針を策定するまで1年間停止する措置を発表した。ニューヨークではすべての小学生と中学生が生成AIを使えなくなり、LAでも幼稚園から高校まで学習端末でのAI利用が禁止された。"
-              },
-              {
-                "t": "p",
-                "x": "Geminiと同じくらい問題になったのが、グーグル検索後に最上部に表示されるAI要約機能だ。生成AIが検索結果をまとめて要約した回答を示す形式である。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "グーグル"
-              },
-              {
-                "t": "p",
-                "x": "グーグルは当初、検索エンジンからAI機能を外すことは不可能だとの立場を崩さなかった。"
-              },
-              {
-                "t": "p",
-                "x": "その後、論争が広がると、GeminiなどのAIツールを初期状態では無効にすると表明した。ただし、AI機能を完全に削除することはできないようにした。"
-              },
-              {
-                "t": "p",
-                "x": "グーグルの教育部門副社長クリス・フィリップス氏はニューヨーク・タイムズ(NYT)に「検索とAIは深く統合されている」と述べ、「学校がAIを禁止すれば、生徒は検索機能そのものを使えなくなる」と説明した。"
-              },
-              {
-                "t": "p",
-                "x": "こうした状況の中で、学校側は別のインターネット検索エンジンを導入する案まで検討した。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDのジャック・ケラニック最高情報責任者(CIO)は、最近生徒用の学習端末でグーグルのAIモードを無効化したとし、「われわれには選択肢がある。一晩でデフォルトの検索エンジンを変えることもできる」と語った。"
+                "x": "国会には今年の修能を前に、AIを使った不正への懸念が強まったことから、受験資格の制限期間を引き上げる法案が相次いで提出された。政府も17日、10年の受験制限を推進すると表明していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LA学区关闭学生设备\n上的谷歌AI摘要",
-          "body": "谷歌拒绝彻底移除AI功能后，该学区甚至提出可能更换搜索引擎。",
-          "mini_headline": "LA学区屏蔽谷歌AI",
+          "headline": "高考作弊禁考10年\n法案获小组委员会通过",
+          "body": "因担忧AI作弊，韩国国会教育委小组委员会通过了禁考10年的法案。",
+          "mini_headline": "韩国高考作弊禁考10年",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA联合学区"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "30日，在国会举行的教育委员会第2次法案审查小组委员会会议上，小组委员长高旼廷敲槌宣布会议开始。"
               },
               {
                 "t": "p",
-                "x": "（洛杉矶=韩联社）特派记者Kim Kyung-yoon = 围绕美国学校使用人工智能（AI）的问题，科技巨头谷歌与教育部门之间的矛盾日益加深。"
+                "x": "将在大学修学能力考试(修能)中作弊的考生的应试资格停止期限从现行的1年上调至10年的《高等教育法》修正案，30日在国会教育委员会法案审查小组委员会获得通过。修正案规定，自2027学年度修能考试当天起(含考试当天)被查出作弊者开始适用。"
               },
               {
                 "t": "p",
-                "x": "美联社（AP）27日（当地时间）报道称，美国洛杉矶联合学区（LAUSD）在校内使用的笔记本电脑等学习设备上停用了谷歌的AI摘要功能。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD管辖的学生多达50万人，是美国第二大学区。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD于16日在未正式宣布的情况下，在学生用笔记本电脑等设备上停用了AI摘要功能。AP表示，具体过程并未公开，但似乎使用了第三方工具。"
+                "x": "修正案新增制裁对象，包括在考试期间使用电子或通信设备拍摄或传送试题、答案，或互相传递作答所需信息的行为，利用人工智能(AI)获取作答所需信息的情况也包括在内。替考以及泄露、获取试题的行为同样将被限制应试资格10年。"
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "2027学年度修能考试举行的19日，在首尔永登浦区汝矣岛女子高中，一名考生的桌上放着眼镜和电子设备。"
               },
               {
                 "t": "p",
-                "x": "未成年人接触AI一直是谷歌与教育部门激烈交锋的焦点。"
+                "x": "对于单纯“携带”通信设备等情况，当年考试成绩作废，并停止应试资格1年。修正案还为举报奖励制度提供了法律依据，并规定监考人员成为投诉或诉讼对象时，必须为其提供法律咨询等支持。"
               },
               {
                 "t": "p",
-                "x": "谷歌曾于8月在小学、初中、高中乃至幼儿园都在使用的学习系统Google Classroom中启用其AI模型Gemini的聊天机器人功能，结果遭到反对。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD和纽约市学区9月认为学生使用生成式AI存在问题，宣布在制定AI政策之前暂停使用1年。纽约所有小学生和初中生都无法使用生成式AI，LA也禁止从幼儿园到高中在学习设备上使用AI。"
-              },
-              {
-                "t": "p",
-                "x": "与Gemini同样引发争议的，是谷歌搜索后出现在最上方的AI摘要功能。这种形式由生成式AI综合搜索结果，给出摘要式回答。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "谷歌"
-              },
-              {
-                "t": "p",
-                "x": "谷歌起初坚持认为，从搜索引擎中去除AI功能是不可能的。"
-              },
-              {
-                "t": "p",
-                "x": "此后争议扩大，谷歌表示将让Gemini等AI工具默认处于停用状态，但不允许彻底移除AI功能。"
-              },
-              {
-                "t": "p",
-                "x": "谷歌教育部门副总裁Chris Phillips对《纽约时报》（NYT）表示：“搜索和AI已深度整合。”他解释说：“如果学校禁止AI，学生将连搜索功能本身都无法使用。”"
-              },
-              {
-                "t": "p",
-                "x": "在这种情况下，学校甚至考虑引入其他互联网搜索引擎。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD首席信息官（CIO）Jack Kelanic表示，最近已在学生学习设备上停用谷歌的AI模式，并称：“我们有选择权，一夜之间就可以更换默认搜索引擎。”"
+                "x": "今年修能考试前，随着对利用AI作弊的担忧加剧，国会接连提出上调应试资格限制期限的法案。政府也曾在17日表示，将推动实施10年禁考。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Distrito de LA apaga resúmenes\nde AI de Google en sus equipos",
-          "body": "Como Google se negó a eliminar del todo las funciones de AI, el distrito llegó a plantear cambiar de buscador.",
-          "mini_headline": "Distrito de LA bloquea la AI de Google",
+          "headline": "Veto de 10 años por fraude en\nel examen pasa una subcomisión",
+          "body": "Ante el temor al fraude con AI, una subcomisión de Educación aprobó un veto de 10 años en el examen universitario.",
+          "mini_headline": "Veto de 10 años por fraude en el examen",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "Distrito Escolar Unificado de LA"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "La presidenta de la subcomisión, Ko Min-jung, golpea el mazo para abrir la 2.ª reunión de la subcomisión de revisión de proyectos de ley de la Comisión de Educación, celebrada el 30 en la Asamblea Nacional."
               },
               {
                 "t": "p",
-                "x": "(Los Ángeles=Yonhap) Kim Kyung-yoon, corresponsal = Se agrava el conflicto entre la gran tecnológica Google y las autoridades educativas por el uso de la inteligencia artificial (AI) en las escuelas de Estados Unidos."
+                "x": "Una reforma de la Ley de Educación Superior que eleva de 1 año a 10 años la suspensión del derecho a presentarse para quienes hagan trampa en el Examen de Aptitud Académica Universitaria (suneung) superó el día 30 la subcomisión de revisión de proyectos de ley de la Comisión de Educación de la Asamblea Nacional. La reforma se aplicará a quienes sean descubiertos haciendo trampa a partir del día del suneung del curso 2027 (incluido ese día)."
               },
               {
                 "t": "p",
-                "x": "La agencia AP informó el día 27 (hora local) de que el Distrito Escolar Unificado de Los Ángeles (LAUSD) desactivó la función de resúmenes de AI de Google en los dispositivos de aprendizaje, como portátiles, que se usan en sus escuelas."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD, con medio millón (50만) de alumnos bajo su jurisdicción, es el segundo distrito escolar más grande de Estados Unidos."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD desactivó el día 16, sin anuncio oficial, la función de resúmenes de AI en los portátiles y otros dispositivos de los alumnos. El procedimiento exacto no se hizo público, pero AP explicó que al parecer se utilizó una herramienta de terceros."
+                "x": "Se incorpora como conducta sancionable usar dispositivos electrónicos o de comunicación durante el examen para fotografiar o enviar preguntas o respuestas, o para intercambiar información necesaria para responder. También se incluye el uso de inteligencia artificial (AI) para obtener esa información. La suplantación en el examen y la filtración u obtención de las preguntas también conllevan 10 años sin poder presentarse."
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "Unas gafas y un dispositivo electrónico sobre el pupitre de un examinando en el instituto femenino Yeouido de Yeongdeungpo-gu, Seúl, el día 19, cuando se celebró el suneung del curso 2027."
               },
               {
                 "t": "p",
-                "x": "La exposición de los menores a la AI ha sido un punto de fuerte choque entre Google y las autoridades educativas."
+                "x": "En casos como la simple 'posesión' de un dispositivo de comunicación, el examen de ese año se anula y el derecho a presentarse se suspende 1 año. La reforma también da base legal a un sistema de recompensas por denuncias y obliga a ofrecer apoyo, como asesoría jurídica, a los supervisores que sean objeto de quejas o demandas."
               },
               {
                 "t": "p",
-                "x": "En agosto, Google activó la función de chatbot de Gemini, su modelo de AI, en Google Classroom, un sistema de aprendizaje usado en escuelas primarias y secundarias e incluso en jardines de infancia, y se topó con la oposición."
-              },
-              {
-                "t": "p",
-                "x": "En septiembre, LAUSD y el distrito escolar de la ciudad de Nueva York consideraron problemático el uso de la AI generativa por parte de los alumnos y anunciaron su suspensión durante 1 año hasta contar con una política de AI. En Nueva York, ningún alumno de primaria ni de secundaria básica puede usar AI generativa, y en LA se prohibió el uso de AI en los dispositivos de aprendizaje desde el jardín de infancia hasta la secundaria."
-              },
-              {
-                "t": "p",
-                "x": "Tan polémica como Gemini es la función de resúmenes de AI que aparece en la parte superior tras una búsqueda en Google. En este formato, la AI generativa sintetiza los resultados de búsqueda y ofrece una respuesta resumida."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Al principio, Google mantuvo que era imposible quitar las funciones de AI de su buscador."
-              },
-              {
-                "t": "p",
-                "x": "Después, a medida que crecía la polémica, anunció que las herramientas de AI como Gemini quedarían desactivadas por defecto. Sin embargo, no permitió eliminar por completo las funciones de AI."
-              },
-              {
-                "t": "p",
-                "x": "Chris Phillips, vicepresidente de educación de Google, dijo a The New York Times (NYT): “La búsqueda y la AI están profundamente integradas”, y explicó: “Si las escuelas prohíben la AI, los alumnos no podrán usar la propia función de búsqueda”."
-              },
-              {
-                "t": "p",
-                "x": "En esta situación, las escuelas llegaron a plantearse adoptar otros buscadores de internet."
-              },
-              {
-                "t": "p",
-                "x": "Jack Kelanic, director de información (CIO) de LAUSD, dijo que el distrito desactivó recientemente el modo de AI de Google en los dispositivos de aprendizaje de los alumnos y afirmó: “Tenemos opciones. Podríamos cambiar el buscador predeterminado de la noche a la mañana”."
+                "x": "Ante el suneung de este año, y con la creciente preocupación por el fraude con AI, en la Asamblea Nacional se presentaron uno tras otro proyectos para ampliar el periodo de inhabilitación. El Gobierno también anunció el día 17 que impulsaría una prohibición de 10 años."
               }
             ]
           }
@@ -2247,305 +1347,145 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "LA schools switch off Google\nAI summaries on student devices",
-          "body": "After Google refused to fully remove AI features, the district even floated switching search engines.",
-          "mini_headline": "LA district blocks Google AI",
+          "headline": "10-year exam ban for cheaters\nclears Assembly subcommittee",
+          "body": "Amid concerns over AI cheating, a National Assembly education subcommittee approved a bill for a 10-year exam ban.",
+          "mini_headline": "10-year exam ban for cheaters",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA Unified School District"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "Subcommittee chair Ko Min-jung bangs the gavel to open the 2nd bill review subcommittee meeting of the Education Committee at the National Assembly on the 30th."
               },
               {
                 "t": "p",
-                "x": "(Los Angeles=Yonhap News) Correspondent Kim Kyung-yoon = Conflict between Big Tech company Google and education authorities over the use of artificial intelligence (AI) in American schools is deepening."
+                "x": "An amendment to the Higher Education Act that raises the suspension of eligibility for test-takers caught cheating on the College Scholastic Ability Test (suneung) from the current 1 year to 10 years passed the National Assembly Education Committee's bill review subcommittee on the 30th. The amendment applies to those caught cheating on or after the date of the suneung for the 2027 academic year."
               },
               {
                 "t": "p",
-                "x": "The AP reported on the 27th (local time) that the Los Angeles Unified School District (LAUSD) had disabled Google's AI summary feature on learning devices such as laptops used in its schools."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD is the second-largest school district in the United States, with half a million (50만) students under its jurisdiction."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD disabled the AI summary feature on student laptops and other devices on the 16th without any official announcement. The exact process was not disclosed, but it appears a third-party tool was used, the AP said."
+                "x": "It newly makes punishable the use of electronic or communication devices during the exam to photograph or transmit questions or answers, or to exchange information needed to write answers. Using artificial intelligence (AI) to obtain information needed to write answers is also covered. Proxy test-taking and leaking or obtaining exam questions likewise carry a 10-year ban on eligibility."
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "Glasses and an electronic device lie on a test-taker's desk at Yeouido Girls' High School in Yeongdeungpo-gu, Seoul, on the 19th, when the suneung for the 2027 academic year was held."
               },
               {
                 "t": "p",
-                "x": "Minors' exposure to AI has long been a point of sharp conflict between Google and education authorities."
+                "x": "In cases such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year. The amendment also provides a legal basis for a reward system for reporting, and requires support such as legal counseling for proctors who become the target of complaints or lawsuits."
               },
               {
                 "t": "p",
-                "x": "In August, Google activated the chatbot feature of its AI model Gemini in Google Classroom, a learning system used in elementary, middle and high schools as well as kindergartens, and ran into opposition."
-              },
-              {
-                "t": "p",
-                "x": "In September, LAUSD and the New York City school district judged students' use of generative AI to be problematic and announced a one-year suspension until AI policies are in place. In New York, no elementary or middle school student can use generative AI, and in LA, AI use on learning devices was banned from kindergarten through high school."
-              },
-              {
-                "t": "p",
-                "x": "As contentious as Gemini is the AI summary feature that appears at the very top after a Google search. In this format, generative AI synthesizes search results and presents a summarized answer."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Google initially held to the position that removing AI features from its search engine was impossible."
-              },
-              {
-                "t": "p",
-                "x": "As the controversy grew, it later said it would make AI tools such as Gemini disabled by default. However, it did not allow AI features to be removed completely."
-              },
-              {
-                "t": "p",
-                "x": "Chris Phillips, Google's vice president for education, told The New York Times (NYT), \"Search and AI are deeply integrated,\" explaining, \"If schools ban AI, students will not be able to use the search function itself.\""
-              },
-              {
-                "t": "p",
-                "x": "Against this backdrop, schools even considered adopting other internet search engines."
-              },
-              {
-                "t": "p",
-                "x": "Jack Kelanic, LAUSD's chief information officer (CIO), said the district recently disabled Google's AI Mode on student learning devices, adding, \"We have choices. We could change the default search engine overnight.\""
+                "x": "Ahead of this year's suneung, bills to lengthen the eligibility ban were introduced one after another in the National Assembly as concerns grew over cheating using AI. The government also said on the 17th that it would pursue a 10-year ban."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LA学区、生徒端末の\nグーグルのAI要約停止",
-          "body": "グーグルがAI機能の完全削除を拒むと、学区は検索エンジンの切り替えまで口にした。",
-          "mini_headline": "LA学区、グーグルAIを遮断",
+          "headline": "修能不正で受験制限10年\n法案が小委員会を通過",
+          "body": "AI不正への懸念が強まる中、教育委の小委員会が修能の受験制限を10年とする法案を可決した。",
+          "mini_headline": "修能不正に10年制限",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA統合学区"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "30日、国会で開かれた教育委員会第2次法案審査小委員会で、高旼廷(コ・ミンジョン)小委員長が会議の開始を告げて議事棒をたたいている。"
               },
               {
                 "t": "p",
-                "x": "(ロサンゼルス=聯合ニュース)キム・ギョンユン特派員=米国の学校での人工知能(AI)利用をめぐり、ビッグテック企業のグーグルと教育当局の対立が深まっている。"
+                "x": "大学修学能力試験(修能)で不正行為をした受験生の受験資格停止期間を現行の1年から10年に引き上げる高等教育法改正案が、30日に国会教育委員会の法案審査小委員会を通過した。改正案は2027年度修能の試験日以降(試験日を含む)に不正が発覚した者から適用する。"
               },
               {
                 "t": "p",
-                "x": "AP通信は27日(現地時間)、米ロサンゼルス統合学区(LAUSD)が校内で使うノートパソコンなどの学習端末でグーグルのAI要約機能を無効化したと報じた。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDは管轄する生徒数だけで50万人に上る、米国で二番目に大きい学区だ。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDは16日、公式発表なしに生徒用ノートパソコンなどでAI要約機能を無効化した。正確な手順は明らかにされていないが、サードパーティー製ツールを使ったとみられるとAPは説明した。"
+                "x": "試験時間中に電子・通信機器を使って試験問題や答案を撮影・送信したり、答案作成に必要な情報をやり取りしたりする行為を制裁対象に新設した。人工知能(AI)を使って答案作成に必要な情報を得る場合も含まれる。替え玉受験や試験問題の流出・入手も受験資格が10年間制限される。"
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "2027年度修能が行われた19日、ソウル・永登浦区の汝矣島女子高校で、受験生の机の上に眼鏡と電子機器が置かれている。"
               },
               {
                 "t": "p",
-                "x": "未成年者のAIへの接触は、これまでグーグルと教育当局が鋭く対立してきた点だ。"
+                "x": "通信機器の単なる「所持」などの場合は、その年度の試験を無効とし、受験資格を1年停止する。通報報奨金制度の法的根拠も設け、監督官が苦情や訴訟の対象になった場合の法律相談などの支援を義務化した。"
               },
               {
                 "t": "p",
-                "x": "グーグルは8月、小・中・高校だけでなく幼稚園でも使われる学習システム「Google Classroom」で、AIモデル「Gemini」のチャットボット機能を有効化したが、反発を受けた。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDとニューヨーク市の学区は9月、生徒の生成AI利用に問題があるとして、AI方針を策定するまで1年間停止する措置を発表した。ニューヨークではすべての小学生と中学生が生成AIを使えなくなり、LAでも幼稚園から高校まで学習端末でのAI利用が禁止された。"
-              },
-              {
-                "t": "p",
-                "x": "Geminiと同じくらい問題になったのが、グーグル検索後に最上部に表示されるAI要約機能だ。生成AIが検索結果をまとめて要約した回答を示す形式である。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "グーグル"
-              },
-              {
-                "t": "p",
-                "x": "グーグルは当初、検索エンジンからAI機能を外すことは不可能だとの立場を崩さなかった。"
-              },
-              {
-                "t": "p",
-                "x": "その後、論争が広がると、GeminiなどのAIツールを初期状態では無効にすると表明した。ただし、AI機能を完全に削除することはできないようにした。"
-              },
-              {
-                "t": "p",
-                "x": "グーグルの教育部門副社長クリス・フィリップス氏はニューヨーク・タイムズ(NYT)に「検索とAIは深く統合されている」と述べ、「学校がAIを禁止すれば、生徒は検索機能そのものを使えなくなる」と説明した。"
-              },
-              {
-                "t": "p",
-                "x": "こうした状況の中で、学校側は別のインターネット検索エンジンを導入する案まで検討した。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSDのジャック・ケラニック最高情報責任者(CIO)は、最近生徒用の学習端末でグーグルのAIモードを無効化したとし、「われわれには選択肢がある。一晩でデフォルトの検索エンジンを変えることもできる」と語った。"
+                "x": "国会には今年の修能を前に、AIを使った不正への懸念が強まったことから、受験資格の制限期間を引き上げる法案が相次いで提出された。政府も17日、10年の受験制限を推進すると表明していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LA学区关闭学生设备\n上的谷歌AI摘要",
-          "body": "谷歌拒绝彻底移除AI功能后，该学区甚至提出可能更换搜索引擎。",
-          "mini_headline": "LA学区屏蔽谷歌AI",
+          "headline": "高考作弊禁考10年\n法案获小组委员会通过",
+          "body": "因担忧AI作弊，韩国国会教育委小组委员会通过了禁考10年的法案。",
+          "mini_headline": "韩国高考作弊禁考10年",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "LA联合学区"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "30日，在国会举行的教育委员会第2次法案审查小组委员会会议上，小组委员长高旼廷敲槌宣布会议开始。"
               },
               {
                 "t": "p",
-                "x": "（洛杉矶=韩联社）特派记者Kim Kyung-yoon = 围绕美国学校使用人工智能（AI）的问题，科技巨头谷歌与教育部门之间的矛盾日益加深。"
+                "x": "将在大学修学能力考试(修能)中作弊的考生的应试资格停止期限从现行的1年上调至10年的《高等教育法》修正案，30日在国会教育委员会法案审查小组委员会获得通过。修正案规定，自2027学年度修能考试当天起(含考试当天)被查出作弊者开始适用。"
               },
               {
                 "t": "p",
-                "x": "美联社（AP）27日（当地时间）报道称，美国洛杉矶联合学区（LAUSD）在校内使用的笔记本电脑等学习设备上停用了谷歌的AI摘要功能。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD管辖的学生多达50万人，是美国第二大学区。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD于16日在未正式宣布的情况下，在学生用笔记本电脑等设备上停用了AI摘要功能。AP表示，具体过程并未公开，但似乎使用了第三方工具。"
+                "x": "修正案新增制裁对象，包括在考试期间使用电子或通信设备拍摄或传送试题、答案，或互相传递作答所需信息的行为，利用人工智能(AI)获取作答所需信息的情况也包括在内。替考以及泄露、获取试题的行为同样将被限制应试资格10年。"
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "2027学年度修能考试举行的19日，在首尔永登浦区汝矣岛女子高中，一名考生的桌上放着眼镜和电子设备。"
               },
               {
                 "t": "p",
-                "x": "未成年人接触AI一直是谷歌与教育部门激烈交锋的焦点。"
+                "x": "对于单纯“携带”通信设备等情况，当年考试成绩作废，并停止应试资格1年。修正案还为举报奖励制度提供了法律依据，并规定监考人员成为投诉或诉讼对象时，必须为其提供法律咨询等支持。"
               },
               {
                 "t": "p",
-                "x": "谷歌曾于8月在小学、初中、高中乃至幼儿园都在使用的学习系统Google Classroom中启用其AI模型Gemini的聊天机器人功能，结果遭到反对。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD和纽约市学区9月认为学生使用生成式AI存在问题，宣布在制定AI政策之前暂停使用1年。纽约所有小学生和初中生都无法使用生成式AI，LA也禁止从幼儿园到高中在学习设备上使用AI。"
-              },
-              {
-                "t": "p",
-                "x": "与Gemini同样引发争议的，是谷歌搜索后出现在最上方的AI摘要功能。这种形式由生成式AI综合搜索结果，给出摘要式回答。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "谷歌"
-              },
-              {
-                "t": "p",
-                "x": "谷歌起初坚持认为，从搜索引擎中去除AI功能是不可能的。"
-              },
-              {
-                "t": "p",
-                "x": "此后争议扩大，谷歌表示将让Gemini等AI工具默认处于停用状态，但不允许彻底移除AI功能。"
-              },
-              {
-                "t": "p",
-                "x": "谷歌教育部门副总裁Chris Phillips对《纽约时报》（NYT）表示：“搜索和AI已深度整合。”他解释说：“如果学校禁止AI，学生将连搜索功能本身都无法使用。”"
-              },
-              {
-                "t": "p",
-                "x": "在这种情况下，学校甚至考虑引入其他互联网搜索引擎。"
-              },
-              {
-                "t": "p",
-                "x": "LAUSD首席信息官（CIO）Jack Kelanic表示，最近已在学生学习设备上停用谷歌的AI模式，并称：“我们有选择权，一夜之间就可以更换默认搜索引擎。”"
+                "x": "今年修能考试前，随着对利用AI作弊的担忧加剧，国会接连提出上调应试资格限制期限的法案。政府也曾在17日表示，将推动实施10年禁考。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Distrito de LA apaga resúmenes\nde AI de Google en sus equipos",
-          "body": "Como Google se negó a eliminar del todo las funciones de AI, el distrito llegó a plantear cambiar de buscador.",
-          "mini_headline": "Distrito de LA bloquea la AI de Google",
+          "headline": "Veto de 10 años por fraude en\nel examen pasa una subcomisión",
+          "body": "Ante el temor al fraude con AI, una subcomisión de Educación aprobó un veto de 10 años en el examen universitario.",
+          "mini_headline": "Veto de 10 años por fraude en el examen",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img5.yna.co.kr/photo/ap/2026/04/14/PAP20260414145901009_P4.jpg",
-                "cap": "Distrito Escolar Unificado de LA"
+                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+                "cap": "La presidenta de la subcomisión, Ko Min-jung, golpea el mazo para abrir la 2.ª reunión de la subcomisión de revisión de proyectos de ley de la Comisión de Educación, celebrada el 30 en la Asamblea Nacional."
               },
               {
                 "t": "p",
-                "x": "(Los Ángeles=Yonhap) Kim Kyung-yoon, corresponsal = Se agrava el conflicto entre la gran tecnológica Google y las autoridades educativas por el uso de la inteligencia artificial (AI) en las escuelas de Estados Unidos."
+                "x": "Una reforma de la Ley de Educación Superior que eleva de 1 año a 10 años la suspensión del derecho a presentarse para quienes hagan trampa en el Examen de Aptitud Académica Universitaria (suneung) superó el día 30 la subcomisión de revisión de proyectos de ley de la Comisión de Educación de la Asamblea Nacional. La reforma se aplicará a quienes sean descubiertos haciendo trampa a partir del día del suneung del curso 2027 (incluido ese día)."
               },
               {
                 "t": "p",
-                "x": "La agencia AP informó el día 27 (hora local) de que el Distrito Escolar Unificado de Los Ángeles (LAUSD) desactivó la función de resúmenes de AI de Google en los dispositivos de aprendizaje, como portátiles, que se usan en sus escuelas."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD, con medio millón (50만) de alumnos bajo su jurisdicción, es el segundo distrito escolar más grande de Estados Unidos."
-              },
-              {
-                "t": "p",
-                "x": "LAUSD desactivó el día 16, sin anuncio oficial, la función de resúmenes de AI en los portátiles y otros dispositivos de los alumnos. El procedimiento exacto no se hizo público, pero AP explicó que al parecer se utilizó una herramienta de terceros."
+                "x": "Se incorpora como conducta sancionable usar dispositivos electrónicos o de comunicación durante el examen para fotografiar o enviar preguntas o respuestas, o para intercambiar información necesaria para responder. También se incluye el uso de inteligencia artificial (AI) para obtener esa información. La suplantación en el examen y la filtración u obtención de las preguntas también conllevan 10 años sin poder presentarse."
               },
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2026/10/26/06/PCM20261026000106990_P4.jpg"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
+                "cap": "Unas gafas y un dispositivo electrónico sobre el pupitre de un examinando en el instituto femenino Yeouido de Yeongdeungpo-gu, Seúl, el día 19, cuando se celebró el suneung del curso 2027."
               },
               {
                 "t": "p",
-                "x": "La exposición de los menores a la AI ha sido un punto de fuerte choque entre Google y las autoridades educativas."
+                "x": "En casos como la simple 'posesión' de un dispositivo de comunicación, el examen de ese año se anula y el derecho a presentarse se suspende 1 año. La reforma también da base legal a un sistema de recompensas por denuncias y obliga a ofrecer apoyo, como asesoría jurídica, a los supervisores que sean objeto de quejas o demandas."
               },
               {
                 "t": "p",
-                "x": "En agosto, Google activó la función de chatbot de Gemini, su modelo de AI, en Google Classroom, un sistema de aprendizaje usado en escuelas primarias y secundarias e incluso en jardines de infancia, y se topó con la oposición."
-              },
-              {
-                "t": "p",
-                "x": "En septiembre, LAUSD y el distrito escolar de la ciudad de Nueva York consideraron problemático el uso de la AI generativa por parte de los alumnos y anunciaron su suspensión durante 1 año hasta contar con una política de AI. En Nueva York, ningún alumno de primaria ni de secundaria básica puede usar AI generativa, y en LA se prohibió el uso de AI en los dispositivos de aprendizaje desde el jardín de infancia hasta la secundaria."
-              },
-              {
-                "t": "p",
-                "x": "Tan polémica como Gemini es la función de resúmenes de AI que aparece en la parte superior tras una búsqueda en Google. En este formato, la AI generativa sintetiza los resultados de búsqueda y ofrece una respuesta resumida."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/photo/etc/af/2026/11/27/PAF20261127184701009_P4.jpg",
-                "cap": "Google"
-              },
-              {
-                "t": "p",
-                "x": "Al principio, Google mantuvo que era imposible quitar las funciones de AI de su buscador."
-              },
-              {
-                "t": "p",
-                "x": "Después, a medida que crecía la polémica, anunció que las herramientas de AI como Gemini quedarían desactivadas por defecto. Sin embargo, no permitió eliminar por completo las funciones de AI."
-              },
-              {
-                "t": "p",
-                "x": "Chris Phillips, vicepresidente de educación de Google, dijo a The New York Times (NYT): “La búsqueda y la AI están profundamente integradas”, y explicó: “Si las escuelas prohíben la AI, los alumnos no podrán usar la propia función de búsqueda”."
-              },
-              {
-                "t": "p",
-                "x": "En esta situación, las escuelas llegaron a plantearse adoptar otros buscadores de internet."
-              },
-              {
-                "t": "p",
-                "x": "Jack Kelanic, director de información (CIO) de LAUSD, dijo que el distrito desactivó recientemente el modo de AI de Google en los dispositivos de aprendizaje de los alumnos y afirmó: “Tenemos opciones. Podríamos cambiar el buscador predeterminado de la noche a la mañana”."
+                "x": "Ante el suneung de este año, y con la creciente preocupación por el fraude con AI, en la Asamblea Nacional se presentaron uno tras otro proyectos para ampliar el periodo de inhabilitación. El Gobierno también anunció el día 17 que impulsaría una prohibición de 10 años."
               }
             ]
           }

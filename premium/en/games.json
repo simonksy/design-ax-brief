@@ -13814,6 +13814,157 @@
           "x": "Epic says Movie Render Graph now performs graph flattening approximately 30 times faster in some scenarios. Unreal Engine 5.9 remains in preview and is not recommended for production."
         }
       ]
+    },
+    "games/roblox-mcp-playtest-capture": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Studio MCP Server has three new tools: screen_capture, save_place, and submit_feedback. These updates let your agent take more of a task from start to finish. It can check its own work in motion, save when it’s done, and tell us when a tool gets in its way. Agents accessing your place through MCP will automatically start using these tools."
+        },
+        {
+          "t": "p",
+          "x": "screen_capture can now record video during a playtest, so the agent can see motion for itself. Paired with playtest automation, the agent can play, record, fix, and record again to confirm the fix. Screenshots are still the default because they’re much cheaper; it only records video when the issue can’t be seen in still frames, or when you ask for a recording."
+        },
+        {
+          "t": "video",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
+        },
+        {
+          "t": "p",
+          "x": "save_place saves your place, the same as pressing Ctrl+S. It never publishes, so players don’t see anything until you publish. The agent can add a note to each save, like “Added double jump to PlayerController.”"
+        },
+        {
+          "t": "img",
+          "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+        },
+        {
+          "t": "p",
+          "x": "submit_feedback lets your agent send a short report to the Studio team: what went wrong and what would have worked better. Reports never include source code, personal information, or credentials. Next up, Roblox is opening many more Studio APIs to the MCP Server, including the ability to publish."
+        }
+      ]
+    },
+    "games/kataris-ai-novel-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Katarite launched the AI conversational novel game Kataris (カタリス) today (November 30, 2026). It can be played through smartphone apps (iOS / Android) and in the browser, and supports Japanese and Traditional Chinese."
+        },
+        {
+          "t": "p",
+          "x": "The game is a novel in which the story advances through conversations with characters who respond via AI. Rather than being bound to fixed choices, players can speak to characters and take actions in their own words. Promises made, lies told and clues overlooked during conversations reportedly affect later relationships and how the story develops."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+        },
+        {
+          "t": "p",
+          "x": "On reaching an ending, the characters a player met become cards that appear on the “Encounters” page, and they can be brought along as partners in other scenarios. For creators, there is also a system for building stories whose development changes with players' words, by setting a world, rules, characters and more."
+        },
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The game is free to play, with scenarios playable up to a set number of times each day. Paid membership comes in three plans, Silver, Gold and Black, and depending on the plan, members receive chat tickets, image generation tickets and other items."
+        }
+      ]
+    },
+    "games/kim2091-rtx-remix-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sparkles, also known as Kim2091, is an administrator of the official RTX Remix Discord and the modder behind the Fallout: New Vegas and Fallout 4 RTX Remix mods. An expert trainer of AI models (she's trained 28 models dedicated to upscaling and restoration), she's also behind the RTX Remix Plus fork and a new cloud system called Numos."
+        },
+        {
+          "t": "video",
+          "yt": "rfcLBXQsZQM"
+        },
+        {
+          "t": "p",
+          "x": "“The advent of competent LLM-based coding allowed development within the community to accelerate 100-fold on both the game compatibility side and the Remix development side.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "“Even though I use LLM assistance in my own work, it's not purely vibecoded. I understand what I'm building.” But “LLMs have reached the point where the people guiding them don't actually have to understand what they're making,” leaving “a whole lot of ‘slop’ mods and programs that barely work” and immense pressure on modders. A friend spent two years on a mod, only for a vibecoded one to be completed in about two weeks and get the community's attention."
+        }
+      ]
+    },
+    "games/arkadium-ai-reasoning-bench": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "At GamesBeat Next 2026, Arkadium CEO Kenny Rosenblatt said the company worked with MIT and Harvard to identify seven areas of human cognition, then measured AI foundation models against its library of over 100 casual games, mapping each game to a cognitive area. The models' move-by-move reasoning showed whether each move was good, bad or “a bonehead move.” Arkadium is announcing “the first cognitive leaderboard.”"
+        },
+        {
+          "t": "p",
+          "x": "All of the models struggled with physical reasoning, spatial reasoning, and strategic decision making. With Take-Two's WWE game, models fought each other: Claude, as Brock Lesnar, beat ChatGPT 6 Astra's Roman Reigns in the final, then lost to a human playing John Cena."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“These LLMs currently today, they're not great at real time. They're good at turn-based,” Rosenblatt said. “I think we should know before we trust AI in an operating room or in air traffic control.”"
+        }
+      ]
+    },
+    "games/arm-nikki-neural-upscaling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Arm and Infinity Nikki have partnered to bring Neural Super Sampling (NSS) to the game with the launch of version 3.0 on November 27. Designed for mobile, NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering workload."
+        },
+        {
+          "t": "p",
+          "x": "Arm introduced the Mali G2-Ultra NX GPU in September 2026, featuring a dedicated neural accelerator (NX) for neural graphics workloads. Through open ML extensions for Vulkan, NX shares memory with shader cores and participates in unified scheduling within the frame budget."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1624x634/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6366.Picture-1.png",
+          "cap": "How the Arm GPU and NX neural accelerator work together"
+        },
+        {
+          "t": "p",
+          "x": "As Arm's first open source neural graphics technology, NSS renders scenes at a lower resolution, then uses a lightweight kernel prediction network (KPN) of approximately 150 KB to reconstruct high-quality images. It offers three presets: Quality, Balanced and Performance."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/1632x1026/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/2671.png",
+          "cap": "Components of the Arm Neural Graphics Development Kit"
+        },
+        {
+          "t": "p",
+          "x": "Arm's open Neural Graphics Development Kit includes an Unreal Engine plugin, an engine-agnostic SDK, PC-based Vulkan emulation, open pretrained NSS models and the Model Gym training toolkit, so developers can fine-tune models for their own game's art style."
+        },
+        {
+          "t": "img",
+          "src": "https://community.arm.com/resized-image/__size/598x372/__key/communityserver-blogs-components-weblogfiles/00-00-00-20-66/6457.gif",
+          "cap": "Belt weave and metal ornament with Arm NSS upscaling"
+        },
+        {
+          "t": "p",
+          "x": "In Infinity Nikki, NSS reduces jagged edges, flicker and blur on fabric weaves, sequins and accessories, and substantially reduces GPU demands, freeing compute for frame-rate stability, richer visuals and power management."
+        }
+      ]
     }
   }
 }

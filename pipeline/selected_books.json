@@ -1,96 +1,96 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "books",
   "items": [
     {
       "tool": "Books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "title": "무료 공개 13년 만에 '딥러닝 입문서' 삭제한 석학, 왜?",
-      "url": "https://www.donga.com/news/amp/all/20261129/135109541/1",
-      "source": "동아일보",
-      "published_iso": "2026-11-29T14:40:00+09:00",
-      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109548.1.jpg",
-      "excerpt": "Quantum physicist Michael Nielsen deleted his free online textbook 'Neural Networks and Deep Learning' on Nov 27 after 13 years, saying leading AI companies are 'endangering all of humanity' and he no longer wants to help train people for that work. He singled out Anthropic's revised scaling policy as 'safety theater'.",
-      "rationale": "A landmark free textbook pulled by its author over AI-safety concerns: a new, concrete authorial act, not in any prior card."
+      "title": "日経「星新一賞」今期で終了のお知らせ (Nikkei Hoshi Shinichi Award, which accepted AI-assisted entries, to end)",
+      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
+      "source": "Nikkei Hoshi Shinichi Award (official)",
+      "published_iso": "2026-11-30T00:00:00+09:00",
+      "og_image": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14",
+      "excerpt": "Nikkei's Hoshi Shinichi Award, a literary prize that accepted AI-assisted entries from its first edition and wrote the first AI-use entry rules, will end after its 14th edition. 491 entries in the 13th edition were recognised as partly AI-created.",
+      "rationale": "Primary-source announcement that the prize that pioneered AI-use entry rules is ending, with hard numbers on AI-assisted entries. A new event that appears nowhere in the 30-day history."
     },
     {
       "tool": "Books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "title": "Donald Knuth stops taking error reports as LLM-assisted submissions pile up",
-      "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
-      "source": "MLQ.ai",
-      "published_iso": "2026-11-28T19:16:58-05:00",
-      "og_image": "https://mlq.ai/media/news_images/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up.jpg",
-      "excerpt": "Knuth declared a temporary moratorium on error reports for The Art of Computer Programming and his other books, saying AI has brought more reports than he can handle (primary: Knuth's Stanford news page, undated). Off-list exception.",
-      "rationale": "Knuth freezing his famous TAOCP errata program because of LLM-generated reports is a concrete policy change with direct authorial impact."
+      "title": "Bokhandlerne vil ha merking av KI-bruk i bøker",
+      "url": "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315",
+      "source": "Samtiden",
+      "published_iso": "2026-11-27T13:10:29+00:00",
+      "og_image": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
+      "excerpt": "Norway's Booksellers Association, ARK and Norli have drafted a guideline for labelling books when AI was used to produce them.",
+      "rationale": "A concrete trade guideline from Norway's booksellers and its two largest chains on labelling AI use. This is a new country and a new action, separate from the Belgian 'sans IA' label card of 11-27."
     },
     {
       "tool": "Books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "title": "Russian AI model fills void in Nikolai Gogol's unfinished novel 'Dead Souls'",
-      "url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554",
-      "source": "Taipei Times (Reuters)",
-      "published_iso": "2026-11-28T00:00:00+08:00",
-      "og_image": "https://img.taipeitimes.com/images/2026/11/28/P05-261128-319.jpg",
-      "excerpt": "Sber's GigaChat wrote 'Dead Souls: Revival', its own version of the second volume Gogol burned; four months of style work with linguists and historians; a bestseller for readers, cold reception from critics. Off-list (Reuters syndication; reuters.com blocks curl) — no on-list outlet covered it.",
-      "rationale": "A published AI-written continuation of a classic that became a bestseller: a new release, unlike anything in the 30-day history."
+      "title": "KI-Einsatz? Rowohlt veröffentlicht Orélien nicht",
+      "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+      "source": "Börsenblatt",
+      "published_iso": "2026-11-23T08:10:37+01:00",
+      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3",
+      "excerpt": "Rowohlt has dropped its planned German edition of Thélyson Orélien's novel after allegations of AI use and plagiarism (follow-up to the 10-22 CBC card on the Quebec publisher splitting with him).",
+      "rationale": "A follow-up with its own new action: a major German publisher cancelling a foreign edition over AI allegations shows the Orélien affair has crossed borders."
     },
     {
       "tool": "Books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "title": "“너도 AI 썼지” 불신 팽배…AI 부정활용에 골머리 앓는 학회들",
-      "url": "https://www.khan.co.kr/article/202611260700011",
-      "source": "경향신문",
-      "published_iso": "2026-11-26T07:00:00+09:00",
-      "og_image": "https://img.khan.co.kr/news/2026/11/26/news-p.v1.20261125.b554e02cc5584b80a346857e8fb62f14_P1.jpeg",
-      "excerpt": "Korean academic journals (Economy and Society, KIHASA, Dongseo Yeongu) sanctioned or retracted papers over AI misuse and fake references; editors say AI-driven submission surges overwhelm review.",
-      "rationale": "Named Korean journals sanctioning and retracting papers over AI misuse: new domestic scholarly-publishing actions, separate from the US journal-prompt stories."
+      "title": "『みんな使ってる』ってことはないと思います――漫画家たちが相次いで生成AI不使用を宣言",
+      "url": "https://hashout.jp/ai/15108/",
+      "source": "shiritomo (hashout.jp)",
+      "published_iso": "2026-11-30T23:32:02+09:00",
+      "og_image": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png",
+      "excerpt": "After an X post claimed every professional mangaka already uses AI, a string of Japanese manga artists publicly declared that they do not use generative AI.",
+      "rationale": "A wave of public no-AI declarations from working Japanese manga artists is a new collective creator response, distinct from the single-creator Vinland Saga controversy of 11-09."
     },
     {
       "tool": "Books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "title": "Delhi HC to examine if AI can be an author under copyright law",
-      "url": "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/",
-      "source": "MediaNama",
-      "published_iso": "2026-11-27T10:20:12+00:00",
-      "og_image": "https://www.medianama.com/wp-content/uploads/2025/02/copyright.jpg",
-      "excerpt": "Delhi High Court issued notice on Stephen Thaler's appeal seeking recognition of AI system DABUS as an author under Indian copyright law. Off-list exception.",
-      "rationale": "A new court action on whether AI can hold authorship in India, which goes to the root of book copyright. No prior card on this."
+      "title": "AI is reshaping the role of academic librarians, Elsevier study finds",
+      "url": "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124",
+      "source": "InPublishing",
+      "published_iso": "2026-11-30T09:08:23+00:00",
+      "og_image": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
+      "excerpt": "In an Elsevier study, 83% of academic librarians name AI as the biggest driver of change in research, and 81% name AI misuse as the top threat to the scholarly record.",
+      "rationale": "New survey data on how AI is changing academic librarianship. It covers the library and scholarly side and is not in any prior card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.donga.com/news/amp/all/20261129/135109541/1": {
+      "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/": {
+      "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.rtl.be/actu/les-editeurs-belges-veulent-un-label-sans-ia-pour-rassurer-les-lecteurs/2026-11-26/article/807924",
         "new_action": ""
       },
-      "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868554": {
+      "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389": {
+        "verdict": "follow-up",
+        "nearest": "https://www.cbc.ca/news/canada/montreal/quebec-authour-ai-scandal-thelyson-orelien-9.7390119",
+        "new_action": "Rowohlt cancels its planned German edition of Orélien's novel over the AI and plagiarism allegations"
+      },
+      "https://hashout.jp/ai/15108/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://comicbook.com/anime/news/ai-controversy-puts-critically-acclaimed-vinland-saga-creator-in-the-spotlight/",
         "new_action": ""
       },
-      "https://www.khan.co.kr/article/202611260700011": {
+      "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124": {
         "verdict": "new",
-        "nearest": "https://www.insidehighered.com/news/faculty/research/2026/11/20/more-ai-prompts-found-journal-papers",
-        "new_action": ""
-      },
-      "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc/": {
-        "verdict": "new",
-        "nearest": "",
+        "nearest": "https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates or follow-ups with no new action: #4 MCST 표준계약서 공청회 (= music 11-24 mcst-ai-training-contract, binding brief); #9 Australian university presses AI charter (likely-repeat of PW 11-13 charter card); #13 Jane Friedman process-notes analysis (analysis of the Mertens case, carded 11-27); #6 Audible AI expansion (feature expansion of the 11-17 TechCrunch card); #19 Saturday Paper Labor copyright talks (more reporting on the 11-26 B+P committee-report story, no new decision); #14 Getbackers apology (follow-up to 11-20). Not picked on merit: #2 헌책 6000권 (an acceptable follow-up to 11-08/11-15/11-27, but ranked below the five fresh stories); opinion and interview pieces #3, #7, #10, #12, #20; #8 colloquium report; #11 IPG/LBF training event; #18 audio-awards voiceover prize, whose link to books is weak. Cross-section NOT verified by curator: published_urls.json (~300k tokens) was too large to read without a grep tool. The orchestrator must exact-grep the 5 pick URLs and the key terms (Nielsen / Neural Networks and Deep Learning, Knuth, Gogol / GigaChat / Dead Souls, Thaler / DABUS) across all sections before roll."
+    "note": "Dropped as duplicates or follow-ups with no new action: #7 Caine Prize clearance (= books 11-12 BBC, binding brief); #3 Radio-Canada Montreal fair and #21 Livres Hebdo op-ed (same Orélien cluster as the #2 pick; one per cluster); #5 Scholarly Kitchen ROSS analysis (commentary on the Third Circuit ROSS ruling, already carded 10-06 via PW 'AAP, Authors Guild applaud decision in ROSS case'); #1 ActuaLitte Audible Ask/recap (feature extension of the 10-02 and 11-17 Audible cards, no distinct new release; the 11-30 run dropped it for the same reason); #6 Jane Friedman process notes (analysis of the 11-27 Bookseller agent-drop story); #4 PW ALTA translators filing (one of the amicus briefs in the OpenAI case, carded 11-13); #14 NDR Carlsen NEINhorn (no new court step since 08-26); #13 Vartland (opinion, same Norway labelling theme as the #12 pick). Not picked on merit: #16 El Pais Scientific Reports (AI is only part of the story; ranked below the Elsevier data); #9 TechCrunch OpenAI sketchbook (borderline books fit, possible science overlap); #8, #17, #18, #19, #20 (explainer, celebrity, local, interview or feature pieces). Cross-section: published_urls.json is too large to read in full. Its books block was checked: none of the 5 pick URLs appear there, and the ROSS hit came from it. The orchestrator should exact-grep the 5 pick URLs and the key terms (Hoshi / 星新一賞, Bokhandlerforeningen / AI labelling Norway, Rowohlt / Orelien, mangaka no-AI declarations, Elsevier librarian study) across all sections before roll."
   }
 }

@@ -6223,6 +6223,114 @@
           "x": "En el subgrupo con osteopenia (n=35,358), el modelo logró un AUROC a 10 años de 0.779 frente a 0.659 de FRAX con BMD, una ventaja constante en todos los tipos de fractura y categorías de BMD. Como todos los participantes habían sido derivados a densitometría, las estimaciones de riesgo absoluto y de detección de casos requieren una evaluación prospectiva en una población no seleccionada de radiografía rutinaria."
         }
       ]
+    },
+    "medicine/ge-sonic-dl-2d-fda": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GE HealthCare anunció la autorización 510(k) de la U.S. FDA para Sonic DL for 2D, la ampliación más reciente de su tecnología de reconstrucción por deep learning. Se suma a AIR Recon DL para imágenes 3D Time-of-Flight y AIR Recon DL para imágenes Zero Echo Time, comercializadas en los últimos 90 días."
+        },
+        {
+          "t": "p",
+          "x": "Las imágenes con Sonic DL reducen hasta un 86% el tiempo de escaneo frente a adquisiciones con muestreo completo, permiten reducir hasta un 55% el tamaño del vóxel adquirido y pueden completar un examen integral de rodilla en solo 241 segundos. Según el comunicado, Sonic DL 2D permite reducir un 73% el tiempo de escaneo."
+        },
+        {
+          "t": "p",
+          "x": "Sonic DL for 2D permite imágenes de alta velocidad y alta resolución en aplicaciones cerebrales, de columna, ortopédicas, corporales y cardíacas, cubre aproximadamente el 85% de los estudios de MR de rutina y completa la cartera de Sonic DL junto con Sonic DL for 3D y Cardiac Cine."
+        },
+        {
+          "t": "p",
+          "x": "\"Creemos que la AI tiene el poder de transformar de raíz la imagen médica\", dijo Kelly Londy, President & CEO, MR and Women's Healthcare. Las tecnologías funcionan en la plataforma de software SIGNA One y se presentan en RSNA 2026."
+        }
+      ]
+    },
+    "medicine/mhra-trial-protocol-checker": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los promotores de ensayos clínicos y sus representantes pueden usar esta herramienta AI-powered para revisar sus borradores de protocolo en busca de posibles problemas que podrían dar lugar a solicitudes de información adicional (Requests for Further Information, RFIs) antes de su presentación."
+        },
+        {
+          "t": "p",
+          "x": "La herramienta busca posibles causas de RFIs en cuatro áreas clínicas comunes: desenmascaramiento en caso de emergencia clínica; criterios de elegibilidad; requisitos anticonceptivos; y registro y notificación de eventos adversos y eventos adversos graves."
+        },
+        {
+          "t": "p",
+          "x": "Clinical Trial Protocol Checker está disponible por ahora para un número limitado de organizaciones y personas como parte de un despliegue controlado. Los protocolos, los prompts y los resultados del modelo se eliminan a los 30 días, los datos se almacenan y procesan en el UK, y los protocolos enviados no se usarán para entrenar ningún modelo de AI."
+        }
+      ]
+    },
+    "medicine/parp-ovarian-histopath-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+          "cap": "Fig. 1: Resumen de nuestro enfoque de red neuronal de grafos para predecir el riesgo de progresión del cáncer o muerte a partir de imágenes de láminas histopatológicas."
+        },
+        {
+          "t": "p",
+          "x": "Los inhibidores de PARP (PARPi) han transformado el tratamiento del cáncer tubo-ovárico seroso de alto grado (HGSOC), pero los biomarcadores predictivos actuales carecen de precisión, escalabilidad y disponibilidad. Aquí presentamos un marco de AI que infiere la respuesta a PARPi directamente a partir de láminas de rutina teñidas con hematoxilina y eosina (H&E)."
+        },
+        {
+          "t": "p",
+          "x": "Usando la respuesta a la quimioterapia con platino–taxano como criterio de valoración sustituto, entrenamos con 519 pacientes tratados con platino–taxano y validamos en dos cohortes independientes que suman 3,905 pacientes, donde el modelo estratifica a los pacientes en grupos de riesgo según la supervivencia global."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+          "cap": "Fig. 3: Curvas de Kaplan Meier asociadas a los grupos de riesgo predichos por AI (AI-predicted) en la cohorte PARPi."
+        },
+        {
+          "t": "p",
+          "x": "Aplicadas a una cohorte independiente de 118 pacientes BRCA-wildtype que recibieron niraparib en primera línea, las predicciones de riesgo del modelo se asocian con la supervivencia libre de progresión y la supervivencia global, con independencia de las covariables clínicas."
+        }
+      ]
+    },
+    "medicine/deephealth-prostate-mri-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+          "cap": "Imagen médica de una exploración pélvica por X-ray con la zona de la próstata resaltada en rojo"
+        },
+        {
+          "t": "p",
+          "x": "La MRI de próstata leída con ayuda de AI mejoró la detección de cáncer en casi un 16% y redujo la variabilidad en la delimitación de lesiones en distintos perfiles demográficos de pacientes, equipos de imagen y niveles de experiencia de los radiólogos, según un estudio presentado el 30 de noviembre en la reunión anual de RSNA por un equipo de RadNet y su filial DeepHealth."
+        },
+        {
+          "t": "p",
+          "x": "El estudio multilector ciego y totalmente cruzado incluyó 247 exámenes de MRI de próstata; doce radiólogos certificados revisaron cada examen con y sin AI. El AUC-LROC medio subió de 0.626 a 0.724, y los 12 lectores mejoraron, con ganancias de entre el 4.6% y el 33.6%."
+        },
+        {
+          "t": "p",
+          "x": "La concordancia de segmentación entre lectores aumentó un 115%, de una DSC mediana de 0.465 a 1.000. \"La AI me ayuda con aproximadamente una de cada ocho lesiones que probablemente pasaría por alto\", dijo el autor principal, John Melnick, MD. El estudio retrospectivo de lectores requiere validación en el mundo real, concluyó."
+        }
+      ]
+    },
+    "medicine/medicine-kmle-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medigatenews.com/file/news/547046",
+          "cap": "Jeong Eun-kyeong, ministra de Salud y Bienestar. Foto: Ministerio de Salud y Bienestar"
+        },
+        {
+          "t": "p",
+          "x": "La polémica por las trampas en exámenes con inteligencia artificial (AI) se extiende al examen nacional de medicina. El Gobierno ha comenzado a reforzar la gestión de los exámenes nacionales para profesionales de la salud con detectores de ondas de radio y biombos de cuerpo entero tipo bata, entre otras medidas. La ministra de Salud y Bienestar, Jeong Eun-kyeong, visitó el día 28 la sede del 54.º examen nacional de técnicos dentales, celebrado en la Escuela Secundaria Ferroviaria de Yongsan, en Seúl, para revisar la aplicación de las medidas contra las trampas con dispositivos inteligentes."
+        },
+        {
+          "t": "p",
+          "x": "Según informes recientes, el número de personas con puntuación perfecta en la materia de legislación sanitaria y farmacéutica del examen de medicina pasó de 20 hace 4 años a 137 recientemente, y se plantea la posibilidad de que algunos estudiantes hayan hecho trampa con AI. El instituto de exámenes reconoció el aumento de puntuaciones perfectas, pero afirmó que deben considerarse diversos factores, como la dificultad del examen y el número de aspirantes, por lo que es difícil sospechar trampas con AI."
+        },
+        {
+          "t": "p",
+          "x": "El ministerio aplicó las medidas reforzadas a partir de 4 tipos de exámenes nacionales celebrados el día 28, entre ellos los de técnico en emergencias de nivel 1 y 2, técnico dental y técnico en prótesis y ortesis. Unas 4000 personas se presentaron en 23 sedes de 9 ciudades y provincias del país. Las principales medidas son la recogida total de dispositivos electrónicos, la instalación y operación de detectores de ondas de radio, la verificación aleatoria de aspirantes por llamada telefónica y la prueba piloto de biombos de cuerpo entero tipo bata. El motivo es que en exámenes nacionales recientes se detectaron trampas con dispositivos avanzados como gafas inteligentes y cámaras diminutas; el ministerio no presentó casos concretos de trampas con AI detectadas en el examen de medicina."
+        },
+        {
+          "t": "p",
+          "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
+        }
+      ]
     }
   }
 }

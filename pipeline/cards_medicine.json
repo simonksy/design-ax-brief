@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "section": "medicine",
   "cards": [
     {
-      "id": "medicine-kmle-ai-cheating",
-      "source_lang": "ko",
+      "id": "medicine-skin-cancer-apps-annals",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "의사국시 AI 부정 의혹\n시험장에 전파탐지기",
-      "body": "법규 과목 만점자가 137명으로 늘자 복지부가 시험장에 전파탐지기를 들였다.",
-      "mini_headline": "국시 AI 치팅 의혹",
+      "headline": "피부암 AI 앱 10종\n모두 정확도 기준 미달",
+      "body": "피부암 AI 앱 10종 모두 흑색종 민감도 90%·특이도 80%를 함께 못 맞췄다.",
+      "mini_headline": "피부암 AI 앱, 기준 미달",
       "tool": "Medicine",
-      "source": "메디게이트뉴스",
-      "url": "https://www.medigatenews.com/news/2483378747",
+      "source": "MedPage Today",
+      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,305 +19,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://medigatenews.com/file/news/547046",
-            "cap": "보건복지부 정은경 장관. 사진=보건복지부"
+            "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+            "cap": "스마트폰 AI 피부 스캐너 앱으로 점을 찍는 모습."
           },
           {
             "t": "p",
-            "x": "인공지능(AI)을 활용한 시험 부정행위 논란이 의사 국가시험으로 번지고 있다. 정부가 전파탐지기와 가운형 전신 가리개 등을 도입하며 보건의료인 국가시험 관리 강화에 나섰다. 보건복지부 정은경 장관은 28일 서울 용산철도고등학교에서 치러진 제54회 치과기공사 국가시험 현장을 방문해 스마트기기 부정행위 방지 대책의 이행 상황을 점검했다."
+            "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 만큼 정확하게 전암성·악성 병변을 가려내지 못했다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80%였다."
           },
           {
             "t": "p",
-            "x": "최근 의사국시 보건의약관계법규 과목 만점자가 4년 전 20명에서 최근 137명으로 늘었다는 보도와 함께 일부 학생들이 AI를 활용한 부정행위 가능성이 제기되고 있다. 국시원은 만점자 수 증가는 인정하면서도, 시험 난이도와 응시자 수 등 다양한 요인을 고려해야 한다며 AI 활용 부정행위를 의심하기는 어렵다는 입장을 밝혔다."
+            "x": "흑색종 민감도는 0%에서 100%까지 갈렸다. 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도가 15%에 못 미쳤다고 Northwestern University의 Murad Alam, MD 연구팀은 보고했다. 전암성·악성 병변이든 흑색종이든 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 하나도 없었다."
           },
           {
             "t": "p",
-            "x": "복지부는 28일 시행된 1·2급 응급구조사, 치과기공사, 의지·보조기기사 등 4종의 국가시험부터 강화된 대책을 적용했다. 전국 9개 시·도, 23개 시험장에서 약 4000명이 응시했다. 주요 대책은 전자기기 완전 수거, 전파탐지기 비치·운용, 응시자 무작위 전화연락 확인, 가운형 전신 가리개 시범 도입이다. 배경은 최근 주요 국가시험에서 스마트안경과 초소형 카메라 등 첨단기기를 이용한 부정행위가 적발됐다는 점이며, 의사국시의 AI 부정행위 적발 사례를 별도로 제시하지는 않았다."
+            "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구진은 Northwestern과 Memorial Sloan Kettering에서 생검으로 병변이 확진된 환자 193명의 이미지로 시중에 공개된 앱 10개를 평가했다."
           },
           {
             "t": "p",
-            "x": "정 장관은 내년 초 의사·한의사·간호사 등 주요 국가시험을 앞두고 “시험 결과를 정밀 분석하여 부정행위 의심 사례를 철저히 조사하고, 적발 시 엄정하게 처리하는 등 사후 관리 체계를 빈틈없이 가동해 달라”고 당부했다."
+            "x": "Stanford의 Eleni Linos, MD는 같은 호에 실린 사설에서 이 앱들이 아직 쓸 단계는 아니라면서도 \"기술은 빠르게 개선되고 있다\"고 짚었다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "의사국시 AI 부정 의혹\n시험장에 전파탐지기",
-          "body": "법규 과목 만점자가 137명으로 늘자 복지부가 시험장에 전파탐지기를 들였다.",
-          "mini_headline": "국시 AI 치팅 의혹",
+        "en": {
+          "headline": "Skin cancer AI apps fall short\nin a 10-app accuracy test",
+          "body": "None of 10 consumer AI skin-cancer apps met both 90% sensitivity and 80% specificity thresholds for melanoma.",
+          "mini_headline": "Skin cancer apps miss the mark",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "보건복지부 정은경 장관. 사진=보건복지부"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "A photo of a person using an AI skin scanner app on a smartphone to take a photo of a mole."
               },
               {
                 "t": "p",
-                "x": "인공지능(AI)을 활용한 시험 부정행위 논란이 의사 국가시험으로 번지고 있다. 정부가 전파탐지기와 가운형 전신 가리개 등을 도입하며 보건의료인 국가시험 관리 강화에 나섰다. 보건복지부 정은경 장관은 28일 서울 용산철도고등학교에서 치러진 제54회 치과기공사 국가시험 현장을 방문해 스마트기기 부정행위 방지 대책의 이행 상황을 점검했다."
+                "x": "Artificial intelligence (AI)-based mobile skin cancer applications were unable to detect premalignant and malignant lesions with the accuracy necessary for screening, researchers found. In a cross-sectional diagnostic test accuracy study in Annals of Internal Medicine, sensitivity ranged from 42.2% to 96.4% and specificity from 0% to 80% for premalignant and malignant lesions."
               },
               {
                 "t": "p",
-                "x": "최근 의사국시 보건의약관계법규 과목 만점자가 4년 전 20명에서 최근 137명으로 늘었다는 보도와 함께 일부 학생들이 AI를 활용한 부정행위 가능성이 제기되고 있다. 국시원은 만점자 수 증가는 인정하면서도, 시험 난이도와 응시자 수 등 다양한 요인을 고려해야 한다며 AI 활용 부정행위를 의심하기는 어렵다는 입장을 밝혔다."
+                "x": "For melanoma, sensitivity ranged from 0% to 100%, with two of the 10 apps achieving 100% sensitivity but less than 15% specificity, reported Murad Alam, MD, of Northwestern University, and colleagues. None of the apps achieved both the 90% sensitivity and 80% specificity thresholds for premalignant and malignant lesions or for melanoma."
               },
               {
                 "t": "p",
-                "x": "복지부는 28일 시행된 1·2급 응급구조사, 치과기공사, 의지·보조기기사 등 4종의 국가시험부터 강화된 대책을 적용했다. 전국 9개 시·도, 23개 시험장에서 약 4000명이 응시했다. 주요 대책은 전자기기 완전 수거, 전파탐지기 비치·운용, 응시자 무작위 전화연락 확인, 가운형 전신 가리개 시범 도입이다. 배경은 최근 주요 국가시험에서 스마트안경과 초소형 카메라 등 첨단기기를 이용한 부정행위가 적발됐다는 점이며, 의사국시의 AI 부정행위 적발 사례를 별도로 제시하지는 않았다."
+                "x": "\"Our findings suggest that their performance is insufficient to support reliance on them as standalone screening or triage tools,\" the authors wrote. The study used images from 193 patients with biopsy-confirmed lesions at Northwestern and Memorial Sloan Kettering to evaluate 10 publicly available apps."
               },
               {
                 "t": "p",
-                "x": "정 장관은 내년 초 의사·한의사·간호사 등 주요 국가시험을 앞두고 “시험 결과를 정밀 분석하여 부정행위 의심 사례를 철저히 조사하고, 적발 시 엄정하게 처리하는 등 사후 관리 체계를 빈틈없이 가동해 달라”고 당부했다."
+                "x": "In an accompanying editorial, Eleni Linos, MD, of Stanford wrote that the apps are not ready for use but \"the technology is improving quickly.\""
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI cheating fears hit med exam\nRadio detectors at exam sites",
-          "body": "After perfect scores in the law subject rose to 137, the health ministry brought radio detectors into exam halls.",
-          "mini_headline": "AI cheating fears in med exam",
+        "ko": {
+          "headline": "피부암 AI 앱 10종\n모두 정확도 기준 미달",
+          "body": "피부암 AI 앱 10종 모두 흑색종 민감도 90%·특이도 80%를 함께 못 맞췄다.",
+          "mini_headline": "피부암 AI 앱, 기준 미달",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "Minister of Health and Welfare Jeong Eun-kyeong. Photo: Ministry of Health and Welfare"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "스마트폰 AI 피부 스캐너 앱으로 점을 찍는 모습."
               },
               {
                 "t": "p",
-                "x": "Controversy over exam cheating using artificial intelligence (AI) is spreading to the national medical licensing exam. The government has moved to tighten management of national exams for health professionals, introducing radio-wave detectors and gown-style full-body screens, among other measures. Minister of Health and Welfare Jeong Eun-kyeong visited the site of the 54th national dental technician exam, held on the 28th at Yongsan Railroad High School in Seoul, to check how measures against cheating with smart devices are being carried out."
+                "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 만큼 정확하게 전암성·악성 병변을 가려내지 못했다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80%였다."
               },
               {
                 "t": "p",
-                "x": "Reports say the number of perfect scorers in the health and medical law subject of the medical licensing exam has risen from 20 people 4 years ago to 137 recently, and the possibility that some students cheated using AI has been raised. The Korea Health Personnel Licensing Examination Institute acknowledged the rise in perfect scorers but said various factors such as exam difficulty and the number of examinees must be considered, and that it is hard to suspect cheating with AI."
+                "x": "흑색종 민감도는 0%에서 100%까지 갈렸다. 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도가 15%에 못 미쳤다고 Northwestern University의 Murad Alam, MD 연구팀은 보고했다. 전암성·악성 병변이든 흑색종이든 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 하나도 없었다."
               },
               {
                 "t": "p",
-                "x": "The ministry applied the strengthened measures starting with 4 types of national exams held on the 28th, including level 1 and 2 emergency medical technician, dental technician, and prosthetist-orthotist exams. About 4000 people sat the exams at 23 sites in 9 cities and provinces nationwide. The main measures are full collection of electronic devices, placement and operation of radio-wave detectors, random phone-call checks on examinees, and a pilot of gown-style full-body screens. The ministry cited recent cases in major national exams where cheating with advanced devices such as smart glasses and micro cameras was caught, but did not present any separate case of AI cheating detected in the medical licensing exam."
+                "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구진은 Northwestern과 Memorial Sloan Kettering에서 생검으로 병변이 확진된 환자 193명의 이미지로 시중에 공개된 앱 10개를 평가했다."
               },
               {
                 "t": "p",
-                "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
+                "x": "Stanford의 Eleni Linos, MD는 같은 호에 실린 사설에서 이 앱들이 아직 쓸 단계는 아니라면서도 \"기술은 빠르게 개선되고 있다\"고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "医師国試にAI不正疑惑\n試験場に電波探知機",
-          "body": "法規科目の満点者が137人に増え、保健福祉部が試験場に電波探知機を導入した。",
-          "mini_headline": "国試AI不正疑惑",
+          "headline": "皮膚がんAIアプリ10種\n精度試験で基準に届かず",
+          "body": "AI皮膚がんアプリ10種は、いずれも黒色腫で感度90%と特異度80%を両立できなかった。",
+          "mini_headline": "皮膚がんアプリ、基準に届かず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "保健福祉部の鄭銀敬長官。写真=保健福祉部"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "スマートフォンのAI皮膚スキャナーアプリでほくろを撮影する人の写真。"
               },
               {
                 "t": "p",
-                "x": "人工知能（AI）を使った試験不正をめぐる論争が、医師国家試験にまで広がっている。政府は電波探知機やガウン型の全身ついたてなどを導入し、保健医療人国家試験の管理強化に乗り出した。保健福祉部の鄭銀敬長官は28日、ソウルの龍山鉄道高校で行われた第54回歯科技工士国家試験の会場を訪れ、スマート機器による不正防止対策の実施状況を点検した。"
+                "x": "人工知能（AI）を用いたモバイル皮膚がんアプリは、スクリーニングに必要な精度で前がん病変や悪性病変を検出できなかったと研究チームが報告した。Annals of Internal Medicineに掲載された横断的診断精度研究では、前がん・悪性病変に対する感度は42.2%から96.4%、特異度は0%から80%の範囲だった。"
               },
               {
                 "t": "p",
-                "x": "医師国試の保健医薬関係法規科目の満点者が4年前の20人から最近137人に増えたとの報道とともに、一部の学生がAIを使って不正をした可能性が指摘されている。国試院は満点者数の増加は認めつつも、試験の難易度や受験者数などさまざまな要因を考慮すべきだとして、AIを使った不正を疑うのは難しいとの立場を示した。"
+                "x": "黒色腫では感度が0%から100%まで幅があり、10のアプリのうち二つは感度100%を達成したものの特異度は15%未満だったと、Northwestern UniversityのMurad Alam, MDらが報告した。前がん・悪性病変でも黒色腫でも、感度90%と特異度80%の基準を両方満たしたアプリはなかった。"
               },
               {
                 "t": "p",
-                "x": "保健福祉部は28日に実施された1・2級救急救命士、歯科技工士、義肢装具士など4種の国家試験から強化策を適用した。全国9つの市・道、23の試験場で約4000人が受験した。主な対策は電子機器の完全回収、電波探知機の配置・運用、受験者への無作為の電話確認、ガウン型全身ついたての試験導入である。背景には最近の主要国家試験でスマートグラスや超小型カメラなどの先端機器を使った不正が摘発されたことがあり、医師国試でのAI不正の摘発事例は別途示さなかった。"
+                "x": "「今回の結果は、これらのアプリの性能が単独のスクリーニングやトリアージのツールとして頼るには不十分であることを示唆している」と著者らは記している。研究ではNorthwesternとMemorial Sloan Ketteringで生検により確定した病変を持つ患者193人の画像を用い、一般に公開された10のアプリを評価した。"
               },
               {
                 "t": "p",
-                "x": "鄭長官は来年初めの医師・韓医師・看護師など主要国家試験を前に、「試験結果を精密に分析して不正が疑われる事例を徹底的に調査し、摘発時には厳正に処理するなど、事後管理体制を隙なく稼働させてほしい」と求めた。"
+                "x": "付随する論説でStanfordのEleni Linos, MDは、これらのアプリはまだ実用段階にないが「技術は急速に進歩している」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "医师国考陷AI作弊疑云\n考场配备电波探测器",
-          "body": "法规科目满分者增至137人，保健福祉部在考场引入电波探测器。",
-          "mini_headline": "国考AI作弊疑云",
+          "headline": "10款皮肤癌AI应用\n准确性测试均未达标",
+          "body": "10款消费级AI皮肤癌应用均未在黑色素瘤上同时达到90%灵敏度与80%特异度门槛。",
+          "mini_headline": "皮肤癌应用未达标",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "有人用智能手机上的AI皮肤扫描应用拍摄痣的照片。"
               },
               {
                 "t": "p",
-                "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
+                "x": "研究人员发现，基于人工智能（AI）的移动皮肤癌应用无法以筛查所需的准确性检出癌前病变和恶性病变。在发表于Annals of Internal Medicine的横断面诊断准确性研究中，针对癌前和恶性病变的灵敏度为42.2%至96.4%，特异度为0%至80%。"
               },
               {
                 "t": "p",
-                "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
+                "x": "Northwestern University的Murad Alam, MD及其同事报告称，对于黑色素瘤，灵敏度从0%到100%不等，10款应用中有两款灵敏度达到100%，但特异度低于15%。没有任何应用在癌前和恶性病变或黑色素瘤上同时达到90%灵敏度和80%特异度的门槛。"
               },
               {
                 "t": "p",
-                "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+                "x": "作者写道：“我们的研究结果表明，其性能不足以支持将其作为独立的筛查或分诊工具来依赖。”该研究使用在Northwestern和Memorial Sloan Kettering经活检确诊病变的193名患者的图像，评估了10款公开可用的应用。"
               },
               {
                 "t": "p",
-                "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
+                "x": "Stanford的Eleni Linos, MD在随刊社论中写道，这些应用尚不能投入使用，但“技术正在迅速改进”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sospechas de trampas con AI\ny detectores en examen médico",
-          "body": "Tras subir a 137 los puntajes perfectos en la materia de leyes, el Gobierno llevó detectores de ondas a las sedes.",
-          "mini_headline": "Sospechas de trampa con AI",
+          "headline": "Apps de AI para cáncer de piel\nfallan en una prueba de 10 apps",
+          "body": "Ninguna de 10 apps de AI para cáncer de piel logró a la vez 90% de sensibilidad y 80% de especificidad en melanoma.",
+          "mini_headline": "Las apps de cáncer de piel no dan la talla",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "Jeong Eun-kyeong, ministra de Salud y Bienestar. Foto: Ministerio de Salud y Bienestar"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "Una persona usa una app de escáner de piel con AI en su teléfono para fotografiar un lunar."
               },
               {
                 "t": "p",
-                "x": "La polémica por las trampas en exámenes con inteligencia artificial (AI) se extiende al examen nacional de medicina. El Gobierno ha comenzado a reforzar la gestión de los exámenes nacionales para profesionales de la salud con detectores de ondas de radio y biombos de cuerpo entero tipo bata, entre otras medidas. La ministra de Salud y Bienestar, Jeong Eun-kyeong, visitó el día 28 la sede del 54.º examen nacional de técnicos dentales, celebrado en la Escuela Secundaria Ferroviaria de Yongsan, en Seúl, para revisar la aplicación de las medidas contra las trampas con dispositivos inteligentes."
+                "x": "Las aplicaciones móviles de cáncer de piel basadas en inteligencia artificial (AI) no lograron detectar lesiones premalignas y malignas con la precisión necesaria para el cribado, según los investigadores. En un estudio transversal de precisión diagnóstica publicado en Annals of Internal Medicine, la sensibilidad osciló entre el 42.2% y el 96.4%, y la especificidad entre el 0% y el 80% para lesiones premalignas y malignas."
               },
               {
                 "t": "p",
-                "x": "Según informes recientes, el número de personas con puntuación perfecta en la materia de legislación sanitaria y farmacéutica del examen de medicina pasó de 20 hace 4 años a 137 recientemente, y se plantea la posibilidad de que algunos estudiantes hayan hecho trampa con AI. El instituto de exámenes reconoció el aumento de puntuaciones perfectas, pero afirmó que deben considerarse diversos factores, como la dificultad del examen y el número de aspirantes, por lo que es difícil sospechar trampas con AI."
+                "x": "En melanoma, la sensibilidad osciló entre el 0% y el 100%; dos de las 10 apps alcanzaron un 100% de sensibilidad pero menos de un 15% de especificidad, informaron Murad Alam, MD, de Northwestern University, y sus colegas. Ninguna app alcanzó a la vez los umbrales de 90% de sensibilidad y 80% de especificidad para lesiones premalignas y malignas ni para melanoma."
               },
               {
                 "t": "p",
-                "x": "El ministerio aplicó las medidas reforzadas a partir de 4 tipos de exámenes nacionales celebrados el día 28, entre ellos los de técnico en emergencias de nivel 1 y 2, técnico dental y técnico en prótesis y ortesis. Unas 4000 personas se presentaron en 23 sedes de 9 ciudades y provincias del país. Las principales medidas son la recogida total de dispositivos electrónicos, la instalación y operación de detectores de ondas de radio, la verificación aleatoria de aspirantes por llamada telefónica y la prueba piloto de biombos de cuerpo entero tipo bata. El motivo es que en exámenes nacionales recientes se detectaron trampas con dispositivos avanzados como gafas inteligentes y cámaras diminutas; el ministerio no presentó casos concretos de trampas con AI detectadas en el examen de medicina."
+                "x": "\"Nuestros hallazgos sugieren que su rendimiento es insuficiente para confiar en ellas como herramientas independientes de cribado o triaje\", escribieron los autores. El estudio usó imágenes de 193 pacientes con lesiones confirmadas por biopsia en Northwestern y Memorial Sloan Kettering para evaluar 10 apps disponibles públicamente."
               },
               {
                 "t": "p",
-                "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
+                "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI cheating fears hit med exam\nRadio detectors at exam sites",
-          "body": "After perfect scores in the law subject rose to 137, the health ministry brought radio detectors into exam halls.",
-          "mini_headline": "AI cheating fears in med exam",
+        "ko": {
+          "headline": "피부암 AI 앱 10종\n정확도 시험 기준 미달",
+          "body": "AI 피부암 앱 10종 중 흑색종 민감도 90%·특이도 80% 동시 충족은 없었다.",
+          "mini_headline": "피부암 AI 앱, 기준 미달",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "Minister of Health and Welfare Jeong Eun-kyeong. Photo: Ministry of Health and Welfare"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "스마트폰의 AI 피부 스캐너 앱으로 점을 촬영하는 모습."
               },
               {
                 "t": "p",
-                "x": "Controversy over exam cheating using artificial intelligence (AI) is spreading to the national medical licensing exam. The government has moved to tighten management of national exams for health professionals, introducing radio-wave detectors and gown-style full-body screens, among other measures. Minister of Health and Welfare Jeong Eun-kyeong visited the site of the 54th national dental technician exam, held on the 28th at Yongsan Railroad High School in Seoul, to check how measures against cheating with smart devices are being carried out."
+                "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 정확도로 전암성·악성 병변을 찾아내지 못했다고 연구진이 밝혔다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변에 대한 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80% 사이였다."
               },
               {
                 "t": "p",
-                "x": "Reports say the number of perfect scorers in the health and medical law subject of the medical licensing exam has risen from 20 people 4 years ago to 137 recently, and the possibility that some students cheated using AI has been raised. The Korea Health Personnel Licensing Examination Institute acknowledged the rise in perfect scorers but said various factors such as exam difficulty and the number of examinees must be considered, and that it is hard to suspect cheating with AI."
+                "x": "흑색종의 경우 민감도는 0%에서 100%까지 분포했으며, 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도는 15% 미만이었다고 Northwestern University의 Murad Alam, MD 연구팀이 보고했다. 전암성·악성 병변이나 흑색종에서 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 없었다."
               },
               {
                 "t": "p",
-                "x": "The ministry applied the strengthened measures starting with 4 types of national exams held on the 28th, including level 1 and 2 emergency medical technician, dental technician, and prosthetist-orthotist exams. About 4000 people sat the exams at 23 sites in 9 cities and provinces nationwide. The main measures are full collection of electronic devices, placement and operation of radio-wave detectors, random phone-call checks on examinees, and a pilot of gown-style full-body screens. The ministry cited recent cases in major national exams where cheating with advanced devices such as smart glasses and micro cameras was caught, but did not present any separate case of AI cheating detected in the medical licensing exam."
+                "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구는 Northwestern과 Memorial Sloan Kettering에서 생검으로 확진된 병변을 가진 환자 193명의 이미지로 공개된 앱 10개를 평가했다."
               },
               {
                 "t": "p",
-                "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
+                "x": "Stanford의 Eleni Linos, MD는 함께 실린 사설에서 이 앱들이 아직 쓸 준비가 되지 않았지만 \"기술은 빠르게 개선되고 있다\"고 썼다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "医師国試にAI不正疑惑\n試験場に電波探知機",
-          "body": "法規科目の満点者が137人に増え、保健福祉部が試験場に電波探知機を導入した。",
-          "mini_headline": "国試AI不正疑惑",
+          "headline": "皮膚がんAIアプリ10種\n精度試験で基準に届かず",
+          "body": "AI皮膚がんアプリ10種は、いずれも黒色腫で感度90%と特異度80%を両立できなかった。",
+          "mini_headline": "皮膚がんアプリ、基準に届かず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "保健福祉部の鄭銀敬長官。写真=保健福祉部"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "スマートフォンのAI皮膚スキャナーアプリでほくろを撮影する人の写真。"
               },
               {
                 "t": "p",
-                "x": "人工知能（AI）を使った試験不正をめぐる論争が、医師国家試験にまで広がっている。政府は電波探知機やガウン型の全身ついたてなどを導入し、保健医療人国家試験の管理強化に乗り出した。保健福祉部の鄭銀敬長官は28日、ソウルの龍山鉄道高校で行われた第54回歯科技工士国家試験の会場を訪れ、スマート機器による不正防止対策の実施状況を点検した。"
+                "x": "人工知能（AI）を用いたモバイル皮膚がんアプリは、スクリーニングに必要な精度で前がん病変や悪性病変を検出できなかったと研究チームが報告した。Annals of Internal Medicineに掲載された横断的診断精度研究では、前がん・悪性病変に対する感度は42.2%から96.4%、特異度は0%から80%の範囲だった。"
               },
               {
                 "t": "p",
-                "x": "医師国試の保健医薬関係法規科目の満点者が4年前の20人から最近137人に増えたとの報道とともに、一部の学生がAIを使って不正をした可能性が指摘されている。国試院は満点者数の増加は認めつつも、試験の難易度や受験者数などさまざまな要因を考慮すべきだとして、AIを使った不正を疑うのは難しいとの立場を示した。"
+                "x": "黒色腫では感度が0%から100%まで幅があり、10のアプリのうち二つは感度100%を達成したものの特異度は15%未満だったと、Northwestern UniversityのMurad Alam, MDらが報告した。前がん・悪性病変でも黒色腫でも、感度90%と特異度80%の基準を両方満たしたアプリはなかった。"
               },
               {
                 "t": "p",
-                "x": "保健福祉部は28日に実施された1・2級救急救命士、歯科技工士、義肢装具士など4種の国家試験から強化策を適用した。全国9つの市・道、23の試験場で約4000人が受験した。主な対策は電子機器の完全回収、電波探知機の配置・運用、受験者への無作為の電話確認、ガウン型全身ついたての試験導入である。背景には最近の主要国家試験でスマートグラスや超小型カメラなどの先端機器を使った不正が摘発されたことがあり、医師国試でのAI不正の摘発事例は別途示さなかった。"
+                "x": "「今回の結果は、これらのアプリの性能が単独のスクリーニングやトリアージのツールとして頼るには不十分であることを示唆している」と著者らは記している。研究ではNorthwesternとMemorial Sloan Ketteringで生検により確定した病変を持つ患者193人の画像を用い、一般に公開された10のアプリを評価した。"
               },
               {
                 "t": "p",
-                "x": "鄭長官は来年初めの医師・韓医師・看護師など主要国家試験を前に、「試験結果を精密に分析して不正が疑われる事例を徹底的に調査し、摘発時には厳正に処理するなど、事後管理体制を隙なく稼働させてほしい」と求めた。"
+                "x": "付随する論説でStanfordのEleni Linos, MDは、これらのアプリはまだ実用段階にないが「技術は急速に進歩している」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "医师国考陷AI作弊疑云\n考场配备电波探测器",
-          "body": "法规科目满分者增至137人，保健福祉部在考场引入电波探测器。",
-          "mini_headline": "国考AI作弊疑云",
+          "headline": "10款皮肤癌AI应用\n准确性测试均未达标",
+          "body": "10款消费级AI皮肤癌应用均未在黑色素瘤上同时达到90%灵敏度与80%特异度门槛。",
+          "mini_headline": "皮肤癌应用未达标",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "保健福祉部部长郑银敬。图片=保健福祉部"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "有人用智能手机上的AI皮肤扫描应用拍摄痣的照片。"
               },
               {
                 "t": "p",
-                "x": "利用人工智能（AI）作弊的争议正蔓延至医师国家考试。政府引入电波探测器和长袍式全身遮挡物等，着手加强保健医疗人员国家考试的管理。保健福祉部部长郑银敬28日走访在首尔龙山铁道高中举行的第54届牙科技工士国家考试现场，检查智能设备作弊防范措施的落实情况。"
+                "x": "研究人员发现，基于人工智能（AI）的移动皮肤癌应用无法以筛查所需的准确性检出癌前病变和恶性病变。在发表于Annals of Internal Medicine的横断面诊断准确性研究中，针对癌前和恶性病变的灵敏度为42.2%至96.4%，特异度为0%至80%。"
               },
               {
                 "t": "p",
-                "x": "近期有报道称，医师国考保健医药相关法规科目的满分者从4年前的20人增至最近的137人，并有人提出部分学生可能利用AI作弊。国试院承认满分人数增加，但表示须综合考虑考试难度和考生人数等多种因素，难以怀疑存在利用AI的作弊行为。"
+                "x": "Northwestern University的Murad Alam, MD及其同事报告称，对于黑色素瘤，灵敏度从0%到100%不等，10款应用中有两款灵敏度达到100%，但特异度低于15%。没有任何应用在癌前和恶性病变或黑色素瘤上同时达到90%灵敏度和80%特异度的门槛。"
               },
               {
                 "t": "p",
-                "x": "保健福祉部从28日举行的1·2级急救员、牙科技工士、假肢矫形器师等4类国家考试起实施强化措施。全国9个市道、23个考场约有4000人应考。主要措施包括全面收缴电子设备、配置和运行电波探测器、随机电话确认考生，以及试行长袍式全身遮挡物。背景是近期主要国家考试中查获了利用智能眼镜和微型摄像头等尖端设备作弊的情况，但并未另行提出医师国考中查获AI作弊的案例。"
+                "x": "作者写道：“我们的研究结果表明，其性能不足以支持将其作为独立的筛查或分诊工具来依赖。”该研究使用在Northwestern和Memorial Sloan Kettering经活检确诊病变的193名患者的图像，评估了10款公开可用的应用。"
               },
               {
                 "t": "p",
-                "x": "郑部长在明年初医师、韩医师、护士等主要国家考试前叮嘱：“请精密分析考试结果，彻底调查疑似作弊案例，一经查获严肃处理，让事后管理体系滴水不漏地运转。”"
+                "x": "Stanford的Eleni Linos, MD在随刊社论中写道，这些应用尚不能投入使用，但“技术正在迅速改进”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sospechas de trampas con AI\ny detectores en examen médico",
-          "body": "Tras subir a 137 los puntajes perfectos en la materia de leyes, el Gobierno llevó detectores de ondas a las sedes.",
-          "mini_headline": "Sospechas de trampa con AI",
+          "headline": "Apps de AI para cáncer de piel\nfallan en una prueba de 10 apps",
+          "body": "Ninguna de 10 apps de AI para cáncer de piel logró a la vez 90% de sensibilidad y 80% de especificidad en melanoma.",
+          "mini_headline": "Las apps de cáncer de piel no dan la talla",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medigatenews.com/file/news/547046",
-                "cap": "Jeong Eun-kyeong, ministra de Salud y Bienestar. Foto: Ministerio de Salud y Bienestar"
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+                "cap": "Una persona usa una app de escáner de piel con AI en su teléfono para fotografiar un lunar."
               },
               {
                 "t": "p",
-                "x": "La polémica por las trampas en exámenes con inteligencia artificial (AI) se extiende al examen nacional de medicina. El Gobierno ha comenzado a reforzar la gestión de los exámenes nacionales para profesionales de la salud con detectores de ondas de radio y biombos de cuerpo entero tipo bata, entre otras medidas. La ministra de Salud y Bienestar, Jeong Eun-kyeong, visitó el día 28 la sede del 54.º examen nacional de técnicos dentales, celebrado en la Escuela Secundaria Ferroviaria de Yongsan, en Seúl, para revisar la aplicación de las medidas contra las trampas con dispositivos inteligentes."
+                "x": "Las aplicaciones móviles de cáncer de piel basadas en inteligencia artificial (AI) no lograron detectar lesiones premalignas y malignas con la precisión necesaria para el cribado, según los investigadores. En un estudio transversal de precisión diagnóstica publicado en Annals of Internal Medicine, la sensibilidad osciló entre el 42.2% y el 96.4%, y la especificidad entre el 0% y el 80% para lesiones premalignas y malignas."
               },
               {
                 "t": "p",
-                "x": "Según informes recientes, el número de personas con puntuación perfecta en la materia de legislación sanitaria y farmacéutica del examen de medicina pasó de 20 hace 4 años a 137 recientemente, y se plantea la posibilidad de que algunos estudiantes hayan hecho trampa con AI. El instituto de exámenes reconoció el aumento de puntuaciones perfectas, pero afirmó que deben considerarse diversos factores, como la dificultad del examen y el número de aspirantes, por lo que es difícil sospechar trampas con AI."
+                "x": "En melanoma, la sensibilidad osciló entre el 0% y el 100%; dos de las 10 apps alcanzaron un 100% de sensibilidad pero menos de un 15% de especificidad, informaron Murad Alam, MD, de Northwestern University, y sus colegas. Ninguna app alcanzó a la vez los umbrales de 90% de sensibilidad y 80% de especificidad para lesiones premalignas y malignas ni para melanoma."
               },
               {
                 "t": "p",
-                "x": "El ministerio aplicó las medidas reforzadas a partir de 4 tipos de exámenes nacionales celebrados el día 28, entre ellos los de técnico en emergencias de nivel 1 y 2, técnico dental y técnico en prótesis y ortesis. Unas 4000 personas se presentaron en 23 sedes de 9 ciudades y provincias del país. Las principales medidas son la recogida total de dispositivos electrónicos, la instalación y operación de detectores de ondas de radio, la verificación aleatoria de aspirantes por llamada telefónica y la prueba piloto de biombos de cuerpo entero tipo bata. El motivo es que en exámenes nacionales recientes se detectaron trampas con dispositivos avanzados como gafas inteligentes y cámaras diminutas; el ministerio no presentó casos concretos de trampas con AI detectadas en el examen de medicina."
+                "x": "\"Nuestros hallazgos sugieren que su rendimiento es insuficiente para confiar en ellas como herramientas independientes de cribado o triaje\", escribieron los autores. El estudio usó imágenes de 193 pacientes con lesiones confirmadas por biopsia en Northwestern y Memorial Sloan Kettering para evaluar 10 apps disponibles públicamente."
               },
               {
                 "t": "p",
-                "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
+                "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
               }
             ]
           }
@@ -325,673 +325,352 @@
       }
     },
     {
-      "id": "snuh-niconet-cardiac-output",
-      "source_lang": "ko",
+      "id": "ge-sonic-dl-2d-fda",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "서울대병원 NiCONet\n식약처 2등급 인증",
-      "body": "심전도·광용적맥파만으로 심박출량을 비침습 추정하는 AI가 제조인증을 받았다.",
-      "mini_headline": "심박출량 AI 인증",
+      "headline": "GE HealthCare's Sonic DL\nclears FDA for 2D MRI",
+      "body": "Sonic DL's FDA clearance for 2D covers about 85% of routine MRI exams and cuts 2D scan time by up to 73%.",
+      "mini_headline": "Sonic DL speeds 2D MRI",
       "tool": "Medicine",
-      "source": "메디게이트뉴스",
-      "url": "https://www.medigatenews.com/news/1756037983",
+      "source": "GE HealthCare",
+      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://medigatenews.com/file/news/546988"
+            "t": "p",
+            "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
           },
           {
             "t": "p",
-            "x": "서울대병원 융합의학기술원 전주기의료기기연구센터는 인공지능(AI) 기반 심박출량 측정 소프트웨어 ‘NiCONet’이 지난 5일 식품의약품안전처로부터 2등급 디지털 의료기기 제조인증을 받았다고 27일 밝혔다. 이번 인증으로 국내 유통과 의료현장 사용이 가능해졌다."
+            "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
           },
           {
             "t": "p",
-            "x": "NiCONet은 AI 모델로 심전도와 광용적맥파(피부에 빛을 비춰 혈류 변화를 측정한 파형)에서 일회박출량과 심박출량을 추정한다. 생체신호 파형과 분석값을 함께 보여주는 독립형 디지털 의료기기 소프트웨어다."
+            "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
           },
           {
             "t": "p",
-            "x": "기존에 심박출량을 연속적으로 측정하려면 동맥에 관을 삽입하는 침습적 방법에 의존해야 해, 중환자실 등 제한된 환경에서만 모니터링이 이뤄져 왔다. 서울대병원은 동맥혈압 파형을 이용한 ‘APCONet’에 이어 비침습적 신호만으로 심박출량을 추정하는 NiCONet을 개발했으며, 임상시험수탁기관(CRO) 없이 병원 내부 역량만으로 2등급 제조인증을 받았다."
-          },
-          {
-            "t": "p",
-            "x": "소프트웨어는 서울대병원 중환자의학과 이상민·류호걸 교수, 마취통증의학과 이형철 교수팀과 충남의대 양현림 교수팀이 공동 개발했다. 센터 측은 심박출량 모니터링 대상을 일반병동, 응급실 등 다양한 분야로 넓힐 수 있을 것으로 기대한다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "조성용 센터장(비뇨의학과)은 “이번 인증으로 의료 AI 연구개발부터 의료기기 인허가까지 아우르는 서울대병원의 전주기 연구지원 역량을 다시 보여줬다”고 말했다."
+            "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "서울대병원 NiCONet\n식약처 2등급 인증",
-          "body": "심전도·광용적맥파만으로 심박출량을 비침습 추정하는 AI가 제조인증을 받았다.",
-          "mini_headline": "심박출량 AI 인증",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "서울대병원 융합의학기술원 전주기의료기기연구센터는 인공지능(AI) 기반 심박출량 측정 소프트웨어 ‘NiCONet’이 지난 5일 식품의약품안전처로부터 2등급 디지털 의료기기 제조인증을 받았다고 27일 밝혔다. 이번 인증으로 국내 유통과 의료현장 사용이 가능해졌다."
-              },
-              {
-                "t": "p",
-                "x": "NiCONet은 AI 모델로 심전도와 광용적맥파(피부에 빛을 비춰 혈류 변화를 측정한 파형)에서 일회박출량과 심박출량을 추정한다. 생체신호 파형과 분석값을 함께 보여주는 독립형 디지털 의료기기 소프트웨어다."
-              },
-              {
-                "t": "p",
-                "x": "기존에 심박출량을 연속적으로 측정하려면 동맥에 관을 삽입하는 침습적 방법에 의존해야 해, 중환자실 등 제한된 환경에서만 모니터링이 이뤄져 왔다. 서울대병원은 동맥혈압 파형을 이용한 ‘APCONet’에 이어 비침습적 신호만으로 심박출량을 추정하는 NiCONet을 개발했으며, 임상시험수탁기관(CRO) 없이 병원 내부 역량만으로 2등급 제조인증을 받았다."
-              },
-              {
-                "t": "p",
-                "x": "소프트웨어는 서울대병원 중환자의학과 이상민·류호걸 교수, 마취통증의학과 이형철 교수팀과 충남의대 양현림 교수팀이 공동 개발했다. 센터 측은 심박출량 모니터링 대상을 일반병동, 응급실 등 다양한 분야로 넓힐 수 있을 것으로 기대한다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "조성용 센터장(비뇨의학과)은 “이번 인증으로 의료 AI 연구개발부터 의료기기 인허가까지 아우르는 서울대병원의 전주기 연구지원 역량을 다시 보여줬다”고 말했다."
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "SNUH's NiCONet AI wins\nClass 2 MFDS clearance",
-          "body": "An AI that estimates cardiac output noninvasively from ECG and PPG alone has received manufacturing certification.",
-          "mini_headline": "Cardiac output AI certified",
+          "headline": "GE HealthCare's Sonic DL\nclears FDA for 2D MRI",
+          "body": "Sonic DL's FDA clearance for 2D covers about 85% of routine MRI exams and cuts 2D scan time by up to 73%.",
+          "mini_headline": "Sonic DL speeds 2D MRI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
+                "t": "p",
+                "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
               },
               {
                 "t": "p",
-                "x": "The Lifecycle Medical Device Research Center at Seoul National University Hospital's Innovative Medical Technology Research Institute said on the 27th that its artificial intelligence (AI)-based cardiac output measurement software ‘NiCONet’ received Class 2 digital medical device manufacturing certification from the Ministry of Food and Drug Safety on the 5th. The certification allows it to be distributed in Korea and used in clinical settings."
+                "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
               },
               {
                 "t": "p",
-                "x": "NiCONet uses an AI model to estimate stroke volume and cardiac output from electrocardiograms and photoplethysmography (a waveform that measures blood-flow changes by shining light on the skin). It is standalone digital medical device software that displays biosignal waveforms together with the analysis values."
+                "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
               },
               {
                 "t": "p",
-                "x": "Until now, continuous measurement of cardiac output relied on invasive methods that insert a catheter into an artery, so monitoring has been limited to settings such as intensive care units. Following ‘APCONet’, which uses arterial blood pressure waveforms, Seoul National University Hospital developed NiCONet to estimate cardiac output from noninvasive signals alone, and obtained the Class 2 manufacturing certification using only in-house capabilities, without a contract research organization (CRO)."
-              },
-              {
-                "t": "p",
-                "x": "The software was jointly developed by Professors Lee Sang-min and Ryu Ho-geol of the hospital's Department of Critical Care Medicine, Professor Lee Hyung-chul's team in the Department of Anesthesiology and Pain Medicine, and Professor Yang Hyun-lim's team at Chungnam National University College of Medicine. The center said it expects to extend cardiac output monitoring to a range of areas, including general wards and emergency rooms."
-              },
-              {
-                "t": "p",
-                "x": "Center director Cho Sung-yong (Department of Urology) said, “This certification once again shows Seoul National University Hospital's full-cycle research support capabilities, spanning medical AI research and development through medical device approval.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ソウル大病院NiCONet\n食薬処の2等級認証",
-          "body": "心電図と光電容積脈波だけで心拍出量を非侵襲的に推定するAIが製造認証を得た。",
-          "mini_headline": "心拍出量AIが認証取得",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "ソウル大学病院融合医学技術院の全周期医療機器研究センターは27日、人工知能（AI）を基盤とする心拍出量測定ソフトウェア「NiCONet」が5日に食品医薬品安全処から2等級デジタル医療機器の製造認証を受けたと発表した。今回の認証により、国内での流通と医療現場での使用が可能になった。"
-              },
-              {
-                "t": "p",
-                "x": "NiCONetはAIモデルを用いて、心電図と光電容積脈波（皮膚に光を当てて血流の変化を測定した波形）から一回拍出量と心拍出量を推定する。生体信号の波形と分析値を併せて表示する独立型のデジタル医療機器ソフトウェアである。"
-              },
-              {
-                "t": "p",
-                "x": "これまで心拍出量を連続的に測定するには動脈にカテーテルを挿入する侵襲的な方法に頼るしかなく、モニタリングは集中治療室など限られた環境でしか行われてこなかった。ソウル大学病院は動脈圧波形を用いる「APCONet」に続き、非侵襲的な信号だけで心拍出量を推定するNiCONetを開発し、医薬品開発業務受託機関（CRO）を介さず病院内部の力だけで2等級の製造認証を取得した。"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェアはソウル大学病院集中治療医学科のイ・サンミン教授とリュ・ホゴル教授、麻酔痛症医学科のイ・ヒョンチョル教授チーム、忠南大学医学部のヤン・ヒョンリム教授チームが共同開発した。センター側は、心拍出量モニタリングの対象を一般病棟や救急室などさまざまな分野に広げられると期待していると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "チョ・ソンヨンセンター長（泌尿器科）は「今回の認証で、医療AIの研究開発から医療機器の許認可までを網羅するソウル大学病院の全周期研究支援力を改めて示した」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "首尔大学医院NiCONet\n获食药处2级认证",
-          "body": "仅凭心电图和光电容积脉搏波无创估算心输出量的AI获得制造认证。",
-          "mini_headline": "心输出量AI获认证",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "首尔大学医院融合医学技术院全周期医疗器械研究中心27日表示，基于人工智能（AI）的心输出量测量软件“NiCONet”已于5日获得食品药品安全处2级数字医疗器械制造认证。凭借此次认证，该软件可在韩国国内流通并在医疗现场使用。"
-              },
-              {
-                "t": "p",
-                "x": "NiCONet利用AI模型，从心电图和光电容积脉搏波（以光照射皮肤测量血流变化所得的波形）中估算每搏输出量和心输出量。它是一款同时显示生物信号波形与分析数值的独立型数字医疗器械软件。"
-              },
-              {
-                "t": "p",
-                "x": "此前要连续测量心输出量，只能依赖向动脉插管的有创方法，因此监测仅限于重症监护室等有限环境。首尔大学医院继利用动脉血压波形的“APCONet”之后，开发出仅凭无创信号估算心输出量的NiCONet，并在没有合同研究组织（CRO）参与的情况下，仅凭医院内部力量获得2级制造认证。"
-              },
-              {
-                "t": "p",
-                "x": "该软件由首尔大学医院重症医学科Lee Sang-min、Ryu Ho-geol教授，麻醉疼痛医学科Lee Hyung-chul教授团队，以及忠南大学医学院Yang Hyun-lim教授团队共同开发。中心方面表示，期待将心输出量监测对象扩展至普通病房、急诊室等多个领域。"
-              },
-              {
-                "t": "p",
-                "x": "中心主任Cho Sung-yong（泌尿外科）表示：“此次认证再次展现了首尔大学医院涵盖从医疗AI研发到医疗器械审批的全周期研究支持能力。”"
+                "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
               }
             ]
           }
         },
         "es": {
-          "headline": "NiCONet de SNUH logra\ncertificación de clase 2 MFDS",
-          "body": "Una AI que estima el gasto cardíaco de forma no invasiva solo con ECG y PPG obtuvo la certificación de fabricación.",
-          "mini_headline": "AI de gasto cardíaco certificada",
+          "headline": "Sonic DL de GE HealthCare\nobtiene aval FDA para MRI 2D",
+          "body": "El aval FDA de Sonic DL para 2D cubre cerca del 85% de las MRI de rutina y recorta hasta un 73% el tiempo de escaneo.",
+          "mini_headline": "Sonic DL acelera la MRI 2D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
+                "t": "p",
+                "x": "GE HealthCare anunció la autorización 510(k) de la U.S. FDA para Sonic DL for 2D, la ampliación más reciente de su tecnología de reconstrucción por deep learning. Se suma a AIR Recon DL para imágenes 3D Time-of-Flight y AIR Recon DL para imágenes Zero Echo Time, comercializadas en los últimos 90 días."
               },
               {
                 "t": "p",
-                "x": "El Centro de Investigación de Dispositivos Médicos de Ciclo Completo del Instituto de Tecnología de Medicina Convergente del Hospital de la Universidad Nacional de Seúl anunció el día 27 que su software de medición del gasto cardíaco basado en inteligencia artificial (AI), ‘NiCONet’, recibió el día 5 la certificación de fabricación de dispositivo médico digital de clase 2 del Ministerio de Seguridad de Alimentos y Medicamentos. Con esta certificación ya puede distribuirse en el país y usarse en la práctica clínica."
+                "x": "Las imágenes con Sonic DL reducen hasta un 86% el tiempo de escaneo frente a adquisiciones con muestreo completo, permiten reducir hasta un 55% el tamaño del vóxel adquirido y pueden completar un examen integral de rodilla en solo 241 segundos. Según el comunicado, Sonic DL 2D permite reducir un 73% el tiempo de escaneo."
               },
               {
                 "t": "p",
-                "x": "NiCONet estima el volumen sistólico y el gasto cardíaco a partir del electrocardiograma y la fotopletismografía (onda que mide los cambios del flujo sanguíneo al iluminar la piel) mediante un modelo de AI. Es un software independiente de dispositivo médico digital que muestra a la vez las ondas de las señales biológicas y los valores analizados."
+                "x": "Sonic DL for 2D permite imágenes de alta velocidad y alta resolución en aplicaciones cerebrales, de columna, ortopédicas, corporales y cardíacas, cubre aproximadamente el 85% de los estudios de MR de rutina y completa la cartera de Sonic DL junto con Sonic DL for 3D y Cardiac Cine."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, medir el gasto cardíaco de forma continua exigía métodos invasivos con un catéter insertado en una arteria, por lo que la monitorización se limitaba a entornos como las unidades de cuidados intensivos. Tras ‘APCONet’, que usa la onda de presión arterial, el hospital desarrolló NiCONet para estimar el gasto cardíaco solo con señales no invasivas, y obtuvo la certificación de fabricación de clase 2 únicamente con capacidades propias, sin una organización de investigación por contrato (CRO)."
-              },
-              {
-                "t": "p",
-                "x": "El software fue desarrollado conjuntamente por los profesores Lee Sang-min y Ryu Ho-geol, del departamento de Medicina de Cuidados Críticos del hospital; el equipo del profesor Lee Hyung-chul, de Anestesiología y Medicina del Dolor, y el equipo del profesor Yang Hyun-lim, de la Facultad de Medicina de la Universidad Nacional de Chungnam. El centro espera ampliar la monitorización del gasto cardíaco a diversos ámbitos, como las salas generales y urgencias."
-              },
-              {
-                "t": "p",
-                "x": "El director del centro, Cho Sung-yong (Urología), afirmó: “Esta certificación demuestra de nuevo la capacidad del Hospital de la Universidad Nacional de Seúl para apoyar la investigación en todo el ciclo, desde la investigación y el desarrollo de AI médica hasta la aprobación de dispositivos médicos”."
+                "x": "\"Creemos que la AI tiene el poder de transformar de raíz la imagen médica\", dijo Kelly Londy, President & CEO, MR and Women's Healthcare. Las tecnologías funcionan en la plataforma de software SIGNA One y se presentan en RSNA 2026."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "SNUH's NiCONet AI wins\nClass 2 MFDS clearance",
-          "body": "An AI that estimates cardiac output noninvasively from ECG and PPG alone has received manufacturing certification.",
-          "mini_headline": "Cardiac output AI certified",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "The Lifecycle Medical Device Research Center at Seoul National University Hospital's Innovative Medical Technology Research Institute said on the 27th that its artificial intelligence (AI)-based cardiac output measurement software ‘NiCONet’ received Class 2 digital medical device manufacturing certification from the Ministry of Food and Drug Safety on the 5th. The certification allows it to be distributed in Korea and used in clinical settings."
-              },
-              {
-                "t": "p",
-                "x": "NiCONet uses an AI model to estimate stroke volume and cardiac output from electrocardiograms and photoplethysmography (a waveform that measures blood-flow changes by shining light on the skin). It is standalone digital medical device software that displays biosignal waveforms together with the analysis values."
-              },
-              {
-                "t": "p",
-                "x": "Until now, continuous measurement of cardiac output relied on invasive methods that insert a catheter into an artery, so monitoring has been limited to settings such as intensive care units. Following ‘APCONet’, which uses arterial blood pressure waveforms, Seoul National University Hospital developed NiCONet to estimate cardiac output from noninvasive signals alone, and obtained the Class 2 manufacturing certification using only in-house capabilities, without a contract research organization (CRO)."
-              },
-              {
-                "t": "p",
-                "x": "The software was jointly developed by Professors Lee Sang-min and Ryu Ho-geol of the hospital's Department of Critical Care Medicine, Professor Lee Hyung-chul's team in the Department of Anesthesiology and Pain Medicine, and Professor Yang Hyun-lim's team at Chungnam National University College of Medicine. The center said it expects to extend cardiac output monitoring to a range of areas, including general wards and emergency rooms."
-              },
-              {
-                "t": "p",
-                "x": "Center director Cho Sung-yong (Department of Urology) said, “This certification once again shows Seoul National University Hospital's full-cycle research support capabilities, spanning medical AI research and development through medical device approval.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ソウル大病院NiCONet\n食薬処の2等級認証",
-          "body": "心電図と光電容積脈波だけで心拍出量を非侵襲的に推定するAIが製造認証を得た。",
-          "mini_headline": "心拍出量AIが認証取得",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "ソウル大学病院融合医学技術院の全周期医療機器研究センターは27日、人工知能（AI）を基盤とする心拍出量測定ソフトウェア「NiCONet」が5日に食品医薬品安全処から2等級デジタル医療機器の製造認証を受けたと発表した。今回の認証により、国内での流通と医療現場での使用が可能になった。"
-              },
-              {
-                "t": "p",
-                "x": "NiCONetはAIモデルを用いて、心電図と光電容積脈波（皮膚に光を当てて血流の変化を測定した波形）から一回拍出量と心拍出量を推定する。生体信号の波形と分析値を併せて表示する独立型のデジタル医療機器ソフトウェアである。"
-              },
-              {
-                "t": "p",
-                "x": "これまで心拍出量を連続的に測定するには動脈にカテーテルを挿入する侵襲的な方法に頼るしかなく、モニタリングは集中治療室など限られた環境でしか行われてこなかった。ソウル大学病院は動脈圧波形を用いる「APCONet」に続き、非侵襲的な信号だけで心拍出量を推定するNiCONetを開発し、医薬品開発業務受託機関（CRO）を介さず病院内部の力だけで2等級の製造認証を取得した。"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェアはソウル大学病院集中治療医学科のイ・サンミン教授とリュ・ホゴル教授、麻酔痛症医学科のイ・ヒョンチョル教授チーム、忠南大学医学部のヤン・ヒョンリム教授チームが共同開発した。センター側は、心拍出量モニタリングの対象を一般病棟や救急室などさまざまな分野に広げられると期待していると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "チョ・ソンヨンセンター長（泌尿器科）は「今回の認証で、医療AIの研究開発から医療機器の許認可までを網羅するソウル大学病院の全周期研究支援力を改めて示した」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "首尔大学医院NiCONet\n获食药处2级认证",
-          "body": "仅凭心电图和光电容积脉搏波无创估算心输出量的AI获得制造认证。",
-          "mini_headline": "心输出量AI获认证",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
-              },
-              {
-                "t": "p",
-                "x": "首尔大学医院融合医学技术院全周期医疗器械研究中心27日表示，基于人工智能（AI）的心输出量测量软件“NiCONet”已于5日获得食品药品安全处2级数字医疗器械制造认证。凭借此次认证，该软件可在韩国国内流通并在医疗现场使用。"
-              },
-              {
-                "t": "p",
-                "x": "NiCONet利用AI模型，从心电图和光电容积脉搏波（以光照射皮肤测量血流变化所得的波形）中估算每搏输出量和心输出量。它是一款同时显示生物信号波形与分析数值的独立型数字医疗器械软件。"
-              },
-              {
-                "t": "p",
-                "x": "此前要连续测量心输出量，只能依赖向动脉插管的有创方法，因此监测仅限于重症监护室等有限环境。首尔大学医院继利用动脉血压波形的“APCONet”之后，开发出仅凭无创信号估算心输出量的NiCONet，并在没有合同研究组织（CRO）参与的情况下，仅凭医院内部力量获得2级制造认证。"
-              },
-              {
-                "t": "p",
-                "x": "该软件由首尔大学医院重症医学科Lee Sang-min、Ryu Ho-geol教授，麻醉疼痛医学科Lee Hyung-chul教授团队，以及忠南大学医学院Yang Hyun-lim教授团队共同开发。中心方面表示，期待将心输出量监测对象扩展至普通病房、急诊室等多个领域。"
-              },
-              {
-                "t": "p",
-                "x": "中心主任Cho Sung-yong（泌尿外科）表示：“此次认证再次展现了首尔大学医院涵盖从医疗AI研发到医疗器械审批的全周期研究支持能力。”"
-              }
-            ]
-          }
-        },
         "es": {
-          "headline": "NiCONet de SNUH logra\ncertificación de clase 2 MFDS",
-          "body": "Una AI que estima el gasto cardíaco de forma no invasiva solo con ECG y PPG obtuvo la certificación de fabricación.",
-          "mini_headline": "AI de gasto cardíaco certificada",
+          "headline": "Sonic DL de GE HealthCare\nobtiene aval FDA para MRI 2D",
+          "body": "El aval FDA de Sonic DL para 2D cubre cerca del 85% de las MRI de rutina y recorta hasta un 73% el tiempo de escaneo.",
+          "mini_headline": "Sonic DL acelera la MRI 2D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://medigatenews.com/file/news/546988"
+                "t": "p",
+                "x": "GE HealthCare anunció la autorización 510(k) de la U.S. FDA para Sonic DL for 2D, la ampliación más reciente de su tecnología de reconstrucción por deep learning. Se suma a AIR Recon DL para imágenes 3D Time-of-Flight y AIR Recon DL para imágenes Zero Echo Time, comercializadas en los últimos 90 días."
               },
               {
                 "t": "p",
-                "x": "El Centro de Investigación de Dispositivos Médicos de Ciclo Completo del Instituto de Tecnología de Medicina Convergente del Hospital de la Universidad Nacional de Seúl anunció el día 27 que su software de medición del gasto cardíaco basado en inteligencia artificial (AI), ‘NiCONet’, recibió el día 5 la certificación de fabricación de dispositivo médico digital de clase 2 del Ministerio de Seguridad de Alimentos y Medicamentos. Con esta certificación ya puede distribuirse en el país y usarse en la práctica clínica."
+                "x": "Las imágenes con Sonic DL reducen hasta un 86% el tiempo de escaneo frente a adquisiciones con muestreo completo, permiten reducir hasta un 55% el tamaño del vóxel adquirido y pueden completar un examen integral de rodilla en solo 241 segundos. Según el comunicado, Sonic DL 2D permite reducir un 73% el tiempo de escaneo."
               },
               {
                 "t": "p",
-                "x": "NiCONet estima el volumen sistólico y el gasto cardíaco a partir del electrocardiograma y la fotopletismografía (onda que mide los cambios del flujo sanguíneo al iluminar la piel) mediante un modelo de AI. Es un software independiente de dispositivo médico digital que muestra a la vez las ondas de las señales biológicas y los valores analizados."
+                "x": "Sonic DL for 2D permite imágenes de alta velocidad y alta resolución en aplicaciones cerebrales, de columna, ortopédicas, corporales y cardíacas, cubre aproximadamente el 85% de los estudios de MR de rutina y completa la cartera de Sonic DL junto con Sonic DL for 3D y Cardiac Cine."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, medir el gasto cardíaco de forma continua exigía métodos invasivos con un catéter insertado en una arteria, por lo que la monitorización se limitaba a entornos como las unidades de cuidados intensivos. Tras ‘APCONet’, que usa la onda de presión arterial, el hospital desarrolló NiCONet para estimar el gasto cardíaco solo con señales no invasivas, y obtuvo la certificación de fabricación de clase 2 únicamente con capacidades propias, sin una organización de investigación por contrato (CRO)."
-              },
-              {
-                "t": "p",
-                "x": "El software fue desarrollado conjuntamente por los profesores Lee Sang-min y Ryu Ho-geol, del departamento de Medicina de Cuidados Críticos del hospital; el equipo del profesor Lee Hyung-chul, de Anestesiología y Medicina del Dolor, y el equipo del profesor Yang Hyun-lim, de la Facultad de Medicina de la Universidad Nacional de Chungnam. El centro espera ampliar la monitorización del gasto cardíaco a diversos ámbitos, como las salas generales y urgencias."
-              },
-              {
-                "t": "p",
-                "x": "El director del centro, Cho Sung-yong (Urología), afirmó: “Esta certificación demuestra de nuevo la capacidad del Hospital de la Universidad Nacional de Seúl para apoyar la investigación en todo el ciclo, desde la investigación y el desarrollo de AI médica hasta la aprobación de dispositivos médicos”."
+                "x": "\"Creemos que la AI tiene el poder de transformar de raíz la imagen médica\", dijo Kelly Londy, President & CEO, MR and Women's Healthcare. Las tecnologías funcionan en la plataforma de software SIGNA One y se presentan en RSNA 2026."
               }
             ]
           }
         }
+      },
+      "i18n_status": {
+        "ko": "fallback",
+        "ja": "fallback",
+        "zh": "fallback"
       }
     },
     {
-      "id": "mfds-simbi-review-launch",
-      "source_lang": "ko",
+      "id": "mhra-trial-protocol-checker",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "식약처 AI 심사관 심비\n12월 2일 출범",
-      "body": "의약품 심사를 돕는 AI가 내부 검증 강화를 거쳐 12월 2일 오송에서 출범한다.",
-      "mini_headline": "식약처 AI 심비",
+      "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
+      "body": "MHRA 새 AI 도구가 추가정보 요청을 부를 계획서 문제를 제출 전에 짚어준다.",
+      "mini_headline": "MHRA의 AI 계획서 점검기",
       "tool": "Medicine",
-      "source": "데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345117",
+      "source": "MHRA (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-            "cap": "AI 생성 이미지"
+            "t": "p",
+            "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 미리 점검할 수 있다. 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 만한 문제를 먼저 걸러내는 셈이다."
           },
           {
             "t": "p",
-            "x": "식품의약품안전처의 의약품 허가·심사를 지원할 인공지능(AI) 심사 보조시스템이 ‘심비(SIMBI)’라는 이름을 달고 다음달 2일 정식 출범한다. 당초 11월 초 제약업계 설명회를 통해 윤곽을 드러낼 예정이었으나, 내부 검증 강화를 거쳐 약 한 달 만에 공식 명칭과 함께 구체적인 실체를 공개하게 됐다."
+            "x": "도구는 흔한 임상 영역 네 곳에서 RFIs를 부르기 쉬운 요소를 살핀다. 임상 응급 상황의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례·중대한 이상사례의 기록과 보고다."
           },
           {
             "t": "p",
-            "x": "식약처는 12월 2일 오후 2시 충북 청주 오송 C&V센터 2층 대회의실에서 ‘의약품 AI 심사 보조시스템 심비(SIMBI) 개통기념식’을 개최한다. 식의약인공지능전환추진단 주관으로 1부 개통 기념식과 2부 완료보고회로 나뉘어 진행된다."
-          },
-          {
-            "t": "p",
-            "x": "식약처는 ‘심사는 더 촘촘하고 빠르게, 업계의 허가 준비는 더 쉽게’라는 목표를 내세웠다. 심비 구축에는 LG AI연구원이 파트너로 참여해 의약품 심사 도메인에 특화된 모델을 구현했다. 범용 생성형 AI와 달리 의약품 허가·심사 데이터에 최적화해 학습된 것이 특징으로, 우선 신약 품질 및 생물학적동등성(생동성) 분야의 자료 리뷰와 품목허가 사전 체크리스트 정밀 검증을 지원한다. 식약처는 향후 안전성·유효성 심사 영역까지 적용 범위를 단계적으로 확대할 계획이다."
-          },
-          {
-            "t": "p",
-            "x": "이번 개통은 의약품 허가·심사 수수료 인상과 맞물려 식약처가 약속한 ‘심사 전문성 강화 및 허가 기간 단축’의 핵심 실행 수단이라는 점에서도 주목받고 있다. 지난 1월 추진단 출범 이후 1년도 채 되지 않아 시스템 개통까지 이끌어냈다."
+            "x": "Clinical Trial Protocol Checker는 지금 통제된 단계적 도입 중이라 일부 기관과 개인만 쓸 수 있다. 계획서와 프롬프트, 모델 출력은 30일 뒤 삭제된다. 데이터는 UK에서 저장·처리되며 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "식약처 AI 심사관 심비\n12월 2일 출범",
-          "body": "의약품 심사를 돕는 AI가 내부 검증 강화를 거쳐 12월 2일 오송에서 출범한다.",
-          "mini_headline": "식약처 AI 심비",
+        "en": {
+          "headline": "MHRA releases an AI checker\nfor clinical trial protocols",
+          "body": "MHRA's new AI tool helps sponsors catch protocol issues that draw further-information requests before submission.",
+          "mini_headline": "MHRA's AI protocol checker",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "AI 생성 이미지"
+                "t": "p",
+                "x": "Clinical Trial sponsors and their representatives can use this AI-powered tool to check their draft protocols for potential issues that could lead to Requests for Further Information (RFIs) prior to submission."
               },
               {
                 "t": "p",
-                "x": "식품의약품안전처의 의약품 허가·심사를 지원할 인공지능(AI) 심사 보조시스템이 ‘심비(SIMBI)’라는 이름을 달고 다음달 2일 정식 출범한다. 당초 11월 초 제약업계 설명회를 통해 윤곽을 드러낼 예정이었으나, 내부 검증 강화를 거쳐 약 한 달 만에 공식 명칭과 함께 구체적인 실체를 공개하게 됐다."
+                "x": "The tool checks for possible causes of RFIs in four common clinical areas: unblinding in case of clinical emergency; eligibility criteria; contraceptive requirements; and adverse event and serious adverse event recording and reporting."
               },
               {
                 "t": "p",
-                "x": "식약처는 12월 2일 오후 2시 충북 청주 오송 C&V센터 2층 대회의실에서 ‘의약품 AI 심사 보조시스템 심비(SIMBI) 개통기념식’을 개최한다. 식의약인공지능전환추진단 주관으로 1부 개통 기념식과 2부 완료보고회로 나뉘어 진행된다."
-              },
-              {
-                "t": "p",
-                "x": "식약처는 ‘심사는 더 촘촘하고 빠르게, 업계의 허가 준비는 더 쉽게’라는 목표를 내세웠다. 심비 구축에는 LG AI연구원이 파트너로 참여해 의약품 심사 도메인에 특화된 모델을 구현했다. 범용 생성형 AI와 달리 의약품 허가·심사 데이터에 최적화해 학습된 것이 특징으로, 우선 신약 품질 및 생물학적동등성(생동성) 분야의 자료 리뷰와 품목허가 사전 체크리스트 정밀 검증을 지원한다. 식약처는 향후 안전성·유효성 심사 영역까지 적용 범위를 단계적으로 확대할 계획이다."
-              },
-              {
-                "t": "p",
-                "x": "이번 개통은 의약품 허가·심사 수수료 인상과 맞물려 식약처가 약속한 ‘심사 전문성 강화 및 허가 기간 단축’의 핵심 실행 수단이라는 점에서도 주목받고 있다. 지난 1월 추진단 출범 이후 1년도 채 되지 않아 시스템 개통까지 이끌어냈다."
+                "x": "The Clinical Trial Protocol Checker is currently available to a limited number of organisations and individuals as part of a controlled roll-out. Protocols, prompts and model outputs are deleted after 30 days, data is stored and processed in the UK, and submitted protocols will not be used for any AI model training."
               }
             ]
           }
         },
-        "en": {
-          "headline": "MFDS AI reviewer SIMBI\nlaunches Dec. 2",
-          "body": "SIMBI, an AI that assists drug reviews, will launch in Osong on Dec. 2 after stronger internal validation.",
-          "mini_headline": "MFDS AI reviewer SIMBI",
+        "ko": {
+          "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
+          "body": "MHRA 새 AI 도구가 추가정보 요청을 부를 계획서 문제를 제출 전에 짚어준다.",
+          "mini_headline": "MHRA의 AI 계획서 점검기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "Image generated by AI"
+                "t": "p",
+                "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 미리 점검할 수 있다. 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 만한 문제를 먼저 걸러내는 셈이다."
               },
               {
                 "t": "p",
-                "x": "An artificial intelligence (AI) review support system that will assist the Ministry of Food and Drug Safety with drug approvals and reviews will officially launch on the 2nd of next month under the name ‘SIMBI’. It had initially been expected to take shape at a pharmaceutical industry briefing in early November, but after stronger internal validation, its official name and concrete details were made public about a month later."
+                "x": "도구는 흔한 임상 영역 네 곳에서 RFIs를 부르기 쉬운 요소를 살핀다. 임상 응급 상황의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례·중대한 이상사례의 기록과 보고다."
               },
               {
                 "t": "p",
-                "x": "The ministry will hold an ‘opening ceremony for SIMBI, the AI review support system for drugs’ at 2 p.m. on December 2 in the main conference room on the 2nd floor of the C&V Center in Osong, Cheongju, North Chungcheong Province. Organized by the ministry's AI transformation task force for food and drugs, the event will consist of Part 1, the opening ceremony, and Part 2, a completion report meeting."
-              },
-              {
-                "t": "p",
-                "x": "The ministry set the goal of making ‘reviews more thorough and faster, and industry approval preparation easier.’ LG AI Research took part in building SIMBI as a partner, implementing a model specialized in the drug review domain. Unlike general-purpose generative AI, it is trained and optimized on drug approval and review data, and it will first support document review in new drug quality and bioequivalence, along with detailed checks against the pre-approval checklist for product licenses. The ministry plans to expand its scope in stages to safety and efficacy reviews."
-              },
-              {
-                "t": "p",
-                "x": "The launch is also drawing attention as a key means of delivering the ‘stronger review expertise and shorter approval times’ the ministry promised alongside higher drug approval and review fees. The system went live less than a year after the task force was launched in January."
+                "x": "Clinical Trial Protocol Checker는 지금 통제된 단계적 도입 중이라 일부 기관과 개인만 쓸 수 있다. 계획서와 프롬프트, 모델 출력은 30일 뒤 삭제된다. 데이터는 UK에서 저장·처리되며 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "食薬処のAI審査官SIMBI\n12月2日に始動",
-          "body": "医薬品審査を支えるAIが内部検証の強化を経て、12月2日に五松で始動する。",
-          "mini_headline": "食薬処のAI「SIMBI」",
+          "headline": "MHRA、治験実施計画書の\nAIチェッカーを公開",
+          "body": "MHRAの新AIツールは、追加情報要求を招く計画書の問題を提出前に見つける手助けをする。",
+          "mini_headline": "MHRAのAI計画書チェッカー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "AI生成画像"
+                "t": "p",
+                "x": "治験依頼者とその代理人は、このAI-poweredのツールを使い、提出前に計画書の草案を点検して、追加情報要求（Requests for Further Information、RFIs）につながりかねない問題を確認できる。"
               },
               {
                 "t": "p",
-                "x": "食品医薬品安全処の医薬品許可・審査を支援する人工知能（AI）審査補助システムが「SIMBI（シムビ）」の名で来月2日に正式に始動する。当初は11月初めの製薬業界向け説明会で輪郭が示される予定だったが、内部検証の強化を経て、約ひと月後に正式名称とともに具体的な姿が公開された。"
+                "x": "このツールは、よくある四つの臨床領域でRFIsの原因となりうる点を確認する。臨床上の緊急時の盲検解除、適格基準、避妊に関する要件、そして有害事象と重篤な有害事象の記録・報告である。"
               },
               {
                 "t": "p",
-                "x": "食薬処は12月2日午後2時、忠清北道清州市の五松C&Vセンター2階大会議室で「医薬品AI審査補助システムSIMBI開通記念式」を開く。食医薬人工知能転換推進団の主管で、第1部の開通記念式と第2部の完了報告会に分けて行われる。"
-              },
-              {
-                "t": "p",
-                "x": "食薬処は「審査はより緻密かつ迅速に、業界の許可準備はより容易に」という目標を掲げた。SIMBIの構築にはLG AI研究院がパートナーとして参加し、医薬品審査の領域に特化したモデルを実装した。汎用の生成AIとは異なり医薬品の許可・審査データに最適化して学習させた点が特徴で、まず新薬の品質と生物学的同等性の分野の資料レビューと、品目許可の事前チェックリストの精密検証を支援する。食薬処は今後、安全性・有効性審査の領域まで適用範囲を段階的に広げる計画だ。"
-              },
-              {
-                "t": "p",
-                "x": "今回の開通は、医薬品の許可・審査手数料の引き上げと合わせて食薬処が約束した「審査の専門性強化と許可期間の短縮」の中核的な実行手段という点でも注目されている。1月の推進団発足から1年足らずでシステム開通にこぎつけた。"
+                "x": "Clinical Trial Protocol Checkerは現在、管理された段階的展開の一環として、限られた数の組織と個人のみが利用できる。計画書、プロンプト、モデル出力は30日後に削除され、データはUKで保存・処理され、提出された計画書がAIモデルの学習に使われることはない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "食药处AI审查官SIMBI\n12月2日启用",
-          "body": "协助药品审查的AI经强化内部验证后，将于12月2日在五松启用。",
-          "mini_headline": "食药处AI“SIMBI”",
+          "headline": "MHRA推出临床试验\n方案AI检查工具",
+          "body": "MHRA的新AI工具可帮助申办方在提交前发现可能引发补充信息要求的方案问题。",
+          "mini_headline": "MHRA的AI方案检查工具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "AI生成图片"
+                "t": "p",
+                "x": "临床试验申办方及其代表可使用这款AI-powered工具，在提交前检查方案草稿中可能导致补充信息要求（Requests for Further Information，RFIs）的潜在问题。"
               },
               {
                 "t": "p",
-                "x": "辅助食品药品安全处开展药品许可与审查的人工智能（AI）审查辅助系统将以“SIMBI”之名于下月2日正式启用。该系统原定于11月初通过制药业界说明会揭晓轮廓，但经过强化内部验证，约一个月后才连同正式名称公开了具体面貌。"
+                "x": "该工具针对四个常见临床领域检查可能引发RFIs的原因：临床紧急情况下的揭盲；入选标准；避孕要求；以及不良事件和严重不良事件的记录与报告。"
               },
               {
                 "t": "p",
-                "x": "食药处将于12月2日下午2点在忠清北道清州市五松C&V中心2楼大会议室举行“药品AI审查辅助系统SIMBI开通仪式”。活动由食药人工智能转型推进团主办，分为第1部分开通仪式和第2部分完成汇报会。"
-              },
-              {
-                "t": "p",
-                "x": "食药处提出“审查更细致、更快速，业界许可准备更轻松”的目标。LG AI研究院作为合作伙伴参与SIMBI的构建，打造了专门面向药品审查领域的模型。与通用生成式AI不同，它针对药品许可与审查数据进行了优化训练，将首先支持新药质量及生物等效性领域的资料审阅，以及品目许可事前核对清单的精细核验。食药处计划今后将适用范围逐步扩大至安全性与有效性审查领域。"
-              },
-              {
-                "t": "p",
-                "x": "此次开通与药品许可审查手续费上调相配合，被视为食药处承诺的“强化审查专业性、缩短许可时间”的核心执行手段，因而备受关注。自1月推进团成立以来，不到1年便实现了系统开通。"
+                "x": "Clinical Trial Protocol Checker目前作为受控推广的一部分，仅向有限数量的机构和个人开放。方案、提示词和模型输出将在30天后删除，数据在UK存储和处理，提交的方案不会用于任何AI模型训练。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El revisor AI SIMBI del MFDS\nse lanza el 2 de diciembre",
-          "body": "La AI que apoya la revisión de fármacos se lanzará el 2 de diciembre en Osong tras reforzar su validación interna.",
-          "mini_headline": "SIMBI, la AI del MFDS",
+          "headline": "MHRA lanza un revisor con AI\nde protocolos de ensayo clínico",
+          "body": "La nueva AI de la MHRA ayuda a los promotores a hallar antes del envío fallos que motivan solicitudes de más datos.",
+          "mini_headline": "El revisor de protocolos con AI de la MHRA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "Imagen generada por AI"
+                "t": "p",
+                "x": "Los promotores de ensayos clínicos y sus representantes pueden usar esta herramienta AI-powered para revisar sus borradores de protocolo en busca de posibles problemas que podrían dar lugar a solicitudes de información adicional (Requests for Further Information, RFIs) antes de su presentación."
               },
               {
                 "t": "p",
-                "x": "El sistema de apoyo a la revisión basado en inteligencia artificial (AI) que asistirá al Ministerio de Seguridad de Alimentos y Medicamentos en la autorización y revisión de medicamentos se lanzará oficialmente el día 2 del próximo mes con el nombre de ‘SIMBI’. En un principio iba a presentarse en una sesión informativa para la industria farmacéutica a principios de noviembre, pero tras reforzar la validación interna, su nombre oficial y sus detalles concretos se dieron a conocer cerca de un mes después."
+                "x": "La herramienta busca posibles causas de RFIs en cuatro áreas clínicas comunes: desenmascaramiento en caso de emergencia clínica; criterios de elegibilidad; requisitos anticonceptivos; y registro y notificación de eventos adversos y eventos adversos graves."
               },
               {
                 "t": "p",
-                "x": "El ministerio celebrará el 2 de diciembre a las 2 de la tarde, en la sala de conferencias principal del 2.º piso del C&V Center de Osong, en Cheongju (Chungcheong del Norte), la ‘ceremonia de apertura de SIMBI, el sistema de apoyo con AI a la revisión de medicamentos’. Organizada por el grupo de impulso a la transformación con AI de alimentos y medicamentos, constará de una 1.ª parte, la ceremonia de apertura, y una 2.ª parte, la presentación del informe final."
-              },
-              {
-                "t": "p",
-                "x": "El ministerio fijó como objetivo que ‘la revisión sea más minuciosa y rápida, y la preparación de las autorizaciones por parte de la industria, más sencilla’. LG AI Research participó como socio en la construcción de SIMBI e implementó un modelo especializado en el dominio de la revisión de medicamentos. A diferencia de la AI generativa de uso general, está entrenado y optimizado con datos de autorización y revisión de medicamentos, y en primer lugar apoyará la revisión de documentación en calidad de nuevos fármacos y bioequivalencia, así como la verificación detallada de la lista de control previa a la autorización de productos. El ministerio prevé ampliar por etapas su alcance a la revisión de seguridad y eficacia."
-              },
-              {
-                "t": "p",
-                "x": "La puesta en marcha también llama la atención como instrumento clave para cumplir lo que el ministerio prometió junto con la subida de las tasas de autorización y revisión de medicamentos: ‘reforzar la especialización en la revisión y acortar los plazos de autorización’. El sistema entró en funcionamiento menos de un año después de la creación del grupo de impulso en enero."
+                "x": "Clinical Trial Protocol Checker está disponible por ahora para un número limitado de organizaciones y personas como parte de un despliegue controlado. Los protocolos, los prompts y los resultados del modelo se eliminan a los 30 días, los datos se almacenan y procesan en el UK, y los protocolos enviados no se usarán para entrenar ningún modelo de AI."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "MFDS AI reviewer SIMBI\nlaunches Dec. 2",
-          "body": "SIMBI, an AI that assists drug reviews, will launch in Osong on Dec. 2 after stronger internal validation.",
-          "mini_headline": "MFDS AI reviewer SIMBI",
+        "ko": {
+          "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
+          "body": "MHRA의 새 AI 도구는 제출 전 추가정보 요청을 부를 계획서 문제를 찾아준다.",
+          "mini_headline": "MHRA의 AI 계획서 점검기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "Image generated by AI"
+                "t": "p",
+                "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 점검해, 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 수 있는 잠재적 문제를 찾을 수 있다."
               },
               {
                 "t": "p",
-                "x": "An artificial intelligence (AI) review support system that will assist the Ministry of Food and Drug Safety with drug approvals and reviews will officially launch on the 2nd of next month under the name ‘SIMBI’. It had initially been expected to take shape at a pharmaceutical industry briefing in early November, but after stronger internal validation, its official name and concrete details were made public about a month later."
+                "x": "이 도구는 흔한 임상 영역 네 곳에서 RFIs의 원인이 될 수 있는 요소를 점검한다. 임상 응급 상황에서의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례 및 중대한 이상사례의 기록·보고다."
               },
               {
                 "t": "p",
-                "x": "The ministry will hold an ‘opening ceremony for SIMBI, the AI review support system for drugs’ at 2 p.m. on December 2 in the main conference room on the 2nd floor of the C&V Center in Osong, Cheongju, North Chungcheong Province. Organized by the ministry's AI transformation task force for food and drugs, the event will consist of Part 1, the opening ceremony, and Part 2, a completion report meeting."
-              },
-              {
-                "t": "p",
-                "x": "The ministry set the goal of making ‘reviews more thorough and faster, and industry approval preparation easier.’ LG AI Research took part in building SIMBI as a partner, implementing a model specialized in the drug review domain. Unlike general-purpose generative AI, it is trained and optimized on drug approval and review data, and it will first support document review in new drug quality and bioequivalence, along with detailed checks against the pre-approval checklist for product licenses. The ministry plans to expand its scope in stages to safety and efficacy reviews."
-              },
-              {
-                "t": "p",
-                "x": "The launch is also drawing attention as a key means of delivering the ‘stronger review expertise and shorter approval times’ the ministry promised alongside higher drug approval and review fees. The system went live less than a year after the task force was launched in January."
+                "x": "Clinical Trial Protocol Checker는 현재 통제된 단계적 도입의 일환으로 제한된 수의 기관과 개인만 이용할 수 있다. 계획서, 프롬프트, 모델 출력은 30일 뒤 삭제되고, 데이터는 UK에서 저장·처리되며, 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "食薬処のAI審査官SIMBI\n12月2日に始動",
-          "body": "医薬品審査を支えるAIが内部検証の強化を経て、12月2日に五松で始動する。",
-          "mini_headline": "食薬処のAI「SIMBI」",
+          "headline": "MHRA、治験実施計画書の\nAIチェッカーを公開",
+          "body": "MHRAの新AIツールは、追加情報要求を招く計画書の問題を提出前に見つける手助けをする。",
+          "mini_headline": "MHRAのAI計画書チェッカー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "AI生成画像"
+                "t": "p",
+                "x": "治験依頼者とその代理人は、このAI-poweredのツールを使い、提出前に計画書の草案を点検して、追加情報要求（Requests for Further Information、RFIs）につながりかねない問題を確認できる。"
               },
               {
                 "t": "p",
-                "x": "食品医薬品安全処の医薬品許可・審査を支援する人工知能（AI）審査補助システムが「SIMBI（シムビ）」の名で来月2日に正式に始動する。当初は11月初めの製薬業界向け説明会で輪郭が示される予定だったが、内部検証の強化を経て、約ひと月後に正式名称とともに具体的な姿が公開された。"
+                "x": "このツールは、よくある四つの臨床領域でRFIsの原因となりうる点を確認する。臨床上の緊急時の盲検解除、適格基準、避妊に関する要件、そして有害事象と重篤な有害事象の記録・報告である。"
               },
               {
                 "t": "p",
-                "x": "食薬処は12月2日午後2時、忠清北道清州市の五松C&Vセンター2階大会議室で「医薬品AI審査補助システムSIMBI開通記念式」を開く。食医薬人工知能転換推進団の主管で、第1部の開通記念式と第2部の完了報告会に分けて行われる。"
-              },
-              {
-                "t": "p",
-                "x": "食薬処は「審査はより緻密かつ迅速に、業界の許可準備はより容易に」という目標を掲げた。SIMBIの構築にはLG AI研究院がパートナーとして参加し、医薬品審査の領域に特化したモデルを実装した。汎用の生成AIとは異なり医薬品の許可・審査データに最適化して学習させた点が特徴で、まず新薬の品質と生物学的同等性の分野の資料レビューと、品目許可の事前チェックリストの精密検証を支援する。食薬処は今後、安全性・有効性審査の領域まで適用範囲を段階的に広げる計画だ。"
-              },
-              {
-                "t": "p",
-                "x": "今回の開通は、医薬品の許可・審査手数料の引き上げと合わせて食薬処が約束した「審査の専門性強化と許可期間の短縮」の中核的な実行手段という点でも注目されている。1月の推進団発足から1年足らずでシステム開通にこぎつけた。"
+                "x": "Clinical Trial Protocol Checkerは現在、管理された段階的展開の一環として、限られた数の組織と個人のみが利用できる。計画書、プロンプト、モデル出力は30日後に削除され、データはUKで保存・処理され、提出された計画書がAIモデルの学習に使われることはない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "食药处AI审查官SIMBI\n12月2日启用",
-          "body": "协助药品审查的AI经强化内部验证后，将于12月2日在五松启用。",
-          "mini_headline": "食药处AI“SIMBI”",
+          "headline": "MHRA推出临床试验\n方案AI检查工具",
+          "body": "MHRA的新AI工具可帮助申办方在提交前发现可能引发补充信息要求的方案问题。",
+          "mini_headline": "MHRA的AI方案检查工具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "AI生成图片"
+                "t": "p",
+                "x": "临床试验申办方及其代表可使用这款AI-powered工具，在提交前检查方案草稿中可能导致补充信息要求（Requests for Further Information，RFIs）的潜在问题。"
               },
               {
                 "t": "p",
-                "x": "辅助食品药品安全处开展药品许可与审查的人工智能（AI）审查辅助系统将以“SIMBI”之名于下月2日正式启用。该系统原定于11月初通过制药业界说明会揭晓轮廓，但经过强化内部验证，约一个月后才连同正式名称公开了具体面貌。"
+                "x": "该工具针对四个常见临床领域检查可能引发RFIs的原因：临床紧急情况下的揭盲；入选标准；避孕要求；以及不良事件和严重不良事件的记录与报告。"
               },
               {
                 "t": "p",
-                "x": "食药处将于12月2日下午2点在忠清北道清州市五松C&V中心2楼大会议室举行“药品AI审查辅助系统SIMBI开通仪式”。活动由食药人工智能转型推进团主办，分为第1部分开通仪式和第2部分完成汇报会。"
-              },
-              {
-                "t": "p",
-                "x": "食药处提出“审查更细致、更快速，业界许可准备更轻松”的目标。LG AI研究院作为合作伙伴参与SIMBI的构建，打造了专门面向药品审查领域的模型。与通用生成式AI不同，它针对药品许可与审查数据进行了优化训练，将首先支持新药质量及生物等效性领域的资料审阅，以及品目许可事前核对清单的精细核验。食药处计划今后将适用范围逐步扩大至安全性与有效性审查领域。"
-              },
-              {
-                "t": "p",
-                "x": "此次开通与药品许可审查手续费上调相配合，被视为食药处承诺的“强化审查专业性、缩短许可时间”的核心执行手段，因而备受关注。自1月推进团成立以来，不到1年便实现了系统开通。"
+                "x": "Clinical Trial Protocol Checker目前作为受控推广的一部分，仅向有限数量的机构和个人开放。方案、提示词和模型输出将在30天后删除，数据在UK存储和处理，提交的方案不会用于任何AI模型训练。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El revisor AI SIMBI del MFDS\nse lanza el 2 de diciembre",
-          "body": "La AI que apoya la revisión de fármacos se lanzará el 2 de diciembre en Osong tras reforzar su validación interna.",
-          "mini_headline": "SIMBI, la AI del MFDS",
+          "headline": "MHRA lanza un revisor con AI\nde protocolos de ensayo clínico",
+          "body": "La nueva AI de la MHRA ayuda a los promotores a hallar antes del envío fallos que motivan solicitudes de más datos.",
+          "mini_headline": "El revisor de protocolos con AI de la MHRA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/11/27/e634fbf9-3ecf-4c88-9898-3b28e2b4e498.png",
-                "cap": "Imagen generada por AI"
+                "t": "p",
+                "x": "Los promotores de ensayos clínicos y sus representantes pueden usar esta herramienta AI-powered para revisar sus borradores de protocolo en busca de posibles problemas que podrían dar lugar a solicitudes de información adicional (Requests for Further Information, RFIs) antes de su presentación."
               },
               {
                 "t": "p",
-                "x": "El sistema de apoyo a la revisión basado en inteligencia artificial (AI) que asistirá al Ministerio de Seguridad de Alimentos y Medicamentos en la autorización y revisión de medicamentos se lanzará oficialmente el día 2 del próximo mes con el nombre de ‘SIMBI’. En un principio iba a presentarse en una sesión informativa para la industria farmacéutica a principios de noviembre, pero tras reforzar la validación interna, su nombre oficial y sus detalles concretos se dieron a conocer cerca de un mes después."
+                "x": "La herramienta busca posibles causas de RFIs en cuatro áreas clínicas comunes: desenmascaramiento en caso de emergencia clínica; criterios de elegibilidad; requisitos anticonceptivos; y registro y notificación de eventos adversos y eventos adversos graves."
               },
               {
                 "t": "p",
-                "x": "El ministerio celebrará el 2 de diciembre a las 2 de la tarde, en la sala de conferencias principal del 2.º piso del C&V Center de Osong, en Cheongju (Chungcheong del Norte), la ‘ceremonia de apertura de SIMBI, el sistema de apoyo con AI a la revisión de medicamentos’. Organizada por el grupo de impulso a la transformación con AI de alimentos y medicamentos, constará de una 1.ª parte, la ceremonia de apertura, y una 2.ª parte, la presentación del informe final."
-              },
-              {
-                "t": "p",
-                "x": "El ministerio fijó como objetivo que ‘la revisión sea más minuciosa y rápida, y la preparación de las autorizaciones por parte de la industria, más sencilla’. LG AI Research participó como socio en la construcción de SIMBI e implementó un modelo especializado en el dominio de la revisión de medicamentos. A diferencia de la AI generativa de uso general, está entrenado y optimizado con datos de autorización y revisión de medicamentos, y en primer lugar apoyará la revisión de documentación en calidad de nuevos fármacos y bioequivalencia, así como la verificación detallada de la lista de control previa a la autorización de productos. El ministerio prevé ampliar por etapas su alcance a la revisión de seguridad y eficacia."
-              },
-              {
-                "t": "p",
-                "x": "La puesta en marcha también llama la atención como instrumento clave para cumplir lo que el ministerio prometió junto con la subida de las tasas de autorización y revisión de medicamentos: ‘reforzar la especialización en la revisión y acortar los plazos de autorización’. El sistema entró en funcionamiento menos de un año después de la creación del grupo de impulso en enero."
+                "x": "Clinical Trial Protocol Checker está disponible por ahora para un número limitado de organizaciones y personas como parte de un despliegue controlado. Los protocolos, los prompts y los resultados del modelo se eliminan a los 30 días, los datos se almacenan y procesan en el UK, y los protocolos enviados no se usarán para entrenar ningún modelo de AI."
               }
             ]
           }
@@ -999,189 +678,201 @@
       }
     },
     {
-      "id": "radpair-fujifilm-synapse",
+      "id": "parp-ovarian-histopath-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "RADPAIR AI 판독\nFujifilm PACS로",
-      "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
-      "mini_headline": "Synapse PACS에 RADPAIR AI",
+      "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
+      "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 읽어낸다.",
+      "mini_headline": "슬라이드로 PARP 반응 예측",
       "tool": "Medicine",
-      "source": "PR Newswire (RADPAIR)",
-      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79239-5",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+            "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행·사망 위험을 예측하는 그래프 신경망 접근법 개요."
+          },
+          {
             "t": "p",
-            "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 바로 넣는다고 발표했다. 영상의학과 의사는 영상을 읽던 작업 공간을 떠나지 않은 채 기존 판독 보고 도구를 벗어나게 된다."
+            "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았다. 하지만 지금 쓰는 예측 바이오마커는 정확성과 확장성, 접근성이 모두 모자라다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 곧바로 추론하는 AI 프레임워크를 내놨다."
+          },
+          {
+            "t": "p",
+            "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 이 치료를 받은 환자 519명으로 모델을 학습시켰고, 총 3,905명 규모의 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
           },
           {
             "t": "img",
-            "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+            "cap": "Fig. 3: PARPi 코호트의 AI 예측(AI-predicted) 위험군별 Kaplan Meier 곡선."
           },
           {
             "t": "p",
-            "x": "Fujifilm은 RSNA 2026에서 곧 나올 Synapse PACS Version 7.6 릴리스에 담길 이 내장 워크플로를 시연한다. Genesis는 판독 보고 도중 요청이 들어오면 움직이는 AI 에이전트 여러 개를 조율한다. 출시를 앞둔 Memory 에이전트는 의사마다 다른 판독 보고 선호를 증례가 바뀌어도 이어 가도록 설계됐다."
-          },
-          {
-            "t": "p",
-            "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
+            "x": "일차 치료로 niraparib을 쓴 BRCA-wildtype 환자 118명의 독립 코호트에 적용하자 모델의 위험 예측은 임상 공변량과 상관없이 무진행 생존·전체 생존과 연관됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "RADPAIR agentic AI reports\ncome to Fujifilm Synapse PACS",
-          "body": "RADPAIR will embed its Genesis agentic AI platform in Fujifilm Synapse PACS for real-time, voice-driven reporting.",
-          "mini_headline": "RADPAIR AI in Synapse PACS",
+          "headline": "AI on routine slides predicts\nPARP inhibitor response",
+          "body": "A deep-learning model infers PARP-inhibitor response in high-grade serous ovarian cancer from routine H&E slides.",
+          "mini_headline": "Slides predict PARP response",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: Overview of our graph neural network approach to predict risk of cancer progression or death from histopathology slide images."
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR today announced a prime partnership with FUJIFILM Healthcare Americas Corporation to embed RADPAIR Genesis, its agentic AI reporting platform, directly into Fujifilm's Synapse® Enterprise PACS workflow. The integration gives radiologists a way to move beyond legacy reporting tools without leaving the workspace where they read studies."
+                "x": "PARP inhibitors (PARPi) have transformed the treatment of high-grade serous tubo-ovarian cancer (HGSOC), but current predictive biomarkers lack accuracy, scalability, and availability. Here, we present an AI framework that infers PARPi response directly from routine hematoxylin and eosin (H&E)-stained slides."
+              },
+              {
+                "t": "p",
+                "x": "Using platinum–taxane chemotherapy response as a surrogate endpoint, we train on 519 platinum–taxane-treated patients and validate in two independent cohorts comprising 3,905 patients, where the model stratifies patients into risk groups based on overall survival."
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: Kaplan Meier curves associated with AI-predicted risk groups in the PARPi cohort."
               },
               {
                 "t": "p",
-                "x": "Fujifilm plans to demonstrate the embedded workflow at RSNA 2026 as part of their upcoming Synapse PACS Version 7.6 release. Genesis coordinates AI agents that can act on requests during reporting. Its upcoming Memory agent is designed to carry each radiologist's reporting preferences from case to case."
-              },
-              {
-                "t": "p",
-                "x": "\"It's an honor to work with Fujifilm. Their global PACS footprint helps us bring best-of-breed technology to more radiologists and bring the joy back to reporting,\" said Avez Rizvi, MD, Founder and CEO of RADPAIR. \"Genesis marks a transformative step in RADPAIR's history. Building on the foundation of PAIRsdk, which we announced last year, we've completely rewritten our codebase and redesigned our architecture to unlock fully agentic workflows.\""
-              },
-              {
-                "t": "p",
-                "x": "\"Radiologists need tools that fit the way they read studies. Embedding RADPAIR directly in Synapse brings agentic AI reporting into the workspace they already use. They can stay focused on the images and review the report in the same workflow,\" said William Lacy, Senior Vice President, Medical Informatics Global Business, FUJIFILM Healthcare Americas Corporation."
+                "x": "Applied to an independent cohort of 118 BRCA-wildtype patients receiving first-line niraparib, the model's risk predictions are associated with progression-free and overall survival, independent of clinical covariates."
               }
             ]
           }
         },
         "ko": {
-          "headline": "RADPAIR AI 판독\nFujifilm PACS로",
-          "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
-          "mini_headline": "Synapse PACS에 RADPAIR AI",
+          "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
+          "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 읽어낸다.",
+          "mini_headline": "슬라이드로 PARP 반응 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행·사망 위험을 예측하는 그래프 신경망 접근법 개요."
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 바로 넣는다고 발표했다. 영상의학과 의사는 영상을 읽던 작업 공간을 떠나지 않은 채 기존 판독 보고 도구를 벗어나게 된다."
+                "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았다. 하지만 지금 쓰는 예측 바이오마커는 정확성과 확장성, 접근성이 모두 모자라다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 곧바로 추론하는 AI 프레임워크를 내놨다."
+              },
+              {
+                "t": "p",
+                "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 이 치료를 받은 환자 519명으로 모델을 학습시켰고, 총 3,905명 규모의 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPi 코호트의 AI 예측(AI-predicted) 위험군별 Kaplan Meier 곡선."
               },
               {
                 "t": "p",
-                "x": "Fujifilm은 RSNA 2026에서 곧 나올 Synapse PACS Version 7.6 릴리스에 담길 이 내장 워크플로를 시연한다. Genesis는 판독 보고 도중 요청이 들어오면 움직이는 AI 에이전트 여러 개를 조율한다. 출시를 앞둔 Memory 에이전트는 의사마다 다른 판독 보고 선호를 증례가 바뀌어도 이어 가도록 설계됐다."
-              },
-              {
-                "t": "p",
-                "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
+                "x": "일차 치료로 niraparib을 쓴 BRCA-wildtype 환자 118명의 독립 코호트에 적용하자 모델의 위험 예측은 임상 공변량과 상관없이 무진행 생존·전체 생존과 연관됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RADPAIRのAI読影\nFujifilm PACSへ",
-          "body": "RADPAIRがGenesis AIをFujifilm Synapse PACSに組み込む。",
-          "mini_headline": "Synapse PACSにRADPAIR AI",
+          "headline": "通常のスライドからAIが\nPARP阻害薬の奏効を予測",
+          "body": "深層学習が通常のH&Eスライドから卵巣がんのPARP-inhibitor反応を推定する。",
+          "mini_headline": "スライドでPARP反応を予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 病理スライド画像からがんの進行または死亡のリスクを予測するグラフニューラルネットワーク手法の概要。"
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIRは本日、FUJIFILM Healthcare Americas Corporationとのプライムパートナーシップを発表した。エージェント型AIによる読影レポート作成プラットフォームRADPAIR Genesisを、FujifilmのSynapse® Enterprise PACSのワークフローに直接組み込む。この統合により、放射線科医は読影を行う作業環境を離れることなく、従来のレポート作成ツールから一歩先へ進める。"
+                "x": "PARP阻害薬（PARPi）は高異型度漿液性卵管・卵巣がん（HGSOC）の治療を一変させたが、現在の予測バイオマーカーは精度、拡張性、入手しやすさに欠ける。本研究では、通常のヘマトキシリン・エオジン（H&E）染色スライドからPARPiへの反応を直接推定するAIフレームワークを提示する。"
+              },
+              {
+                "t": "p",
+                "x": "白金製剤–タキサン系化学療法への反応を代替エンドポイントとし、白金製剤–タキサン系で治療された患者519人で学習させ、計3,905人からなる二つの独立コホートで検証した。モデルは全生存期間に基づいて患者をリスク群に層別化した。"
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPiコホートにおけるAI予測（AI-predicted）リスク群別のKaplan Meier曲線。"
               },
               {
                 "t": "p",
-                "x": "Fujifilmは、近く公開するSynapse PACS Version 7.6の一環として、RSNA 2026でこの組み込み型ワークフローを実演する予定だ。Genesisはレポート作成中の依頼に応じて動作するAIエージェント群を統括する。今後提供予定のMemoryエージェントは、放射線科医ごとのレポート作成の好みを症例から症例へ引き継ぐよう設計されている。"
-              },
-              {
-                "t": "p",
-                "x": "RADPAIRのFounder兼CEOであるAvez Rizvi, MDは「Fujifilmと協業できることを光栄に思う。同社の世界的なPACS基盤により、最高水準の技術をより多くの放射線科医に届け、レポート作成に喜びを取り戻せる」と述べた。さらに「GenesisはRADPAIRの歴史において変革的な一歩だ。昨年発表したPAIRsdkを土台に、コードベースを全面的に書き直し、アーキテクチャを再設計して、完全なエージェント型ワークフローを実現した」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas CorporationのSenior Vice President, Medical Informatics Global BusinessであるWilliam Lacy氏は「放射線科医には読影のやり方に合ったツールが必要だ。RADPAIRをSynapseに直接組み込むことで、すでに使っている作業環境にエージェント型AIのレポート作成が加わる。医師は画像に集中したまま、同じワークフローの中でレポートを確認できる」と述べた。"
+                "x": "一次治療でniraparibを投与されたBRCA-wildtype患者118人の独立コホートに適用すると、モデルのリスク予測は臨床的共変量とは独立して無増悪生存期間および全生存期間と関連していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RADPAIR智能体AI报告\n进驻Synapse PACS",
-          "body": "RADPAIR将把Genesis AI平台嵌入Fujifilm Synapse PACS。",
-          "mini_headline": "RADPAIR AI进驻Synapse PACS",
+          "headline": "常规切片AI可预测\nPARP抑制剂疗效",
+          "body": "深度学习模型可从常规H&E切片推断高级别浆液性卵巢癌的PARP-inhibitor反应。",
+          "mini_headline": "切片预测PARP疗效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 基于组织病理切片图像预测癌症进展或死亡风险的图神经网络方法概览。"
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR今日宣布与FUJIFILM Healthcare Americas Corporation建立主要合作伙伴关系，将其智能体AI报告平台RADPAIR Genesis直接嵌入Fujifilm的Synapse® Enterprise PACS工作流程。此次整合使放射科医生无需离开阅片工作区，即可摆脱传统报告工具。"
+                "x": "PARP抑制剂（PARPi）改变了高级别浆液性输卵管-卵巢癌（HGSOC）的治疗格局，但现有预测性生物标志物在准确性、可扩展性和可及性方面均有不足。我们提出一个AI框架，可直接从常规苏木精-伊红（H&E）染色切片推断PARPi疗效。"
+              },
+              {
+                "t": "p",
+                "x": "以铂类–紫杉烷化疗反应作为替代终点，我们在519名接受铂类–紫杉烷治疗的患者中训练模型，并在共计3,905名患者的两个独立队列中验证，模型依据总生存期将患者分为不同风险组。"
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPi队列中AI预测（AI-predicted）风险组对应的Kaplan Meier曲线。"
               },
               {
                 "t": "p",
-                "x": "Fujifilm计划在RSNA 2026上，作为即将推出的Synapse PACS Version 7.6版本的一部分，演示这一嵌入式工作流程。Genesis负责协调能够在报告过程中响应请求的AI智能体。即将推出的Memory智能体旨在让每位放射科医生的报告偏好在不同病例间延续。"
-              },
-              {
-                "t": "p",
-                "x": "RADPAIR创始人（Founder）兼CEO Avez Rizvi, MD表示：“能与Fujifilm合作是我们的荣幸。其全球PACS布局帮助我们把一流技术带给更多放射科医生，让报告工作重拾乐趣。”他还说：“Genesis标志着RADPAIR历史上的变革性一步。在去年发布的PAIRsdk基础上，我们彻底重写了代码库并重新设计了架构，以实现完全的智能体工作流程。”"
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas Corporation的Senior Vice President, Medical Informatics Global Business William Lacy表示：“放射科医生需要契合其阅片方式的工具。将RADPAIR直接嵌入Synapse，可把智能体AI报告带进他们已在使用的工作区。他们可以专注于影像，并在同一工作流程中审阅报告。”"
+                "x": "在118名接受一线niraparib治疗的BRCA-wildtype患者组成的独立队列中，模型的风险预测与无进展生存期和总生存期相关，且独立于临床协变量。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI agéntica de RADPAIR\nllega a Fujifilm Synapse PACS",
-          "body": "RADPAIR integrará su plataforma de AI agéntica Genesis en Fujifilm Synapse PACS para informes por voz en tiempo real.",
-          "mini_headline": "AI de RADPAIR en Synapse PACS",
+          "headline": "AI en láminas de rutina predice\nla respuesta a inhibidores PARP",
+          "body": "Un modelo de deep learning infiere con láminas H&E la respuesta PARP-inhibitor en cáncer ovárico seroso de alto grado.",
+          "mini_headline": "Láminas que predicen la respuesta a PARP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: Resumen de nuestro enfoque de red neuronal de grafos para predecir el riesgo de progresión del cáncer o muerte a partir de imágenes de láminas histopatológicas."
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR anunció hoy una alianza principal con FUJIFILM Healthcare Americas Corporation para integrar RADPAIR Genesis, su plataforma de informes con AI agéntica, directamente en el flujo de trabajo de Synapse® Enterprise PACS de Fujifilm. La integración permite a los radiólogos ir más allá de las herramientas de informes heredadas sin salir del espacio de trabajo donde leen los estudios."
+                "x": "Los inhibidores de PARP (PARPi) han transformado el tratamiento del cáncer tubo-ovárico seroso de alto grado (HGSOC), pero los biomarcadores predictivos actuales carecen de precisión, escalabilidad y disponibilidad. Aquí presentamos un marco de AI que infiere la respuesta a PARPi directamente a partir de láminas de rutina teñidas con hematoxilina y eosina (H&E)."
+              },
+              {
+                "t": "p",
+                "x": "Usando la respuesta a la quimioterapia con platino–taxano como criterio de valoración sustituto, entrenamos con 519 pacientes tratados con platino–taxano y validamos en dos cohortes independientes que suman 3,905 pacientes, donde el modelo estratifica a los pacientes en grupos de riesgo según la supervivencia global."
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: Curvas de Kaplan Meier asociadas a los grupos de riesgo predichos por AI (AI-predicted) en la cohorte PARPi."
               },
               {
                 "t": "p",
-                "x": "Fujifilm prevé mostrar el flujo de trabajo integrado en RSNA 2026 como parte del próximo lanzamiento de Synapse PACS Version 7.6. Genesis coordina agentes de AI que pueden actuar sobre las solicitudes durante la elaboración de informes. Su próximo agente Memory está diseñado para trasladar las preferencias de informe de cada radiólogo de un caso a otro."
-              },
-              {
-                "t": "p",
-                "x": "“Es un honor trabajar con Fujifilm. Su presencia global en PACS nos ayuda a llevar tecnología de primer nivel a más radiólogos y a devolver la satisfacción a la elaboración de informes”, dijo Avez Rizvi, MD, Founder y CEO de RADPAIR. “Genesis marca un paso transformador en la historia de RADPAIR. Sobre la base de PAIRsdk, que anunciamos el año pasado, reescribimos por completo nuestro código y rediseñamos nuestra arquitectura para habilitar flujos de trabajo totalmente agénticos”."
-              },
-              {
-                "t": "p",
-                "x": "“Los radiólogos necesitan herramientas que se adapten a su forma de leer los estudios. Integrar RADPAIR directamente en Synapse lleva los informes con AI agéntica al espacio de trabajo que ya utilizan. Pueden mantenerse centrados en las imágenes y revisar el informe en el mismo flujo de trabajo”, dijo William Lacy, Senior Vice President, Medical Informatics Global Business, de FUJIFILM Healthcare Americas Corporation."
+                "x": "Aplicadas a una cohorte independiente de 118 pacientes BRCA-wildtype que recibieron niraparib en primera línea, las predicciones de riesgo del modelo se asocian con la supervivencia libre de progresión y la supervivencia global, con independencia de las covariables clínicas."
               }
             ]
           }
@@ -1189,121 +880,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "RADPAIR AI 판독\nFujifilm PACS로",
-          "body": "RADPAIR Genesis AI가 Fujifilm Synapse PACS에 온다.",
-          "mini_headline": "Synapse PACS에 RADPAIR AI",
+          "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
+          "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 추론한다.",
+          "mini_headline": "슬라이드로 PARP 반응 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행 또는 사망 위험을 예측하는 그래프 신경망 접근법 개요."
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR는 오늘 FUJIFILM Healthcare Americas Corporation과 프라임 파트너십을 맺고, 에이전틱 AI 판독 보고 플랫폼 RADPAIR Genesis를 Fujifilm의 Synapse® Enterprise PACS 워크플로에 직접 탑재한다고 발표했다. 이번 통합으로 영상의학과 의사는 영상을 판독하는 작업 공간을 떠나지 않고도 기존 판독 보고 도구에서 벗어날 수 있다."
+                "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았지만, 현재의 예측 바이오마커는 정확성, 확장성, 접근성이 부족하다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 직접 추론하는 AI 프레임워크를 제시한다."
+              },
+              {
+                "t": "p",
+                "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 백금–탁산 치료를 받은 환자 519명으로 학습하고, 총 3,905명으로 구성된 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPi 코호트에서 AI가 예측한(AI-predicted) 위험군별 Kaplan Meier 곡선."
               },
               {
                 "t": "p",
-                "x": "Fujifilm은 곧 나올 Synapse PACS Version 7.6 릴리스의 일환으로 RSNA 2026에서 이 내장 워크플로를 시연할 계획이다. Genesis는 판독 보고 중 요청에 따라 작업할 수 있는 AI 에이전트들을 조율한다. 출시 예정인 Memory 에이전트는 영상의학과 의사 개개인의 판독 보고 선호를 증례마다 이어 가도록 설계됐다."
-              },
-              {
-                "t": "p",
-                "x": "RADPAIR 창업자(Founder) 겸 CEO인 Avez Rizvi, MD는 “Fujifilm과 함께하게 되어 영광이다. Fujifilm의 전 세계 PACS 기반 덕분에 최고 수준의 기술을 더 많은 영상의학과 의사에게 전하고 판독 보고의 즐거움을 되살릴 수 있다”고 말했다. 그는 “Genesis는 RADPAIR 역사에서 변혁적인 단계다. 지난해 발표한 PAIRsdk를 토대로 코드베이스를 완전히 새로 쓰고 아키텍처를 재설계해 완전한 에이전틱 워크플로를 구현했다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas Corporation의 Medical Informatics Global Business 담당 Senior Vice President인 William Lacy는 “영상의학과 의사에게는 판독 방식에 맞는 도구가 필요하다. RADPAIR를 Synapse에 직접 내장하면 이미 쓰고 있는 작업 공간에 에이전틱 AI 판독 보고가 들어온다. 의사는 영상에 집중하면서 같은 워크플로 안에서 보고서를 검토할 수 있다”고 말했다."
+                "x": "일차 치료로 niraparib을 투여받은 BRCA-wildtype 환자 118명의 독립 코호트에 적용한 결과, 모델의 위험 예측은 임상 공변량과 무관하게 무진행 생존 및 전체 생존과 연관됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RADPAIRのAI読影\nFujifilm PACSへ",
-          "body": "RADPAIRがGenesis AIをFujifilm Synapse PACSに組み込む。",
-          "mini_headline": "Synapse PACSにRADPAIR AI",
+          "headline": "通常のスライドからAIが\nPARP阻害薬の奏効を予測",
+          "body": "深層学習が通常のH&Eスライドから卵巣がんのPARP-inhibitor反応を推定する。",
+          "mini_headline": "スライドでPARP反応を予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 病理スライド画像からがんの進行または死亡のリスクを予測するグラフニューラルネットワーク手法の概要。"
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIRは本日、FUJIFILM Healthcare Americas Corporationとのプライムパートナーシップを発表した。エージェント型AIによる読影レポート作成プラットフォームRADPAIR Genesisを、FujifilmのSynapse® Enterprise PACSのワークフローに直接組み込む。この統合により、放射線科医は読影を行う作業環境を離れることなく、従来のレポート作成ツールから一歩先へ進める。"
+                "x": "PARP阻害薬（PARPi）は高異型度漿液性卵管・卵巣がん（HGSOC）の治療を一変させたが、現在の予測バイオマーカーは精度、拡張性、入手しやすさに欠ける。本研究では、通常のヘマトキシリン・エオジン（H&E）染色スライドからPARPiへの反応を直接推定するAIフレームワークを提示する。"
+              },
+              {
+                "t": "p",
+                "x": "白金製剤–タキサン系化学療法への反応を代替エンドポイントとし、白金製剤–タキサン系で治療された患者519人で学習させ、計3,905人からなる二つの独立コホートで検証した。モデルは全生存期間に基づいて患者をリスク群に層別化した。"
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPiコホートにおけるAI予測（AI-predicted）リスク群別のKaplan Meier曲線。"
               },
               {
                 "t": "p",
-                "x": "Fujifilmは、近く公開するSynapse PACS Version 7.6の一環として、RSNA 2026でこの組み込み型ワークフローを実演する予定だ。Genesisはレポート作成中の依頼に応じて動作するAIエージェント群を統括する。今後提供予定のMemoryエージェントは、放射線科医ごとのレポート作成の好みを症例から症例へ引き継ぐよう設計されている。"
-              },
-              {
-                "t": "p",
-                "x": "RADPAIRのFounder兼CEOであるAvez Rizvi, MDは「Fujifilmと協業できることを光栄に思う。同社の世界的なPACS基盤により、最高水準の技術をより多くの放射線科医に届け、レポート作成に喜びを取り戻せる」と述べた。さらに「GenesisはRADPAIRの歴史において変革的な一歩だ。昨年発表したPAIRsdkを土台に、コードベースを全面的に書き直し、アーキテクチャを再設計して、完全なエージェント型ワークフローを実現した」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas CorporationのSenior Vice President, Medical Informatics Global BusinessであるWilliam Lacy氏は「放射線科医には読影のやり方に合ったツールが必要だ。RADPAIRをSynapseに直接組み込むことで、すでに使っている作業環境にエージェント型AIのレポート作成が加わる。医師は画像に集中したまま、同じワークフローの中でレポートを確認できる」と述べた。"
+                "x": "一次治療でniraparibを投与されたBRCA-wildtype患者118人の独立コホートに適用すると、モデルのリスク予測は臨床的共変量とは独立して無増悪生存期間および全生存期間と関連していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RADPAIR智能体AI报告\n进驻Synapse PACS",
-          "body": "RADPAIR将把Genesis AI平台嵌入Fujifilm Synapse PACS。",
-          "mini_headline": "RADPAIR AI进驻Synapse PACS",
+          "headline": "常规切片AI可预测\nPARP抑制剂疗效",
+          "body": "深度学习模型可从常规H&E切片推断高级别浆液性卵巢癌的PARP-inhibitor反应。",
+          "mini_headline": "切片预测PARP疗效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: 基于组织病理切片图像预测癌症进展或死亡风险的图神经网络方法概览。"
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR今日宣布与FUJIFILM Healthcare Americas Corporation建立主要合作伙伴关系，将其智能体AI报告平台RADPAIR Genesis直接嵌入Fujifilm的Synapse® Enterprise PACS工作流程。此次整合使放射科医生无需离开阅片工作区，即可摆脱传统报告工具。"
+                "x": "PARP抑制剂（PARPi）改变了高级别浆液性输卵管-卵巢癌（HGSOC）的治疗格局，但现有预测性生物标志物在准确性、可扩展性和可及性方面均有不足。我们提出一个AI框架，可直接从常规苏木精-伊红（H&E）染色切片推断PARPi疗效。"
+              },
+              {
+                "t": "p",
+                "x": "以铂类–紫杉烷化疗反应作为替代终点，我们在519名接受铂类–紫杉烷治疗的患者中训练模型，并在共计3,905名患者的两个独立队列中验证，模型依据总生存期将患者分为不同风险组。"
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: PARPi队列中AI预测（AI-predicted）风险组对应的Kaplan Meier曲线。"
               },
               {
                 "t": "p",
-                "x": "Fujifilm计划在RSNA 2026上，作为即将推出的Synapse PACS Version 7.6版本的一部分，演示这一嵌入式工作流程。Genesis负责协调能够在报告过程中响应请求的AI智能体。即将推出的Memory智能体旨在让每位放射科医生的报告偏好在不同病例间延续。"
-              },
-              {
-                "t": "p",
-                "x": "RADPAIR创始人（Founder）兼CEO Avez Rizvi, MD表示：“能与Fujifilm合作是我们的荣幸。其全球PACS布局帮助我们把一流技术带给更多放射科医生，让报告工作重拾乐趣。”他还说：“Genesis标志着RADPAIR历史上的变革性一步。在去年发布的PAIRsdk基础上，我们彻底重写了代码库并重新设计了架构，以实现完全的智能体工作流程。”"
-              },
-              {
-                "t": "p",
-                "x": "FUJIFILM Healthcare Americas Corporation的Senior Vice President, Medical Informatics Global Business William Lacy表示：“放射科医生需要契合其阅片方式的工具。将RADPAIR直接嵌入Synapse，可把智能体AI报告带进他们已在使用的工作区。他们可以专注于影像，并在同一工作流程中审阅报告。”"
+                "x": "在118名接受一线niraparib治疗的BRCA-wildtype患者组成的独立队列中，模型的风险预测与无进展生存期和总生存期相关，且独立于临床协变量。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI agéntica de RADPAIR\nllega a Fujifilm Synapse PACS",
-          "body": "RADPAIR integrará su plataforma de AI agéntica Genesis en Fujifilm Synapse PACS para informes por voz en tiempo real.",
-          "mini_headline": "AI de RADPAIR en Synapse PACS",
+          "headline": "AI en láminas de rutina predice\nla respuesta a inhibidores PARP",
+          "body": "Un modelo de deep learning infiere con láminas H&E la respuesta PARP-inhibitor en cáncer ovárico seroso de alto grado.",
+          "mini_headline": "Láminas que predicen la respuesta a PARP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+                "cap": "Fig. 1: Resumen de nuestro enfoque de red neuronal de grafos para predecir el riesgo de progresión del cáncer o muerte a partir de imágenes de láminas histopatológicas."
+              },
+              {
                 "t": "p",
-                "x": "KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR anunció hoy una alianza principal con FUJIFILM Healthcare Americas Corporation para integrar RADPAIR Genesis, su plataforma de informes con AI agéntica, directamente en el flujo de trabajo de Synapse® Enterprise PACS de Fujifilm. La integración permite a los radiólogos ir más allá de las herramientas de informes heredadas sin salir del espacio de trabajo donde leen los estudios."
+                "x": "Los inhibidores de PARP (PARPi) han transformado el tratamiento del cáncer tubo-ovárico seroso de alto grado (HGSOC), pero los biomarcadores predictivos actuales carecen de precisión, escalabilidad y disponibilidad. Aquí presentamos un marco de AI que infiere la respuesta a PARPi directamente a partir de láminas de rutina teñidas con hematoxilina y eosina (H&E)."
+              },
+              {
+                "t": "p",
+                "x": "Usando la respuesta a la quimioterapia con platino–taxano como criterio de valoración sustituto, entrenamos con 519 pacientes tratados con platino–taxano y validamos en dos cohortes independientes que suman 3,905 pacientes, donde el modelo estratifica a los pacientes en grupos de riesgo según la supervivencia global."
               },
               {
                 "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=medium"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
+                "cap": "Fig. 3: Curvas de Kaplan Meier asociadas a los grupos de riesgo predichos por AI (AI-predicted) en la cohorte PARPi."
               },
               {
                 "t": "p",
-                "x": "Fujifilm prevé mostrar el flujo de trabajo integrado en RSNA 2026 como parte del próximo lanzamiento de Synapse PACS Version 7.6. Genesis coordina agentes de AI que pueden actuar sobre las solicitudes durante la elaboración de informes. Su próximo agente Memory está diseñado para trasladar las preferencias de informe de cada radiólogo de un caso a otro."
-              },
-              {
-                "t": "p",
-                "x": "“Es un honor trabajar con Fujifilm. Su presencia global en PACS nos ayuda a llevar tecnología de primer nivel a más radiólogos y a devolver la satisfacción a la elaboración de informes”, dijo Avez Rizvi, MD, Founder y CEO de RADPAIR. “Genesis marca un paso transformador en la historia de RADPAIR. Sobre la base de PAIRsdk, que anunciamos el año pasado, reescribimos por completo nuestro código y rediseñamos nuestra arquitectura para habilitar flujos de trabajo totalmente agénticos”."
-              },
-              {
-                "t": "p",
-                "x": "“Los radiólogos necesitan herramientas que se adapten a su forma de leer los estudios. Integrar RADPAIR directamente en Synapse lleva los informes con AI agéntica al espacio de trabajo que ya utilizan. Pueden mantenerse centrados en las imágenes y revisar el informe en el mismo flujo de trabajo”, dijo William Lacy, Senior Vice President, Medical Informatics Global Business, de FUJIFILM Healthcare Americas Corporation."
+                "x": "Aplicadas a una cohorte independiente de 118 pacientes BRCA-wildtype que recibieron niraparib en primera línea, las predicciones de riesgo del modelo se asocian con la supervivencia libre de progresión y la supervivencia global, con independencia de las covariables clínicas."
               }
             ]
           }
@@ -1311,275 +1010,234 @@
       }
     },
     {
-      "id": "ia-proa-antibiotic-ecuador",
+      "id": "deephealth-prostate-mri-rsna",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Rule-based AI\nEcuador 항생제 관리",
-      "body": "Ecuador 병원이 항생제 관리 AI IA-PROA를 13개월 써 보고 평가했다.",
-      "mini_headline": "IA-PROA 항생제 AI",
+      "headline": "DeepHealth's prostate MRI AI\nraises detection by nearly 16%",
+      "body": "In a blinded RSNA multi-reader study, DeepHealth's AI cut variability in lesion delineation across scanners and readers.",
+      "mini_headline": "Prostate MRI AI lifts detection",
       "tool": "Medicine",
-      "source": "Scientific Reports (Nature)",
-      "url": "https://www.nature.com/articles/s41598-026-79553-4",
+      "source": "AuntMinnie",
+      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "감염내과 진료가 늘 가능하지 않거나 전자처방이 제대로 연동되지 않은 Latin American(중남미) 병원일수록 항균제 내성 피해가 크다. 저자들이 평가한 IA-PROA는 설명 가능한 지식 기반(기호적) 인공지능 시스템이다. 머신러닝도 생성형 요소도 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가 기간은 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영에 들어간 뒤 첫 13개월이다."
+            "t": "img",
+            "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+            "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
           },
           {
             "t": "p",
-            "x": "IA-PROA가 처리한 승인 에피소드는 389건으로 제한 항생제 처방 403건과 연결돼 있었다. 이 가운데 251건(64.5%)은 72시간 폐쇄 루프 재평가까지 거쳤다. 승인율은 69.4%였고 74.0%에서 정확한 용량이 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
+            "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
           },
           {
             "t": "p",
-            "x": "ICU 항균제 사용량을 보면 카바페넴은 단조 감소 추세였지만(Mann–Kendall τ = −0.383, p = 0.047) 전체 항균제와 네 번째 세대 세팔로스포린은 그렇지 않았다. 분절 회귀분석에서는 도입 시점의 수준이나 기울기가 유의하게 바뀌지 않았다. IA-PROA와의 인과관계는 추론할 수 없다. MDR 밀도와 조사망률도 통계적으로 눈에 띄게 달라지지 않았다."
+            "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
           },
           {
             "t": "p",
-            "x": "단일기관·비대조 연구인 데다 도입 전 기준 기간도 짧았다. 결과는 확증이 아니라 가설을 세우는 수준이며 중재의 효과로 돌릴 수 없다."
+            "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Rule-based AI for antibiotic\nstewardship in Ecuador",
-          "body": "A 13-month real-world study evaluated IA-PROA, an explainable AI for restricted-antibiotic stewardship in Ecuador.",
-          "mini_headline": "IA-PROA antibiotic AI",
+          "headline": "DeepHealth's prostate MRI AI\nraises detection by nearly 16%",
+          "body": "In a blinded RSNA multi-reader study, DeepHealth's AI cut variability in lesion delineation across scanners and readers.",
+          "mini_headline": "Prostate MRI AI lifts detection",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Antimicrobial resistance disproportionately affects Latin American hospitals operating without continuous infectious-diseases coverage or fully integrated electronic prescribing. The authors evaluated IA-PROA, an explainable knowledge-based (symbolic) artificial-intelligence system — a deterministic rule-based clinical decision-support system, without machine learning or generative components — for restricted-antibiotic authorization with protocol-mandated 72-hour reassessment, during its first 13 months of routine operation at a second-level public hospital in Ecuador (Hospital General Riobamba – IESS)."
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
               },
               {
                 "t": "p",
-                "x": "IA-PROA processed 389 authorization episodes linked to 403 restricted antibiotic orders, with 251 (64.5%) closed-loop 72-hour reassessments. Approval rate was 69.4%; correct dosing was documented in 74.0%. De-escalation was recorded in 28.1% of reassessed episodes with documented outcome and early discontinuation in 20.8%."
+                "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
               },
               {
                 "t": "p",
-                "x": "ICU antimicrobial consumption showed a declining monotonic trend for carbapenems (Mann–Kendall τ = −0.383, p = 0.047) but not for total antimicrobials or fourth-generation cephalosporins. Segmented regression detected no significant level or slope change at the implementation point, so no causal association with IA-PROA can be inferred. MDR density and crude mortality showed no statistically detectable change."
+                "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
               },
               {
                 "t": "p",
-                "x": "Because the study is single-centre, uncontrolled and has a short pre-implementation baseline, these findings are hypothesis-generating rather than confirmatory and cannot be attributed to the intervention."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Rule-based AI\nEcuador 항생제 관리",
-          "body": "Ecuador 병원이 항생제 관리 AI IA-PROA를 13개월 써 보고 평가했다.",
-          "mini_headline": "IA-PROA 항생제 AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "감염내과 진료가 늘 가능하지 않거나 전자처방이 제대로 연동되지 않은 Latin American(중남미) 병원일수록 항균제 내성 피해가 크다. 저자들이 평가한 IA-PROA는 설명 가능한 지식 기반(기호적) 인공지능 시스템이다. 머신러닝도 생성형 요소도 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가 기간은 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영에 들어간 뒤 첫 13개월이다."
-              },
-              {
-                "t": "p",
-                "x": "IA-PROA가 처리한 승인 에피소드는 389건으로 제한 항생제 처방 403건과 연결돼 있었다. 이 가운데 251건(64.5%)은 72시간 폐쇄 루프 재평가까지 거쳤다. 승인율은 69.4%였고 74.0%에서 정확한 용량이 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
-              },
-              {
-                "t": "p",
-                "x": "ICU 항균제 사용량을 보면 카바페넴은 단조 감소 추세였지만(Mann–Kendall τ = −0.383, p = 0.047) 전체 항균제와 네 번째 세대 세팔로스포린은 그렇지 않았다. 분절 회귀분석에서는 도입 시점의 수준이나 기울기가 유의하게 바뀌지 않았다. IA-PROA와의 인과관계는 추론할 수 없다. MDR 밀도와 조사망률도 통계적으로 눈에 띄게 달라지지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "단일기관·비대조 연구인 데다 도입 전 기준 기간도 짧았다. 결과는 확증이 아니라 가설을 세우는 수준이며 중재의 효과로 돌릴 수 없다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Rule-based AI\nEcuadorの抗菌薬管理",
-          "body": "EcuadorでIA-PROAという説明可能なAIを13か月間、実臨床で評価した。",
-          "mini_headline": "IA-PROA 抗菌薬AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "薬剤耐性は、感染症専門医が常時対応できず電子処方も完全に統合されていないLatin American（中南米）の病院に不均衡に大きな影響を与えている。著者らは、説明可能な知識ベース（記号的）人工知能システムIA-PROAを評価した。これは機械学習や生成的要素を持たない決定論的なルールベースの臨床意思決定支援システムで、使用制限抗菌薬の承認と、プロトコルで義務づけられた72時間後の再評価を担う。評価はEcuadorの二次公立病院（Hospital General Riobamba – IESS）で日常運用を始めてから最初の13か月間に行われた。"
-              },
-              {
-                "t": "p",
-                "x": "IA-PROAは使用制限抗菌薬の処方403件に紐づく承認エピソード389件を処理し、うち251件（64.5%）で72時間後のクローズドループ再評価が行われた。承認率は69.4%で、適正用量は74.0%で記録された。転帰が記録された再評価エピソードのうち、De-escalation（狭域化）は28.1%、早期中止は20.8%だった。"
-              },
-              {
-                "t": "p",
-                "x": "ICUの抗菌薬使用量はカルバペネム系で単調な減少傾向を示した（Mann–Kendall τ = −0.383, p = 0.047）が、抗菌薬全体や第四世代セファロスポリンでは見られなかった。分割回帰分析では導入時点に有意な水準や傾きの変化は検出されず、IA-PROAとの因果関係は推論できない。MDR密度と粗死亡率にも統計的に検出可能な変化はなかった。"
-              },
-              {
-                "t": "p",
-                "x": "単施設・非対照の研究で導入前のベースライン期間も短いため、これらの結果は確証的なものではなく仮説生成的なものにとどまり、介入の効果とみなすことはできない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Rule-based AI\nEcuador抗生素管理",
-          "body": "一项为期13个月的真实世界研究评估了Ecuador的可解释AI系统IA-PROA。",
-          "mini_headline": "IA-PROA抗生素AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "抗菌药物耐药对缺乏持续感染科支持或尚未全面整合电子处方的Latin American（拉丁美洲）医院影响尤为严重。作者评估了IA-PROA——一种可解释的基于知识（符号式）的人工智能系统。它是不含机器学习或生成式组件的确定性规则型临床决策支持系统，用于限制级抗生素的使用审批，并按方案要求在72小时后重新评估。评估在Ecuador一家二级公立医院（Hospital General Riobamba – IESS）常规运行的前13个月内进行。"
-              },
-              {
-                "t": "p",
-                "x": "IA-PROA处理了与403份限制级抗生素医嘱相关的389次审批，其中251次（64.5%）完成了72小时闭环再评估。批准率为69.4%；74.0%记录了正确剂量。在有记录结局的再评估病例中，降阶梯治疗（De-escalation）占28.1%，提前停药占20.8%。"
-              },
-              {
-                "t": "p",
-                "x": "ICU抗菌药物用量中，碳青霉烯类呈单调下降趋势（Mann–Kendall τ = −0.383, p = 0.047），但抗菌药物总量和第四代头孢菌素并无此趋势。分段回归未发现实施节点处存在显著的水平或斜率变化，因此无法推断与IA-PROA存在因果关系。MDR密度和粗死亡率均未出现统计学上可检测的变化。"
-              },
-              {
-                "t": "p",
-                "x": "由于该研究为单中心、无对照设计，且实施前基线期较短，这些结果仅能提出假设而非证实结论，也不能归因于该干预。"
+                "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
               }
             ]
           }
         },
         "es": {
-          "headline": "AI Rule-based para gestionar\nantibióticos en Ecuador",
-          "body": "Un estudio de 13 meses en la práctica real evaluó IA-PROA, una AI explicable para antibióticos restringidos en Ecuador.",
-          "mini_headline": "IA-PROA, AI para antibióticos",
+          "headline": "La AI de DeepHealth para MRI\nde próstata detecta casi 16% más",
+          "body": "En un estudio ciego multilector en RSNA, la AI de DeepHealth redujo la variabilidad al delimitar lesiones.",
+          "mini_headline": "La AI en MRI de próstata mejora la detección",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La resistencia a los antimicrobianos afecta de forma desproporcionada a los hospitales latinoamericanos (Latin American) que funcionan sin cobertura continua de enfermedades infecciosas ni prescripción electrónica plenamente integrada. Los autores evaluaron IA-PROA, un sistema de inteligencia artificial explicable basado en conocimiento (simbólico) —un sistema determinista de apoyo a la decisión clínica basado en reglas, sin aprendizaje automático ni componentes generativos— para la autorización de antibióticos restringidos con reevaluación obligatoria por protocolo a las 72 horas, durante sus primeros 13 meses de funcionamiento rutinario en un hospital público de segundo nivel de Ecuador (Hospital General Riobamba – IESS)."
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "Imagen médica de una exploración pélvica por X-ray con la zona de la próstata resaltada en rojo"
               },
               {
                 "t": "p",
-                "x": "IA-PROA procesó 389 episodios de autorización vinculados a 403 órdenes de antibióticos restringidos, con 251 (64.5%) reevaluaciones de circuito cerrado a las 72 horas. La tasa de aprobación fue del 69.4%; la dosificación correcta se documentó en el 74.0%. Se registró desescalada (De-escalation) en el 28.1% de los episodios reevaluados con resultado documentado y suspensión temprana en el 20.8%."
+                "x": "La MRI de próstata leída con ayuda de AI mejoró la detección de cáncer en casi un 16% y redujo la variabilidad en la delimitación de lesiones en distintos perfiles demográficos de pacientes, equipos de imagen y niveles de experiencia de los radiólogos, según un estudio presentado el 30 de noviembre en la reunión anual de RSNA por un equipo de RadNet y su filial DeepHealth."
               },
               {
                 "t": "p",
-                "x": "El consumo de antimicrobianos en la ICU (unidad de cuidados intensivos) mostró una tendencia monótona descendente para los carbapenémicos (Mann–Kendall τ = −0.383, p = 0.047), pero no para el total de antimicrobianos ni para las cefalosporinas de cuarta generación. La regresión segmentada no detectó cambios significativos de nivel ni de pendiente en el momento de la implementación, por lo que no puede inferirse una asociación causal con IA-PROA. La densidad de MDR y la mortalidad bruta no mostraron cambios estadísticamente detectables."
+                "x": "El estudio multilector ciego y totalmente cruzado incluyó 247 exámenes de MRI de próstata; doce radiólogos certificados revisaron cada examen con y sin AI. El AUC-LROC medio subió de 0.626 a 0.724, y los 12 lectores mejoraron, con ganancias de entre el 4.6% y el 33.6%."
               },
               {
                 "t": "p",
-                "x": "Como el estudio es unicéntrico, no controlado y con un periodo basal previo a la implementación corto, estos hallazgos generan hipótesis en lugar de confirmarlas y no pueden atribuirse a la intervención."
+                "x": "La concordancia de segmentación entre lectores aumentó un 115%, de una DSC mediana de 0.465 a 1.000. \"La AI me ayuda con aproximadamente una de cada ocho lesiones que probablemente pasaría por alto\", dijo el autor principal, John Melnick, MD. El estudio retrospectivo de lectores requiere validación en el mundo real, concluyó."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "DeepHealthのAI\n前立腺MRI検出約16%向上",
+          "body": "RSNAの盲検多読影者研究で、DeepHealthのAIは病変描出のばらつきを減らした。",
+          "mini_headline": "前立腺MRI AIが検出を向上",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "前立腺領域を赤く強調したX-ray骨盤画像"
+              },
+              {
+                "t": "p",
+                "x": "AI支援で読影した前立腺MRIは、がん検出を16%近く改善し、患者属性、撮像装置、放射線科医の経験レベルの違いを超えて病変描出のばらつきを減らした。RadNetと子会社DeepHealthのチームが11月30日にRSNA年次総会で発表した研究による。"
+              },
+              {
+                "t": "p",
+                "x": "盲検・完全交差型の多読影者研究で、対象は前立腺MRI検査247件。専門医資格を持つ十二人の放射線科医が、全検査をAIあり・なしの両方で読影した。平均AUC-LROCは0.626から0.724に上昇し、読影者12人全員が4.6%から33.6%の幅で向上した。"
+              },
+              {
+                "t": "p",
+                "x": "読影者間のセグメンテーション一致度は、DSC中央値0.465から1.000へと115%急上昇した。筆頭著者のJohn Melnick, MDは「おそらく見落としていたであろう病変の約八つに一つをAIが助けてくれる」と語った。後ろ向きの読影者研究であり、実臨床での検証が必要だと結論づけている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "DeepHealth的AI\n前列腺MRI检出提升近16%",
+          "body": "在RSNA盲法多读者研究中，DeepHealth的AI降低了跨设备与读者的病灶勾画差异。",
+          "mini_headline": "前列腺MRI AI提升检出",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "以红色突出前列腺区域的X-ray骨盆影像"
+              },
+              {
+                "t": "p",
+                "x": "RadNet及其子公司DeepHealth的团队于11月30日在RSNA年会上发表的研究显示，借助AI判读前列腺MRI，可将癌症检出率提升近16%，并在不同患者人群、影像设备和放射科医生经验水平之间减少病灶勾画的差异。"
+              },
+              {
+                "t": "p",
+                "x": "这项盲法、完全交叉的多读者研究纳入247例前列腺MRI检查；十二名获得委员会认证的放射科医生分别在使用和不使用AI的情况下判读了全部检查。平均AUC-LROC从0.626升至0.724，12名读者全部有所提升，增幅在4.6%至33.6%之间。"
+              },
+              {
+                "t": "p",
+                "x": "读者间分割一致性大幅提升115%，DSC中位数从0.465升至1.000。第一作者John Melnick, MD表示：“AI大约能帮我发现八分之一我可能会漏掉的病灶。”他总结称，这项回顾性读者研究仍需真实世界验证。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Rule-based AI\nEcuador 항생제 관리",
-          "body": "Ecuador에서 항생제 관리 AI IA-PROA를 13개월 실사용 평가했다.",
-          "mini_headline": "IA-PROA 항생제 AI",
+        "es": {
+          "headline": "La AI de DeepHealth para MRI\nde próstata detecta casi 16% más",
+          "body": "En un estudio ciego multilector en RSNA, la AI de DeepHealth redujo la variabilidad al delimitar lesiones.",
+          "mini_headline": "La AI en MRI de próstata mejora la detección",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "항균제 내성은 감염내과 진료가 상시 이뤄지지 않거나 전자처방이 완전히 통합되지 않은 Latin American(중남미) 병원에 특히 큰 타격을 준다. 저자들은 설명 가능한 지식 기반(기호적) 인공지능 시스템인 IA-PROA를 평가했다. IA-PROA는 머신러닝이나 생성형 요소가 없는 결정론적 규칙 기반 임상 의사결정 지원 시스템으로, 제한 항생제 사용 승인과 프로토콜에 따른 72시간 재평가를 맡는다. 평가는 Ecuador의 이차 공공병원(Hospital General Riobamba – IESS)에서 일상 운영을 시작한 첫 13개월 동안 이뤄졌다."
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "Imagen médica de una exploración pélvica por X-ray con la zona de la próstata resaltada en rojo"
               },
               {
                 "t": "p",
-                "x": "IA-PROA는 제한 항생제 처방 403건과 연결된 승인 에피소드 389건을 처리했고, 이 가운데 251건(64.5%)에서 72시간 폐쇄 루프 재평가가 이뤄졌다. 승인율은 69.4%였고, 정확한 용량은 74.0%에서 기록됐다. 결과가 기록된 재평가 에피소드 중 단계적 축소(De-escalation)는 28.1%, 조기 중단은 20.8%였다."
+                "x": "La MRI de próstata leída con ayuda de AI mejoró la detección de cáncer en casi un 16% y redujo la variabilidad en la delimitación de lesiones en distintos perfiles demográficos de pacientes, equipos de imagen y niveles de experiencia de los radiólogos, según un estudio presentado el 30 de noviembre en la reunión anual de RSNA por un equipo de RadNet y su filial DeepHealth."
               },
               {
                 "t": "p",
-                "x": "ICU 항균제 사용량은 카바페넴에서 단조 감소 추세를 보였으나(Mann–Kendall τ = −0.383, p = 0.047), 전체 항균제나 네 번째 세대 세팔로스포린에서는 그렇지 않았다. 분절 회귀분석에서는 도입 시점에 유의한 수준 변화나 기울기 변화가 나타나지 않아, IA-PROA와의 인과관계를 추론할 수 없다. MDR 밀도와 조사망률에도 통계적으로 감지할 만한 변화가 없었다."
+                "x": "El estudio multilector ciego y totalmente cruzado incluyó 247 exámenes de MRI de próstata; doce radiólogos certificados revisaron cada examen con y sin AI. El AUC-LROC medio subió de 0.626 a 0.724, y los 12 lectores mejoraron, con ganancias de entre el 4.6% y el 33.6%."
               },
               {
                 "t": "p",
-                "x": "이 연구는 단일기관·비대조 연구이고 도입 전 기준 기간이 짧아, 결과는 확증이 아닌 가설 생성 수준이며 중재의 효과로 돌릴 수 없다."
+                "x": "La concordancia de segmentación entre lectores aumentó un 115%, de una DSC mediana de 0.465 a 1.000. \"La AI me ayuda con aproximadamente una de cada ocho lesiones que probablemente pasaría por alto\", dijo el autor principal, John Melnick, MD. El estudio retrospectivo de lectores requiere validación en el mundo real, concluyó."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Rule-based AI\nEcuadorの抗菌薬管理",
-          "body": "EcuadorでIA-PROAという説明可能なAIを13か月間、実臨床で評価した。",
-          "mini_headline": "IA-PROA 抗菌薬AI",
+          "headline": "DeepHealthのAI\n前立腺MRI検出約16%向上",
+          "body": "RSNAの盲検多読影者研究で、DeepHealthのAIは病変描出のばらつきを減らした。",
+          "mini_headline": "前立腺MRI AIが検出を向上",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "薬剤耐性は、感染症専門医が常時対応できず電子処方も完全に統合されていないLatin American（中南米）の病院に不均衡に大きな影響を与えている。著者らは、説明可能な知識ベース（記号的）人工知能システムIA-PROAを評価した。これは機械学習や生成的要素を持たない決定論的なルールベースの臨床意思決定支援システムで、使用制限抗菌薬の承認と、プロトコルで義務づけられた72時間後の再評価を担う。評価はEcuadorの二次公立病院（Hospital General Riobamba – IESS）で日常運用を始めてから最初の13か月間に行われた。"
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "前立腺領域を赤く強調したX-ray骨盤画像"
               },
               {
                 "t": "p",
-                "x": "IA-PROAは使用制限抗菌薬の処方403件に紐づく承認エピソード389件を処理し、うち251件（64.5%）で72時間後のクローズドループ再評価が行われた。承認率は69.4%で、適正用量は74.0%で記録された。転帰が記録された再評価エピソードのうち、De-escalation（狭域化）は28.1%、早期中止は20.8%だった。"
+                "x": "AI支援で読影した前立腺MRIは、がん検出を16%近く改善し、患者属性、撮像装置、放射線科医の経験レベルの違いを超えて病変描出のばらつきを減らした。RadNetと子会社DeepHealthのチームが11月30日にRSNA年次総会で発表した研究による。"
               },
               {
                 "t": "p",
-                "x": "ICUの抗菌薬使用量はカルバペネム系で単調な減少傾向を示した（Mann–Kendall τ = −0.383, p = 0.047）が、抗菌薬全体や第四世代セファロスポリンでは見られなかった。分割回帰分析では導入時点に有意な水準や傾きの変化は検出されず、IA-PROAとの因果関係は推論できない。MDR密度と粗死亡率にも統計的に検出可能な変化はなかった。"
+                "x": "盲検・完全交差型の多読影者研究で、対象は前立腺MRI検査247件。専門医資格を持つ十二人の放射線科医が、全検査をAIあり・なしの両方で読影した。平均AUC-LROCは0.626から0.724に上昇し、読影者12人全員が4.6%から33.6%の幅で向上した。"
               },
               {
                 "t": "p",
-                "x": "単施設・非対照の研究で導入前のベースライン期間も短いため、これらの結果は確証的なものではなく仮説生成的なものにとどまり、介入の効果とみなすことはできない。"
+                "x": "読影者間のセグメンテーション一致度は、DSC中央値0.465から1.000へと115%急上昇した。筆頭著者のJohn Melnick, MDは「おそらく見落としていたであろう病変の約八つに一つをAIが助けてくれる」と語った。後ろ向きの読影者研究であり、実臨床での検証が必要だと結論づけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Rule-based AI\nEcuador抗生素管理",
-          "body": "一项为期13个月的真实世界研究评估了Ecuador的可解释AI系统IA-PROA。",
-          "mini_headline": "IA-PROA抗生素AI",
+          "headline": "DeepHealth的AI\n前列腺MRI检出提升近16%",
+          "body": "在RSNA盲法多读者研究中，DeepHealth的AI降低了跨设备与读者的病灶勾画差异。",
+          "mini_headline": "前列腺MRI AI提升检出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "抗菌药物耐药对缺乏持续感染科支持或尚未全面整合电子处方的Latin American（拉丁美洲）医院影响尤为严重。作者评估了IA-PROA——一种可解释的基于知识（符号式）的人工智能系统。它是不含机器学习或生成式组件的确定性规则型临床决策支持系统，用于限制级抗生素的使用审批，并按方案要求在72小时后重新评估。评估在Ecuador一家二级公立医院（Hospital General Riobamba – IESS）常规运行的前13个月内进行。"
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
+                "cap": "以红色突出前列腺区域的X-ray骨盆影像"
               },
               {
                 "t": "p",
-                "x": "IA-PROA处理了与403份限制级抗生素医嘱相关的389次审批，其中251次（64.5%）完成了72小时闭环再评估。批准率为69.4%；74.0%记录了正确剂量。在有记录结局的再评估病例中，降阶梯治疗（De-escalation）占28.1%，提前停药占20.8%。"
+                "x": "RadNet及其子公司DeepHealth的团队于11月30日在RSNA年会上发表的研究显示，借助AI判读前列腺MRI，可将癌症检出率提升近16%，并在不同患者人群、影像设备和放射科医生经验水平之间减少病灶勾画的差异。"
               },
               {
                 "t": "p",
-                "x": "ICU抗菌药物用量中，碳青霉烯类呈单调下降趋势（Mann–Kendall τ = −0.383, p = 0.047），但抗菌药物总量和第四代头孢菌素并无此趋势。分段回归未发现实施节点处存在显著的水平或斜率变化，因此无法推断与IA-PROA存在因果关系。MDR密度和粗死亡率均未出现统计学上可检测的变化。"
+                "x": "这项盲法、完全交叉的多读者研究纳入247例前列腺MRI检查；十二名获得委员会认证的放射科医生分别在使用和不使用AI的情况下判读了全部检查。平均AUC-LROC从0.626升至0.724，12名读者全部有所提升，增幅在4.6%至33.6%之间。"
               },
               {
                 "t": "p",
-                "x": "由于该研究为单中心、无对照设计，且实施前基线期较短，这些结果仅能提出假设而非证实结论，也不能归因于该干预。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "AI Rule-based para gestionar\nantibióticos en Ecuador",
-          "body": "Un estudio de 13 meses en la práctica real evaluó IA-PROA, una AI explicable para antibióticos restringidos en Ecuador.",
-          "mini_headline": "IA-PROA, AI para antibióticos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "La resistencia a los antimicrobianos afecta de forma desproporcionada a los hospitales latinoamericanos (Latin American) que funcionan sin cobertura continua de enfermedades infecciosas ni prescripción electrónica plenamente integrada. Los autores evaluaron IA-PROA, un sistema de inteligencia artificial explicable basado en conocimiento (simbólico) —un sistema determinista de apoyo a la decisión clínica basado en reglas, sin aprendizaje automático ni componentes generativos— para la autorización de antibióticos restringidos con reevaluación obligatoria por protocolo a las 72 horas, durante sus primeros 13 meses de funcionamiento rutinario en un hospital público de segundo nivel de Ecuador (Hospital General Riobamba – IESS)."
-              },
-              {
-                "t": "p",
-                "x": "IA-PROA procesó 389 episodios de autorización vinculados a 403 órdenes de antibióticos restringidos, con 251 (64.5%) reevaluaciones de circuito cerrado a las 72 horas. La tasa de aprobación fue del 69.4%; la dosificación correcta se documentó en el 74.0%. Se registró desescalada (De-escalation) en el 28.1% de los episodios reevaluados con resultado documentado y suspensión temprana en el 20.8%."
-              },
-              {
-                "t": "p",
-                "x": "El consumo de antimicrobianos en la ICU (unidad de cuidados intensivos) mostró una tendencia monótona descendente para los carbapenémicos (Mann–Kendall τ = −0.383, p = 0.047), pero no para el total de antimicrobianos ni para las cefalosporinas de cuarta generación. La regresión segmentada no detectó cambios significativos de nivel ni de pendiente en el momento de la implementación, por lo que no puede inferirse una asociación causal con IA-PROA. La densidad de MDR y la mortalidad bruta no mostraron cambios estadísticamente detectables."
-              },
-              {
-                "t": "p",
-                "x": "Como el estudio es unicéntrico, no controlado y con un periodo basal previo a la implementación corto, estos hallazgos generan hipótesis en lugar de confirmarlas y no pueden atribuirse a la intervención."
+                "x": "读者间分割一致性大幅提升115%，DSC中位数从0.465升至1.000。第一作者John Melnick, MD表示：“AI大约能帮我发现八分之一我可能会漏掉的病灶。”他总结称，这项回顾性读者研究仍需真实世界验证。"
               }
             ]
           }
         }
+      },
+      "i18n_status": {
+        "ko": "fallback"
       }
     }
   ]
