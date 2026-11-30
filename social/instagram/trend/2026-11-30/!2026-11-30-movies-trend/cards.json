@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI 영화, 정식 창구를 두드리다",
+    "date": "2026.11.30",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 5건 대조 후 4건으로 줄임(Variety ×2·연합뉴스·Screen Daily). 게재일은 JSON-LD/송고시각으로 확인: Variety IFFI 11.23, Variety Maharaja 11.25, 연합뉴스 11.25 11:32 송고, Screen Daily 25 Nov — 기존 eyebrow·foot·thread(11.25/11.26/11.26/11.30)가 모두 틀려 원문 게재일로 고침. 확인: 등록 850건+·결선 5편·여성 감독 3편·Tier 1/2/3 60/30/10%, 2027년 4월(Baisakhi) 목표·공동제작사 Twenty-Twenty One Studios가 극장 개봉 검토·1시간 가까운 분량 세 번·$500,000+(마케팅 제외), 429편·EBS 1TV 화~목 17:20~17:50·12월 1일 시작·'노란 양말 포포' 내년 3월, 38편 명단 제외·General Entry 동시 출품·Saatchi 발언. 고침: 3장 인용을 원문('entirely human-led')에 맞춰 '온전히'로; 5장 '이번엔 VFX로'는 애니와 General Entry에 함께 낸 것이라 순서 뉘앙스를 뺌. 뺀 것: 4BY4 PIXELL 4K 업스케일(K-EnterTech Hub, 11.26 ET 게재) — 업체의 화질 서비스 소식이라 '정식 창구' 전선에서 결이 다르고, 5건이면 내용 장이 4장을 넘어서. 사진은 5장 AGC International 제공 스틸(Screen Daily 'Source: AGC')만, 나머지는 stat·quote.",
+    "sources": [
+      "Variety — AI Films From Kerala to the Andaman Islands Set for WIF India x Google Flow Filmathon, Screen at IFFI Goa (2026.11.23)",
+      "Variety — Generative AI Indian Feature 'Maharaja in Denims' Sets April 2027 Release (2026.11.25)",
+      "연합뉴스 — EBS, 생성형 AI 애니메이션 5편 다음 달부터 방영 (2026.11.25)",
+      "Screen Daily — Producer of AI-rendered 'Gods Don't Give Gifts' responds after Academy animation ruling (2026.11.25)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 11.23~11.25",
+      "thread": [
+        {
+          "d": "11.23",
+          "t": "영화제",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "11.25",
+          "t": "극장 개봉",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "11.25",
+          "t": "TV 편성",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "11.25",
+          "t": "오스카",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI 영화가 영화제·극장·TV·오스카라는 정식 창구 앞에 줄을 섰다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI 영화가\n정식 창구를 두드린다",
+      "body": "한 편씩 보면 이벤트성 상영이다. 사흘 사이 영화제·극장·TV·오스카 앞에 줄줄이 섰고, 이제 창구가 답할 차례다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.23",
+      "headline": "Google Flow 영화\nIFFI 무대에",
+      "body": "Google Flow 필마톤에 850건 넘게 등록했다. 결선 5편이 IFFI 고아에서 상영되고, 그중 3편은 여성 감독 작품이다.",
+      "foot": "2026.11.23",
+      "_src": "https://variety.com/2026/film/festivals/ai-films-kerala-andaman-islands-google-flow-filmathon-iffi-1236955693/",
+      "_id": "google-flow-filmathon-iffi",
+      "stat_top": "등록 850건+",
+      "stat_arrow": "WIF India x Google Flow 결선",
+      "stat_bottom": "5편 IFFI 상영",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.25",
+      "headline": "AI 장편, 2027년\n4월 개봉 목표",
+      "body": "도구가 바뀔 때마다 1시간 가까운 분량을 세 번 고쳐 만들었다. 마케팅 빼고 $500,000+. 공동제작사는 극장 개봉을 검토한다.",
+      "foot": "2026.11.25",
+      "_src": "https://variety.com/2026/film/news/generative-ai-feature-maharaja-in-denims-april-2027-release-1236957865/",
+      "_id": "maharaja-denims-genai-feature",
+      "quote": "기술이 바뀌는 내내\n창작은 온전히\n사람이 이끌었다",
+      "quote_by": "Khushwant Singh · 원작자, Intelliflicks CEO"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.25",
+      "headline": "EBS, AI 애니\n전용 시간대",
+      "body": "EBS 1TV가 12월 1일부터 화~목 오후 5시 20분을 AI 애니메이션 특별 편성 시간대로 정했다. 1편은 내년 3월 방영.",
+      "foot": "2026.11.25",
+      "_src": "https://www.yna.co.kr/view/AKR20261125087600005",
+      "_id": "ebs-genai-animation-slot",
+      "stat_top": "출품 429편",
+      "stat_arrow": "생성형 AI 애니메이션 공동제작",
+      "stat_bottom": "5편 EBS 1TV 편성",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.25",
+      "headline": "애니 명단 탈락,\nVFX에도 출품",
+      "body": "장편 애니 38편 명단에서 빠졌지만 VFX가 든 General Entry에도 냈다. AI가 어디 드는지는 Academy가 정할 몫이 됐다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
+      "_id": "gods-gifts-oscar-vfx-entry",
+      "media": "pipeline/media/gods-gifts-oscar-vfx-entry.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
