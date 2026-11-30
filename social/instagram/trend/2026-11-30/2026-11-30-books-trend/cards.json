@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "issue": "받는 쪽이 문을 좁힌다",
+    "date": "2026.11.30",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 4건 대조: 경향 신춘문예 공고 문구(유선 면접·추가 자료), Vulcain 첫해 70편→15년째 6000편·12월 1일부터 넉 달 중단(ActuaLitté 11.23 게재), 이건혁 학회장 발언, Knuth Moratorium(11월 25일 이후 접수분·50년 넘게) 확인. 사진은 Knuth 카드에만 두고 나머지는 quote/stat.",
+    "sources": [
+      "경향신문 — “이 소설, 정말 당신이 썼나요?”···AI 사용 확인에 면접까지, 달라진 신춘문예 (2026.11.24)",
+      "ActuaLitté — “On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur (2026.11.23)",
+      "경향신문 — “너도 AI 썼지” 불신 팽배…AI 부정활용에 골머리 앓는 학회들 (2026.11.26)",
+      "MLQ.ai — Donald Knuth stops taking error reports as LLM-assisted submissions pile up (2026.11.28)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 책 · 11.25~11.30",
+      "thread": [
+        {
+          "d": "11.25",
+          "t": "신춘문예",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.28",
+          "t": "투고 중단",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.30",
+          "t": "논문 철회",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.30",
+          "t": "오류 제보",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "AI로 쓴 글이 쏟아지자, 글을 받는 쪽이 문을 좁힌다",
+      "eyebrow": "흐름 · 책",
+      "headline": "받는 쪽이\n문을 좁힌다",
+      "body": "한 곳씩 보면 각자의 사정이다. 공모전·출판사·학회·저자가 엿새 사이 글 받는 문턱을 높였다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.11.25",
+      "headline": "신춘문예는\n면접으로 묻는다",
+      "body": "올해 신춘문예 대부분 주최사가 당선 후보작의 창작 과정과 AI 활용 내역을 면접 등으로 확인한다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.khan.co.kr/article/202611241913001",
+      "_id": "khan-sinchun-ai-interview",
+      "quote": "AI 활용 내역을 확인하기 위한\n유선 면접 또는 추가 자료 제출을\n요청할 수 있습니다",
+      "quote_by": "경향신문 2027 신춘문예 공고"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.28",
+      "headline": "출판사는\n투고함을 닫는다",
+      "body": "Aux Forges de Vulcain은 AI 생성 원고까지 쌓이자 12월 1일부터 넉 달간 원고를 받지 않는다.",
+      "foot": "2026.11.28",
+      "_src": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+      "_id": "books-vulcain-manuscript-pause",
+      "stat_top": "첫해 투고 70편",
+      "stat_arrow": "15년째 한 해 투고",
+      "stat_bottom": "6000편",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "학회는\n논문을 거른다",
+      "body": "‘경제와 사회’ 등 학술지가 AI 부정활용과 없는 참고문헌을 이유로 논문을 제재하거나 철회했다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.khan.co.kr/article/202611260700011",
+      "_id": "khan-korea-journals-ai-retract",
+      "quote": "편집위원회가 감당키 어려울 정도로\n논문 투고가\n기하급수적으로 늘고 있다",
+      "quote_by": "이건혁 · 한국언론정보학회장"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.30",
+      "headline": "Knuth도\n오류 제보를 멈췄다",
+      "body": "50년 넘게 받아 온 독자 오류 제보다. LLM 이후 제보가 넘쳐 11월 25일 이후 접수분은 당분간 보지 않는다.",
+      "foot": "2026.11.30",
+      "_src": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/",
+      "_id": "knuth-taocp-errata-pause",
+      "media": "pipeline/media/knuth-taocp-errata-pause.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

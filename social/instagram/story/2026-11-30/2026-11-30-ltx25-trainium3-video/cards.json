@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "issue": "AWS Trainium3로 LTX-2.5 영상 생성",
+    "date": "2026.11.30",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "자동 초안. 썸네일은 초안이라 겹친다 — 올리기로 정하면 원문을 받아 숫자를 확인하고 글을 다시 쓰면서 stat·quote 로 장을 세운다.",
+    "sources": [
+      "https://huggingface.co/blog/video-trainium3"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 디자인 · 2026.11.30",
+      "headline": "AWS Trainium3로 LTX-2.5…",
+      "body": "Hugging Face는 Trainium3 머신(trn3.48xlarge, 64 NeuronCores)을 한 달간 쓰며…",
+      "foot": "밀어서 보기 →",
+      "video": "pipeline/media/ltx25-trainium3-video.mp4",
+      "dur": 4,
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "무슨 일인가",
+      "headline": "AWS Trainium3로 LTX-2.5…",
+      "body": "입력은 영화 한 편, 곧 스토리보드처럼 숏마다 이름과 프롬프트를 적은 JSON 목록이다. 프롬프트만으로는 숏이 바뀔 때 피사체가…",
+      "foot": "2026.11.30",
+      "video": "pipeline/media/ltx25-trainium3-video.mp4",
+      "start": 4,
+      "dur": 4,
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "어떻게 되는가",
+      "headline": "AWS Trainium3로 LTX-2.5…",
+      "body": "첫 시도에서는 코어 4개로 960×544 해상도 10초 클립을 만드는 데 약 5분 20초가 걸렸다. 텐서·시퀀스 병렬화(TP-4 ×…",
+      "foot": "2026.11.30",
+      "video": "pipeline/media/ltx25-trainium3-video.mp4",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "짚을 대목",
+      "headline": "AWS Trainium3로 LTX-2.5…",
+      "body": "아직은 초안 수준이다. 모델은 여전히 디테일을 틀리고 숏마다 소리를 따로 만들며, 숏 하나는 최대 20초다. 같은 코드로 실제…",
+      "foot": "2026.11.30",
+      "video": "pipeline/media/ltx25-trainium3-video.mp4",
+      "n": 4
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "그래서 지금",
+      "headline": "AWS Trainium3로 LTX-2.5…",
+      "body": "LTX-2.5는 2048x1024에 소리 있는 10초 클립을 22~23초에 만든다.",
+      "foot": "2026.11.30",
+      "video": "pipeline/media/ltx25-trainium3-video.mp4",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
