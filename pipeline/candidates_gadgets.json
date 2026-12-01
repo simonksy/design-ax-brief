@@ -1,89 +1,124 @@
 {
- "section": "gadgets",
- "now_iso": "2026-11-30T22:00:35Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
-   "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
-   "source": "Engadget",
-   "published_iso": "2026-11-30T19:00:00+00:00",
-   "excerpt": "Engadget reviews Fraimic, an E Ink wall frame that generates artwork with AI from prompts and displays it without a subscription; it works surprisingly well for classic artwork.",
-   "og_image": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg",
-   "category": "gadgets"
-  },
-  {
-   "title": "Tensor G6 finally proves it's better than Snapdragon at something",
-   "url": "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/",
-   "source": "Digital Trends",
-   "published_iso": "2026-11-30T04:08:57-08:00",
-   "excerpt": "A side-by-side test using Google's AICore shows a clear on-device AI speed gap between Tensor G6's TPU and Qualcomm's NPU when running Gemini Nano 4 Fast.",
-   "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C630&ssl=1",
-   "category": "gadgets"
-  },
-  {
-   "title": "Motorola confirms 21 phones that support Qira with Android 17",
-   "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
-   "source": "Android Authority",
-   "published_iso": "2026-11-30T09:14:11+00:00",
-   "excerpt": "Motorola published the list of 21 Signature, Edge and Razr phones that will get its Qira AI assistant with Android 17; no Moto G models are included.",
-   "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-   "category": "gadgets"
-  },
-  {
-   "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
-   "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
-   "source": "MacRumors",
-   "published_iso": "2026-11-30T20:31:46+00:00",
-   "excerpt": "OpenAI filed a countersuit alleging a former Apple employee took device designs and manufacturing results of at least one unreleased OpenAI hardware product back to Apple, and that Apple pressured suppliers. Legal story about OpenAI's AI device program.",
-   "og_image": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-   "category": "gadgets"
-  },
-  {
-   "title": "Why Even Realities is walking a different line on smart glasses and winning (interview)",
-   "url": "https://www.digitaltrends.com/wearables/interview-even-realities-ceo-will-wang-smart-glasses-camera-ai-privacy-risks/",
-   "source": "Digital Trends",
-   "published_iso": "2026-11-29T04:51:56-08:00",
-   "excerpt": "Even Realities CEO Will Wang explains why its G2 AI glasses skip a camera entirely, arguing it removes hyper-personal privacy concerns as camera glasses face bans.",
-   "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/person-wearing-even-realities-g2-glasses.jpg?resize=1200%2C630&ssl=1",
-   "category": "gadgets"
-  },
-  {
-   "title": "Meta is staring at a smart glasses ban in another country over privacy fears",
-   "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
-   "source": "Digital Trends",
-   "published_iso": "2026-11-26T11:36:46-08:00",
-   "excerpt": "Dutch consumer and digital rights groups sued to halt sales of Meta's Ray-Ban AI glasses over covert recording and AI training concerns.",
-   "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C630&ssl=1",
-   "category": "gadgets"
-  },
-  {
-   "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-   "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-   "source": "WIRED",
-   "published_iso": "2026-11-29T11:00:00.000Z",
-   "excerpt": "From the US to Australia, businesses, courts and other institutions are restricting AI camera glasses like Ray-Ban Meta; WIRED maps where the bans are.",
-   "og_image": "https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/191:100/w_1280,c_limit/Security_Here%E2%80%99s%20Every",
-   "category": "gadgets"
-  },
-  {
-   "title": "Obsbot launches new Tail Air 2 and Tail 2 ADV AI PTZ cameras with 1-inch sensor and 21x zoom",
-   "url": "https://www.notebookcheck.net/Obsbot-launches-new-Tail-Air-2-and-Tail-2-ADV-AI-PTZ-cameras-with-1-inch-sensor-and-21x-zoom.1457569.0.html",
-   "source": "Notebookcheck",
-   "published_iso": "2026-11-23T10:53:00+01:00",
-   "excerpt": "Obsbot launched the $1,599 Tail 2 ADV with 21x zoom and AI subject tracking out to 240 m, and the $899 Tail Air 2 with a 1-inch sensor and vertical 4K60.",
-   "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/OBSBOT-Tail-2-ADV-Tail-Air-2-featured-4x3.jpg",
-   "category": "gadgets"
-  },
-  {
-   "title": "HMD launches affordable Android smartphone with 5,000mAh battery for ~$108",
-   "url": "https://www.notebookcheck.net/HMD-launches-affordable-Android-smartphone-with-5-000mAh-battery-for-108.1462244.0.html",
-   "source": "Notebookcheck",
-   "published_iso": "2026-11-29T00:08:00+01:00",
-   "excerpt": "HMD launched the Rise in India (about $108, Android 16 Go) with a built-in AI assistant supporting 22 languages. AI is a secondary feature.",
-   "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/hmd-rise-smartphone.jpg",
-   "category": "gadgets"
-  }
- ],
- "notes": "Thin post-Cyber-Monday news day. Dropped: Protector/watermark pin (ran 11-29), Sharp Simple Smartphone 8 (ran 11-28), NY AI toy ban (ran), Samsung humanoid/Unitree (humanoids 0), Apple Watch Siri Recap beta-code (firmware teardown 0), UK smart-glasses ban + XREAL AURA review + Roborock Saros review + Alexa Tablet review (AI not substantive in body), Meta glasses Korea recall (overheating, not AI), Samsung/Gentle Monster eyewear preorders (0 until Dec 10), SwitchBot KATA Friends mini (only off-list aggregator source)."
+  "section": "gadgets",
+  "now_iso": "2026-12-01T22:00:34Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "Muse Charm launches this week, and it's going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "source": "The Verge",
+      "published_iso": "2026-12-01T17:34:13+00:00",
+      "excerpt": "Meta opened orders for Muse Charm, a $299 pocketable gadget built to talk with its Muse AI agent, with retail availability on December 3. Muse Charm had previously only been teased; this is the official price and ship date.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "gadgets"
+    },
+    {
+      "title": "Meta Launches $299 Muse Charm",
+      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+      "source": "MacRumors",
+      "published_iso": "2026-12-01T18:18:02+00:00",
+      "excerpt": "Meta opened orders for the $299 Muse Charm, a voice-first wearable tied to its Muse AI agent that launches December 3. A small OLED screen shows a customizable Muse mascot, and a side button activates the agent to answer questions or complete tasks.",
+      "og_image": "https://images.macrumors.com/t/3pVQK-1LdtYzUGh0Iue-lJkVD1g=/2500x/article-new/2026/12/muse-charm.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "Tacit Launches the World's First Platform for Silent Speech",
+      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
+      "source": "TechPowerUp",
+      "published_iso": "2026-12-01T13:02:11+00:00",
+      "excerpt": "Tacit came out of stealth and unveiled its first product, the Tacit Founder Edition headphones, which turn words a user silently lip-syncs into text on a phone or computer, pitched as a new input method for AI assistants. Other coverage puts the price at $499. (Off-list source: TechPowerUp blocks direct fetch, so the date comes from its RSS feed. No on-list outlet carried the launch.)",
+      "og_image": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "BIM Computing Launches NanoNode, a Personal AI Inference Station Starting at £799",
+      "url": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799",
+      "source": "TechPowerUp",
+      "published_iso": "2026-12-01T14:02:29+00:00",
+      "excerpt": "BIM Computing opened orders for NanoNode, a £799+ personal box that keeps locally hosted AI agents running around the clock after your laptop shuts down. It runs an agentic OS with Windows, Android and macOS VMs and encrypts stored data with a dedicated security chip, so work never goes to the cloud. (Off-list source; date from the RSS feed.)",
+      "og_image": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
+      "url": "https://www.etnews.com/20261201000218",
+      "source": "전자신문 (etnews)",
+      "published_iso": "2026-12-01T16:00:00+09:00",
+      "excerpt": "삼성전자가 실속형 AI 노트북 'New 갤럭시 북6'를 인도에 출시했다. 한국·미국·영국에 이어 판매국을 넓혔고, 기존 갤럭시 북6보다 최대 41% 싼 가격으로 인도 PC 수요를 노린다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "AMD's new Ryzen 8000 and Pro 8000 are a great pick for anyone interested in AI",
+      "url": "https://www.xda-developers.com/amds-new-ryzen-8000-and-pro-8000-is-a-great-pick-for-anyone-interested-in-ai/",
+      "source": "XDA Developers",
+      "published_iso": "2026-12-01T20:31:20Z",
+      "excerpt": "AMD launched new Ryzen 8000 and Ryzen Pro 8000 AM5 desktop APUs (Tom's Hardware also reports the launch). XDA frames them as on-device AI picks because of their integrated NPUs and AI acceleration.",
+      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/am5-motherboard-and-processor-with-cpu-cooler-water-pump-in-gaming-pc.jpg?w=1600&h=900&fit=crop",
+      "category": "gadgets"
+    },
+    {
+      "title": "Lenovo reveals pricing for new 14-inch Wildcat Lake laptop with 2.5K 120 Hz display and 1 TB SSD",
+      "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-01T09:13:00+01:00",
+      "excerpt": "Lenovo opened reservations in China for the ThinkBook 14 AI (2027), priced at 7,999 yuan (about $1,200). It uses an Intel Core 7 350 Wildcat Lake chip with a 17 TOPS NPU and ships with Lenovo's Tianxi AI software for meeting transcription, real-time translation and document search.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-thinkbook-14-ai-laptop.png",
+      "category": "gadgets"
+    },
+    {
+      "title": "New Raspberry Pi alternative offers a 9 TOPS NPU, up to 16 GB of RAM, M.2, and Wi-Fi 6",
+      "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-offers-a-9-TOPS-NPU-up-to-16-GB-of-RAM-M-2-and-Wi-Fi-6.1464569.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-01T17:24:00+01:00",
+      "excerpt": "Debix's M8391-01 single-board computer has an NPU rated up to 9 TOPS for edge AI work such as image recognition and process control. It also offers up to 16 GB RAM, PCIe/M.2, Wi-Fi 6 and pin headers for sensors and actuators.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/debix-m8391teaser.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "Chinese brand launches lightweight AMD laptops with up to 96 GB RAM and 8 TB SSD",
+      "url": "https://www.notebookcheck.net/Chinese-brand-launches-lightweight-AMD-laptops-with-up-to-96-GB-RAM-and-8-TB-SSD.1464404.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-01T15:35:00+01:00",
+      "excerpt": "Mechrevo listed three Wujie 14X laptops in China, the top model using AMD's Ryzen AI 9 H 365, with up to 96 GB RAM and 8 TB storage, starting at CNY 4,699. The AI angle is weak: it rests mostly on the Ryzen AI chip name.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/mechrevo-wujie-14x-2026-amd-laptop.png",
+      "category": "gadgets"
+    },
+    {
+      "title": "'Glasses app from Google' companion released on Android and iOS",
+      "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+      "source": "9to5Google",
+      "published_iso": "2026-12-01T20:21:12+00:00",
+      "excerpt": "Ahead of this month's Android XR glasses launch, Google released its Glasses companion app on the Play Store and App Store. Its settings cover Gemini, apps and camera, and the listing describes features such as 'look and ask' Gemini, translation in 70+ languages, and memory recall. It is the companion to the Samsung/Gentle Monster eyewear launching December 10, which may hit the Samsung eyewear cap.",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-glasses-app-7.jpg?quality=82&strip=all&resize=1200,628",
+      "category": "gadgets"
+    },
+    {
+      "title": "UK may ban smart glasses as backlash continues ahead of Apple's launch",
+      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+      "source": "9to5Mac",
+      "published_iso": "2026-11-30T12:54:34+00:00",
+      "excerpt": "The UK government is considering calls to ban the use of camera-equipped smart glasses like Meta Ray-Ban as the privacy backlash grows ahead of Apple's expected glasses launch. This is a regulator step under consideration, not a ruling.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses.jpg?quality=82&strip=all&resize=1200,628",
+      "category": "gadgets"
+    },
+    {
+      "title": "Samsung's groundbreaking new storage could be limited to on-device AI products",
+      "url": "https://www.sammobile.com/news/samsung-430-layer-v10-storage-limited-on-device-ai-products/",
+      "source": "SamMobile",
+      "published_iso": "2026-12-01T11:35:59+00:00",
+      "excerpt": "Samsung may limit its 430-layer V10 NAND to high-end on-device AI products such as flagship phones and laptops. This is a report, not an official product announcement.",
+      "og_image": "https://www.sammobile.com/wp-content/uploads/2026/08/Samsung-zHBM-zNAND-O-Memory-Chips-AI-Data-Centers-FMS-2026.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "Hyundai and Kia's MobED robot heads to a radioactive waste facility for its first industrial job",
+      "url": "https://the-gadgeteer.com/2026/12/01/hyundai-kia-mobed-radioactive-waste-facility-first-industrial-job/",
+      "source": "The Gadgeteer",
+      "published_iso": "2026-12-01T13:07:00-06:00",
+      "excerpt": "The first mass-produced MobED from Hyundai and Kia's Robotics LAB will patrol KORAD's Gyeongju radioactive waste facility, checking walls, gases and fire risks. This is an industrial robot with only a light AI angle.",
+      "og_image": "https://the-gadgeteer.com/wp-content/uploads/2026/12/mobed-korad-hero.jpg",
+      "category": "gadgets"
+    }
+  ]
 }

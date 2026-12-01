@@ -12663,6 +12663,137 @@
           "x": "拉朱教授对NYT表示,AI往往执着于细节计算和技术问题,还未达到能提出重要研究方向的水平。"
         }
       ]
+    },
+    "science/epfl-matinvent-crystals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+          "cap": "MatInvent概念图。图片来源：2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
+        },
+        {
+          "t": "p",
+          "x": "EPFL的Philippe Schwaller领导的研究团队开发了开源AI MatInvent，它能帮助寻找材料的AI模型在无需大量额外数据的情况下，学会生成具有所需特性的材料。该研究发表于Nature Machine Intelligence。"
+        },
+        {
+          "t": "p",
+          "x": "MatInvent利用强化学习引导扩散模型提出晶体结构，这些结构会接受稳定性和新颖性检验，并按所需特性进行评估。表现好的结构获得更高奖励，AI再利用这些反馈改进下一轮设计。第一作者Junwu Chen说：“有了强化学习，模型就不需要大型标注数据集。”"
+        },
+        {
+          "t": "p",
+          "x": "在同样250次性质计算的预算下，MatInvent找到了43个稳定、独特且新颖的晶体结构，其带隙接近3电子伏特，可用于LEDs和电力电子；Microsoft的MatterGen则为11个。在寻找不含稀土元素的永磁体时，它在200次计算内找到14个有前景的结构，对比为11个。这些结构仍需实验验证。"
+        }
+      ]
+    },
+    "science/openai-matrix-multiplication-bound": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+          "cap": "natrot/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "11月24日，OpenAI悄然发布了一项朴实无华却令数学家震惊的证明。自1960年代以来，数学家一直努力把矩阵乘法指数从显而易见的上界3往下压。OpenAI的证明尚待数学家完全理解和验证，它表明该指数为9⁄4，即2.25，且不能再低。"
+        },
+        {
+          "t": "p",
+          "x": "10月，OpenAI证明了omega必须小于或等于2.25，较8月的纪录2.371177是一大跃进。上周给出的匹配下界证明，先为元素互异性问题建立了下界，再用反证法表明omega必须等于2.25。Cornell University的Alex Townsend说：“我非常震惊。”"
+        },
+        {
+          "t": "p",
+          "x": "由于这些算法中的常数是“银河级”（galactic）的，这些结果不太可能立即产生实际影响。不过Townsend希望常数能被压缩下来：“那样的话，这就是AI真正在改进自己。”"
+        }
+      ]
+    },
+    "science/google-genfocal-climate": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GenFocal发表于Nature Machine Intelligence，是一个端到端的概率机器学习框架，可将粗糙的全球气候模拟直接映射为清晰的本地天气轨迹。它基于气候模拟和历史天气再分析数据训练，能在约25公里的网格上生成每2小时的区域天气，Google正将其在GitHub上开源。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+          "cap": "GenFocal借助整流流模型和条件扩散模型，将粗糙的逐日气候模拟（~150 km）映射为每2小时的区域天气序列（~25 km）。"
+        },
+        {
+          "t": "p",
+          "x": "在CESM2-LENS2集合的2010–2019年模拟上测试时，单次10年的原始LENS2模拟只能解析出17个失真的风暴，而GenFocal生成了80个热带气旋，与ERA5中观测到的78个高度吻合。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+          "cap": "GenFocal模拟的北大西洋热带气旋数量和路径，与2010–2019年的历史数据高度吻合。"
+        },
+        {
+          "t": "p",
+          "x": "与STAR-ESDM和BCSD相比，GenFocal将极端热指数（百分位第99位）的偏差降低了35%以上，并将同时出现的高温高湿极端事件误差降低了44%。对于2050–2059年，它预测US墨西哥湾沿岸和东海岸的热带风暴与飓风登陆将更加频繁。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+          "cap": "US西部五座城市夏季最热10%日子的预计升温（2020–2080）。"
+        }
+      ]
+    },
+    "science/pnas-groupthink-llm-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+          "cap": "图片来源：Tima Miroshnichenko，Pexels"
+        },
+        {
+          "t": "p",
+          "x": "一项关于招聘决策的研究揭示了为何群体可能比个人更高效，却也更有偏见。群体可以汇集知识和技能做出更好的决定，但“群体思维”也会复制偏见、扼杀创造力。Bufan Gao和Xuechunzi Bai提出假设：这些效应都源于群体决策的同一个方面——过早结束对选项的探索。"
+        },
+        {
+          "t": "p",
+          "x": "作者让贝叶斯（Bayesian）智能体、基于大语言模型的智能体、人类参与者和招聘专业人士做出模拟招聘决策。该研究发表于PNAS Nexus。"
+        },
+        {
+          "t": "p",
+          "x": "在全部四种情况下，观察他人招聘以及这些决定在员工生产力上带来的结果，都影响了最终录用谁。"
+        },
+        {
+          "t": "p",
+          "x": "当某类员工（以屏幕图标所用的10种任意颜色之一来区分）明显更高效时，这一类型会被迅速识别并优先录用。但当存在多个最优选项时，群体最先发现与高效员工相关联的颜色，往往会被锁定为首选，这种模式复制了招聘中的偏见。"
+        },
+        {
+          "t": "p",
+          "x": "所有类型的招聘者，无论是人类还是非人类，都表现出这一模式。尽管经过明确训练以保持公平、不歧视，大语言模型智能体的偏见却最为严重。"
+        },
+        {
+          "t": "p",
+          "x": "作者认为，研究结果表明，集体智慧和集体偏见都可能源自同一过程，即在探索与利用的权衡下理性整合社会信息，而非来自不同的机制。"
+        }
+      ]
+    },
+    "science/nature-pubkey-crypto-rumour": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+          "cap": "从网上银行、私人消息到敏感的政府通信，公钥密码学为各类信息提供安全保障。"
+        },
+        {
+          "t": "p",
+          "x": "数位计算机科学家在社交媒体上暗示，OpenAI和Anthropic等领先的AI实验室已发现可能动摇互联网（Internet）通信安全的算法。斯科特·阿伦森（Scott Aaronson）在博客中写道：“根据多个可靠来源，我几乎可以确定，AI实验室现在正握着一枚或多枚重磅炸弹。”他补充说，在看到细节之前，他对其具体性质远没有那么有把握。"
+        },
+        {
+          "t": "p",
+          "x": "据传这些算法针对的是依赖素数数学的RSA，以及更先进的技术。这些传闻尚无法证实。"
+        },
+        {
+          "t": "p",
+          "x": "其说法是，公钥密码可以在“多项式时间”内被破解。即便是多项式时间算法也可能不切实际——例如需要n^10000步——但此类证明通常会随后迎来改进。阿伦森对Nature表示：“认为[这个问题]因为需要指数时间而很难的观念，已经死了。”"
+        },
+        {
+          "t": "p",
+          "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
+        }
+      ]
     }
   }
 }

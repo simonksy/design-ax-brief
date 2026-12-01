@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "section": "gadgets",
+  "cards": [
+    {
+      "id": "galaxy-book6-india-ai-laptop",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
+      "body": "삼성전자가 기존 모델보다 최대 41% 싼 New 갤럭시 북6을 인도에 출시했다.",
+      "mini_headline": "갤럭시 북6 인도 출시",
+      "tool": "Gadgets",
+      "source": "전자신문 (etnews)",
+      "url": "https://www.etnews.com/20261201000218",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {"t": "img", "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg"},
+          {"t": "p", "x": "삼성전자가 실속형 AI 노트북 'New 갤럭시 북6'를 인도에 출시했다."},
+          {"t": "p", "x": "한국·미국·영국에 이어 판매국을 넓혔고, 기존 갤럭시 북6보다 최대 41% 싼 가격으로 인도 PC 수요를 노린다."}
+        ]
+      }
+    }
+  ]
+}

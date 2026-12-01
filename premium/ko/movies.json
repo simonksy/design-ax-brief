@@ -18316,6 +18316,122 @@
           "x": "AGC International은 지난달 AFM 바이어와 감독의 팬들 앞에서 이 작품을 틀었다. London은 “AI는 우리 이야기를 큰 규모로 풀어내도록 돕는 도구였고, 그러면서도 타협하거나 다른 이들의 뜻에 따를 필요 없이 핵심 예술적 비전을 지킬 수 있었다”고 말했다."
         }
       ]
+    },
+    "movies/netflix-glownet-sdr-hdr": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GlowNet은 압축된 저충실도 디스플레이 기준 SDR 미디어를 받아 비압축 고충실도의 장면 기준(scene-referred) 표현으로 다시 짜는 이미지·영상 개선 모델이다. 워크플로 하나로 압축 아티팩트를 걷어내고 비트 심도를 8-bit에서 16-bit로 올린다. 다이내믹 레인지와 색역을 넓히고 해상도도 4K로 업스케일한다. 팀이 아는 범위에서는 제작급 장면 기준 HDR을 만든 첫 영상 모델이었다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+          "cap": "GlowNet은 저충실도 SDR 이미지·영상을 고충실도·광색역의 장면 기준 데이터로 바꾼다."
+        },
+        {
+          "t": "p",
+          "x": "생성형 이미지·영상 모델 상당수는 8-bit sRGB나 Rec.709로 출력하기 때문에 전문 컬러 그레이딩을 할 여유가 부족하다. GlowNet은 처음부터 장면 기준 ACES2065-1 데이터를 내놓아, 복원한 미디어를 ACES 워크플로에 바로 넣으면 된다."
+        },
+        {
+          "t": "p",
+          "x": "작업은 맞물려 돌아가는 세 모듈이 나눠 맡는다. 구조 엔진은 아티팩트 제거·비트 심도 업샘플링·초해상도를, 장면 엔진은 장면의 휘도와 색 추정을, 컬러 엔진은 다이내믹 레인지와 색역 확장을 담당한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+          "cap": "GlowNet의 구성 요소."
+        },
+        {
+          "t": "p",
+          "x": "EnergaCAMERIMAGE 2025에서 전문 컬러리스트들과 함께한 블라인드 연구에서 GlowNet 이미지는 그레이딩이 더 쉬웠고 거부율도 가장 낮았다. 컬러리스트들은 4K를 기본으로 봤다. 최신 버전은 −3에서 +3 스톱까지 노출을 조정할 수 있다. GlowNet은 몇몇 작품에서 시범 운영 중이고, Netflix Media Production Suite Tool Library로 더 넓게 풀리고 있다."
+        }
+      ]
+    },
+    "movies/bytedance-seed-audio-15": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance가 11월 30일 Seed Audio 1.5를 내놨다. 영상 기반 생성과 오디오 트랙 분리, 최대 6분 출력이 새로 들어갔다. 영화·광고·오디오북·팟캐스트 제작 현장을 노린 모델이다."
+        },
+        {
+          "t": "p",
+          "x": "창작자는 텍스트와 영상, 오디오 레퍼런스 최대 6개를 엮어 대사와 음악, 효과음을 만든다. 영상에서는 입 모양이나 사물이 맞닿는 순간, 장면 전환 같은 타이밍 단서를 읽고, 목소리는 오디오 레퍼런스를 따른다. 출력을 화자나 소리 종류별로 나눠 주니 후반 작업에서 요소를 하나씩 손볼 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "최대 생성 길이는 2분에서 6분으로 늘었고, 타임스탬프 제어 범위도 음악·효과음·앰비언스까지 넓어졌다. 영상 더빙은 30개가 넘는 언어를 지원한다. 번역한 음성을 원래 발화 구간에 맞추되 화자의 목소리와 말투는 살리는 쪽을 노렸다. Dreamina를 비롯한 여러 플랫폼에서 쓸 수 있다."
+        }
+      ]
+    },
+    "movies/ice-people-ai-hybrid-series": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Banijay Entertainment 산하 노르웨이 레이블 Rubicon TV가 “초자연 로맨타지” The Ice People을 만든다. 원작은 Margit Sandemo의 판타지 베스트셀러로 신드롬을 일으킨 The Legend of the Ice People이다. 책 속 초자연 세계는 AI 하이브리드 제작 방식으로 구현한다."
+        },
+        {
+          "t": "p",
+          "x": "기획과 집필은 Netflix Lilyhammer를 만든 Anne Bjørnstad와 Eilif Skodvin 듀오가 맡았다. TV 2 Norway와 TV4 Sweden이 주문했고, Jarowskij/Yellow Bird가 아이슬란드 스튜디오 New Media Arc, 제작 전문사 Reimagine과 손잡고 공동 제작한다."
+        },
+        {
+          "t": "p",
+          "x": "Banijay는 “소설 속 초자연 세계의 규모와 복잡성을 구현하기 위해 AI-hybrid 제작 방식을 사용한다. 실사 연기와 AI-assisted 시각 기법을 결합해 판타지 요소를 강화하고 대규모 역사적 공간을 만들되, 연기와 장인 정신, 스토리텔링을 제작의 중심에 둔다”고 밝혔다. 모두 47권인 이 사가는 1982년 처음 나왔다."
+        }
+      ]
+    },
+    "movies/reallusion-voice-performer": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Reallusion이 감독급 오디오-애니메이션 엔진 Voice Performer를 iClone에 넣어 출시했다. 텍스트 대본과 녹음한 음성 트랙만으로 여러 감정이 담긴 3D 얼굴 연기를 풍부하게 뽑아낸다."
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+          "cap": "Voice Performer는 텍스트 대본과 녹음한 음성 트랙으로 여러 감정이 담긴 3D 얼굴 연기를 표현력 있게 만드는 감독급 오디오-애니메이션 엔진이다."
+        },
+        {
+          "t": "p",
+          "x": "NVIDIA Audio2Face 기반 기술을 넓히고 ElevenLabs 음성 생성 서비스와 사용자 오디오 파일 지원을 한데 묶었다. 그래서 iClone 안에서 감정 태깅과 분위기 전환, 세밀한 얼굴 제어가 된다. 모캡 장비 없이도 눈썹과 시선, 머리 움직임, 립싱크를 만들어 낸다."
+        },
+        {
+          "t": "video",
+          "yt": "k7bSc3Q_8-s"
+        },
+        {
+          "t": "p",
+          "x": "기본 감정 태그 7개와 연기 프로필 12개, 30+ 언어 18,000+ 음성을 담은 ElevenLabs TTS를 갖췄다. 결과물은 FBX나 USD로 Blender, Unreal Engine, Maya, NVIDIA Omniverse에 내보낸다. 최신 iClone 무료 업데이트로 제공되고, 과금은 Reallusion AI Points를 쓰는 생성당 방식이다."
+        }
+      ]
+    },
+    "movies/mckellen-deepfake-open-letter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+          "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
+        },
+        {
+          "t": "p",
+          "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부를 향해 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy 앞으로 낸 공개서한에 서명했다. TV와 영화 속 디지털 복제물은 여전히 큰 뉴스거리다."
+        },
+        {
+          "t": "p",
+          "x": "Equity가 제작사 단체 Pact와 새로 맺은 협약의 중심에는 AI가 있다. 디지털 복제물을 만들고 쓰는 일에 대한 보호는 네 갈래 AI 조항 중 하나로 들어갔지만, Equity는 “디지털 복제물 삭제”를 보장하는 계약 조항까지는 얻어내지 못했다. 영국 배우들은 지난해 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
+        },
+        {
+          "t": "p",
+          "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 이어 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”며 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 예로 들었다."
+        },
+        {
+          "t": "p",
+          "x": "서명자 명단에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson과 Equity 사무총장 Paul W Fleming도 있다."
+        }
+      ]
     }
   }
 }

@@ -1,43 +1,52 @@
 {
  "section": "politics",
- "now_iso": "2026-11-30T22:00:35Z",
+ "now_iso": "2026-12-01T22:00:34Z",
  "window_hours": 72,
  "items": [
   {
-   "title": "EU rallies behind Dutch in opposing US chip export bill",
-   "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
-   "source": "POLITICO Europe",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "source": "CISA",
    "category": "politics",
-   "published_iso": "2026-11-30T16:37:18+00:00",
-   "excerpt": "At a 30 Nov EU trade ministers' meeting, Germany, France, Belgium, Portugal and Sweden backed the Netherlands against the US MATCH Act, which would extend US chipmaking-equipment export controls on China to European firms; trade chief Šefčovič said controls between allies 'must be agreed — not imposed'.",
-   "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg"
+   "published_iso": "2026-11-30T12:00:00Z",
+   "excerpt": "CISA alert says it has observed and responded to numerous incidents in which threat actors used LLM-driven 'agentic offensive frameworks' (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) against federal civilian agencies, SLTT governments and critical infrastructure, and issues defensive guidance.",
+   "og_image": null
   },
   {
-   "title": "Andy Burnham says AI at 'tipping point' of harm",
-   "url": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/",
-   "source": "POLITICO Europe",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+   "source": "BBC News",
    "category": "politics",
-   "published_iso": "2026-11-30T16:18:51+00:00",
-   "excerpt": "UK Prime Minister Andy Burnham told the Commons Liaison Committee he will create a new cabinet committee on AI after a warning letter from the AI Security Institute, and said the King will convene a session on AI principles on Friday; he also said the DWP cyberattack was likely AI-aided.",
-   "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg"
+   "published_iso": "2026-12-01T12:18:15Z",
+   "excerpt": "Ottawa says unauthorised activity was detected on one of its web-based systems, which officials link to an AI-assisted attack, prompting precautions that may take some public services offline; Canada joins the UK (DWP) and European Commission in attributing breaches to AI-enabled attackers.",
+   "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
   },
   {
-   "title": "Google halts Belgian data center construction amid permit dispute",
-   "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
-   "source": "POLITICO Europe",
+   "title": "美FBI, AI 사이버공격 급증에 맞대응…기업 등 방어 지원",
+   "url": "https://www.yna.co.kr/view/AKR20261201164000009",
+   "source": "연합뉴스",
    "category": "politics",
-   "published_iso": "2026-11-29T14:08:17+00:00",
-   "excerpt": "Google stopped building its AI data center in Farciennes, Belgium, after Wallonia's regional authorities ordered work halted, accusing the company of construction without the required planning permission.",
-   "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/29/GettyImages-2306569740-scaled.jpg"
+   "published_iso": "2026-12-01T17:04:58+09:00",
+   "excerpt": "미국 FBI가 AI를 활용한 사이버 공격 급증에 대응해 기업과 지방정부 등의 방어 역량을 지원하는 새 프로그램을 가동했다(Axios 단독 보도 인용).",
+   "og_image": "https://img5.yna.co.kr/photo/ap/2026/10/23/PAP20261023275301009_P4.jpg"
   },
   {
-   "title": "EU should pool demand for building AI data centres, report says",
-   "url": "https://www.rapporteur.com/news/eu-should-pool-demand-for-building-ai-data-centres-report-says/",
-   "source": "Euractiv (Rapporteur)",
+   "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+   "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+   "source": "Ars Technica",
    "category": "politics",
-   "published_iso": "2026-11-30T13:49:53+01:00",
-   "excerpt": "Special AI envoy Jim Hagemann Snabe submitted his industrial-AI blueprint to Ursula von der Leyen on 30 Nov, recommending a 'European Compute Facility' financial mechanism to de-risk AI data-centre build-outs toward a 15% global compute share by 2030.",
-   "og_image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-2307042488.jpg"
+   "published_iso": "2026-12-01T18:40:54Z",
+   "excerpt": "Nvidia CEO Jensen Huang testified to House panels in a closed-door session on Dec 1 about China chip exports and the Alice Huang affair, telling lawmakers he does not believe he provided secret information and that Nvidia complied with export controls.",
+   "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg"
+  },
+  {
+   "title": "말레이, 美에 엔비디아 반도체 고객사 명단 제공 요청",
+   "url": "https://www.yna.co.kr/view/AKR20261201189600084",
+   "source": "연합뉴스",
+   "category": "politics",
+   "published_iso": "2026-12-01T20:53:36+09:00",
+   "excerpt": "말레이시아 정부가 엔비디아 AI 반도체의 중국 등지 재수출을 규제하기 위해 미국에 자국 내 엔비디아 칩 수입사(고객사) 명단 제공을 요청했다.",
+   "og_image": "https://img2.yna.co.kr/photo/etc/af/2026/11/12/PAF20261112219101009_P4.jpg"
   },
   {
    "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
@@ -45,152 +54,143 @@
    "source": "The Register",
    "category": "politics",
    "published_iso": "2026-11-30T19:58:00Z",
-   "excerpt": "Ahead of Jensen Huang's congressional testimony, Nvidia said it will require non-US neocloud providers to deploy its Fleet Intelligence service so GPU identity and location can be verified for BIS export-control audits, and bolstered compliance oversight.",
+   "excerpt": "Ahead of Huang's congressional testimony, Nvidia says it will require inventory/fleet monitoring software for non-US neoclouds and bolster export-control compliance oversight to stop GPUs being diverted to China.",
    "og_image": "https://image.theregister.com/5309407.jpg?imageId=5309407&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
   },
   {
-   "title": "Anthropic delays AI model training to address safety, 'self improvement' concerns",
-   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-   "source": "Ars Technica",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC",
    "category": "politics",
-   "published_iso": "2026-11-30T17:22:08+00:00",
-   "excerpt": "Dario Amodei said Anthropic will delay its next model's training and impose a 14-day waiting period as a 'speed limit' on AI self-improvement, while setting out principles he wants written into AI legislation.",
-   "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
+   "published_iso": "2026-12-01T02:56:04Z",
+   "excerpt": "China's Ministry of Commerce announced export controls on the most capable humanoid/legged robots plus related components and software, citing national security — its latest move to keep embodied-AI technology from going overseas. (Off-list source: no allowed outlet carried it with a readable timestamp.)",
+   "og_image": null
   },
   {
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-   "source": "The Verge",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
    "category": "politics",
-   "published_iso": "2026-11-30T19:14:07+00:00",
-   "excerpt": "OpenAI filed a countersuit accusing Apple of stealing trade secrets, escalating the legal fight between the former AI partners as both move into AI hardware.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+   "published_iso": "2026-12-01T21:21:29Z",
+   "excerpt": "Bankruptcy filings show the only disclosed bidder for Character.AI's 21M-account chat data is Smirks and Pangs Acquisition LLC, a Delaware shell formed a day before its $10M bid was selected, with a $350K breakup fee; 42 AGs object. (Off-list; no sale order yet.)",
+   "og_image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
   },
   {
-   "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
-   "url": "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html",
-   "source": "Reuters (via Yahoo News)",
+   "title": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards",
+   "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/",
+   "source": "KOB 4",
    "category": "politics",
-   "published_iso": "2026-11-30T08:41:22Z",
-   "excerpt": "OpenAI has asked an Indian court to rule that India's copyright law cannot reach AI training done on servers abroad, challenging a finding that could expose global AI firms to suits from Indian publishers.",
-   "og_image": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg"
+   "published_iso": "2026-12-01T17:53:31Z",
+   "excerpt": "New Mexico's Department of Justice filed suit against Elon Musk, xAI and X, alleging Grok generated child sexual abuse material and sexualized images of real New Mexico children without adequate safeguards — a third state suit after Oregon and Virginia. (Off-list; allowed outlets had not carried it.)",
+   "og_image": "https://www.kob.com/wp-content/uploads/2024/07/nmdoj.png"
   },
   {
-   "title": "오픈AI, 초지능 공통 안전 기준 마련 촉구…\"인간 추월 제한해야\"",
-   "url": "https://www.etnews.com/20261201000003",
-   "source": "전자신문",
+   "title": "Balint, Casar, Jayapal Lead Demand for Department of Justice Investigation Into Google AI Requirements for Students",
+   "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=872",
+   "source": "U.S. Rep. Becca Balint (house.gov)",
    "category": "politics",
-   "published_iso": "2026-12-01T06:56:38+09:00",
-   "excerpt": "샘 올트먼·그레그 브록먼은 30일(현지시간) 공식 글에서 초지능 개발에 업계 공통 안전 기준을 마련하고, 조정 가능한 성능 상한과 안전 입증을 거쳐 단계적으로 성능을 높이자고 제안했다.",
-   "og_image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.63176efad0c54a52b0e25cb29eef93e5_P1.png"
+   "published_iso": "2026-12-01T00:00:00-05:00",
+   "excerpt": "House Democrats sent letters to DOJ/FTC and Google CEO Sundar Pichai asking for an investigation into Google's plan to disable Search on K-12 Chromebooks in districts that block its Gemini AI tools; parents separately filed suit in Texas to pull Gemini from classrooms.",
+   "og_image": "https://balint.house.gov/images/balint-og.jpg"
   },
   {
-   "title": "[단독]정부, 인터넷 로그기록 보관 1년 연장 검토…AI 부정행위 색출 목적",
+   "title": "Council eyes clarifying if EU copyright rules cover AI models trained abroad",
+   "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
+   "source": "Euractiv",
+   "category": "politics",
+   "published_iso": "2026-12-01T15:19:49Z",
+   "excerpt": "A Council presidency document lays out options for the upcoming EU copyright reform, including clarifying whether EU copyright rules apply to AI models trained outside the bloc.",
+   "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg"
+  },
+  {
+   "title": "Virkkunen warns against facial recognition on smart glasses",
+   "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
+   "source": "Euractiv",
+   "category": "politics",
+   "published_iso": "2026-12-01T14:43:02Z",
+   "excerpt": "EU tech chief Henna Virkkunen warned against facial recognition on AI smart glasses (Meta) under the AI Act and GDPR as EU countries call for a coordinated European approach.",
+   "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg"
+  },
+  {
+   "title": "EU should pool demand for building AI data centres, report says",
+   "url": "https://www.rapporteur.com/news/eu-should-pool-demand-for-building-ai-data-centres-report-says/",
+   "source": "Euractiv",
+   "category": "politics",
+   "published_iso": "2026-11-30T12:49:53Z",
+   "excerpt": "The Commission's special AI envoy Jim Hagemann Snabe delivered his industrial AI blueprint, recommending the EU pool demand for AI data centres, pitch industrial projects across six critical sectors (incl. AI-native armed forces by 2030) and target 15% of global compute by 2030.",
+   "og_image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-2307042488-1182x788.jpg"
+  },
+  {
+   "title": "Japan Moves to Tighten AI Law with Binding Obligations and Fines",
+   "url": "https://www.israeldefense.co.il/en/node/73417",
+   "source": "Israel Defense",
+   "category": "politics",
+   "published_iso": "2026-12-01T03:48:40+02:00",
+   "excerpt": "A Cabinet Office expert panel approved in principle draft recommendations to amend Japan's AI Promotion Act, imposing binding safety requirements on advanced-AI providers for the first time and penalties for violations (per Yomiuri). (Off-list; panel decision dated Nov 27.)",
+   "og_image": "https://www.israeldefense.co.il/sites/default/files/2026-11/73355_0.jpg"
+  },
+  {
+   "title": "스타트업 핵심인력 영입도 기업결합 신고해야…공정위 고시 개정",
+   "url": "https://www.yna.co.kr/view/AKR20261130036900002",
+   "source": "연합뉴스",
+   "category": "politics",
+   "published_iso": "2026-11-30T10:00:01+09:00",
+   "excerpt": "공정위가 기업결합 심사기준 고시를 개정해 AI 스타트업 핵심 인력을 조직적으로 영입하고 기술을 확보하는 '애크하이어(인력확보형)' 거래도 일정 요건을 충족하면 기업결합 신고·심사 대상에 포함했다.",
+   "og_image": "https://img6.yna.co.kr/photo/cms/2020/02/18/56/PCM20200218000056990_P4.jpg"
+  },
+  {
+   "title": "[단독]정부, 인터넷 로그기록 보관 1년 연장 검토…AI 부정행위 색출 목적에도 개인정보 관리 부담",
    "url": "https://www.etnews.com/20261130000366",
    "source": "전자신문",
    "category": "politics",
    "published_iso": "2026-11-30T14:43:19+09:00",
-   "excerpt": "과기정통부가 수능 AI 부정행위 대책으로 통신비밀보호법 시행령 제41조 개정을 검토 중이다. 인터넷 로그기록 보관기간을 3개월에서 1년으로 늘리는 안으로, 개인정보 보관 부담 우려도 제기된다.",
+   "excerpt": "과기정통부가 수능 등 AI 활용 부정행위 수사 증거 보존을 위해 인터넷 로그기록 보관기간을 3개월에서 1년으로 늘리는 법률 개정을 검토 중이다. 개인정보 보관 부담과 유출 우려도 제기된다.",
    "og_image": "https://img.etnews.com/news/article/2026/11/16/news-p.v1.20261116.1a2d2971de134c1388eec54b9a02faed_P1.jpg"
   },
   {
-   "title": "[단독] 내년 공공 AI 사업 수요 미리 본다…'SW 수요예보'서 첫 별도 공개",
-   "url": "https://www.etnews.com/20261130000215",
+   "title": "금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진",
+   "url": "https://www.etnews.com/20261201000211",
    "source": "전자신문",
    "category": "politics",
-   "published_iso": "2026-11-30T15:56:30+09:00",
-   "excerpt": "과기정통부·NIPA가 '2027년 공공부문 SW 수요예보'에 AI 사업 수요를 인프라·데이터·모델·융합서비스 4개 영역으로 처음 별도 집계해 공개한다.",
-   "og_image": "https://img.etnews.com/news/article/2026/11/25/news-p.v1.20261125.39b8737f37bd4299a2a8d66d3370d92a_P1.png"
+   "published_iso": "2026-12-01T16:00:00+09:00",
+   "excerpt": "금융위가 AI 산업에 매년 10조원 이상 정책자금을 투입하고, 보안 역량이 높은 금융회사의 망분리 규제 해제를 추진하며 AI 에이전트 결제 표준화와 책임 규율체계를 새로 구축하겠다는 정책 방향을 발표했다.",
+   "og_image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.d8c944f5706840368c77cd8ab134cf15_P1.jpg"
   },
   {
-   "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261130084951001",
-   "source": "연합뉴스",
+   "title": "李 “무료 반대”…15일 첫선 '모두의 AI' 구독료, 지역화폐로 환급될까",
+   "url": "https://www.etnews.com/20261201000353",
+   "source": "전자신문",
    "category": "politics",
-   "published_iso": "2026-11-30T19:13:51+09:00",
-   "excerpt": "AI를 이용한 수능 부정행위가 잇따르자 국회 교육위 법안소위가 부정행위자 응시자격 정지 기간을 1년에서 10년으로 늘리는 법안을 의결했다.",
-   "og_image": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg"
+   "published_iso": "2026-12-01T15:08:07+09:00",
+   "excerpt": "정부 국산 AI 기반 대국민 서비스 '모두의 AI'가 15일경 출시된다. 이재명 대통령은 완전 무료 대신 유료 운영을 주문하고 데이터 배당 등 유인책 검토를 지시했다.",
+   "og_image": "https://img.etnews.com/news/article/2026/12/01/rcv.YNA.20261201.PYH2026120107500001300_P1.jpg"
   },
   {
-   "title": "'70조 AIDC 유치' 허위 사실 공표 혐의 우상호 강원지사 송치",
-   "url": "https://www.yna.co.kr/view/AKR20261130164800062",
-   "source": "연합뉴스",
+   "title": "AI 서비스 이용자보호법 윤곽…유형·위험도 따라 차등 규제",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719269",
+   "source": "디지털투데이",
    "category": "politics",
-   "published_iso": "2026-11-30T18:46:01+09:00",
-   "excerpt": "6·3 지방선거 당시 70조원 규모 강릉 AI 데이터센터(AIDC) 유치에 성공했다고 발표한 우상호 강원지사가 공직선거법상 허위사실 공표 혐의로 검찰에 송치됐다.",
-   "og_image": "https://img0.yna.co.kr/photo/yna/YH/2026/11/18/PYH2026111815450006200_P4.jpg"
+   "published_iso": "2026-11-30T18:36:50+09:00",
+   "excerpt": "방미통위가 추진 중인 'AI 서비스 이용자보호법'(가칭) 입법 구상이 국회 토론회에서 공개됐다. 서비스 유형·위험도에 따라 사업자 의무를 차등 부과하고 챗봇 과몰입 방지, 에이전트 통제권 보장, 민관 공동규제를 담았다.",
+   "og_image": "https://cdn.digitaltoday.co.kr/news/photo/202611/719269_666479_1349.jpg"
   },
   {
-   "title": "AI비서의 민원전화엔 상담 안한다…중랑구, 응대 기준 마련",
-   "url": "https://www.yna.co.kr/view/AKR20261130145200004",
-   "source": "연합뉴스",
+   "title": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI",
+   "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
+   "source": "GOV.UK",
    "category": "politics",
-   "published_iso": "2026-11-30T16:43:14+09:00",
-   "excerpt": "서울 중랑구가 이용자를 대신해 'AI 비서'가 걸어오는 민원 전화에 대한 응대 기준을 마련해, AI 대리 통화에는 상담하지 않기로 했다.",
-   "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130145200004_03_i_P4.jpg"
+   "published_iso": "2026-12-01T09:51:06Z",
+   "excerpt": "UK government partners with 17 tech and finance firms to offer small businesses discounts of up to 95% and free training on digital and AI tools.",
+   "og_image": null
   },
   {
-   "title": "EU, AI 기업 내부에 평가자 상주시키는 방식 논의 착수",
-   "url": "https://zdnet.co.kr/view/?no=20261130212807",
-   "source": "지디넷코리아",
+   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+   "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+   "source": "The Decoder",
    "category": "politics",
-   "published_iso": "2026-11-30T21:28:07+09:00",
-   "excerpt": "EU AI 사무국이 11월 27일 공고에서 시스템적 위험 범용 AI 모델에 대한 '상주 평가(embedded evaluation)' 워크숍을 2027년 1월 연다고 밝혔다. 독립 평가자의 자격·내부 모델 접근·투명성 기준을 논의한다.",
-   "og_image": "https://image.zdnet.co.kr/2026/11/30/aif033edb4ef472fbff94efbc8bc13cffc.jpg"
-  },
-  {
-   "title": "이주희 의원 \"AI 정서적 의존·에이전트 위험, 실효성 있는 보호 체계 마련할 것\"",
-   "url": "https://zdnet.co.kr/view/?no=20261130190011",
-   "source": "지디넷코리아",
-   "category": "politics",
-   "published_iso": "2026-11-30T19:01:43+09:00",
-   "excerpt": "국회 과방위 이주희 의원 주최·KISDI 주관 토론회에서 AI 서비스 이용자 보호 특별법 제정과 정부·산업계 공동규제 체계 방향이 제시됐다.",
-   "og_image": "https://image.zdnet.co.kr/2026/11/30/b53732d7d19deef8cb5617369597ba7c.jpg"
-  },
-  {
-   "title": "New curbs on AI images enter force in EU on 02 December",
-   "url": "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377",
-   "source": "Telecompaper",
-   "category": "politics",
-   "published_iso": "2026-11-30T13:12:00+00:00",
-   "excerpt": "Additional EU AI Act provisions begin on 2 December, including an expanded list of prohibited AI practices and the end of the transition period for technical labelling of AI-generated content.",
-   "og_image": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
-  },
-  {
-   "title": "Brazil pushes Big Tech, streaming and AI bills before recess",
-   "url": "https://dig.watch/updates/brazil-big-tech-bill-streaming-ai-congress-recess",
-   "source": "Digital Watch Observatory",
-   "category": "politics",
-   "published_iso": "2026-11-30T15:39:13+01:00",
-   "excerpt": "Brazil's government is pressing Congress to pass bills on Big Tech competition, streaming and AI before the 23 December recess, amid industry opposition.",
-   "og_image": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/11/w9ok5enr9b8.jpg"
-  },
-  {
-   "title": "Ontario's AI industrial strategy",
-   "url": "https://www.ontario.ca/page/ontarios-ai-industrial-strategy",
-   "source": "Government of Ontario",
-   "category": "politics",
-   "published_iso": "2026-11-30T00:00:00-05:00",
-   "excerpt": "Ontario published its AI Industrial Strategy (with a data-centre playbook) setting out how the province will attract AI investment, protect workers and support future jobs.",
-   "og_image": "https://www.ontario.ca/files/2025-04/Ontario_Meta-image_Default.jpg"
-  },
-  {
-   "title": "Ohio Supreme Court indefinitely suspends lawyer for citing fake cases created by AI",
-   "url": "https://www.statenews.org/government-politics/2026-11-30/ohio-supreme-court-indefinitely-suspends-lawyer-for-citing-fake-cases-created-by-ai",
-   "source": "Statehouse News Bureau",
-   "category": "politics",
-   "published_iso": "2026-11-30T19:07:25Z",
-   "excerpt": "The Ohio Supreme Court indefinitely suspended an attorney for misconduct including citing four AI-hallucinated cases in a brief against the city of Cleveland and making false statements to a judge.",
-   "og_image": "https://npr.brightspotcdn.com/dims4/default/6d46cdf/2147483647/strip/true/crop/4928x2587+0+338/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwcpn2%2Ffiles%2F202106%2Fsupreme_court_law_books.jpg"
-  },
-  {
-   "title": "Data Omnibus: EU governments propose giving AI companies a free pass",
-   "url": "https://www.liberties.eu/en/stories/omnibus-ai-freepass-eu/45884",
-   "source": "Liberties.eu",
-   "category": "politics",
-   "published_iso": "2026-11-30T00:00:00+01:00",
-   "excerpt": "Civil Liberties Union for Europe says EU governments' proposed GDPR changes in the digital omnibus would let AI companies use personal data for training without consent.",
-   "og_image": "https://liberties-imagor-1c35fad6e313.herokuapp.com/P5Vhz2HQr9DUAJPK5xhhTq_86p4=/1200x630/filters:format(jpeg)/images/51c0d5a1-9bac-48f4-b8ee-5a14c1d74ea0/BLOG_.png"
+   "published_iso": "2026-12-01T19:57:20Z",
+   "excerpt": "Detail on the AISI letter to PM Burnham: AI is increasingly used to build AI systems (OpenAI research-agent spend exceeds staff costs); Burnham seeks an international 'line in the sand' via the G20. Likely a follow-up to the 12-01 covered story.",
+   "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png"
   }
  ]
 }

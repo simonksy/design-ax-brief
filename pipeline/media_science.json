@@ -1,7 +1,31 @@
-{"date":"2026-12-01","section":"science","media":[
-{"id":"nature-pubkey-crypto-rumour","type":"image","src":"pipeline/media/nature-pubkey-crypto-rumour.jpg"},
-{"id":"janelia-connectome-virtual-fly","type":"image","src":"pipeline/media/janelia-connectome-virtual-fly.jpg"},
-{"id":"tianjin-halide-electrolyte-ai","type":"image","src":"pipeline/media/tianjin-halide-electrolyte-ai.jpg"},
-{"id":"mit-correlation-neglect-teams","type":"image","src":"pipeline/media/mit-correlation-neglect-teams.jpg"},
-{"id":"krict-kaist-spectra-structure-ai","type":"svg"}
-]}
+{
+  "date": "2026-12-02",
+  "section": "science",
+  "media": [
+    {
+      "id": "anthropic-lattice-attack-papers",
+      "type": "image",
+      "src": "pipeline/media/anthropic-lattice-attack-papers.jpg"
+    },
+    {
+      "id": "epfl-matinvent-crystals",
+      "type": "image",
+      "src": "pipeline/media/epfl-matinvent-crystals.jpg"
+    },
+    {
+      "id": "openai-matrix-multiplication-bound",
+      "type": "image",
+      "src": "pipeline/media/openai-matrix-multiplication-bound.png"
+    },
+    {
+      "id": "google-genfocal-climate",
+      "type": "image",
+      "src": "pipeline/media/google-genfocal-climate.jpg"
+    },
+    {
+      "id": "pnas-groupthink-llm-agents",
+      "type": "image",
+      "src": "pipeline/media/pnas-groupthink-llm-agents.jpg"
+    }
+  ]
+}

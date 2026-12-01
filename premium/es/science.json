@@ -13102,6 +13102,137 @@
           "x": "Raju dijo al NYT que la AI tiende a obsesionarse con los cálculos detallados y las cuestiones técnicas, y que todavía no es capaz de señalar direcciones de investigación importantes."
         }
       ]
+    },
+    "science/epfl-matinvent-crystals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+          "cap": "Ilustración conceptual de MatInvent. Crédito: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores dirigidos por Philippe Schwaller en la EPFL han desarrollado MatInvent, una IA de código abierto que ayuda a los modelos de IA que buscan materiales a aprender a generar materiales con las propiedades deseadas sin grandes colecciones de datos adicionales. La investigación se publicó en Nature Machine Intelligence."
+        },
+        {
+          "t": "p",
+          "x": "MatInvent usa aprendizaje por refuerzo para guiar a un modelo de difusión que propone estructuras cristalinas, cuya estabilidad y novedad se comprueban y que se evalúan según las propiedades deseadas. Las estructuras con buen desempeño reciben recompensas mayores, y la IA usa esa retroalimentación para mejorar su siguiente ronda de diseños. “Con aprendizaje por refuerzo, el modelo no necesita un gran conjunto de datos etiquetados”, explica el primer autor, Junwu Chen."
+        },
+        {
+          "t": "p",
+          "x": "Con el mismo presupuesto de 250 cálculos de propiedades, MatInvent encontró 43 estructuras cristalinas estables, únicas y nuevas con una banda prohibida cercana a 3 electronvoltios, relevante para LEDs y electrónica de potencia, frente a 11 de MatterGen, de Microsoft. En la búsqueda de imanes permanentes sin tierras raras, identificó 14 estructuras prometedoras en 200 cálculos, frente a 11. Las estructuras propuestas aún requieren validación experimental."
+        }
+      ]
+    },
+    "science/openai-matrix-multiplication-bound": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+          "cap": "natrot/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "El 24 de noviembre, OpenAI publicó discretamente una demostración poco vistosa que ha asombrado a los matemáticos. Desde la década de 1960, los matemáticos se han esforzado por reducir el exponente de la multiplicación de matrices desde una cota superior trivialmente conocida de 3. La demostración de OpenAI, que los matemáticos aún no han comprendido ni verificado del todo, muestra que el exponente es 9⁄4, o 2.25, y que no puede bajar más."
+        },
+        {
+          "t": "p",
+          "x": "En octubre, OpenAI demostró que omega debía ser menor o igual que 2.25, un gran salto respecto al récord de agosto de 2.371177. La demostración de la semana pasada de una cota inferior coincidente estableció primero una cota inferior para el problema de distinción de elementos y luego mostró por contradicción que omega debe ser 2.25. “Estoy muy impactado”, dice Alex Townsend, de la Cornell University."
+        },
+        {
+          "t": "p",
+          "x": "Es poco probable que los resultados tengan un impacto práctico inmediato, porque las constantes de estos algoritmos son “galácticas” (galactic). Aun así, Townsend espera que las constantes puedan reducirse: “en cuyo caso, esto es la IA mejorándose de verdad a sí misma”."
+        }
+      ]
+    },
+    "science/google-genfocal-climate": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Publicado en Nature Machine Intelligence, GenFocal es un marco probabilístico de aprendizaje automático de extremo a extremo que traslada simulaciones climáticas globales gruesas directamente a trayectorias meteorológicas locales y nítidas. Entrenado con simulaciones climáticas y reanálisis meteorológicos históricos, genera el tiempo regional cada 2 horas en una cuadrícula de aproximadamente 25 kilómetros, y Google lo está publicando como código abierto en GitHub."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+          "cap": "GenFocal traslada simulaciones climáticas diarias gruesas (~150 km) a secuencias meteorológicas regionales cada 2 horas (~25 km) con un modelo de flujo rectificado y un modelo de difusión condicional."
+        },
+        {
+          "t": "p",
+          "x": "Probado con simulaciones de 2010–2019 del conjunto CESM2-LENS2, una sola simulación LENS2 bruta de 10 años resuelve solo 17 tormentas distorsionadas, mientras que GenFocal genera 80 ciclones tropicales, muy cerca de los 78 observados en ERA5."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+          "cap": "El número y las trayectorias de los ciclones tropicales del Atlántico Norte simulados por GenFocal siguen de cerca los datos históricos de 2010–2019."
+        },
+        {
+          "t": "p",
+          "x": "Frente a STAR-ESDM y BCSD, GenFocal reduce en más de un 35% el sesgo del índice de calor extremo (percentil 99) y en un 44% los errores en extremos simultáneos de calor y humedad. Para 2050–2059 proyecta más tormentas tropicales y huracanes tocando tierra en las costas del Golfo y del Este de Estados Unidos (US)."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+          "cap": "Calentamiento proyectado (2020–2080) del 10% de días de verano más calurosos en cinco ciudades del oeste de Estados Unidos (US)."
+        }
+      ]
+    },
+    "science/pnas-groupthink-llm-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+          "cap": "Crédito: Tima Miroshnichenko de Pexels"
+        },
+        {
+          "t": "p",
+          "x": "Un estudio sobre decisiones de contratación muestra por qué los grupos pueden ser más eficientes, pero también más sesgados, que los individuos. Los grupos pueden reunir conocimientos y habilidades para tomar mejores decisiones, pero el “pensamiento grupal” también es responsable de replicar sesgos y sofocar la creatividad. Bufan Gao y Xuechunzi Bai plantearon la hipótesis de que todos estos efectos surgen del mismo aspecto de la toma de decisiones en grupo: dar por terminada pronto la exploración de opciones."
+        },
+        {
+          "t": "p",
+          "x": "Los autores pidieron a agentes bayesianos (Bayesian), agentes basados en grandes modelos de lenguaje, participantes humanos y profesionales de la contratación que tomaran decisiones de contratación simuladas. El trabajo se publicó en PNAS Nexus."
+        },
+        {
+          "t": "p",
+          "x": "En los cuatro casos, observar a otros contratar y ver los resultados de esas decisiones en términos de productividad de los empleados influyó en a quién se contrataba."
+        },
+        {
+          "t": "p",
+          "x": "Cuando un tipo de empleado, caracterizado por uno de 10 colores arbitrarios usados en su icono en pantalla, era claramente más productivo, ese tipo se identificaba con rapidez y se priorizaba en la contratación. Pero cuando varias opciones eran óptimas, los primeros colores que el grupo asociaba con empleados productivos tendían a quedar fijados como preferidos, un patrón que replica los prejuicios en la contratación."
+        },
+        {
+          "t": "p",
+          "x": "Todos los tipos de contratantes, humanos y no humanos, mostraron este patrón. Pese a haber sido entrenados explícitamente para ser justos y no discriminar, los agentes de grandes modelos de lenguaje fueron los más sesgados."
+        },
+        {
+          "t": "p",
+          "x": "Según los autores, los hallazgos indican que la inteligencia colectiva y el sesgo colectivo pueden surgir del mismo proceso de integrar racionalmente la información social bajo el equilibrio entre exploración y explotación, y no de mecanismos separados."
+        }
+      ]
+    },
+    "science/nature-pubkey-crypto-rumour": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+          "cap": "La criptografía de clave pública ayuda a proteger todo, desde la banca en línea y los mensajes privados hasta las comunicaciones gubernamentales sensibles."
+        },
+        {
+          "t": "p",
+          "x": "Varios informáticos han sugerido en redes sociales que los principales laboratorios de AI —empresas como OpenAI y Anthropic— han descubierto algoritmos capaces de desbaratar la seguridad de las comunicaciones en Internet. “Estoy prácticamente seguro, por múltiples fuentes fiables, de que los laboratorios de AI tienen ahora en sus manos una o más bombas”, escribió Scott Aaronson en su blog, y añadió que, hasta ver los detalles, se siente mucho menos seguro sobre su naturaleza concreta."
+        },
+        {
+          "t": "p",
+          "x": "Según los rumores, los algoritmos apuntan a RSA, que se basa en las matemáticas de los números primos, así como a tecnologías más avanzadas. Los rumores no pudieron confirmarse."
+        },
+        {
+          "t": "p",
+          "x": "La afirmación es que la criptografía de clave pública podría romperse en ‘tiempo polinómico’. Incluso un algoritmo de tiempo polinómico podría ser poco práctico —uno que requiera n^10000 pasos, por ejemplo—, pero a este tipo de pruebas suelen seguirles mejoras. “La idea de que [el problema] era difícil —por necesitar tiempo exponencial— está muerta”, dice Aaronson a Nature."
+        },
+        {
+          "t": "p",
+          "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
+        }
+      ]
     }
   }
 }

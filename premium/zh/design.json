@@ -14163,6 +14163,145 @@
           "x": "提示词里该写什么：\"这个单选字段使用现有的Select原语。不要重设原生select的样式，也不要在这个文件里搭建div listbox。键盘移动以及trigger/listbox的关系交给原语处理。\"再贴上一个现有的Select用法。评审时，在diff里搜索原始的<select>、不属于原语的role=\"listbox\"，以及围绕自制菜单的useState open标志。"
         }
       ]
+    },
+    "design/codex-browser-desktop-control": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OpenAI的编程智能体Codex现在可以在Codex Cloud中操控浏览器和桌面。OpenAI在X上宣布，这让它能够构建并测试新功能或复现错误。即使合上笔记本电脑，任务也会继续在OpenAI的虚拟机上运行。"
+        },
+        {
+          "t": "p",
+          "x": "用户可以实时观看Codex工作，通过私密预览链接试用完成的网页应用，或直接SSH登录VM。在一段演示视频中，Codex制作了一款2D格斗游戏，并在智能手机格式的浏览器中进行测试。另一个用例是支持工单：Codex获取客户的构建版本和复现步骤，再用浏览器和桌面诊断错误。"
+        },
+        {
+          "t": "p",
+          "x": "Plus、Pro和Business客户可以在网页或桌面应用中，不依赖代码仓库启动标准环境。根据文档，并非所有云端任务都能使用浏览器和桌面访问。自DevDay以来，OpenAI还为Codex Cloud扩大了对GitLab和GitHub Enterprise Cloud仓库的支持，推出了通过Tailscale访问内部数据库的功能，以及基于OIDC的短期凭证。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI在9月下旬的DevDay上首次展示了可复用的云端环境。在本地机器上，Codex自4月起就已支持计算机操作。"
+        }
+      ]
+    },
+    "design/ai-native-app-look-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+          "cap": "六个模型为本研究生成的主屏幕。"
+        },
+        {
+          "t": "p",
+          "x": "Mathieu Poli让来自三家厂商的六个模型生成同样的三款应用：先不指定平台，再加上“iPhone app”或“Android app”，最后再加一句：“Follow the current design conventions of the platform.” 共计483个屏幕。简短的回答是会，但不是今天的原生样式。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+          "cap": "Claude Sonnet 5.5分别按“mobile app”“iPhone app”和“Android app”生成的结果，只有第三个真正有变化。"
+        },
+        {
+          "t": "p",
+          "x": "指明Android会得到2021年的Material 3；在61个Android主屏幕和详情屏幕中，没有一个出现Material 3 Expressive。写上“iPhone app”几乎没有改变：没有任何一个样机带有iOS 26的悬浮标签栏。"
+        },
+        {
+          "t": "p",
+          "x": "这句设计规范提示主要带回了默认样式和Liquid Glass的表面，而非其结构。悬浮标签栏和内嵌面板只出现在两个Claude模型的结果中。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+          "cap": "加上这句话后，Claude Opus 5.5让标签栏悬浮起来，GPT-6.1 Sol则没有。"
+        },
+        {
+          "t": "p",
+          "x": "他的建议是：以当前版本名称写明你期望的组件，并把系统层交给iOS和Android组件，而不是照搬样机。"
+        }
+      ]
+    },
+    "design/adobe-max-sneaks-firefly-boards": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+          "cap": "Adobe MAX的舞台。"
+        },
+        {
+          "t": "p",
+          "x": "在Miami Beach举行的Adobe MAX 2026上，Terry Crews在巨型屏幕前联合主持了Sneaks，屏幕上呈现的是糖果工厂与英国烘焙比赛的混搭场景。参与Adobe MAX已有16年的Joe Buchwald与设计师Hannah Darby和Scott Benson一起，在Adobe Firefly Boards中构建了这个世界。Adobe Firefly Boards是AI-powered的无限视觉工作空间和协作画布。"
+        },
+        {
+          "t": "p",
+          "x": "Firefly Boards让团队可以在同一个地方组合提示词和参考素材、比较不同方向；他能看到光标动态，并查看生成历史。Hannah和Scott用了大约一天就做出了情绪板和故事板，生成场景中的英国国旗也在几秒内换成了Adobe旗帜。"
+        },
+        {
+          "t": "p",
+          "x": "并非所有制作决定都由Firefly完成：团队搭建了3D场景，在Photoshop中完成收尾，并在After Effects中为两三层楼高的屏幕加入动态效果。Adobe研究人员通过10个实验项目，展示了控制视频、音频、图像和设计的新方法。"
+        }
+      ]
+    },
+    "design/genai-colorbrewer-palettes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+          "cap": "Claude推荐了Purple–Orange配色，而Grok推荐了Red–Blue配色。"
+        },
+        {
+          "t": "p",
+          "x": "Theresa-Marie Rhyne展示了Generative AI系统如何依赖由来已久的ColorBrewer推荐系统，把它作为应对色觉缺陷约束的主要机制。她要求Claude和Grok“Specify and illustrate a five-step diverging color scheme that passes color deficiency”；两者各自提出了不同的配色，但都依赖ColorBrewer的方案。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+          "cap": "模拟色觉缺陷下Claude的PuOr色板。"
+        },
+        {
+          "t": "p",
+          "x": "Claude选择了ColorBrewer的Purple–Orange（PuOr）方案，避开了自身可能出错的色觉缺陷近似判断。Grok选择了ColorBrewer的RdBu（Red–Blue），并展示了包括tritanopia（蓝色盲）在内的模拟。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+          "cap": "Grok的RdBu模拟，包括tritanopia。"
+        },
+        {
+          "t": "p",
+          "x": "她指出，Generative AI系统可以近似进行色觉缺陷测试，但无法独立完成全面测试。"
+        }
+      ]
+    },
+    "design/otoy-octane-2027-final": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Otoy发布了GPU生产级渲染器的下一个主要版本OctaneRender 2027.1。新功能包括用于“几乎无噪点”交互式渲染的神经渲染模式、全新的Physical Optics材质，以及对SDF-to-mesh烘焙的支持。新的MCP服务器让用户可以用第三方AI工具控制独立版。"
+        },
+        {
+          "t": "p",
+          "x": "神经渲染建立在OctaneRender 2026引入的神经辐射缓存之上，同时基于NVIDIA DLSS 4.5的光线重建系统和Otoy自身的研究。三项新的渲染超分技术——DLSS 4、AMD的FSR 3，以及macOS上的MetalFX——进一步提升了交互式视口性能。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Physical Optics材质可渲染衍射、薄膜干涉和双折射虹彩等波动光学效果，新的逆反射微表面模型则能模拟交通标志之类的表面。借助MCP服务器，用户可以用Claude Code或ChatGPT Codex等AI智能体来“构建、检查和编辑场景”。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI Light 2.0可减少多光源场景中的噪点；在Windows和Linux上，体积渲染速度“约快1.7x”，Gaussian splats快“1.2x 至 2.5x”。OctaneRender现可导出USD，MaterialX支持也得到扩展。Anime and Sketch渲染器以及渲染为Gaussian splats的功能已推迟到2028周期。Studio+订阅价格为每月€23.95或每年€239.88。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
+        }
+      ]
     }
   }
 }

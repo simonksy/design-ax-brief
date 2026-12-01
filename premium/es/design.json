@@ -14259,6 +14259,145 @@
           "x": "Qué poner en el prompt: \"Usa el primitivo Select existente para este campo de opción única. No reestilices un select nativo y no construyas un listbox de div en este archivo. Mantén el movimiento con teclado y la relación trigger/listbox en el primitivo.\" Pega un uso existente de Select. En la revisión, busca en el diff un <select> sin más, un role=\"listbox\" que no sea el primitivo y un indicador open con useState alrededor de un menú casero."
         }
       ]
+    },
+    "design/codex-browser-desktop-control": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Codex, el agente de programación de OpenAI, ya puede controlar un navegador y un escritorio dentro de Codex Cloud. Eso le permite crear y probar nuevas funciones o reproducir errores, según anunció OpenAI en X. Las tareas siguen ejecutándose en una máquina virtual de OpenAI incluso después de cerrar el portátil."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios pueden ver el trabajo de Codex en tiempo real, probar la app web terminada mediante un enlace de vista previa privado o conectarse directamente a la VM por SSH. En un video de demostración, Codex construye un juego de lucha 2D y lo prueba en el navegador con formato de smartphone. Otro caso de uso son los tickets de soporte: Codex recibe la compilación del cliente y los pasos para reproducir el fallo, y luego diagnostica el error con el navegador y el escritorio."
+        },
+        {
+          "t": "p",
+          "x": "Los clientes de Plus, Pro y Business pueden iniciar un entorno estándar sin repositorio desde la web o la app de escritorio. Según la documentación, el acceso al navegador y al escritorio no está disponible en todas las tareas en la nube. Desde DevDay, OpenAI también ha ampliado el soporte de Codex Cloud para repositorios de GitLab y GitHub Enterprise Cloud, ha añadido acceso a bases de datos internas mediante Tailscale y credenciales de corta duración mediante OIDC."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI mostró por primera vez los entornos en la nube reutilizables en DevDay, a finales de septiembre. En máquinas locales, Codex admite el control del equipo desde abril."
+        }
+      ]
+    },
+    "design/ai-native-app-look-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+          "cap": "Pantallas de inicio generadas por los seis modelos para el estudio."
+        },
+        {
+          "t": "p",
+          "x": "Mathieu Poli pidió a seis modelos de tres fabricantes las mismas tres apps: primero sin plataforma, luego con “iPhone app” o “Android app” y después con una frase más: “Follow the current design conventions of the platform.” En total, 483 pantallas. La respuesta corta es sí, pero no el nativo de hoy."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+          "cap": "Claude Sonnet 5.5 como “mobile app”, como “iPhone app” y luego como “Android app”; solo la tercera cambia de verdad."
+        },
+        {
+          "t": "p",
+          "x": "Nombrar Android trae el Material 3 de 2021; Material 3 Expressive no aparece en ninguna de las 61 pantallas de inicio y de detalle de Android. Escribir “iPhone app” no cambia casi nada: ninguna maqueta tiene la barra de pestañas flotante de iOS 26."
+        },
+        {
+          "t": "p",
+          "x": "La frase sobre las convenciones devuelve sobre todo los valores predeterminados y la superficie de Liquid Glass, no su estructura. La barra de pestañas flotante y la hoja insertada solo aparecen con los dos modelos de Claude."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+          "cap": "Con la frase, Claude Opus 5.5 hace flotar la barra de pestañas; GPT-6.1 Sol, no."
+        },
+        {
+          "t": "p",
+          "x": "Su consejo: nombrar los componentes que se esperan, en su versión actual, y dejar la capa del sistema a los componentes de iOS y Android en lugar de copiar la maqueta."
+        }
+      ]
+    },
+    "design/adobe-max-sneaks-firefly-boards": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+          "cap": "Escenario de Adobe MAX."
+        },
+        {
+          "t": "p",
+          "x": "En Adobe MAX 2026, en Miami Beach, Terry Crews copresentó Sneaks frente a pantallas gigantes que mostraban una mezcla de una fábrica de dulces y un concurso británico de repostería. Joe Buchwald, que lleva 16 años trabajando en Adobe MAX, construyó ese mundo con los diseñadores Hannah Darby y Scott Benson en Adobe Firefly Boards, el espacio de trabajo visual infinito y lienzo colaborativo AI-powered."
+        },
+        {
+          "t": "p",
+          "x": "Firefly Boards dio al equipo un solo lugar para combinar prompts y referencias y comparar direcciones; él podía seguir los cursores e inspeccionar el historial de generación. Hannah y Scott sirvieron los moodboards y storyboards en aproximadamente un día, y las banderas británicas de una escena generada se cambiaron por una bandera de Adobe en segundos."
+        },
+        {
+          "t": "p",
+          "x": "Firefly no tomó todas las decisiones de producción: el equipo montó escenas en 3D, terminó en Photoshop y añadió movimiento en After Effects para pantallas de dos o tres pisos de altura. A lo largo de 10 proyectos experimentales, los investigadores de Adobe mostraron nuevas formas de controlar video, audio, imágenes y diseño."
+        }
+      ]
+    },
+    "design/genai-colorbrewer-palettes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+          "cap": "Claude recomendó una paleta Purple–Orange, mientras que Grok recomendó una paleta Red–Blue."
+        },
+        {
+          "t": "p",
+          "x": "Theresa-Marie Rhyne muestra cómo los sistemas de Generative AI se apoyan en el veterano sistema de sugerencias ColorBrewer como su principal mecanismo para atender las restricciones de deficiencia del color. Pidió a Claude y a Grok: “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; cada uno propuso una paleta distinta, pero ambos recurrieron a soluciones de ColorBrewer."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+          "cap": "Muestras PuOr de Claude bajo deficiencias de color simuladas."
+        },
+        {
+          "t": "p",
+          "x": "Claude eligió el esquema Purple–Orange (PuOr) de ColorBrewer y evitó sus propias aproximaciones a la deficiencia del color, que podían haber sido erróneas. Grok eligió RdBu (Red–Blue) de ColorBrewer e ilustró simulaciones, incluida la tritanopia."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+          "cap": "Simulaciones RdBu de Grok, incluida la tritanopia."
+        },
+        {
+          "t": "p",
+          "x": "Señala que un sistema de Generative AI puede aproximar pruebas de deficiencia del color, pero no ejecutar por sí solo una prueba completa."
+        }
+      ]
+    },
+    "design/otoy-octane-2027-final": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Otoy ha lanzado OctaneRender 2027.1, la siguiente versión principal del renderizador de producción por GPU. Entre las novedades están el modo de render neuronal, para un render interactivo “casi sin ruido”, el nuevo material Physical Optics y la compatibilidad con el horneado SDF-to-mesh. Un nuevo servidor MCP permite controlar la edición standalone con herramientas de AI de terceros."
+        },
+        {
+          "t": "p",
+          "x": "El render neuronal se apoya en la caché de radiancia neuronal introducida en OctaneRender 2026 y se basa tanto en el sistema de reconstrucción de rayos de DLSS 4.5 de NVIDIA como en la investigación propia de Otoy. Tres nuevas tecnologías de escalado de render –DLSS 4, FSR 3 de AMD y, en macOS, MetalFX– mejoran aún más el rendimiento del viewport interactivo."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El material Physical Optics reproduce efectos de óptica ondulatoria como la difracción, la interferencia de película delgada y la iridiscencia birrefringente, y un nuevo modelo de microfacetas retrorreflectantes imita superficies como las señales de tráfico. A través del servidor MCP, los usuarios pueden usar agentes de AI como Claude Code o ChatGPT Codex para “construir, inspeccionar y editar escenas”."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI Light 2.0 reduce el ruido en escenas con muchas fuentes de luz; los volúmenes se renderizan “alrededor de 1.7x” más rápido en Windows y Linux, y los Gaussian splats, “de 1.2x a 2.5x” más rápido. OctaneRender ya puede exportar USD y se amplía la compatibilidad con MaterialX. El renderizador Anime and Sketch y el render a Gaussian splats se han aplazado al ciclo 2028. Las suscripciones Studio+ cuestan €23.95 al mes o €239.88 al año."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
+        }
+      ]
     }
   }
 }

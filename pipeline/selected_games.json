@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "games",
   "items": [
     {
-      "title": "Unity Spark closed beta starts December 2",
-      "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
-      "source": "Unity (YouTube)",
-      "published_iso": "2026-11-30T10:08:57-08:00",
-      "og_image": "https://i.ytimg.com/vi/xhs35yTpNl8/maxresdefault.jpg",
-      "excerpt": "Unity says Spark, its browser-based AI-assisted way to make and share games at any skill level, opens a closed beta on December 2, with a waitlist now live. This is the formal access step after the October Asset Store and 11-27 Annotate coverage.",
+      "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "source": "Game Developer",
+      "published_iso": "2026-12-01T16:01:14Z",
+      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "excerpt": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games and review/onboarding delays, as a surge of AI-made submissions clogs Steam's approval pipeline.",
       "category": "games",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Follow-up with a concrete new action: Unity's AI game-creation platform opens closed beta on Dec 2 with a live waitlist. Primary source, and readers can sign up now."
+      "rationale": "Official Valve decision: an entire Next Fest is cancelled while Steam reworks review and onboarding under the AI-game flood. Indie devs who planned launches around February have to change their plans."
     },
     {
-      "title": "Studio MCP Server Updates: Video Capture, save_place, and submit_feedback",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
-      "source": "Roblox Developer Forum",
-      "published_iso": "2026-11-20T22:40:41+00:00",
-      "og_image": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png",
-      "excerpt": "Roblox added three Studio MCP Server tools so AI agents can finish more of a task end to end. screen_capture now records playtest video so agents can check motion and timing, save_place saves their work, and submit_feedback reports tool problems.",
+      "title": "\"Human developers should be at the forefront of software development\": GameMaker introduces guidelines for AI contributions",
+      "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+      "source": "Rock Paper Shotgun",
+      "published_iso": "2026-12-01T19:00:00Z",
+      "og_image": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "GameMaker, the engine behind Undertale, published formal guidelines on AI-assisted code contributions to its codebase, saying developers can help shape the engine but the core codebase must remain human-led.",
       "category": "games",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Shipped agent tooling in Roblox Studio (playtest video capture, save, feedback) that creators can use right away. Primary source."
+      "rationale": "New engine policy: a major engine vendor sets formal rules for AI-assisted code contributions, which applies directly to devs who contribute to its codebase."
     },
     {
-      "title": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始",
-      "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
-      "source": "4Gamer.net",
-      "published_iso": "2026-11-30T17:12:51+09:00",
-      "og_image": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg",
-      "excerpt": "Katarite launched Kataris on November 30 for PC, iOS and Android. It is an AI conversational novel game where players type their own words to characters, not just preset choices, and so change how the story unfolds. Paid memberships sell chat and image-generation tickets.",
+      "title": "“声で”妹に運転を教えるシム『妹に運転を教える』2027年1月19日発売決定！デモ版が人気すぎて1日16万円超のAI費用でも話題に",
+      "url": "http://www.gamespark.jp/article/2026/12/01/175533.html",
+      "source": "Game*Spark",
+      "published_iso": "2026-12-01T21:18:15+09:00",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1225382.png",
+      "excerpt": "音声AIで妹に運転を教えるシムが1月19日発売決定。デモ版ではAI利用料が1日16万円超に達し、製品版ではAI利用料をゲーム価格に含める方針。",
       "category": "games",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New commercial launch of an AI-driven narrative game with free-text dialogue and a ticket-based monetization model. A new design pattern, and it launched today."
+      "rationale": "Voice-AI game gets a release date, with hard numbers on running costs (demo AI fees above ¥160k per day) and a decision to fold AI fees into the game's price. A concrete case study in LLM-game economics."
     },
     {
-      "title": "Fallout 4 and New Vegas RTX Remix Modder Kim2091 Says LLMs Accelerated Development \"100-Fold,\" but Vibecoded \"Slop\" Mods Are Putting Immense Pressure on Modders",
-      "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
-      "source": "Wccftech",
-      "published_iso": "2026-11-30T21:30:00+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg",
-      "excerpt": "Kim2091, an RTX Remix Discord admin who has trained 28 upscaling and restoration models, says LLM-based coding sped up Remix compatibility and tool work about 100-fold, through her Remix Plus fork and Numos cloud system. She also says low-effort vibe-coded mods are swamping modders.",
+      "title": "IrisGo brings in-game AI assistance to Acer's handheld gaming devices",
+      "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
+      "source": "GamesBeat",
+      "published_iso": "2026-12-01T14:30:00Z",
+      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg",
+      "excerpt": "IrisGo's AI OS will ship on Acer's Predator Atlas 8 and Atlas 7 handhelds, giving players a voice-triggered assistant key that answers questions mid-game without leaving play.",
       "category": "games",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Practitioner account with concrete tools (Remix Plus fork, Numos, 28 trained restoration models) and both the speedup and the slop downside of AI in modding."
+      "rationale": "New hardware and software deal: an AI assistant ships on Acer's Predator handhelds with a dedicated hardware key. Shows in-game AI help moving to the device layer."
     },
     {
-      "title": "Using WWE to evaluate how good AI models are at human reasoning | Arkadium's Kenny Rosenblatt",
-      "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
-      "source": "GamesBeat",
-      "published_iso": "2026-11-30T15:30:00+00:00",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg",
-      "excerpt": "Arkadium worked with MIT and Harvard to benchmark foundation AI models across seven human cognitive areas. It ran the models against its library of 100+ casual games and showed each model's move-by-move reasoning, rating moves as good, bad or bonehead.",
+      "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
+      "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/",
+      "source": "GameSpot",
+      "published_iso": "2026-12-01T17:19:59Z",
+      "og_image": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg",
+      "excerpt": "Spoken, a popular World of Warcraft: Forever add-on that gives AI voiceover to NPCs, books and zone lore, is swapping out its AI voices in an apparent bid to avoid legal trouble.",
       "category": "games",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New benchmark that uses 100+ casual games to grade AI model reasoning move by move, built with MIT and Harvard. A new use of game libraries as evaluation tools."
+      "rationale": "Follow-up with a concrete change: the Spoken add-on is replacing its AI voices because of legal risk. Shows where voice-likeness liability bites for modders."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.youtube.com/watch?v=xhs35yTpNl8": {
+      "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements": {
         "verdict": "follow-up",
-        "nearest": "https://www.youtube.com/watch?v=QmX2VKa1_24",
-        "new_action": "Unity Spark closed beta opens December 2 with a public waitlist (new access milestone; earlier cards covered the Annotate feature 11-27 and the Synty acquisition 11-18)"
+        "nearest": "https://www.rockpapershotgun.com/steams-review-queue-is-clogged-up-by-ai-slop-salacious-fire-emblem-ish-food-devils-gets-a-delay-because-its-devs-think-valve-is-inundated-with-genai-games",
+        "new_action": "Valve officially cancels the February 2027 Steam Next Fest and commits to review/onboarding improvements (11-04 card was a developer's speculation about the review backlog; no Valve decision then)"
       },
-      "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177": {
+      "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
+        "nearest": "https://www.ign.com/articles/nexus-mods-forces-mandatory-generative-ai-disclosures-and-filters",
         "new_action": ""
       },
-      "https://www.4gamer.net/games/044/G104423/20261130018/": {
+      "http://www.gamespark.jp/article/2026/12/01/175533.html": {
         "verdict": "new",
         "nearest": "https://www.4gamer.net/games/059/G105923/20261118013/",
         "new_action": ""
       },
-      "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/": {
+      "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/": {
         "verdict": "new",
-        "nearest": "https://www.ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene",
+        "nearest": "https://80.lv/articles/tencent-launches-ai-gaming-companions-that-watch-you-play-offer-advice/",
         "new_action": ""
       },
-      "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/": {
-        "verdict": "new",
-        "nearest": "https://gamesbeat.com/playgama-launches-ai-game-index-to-rank-coding-agents-by-real-player-engagement/",
-        "new_action": ""
+      "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.destructoid.com/best-wow-forever-add-ons-to-avoid-ai-slop/",
+        "new_action": "Spoken add-on swaps out its AI NPC voices to avoid legal trouble (11-05 card was a guide to avoiding AI add-ons; this is a new change by the add-on itself)"
       }
     },
-    "note": "Dropped #9 Game*Spark GTA6 'zero genAI': a resurfaced old Zelnick statement (binding brief; games-gta6-no-genai 08-28). Dropped #5 AUTOMATON GTA6 Claude-refusal: follow-up of 11-02 'Anthropic tells Claude to stop remaking video games' and 11-25 GTA 6 recomp crackdown; it adds user reports of the existing rule being enforced, with no new decision or release, so it is treated as the same story. Not picked on merit: #7 Entity CEO (business/opinion), #8 Supercell Paananen (exec opinion), #10 Rogue Duck interview (evergreen interview). Cross-section check relied on the orchestrator's binding archive scan (the only games flags were Unity Spark and GTA6). Outlets: 5 distinct, 1 card each."
+    "note": "Steam Next Fest cluster c0: kept #1 Game Developer; dropped #2 The Verge, #3 GamesIndustry.biz and #5 RPS (same event, the RPS piece is reactions). Satellites not picked: #6 GamesRadar disclosure stats (fresh numbers, but the disclosure-share story already ran 11-03 Destructoid and 11-24 AUTOMATON), #7 itch.io festival (a reaction to the same event, and AI is incidental), #8 Half-Life 2 dev opinion (commentary; the Steam fee debate already ran 11-18 Game*Spark). Dropped #9 Dexerto GTA 6 PC port Claude subscription: running GTA 6 PC-port crackdown story (11-25 PC Gamer), no new decision. Dropped #10 AUTOMATON: same game as #11; kept Game*Spark because it has the AI-cost and pricing detail. Dropped #15 Ragnarok Monster Marble: already carded 11-15 (likely-repeat). Not picked on merit: #14 Manor Lords (opinion), #16 Supercell CEO (exec opinion), #17 Google Playground India (regional expansion of the 10-11 card, low priority per brief), #18 Rogue Duck interview (evergreen). Cross-section check: relied on the orchestrator's binding archive scan (curator_brief); no games pick is flagged there. Outlets: 5 distinct, 1 card each."
   }
 }

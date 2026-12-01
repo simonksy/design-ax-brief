@@ -6331,6 +6331,114 @@
           "x": "Ahead of major national exams for doctors, Korean medicine doctors and nurses early next year, Minister Jeong asked officials to “precisely analyze exam results, thoroughly investigate suspected cheating cases, deal sternly with any that are caught, and run the follow-up management system without gaps.”"
         }
       ]
+    },
+    "medicine/medicine-fda-genai-radiology-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+          "cap": "The McCormick Place convention center in Chicago, where the annual meeting of the Radiological Society of North America is being held."
+        },
+        {
+          "t": "p",
+          "x": "At the annual meeting of the Radiological Society of North America in Chicago, a full room of radiologists, venture capitalists, and device developers assembled Tuesday to hear the latest on the regulation of artificial intelligence in medical devices from three representatives of the Food and Drug Administration."
+        },
+        {
+          "t": "p",
+          "x": "Radiology has long dominated regulated artificial intelligence devices in medicine. As of November, 76% of products on the FDA’s list of 1,614 authorized AI and machine learning-enabled devices support work done by this specialty — and that lead isn’t diminishing."
+        },
+        {
+          "t": "p",
+          "x": "Over time, most AI has presented moderate risk, falling under the FDA’s 510(k) clearance pathway, said Julie Sullivan, director of the division of radiological imaging and radiation therapy devices at the FDA’s Center for Devices and Radiological Health. But that paradigm is in the middle of a significant shift with the introduction of generative AI. Large vision-language models are at the heart of a suite of new tools being developed in radiology, including a new generation of automatic report drafting tools."
+        }
+      ]
+    },
+    "medicine/medicine-nhs-llm-medication-safety": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Large language models often match clinician-level performance on benchmarks but are rarely tested using real clinical data. We evaluated an LLM medication safety system in NHS primary care."
+        },
+        {
+          "t": "p",
+          "x": "Issue detection was strong, but fully correct issue–intervention pairs occurred in only 46.9% of an evaluation sample enriched for clinical complexity. Contextual reasoning failures predominated over medication knowledge gaps. Our taxonomy and de-identified vignettes expose major barriers to safe clinical deployment."
+        }
+      ]
+    },
+    "medicine/memorial-incidental-nodule-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+          "cap": "Dr. Luis Raez, Medical Director and Chief Scientific Officer, Memorial Cancer Institute"
+        },
+        {
+          "t": "p",
+          "x": "A CT scan ordered after a car accident or for abdominal pain can also reveal a spot on the lung that may need further evaluation. At Memorial Healthcare System, artificial intelligence is helping make sure findings like these are identified and tracked."
+        },
+        {
+          "t": "p",
+          "x": "Since launching the Memorial Cancer Institute Incidental Pulmonary Nodule Program, Memorial has identified 140 lung cancer diagnoses through the review and follow-up of pulmonary nodules discovered during imaging performed for other medical reasons. Half of these patients would not have qualified for routine lung cancer screening. The findings were presented by Luis E. Raez, MD, at the 2026 World Conference on Lung Cancer in Seoul."
+        },
+        {
+          "t": "p",
+          "x": "Memorial's AI-supported system works with its electronic medical records to help identify and track findings from CT scans. Physicians and care teams review those findings and determine whether patients need additional imaging, monitoring or diagnostic testing. AI does not diagnose lung cancer."
+        },
+        {
+          "t": "p",
+          "x": "“Without a coordinated way to identify and track those findings, patients can fall through the cracks,” Raez said."
+        }
+      ]
+    },
+    "medicine/medicine-duly-body-shape-risk": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "An AI model can estimate a person's risk for heart failure, kidney disease, hypertension and other conditions using only measurements from the 3D surface shape of the abdomen, according to a study presented November 30 at the RSNA annual meeting by researchers from Duly Health and Care in Illinois and partner institutions."
+        },
+        {
+          "t": "p",
+          "x": "The researchers gathered 23,479 abdominal CT scans from 18,701 patients, extracted each patient's external body surface mesh and fed 165 geometric features per scan into a multi-task neural network. It predicted 10 CT-derived biomarkers and 13 disease probabilities with no age or sex input. External validation used 24,913 independent scans from the Merlin Abdominal CT Dataset at Stanford University."
+        },
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+          "cap": "Five 3D body surface renderings reconstructed from abdominal CT, ordered by total body fat. Ayis Pyrros, MD, and RSNA"
+        },
+        {
+          "t": "p",
+          "x": "Body surface geometry alone outperformed demographics alone in predicting CT biomarkers (mean r = 0.736 versus 0.497). Using shape only, AUROC reached 0.951 for visceral obesity, 0.801 for mortality risk, 0.799 for heart failure and 0.787 for chronic kidney disease."
+        },
+        {
+          "t": "p",
+          "x": "The researchers have built a smartphone prototype using a 3D sensor; the next step is a prospective study comparing smartphone scans with CT measurements in the same patients."
+        }
+      ]
+    },
+    "medicine/medicine-skin-cancer-apps-annals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+          "cap": "A photo of a person using an AI skin scanner app on a smartphone to take a photo of a mole."
+        },
+        {
+          "t": "p",
+          "x": "Artificial intelligence (AI)-based mobile skin cancer applications were unable to detect premalignant and malignant lesions with the accuracy necessary for screening, researchers found. In a cross-sectional diagnostic test accuracy study in Annals of Internal Medicine, sensitivity ranged from 42.2% to 96.4% and specificity from 0% to 80% for premalignant and malignant lesions."
+        },
+        {
+          "t": "p",
+          "x": "For melanoma, sensitivity ranged from 0% to 100%, with two of the 10 apps achieving 100% sensitivity but less than 15% specificity, reported Murad Alam, MD, of Northwestern University, and colleagues. None of the apps achieved both the 90% sensitivity and 80% specificity thresholds for premalignant and malignant lesions or for melanoma."
+        },
+        {
+          "t": "p",
+          "x": "\"Our findings suggest that their performance is insufficient to support reliance on them as standalone screening or triage tools,\" the authors wrote. The study used images from 193 patients with biopsy-confirmed lesions at Northwestern and Memorial Sloan Kettering to evaluate 10 publicly available apps."
+        },
+        {
+          "t": "p",
+          "x": "In an accompanying editorial, Eleni Linos, MD, of Stanford wrote that the apps are not ready for use but \"the technology is improving quickly.\""
+        }
+      ]
     }
   }
 }

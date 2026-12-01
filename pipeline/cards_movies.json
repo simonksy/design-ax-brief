@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "movies",
   "cards": [
     {
-      "id": "mckellen-deepfake-open-letter",
+      "id": "kling4-native-4k-hdr",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
-      "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
-      "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
+      "headline": "Kling 4.0 네이티브\n4K·10-bit HDR",
+      "body": "Kling 4.0은 10-bit 색 4K 영상을 바로 뽑아 업스케일이 필요 없다.",
+      "mini_headline": "Kling 4.0, 네이티브 4K HDR",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
+      "source": "Animation World Network",
+      "url": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,305 +19,215 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-            "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
+            "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
           },
           {
             "t": "p",
-            "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부를 향해 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy 앞으로 낸 공개서한에 서명했다. TV와 영화 속 디지털 복제물은 여전히 큰 뉴스거리다."
+            "x": "AI 영상 모델 Kling 4.0이 이제 4K를 10-Bit HDR로 출력한다."
           },
           {
             "t": "p",
-            "x": "Equity가 제작사 단체 Pact와 새로 맺은 협약의 중심에는 AI가 있다. 디지털 복제물을 만들고 쓰는 일에 대한 보호는 네 갈래 AI 조항 중 하나로 들어갔지만, Equity는 “디지털 복제물 삭제”를 보장하는 계약 조항까지는 얻어내지 못했다. 영국 배우들은 지난해 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
-          },
-          {
-            "t": "p",
-            "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 이어 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”며 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 예로 들었다."
-          },
-          {
-            "t": "p",
-            "x": "서명자 명단에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson과 Equity 사무총장 Paul W Fleming도 있다."
+            "x": "이 회사의 최신 AI 영상 모델로 만든 샷은 업스케일링을 거치지 않고 곧장 납품 해상도로 나오며, 그레이딩에 쓸 색 심도도 더 깊다. 하이 다이내믹 레인지는 1080p에서도 지원한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "McKellen, Winslet urge UK\nto curb AI deepfakes",
-          "body": "Ian McKellen, Kate Winslet and other UK actors urged the government to end malicious AI deepfakes.",
-          "mini_headline": "UK actors target AI deepfakes",
+          "headline": "Kling 4.0 now renders native\n4K with 10-bit HDR",
+          "body": "Kling 4.0 shots now come out at native 4K with 10-bit color for grading, so no separate upscaling pass is needed.",
+          "mini_headline": "Kling 4.0 goes native 4K HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "L to R: Ian McKellen, Kate Winslet, Brian Cox"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "Huge stars like Ian McKellen, Kate Winslet and Brian Cox have pressed the UK government to introduce “personality rights” and end AI firms’ “industrial-scale theft of artistic works.” The trio signed an open letter to Culture Secretary Lisa Nandy alongside the likes of Olivia Colman, Judi Dench and Naomie Harris as the issue of digital replicas in TV and film remains in the headlines."
+                "x": "Kling 4.0 AI Video Model Now Outputs 4K With 10-Bit HDR."
               },
               {
                 "t": "p",
-                "x": "Equity’s new deal with producer trade body Pact makes AI a cornerstone. Protections for creation and use of digital replicas is one of four AI prongs, although Equity failed to negotiate contractual protections for “digital replica deletion.” Last year, British actors voted overwhelmingly to refuse digital scans on set."
-              },
-              {
-                "t": "p",
-                "x": "The letter calls on the government “to urgently introduce ‘personality rights’ to combat unauthorised and malicious artificial intelligence-generated digital replicas.” It says “lifelike digital replicas can be generated by anyone and made to do anything. Currently, there are no protections in place,” pointing to replicas undermining performers’ livelihoods, abusive sexualised videos of women and ‘deepfakes’ of politicians."
-              },
-              {
-                "t": "p",
-                "x": "Signatories include Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson and Equity general secretary Paul W Fleming."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "McKellenらUK俳優\nAIディープフェイク規制要求",
-          "body": "Ian McKellenとKate WinsletらがAIディープフェイク根絶を求めた。",
-          "mini_headline": "UK俳優、AIディープフェイクに対抗",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "左から Ian McKellen、Kate Winslet、Brian Cox"
-              },
-              {
-                "t": "p",
-                "x": "Ian McKellen、Kate Winslet、Brian Coxといった大物俳優が、UK政府に対し「パーソナリティ権」の導入と、AI企業による「芸術作品の産業規模の窃盗」をやめさせるよう迫った。三人はOlivia Colman、Judi Dench、Naomie Harrisらとともに、Lisa Nandy文化相宛ての公開書簡に署名した。TVや映画におけるデジタルレプリカの問題は、引き続き大きく報じられている。"
-              },
-              {
-                "t": "p",
-                "x": "Equityが制作会社の業界団体Pactと結んだ新協定は、AIを柱に据えている。デジタルレプリカの作成と使用に関する保護は、AIに関する四つの柱の一つだ。ただしEquityは「デジタルレプリカの削除」に関する契約上の保護は勝ち取れなかった。昨年、英国の俳優たちは撮影現場でのデジタルスキャン拒否を圧倒的多数で可決している。"
-              },
-              {
-                "t": "p",
-                "x": "書簡は政府に対し「無許可で悪意ある人工知能生成のデジタルレプリカに対抗するため、『パーソナリティ権』を早急に導入する」よう求めている。「本物そっくりのデジタルレプリカは誰でも作れ、何でもさせることができる。現時点で保護策は何もない」とし、俳優の生計を脅かすレプリカ、女性を性的に貶める悪質な動画、政治家の「ディープフェイク」を例に挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "署名者にはCate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson、Equity書記長のPaul W Flemingらが名を連ねる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "McKellen等UK演员\n吁政府遏制AI深度伪造",
-          "body": "Ian McKellen、Kate Winslet等UK演员敦促政府终结恶意AI深度伪造。",
-          "mini_headline": "UK演员剑指AI深度伪造",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "左起：Ian McKellen、Kate Winslet、Brian Cox"
-              },
-              {
-                "t": "p",
-                "x": "Ian McKellen、Kate Winslet、Brian Cox等大牌明星敦促UK政府引入“人格权”，并终止AI公司“对艺术作品的工业规模盗窃”。三人与Olivia Colman、Judi Dench、Naomie Harris等人一道，在致文化大臣Lisa Nandy的公开信上签名。TV和电影中的数字复制人问题仍是舆论焦点。"
-              },
-              {
-                "t": "p",
-                "x": "Equity与制片行业组织Pact达成的新协议把AI作为核心内容。数字复制人的创建与使用保护是AI相关四项条款之一，不过Equity未能争取到针对“数字复制人删除”的合同保护。去年，英国演员以压倒性多数投票拒绝在片场接受数字扫描。"
-              },
-              {
-                "t": "p",
-                "x": "公开信呼吁政府“紧急引入‘人格权’，以打击未经授权、恶意的人工智能生成数字复制人”。信中写道：“任何人都能生成逼真的数字复制人，并让它做任何事。目前没有任何保护措施。”信中列举了损害表演者生计的复制人、针对女性的性侮辱视频以及政客的‘深度伪造’。"
-              },
-              {
-                "t": "p",
-                "x": "签名者还包括Cate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson以及Equity总书记Paul W Fleming。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "McKellen y Winslet piden frenar\nlos deepfakes de AI en UK",
-          "body": "Ian McKellen, Kate Winslet y otros actores de UK pidieron al Gobierno acabar con los deepfakes maliciosos de AI.",
-          "mini_headline": "Actores de UK contra los deepfakes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "De izquierda a derecha: Ian McKellen, Kate Winslet, Brian Cox"
-              },
-              {
-                "t": "p",
-                "x": "Grandes estrellas como Ian McKellen, Kate Winslet y Brian Cox han presionado al Gobierno de UK para que introduzca “derechos de la personalidad” y ponga fin al “robo a escala industrial de obras artísticas” por parte de las empresas de AI. Los tres firmaron una carta abierta a la ministra de Cultura, Lisa Nandy, junto a figuras como Olivia Colman, Judi Dench y Naomie Harris, mientras el tema de las réplicas digitales en TV y cine sigue en los titulares."
-              },
-              {
-                "t": "p",
-                "x": "El nuevo acuerdo de Equity con la patronal de productores Pact convierte la AI en un pilar. La protección en la creación y el uso de réplicas digitales es uno de los cuatro ejes sobre AI, aunque Equity no logró negociar protecciones contractuales para la “eliminación de réplicas digitales”. El año pasado, los actores británicos votaron de forma abrumadora rechazar los escaneos digitales en el rodaje."
-              },
-              {
-                "t": "p",
-                "x": "La carta pide al Gobierno “introducir con urgencia ‘derechos de la personalidad’ para combatir las réplicas digitales no autorizadas y maliciosas generadas por inteligencia artificial”. Afirma que “cualquiera puede generar réplicas digitales realistas y hacer que hagan cualquier cosa. Actualmente no existe ninguna protección”, y señala réplicas que socavan el sustento de los intérpretes, videos sexualizados abusivos de mujeres y ‘deepfakes’ de políticos."
-              },
-              {
-                "t": "p",
-                "x": "Entre los firmantes figuran Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson y el secretario general de Equity, Paul W Fleming."
+                "x": "Shots from the company's latest AI video model can now come out at delivery resolution with more color depth for the grade, no upscaling pass required; high dynamic range also works at 1080p."
               }
             ]
           }
         },
         "ko": {
-          "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
-          "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
-          "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
+          "headline": "Kling 4.0 네이티브\n4K·10-bit HDR",
+          "body": "Kling 4.0은 10-bit 색 4K 영상을 바로 뽑아 업스케일이 필요 없다.",
+          "mini_headline": "Kling 4.0, 네이티브 4K HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부를 향해 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy 앞으로 낸 공개서한에 서명했다. TV와 영화 속 디지털 복제물은 여전히 큰 뉴스거리다."
+                "x": "AI 영상 모델 Kling 4.0이 이제 4K를 10-Bit HDR로 출력한다."
               },
               {
                 "t": "p",
-                "x": "Equity가 제작사 단체 Pact와 새로 맺은 협약의 중심에는 AI가 있다. 디지털 복제물을 만들고 쓰는 일에 대한 보호는 네 갈래 AI 조항 중 하나로 들어갔지만, Equity는 “디지털 복제물 삭제”를 보장하는 계약 조항까지는 얻어내지 못했다. 영국 배우들은 지난해 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
+                "x": "이 회사의 최신 AI 영상 모델로 만든 샷은 업스케일링을 거치지 않고 곧장 납품 해상도로 나오며, 그레이딩에 쓸 색 심도도 더 깊다. 하이 다이내믹 레인지는 1080p에서도 지원한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Kling 4.0が4K\n10-bit HDR出力",
+          "body": "Kling 4.0はネイティブ 4K・10-bitカラー出力で、アップスケール不要だ。",
+          "mini_headline": "Kling 4.0、ネイティブ 4K HDRに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 이어 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”며 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 예로 들었다."
+                "x": "Kling 4.0 AI動画モデルが10-Bit HDRで4K出力に対応した。"
               },
               {
                 "t": "p",
-                "x": "서명자 명단에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson과 Equity 사무총장 Paul W Fleming도 있다."
+                "x": "同社の最新AI動画モデルで生成したショットは、アップスケール工程なしで納品解像度のまま、グレーディング向けにより深い色深度を備えて出力できるようになった。ハイダイナミックレンジは1080pでも使える。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Kling 4.0原生输出\n4K 10-bit HDR",
+          "body": "Kling 4.0直接输出原生 4K 与10-bit色彩，便于调色，无需另行超分放大。",
+          "mini_headline": "Kling 4.0实现原生 4K HDR",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
+              },
+              {
+                "t": "p",
+                "x": "Kling 4.0 AI视频模型现可输出带10-Bit HDR的4K画面。"
+              },
+              {
+                "t": "p",
+                "x": "该公司最新AI视频模型生成的镜头现在可直接以交付分辨率输出，并为调色提供更高的色彩深度，无需再做放大处理；高动态范围在1080p下同样可用。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Kling 4.0 ya genera 4K nativo\ncon HDR de 10-bit",
+          "body": "Las tomas de Kling 4.0 salen en 4K nativo con color de 10-bit para el etalonaje, sin necesidad de reescalado aparte.",
+          "mini_headline": "Kling 4.0 pasa a 4K HDR nativo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
+              },
+              {
+                "t": "p",
+                "x": "El modelo de video con AI Kling 4.0 ya genera 4K con HDR de 10-Bit."
+              },
+              {
+                "t": "p",
+                "x": "Las tomas del modelo de video con AI más reciente de la compañía ya pueden salir en resolución de entrega y con más profundidad de color para el etalonaje, sin pasar por un reescalado; el alto rango dinámico también funciona en 1080p."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "McKellenらUK俳優\nAIディープフェイク規制要求",
-          "body": "Ian McKellenとKate WinsletらがAIディープフェイク根絶を求めた。",
-          "mini_headline": "UK俳優、AIディープフェイクに対抗",
+        "ko": {
+          "headline": "Kling 4.0 네이티브\n4K·10-bit HDR",
+          "body": "Kling 4.0은 10-bit 색의 4K 원본을 뽑아 업스케일이 필요 없다.",
+          "mini_headline": "Kling 4.0, 네이티브 4K HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "左から Ian McKellen、Kate Winslet、Brian Cox"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "Ian McKellen、Kate Winslet、Brian Coxといった大物俳優が、UK政府に対し「パーソナリティ権」の導入と、AI企業による「芸術作品の産業規模の窃盗」をやめさせるよう迫った。三人はOlivia Colman、Judi Dench、Naomie Harrisらとともに、Lisa Nandy文化相宛ての公開書簡に署名した。TVや映画におけるデジタルレプリカの問題は、引き続き大きく報じられている。"
+                "x": "Kling 4.0 AI 영상 모델이 이제 10-Bit HDR로 4K를 출력한다."
               },
               {
                 "t": "p",
-                "x": "Equityが制作会社の業界団体Pactと結んだ新協定は、AIを柱に据えている。デジタルレプリカの作成と使用に関する保護は、AIに関する四つの柱の一つだ。ただしEquityは「デジタルレプリカの削除」に関する契約上の保護は勝ち取れなかった。昨年、英国の俳優たちは撮影現場でのデジタルスキャン拒否を圧倒的多数で可決している。"
+                "x": "회사의 최신 AI 영상 모델로 만든 샷은 이제 업스케일링 과정 없이 납품 해상도로, 그레이딩에 쓸 더 깊은 색 심도를 담아 나온다. 하이 다이내믹 레인지는 1080p에서도 쓸 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Kling 4.0が4K\n10-bit HDR出力",
+          "body": "Kling 4.0はネイティブ 4K・10-bitカラー出力で、アップスケール不要だ。",
+          "mini_headline": "Kling 4.0、ネイティブ 4K HDRに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "書簡は政府に対し「無許可で悪意ある人工知能生成のデジタルレプリカに対抗するため、『パーソナリティ権』を早急に導入する」よう求めている。「本物そっくりのデジタルレプリカは誰でも作れ、何でもさせることができる。現時点で保護策は何もない」とし、俳優の生計を脅かすレプリカ、女性を性的に貶める悪質な動画、政治家の「ディープフェイク」を例に挙げた。"
+                "x": "Kling 4.0 AI動画モデルが10-Bit HDRで4K出力に対応した。"
               },
               {
                 "t": "p",
-                "x": "署名者にはCate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson、Equity書記長のPaul W Flemingらが名を連ねる。"
+                "x": "同社の最新AI動画モデルで生成したショットは、アップスケール工程なしで納品解像度のまま、グレーディング向けにより深い色深度を備えて出力できるようになった。ハイダイナミックレンジは1080pでも使える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "McKellen等UK演员\n吁政府遏制AI深度伪造",
-          "body": "Ian McKellen、Kate Winslet等UK演员敦促政府终结恶意AI深度伪造。",
-          "mini_headline": "UK演员剑指AI深度伪造",
+          "headline": "Kling 4.0原生输出\n4K 10-bit HDR",
+          "body": "Kling 4.0直接输出原生 4K 与10-bit色彩，便于调色，无需另行超分放大。",
+          "mini_headline": "Kling 4.0实现原生 4K HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "左起：Ian McKellen、Kate Winslet、Brian Cox"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "Ian McKellen、Kate Winslet、Brian Cox等大牌明星敦促UK政府引入“人格权”，并终止AI公司“对艺术作品的工业规模盗窃”。三人与Olivia Colman、Judi Dench、Naomie Harris等人一道，在致文化大臣Lisa Nandy的公开信上签名。TV和电影中的数字复制人问题仍是舆论焦点。"
+                "x": "Kling 4.0 AI视频模型现可输出带10-Bit HDR的4K画面。"
               },
               {
                 "t": "p",
-                "x": "Equity与制片行业组织Pact达成的新协议把AI作为核心内容。数字复制人的创建与使用保护是AI相关四项条款之一，不过Equity未能争取到针对“数字复制人删除”的合同保护。去年，英国演员以压倒性多数投票拒绝在片场接受数字扫描。"
-              },
-              {
-                "t": "p",
-                "x": "公开信呼吁政府“紧急引入‘人格权’，以打击未经授权、恶意的人工智能生成数字复制人”。信中写道：“任何人都能生成逼真的数字复制人，并让它做任何事。目前没有任何保护措施。”信中列举了损害表演者生计的复制人、针对女性的性侮辱视频以及政客的‘深度伪造’。"
-              },
-              {
-                "t": "p",
-                "x": "签名者还包括Cate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson以及Equity总书记Paul W Fleming。"
+                "x": "该公司最新AI视频模型生成的镜头现在可直接以交付分辨率输出，并为调色提供更高的色彩深度，无需再做放大处理；高动态范围在1080p下同样可用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "McKellen y Winslet piden frenar\nlos deepfakes de AI en UK",
-          "body": "Ian McKellen, Kate Winslet y otros actores de UK pidieron al Gobierno acabar con los deepfakes maliciosos de AI.",
-          "mini_headline": "Actores de UK contra los deepfakes de AI",
+          "headline": "Kling 4.0 ya genera 4K nativo\ncon HDR de 10-bit",
+          "body": "Las tomas de Kling 4.0 salen en 4K nativo con color de 10-bit para el etalonaje, sin necesidad de reescalado aparte.",
+          "mini_headline": "Kling 4.0 pasa a 4K HDR nativo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "De izquierda a derecha: Ian McKellen, Kate Winslet, Brian Cox"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
               },
               {
                 "t": "p",
-                "x": "Grandes estrellas como Ian McKellen, Kate Winslet y Brian Cox han presionado al Gobierno de UK para que introduzca “derechos de la personalidad” y ponga fin al “robo a escala industrial de obras artísticas” por parte de las empresas de AI. Los tres firmaron una carta abierta a la ministra de Cultura, Lisa Nandy, junto a figuras como Olivia Colman, Judi Dench y Naomie Harris, mientras el tema de las réplicas digitales en TV y cine sigue en los titulares."
+                "x": "El modelo de video con AI Kling 4.0 ya genera 4K con HDR de 10-Bit."
               },
               {
                 "t": "p",
-                "x": "El nuevo acuerdo de Equity con la patronal de productores Pact convierte la AI en un pilar. La protección en la creación y el uso de réplicas digitales es uno de los cuatro ejes sobre AI, aunque Equity no logró negociar protecciones contractuales para la “eliminación de réplicas digitales”. El año pasado, los actores británicos votaron de forma abrumadora rechazar los escaneos digitales en el rodaje."
-              },
-              {
-                "t": "p",
-                "x": "La carta pide al Gobierno “introducir con urgencia ‘derechos de la personalidad’ para combatir las réplicas digitales no autorizadas y maliciosas generadas por inteligencia artificial”. Afirma que “cualquiera puede generar réplicas digitales realistas y hacer que hagan cualquier cosa. Actualmente no existe ninguna protección”, y señala réplicas que socavan el sustento de los intérpretes, videos sexualizados abusivos de mujeres y ‘deepfakes’ de políticos."
-              },
-              {
-                "t": "p",
-                "x": "Entre los firmantes figuran Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson y el secretario general de Equity, Paul W Fleming."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "McKellen 등 배우\nAI 딥페이크 규제 촉구",
-          "body": "매켈런·윈슬렛 등 영국 배우들이 악의적 AI 딥페이크 근절을 정부에 촉구했다.",
-          "mini_headline": "UK 배우들, AI 딥페이크 겨냥",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-                "cap": "왼쪽부터 Ian McKellen, Kate Winslet, Brian Cox"
-              },
-              {
-                "t": "p",
-                "x": "Ian McKellen, Kate Winslet, Brian Cox 같은 대스타들이 UK 정부에 “퍼스널리티 권리(personality rights)”를 도입하고 AI 기업들의 “산업적 규모의 예술 작품 절도”를 끝내라고 압박했다. 세 사람은 Olivia Colman, Judi Dench, Naomie Harris 등과 함께 문화부 장관 Lisa Nandy에게 보내는 공개서한에 서명했다. TV와 영화 속 디지털 복제물 문제는 여전히 주요 뉴스로 다뤄지고 있다."
-              },
-              {
-                "t": "p",
-                "x": "Equity가 제작사 단체 Pact와 맺은 새 협약은 AI를 핵심 축으로 삼는다. 디지털 복제물의 생성과 사용에 대한 보호는 네 갈래 AI 조항 가운데 하나지만, Equity는 “디지털 복제물 삭제”에 대한 계약상 보호를 얻어내지 못했다. 지난해 영국 배우들은 압도적 찬성으로 촬영장 디지털 스캔 거부를 결의했다."
-              },
-              {
-                "t": "p",
-                "x": "서한은 정부에 “승인받지 않은 악의적 인공지능 생성 디지털 복제물에 맞서기 위해 ‘퍼스널리티 권리’를 시급히 도입할 것”을 요구한다. 서한은 “실물 같은 디지털 복제물은 누구나 만들 수 있고 무엇이든 시킬 수 있다. 현재로서는 아무런 보호 장치가 없다”고 지적하며, 배우들의 생계를 위협하는 복제물, 여성을 겨냥한 성적 학대 영상, 정치인 ‘딥페이크’를 사례로 들었다."
-              },
-              {
-                "t": "p",
-                "x": "서명자에는 Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson, 그리고 Equity 사무총장 Paul W Fleming도 이름을 올렸다."
+                "x": "Las tomas del modelo de video con AI más reciente de la compañía ya pueden salir en resolución de entrega y con más profundidad de color para el etalonaje, sin pasar por un reescalado; el alto rango dinámico también funciona en 1080p."
               }
             ]
           }
@@ -325,195 +235,225 @@
       }
     },
     {
-      "id": "fincher-pitt-digital-double",
+      "id": "netflix-glownet-sdr-hdr",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Fincher가 공개한\nAI-added Pitt",
-      "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
-      "mini_headline": "Fincher의 디지털 Brad Pitt",
+      "headline": "GlowNet, SDR을\n제작급 HDR로 변환",
+      "body": "Netflix GlowNet은 8-bit SDR을 16-bit 4K HDR화한다.",
+      "mini_headline": "Netflix GlowNet, SDR을 HDR로",
       "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
+      "source": "Netflix TechBlog",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "GlowNet은 압축된 저충실도 디스플레이 기준 SDR 미디어를 받아 비압축 고충실도의 장면 기준(scene-referred) 표현으로 다시 짜는 이미지·영상 개선 모델이다. 워크플로 하나로 압축 아티팩트를 걷어내고 비트 심도를 8-bit에서 16-bit로 올린다. 다이내믹 레인지와 색역을 넓히고 해상도도 4K로 업스케일한다. 팀이 아는 범위에서는 제작급 장면 기준 HDR을 만든 첫 영상 모델이었다."
+          },
+          {
             "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-            "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
+            "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+            "cap": "GlowNet은 저충실도 SDR 이미지·영상을 고충실도·광색역의 장면 기준 데이터로 바꾼다."
           },
           {
             "t": "p",
-            "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에 AI를 어떻게 썼는지 밝히며 업계 회의론자들 앞에서 이 방식을 옹호했다. The Telegraph 인터뷰에서 그는 배우 전원이 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 했다. Scott Caan과 Brad Pitt가 해변을 걷는 장면은 그렇게 나왔다. 정작 그 자리에 있던 배우는 아무도 없었다."
+            "x": "생성형 이미지·영상 모델 상당수는 8-bit sRGB나 Rec.709로 출력하기 때문에 전문 컬러 그레이딩을 할 여유가 부족하다. GlowNet은 처음부터 장면 기준 ACES2065-1 데이터를 내놓아, 복원한 미디어를 ACES 워크플로에 바로 넣으면 된다."
           },
           {
             "t": "p",
-            "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 설명했다. AI는 주로 배우들의 가발을 더 자연스럽게 다듬고 살짝 어긋난 시선을 바로잡는 데 쓴다고 했다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
+            "x": "작업은 맞물려 돌아가는 세 모듈이 나눠 맡는다. 구조 엔진은 아티팩트 제거·비트 심도 업샘플링·초해상도를, 장면 엔진은 장면의 휘도와 색 추정을, 컬러 엔진은 다이내믹 레인지와 색역 확장을 담당한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+            "cap": "GlowNet의 구성 요소."
           },
           {
             "t": "p",
-            "x": "Benjamin Button에서 Brad Pitt를 젊게 되돌리느라 삼 년과 $35 million을 쏟았던 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡길 가능성도 일축했다. “그런 일은 일어나지 않을 것이다.”"
-          },
-          {
-            "t": "p",
-            "x": "영화는 지금 Imax에서 상영 중이고 Netflix에는 Dec. 23에 공개된다."
+            "x": "EnergaCAMERIMAGE 2025에서 전문 컬러리스트들과 함께한 블라인드 연구에서 GlowNet 이미지는 그레이딩이 더 쉬웠고 거부율도 가장 낮았다. 컬러리스트들은 4K를 기본으로 봤다. 최신 버전은 −3에서 +3 스톱까지 노출을 조정할 수 있다. GlowNet은 몇몇 작품에서 시범 운영 중이고, Netflix Media Production Suite Tool Library로 더 넓게 풀리고 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Fincher reveals AI-added\nBrad Pitt in Cliff Booth",
-          "body": "David Fincher says a digital double put Brad Pitt into a Cliff Booth scene, while AI also fixed wigs and eye lines.",
-          "mini_headline": "Fincher's digital Brad Pitt",
+          "headline": "Netflix GlowNet turns SDR into\nproduction-grade HDR",
+          "body": "Netflix's GlowNet turns compressed 8-bit SDR footage into 16-bit scene-referred HDR, upscaled to 4K, in one workflow.",
+          "mini_headline": "Netflix GlowNet lifts SDR to HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet is an image and video enhancement model that takes compressed, low-fidelity, display-referred SDR media and reconstructs an uncompressed, high-fidelity, scene-referred representation. Using a single workflow, it cleans up compression artifacts, increases bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K. To the best of the team's knowledge, it was the first video model ever to produce production-grade, scene-referred HDR."
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' behind the scenes. Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet converts low-fidelity SDR images and video into high-fidelity, wide-color-gamut, scene-referred data."
               },
               {
                 "t": "p",
-                "x": "David Fincher is explaining his AI use in The Further Mis-Adventures of Cliff Booth, his Netflix sequel to Once Upon a Time … in Hollywood, and defending the practice from industry skeptics. He told The Telegraph all the actors underwent full-body scans to create digital versions of themselves, which resulted in a sequence where Scott Caan and Brad Pitt walk along a beach, yet neither actor was really there."
+                "x": "Many generative image and video models produce 8-bit sRGB or Rec.709 output that lacks the latitude needed for professional color grading. GlowNet natively produces scene-referred ACES2065-1 data, so restored media can enter an ACES workflow directly."
               },
               {
                 "t": "p",
-                "x": "“We didn’t have them available when we were shooting that sequence, so we shot the background without them, put them into a surface scan and captured their gait as they walked down the beach,” Fincher said. He added he’s largely using AI for making actors’ wigs look more natural and adjusting eye lines when they look a bit off. “I’m fixing things you may never be aware of.”"
+                "x": "It splits the work into three cooperating modules: a structure engine (artifact removal, bit-depth upsampling, super-resolution), a scene engine that estimates the scene's luminance and color, and a color engine that expands dynamic range and gamut."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "Components of GlowNet."
               },
               {
                 "t": "p",
-                "x": "Recalling the three years and $35 million spent de-aging Brad Pitt on Benjamin Button, he said: “There are no sliders that allow me to change performance. The behavior is sacred.” Handing camera decisions to “a laptop”? “It’s not going to happen.”"
-              },
-              {
-                "t": "p",
-                "x": "The film is screening in Imax with a Netflix release set for Dec. 23."
+                "x": "In a blind study with professional colorists at EnergaCAMERIMAGE 2025, GlowNet images were easier to grade and had the lowest rejection rate; colorists treated 4K as table stakes. The latest version supports exposure adjustments from −3 to +3 stops. GlowNet is being piloted with a small set of productions and is becoming more broadly available in Netflix's Media Production Suite Tool Library."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Fincher가 공개한\nAI-added Pitt",
-          "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
-          "mini_headline": "Fincher의 디지털 Brad Pitt",
+          "headline": "GlowNet, SDR을\n제작급 HDR로 변환",
+          "body": "Netflix GlowNet은 8-bit SDR을 16-bit 4K HDR화한다.",
+          "mini_headline": "Netflix GlowNet, SDR을 HDR로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet은 압축된 저충실도 디스플레이 기준 SDR 미디어를 받아 비압축 고충실도의 장면 기준(scene-referred) 표현으로 다시 짜는 이미지·영상 개선 모델이다. 워크플로 하나로 압축 아티팩트를 걷어내고 비트 심도를 8-bit에서 16-bit로 올린다. 다이내믹 레인지와 색역을 넓히고 해상도도 4K로 업스케일한다. 팀이 아는 범위에서는 제작급 장면 기준 HDR을 만든 첫 영상 모델이었다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet은 저충실도 SDR 이미지·영상을 고충실도·광색역의 장면 기준 데이터로 바꾼다."
               },
               {
                 "t": "p",
-                "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에 AI를 어떻게 썼는지 밝히며 업계 회의론자들 앞에서 이 방식을 옹호했다. The Telegraph 인터뷰에서 그는 배우 전원이 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 했다. Scott Caan과 Brad Pitt가 해변을 걷는 장면은 그렇게 나왔다. 정작 그 자리에 있던 배우는 아무도 없었다."
+                "x": "생성형 이미지·영상 모델 상당수는 8-bit sRGB나 Rec.709로 출력하기 때문에 전문 컬러 그레이딩을 할 여유가 부족하다. GlowNet은 처음부터 장면 기준 ACES2065-1 데이터를 내놓아, 복원한 미디어를 ACES 워크플로에 바로 넣으면 된다."
               },
               {
                 "t": "p",
-                "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 설명했다. AI는 주로 배우들의 가발을 더 자연스럽게 다듬고 살짝 어긋난 시선을 바로잡는 데 쓴다고 했다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
+                "x": "작업은 맞물려 돌아가는 세 모듈이 나눠 맡는다. 구조 엔진은 아티팩트 제거·비트 심도 업샘플링·초해상도를, 장면 엔진은 장면의 휘도와 색 추정을, 컬러 엔진은 다이내믹 레인지와 색역 확장을 담당한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNet의 구성 요소."
               },
               {
                 "t": "p",
-                "x": "Benjamin Button에서 Brad Pitt를 젊게 되돌리느라 삼 년과 $35 million을 쏟았던 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡길 가능성도 일축했다. “그런 일은 일어나지 않을 것이다.”"
-              },
-              {
-                "t": "p",
-                "x": "영화는 지금 Imax에서 상영 중이고 Netflix에는 Dec. 23에 공개된다."
+                "x": "EnergaCAMERIMAGE 2025에서 전문 컬러리스트들과 함께한 블라인드 연구에서 GlowNet 이미지는 그레이딩이 더 쉬웠고 거부율도 가장 낮았다. 컬러리스트들은 4K를 기본으로 봤다. 최신 버전은 −3에서 +3 스톱까지 노출을 조정할 수 있다. GlowNet은 몇몇 작품에서 시범 운영 중이고, Netflix Media Production Suite Tool Library로 더 넓게 풀리고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Fincherが明かす\nAI-addedのPitt",
-          "body": "Fincherはデジタルダブルで Pittを場面に加え、AIでかつらや目線も直したと語った。",
-          "mini_headline": "FincherのデジタルBrad Pitt",
+          "headline": "GlowNetがSDRを\n制作品質のHDRに",
+          "body": "NetflixのGlowNetは8-bit SDRを4K・16-bit HDRに変換する。",
+          "mini_headline": "Netflix GlowNet、SDRをHDRへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNetは、圧縮された低忠実度でディスプレイ基準のSDRメディアを受け取り、非圧縮で高忠実度のシーン基準（scene-referred）表現へ再構成する画像・動画の強化モデルだ。単一のワークフローで圧縮アーティファクトを除去し、ビット深度を8-bitから16-bitに引き上げ、ダイナミックレンジと色域を広げ、解像度を4Kにアップスケールする。チームの知る限り、制作品質のシーン基準HDRを生成した初の動画モデルだった。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' の舞台裏。Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNetは低忠実度のSDR画像・動画を、高忠実度で広色域のシーン基準データに変換する。"
               },
               {
                 "t": "p",
-                "x": "David Fincherは、Once Upon a Time … in HollywoodのNetflix続編The Further Mis-Adventures of Cliff BoothでのAI活用について説明し、業界の懐疑派に対してその手法を擁護している。The Telegraphに対し、全俳優が全身スキャンを受けて自分のデジタル版を作ったと語った。その結果、Scott CaanとBrad Pittが浜辺を歩くシーンが生まれたが、実際にはどちらの俳優もその場にいなかった。"
+                "x": "多くの生成系画像・動画モデルは8-bitのsRGBやRec.709で出力するため、プロのカラーグレーディングに必要な余裕が足りない。GlowNetはシーン基準のACES2065-1データをネイティブに生成するので、復元したメディアをそのままACESワークフローに取り込める。"
               },
               {
                 "t": "p",
-                "x": "「あのシーンの撮影時は2人の都合がつかなかったので、2人抜きで背景を撮り、サーフェススキャンに取り込んで、浜辺を歩く歩き方をキャプチャーした」とFincherは語った。AIは主に俳優のかつらをより自然に見せることや、目線が少しずれたときの調整に使っているという。「誰も気づかないようなところを直している」"
+                "x": "処理は連携する三つのモジュールに分かれる。アーティファクト除去、ビット深度のアップサンプリング、超解像を担う構造エンジン、シーンの輝度と色を推定するシーンエンジン、ダイナミックレンジと色域を広げるカラーエンジンだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNetの構成要素。"
               },
               {
                 "t": "p",
-                "x": "Benjamin ButtonでBrad Pittを若返らせるのに三年と$35 millionを費やしたことを振り返り、彼はこう述べた。「演技を変えられるスライダーなど存在しない。演技は神聖なものだ」。カメラの判断を「ノートパソコン」に委ねるのか。「そんなことは起こらない」"
-              },
-              {
-                "t": "p",
-                "x": "本作はImaxで上映中で、Netflixでの配信はDec. 23の予定だ。"
+                "x": "EnergaCAMERIMAGE 2025でプロのカラリストを対象に行ったブラインド調査では、GlowNetの画像はグレーディングしやすく、却下率も最も低かった。カラリストは4Kを当然の前提とみなした。最新版は−3から+3ストップまでの露出調整に対応する。GlowNetは少数の作品で試験運用中で、NetflixのMedia Production Suite Tool Libraryを通じてより広く提供されつつある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Fincher披露\nAI-added的Pitt",
-          "body": "Fincher称以数字替身将Pitt放进Cliff Booth场景，AI还修正假发和视线。",
-          "mini_headline": "Fincher的数字版Brad Pitt",
+          "headline": "GlowNet把SDR\n转为制作级HDR",
+          "body": "Netflix的GlowNet将8-bit SDR转为16-bit HDR并升至4K。",
+          "mini_headline": "Netflix GlowNet将SDR升为HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet是一款图像与视频增强模型，可接收经过压缩、低保真、以显示为参照的SDR媒体，并重建出未压缩、高保真、以场景为参照（scene-referred）的表示。它在单一工作流中清除压缩伪影，将位深从8-bit提升到16-bit，扩展动态范围与色域，并把分辨率放大到4K。据团队所知，它是首个生成制作级场景参照HDR的视频模型。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' 幕后。Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet将低保真SDR图像和视频转换为高保真、广色域的场景参照数据。"
               },
               {
                 "t": "p",
-                "x": "David Fincher正在解释他在The Further Mis-Adventures of Cliff Booth中对AI的使用，并为这种做法回应业内的质疑者。该片是他为Once Upon a Time … in Hollywood拍摄的Netflix续集。他告诉The Telegraph，所有演员都接受了全身扫描，制作出各自的数字版本，由此完成了一段Scott Caan和Brad Pitt沿海滩行走的戏，而两位演员其实都不在现场。"
+                "x": "许多生成式图像与视频模型输出8-bit sRGB或Rec.709，缺乏专业调色所需的宽容度。GlowNet原生生成场景参照的ACES2065-1数据，修复后的媒体可直接进入ACES工作流。"
               },
               {
                 "t": "p",
-                "x": "“拍那场戏时他们俩都没空，所以我们先拍了没有他们的背景，再把他们放进表面扫描，捕捉他们沿海滩行走的步态，”Fincher说。他补充说，AI主要用来让演员的假发看起来更自然，以及在视线略有偏差时进行调整。“我在修正那些你可能永远不会察觉的东西。”"
+                "x": "它把工作拆分给三个协同模块：负责去除伪影、位深上采样和超分辨率的结构引擎，估算场景亮度与色彩的场景引擎，以及扩展动态范围与色域的色彩引擎。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNet的组成部分。"
               },
               {
                 "t": "p",
-                "x": "回忆起在Benjamin Button中花了三年和$35 million为Brad Pitt做减龄处理，他说：“没有任何滑块能让我改变表演。表演是神圣的。”把摄影机的决定交给“一台笔记本电脑”？“这不会发生。”"
-              },
-              {
-                "t": "p",
-                "x": "该片正在Imax上映，Netflix定于Dec. 23上线。"
+                "x": "在EnergaCAMERIMAGE 2025与专业调色师进行的盲测中，GlowNet图像更易于调色，拒用率最低；调色师把4K视为基本门槛。最新版本支持−3至+3档的曝光调整。GlowNet正在少数制作项目中试用，并正通过Netflix的Media Production Suite Tool Library更广泛地开放。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fincher revela a Brad Pitt\nAI-added en Cliff Booth",
-          "body": "Fincher dice que un doble digital puso a Brad Pitt en una escena de Cliff Booth y que la AI ajustó pelucas y miradas.",
-          "mini_headline": "El Brad Pitt digital de Fincher",
+          "headline": "Netflix GlowNet convierte SDR\nen HDR de calidad de producción",
+          "body": "GlowNet de Netflix convierte SDR comprimido de 8-bit en HDR de 16-bit a 4K en un solo flujo de trabajo.",
+          "mini_headline": "Netflix GlowNet lleva el SDR a HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet es un modelo de mejora de imagen y video que toma material SDR comprimido, de baja fidelidad y referido a pantalla, y reconstruye una representación sin comprimir, de alta fidelidad y referida a escena. En un solo flujo de trabajo elimina artefactos de compresión, aumenta la profundidad de bits de 8-bit a 16-bit, amplía el rango dinámico y la gama de color y escala la resolución a 4K. Según el equipo, fue el primer modelo de video en producir HDR referido a escena con calidad de producción."
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "Detrás de cámaras de 'The Further Mis-Adventures of Cliff Booth'. Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet convierte imágenes y video SDR de baja fidelidad en datos referidos a escena, de alta fidelidad y gama de color amplia."
               },
               {
                 "t": "p",
-                "x": "David Fincher explica cómo usó la AI en The Further Mis-Adventures of Cliff Booth, su secuela para Netflix de Once Upon a Time … in Hollywood, y defiende la práctica ante los escépticos de la industria. Contó a The Telegraph que todos los actores se sometieron a escaneos de cuerpo completo para crear versiones digitales de sí mismos, lo que dio lugar a una secuencia en la que Scott Caan y Brad Pitt caminan por una playa, aunque ninguno de los dos estuvo realmente allí."
+                "x": "Muchos modelos generativos de imagen y video producen salida sRGB o Rec.709 de 8-bit, sin el margen que exige el etalonaje profesional. GlowNet genera de forma nativa datos ACES2065-1 referidos a escena, de modo que el material restaurado puede entrar directamente en un flujo ACES."
               },
               {
                 "t": "p",
-                "x": "“No los teníamos disponibles cuando rodamos esa secuencia, así que filmamos el fondo sin ellos, los pasamos por un escaneo de superficie y capturamos su forma de andar mientras caminaban por la playa”, dijo Fincher. Añadió que usa la AI sobre todo para que las pelucas de los actores parezcan más naturales y para ajustar las miradas cuando se desvían un poco. “Estoy arreglando cosas de las que quizá nunca te des cuenta”."
+                "x": "Divide el trabajo en tres módulos que cooperan: un motor de estructura (eliminación de artefactos, aumento de profundidad de bits, superresolución), un motor de escena que estima la luminancia y el color de la escena, y un motor de color que amplía el rango dinámico y la gama."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "Componentes de GlowNet."
               },
               {
                 "t": "p",
-                "x": "Al recordar los tres años y los $35 million dedicados a rejuvenecer a Brad Pitt en Benjamin Button, afirmó: “No hay controles deslizantes que me permitan cambiar una interpretación. La conducta es sagrada”. ¿Dejar las decisiones de cámara en manos de “un portátil”? “Eso no va a pasar”."
-              },
-              {
-                "t": "p",
-                "x": "La película se proyecta en Imax y su estreno en Netflix está previsto para el Dec. 23."
+                "x": "En un estudio a ciegas con coloristas profesionales en EnergaCAMERIMAGE 2025, las imágenes de GlowNet resultaron más fáciles de etalonar y tuvieron la menor tasa de rechazo; los coloristas consideraron el 4K un requisito mínimo. La última versión admite ajustes de exposición de −3 a +3 pasos. GlowNet se está probando en un pequeño grupo de producciones y se está ampliando su disponibilidad en la Media Production Suite Tool Library de Netflix."
               }
             ]
           }
@@ -521,125 +461,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Fincher가 공개한\nAI-added Pitt",
-          "body": "Fincher는 디지털 더블로 Pitt를 넣고 AI로 가발·시선을 고쳤다고 했다.",
-          "mini_headline": "Fincher의 디지털 Brad Pitt",
+          "headline": "GlowNet, SDR을\n제작급 HDR로 변환",
+          "body": "Netflix GlowNet은 8-bit SDR을 16-bit 4K HDR화한다.",
+          "mini_headline": "Netflix GlowNet, SDR을 HDR로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet은 압축되고 충실도가 낮은 디스플레이 기준 SDR 미디어를 받아, 압축되지 않은 고충실도의 장면 기준(scene-referred) 표현으로 재구성하는 이미지·영상 개선 모델이다. 하나의 워크플로로 압축 아티팩트를 정리하고, 비트 심도를 8-bit에서 16-bit로 높이며, 다이내믹 레인지와 색역을 넓히고, 해상도를 4K로 업스케일한다. 팀이 아는 한 제작급 장면 기준 HDR을 만들어 낸 최초의 영상 모델이었다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' 촬영 현장. Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet은 충실도가 낮은 SDR 이미지와 영상을 고충실도·광색역의 장면 기준 데이터로 바꾼다."
               },
               {
                 "t": "p",
-                "x": "David Fincher가 Once Upon a Time … in Hollywood의 Netflix 속편 The Further Mis-Adventures of Cliff Booth에서 AI를 어떻게 썼는지 설명하며, 업계 회의론자들에 맞서 이 방식을 옹호하고 있다. 그는 The Telegraph에 모든 배우가 전신 스캔을 받아 각자의 디지털 버전을 만들었다고 말했다. 그 결과 Scott Caan과 Brad Pitt가 해변을 걷는 장면이 나왔지만, 실제로 그 자리에 있던 배우는 아무도 없었다."
+                "x": "많은 생성형 이미지·영상 모델은 8-bit sRGB나 Rec.709로 출력해 전문 컬러 그레이딩에 필요한 여유가 부족하다. GlowNet은 장면 기준 ACES2065-1 데이터를 기본으로 만들어, 복원한 미디어를 ACES 워크플로에 곧바로 넣을 수 있다."
               },
               {
                 "t": "p",
-                "x": "“그 장면을 찍을 때 두 사람이 시간이 안 돼서, 배경만 먼저 찍고 두 사람을 표면 스캔에 넣은 뒤 해변을 걸어가는 걸음걸이를 캡처했다”고 Fincher는 말했다. 그는 AI를 주로 배우들의 가발을 더 자연스럽게 보이게 하고, 시선이 조금 어긋날 때 이를 바로잡는 데 쓴다고 덧붙였다. “여러분이 결코 알아채지 못할 것들을 고치고 있다.”"
+                "x": "작업은 서로 협력하는 세 모듈로 나뉜다. 아티팩트 제거·비트 심도 업샘플링·초해상도를 맡는 구조 엔진, 장면의 휘도와 색을 추정하는 장면 엔진, 다이내믹 레인지와 색역을 넓히는 컬러 엔진이다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNet의 구성 요소."
               },
               {
                 "t": "p",
-                "x": "Benjamin Button에서 Brad Pitt를 젊게 만드는 데 삼 년과 $35 million을 들였던 일을 떠올리며 그는 이렇게 말했다. “연기를 바꿀 수 있는 슬라이더는 없다. 연기는 신성하다.” 카메라 판단을 “노트북”에 맡기는 일은? “그런 일은 일어나지 않을 것이다.”"
-              },
-              {
-                "t": "p",
-                "x": "영화는 Imax에서 상영 중이며 Netflix 공개는 Dec. 23로 잡혀 있다."
+                "x": "EnergaCAMERIMAGE 2025에서 전문 컬러리스트들과 진행한 블라인드 연구에서 GlowNet 이미지는 그레이딩하기 더 쉬웠고 거부율이 가장 낮았다. 컬러리스트들은 4K를 기본 요건으로 여겼다. 최신 버전은 −3에서 +3 스톱까지 노출 조정을 지원한다. GlowNet은 소수의 작품에서 시범 운영 중이며, Netflix의 Media Production Suite Tool Library를 통해 더 널리 제공되고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Fincherが明かす\nAI-addedのPitt",
-          "body": "Fincherはデジタルダブルで Pittを場面に加え、AIでかつらや目線も直したと語った。",
-          "mini_headline": "FincherのデジタルBrad Pitt",
+          "headline": "GlowNetがSDRを\n制作品質のHDRに",
+          "body": "NetflixのGlowNetは8-bit SDRを4K・16-bit HDRに変換する。",
+          "mini_headline": "Netflix GlowNet、SDRをHDRへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNetは、圧縮された低忠実度でディスプレイ基準のSDRメディアを受け取り、非圧縮で高忠実度のシーン基準（scene-referred）表現へ再構成する画像・動画の強化モデルだ。単一のワークフローで圧縮アーティファクトを除去し、ビット深度を8-bitから16-bitに引き上げ、ダイナミックレンジと色域を広げ、解像度を4Kにアップスケールする。チームの知る限り、制作品質のシーン基準HDRを生成した初の動画モデルだった。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' の舞台裏。Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNetは低忠実度のSDR画像・動画を、高忠実度で広色域のシーン基準データに変換する。"
               },
               {
                 "t": "p",
-                "x": "David Fincherは、Once Upon a Time … in HollywoodのNetflix続編The Further Mis-Adventures of Cliff BoothでのAI活用について説明し、業界の懐疑派に対してその手法を擁護している。The Telegraphに対し、全俳優が全身スキャンを受けて自分のデジタル版を作ったと語った。その結果、Scott CaanとBrad Pittが浜辺を歩くシーンが生まれたが、実際にはどちらの俳優もその場にいなかった。"
+                "x": "多くの生成系画像・動画モデルは8-bitのsRGBやRec.709で出力するため、プロのカラーグレーディングに必要な余裕が足りない。GlowNetはシーン基準のACES2065-1データをネイティブに生成するので、復元したメディアをそのままACESワークフローに取り込める。"
               },
               {
                 "t": "p",
-                "x": "「あのシーンの撮影時は2人の都合がつかなかったので、2人抜きで背景を撮り、サーフェススキャンに取り込んで、浜辺を歩く歩き方をキャプチャーした」とFincherは語った。AIは主に俳優のかつらをより自然に見せることや、目線が少しずれたときの調整に使っているという。「誰も気づかないようなところを直している」"
+                "x": "処理は連携する三つのモジュールに分かれる。アーティファクト除去、ビット深度のアップサンプリング、超解像を担う構造エンジン、シーンの輝度と色を推定するシーンエンジン、ダイナミックレンジと色域を広げるカラーエンジンだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNetの構成要素。"
               },
               {
                 "t": "p",
-                "x": "Benjamin ButtonでBrad Pittを若返らせるのに三年と$35 millionを費やしたことを振り返り、彼はこう述べた。「演技を変えられるスライダーなど存在しない。演技は神聖なものだ」。カメラの判断を「ノートパソコン」に委ねるのか。「そんなことは起こらない」"
-              },
-              {
-                "t": "p",
-                "x": "本作はImaxで上映中で、Netflixでの配信はDec. 23の予定だ。"
+                "x": "EnergaCAMERIMAGE 2025でプロのカラリストを対象に行ったブラインド調査では、GlowNetの画像はグレーディングしやすく、却下率も最も低かった。カラリストは4Kを当然の前提とみなした。最新版は−3から+3ストップまでの露出調整に対応する。GlowNetは少数の作品で試験運用中で、NetflixのMedia Production Suite Tool Libraryを通じてより広く提供されつつある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Fincher披露\nAI-added的Pitt",
-          "body": "Fincher称以数字替身将Pitt放进Cliff Booth场景，AI还修正假发和视线。",
-          "mini_headline": "Fincher的数字版Brad Pitt",
+          "headline": "GlowNet把SDR\n转为制作级HDR",
+          "body": "Netflix的GlowNet将8-bit SDR转为16-bit HDR并升至4K。",
+          "mini_headline": "Netflix GlowNet将SDR升为HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet是一款图像与视频增强模型，可接收经过压缩、低保真、以显示为参照的SDR媒体，并重建出未压缩、高保真、以场景为参照（scene-referred）的表示。它在单一工作流中清除压缩伪影，将位深从8-bit提升到16-bit，扩展动态范围与色域，并把分辨率放大到4K。据团队所知，它是首个生成制作级场景参照HDR的视频模型。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "'The Further Mis-Adventures of Cliff Booth' 幕后。Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet将低保真SDR图像和视频转换为高保真、广色域的场景参照数据。"
               },
               {
                 "t": "p",
-                "x": "David Fincher正在解释他在The Further Mis-Adventures of Cliff Booth中对AI的使用，并为这种做法回应业内的质疑者。该片是他为Once Upon a Time … in Hollywood拍摄的Netflix续集。他告诉The Telegraph，所有演员都接受了全身扫描，制作出各自的数字版本，由此完成了一段Scott Caan和Brad Pitt沿海滩行走的戏，而两位演员其实都不在现场。"
+                "x": "许多生成式图像与视频模型输出8-bit sRGB或Rec.709，缺乏专业调色所需的宽容度。GlowNet原生生成场景参照的ACES2065-1数据，修复后的媒体可直接进入ACES工作流。"
               },
               {
                 "t": "p",
-                "x": "“拍那场戏时他们俩都没空，所以我们先拍了没有他们的背景，再把他们放进表面扫描，捕捉他们沿海滩行走的步态，”Fincher说。他补充说，AI主要用来让演员的假发看起来更自然，以及在视线略有偏差时进行调整。“我在修正那些你可能永远不会察觉的东西。”"
+                "x": "它把工作拆分给三个协同模块：负责去除伪影、位深上采样和超分辨率的结构引擎，估算场景亮度与色彩的场景引擎，以及扩展动态范围与色域的色彩引擎。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "GlowNet的组成部分。"
               },
               {
                 "t": "p",
-                "x": "回忆起在Benjamin Button中花了三年和$35 million为Brad Pitt做减龄处理，他说：“没有任何滑块能让我改变表演。表演是神圣的。”把摄影机的决定交给“一台笔记本电脑”？“这不会发生。”"
-              },
-              {
-                "t": "p",
-                "x": "该片正在Imax上映，Netflix定于Dec. 23上线。"
+                "x": "在EnergaCAMERIMAGE 2025与专业调色师进行的盲测中，GlowNet图像更易于调色，拒用率最低；调色师把4K视为基本门槛。最新版本支持−3至+3档的曝光调整。GlowNet正在少数制作项目中试用，并正通过Netflix的Media Production Suite Tool Library更广泛地开放。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fincher revela a Brad Pitt\nAI-added en Cliff Booth",
-          "body": "Fincher dice que un doble digital puso a Brad Pitt en una escena de Cliff Booth y que la AI ajustó pelucas y miradas.",
-          "mini_headline": "El Brad Pitt digital de Fincher",
+          "headline": "Netflix GlowNet convierte SDR\nen HDR de calidad de producción",
+          "body": "GlowNet de Netflix convierte SDR comprimido de 8-bit en HDR de 16-bit a 4K en un solo flujo de trabajo.",
+          "mini_headline": "Netflix GlowNet lleva el SDR a HDR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "GlowNet es un modelo de mejora de imagen y video que toma material SDR comprimido, de baja fidelidad y referido a pantalla, y reconstruye una representación sin comprimir, de alta fidelidad y referida a escena. En un solo flujo de trabajo elimina artefactos de compresión, aumenta la profundidad de bits de 8-bit a 16-bit, amplía el rango dinámico y la gama de color y escala la resolución a 4K. Según el equipo, fue el primer modelo de video en producir HDR referido a escena con calidad de producción."
+              },
+              {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-                "cap": "Detrás de cámaras de 'The Further Mis-Adventures of Cliff Booth'. Netflix"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+                "cap": "GlowNet convierte imágenes y video SDR de baja fidelidad en datos referidos a escena, de alta fidelidad y gama de color amplia."
               },
               {
                 "t": "p",
-                "x": "David Fincher explica cómo usó la AI en The Further Mis-Adventures of Cliff Booth, su secuela para Netflix de Once Upon a Time … in Hollywood, y defiende la práctica ante los escépticos de la industria. Contó a The Telegraph que todos los actores se sometieron a escaneos de cuerpo completo para crear versiones digitales de sí mismos, lo que dio lugar a una secuencia en la que Scott Caan y Brad Pitt caminan por una playa, aunque ninguno de los dos estuvo realmente allí."
+                "x": "Muchos modelos generativos de imagen y video producen salida sRGB o Rec.709 de 8-bit, sin el margen que exige el etalonaje profesional. GlowNet genera de forma nativa datos ACES2065-1 referidos a escena, de modo que el material restaurado puede entrar directamente en un flujo ACES."
               },
               {
                 "t": "p",
-                "x": "“No los teníamos disponibles cuando rodamos esa secuencia, así que filmamos el fondo sin ellos, los pasamos por un escaneo de superficie y capturamos su forma de andar mientras caminaban por la playa”, dijo Fincher. Añadió que usa la AI sobre todo para que las pelucas de los actores parezcan más naturales y para ajustar las miradas cuando se desvían un poco. “Estoy arreglando cosas de las que quizá nunca te des cuenta”."
+                "x": "Divide el trabajo en tres módulos que cooperan: un motor de estructura (eliminación de artefactos, aumento de profundidad de bits, superresolución), un motor de escena que estima la luminancia y el color de la escena, y un motor de color que amplía el rango dinámico y la gama."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+                "cap": "Componentes de GlowNet."
               },
               {
                 "t": "p",
-                "x": "Al recordar los tres años y los $35 million dedicados a rejuvenecer a Brad Pitt en Benjamin Button, afirmó: “No hay controles deslizantes que me permitan cambiar una interpretación. La conducta es sagrada”. ¿Dejar las decisiones de cámara en manos de “un portátil”? “Eso no va a pasar”."
-              },
-              {
-                "t": "p",
-                "x": "La película se proyecta en Imax y su estreno en Netflix está previsto para el Dec. 23."
+                "x": "En un estudio a ciegas con coloristas profesionales en EnergaCAMERIMAGE 2025, las imágenes de GlowNet resultaron más fáciles de etalonar y tuvieron la menor tasa de rechazo; los coloristas consideraron el 4K un requisito mínimo. La última versión admite ajustes de exposición de −3 a +3 pasos. GlowNet se está probando en un pequeño grupo de producciones y se está ampliando su disponibilidad en la Media Production Suite Tool Library de Netflix."
               }
             ]
           }
@@ -647,381 +607,231 @@
       }
     },
     {
-      "id": "anderson-ai-editing-tools-test",
+      "id": "bytedance-seed-audio-15",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
-      "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 써 봤다.",
-      "mini_headline": "AI 편집 도구 실전 테스트",
+      "headline": "ByteDance 새 모델\nSeed Audio 1.5",
+      "body": "ByteDance Seed Audio 1.5는 영상에 맞춰 6분까지 소리를 낸다.",
+      "mini_headline": "Seed Audio 1.5, 영상을 따른다",
       "tool": "Movies",
-      "source": "ProVideo Coalition",
-      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-            "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
+            "t": "p",
+            "x": "ByteDance가 11월 30일 Seed Audio 1.5를 내놨다. 영상 기반 생성과 오디오 트랙 분리, 최대 6분 출력이 새로 들어갔다. 영화·광고·오디오북·팟캐스트 제작 현장을 노린 모델이다."
           },
           {
             "t": "p",
-            "x": "Iain Anderson은 새로 나온 AI-assisted 편집 도구 여러 개에 똑같은 실제 작업을 맡기고 결과물을 자기 편집본과 견줘 봤다. 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰였고, 오디오는 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 양호하게 녹음돼 있었다. Claude Code나 OpenAI의 Codex를 쓰는 도구도, Qwen 같은 로컬 오픈소스 모델을 쓰는 도구도 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-            "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
+            "x": "창작자는 텍스트와 영상, 오디오 레퍼런스 최대 6개를 엮어 대사와 음악, 효과음을 만든다. 영상에서는 입 모양이나 사물이 맞닿는 순간, 장면 전환 같은 타이밍 단서를 읽고, 목소리는 오디오 레퍼런스를 따른다. 출력을 화자나 소리 종류별로 나눠 주니 후반 작업에서 요소를 하나씩 손볼 수 있다."
           },
           {
             "t": "p",
-            "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 뽑고 화자들을 잇는 흐름을 짠다. 가장 좋은 답변들로 90초짜리 컷을 만들어 달라고 하자 타임라인은 나왔지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 다음 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로 돌리자 싱크가 정확한 FCP-ready 컷다운이 나왔다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-            "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
-          },
-          {
-            "t": "p",
-            "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense에 Resolve와 Premiere 베타의 NLE MCPs까지 언급한다. 결론은 AI가 사람 편집자의 일을 대신해 주리라 기대하지 말라는 것. 다만 준비 작업이나 클립 찾기, 첫 컷 단계에서는 도움을 받을 만하다."
+            "x": "최대 생성 길이는 2분에서 6분으로 늘었고, 타임스탬프 제어 범위도 음악·효과음·앰비언스까지 넓어졌다. 영상 더빙은 30개가 넘는 언어를 지원한다. 번역한 음성을 원래 발화 구간에 맞추되 화자의 목소리와 말투는 살리는 쪽을 노렸다. Dreamina를 비롯한 여러 플랫폼에서 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Testing AI editing tools\non real interview footage",
-          "body": "Iain Anderson tests whether tools driven by Claude Code, Codex or local Qwen models can cut down real interviews.",
-          "mini_headline": "AI editing tools, tested",
+          "headline": "ByteDance Seed Audio 1.5 scores\nsound to reference video",
+          "body": "ByteDance's Seed Audio 1.5 generates sound from a reference video, with separate tracks and outputs up to six minutes.",
+          "mini_headline": "Seed Audio 1.5 follows the video",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "If your target is FCP then you can export keywords as well as timelines"
+                "t": "p",
+                "x": "ByteDance released Seed Audio 1.5 on November 30, adding video-guided generation, separate audio tracks and outputs of up to six minutes. The model targets production work including film, advertising, audiobooks and podcasts."
               },
               {
                 "t": "p",
-                "x": "Iain Anderson throws the same real job — multi-participant interviews shot on two GH7s, with good audio split across a Røde Wireless Pro and a DJI Mic Mini 2 — at a batch of new AI-assisted editing tools, judging their output against his own edits. Some use Claude Code or OpenAI’s Codex, others local open-source models like Qwen."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assist’s main window (redacted for client privacy)"
+                "x": "Creators can combine text, video and up to six audio references to generate dialogue, music and sound effects. Video provides timing cues such as mouth movements, contact between objects and scene changes, while audio references guide voices. The model can separate output by speaker or sound category, allowing individual elements to be edited during post-production."
               },
               {
                 "t": "p",
-                "x": "Doza Assist analyzes locally, extracts soundbites and builds connected arcs across speakers; asked for a 90-second cut of the best answers, it built a timeline but “didn’t really pick the best clips.” Cutler syncs raw clips into multicams, transcribes locally and uses your Claude or OpenAI plan to edit — with ChatGPT Plus it produced FCP-ready cutdowns with accurate sync."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "A prompt for Cutler — this actually worked pretty well"
-              },
-              {
-                "t": "p",
-                "x": "He also notes SIFTfcp, PowerCut, Doza Cuts, Multirough and StorySense, and NLE MCPs in Resolve and the Premiere beta. Verdict: don’t expect AI to do a human editor’s job, but help with setup, finding clips and a first cut is valuable."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
-          "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 써 봤다.",
-          "mini_headline": "AI 편집 도구 실전 테스트",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
-              },
-              {
-                "t": "p",
-                "x": "Iain Anderson은 새로 나온 AI-assisted 편집 도구 여러 개에 똑같은 실제 작업을 맡기고 결과물을 자기 편집본과 견줘 봤다. 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰였고, 오디오는 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 양호하게 녹음돼 있었다. Claude Code나 OpenAI의 Codex를 쓰는 도구도, Qwen 같은 로컬 오픈소스 모델을 쓰는 도구도 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
-              },
-              {
-                "t": "p",
-                "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 뽑고 화자들을 잇는 흐름을 짠다. 가장 좋은 답변들로 90초짜리 컷을 만들어 달라고 하자 타임라인은 나왔지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 다음 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로 돌리자 싱크가 정확한 FCP-ready 컷다운이 나왔다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
-              },
-              {
-                "t": "p",
-                "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense에 Resolve와 Premiere 베타의 NLE MCPs까지 언급한다. 결론은 AI가 사람 편집자의 일을 대신해 주리라 기대하지 말라는 것. 다만 준비 작업이나 클립 찾기, 첫 컷 단계에서는 도움을 받을 만하다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI編集ツールを\n実際の取材映像で検証",
-          "body": "Iain AndersonがClaude Code・Codex・Qwen系ツールを試した。",
-          "mini_headline": "AI編集ツールを検証",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "FCP向けなら、タイムラインに加えてキーワードも書き出せる"
-              },
-              {
-                "t": "p",
-                "x": "Iain Andersonは、同じ実案件を新しいAI-assisted編集ツール群に任せ、その出力を自身の編集と比べた。素材はGH7s二台で撮影した複数人のインタビューで、良質な音声はRøde Wireless ProとDJI Mic Mini 2に分かれて収録されている。Claude CodeやOpenAIのCodexを使うツールもあれば、Qwenのようなローカルのオープンソースモデルを使うものもある。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assistのメインウィンドウ（クライアントのプライバシー保護のため一部伏せ字）"
-              },
-              {
-                "t": "p",
-                "x": "Doza Assistはローカルで解析し、サウンドバイトを抽出して話者をまたぐつながった流れを組み立てる。ベストな回答で90秒のカットを作るよう頼むとタイムラインは組んだが、「ベストなクリップを選べたとは言いがたい」。Cutlerは素材クリップをマルチカムに同期し、ローカルで文字起こしを行い、ユーザーのClaudeまたはOpenAIのプランで編集する。ChatGPT Plusでは、同期の正確なFCP-readyのカットダウンができあがった。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Cutler用のプロンプト。実際かなりうまくいった"
-              },
-              {
-                "t": "p",
-                "x": "ほかにSIFTfcp、PowerCut、Doza Cuts、Multirough、StorySense、さらにResolveとPremiereベータのNLE MCPsにも触れている。結論として、人間の編集者の仕事をAIに期待すべきではないが、準備作業、クリップ探し、ファーストカットの手助けには価値がある。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI剪辑工具\n实测真实采访素材",
-          "body": "Iain Anderson实测Claude Code、Codex、Qwen驱动的剪辑工具。",
-          "mini_headline": "AI剪辑工具实测",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "如果目标是FCP，除了时间线还可以导出关键词"
-              },
-              {
-                "t": "p",
-                "x": "Iain Anderson把同一项真实工作——用两台GH7s拍摄的多人访谈，优质音频分录在Røde Wireless Pro和DJI Mic Mini 2上——交给一批新的AI-assisted剪辑工具，并将它们的输出与自己的剪辑对比。其中一些使用Claude Code或OpenAI的Codex，另一些使用Qwen等本地开源模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assist主窗口（为保护客户隐私已做遮挡）"
-              },
-              {
-                "t": "p",
-                "x": "Doza Assist在本地分析，提取原声片段，并在多位发言者之间串起连贯的叙事线；当被要求用最佳回答剪出90秒片段时，它生成了时间线，但“并没有真正挑出最好的片段”。Cutler将原始片段同步为多机位，在本地转录，并调用用户的Claude或OpenAI套餐进行剪辑——配合ChatGPT Plus，它生成了同步准确、FCP-ready的精简版本。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "给Cutler的提示词——实际效果相当不错"
-              },
-              {
-                "t": "p",
-                "x": "他还提到了SIFTfcp、PowerCut、Doza Cuts、Multirough和StorySense，以及Resolve和Premiere测试版中的NLE MCPs。结论：别指望AI取代人类剪辑师的工作，但它在前期准备、查找片段和初剪上的帮助很有价值。"
+                "x": "The maximum generation length has increased from two minutes to six, with timestamp controls extending to music, effects and ambience. The model also supports video dubbing in more than 30 languages, adjusting translated speech to the original speaking intervals while seeking to preserve the speaker's voice and delivery. It is available through Dreamina and other platforms."
               }
             ]
           }
         },
         "es": {
-          "headline": "Herramientas de edición con AI\na prueba con entrevistas reales",
-          "body": "Iain Anderson prueba si herramientas con Claude Code, Codex o modelos Qwen locales pueden editar entrevistas reales.",
-          "mini_headline": "Herramientas de edición con AI, a prueba",
+          "headline": "ByteDance Seed Audio 1.5 crea\nsonido a partir de un video",
+          "body": "Seed Audio 1.5 de ByteDance genera sonido desde un video de referencia, con pistas separadas y hasta seis minutos.",
+          "mini_headline": "Seed Audio 1.5 sigue al video",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "Si tu destino es FCP, puedes exportar palabras clave además de líneas de tiempo"
+                "t": "p",
+                "x": "ByteDance lanzó Seed Audio 1.5 el 30 de noviembre, con generación guiada por video, pistas de audio separadas y salidas de hasta seis minutos. El modelo apunta a trabajos de producción como cine, publicidad, audiolibros y pódcasts."
               },
               {
                 "t": "p",
-                "x": "Iain Anderson somete el mismo trabajo real —entrevistas con varios participantes grabadas con dos GH7s, con buen audio repartido entre un Røde Wireless Pro y un DJI Mic Mini 2— a una serie de nuevas herramientas de edición AI-assisted, y compara sus resultados con sus propias ediciones. Algunas usan Claude Code o Codex de OpenAI; otras, modelos locales de código abierto como Qwen."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Ventana principal de Doza Assist (con datos ocultos por privacidad del cliente)"
+                "x": "Los creadores pueden combinar texto, video y hasta seis referencias de audio para generar diálogos, música y efectos de sonido. El video aporta pistas de sincronía como el movimiento de la boca, el contacto entre objetos y los cambios de escena, mientras que las referencias de audio guían las voces. El modelo puede separar la salida por hablante o por categoría de sonido, de modo que cada elemento se puede editar en la posproducción."
               },
               {
                 "t": "p",
-                "x": "Doza Assist analiza en local, extrae declaraciones y construye arcos conectados entre los distintos hablantes; al pedirle un corte de 90 segundos con las mejores respuestas, armó una línea de tiempo pero “no eligió realmente los mejores clips”. Cutler sincroniza los clips en bruto en multicámaras, transcribe en local y usa tu plan de Claude u OpenAI para editar; con ChatGPT Plus generó versiones reducidas FCP-ready con sincronización precisa."
-              },
+                "x": "La duración máxima de generación pasó de dos minutos a seis, y los controles por marca de tiempo se extienden a música, efectos y ambiente. El modelo también admite doblaje de video en más de 30 idiomas, ajustando el habla traducida a los intervalos originales y buscando conservar la voz y la entonación del hablante. Está disponible en Dreamina y otras plataformas."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "ByteDance 새 모델\nSeed Audio 1.5",
+          "body": "ByteDance Seed Audio 1.5는 영상에 맞춰 6분까지 소리를 낸다.",
+          "mini_headline": "Seed Audio 1.5, 영상을 따른다",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Un prompt para Cutler: en realidad funcionó bastante bien"
+                "t": "p",
+                "x": "ByteDance가 11월 30일 Seed Audio 1.5를 내놨다. 영상 기반 생성과 오디오 트랙 분리, 최대 6분 출력이 새로 들어갔다. 영화·광고·오디오북·팟캐스트 제작 현장을 노린 모델이다."
               },
               {
                 "t": "p",
-                "x": "También menciona SIFTfcp, PowerCut, Doza Cuts, Multirough y StorySense, además de los NLE MCPs en Resolve y en la beta de Premiere. Veredicto: no hay que esperar que la AI haga el trabajo de un editor humano, pero su ayuda con la preparación, la búsqueda de clips y un primer corte resulta valiosa."
+                "x": "창작자는 텍스트와 영상, 오디오 레퍼런스 최대 6개를 엮어 대사와 음악, 효과음을 만든다. 영상에서는 입 모양이나 사물이 맞닿는 순간, 장면 전환 같은 타이밍 단서를 읽고, 목소리는 오디오 레퍼런스를 따른다. 출력을 화자나 소리 종류별로 나눠 주니 후반 작업에서 요소를 하나씩 손볼 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "최대 생성 길이는 2분에서 6분으로 늘었고, 타임스탬프 제어 범위도 음악·효과음·앰비언스까지 넓어졌다. 영상 더빙은 30개가 넘는 언어를 지원한다. 번역한 음성을 원래 발화 구간에 맞추되 화자의 목소리와 말투는 살리는 쪽을 노렸다. Dreamina를 비롯한 여러 플랫폼에서 쓸 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ByteDance新モデル\nSeed Audio 1.5",
+          "body": "ByteDanceのSeed Audio 1.5は動画に合わせ最大6分の音を生成する。",
+          "mini_headline": "Seed Audio 1.5は映像に従う",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDanceは11月30日、Seed Audio 1.5を公開した。動画に基づく生成、オーディオトラックの分離、最大6分の出力が加わった。映画、広告、オーディオブック、ポッドキャストなどの制作現場を想定したモデルである。"
+              },
+              {
+                "t": "p",
+                "x": "クリエイターはテキスト、動画、最大6つの音声リファレンスを組み合わせ、台詞、音楽、効果音を生成できる。動画は口の動き、物体同士の接触、シーンの切り替わりといったタイミングの手がかりを与え、音声リファレンスは声を導く。出力は話者や音の種類ごとに分けられるため、ポストプロダクションで要素を個別に編集できる。"
+              },
+              {
+                "t": "p",
+                "x": "最大生成時間は2分から6分に延び、タイムスタンプ制御は音楽、効果音、環境音にまで広がった。30を超える言語での動画吹き替えにも対応し、翻訳した音声を元の発話区間に合わせつつ、話者の声と話しぶりを保とうとする。Dreaminaなどのプラットフォームで利用できる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "ByteDance发布\nSeed Audio 1.5",
+          "body": "ByteDance的Seed Audio 1.5依据参考视频生成声音，支持分轨，最长6分钟。",
+          "mini_headline": "Seed Audio 1.5紧随画面",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDance于11月30日发布Seed Audio 1.5，新增视频引导生成、音轨分离以及最长6分钟的输出。该模型面向电影、广告、有声书和播客等制作工作。"
+              },
+              {
+                "t": "p",
+                "x": "创作者可组合文本、视频以及最多6段音频参考，生成对白、音乐和音效。视频提供口型、物体接触和场景切换等时间线索，音频参考则引导人声。模型可按说话人或声音类别拆分输出，便于在后期制作中单独编辑各个元素。"
+              },
+              {
+                "t": "p",
+                "x": "最大生成时长从2分钟增至6分钟，时间戳控制扩展到音乐、音效和环境音。该模型还支持30多种语言的视频配音，在保留说话人音色与表达方式的同时，让译文语音贴合原有的说话时段。用户可通过Dreamina等平台使用。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 편집 도구를\n실제 인터뷰로 시험",
-          "body": "Iain Anderson이 Claude Code·Codex·Qwen 툴을 점검했다.",
-          "mini_headline": "AI 편집 도구 실전 테스트",
+        "es": {
+          "headline": "ByteDance Seed Audio 1.5 crea\nsonido a partir de un video",
+          "body": "Seed Audio 1.5 de ByteDance genera sonido desde un video de referencia, con pistas separadas y hasta seis minutos.",
+          "mini_headline": "Seed Audio 1.5 sigue al video",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "FCP용이라면 타임라인뿐 아니라 키워드도 내보낼 수 있다"
+                "t": "p",
+                "x": "ByteDance lanzó Seed Audio 1.5 el 30 de noviembre, con generación guiada por video, pistas de audio separadas y salidas de hasta seis minutos. El modelo apunta a trabajos de producción como cine, publicidad, audiolibros y pódcasts."
               },
               {
                 "t": "p",
-                "x": "Iain Anderson은 같은 실제 작업을 새로 나온 AI-assisted 편집 도구 여러 개에 맡기고, 결과물을 자신의 편집본과 비교했다. 작업 소재는 GH7s 두 대로 찍은 여러 참가자 인터뷰로, 양호한 오디오가 Røde Wireless Pro와 DJI Mic Mini 2에 나뉘어 녹음됐다. 일부 도구는 Claude Code나 OpenAI의 Codex를, 다른 도구는 Qwen 같은 로컬 오픈소스 모델을 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assist의 메인 창(고객 개인정보 보호를 위해 가림 처리)"
+                "x": "Los creadores pueden combinar texto, video y hasta seis referencias de audio para generar diálogos, música y efectos de sonido. El video aporta pistas de sincronía como el movimiento de la boca, el contacto entre objetos y los cambios de escena, mientras que las referencias de audio guían las voces. El modelo puede separar la salida por hablante o por categoría de sonido, de modo que cada elemento se puede editar en la posproducción."
               },
               {
                 "t": "p",
-                "x": "Doza Assist는 로컬에서 분석해 사운드바이트를 추출하고 화자들을 잇는 흐름을 구성한다. 최고의 답변으로 90초짜리 컷을 요청하자 타임라인은 만들었지만 “최고의 클립을 제대로 고르지는 못했다.” Cutler는 원본 클립을 멀티캠으로 싱크하고 로컬에서 전사한 뒤, 사용자의 Claude 또는 OpenAI 요금제로 편집한다. ChatGPT Plus로는 싱크가 정확한 FCP-ready 컷다운을 만들어 냈다."
-              },
+                "x": "La duración máxima de generación pasó de dos minutos a seis, y los controles por marca de tiempo se extienden a música, efectos y ambiente. El modelo también admite doblaje de video en más de 30 idiomas, ajustando el habla traducida a los intervalos originales y buscando conservar la voz y la entonación del hablante. Está disponible en Dreamina y otras plataformas."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "ByteDance 새 모델\nSeed Audio 1.5",
+          "body": "ByteDance Seed Audio 1.5는 영상에 맞춰 최대 6분 음향을 낸다.",
+          "mini_headline": "Seed Audio 1.5, 영상을 따른다",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Cutler에 넣은 프롬프트. 실제로 꽤 잘 작동했다"
+                "t": "p",
+                "x": "ByteDance는 11월 30일 Seed Audio 1.5를 공개했다. 영상 기반 생성, 오디오 트랙 분리, 최대 6분 출력이 새로 더해졌다. 영화, 광고, 오디오북, 팟캐스트 등 제작 현장을 겨냥한 모델이다."
               },
               {
                 "t": "p",
-                "x": "그는 SIFTfcp, PowerCut, Doza Cuts, Multirough, StorySense, 그리고 Resolve와 Premiere 베타의 NLE MCPs도 언급한다. 결론은 AI가 사람 편집자의 일을 대신하리라 기대하지 말라는 것이다. 다만 준비 작업, 클립 찾기, 첫 컷에 대한 도움은 가치가 있다."
+                "x": "창작자는 텍스트와 영상, 최대 6개의 오디오 레퍼런스를 조합해 대사, 음악, 효과음을 만들 수 있다. 영상은 입 모양, 사물 간 접촉, 장면 전환 같은 타이밍 단서를 주고, 오디오 레퍼런스는 목소리를 이끈다. 모델은 화자나 소리 종류별로 출력을 나눌 수 있어 후반 작업에서 요소를 하나씩 편집할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "최대 생성 길이는 2분에서 6분으로 늘었고, 타임스탬프 제어는 음악, 효과음, 앰비언스까지 넓어졌다. 30개가 넘는 언어의 영상 더빙도 지원한다. 번역된 음성을 원래 발화 구간에 맞추면서 화자의 목소리와 말투를 살리려 한다. Dreamina 등 여러 플랫폼에서 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI編集ツールを\n実際の取材映像で検証",
-          "body": "Iain AndersonがClaude Code・Codex・Qwen系ツールを試した。",
-          "mini_headline": "AI編集ツールを検証",
+          "headline": "ByteDance新モデル\nSeed Audio 1.5",
+          "body": "ByteDanceのSeed Audio 1.5は動画に合わせ最大6分の音を生成する。",
+          "mini_headline": "Seed Audio 1.5は映像に従う",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "FCP向けなら、タイムラインに加えてキーワードも書き出せる"
+                "t": "p",
+                "x": "ByteDanceは11月30日、Seed Audio 1.5を公開した。動画に基づく生成、オーディオトラックの分離、最大6分の出力が加わった。映画、広告、オーディオブック、ポッドキャストなどの制作現場を想定したモデルである。"
               },
               {
                 "t": "p",
-                "x": "Iain Andersonは、同じ実案件を新しいAI-assisted編集ツール群に任せ、その出力を自身の編集と比べた。素材はGH7s二台で撮影した複数人のインタビューで、良質な音声はRøde Wireless ProとDJI Mic Mini 2に分かれて収録されている。Claude CodeやOpenAIのCodexを使うツールもあれば、Qwenのようなローカルのオープンソースモデルを使うものもある。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assistのメインウィンドウ（クライアントのプライバシー保護のため一部伏せ字）"
+                "x": "クリエイターはテキスト、動画、最大6つの音声リファレンスを組み合わせ、台詞、音楽、効果音を生成できる。動画は口の動き、物体同士の接触、シーンの切り替わりといったタイミングの手がかりを与え、音声リファレンスは声を導く。出力は話者や音の種類ごとに分けられるため、ポストプロダクションで要素を個別に編集できる。"
               },
               {
                 "t": "p",
-                "x": "Doza Assistはローカルで解析し、サウンドバイトを抽出して話者をまたぐつながった流れを組み立てる。ベストな回答で90秒のカットを作るよう頼むとタイムラインは組んだが、「ベストなクリップを選べたとは言いがたい」。Cutlerは素材クリップをマルチカムに同期し、ローカルで文字起こしを行い、ユーザーのClaudeまたはOpenAIのプランで編集する。ChatGPT Plusでは、同期の正確なFCP-readyのカットダウンができあがった。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Cutler用のプロンプト。実際かなりうまくいった"
-              },
-              {
-                "t": "p",
-                "x": "ほかにSIFTfcp、PowerCut、Doza Cuts、Multirough、StorySense、さらにResolveとPremiereベータのNLE MCPsにも触れている。結論として、人間の編集者の仕事をAIに期待すべきではないが、準備作業、クリップ探し、ファーストカットの手助けには価値がある。"
+                "x": "最大生成時間は2分から6分に延び、タイムスタンプ制御は音楽、効果音、環境音にまで広がった。30を超える言語での動画吹き替えにも対応し、翻訳した音声を元の発話区間に合わせつつ、話者の声と話しぶりを保とうとする。Dreaminaなどのプラットフォームで利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI剪辑工具\n实测真实采访素材",
-          "body": "Iain Anderson实测Claude Code、Codex、Qwen驱动的剪辑工具。",
-          "mini_headline": "AI剪辑工具实测",
+          "headline": "ByteDance发布\nSeed Audio 1.5",
+          "body": "ByteDance的Seed Audio 1.5依据参考视频生成声音，支持分轨，最长6分钟。",
+          "mini_headline": "Seed Audio 1.5紧随画面",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "如果目标是FCP，除了时间线还可以导出关键词"
+                "t": "p",
+                "x": "ByteDance于11月30日发布Seed Audio 1.5，新增视频引导生成、音轨分离以及最长6分钟的输出。该模型面向电影、广告、有声书和播客等制作工作。"
               },
               {
                 "t": "p",
-                "x": "Iain Anderson把同一项真实工作——用两台GH7s拍摄的多人访谈，优质音频分录在Røde Wireless Pro和DJI Mic Mini 2上——交给一批新的AI-assisted剪辑工具，并将它们的输出与自己的剪辑对比。其中一些使用Claude Code或OpenAI的Codex，另一些使用Qwen等本地开源模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Doza Assist主窗口（为保护客户隐私已做遮挡）"
+                "x": "创作者可组合文本、视频以及最多6段音频参考，生成对白、音乐和音效。视频提供口型、物体接触和场景切换等时间线索，音频参考则引导人声。模型可按说话人或声音类别拆分输出，便于在后期制作中单独编辑各个元素。"
               },
               {
                 "t": "p",
-                "x": "Doza Assist在本地分析，提取原声片段，并在多位发言者之间串起连贯的叙事线；当被要求用最佳回答剪出90秒片段时，它生成了时间线，但“并没有真正挑出最好的片段”。Cutler将原始片段同步为多机位，在本地转录，并调用用户的Claude或OpenAI套餐进行剪辑——配合ChatGPT Plus，它生成了同步准确、FCP-ready的精简版本。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "给Cutler的提示词——实际效果相当不错"
-              },
-              {
-                "t": "p",
-                "x": "他还提到了SIFTfcp、PowerCut、Doza Cuts、Multirough和StorySense，以及Resolve和Premiere测试版中的NLE MCPs。结论：别指望AI取代人类剪辑师的工作，但它在前期准备、查找片段和初剪上的帮助很有价值。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Herramientas de edición con AI\na prueba con entrevistas reales",
-          "body": "Iain Anderson prueba si herramientas con Claude Code, Codex o modelos Qwen locales pueden editar entrevistas reales.",
-          "mini_headline": "Herramientas de edición con AI, a prueba",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-                "cap": "Si tu destino es FCP, puedes exportar palabras clave además de líneas de tiempo"
-              },
-              {
-                "t": "p",
-                "x": "Iain Anderson somete el mismo trabajo real —entrevistas con varios participantes grabadas con dos GH7s, con buen audio repartido entre un Røde Wireless Pro y un DJI Mic Mini 2— a una serie de nuevas herramientas de edición AI-assisted, y compara sus resultados con sus propias ediciones. Algunas usan Claude Code o Codex de OpenAI; otras, modelos locales de código abierto como Qwen."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/doza-main-window-redact-1019x800.png",
-                "cap": "Ventana principal de Doza Assist (con datos ocultos por privacidad del cliente)"
-              },
-              {
-                "t": "p",
-                "x": "Doza Assist analiza en local, extrae declaraciones y construye arcos conectados entre los distintos hablantes; al pedirle un corte de 90 segundos con las mejores respuestas, armó una línea de tiempo pero “no eligió realmente los mejores clips”. Cutler sincroniza los clips en bruto en multicámaras, transcribe en local y usa tu plan de Claude u OpenAI para editar; con ChatGPT Plus generó versiones reducidas FCP-ready con sincronización precisa."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/cutler-prompt-1024x699.png",
-                "cap": "Un prompt para Cutler: en realidad funcionó bastante bien"
-              },
-              {
-                "t": "p",
-                "x": "También menciona SIFTfcp, PowerCut, Doza Cuts, Multirough y StorySense, además de los NLE MCPs en Resolve y en la beta de Premiere. Veredicto: no hay que esperar que la AI haga el trabajo de un editor humano, pero su ayuda con la preparación, la búsqueda de clips y un primer corte resulta valiosa."
+                "x": "最大生成时长从2分钟增至6分钟，时间戳控制扩展到音乐、音效和环境音。该模型还支持30多种语言的视频配音，在保留说话人音色与表达方式的同时，让译文语音贴合原有的说话时段。用户可通过Dreamina等平台使用。"
               }
             ]
           }
@@ -1029,15 +839,15 @@
       }
     },
     {
-      "id": "vizrt-gaussian-splat-engine",
+      "id": "ice-people-ai-hybrid-series",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
-      "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
-      "mini_headline": "Vizrt, Gaussian Splatting 도입",
+      "headline": "Ice People 시리즈\nAI-hybrid로 제작",
+      "body": "Banijay Rubicon TV는 AI-hybrid로 초자연 세계를 그린다.",
+      "mini_headline": "AI-hybrid로 만드는 Ice People",
       "tool": "Movies",
-      "source": "postPerspective",
-      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1045,245 +855,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
           },
           {
             "t": "p",
-            "x": "시각적 스토리텔링용 AI 플랫폼 Vizrt가 Viz Engine 5.6에 Gaussian Splatting을 통합한다고 발표했다. 실사 수준의 환경을 캡처해 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 넣을 수 있게 된다."
+            "x": "Banijay Entertainment 산하 노르웨이 레이블 Rubicon TV가 “초자연 로맨타지” The Ice People을 만든다. 원작은 Margit Sandemo의 판타지 베스트셀러로 신드롬을 일으킨 The Legend of the Ice People이다. 책 속 초자연 세계는 AI 하이브리드 제작 방식으로 구현한다."
           },
           {
             "t": "p",
-            "x": "가상 스튜디오 구성, 인터랙티브 증강현실(AR) 그래픽 같은 몰입형 환경의 선택지도 넓어진다. 실제 장소나 공간을 처음부터 다시 만들 필요 없이 Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션 장면에 가져오면 된다."
-          },
-          {
-            "t": "img",
-            "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+            "x": "기획과 집필은 Netflix Lilyhammer를 만든 Anne Bjørnstad와 Eilif Skodvin 듀오가 맡았다. TV 2 Norway와 TV4 Sweden이 주문했고, Jarowskij/Yellow Bird가 아이슬란드 스튜디오 New Media Arc, 제작 전문사 Reimagine과 손잡고 공동 제작한다."
           },
           {
             "t": "p",
-            "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt 수석 프로덕트 매니저 Niki Whittle은 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Gaussian Splatting은 지금 Viz Engine 5.6의 새 라이선스 기능으로 쓸 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 넣는데, 트래킹 카메라가 움직여도 원근감과 시차가 그대로 유지된다. 증강현실 비주얼을 쓰는 장면이라면 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상에 더 자연스럽게 녹아든다."
-          },
-          {
-            "t": "p",
-            "x": "Viz Artist 5.6에는 Template Library도 새로 들어갔다. 디자이너는 Vizrt가 만들어 둔 장면 모음에서 출발해 맞춤형 그래픽이나 복잡한 가상 장면을 꾸릴 수 있다."
+            "x": "Banijay는 “소설 속 초자연 세계의 규모와 복잡성을 구현하기 위해 AI-hybrid 제작 방식을 사용한다. 실사 연기와 AI-assisted 시각 기법을 결합해 판타지 요소를 강화하고 대규모 역사적 공간을 만들되, 연기와 장인 정신, 스토리텔링을 제작의 중심에 둔다”고 밝혔다. 모두 47권인 이 사가는 1982년 처음 나왔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Vizrt adds Gaussian\nSplatting to Viz Engine",
-          "body": "Viz Engine 5.6 lets broadcasters capture real locations as Gaussian splats and use them as real-time virtual sets.",
-          "mini_headline": "Vizrt adds Gaussian Splatting",
+          "headline": "Lilyhammer duo builds an\nAI-hybrid Ice People series",
+          "body": "Banijay's Rubicon TV will use AI-hybrid production to build the supernatural world of Margit Sandemo's saga.",
+          "mini_headline": "AI-hybrid Ice People series",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Vizrt, an AI platform for visual storytelling, has announced the integration of Viz Engine 5.6 with Gaussian Splatting. This allows for the capture of photorealistic environments directly into the real-time 3D graphics rendering and compositing engine."
+                "x": "Banijay Entertainment's Norwegian label Rubicon TV is producing The Ice People, a “supernatural romantasy” based on Margit Sandemo's bestselling fantasy novel phenomenon The Legend of the Ice People. AI hybrid production methods will be put to use to bring the supernatural world of the books to life."
               },
               {
                 "t": "p",
-                "x": "This creates more options for immersive environments, including virtual studio setups and interactive augmented reality (AR) graphics. Rather than rebuilding real-world locations or spaces from scratch, 3D scenes can be reconstructed using Gaussian Splatting and brought into a scene for use in virtual production."
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "Created and written by Anne Bjørnstad and Eilif Skodvin, the duo behind Netflix's Lilyhammer, the series has been ordered by TV 2 Norway and TV4 Sweden, co-produced by Jarowskij/Yellow Bird, with Icelandic studio New Media Arc and production specialists Reimagine."
               },
               {
                 "t": "p",
-                "x": "“From live sports to news and entertainment shows, talent can be inserted seamlessly into any environment. By enabling capture instead of modelling, using Gaussian Splatting with the Vizrt platform means broadcasters and productions can bring their ideas into a virtual space faster – without losing visual precision,” says Niki Whittle, Principal Product Manager at Vizrt."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting is available now in Viz Engine 5.6 as a new licensed feature."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting inserts set extensions and backdrops as still images; perspective and parallax are maintained under a moving tracked camera. For scenes with augmented reality visuals, the location or space captured enables the AR elements to blend with real-world footage more naturally."
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6 also introduces the Template Library, giving designers access to a collection of scenes created by Vizrt to use as a starting point for personalized graphics or complex virtual scenes."
+                "x": "“To realize the scale and complexity of the novels' supernatural world, the production will use AI-hybrid production methods, combining live-action performances with AI-assisted visual techniques, to enhance fantasy elements and create large-scale historic environments, while keeping performance, craft and storytelling at the center of the production,” Banijay said. The 47-book saga was first published in 1982."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
-          "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
-          "mini_headline": "Vizrt, Gaussian Splatting 도입",
+          "headline": "Ice People 시리즈\nAI-hybrid로 제작",
+          "body": "Banijay Rubicon TV는 AI-hybrid로 초자연 세계를 그린다.",
+          "mini_headline": "AI-hybrid로 만드는 Ice People",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "시각적 스토리텔링용 AI 플랫폼 Vizrt가 Viz Engine 5.6에 Gaussian Splatting을 통합한다고 발표했다. 실사 수준의 환경을 캡처해 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 넣을 수 있게 된다."
+                "x": "Banijay Entertainment 산하 노르웨이 레이블 Rubicon TV가 “초자연 로맨타지” The Ice People을 만든다. 원작은 Margit Sandemo의 판타지 베스트셀러로 신드롬을 일으킨 The Legend of the Ice People이다. 책 속 초자연 세계는 AI 하이브리드 제작 방식으로 구현한다."
               },
               {
                 "t": "p",
-                "x": "가상 스튜디오 구성, 인터랙티브 증강현실(AR) 그래픽 같은 몰입형 환경의 선택지도 넓어진다. 실제 장소나 공간을 처음부터 다시 만들 필요 없이 Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션 장면에 가져오면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "기획과 집필은 Netflix Lilyhammer를 만든 Anne Bjørnstad와 Eilif Skodvin 듀오가 맡았다. TV 2 Norway와 TV4 Sweden이 주문했고, Jarowskij/Yellow Bird가 아이슬란드 스튜디오 New Media Arc, 제작 전문사 Reimagine과 손잡고 공동 제작한다."
               },
               {
                 "t": "p",
-                "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt 수석 프로덕트 매니저 Niki Whittle은 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting은 지금 Viz Engine 5.6의 새 라이선스 기능으로 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 넣는데, 트래킹 카메라가 움직여도 원근감과 시차가 그대로 유지된다. 증강현실 비주얼을 쓰는 장면이라면 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상에 더 자연스럽게 녹아든다."
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6에는 Template Library도 새로 들어갔다. 디자이너는 Vizrt가 만들어 둔 장면 모음에서 출발해 맞춤형 그래픽이나 복잡한 가상 장면을 꾸릴 수 있다."
+                "x": "Banijay는 “소설 속 초자연 세계의 규모와 복잡성을 구현하기 위해 AI-hybrid 제작 방식을 사용한다. 실사 연기와 AI-assisted 시각 기법을 결합해 판타지 요소를 강화하고 대규모 역사적 공간을 만들되, 연기와 장인 정신, 스토리텔링을 제작의 중심에 둔다”고 밝혔다. 모두 47권인 이 사가는 1982년 처음 나왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vizrt、エンジンに\nガウシアンスプラッティング",
-          "body": "Viz Engine 5.6は現場をGaussian splatsで仮想セット化する。",
-          "mini_headline": "Vizrt、Gaussian Splattingを導入",
+          "headline": "Ice Peopleを\nAI-hybridで制作",
+          "body": "Banijay傘下Rubicon TVはAI-hybrid制作で超自然の世界を描く。",
+          "mini_headline": "AI-hybridで描くIce People",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "ビジュアルストーリーテリング向けAIプラットフォームのVizrtは、Viz Engine 5.6とGaussian Splattingの統合を発表した。これにより、フォトリアルな環境をリアルタイム3Dグラフィックスのレンダリング・合成エンジンへ直接取り込めるようになる。"
+                "x": "Banijay Entertainment傘下のノルウェーのレーベルRubicon TVが、Margit Sandemoのベストセラー・ファンタジー小説現象The Legend of the Ice Peopleを原作とする「超自然ロマンタジー」The Ice Peopleを制作している。原作の超自然的な世界を描き出すため、AIハイブリッドの制作手法を用いる。"
               },
               {
                 "t": "p",
-                "x": "これにより、バーチャルスタジオの構築やインタラクティブな拡張現実（AR）グラフィックスなど、没入型環境の選択肢が広がる。現実の場所や空間を一から作り直す代わりに、Gaussian Splattingで3Dシーンを再構築し、バーチャルプロダクション用のシーンに取り込める。"
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "NetflixのLilyhammerを手がけたAnne BjørnstadとEilif Skodvinのコンビが企画・脚本を担い、TV 2 NorwayとTV4 Swedenが発注した。共同制作はJarowskij/Yellow Birdで、アイスランドのスタジオNew Media Arcと制作専門会社Reimagineが加わる。"
               },
               {
                 "t": "p",
-                "x": "「スポーツ中継からニュース、エンターテインメント番組まで、出演者をどんな環境にも違和感なく配置できる。モデリングではなくキャプチャを可能にすることで、VizrtのプラットフォームでGaussian Splattingを使えば、放送局や制作チームは視覚的な精度を損なうことなく、アイデアをより速く仮想空間に持ち込める」と、VizrtのプリンシパルプロダクトマネージャーであるNiki Whittleは語る。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splattingは、新たなライセンス機能としてViz Engine 5.6で既に利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splattingはセットエクステンションや背景を静止画として挿入し、トラッキングされたカメラが動いても遠近感と視差は保たれる。拡張現実のビジュアルを使うシーンでは、キャプチャした場所や空間によってAR要素が実写映像により自然になじむ。"
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6ではTemplate Libraryも導入された。デザイナーはVizrtが制作したシーン集を、パーソナライズしたグラフィックスや複雑な仮想シーンの出発点として使える。"
+                "x": "Banijayは「小説の超自然的な世界の規模と複雑さを実現するため、制作ではAI-hybridの手法を用い、実写の演技とAI-assistedの映像技術を組み合わせてファンタジー要素を強化し、大規模な歴史的環境を作り出す。その一方で、演技、職人技、ストーリーテリングを制作の中心に据える」と述べた。全47巻のこのサーガは1982年に初めて刊行された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vizrt为渲染引擎\n加入高斯泼溅技术",
-          "body": "Viz Engine 5.6可将实景捕捉为Gaussian splats用作虚拟布景。",
-          "mini_headline": "Vizrt引入Gaussian Splatting",
+          "headline": "Ice People剧集\n以AI-hybrid制作",
+          "body": "Banijay旗下Rubicon TV以AI-hybrid制作打造超自然世界。",
+          "mini_headline": "AI-hybrid打造Ice People剧集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "视觉叙事AI平台Vizrt宣布，Viz Engine 5.6已集成Gaussian Splatting。这样就能把照片级逼真的环境直接捕捉进这款实时3D图形渲染与合成引擎。"
+                "x": "Banijay Entertainment旗下挪威厂牌Rubicon TV正在制作The Ice People，这是一部改编自Margit Sandemo现象级畅销奇幻小说The Legend of the Ice People的“超自然浪漫奇幻”剧。制作将采用AI混合制作方法，把书中的超自然世界呈现出来。"
               },
               {
                 "t": "p",
-                "x": "这为沉浸式环境带来了更多选择，包括虚拟演播室搭建和交互式增强现实（AR）图形。无需从零重建真实世界中的地点或空间，可以用Gaussian Splatting重建3D场景，并将其带入场景用于虚拟制作。"
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "该剧由打造Netflix剧集Lilyhammer的Anne Bjørnstad与Eilif Skodvin搭档创作并编剧，已获TV 2 Norway和TV4 Sweden预订，由Jarowskij/Yellow Bird联合制作，冰岛工作室New Media Arc和制作专业公司Reimagine参与。"
               },
               {
                 "t": "p",
-                "x": "“从体育直播到新闻和综艺节目，出镜人员都能无缝置入任何环境。由于可以用捕捉代替建模，在Vizrt平台上使用Gaussian Splatting，意味着广播机构和制作团队能更快地把创意带入虚拟空间，而不损失视觉精度。”Vizrt首席产品经理Niki Whittle说。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting现已作为一项新的授权功能在Viz Engine 5.6中提供。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting会把布景延伸和背景作为静态图像插入；在跟踪摄像机移动时，透视和视差依然保持。对于带有增强现实视觉效果的场景，所捕捉的地点或空间能让AR元素与实拍画面更自然地融合。"
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6还推出了Template Library，设计师可以使用Vizrt制作的一系列场景，作为个性化图形或复杂虚拟场景的起点。"
+                "x": "Banijay表示：“为了实现小说中超自然世界的规模与复杂度，制作将采用AI-hybrid制作方法，把真人表演与AI-assisted视觉技术相结合，强化奇幻元素并营造大规模的历史场景，同时让表演、技艺和叙事始终处于制作的中心。”这部共47册的系列小说于1982年首次出版。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vizrt suma Gaussian Splatting\na Viz Engine",
-          "body": "Viz Engine 5.6 deja a las cadenas capturar lugares reales como Gaussian splats y usarlos como decorados virtuales.",
-          "mini_headline": "Vizrt incorpora Gaussian Splatting",
+          "headline": "El dúo de Lilyhammer prepara\nIce People, serie AI-hybrid",
+          "body": "Rubicon TV, de Banijay, usará producción AI-hybrid para crear el mundo sobrenatural de la saga de Margit Sandemo.",
+          "mini_headline": "Ice People, serie AI-hybrid",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Vizrt, una plataforma de AI para la narración visual, ha anunciado la integración de Viz Engine 5.6 con Gaussian Splatting. Esto permite capturar entornos fotorrealistas directamente en el motor de renderizado y composición de gráficos 3D en tiempo real."
+                "x": "Rubicon TV, el sello noruego de Banijay Entertainment, produce The Ice People, una “romantasía sobrenatural” basada en el fenómeno de las novelas de fantasía superventas de Margit Sandemo The Legend of the Ice People. Se emplearán métodos de producción híbrida con AI para dar vida al mundo sobrenatural de los libros."
               },
               {
                 "t": "p",
-                "x": "Esto abre más opciones para entornos inmersivos, como montajes de estudios virtuales y gráficos interactivos de realidad aumentada (AR). En lugar de reconstruir desde cero ubicaciones o espacios del mundo real, las escenas 3D pueden reconstruirse con Gaussian Splatting e incorporarse a una escena para su uso en producción virtual."
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "Creada y escrita por Anne Bjørnstad y Eilif Skodvin, el dúo detrás de Lilyhammer de Netflix, la serie ha sido encargada por TV 2 Norway y TV4 Sweden, coproducida por Jarowskij/Yellow Bird, con el estudio islandés New Media Arc y los especialistas en producción Reimagine."
               },
               {
                 "t": "p",
-                "x": "“Desde el deporte en directo hasta los informativos y los programas de entretenimiento, el talento puede insertarse sin fisuras en cualquier entorno. Al permitir capturar en lugar de modelar, usar Gaussian Splatting con la plataforma de Vizrt significa que las cadenas y las producciones pueden llevar sus ideas a un espacio virtual más rápido, sin perder precisión visual”, afirma Niki Whittle, Principal Product Manager de Vizrt."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting ya está disponible en Viz Engine 5.6 como nueva función con licencia."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting inserta extensiones de decorado y fondos como imágenes fijas; la perspectiva y el paralaje se mantienen con una cámara con seguimiento en movimiento. En escenas con elementos visuales de realidad aumentada, el lugar o espacio capturado permite que los elementos AR se integren de forma más natural con las imágenes reales."
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6 también incorpora Template Library, que da a los diseñadores acceso a una colección de escenas creadas por Vizrt para usar como punto de partida de gráficos personalizados o escenas virtuales complejas."
+                "x": "“Para plasmar la escala y la complejidad del mundo sobrenatural de las novelas, la producción usará métodos de producción AI-hybrid, combinando interpretaciones de acción real con técnicas visuales AI-assisted, para potenciar los elementos fantásticos y crear entornos históricos a gran escala, manteniendo la interpretación, el oficio y la narración en el centro de la producción”, señaló Banijay. La saga de 47 libros se publicó por primera vez en 1982."
               }
             ]
           }
@@ -1291,169 +1005,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Vizrt, 엔진에\n가우시안 스플래팅 탑재",
-          "body": "Viz Engine 5.6은 현장을 Gaussian splats 가상 세트로 쓴다.",
-          "mini_headline": "Vizrt, Gaussian Splatting 도입",
+          "headline": "Ice People 시리즈\nAI-hybrid로 제작",
+          "body": "Banijay Rubicon TV는 AI-hybrid로 초자연 세계를 그린다.",
+          "mini_headline": "AI-hybrid로 만드는 Ice People",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "시각적 스토리텔링을 위한 AI 플랫폼 Vizrt가 Viz Engine 5.6과 Gaussian Splatting의 통합을 발표했다. 이를 통해 실사 수준의 환경을 실시간 3D 그래픽 렌더링·합성 엔진에 곧바로 캡처해 넣을 수 있다."
+                "x": "Banijay Entertainment 산하 노르웨이 레이블 Rubicon TV가 Margit Sandemo의 베스트셀러 판타지 소설 현상 The Legend of the Ice People을 원작으로 한 “초자연 로맨타지” The Ice People을 제작한다. 책 속 초자연 세계를 구현하는 데 AI 하이브리드 제작 방식을 쓴다."
               },
               {
                 "t": "p",
-                "x": "이로써 가상 스튜디오 구성과 인터랙티브 증강현실(AR) 그래픽 등 몰입형 환경의 선택지가 넓어진다. 실제 장소나 공간을 처음부터 다시 만드는 대신, Gaussian Splatting으로 3D 장면을 재구성해 버추얼 프로덕션용 장면에 가져올 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "Netflix Lilyhammer를 만든 Anne Bjørnstad와 Eilif Skodvin 듀오가 기획하고 집필한 이 시리즈는 TV 2 Norway와 TV4 Sweden이 주문했고, Jarowskij/Yellow Bird가 아이슬란드 스튜디오 New Media Arc, 제작 전문사 Reimagine과 함께 공동 제작한다."
               },
               {
                 "t": "p",
-                "x": "“스포츠 생중계부터 뉴스, 예능 프로그램까지 출연자를 어떤 환경에든 자연스럽게 넣을 수 있다. 모델링 대신 캡처를 가능하게 하는 만큼, Vizrt 플랫폼에서 Gaussian Splatting을 쓰면 방송사와 제작진은 시각적 정밀도를 잃지 않고 아이디어를 더 빨리 가상 공간으로 옮길 수 있다”고 Vizrt의 수석 프로덕트 매니저 Niki Whittle은 말한다."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting은 현재 Viz Engine 5.6에서 새 라이선스 기능으로 제공된다."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting은 세트 확장과 배경을 정지 이미지로 삽입하며, 트래킹되는 카메라가 움직여도 원근감과 시차가 유지된다. 증강현실 비주얼이 들어간 장면에서는 캡처한 장소나 공간 덕분에 AR 요소가 실제 영상과 더 자연스럽게 어우러진다."
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6은 Template Library도 새로 선보인다. 디자이너는 Vizrt가 만든 장면 모음을 맞춤형 그래픽이나 복잡한 가상 장면의 출발점으로 활용할 수 있다."
+                "x": "Banijay는 “소설 속 초자연 세계의 규모와 복잡성을 구현하기 위해 AI-hybrid 제작 방식을 사용한다. 실사 연기와 AI-assisted 시각 기법을 결합해 판타지 요소를 강화하고 대규모 역사적 공간을 만들되, 연기와 장인 정신, 스토리텔링을 제작의 중심에 둔다”고 밝혔다. 47권짜리 이 사가는 1982년 처음 출간됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vizrt、エンジンに\nガウシアンスプラッティング",
-          "body": "Viz Engine 5.6は現場をGaussian splatsで仮想セット化する。",
-          "mini_headline": "Vizrt、Gaussian Splattingを導入",
+          "headline": "Ice Peopleを\nAI-hybridで制作",
+          "body": "Banijay傘下Rubicon TVはAI-hybrid制作で超自然の世界を描く。",
+          "mini_headline": "AI-hybridで描くIce People",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "ビジュアルストーリーテリング向けAIプラットフォームのVizrtは、Viz Engine 5.6とGaussian Splattingの統合を発表した。これにより、フォトリアルな環境をリアルタイム3Dグラフィックスのレンダリング・合成エンジンへ直接取り込めるようになる。"
+                "x": "Banijay Entertainment傘下のノルウェーのレーベルRubicon TVが、Margit Sandemoのベストセラー・ファンタジー小説現象The Legend of the Ice Peopleを原作とする「超自然ロマンタジー」The Ice Peopleを制作している。原作の超自然的な世界を描き出すため、AIハイブリッドの制作手法を用いる。"
               },
               {
                 "t": "p",
-                "x": "これにより、バーチャルスタジオの構築やインタラクティブな拡張現実（AR）グラフィックスなど、没入型環境の選択肢が広がる。現実の場所や空間を一から作り直す代わりに、Gaussian Splattingで3Dシーンを再構築し、バーチャルプロダクション用のシーンに取り込める。"
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "NetflixのLilyhammerを手がけたAnne BjørnstadとEilif Skodvinのコンビが企画・脚本を担い、TV 2 NorwayとTV4 Swedenが発注した。共同制作はJarowskij/Yellow Birdで、アイスランドのスタジオNew Media Arcと制作専門会社Reimagineが加わる。"
               },
               {
                 "t": "p",
-                "x": "「スポーツ中継からニュース、エンターテインメント番組まで、出演者をどんな環境にも違和感なく配置できる。モデリングではなくキャプチャを可能にすることで、VizrtのプラットフォームでGaussian Splattingを使えば、放送局や制作チームは視覚的な精度を損なうことなく、アイデアをより速く仮想空間に持ち込める」と、VizrtのプリンシパルプロダクトマネージャーであるNiki Whittleは語る。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splattingは、新たなライセンス機能としてViz Engine 5.6で既に利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splattingはセットエクステンションや背景を静止画として挿入し、トラッキングされたカメラが動いても遠近感と視差は保たれる。拡張現実のビジュアルを使うシーンでは、キャプチャした場所や空間によってAR要素が実写映像により自然になじむ。"
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6ではTemplate Libraryも導入された。デザイナーはVizrtが制作したシーン集を、パーソナライズしたグラフィックスや複雑な仮想シーンの出発点として使える。"
+                "x": "Banijayは「小説の超自然的な世界の規模と複雑さを実現するため、制作ではAI-hybridの手法を用い、実写の演技とAI-assistedの映像技術を組み合わせてファンタジー要素を強化し、大規模な歴史的環境を作り出す。その一方で、演技、職人技、ストーリーテリングを制作の中心に据える」と述べた。全47巻のこのサーガは1982年に初めて刊行された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vizrt为渲染引擎\n加入高斯泼溅技术",
-          "body": "Viz Engine 5.6可将实景捕捉为Gaussian splats用作虚拟布景。",
-          "mini_headline": "Vizrt引入Gaussian Splatting",
+          "headline": "Ice People剧集\n以AI-hybrid制作",
+          "body": "Banijay旗下Rubicon TV以AI-hybrid制作打造超自然世界。",
+          "mini_headline": "AI-hybrid打造Ice People剧集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "视觉叙事AI平台Vizrt宣布，Viz Engine 5.6已集成Gaussian Splatting。这样就能把照片级逼真的环境直接捕捉进这款实时3D图形渲染与合成引擎。"
+                "x": "Banijay Entertainment旗下挪威厂牌Rubicon TV正在制作The Ice People，这是一部改编自Margit Sandemo现象级畅销奇幻小说The Legend of the Ice People的“超自然浪漫奇幻”剧。制作将采用AI混合制作方法，把书中的超自然世界呈现出来。"
               },
               {
                 "t": "p",
-                "x": "这为沉浸式环境带来了更多选择，包括虚拟演播室搭建和交互式增强现实（AR）图形。无需从零重建真实世界中的地点或空间，可以用Gaussian Splatting重建3D场景，并将其带入场景用于虚拟制作。"
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "该剧由打造Netflix剧集Lilyhammer的Anne Bjørnstad与Eilif Skodvin搭档创作并编剧，已获TV 2 Norway和TV4 Sweden预订，由Jarowskij/Yellow Bird联合制作，冰岛工作室New Media Arc和制作专业公司Reimagine参与。"
               },
               {
                 "t": "p",
-                "x": "“从体育直播到新闻和综艺节目，出镜人员都能无缝置入任何环境。由于可以用捕捉代替建模，在Vizrt平台上使用Gaussian Splatting，意味着广播机构和制作团队能更快地把创意带入虚拟空间，而不损失视觉精度。”Vizrt首席产品经理Niki Whittle说。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting现已作为一项新的授权功能在Viz Engine 5.6中提供。"
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting会把布景延伸和背景作为静态图像插入；在跟踪摄像机移动时，透视和视差依然保持。对于带有增强现实视觉效果的场景，所捕捉的地点或空间能让AR元素与实拍画面更自然地融合。"
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6还推出了Template Library，设计师可以使用Vizrt制作的一系列场景，作为个性化图形或复杂虚拟场景的起点。"
+                "x": "Banijay表示：“为了实现小说中超自然世界的规模与复杂度，制作将采用AI-hybrid制作方法，把真人表演与AI-assisted视觉技术相结合，强化奇幻元素并营造大规模的历史场景，同时让表演、技艺和叙事始终处于制作的中心。”这部共47册的系列小说于1982年首次出版。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vizrt suma Gaussian Splatting\na Viz Engine",
-          "body": "Viz Engine 5.6 deja a las cadenas capturar lugares reales como Gaussian splats y usarlos como decorados virtuales.",
-          "mini_headline": "Vizrt incorpora Gaussian Splatting",
+          "headline": "El dúo de Lilyhammer prepara\nIce People, serie AI-hybrid",
+          "body": "Rubicon TV, de Banijay, usará producción AI-hybrid para crear el mundo sobrenatural de la saga de Margit Sandemo.",
+          "mini_headline": "Ice People, serie AI-hybrid",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Vizrt, una plataforma de AI para la narración visual, ha anunciado la integración de Viz Engine 5.6 con Gaussian Splatting. Esto permite capturar entornos fotorrealistas directamente en el motor de renderizado y composición de gráficos 3D en tiempo real."
+                "x": "Rubicon TV, el sello noruego de Banijay Entertainment, produce The Ice People, una “romantasía sobrenatural” basada en el fenómeno de las novelas de fantasía superventas de Margit Sandemo The Legend of the Ice People. Se emplearán métodos de producción híbrida con AI para dar vida al mundo sobrenatural de los libros."
               },
               {
                 "t": "p",
-                "x": "Esto abre más opciones para entornos inmersivos, como montajes de estudios virtuales y gráficos interactivos de realidad aumentada (AR). En lugar de reconstruir desde cero ubicaciones o espacios del mundo real, las escenas 3D pueden reconstruirse con Gaussian Splatting e incorporarse a una escena para su uso en producción virtual."
-              },
-              {
-                "t": "img",
-                "src": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_-Vizrt-integrates-GS.jpg"
+                "x": "Creada y escrita por Anne Bjørnstad y Eilif Skodvin, el dúo detrás de Lilyhammer de Netflix, la serie ha sido encargada por TV 2 Norway y TV4 Sweden, coproducida por Jarowskij/Yellow Bird, con el estudio islandés New Media Arc y los especialistas en producción Reimagine."
               },
               {
                 "t": "p",
-                "x": "“Desde el deporte en directo hasta los informativos y los programas de entretenimiento, el talento puede insertarse sin fisuras en cualquier entorno. Al permitir capturar en lugar de modelar, usar Gaussian Splatting con la plataforma de Vizrt significa que las cadenas y las producciones pueden llevar sus ideas a un espacio virtual más rápido, sin perder precisión visual”, afirma Niki Whittle, Principal Product Manager de Vizrt."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting ya está disponible en Viz Engine 5.6 como nueva función con licencia."
-              },
-              {
-                "t": "p",
-                "x": "Gaussian Splatting inserta extensiones de decorado y fondos como imágenes fijas; la perspectiva y el paralaje se mantienen con una cámara con seguimiento en movimiento. En escenas con elementos visuales de realidad aumentada, el lugar o espacio capturado permite que los elementos AR se integren de forma más natural con las imágenes reales."
-              },
-              {
-                "t": "p",
-                "x": "Viz Artist 5.6 también incorpora Template Library, que da a los diseñadores acceso a una colección de escenas creadas por Vizrt para usar como punto de partida de gráficos personalizados o escenas virtuales complejas."
+                "x": "“Para plasmar la escala y la complejidad del mundo sobrenatural de las novelas, la producción usará métodos de producción AI-hybrid, combinando interpretaciones de acción real con técnicas visuales AI-assisted, para potenciar los elementos fantásticos y crear entornos históricos a gran escala, manteniendo la interpretación, el oficio y la narración en el centro de la producción”, señaló Banijay. La saga de 47 libros se publicó por primera vez en 1982."
               }
             ]
           }
@@ -1461,195 +1111,195 @@
       }
     },
     {
-      "id": "jaff-mnc-ai-microdrama",
+      "id": "reallusion-voice-performer",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 마이크로드라마\n아직은 사람 손으로",
-      "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
-      "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+      "headline": "Reallusion\n음성을 표정 연기로 바꾼다",
+      "body": "iClone에 들어간 Voice Performer는 음성으로 표정 연기를 만든다.",
+      "mini_headline": "iClone, 목소리로 얼굴을 움직이다",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+      "source": "Reallusion (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Reallusion이 감독급 오디오-애니메이션 엔진 Voice Performer를 iClone에 넣어 출시했다. 텍스트 대본과 녹음한 음성 트랙만으로 여러 감정이 담긴 3D 얼굴 연기를 풍부하게 뽑아낸다."
+          },
+          {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-            "cap": "JAFF AI 패널"
+            "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+            "cap": "Voice Performer는 텍스트 대본과 녹음한 음성 트랙으로 여러 감정이 담긴 3D 얼굴 연기를 표현력 있게 만드는 감독급 오디오-애니메이션 엔진이다."
           },
           {
             "t": "p",
-            "x": "AI로 마이크로드라마를 더 빨리 만들 수는 있어도 주도권은 여전히 사람이 쥐어야 한다고 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 입을 모았다. 자리에는 MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi, MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 나왔다."
+            "x": "NVIDIA Audio2Face 기반 기술을 넓히고 ElevenLabs 음성 생성 서비스와 사용자 오디오 파일 지원을 한데 묶었다. 그래서 iClone 안에서 감정 태깅과 분위기 전환, 세밀한 얼굴 제어가 된다. 모캡 장비 없이도 눈썹과 시선, 머리 움직임, 립싱크를 만들어 낸다."
+          },
+          {
+            "t": "video",
+            "yt": "k7bSc3Q_8-s"
           },
           {
             "t": "p",
-            "x": "Wahyudi는 AI가 아직 일관성이 떨어진다며 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 했다. 이어 단계마다 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 보여 줬다."
-          },
-          {
-            "t": "p",
-            "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 설명했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
-          },
-          {
-            "t": "p",
-            "x": "Tanoesoedibjo에 따르면 May 2026에 나온 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘었고, 인도네시아 이용자 비중은 15%가 안 된다. 플랫폼에서 AI 콘텐츠 반응도 아주 좋다. V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 함께 출범했다."
+            "x": "기본 감정 태그 7개와 연기 프로필 12개, 30+ 언어 18,000+ 음성을 담은 ElevenLabs TTS를 갖췄다. 결과물은 FBX나 USD로 Blender, Unreal Engine, Maya, NVIDIA Omniverse에 내보낸다. 최신 iClone 무료 업데이트로 제공되고, 과금은 Reallusion AI Points를 쓰는 생성당 방식이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI microdramas still\nneed human hands",
-          "body": "At JAFF Market, MNC Digital Entertainment said its AI microdramas run under 100% human-controlled supervision.",
-          "mini_headline": "AI microdramas need humans",
+          "headline": "Reallusion Voice Performer turns\nvoice into facial performance",
+          "body": "Voice Performer, built into iClone on NVIDIA Audio2Face, generates expressive facial performance from a voice track.",
+          "mini_headline": "Voice drives faces in iClone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion announced the launch of Voice Performer, a director-level audio-to-animation engine built into iClone that generates expressive, multi-emotion 3D facial acting from text scripts and recorded voice tracks."
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFF AI panel"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer is a director-level audio-to-animation engine that generates expressive, multi-emotion 3D facial performances from text scripts and recorded voice tracks."
               },
               {
                 "t": "p",
-                "x": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta. Thaleb Wahyudi, head of AI production at MNC Digital Entertainment, was joined by Clarissa Tanoesoedibjo, CEO of MNC’s microdrama app V+Short, and Jessica Wowor, head of content operations at CapCut Indonesia."
+                "x": "Expanding upon NVIDIA Audio2Face's foundational technology and integrating ElevenLabs' voice generation service alongside custom audio file support, it gives creators emotion tagging, mood shifts and fine-tuned facial controls inside iClone, generating brow movements, eye darts, head motion and lip-sync without mocap rigs."
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "AI still lacks consistency, Wahyudi said, which is why “all the production we do is 100% under human-controlled supervision.” He walked the audience through his workflow for AI content, with people involved at every stage."
-              },
-              {
-                "t": "p",
-                "x": "“Our platform has over 85 AI tools designed to help our creators,” Wowor said. “Creative control must ultimately remain in human hands.”"
-              },
-              {
-                "t": "p",
-                "x": "V+Short, launched in May 2026, passed 10 million downloads in six months, Tanoesoedibjo said; Indonesian users make up less than 15% of its base. AI content performs really well on the platform, and V+Short and CapCut have launched V+Short x CapCut: AI Story Lab, a microdrama story development program."
+                "x": "It offers 7 built-in emotion tags, 12 performance profiles, ElevenLabs TTS with 18,000+ voices across 30+ languages, and export via FBX or USD to Blender, Unreal Engine, Maya and NVIDIA Omniverse. It is available as a free update in the latest iClone, with pay-per-generation pricing using Reallusion AI Points."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 마이크로드라마\n아직은 사람 손으로",
-          "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
-          "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+          "headline": "Reallusion\n음성을 표정 연기로 바꾼다",
+          "body": "iClone에 들어간 Voice Performer는 음성으로 표정 연기를 만든다.",
+          "mini_headline": "iClone, 목소리로 얼굴을 움직이다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion이 감독급 오디오-애니메이션 엔진 Voice Performer를 iClone에 넣어 출시했다. 텍스트 대본과 녹음한 음성 트랙만으로 여러 감정이 담긴 3D 얼굴 연기를 풍부하게 뽑아낸다."
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFF AI 패널"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer는 텍스트 대본과 녹음한 음성 트랙으로 여러 감정이 담긴 3D 얼굴 연기를 표현력 있게 만드는 감독급 오디오-애니메이션 엔진이다."
               },
               {
                 "t": "p",
-                "x": "AI로 마이크로드라마를 더 빨리 만들 수는 있어도 주도권은 여전히 사람이 쥐어야 한다고 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 입을 모았다. 자리에는 MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi, MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 나왔다."
+                "x": "NVIDIA Audio2Face 기반 기술을 넓히고 ElevenLabs 음성 생성 서비스와 사용자 오디오 파일 지원을 한데 묶었다. 그래서 iClone 안에서 감정 태깅과 분위기 전환, 세밀한 얼굴 제어가 된다. 모캡 장비 없이도 눈썹과 시선, 머리 움직임, 립싱크를 만들어 낸다."
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "Wahyudi는 AI가 아직 일관성이 떨어진다며 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 했다. 이어 단계마다 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 보여 줬다."
-              },
-              {
-                "t": "p",
-                "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 설명했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjo에 따르면 May 2026에 나온 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘었고, 인도네시아 이용자 비중은 15%가 안 된다. 플랫폼에서 AI 콘텐츠 반응도 아주 좋다. V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 함께 출범했다."
+                "x": "기본 감정 태그 7개와 연기 프로필 12개, 30+ 언어 18,000+ 음성을 담은 ElevenLabs TTS를 갖췄다. 결과물은 FBX나 USD로 Blender, Unreal Engine, Maya, NVIDIA Omniverse에 내보낸다. 최신 iClone 무료 업데이트로 제공되고, 과금은 Reallusion AI Points를 쓰는 생성당 방식이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIマイクロドラマにも\nやはり人の手が必要",
-          "body": "MNCはJAFF Marketで、AI制作は100%人間の監督下にあると述べた。",
-          "mini_headline": "AIマイクロドラマには人間が必要",
+          "headline": "Reallusion、\n声から顔の演技を生成",
+          "body": "iClone内蔵のVoice Performerは音声から表情豊かな顔の演技を生む。",
+          "mini_headline": "iClone、声で顔を動かす",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusionは、iCloneに組み込まれたディレクター級のオーディオ・トゥ・アニメーションエンジンVoice Performerの提供開始を発表した。テキスト台本や録音した音声トラックから、複数の感情を備えた表情豊かな3Dフェイシャル演技を生成する。"
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFFのAIパネル"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performerは、テキスト台本や録音した音声トラックから、複数の感情を備えた表情豊かな3Dフェイシャル演技を生成するディレクター級のオーディオ・トゥ・アニメーションエンジンだ。"
               },
               {
                 "t": "p",
-                "x": "AIはマイクロドラマの制作を速められるが、主導権は今も人が握り続けなければならない。インドネシアのメディアグループMNCと、ByteDanceの動画編集アプリCapCutの幹部が、YogyakartaのJAFF Marketでこう語った。登壇したのはMNC Digital EntertainmentのAI制作責任者Thaleb Wahyudi、MNCのマイクロドラマアプリV+ShortのCEOであるClarissa Tanoesoedibjo、CapCut Indonesiaのコンテンツ運営責任者Jessica Woworだ。"
+                "x": "NVIDIA Audio2Faceの基盤技術を拡張し、ElevenLabsの音声生成サービスと独自オーディオファイルへの対応を統合した。iClone内で感情タグ付け、ムードの切り替え、細かな顔の制御が可能で、モーションキャプチャ機材なしに眉の動き、視線の動き、頭の動き、リップシンクを生成する。"
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "AIにはまだ一貫性が欠けているとWahyudiは述べ、だからこそ「我々の制作はすべて100%、人間が管理する監督の下で行っている」と語った。彼は、あらゆる段階に人が関わるAIコンテンツのワークフローを聴衆に説明した。"
-              },
-              {
-                "t": "p",
-                "x": "「当社のプラットフォームには、クリエイターを支援するAIツールが85以上ある」とWoworは述べた。「創作のコントロールは最終的に人の手に残るべきだ」"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjoによると、May 2026に始まったV+Shortは半年で10 million ダウンロードを突破し、インドネシアのユーザーは全体の15%未満だという。同プラットフォームではAIコンテンツの反応が非常によく、V+ShortとCapCutはマイクロドラマのストーリー開発プログラム「V+Short x CapCut: AI Story Lab」を立ち上げた。"
+                "x": "内蔵の感情タグ7種、演技プロファイル12種、30+言語にわたる18,000+の音声を持つElevenLabs TTSを備え、FBXまたはUSDでBlender、Unreal Engine、Maya、NVIDIA Omniverseへ書き出せる。最新のiCloneで無料アップデートとして提供され、Reallusion AI Pointsによる生成ごとの課金となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI微短剧\n仍需人工把关",
-          "body": "MNC在JAFF Market表示，其AI微短剧制作100%由人工监督。",
-          "mini_headline": "AI微短剧离不开人",
+          "headline": "Reallusion新工具\n用声音驱动面部表演",
+          "body": "iClone内置的Voice Performer可从语音轨生成富有表现力的面部表演。",
+          "mini_headline": "iClone里用声音驱动面部",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion宣布推出Voice Performer，这是一款内置于iClone的导演级音频转动画引擎，可根据文字脚本和录制的语音轨，生成富有表现力、包含多种情绪的3D面部表演。"
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFF AI论坛"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer是一款导演级音频转动画引擎，可根据文字脚本和录制的语音轨生成富有表现力、包含多种情绪的3D面部表演。"
               },
               {
                 "t": "p",
-                "x": "印尼媒体集团MNC和ByteDance旗下视频剪辑应用CapCut的高管在Yogyakarta举行的JAFF Market上表示，AI可以加快微短剧制作，但仍须由人来掌控。与会的有MNC Digital Entertainment的AI制作负责人Thaleb Wahyudi、MNC旗下微短剧应用V+Short的CEO Clarissa Tanoesoedibjo，以及CapCut Indonesia内容运营负责人Jessica Wowor。"
+                "x": "它在NVIDIA Audio2Face基础技术之上扩展，并整合ElevenLabs的语音生成服务和自定义音频文件支持，让创作者在iClone中进行情绪标记、情绪转换和精细的面部控制，无需动捕设备即可生成眉毛动作、眼神移动、头部动作和口型同步。"
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "Wahyudi说，AI仍然缺乏一致性，因此“我们所有的制作都100%处于人工控制的监督之下”。他向观众介绍了自己的AI内容工作流程，每个环节都有人参与。"
-              },
-              {
-                "t": "p",
-                "x": "“我们的平台有超过85款旨在帮助创作者的AI工具，”Wowor说，“创作的控制权最终必须留在人的手中。”"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjo表示，May 2026上线的V+Short在六个月内下载量突破10 million，印尼用户占比不到15%。AI内容在该平台表现非常好，V+Short与CapCut还推出了微短剧故事开发项目V+Short x CapCut: AI Story Lab。"
+                "x": "它提供7种内置情绪标签、12种表演配置、覆盖30+种语言的18,000+种声音的ElevenLabs TTS，并可通过FBX或USD导出到Blender、Unreal Engine、Maya和NVIDIA Omniverse。它作为最新版iClone的免费更新提供，采用Reallusion AI Points按次生成计费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los microdramas con AI aún\nnecesitan manos humanas",
-          "body": "En JAFF Market, MNC Digital Entertainment dijo que sus microdramas con AI se hacen bajo supervisión 100% humana.",
-          "mini_headline": "Los microdramas con AI necesitan personas",
+          "headline": "Reallusion Voice Performer\nconvierte la voz en actuación",
+          "body": "Voice Performer, integrado en iClone sobre NVIDIA Audio2Face, crea actuación facial expresiva desde una pista de voz.",
+          "mini_headline": "La voz mueve rostros en iClone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion anunció el lanzamiento de Voice Performer, un motor de audio a animación de nivel de dirección integrado en iClone que genera actuación facial 3D expresiva y con múltiples emociones a partir de guiones de texto y pistas de voz grabadas."
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "Panel de AI en JAFF"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer es un motor de audio a animación de nivel de dirección que genera actuaciones faciales 3D expresivas y con múltiples emociones a partir de guiones de texto y pistas de voz grabadas."
               },
               {
                 "t": "p",
-                "x": "La AI puede acelerar la producción de microdramas, pero las personas deben seguir al mando, afirmaron en JAFF Market, en Yogyakarta, directivos del grupo de medios indonesio MNC y de CapCut, la app de edición de video de ByteDance. Thaleb Wahyudi, jefe de producción con AI en MNC Digital Entertainment, estuvo acompañado por Clarissa Tanoesoedibjo, CEO de V+Short, la app de microdramas de MNC, y por Jessica Wowor, responsable de operaciones de contenido en CapCut Indonesia."
+                "x": "Amplía la tecnología base de NVIDIA Audio2Face e integra el servicio de generación de voz de ElevenLabs junto con la compatibilidad con archivos de audio propios. Ofrece a los creadores etiquetado de emociones, cambios de estado de ánimo y controles faciales precisos dentro de iClone, y genera movimientos de cejas, desplazamientos de la mirada, movimientos de cabeza y sincronía labial sin equipos de captura de movimiento."
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "La AI todavía carece de consistencia, dijo Wahyudi, y por eso “toda la producción que hacemos está 100% bajo supervisión controlada por humanos”. Mostró al público su flujo de trabajo para contenido con AI, con personas involucradas en cada etapa."
-              },
-              {
-                "t": "p",
-                "x": "“Nuestra plataforma tiene más de 85 herramientas de AI diseñadas para ayudar a nuestros creadores”, dijo Wowor. “El control creativo debe quedar, en última instancia, en manos humanas”."
-              },
-              {
-                "t": "p",
-                "x": "V+Short, lanzada en mayo de 2026, superó los 10 millones de descargas en seis meses, según Tanoesoedibjo; los usuarios indonesios representan menos del 15% de su base. El contenido con AI funciona muy bien en la plataforma, y V+Short y CapCut han lanzado V+Short x CapCut: AI Story Lab, un programa de desarrollo de historias de microdramas."
+                "x": "Incluye 7 etiquetas de emoción integradas, 12 perfiles de actuación, ElevenLabs TTS con 18,000+ voces en 30+ idiomas y exportación mediante FBX o USD a Blender, Unreal Engine, Maya y NVIDIA Omniverse. Está disponible como actualización gratuita en la versión más reciente de iClone, con pago por generación mediante Reallusion AI Points."
               }
             ]
           }
@@ -1657,125 +1307,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 마이크로드라마\n여전히 사람 손 필요",
-          "body": "MNC는 JAFF Market에서 AI 제작을 100% 사람이 감독한다고 했다.",
-          "mini_headline": "AI 마이크로드라마엔 사람이 필요",
+          "headline": "Reallusion\n음성을 표정 연기로 바꾼다",
+          "body": "iClone 내장 Voice Performer는 음성에서 표정 연기를 만든다.",
+          "mini_headline": "iClone, 목소리로 얼굴을 움직이다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion이 iClone에 내장된 감독급 오디오-애니메이션 엔진 Voice Performer를 출시했다. 텍스트 대본과 녹음된 음성 트랙으로 여러 감정을 담은 표현력 있는 3D 얼굴 연기를 만든다."
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFF AI 패널"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer는 텍스트 대본과 녹음된 음성 트랙으로 여러 감정을 담은 표현력 있는 3D 얼굴 연기를 만드는 감독급 오디오-애니메이션 엔진이다."
               },
               {
                 "t": "p",
-                "x": "AI는 마이크로드라마 제작 속도를 높일 수 있지만 여전히 사람이 주도권을 쥐어야 한다고, 인도네시아 미디어 그룹 MNC와 ByteDance의 영상 편집 앱 CapCut 경영진이 Yogyakarta에서 열린 JAFF Market에서 말했다. MNC Digital Entertainment의 AI 제작 책임자 Thaleb Wahyudi와 함께 MNC의 마이크로드라마 앱 V+Short CEO Clarissa Tanoesoedibjo, CapCut Indonesia 콘텐츠 운영 책임자 Jessica Wowor가 자리했다."
+                "x": "NVIDIA Audio2Face의 기반 기술을 확장하고 ElevenLabs 음성 생성 서비스와 사용자 오디오 파일 지원을 통합해, iClone 안에서 감정 태깅, 분위기 전환, 세밀한 얼굴 제어를 제공한다. 모캡 장비 없이 눈썹 움직임, 시선 이동, 머리 움직임, 립싱크를 생성한다."
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "Wahyudi는 AI가 아직 일관성이 부족하다며, 그래서 “우리가 하는 모든 제작은 100% 사람이 통제하는 감독 아래 이뤄진다”고 말했다. 그는 모든 단계에 사람이 관여하는 AI 콘텐츠 워크플로를 청중에게 차근차근 소개했다."
-              },
-              {
-                "t": "p",
-                "x": "“우리 플랫폼에는 크리에이터를 돕기 위한 AI 도구가 85개 넘게 있다”고 Wowor는 말했다. “창작의 통제권은 결국 사람 손에 남아야 한다.”"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjo에 따르면 May 2026에 출시된 V+Short는 여섯 달 만에 다운로드 10 million 건을 넘겼고, 인도네시아 이용자는 전체의 15% 미만이다. 플랫폼에서 AI 콘텐츠의 반응이 매우 좋으며, V+Short와 CapCut은 마이크로드라마 스토리 개발 프로그램 V+Short x CapCut: AI Story Lab을 출범했다."
+                "x": "기본 감정 태그 7개, 연기 프로필 12개, 30+ 언어에 걸친 18,000+ 음성의 ElevenLabs TTS를 갖췄고, FBX나 USD로 Blender, Unreal Engine, Maya, NVIDIA Omniverse에 내보낼 수 있다. 최신 iClone의 무료 업데이트로 제공되며, Reallusion AI Points를 쓰는 생성당 과금 방식이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIマイクロドラマにも\nやはり人の手が必要",
-          "body": "MNCはJAFF Marketで、AI制作は100%人間の監督下にあると述べた。",
-          "mini_headline": "AIマイクロドラマには人間が必要",
+          "headline": "Reallusion、\n声から顔の演技を生成",
+          "body": "iClone内蔵のVoice Performerは音声から表情豊かな顔の演技を生む。",
+          "mini_headline": "iClone、声で顔を動かす",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusionは、iCloneに組み込まれたディレクター級のオーディオ・トゥ・アニメーションエンジンVoice Performerの提供開始を発表した。テキスト台本や録音した音声トラックから、複数の感情を備えた表情豊かな3Dフェイシャル演技を生成する。"
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFFのAIパネル"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performerは、テキスト台本や録音した音声トラックから、複数の感情を備えた表情豊かな3Dフェイシャル演技を生成するディレクター級のオーディオ・トゥ・アニメーションエンジンだ。"
               },
               {
                 "t": "p",
-                "x": "AIはマイクロドラマの制作を速められるが、主導権は今も人が握り続けなければならない。インドネシアのメディアグループMNCと、ByteDanceの動画編集アプリCapCutの幹部が、YogyakartaのJAFF Marketでこう語った。登壇したのはMNC Digital EntertainmentのAI制作責任者Thaleb Wahyudi、MNCのマイクロドラマアプリV+ShortのCEOであるClarissa Tanoesoedibjo、CapCut Indonesiaのコンテンツ運営責任者Jessica Woworだ。"
+                "x": "NVIDIA Audio2Faceの基盤技術を拡張し、ElevenLabsの音声生成サービスと独自オーディオファイルへの対応を統合した。iClone内で感情タグ付け、ムードの切り替え、細かな顔の制御が可能で、モーションキャプチャ機材なしに眉の動き、視線の動き、頭の動き、リップシンクを生成する。"
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "AIにはまだ一貫性が欠けているとWahyudiは述べ、だからこそ「我々の制作はすべて100%、人間が管理する監督の下で行っている」と語った。彼は、あらゆる段階に人が関わるAIコンテンツのワークフローを聴衆に説明した。"
-              },
-              {
-                "t": "p",
-                "x": "「当社のプラットフォームには、クリエイターを支援するAIツールが85以上ある」とWoworは述べた。「創作のコントロールは最終的に人の手に残るべきだ」"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjoによると、May 2026に始まったV+Shortは半年で10 million ダウンロードを突破し、インドネシアのユーザーは全体の15%未満だという。同プラットフォームではAIコンテンツの反応が非常によく、V+ShortとCapCutはマイクロドラマのストーリー開発プログラム「V+Short x CapCut: AI Story Lab」を立ち上げた。"
+                "x": "内蔵の感情タグ7種、演技プロファイル12種、30+言語にわたる18,000+の音声を持つElevenLabs TTSを備え、FBXまたはUSDでBlender、Unreal Engine、Maya、NVIDIA Omniverseへ書き出せる。最新のiCloneで無料アップデートとして提供され、Reallusion AI Pointsによる生成ごとの課金となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI微短剧\n仍需人工把关",
-          "body": "MNC在JAFF Market表示，其AI微短剧制作100%由人工监督。",
-          "mini_headline": "AI微短剧离不开人",
+          "headline": "Reallusion新工具\n用声音驱动面部表演",
+          "body": "iClone内置的Voice Performer可从语音轨生成富有表现力的面部表演。",
+          "mini_headline": "iClone里用声音驱动面部",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion宣布推出Voice Performer，这是一款内置于iClone的导演级音频转动画引擎，可根据文字脚本和录制的语音轨，生成富有表现力、包含多种情绪的3D面部表演。"
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "JAFF AI论坛"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer是一款导演级音频转动画引擎，可根据文字脚本和录制的语音轨生成富有表现力、包含多种情绪的3D面部表演。"
               },
               {
                 "t": "p",
-                "x": "印尼媒体集团MNC和ByteDance旗下视频剪辑应用CapCut的高管在Yogyakarta举行的JAFF Market上表示，AI可以加快微短剧制作，但仍须由人来掌控。与会的有MNC Digital Entertainment的AI制作负责人Thaleb Wahyudi、MNC旗下微短剧应用V+Short的CEO Clarissa Tanoesoedibjo，以及CapCut Indonesia内容运营负责人Jessica Wowor。"
+                "x": "它在NVIDIA Audio2Face基础技术之上扩展，并整合ElevenLabs的语音生成服务和自定义音频文件支持，让创作者在iClone中进行情绪标记、情绪转换和精细的面部控制，无需动捕设备即可生成眉毛动作、眼神移动、头部动作和口型同步。"
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "Wahyudi说，AI仍然缺乏一致性，因此“我们所有的制作都100%处于人工控制的监督之下”。他向观众介绍了自己的AI内容工作流程，每个环节都有人参与。"
-              },
-              {
-                "t": "p",
-                "x": "“我们的平台有超过85款旨在帮助创作者的AI工具，”Wowor说，“创作的控制权最终必须留在人的手中。”"
-              },
-              {
-                "t": "p",
-                "x": "Tanoesoedibjo表示，May 2026上线的V+Short在六个月内下载量突破10 million，印尼用户占比不到15%。AI内容在该平台表现非常好，V+Short与CapCut还推出了微短剧故事开发项目V+Short x CapCut: AI Story Lab。"
+                "x": "它提供7种内置情绪标签、12种表演配置、覆盖30+种语言的18,000+种声音的ElevenLabs TTS，并可通过FBX或USD导出到Blender、Unreal Engine、Maya和NVIDIA Omniverse。它作为最新版iClone的免费更新提供，采用Reallusion AI Points按次生成计费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los microdramas con AI aún\nnecesitan manos humanas",
-          "body": "En JAFF Market, MNC Digital Entertainment dijo que sus microdramas con AI se hacen bajo supervisión 100% humana.",
-          "mini_headline": "Los microdramas con AI necesitan personas",
+          "headline": "Reallusion Voice Performer\nconvierte la voz en actuación",
+          "body": "Voice Performer, integrado en iClone sobre NVIDIA Audio2Face, crea actuación facial expresiva desde una pista de voz.",
+          "mini_headline": "La voz mueve rostros en iClone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Reallusion anunció el lanzamiento de Voice Performer, un motor de audio a animación de nivel de dirección integrado en iClone que genera actuación facial 3D expresiva y con múltiples emociones a partir de guiones de texto y pistas de voz grabadas."
+              },
+              {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-                "cap": "Panel de AI en JAFF"
+                "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+                "cap": "Voice Performer es un motor de audio a animación de nivel de dirección que genera actuaciones faciales 3D expresivas y con múltiples emociones a partir de guiones de texto y pistas de voz grabadas."
               },
               {
                 "t": "p",
-                "x": "La AI puede acelerar la producción de microdramas, pero las personas deben seguir al mando, afirmaron en JAFF Market, en Yogyakarta, directivos del grupo de medios indonesio MNC y de CapCut, la app de edición de video de ByteDance. Thaleb Wahyudi, jefe de producción con AI en MNC Digital Entertainment, estuvo acompañado por Clarissa Tanoesoedibjo, CEO de V+Short, la app de microdramas de MNC, y por Jessica Wowor, responsable de operaciones de contenido en CapCut Indonesia."
+                "x": "Amplía la tecnología base de NVIDIA Audio2Face e integra el servicio de generación de voz de ElevenLabs junto con la compatibilidad con archivos de audio propios. Ofrece a los creadores etiquetado de emociones, cambios de estado de ánimo y controles faciales precisos dentro de iClone, y genera movimientos de cejas, desplazamientos de la mirada, movimientos de cabeza y sincronía labial sin equipos de captura de movimiento."
+              },
+              {
+                "t": "video",
+                "yt": "k7bSc3Q_8-s"
               },
               {
                 "t": "p",
-                "x": "La AI todavía carece de consistencia, dijo Wahyudi, y por eso “toda la producción que hacemos está 100% bajo supervisión controlada por humanos”. Mostró al público su flujo de trabajo para contenido con AI, con personas involucradas en cada etapa."
-              },
-              {
-                "t": "p",
-                "x": "“Nuestra plataforma tiene más de 85 herramientas de AI diseñadas para ayudar a nuestros creadores”, dijo Wowor. “El control creativo debe quedar, en última instancia, en manos humanas”."
-              },
-              {
-                "t": "p",
-                "x": "V+Short, lanzada en mayo de 2026, superó los 10 millones de descargas en seis meses, según Tanoesoedibjo; los usuarios indonesios representan menos del 15% de su base. El contenido con AI funciona muy bien en la plataforma, y V+Short y CapCut han lanzado V+Short x CapCut: AI Story Lab, un programa de desarrollo de historias de microdramas."
+                "x": "Incluye 7 etiquetas de emoción integradas, 12 perfiles de actuación, ElevenLabs TTS con 18,000+ voces en 30+ idiomas y exportación mediante FBX o USD a Blender, Unreal Engine, Maya y NVIDIA Omniverse. Está disponible como actualización gratuita en la versión más reciente de iClone, con pago por generación mediante Reallusion AI Points."
               }
             ]
           }

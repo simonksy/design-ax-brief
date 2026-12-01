@@ -13352,6 +13352,137 @@
           "x": "Raju told the NYT that AI tends to fixate on detailed calculations and technical issues and has not yet reached the point of pointing to important research directions."
         }
       ]
+    },
+    "science/epfl-matinvent-crystals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+          "cap": "A concept illustration of MatInvent. Credit: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
+        },
+        {
+          "t": "p",
+          "x": "Researchers led by Philippe Schwaller at EPFL have developed MatInvent, an open-source AI that helps material-seeking AI models learn to generate materials with desired properties without large collections of additional data. The research is published in Nature Machine Intelligence."
+        },
+        {
+          "t": "p",
+          "x": "MatInvent uses reinforcement learning to guide a diffusion model in proposing crystal structures, which are checked for stability and novelty and evaluated against the desired properties. Structures that perform well receive higher rewards, and the AI uses this feedback to improve its next round of designs. “With reinforcement learning, the model doesn't need a big labeled dataset,” says first author Junwu Chen."
+        },
+        {
+          "t": "p",
+          "x": "With the same budget of 250 property calculations, MatInvent found 43 stable, unique and novel crystal structures with a band gap close to 3 electronvolts, relevant for LEDs and power electronics, compared with 11 for Microsoft's MatterGen. Searching for permanent magnets without rare-earth elements, it identified 14 promising structures within 200 calculations, versus 11. The proposed structures still require experimental validation."
+        }
+      ]
+    },
+    "science/openai-matrix-multiplication-bound": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+          "cap": "natrot/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "On November 24 OpenAI quietly dropped an unglamorous proof that has astounded mathematicians. Since the 1960s mathematicians have strived to reduce the matrix multiplication exponent from a trivially known upper bound of 3. OpenAI’s proof, which is yet to be fully understood and verified by mathematicians, shows that the exponent is 9⁄4, or 2.25, and cannot go any lower."
+        },
+        {
+          "t": "p",
+          "x": "In October OpenAI proved omega had to be less than or equal to 2.25, a big jump from the August record of 2.371177. Last week’s proof of a matching lower bound first established a lower bound for the element distinctness problem, then showed by contradiction that omega must be 2.25. “I'm very shocked,” says Alex Townsend of Cornell University."
+        },
+        {
+          "t": "p",
+          "x": "The results are unlikely to have an immediate practical impact because the constants in these algorithms are “galactic.” Still, Townsend hopes the constants can be squeezed down: “in which case, this is AI really improving itself.”"
+        }
+      ]
+    },
+    "science/google-genfocal-climate": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Published in Nature Machine Intelligence, GenFocal is an end-to-end probabilistic machine learning framework that maps coarse global climate simulations directly to sharp, local weather trajectories. Trained on climate simulations and historical weather reanalyses, it generates 2-hourly regional weather on an approximately 25-kilometer grid, and Google is open-sourcing it on GitHub."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+          "cap": "GenFocal maps coarse daily climate simulations (~150 km) to 2-hourly regional weather sequences (~25 km) with a rectified flow model and a conditional diffusion model."
+        },
+        {
+          "t": "p",
+          "x": "Tested on 2010–2019 simulations from the CESM2-LENS2 ensemble, a single 10-year raw LENS2 simulation resolves only 17 distorted storms, while GenFocal generates 80 tropical cyclones, closely matching the 78 observed in ERA5."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+          "cap": "The number and tracks of North Atlantic tropical cyclones simulated by GenFocal closely follow historical data over 2010–2019."
+        },
+        {
+          "t": "p",
+          "x": "Against STAR-ESDM and BCSD, GenFocal cuts extreme (99th-percentile) heat index bias by over 35% and reduces errors in concurrent heat-and-humidity extremes by 44%. For 2050–2059 it projects more frequent tropical storm and hurricane landfalls along the US Gulf and East Coasts."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+          "cap": "Projected warming (2020–2080) of the hottest 10% of summer days across five Western US cities."
+        }
+      ]
+    },
+    "science/pnas-groupthink-llm-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+          "cap": "Credit: Tima Miroshnichenko from Pexels"
+        },
+        {
+          "t": "p",
+          "x": "A study of hiring decisions shows why groups can be more efficient—but also more biased—than individuals. Groups can pool knowledge and skills to make better decisions, but \"groupthink\" is also responsible for replicating biases and stifling creativity. Bufan Gao and Xuechunzi Bai hypothesized that all these effects emerge from the same aspect of group decision-making: ending the exploration of options early."
+        },
+        {
+          "t": "p",
+          "x": "The authors asked Bayesian agents, large language model–based agents, human participants and hiring professionals to make simulated hiring decisions. The work has been published in PNAS Nexus."
+        },
+        {
+          "t": "p",
+          "x": "In all four cases, watching others make hires and seeing the outcomes of those decisions in terms of employee productivity influenced who was hired."
+        },
+        {
+          "t": "p",
+          "x": "When a certain type of employee—characterized by one of 10 arbitrary colors used for the employee's onscreen icon—was clearly more productive, the type was quickly identified and prioritized for hiring. But when multiple options were optimal, the first colors the group found to be associated with productive employees tended to become locked in as the preferred choices, a pattern that replicates prejudices in hiring."
+        },
+        {
+          "t": "p",
+          "x": "All types of hirers, human and nonhuman, showed this pattern. Despite being explicitly trained to be fair and nondiscriminatory, the large language model agents were the most biased."
+        },
+        {
+          "t": "p",
+          "x": "According to the authors, the findings indicate that collective intelligence and collective bias can both result from the same process of rationally integrating social information under the exploration-exploitation trade-off, rather than from separate mechanisms."
+        }
+      ]
+    },
+    "science/nature-pubkey-crypto-rumour": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
+          "cap": "Public-key cryptography helps to secure everything from online banking and private messages to sensitive government communications."
+        },
+        {
+          "t": "p",
+          "x": "Several computer scientists have suggested on social media that the leading AI laboratories — companies such as OpenAI and Anthropic — have discovered algorithms that could derail the security of Internet communications. “I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells,” Scott Aaronson wrote on his blog, adding that until he sees details he feels much less confident about their specific nature."
+        },
+        {
+          "t": "p",
+          "x": "The algorithms are rumoured to target RSA, which relies on the mathematics of prime numbers, as well as more-advanced technologies. The rumours could not be confirmed."
+        },
+        {
+          "t": "p",
+          "x": "The claim is that public-key cryptography could be broken in ‘polynomial time’. Even a polynomial-time algorithm could be impractical — one requiring n^10000 steps, for example — but such proofs have usually been followed by improvements. “The idea that [the problem] was hard — because of needing exponential time — is dead,” Aaronson tells Nature."
+        },
+        {
+          "t": "p",
+          "x": "Whether all public-key cryptography is doomed hinges on the open question ‘P = NP’, and most researchers think that is unlikely. Earlier this week, Anthropic and OpenAI announced results in theoretical computer science suggesting many similar problems could be hard to solve; MIT’s Ryan Williams says one result “seems to provide a brand-new framework for proving limitations on efficient computation”."
+        }
+      ]
     }
   }
 }

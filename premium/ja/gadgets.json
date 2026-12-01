@@ -14175,6 +14175,172 @@
           "x": "内蔵のAI検索は、タイトル、俳優、登場人物、セリフの一節、あらすじの説明から映画やドラマを探し出し、中国の地方方言も認識する。Lenovoはプロセッサー、メモリー、ストレージ、Wi-Fiの仕様を明らかにしておらず、中国国外での販売計画も発表していない。"
         }
       ]
+    },
+    "gadgets/tacit-silent-speech-headphones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+        },
+        {
+          "t": "p",
+          "x": "世界初のサイレントスピーチ(無声発話)プラットフォームを掲げるTacitが、$93.5M の資金調達とともにステルス状態から姿を現し、初の製品Tacit Founder Editionヘッドホンを発表した。声に出さず口の動きだけで発した言葉を、スマートフォンやコンピューター上の文字に変換する。Stanfordで出会った神経科学者Tyler BensterとGuy Wilsonが創業したTacitは、コンピューターとAIのための次世代のヒューマンインターフェースとして無声発話を築こうとしている。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーが口パクで言葉を発すると、Tacitはその微細な動きを文字、合成音声、コマンドに変換する。Tacitは低出力の電波で発話に伴う微細な動きを計測する。ヘッドホンに内蔵されたセンサーが舌、唇、あごによる小さな変化を検知し、Tacitのモデルがその信号をリアルタイムで言語に変換する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Tacitは数千人から80,000時間を超える発話データを集めた。休みなく話し続けて九年分に相当する量だ。同社はヘッドホン、イヤホン、スマートグラスにわたってSilent Speech機能を開発している。"
+        },
+        {
+          "t": "video",
+          "yt": "rzTe7a_wQxk"
+        },
+        {
+          "t": "p",
+          "x": "クローズドアルファの参加者は、すでにTacitのヘッドホンを使い、音を立てずにメッセージを書き、AIアシスタントに指示を出し、コードを書いている。本日から米国の人々は、返金可能な$99の予約金でTacit Founder Editionヘッドホンを予約できる。Tacitは2027年秋に出荷を始める見込みだ。"
+        }
+      ]
+    },
+    "gadgets/bim-nanonode-ai-station": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
+        },
+        {
+          "t": "p",
+          "x": "BIM Groupe Holding International Limitedのコンピューティング・高性能コンピューティング(HPC)部門であるBIM Computingは本日、NanoNodeの受注を開始した。ノートパソコンの電源が落ちたりオフィスが閉まったりしても、ローカルでホストされたエージェントが安全に動き続ける。BIM ComputingはNVIDIA Inceptionプログラムのメンバーである。"
+        },
+        {
+          "t": "p",
+          "x": "NanoNodeはUbuntuベースのBIM OSで動作し、Omarchy(エージェント型OS)もプリインストールされており、Windows、Android、macOSのVMs(macOSはユーザー自身がインストール)に対応する。エージェントは、コンピューターやスマートフォンと同様に、ユーザーが許可したアプリやファイルを使って24/7稼働する。NanoNodeは専用のセキュリティチップで保存データを暗号化するため(Lowでは選択式)、すべての作業をクラウドに送ることなくサーバー上で完結でき、完全なプライバシーを確保する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Medium以上のエディションは、Qwen3.8 Flash-Nextでフロンティア級のインテリジェンスをローカルで動かす。Mixture-of-experts推論により専門家の重みの大半をRAMに置き、GPUがプリフィルとデコードを高速化する。チャット、コーディング、画像、動画、音声向けのオープンモデルがプリインストールされ、トークン制限はない。"
+        },
+        {
+          "t": "p",
+          "x": "「中古のNVIDIAデータセンター向けGPUsを、デスクトップ用のアクセラレーターに再生している。当社のソフトウェアとドライバーにより、新しいハードウェアのわずかなコストで大規模モデルの推論が可能になる」と、BIM Groupe創業者のDamian Pyは述べた。"
+        }
+      ]
+    },
+    "gadgets/lenovo-thinkbook14-wildcat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+        },
+        {
+          "t": "p",
+          "x": "Lenovoは中国でThinkBook 14 G10 IWCの予約受付を開始した。同国ではThinkBook 14 AI (2027)の名称で販売される。この構成はIntel Core 7 350を搭載する。最大クロック4.8 GHzの六コアプロセッサーで、17 TOPSのNPUを備える。Lenovoはこのプロセッサーに16 GBのDDR5-5600 RAMと1 TBのPCIe 4.0 SSDを組み合わせている。"
+        },
+        {
+          "t": "p",
+          "x": "14インチのIPSディスプレイは解像度2560 x 1600ピクセル、リフレッシュレート120 Hz、標準輝度500ニト、sRGBカバー率100%で、65 WのUSB-C充電に対応する65 Whバッテリーを搭載する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+        },
+        {
+          "t": "p",
+          "x": "そのほか、Wi-Fi 7、IR顔認証と物理プライバシーシャッター付きの5MPウェブカメラ、180度ヒンジを備える。中国モデルには、会議の文字起こし、リアルタイム翻訳、文書検索に対応するLenovoのTianxi AIソフトウェアも搭載される。"
+        },
+        {
+          "t": "p",
+          "x": "Lenovoの公式JD.comストアは、中国でThinkBook 14 AIを7,999元(約$1,200)で掲載している。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+        }
+      ]
+    },
+    "gadgets/galaxy-book6-india-ai-laptop": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+          "cap": "2021年4月28日の「Samsung Galaxy Unpacked」で「Galaxy Book Pro」シリーズを紹介するSamsung電子の盧泰文社長(当時MX事業部長)。"
+        },
+        {
+          "t": "p",
+          "x": "Samsung電子は実用型の人工知能(AI)ノートパソコン「New Galaxy Book6」をインドで発売し、新興市場の開拓に乗り出した。韓国、米国、英国などの主要国に続き、販売地域をインドに広げた。プレミアム中心だったGalaxy Book6シリーズの価格の敷居を下げ、成長著しいインドのPC需要を取り込む戦略だ。"
+        },
+        {
+          "t": "p",
+          "x": "新製品は14型の単一モデルで、「Intel Core 3 304」または「Core 5 315」プロセッサーを搭載した。価格は7万4990〜10万990ルピー(付加価値税込み)で、3月にインドで発売した既存のGalaxy Book6(12万7990ルピーから)より入門価格が約41%低い。韓国では119万〜149万ウォン、米国では799.99ドルから販売されている。"
+        },
+        {
+          "t": "p",
+          "x": "重量は1.35㎏で、61.2Whのバッテリーにより動画再生で最大25時間使える。「AI Select」「AI Cut Out」「Note Assist」などのGalaxy AI機能や、Quick Share、Second Screenなどの機器連携機能に対応する。インドではOffice Home 2024とMicrosoft 365の1年間サブスクリプションが標準で付属する。"
+        },
+        {
+          "t": "p",
+          "x": "調査会社IDCによると、昨年のインドのPC出荷台数は1590万台で過去最高を記録した。今年の第2四半期も390万台と前年同期比12.1%増え、同期間のAIノートパソコン出荷台数は109.9%急増した。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+          "cap": "インド市場の主要ノートパソコンの入門価格比較 出典=各社"
+        },
+        {
+          "t": "p",
+          "x": "昨年のインドPC市場シェアはHP(29.1%)、Lenovo(18.7%)、Dell(15.1%)の順だった。Appleも3月に普及型の「MacBook Neo」を6万9900ルピーで投入した。Samsung電子はGalaxyスマートフォン・タブレットとの連携性を前面に出して差別化を図るとみられる。"
+        }
+      ]
+    },
+    "gadgets/gadgets-fraimic-eink-frame": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+          "cap": "Fraimic AIキャンバス"
+        },
+        {
+          "t": "p",
+          "x": "CESで大きな注目を集めた機器の一つが、Fraimic E Inkキャンバスだ。好きなアートや画像を表示するフォトフレームで、\"Voice-to-Vision\"というAI生成モードを備える。競合製品と違い、AI生成にサブスクリプションは要らない。14 x 18インチの額に収めた13.3インチの\"Standard Canvas\"は$349、24 x 36インチの額に収めた31.5インチ版は$1,199である。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+          "cap": "Fraimic AIキャンバス"
+        },
+        {
+          "t": "p",
+          "x": "Standard Canvasは解像度1,600 x 1,200のE Ink Spectra 6を採用し、\"multi-year\"のバッテリー寿命をうたう。マットをタップし、画風も含めて欲しい絵を話すと、1分足らずで（OpenAI経由で）画像ができあがる。AI生成はクレジット制で、毎年補充される無料クレジット100個が付き、画像一枚につき一つを消費する。追加購入は1クレジットあたり12〜20セントだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+          "cap": "Fraimic AIキャンバス"
+        },
+        {
+          "t": "p",
+          "x": "E Inkディスプレイは紙のような見え方をする。ソファから眺めればデジタル表示だとは気づかないが、六色のパレットが限界を見せることもある。APIを通じて、TesseraeやHome Assistantなどのツールでキャンバスを自動化できる。競合のSwitchBot Art Frame 2はAI利用に月$4のサブスクリプションが必要で、Bloomin8は月$10を課す。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+          "cap": "Fraimic AIキャンバス"
+        },
+        {
+          "t": "p",
+          "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
+        }
+      ]
     }
   }
 }

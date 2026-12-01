@@ -1,177 +1,194 @@
 {
   "section": "movies",
-  "now_iso": "2026-11-30T22:00:35Z",
+  "now_iso": "2026-12-01T22:00:34Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "David Fincher Made Digital Double of Brad Pitt to Add to 'Cliff Booth' Scene, Used AI to Adjust Wigs and Eye Lines",
-      "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
-      "source": "Variety",
+      "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
+      "url": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
+      "source": "TechNode",
+      "published_iso": "2026-12-01T06:54:55+00:00",
+      "excerpt": "ByteDance is reportedly preparing Seedance 3.0, the next generation of its AI video model, for a late-December release, per filmmaker/AI creator Junie Lau. Next-gen version of the video model many AI shorts are built on (Seedance 2.5 was the current model).",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
       "category": "movies",
-      "published_iso": "2026-11-30T15:53:04+00:00",
-      "excerpt": "Fincher details concrete AI use on Netflix's 'The Further Mis-Adventures of Cliff Booth': AI-adjusted wigs and eye lines, and a digital double of Brad Pitt added into a scene. Follow-up to the 11-22 defense story with a new shot-level breakdown.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/MCDFUMI_ZX009_38d3c4.jpg?w=1000&h=563&crop=1",
       "history_match": {
-        "score": 0.323,
-        "date": "2026-11-22",
-        "url": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
-        "title": "David Fincher Defends Use Of AI Amid 'Cliff Booth' Criticism: \"Well, It Exists. Should We Not Use It?\"",
+        "score": 0.247,
+        "date": "2026-11-14",
+        "url": "https://pandaily.com/bytedance-seedance-2-5-flash-faster-lower-cost-video-model-volcano-ark-api",
+        "title": "ByteDance Releases Seedance 2.5 Flash, a Faster Video Model Priced About 34% Below Seedance 2.5",
         "band": "related"
-      },
-      "cluster": "c0"
+      }
     },
     {
-      "title": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to 'Cliff Booth' Scene",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
+      "title": "ByteDance launches Seed Audio 1.5 with video references and separate audio tracks",
+      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+      "source": "TechNode",
+      "published_iso": "2026-12-01T06:58:17+00:00",
+      "excerpt": "ByteDance released Seed Audio 1.5 on November 30: audio generation guided by a reference video, separate (stem) audio tracks, and outputs up to six minutes. This is a sound-design and dubbing tool for video work.",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "category": "movies",
+      "history_match": {
+        "score": 0.173,
+        "date": "2026-11-08",
+        "url": "https://www.youtube.com/watch?v=u78B727zbRI",
+        "title": "How to Remove Music from Your AI Videos (Easy Tutorial)",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Kling 4.0 AI Video Model Now Outputs 4K With 10-Bit HDR",
+      "url": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-01T17:00:51+00:00",
+      "excerpt": "Kling 4.0 shots can now come out at delivery resolution (native 4K) with 10-bit color depth for the grade, so no upscaling pass is needed; HDR also works at 1080p (reported alongside a Dolby Vision integration). This is a new capability update, not the October 4.0 launch.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky",
+      "category": "movies",
+      "history_match": {
+        "score": 0.175,
+        "date": "2026-11-16",
+        "url": "https://www.youtube.com/watch?v=sh4bkvZQ1WE",
+        "title": "We Tested Kling 4.0 Against Seedance 2.5, and It’s Not Close",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Fantasy Hit 'Legend of the Ice People' Getting AI-Hybrid Series Treatment From 'Lilyhammer' Creatives (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/",
       "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-01T16:10:00+00:00",
+      "excerpt": "Banijay's Norwegian label Rubicon TV is producing 'The Ice People', a supernatural romantasy based on Margit Sandemo's bestselling saga. It will use AI-hybrid production methods to build the books' supernatural world. Lilyhammer creators Anne Bjørnstad and Eilif Skodvin are behind it, and TV 2 Norway and TV4 Sweden have ordered the series.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "category": "movies"
+    },
+    {
+      "title": "Microdrama Gets an AI Script Doctor as Singapore's Gengis AI Opens Writer's Room Beta",
+      "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+      "source": "Variety",
+      "published_iso": "2026-12-01T08:19:35+00:00",
+      "excerpt": "Singapore's Gengis AI opens a beta of YAM Writer's Room, an AI script-development tool for microdrama writers. It is the first step toward a platform that turns scripts into finished AI films. Fits the AI screenwriting keyword: a new tool launch.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1",
       "category": "movies",
-      "published_iso": "2026-11-30T14:53:45+00:00",
-      "excerpt": "THR interview version of the same Fincher disclosure: he details AI use on the Netflix film and reveals Pitt was digitally added to a scene. SAME EVENT as the Variety item - pick one.",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
       "history_match": {
-        "score": 0.361,
-        "date": "2026-11-22",
-        "url": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
-        "title": "David Fincher Defends Use Of AI Amid 'Cliff Booth' Criticism: \"Well, It Exists. Should We Not Use It?\"",
+        "score": 0.233,
+        "date": "2026-11-14",
+        "url": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
+        "title": "Screenburn Group launches AI tool to write full microdrama seasons",
         "band": "related"
-      },
-      "cluster": "c0"
+      }
     },
     {
-      "title": "McKellen, Winslet & Cox Sign Open Letter Against AI Deepfakes",
-      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
-      "source": "Deadline",
-      "category": "movies",
-      "published_iso": "2026-11-30T12:22:10+00:00",
-      "excerpt": "Ian McKellen, Kate Winslet, Brian Cox, Olivia Colman, Cate Blanchett and other UK actors sign an open letter urging the UK government to end malicious AI deepfakes and 'industrial-scale theft' of performers' art.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000"
-    },
-    {
-      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
-      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+      "title": "CJ's Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
       "source": "Variety",
-      "category": "movies",
-      "published_iso": "2026-11-30T08:32:31+00:00",
-      "excerpt": "At JAFF Market, MNC Digital Entertainment walked through its AI microdrama workflow under '100% human-controlled supervision'; V+Short tops 10 million downloads and CapCut cites 85+ AI tools for creators.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1"
+      "published_iso": "2026-12-01T00:50:00+00:00",
+      "excerpt": "Korean dramas from CJ ENM's Studio Shortnapse, plus Chinese-language adaptations of them produced with AI, join COL Group's microdrama platform FlareFlow as it courts telcos abroad. The angle is AI-made remakes and localization of K-drama IP.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/11/Flareflow.jpg?w=1000&h=563&crop=1",
+      "category": "movies"
     },
     {
-      "title": "Ventana Sur: 10 Takes, From Cinema Under More Threat to Teen Andean Futurism, a New-Look Vampire Pic and the Advance of AI",
-      "url": "https://variety.com/2026/film/festivals/ventana-sur-10-takes-right-wing-surge-next-gen-fantasy-1236960744/",
-      "source": "Variety",
+      "title": "Massif launches AI-powered locations database solution",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
+      "source": "Broadcast",
+      "published_iso": "2026-12-01T07:00:00+00:00",
+      "excerpt": "Massif launched an AI location-scouting database and production platform covering Europe and North America. AI indexes uploaded location photos, permits and documents, so teams can search in natural language, find visually similar locations and explore them on a map, then produce presentation-ready location selects.",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg",
+      "category": "movies"
+    },
+    {
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "source": "Netflix TechBlog",
+      "published_iso": "2026-11-30T17:01:05+00:00",
+      "excerpt": "Netflix (team incl. Paul Debevec) details GlowNet, a video enhancement model that turns compressed 8-bit SDR footage into uncompressed, scene-referred 16-bit HDR. In one pass it removes artifacts, expands dynamic range and gamut, and upscales to 4K for compositing and grading; Netflix calls it the first video model to produce production-grade scene-referred HDR. OFF-LIST (netflixtechblog.com): no on-list outlet covered it; date from the blog's RSS pubDate (Medium returns 403 to direct fetches).",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+      "category": "movies"
+    },
+    {
+      "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance",
+      "url": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
+      "source": "Reallusion (PR Newswire)",
+      "published_iso": "2026-12-01T13:03:00+00:00",
+      "excerpt": "Reallusion launched Voice Performer, an audio-to-animation engine built into iClone. It builds on NVIDIA Audio2Face to generate expressive facial performance from voice, with director-level control (AI facial mocap/animation). OFF-LIST press release: no on-list outlet (CG Channel, befores & afters) had it yet.",
+      "og_image": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=facebook",
+      "category": "movies"
+    },
+    {
+      "title": "AI opens new creative possibilities for filmmakers",
+      "url": "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers",
+      "source": "The Korea Times",
+      "published_iso": "2026-12-01T22:00:09+00:00",
+      "excerpt": "Seven AI-assisted shorts from The Collaboration 2026 (Seoul Independent Film Festival x CreativeMango) screened at CGV Apgujeong to 200+ attendees. Directors detail their tools (Seedance 2.5, Kling 4.0, MiniMax H3, Blender). Park Sin-woo estimates a live-action version of his short would cost 5-10 billion won. Note: The Collaboration 2026 was touched on 11-27/11-28 (ElevenLabs, 4BY4 upscale); this is the screening plus cost data.",
+      "og_image": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png",
       "category": "movies",
-      "published_iso": "2026-11-30T17:40:16+00:00",
-      "excerpt": "Latin America's biggest film market opens with an AI keynote strand; a producer tells Variety that in 2026 AI moved from experimentation to production, with ByteDance's Seedance 2.0/2.5 now good enough for use in movies. AI is one of ten takes, not the whole piece.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/These-Were-All-Fields.jpg?w=1000&h=563&crop=1"
+      "history_match": {
+        "score": 0.289,
+        "date": "2026-11-28",
+        "url": "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/",
+        "title": "4BY4's AI PIXELL Upscales Three AI Films to 4K for Theater Screening in Seoul",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Somebody Still Has to Say \"Cut!\"",
+      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+      "source": "Motionographer",
+      "published_iso": "2026-12-01T15:00:03+00:00",
+      "excerpt": "Column by Pickbrain founder Federico Masini arguing that Guillermo del Toro and the Critterz director both defend human directorial judgment. It draws on his studio's AI work: the SHRM film 'Hope', made in six weeks with a character-consistency pipeline around a real actor's digital twin, and a Claro spot where 3D blockouts guided AI camera moves. LOW: first-person essay angle (saturated).",
+      "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=1200%2C675&quality=89&ssl=1",
+      "category": "movies"
+    },
+    {
+      "title": "BUILD VIRTUAL WORLDS WITH PROJECT GENIE",
+      "url": "https://www.youtube.com/watch?v=P6hjbT6pOFo",
+      "source": "Curious Refuge",
+      "published_iso": "2026-11-30T22:42:35+00:00",
+      "excerpt": "61-second Curious Refuge short demoing Google Genie 4: prompt or upload a photo to build an explorable virtual world, change camera angles inside it, and re-record footage for scene generation and previs. LOW: tutorial-style short, and Genie 4 itself was already covered.",
+      "og_image": "https://i.ytimg.com/vi/P6hjbT6pOFo/maxresdefault.jpg",
+      "category": "movies",
+      "history_match": {
+        "score": 0.157,
+        "date": "2026-11-08",
+        "url": "https://www.youtube.com/watch?v=CM1rPwuXw2A",
+        "title": "The Future of Video Production is Here!",
+        "band": "related"
+      }
+    },
+    {
+      "title": "KLab Announces Entry to AI-Generated Vertical Short-Form Animation Production With 1st Title Magic thief RAN",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320",
+      "source": "Anime News Network",
+      "published_iso": "2026-11-30T08:20:00+00:00",
+      "excerpt": "Japanese game company KLab entered AI-generated vertical short-form anime production and distribution. Its first title, the six-season 'Magic thief RAN', uses human-designed characters and 3DCG produced with KLab's own Actag.ai software, releasing in 100+ countries in 2026-27. OFF-LIST (ANN). Date: URL date plus 'announced Monday' (Nov 30); the page's <time> tags are sidebar items.",
+      "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCB/cms/news.10/244320/ran.png.jpg",
+      "category": "movies"
     },
     {
       "title": "Korea's EBS Gives Generative AI Animation a Weekday Block of Its Own",
       "url": "https://www.awn.com/news/koreas-ebs-gives-generative-ai-animation-weekday-block-its-own",
       "source": "Animation World Network",
-      "category": "movies",
       "published_iso": "2026-11-30T21:54:22+00:00",
-      "excerpt": "EBS's five gen-AI animated series, picked from 429 entries, pair generative AI with stop-motion, clay, felt and paper cutouts; the first premieres Dec. 1. Slate was carded 11-26 via Yonhap - only new detail is the 429-entry pool and craft mix. (Page Cloudflare-blocked; time from AWN RSS pubDate.)",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081937-261125-ebs-ai-winners-composite-1280.jpg",
+      "excerpt": "EBS's five gen-AI animation series, chosen from 429 entries, pair generative AI with stop-motion, clay, felt and paper cutouts; the first premiered December 1 in a weekday block. LOW: the EBS slate was carded 11-26 and the planner wants ratings/reaction only, which this piece lacks.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081937-261125-ebs-ai-winners-composite-1280.jpg?itok=-GMsgBpv",
+      "category": "movies",
       "history_match": {
-        "score": 0.275,
+        "score": 0.245,
         "date": "2026-11-26",
         "url": "https://www.yna.co.kr/view/AKR20261125087600005",
         "title": "EBS, 생성형 AI 기반 애니메이션 5편 내달 순차 방영",
         "band": "related"
       }
-    },
-    {
-      "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
-      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
-      "source": "postPerspective",
-      "category": "movies",
-      "published_iso": "2026-11-30T21:36:49+00:00",
-      "excerpt": "Vizrt integrates Gaussian Splatting into Viz Engine 5.6, letting broadcasters and virtual productions capture photorealistic real-world locations and use them as real-time virtual environments.",
-      "og_image": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg"
-    },
-    {
-      "title": "Otoy releases OctaneRender 2027.1",
-      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
-      "source": "CG Channel",
-      "category": "movies",
-      "published_iso": "2026-11-30T15:49:59+00:00",
-      "excerpt": "Major release of the GPU production renderer adds a neural rendering mode promising near noise-free interactive rendering of complex lighting and materials such as subsurface scattering. Cross-section note: the 2027.1 alpha was carded earlier (design) - this is the shipping release.",
-      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport-960x480.jpg"
-    },
-    {
-      "title": "AI-Assisted Editing Tools",
-      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/",
-      "source": "ProVideo Coalition",
-      "category": "movies",
-      "published_iso": "2026-11-30T07:25:39-08:00",
-      "excerpt": "Iain Anderson tests AI-assisted editing tools on real multi-camera interview footage - some driven by Claude Code or OpenAI Codex, others by local Qwen models - to see whether they can organize footage and cut down interviews for working editors.",
-      "og_image": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-11-06",
-        "url": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
-        "title": "You can edit your videos with AI on Instagram's new desktop Edits app",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Equity's AI deal exposes gaps in UK performers' legal protection",
-      "url": "https://www.broadcastnow.co.uk/industry-opinions/equitys-ai-deal-exposes-gaps-in-uk-performers-legal-protection/5222904.article",
-      "source": "Broadcast",
-      "category": "movies",
-      "published_iso": "2026-11-30T15:53:00+00:00",
-      "excerpt": "Opinion: Equity's first UK-wide collective AI protections deal with Pact for film and TV performers is a win, but shows UK law gives performers little protection when AI creates new material from their likeness. (Opinion piece; Equity-Pact terms already carded.)",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/4/4/9/1493449_steveajohnsonwj_lplw2rnsunsplash_277642.jpg",
-      "history_match": {
-        "score": 0.288,
-        "date": "2026-11-17",
-        "url": "https://deadline.com/2026/11/equity-pact-deal-offer-ai-provisions-streamer-residuals-1237222636/",
-        "title": "Final Equity-Pact Deal Offer Includes AI Provisions, Streamer Residuals",
-        "band": "related"
-      }
-    },
-    {
-      "title": "My Screen Life: See-Saw Films' Liz Watts on keeping up with AI and getting advice from Jane Campion",
-      "url": "https://www.screendaily.com/features/my-screen-life-see-saw-films-liz-watts-on-keeping-up-with-ai-and-getting-advice-from-jane-campion/5222905.article",
-      "source": "Screen Daily",
-      "category": "movies",
-      "published_iso": "2026-11-30T14:58:00+00:00",
-      "excerpt": "See-Saw Films' Australia head Liz Watts says the company is using AI in the VFX of a project now in post in Australia and in some organisational systems, calling AI 'a fascinatingly big challenge'. Feature Q&A; AI is one section.",
-      "og_image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/4/5/1/1493451_lizwattsoffice11.9.26_seesawfilms_531466_crop.jpg"
-    },
-    {
-      "title": "Luc Besson Has Directed an AI-Generated Animated Movie Called 'Furious Five'",
-      "url": "https://www.worldofreel.com/blog/2026/11/26/luc-besson-has-directed-an-ai-generated-animated-movie-called-furious-five",
-      "source": "World of Reel",
-      "category": "movies",
-      "published_iso": "2026-11-26T21:48:31-05:00",
-      "excerpt": "Accepting a career award at the Torino Film Festival, Luc Besson revealed his next film is 'Furious Five', an animated feature generated with ByteDance's Seedance 2.0 and aimed at theaters by mid-2027. OFF-LIST outlet (allowed_domains had no coverage; story so far only in Italian press - Sky TG24, Cinematografo). Not in archive.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.158,
-        "date": "2026-11-04",
-        "url": "https://www.tvline.com/2305320/hallmark-fans-furious-ai-christmas-movie-adopting-st-nick/",
-        "title": "Hallmark Fans Are Furious Over The Alleged Use Of AI In New Christmas Movie",
-        "band": "related"
-      }
     }
   ],
   "dedup": {
-    "dropped": 1,
-    "kept": 12,
+    "dropped": 0,
+    "kept": 14,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 6,
-    "same_story_pairs": [
-      [
-        "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
-        "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
-        0.479
-      ]
-    ]
+    "review": 7,
+    "same_story_pairs": []
   },
   "history_digest": [
     {
@@ -873,6 +890,31 @@
       "date": "2026-11-30",
       "title": "We Found a Wild AI Video Conspiracy... (Is Topview T1 a reskinned Seedance 2.5?)",
       "url": "https://www.youtube.com/watch?v=V0iq6EPfHmw"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "McKellen, Winslet & Cox Sign Open Letter Against AI Deepfakes",
+      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
+      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
+      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to 'Cliff Booth' Scene",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AI-Assisted Editing Tools",
+      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/"
     }
   ]
 }

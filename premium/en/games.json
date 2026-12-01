@@ -13965,6 +13965,175 @@
           "x": "In Infinity Nikki, NSS reduces jagged edges, flicker and blur on fabric weaves, sequins and accessories, and substantially reduces GPU demands, freeing compute for frame-rate stability, richer visuals and power management."
         }
       ]
+    },
+    "games/gamemaker-ai-contrib-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+          "cap": "Image credit: YoYoGames"
+        },
+        {
+          "t": "p",
+          "x": "Following Godot's genAI policies earlier this year, the devs behind GameMaker, the engine used to make Undertale, are introducing their own guidelines around AI."
+        },
+        {
+          "t": "p",
+          "x": "\"We want developers to help shape the future of GameMaker but we also need to ensure that the core codebase remains as stable and maintainable as possible. We believe that human developers should be at the forefront of software development. Humans should be the first and last stop for contributions in GameMaker,\" the engine-makers explain in a blog post."
+        },
+        {
+          "t": "p",
+          "x": "They also \"feel strongly about not forcing AI assisted workflows onto GameMaker users. We're not going to be removing editors and replacing them with chatbots.\""
+        },
+        {
+          "t": "p",
+          "x": "Under the guidelines, contributors can't use AI-generated text when talking to other contributors, and AI agents can't submit pull requests on their behalf. Contributors should no longer \"use AI to generate substantial pieces of code\" or \"use AI to generate user-facing media.\""
+        },
+        {
+          "t": "p",
+          "x": "The post adds: \"We believe that there is a place for AI in software development and that it can be a powerful tool when used appropriately by skilled developers.\""
+        }
+      ]
+    },
+    "games/imouto-unten-voice-ai-sim": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "pc5lY9-AvYA"
+        },
+        {
+          "t": "p",
+          "x": "Easy Fox announced during INDIE Live Expo 2026.12.1, broadcast today, December 1, that its driving-lesson simulation Teaching My Sister to Drive will launch on PC (Steam) on January 19, 2027."
+        },
+        {
+          "t": "p",
+          "x": "In the game, the player sits in the passenger seat and gives spoken instructions into a microphone to teach an AI-driven younger sister how to drive."
+        },
+        {
+          "t": "p",
+          "x": "The sister hears and responds to the player's voice, but she doesn't always do as she is told and sometimes talks back. The lessons grow steadily harder, from beginner courses to real roads, and the player must give quick instructions to deal with unexpected mishaps."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+          "cap": "Multiplayer is reportedly coming soon"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
+        },
+        {
+          "t": "p",
+          "x": "In October 2026, the developer drew attention when it revealed that the demo's player count had grown about 20-fold in a month and that its AI service fees had reached more than $1,000 (about ¥160,000) a day. It was also reported that the studio had taken out a bank loan to cover operating costs, and an interview with Game*Spark covers how that came about and its plans going forward."
+        },
+        {
+          "t": "p",
+          "x": "The studio had also announced that the full version would include the expected token usage fees in the game's price, with no separate charges."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+        },
+        {
+          "t": "p",
+          "x": "Key features: gameplay driven by voice conversation / an irritating younger sister / passenger-seat view / a variety of driving missions / character customization"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+        },
+        {
+          "t": "p",
+          "x": "Teaching My Sister to Drive is scheduled for release on PC (Steam) on January 19, 2027. A free demo is available now."
+        }
+      ]
+    },
+    "games/irisgo-acer-predator-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo, an AI operating system (AI OS) for PCs, will become part of Acer's new Predator Atlas 8 and Predator Atlas 7 handheld gaming devices. A player can press the assistant key on the device mid-game to activate IrisGo, ask a question, and get an answer without leaving the game, or hold the button and say a command such as \"take a screenshot,\" \"show my performance stats,\" or \"turn the volume down.\""
+        },
+        {
+          "t": "p",
+          "x": "\"Gaming sets a high bar for AI. Players notice every interruption, and every trip into a menu pulls them out of the game,\" said Jeffrey Lai, cofounder and CEO of IrisGo."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+          "cap": "IrisGo and Acer leaders show off OpenWorker. Source: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "Lai, who worked at Apple for more than a decade and helped create Siri for Chinese languages, founded the eight-person, Mountain View-based company with Carnegie Mellon University friends in 2025. Andrew Ng funded it with a $3.1 million seed round earlier this year."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+          "cap": "You can check your machine's performance with a voice command with IrisGo. Source: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo taps Acer's MCP tools to control system modes. In-game help and tips are \"not shipping in the first wave,\" Lai said. The handheld uses the same Open Worker harness as the PC, with agent governance such as sandboxing and user approvals; it can't disable a system's VPN or security."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+          "cap": "You can speak commands to IrisGo. Source: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo will be preinstalled, charges a subscription with a free tier, and uses hybrid models, including ones that run locally without consuming tokens."
+        }
+      ]
+    },
+    "games/wow-forever-spoken-voices": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
+        },
+        {
+          "t": "p",
+          "x": "One of World of Warcraft: Forever's most popular player-made add-ons, Spoken, is undergoing a dramatic change in what appears to be an effort to avoid legal trouble. The free add-on voices NPCs and readable items and has been downloaded over 6 million times."
+        },
+        {
+          "t": "p",
+          "x": "Until now, Spoken has used AI to generate new voiced dialogue based on snippets of original in-game voice files recorded by real voice actors. Those voices have now been replaced with new, \"fully designed\" AI voices. Creator Rusty said it was \"necessary to stop using voices based on in-game files\" and that there would not be an \"official\" voice pack with the same voices unless consent was given from the game's original voice actors."
+        },
+        {
+          "t": "p",
+          "x": "Players have not reacted well, calling the new voices \"terrible,\" \"horrible,\" and \"generic.\" \"New voices are not great, I agree,\" Rusty said. \"But they will improve.\""
+        },
+        {
+          "t": "p",
+          "x": "It's unclear if Rusty received official legal notice from Blizzard or from someone representing the game's voice actors. The new voices are being built from scratch to \"avoid guessing and risking the project being taken down completely,\" and users can vote on 56 new voices."
+        }
+      ]
+    },
+    "games/unity-spark-closed-beta": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "xhs35yTpNl8"
+        },
+        {
+          "t": "p",
+          "x": "Billions of people play games. Very few ever make one. We want to change that."
+        },
+        {
+          "t": "p",
+          "x": "Unity Spark is a new way to make and share games right in your browser, whatever your skill level."
+        },
+        {
+          "t": "p",
+          "x": "Closed beta starts Dec 2nd. Join the waitlist."
+        }
+      ]
     }
   }
 }

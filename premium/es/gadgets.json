@@ -14624,6 +14624,172 @@
           "x": "La búsqueda con AI integrada encuentra películas y series por título, actor, personaje, una línea de diálogo o una descripción de la trama, y reconoce dialectos regionales chinos. Lenovo no ha revelado las especificaciones del procesador, la memoria, el almacenamiento ni el Wi-Fi, y no ha anunciado planes para venderla fuera de China."
         }
       ]
+    },
+    "gadgets/tacit-silent-speech-headphones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Tacit, la primera plataforma del mundo para el habla silenciosa, salió del modo sigiloso con $93.5 millones de financiación y presentó su primer producto: los auriculares Tacit Founder Edition, que convierten en texto, en un teléfono o una computadora, cualquier palabra que una persona articule en silencio. Fundada por los neurocientíficos Tyler Benster y Guy Wilson, que se conocieron en Stanford, Tacit está desarrollando el habla silenciosa como la próxima interfaz humana para las computadoras y la AI."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios articulan las palabras sin voz y Tacit convierte esos movimientos sutiles en texto, voz sintetizada o comandos. Tacit usa ondas de radio de baja potencia para medir los movimientos sutiles del habla: sensores ocultos en los auriculares detectan pequeños cambios causados por la lengua, los labios y la mandíbula, y los modelos de Tacit traducen esas señales a lenguaje en tiempo real."
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Tacit ha recopilado más de 80,000 horas de datos de habla de miles de personas, el equivalente a nueve años de habla ininterrumpida. La empresa desarrolla funciones de Silent Speech para auriculares de diadema, auriculares intrauditivos y gafas inteligentes."
+        },
+        {
+          "t": "video",
+          "yt": "rzTe7a_wQxk"
+        },
+        {
+          "t": "p",
+          "x": "Los participantes de la alfa cerrada ya usan los auriculares Tacit para escribir mensajes, dar instrucciones a asistentes de AI y programar sin emitir sonido. Desde hoy, las personas en Estados Unidos pueden reservar los auriculares Tacit Founder Edition con un depósito reembolsable de $99. Tacit prevé comenzar los envíos en otoño de 2027."
+        }
+      ]
+    },
+    "gadgets/bim-nanonode-ai-station": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
+        },
+        {
+          "t": "p",
+          "x": "BIM Computing, la división de computación y computación de alto rendimiento (HPC) de BIM Groupe Holding International Limited, abrió hoy los pedidos de NanoNode. El equipo mantiene trabajando de forma segura a los agentes alojados localmente cuando el portátil se apaga o la oficina cierra. BIM Computing es miembro del programa NVIDIA Inception."
+        },
+        {
+          "t": "p",
+          "x": "NanoNode funciona con BIM OS (basado en Ubuntu), incluye Omarchy (OS agéntico) preinstalado y admite VMs de Windows, Android y macOS (macOS debe instalarlo el usuario). Los agentes trabajan 24/7 con las apps y los archivos que el usuario autorice, como en su computadora y su teléfono. NanoNode cifra los datos almacenados con un chip de seguridad dedicado (opcional en Low), de modo que todo el trabajo puede hacerse en el servidor sin pasar nunca por la nube, lo que garantiza una privacidad total."
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Las ediciones Medium y superiores ejecutan inteligencia de frontera en local con Qwen3.8 Flash-Next. La inferencia Mixture-of-experts mantiene la mayoría de los pesos de los expertos en RAM; la GPU acelera el prefill y la decodificación. Vienen preinstalados modelos abiertos para chat, programación, imágenes, video y voz, sin límites de tokens."
+        },
+        {
+          "t": "p",
+          "x": "«Reacondicionamos GPUs usadas de centros de datos de NVIDIA como aceleradores para uso de escritorio. Nuestro software y nuestros controladores hacen posible la inferencia de modelos grandes por una fracción del costo del hardware más nuevo», dijo Damian Py, fundador de BIM Groupe."
+        }
+      ]
+    },
+    "gadgets/lenovo-thinkbook14-wildcat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo abrió las reservas del ThinkBook 14 G10 IWC en China, donde se comercializa como ThinkBook 14 AI (2027). La configuración incluye un Intel Core 7 350, un procesador de seis núcleos con una frecuencia máxima de 4.8 GHz y una NPU de 17 TOPS. Lenovo combina el procesador con 16 GB de RAM DDR5-5600 y un SSD PCIe 4.0 de 1 TB."
+        },
+        {
+          "t": "p",
+          "x": "La pantalla IPS de 14 pulgadas tiene una resolución de 2560 x 1600 píxeles, una frecuencia de actualización de 120 Hz, 500 nits de brillo típico y una cobertura del 100% de sRGB, junto a una batería de 65 Wh compatible con carga USB-C de 65 W."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Otras características incluyen Wi-Fi 7, una cámara web de 5MP con reconocimiento facial por IR y obturador físico de privacidad, y una bisagra de 180 grados. El modelo chino también incluye el software Tianxi AI de Lenovo, que permite transcribir reuniones, traducir en tiempo real y buscar documentos."
+        },
+        {
+          "t": "p",
+          "x": "La tienda oficial de Lenovo en JD.com ha publicado el ThinkBook 14 AI a 7,999 yuanes (aproximadamente $1,200) en China."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+        }
+      ]
+    },
+    "gadgets/galaxy-book6-india-ai-laptop": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+          "cap": "El presidente de Samsung Electronics, TM Roh (entonces jefe de la división MX), presenta la serie 'Galaxy Book Pro' en 'Samsung Galaxy Unpacked' el 28 de abril de 2021."
+        },
+        {
+          "t": "p",
+          "x": "Samsung Electronics lanzó en India el 'New Galaxy Book6', un portátil con inteligencia artificial (AI) de gama accesible, para ganar terreno en los mercados emergentes. Tras mercados clave como Corea, Estados Unidos y Reino Unido, amplió su venta a India. La estrategia es bajar la barrera de precio de la serie Galaxy Book6, centrada hasta ahora en la gama alta, para captar la demanda de PC de India, que crece con rapidez."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo producto es un único modelo de 14 pulgadas con procesador 'Intel Core 3 304' o 'Core 5 315'. Su precio va de 7만4990 a 10만990 rupias (IVA incluido), un precio de entrada cerca de un 41% inferior al del Galaxy Book6 anterior, lanzado en India en marzo (desde 12만7990 rupias). En Corea se vende por 119만–149만 wones y en Estados Unidos desde $799.99."
+        },
+        {
+          "t": "p",
+          "x": "Pesa 1.35 kg y su batería de 61.2Wh ofrece hasta 25 horas de reproducción de video. Admite funciones de Galaxy AI como 'AI Select', 'AI Cut Out' y 'Note Assist', además de funciones de conexión entre dispositivos como Quick Share y Second Screen. En India incluye de serie Office Home 2024 y una suscripción de 1 año a Microsoft 365."
+        },
+        {
+          "t": "p",
+          "x": "Según la consultora IDC, los envíos de PC en India alcanzaron el año pasado un récord de 1590만 unidades. En el Q2 de este año crecieron un 12.1% interanual hasta 390만 unidades, y en el mismo periodo los envíos de portátiles con AI se dispararon un 109.9%."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+          "cap": "Comparación de precios de entrada de los principales portátiles en el mercado indio. Fuente: cada empresa"
+        },
+        {
+          "t": "p",
+          "x": "El año pasado, la cuota del mercado de PC en India la encabezaron HP (29.1%), Lenovo (18.7%) y Dell (15.1%). Apple también lanzó en marzo su 'MacBook Neo' de gama básica a 6만9900 rupias. Se espera que Samsung Electronics busque diferenciarse con la conectividad con los smartphones y tablets Galaxy."
+        }
+      ]
+    },
+    "gadgets/gadgets-fraimic-eink-frame": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+          "cap": "Lienzo Fraimic AI"
+        },
+        {
+          "t": "p",
+          "x": "Uno de los dispositivos que más atención atrajeron en CES fue el lienzo Fraimic E Ink: un marco que muestra arte o imágenes a elección del usuario, con un modo de creación con AI llamado \"Voice-to-Vision\". A diferencia de los productos rivales, la generación con AI no requiere suscripción. El \"Standard Canvas\" de 13.3 pulgadas en un marco de 14 x 18 pulgadas cuesta $349; una versión de 31.5 pulgadas en un marco de 24 x 36 pulgadas cuesta $1,199."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+          "cap": "Lienzo Fraimic AI"
+        },
+        {
+          "t": "p",
+          "x": "El Standard Canvas usa una pantalla E Ink Spectra 6 de 1,600 x 1,200 y promete una batería de duración \"multi-year\". Basta con tocar el paspartú y describir lo que se desea, estilo artístico incluido, para obtener la imagen en menos de un minuto (a través de OpenAI). La generación con AI funciona con créditos: 100 créditos gratuitos que se renuevan cada año, uno por imagen, y recargas de 12 a 20 centavos por crédito."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+          "cap": "Lienzo Fraimic AI"
+        },
+        {
+          "t": "p",
+          "x": "La pantalla E Ink ofrece una experiencia similar al papel; vista desde el sofá, nadie diría que es una imagen digital, aunque la paleta de seis colores puede revelar sus límites. Mediante una API, herramientas como Tesserae y Home Assistant pueden automatizar el lienzo. El rival SwitchBot Art Frame 2 exige una suscripción de $4 al mes para la AI, y Bloomin8 cobra $10 al mes."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+          "cap": "Lienzo Fraimic AI"
+        },
+        {
+          "t": "p",
+          "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
+        }
+      ]
     }
   }
 }

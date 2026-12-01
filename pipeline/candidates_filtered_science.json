@@ -1,115 +1,127 @@
 {
   "section": "science",
-  "now_iso": "2026-11-30T22:00:35Z",
+  "now_iso": "2026-12-01T22:00:34Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
-      "url": "https://www.nature.com/articles/s42256-026-01329-2",
-      "source": "Nature Machine Intelligence",
+      "title": "AI nearly quadruples promising crystal designs for electronics on same computing budget",
+      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "source": "Phys.org (EPFL)",
       "category": "science",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "ProDiT, a protein diffusion transformer that unifies sequence and structure modelling, generates proteins with specified molecular functions and multiple conformational states (life science / de novo protein design).",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01329-2/MediaObjects/42256_2026_1329_Fig1_HTML.png"
+      "subtopic": "materials",
+      "published_iso": "2026-12-01T15:00:10-05:00",
+      "excerpt": "EPFL's open-source MatInvent pairs a crystal-generating diffusion model with reinforcement learning; on a 250-calculation budget it found 43 stable, unique, novel ~3 eV band-gap candidates versus 11 from Microsoft's MatterGen (Nature Machine Intelligence). Structures still await experimental synthesis.",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg"
     },
     {
-      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning (MatInvent)",
-      "url": "https://www.nature.com/articles/s42256-026-01334-5",
-      "source": "Nature Machine Intelligence",
+      "title": "Collective wisdom and pernicious groupthink may share a common origin",
+      "url": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
+      "source": "Phys.org (PNAS Nexus)",
       "category": "science",
-      "published_iso": "2026-11-26T00:00:00Z",
-      "excerpt": "MatInvent fine-tunes a generative diffusion model for crystals with reinforcement learning, steering it to target properties without the >10,000 labelled examples conditional generation usually needs (materials).",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01334-5/MediaObjects/42256_2026_1334_Fig1_HTML.png"
+      "subtopic": "psychology",
+      "published_iso": "2026-12-01T14:00:00Z",
+      "excerpt": "Gao and Bai ran simulated hiring experiments with Bayesian agents, LLM-based agents, human participants and hiring professionals watching peers' choices; when options were equally good, early picks became entrenched, and the large language model agents were the most biased of all (PNAS Nexus).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg"
     },
     {
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "source": "Nature (News Explainer)",
+      "title": "New model helps detect sources on degraded historical astronomical plates",
+      "url": "https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html",
+      "source": "Phys.org (Shanghai Astronomical Observatory)",
       "category": "science",
-      "published_iso": "2026-11-26T00:00:00Z",
-      "excerpt": "Computer scientists say leading labs such as OpenAI and Anthropic may have found AI-generated algorithms that threaten public-key cryptography; Nature explains what is known and what evidence exists (research automation / math).",
-      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026084.jpg"
+      "subtopic": "astronomy",
+      "published_iso": "2026-12-01T14:40:01-05:00",
+      "excerpt": "Shanghai Astronomical Observatory's Plate-YOLO, a YOLOv5-based detector fine-tuned with Gaia data, finds and calibrates stars on damaged century-old glass plates, solving 146 of 150 previously unsolvable plates from Uzbekistan's Ulugh Beg institute 2.6x faster (The Astronomical Journal).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-model-helps-detect.jpg"
     },
     {
-      "title": "챗GPT·클로드, 알파폴드에 도전장…작동하는 단백질 설계까지",
-      "url": "https://www.dongascience.com/news/81068",
-      "source": "DongA Science",
+      "title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
+      "url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
+      "source": "The Quantum Insider",
       "category": "science",
-      "published_iso": "2026-11-25T17:45:00+09:00",
-      "excerpt": "OpenAI reports general-purpose GPT-6 models designed proteins through reasoning and code alone, with lab tests showing binders to five targets; Claude is also moving into protein design (life science; OpenAI blog 11-24 not yet carded in any section).",
-      "og_image": "https://image.dongascience.com/Photo/2025/05/4a39d39ffe93f95cc1b0b1f203d7e2ea.jpg"
-    },
-    {
-      "title": "잘모르는 화학물질 구조 예측 AI 성능 3배 향상",
-      "url": "https://www.dongascience.com/news/81136",
-      "source": "DongA Science",
-      "category": "science",
-      "published_iso": "2026-11-30T12:10:48+09:00",
-      "excerpt": "KRICT (Na Kyung-seok) and KAIST (Park Chan-young) built an AI that identifies the atomic structure of unknown compounds from IR/Raman spectra and diffraction by reproducing vibrational properties, reaching 45% identification (3x prior methods), aimed at self-driving labs; NeurIPS 2026 (materials/chemistry).",
-      "og_image": "https://image.dongascience.com/Photo/2026/11/17960074396781.jpg"
-    },
-    {
-      "title": "불확실한 분석 알려주는 AI…세포 구조 분석 '크로스체크' 돕는다",
-      "url": "https://www.dongascience.com/news/81041",
-      "source": "DongA Science",
-      "category": "science",
-      "published_iso": "2026-11-24T13:22:01+09:00",
-      "excerpt": "KRISS combined several AI segmentation models on serial block-face SEM images to reconstruct 3D cell organelle structure and map regions of high uncertainty for researchers to recheck (Microscopy and Microanalysis; life science imaging).",
-      "og_image": "https://image.dongascience.com/Photo/2026/11/17954915789903.JPG"
-    },
-    {
-      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
-      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
-      "source": "Singularity Hub",
-      "category": "science",
-      "published_iso": "2026-11-30T13:08:55-08:00",
-      "excerpt": "HHMI Janelia and collaborators linked the fruit-fly connectome to a virtual body, training connectome-wired AI models on real fly tasks guided by video and neural recordings (presented at SfN, not yet peer reviewed; cognition/neuroscience).",
-      "og_image": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
-    },
-    {
-      "title": "Scientists Use AI-Designed CRISPR to Make Disease-Resistant Rice",
-      "url": "https://singularityhub.com/2026/11/18/scientists-use-ai-designed-crispr-to-make-disease-resistant-rice/",
-      "source": "Singularity Hub",
-      "category": "science",
-      "published_iso": "2026-11-18T10:17:56-08:00",
-      "excerpt": "University of Missouri (Bing Yang) adapted Profluent's AI-generated OpenCRISPR-1 editor for rice, editing three SWEET genes at up to 97% efficiency; edited plants resisted three bacterial blight strains and passed edits on (plant molecular biology).",
-      "og_image": "https://singularityhub.com/uploads/2026/11/rice-terraces-bali.jpeg?auto=webp"
-    },
-    {
-      "title": "AI-guided design yields a fast halide solid electrolyte for long-life all-solid-state batteries",
-      "url": "https://www.eurekalert.org/news-releases/1153743",
-      "source": "EurekAlert! (Tianjin University / KeAi)",
-      "category": "science",
-      "published_iso": "2026-11-29T00:00:00Z",
-      "excerpt": "Tianjin University and CAS used LLMs to mine halide-electrolyte data from 100+ papers and ML to find three conductivity descriptors, then synthesized and tested Al-doped LiTa0.9Al0.1O0.5Cl4.8 with high room-temperature conductivity and long cycling (eScience; experimentally validated material).",
-      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "category": "science",
-      "published_iso": "2026-11-23T17:00:00+00:00",
-      "excerpt": "Teams of Gemini agents from Google DeepMind and Google Quantum AI improved known quantum algorithms (fusion and chemistry simulation, Grover search, arcsin state loading), each proved correct in Lean, with the Lean library open-sourced (arXiv 2611.09822; quantum).",
-      "og_image": null,
+      "subtopic": "quantum",
+      "published_iso": "2026-12-01T14:37:22+00:00",
+      "excerpt": "Pasqal researchers used a neutral-atom quantum processor to generate molecular features that improved machine learning models when combined with classical methods.",
+      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_19-35.png",
       "history_match": {
-        "score": 0.236,
-        "date": "2026-11-11",
-        "url": "https://thequantuminsider.com/2026/11/10/google-researchers-use-ai-and-mathematical-proofs-to-cut-quantum-computing-requirements/",
-        "title": "Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements",
+        "score": 0.2,
+        "date": "2026-11-22",
+        "url": "https://quantumcomputingreport.com/university-of-california-quera-and-collaborators-introduce-multi-agent-llm-compiler-qubrio-for-neutral-atom-processors/",
+        "title": "University of California, San Diego, QuEra, and Collaborators Introduce Multi-Agent LLM Compiler Qubrio for Neutral-Atom Processors",
         "band": "related"
       }
+    },
+    {
+      "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
+      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
+      "source": "The Quantum Insider",
+      "category": "science",
+      "subtopic": "physics",
+      "published_iso": "2026-12-01T10:07:14+00:00",
+      "excerpt": "University of Virginia researchers use graph neural networks to speed up large-scale quantum materials simulations and study emerging electronic patterns.",
+      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png",
+      "history_match": {
+        "score": 0.174,
+        "date": "2026-11-17",
+        "url": "https://techxplore.com/news/2026-11-quantum-neural-networks-high-dimensional.html",
+        "title": "Quantum neural networks with high-dimensional quantum neurons",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development",
+      "url": "https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/",
+      "source": "The Quantum Insider",
+      "category": "science",
+      "subtopic": "quantum",
+      "published_iso": "2026-12-01T11:28:54+00:00",
+      "excerpt": "Atom Computing has deployed an AI agent built with NVIDIA Ising to support neutral-atom quantum hardware calibration, troubleshooting and engineering workflows.",
+      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-27.png",
+      "history_match": {
+        "score": 0.186,
+        "date": "2026-11-15",
+        "url": "https://quantumcomputingreport.com/qodex-quantum-nvidia-rtx-bbn-and-u-s-navy-researchers-forecast-unstructured-pdes-on-52-qubit-ibm-hardware/",
+        "title": "QodeX Quantum, NVIDIA, RTX BBN and U.S. Navy researchers forecast unstructured PDEs on 52-qubit IBM hardware",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
+      "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+      "source": "Scientific American",
+      "category": "science",
+      "subtopic": "research_automation",
+      "published_iso": "2026-11-30T17:50:00-05:00",
+      "excerpt": "After days of rumours, Anthropic says unreleased Claude models found a new theoretical attack on the lattice problems behind post-quantum encryption and published four papers; the company says there are no practical consequences for current systems. (Concrete follow-up to the 12-01 rumour card: official lab statement + papers.)",
+      "og_image": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+      "history_match": {
+        "score": 0.205,
+        "date": "2026-12-01",
+        "url": "https://www.nature.com/articles/d41586-026-03875-6",
+        "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+        "band": "related"
+      }
+    },
+    {
+      "title": "OpenAI made another stunning math breakthrough last week - and you probably missed it",
+      "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+      "source": "Scientific American",
+      "category": "science",
+      "subtopic": "research_automation",
+      "published_iso": "2026-12-01T12:15:00-05:00",
+      "excerpt": "Mathematicians have struggled for generations to set bounds on matrix multiplication, a fundamental operation; an OpenAI system has now delivered a surprisingly elegant answer.",
+      "og_image": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200"
     },
     {
       "title": "Amateur astronomers and AI spot a potential dwarf planet",
       "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
       "source": "Scientific American",
       "category": "science",
+      "subtopic": "astronomy",
       "published_iso": "2026-11-29T06:00:00-05:00",
-      "excerpt": "A software engineer and colleagues used Anthropic's Claude and other LLMs to sift survey data and flag what could be a hidden dwarf planet in the outer solar system (astronomy; also covered by DongA Science 11-30).",
+      "excerpt": "A software engineer and colleagues used large language models to sift survey data and find what could be a hidden dwarf-planet-sized world at the edge of the solar system.",
       "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
       "history_match": {
-        "score": 0.302,
+        "score": 0.305,
         "date": "2026-11-22",
         "url": "https://www.nature.com/articles/d41586-026-03790-w",
         "title": "Claude, find me a planet: amateur astronomers are using AI with mixed results",
@@ -117,60 +129,126 @@
       }
     },
     {
+      "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review",
+      "category": "science",
+      "subtopic": "research_automation",
+      "published_iso": "2026-12-01T05:25:16-05:00",
+      "excerpt": "After days of wild rumours, Anthropic's newly disclosed AI-found lattice algorithm turns out not to threaten deployed encryption just yet - an explainer on what the published papers do and don't show.",
+      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
+      "history_match": {
+        "score": 0.3,
+        "date": "2026-12-01",
+        "url": "https://www.nature.com/articles/d41586-026-03875-6",
+        "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+        "band": "related"
+      }
+    },
+    {
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "source": "ScienceDaily (University of Wurzburg)",
+      "category": "science",
+      "subtopic": "materials",
+      "published_iso": "2026-12-01T07:25:47-05:00",
+      "excerpt": "University of Wurzburg researchers built oxide-based nanoscale components that process information, store memories and adapt based on prior activity, mimicking neurons and synapses; a single component can perform three neural functions, pointing to energy-efficient neuromorphic AI hardware.",
+      "og_image": "https://www.sciencedaily.com/images/1920/brain-inspired-electronics-components.webp"
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "source": "ScienceDaily (Princeton University)",
+      "category": "science",
+      "subtopic": "cognition",
+      "published_iso": "2026-11-30T19:06:49-05:00",
+      "excerpt": "Princeton engineers fused tens of thousands of living brain cells with microscopic 3D electronics; the biological computing device learned to distinguish different patterns of electrical signals, a step toward energy-efficient AI.",
+      "og_image": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp"
+    },
+    {
+      "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
+      "source": "ScienceDaily (Stanford Medicine)",
+      "category": "science",
+      "subtopic": "cognition",
+      "published_iso": "2026-11-24T23:11:59-05:00",
+      "excerpt": "An AI model of functional connectivity applied to thousands of children's brain scans from the ABCD study revealed three distinct brain types underlying ADHD and anxiety symptoms.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.164,
+        "date": "2026-11-26",
+        "url": "https://www.psypost.org/scientists-at-meta-decode-typed-sentences-from-brain-activity-without-surgically-implanted-chips/",
+        "title": "Scientists at Meta decode typed sentences from brain activity without surgically implanted chips",
+        "band": "related"
+      }
+    },
+    {
+      "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+      "url": "https://arxiv.org/abs/2611.36672",
+      "source": "arXiv",
+      "category": "science",
+      "subtopic": "physics",
+      "published_iso": "2026-11-26T00:00:00Z",
+      "excerpt": "An end-to-end AI agent learns to operate a quantum diamond microscope from its documentation, calibrates it, plans and runs measurements and interprets results to choose next experiments; applied to rare-earth mine tailings and cross-checked with electron microscopy, it identifies magnetic mineral phases.",
+      "og_image": null
+    },
+    {
+      "title": "Nowcasting earthquakes with QuakeGPT off Hokkaido and Tohoku, Japan",
+      "url": "https://arxiv.org/abs/2611.40228",
+      "source": "arXiv",
+      "category": "science",
+      "subtopic": "physics",
+      "published_iso": "2026-11-30T00:00:00Z",
+      "excerpt": "Nanjo et al. extend earthquake nowcasting with an ensemble earthquake-potential-state indicator and a QuakeGPT generative model, applied to the 2013-2026 JMA catalogue of the subduction zone off Hokkaido and Tohoku, tracking how M6.5+ potential rises in the year before large quakes.",
+      "og_image": null
+    },
+    {
       "title": "Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections",
       "url": "https://arxiv.org/abs/2611.37042",
       "source": "arXiv",
       "category": "science",
+      "subtopic": "astronomy",
       "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "Of 127 CHIME/FRB bursts with baseband data, 29% were grating-lobe detections that make bursts look narrowband; these dominate eleven published ML hidden-repeater candidate lists, none of which predicts later repeaters better than chance (astronomy / FRBs).",
+      "excerpt": "Dany Vohl shows that many machine-learning 'hidden repeater' fast-radio-burst candidates from eleven published lists are grating-lobe detections in CHIME's beam that only look narrowband - an instrument artifact the classifiers mistook for physics.",
       "og_image": null
     },
     {
-      "title": "El Agente en accion: Closed-loop prediction of longer molecular qubit lifetimes",
-      "url": "https://arxiv.org/abs/2611.37922",
-      "source": "arXiv",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
       "category": "science",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "Supervised AI agents (Aspuru-Guzik and colleagues) proposed counterion substitutions to a vanadyl molecular qubit and computed that iodine or fluorine substitution would extend room-temperature spin lifetime by 22-53% and 21-34%; computational only, no lab confirmation yet (quantum chemistry).",
-      "og_image": null
+      "subtopic": "physics",
+      "published_iso": "2026-11-30T12:00:00Z",
+      "excerpt": "GenFocal, a probabilistic generative ML framework (Nature Machine Intelligence), maps coarse global climate simulations to 2-hourly ~25 km regional weather; it produced 80 North Atlantic tropical cyclones for 2010-2019 versus 17 in the raw simulation and 78 observed.",
+      "og_image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
     },
     {
-      "title": "A new model helps AI and humans team up effectively",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "source": "MIT News",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind",
       "category": "science",
-      "published_iso": "2026-11-30T05:00:00Z",
-      "excerpt": "An MIT model predicts when an AI assistant will improve or degrade the accuracy of a human-AI team, tied to correlation neglect, and how to intervene so the team does better (psychology/decision science).",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202611/MIT-CorrelationNeglect-01-press.jpg"
-    },
-    {
-      "title": "Could the way you write affect how AI judges you? Study finds hidden biases",
-      "url": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "published_iso": "2026-11-30T11:40:06-05:00",
-      "excerpt": "Dalhousie researchers gave ten open-weight LLMs 260 meaning-matched sentence sets in four English varieties; the models tied African American Vernacular English and Nigerian Pidgin to negative traits in housing scenarios (AIES 2026; LLM cognition/bias).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/could-the-way-you-writ.jpg"
-    },
-    {
-      "title": "Psychology experiment compares how real and computer-generated influencers affect women across adulthood",
-      "url": "https://www.psypost.org/psychology-experiment-compares-how-real-and-computer-generated-influencers-affect-women-across-adulthood/",
-      "source": "PsyPost",
-      "category": "science",
-      "published_iso": "2026-11-30T14:00:38+00:00",
-      "excerpt": "Over 300 adult women viewed matched Instagram photos of human and AI-generated influencers to test whether computer-generated personas trigger the same appearance pressures as real people (psychology experiment).",
-      "og_image": "https://www.psypost.org/wp-content/uploads/2025/10/tiktok.jpg"
+      "subtopic": "quantum",
+      "published_iso": "2026-11-23T17:00:00+00:00",
+      "excerpt": "Teams of Gemini 4 agents improved quantum algorithms - an 11.8x cheaper fusion-energy circuit, a 2.5x faster cytochrome P450 simulation, a 2.57x Grover speedup and a 290x arcsin routine - each proven correct in the Lean theorem prover (arXiv 2611.09822).",
+      "og_image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw",
+      "history_match": {
+        "score": 0.192,
+        "date": "2026-11-11",
+        "url": "https://thequantuminsider.com/2026/11/10/google-researchers-use-ai-and-mathematical-proofs-to-cut-quantum-computing-requirements/",
+        "title": "Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 16,
+    "kept": 18,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 2,
+    "review": 8,
     "same_story_pairs": []
   },
   "history_digest": [
@@ -893,6 +971,31 @@
       "date": "2026-11-30",
       "title": "\"고난도 수학 학습지도, 인간 교사가 AI보다 더 잘해\" (Cambridge RCT: human tutor vs Khanmigo AI tutor vs search)",
       "url": "https://www.dongascience.com/news/81125"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
+      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "잘모르는 화학물질 구조 예측 AI 성능 3배 향상",
+      "url": "https://www.dongascience.com/news/81136"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AI-guided design yields a fast halide solid electrolyte for long-life all-solid-state batteries",
+      "url": "https://www.eurekalert.org/news-releases/1153743"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6"
     }
   ]
 }

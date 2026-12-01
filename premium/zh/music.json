@@ -12298,6 +12298,137 @@
           "x": "以AI音乐登顶无线电视台音乐节目为契机，歌谣界内外认为，亟需制定兼顾与真人歌手公平性的节目排名统计标准，并完善著作权制度，这样的呼声日益高涨。"
         }
       ]
+    },
+    "music/shaggy-umanitek-deepfakes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/2025-10-15-SGY-0292-1-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Shaggy"
+        },
+        {
+          "t": "p",
+          "x": "有人冒充他的“Shaggy Make a Difference Foundation”，才让这位舞厅雷鬼偶像意识到深度伪造的风险——当时有人在网上冒充他，以其慈善事业的名义募捐。"
+        },
+        {
+          "t": "p",
+          "x": "这位Grammy得主与Granderson Des Rochers的律师以及AI公司Umanitek合作，查明自己的肖像被滥用的范围有多广。在Umanitek的协助下，社交媒体平台上79个冒充Shaggy的账号、13个AI-generated歌曲和视频，以及未经许可上传到YouTube的100多首Shaggy歌曲已被下架。"
+        },
+        {
+          "t": "p",
+          "x": "Shaggy明确表示，他并非完全反对AI，并称Suno等AI音乐平台是他音乐制作工具库中的又一件利器。借助AI，他可以在合作者Lavbbe亲自录音前，用她嗓音的AI版本为歌曲制作小样。"
+        },
+        {
+          "t": "p",
+          "x": "“它已经来了。你要么接受它，把它当作工具，为己所用；要么就坐在那里对抗，被甩在后面，所有人都会超过你。”他说，“如果有人真想用我的声音赚钱、卖唱片之类的，那我就有意见了。”"
+        }
+      ]
+    },
+    "music/seoulphil-gemini-carol": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201147800017_01_i_P4.jpg",
+          "cap": "Google与首尔市立交响乐团签署MOU，扩展AI音乐创作生态"
+        },
+        {
+          "t": "p",
+          "x": "首尔市立交响乐团将于12日全球首演借助Google人工智能(AI)创作的管弦乐颂歌《首尔的寂静之夜》。"
+        },
+        {
+          "t": "p",
+          "x": "Google于1日表示，已与首尔爱乐乐团签署业务合作协议(MOU)，借助AI开展音乐创作。"
+        },
+        {
+          "t": "p",
+          "x": "合作作品《首尔的寂静之夜》由首尔爱乐乐团副指挥Song Min-gyu借助Google的AI“Gemini”将音乐构想具体化，再将AI音乐生成工具“Flow Music”给出的结果改编为管弦乐而成。"
+        },
+        {
+          "t": "p",
+          "x": "该曲将在首尔COEX星空图书馆举行的“首尔爱乐Miracle Seoul”音乐会上首演。"
+        },
+        {
+          "t": "p",
+          "x": "演出结束后，双方计划通过首尔爱乐乐团和Google Korea的官方渠道公开早期作品版本和创作日志。"
+        },
+        {
+          "t": "p",
+          "x": "双方还商定，今后2年将在借助AI的音乐创作和管弦乐改编方面开展合作，并通过免费市民演出和网络直播推出合作作品。"
+        },
+        {
+          "t": "p",
+          "x": "共同创作的音源将作为公共文化资产公开并捐赠。"
+        },
+        {
+          "t": "p",
+          "x": "Google对外事务政策知识与信息部门副总裁克里斯·特纳表示：“希望AI能在艺术家固有创造力的基础上，成为探索新想法、拓展创作视野的灵感工具。”"
+        }
+      ]
+    },
+    "music/vibresia-ai-visualizer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.synthtopia.com/wp-content/uploads/2026/11/warp.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Vibresia是Minith Labs推出的免费音乐可视化工具，可将Mac或PC上播放的音频转化为动画视觉效果，并让用户在AI助手帮助下创建自己的视觉场景。该应用会监听系统音频、分析音乐，并随节拍切换场景。"
+        },
+        {
+          "t": "p",
+          "x": "Vibresia将这些视觉场景称为“vibescapes”，涵盖从抽象特效、几何图案到像素风角色等多种风格。其Auto Scan功能每隔几个小节轮换场景，转场时机与音乐同步。"
+        },
+        {
+          "t": "p",
+          "x": "每个vibescape都以GLSL函数编写，用户可以自己创建，也可以向AI助手描述想要的效果。应用会编译代码、渲染预览，并用通俗语言解释错误。在视觉效果正常运行之前，不会保存任何内容。"
+        },
+        {
+          "t": "p",
+          "x": "该应用内置MCP服务器，可让兼容的AI助手创建、检查和修改vibescapes，包括查看渲染结果。它自带18个内置vibescape，源代码以MIT许可证开放。"
+        },
+        {
+          "t": "p",
+          "x": "Vibresia现已开放免费下载，适用于运行macOS 14.2或更高版本的Apple silicon Mac；另有社区构建的Windows测试版，支持64-bit Windows 10和11。"
+        }
+      ]
+    },
+    "music/chiptune-nes-text-to-music": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "现代文本生成音乐（T2M）模型能生成多种风格的音乐，但用于电子游戏音乐的探索很少。本文研究面向Nintendo Entertainment System（NES）音乐的自回归T2M模型，因为NES提供了一个标准化的游戏音乐空间，所有乐曲都为四个合成器创作。NES音乐有多种表示形式：音频信号、MIDI和合成器机器码（NLM）。因此，我们提出三个共享同一架构的Transformer模型：一个音频模型，以及分别针对MIDI和NLM的两个符号模型。"
+        },
+        {
+          "t": "p",
+          "x": "为支持音频模型，我们首先评估了EnCodec和DAC作为NES音乐神经音频编解码器的表现。DAC优于EnCodec，但两者在NES音乐上的表现都不如在一般非芯片音乐（MTG-Jamendo）上。我们以DAC作为音频模型的神经编解码器，将三个模型与MusicGen基线进行比较。结果显示，三个模型均优于基线，且符号模型优于音频模型，即便后者在MTG-Jamendo上预训练过。这表明最先进的神经编解码器难以重建芯片音乐风格的电子游戏音乐。"
+        }
+      ]
+    },
+    "music/aimro-ai-royalty-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+          "cap": "AIMRO标志与高管"
+        },
+        {
+          "t": "p",
+          "x": "AI Music Rights Organization（AIMRO）是一家新机构，为AI音乐创作者提供登记歌曲、收取版税的渠道，可替代ASCAP、BMI等版权管理公司。它由音乐行业资深人士Steve Stewart（曾任Stone Temple Pilots的私人经纪人）与从事过音乐出版的Joe Berman于5月创立，目标是让用AI工具生成曲子的人把这些作品变成创收机会。"
+        },
+        {
+          "t": "p",
+          "x": "Stewart表示：“我们看到，新创作者受到的待遇，与那些承受行业旧有收费机制低效之苦的人之间，存在巨大落差。”"
+        },
+        {
+          "t": "p",
+          "x": "用户可通过两档方案使用AIMRO：免费档可登记曲目；每月$9.99的付费档增加主动授权内容的功能，并可无限量分发至Apple Music、Spotify等平台。授权与版税收取技术由Word Collections支持，曲目登记在以生物识别验证创作者ID的区块链上。"
+        },
+        {
+          "t": "p",
+          "x": "AIMRO问世之际，业界正围绕Suno、Udio等AI生成工具搭建基础设施，而SZA、Jack Antonoff等艺人则批评这些模型。Stewart称ASCAP和BMI“一成不变”，并说：“我们是底层版权管理体系的镐和铲。”"
+        }
+      ]
     }
   }
 }

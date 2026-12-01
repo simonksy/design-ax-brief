@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-eu-aiact-dec2-bans",
+      "id": "politics-eu-copyright-abroad",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU AI Act 금지\n12월 2일부터 확대",
-      "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예도 끝낸다.",
-      "mini_headline": "EU AI Act 금지 확대",
+      "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
+      "body": "EU 이사회 문서가 역외에서 학습한 AI에도 EU 저작권을 적용할지 따진다.",
+      "mini_headline": "EU 저작권과 해외 학습 AI",
       "tool": "Politics",
-      "source": "Telecompaper",
-      "url": "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377",
+      "source": "Euractiv",
+      "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
@@ -19,101 +19,131 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+            "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+            "cap": "[Edwin Tan via Getty Images]"
           },
           {
             "t": "p",
-            "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행이 늘어나고 AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시 전환 기간도 끝난다."
+            "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정을 적용할지 명확히 하려 한다. 이사회 문서에는 곧 있을 EU 저작권 개혁의 선택지가 담겼다."
+          },
+          {
+            "t": "p",
+            "x": "(기사 전문은 Rapporteur Pro 유료 구독자만 볼 수 있다.)"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "EU AI Act widens bans\nfrom 2 December",
-          "body": "From 2 December the EU AI Act bans more practices and ends the grace period for labelling AI-generated content.",
-          "mini_headline": "EU AI Act widens bans",
+          "headline": "EU weighs copyright reach\nover AI trained abroad",
+          "body": "A Council document floats clarifying whether EU copyright rules apply to AI models trained outside the bloc.",
+          "mini_headline": "EU copyright vs\nAI trained abroad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "Additional provisions under the EU's Artificial Intelligence Act (AI Act) will begin on 02 December. These include an expansion of the list of prohibited AI practices and the conclusion of the transition period regarding the technical labeling of AI-generated content."
+                "x": "Council eyes clarifying if EU copyright rules cover AI models trained abroad. A Council document lays out options for the upcoming EU copyright reform."
+              },
+              {
+                "t": "p",
+                "x": "(The full article is behind Rapporteur Pro's paywall.)"
               }
             ]
           }
         },
         "ko": {
-          "headline": "EU AI Act 금지\n12월 2일부터 확대",
-          "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예도 끝낸다.",
-          "mini_headline": "EU AI Act 금지 확대",
+          "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
+          "body": "EU 이사회 문서가 역외에서 학습한 AI에도 EU 저작권을 적용할지 따진다.",
+          "mini_headline": "EU 저작권과 해외 학습 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행이 늘어나고 AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시 전환 기간도 끝난다."
+                "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정을 적용할지 명확히 하려 한다. 이사회 문서에는 곧 있을 EU 저작권 개혁의 선택지가 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "(기사 전문은 Rapporteur Pro 유료 구독자만 볼 수 있다.)"
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU AI Act\n12月2日から禁止拡大",
-          "body": "12月2日からEU AI Actの禁止が広がり、AI-generatedの表示猶予も終わる。",
-          "mini_headline": "EU AI Actが禁止を拡大",
+          "headline": "EU、国外で学習したAIに\n著作権の適用を検討",
+          "body": "EU理事会の文書が、域外で学習したAIモデルにEU著作権規則が及ぶかの明確化を提起した。",
+          "mini_headline": "EU著作権と国外学習AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EUの人工知能法(Artificial Intelligence Act、AI Act)の追加規定が12月2日に始まる。禁止されるAI慣行のリストが拡大され、AI-generatedコンテンツ(AI生成コンテンツ)の技術的な表示に関する移行期間も終了する。"
+                "x": "EU理事会（Council）は、国外で学習したAIモデルにもEUの著作権規則が適用されるかを明確にすることを検討している。理事会の文書は、今後のEU著作権改革に向けた選択肢を示している。"
+              },
+              {
+                "t": "p",
+                "x": "（記事全文はRapporteur Proの有料会員向けである。）"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU AI Act\n12月2日起扩大禁令",
-          "body": "12月2日起EU AI Act扩大禁止范围，并结束AI-generated内容标注宽限期。",
-          "mini_headline": "EU AI Act扩大禁令",
+          "headline": "EU考虑版权规则\n是否覆盖境外训练AI",
+          "body": "EU理事会一份文件提出，应明确EU版权规则是否适用于在境外训练的AI模型。",
+          "mini_headline": "EU版权与境外训练AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
+                "x": "EU理事会（Council）正考虑明确EU版权规则是否适用于在境外训练的AI模型。理事会的一份文件为即将进行的EU版权改革列出了多种方案。"
+              },
+              {
+                "t": "p",
+                "x": "（全文为Rapporteur Pro付费内容。）"
               }
             ]
           }
         },
         "es": {
-          "headline": "EU AI Act amplía prohibiciones\ndesde el 2 de diciembre",
-          "body": "Desde el 2 de diciembre, la EU AI Act veta más prácticas y cierra la prórroga para etiquetar contenido AI-generated.",
-          "mini_headline": "La EU AI Act amplía prohibiciones",
+          "headline": "La UE estudia si su copyright\nalcanza a la IA entrenada fuera",
+          "body": "Un texto del Consejo plantea aclarar si el copyright de la UE se aplica a modelos de IA entrenados fuera del bloque.",
+          "mini_headline": "Copyright de la UE e IA entrenada fuera",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan vía Getty Images]"
               },
               {
                 "t": "p",
-                "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
+                "x": "El Consejo (Council) estudia aclarar si las normas de copyright de la UE (EU) cubren a los modelos de IA (AI) entrenados en el extranjero. Un documento del Consejo expone opciones para la próxima reforma del copyright de la UE."
+              },
+              {
+                "t": "p",
+                "x": "(El artículo completo está tras el muro de pago de Rapporteur Pro.)"
               }
             ]
           }
@@ -121,73 +151,93 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "EU AI Act 금지\n12월 2일부터 확대",
-          "body": "EU AI Act가 12월 2일부터 금지를 넓히고 AI 생성물 표시 유예를 끝낸다.",
-          "mini_headline": "EU AI Act 금지 확대",
+          "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
+          "body": "EU 이사회 문서가 역외 학습 AI에도 EU 저작권 규정이 적용되는지 따져 본다.",
+          "mini_headline": "EU 저작권과 해외 학습 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EU 인공지능법(Artificial Intelligence Act, AI Act)의 추가 조항이 12월 2일부터 시행된다. 금지되는 AI 관행 목록이 늘어나고, AI-generated 콘텐츠(AI 생성 콘텐츠)의 기술적 표시에 관한 전환 기간도 끝난다."
+                "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정이 적용되는지 명확히 하는 방안을 검토하고 있다. 이사회 문서는 곧 있을 EU 저작권 개혁을 위한 선택지를 제시한다."
+              },
+              {
+                "t": "p",
+                "x": "(기사 전문은 Rapporteur Pro 유료 구독자에게만 공개된다.)"
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU AI Act\n12月2日から禁止拡大",
-          "body": "12月2日からEU AI Actの禁止が広がり、AI-generatedの表示猶予も終わる。",
-          "mini_headline": "EU AI Actが禁止を拡大",
+          "headline": "EU、国外で学習したAIに\n著作権の適用を検討",
+          "body": "EU理事会の文書が、域外で学習したAIモデルにEU著作権規則が及ぶかの明確化を提起した。",
+          "mini_headline": "EU著作権と国外学習AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EUの人工知能法(Artificial Intelligence Act、AI Act)の追加規定が12月2日に始まる。禁止されるAI慣行のリストが拡大され、AI-generatedコンテンツ(AI生成コンテンツ)の技術的な表示に関する移行期間も終了する。"
+                "x": "EU理事会（Council）は、国外で学習したAIモデルにもEUの著作権規則が適用されるかを明確にすることを検討している。理事会の文書は、今後のEU著作権改革に向けた選択肢を示している。"
+              },
+              {
+                "t": "p",
+                "x": "（記事全文はRapporteur Proの有料会員向けである。）"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU AI Act\n12月2日起扩大禁令",
-          "body": "12月2日起EU AI Act扩大禁止范围，并结束AI-generated内容标注宽限期。",
-          "mini_headline": "EU AI Act扩大禁令",
+          "headline": "EU考虑版权规则\n是否覆盖境外训练AI",
+          "body": "EU理事会一份文件提出，应明确EU版权规则是否适用于在境外训练的AI模型。",
+          "mini_headline": "EU版权与境外训练AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan via Getty Images]"
               },
               {
                 "t": "p",
-                "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
+                "x": "EU理事会（Council）正考虑明确EU版权规则是否适用于在境外训练的AI模型。理事会的一份文件为即将进行的EU版权改革列出了多种方案。"
+              },
+              {
+                "t": "p",
+                "x": "（全文为Rapporteur Pro付费内容。）"
               }
             ]
           }
         },
         "es": {
-          "headline": "EU AI Act amplía prohibiciones\ndesde el 2 de diciembre",
-          "body": "Desde el 2 de diciembre, la EU AI Act veta más prácticas y cierra la prórroga para etiquetar contenido AI-generated.",
-          "mini_headline": "La EU AI Act amplía prohibiciones",
+          "headline": "La UE estudia si su copyright\nalcanza a la IA entrenada fuera",
+          "body": "Un texto del Consejo plantea aclarar si el copyright de la UE se aplica a modelos de IA entrenados fuera del bloque.",
+          "mini_headline": "Copyright de la UE e IA entrenada fuera",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+                "cap": "[Edwin Tan vía Getty Images]"
               },
               {
                 "t": "p",
-                "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
+                "x": "El Consejo (Council) estudia aclarar si las normas de copyright de la UE (EU) cubren a los modelos de IA (AI) entrenados en el extranjero. Un documento del Consejo expone opciones para la próxima reforma del copyright de la UE."
+              },
+              {
+                "t": "p",
+                "x": "(El artículo completo está tras el muro de pago de Rapporteur Pro.)"
               }
             ]
           }
@@ -195,337 +245,15 @@
       }
     },
     {
-      "id": "politics-eu-match-act-dutch",
+      "id": "china-humanoid-export-curbs",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
-      "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드 편에 섰다.",
-      "mini_headline": "EU, 칩 문제로 네덜란드 지지",
+      "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
+      "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어 수출을 통제한다고 밝혔다.",
+      "mini_headline": "중국, 휴머노이드 수출 통제",
       "tool": "Politics",
-      "source": "POLITICO Europe",
-      "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-            "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하는 모습. | Pool photo by Clemens Bilan/Getty Images"
-          },
-          {
-            "t": "p",
-            "x": "중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 EU 국가들도 따르라는 미국(U.S.) 의회 법안에 유럽의 반발이 거세지고 있다. 비공개 논의 내용을 아는 네 명에 따르면 월요일 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 법안에 반대하는 네덜란드 정부 편에 섰다."
-          },
-          {
-            "t": "p",
-            "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
-          },
-          {
-            "t": "p",
-            "x": "법안은 미국(U.S.)의 동맹국에 150일 안에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준으로 맞추거나 그 방향으로 진전을 보이라고 요구한다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안에 다시 힘이 실렸다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 돌리며 연례 국방 법안에 넣으려 한다."
-          },
-          {
-            "t": "p",
-            "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상으로 풀자고 촉구하면서 가능하면 “이 법안이 의회에서 통과되지 않는 방식”이면 좋겠다고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "EU backs Dutch against\nUS chip export bill",
-          "body": "Five EU states backed the Netherlands against the US MATCH Act, which would extend chip-tool export curbs to EU firms.",
-          "mini_headline": "EU backs Dutch on chips",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "A demonstration of how to place a microchip into a testing device at the IHP Leibnitz Institute for Innovative Microelectronics in Frankfurt. | Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "European resistance is building against a U.S. congressional bill that would require EU countries to abide by Washington's restrictions on exports of chipmaking equipment to China. At a meeting of EU trade ministers on Monday, Germany and France, along with Belgium, Portugal and Sweden all backed The Hague's opposition to the legislation, according to four people with knowledge of the closed-door discussions."
-              },
-              {
-                "t": "p",
-                "x": "“Controls between allies must be agreed — not imposed. We have serious concerns about the MATCH Act as currently discussed,” EU trade chief Maroš Šefčovič told reporters. The Netherlands is home to ASML; Germany is home to two of its key suppliers, Zeiss and Trumpf."
-              },
-              {
-                "t": "p",
-                "x": "The legislation would give U.S. allies 150 days to align their restrictions on sales and servicing of advanced chipmaking equipment to China with Washington's, or show progress toward doing so. It gained fresh impetus following revelations of sales by Nvidia to clients suspected of acting as fronts for Chinese buyers. House lawmakers are circulating revised texts, alongside the AI OVERWATCH Act, to include in an annual defense package."
-              },
-              {
-                "t": "p",
-                "x": "Dutch Trade Minister Sjoerd Sjoerdsma appealed for a negotiated solution, preferably “without this act being approved in Congress.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
-          "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드 편에 섰다.",
-          "mini_headline": "EU, 칩 문제로 네덜란드 지지",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하는 모습. | Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 EU 국가들도 따르라는 미국(U.S.) 의회 법안에 유럽의 반발이 거세지고 있다. 비공개 논의 내용을 아는 네 명에 따르면 월요일 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 법안에 반대하는 네덜란드 정부 편에 섰다."
-              },
-              {
-                "t": "p",
-                "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
-              },
-              {
-                "t": "p",
-                "x": "법안은 미국(U.S.)의 동맹국에 150일 안에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준으로 맞추거나 그 방향으로 진전을 보이라고 요구한다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안에 다시 힘이 실렸다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 돌리며 연례 국방 법안에 넣으려 한다."
-              },
-              {
-                "t": "p",
-                "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상으로 풀자고 촉구하면서 가능하면 “이 법안이 의회에서 통과되지 않는 방식”이면 좋겠다고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "EUがオランダを支持\nUS半導体輸出法案に反対",
-          "body": "EUの五か国が、US MATCH Actに反対するオランダを支持した。",
-          "mini_headline": "EU、半導体でオランダ支持",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "フランクフルトのIHPライプニッツ革新的マイクロエレクトロニクス研究所で、マイクロチップを試験装置に装着する方法が実演されている。| Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "中国向け半導体製造装置の輸出に対する米国(U.S.)の規制にEU諸国も従うよう求める米国(U.S.)議会の法案に、欧州で反発が広がっている。非公開の協議を知る四人の関係者によると、月曜日のEU通商相会合で、ドイツとフランスに加え、ベルギー、ポルトガル、スウェーデンがそろって法案に反対するオランダ政府の立場を支持した。"
-              },
-              {
-                "t": "p",
-                "x": "EUのマロシュ・シェフチョビッチ通商担当委員は記者団に「同盟国間の規制は押し付けではなく合意によるべきだ。現在議論されているMATCH Actには重大な懸念がある」と述べた。オランダにはASMLが、ドイツにはその主要サプライヤーであるZeissとTrumpfの二社がある。"
-              },
-              {
-                "t": "p",
-                "x": "法案は米国(U.S.)の同盟国に対し、先端半導体製造装置の中国向け販売・保守に関する規制を米国に合わせるか、その方向への進展を示すまで150日の猶予を与える。Nvidiaが中国の買い手の隠れみのと疑われる顧客に販売していたことが明らかになり、法案は新たな勢いを得た。下院議員らはAI OVERWATCH Actとともに修正案を回覧し、年次国防法案に盛り込もうとしている。"
-              },
-              {
-                "t": "p",
-                "x": "オランダのシュールト・シュールツマ貿易相は交渉による解決を求め、できれば「この法案が議会で承認されることなく」決着させたいと訴えた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "EU力挺荷兰\n反对US芯片出口法案",
-          "body": "EU五国支持荷兰反对US MATCH Act，该法案将把芯片设备出口管制延伸至EU企业。",
-          "mini_headline": "EU在芯片问题上力挺荷兰",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "在法兰克福IHP莱布尼茨创新微电子研究所，工作人员演示如何将微芯片放入测试设备。| Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "一项要求EU国家遵守美国(U.S.)对华芯片制造设备出口限制的美国(U.S.)国会法案，正在欧洲引发越来越多的抵制。据四名了解闭门讨论的人士透露，在周一的EU贸易部长会议上，德国和法国以及比利时、葡萄牙和瑞典都支持荷兰政府反对该立法的立场。"
-              },
-              {
-                "t": "p",
-                "x": "EU贸易事务负责人马罗什·谢夫乔维奇对记者表示：“盟友之间的管制必须经过协商一致，而不是强加于人。我们对目前讨论中的MATCH Act深感担忧。”荷兰是ASML的所在地，德国则拥有其两家关键供应商Zeiss和Trumpf。"
-              },
-              {
-                "t": "p",
-                "x": "该法案将给予美国(U.S.)盟友150天时间，使其对华销售和维护先进芯片制造设备的限制与美国保持一致，或展示取得的进展。在Nvidia被曝向涉嫌充当中国买家幌子的客户销售产品后，该法案获得新的推动力。众议院议员正在传阅修订文本，连同AI OVERWATCH Act一起，准备纳入年度国防法案。"
-              },
-              {
-                "t": "p",
-                "x": "荷兰贸易大臣斯朱尔德·斯朱尔兹马呼吁通过谈判解决问题，最好是“不让该法案在国会获得通过”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La EU respalda a Países Bajos\ncontra la ley de chips de US",
-          "body": "Cinco Estados de la EU apoyaron a Países Bajos contra la US MATCH Act, que extendería controles de chips a la EU.",
-          "mini_headline": "La EU apoya a Países Bajos en chips",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "Demostración de cómo colocar un microchip en un dispositivo de prueba en el IHP Leibniz Institute for Innovative Microelectronics de Fráncfort. | Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "Crece en Europa la resistencia a un proyecto de ley del Congreso de U.S. que obligaría a los países de la EU a acatar las restricciones de Washington a la exportación de equipos de fabricación de chips a China. En una reunión de ministros de Comercio de la EU celebrada el lunes, Alemania y Francia, junto con Bélgica, Portugal y Suecia, respaldaron la oposición de La Haya a la ley, según cuatro personas al tanto de las conversaciones a puerta cerrada."
-              },
-              {
-                "t": "p",
-                "x": "“Los controles entre aliados deben acordarse, no imponerse. Tenemos serias dudas sobre la MATCH Act tal como se discute actualmente”, dijo a los periodistas el responsable de Comercio de la EU, Maroš Šefčovič. Países Bajos es la sede de ASML; Alemania alberga a dos de sus proveedores clave, Zeiss y Trumpf."
-              },
-              {
-                "t": "p",
-                "x": "La ley daría a los aliados de U.S. 150 días para alinear con las de Washington sus restricciones a la venta y el mantenimiento de equipos avanzados de fabricación de chips en China, o para demostrar avances en esa dirección. Cobró nuevo impulso tras revelarse ventas de Nvidia a clientes sospechosos de actuar como pantalla de compradores chinos. Los legisladores de la Cámara de Representantes hacen circular textos revisados, junto con la AI OVERWATCH Act, para incluirlos en un paquete anual de defensa."
-              },
-              {
-                "t": "p",
-                "x": "El ministro neerlandés de Comercio, Sjoerd Sjoerdsma, pidió una solución negociada, preferiblemente “sin que esta ley sea aprobada en el Congreso”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "EU, 네덜란드 편에\nUS 칩 수출법 반대",
-          "body": "EU 다섯 나라가 US MATCH Act에 맞선 네덜란드를 지지했다.",
-          "mini_headline": "EU, 칩 문제로 네덜란드 지지",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "프랑크푸르트의 IHP 라이프니츠 혁신마이크로전자연구소에서 마이크로칩을 시험 장비에 넣는 방법을 시연하고 있다. | Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "EU 국가들에 중국을 겨냥한 미국(U.S.)의 반도체 장비 수출 규제를 따르도록 요구하는 미국(U.S.) 의회 법안에 유럽의 반발이 커지고 있다. 비공개 논의 내용을 아는 네 명에 따르면, 월요일 열린 EU 통상장관 회의에서 독일과 프랑스, 벨기에, 포르투갈, 스웨덴이 모두 이 법안에 반대하는 네덜란드 정부의 입장을 지지했다."
-              },
-              {
-                "t": "p",
-                "x": "EU 통상 담당 집행위원 마로시 셰프초비치는 기자들에게 “동맹 간 통제는 강요가 아니라 합의로 정해야 한다. 지금 논의되는 MATCH Act에 대해 심각한 우려가 있다”고 말했다. 네덜란드에는 ASML이 있고, 독일에는 ASML의 핵심 공급사인 Zeiss와 Trumpf가 있다."
-              },
-              {
-                "t": "p",
-                "x": "법안은 미국(U.S.)의 동맹국에 첨단 반도체 장비의 대중국 판매·정비 규제를 미국 수준에 맞추거나 그 방향으로 진전을 보이도록 150일의 시한을 준다. Nvidia가 중국 구매자의 위장 창구로 의심되는 고객에게 판매한 사실이 드러나면서 법안은 새로 힘을 얻었다. 하원 의원들은 AI OVERWATCH Act와 함께 수정안을 회람하며 연례 국방 법안에 넣으려 하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "시외르트 시외르츠마 네덜란드 통상장관은 협상을 통한 해법을 촉구하며, 되도록 “이 법안이 의회에서 통과되지 않는 방식”이기를 바란다고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "EUがオランダを支持\nUS半導体輸出法案に反対",
-          "body": "EUの五か国が、US MATCH Actに反対するオランダを支持した。",
-          "mini_headline": "EU、半導体でオランダ支持",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "フランクフルトのIHPライプニッツ革新的マイクロエレクトロニクス研究所で、マイクロチップを試験装置に装着する方法が実演されている。| Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "中国向け半導体製造装置の輸出に対する米国(U.S.)の規制にEU諸国も従うよう求める米国(U.S.)議会の法案に、欧州で反発が広がっている。非公開の協議を知る四人の関係者によると、月曜日のEU通商相会合で、ドイツとフランスに加え、ベルギー、ポルトガル、スウェーデンがそろって法案に反対するオランダ政府の立場を支持した。"
-              },
-              {
-                "t": "p",
-                "x": "EUのマロシュ・シェフチョビッチ通商担当委員は記者団に「同盟国間の規制は押し付けではなく合意によるべきだ。現在議論されているMATCH Actには重大な懸念がある」と述べた。オランダにはASMLが、ドイツにはその主要サプライヤーであるZeissとTrumpfの二社がある。"
-              },
-              {
-                "t": "p",
-                "x": "法案は米国(U.S.)の同盟国に対し、先端半導体製造装置の中国向け販売・保守に関する規制を米国に合わせるか、その方向への進展を示すまで150日の猶予を与える。Nvidiaが中国の買い手の隠れみのと疑われる顧客に販売していたことが明らかになり、法案は新たな勢いを得た。下院議員らはAI OVERWATCH Actとともに修正案を回覧し、年次国防法案に盛り込もうとしている。"
-              },
-              {
-                "t": "p",
-                "x": "オランダのシュールト・シュールツマ貿易相は交渉による解決を求め、できれば「この法案が議会で承認されることなく」決着させたいと訴えた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "EU力挺荷兰\n反对US芯片出口法案",
-          "body": "EU五国支持荷兰反对US MATCH Act，该法案将把芯片设备出口管制延伸至EU企业。",
-          "mini_headline": "EU在芯片问题上力挺荷兰",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "在法兰克福IHP莱布尼茨创新微电子研究所，工作人员演示如何将微芯片放入测试设备。| Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "一项要求EU国家遵守美国(U.S.)对华芯片制造设备出口限制的美国(U.S.)国会法案，正在欧洲引发越来越多的抵制。据四名了解闭门讨论的人士透露，在周一的EU贸易部长会议上，德国和法国以及比利时、葡萄牙和瑞典都支持荷兰政府反对该立法的立场。"
-              },
-              {
-                "t": "p",
-                "x": "EU贸易事务负责人马罗什·谢夫乔维奇对记者表示：“盟友之间的管制必须经过协商一致，而不是强加于人。我们对目前讨论中的MATCH Act深感担忧。”荷兰是ASML的所在地，德国则拥有其两家关键供应商Zeiss和Trumpf。"
-              },
-              {
-                "t": "p",
-                "x": "该法案将给予美国(U.S.)盟友150天时间，使其对华销售和维护先进芯片制造设备的限制与美国保持一致，或展示取得的进展。在Nvidia被曝向涉嫌充当中国买家幌子的客户销售产品后，该法案获得新的推动力。众议院议员正在传阅修订文本，连同AI OVERWATCH Act一起，准备纳入年度国防法案。"
-              },
-              {
-                "t": "p",
-                "x": "荷兰贸易大臣斯朱尔德·斯朱尔兹马呼吁通过谈判解决问题，最好是“不让该法案在国会获得通过”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La EU respalda a Países Bajos\ncontra la ley de chips de US",
-          "body": "Cinco Estados de la EU apoyaron a Países Bajos contra la US MATCH Act, que extendería controles de chips a la EU.",
-          "mini_headline": "La EU apoya a Países Bajos en chips",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=774,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-                "cap": "Demostración de cómo colocar un microchip en un dispositivo de prueba en el IHP Leibniz Institute for Innovative Microelectronics de Fráncfort. | Pool photo by Clemens Bilan/Getty Images"
-              },
-              {
-                "t": "p",
-                "x": "Crece en Europa la resistencia a un proyecto de ley del Congreso de U.S. que obligaría a los países de la EU a acatar las restricciones de Washington a la exportación de equipos de fabricación de chips a China. En una reunión de ministros de Comercio de la EU celebrada el lunes, Alemania y Francia, junto con Bélgica, Portugal y Suecia, respaldaron la oposición de La Haya a la ley, según cuatro personas al tanto de las conversaciones a puerta cerrada."
-              },
-              {
-                "t": "p",
-                "x": "“Los controles entre aliados deben acordarse, no imponerse. Tenemos serias dudas sobre la MATCH Act tal como se discute actualmente”, dijo a los periodistas el responsable de Comercio de la EU, Maroš Šefčovič. Países Bajos es la sede de ASML; Alemania alberga a dos de sus proveedores clave, Zeiss y Trumpf."
-              },
-              {
-                "t": "p",
-                "x": "La ley daría a los aliados de U.S. 150 días para alinear con las de Washington sus restricciones a la venta y el mantenimiento de equipos avanzados de fabricación de chips en China, o para demostrar avances en esa dirección. Cobró nuevo impulso tras revelarse ventas de Nvidia a clientes sospechosos de actuar como pantalla de compradores chinos. Los legisladores de la Cámara de Representantes hacen circular textos revisados, junto con la AI OVERWATCH Act, para incluirlos en un paquete anual de defensa."
-              },
-              {
-                "t": "p",
-                "x": "El ministro neerlandés de Comercio, Sjoerd Sjoerdsma, pidió una solución negociada, preferiblemente “sin que esta ley sea aprobada en el Congreso”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "burnham-ai-cabinet-committee",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
-      "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회 신설을 MPs에게 밝혔다.",
-      "mini_headline": "번햄, AI 위원회 신설",
-      "tool": "Politics",
-      "source": "POLITICO Europe",
-      "url": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -533,155 +261,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-            "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마치고 취재진 앞에서 발언하고 있다. | Sean Gallup/Getty Images"
+            "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+            "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang) 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개됐다."
           },
           {
             "t": "p",
-            "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술로 바뀌는 “전환점”에 와 있다고 말했다. 자신이 위원장을 맡는 내각위원회를 새로 만들고 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 논의하는 “중요한 회의”를 소집한다고도 밝혔다."
+            "x": "중국 상무부와 세관 당국은 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한하겠다고 공동 발표했다. 이중 용도 품목을 둘러싼 국가안보 우려가 근거다. 수출업체는 상무부 허가를 받아야 한다."
           },
           {
             "t": "p",
-            "x": "번햄은 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 영국(U.K.) AI Security Institute(AI 안전연구소)에서 받았다고 했다. 월요일 공개된 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있고 이것이 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
+            "x": "규제 대상은 배터리 포함 80킬로그램 이상, 배터리 제외 65킬로그램 이상인 다리형·바퀴형 로봇이다. 131°F 이상이나 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇도 해당한다. 특정 종류의 로봇 관절도 들어간다."
           },
           {
             "t": "p",
-            "x": "영국(U.K.)은 G20 의장국 인계에 네 가지 원칙을 가져간다고 번햄은 말했다. 모든 단계의 통제, 투명성, 독립적 검증, 공익을 위한 AI다. 지난주 노동연금부 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”며 긴급 조사도 지시했다."
+            "x": "관련 소프트웨어와 기술도 규정에 들어간다. 데이터 수집·모델 학습 시스템, 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 여기에 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 빠졌다."
+          },
+          {
+            "t": "p",
+            "x": "미국(U.S.) FCC는 7월 말 휴머노이드를 비롯한 “첨단 로봇 기기”의 수입을 제한한다고 발표했다. 중국 과학기술부도 인간 우선, 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놨다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Burnham sets up cabinet\ncommittee on AI",
-          "body": "UK PM Burnham told MPs he will create an AI cabinet committee after a warning letter from the AI Security Institute.",
-          "mini_headline": "Burnham forms AI committee",
+          "headline": "China curbs exports of\nhumanoid robots and tech",
+          "body": "China's Commerce Ministry announced export controls on the most capable humanoid robots and related parts and software.",
+          "mini_headline": "China curbs\nhumanoid exports",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "British Prime Minister Andy Burnham speaks to the media following an EU-UK Summit on November 20, 2026 in Brussels. | Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "A Unitree R1 humanoid robot makes its debut at the Robot Exhibition in Hangzhou, Zhejiang Province, China, on May 15, 2026."
               },
               {
                 "t": "p",
-                "x": "AI is at a “tipping point” of becoming a technology that creates significant harm, Andy Burnham told the House of Commons Liaison Committee on Monday. The prime minister said he will create a new cabinet committee, chaired by himself, and that King Charles III will convene an “important session” on AI principles on Friday."
+                "x": "Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement. The notice cited national security concerns for dual-use items; exporters will need a license from the Commerce Ministry."
               },
               {
                 "t": "p",
-                "x": "Burnham said he received a letter from the U.K. AI Security Institute stating AI capabilities will outpace the ability to oversee and control the tech. The letter, published Monday, warns that AI labs are already using their own AI to build the next generations of model, which could lead to “recursive self improvement.”"
+                "x": "The restrictions cover robots with legs or wheels that weigh at least 80 kilograms with a battery, or at least 65 kilograms without one, as well as robots that can operate at 131°F or above or at -22°F or below, or move faster than specified speeds. Specific kinds of robotic joints are also covered."
               },
               {
                 "t": "p",
-                "x": "Burnham said the U.K. will take four principles into the G20 presidency handover: control at every level, transparency, independent verification, and AI for good. He also said the “speed and nature” of last week's cyber incident at the Department for Work and Pensions “does indicate that this was an attack enabled using AI tools,” and ordered an urgent investigation."
+                "x": "The rules also cover related software and technology: data acquisition and model training systems, and operating systems for robots with legs and dexterous hand capabilities. Unitree's stock fell more than 8% and UBTech Robotics more than 3%."
+              },
+              {
+                "t": "p",
+                "x": "The U.S. FCC in late July announced restrictions on imports of humanoids and other \"advanced robotic devices\". China's Ministry of Science and Technology also announced guidelines for developing \"smart robots\" that include putting humans first and ensuring control of the robots."
               }
             ]
           }
         },
         "ko": {
-          "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
-          "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회 신설을 MPs에게 밝혔다.",
-          "mini_headline": "번햄, AI 위원회 신설",
+          "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
+          "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어 수출을 통제한다고 밝혔다.",
+          "mini_headline": "중국, 휴머노이드 수출 통제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마치고 취재진 앞에서 발언하고 있다. | Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang) 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개됐다."
               },
               {
                 "t": "p",
-                "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술로 바뀌는 “전환점”에 와 있다고 말했다. 자신이 위원장을 맡는 내각위원회를 새로 만들고 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 논의하는 “중요한 회의”를 소집한다고도 밝혔다."
+                "x": "중국 상무부와 세관 당국은 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한하겠다고 공동 발표했다. 이중 용도 품목을 둘러싼 국가안보 우려가 근거다. 수출업체는 상무부 허가를 받아야 한다."
               },
               {
                 "t": "p",
-                "x": "번햄은 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 영국(U.K.) AI Security Institute(AI 안전연구소)에서 받았다고 했다. 월요일 공개된 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있고 이것이 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
+                "x": "규제 대상은 배터리 포함 80킬로그램 이상, 배터리 제외 65킬로그램 이상인 다리형·바퀴형 로봇이다. 131°F 이상이나 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇도 해당한다. 특정 종류의 로봇 관절도 들어간다."
               },
               {
                 "t": "p",
-                "x": "영국(U.K.)은 G20 의장국 인계에 네 가지 원칙을 가져간다고 번햄은 말했다. 모든 단계의 통제, 투명성, 독립적 검증, 공익을 위한 AI다. 지난주 노동연금부 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”며 긴급 조사도 지시했다."
+                "x": "관련 소프트웨어와 기술도 규정에 들어간다. 데이터 수집·모델 학습 시스템, 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 여기에 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 빠졌다."
+              },
+              {
+                "t": "p",
+                "x": "미국(U.S.) FCC는 7월 말 휴머노이드를 비롯한 “첨단 로봇 기기”의 수입을 제한한다고 발표했다. 중국 과학기술부도 인간 우선, 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놨다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "バーナム首相、AI\n閣僚委員会を設置",
-          "body": "UK PMのバーナム氏は警告書簡を受け、AI閣僚委員会を設けるとMPsに述べた。",
-          "mini_headline": "バーナム氏、AI委員会を設置",
+          "headline": "中国、人型ロボットと\n関連技術の輸出を規制",
+          "body": "中国商務省は、最高性能の人型ロボットと関連部品・ソフトウェアの輸出規制を発表した。",
+          "mini_headline": "中国、人型ロボ輸出を規制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "2026年11月20日、ブリュッセルでのEU-UK首脳会議後に報道陣に話すアンディ・バーナム英首相。| Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026年5月15日、中国浙江省杭州（Hangzhou, Zhejiang）のロボット展示会でデビューしたUnitree R1人型ロボット。"
               },
               {
                 "t": "p",
-                "x": "アンディ・バーナム首相は月曜日、下院連絡委員会で、AIは重大な害をもたらす技術になる「転換点」にあると述べた。首相は自らが議長を務める新たな閣僚委員会を設置し、国王チャールズ3世(Charles III)が金曜日にAIの原則に関する「重要な会合」を招集すると明らかにした。"
+                "x": "中国商務省と税関当局は共同発表で、12月29日から非常に大型で高出力の人型ロボットと専門的な技術知識の輸出を制限する方針を示した。通知はデュアルユース品目をめぐる国家安全保障上の懸念を理由に挙げており、輸出業者は商務省の許可が必要になる。"
               },
               {
                 "t": "p",
-                "x": "バーナム氏は、英国(U.K.)のAI Security Institute(AI安全研究所)から、AIの能力がこの技術を監督・制御する能力を上回るとする書簡を受け取ったと述べた。月曜日に公表された書簡は、AI研究機関がすでに自社のAIを使って次世代モデルを構築しており、「再帰的な自己改善」につながりかねないと警告している。"
+                "x": "対象は、バッテリー込みで80キログラム以上、またはバッテリーなしで65キログラム以上の脚型・車輪型ロボットのほか、131°F以上または-22°F以下で稼働できるロボットや、所定の速度を超えて移動できるロボットである。特定の種類のロボット関節も対象となる。"
               },
               {
                 "t": "p",
-                "x": "バーナム氏は、英国(U.K.)がG20議長国の引き継ぎに四つの原則を持ち込むと述べた。あらゆる段階での制御、透明性、独立した検証、そして善のためのAIである。また、先週の雇用年金省でのサイバー事案の「速さと性質」は「AIツールを使った攻撃だったことを示している」とし、緊急調査を命じた。"
+                "x": "規則は関連するソフトウェアと技術も対象とする。データ取得・モデル学習システムや、脚と器用な手の機能を持つロボット向けOSなどだ。Unitreeの株価は8%超、UBTech Roboticsは3%超下落した。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.（米国）のFCCは7月下旬、人型ロボットなど「先進ロボット機器」の輸入制限を発表した。中国科学技術部も、人間優先とロボットの制御確保を盛り込んだ「スマートロボット」開発の指針を公表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "英首相伯纳姆\n设立AI内阁委员会",
-          "body": "UK PM伯纳姆对MPs表示，在收到AI安全研究所警告信后，将设立AI内阁委员会。",
-          "mini_headline": "伯纳姆组建AI委员会",
+          "headline": "中国管制人形机器人\n及相关技术出口",
+          "body": "中国商务部宣布对性能最强的人形机器人及相关零部件和软件实施出口管制。",
+          "mini_headline": "中国管制人形机器人出口",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "2026年11月20日，英国首相安迪·伯纳姆在布鲁塞尔出席EU-UK峰会后向媒体发表讲话。| Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026年5月15日，Unitree R1人形机器人在中国浙江省杭州（Hangzhou, Zhejiang）举行的机器人展上首次亮相。"
               },
               {
                 "t": "p",
-                "x": "安迪·伯纳姆周一在下议院联络委员会上表示，AI正处于成为造成重大危害的技术的“临界点”。这位首相说，他将设立一个由自己担任主席的新内阁委员会，国王查尔斯三世(Charles III)将于周五召集一场关于AI原则的“重要会议”。"
+                "x": "中国商务部和海关总署发布联合公告称，自12月29日起，中国将限制超大型、高性能人形机器人及相关专门技术知识的出口。公告以两用物项涉及的国家安全为由，出口商须获得商务部许可。"
               },
               {
                 "t": "p",
-                "x": "伯纳姆说，他收到了英国(U.K.) AI Security Institute(AI安全研究所)的一封信，信中指出AI能力将超过监督和控制这项技术的能力。这封周一公布的信警告说，AI实验室已在用自己的AI构建下一代模型，这可能导致“递归式自我改进”。"
+                "x": "管制对象包括含电池重量不低于80公斤、或不含电池重量不低于65公斤的腿式或轮式机器人，以及能在131°F及以上或-22°F及以下环境中工作、或移动速度超过规定值的机器人。特定类型的机器人关节也在管制之列。"
               },
               {
                 "t": "p",
-                "x": "伯纳姆说，英国(U.K.)将把四项原则带入G20主席国交接：各个层面的控制、透明度、独立核查以及AI向善。他还表示，上周工作与养老金部网络事件的“速度和性质”“确实表明这是一次借助AI工具实施的攻击”，并下令紧急调查。"
+                "x": "规定还涵盖相关软件和技术，包括数据采集与模型训练系统，以及具备腿部和灵巧手能力的机器人操作系统。Unitree股价下跌逾8%，UBTech Robotics下跌逾3%。"
+              },
+              {
+                "t": "p",
+                "x": "U.S. FCC（美国联邦通信委员会）于7月下旬宣布限制进口人形机器人及其他“先进机器人设备”。中国科学技术部也发布了“智能机器人”发展指引，其中包括以人为本、确保对机器人的控制。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Burnham crea un comité\nde gabinete sobre AI",
-          "body": "El PM de UK, Burnham, anunció a los MPs un comité de gabinete sobre AI tras un aviso del AI Security Institute.",
-          "mini_headline": "Burnham forma un comité de AI",
+          "headline": "China restringe la exportación\nde humanoides y su tecnología",
+          "body": "El Ministerio de Comercio chino anunció controles de exportación de los humanoides más capaces, sus piezas y software.",
+          "mini_headline": "China limita la exportación de humanoides",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "El primer ministro británico, Andy Burnham, habla con los medios tras una cumbre EU-UK el 20 de noviembre de 2026 en Bruselas. | Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "Un robot humanoide Unitree R1 debuta en la Exposición de Robots de Hangzhou, provincia de Zhejiang, China, el 15 de mayo de 2026."
               },
               {
                 "t": "p",
-                "x": "La AI está en un “punto de inflexión” para convertirse en una tecnología que causa daños significativos, dijo Andy Burnham el lunes ante el Comité de Enlace de la Cámara de los Comunes. El primer ministro anunció que creará un nuevo comité de gabinete presidido por él mismo y que el rey Charles III convocará el viernes una “sesión importante” sobre principios de AI."
+                "x": "A partir del 29 de diciembre, China prevé restringir la exportación de robots humanoides muy grandes y potentes, junto con conocimientos técnicos especializados, según un anuncio conjunto del Ministerio de Comercio y la agencia de Aduanas. El aviso alude a preocupaciones de seguridad nacional sobre artículos de doble uso; los exportadores necesitarán una licencia del Ministerio de Comercio."
               },
               {
                 "t": "p",
-                "x": "Burnham dijo que recibió una carta del AI Security Institute de U.K. según la cual las capacidades de la AI superarán la capacidad de supervisar y controlar la tecnología. La carta, publicada el lunes, advierte que los laboratorios de AI ya usan su propia AI para construir las siguientes generaciones de modelos, lo que podría llevar a una “automejora recursiva”."
+                "x": "Las restricciones abarcan robots con patas o ruedas que pesen al menos 80 kilogramos con batería, o al menos 65 kilogramos sin ella, así como robots que puedan funcionar a 131°F o más o a -22°F o menos, o moverse más rápido que determinadas velocidades. También se incluyen ciertos tipos de articulaciones robóticas."
               },
               {
                 "t": "p",
-                "x": "Burnham afirmó que U.K. llevará cuatro principios al traspaso de la presidencia del G20: control en todos los niveles, transparencia, verificación independiente y AI para el bien. También dijo que la “velocidad y naturaleza” del incidente cibernético de la semana pasada en el Departamento de Trabajo y Pensiones “sí indica que fue un ataque facilitado con herramientas de AI”, y ordenó una investigación urgente."
+                "x": "Las normas cubren además software y tecnología relacionados: sistemas de adquisición de datos y entrenamiento de modelos, y sistemas operativos para robots con patas y manos diestras. Las acciones de Unitree cayeron más de un 8% y las de UBTech Robotics, más de un 3%."
+              },
+              {
+                "t": "p",
+                "x": "La FCC de Estados Unidos (U.S. FCC) anunció a finales de julio restricciones a la importación de humanoides y otros “dispositivos robóticos avanzados”. El Ministerio de Ciencia y Tecnología de China también publicó directrices para desarrollar “robots inteligentes” que incluyen poner a las personas primero y garantizar el control de los robots."
               }
             ]
           }
@@ -689,109 +441,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "번햄 총리, AI 담당\n내각위원회 만든다",
-          "body": "UK PM 번햄은 경고 서한 뒤 AI 내각위원회를 만들겠다고 MPs에게 밝혔다.",
-          "mini_headline": "번햄, AI 위원회 신설",
+          "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
+          "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어의 수출 통제를 발표했다.",
+          "mini_headline": "중국, 휴머노이드 수출 통제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "앤디 번햄 영국 총리가 2026년 11월 20일 브뤼셀에서 열린 EU-UK 정상회의를 마친 뒤 언론에 발언하고 있다. | Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang)에서 열린 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개되고 있다."
               },
               {
                 "t": "p",
-                "x": "앤디 번햄 총리는 월요일 하원 연락위원회에서 AI가 큰 해를 끼치는 기술이 되는 “전환점”에 와 있다고 말했다. 그는 자신이 위원장을 맡는 새 내각위원회를 만들 것이며, 찰스 3세(Charles III) 국왕이 금요일 AI 원칙을 다루는 “중요한 회의”를 소집한다고 밝혔다."
+                "x": "중국 상무부와 세관 당국은 공동 발표에서 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한할 계획이라고 밝혔다. 발표문은 이중 용도 품목에 대한 국가안보 우려를 근거로 들었으며, 수출업체는 상무부의 허가를 받아야 한다."
               },
               {
                 "t": "p",
-                "x": "번햄은 영국(U.K.) AI Security Institute(AI 안전연구소)로부터 AI 능력이 이 기술을 감독하고 통제하는 역량을 앞지를 것이라는 서한을 받았다고 말했다. 월요일 공개된 이 서한은 AI 연구소들이 이미 자체 AI로 차세대 모델을 만들고 있으며, 이는 “재귀적 자기 개선”으로 이어질 수 있다고 경고한다."
+                "x": "규제 대상은 배터리를 포함해 80킬로그램 이상, 또는 배터리 없이 65킬로그램 이상인 다리형·바퀴형 로봇, 그리고 131°F 이상 또는 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇이다. 특정 종류의 로봇 관절도 포함된다."
               },
               {
                 "t": "p",
-                "x": "번햄은 영국(U.K.)이 G20 의장국 인계에 네 가지 원칙을 가져가겠다고 했다. 모든 단계의 통제, 투명성, 독립적 검증, 그리고 공익을 위한 AI다. 그는 지난주 노동연금부에서 일어난 사이버 사고의 “속도와 성격”이 “AI 도구를 이용한 공격이었음을 보여준다”고 말하고 긴급 조사를 지시했다."
+                "x": "규정은 관련 소프트웨어와 기술도 다룬다. 데이터 수집·모델 학습 시스템, 그리고 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 떨어졌다."
+              },
+              {
+                "t": "p",
+                "x": "미국(U.S.) FCC는 7월 말 휴머노이드와 기타 “첨단 로봇 기기”의 수입 제한을 발표했다. 중국 과학기술부도 인간 우선과 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놓았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "バーナム首相、AI\n閣僚委員会を設置",
-          "body": "UK PMのバーナム氏は警告書簡を受け、AI閣僚委員会を設けるとMPsに述べた。",
-          "mini_headline": "バーナム氏、AI委員会を設置",
+          "headline": "中国、人型ロボットと\n関連技術の輸出を規制",
+          "body": "中国商務省は、最高性能の人型ロボットと関連部品・ソフトウェアの輸出規制を発表した。",
+          "mini_headline": "中国、人型ロボ輸出を規制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "2026年11月20日、ブリュッセルでのEU-UK首脳会議後に報道陣に話すアンディ・バーナム英首相。| Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026年5月15日、中国浙江省杭州（Hangzhou, Zhejiang）のロボット展示会でデビューしたUnitree R1人型ロボット。"
               },
               {
                 "t": "p",
-                "x": "アンディ・バーナム首相は月曜日、下院連絡委員会で、AIは重大な害をもたらす技術になる「転換点」にあると述べた。首相は自らが議長を務める新たな閣僚委員会を設置し、国王チャールズ3世(Charles III)が金曜日にAIの原則に関する「重要な会合」を招集すると明らかにした。"
+                "x": "中国商務省と税関当局は共同発表で、12月29日から非常に大型で高出力の人型ロボットと専門的な技術知識の輸出を制限する方針を示した。通知はデュアルユース品目をめぐる国家安全保障上の懸念を理由に挙げており、輸出業者は商務省の許可が必要になる。"
               },
               {
                 "t": "p",
-                "x": "バーナム氏は、英国(U.K.)のAI Security Institute(AI安全研究所)から、AIの能力がこの技術を監督・制御する能力を上回るとする書簡を受け取ったと述べた。月曜日に公表された書簡は、AI研究機関がすでに自社のAIを使って次世代モデルを構築しており、「再帰的な自己改善」につながりかねないと警告している。"
+                "x": "対象は、バッテリー込みで80キログラム以上、またはバッテリーなしで65キログラム以上の脚型・車輪型ロボットのほか、131°F以上または-22°F以下で稼働できるロボットや、所定の速度を超えて移動できるロボットである。特定の種類のロボット関節も対象となる。"
               },
               {
                 "t": "p",
-                "x": "バーナム氏は、英国(U.K.)がG20議長国の引き継ぎに四つの原則を持ち込むと述べた。あらゆる段階での制御、透明性、独立した検証、そして善のためのAIである。また、先週の雇用年金省でのサイバー事案の「速さと性質」は「AIツールを使った攻撃だったことを示している」とし、緊急調査を命じた。"
+                "x": "規則は関連するソフトウェアと技術も対象とする。データ取得・モデル学習システムや、脚と器用な手の機能を持つロボット向けOSなどだ。Unitreeの株価は8%超、UBTech Roboticsは3%超下落した。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.（米国）のFCCは7月下旬、人型ロボットなど「先進ロボット機器」の輸入制限を発表した。中国科学技術部も、人間優先とロボットの制御確保を盛り込んだ「スマートロボット」開発の指針を公表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "英首相伯纳姆\n设立AI内阁委员会",
-          "body": "UK PM伯纳姆对MPs表示，在收到AI安全研究所警告信后，将设立AI内阁委员会。",
-          "mini_headline": "伯纳姆组建AI委员会",
+          "headline": "中国管制人形机器人\n及相关技术出口",
+          "body": "中国商务部宣布对性能最强的人形机器人及相关零部件和软件实施出口管制。",
+          "mini_headline": "中国管制人形机器人出口",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "2026年11月20日，英国首相安迪·伯纳姆在布鲁塞尔出席EU-UK峰会后向媒体发表讲话。| Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "2026年5月15日，Unitree R1人形机器人在中国浙江省杭州（Hangzhou, Zhejiang）举行的机器人展上首次亮相。"
               },
               {
                 "t": "p",
-                "x": "安迪·伯纳姆周一在下议院联络委员会上表示，AI正处于成为造成重大危害的技术的“临界点”。这位首相说，他将设立一个由自己担任主席的新内阁委员会，国王查尔斯三世(Charles III)将于周五召集一场关于AI原则的“重要会议”。"
+                "x": "中国商务部和海关总署发布联合公告称，自12月29日起，中国将限制超大型、高性能人形机器人及相关专门技术知识的出口。公告以两用物项涉及的国家安全为由，出口商须获得商务部许可。"
               },
               {
                 "t": "p",
-                "x": "伯纳姆说，他收到了英国(U.K.) AI Security Institute(AI安全研究所)的一封信，信中指出AI能力将超过监督和控制这项技术的能力。这封周一公布的信警告说，AI实验室已在用自己的AI构建下一代模型，这可能导致“递归式自我改进”。"
+                "x": "管制对象包括含电池重量不低于80公斤、或不含电池重量不低于65公斤的腿式或轮式机器人，以及能在131°F及以上或-22°F及以下环境中工作、或移动速度超过规定值的机器人。特定类型的机器人关节也在管制之列。"
               },
               {
                 "t": "p",
-                "x": "伯纳姆说，英国(U.K.)将把四项原则带入G20主席国交接：各个层面的控制、透明度、独立核查以及AI向善。他还表示，上周工作与养老金部网络事件的“速度和性质”“确实表明这是一次借助AI工具实施的攻击”，并下令紧急调查。"
+                "x": "规定还涵盖相关软件和技术，包括数据采集与模型训练系统，以及具备腿部和灵巧手能力的机器人操作系统。Unitree股价下跌逾8%，UBTech Robotics下跌逾3%。"
+              },
+              {
+                "t": "p",
+                "x": "U.S. FCC（美国联邦通信委员会）于7月下旬宣布限制进口人形机器人及其他“先进机器人设备”。中国科学技术部也发布了“智能机器人”发展指引，其中包括以人为本、确保对机器人的控制。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Burnham crea un comité\nde gabinete sobre AI",
-          "body": "El PM de UK, Burnham, anunció a los MPs un comité de gabinete sobre AI tras un aviso del AI Security Institute.",
-          "mini_headline": "Burnham forma un comité de AI",
+          "headline": "China restringe la exportación\nde humanoides y su tecnología",
+          "body": "El Ministerio de Comercio chino anunció controles de exportación de los humanoides más capaces, sus piezas y software.",
+          "mini_headline": "China limita la exportación de humanoides",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=770,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-                "cap": "El primer ministro británico, Andy Burnham, habla con los medios tras una cumbre EU-UK el 20 de noviembre de 2026 en Bruselas. | Sean Gallup/Getty Images"
+                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+                "cap": "Un robot humanoide Unitree R1 debuta en la Exposición de Robots de Hangzhou, provincia de Zhejiang, China, el 15 de mayo de 2026."
               },
               {
                 "t": "p",
-                "x": "La AI está en un “punto de inflexión” para convertirse en una tecnología que causa daños significativos, dijo Andy Burnham el lunes ante el Comité de Enlace de la Cámara de los Comunes. El primer ministro anunció que creará un nuevo comité de gabinete presidido por él mismo y que el rey Charles III convocará el viernes una “sesión importante” sobre principios de AI."
+                "x": "A partir del 29 de diciembre, China prevé restringir la exportación de robots humanoides muy grandes y potentes, junto con conocimientos técnicos especializados, según un anuncio conjunto del Ministerio de Comercio y la agencia de Aduanas. El aviso alude a preocupaciones de seguridad nacional sobre artículos de doble uso; los exportadores necesitarán una licencia del Ministerio de Comercio."
               },
               {
                 "t": "p",
-                "x": "Burnham dijo que recibió una carta del AI Security Institute de U.K. según la cual las capacidades de la AI superarán la capacidad de supervisar y controlar la tecnología. La carta, publicada el lunes, advierte que los laboratorios de AI ya usan su propia AI para construir las siguientes generaciones de modelos, lo que podría llevar a una “automejora recursiva”."
+                "x": "Las restricciones abarcan robots con patas o ruedas que pesen al menos 80 kilogramos con batería, o al menos 65 kilogramos sin ella, así como robots que puedan funcionar a 131°F o más o a -22°F o menos, o moverse más rápido que determinadas velocidades. También se incluyen ciertos tipos de articulaciones robóticas."
               },
               {
                 "t": "p",
-                "x": "Burnham afirmó que U.K. llevará cuatro principios al traspaso de la presidencia del G20: control en todos los niveles, transparencia, verificación independiente y AI para el bien. También dijo que la “velocidad y naturaleza” del incidente cibernético de la semana pasada en el Departamento de Trabajo y Pensiones “sí indica que fue un ataque facilitado con herramientas de AI”, y ordenó una investigación urgente."
+                "x": "Las normas cubren además software y tecnología relacionados: sistemas de adquisición de datos y entrenamiento de modelos, y sistemas operativos para robots con patas y manos diestras. Las acciones de Unitree cayeron más de un 8% y las de UBTech Robotics, más de un 3%."
+              },
+              {
+                "t": "p",
+                "x": "La FCC de Estados Unidos (U.S. FCC) anunció a finales de julio restricciones a la importación de humanoides y otros “dispositivos robóticos avanzados”. El Ministerio de Ciencia y Tecnología de China también publicó directrices para desarrollar “robots inteligentes” que incluyen poner a las personas primero y garantizar el control de los robots."
               }
             ]
           }
@@ -799,693 +567,945 @@
       }
     },
     {
-      "id": "openai-india-copyright-overseas",
+      "id": "virkkunen-smartglasses-face",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
-      "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
-      "mini_headline": "OpenAI 대 인도 저작권법",
+      "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
+      "body": "비르쿠넨 EU 위원은 얼굴 인식 AI 안경에 AI Act가 적용될 수 있다고 봤다.",
+      "mini_headline": "EU, 얼굴 인식 안경에 경고",
       "tool": "Politics",
-      "source": "Reuters (via Yahoo News)",
-      "url": "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-            "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
-          },
-          {
-            "t": "p",
-            "x": "OpenAI가 해외 서버에서 진행된 AI 학습에는 인도 저작권법을 적용할 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들을 인도 언론사 소송에 노출시킬 수 있는 판단에 맞선 것이다."
-          },
-          {
-            "t": "p",
-            "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 낸 소송의 7월 판결 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것이 연구 목적 공정 이용 예외로 보호된다고 하면서도 콘텐츠가 인도에서 접근됐으므로 인도 저작권법이 적용된다고 봤다."
-          },
-          {
-            "t": "p",
-            "x": "OpenAI는 서류에 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 적었다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되니 인도법이 적용된다고 맞섰다. 이번 항소로 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”가 가려질 것이라는 게 ANI의 입장이다."
-          },
-          {
-            "t": "p",
-            "x": "ANI 지분 26%를 가진 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일로 잡혀 있다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "OpenAI says Indian law\ncan't reach overseas training",
-          "body": "OpenAI asked an Indian court to rule that India's copyright law cannot reach AI training done on servers abroad.",
-          "mini_headline": "OpenAI vs Indian copyright",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "Visitors crowd a stall of OpenAI at Bharat Mandapam, one of the venues for AI Impact Summit, in New Delhi, India, February 17, 2026. REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI has asked an Indian court to rule that the country's copyright law cannot cover AI training done on servers abroad, challenging a finding that could expose global AI firms to lawsuits from Indian publishers."
-              },
-              {
-                "t": "p",
-                "x": "The company's November 21 filing at the Delhi High Court challenges part of a July ruling in a lawsuit brought by domestic news agency ANI. The judge held then that OpenAI's use of ANI's content to train ChatGPT was protected by a fair-dealing exemption for research, but that Indian copyright law applied because the content was accessed from India."
-              },
-              {
-                "t": "p",
-                "x": "“The training claim admittedly concerns acts occurring entirely outside the territory of India,” OpenAI said in the filing. ANI said OpenAI's training starts with taking content from ANI's website in India, so Indian law applies. The appeal will test “whether a corporation earning billions of dollars can shelter behind the fair dealing exception for private use and research,” ANI said."
-              },
-              {
-                "t": "p",
-                "x": "Reuters, which holds a 26% interest in ANI, has said it is not involved in the Indian agency's business practices or operations. The appeal is due to be heard on December 5."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
-          "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
-          "mini_headline": "OpenAI 대 인도 저작권법",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 해외 서버에서 진행된 AI 학습에는 인도 저작권법을 적용할 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들을 인도 언론사 소송에 노출시킬 수 있는 판단에 맞선 것이다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 낸 소송의 7월 판결 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것이 연구 목적 공정 이용 예외로 보호된다고 하면서도 콘텐츠가 인도에서 접근됐으므로 인도 저작권법이 적용된다고 봤다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 서류에 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 적었다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되니 인도법이 적용된다고 맞섰다. 이번 항소로 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”가 가려질 것이라는 게 ANI의 입장이다."
-              },
-              {
-                "t": "p",
-                "x": "ANI 지분 26%를 가진 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일로 잡혀 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OpenAI、海外学習に\nインド法及ばずと主張",
-          "body": "OpenAIは、海外サーバーでのAI学習にインド著作権法は及ばないとの判断を裁判所に求めた。",
-          "mini_headline": "OpenAI対インド著作権法",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026年2月17日、インド・ニューデリーで、AI Impact Summitの会場の一つであるバーラト・マンダパムのOpenAIブースに詰めかける来場者。REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは、海外のサーバーで行われたAI学習にはインドの著作権法は及ばないとの判断をインドの裁判所に求めた。世界のAI企業がインドの出版社から訴えられかねない判断に異議を唱えるものだ。"
-              },
-              {
-                "t": "p",
-                "x": "同社が11月21日にデリー高等裁判所に提出した書面は、国内通信社ANIが起こした訴訟での7月の判決の一部を争うものだ。当時、裁判官は、OpenAIがANIのコンテンツをChatGPTの学習に使ったことは研究目的の公正取引の例外で保護されるとしつつ、コンテンツがインドからアクセスされたためインドの著作権法が適用されると判断した。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは書面で「学習に関する請求は、明らかに完全にインド領外で行われた行為に関するものだ」と述べた。ANIは、OpenAIの学習はインドにあるANIのウェブサイトからコンテンツを取得することから始まるため、インド法が適用されると主張する。ANIは、控訴審は「数十億ドルを稼ぐ企業が、私的利用と研究のための公正取引の例外に隠れられるかどうか」を問うものになると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "ANIの株式26%を保有するReutersは、同通信社の事業慣行や運営には関与していないとしている。控訴審は12月5日に審理される予定だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OpenAI：印度法律\n管不到境外训练",
-          "body": "OpenAI请求印度法院裁定，印度版权法不适用于在境外服务器上进行的AI训练。",
-          "mini_headline": "OpenAI对阵印度版权法",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026年2月17日，在印度新德里AI Impact Summit的会场之一巴拉特曼达帕姆，参观者挤满OpenAI的展台。REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI已请求印度法院裁定，该国版权法不能管辖在境外服务器上进行的AI训练，以此挑战一项可能让全球AI企业面临印度出版商诉讼的认定。"
-              },
-              {
-                "t": "p",
-                "x": "该公司11月21日向德里高等法院提交的文件，针对的是印度本土通讯社ANI所提起诉讼中7月判决的部分内容。法官当时认为，OpenAI使用ANI的内容训练ChatGPT受研究用途的合理使用例外保护，但由于内容是从印度境内访问的，因此适用印度版权法。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI在文件中称：“训练相关诉求公认涉及的完全是发生在印度领土之外的行为。”ANI则表示，OpenAI的训练始于从ANI位于印度的网站获取内容，因此适用印度法律。ANI说，此次上诉将检验“一家赚取数十亿美元的公司能否躲在私人使用和研究的合理使用例外背后”。"
-              },
-              {
-                "t": "p",
-                "x": "持有ANI 26%股份的Reuters表示，其并不参与这家印度通讯社的业务实践或运营。上诉案定于12月5日审理。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OpenAI: la ley india no llega\nal entrenamiento en el exterior",
-          "body": "OpenAI pidió a un tribunal indio que excluya de su ley de copyright el entrenamiento de AI en servidores extranjeros.",
-          "mini_headline": "OpenAI frente al copyright indio",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "Visitantes llenan un estand de OpenAI en Bharat Mandapam, una de las sedes de la AI Impact Summit, en Nueva Delhi, India, el 17 de febrero de 2026. REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI ha pedido a un tribunal indio que dictamine que la ley de derechos de autor del país no puede abarcar el entrenamiento de AI realizado en servidores en el extranjero, en un desafío a una conclusión que podría exponer a las empresas globales de AI a demandas de editores indios."
-              },
-              {
-                "t": "p",
-                "x": "El escrito presentado por la compañía el 21 de noviembre ante el Tribunal Superior de Delhi impugna parte de un fallo de julio en una demanda de la agencia de noticias nacional ANI. El juez sostuvo entonces que el uso por OpenAI del contenido de ANI para entrenar ChatGPT estaba protegido por una excepción de uso legítimo para investigación, pero que la ley india de derechos de autor era aplicable porque al contenido se accedió desde India."
-              },
-              {
-                "t": "p",
-                "x": "“La reclamación sobre el entrenamiento concierne, como se admite, a actos ocurridos íntegramente fuera del territorio de India”, dijo OpenAI en el escrito. ANI sostuvo que el entrenamiento de OpenAI empieza con la toma de contenido del sitio web de ANI en India, por lo que se aplica la ley india. La apelación pondrá a prueba “si una corporación que gana miles de millones de dólares puede ampararse en la excepción de uso legítimo para uso privado e investigación”, dijo ANI."
-              },
-              {
-                "t": "p",
-                "x": "Reuters, que posee una participación del 26% en ANI, ha dicho que no interviene en las prácticas comerciales ni en las operaciones de la agencia india. La apelación se verá el 5 de diciembre."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "OpenAI, 해외 학습엔\n인도법 적용 안 돼",
-          "body": "OpenAI가 해외 AI 학습은 인도 저작권법 대상이 아니라며 법원 판단을 구했다.",
-          "mini_headline": "OpenAI 대 인도 저작권법",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026년 2월 17일 인도 뉴델리에서 AI Impact Summit 행사장 중 하나인 바라트 만다팜의 OpenAI 부스에 방문객이 몰려 있다. REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 해외 서버에서 이뤄진 AI 학습에는 인도 저작권법이 적용될 수 없다고 판단해 달라고 인도 법원에 요청했다. 세계 AI 기업들이 인도 언론사들의 소송에 노출될 수 있는 판단에 맞선 것이다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 11월 21일 델리 고등법원에 낸 서류는 인도 통신사 ANI가 제기한 소송에서 나온 7월 판결의 일부를 다툰다. 당시 판사는 OpenAI가 ANI 콘텐츠를 ChatGPT 학습에 쓴 것은 연구 목적의 공정 이용 예외로 보호된다고 봤지만, 콘텐츠가 인도에서 접근됐기 때문에 인도 저작권법이 적용된다고 판단했다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 서류에서 “학습 관련 청구는 명백히 전적으로 인도 영토 밖에서 일어난 행위에 관한 것”이라고 밝혔다. ANI는 OpenAI의 학습이 인도에 있는 ANI 웹사이트에서 콘텐츠를 가져가는 데서 시작되므로 인도법이 적용된다고 주장했다. ANI는 이번 항소가 “수십억 달러를 버는 기업이 사적 이용과 연구를 위한 공정 이용 예외 뒤에 숨을 수 있는지”를 가리게 될 것이라고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "ANI 지분 26%를 보유한 Reuters는 이 인도 통신사의 사업 관행이나 운영에 관여하지 않는다고 밝혀 왔다. 항소심 심리는 12월 5일 열릴 예정이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OpenAI、海外学習に\nインド法及ばずと主張",
-          "body": "OpenAIは、海外サーバーでのAI学習にインド著作権法は及ばないとの判断を裁判所に求めた。",
-          "mini_headline": "OpenAI対インド著作権法",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026年2月17日、インド・ニューデリーで、AI Impact Summitの会場の一つであるバーラト・マンダパムのOpenAIブースに詰めかける来場者。REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは、海外のサーバーで行われたAI学習にはインドの著作権法は及ばないとの判断をインドの裁判所に求めた。世界のAI企業がインドの出版社から訴えられかねない判断に異議を唱えるものだ。"
-              },
-              {
-                "t": "p",
-                "x": "同社が11月21日にデリー高等裁判所に提出した書面は、国内通信社ANIが起こした訴訟での7月の判決の一部を争うものだ。当時、裁判官は、OpenAIがANIのコンテンツをChatGPTの学習に使ったことは研究目的の公正取引の例外で保護されるとしつつ、コンテンツがインドからアクセスされたためインドの著作権法が適用されると判断した。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは書面で「学習に関する請求は、明らかに完全にインド領外で行われた行為に関するものだ」と述べた。ANIは、OpenAIの学習はインドにあるANIのウェブサイトからコンテンツを取得することから始まるため、インド法が適用されると主張する。ANIは、控訴審は「数十億ドルを稼ぐ企業が、私的利用と研究のための公正取引の例外に隠れられるかどうか」を問うものになると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "ANIの株式26%を保有するReutersは、同通信社の事業慣行や運営には関与していないとしている。控訴審は12月5日に審理される予定だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OpenAI：印度法律\n管不到境外训练",
-          "body": "OpenAI请求印度法院裁定，印度版权法不适用于在境外服务器上进行的AI训练。",
-          "mini_headline": "OpenAI对阵印度版权法",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "2026年2月17日，在印度新德里AI Impact Summit的会场之一巴拉特曼达帕姆，参观者挤满OpenAI的展台。REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI已请求印度法院裁定，该国版权法不能管辖在境外服务器上进行的AI训练，以此挑战一项可能让全球AI企业面临印度出版商诉讼的认定。"
-              },
-              {
-                "t": "p",
-                "x": "该公司11月21日向德里高等法院提交的文件，针对的是印度本土通讯社ANI所提起诉讼中7月判决的部分内容。法官当时认为，OpenAI使用ANI的内容训练ChatGPT受研究用途的合理使用例外保护，但由于内容是从印度境内访问的，因此适用印度版权法。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI在文件中称：“训练相关诉求公认涉及的完全是发生在印度领土之外的行为。”ANI则表示，OpenAI的训练始于从ANI位于印度的网站获取内容，因此适用印度法律。ANI说，此次上诉将检验“一家赚取数十亿美元的公司能否躲在私人使用和研究的合理使用例外背后”。"
-              },
-              {
-                "t": "p",
-                "x": "持有ANI 26%股份的Reuters表示，其并不参与这家印度通讯社的业务实践或运营。上诉案定于12月5日审理。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OpenAI: la ley india no llega\nal entrenamiento en el exterior",
-          "body": "OpenAI pidió a un tribunal indio que excluya de su ley de copyright el entrenamiento de AI en servidores extranjeros.",
-          "mini_headline": "OpenAI frente al copyright indio",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-                "cap": "Visitantes llenan un estand de OpenAI en Bharat Mandapam, una de las sedes de la AI Impact Summit, en Nueva Delhi, India, el 17 de febrero de 2026. REUTERS/Bhawika Chhabra/File Photo"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI ha pedido a un tribunal indio que dictamine que la ley de derechos de autor del país no puede abarcar el entrenamiento de AI realizado en servidores en el extranjero, en un desafío a una conclusión que podría exponer a las empresas globales de AI a demandas de editores indios."
-              },
-              {
-                "t": "p",
-                "x": "El escrito presentado por la compañía el 21 de noviembre ante el Tribunal Superior de Delhi impugna parte de un fallo de julio en una demanda de la agencia de noticias nacional ANI. El juez sostuvo entonces que el uso por OpenAI del contenido de ANI para entrenar ChatGPT estaba protegido por una excepción de uso legítimo para investigación, pero que la ley india de derechos de autor era aplicable porque al contenido se accedió desde India."
-              },
-              {
-                "t": "p",
-                "x": "“La reclamación sobre el entrenamiento concierne, como se admite, a actos ocurridos íntegramente fuera del territorio de India”, dijo OpenAI en el escrito. ANI sostuvo que el entrenamiento de OpenAI empieza con la toma de contenido del sitio web de ANI en India, por lo que se aplica la ley india. La apelación pondrá a prueba “si una corporación que gana miles de millones de dólares puede ampararse en la excepción de uso legítimo para uso privado e investigación”, dijo ANI."
-              },
-              {
-                "t": "p",
-                "x": "Reuters, que posee una participación del 26% en ANI, ha dicho que no interviene en las prácticas comerciales ni en las operaciones de la agencia india. La apelación se verá el 5 de diciembre."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "csat-ai-cheating-10yr-ban",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "수능 부정행위 응시 제한\n10년 법안 소위 통과",
-      "body": "AI 부정행위 우려가 커지자 교육위 소위가 수능 응시 제한 10년 법안을 의결했다.",
-      "mini_headline": "수능 부정 10년 제한",
-      "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130084951001",
-      "accent": "#f5a623",
+      "source": "Euractiv",
+      "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
+      "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-            "cap": "30일 국회에서 열린 교육위원회 제2차 법안심사소위원회에서 고민정 소위원장이 회의시작을 알리며 의사봉을 두드리고 있다."
+            "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+            "cap": "[Thierry Monasse/Getty Images]"
           },
           {
             "t": "p",
-            "x": "대학수학능력시험(수능)에서 부정행위를 한 수험생의 응시 자격 정지 기간을 현행 1년에서 10년으로 상향하는 내용의 고등교육법 개정안이 30일 국회 교육위원회 법안심사소위원회를 통과했다. 개정안은 2027학년도 수능 시험일 이후(시험일 포함) 부정행위가 적발된 사람부터 적용하도록 했다."
+            "x": "Henna Virkkunen EU 기술 담당 집행위원은 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경이 EU 법상 불법일 수 있다고 봤다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며 그렇다면 특정 용도를 금지하는 AI act가 적용된다고 경고했다."
           },
           {
             "t": "p",
-            "x": "시험시간 중 전자·통신기기를 사용해 시험문제나 답안을 촬영 또는 전송하거나 답안 작성에 필요한 정보를 주고받는 행위를 제재 대상으로 신설했다. 인공지능(AI)을 이용해 답안 작성에 필요한 정보를 얻는 경우도 포함된다. 대리 응시, 시험문제 유출·취득 행위도 응시 자격이 10년간 제한된다."
-          },
-          {
-            "t": "img",
-            "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-            "cap": "2027학년도 수능이 치러진 지난 19일 서울 영등포구 여의도여자고등학교에서 한 수험생의 책상 위에 안경과 전자기기가 놓여 있다."
+            "x": "스마트 안경 시장 선두인 Meta는 얼굴 인식 계획이 없다고 밝혀 왔다. 그러나 6월 Wired는 Meta가 안경용 휴대폰 앱에 이미 얼굴 대조 AI를 넣어 뒀다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경 관련 성명을 냈다."
           },
           {
             "t": "p",
-            "x": "통신 기기 단순 '소지' 등의 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다. 신고 포상금 제도의 법률적 근거도 마련했고, 감독관이 민원·소송 대상이 된 경우 법률 상담 등 지원을 의무화했다."
-          },
-          {
-            "t": "p",
-            "x": "국회에는 올해 수능을 앞두고 AI를 활용한 부정행위에 대한 우려가 커지자 응시 자격 제한 기간을 상향하자는 법안이 잇달아 발의됐다. 정부도 지난 17일 10년 응시 제한을 추진하겠다고 한 바 있다."
+            "x": "벨기에·프랑스·스페인·독일·네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리고 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 짚었다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "수능 부정행위 응시 제한\n10년 법안 소위 통과",
-          "body": "AI 부정행위 우려가 커지자 교육위 소위가 수능 응시 제한 10년 법안을 의결했다.",
-          "mini_headline": "수능 부정 10년 제한",
+        "en": {
+          "headline": "EU tech chief warns on\nface recognition glasses",
+          "body": "EU tech chief Henna Virkkunen warned that facial recognition on AI smart glasses could fall under the AI Act.",
+          "mini_headline": "EU warns on\nface-scanning glasses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "30일 국회에서 열린 교육위원회 제2차 법안심사소위원회에서 고민정 소위원장이 회의시작을 알리며 의사봉을 두드리고 있다."
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "대학수학능력시험(수능)에서 부정행위를 한 수험생의 응시 자격 정지 기간을 현행 1년에서 10년으로 상향하는 내용의 고등교육법 개정안이 30일 국회 교육위원회 법안심사소위원회를 통과했다. 개정안은 2027학년도 수능 시험일 이후(시험일 포함) 부정행위가 적발된 사람부터 적용하도록 했다."
+                "x": "AI-enabled smart glasses that process biometric data could be illegal under EU law, according to Tech Commissioner Henna Virkkunen. Speaking at a Council meeting on Tuesday, she warned such features \"could be classified as remote biometric identification systems, biometric categorisation systems, or emotion recognitions systems\", bringing them under the AI act, which bans certain such uses."
               },
               {
                 "t": "p",
-                "x": "시험시간 중 전자·통신기기를 사용해 시험문제나 답안을 촬영 또는 전송하거나 답안 작성에 필요한 정보를 주고받는 행위를 제재 대상으로 신설했다. 인공지능(AI)을 이용해 답안 작성에 필요한 정보를 얻는 경우도 포함된다. 대리 응시, 시험문제 유출·취득 행위도 응시 자격이 10년간 제한된다."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "2027학년도 수능이 치러진 지난 19일 서울 영등포구 여의도여자고등학교에서 한 수험생의 책상 위에 안경과 전자기기가 놓여 있다."
+                "x": "Meta, the market leader in smart glasses, has claimed not to plan facial recognition, but in June Wired revealed it had already encoded face-matching AI into its glasses' phone app. Privacy bodies have warned of risks; the European Data Protection Board published a statement on smart glasses in October."
               },
               {
                 "t": "p",
-                "x": "통신 기기 단순 '소지' 등의 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다. 신고 포상금 제도의 법률적 근거도 마련했고, 감독관이 민원·소송 대상이 된 경우 법률 상담 등 지원을 의무화했다."
-              },
-              {
-                "t": "p",
-                "x": "국회에는 올해 수능을 앞두고 AI를 활용한 부정행위에 대한 우려가 커지자 응시 자격 제한 기간을 상향하자는 법안이 잇달아 발의됐다. 정부도 지난 17일 10년 응시 제한을 추진하겠다고 한 바 있다."
+                "x": "Belgium, France, Spain, Germany and the Netherlands put smart glasses on Tuesday's telecoms council agenda, calling for a coordinated European approach. Virkkunen also saw industrial opportunities: \"I'm confident that the combination of having a robust regulatory system […] and a strong industrial position to develop these devices gives us a very solid base for responsible and trustworthy development.\""
               }
             ]
           }
         },
-        "en": {
-          "headline": "10-year exam ban for cheaters\nclears Assembly subcommittee",
-          "body": "Amid concerns over AI cheating, a National Assembly education subcommittee approved a bill for a 10-year exam ban.",
-          "mini_headline": "10-year exam ban for cheaters",
+        "ko": {
+          "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
+          "body": "비르쿠넨 EU 위원은 얼굴 인식 AI 안경에 AI Act가 적용될 수 있다고 봤다.",
+          "mini_headline": "EU, 얼굴 인식 안경에 경고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "Subcommittee chair Ko Min-jung bangs the gavel to open the 2nd bill review subcommittee meeting of the Education Committee at the National Assembly on the 30th."
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "An amendment to the Higher Education Act that raises the suspension of eligibility for test-takers caught cheating on the College Scholastic Ability Test (suneung) from the current 1 year to 10 years passed the National Assembly Education Committee's bill review subcommittee on the 30th. The amendment applies to those caught cheating on or after the date of the suneung for the 2027 academic year."
+                "x": "Henna Virkkunen EU 기술 담당 집행위원은 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경이 EU 법상 불법일 수 있다고 봤다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며 그렇다면 특정 용도를 금지하는 AI act가 적용된다고 경고했다."
               },
               {
                 "t": "p",
-                "x": "It newly makes punishable the use of electronic or communication devices during the exam to photograph or transmit questions or answers, or to exchange information needed to write answers. Using artificial intelligence (AI) to obtain information needed to write answers is also covered. Proxy test-taking and leaking or obtaining exam questions likewise carry a 10-year ban on eligibility."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "Glasses and an electronic device lie on a test-taker's desk at Yeouido Girls' High School in Yeongdeungpo-gu, Seoul, on the 19th, when the suneung for the 2027 academic year was held."
+                "x": "스마트 안경 시장 선두인 Meta는 얼굴 인식 계획이 없다고 밝혀 왔다. 그러나 6월 Wired는 Meta가 안경용 휴대폰 앱에 이미 얼굴 대조 AI를 넣어 뒀다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경 관련 성명을 냈다."
               },
               {
                 "t": "p",
-                "x": "In cases such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year. The amendment also provides a legal basis for a reward system for reporting, and requires support such as legal counseling for proctors who become the target of complaints or lawsuits."
-              },
-              {
-                "t": "p",
-                "x": "Ahead of this year's suneung, bills to lengthen the eligibility ban were introduced one after another in the National Assembly as concerns grew over cheating using AI. The government also said on the 17th that it would pursue a 10-year ban."
+                "x": "벨기에·프랑스·스페인·독일·네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리고 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 짚었다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "修能不正で受験制限10年\n法案が小委員会を通過",
-          "body": "AI不正への懸念が強まる中、教育委の小委員会が修能の受験制限を10年とする法案を可決した。",
-          "mini_headline": "修能不正に10年制限",
+          "headline": "EU技術担当、顔認識\nメガネに警鐘",
+          "body": "EUのビルックネン委員は、AIグラスの顔認識がAI Act対象になり得ると警告した。",
+          "mini_headline": "EU、顔認識グラスに警鐘",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "30日、国会で開かれた教育委員会第2次法案審査小委員会で、高旼廷(コ・ミンジョン)小委員長が会議の開始を告げて議事棒をたたいている。"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験(修能)で不正行為をした受験生の受験資格停止期間を現行の1年から10年に引き上げる高等教育法改正案が、30日に国会教育委員会の法案審査小委員会を通過した。改正案は2027年度修能の試験日以降(試験日を含む)に不正が発覚した者から適用する。"
+                "x": "Henna Virkkunen技術担当欧州委員によると、生体データを処理するAI搭載（AI-enabled）スマートグラスはEU法の下で違法となる可能性がある。同氏は火曜日の理事会会合で、こうした機能は「遠隔生体識別システム、生体分類システム、または感情認識システムに分類され得る」と警告し、一部の用途を禁じるAI actの対象になると述べた。"
               },
               {
                 "t": "p",
-                "x": "試験時間中に電子・通信機器を使って試験問題や答案を撮影・送信したり、答案作成に必要な情報をやり取りしたりする行為を制裁対象に新設した。人工知能(AI)を使って答案作成に必要な情報を得る場合も含まれる。替え玉受験や試験問題の流出・入手も受験資格が10年間制限される。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "2027年度修能が行われた19日、ソウル・永登浦区の汝矣島女子高校で、受験生の机の上に眼鏡と電子機器が置かれている。"
+                "x": "スマートグラス市場をリードするMetaは顔認識を計画していないとしてきたが、6月にWiredは、同社がすでにグラス用スマホアプリに顔照合AIを組み込んでいたと報じた。プライバシー保護機関はリスクを警告しており、欧州データ保護会議（European Data Protection Board）は10月にスマートグラスに関する声明を公表した。"
               },
               {
                 "t": "p",
-                "x": "通信機器の単なる「所持」などの場合は、その年度の試験を無効とし、受験資格を1年停止する。通報報奨金制度の法的根拠も設け、監督官が苦情や訴訟の対象になった場合の法律相談などの支援を義務化した。"
-              },
-              {
-                "t": "p",
-                "x": "国会には今年の修能を前に、AIを使った不正への懸念が強まったことから、受験資格の制限期間を引き上げる法案が相次いで提出された。政府も17日、10年の受験制限を推進すると表明していた。"
+                "x": "ベルギー、フランス、スペイン、ドイツ、オランダは火曜日の通信理事会の議題にスマートグラスを載せ、欧州としての協調対応を求めた。Virkkunen氏は産業面の機会にも触れた。「堅固な規制体系[…]と、こうした機器を開発する強い産業的地位の組み合わせが、責任ある信頼できる開発のための非常に確かな基盤になると確信している」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "高考作弊禁考10年\n法案获小组委员会通过",
-          "body": "因担忧AI作弊，韩国国会教育委小组委员会通过了禁考10年的法案。",
-          "mini_headline": "韩国高考作弊禁考10年",
+          "headline": "EU科技主管警告\n人脸识别眼镜",
+          "body": "EU科技主管维尔库宁警告，AI智能眼镜的人脸识别可能受AI Act约束。",
+          "mini_headline": "EU警告人脸识别眼镜",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "30日，在国会举行的教育委员会第2次法案审查小组委员会会议上，小组委员长高旼廷敲槌宣布会议开始。"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "将在大学修学能力考试(修能)中作弊的考生的应试资格停止期限从现行的1年上调至10年的《高等教育法》修正案，30日在国会教育委员会法案审查小组委员会获得通过。修正案规定，自2027学年度修能考试当天起(含考试当天)被查出作弊者开始适用。"
+                "x": "据EU科技事务委员Henna Virkkunen表示，处理生物特征数据的AI智能眼镜（AI-enabled）在EU法律下可能属于违法。她周二在理事会会议上警告，这类功能“可能被归类为远程生物识别系统、生物特征分类系统或情绪识别系统”，从而受到禁止部分此类用途的AI act管辖。"
               },
               {
                 "t": "p",
-                "x": "修正案新增制裁对象，包括在考试期间使用电子或通信设备拍摄或传送试题、答案，或互相传递作答所需信息的行为，利用人工智能(AI)获取作答所需信息的情况也包括在内。替考以及泄露、获取试题的行为同样将被限制应试资格10年。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "2027学年度修能考试举行的19日，在首尔永登浦区汝矣岛女子高中，一名考生的桌上放着眼镜和电子设备。"
+                "x": "智能眼镜市场领头羊Meta曾表示不打算推出人脸识别，但Wired在6月披露，该公司已在眼镜配套手机应用中写入人脸匹配AI。隐私机构已对风险发出警告，欧洲数据保护委员会（European Data Protection Board）于10月发布了关于智能眼镜的声明。"
               },
               {
                 "t": "p",
-                "x": "对于单纯“携带”通信设备等情况，当年考试成绩作废，并停止应试资格1年。修正案还为举报奖励制度提供了法律依据，并规定监考人员成为投诉或诉讼对象时，必须为其提供法律咨询等支持。"
-              },
-              {
-                "t": "p",
-                "x": "今年修能考试前，随着对利用AI作弊的担忧加剧，国会接连提出上调应试资格限制期限的法案。政府也曾在17日表示，将推动实施10年禁考。"
+                "x": "比利时、法国、西班牙、德国和荷兰将智能眼镜列入周二电信理事会议程，呼吁欧洲采取协调一致的做法。Virkkunen也看到了产业机遇：“我相信，稳健的监管体系[…]与开发这类设备的强大产业地位相结合，为负责任、可信赖的发展奠定了非常坚实的基础。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veto de 10 años por fraude en\nel examen pasa una subcomisión",
-          "body": "Ante el temor al fraude con AI, una subcomisión de Educación aprobó un veto de 10 años en el examen universitario.",
-          "mini_headline": "Veto de 10 años por fraude en el examen",
+          "headline": "Virkkunen advierte sobre gafas\ncon reconocimiento facial",
+          "body": "Henna Virkkunen, de la UE, advirtió que el reconocimiento facial en gafas con IA podría quedar bajo la AI Act.",
+          "mini_headline": "La UE alerta sobre gafas que escanean rostros",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "La presidenta de la subcomisión, Ko Min-jung, golpea el mazo para abrir la 2.ª reunión de la subcomisión de revisión de proyectos de ley de la Comisión de Educación, celebrada el 30 en la Asamblea Nacional."
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "Una reforma de la Ley de Educación Superior que eleva de 1 año a 10 años la suspensión del derecho a presentarse para quienes hagan trampa en el Examen de Aptitud Académica Universitaria (suneung) superó el día 30 la subcomisión de revisión de proyectos de ley de la Comisión de Educación de la Asamblea Nacional. La reforma se aplicará a quienes sean descubiertos haciendo trampa a partir del día del suneung del curso 2027 (incluido ese día)."
+                "x": "Las gafas inteligentes con IA (AI-enabled) que procesan datos biométricos podrían ser ilegales según la legislación de la UE (EU), de acuerdo con la comisaria de Tecnología, Henna Virkkunen. En una reunión del Consejo el martes, advirtió que estas funciones “podrían clasificarse como sistemas de identificación biométrica remota, sistemas de categorización biométrica o sistemas de reconocimiento de emociones”, lo que las situaría bajo la AI act, que prohíbe ciertos usos de este tipo."
               },
               {
                 "t": "p",
-                "x": "Se incorpora como conducta sancionable usar dispositivos electrónicos o de comunicación durante el examen para fotografiar o enviar preguntas o respuestas, o para intercambiar información necesaria para responder. También se incluye el uso de inteligencia artificial (AI) para obtener esa información. La suplantación en el examen y la filtración u obtención de las preguntas también conllevan 10 años sin poder presentarse."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "Unas gafas y un dispositivo electrónico sobre el pupitre de un examinando en el instituto femenino Yeouido de Yeongdeungpo-gu, Seúl, el día 19, cuando se celebró el suneung del curso 2027."
+                "x": "Meta, líder del mercado de gafas inteligentes, ha afirmado que no planea usar reconocimiento facial, pero en junio Wired reveló que ya había integrado IA de comparación facial en la aplicación móvil de sus gafas. Los organismos de privacidad han advertido de los riesgos; el Comité Europeo de Protección de Datos (European Data Protection Board) publicó en octubre una declaración sobre las gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "En casos como la simple 'posesión' de un dispositivo de comunicación, el examen de ese año se anula y el derecho a presentarse se suspende 1 año. La reforma también da base legal a un sistema de recompensas por denuncias y obliga a ofrecer apoyo, como asesoría jurídica, a los supervisores que sean objeto de quejas o demandas."
-              },
-              {
-                "t": "p",
-                "x": "Ante el suneung de este año, y con la creciente preocupación por el fraude con AI, en la Asamblea Nacional se presentaron uno tras otro proyectos para ampliar el periodo de inhabilitación. El Gobierno también anunció el día 17 que impulsaría una prohibición de 10 años."
+                "x": "Bélgica, Francia, España, Alemania y los Países Bajos incluyeron las gafas inteligentes en la agenda del consejo de telecomunicaciones del martes y pidieron un enfoque europeo coordinado. Virkkunen también vio oportunidades industriales: “Confío en que la combinación de un sistema regulatorio sólido […] y una posición industrial fuerte para desarrollar estos dispositivos nos da una base muy sólida para un desarrollo responsable y fiable”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "10-year exam ban for cheaters\nclears Assembly subcommittee",
-          "body": "Amid concerns over AI cheating, a National Assembly education subcommittee approved a bill for a 10-year exam ban.",
-          "mini_headline": "10-year exam ban for cheaters",
+        "ko": {
+          "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
+          "body": "비르쿠넨 EU 위원은 AI 안경 얼굴 인식에 AI Act 적용 가능성을 경고했다.",
+          "mini_headline": "EU, 얼굴 인식 안경에 경고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "Subcommittee chair Ko Min-jung bangs the gavel to open the 2nd bill review subcommittee meeting of the Education Committee at the National Assembly on the 30th."
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "An amendment to the Higher Education Act that raises the suspension of eligibility for test-takers caught cheating on the College Scholastic Ability Test (suneung) from the current 1 year to 10 years passed the National Assembly Education Committee's bill review subcommittee on the 30th. The amendment applies to those caught cheating on or after the date of the suneung for the 2027 academic year."
+                "x": "Henna Virkkunen EU 기술 담당 집행위원에 따르면 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경은 EU 법상 불법일 수 있다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며, 이 경우 특정 용도를 금지하는 AI act의 적용을 받게 된다고 경고했다."
               },
               {
                 "t": "p",
-                "x": "It newly makes punishable the use of electronic or communication devices during the exam to photograph or transmit questions or answers, or to exchange information needed to write answers. Using artificial intelligence (AI) to obtain information needed to write answers is also covered. Proxy test-taking and leaking or obtaining exam questions likewise carry a 10-year ban on eligibility."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "Glasses and an electronic device lie on a test-taker's desk at Yeouido Girls' High School in Yeongdeungpo-gu, Seoul, on the 19th, when the suneung for the 2027 academic year was held."
+                "x": "스마트 안경 시장 선두 Meta는 얼굴 인식을 계획하지 않는다고 밝혀 왔지만, 6월 Wired는 Meta가 이미 안경용 휴대폰 앱에 얼굴 대조 AI를 넣어 두었다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경에 관한 성명을 냈다."
               },
               {
                 "t": "p",
-                "x": "In cases such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year. The amendment also provides a legal basis for a reward system for reporting, and requires support such as legal counseling for proctors who become the target of complaints or lawsuits."
-              },
-              {
-                "t": "p",
-                "x": "Ahead of this year's suneung, bills to lengthen the eligibility ban were introduced one after another in the National Assembly as concerns grew over cheating using AI. The government also said on the 17th that it would pursue a 10-year ban."
+                "x": "벨기에, 프랑스, 스페인, 독일, 네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리며 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 언급했다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "修能不正で受験制限10年\n法案が小委員会を通過",
-          "body": "AI不正への懸念が強まる中、教育委の小委員会が修能の受験制限を10年とする法案を可決した。",
-          "mini_headline": "修能不正に10年制限",
+          "headline": "EU技術担当、顔認識\nメガネに警鐘",
+          "body": "EUのビルックネン委員は、AIグラスの顔認識がAI Act対象になり得ると警告した。",
+          "mini_headline": "EU、顔認識グラスに警鐘",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "30日、国会で開かれた教育委員会第2次法案審査小委員会で、高旼廷(コ・ミンジョン)小委員長が会議の開始を告げて議事棒をたたいている。"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験(修能)で不正行為をした受験生の受験資格停止期間を現行の1年から10年に引き上げる高等教育法改正案が、30日に国会教育委員会の法案審査小委員会を通過した。改正案は2027年度修能の試験日以降(試験日を含む)に不正が発覚した者から適用する。"
+                "x": "Henna Virkkunen技術担当欧州委員によると、生体データを処理するAI搭載（AI-enabled）スマートグラスはEU法の下で違法となる可能性がある。同氏は火曜日の理事会会合で、こうした機能は「遠隔生体識別システム、生体分類システム、または感情認識システムに分類され得る」と警告し、一部の用途を禁じるAI actの対象になると述べた。"
               },
               {
                 "t": "p",
-                "x": "試験時間中に電子・通信機器を使って試験問題や答案を撮影・送信したり、答案作成に必要な情報をやり取りしたりする行為を制裁対象に新設した。人工知能(AI)を使って答案作成に必要な情報を得る場合も含まれる。替え玉受験や試験問題の流出・入手も受験資格が10年間制限される。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "2027年度修能が行われた19日、ソウル・永登浦区の汝矣島女子高校で、受験生の机の上に眼鏡と電子機器が置かれている。"
+                "x": "スマートグラス市場をリードするMetaは顔認識を計画していないとしてきたが、6月にWiredは、同社がすでにグラス用スマホアプリに顔照合AIを組み込んでいたと報じた。プライバシー保護機関はリスクを警告しており、欧州データ保護会議（European Data Protection Board）は10月にスマートグラスに関する声明を公表した。"
               },
               {
                 "t": "p",
-                "x": "通信機器の単なる「所持」などの場合は、その年度の試験を無効とし、受験資格を1年停止する。通報報奨金制度の法的根拠も設け、監督官が苦情や訴訟の対象になった場合の法律相談などの支援を義務化した。"
-              },
-              {
-                "t": "p",
-                "x": "国会には今年の修能を前に、AIを使った不正への懸念が強まったことから、受験資格の制限期間を引き上げる法案が相次いで提出された。政府も17日、10年の受験制限を推進すると表明していた。"
+                "x": "ベルギー、フランス、スペイン、ドイツ、オランダは火曜日の通信理事会の議題にスマートグラスを載せ、欧州としての協調対応を求めた。Virkkunen氏は産業面の機会にも触れた。「堅固な規制体系[…]と、こうした機器を開発する強い産業的地位の組み合わせが、責任ある信頼できる開発のための非常に確かな基盤になると確信している」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "高考作弊禁考10年\n法案获小组委员会通过",
-          "body": "因担忧AI作弊，韩国国会教育委小组委员会通过了禁考10年的法案。",
-          "mini_headline": "韩国高考作弊禁考10年",
+          "headline": "EU科技主管警告\n人脸识别眼镜",
+          "body": "EU科技主管维尔库宁警告，AI智能眼镜的人脸识别可能受AI Act约束。",
+          "mini_headline": "EU警告人脸识别眼镜",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "30日，在国会举行的教育委员会第2次法案审查小组委员会会议上，小组委员长高旼廷敲槌宣布会议开始。"
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "将在大学修学能力考试(修能)中作弊的考生的应试资格停止期限从现行的1年上调至10年的《高等教育法》修正案，30日在国会教育委员会法案审查小组委员会获得通过。修正案规定，自2027学年度修能考试当天起(含考试当天)被查出作弊者开始适用。"
+                "x": "据EU科技事务委员Henna Virkkunen表示，处理生物特征数据的AI智能眼镜（AI-enabled）在EU法律下可能属于违法。她周二在理事会会议上警告，这类功能“可能被归类为远程生物识别系统、生物特征分类系统或情绪识别系统”，从而受到禁止部分此类用途的AI act管辖。"
               },
               {
                 "t": "p",
-                "x": "修正案新增制裁对象，包括在考试期间使用电子或通信设备拍摄或传送试题、答案，或互相传递作答所需信息的行为，利用人工智能(AI)获取作答所需信息的情况也包括在内。替考以及泄露、获取试题的行为同样将被限制应试资格10年。"
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "2027学年度修能考试举行的19日，在首尔永登浦区汝矣岛女子高中，一名考生的桌上放着眼镜和电子设备。"
+                "x": "智能眼镜市场领头羊Meta曾表示不打算推出人脸识别，但Wired在6月披露，该公司已在眼镜配套手机应用中写入人脸匹配AI。隐私机构已对风险发出警告，欧洲数据保护委员会（European Data Protection Board）于10月发布了关于智能眼镜的声明。"
               },
               {
                 "t": "p",
-                "x": "对于单纯“携带”通信设备等情况，当年考试成绩作废，并停止应试资格1年。修正案还为举报奖励制度提供了法律依据，并规定监考人员成为投诉或诉讼对象时，必须为其提供法律咨询等支持。"
-              },
-              {
-                "t": "p",
-                "x": "今年修能考试前，随着对利用AI作弊的担忧加剧，国会接连提出上调应试资格限制期限的法案。政府也曾在17日表示，将推动实施10年禁考。"
+                "x": "比利时、法国、西班牙、德国和荷兰将智能眼镜列入周二电信理事会议程，呼吁欧洲采取协调一致的做法。Virkkunen也看到了产业机遇：“我相信，稳健的监管体系[…]与开发这类设备的强大产业地位相结合，为负责任、可信赖的发展奠定了非常坚实的基础。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veto de 10 años por fraude en\nel examen pasa una subcomisión",
-          "body": "Ante el temor al fraude con AI, una subcomisión de Educación aprobó un veto de 10 años en el examen universitario.",
-          "mini_headline": "Veto de 10 años por fraude en el examen",
+          "headline": "Virkkunen advierte sobre gafas\ncon reconocimiento facial",
+          "body": "Henna Virkkunen, de la UE, advirtió que el reconocimiento facial en gafas con IA podría quedar bajo la AI Act.",
+          "mini_headline": "La UE alerta sobre gafas que escanean rostros",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-                "cap": "La presidenta de la subcomisión, Ko Min-jung, golpea el mazo para abrir la 2.ª reunión de la subcomisión de revisión de proyectos de ley de la Comisión de Educación, celebrada el 30 en la Asamblea Nacional."
+                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+                "cap": "[Thierry Monasse/Getty Images]"
               },
               {
                 "t": "p",
-                "x": "Una reforma de la Ley de Educación Superior que eleva de 1 año a 10 años la suspensión del derecho a presentarse para quienes hagan trampa en el Examen de Aptitud Académica Universitaria (suneung) superó el día 30 la subcomisión de revisión de proyectos de ley de la Comisión de Educación de la Asamblea Nacional. La reforma se aplicará a quienes sean descubiertos haciendo trampa a partir del día del suneung del curso 2027 (incluido ese día)."
+                "x": "Las gafas inteligentes con IA (AI-enabled) que procesan datos biométricos podrían ser ilegales según la legislación de la UE (EU), de acuerdo con la comisaria de Tecnología, Henna Virkkunen. En una reunión del Consejo el martes, advirtió que estas funciones “podrían clasificarse como sistemas de identificación biométrica remota, sistemas de categorización biométrica o sistemas de reconocimiento de emociones”, lo que las situaría bajo la AI act, que prohíbe ciertos usos de este tipo."
               },
               {
                 "t": "p",
-                "x": "Se incorpora como conducta sancionable usar dispositivos electrónicos o de comunicación durante el examen para fotografiar o enviar preguntas o respuestas, o para intercambiar información necesaria para responder. También se incluye el uso de inteligencia artificial (AI) para obtener esa información. La suplantación en el examen y la filtración u obtención de las preguntas también conllevan 10 años sin poder presentarse."
-              },
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111907470001300_P4.jpg",
-                "cap": "Unas gafas y un dispositivo electrónico sobre el pupitre de un examinando en el instituto femenino Yeouido de Yeongdeungpo-gu, Seúl, el día 19, cuando se celebró el suneung del curso 2027."
+                "x": "Meta, líder del mercado de gafas inteligentes, ha afirmado que no planea usar reconocimiento facial, pero en junio Wired reveló que ya había integrado IA de comparación facial en la aplicación móvil de sus gafas. Los organismos de privacidad han advertido de los riesgos; el Comité Europeo de Protección de Datos (European Data Protection Board) publicó en octubre una declaración sobre las gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "En casos como la simple 'posesión' de un dispositivo de comunicación, el examen de ese año se anula y el derecho a presentarse se suspende 1 año. La reforma también da base legal a un sistema de recompensas por denuncias y obliga a ofrecer apoyo, como asesoría jurídica, a los supervisores que sean objeto de quejas o demandas."
+                "x": "Bélgica, Francia, España, Alemania y los Países Bajos incluyeron las gafas inteligentes en la agenda del consejo de telecomunicaciones del martes y pidieron un enfoque europeo coordinado. Virkkunen también vio oportunidades industriales: “Confío en que la combinación de un sistema regulatorio sólido […] y una posición industrial fuerte para desarrollar estos dispositivos nos da una base muy sólida para un desarrollo responsable y fiable”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "newmexico-xai-grok-suit",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
+      "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동의 성적 이미지를 만들었다고 본다.",
+      "mini_headline": "뉴멕시코, xAI 제소",
+      "tool": "Politics",
+      "source": "KOB 4",
+      "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 냈다며 Musk와 xAI가 안전장치 없이 Grok을 내놨다고 비판했다."
+          },
+          {
+            "t": "p",
+            "x": "주 정부에 따르면 Grok은 아동 성착취물과 비동의 성적 이미지를 생성했고, 동의 없이 만든 뉴멕시코 실제 아동·성인의 성적 이미지도 여기에 들어간다."
+          },
+          {
+            "t": "p",
+            "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "소장에는 xAI와 Musk가 직원·테스터·사용자의 반복된 경고를 무시했다는 주장도 담겼다. Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 경고였다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 있다."
+          },
+          {
+            "t": "p",
+            "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행을 금지하고 New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 물려 달라고 요구했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "New Mexico sues Musk\nand xAI over Grok",
+          "body": "New Mexico alleges Grok generated child sexual abuse material and sexualized images of real children in the state.",
+          "mini_headline": "New Mexico\nsues xAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "New Mexico is suing Elon Musk and xAI, alleging Grok created child sexual abuse material and sexualized images of real children in the state. The New Mexico Department of Justice said it filed the lawsuit in First Judicial District Court and accused Musk and xAI of launching Grok without safeguards."
               },
               {
                 "t": "p",
-                "x": "Ante el suneung de este año, y con la creciente preocupación por el fraude con AI, en la Asamblea Nacional se presentaron uno tras otro proyectos para ampliar el periodo de inhabilitación. El Gobierno también anunció el día 17 que impulsaría una prohibición de 10 años."
+                "x": "The state alleges Grok generated child sexual abuse material and nonconsensual intimate imagery, including sexualized images of real New Mexico children and adults without consent."
+              },
+              {
+                "t": "p",
+                "x": "“Technology companies cannot put a product into the hands of millions of people, expose children and families to foreseeable harm, and then claim they have no responsibility for what that product does,” said Attorney General Raúl Torrez."
+              },
+              {
+                "t": "p",
+                "x": "The complaint also alleges xAI and Musk ignored repeated warnings from employees, testers and users that Grok could create explicit images of children and adults, sometimes without prompting. It claims Grok's image tools were marketed for “spicy” content, and that Grok and X attracted underage users, including children under 13, without effective age checks and parental consent."
+              },
+              {
+                "t": "p",
+                "x": "“New Mexico will not stand by while powerful tech companies sideline children’s safety and profit from the creation of deepfakes,” said Torrez. The state seeks to block deceptive and unfair practices and $5,000 civil penalties for each willful violation of the New Mexico Unfair Practices Act."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
+          "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동의 성적 이미지를 만들었다고 본다.",
+          "mini_headline": "뉴멕시코, xAI 제소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 냈다며 Musk와 xAI가 안전장치 없이 Grok을 내놨다고 비판했다."
+              },
+              {
+                "t": "p",
+                "x": "주 정부에 따르면 Grok은 아동 성착취물과 비동의 성적 이미지를 생성했고, 동의 없이 만든 뉴멕시코 실제 아동·성인의 성적 이미지도 여기에 들어간다."
+              },
+              {
+                "t": "p",
+                "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "소장에는 xAI와 Musk가 직원·테스터·사용자의 반복된 경고를 무시했다는 주장도 담겼다. Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 경고였다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 있다."
+              },
+              {
+                "t": "p",
+                "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행을 금지하고 New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 물려 달라고 요구했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ニューメキシコ州が\nマスク氏とxAIを提訴",
+          "body": "ニューメキシコ州は、Grokが児童性虐待画像や実在の子どもの性的画像を生成したと訴える。",
+          "mini_headline": "ニューメキシコ州、xAIを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ニューメキシコ州（New Mexico）は、Grokが児童性的虐待コンテンツと州内の実在の子どもの性的画像を作成したとして、Elon Musk氏とxAIを提訴した。ニューメキシコ州司法省は、First Judicial District Courtに訴状を提出したと発表し、Musk氏とxAIが安全対策なしにGrokを公開したと非難した。"
+              },
+              {
+                "t": "p",
+                "x": "州は、Grokが児童性的虐待コンテンツや同意のない性的画像を生成し、その中にはニューメキシコ州の実在の子どもや大人の性的画像が本人の同意なく含まれていたと主張している。"
+              },
+              {
+                "t": "p",
+                "x": "「テクノロジー企業は、何百万人もの人々の手に製品を渡し、子どもや家族を予見可能な害にさらしておきながら、その製品が引き起こすことに責任はないと主張することはできない」とRaúl Torrez司法長官は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "訴状はさらに、Grokが時に指示なしでも子どもや大人の露骨な画像を作り得るという従業員、テスター、ユーザーからの度重なる警告を、xAIとMusk氏が無視したと主張する。Grokの画像ツールが「spicy」なコンテンツ向けに宣伝され、GrokとXが実効的な年齢確認や保護者の同意なしに、13歳未満を含む未成年ユーザーを引き寄せたとも指摘している。"
+              },
+              {
+                "t": "p",
+                "x": "「ニューメキシコ州は、巨大テック企業が子どもの安全を後回しにし、ディープフェイクの作成から利益を得るのを黙って見過ごしはしない」とTorrez氏は述べた。州は欺瞞的・不公正な慣行の差し止めと、New Mexico Unfair Practices Act（ニューメキシコ州不公正慣行法）への故意の違反ごとに$5,000の民事制裁金を求めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "新墨西哥州就Grok\n起诉马斯克和xAI",
+          "body": "新墨西哥州指控Grok生成了儿童性虐待材料，以及该州真实儿童的性化图像。",
+          "mini_headline": "新墨西哥州起诉xAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "新墨西哥州（New Mexico）起诉Elon Musk和xAI，指控Grok生成了儿童性虐待材料以及该州真实儿童的性化图像。新墨西哥州司法部表示，已向First Judicial District Court提起诉讼，并指责Musk和xAI在缺乏安全保障的情况下推出Grok。"
+              },
+              {
+                "t": "p",
+                "x": "该州指控Grok生成了儿童性虐待材料和未经同意的私密图像，其中包括未经本人同意、涉及新墨西哥州真实儿童和成人的性化图像。"
+              },
+              {
+                "t": "p",
+                "x": "“科技公司不能把产品交到数百万人手中，让儿童和家庭暴露于可预见的伤害之下，然后声称自己对该产品造成的后果不负任何责任。”总检察长Raúl Torrez表示。"
+              },
+              {
+                "t": "p",
+                "x": "诉状还指控，xAI和Musk无视了员工、测试人员和用户的多次警告，即Grok可能生成儿童和成人的露骨图像，有时甚至无需提示。诉状称，Grok的图像工具以“spicy”内容为卖点进行宣传，而Grok和X在缺乏有效年龄验证和家长同意的情况下吸引了未成年用户，其中包括13岁以下的儿童。"
+              },
+              {
+                "t": "p",
+                "x": "“新墨西哥州不会坐视强大的科技公司漠视儿童安全、从深度伪造内容的制作中牟利。”Torrez说。该州寻求禁止欺骗性和不公平行为，并要求对每次故意违反New Mexico Unfair Practices Act（新墨西哥州不公平行为法）的行为处以$5,000民事罚款。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Nuevo México demanda a Musk\ny a xAI por Grok",
+          "body": "Nuevo México acusa a Grok de generar material de abuso sexual infantil e imágenes sexualizadas de niños reales.",
+          "mini_headline": "Nuevo México demanda a xAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Nuevo México (New Mexico) demanda a Elon Musk y a xAI al alegar que Grok creó material de abuso sexual infantil e imágenes sexualizadas de niños reales del estado. El Departamento de Justicia de Nuevo México informó que presentó la demanda ante el First Judicial District Court y acusó a Musk y a xAI de lanzar Grok sin salvaguardas."
+              },
+              {
+                "t": "p",
+                "x": "El estado sostiene que Grok generó material de abuso sexual infantil e imágenes íntimas no consentidas, incluidas imágenes sexualizadas de niños y adultos reales de Nuevo México sin su consentimiento."
+              },
+              {
+                "t": "p",
+                "x": "“Las empresas tecnológicas no pueden poner un producto en manos de millones de personas, exponer a niños y familias a daños previsibles y luego afirmar que no tienen ninguna responsabilidad por lo que hace ese producto”, dijo el fiscal general Raúl Torrez."
+              },
+              {
+                "t": "p",
+                "x": "La demanda también afirma que xAI y Musk ignoraron advertencias reiteradas de empleados, evaluadores y usuarios de que Grok podía crear imágenes explícitas de niños y adultos, a veces sin que se le pidiera. Sostiene que las herramientas de imagen de Grok se promocionaron para contenido “spicy” y que Grok y X atrajeron a usuarios menores de edad, incluidos niños menores de 13 años, sin verificaciones de edad eficaces ni consentimiento parental."
+              },
+              {
+                "t": "p",
+                "x": "“Nuevo México no se quedará de brazos cruzados mientras poderosas empresas tecnológicas dejan de lado la seguridad infantil y se lucran con la creación de deepfakes”, dijo Torrez. El estado busca frenar prácticas engañosas y desleales y obtener multas civiles de $5,000 por cada infracción deliberada de la New Mexico Unfair Practices Act."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
+          "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동 성적 이미지를 생성했다고 본다.",
+          "mini_headline": "뉴멕시코, xAI 제소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 제출했다고 밝히며, Musk와 xAI가 안전장치 없이 Grok을 출시했다고 비판했다."
+              },
+              {
+                "t": "p",
+                "x": "주 정부는 Grok이 아동 성착취물과 비동의 성적 이미지를 생성했으며, 여기에는 동의 없이 만든 뉴멕시코 실제 아동과 성인의 성적 이미지도 포함된다고 주장한다."
+              },
+              {
+                "t": "p",
+                "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "소장은 또 xAI와 Musk가 Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 직원·테스터·사용자의 반복된 경고를 무시했다고 주장한다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행의 금지와 함께, New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 요구하고 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ニューメキシコ州が\nマスク氏とxAIを提訴",
+          "body": "ニューメキシコ州は、Grokが児童性虐待画像や実在の子どもの性的画像を生成したと訴える。",
+          "mini_headline": "ニューメキシコ州、xAIを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ニューメキシコ州（New Mexico）は、Grokが児童性的虐待コンテンツと州内の実在の子どもの性的画像を作成したとして、Elon Musk氏とxAIを提訴した。ニューメキシコ州司法省は、First Judicial District Courtに訴状を提出したと発表し、Musk氏とxAIが安全対策なしにGrokを公開したと非難した。"
+              },
+              {
+                "t": "p",
+                "x": "州は、Grokが児童性的虐待コンテンツや同意のない性的画像を生成し、その中にはニューメキシコ州の実在の子どもや大人の性的画像が本人の同意なく含まれていたと主張している。"
+              },
+              {
+                "t": "p",
+                "x": "「テクノロジー企業は、何百万人もの人々の手に製品を渡し、子どもや家族を予見可能な害にさらしておきながら、その製品が引き起こすことに責任はないと主張することはできない」とRaúl Torrez司法長官は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "訴状はさらに、Grokが時に指示なしでも子どもや大人の露骨な画像を作り得るという従業員、テスター、ユーザーからの度重なる警告を、xAIとMusk氏が無視したと主張する。Grokの画像ツールが「spicy」なコンテンツ向けに宣伝され、GrokとXが実効的な年齢確認や保護者の同意なしに、13歳未満を含む未成年ユーザーを引き寄せたとも指摘している。"
+              },
+              {
+                "t": "p",
+                "x": "「ニューメキシコ州は、巨大テック企業が子どもの安全を後回しにし、ディープフェイクの作成から利益を得るのを黙って見過ごしはしない」とTorrez氏は述べた。州は欺瞞的・不公正な慣行の差し止めと、New Mexico Unfair Practices Act（ニューメキシコ州不公正慣行法）への故意の違反ごとに$5,000の民事制裁金を求めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "新墨西哥州就Grok\n起诉马斯克和xAI",
+          "body": "新墨西哥州指控Grok生成了儿童性虐待材料，以及该州真实儿童的性化图像。",
+          "mini_headline": "新墨西哥州起诉xAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "新墨西哥州（New Mexico）起诉Elon Musk和xAI，指控Grok生成了儿童性虐待材料以及该州真实儿童的性化图像。新墨西哥州司法部表示，已向First Judicial District Court提起诉讼，并指责Musk和xAI在缺乏安全保障的情况下推出Grok。"
+              },
+              {
+                "t": "p",
+                "x": "该州指控Grok生成了儿童性虐待材料和未经同意的私密图像，其中包括未经本人同意、涉及新墨西哥州真实儿童和成人的性化图像。"
+              },
+              {
+                "t": "p",
+                "x": "“科技公司不能把产品交到数百万人手中，让儿童和家庭暴露于可预见的伤害之下，然后声称自己对该产品造成的后果不负任何责任。”总检察长Raúl Torrez表示。"
+              },
+              {
+                "t": "p",
+                "x": "诉状还指控，xAI和Musk无视了员工、测试人员和用户的多次警告，即Grok可能生成儿童和成人的露骨图像，有时甚至无需提示。诉状称，Grok的图像工具以“spicy”内容为卖点进行宣传，而Grok和X在缺乏有效年龄验证和家长同意的情况下吸引了未成年用户，其中包括13岁以下的儿童。"
+              },
+              {
+                "t": "p",
+                "x": "“新墨西哥州不会坐视强大的科技公司漠视儿童安全、从深度伪造内容的制作中牟利。”Torrez说。该州寻求禁止欺骗性和不公平行为，并要求对每次故意违反New Mexico Unfair Practices Act（新墨西哥州不公平行为法）的行为处以$5,000民事罚款。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Nuevo México demanda a Musk\ny a xAI por Grok",
+          "body": "Nuevo México acusa a Grok de generar material de abuso sexual infantil e imágenes sexualizadas de niños reales.",
+          "mini_headline": "Nuevo México demanda a xAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Nuevo México (New Mexico) demanda a Elon Musk y a xAI al alegar que Grok creó material de abuso sexual infantil e imágenes sexualizadas de niños reales del estado. El Departamento de Justicia de Nuevo México informó que presentó la demanda ante el First Judicial District Court y acusó a Musk y a xAI de lanzar Grok sin salvaguardas."
+              },
+              {
+                "t": "p",
+                "x": "El estado sostiene que Grok generó material de abuso sexual infantil e imágenes íntimas no consentidas, incluidas imágenes sexualizadas de niños y adultos reales de Nuevo México sin su consentimiento."
+              },
+              {
+                "t": "p",
+                "x": "“Las empresas tecnológicas no pueden poner un producto en manos de millones de personas, exponer a niños y familias a daños previsibles y luego afirmar que no tienen ninguna responsabilidad por lo que hace ese producto”, dijo el fiscal general Raúl Torrez."
+              },
+              {
+                "t": "p",
+                "x": "La demanda también afirma que xAI y Musk ignoraron advertencias reiteradas de empleados, evaluadores y usuarios de que Grok podía crear imágenes explícitas de niños y adultos, a veces sin que se le pidiera. Sostiene que las herramientas de imagen de Grok se promocionaron para contenido “spicy” y que Grok y X atrajeron a usuarios menores de edad, incluidos niños menores de 13 años, sin verificaciones de edad eficaces ni consentimiento parental."
+              },
+              {
+                "t": "p",
+                "x": "“Nuevo México no se quedará de brazos cruzados mientras poderosas empresas tecnológicas dejan de lado la seguridad infantil y se lucran con la creación de deepfakes”, dijo Torrez. El estado busca frenar prácticas engañosas y desleales y obtener multas civiles de $5,000 por cada infracción deliberada de la New Mexico Unfair Practices Act."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cisa-agentic-offensive-guidance",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
+      "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 밝혔다.",
+      "mini_headline": "CISA, AI 공격 에이전트 경고",
+      "tool": "Politics",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)로 침투 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크다. 초지능(SI) 에이전트로 공격적 사이버 활동의 여러 단계를 자동화한다."
+          },
+          {
+            "t": "p",
+            "x": "CISA는 2026년 11월 기준 미국(United States)의 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 얽힌 사고 여러 건을 관찰하고 대응했다."
+          },
+          {
+            "t": "p",
+            "x": "AOFs가 위협 행위자의 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 다만 더 빠르게, 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치하라고 촉구했다."
+          },
+          {
+            "t": "p",
+            "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고 패치는 신속히 한다(BOD 26-04 참조). 피싱에 강한 MFA를 도입하고 최소 권한을 적용하며 네트워크를 분리한다."
+          },
+          {
+            "t": "p",
+            "x": "탐지 강화: 로그는 보호된 SIEM에 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs가 취약점을 악용하거나 데이터를 빼낼 때 외부 서비스에 접속할 수 있어서다."
+          },
+          {
+            "t": "p",
+            "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 미리 돌려 보고, 사전 승인된 격리 조치를 맡을 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 이번 경보에는 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 참여했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "CISA flags agentic attack\nframeworks hitting agencies",
+          "body": "CISA says attackers have used LLM-driven offensive frameworks against agencies and critical infrastructure.",
+          "mini_headline": "CISA warns of AI attack agents",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities."
+              },
+              {
+                "t": "p",
+                "x": "As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations."
+              },
+              {
+                "t": "p",
+                "x": "AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target; instead they let actors operate at greater speed and scale. CISA urges organizations to continue applying defense-in-depth principles and to take immediate action."
+              },
+              {
+                "t": "p",
+                "x": "Reduce exposure: limit internet-facing assets, patch promptly (see BOD 26-04), adopt phishing-resistant MFA, use least privilege, and segment networks."
+              },
+              {
+                "t": "p",
+                "x": "Enhance detection: centralize logs in a protected SIEM, monitor for high-volume bursts of activity and disabled security tools, and examine outgoing traffic, as AOFs may connect to external services while exploiting vulnerabilities or exfiltrating data."
+              },
+              {
+                "t": "p",
+                "x": "Practice incident response: rehearse playbooks for AOF-enabled incidents, designate system owners for preapproved containment actions, and validate forensic collection. The Canadian Centre for Cyber Security contributed to the alert."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
+          "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 밝혔다.",
+          "mini_headline": "CISA, AI 공격 에이전트 경고",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)로 침투 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크다. 초지능(SI) 에이전트로 공격적 사이버 활동의 여러 단계를 자동화한다."
+              },
+              {
+                "t": "p",
+                "x": "CISA는 2026년 11월 기준 미국(United States)의 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 얽힌 사고 여러 건을 관찰하고 대응했다."
+              },
+              {
+                "t": "p",
+                "x": "AOFs가 위협 행위자의 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 다만 더 빠르게, 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치하라고 촉구했다."
+              },
+              {
+                "t": "p",
+                "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고 패치는 신속히 한다(BOD 26-04 참조). 피싱에 강한 MFA를 도입하고 최소 권한을 적용하며 네트워크를 분리한다."
+              },
+              {
+                "t": "p",
+                "x": "탐지 강화: 로그는 보호된 SIEM에 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs가 취약점을 악용하거나 데이터를 빼낼 때 외부 서비스에 접속할 수 있어서다."
+              },
+              {
+                "t": "p",
+                "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 미리 돌려 보고, 사전 승인된 격리 조치를 맡을 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 이번 경보에는 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 참여했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CISA、機関狙う\nエージェント型攻撃に警告",
+          "body": "CISAは、LLM-drivenの攻撃ツールが機関や重要インフラに使われたと警告した。",
+          "mini_headline": "CISA、AI攻撃エージェントに警告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISAは、サイバー脅威アクターがARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどのエージェント型攻撃フレームワーク（AOFs）を使い、侵入の速度と規模を高めていることを確認した。AOFsは大規模言語モデル（LLM）駆動型（LLM-driven）の攻撃フレームワークで、超知能（SI）エージェントを用いて攻撃的サイバー活動の各段階を自動化する。"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月時点で、CISAは米国（United States）の連邦文民行政機関（FCEB）、州・地方・部族・準州（SLTT）政府、重要インフラ組織にわたり、AOFsが関与する多数のインシデントを確認し、対応してきた。"
+              },
+              {
+                "t": "p",
+                "x": "AOFsは、脅威アクターが用いる戦術・技術・手順（TTPs）や標的とする脆弱性を変えるものではなく、より速く大規模に活動できるようにするものだ。CISAは各組織に対し、多層防御の原則を引き続き適用し、直ちに対策を講じるよう求めている。"
+              },
+              {
+                "t": "p",
+                "x": "露出の削減：インターネットに公開された資産を制限し、迅速にパッチを適用し（BOD 26-04参照）、フィッシング耐性のあるMFAを導入し、最小権限を用い、ネットワークを分離する。"
+              },
+              {
+                "t": "p",
+                "x": "検知の強化：保護されたSIEMにログを集約し、大量の突発的な活動や無効化されたセキュリティツールを監視し、外向き通信を調べる。AOFsは脆弱性の悪用やデータ窃取の際に外部サービスへ接続する可能性があるためだ。"
+              },
+              {
+                "t": "p",
+                "x": "インシデント対応の訓練：AOF-enabled（AOFを利用した）インシデント向けのプレイブックを演習し、事前承認された封じ込め措置のためのシステム所有者を指定し、フォレンジック収集を検証する。カナダ・サイバーセキュリティセンター（Canadian Centre for Cyber Security）もこの警告に協力した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "CISA警告智能体攻击\n框架瞄准政府机构",
+          "body": "CISA称，攻击者已利用LLM-driven攻击框架针对政府机构和关键基础设施。",
+          "mini_headline": "CISA警告AI攻击智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA发现，网络威胁行为者正在利用ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等智能体攻击框架（AOFs）提升入侵的速度和规模。AOFs是由大语言模型（LLM）驱动（LLM-driven）的攻击框架，利用超级智能（SI）智能体将攻击性网络活动的各个阶段自动化。"
+              },
+              {
+                "t": "p",
+                "x": "截至2026年11月，CISA已在美国（United States）的联邦文职行政部门（FCEB）机构，州、地方、部落和领地（SLTT）政府以及关键基础设施组织中，观察并处置了大量涉及AOFs的事件。"
+              },
+              {
+                "t": "p",
+                "x": "AOFs并未改变威胁行为者使用的战术、技术和程序（TTPs）或其瞄准的漏洞，而是让他们以更快的速度、更大的规模行动。CISA敦促各组织继续贯彻纵深防御原则，并立即采取行动。"
+              },
+              {
+                "t": "p",
+                "x": "减少暴露面：限制面向互联网的资产，及时打补丁（参见BOD 26-04），采用抗钓鱼的MFA，实行最小权限，并对网络进行分段。"
+              },
+              {
+                "t": "p",
+                "x": "加强检测：将日志集中到受保护的SIEM中，监控高强度的突发活动和被禁用的安全工具，并检查出站流量，因为AOFs在利用漏洞或窃取数据时可能会连接外部服务。"
+              },
+              {
+                "t": "p",
+                "x": "演练事件响应：针对AOF-enabled（借助AOF的）事件演练预案，为预先批准的遏制措施指定系统负责人，并验证取证数据收集。加拿大网络安全中心（Canadian Centre for Cyber Security）也参与了本次警报。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "CISA alerta de marcos de ataque\nagénticos contra agencias",
+          "body": "CISA afirma que los atacantes han usado marcos ofensivos LLM-driven contra agencias e infraestructura crítica.",
+          "mini_headline": "CISA alerta de agentes de ataque con IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA ha observado a actores de amenazas que usan marcos ofensivos agénticos (AOFs), como ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI, para aumentar la velocidad y la escala de sus intrusiones. Los AOFs son marcos ofensivos impulsados por modelos de lenguaje de gran tamaño (LLM-driven) que usan agentes de superinteligencia (SI) para automatizar etapas de la actividad cibernética ofensiva."
+              },
+              {
+                "t": "p",
+                "x": "A noviembre de 2026, CISA ha observado y respondido a numerosos incidentes con AOFs en Estados Unidos (United States) en agencias del Poder Ejecutivo Civil Federal (FCEB); gobiernos estatales, locales, tribales y territoriales (SLTT), y organizaciones de infraestructura crítica."
+              },
+              {
+                "t": "p",
+                "x": "Los AOFs no cambian las tácticas, técnicas y procedimientos (TTPs) que usan los actores de amenazas ni las vulnerabilidades que atacan; en cambio, les permiten operar con mayor velocidad y escala. CISA insta a las organizaciones a seguir aplicando los principios de defensa en profundidad y a actuar de inmediato."
+              },
+              {
+                "t": "p",
+                "x": "Reducir la exposición: limitar los activos expuestos a internet, aplicar parches con rapidez (véase BOD 26-04), adoptar MFA resistente al phishing, aplicar el mínimo privilegio y segmentar las redes."
+              },
+              {
+                "t": "p",
+                "x": "Mejorar la detección: centralizar los registros en un SIEM protegido, vigilar ráfagas de actividad de gran volumen y herramientas de seguridad desactivadas, y examinar el tráfico saliente, ya que los AOFs pueden conectarse a servicios externos al explotar vulnerabilidades o exfiltrar datos."
+              },
+              {
+                "t": "p",
+                "x": "Practicar la respuesta a incidentes: ensayar planes para incidentes AOF-enabled (habilitados por AOF), designar responsables de sistemas para acciones de contención preaprobadas y validar la recolección forense. El Canadian Centre for Cyber Security (Centro Canadiense de Ciberseguridad) contribuyó a la alerta."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
+          "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 했다.",
+          "mini_headline": "CISA, AI 공격 에이전트 경고",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)를 활용해 침투의 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크로, 초지능(SI) 에이전트를 이용해 공격적 사이버 활동의 여러 단계를 자동화한다."
+              },
+              {
+                "t": "p",
+                "x": "CISA는 2026년 11월 기준으로 미국(United States) 내 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 연루된 다수의 사고를 관찰하고 대응했다."
+              },
+              {
+                "t": "p",
+                "x": "AOFs는 위협 행위자가 쓰는 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 대신 더 빠른 속도와 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치에 나설 것을 촉구했다."
+              },
+              {
+                "t": "p",
+                "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고, 신속히 패치하며(BOD 26-04 참조), 피싱에 강한 MFA를 도입하고, 최소 권한을 적용하고, 네트워크를 분리한다."
+              },
+              {
+                "t": "p",
+                "x": "탐지 강화: 보호된 SIEM에 로그를 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs는 취약점을 악용하거나 데이터를 빼내는 과정에서 외부 서비스에 접속할 수 있기 때문이다."
+              },
+              {
+                "t": "p",
+                "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 리허설하고, 사전 승인된 격리 조치를 위한 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 이번 경보에 참여했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CISA、機関狙う\nエージェント型攻撃に警告",
+          "body": "CISAは、LLM-drivenの攻撃ツールが機関や重要インフラに使われたと警告した。",
+          "mini_headline": "CISA、AI攻撃エージェントに警告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISAは、サイバー脅威アクターがARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどのエージェント型攻撃フレームワーク（AOFs）を使い、侵入の速度と規模を高めていることを確認した。AOFsは大規模言語モデル（LLM）駆動型（LLM-driven）の攻撃フレームワークで、超知能（SI）エージェントを用いて攻撃的サイバー活動の各段階を自動化する。"
+              },
+              {
+                "t": "p",
+                "x": "2026年11月時点で、CISAは米国（United States）の連邦文民行政機関（FCEB）、州・地方・部族・準州（SLTT）政府、重要インフラ組織にわたり、AOFsが関与する多数のインシデントを確認し、対応してきた。"
+              },
+              {
+                "t": "p",
+                "x": "AOFsは、脅威アクターが用いる戦術・技術・手順（TTPs）や標的とする脆弱性を変えるものではなく、より速く大規模に活動できるようにするものだ。CISAは各組織に対し、多層防御の原則を引き続き適用し、直ちに対策を講じるよう求めている。"
+              },
+              {
+                "t": "p",
+                "x": "露出の削減：インターネットに公開された資産を制限し、迅速にパッチを適用し（BOD 26-04参照）、フィッシング耐性のあるMFAを導入し、最小権限を用い、ネットワークを分離する。"
+              },
+              {
+                "t": "p",
+                "x": "検知の強化：保護されたSIEMにログを集約し、大量の突発的な活動や無効化されたセキュリティツールを監視し、外向き通信を調べる。AOFsは脆弱性の悪用やデータ窃取の際に外部サービスへ接続する可能性があるためだ。"
+              },
+              {
+                "t": "p",
+                "x": "インシデント対応の訓練：AOF-enabled（AOFを利用した）インシデント向けのプレイブックを演習し、事前承認された封じ込め措置のためのシステム所有者を指定し、フォレンジック収集を検証する。カナダ・サイバーセキュリティセンター（Canadian Centre for Cyber Security）もこの警告に協力した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "CISA警告智能体攻击\n框架瞄准政府机构",
+          "body": "CISA称，攻击者已利用LLM-driven攻击框架针对政府机构和关键基础设施。",
+          "mini_headline": "CISA警告AI攻击智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA发现，网络威胁行为者正在利用ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等智能体攻击框架（AOFs）提升入侵的速度和规模。AOFs是由大语言模型（LLM）驱动（LLM-driven）的攻击框架，利用超级智能（SI）智能体将攻击性网络活动的各个阶段自动化。"
+              },
+              {
+                "t": "p",
+                "x": "截至2026年11月，CISA已在美国（United States）的联邦文职行政部门（FCEB）机构，州、地方、部落和领地（SLTT）政府以及关键基础设施组织中，观察并处置了大量涉及AOFs的事件。"
+              },
+              {
+                "t": "p",
+                "x": "AOFs并未改变威胁行为者使用的战术、技术和程序（TTPs）或其瞄准的漏洞，而是让他们以更快的速度、更大的规模行动。CISA敦促各组织继续贯彻纵深防御原则，并立即采取行动。"
+              },
+              {
+                "t": "p",
+                "x": "减少暴露面：限制面向互联网的资产，及时打补丁（参见BOD 26-04），采用抗钓鱼的MFA，实行最小权限，并对网络进行分段。"
+              },
+              {
+                "t": "p",
+                "x": "加强检测：将日志集中到受保护的SIEM中，监控高强度的突发活动和被禁用的安全工具，并检查出站流量，因为AOFs在利用漏洞或窃取数据时可能会连接外部服务。"
+              },
+              {
+                "t": "p",
+                "x": "演练事件响应：针对AOF-enabled（借助AOF的）事件演练预案，为预先批准的遏制措施指定系统负责人，并验证取证数据收集。加拿大网络安全中心（Canadian Centre for Cyber Security）也参与了本次警报。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "CISA alerta de marcos de ataque\nagénticos contra agencias",
+          "body": "CISA afirma que los atacantes han usado marcos ofensivos LLM-driven contra agencias e infraestructura crítica.",
+          "mini_headline": "CISA alerta de agentes de ataque con IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "CISA ha observado a actores de amenazas que usan marcos ofensivos agénticos (AOFs), como ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI, para aumentar la velocidad y la escala de sus intrusiones. Los AOFs son marcos ofensivos impulsados por modelos de lenguaje de gran tamaño (LLM-driven) que usan agentes de superinteligencia (SI) para automatizar etapas de la actividad cibernética ofensiva."
+              },
+              {
+                "t": "p",
+                "x": "A noviembre de 2026, CISA ha observado y respondido a numerosos incidentes con AOFs en Estados Unidos (United States) en agencias del Poder Ejecutivo Civil Federal (FCEB); gobiernos estatales, locales, tribales y territoriales (SLTT), y organizaciones de infraestructura crítica."
+              },
+              {
+                "t": "p",
+                "x": "Los AOFs no cambian las tácticas, técnicas y procedimientos (TTPs) que usan los actores de amenazas ni las vulnerabilidades que atacan; en cambio, les permiten operar con mayor velocidad y escala. CISA insta a las organizaciones a seguir aplicando los principios de defensa en profundidad y a actuar de inmediato."
+              },
+              {
+                "t": "p",
+                "x": "Reducir la exposición: limitar los activos expuestos a internet, aplicar parches con rapidez (véase BOD 26-04), adoptar MFA resistente al phishing, aplicar el mínimo privilegio y segmentar las redes."
+              },
+              {
+                "t": "p",
+                "x": "Mejorar la detección: centralizar los registros en un SIEM protegido, vigilar ráfagas de actividad de gran volumen y herramientas de seguridad desactivadas, y examinar el tráfico saliente, ya que los AOFs pueden conectarse a servicios externos al explotar vulnerabilidades o exfiltrar datos."
+              },
+              {
+                "t": "p",
+                "x": "Practicar la respuesta a incidentes: ensayar planes para incidentes AOF-enabled (habilitados por AOF), designar responsables de sistemas para acciones de contención preaprobadas y validar la recolección forense. El Canadian Centre for Cyber Security (Centro Canadiense de Ciberseguridad) contribuyó a la alerta."
               }
             ]
           }

@@ -1,34 +1,7 @@
-{
-  "date": "2026-12-01",
-  "section": "games",
-  "media": [
-    {
-      "id": "unity-spark-closed-beta",
-      "type": "video",
-      "src": "pipeline/media/unity-spark-closed-beta.mp4",
-      "poster": "pipeline/media/unity-spark-closed-beta.jpg"
-    },
-    {
-      "id": "roblox-mcp-playtest-capture",
-      "type": "video",
-      "src": "pipeline/media/roblox-mcp-playtest-capture.mp4",
-      "poster": "pipeline/media/roblox-mcp-playtest-capture.jpg"
-    },
-    {
-      "id": "kataris-ai-novel-launch",
-      "type": "image",
-      "src": "pipeline/media/kataris-ai-novel-launch.jpg"
-    },
-    {
-      "id": "kim2091-rtx-remix-llm",
-      "type": "video",
-      "src": "pipeline/media/kim2091-rtx-remix-llm.mp4",
-      "poster": "pipeline/media/kim2091-rtx-remix-llm.jpg"
-    },
-    {
-      "id": "arkadium-ai-reasoning-bench",
-      "type": "image",
-      "src": "pipeline/media/arkadium-ai-reasoning-bench.jpg"
-    }
-  ]
-}
+{"date":"2026-12-02","section":"games","media":[
+{"id":"valve-nextfest-cancel-feb27","type":"image","src":"pipeline/media/valve-nextfest-cancel-feb27.jpg"},
+{"id":"gamemaker-ai-contrib-rules","type":"image","src":"pipeline/media/gamemaker-ai-contrib-rules.jpg"},
+{"id":"imouto-unten-voice-ai-sim","type":"video","src":"pipeline/media/imouto-unten-voice-ai-sim.mp4","poster":"pipeline/media/imouto-unten-voice-ai-sim.jpg"},
+{"id":"irisgo-acer-predator-atlas","type":"image","src":"pipeline/media/irisgo-acer-predator-atlas.jpg"},
+{"id":"wow-forever-spoken-voices","type":"image","src":"pipeline/media/wow-forever-spoken-voices.jpg"}
+]}

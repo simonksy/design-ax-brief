@@ -13457,6 +13457,122 @@
           "x": "AGC International screened the feature for AFM buyers and fans of the director’s work last month. London said, “AI was a tool to help us tell our story at scale, while still being able to maintain our core artistic vision without having to compromise or answer to other parties.”"
         }
       ]
+    },
+    "movies/netflix-glownet-sdr-hdr": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GlowNet is an image and video enhancement model that takes compressed, low-fidelity, display-referred SDR media and reconstructs an uncompressed, high-fidelity, scene-referred representation. Using a single workflow, it cleans up compression artifacts, increases bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K. To the best of the team's knowledge, it was the first video model ever to produce production-grade, scene-referred HDR."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+          "cap": "GlowNet converts low-fidelity SDR images and video into high-fidelity, wide-color-gamut, scene-referred data."
+        },
+        {
+          "t": "p",
+          "x": "Many generative image and video models produce 8-bit sRGB or Rec.709 output that lacks the latitude needed for professional color grading. GlowNet natively produces scene-referred ACES2065-1 data, so restored media can enter an ACES workflow directly."
+        },
+        {
+          "t": "p",
+          "x": "It splits the work into three cooperating modules: a structure engine (artifact removal, bit-depth upsampling, super-resolution), a scene engine that estimates the scene's luminance and color, and a color engine that expands dynamic range and gamut."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+          "cap": "Components of GlowNet."
+        },
+        {
+          "t": "p",
+          "x": "In a blind study with professional colorists at EnergaCAMERIMAGE 2025, GlowNet images were easier to grade and had the lowest rejection rate; colorists treated 4K as table stakes. The latest version supports exposure adjustments from −3 to +3 stops. GlowNet is being piloted with a small set of productions and is becoming more broadly available in Netflix's Media Production Suite Tool Library."
+        }
+      ]
+    },
+    "movies/bytedance-seed-audio-15": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance released Seed Audio 1.5 on November 30, adding video-guided generation, separate audio tracks and outputs of up to six minutes. The model targets production work including film, advertising, audiobooks and podcasts."
+        },
+        {
+          "t": "p",
+          "x": "Creators can combine text, video and up to six audio references to generate dialogue, music and sound effects. Video provides timing cues such as mouth movements, contact between objects and scene changes, while audio references guide voices. The model can separate output by speaker or sound category, allowing individual elements to be edited during post-production."
+        },
+        {
+          "t": "p",
+          "x": "The maximum generation length has increased from two minutes to six, with timestamp controls extending to music, effects and ambience. The model also supports video dubbing in more than 30 languages, adjusting translated speech to the original speaking intervals while seeking to preserve the speaker's voice and delivery. It is available through Dreamina and other platforms."
+        }
+      ]
+    },
+    "movies/ice-people-ai-hybrid-series": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Banijay Entertainment's Norwegian label Rubicon TV is producing The Ice People, a “supernatural romantasy” based on Margit Sandemo's bestselling fantasy novel phenomenon The Legend of the Ice People. AI hybrid production methods will be put to use to bring the supernatural world of the books to life."
+        },
+        {
+          "t": "p",
+          "x": "Created and written by Anne Bjørnstad and Eilif Skodvin, the duo behind Netflix's Lilyhammer, the series has been ordered by TV 2 Norway and TV4 Sweden, co-produced by Jarowskij/Yellow Bird, with Icelandic studio New Media Arc and production specialists Reimagine."
+        },
+        {
+          "t": "p",
+          "x": "“To realize the scale and complexity of the novels' supernatural world, the production will use AI-hybrid production methods, combining live-action performances with AI-assisted visual techniques, to enhance fantasy elements and create large-scale historic environments, while keeping performance, craft and storytelling at the center of the production,” Banijay said. The 47-book saga was first published in 1982."
+        }
+      ]
+    },
+    "movies/reallusion-voice-performer": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Reallusion announced the launch of Voice Performer, a director-level audio-to-animation engine built into iClone that generates expressive, multi-emotion 3D facial acting from text scripts and recorded voice tracks."
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+          "cap": "Voice Performer is a director-level audio-to-animation engine that generates expressive, multi-emotion 3D facial performances from text scripts and recorded voice tracks."
+        },
+        {
+          "t": "p",
+          "x": "Expanding upon NVIDIA Audio2Face's foundational technology and integrating ElevenLabs' voice generation service alongside custom audio file support, it gives creators emotion tagging, mood shifts and fine-tuned facial controls inside iClone, generating brow movements, eye darts, head motion and lip-sync without mocap rigs."
+        },
+        {
+          "t": "video",
+          "yt": "k7bSc3Q_8-s"
+        },
+        {
+          "t": "p",
+          "x": "It offers 7 built-in emotion tags, 12 performance profiles, ElevenLabs TTS with 18,000+ voices across 30+ languages, and export via FBX or USD to Blender, Unreal Engine, Maya and NVIDIA Omniverse. It is available as a free update in the latest iClone, with pay-per-generation pricing using Reallusion AI Points."
+        }
+      ]
+    },
+    "movies/mckellen-deepfake-open-letter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+          "cap": "L to R: Ian McKellen, Kate Winslet, Brian Cox"
+        },
+        {
+          "t": "p",
+          "x": "Huge stars like Ian McKellen, Kate Winslet and Brian Cox have pressed the UK government to introduce “personality rights” and end AI firms’ “industrial-scale theft of artistic works.” The trio signed an open letter to Culture Secretary Lisa Nandy alongside the likes of Olivia Colman, Judi Dench and Naomie Harris as the issue of digital replicas in TV and film remains in the headlines."
+        },
+        {
+          "t": "p",
+          "x": "Equity’s new deal with producer trade body Pact makes AI a cornerstone. Protections for creation and use of digital replicas is one of four AI prongs, although Equity failed to negotiate contractual protections for “digital replica deletion.” Last year, British actors voted overwhelmingly to refuse digital scans on set."
+        },
+        {
+          "t": "p",
+          "x": "The letter calls on the government “to urgently introduce ‘personality rights’ to combat unauthorised and malicious artificial intelligence-generated digital replicas.” It says “lifelike digital replicas can be generated by anyone and made to do anything. Currently, there are no protections in place,” pointing to replicas undermining performers’ livelihoods, abusive sexualised videos of women and ‘deepfakes’ of politicians."
+        },
+        {
+          "t": "p",
+          "x": "Signatories include Cate Blanchett, Kenneth Branagh, Stephen Fry, Sally Hawkins, Emma Thompson and Equity general secretary Paul W Fleming."
+        }
+      ]
     }
   }
 }

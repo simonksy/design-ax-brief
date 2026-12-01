@@ -18259,6 +18259,175 @@
           "x": "Infinity Nikki에서 NSS는 직물 짜임, 스팽글, 액세서리에 생기는 계단 현상과 깜빡임, 흐림을 줄인다. GPU 부담도 크게 덜어 주니 남는 연산 자원은 프레임 레이트 안정과 더 풍부한 그래픽, 전력 관리에 돌리면 된다."
         }
       ]
+    },
+    "games/gamemaker-ai-contrib-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+          "cap": "이미지 출처: YoYoGames"
+        },
+        {
+          "t": "p",
+          "x": "Godot가 올해 초 genAI 정책을 내놓은 데 이어 Undertale 제작에 쓰인 엔진 GameMaker의 개발진도 자체 AI 지침을 도입한다."
+        },
+        {
+          "t": "p",
+          "x": "엔진 제작진은 블로그 글에서 \"개발자들이 GameMaker의 미래를 함께 만들어 가기를 바라지만, 핵심 코드베이스를 최대한 안정적이고 유지보수하기 쉽게 지키는 것도 중요하다. 우리는 소프트웨어 개발의 최전선에 사람 개발자가 있어야 한다고 믿는다. GameMaker에 대한 기여의 처음과 끝은 사람이어야 한다\"고 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "\"AI 보조 워크플로를 GameMaker 사용자에게 강요하지 않겠다는 입장이 확고하다. 에디터를 없애고 챗봇으로 대체하지는 않을 것\"이라고도 했다."
+        },
+        {
+          "t": "p",
+          "x": "지침상 기여자끼리 소통할 때 AI 생성(AI-generated) 텍스트는 쓸 수 없다. AI 에이전트가 기여자 대신 풀 리퀘스트를 내는 것도 금지다. 앞으로 기여자는 \"AI로 상당한 분량의 코드를 생성\"하거나 \"AI로 사용자에게 노출되는 미디어를 생성\"해서는 안 된다."
+        },
+        {
+          "t": "p",
+          "x": "글은 이렇게 덧붙였다. \"소프트웨어 개발에는 AI가 설 자리가 있으며, 숙련된 개발자가 적절히 쓰면 강력한 도구가 될 수 있다고 본다.\""
+        }
+      ]
+    },
+    "games/imouto-unten-voice-ai-sim": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "pc5lY9-AvYA"
+        },
+        {
+          "t": "p",
+          "x": "Easy Fox는 12월 1일 방송된 'INDIE Live Expo 2026.12.1'에서 운전 교습 시뮬레이션 『여동생에게 운전을 가르친다』를 2027년 1월 19일 PC(Steam)용으로 발매한다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "조수석에 앉은 플레이어가 마이크에 대고 말로 지시해, AI로 움직이는 여동생에게 운전을 가르치는 시뮬레이션 게임이다."
+        },
+        {
+          "t": "p",
+          "x": "여동생은 플레이어 목소리에 반응하지만 늘 시키는 대로 하지는 않고 말대꾸도 한다. 교습은 초보자용 코스에서 실제 도로까지 점점 어려워지며 예상치 못한 돌발 상황이 닥치면 재빨리 지시를 내려 대처해야 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+          "cap": "멀티플레이도 곧 추가될 예정이라고 한다"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
+        },
+        {
+          "t": "p",
+          "x": "개발사는 2026년 10월 데모 플레이어 수가 한 달 만에 약 20배로 늘었고 AI 서비스 이용료가 하루 1,000달러(약 16만 엔) 이상 든다고 밝혀 화제가 됐다. 운영비를 은행 대출로 마련하고 있다는 사실도 알려졌는데, 개발사는 Game*Spark 인터뷰에서 그 경위와 앞으로의 전망을 들려줬다."
+        },
+        {
+          "t": "p",
+          "x": "정식판에서는 예상 토큰 이용료를 게임 가격에 포함하고 따로 청구하지 않겠다는 방침도 이미 공지했다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+        },
+        {
+          "t": "p",
+          "x": "주요 특징: 음성 대화로 진행하는 게임 / 짜증을 유발하는 여동생 / 조수석 시점 / 다채로운 드라이빙 미션 / 캐릭터 커스터마이징"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+        },
+        {
+          "t": "p",
+          "x": "『여동생에게 운전을 가르친다』는 PC(Steam)용으로 2027년 1월 19일 발매 예정이다. 데모는 무료로 배포 중이다."
+        }
+      ]
+    },
+    "games/irisgo-acer-predator-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
+        },
+        {
+          "t": "p",
+          "x": "PCs용 AI 운영체제(AI OS) IrisGo가 Acer의 새 휴대용 게임 기기 Predator Atlas 8과 Predator Atlas 7에 실린다. 게임 도중 기기의 어시스턴트 키를 눌러 IrisGo를 불러 질문하면 게임을 떠나지 않고 답을 받는다. 버튼을 누른 채 \"스크린샷 찍어 줘\", \"성능 통계 보여 줘\", \"볼륨 낮춰 줘\" 같은 명령을 말로 내려도 된다."
+        },
+        {
+          "t": "p",
+          "x": "IrisGo 공동 창업자이자 CEO인 Jeffrey Lai는 \"게임은 AI에 높은 기준을 요구한다. 플레이어는 모든 방해를 알아채고, 메뉴에 들어갈 때마다 게임에서 빠져나오게 된다\"고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+          "cap": "OpenWorker를 선보이는 IrisGo와 Acer 경영진. 출처: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "Lai는 Apple에서 10년 넘게 일하며 중국어용 Siri 개발에 참여했고, 2025년 Carnegie Mellon University 친구들과 Mountain View에 본사를 둔 8명 규모의 회사를 세웠다. 올해 초 310만 달러 규모의 시드 라운드에는 Andrew Ng가 투자했다."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+          "cap": "IrisGo에 음성으로 명령해 기기 성능을 확인한다. 출처: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo는 Acer의 MCP 도구로 시스템 모드를 제어한다. 게임 내 도움말과 팁은 \"첫 출시 물량에는 포함되지 않는다\"고 Lai는 말했다. 휴대용 기기도 PC와 같은 Open Worker 하네스를 쓰며 샌드박싱·사용자 승인 같은 에이전트 거버넌스를 갖췄다. 시스템 VPN이나 보안 기능은 끌 수 없다."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+          "cap": "IrisGo에 말로 명령할 수 있다. 출처: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo는 기본 탑재된다. 요금은 무료 등급이 있는 구독제로 받고, 토큰을 소모하지 않고 로컬에서 도는 모델을 포함한 하이브리드 모델을 쓴다."
+        }
+      ]
+    },
+    "games/wow-forever-spoken-voices": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
+        },
+        {
+          "t": "p",
+          "x": "World of Warcraft: Forever에서 손꼽히게 인기 있는 플레이어 제작 애드온 Spoken이 법적 문제를 피하려는 듯 크게 바뀌고 있다. 무료인 이 애드온은 NPCs와 읽을 수 있는 아이템에 목소리를 입히며 다운로드 수가 600만 회를 넘는다."
+        },
+        {
+          "t": "p",
+          "x": "Spoken은 그동안 실제 성우가 녹음한 게임 내 원본 음성 파일 일부를 바탕으로 AI를 써서 새 음성 대사를 만들어 왔다. 이제 그 음성이 \"완전히 디자인된\" 새 AI 음성으로 바뀌었다. 제작자 Rusty는 \"게임 내 파일을 바탕으로 한 음성 사용을 중단할 필요가 있었다\"며, 게임 원작 성우들이 동의하지 않으면 같은 음성을 담은 \"공식\" 음성 팩은 없을 것이라고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "플레이어 반응은 좋지 않다. 새 음성을 두고 \"끔찍하다\", \"형편없다\", \"밋밋하다\"는 평이 나왔다. Rusty는 \"새 음성이 썩 좋지 않다는 건 인정한다\"며 \"하지만 나아질 것\"이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Rusty가 Blizzard나 게임 성우 측 대리인에게서 공식 법적 통지를 받았는지는 분명하지 않다. 새 음성은 \"추측에 기대다 프로젝트가 완전히 내려갈 위험을 피하기 위해\" 처음부터 새로 제작 중이며, 사용자는 새 음성 56종을 두고 투표할 수 있다."
+        }
+      ]
+    },
+    "games/unity-spark-closed-beta": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "xhs35yTpNl8"
+        },
+        {
+          "t": "p",
+          "x": "수십억 명이 게임을 즐기지만 직접 만들어 본 사람은 극소수다. 우리는 이걸 바꾸고 싶다."
+        },
+        {
+          "t": "p",
+          "x": "Unity Spark는 실력과 상관없이 누구나 브라우저에서 바로 게임을 만들고 공유하는 새 방식이다."
+        },
+        {
+          "t": "p",
+          "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
+        }
+      ]
     }
   }
 }

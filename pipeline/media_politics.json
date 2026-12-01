@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-01",
-  "section": "politics",
-  "media": [
-    {
-      "id": "politics-eu-aiact-dec2-bans",
-      "type": "image",
-      "src": "pipeline/media/politics-eu-aiact-dec2-bans.jpg"
-    },
-    {
-      "id": "politics-eu-match-act-dutch",
-      "type": "image",
-      "src": "pipeline/media/politics-eu-match-act-dutch.jpg"
-    },
-    {
-      "id": "burnham-ai-cabinet-committee",
-      "type": "image",
-      "src": "pipeline/media/burnham-ai-cabinet-committee.jpg"
-    },
-    {
-      "id": "openai-india-copyright-overseas",
-      "type": "image",
-      "src": "pipeline/media/openai-india-copyright-overseas.jpg"
-    },
-    {
-      "id": "csat-ai-cheating-10yr-ban",
-      "type": "image",
-      "src": "pipeline/media/csat-ai-cheating-10yr-ban.jpg"
-    }
-  ]
-}
+{"date":"2026-12-02","section":"politics","media":[
+{"id":"politics-eu-copyright-abroad","type":"svg"},
+{"id":"china-humanoid-export-curbs","type":"image","src":"pipeline/media/china-humanoid-export-curbs.jpg"},
+{"id":"virkkunen-smartglasses-face","type":"svg"},
+{"id":"newmexico-xai-grok-suit","type":"image","src":"pipeline/media/newmexico-xai-grok-suit.png"},
+{"id":"cisa-agentic-offensive-guidance","type":"svg"}
+]}

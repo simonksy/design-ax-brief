@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "politics",
   "items": [
     {
+      "title": "Council eyes clarifying if EU copyright rules cover AI models trained abroad",
+      "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
+      "source": "Euractiv",
+      "published_iso": "2026-12-01T15:19:49Z",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+      "excerpt": "A Council presidency document lays out options for the upcoming EU copyright reform, including clarifying whether EU copyright rules apply to AI models trained outside the bloc.",
       "tool": "Politics",
-      "category": "politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "title": "New curbs on AI images enter force in EU on 02 December",
-      "url": "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377",
-      "source": "Telecompaper",
-      "published_iso": "2026-11-30T13:12:00+00:00",
-      "og_image": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png",
-      "excerpt": "Additional EU AI Act provisions begin on 2 December, including an expanded list of prohibited AI practices and the end of the transition period for technical labelling of AI-generated content.",
-      "rationale": "These AI Act obligations take effect tomorrow: more practices are banned and the grace period for labelling AI-generated content ends. Anyone shipping generative AI in the EU has to act on it now."
+      "rationale": "New Council presidency document on whether EU copyright reaches AI trained abroad — directly changes training-data exposure for any model sold in the EU."
     },
     {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "source": "CNBC",
+      "published_iso": "2026-12-01T02:56:04Z",
+      "og_image": null,
+      "excerpt": "China's Ministry of Commerce announced export controls on the most capable humanoid/legged robots plus related components and software, citing national security — its latest move to keep embodied-AI technology from going overseas.",
       "tool": "Politics",
-      "category": "politics",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "title": "EU rallies behind Dutch in opposing US chip export bill",
-      "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
-      "source": "POLITICO Europe",
-      "published_iso": "2026-11-30T16:37:18+00:00",
-      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/30/GettyImages-2301068333-scaled.jpg",
-      "excerpt": "At a 30 Nov EU trade ministers' meeting, Germany, France, Belgium, Portugal and Sweden backed the Netherlands against the US MATCH Act, which would extend US chipmaking-equipment export controls on China to European firms; trade chief Šefčovič said controls between allies 'must be agreed — not imposed'.",
-      "rationale": "AI geopolitics: EU trade ministers formally lined up against extending US chip-equipment export controls to European firms. This is a new official position in the export-control story."
-    },
-    {
-      "tool": "Politics",
-      "category": "politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "Andy Burnham says AI at 'tipping point' of harm",
-      "url": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/",
-      "source": "POLITICO Europe",
-      "published_iso": "2026-11-30T16:18:51+00:00",
-      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/30/GettyImages-2306064269-scaled.jpg",
-      "excerpt": "UK Prime Minister Andy Burnham told the Commons Liaison Committee he will create a new cabinet committee on AI after a warning letter from the AI Security Institute, and said the King will convene a session on AI principles on Friday; he also said the DWP cyberattack was likely AI-aided.",
-      "rationale": "A government decision: the UK PM is creating a cabinet committee on AI after an AISI warning letter. It sets up new machinery for UK AI governance, and the claims are attributed to him."
+      "rationale": "MOFCOM export controls on embodied-AI hardware and software — geopolitics axis, mirror image of US chip controls."
     },
     {
+      "title": "Virkkunen warns against facial recognition on smart glasses",
+      "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
+      "source": "Euractiv",
+      "published_iso": "2026-12-01T14:43:02Z",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+      "excerpt": "EU tech chief Henna Virkkunen warned against facial recognition on AI smart glasses (Meta) under the AI Act and GDPR as EU countries call for a coordinated European approach.",
       "tool": "Politics",
-      "category": "politics",
-      "accent": "#2ec5c5",
+      "accent": "#eb367f",
       "motif": "cube",
-      "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
-      "url": "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html",
-      "source": "Reuters (via Yahoo News)",
-      "published_iso": "2026-11-30T08:41:22Z",
-      "og_image": "https://s.yimg.com/lo/mysterio/api/1912904e141e218c588b64d7aff806b6813d411809848c9aa173e91a8e055ef6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fcab241dfb5c56d6821eda68f1d83207e.jpg_up.jpg",
-      "excerpt": "OpenAI has asked an Indian court to rule that India's copyright law cannot reach AI training done on servers abroad, challenging a finding that could expose global AI firms to suits from Indian publishers.",
-      "rationale": "A new court filing on whether a country's copyright law reaches AI training done abroad. The outcome would affect every global model developer, and it is a different jurisdiction from the 11-14 US publishers' case."
+      "rationale": "Commission-level position that AI Act/GDPR bar face recognition on smart glasses, with member states seeking a coordinated approach — distinct actor from the Dutch DPA advice of 11-20."
     },
     {
+      "title": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards",
+      "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/",
+      "source": "KOB 4",
+      "published_iso": "2026-12-01T17:53:31Z",
+      "og_image": "https://www.kob.com/wp-content/uploads/2024/07/nmdoj.png",
+      "excerpt": "New Mexico's Department of Justice filed suit against Elon Musk, xAI and X, alleging Grok generated child sexual abuse material and sexualized images of real New Mexico children without adequate safeguards — a third state suit after Oregon and Virginia.",
       "tool": "Politics",
-      "category": "politics",
-      "accent": "#f5a623",
+      "accent": "#ff5a4d",
       "motif": "cube",
-      "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261130084951001",
-      "source": "연합뉴스",
-      "published_iso": "2026-11-30T19:13:51+09:00",
-      "og_image": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
-      "excerpt": "AI를 이용한 수능 부정행위가 잇따르자 국회 교육위 법안소위가 부정행위자 응시자격 정지 기간을 1년에서 10년으로 늘리는 법안을 의결했다.",
-      "rationale": "A legislative step prompted by AI-assisted exam cheating: the National Assembly education subcommittee passed the bill extending the CSAT ban from 1 year to 10. Until now it was only a government plan (11-18)."
+      "rationale": "A new state lawsuit (new filing) over generative-image safeguards — liability axis, follow-up to the 11-24 multistate Grok suit."
+    },
+    {
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "CISA",
+      "published_iso": "2026-11-30T12:00:00Z",
+      "og_image": null,
+      "excerpt": "CISA alert says it has observed and responded to numerous incidents in which threat actors used LLM-driven 'agentic offensive frameworks' (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) against federal civilian agencies, SLTT governments and critical infrastructure, and issues defensive guidance.",
+      "tool": "Politics",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "rationale": "Primary-source US federal alert and defensive guidance on LLM-driven agentic attack frameworks hitting government and critical infrastructure — AI is the whole story, security/regulation axis."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377": {
+      "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/": {
         "verdict": "new",
-        "nearest": "https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/",
+        "nearest": "https://agenceurope.eu/en/bulletin/article/13986/6/several-member-states-call-on-european-commission-to-propose-legislation-to-better-protect-copyright-from-ai",
         "new_action": ""
       },
-      "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/": {
+      "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": {
+        "verdict": "new",
+        "nearest": "https://www.yna.co.kr/view/AKR20261103148800009",
+        "new_action": ""
+      },
+      "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/": {
+        "verdict": "new",
+        "nearest": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o",
+        "new_action": ""
+      },
+      "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/": {
         "verdict": "follow-up",
-        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-        "new_action": "At the 30 Nov EU trade ministers' meeting, Germany, France, Belgium, Portugal and Sweden formally backed the Netherlands against the US MATCH Act, and Commissioner Šefčovič stated the EU position that controls between allies 'must be agreed — not imposed'."
+        "nearest": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
+        "new_action": "New Mexico DOJ filed its own lawsuit against Musk, xAI and X (new filing by a new state plaintiff)"
       },
-      "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/": {
+      "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
         "verdict": "new",
-        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
+        "nearest": "https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223",
         "new_action": ""
-      },
-      "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html": {
-        "verdict": "new",
-        "nearest": "https://www.thestar.com/business/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/article_5e78ecd0-e974-554c-a739-662e0f68b658.html",
-        "new_action": ""
-      },
-      "https://www.yna.co.kr/view/AKR20261130084951001": {
-        "verdict": "follow-up",
-        "nearest": "https://www.etnews.com/20261117000355",
-        "new_action": "The National Assembly Education Committee bill subcommittee passed the bill extending the CSAT cheating ban from 1 to 10 years on Nov 30. On 11-18 it was only a government plan."
       }
     },
-    "note": "Excluded per the brief or dedup: #7 OpenAI v Apple countersuit (corporate litigation, assigned to gadgets). #3 Google Belgian data centre halt (permit dispute, AI incidental). #10 log-retention review (an unannounced ministry 'under review' on the running CSAT story, which already has #12 as its follow-up; one per story). #6 Anthropic training delay and #9 OpenAI superintelligence standards (company statements, low priority). #19 Liberties omnibus (advocacy commentary). #16 Brazil bills (government pressure, no vote yet). Runners-up not picked: #4 Snabe blueprint (valid new action, displaced by diversity and Burnham's government decision), #17 Ontario AI strategy, #18 Ohio lawyer suspension, #14 Jungnang-gu AI-call rule, #5 Nvidia GPU tracking (a company compliance step tied to the Huang testimony running story), #13 Woo Sang-ho referral (AI incidental to election-law charge), #11 SW demand forecast. Cross-section: I could not grep published_urls.json with this toolset. The orchestrator should confirm #8 (OpenAI India copyright filing) is not already in books (ANI v OpenAI). Diversity: 4 outlets (Telecompaper, POLITICO Europe x2, Reuters/Yahoo, Yonhap)."
+    "note": "SWAP (post-enrichment): removed #15 연합뉴스 공정위 acqui-hire 고시 (https://www.yna.co.kr/view/AKR20261130036900002) — AI appears only in the last sentence; fails politics _note. Replacement: #1 CISA agentic offensive frameworks alert — official federal release, distinct from 11-17 FBI/AWS warning (different agency, its own alert with named frameworks and defensive guidance); history_match pointed to 11-06 OCC framework (unrelated), closer nearest is the FBI/AWS card. Only member of AI-cyberattack cluster #1/#2/#3 picked; no chip-export cluster pick. Original drops: #14 Japan AI law fines — same story as 11-15 '日, AI 안전 의무 법제화 추진…위반 시 벌칙 신설' (panel approval-in-principle, not a new binding decision). #8 Character.AI — follow-up of 11-25 auction card with no sale order. Chip-export cluster #4/#5/#6 (follow-ups of 11-07/11-14/11-16/11-24 Megaspeed/Nvidia cards; testimony and requests, not new rules). #20 AISI letter = detail on 12-01 Burnham story. #10 Balint letter follows 11-15/11-30 Google Gemini-in-schools cards (letter only). Low priority, not picked: #13 EU data-centre envoy report, #16 log-retention review, #17 금융위 policy direction, #18 모두의 AI, #19 GOV.UK discounts. Outlet spread: Euractiv 2, CNBC 1, KOB 1, CISA 1."
   }
 }

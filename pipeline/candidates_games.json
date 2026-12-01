@@ -1,107 +1,196 @@
 {
  "section": "games",
- "now_iso": "2026-11-30T22:00:35Z",
+ "now_iso": "2026-12-01T22:00:34Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "Unity Spark closed beta starts December 2",
-   "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
-   "source": "Unity (YouTube)",
-   "published_iso": "2026-11-30T10:08:57-08:00",
-   "excerpt": "Unity says Spark, its browser-based AI-assisted way to make and share games at any skill level, opens a closed beta on December 2, with a waitlist now live. This is the formal access step after the October Asset Store and 11-27 Annotate coverage.",
-   "og_image": "https://i.ytimg.com/vi/xhs35yTpNl8/maxresdefault.jpg",
-   "category": "games"
+   "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+   "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+   "source": "Game Developer",
+   "category": "games",
+   "published_iso": "2026-12-01T16:01:14Z",
+   "excerpt": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games and review/onboarding delays, as a surge of AI-made submissions clogs Steam's approval pipeline.",
+   "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?disable=upscale&width=1200&height=630&fit=crop"
   },
   {
-   "title": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始",
-   "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
-   "source": "4Gamer.net",
-   "published_iso": "2026-11-30T17:12:51+09:00",
-   "excerpt": "Katarite launched Kataris on November 30 for PC, iOS and Android. It is an AI conversational novel game where players type their own words to characters, not just preset choices, and so change how the story unfolds. Paid memberships sell chat and image-generation tickets.",
-   "og_image": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg",
-   "category": "games"
+   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "source": "The Verge",
+   "category": "games",
+   "published_iso": "2026-12-01T11:48:41Z",
+   "excerpt": "Valve says it is overwhelmed by a 'substantial increase in games' for Steam Next Fest and has cancelled the February 2027 edition while it reworks review and discovery.",
+   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
-   "title": "Fallout 4 and New Vegas RTX Remix Modder Kim2091 Says LLMs Accelerated Development \"100-Fold,\" but Vibecoded \"Slop\" Mods Are Putting Immense Pressure on Modders",
-   "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
-   "source": "Wccftech",
-   "published_iso": "2026-11-30T21:30:00+00:00",
-   "excerpt": "Kim2091, an RTX Remix Discord admin who has trained 28 upscaling and restoration models, says LLM-based coding sped up Remix compatibility and tool work about 100-fold, through her Remix Plus fork and Numos cloud system. She also says low-effort vibe-coded mods are swamping modders.",
-   "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg",
-   "category": "games"
+   "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+   "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "published_iso": "2026-12-01T09:20:40Z",
+   "excerpt": "Valve states improvements are needed to accommodate a 'substantial increase in games and their associated content', cancelling February's Next Fest.",
+   "og_image": "https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
   },
   {
-   "title": "Using WWE to evaluate how good AI models are at human reasoning | Arkadium's Kenny Rosenblatt",
-   "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
-   "source": "GamesBeat",
-   "published_iso": "2026-11-30T15:30:00+00:00",
-   "excerpt": "Arkadium worked with MIT and Harvard to benchmark foundation AI models across seven human cognitive areas. It ran the models against its library of 100+ casual games and showed each model's move-by-move reasoning, rating moves as good, bad or bonehead.",
-   "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg",
-   "category": "games"
+   "title": "\"Human developers should be at the forefront of software development\": GameMaker introduces guidelines for AI contributions",
+   "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+   "source": "Rock Paper Shotgun",
+   "category": "games",
+   "published_iso": "2026-12-01T19:00:00Z",
+   "excerpt": "GameMaker, the engine behind Undertale, published formal guidelines on AI-assisted code contributions to its codebase, saying developers can help shape the engine but the core codebase must remain human-led.",
+   "og_image": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
   },
   {
-   "title": "『GTA6』の無許可PC版移植作業を「Claude」が拒否するようになったとの報告",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481595/",
+   "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
+   "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+   "source": "Rock Paper Shotgun",
+   "category": "games",
+   "published_iso": "2026-12-01T13:54:20Z",
+   "excerpt": "Indie developers who planned launches around February's Next Fest react to the cancellation, which Valve framed as process improvements without naming the AI-game flood.",
+   "og_image": "https://assetsio.gnwcdn.com/Next-Fest-27.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+  },
+  {
+   "title": "Steam's slop problem is obvious: AI disclosures are up nearly 500% in 2 years, and most games never crack 10 concurrent players",
+   "url": "https://www.gamesradar.com/games/valve-doesnt-want-to-talk-about-it-but-steams-slop-problem-is-obvious-ai-disclosures-are-up-nearly-500-percent-in-2-years-and-most-games-never-crack-10-concurrent-players/",
+   "source": "GamesRadar+",
+   "category": "games",
+   "published_iso": "2026-12-01T21:53:50Z",
+   "excerpt": "Steam has already had 12,311 new releases disclosing AI use in 2026; AI disclosures are up nearly 500% in two years while most new games never pass 10 concurrent players.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/NPpMr4xqLXHhSvo7Me22zY-1920-80.jpg"
+  },
+  {
+   "title": "Indie platform itch.io announces its own festival after Steam Next Fest cancellation - and people don't want it overtaken by gen AI",
+   "url": "https://www.gamesradar.com/games/indie-platform-itch-io-doesnt-wait-for-news-of-steam-next-fest-cancellation-to-cool-before-announcing-its-own-festival-for-new-games-demos-and-more/",
+   "source": "GamesRadar+",
+   "category": "games",
+   "published_iso": "2026-12-01T15:49:01Z",
+   "excerpt": "itch.io quickly announced its own festival for new games and demos after Valve cancelled Next Fest, with developers urging it not be overrun by generative-AI games.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/p3pSQaCkq6Ur5Vu5Cb8BuL-1920-80.jpg"
+  },
+  {
+   "title": "Steam's AI slop problem shouldn't be fixed by raising the barrier to entry, Half-Life 2 dev says",
+   "url": "https://www.gamesradar.com/games/steams-ai-slop-problem-shouldnt-be-fixed-by-making-it-harder-to-get-on-valves-platform-half-life-2-and-portal-2-dev-argues-you-cant-just-charge-everybody-usd3-000/",
+   "source": "GamesRadar+",
+   "category": "games",
+   "published_iso": "2026-12-01T15:50:05Z",
+   "excerpt": "A Half-Life 2 and Portal 2 developer argues Valve should not respond to the flood of AI-made games by raising Steam Direct fees, since easy access for small devs should be protected.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/rCrVTa5JvvNHVm4LkPfYGb-1920-80.jpg"
+  },
+  {
+   "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company's Claude subscription",
+   "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
+   "source": "Dexerto",
+   "category": "games",
+   "published_iso": "2026-12-01T21:21:23Z",
+   "excerpt": "The developer of the Foxhound GTA 6 fan PC port lost Claude access at work after burning the company's weekly AI limit and is preparing backups ahead of an expected takedown.",
+   "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/jason-lucia-gta-6-pc-port.jpg"
+  },
+  {
+   "title": "원스토어, AI 활용 게임 개발 지원 플러그인 공개",
+   "url": "https://www.gamemeca.com/view.php?gid=1784548",
+   "source": "게임메카",
+   "category": "games",
+   "published_iso": "2026-12-01T17:43:44+09:00",
+   "excerpt": "원스토어가 Claude Code·Codex 등 AI 코딩 도구와 원스토어 개발자 센터(원콘솔 MCP)를 연결해 대화만으로 게임 제작부터 출시 절차까지 밟을 수 있는 '원스토어 플러그인'을 공개했다.",
+   "og_image": "https://cdn.gamemeca.com/gmdata/0001/784/548/gm505428_thumb__AI_.webp"
+  },
+  {
+   "title": "AI 사용 게임 없는 '인디 데모 데이즈' 행사, 2월 스팀 개최",
+   "url": "https://www.gamemeca.com/view.php?gid=1784583",
+   "source": "게임메카",
+   "category": "games",
+   "published_iso": "2026-12-02T05:45:30+09:00",
+   "excerpt": "식스원 인디가 2027년 2월 스팀에서 데모 행사를 열며, 개발 보조용 AI는 허용하되 생성형 AI로 만든 이용자 대면 콘텐츠가 포함된 게임은 참여에서 제외한다는 규정을 내놨다.",
+   "og_image": "https://cdn.gamemeca.com/gmdata/0001/784/583/gm839689_thumb____.webp"
+  },
+  {
+   "title": "注目の運転教習シム『妹に運転を教える』来年1月19日配信へ、マルチプレイ対応。ポンコツAI妹に必死で口頭指示",
+   "url": "https://automaton-media.com/articles/newsjp/20261201-481900/",
    "source": "AUTOMATON",
-   "published_iso": "2026-11-30T01:57:18+00:00",
-   "excerpt": "Developers working on unauthorized GTA 6 PC ports report that Claude now refuses to help reverse-engineer the game. This follows Anthropic's late-October prompt rule limiting recreation of existing games, and some port developers are reportedly moving to local models. Follow-up to the 11-02 Claude no-remake rule and the GTA 6 recomp coverage.",
-   "og_image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481595-header.jpg",
-   "category": "games"
+   "category": "games",
+   "published_iso": "2026-12-01T12:11:59Z",
+   "excerpt": "Easy Foxは音声認識AIで助手席から妹に口頭で運転を指導するシミュレーション『妹に運転を教える』を2027年1月19日に配信すると発表、マルチプレイ対応も明らかにした。",
+   "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481900-header.jpg"
+  },
+  {
+   "title": "“声で”妹に運転を教えるシム『妹に運転を教える』2027年1月19日発売決定！デモ版が人気すぎて1日16万円超のAI費用でも話題に",
+   "url": "http://www.gamespark.jp/article/2026/12/01/175533.html",
+   "source": "Game*Spark",
+   "category": "games",
+   "published_iso": "2026-12-01T21:18:15+09:00",
+   "excerpt": "音声AIで妹に運転を教えるシムが1月19日発売決定。デモ版ではAI利用料が1日16万円超に達し、製品版ではAI利用料をゲーム価格に含める方針。",
+   "og_image": "https://www.gamespark.jp/imgs/ogp_f/1225382.png"
+  },
+  {
+   "title": "IrisGo brings in-game AI assistance to Acer's handheld gaming devices",
+   "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
+   "source": "GamesBeat",
+   "category": "games",
+   "published_iso": "2026-12-01T14:30:00Z",
+   "excerpt": "IrisGo's AI OS will ship on Acer's Predator Atlas 8 and Atlas 7 handhelds, giving players a voice-triggered assistant key that answers questions mid-game without leaving play.",
+   "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
+  },
+  {
+   "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
+   "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/",
+   "source": "GameSpot",
+   "category": "games",
+   "published_iso": "2026-12-01T17:19:59Z",
+   "excerpt": "Spoken, a popular World of Warcraft: Forever add-on that gives AI voiceover to NPCs, books and zone lore, is swapping out its AI voices in an apparent bid to avoid legal trouble.",
+   "og_image": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
+  },
+  {
+   "title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option",
+   "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+   "source": "PC Gamer",
+   "category": "games",
+   "published_iso": "2026-12-01T13:52:14Z",
+   "excerpt": "Manor Lords' solo developer explains why he passed on AI voice generation and recorded voices himself with a voice recorder app instead.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1277-80.jpg"
+  },
+  {
+   "title": "그라비티, AI 접목 신작 '라그나로크 몬스터 마블' 개발 돌입",
+   "url": "https://www.inews24.com/view/2031846",
+   "source": "아이뉴스24",
+   "category": "games",
+   "published_iso": "2026-11-30T13:16:27+09:00",
+   "excerpt": "그라비티가 로즈우드스튜디오와 AI 비서를 계정에 연결해 대화로 전적 분석·덱 변경·자동 대전을 요청하는 캐주얼 전략 보드게임 '라그나로크 몬스터 마블' 개발에 들어갔다.",
+   "og_image": "https://image.inews24.com/v1/f3ddaa0e508774.jpg"
   },
   {
    "title": "[GIGDC 2026][인터뷰] AI 스트리머에게 훈수를 둔다, 아차산게임즈 '구독자님, 저기로 갈까요?'",
    "url": "http://www.gamey.kr/news/articleView.html?idxno=3020084",
    "source": "게임와이",
+   "category": "games",
    "published_iso": "2026-11-30T14:21:55+09:00",
-   "excerpt": "This GIGDC 2026 award-winning indie game has players act as chat subscribers who coach an AI streamer character, 'Sia', through a backrooms horror run, instead of controlling her directly. The developer threw out a 100-day Unreal build and rebuilt it faster with Claude.",
-   "og_image": "https://cdn.gamey.kr/news/thumbnail/202611/3020084_175690_2324_v150.jpg",
-   "category": "games"
-  },
-  {
-   "title": "Studio MCP Server Updates: Video Capture, save_place, and submit_feedback",
-   "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
-   "source": "Roblox Developer Forum",
-   "published_iso": "2026-11-20T22:40:41+00:00",
-   "excerpt": "Roblox added three Studio MCP Server tools so AI agents can finish more of a task end to end. screen_capture now records playtest video so agents can check motion and timing, save_place saves their work, and submit_feedback reports tool problems.",
-   "og_image": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png",
-   "category": "games"
-  },
-  {
-   "title": "Entity CEO Richard Barnwell says web gaming is reaching a tipping point as AI reshapes distribution",
-   "url": "https://gamesbeat.com/entity-ceo-richard-barnwell-says-web-gaming-is-reaching-a-tipping-point-as-ai-reshapes-distribution/",
-   "source": "GamesBeat",
-   "published_iso": "2026-11-30T16:00:00+00:00",
-   "excerpt": "New startup Entity aims to bring high-end PC games to the browser, betting that AI-driven development tools plus web tech will change distribution. Barnwell also warns that AI-powered reverse engineering makes downloadable games easier to decompile and pirate. Mostly business and opinion, so a weak candidate.",
-   "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/Entity-founders-1200x670-1.jpg",
-   "category": "games"
+   "excerpt": "GIGDC 2026 은상작으로, 플레이어가 채팅으로 서툰 AI 스트리머 '시아'에게 이동과 행동을 지시하는 채팅 기반 탐험·육성 게임. 개발자는 언리얼 버전을 폐기하고 방식을 바꿨다.",
+   "og_image": "https://cdn.gamey.kr/news/thumbnail/202611/3020084_175690_2324_v150.jpg"
   },
   {
    "title": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures",
    "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
-   "source": "mobilegamer.biz",
-   "published_iso": "2026-11-30T13:09:37+00:00",
-   "excerpt": "At Slush, Paananen said human taste stays central at Supercell even as AI lets small teams move faster: 'almost anybody can create a game these days… the bad news is that almost anybody can create a game.' This is executive opinion, so a weak candidate.",
-   "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1",
-   "category": "games"
+   "source": "Mobilegamer.biz",
+   "category": "games",
+   "published_iso": "2026-11-30T13:09:37Z",
+   "excerpt": "At Slush, Supercell CEO Ilkka Paananen said AI means almost anybody can create a game, but human taste stays central: 'The world doesn't need two million new games.'",
+   "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
   },
   {
-   "title": "『GTA6』開発に生成AIは「一切関与していない」―テイクツーCEOの過去発言が再注目",
-   "url": "http://www.gamespark.jp/article/2026/11/30/175452.html",
-   "source": "Game*Spark",
-   "published_iso": "2026-11-30T14:15:03+09:00",
-   "excerpt": "Take-Two CEO Strauss Zelnick's earlier statement that generative AI played 'zero' part in GTA 6 is being discussed again after launch, and players are debating AI use. This is a resurfaced statement (games-gta6-no-genai 08-28), so a weak candidate.",
-   "og_image": "https://www.gamespark.jp/imgs/ogp_f/1225014.png",
-   "category": "games"
+   "title": "Introducing Playground in India: Create and play custom games",
+   "url": "https://blog.google/intl/en-in/company-news/technology/introducing-playground-in-india-create-and-play-custom-games/",
+   "source": "Google India Blog",
+   "category": "games",
+   "published_iso": "2026-12-01T04:00:00Z",
+   "excerpt": "Google's experimental AI game-creation platform Playground, launched in October, is now available in India, letting adults create and play custom games from text and voice prompts, with tiered creation access by Google AI subscription.",
+   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_banner_thumbnail.width-1300.png"
   },
   {
    "title": "Rogue Duck Interactive's Dora Özsoy on AI, Steam discoverability, and the future of indie games",
    "url": "https://mobidictum.com/rogue-duck-dora-ozsoy-interview-ai-steam-indie/",
    "source": "Mobidictum",
+   "category": "games",
    "published_iso": "2026-11-27T13:00:32+03:00",
-   "excerpt": "The founder of a Mobidictum Indie Awards-winning studio talks about how indie teams use AI, Steam discoverability amid the flood of AI-made games, and where indie development is heading. Interview and opinion, so a weak candidate.",
-   "og_image": "https://mobidictum.com/wp-content/uploads/2026/11/dora_ozsoy_rogue_duck_interactive-1.png",
-   "category": "games"
+   "excerpt": "Interview with Rogue Duck Interactive's Dora Özsoy on how AI tools fit indie development and the Steam discoverability squeeze.",
+   "og_image": "https://mobidictum.com/wp-content/uploads/2026/11/dora_ozsoy_rogue_duck_interactive-1.png"
   }
- ],
- "notes": "Thin news day. Dropped: METATAILOR 3.0 (80.lv sponsored article), Paredolia (only speech recognition, not AI), Gravity Ragnarok Monster Marble (covered 11-15), Tencent Hy3D 3.6 (covered in design 11-28), Steam Feb Next Fest cancel (Valve statement doesn't mention AI), Hades 2 director (AI tangential), UEFN Gaussian splatting (no AI), Google Playground (covered), Inworld Inference (Oct), Amazon-Decart (deal), Lucia AI girlfriends (not design-relevant). Off-list leads not collected: happygamer UEFN Gemma 4 (unverified, Cloudflare), gigazine ZETA GTA6 agent, XDA Gemini Minecraft mod, duckhub Hotdog AI translator."
+ ]
 }

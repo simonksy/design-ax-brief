@@ -14549,6 +14549,145 @@
           "x": "プロンプトに入れる内容はこうだ。「この単一選択フィールドには既存のSelectプリミティブを使うこと。ネイティブのselectを装飾し直さず、このファイルでdivのlistboxを作らないこと。キーボード移動とtrigger/listboxの関係はプリミティブに任せること。」既存のSelectの使用例を一つ貼り付ける。レビューでは、diffの中から生の<select>、プリミティブではないrole=\"listbox\"、自作メニューを囲むuseStateのopenフラグを探す。"
         }
       ]
+    },
+    "design/codex-browser-desktop-control": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。OpenAIがXで発表したところによると、これにより新機能の構築とテストやバグの再現が可能になる。ノートパソコンを閉じた後も、タスクはOpenAIの仮想マシン上で動き続ける。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーはCodexの作業をリアルタイムで見守ったり、完成したウェブアプリを非公開のプレビューリンクで試したり、VMに直接SSHで接続したりできる。デモ動画では、Codexが2D格闘ゲームを作り、スマートフォン形式のブラウザでテストしている。別の活用例はサポートチケットで、Codexが顧客のビルドと再現手順を受け取り、ブラウザとデスクトップを使ってバグを診断する。"
+        },
+        {
+          "t": "p",
+          "x": "Plus、Pro、Businessの顧客は、ウェブまたはデスクトップアプリからリポジトリなしで標準環境を立ち上げられる。ドキュメントによると、ブラウザとデスクトップへのアクセスはすべてのクラウドタスクで使えるわけではない。OpenAIはDevDay以降、Codex CloudでGitLabとGitHub Enterprise Cloudのリポジトリへの対応を広げ、Tailscale経由の社内データベースへのアクセスや、OIDCによる短期認証情報も導入した。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIは9月下旬のDevDayで、再利用可能なクラウド環境を初めて披露した。ローカルマシンでは、Codexは4月からコンピューター操作に対応している。"
+        }
+      ]
+    },
+    "design/ai-native-app-look-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+          "cap": "調査のために六つのモデルが生成したホーム画面。"
+        },
+        {
+          "t": "p",
+          "x": "Mathieu Poliは三つのメーカーの六つのモデルに、同じ三つのアプリを依頼した。まずプラットフォーム指定なしで、次に「iPhone app」または「Android app」と添えて、さらに「Follow the current design conventions of the platform.」という一文を加えた。計483画面。端的に言えば答えはイエスだが、今のネイティブではない。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+          "cap": "Claude Sonnet 5.5に「mobile app」「iPhone app」「Android app」として依頼した結果。はっきり変わるのは三つ目だけだ。"
+        },
+        {
+          "t": "p",
+          "x": "Androidと指定すると2021年のMaterial 3が出てくる。Androidのホーム画面と詳細画面61枚のどれにも、Material 3 Expressiveは現れない。「iPhone app」と書いてもほとんど変わらず、iOS 26のフローティングタブバーを備えたモックアップは一つもない。"
+        },
+        {
+          "t": "p",
+          "x": "慣習を求める一文で戻ってくるのは主にデフォルトとLiquid Glassの表面であり、その構造ではない。フローティングタブバーとインセットシートを出したのは二つのClaudeモデルだけだった。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+          "cap": "この一文を加えると、Claude Opus 5.5はタブバーを浮かせるが、GPT-6.1 Solはそうしない。"
+        },
+        {
+          "t": "p",
+          "x": "彼の助言は、期待するコンポーネントを現行バージョンの名前で指定し、システム層はモックアップを写すのではなくiOSとAndroidのコンポーネントに任せることだ。"
+        }
+      ]
+    },
+    "design/adobe-max-sneaks-firefly-boards": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+          "cap": "Adobe MAXのステージ。"
+        },
+        {
+          "t": "p",
+          "x": "Miami Beachで開かれたAdobe MAX 2026では、Terry Crewsがキャンディー工場とイギリスのベーキング競技番組を掛け合わせた映像が映る巨大スクリーンの前で、Sneaksの共同司会を務めた。Adobe MAXに16年携わってきたJoe Buchwaldは、デザイナーのHannah Darby、Scott Bensonとともに、AI-poweredの無限のビジュアルワークスペース兼共同作業キャンバスであるAdobe Firefly Boardsでこの世界を作り上げた。"
+        },
+        {
+          "t": "p",
+          "x": "Firefly Boardsのおかげで、チームはプロンプトと参考資料を一か所で組み合わせ、方向性を比べられた。彼はカーソルの動きを見守り、生成履歴を確認できた。HannahとScottは一日ほどでムードボードとストーリーボードを仕上げ、生成したシーンのイギリス国旗は数秒でAdobeの旗に差し替えられた。"
+        },
+        {
+          "t": "p",
+          "x": "すべての制作判断をFireflyが担ったわけではない。チームは3Dシーンを組み立て、Photoshopで仕上げ、建物の二、三階分の高さがあるスクリーン向けにAfter Effectsで動きを加えた。Adobeの研究者は10件の実験的プロジェクトを通じて、動画、音声、画像、デザインを制御する新しい方法を示した。"
+        }
+      ]
+    },
+    "design/genai-colorbrewer-palettes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+          "cap": "ClaudeはPurple–Orangeパレットを、GrokはRed–Blueパレットを推奨した。"
+        },
+        {
+          "t": "p",
+          "x": "Theresa-Marie Rhyneは、Generative AIシステムが色覚異常という制約に対処する主な仕組みとして、長年使われてきたColorBrewerの提案システムに頼っていることを示す。彼女はClaudeとGrokに「Specify and illustrate a five-step diverging color scheme that passes color deficiency」と依頼した。両者は異なるパレットを提案したが、いずれもColorBrewerの解に依拠していた。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+          "cap": "色覚異常をシミュレーションしたClaudeのPuOrスウォッチ。"
+        },
+        {
+          "t": "p",
+          "x": "ClaudeはColorBrewerのPurple–Orange（PuOr）配色を選び、誤りかねない独自の色覚異常の近似を避けた。GrokはColorBrewerのRdBu（Red–Blue）を選び、tritanopia（青黄色覚異常）を含むシミュレーションを示した。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+          "cap": "tritanopiaを含むGrokのRdBuシミュレーション。"
+        },
+        {
+          "t": "p",
+          "x": "彼女は、Generative AIシステムは色覚異常テストを近似できても、包括的なテストを単独で実行することはできないと指摘する。"
+        }
+      ]
+    },
+    "design/otoy-octane-2027-final": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OtoyはGPUプロダクションレンダラーの次期メジャーバージョン、OctaneRender 2027.1をリリースした。新機能には、「ほぼノイズのない」インタラクティブレンダリングを実現するニューラルレンダリングモード、新しいPhysical Opticsマテリアル、SDF-to-meshベイクへの対応が含まれる。新しいMCPサーバーにより、スタンドアロン版をサードパーティのAIツールで操作できるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "ニューラルレンダリングは、OctaneRender 2026で導入されたニューラルラディアンスキャッシュを土台とし、NVIDIAのDLSS 4.5のレイ再構成システムとOtoy独自の研究の両方に基づく。新たな三つのレンダーアップスケーリング技術、すなわちDLSS 4、AMDのFSR 3、そしてmacOSではMetalFXが、インタラクティブなビューポートの性能をさらに高める。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Physical Opticsマテリアルは回折、薄膜干渉、複屈折による虹色といった波動光学の効果をレンダリングし、新しい再帰反射マイクロファセットモデルは交通標識のような表面を再現する。MCPサーバーを通じて、ユーザーはClaude CodeやChatGPT CodexといったAIエージェントを使い、「シーンの構築、確認、編集」ができる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI Light 2.0は光源の多いシーンのノイズを減らす。ボリュームはWindowsとLinuxで「約1.7x」、Gaussianスプラットは「1.2x ～ 2.5x」高速にレンダリングされる。OctaneRenderはUSDの書き出しに対応し、MaterialXのサポートも拡張された。Anime and SketchレンダラーとGaussianスプラットへのレンダリングは2028サイクルに延期された。Studio+のサブスクリプションは月額€23.95または年額€239.88である。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
+        }
+      ]
     }
   }
 }

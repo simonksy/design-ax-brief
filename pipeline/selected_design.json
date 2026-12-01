@@ -1,102 +1,102 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "design",
   "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "Otoy releases OctaneRender 2027.1",
-      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
-      "source": "CG Channel",
-      "category": "render",
-      "tool": "KeyShot",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T15:49:00Z",
-      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg",
-      "excerpt": "OctaneRender 2027.1 adds a neural rendering mode built on NVIDIA DLSS 4.5 ray reconstruction for near noise-free interactive renders at low sample counts, AI upscaling, SDF-to-mesh baking, a Physical Optics material and an MCP server so third-party AI tools can drive the standalone renderer.",
-      "rationale": "Follow-up to the 09-27 alpha card: the final 2027.1 release now ships, with neural rendering and an MCP server that lets AI agents drive the renderer. Directly changes 3D/product-viz workflows."
-    },
-    {
-      "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
-      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
-      "source": "CG Channel",
-      "category": "render",
-      "tool": "KeyShot",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T04:30:00Z",
-      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg",
-      "excerpt": "Cinema 4D 2027.1 plugs into Maxon Plus, Maxon's new cloud generative-AI platform (AI Model Generator, Texture Generator, Maxon Review), and adds headless 'Agentic' licenses for studios wiring third-party AI tools into pipelines, plus experimental Vision Pro spatial preview.",
-      "rationale": "Follow-up to the 11-24 Maxon Plus/agentic-licence announcement: the shipped C4D 2027.1 release now carries those features in the app itself, plus a Vision Pro spatial preview. Picked over the ZBrush 2027.1 release from the same Maxon push (same cluster, so one only)."
-    },
-    {
-      "title": "Meshy's AI agent turns a sentence into a 3D-printable toy with moving parts",
-      "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
-      "source": "The Next Web",
+      "title": "PTC adds AI tools to Creo and Onshape workflows",
+      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+      "source": "Engineering.com",
       "category": "cad",
       "tool": "Text-to-CAD",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-11-30T17:43:51Z",
-      "og_image": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-      "excerpt": "Meshy's new desktop AI agent builds articulated 3D models with working gears and joints in Blender, then sets up the print in the user's slicer; it is in open beta for Macs.",
-      "rationale": "New product launch (open beta): a text-to-3D agent that goes from a prompt to an articulated, printable model in Blender and the slicer. A concrete text-to-CAD step for product designers."
+      "published_iso": "2026-12-01T14:09:04Z",
+      "og_image": null,
+      "excerpt": "At PTC NEXT Barcelona, PTC added a model-aware Creo AI Assistant to Creo 2027 (reads 3D model data plus attached specs, AI-generated tables, prompt-based AI renderings for design review) and Onshape Agents that build and test custom features, automate import/export and edit properties under permission controls and audit trails, plus prompt-driven AI Quick Render.",
+      "rationale": "Major CAD vendor ships a model-aware AI assistant in Creo 2027 and its own Onshape Agents. A direct change to product-design workflows, and distinct from the 09-17 third-party SimScale agent inside Onshape."
     },
     {
-      "title": "AWS Quick's new AI-native productivity tools transform how work gets done",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "source": "About Amazon",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "source": "The Decoder",
       "category": "workflow",
       "tool": "AI Workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "published_iso": "2026-11-30T08:01:16Z",
-      "og_image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-ne",
-      "excerpt": "AWS launches AI-native Docs, Sheets and Slides inside AWS Quick, where agents actively build and edit documents and decks alongside people, plus industry-specific capabilities and hybrid AI on HP AI PCs; rollout starts in December.",
-      "rationale": "Primary-source launch of agent-built Slides and Docs, a new competitor to Copilot and Workspace for presentation work. Chosen over the TechCrunch write-up of the same event."
+      "published_iso": "2026-12-01T12:28:12Z",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
+      "excerpt": "OpenAI's Codex can now control a browser and desktop inside Codex Cloud, so it can build a web app, open it, click through the UI and test it on its own. Agent-driven front-end build/QA loop.",
+      "rationale": "New capability release: the coding agent now clicks through and tests the UI it built. That closes the front-end build-and-QA loop for designers who prototype in code."
     },
     {
-      "title": "What is Hyperbaroque, the 'AI slop' trend that might actually be art?",
-      "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
-      "source": "Creative Bloq",
+      "title": "Do AI models design apps that look native?",
+      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+      "source": "UX Collective",
       "category": "figma",
       "tool": "Figma",
       "accent": "#0070f3",
       "motif": "frame",
-      "published_iso": "2026-11-30T13:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-      "excerpt": "Creative Bloq examines Hyperbaroque, a maximalist generative-AI aesthetic spreading online, and asks whether AI could be responsible for the next major artistic movement.",
-      "rationale": "A new visual-culture trend (a named generative-AI aesthetic) that designers will meet in briefs and moodboards. A fresh topic, distinct from the ArtStation policy and AI-poster stories already published, and it brings in a third outlet."
+      "published_iso": "2026-12-01T11:49:27Z",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+      "excerpt": "A designer asked six AI models to design the same apps and measured the screens: they draw 'native', but dated: Android as of 2021 and iPhone before iOS 26, even when prompted with the platform, as design-with-AI guides advise.",
+      "rationale": "An original small study with a takeaway designers can use right away: AI-generated UI defaults to outdated platform conventions even when you prompt for the platform, so check the output against current platform guidelines."
+    },
+    {
+      "title": "Adobe's design team used Firefly Boards and Photoshop to create the vivid world of MAX Sneaks — in record time",
+      "url": "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks",
+      "source": "Adobe Blog",
+      "category": "workflow",
+      "tool": "AI Workflow",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "published_iso": "2026-12-01T15:20:00Z",
+      "og_image": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+      "excerpt": "Adobe's event design lead describes how a three-person team used Firefly Boards as a shared AI canvas (live cursors, generation history) to explore the candy-factory x bake-off world for MAX 2026 Sneaks before moving to 3D, Photoshop and After Effects for multi-storey screens.",
+      "rationale": "A first-hand case study of a design team using an AI moodboard canvas for ideation before handing off to 3D and Photoshop. A different story from the 11-11 MAX product-launch card: this is how the tools were used, not what was released."
+    },
+    {
+      "title": "When GenAIs color brew for color deficiency",
+      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
+      "source": "UX Collective",
+      "category": "tokens",
+      "tool": "Design Tokens",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "published_iso": "2026-12-01T11:49:00Z",
+      "og_image": "https://cdn-images-1.medium.com/max/1836/1*2HeaP8Djgt2QICRiBfw69A.png",
+      "excerpt": "Shows that generative AI systems asked for color-deficiency-safe palettes mostly fall back on the long-standing ColorBrewer suggestions. AI and accessible color/palette tokens.",
+      "rationale": "Practical accessibility finding for palette and token work: AI tools asked for colour-blind-safe palettes mostly fall back to ColorBrewer, so designers know what they are really getting. Covers the tokens category."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.cgchannel.com/2026/09/otoy-releases-octanerender-2027-1-in-alpha/",
-        "new_action": "Final (non-alpha) OctaneRender 2027.1 release shipped 2026-11-30 with DLSS 4.5 neural rendering mode, AI upscaling and an MCP server."
-      },
-      "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences",
-        "new_action": "Cinema 4D 2027.1 software release shipped with in-app Maxon Plus AI Model/Texture Generator integration, headless Agentic licences and experimental Vision Pro spatial preview."
-      },
-      "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts": {
+      "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/": {
         "verdict": "new",
-        "nearest": "https://80.lv/articles/meshy-wants-ai-to-feel-less-like-a-prompt-and-more-like-a-creative-partner",
+        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-agent-within-onshape/",
         "new_action": ""
       },
-      "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work": {
+      "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": {
         "verdict": "new",
-        "nearest": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
+        "nearest": "https://cursor.com/changelog/build-live-apps",
         "new_action": ""
       },
-      "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art": {
+      "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a": {
         "verdict": "new",
-        "nearest": "https://www.creativebloq.com/news/is-artstations-new-ai-art-policy-good-enough",
+        "nearest": "https://uxdesign.cc/native-is-a-floor-not-a-ceiling-09bc4f27ddce",
+        "new_action": ""
+      },
+      "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks": {
+        "verdict": "new",
+        "nearest": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
+        "new_action": ""
+      },
+      "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6": {
+        "verdict": "new",
+        "nearest": "https://uxdesign.cc/perplexity-diverges-with-color-cad28cbe7bad",
         "new_action": ""
       }
     },
-    "note": "Dropped per binding brief: #11 Fraimic (gadgets only), #10 Cursor/SpaceXSI Grok Build (M&A business), #7 ChatGPT optical-illusion ad critique (advertising opinion). Same-story drops: #3 ZBrush 2027.1 (same Maxon Plus cluster c0 as #1; only one allowed), #9 TechCrunch AWS Quick (same event as #8; kept primary About Amazon). #5 SimScale/NVIDIA dropped: a press release continuing the 11-16 Engineering AI Blueprint / 09-17 Onshape-agent story with usage stats only, no new release. Skipped on quality: #12 DEV cost-consent agent (same topic as the 11-02 uxdesign cost-controls card and the 08-03 dev.to show-price-before-render post), #13 button-vs-prompt essay (evergreen), #14 Casa Pedra DESIGN.md (Spanish personal case, no og_image, DESIGN.md theme already carded several times). Outlets: CG Channel x2, The Next Web, About Amazon, Creative Bloq. Categories: render x2 (second accent #eb367f), cad, workflow, figma. Note for the orchestrator: Meshy (TNW) is not on the domain whitelist, and the curator cannot grep across sections, so please confirm that 'Meshy', 'AWS Quick Docs/Slides' and 'Hyperbaroque' are not in another section's archive."
+    "note": "Dropped per the binding brief: #1 Kling 4.0 4K HDR (assigned to movies only), #2 CineD roundup (leads with Kling, and MAGI-2 was already carded 11-26), #3 EBS AI animation block (already carded in movies 11-26), #17 ChatGPT optical-illusion ad critique (advertising opinion). Skipped on quality or overlap: #4 Dataland residency (would be an acceptable follow-up of the 06-27 Dataland card but scored lower than the preferred picks; Google Blog), #7 AWS Amplify/Kiro (developer-leaning, would make a third workflow card, and AWS Quick ran 12-01), #9 Figma Australia survey (vendor survey), #11/#12 DEV opinion/tutorial, #14 sherotree breakpoint tokens (same author's spacing token post ran 11-24 and the Select post 11-30; near-duplicate angle), #15/#16 ditoday analysis/column, #18 Runway Seedance tutorial (related to the 11-09 Seedance card), #19 AI Advantage short (no substance). Checked against design published_urls: no PTC/Creo, Codex browser-control, or the two UX Collective URLs. Outlets: Engineering.com, The Decoder, UX Collective x2, Adobe Blog (4 distinct). Categories: cad, workflow x2 (second gets palette accent #3b6bff), figma, tokens. Orchestrator: please confirm 'Codex browser/desktop control' and 'PTC Creo/Onshape Agents' are not in another section's archive (curator cannot grep cross-section)."
   }
 }
