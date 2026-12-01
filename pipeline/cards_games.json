@@ -1,167 +1,197 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "games",
   "cards": [
     {
-      "id": "unity-spark-closed-beta",
+      "id": "valve-nextfest-cancel-feb27",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Unity Spark\n12월 2일 비공개 베타",
-      "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타에 들어간다.",
-      "mini_headline": "Unity Spark 베타 시작",
+      "headline": "Valve, 2월 개최\nNext Fest 취소",
+      "body": "AI 신청작 폭증에 심사가 밀리자 Valve가 2월 Next Fest를 취소했다.",
+      "mini_headline": "Valve, Next Fest 취소",
       "tool": "Games",
-      "source": "Unity (YouTube)",
-      "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "xhs35yTpNl8"
+            "t": "img",
+            "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+            "cap": "이미지: Valve"
           },
           {
             "t": "p",
-            "x": "수십억 명이 게임을 즐기지만 직접 만들어 본 사람은 극소수다. 우리는 이걸 바꾸고 싶다."
+            "x": "Steam Next Fest가 2월에는 열리지 않는다. Valve가 디지털 스토어의 데모를 장려하고 홍보하려고 분기마다 일주일간 여는 Steam 행사다. 생성형 AI로 빠르게 만든 작품이 다수 섞인 신청작이 쏟아지자 Valve가 대응에 애를 먹고 있어서다."
           },
           {
             "t": "p",
-            "x": "Unity Spark는 실력과 상관없이 누구나 브라우저에서 바로 게임을 만들고 공유하는 새 방식이다."
+            "x": "소식의 출처는 Steamworks Development 블로그다. 블로그는 신청작이 늘었다는 폭넓고 모호한 이유 말고는 구체적인 원인을 들지 않았다. Valve는 감당하기 어려울 만큼 신청작이 몰려 Steam 승인이 늦어질 거라고 이미 경고했고, 그 여파로 많은 작품이 예정한 출시일을 놓쳤다."
           },
           {
             "t": "p",
-            "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
+            "x": "Valve는 심사·승인 절차를 간소화하려고 인력을 더 뽑고 새 도구를 들이는 중이다. \"빌드가 첫 제출에서 심사를 통과할 가능성을 높이기 위해\" 제출 절차를 달리 손보는 방안도 검토하고 있다."
+          },
+          {
+            "t": "p",
+            "x": "이번 취소는 개발자에게 골칫거리다. 행사 기간에 위시리스트 수를 크게 늘려 온 개발자가 많아서다. Valve는 Steam Next Fest가 언제 돌아올지, 돌아오기는 할지도 밝히지 못했다. 2027년 초에 향후 계획을 업데이트하겠다고만 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Unity Spark opens\nclosed beta Dec 2",
-          "body": "Unity's browser-based AI-assisted game maker Spark opens a closed beta on December 2, with a waitlist live now.",
-          "mini_headline": "Unity Spark beta opens",
+          "headline": "Valve cancels February\nSteam Next Fest",
+          "body": "Valve cancelled February's Steam Next Fest as a glut of submissions, many made with AI, slowed reviews.",
+          "mini_headline": "Valve cancels Next Fest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Image via Valve"
               },
               {
                 "t": "p",
-                "x": "Billions of people play games. Very few ever make one. We want to change that."
+                "x": "Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI."
               },
               {
                 "t": "p",
-                "x": "Unity Spark is a new way to make and share games right in your browser, whatever your skill level."
+                "x": "The news comes from a Steamworks Development blog that stops short of assigning blame to anything in particular besides a broad and amorphous issue of an increased number of submissions. Valve had previously warned of slower Steam approvals due to an overwhelming number of submissions, causing many to miss their intended launch dates."
               },
               {
                 "t": "p",
-                "x": "Closed beta starts Dec 2nd. Join the waitlist."
+                "x": "Valve is actively hiring additional staff and adding new tools for streamlining the review and approval processes, and is exploring other changes to the submission process \"to increase the likelihood of builds passing review on the first submission.\""
+              },
+              {
+                "t": "p",
+                "x": "The cancellation presents a headache for developers, many of whom see big boosts to wishlist numbers during the event. Valve cannot say when, or if, Steam Next Fest will return; its only comment on the future is that an update is coming in early 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Unity Spark\n12월 2일 비공개 베타",
-          "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타에 들어간다.",
-          "mini_headline": "Unity Spark 베타 시작",
+          "headline": "Valve, 2월 개최\nNext Fest 취소",
+          "body": "AI 신청작 폭증에 심사가 밀리자 Valve가 2월 Next Fest를 취소했다.",
+          "mini_headline": "Valve, Next Fest 취소",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "이미지: Valve"
               },
               {
                 "t": "p",
-                "x": "수십억 명이 게임을 즐기지만 직접 만들어 본 사람은 극소수다. 우리는 이걸 바꾸고 싶다."
+                "x": "Steam Next Fest가 2월에는 열리지 않는다. Valve가 디지털 스토어의 데모를 장려하고 홍보하려고 분기마다 일주일간 여는 Steam 행사다. 생성형 AI로 빠르게 만든 작품이 다수 섞인 신청작이 쏟아지자 Valve가 대응에 애를 먹고 있어서다."
               },
               {
                 "t": "p",
-                "x": "Unity Spark는 실력과 상관없이 누구나 브라우저에서 바로 게임을 만들고 공유하는 새 방식이다."
+                "x": "소식의 출처는 Steamworks Development 블로그다. 블로그는 신청작이 늘었다는 폭넓고 모호한 이유 말고는 구체적인 원인을 들지 않았다. Valve는 감당하기 어려울 만큼 신청작이 몰려 Steam 승인이 늦어질 거라고 이미 경고했고, 그 여파로 많은 작품이 예정한 출시일을 놓쳤다."
               },
               {
                 "t": "p",
-                "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
+                "x": "Valve는 심사·승인 절차를 간소화하려고 인력을 더 뽑고 새 도구를 들이는 중이다. \"빌드가 첫 제출에서 심사를 통과할 가능성을 높이기 위해\" 제출 절차를 달리 손보는 방안도 검토하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번 취소는 개발자에게 골칫거리다. 행사 기간에 위시리스트 수를 크게 늘려 온 개발자가 많아서다. Valve는 Steam Next Fest가 언제 돌아올지, 돌아오기는 할지도 밝히지 못했다. 2027년 초에 향후 계획을 업데이트하겠다고만 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity Spark\n12月2日にクローズドβ",
-          "body": "UnityのAI-assistedツールSparkが12月2日にクローズドβを開始する。",
-          "mini_headline": "Unity Sparkのβ開始",
+          "headline": "Valve、2月開催の\nNext Fest中止",
+          "body": "AI製が多い応募の急増で審査が遅れ、Valveは2月のNext Festを中止した。",
+          "mini_headline": "ValveがNext Fest中止",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "画像：Valve"
               },
               {
                 "t": "p",
-                "x": "何十億もの人がゲームを遊ぶが、ゲームを作ったことがある人はごく一部だ。私たちはそれを変えたい。"
+                "x": "Valveがデジタルストアでのデモを奨励・宣伝するため四半期ごとに1週間開催しているSteamイベント「Steam Next Fest」は、2月の開催が中止となる。生成AIで短期間に制作されたものを多く含む応募が殺到し、同社が対応しきれていないためだ。"
               },
               {
                 "t": "p",
-                "x": "Unity Sparkは、スキルを問わずブラウザ上でゲームを作り、共有できる新しい方法だ。"
+                "x": "このニュースはSteamworks Developmentのブログで伝えられたもので、応募数の増加という広く漠然とした問題以外に、特定の原因を挙げてはいない。Valveは以前から、膨大な数の応募によりSteamの承認が遅れると警告しており、多くの作品が予定していた発売日に間に合わなくなっていた。"
               },
               {
                 "t": "p",
-                "x": "クローズドベータは12月2日に始まる。ウェイトリストに登録しよう。"
+                "x": "Valveは審査・承認プロセスを効率化するため、スタッフの追加採用や新たなツールの導入を進めているほか、「ビルドが最初の提出で審査を通過する可能性を高めるため」応募プロセスのその他の変更も検討している。"
+              },
+              {
+                "t": "p",
+                "x": "今回の中止は開発者にとって頭の痛い問題だ。多くの開発者がイベント期間中にウィッシュリスト数を大きく伸ばしているからだ。ValveはSteam Next Festがいつ再開するのか、そもそも再開するのかも明言できていない。今後について示したのは、2027年初めに続報を出すということだけだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity Spark\n12月2日开启封闭测试",
-          "body": "Unity的AI-assisted浏览器游戏制作工具Spark将于12月2日开启封闭测试。",
-          "mini_headline": "Unity Spark开启测试",
+          "headline": "Valve取消2月\nNext Fest活动",
+          "body": "因大量投稿涌入、其中许多由AI制作，审核放缓，Valve取消了2月的Next Fest。",
+          "mini_headline": "Valve取消Next Fest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "图片来源：Valve"
               },
               {
                 "t": "p",
-                "x": "数十亿人在玩游戏，却很少有人亲手做过一款。我们想改变这一点。"
+                "x": "Steam Next Fest是Valve每季度举办、为期一周的Steam活动，旨在鼓励和推广数字商店上的试玩版。由于公司难以应对大量涌入的投稿，其中许多是借助生成式AI快速制作的，2月的活动将被取消。"
               },
               {
                 "t": "p",
-                "x": "Unity Spark是一种在浏览器中直接制作和分享游戏的新方式，无论你的水平如何。"
+                "x": "这一消息来自Steamworks Development博客。博客除了笼统而模糊地提到投稿数量增加之外，并未将问题归咎于任何具体原因。Valve此前曾警告，由于投稿数量过多，Steam审批将会放缓，导致许多作品错过了原定发售日期。"
               },
               {
                 "t": "p",
-                "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
+                "x": "Valve正在积极招聘更多员工，并加入新工具以简化审核和审批流程，同时还在探讨对投稿流程进行其他调整，“以提高构建版本首次提交即通过审核的可能性”。"
+              },
+              {
+                "t": "p",
+                "x": "此次取消让开发者头疼，因为许多开发者的愿望单数量会在活动期间大幅增长。Valve无法说明Steam Next Fest何时回归，甚至是否会回归；对于未来，它唯一的表态是将在2027年初发布更新。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity Spark abre su beta\ncerrada el 2 de diciembre",
-          "body": "Spark, el creador de juegos AI-assisted de Unity para navegador, abre una beta cerrada el 2 de diciembre.",
-          "mini_headline": "Unity Spark abre su beta",
+          "headline": "Valve cancela la edición de\nfebrero del Steam Next Fest",
+          "body": "Valve canceló el Steam Next Fest de febrero porque un aluvión de envíos, muchos hechos con IA, frenó las revisiones.",
+          "mini_headline": "Valve cancela el Next Fest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Imagen: Valve"
               },
               {
                 "t": "p",
-                "x": "Miles de millones de personas juegan videojuegos. Muy pocas llegan a crear uno. Queremos cambiar eso."
+                "x": "Steam Next Fest, el evento trimestral de una semana de Valve en Steam para fomentar y promocionar demos en la tienda digital, se cancelará en febrero, ya que la compañía tiene dificultades para gestionar un aluvión de envíos, muchos de ellos producidos rápidamente con IA generativa."
               },
               {
                 "t": "p",
-                "x": "Unity Spark es una nueva forma de crear y compartir juegos directamente en el navegador, sea cual sea tu nivel."
+                "x": "La noticia procede de un blog de Steamworks Development que evita culpar a nada en concreto, más allá de un problema amplio y difuso: el aumento del número de envíos. Valve ya había advertido de que las aprobaciones en Steam serían más lentas por un número abrumador de envíos, lo que hizo que muchos no llegaran a sus fechas de lanzamiento previstas."
               },
               {
                 "t": "p",
-                "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
+                "x": "Valve está contratando personal adicional e incorporando nuevas herramientas para agilizar los procesos de revisión y aprobación, y estudia otros cambios en el proceso de envío \"para aumentar la probabilidad de que las builds superen la revisión en el primer envío\"."
+              },
+              {
+                "t": "p",
+                "x": "La cancelación supone un quebradero de cabeza para los desarrolladores, muchos de los cuales ven crecer mucho sus listas de deseos durante el evento. Valve no puede decir cuándo volverá Steam Next Fest, ni si volverá; su único comentario sobre el futuro es que habrá una actualización a principios de 2027."
               }
             ]
           }
@@ -169,105 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Unity Spark\n12월 2일 비공개 베타",
-          "body": "Unity의 AI-assisted Spark가 12월 2일 비공개 베타를 연다.",
-          "mini_headline": "Unity Spark 베타 시작",
+          "headline": "Valve, 2월 개최\nNext Fest 취소",
+          "body": "AI 신청작 폭증에 심사가 밀리자 Valve가 2월 Next Fest를 취소했다.",
+          "mini_headline": "Valve, Next Fest 취소",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "이미지: Valve"
               },
               {
                 "t": "p",
-                "x": "수십억 명이 게임을 즐기지만, 게임을 직접 만들어 본 사람은 극소수다. 우리는 이를 바꾸고 싶다."
+                "x": "Valve가 디지털 스토어의 데모를 장려하고 홍보하려고 분기마다 일주일간 여는 Steam 행사 Steam Next Fest가 2월에는 열리지 않는다. 생성형 AI로 빠르게 만든 작품이 다수 섞인 신청작이 쏟아지면서 Valve가 대응에 애를 먹고 있기 때문이다."
               },
               {
                 "t": "p",
-                "x": "Unity Spark는 실력과 상관없이 브라우저에서 바로 게임을 만들고 공유하는 새로운 방법이다."
+                "x": "이 소식은 Steamworks Development 블로그에서 나왔다. 블로그는 신청작 수 증가라는 폭넓고 모호한 문제 외에는 특정 원인을 지목하지 않았다. Valve는 앞서 감당하기 어려울 만큼 신청작이 몰려 Steam 승인이 늦어질 것이라고 경고했고, 이 때문에 많은 작품이 예정한 출시일을 놓쳤다."
               },
               {
                 "t": "p",
-                "x": "비공개 베타는 12월 2일 시작된다. 대기자 명단에 등록하라."
+                "x": "Valve는 심사·승인 절차를 간소화하려고 인력을 추가로 채용하고 새 도구를 도입하는 중이며, \"빌드가 첫 제출에서 심사를 통과할 가능성을 높이기 위해\" 제출 절차의 다른 변경도 검토하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번 취소는 개발자에게 골칫거리다. 많은 개발자가 행사 기간에 위시리스트 수를 크게 늘려 왔기 때문이다. Valve는 Steam Next Fest가 언제 돌아올지, 돌아오기는 할지 밝히지 못했다. 앞으로에 대해서는 2027년 초에 업데이트를 내놓겠다는 말뿐이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity Spark\n12月2日にクローズドβ",
-          "body": "UnityのAI-assistedツールSparkが12月2日にクローズドβを開始する。",
-          "mini_headline": "Unity Sparkのβ開始",
+          "headline": "Valve、2月開催の\nNext Fest中止",
+          "body": "AI製が多い応募の急増で審査が遅れ、Valveは2月のNext Festを中止した。",
+          "mini_headline": "ValveがNext Fest中止",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "画像：Valve"
               },
               {
                 "t": "p",
-                "x": "何十億もの人がゲームを遊ぶが、ゲームを作ったことがある人はごく一部だ。私たちはそれを変えたい。"
+                "x": "Valveがデジタルストアでのデモを奨励・宣伝するため四半期ごとに1週間開催しているSteamイベント「Steam Next Fest」は、2月の開催が中止となる。生成AIで短期間に制作されたものを多く含む応募が殺到し、同社が対応しきれていないためだ。"
               },
               {
                 "t": "p",
-                "x": "Unity Sparkは、スキルを問わずブラウザ上でゲームを作り、共有できる新しい方法だ。"
+                "x": "このニュースはSteamworks Developmentのブログで伝えられたもので、応募数の増加という広く漠然とした問題以外に、特定の原因を挙げてはいない。Valveは以前から、膨大な数の応募によりSteamの承認が遅れると警告しており、多くの作品が予定していた発売日に間に合わなくなっていた。"
               },
               {
                 "t": "p",
-                "x": "クローズドベータは12月2日に始まる。ウェイトリストに登録しよう。"
+                "x": "Valveは審査・承認プロセスを効率化するため、スタッフの追加採用や新たなツールの導入を進めているほか、「ビルドが最初の提出で審査を通過する可能性を高めるため」応募プロセスのその他の変更も検討している。"
+              },
+              {
+                "t": "p",
+                "x": "今回の中止は開発者にとって頭の痛い問題だ。多くの開発者がイベント期間中にウィッシュリスト数を大きく伸ばしているからだ。ValveはSteam Next Festがいつ再開するのか、そもそも再開するのかも明言できていない。今後について示したのは、2027年初めに続報を出すということだけだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity Spark\n12月2日开启封闭测试",
-          "body": "Unity的AI-assisted浏览器游戏制作工具Spark将于12月2日开启封闭测试。",
-          "mini_headline": "Unity Spark开启测试",
+          "headline": "Valve取消2月\nNext Fest活动",
+          "body": "因大量投稿涌入、其中许多由AI制作，审核放缓，Valve取消了2月的Next Fest。",
+          "mini_headline": "Valve取消Next Fest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "图片来源：Valve"
               },
               {
                 "t": "p",
-                "x": "数十亿人在玩游戏，却很少有人亲手做过一款。我们想改变这一点。"
+                "x": "Steam Next Fest是Valve每季度举办、为期一周的Steam活动，旨在鼓励和推广数字商店上的试玩版。由于公司难以应对大量涌入的投稿，其中许多是借助生成式AI快速制作的，2月的活动将被取消。"
               },
               {
                 "t": "p",
-                "x": "Unity Spark是一种在浏览器中直接制作和分享游戏的新方式，无论你的水平如何。"
+                "x": "这一消息来自Steamworks Development博客。博客除了笼统而模糊地提到投稿数量增加之外，并未将问题归咎于任何具体原因。Valve此前曾警告，由于投稿数量过多，Steam审批将会放缓，导致许多作品错过了原定发售日期。"
               },
               {
                 "t": "p",
-                "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
+                "x": "Valve正在积极招聘更多员工，并加入新工具以简化审核和审批流程，同时还在探讨对投稿流程进行其他调整，“以提高构建版本首次提交即通过审核的可能性”。"
+              },
+              {
+                "t": "p",
+                "x": "此次取消让开发者头疼，因为许多开发者的愿望单数量会在活动期间大幅增长。Valve无法说明Steam Next Fest何时回归，甚至是否会回归；对于未来，它唯一的表态是将在2027年初发布更新。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity Spark abre su beta\ncerrada el 2 de diciembre",
-          "body": "Spark, el creador de juegos AI-assisted de Unity para navegador, abre una beta cerrada el 2 de diciembre.",
-          "mini_headline": "Unity Spark abre su beta",
+          "headline": "Valve cancela la edición de\nfebrero del Steam Next Fest",
+          "body": "Valve canceló el Steam Next Fest de febrero porque un aluvión de envíos, muchos hechos con IA, frenó las revisiones.",
+          "mini_headline": "Valve cancela el Next Fest",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "xhs35yTpNl8"
+                "t": "img",
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Imagen: Valve"
               },
               {
                 "t": "p",
-                "x": "Miles de millones de personas juegan videojuegos. Muy pocas llegan a crear uno. Queremos cambiar eso."
+                "x": "Steam Next Fest, el evento trimestral de una semana de Valve en Steam para fomentar y promocionar demos en la tienda digital, se cancelará en febrero, ya que la compañía tiene dificultades para gestionar un aluvión de envíos, muchos de ellos producidos rápidamente con IA generativa."
               },
               {
                 "t": "p",
-                "x": "Unity Spark es una nueva forma de crear y compartir juegos directamente en el navegador, sea cual sea tu nivel."
+                "x": "La noticia procede de un blog de Steamworks Development que evita culpar a nada en concreto, más allá de un problema amplio y difuso: el aumento del número de envíos. Valve ya había advertido de que las aprobaciones en Steam serían más lentas por un número abrumador de envíos, lo que hizo que muchos no llegaran a sus fechas de lanzamiento previstas."
               },
               {
                 "t": "p",
-                "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
+                "x": "Valve está contratando personal adicional e incorporando nuevas herramientas para agilizar los procesos de revisión y aprobación, y estudia otros cambios en el proceso de envío \"para aumentar la probabilidad de que las builds superen la revisión en el primer envío\"."
+              },
+              {
+                "t": "p",
+                "x": "La cancelación supone un quebradero de cabeza para los desarrolladores, muchos de los cuales ven crecer mucho sus listas de deseos durante el evento. Valve no puede decir cuándo volverá Steam Next Fest, ni si volverá; su único comentario sobre el futuro es que habrá una actualización a principios de 2027."
               }
             ]
           }
@@ -275,213 +325,219 @@
       }
     },
     {
-      "id": "roblox-mcp-playtest-capture",
+      "id": "gamemaker-ai-contrib-rules",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Roblox MCP로\n에이전트가 테스트 녹화",
-      "body": "Roblox Studio MCP에서 AI 에이전트가 플레이테스트를 영상으로 남긴다.",
-      "mini_headline": "Roblox 에이전트가 플레이테스트 녹화",
+      "headline": "GameMaker, AI\n코드 기여 규칙 마련",
+      "body": "GameMaker가 AI-assisted 코드 기여 지침에 사람 주도를 명시했다.",
+      "mini_headline": "GameMaker의 AI 코드 규칙",
       "tool": "Games",
-      "source": "Roblox Developer Forum",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
+      "source": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 도구가 새로 들어왔다. 에이전트가 처음부터 끝까지 맡는 작업이 그만큼 늘어난다. 움직이는 화면으로 자기 작업을 확인하고 끝나면 저장하며, 도구가 걸림돌이 되면 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구를 쓰기 시작한다."
-          },
-          {
-            "t": "p",
-            "x": "screen_capture는 이제 플레이테스트 도중 영상을 녹화한다. 에이전트가 움직임을 직접 보는 셈이다. 플레이테스트 자동화와 묶으면 에이전트가 플레이하고 녹화하고 고친 뒤 다시 녹화해 결과를 확인한다. 기본값은 여전히 비용이 훨씬 적은 스크린샷이다. 영상은 정지 화면으로 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 찍는다."
-          },
-          {
-            "t": "video",
-            "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-          },
-          {
-            "t": "p",
-            "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시까지 하지는 않아서 사용자가 게시하기 전에는 플레이어 눈에 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
-          },
-          {
             "t": "img",
-            "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+            "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+            "cap": "이미지 출처: YoYoGames"
           },
           {
             "t": "p",
-            "x": "submit_feedback은 무엇이 잘못됐고 어떻게 했으면 더 나았을지 짧은 보고서로 정리해 Studio 팀에 보낸다. 소스 코드나 개인정보, 자격 증명은 보고서에 절대 담기지 않는다. 다음 단계로 Roblox는 게시 기능을 비롯해 훨씬 많은 Studio APIs를 MCP Server에 연다."
+            "x": "Godot가 올해 초 genAI 정책을 내놓은 데 이어 Undertale 제작에 쓰인 엔진 GameMaker의 개발진도 자체 AI 지침을 도입한다."
+          },
+          {
+            "t": "p",
+            "x": "엔진 제작진은 블로그 글에서 \"개발자들이 GameMaker의 미래를 함께 만들어 가기를 바라지만, 핵심 코드베이스를 최대한 안정적이고 유지보수하기 쉽게 지키는 것도 중요하다. 우리는 소프트웨어 개발의 최전선에 사람 개발자가 있어야 한다고 믿는다. GameMaker에 대한 기여의 처음과 끝은 사람이어야 한다\"고 설명했다."
+          },
+          {
+            "t": "p",
+            "x": "\"AI 보조 워크플로를 GameMaker 사용자에게 강요하지 않겠다는 입장이 확고하다. 에디터를 없애고 챗봇으로 대체하지는 않을 것\"이라고도 했다."
+          },
+          {
+            "t": "p",
+            "x": "지침상 기여자끼리 소통할 때 AI 생성(AI-generated) 텍스트는 쓸 수 없다. AI 에이전트가 기여자 대신 풀 리퀘스트를 내는 것도 금지다. 앞으로 기여자는 \"AI로 상당한 분량의 코드를 생성\"하거나 \"AI로 사용자에게 노출되는 미디어를 생성\"해서는 안 된다."
+          },
+          {
+            "t": "p",
+            "x": "글은 이렇게 덧붙였다. \"소프트웨어 개발에는 AI가 설 자리가 있으며, 숙련된 개발자가 적절히 쓰면 강력한 도구가 될 수 있다고 본다.\""
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Roblox Studio MCP lets agents\nrecord playtest video",
-          "body": "Roblox's Studio MCP Server now lets AI agents record playtest video, save their place and report tool problems.",
-          "mini_headline": "Roblox agents record playtests",
+          "headline": "GameMaker sets rules for\nAI code contributions",
+          "body": "GameMaker published guidelines for AI-assisted code contributions, saying its core codebase must stay human-led.",
+          "mini_headline": "GameMaker's AI code rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The Studio MCP Server has three new tools: screen_capture, save_place, and submit_feedback. These updates let your agent take more of a task from start to finish. It can check its own work in motion, save when it’s done, and tell us when a tool gets in its way. Agents accessing your place through MCP will automatically start using these tools."
-              },
-              {
-                "t": "p",
-                "x": "screen_capture can now record video during a playtest, so the agent can see motion for itself. Paired with playtest automation, the agent can play, record, fix, and record again to confirm the fix. Screenshots are still the default because they’re much cheaper; it only records video when the issue can’t be seen in still frames, or when you ask for a recording."
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place saves your place, the same as pressing Ctrl+S. It never publishes, so players don’t see anything until you publish. The agent can add a note to each save, like “Added double jump to PlayerController.”"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "Image credit: YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback lets your agent send a short report to the Studio team: what went wrong and what would have worked better. Reports never include source code, personal information, or credentials. Next up, Roblox is opening many more Studio APIs to the MCP Server, including the ability to publish."
+                "x": "Following Godot's genAI policies earlier this year, the devs behind GameMaker, the engine used to make Undertale, are introducing their own guidelines around AI."
+              },
+              {
+                "t": "p",
+                "x": "\"We want developers to help shape the future of GameMaker but we also need to ensure that the core codebase remains as stable and maintainable as possible. We believe that human developers should be at the forefront of software development. Humans should be the first and last stop for contributions in GameMaker,\" the engine-makers explain in a blog post."
+              },
+              {
+                "t": "p",
+                "x": "They also \"feel strongly about not forcing AI assisted workflows onto GameMaker users. We're not going to be removing editors and replacing them with chatbots.\""
+              },
+              {
+                "t": "p",
+                "x": "Under the guidelines, contributors can't use AI-generated text when talking to other contributors, and AI agents can't submit pull requests on their behalf. Contributors should no longer \"use AI to generate substantial pieces of code\" or \"use AI to generate user-facing media.\""
+              },
+              {
+                "t": "p",
+                "x": "The post adds: \"We believe that there is a place for AI in software development and that it can be a powerful tool when used appropriately by skilled developers.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Roblox MCP로\n에이전트가 테스트 녹화",
-          "body": "Roblox Studio MCP에서 AI 에이전트가 플레이테스트를 영상으로 남긴다.",
-          "mini_headline": "Roblox 에이전트가 플레이테스트 녹화",
+          "headline": "GameMaker, AI\n코드 기여 규칙 마련",
+          "body": "GameMaker가 AI-assisted 코드 기여 지침에 사람 주도를 명시했다.",
+          "mini_headline": "GameMaker의 AI 코드 규칙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 도구가 새로 들어왔다. 에이전트가 처음부터 끝까지 맡는 작업이 그만큼 늘어난다. 움직이는 화면으로 자기 작업을 확인하고 끝나면 저장하며, 도구가 걸림돌이 되면 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구를 쓰기 시작한다."
-              },
-              {
-                "t": "p",
-                "x": "screen_capture는 이제 플레이테스트 도중 영상을 녹화한다. 에이전트가 움직임을 직접 보는 셈이다. 플레이테스트 자동화와 묶으면 에이전트가 플레이하고 녹화하고 고친 뒤 다시 녹화해 결과를 확인한다. 기본값은 여전히 비용이 훨씬 적은 스크린샷이다. 영상은 정지 화면으로 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 찍는다."
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시까지 하지는 않아서 사용자가 게시하기 전에는 플레이어 눈에 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "이미지 출처: YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback은 무엇이 잘못됐고 어떻게 했으면 더 나았을지 짧은 보고서로 정리해 Studio 팀에 보낸다. 소스 코드나 개인정보, 자격 증명은 보고서에 절대 담기지 않는다. 다음 단계로 Roblox는 게시 기능을 비롯해 훨씬 많은 Studio APIs를 MCP Server에 연다."
+                "x": "Godot가 올해 초 genAI 정책을 내놓은 데 이어 Undertale 제작에 쓰인 엔진 GameMaker의 개발진도 자체 AI 지침을 도입한다."
+              },
+              {
+                "t": "p",
+                "x": "엔진 제작진은 블로그 글에서 \"개발자들이 GameMaker의 미래를 함께 만들어 가기를 바라지만, 핵심 코드베이스를 최대한 안정적이고 유지보수하기 쉽게 지키는 것도 중요하다. 우리는 소프트웨어 개발의 최전선에 사람 개발자가 있어야 한다고 믿는다. GameMaker에 대한 기여의 처음과 끝은 사람이어야 한다\"고 설명했다."
+              },
+              {
+                "t": "p",
+                "x": "\"AI 보조 워크플로를 GameMaker 사용자에게 강요하지 않겠다는 입장이 확고하다. 에디터를 없애고 챗봇으로 대체하지는 않을 것\"이라고도 했다."
+              },
+              {
+                "t": "p",
+                "x": "지침상 기여자끼리 소통할 때 AI 생성(AI-generated) 텍스트는 쓸 수 없다. AI 에이전트가 기여자 대신 풀 리퀘스트를 내는 것도 금지다. 앞으로 기여자는 \"AI로 상당한 분량의 코드를 생성\"하거나 \"AI로 사용자에게 노출되는 미디어를 생성\"해서는 안 된다."
+              },
+              {
+                "t": "p",
+                "x": "글은 이렇게 덧붙였다. \"소프트웨어 개발에는 AI가 설 자리가 있으며, 숙련된 개발자가 적절히 쓰면 강력한 도구가 될 수 있다고 본다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "Roblox MCP、\nエージェントがテスト録画",
-          "body": "Roblox Studio MCPでAIエージェントがプレイテスト動画を録画できる。",
-          "mini_headline": "Robloxエージェントが試遊を録画",
+          "headline": "GameMakerが\nAIコード貢献に指針",
+          "body": "GameMakerがAI-assistedのコード貢献指針を公開し、中核は人間主導とした。",
+          "mini_headline": "GameMakerのAIコード規則",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Serverに、screen_capture、save_place、submit_feedbackの3つの新ツールが加わった。これにより、エージェントはタスクの始めから終わりまでをより多く担えるようになる。自分の作業を動きの中で確認し、終われば保存し、ツールが妨げになれば私たちに伝えられる。MCP経由でプレイスにアクセスするエージェントは、自動的にこれらのツールを使い始める。"
-              },
-              {
-                "t": "p",
-                "x": "screen_captureはプレイテスト中に動画を録画できるようになり、エージェントが自ら動きを確認できる。プレイテストの自動化と組み合わせれば、プレイし、録画し、修正し、再び録画して修正を確かめられる。コストがはるかに低いため既定はスクリーンショットのままで、静止画では問題が見えない場合か、ユーザーが録画を求めた場合にのみ動画を録画する。"
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_placeはCtrl+Sを押したのと同じようにプレイスを保存する。公開は一切行わないため、ユーザーが公開するまでプレイヤーには何も見えない。エージェントは保存ごとに「PlayerControllerにダブルジャンプを追加」のようなメモを付けられる。"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "画像クレジット：YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedbackは、何がうまくいかず、何があればうまくいったかを短いレポートにしてStudioチームへ送る。レポートにソースコード、個人情報、認証情報が含まれることはない。Robloxは次に、公開機能を含む多数のStudio APIsをMCP Serverに開放する予定だ。"
+                "x": "今年初めにGodotが生成AI（genAI）に関する方針を打ち出したのに続き、『Undertale』の制作に使われたエンジンGameMakerの開発陣も、AIをめぐる独自のガイドラインを導入する。"
+              },
+              {
+                "t": "p",
+                "x": "エンジンの開発陣はブログ記事で「開発者にはGameMakerの未来づくりに協力してほしいが、同時に中核となるコードベースをできる限り安定させ、保守しやすい状態に保つ必要もある。ソフトウェア開発の最前線に立つべきは人間の開発者だと考えている。GameMakerへの貢献の最初と最後の窓口は人間であるべきだ」と説明している。"
+              },
+              {
+                "t": "p",
+                "x": "また、「AI支援のワークフローをGameMakerユーザーに押し付けないことを強く意識している。エディタを取り除いてチャットボットに置き換えるつもりはない」とも述べている。"
+              },
+              {
+                "t": "p",
+                "x": "ガイドラインでは、貢献者は他の貢献者とやり取りする際にAI生成（AI-generated）のテキストを使えず、AIエージェントが貢献者に代わってプルリクエストを提出することもできない。また貢献者は今後、「AIを使ってまとまった量のコードを生成する」ことや「AIを使ってユーザー向けのメディアを生成する」ことを控えるべきだとしている。"
+              },
+              {
+                "t": "p",
+                "x": "記事はこう付け加えている。「ソフトウェア開発にはAIの居場所があり、熟練した開発者が適切に使えば強力なツールになりうると考えている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Roblox MCP\n让智能体录制试玩视频",
-          "body": "Roblox Studio MCP让AI智能体可录制试玩视频、保存场景并反馈问题。",
-          "mini_headline": "Roblox智能体录制试玩",
+          "headline": "GameMaker为AI\n代码贡献定下规则",
+          "body": "GameMaker发布AI-assisted代码贡献准则，称核心代码库须由人类主导。",
+          "mini_headline": "GameMaker的AI代码规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Server新增了三款工具：screen_capture、save_place和submit_feedback。这些更新让智能体能从头到尾承担更多任务：它可以在动态画面中检查自己的成果，完成后保存，并在工具碍事时告诉我们。通过MCP访问你的场景的智能体会自动开始使用这些工具。"
-              },
-              {
-                "t": "p",
-                "x": "screen_capture现在可在试玩测试中录制视频，让智能体亲眼看到动态效果。配合试玩自动化，智能体可以试玩、录制、修复，再录制一次确认修复。由于成本低得多，截图仍是默认方式；只有在静止画面看不出问题，或你要求录制时，它才会录制视频。"
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place会保存你的场景，效果等同于按下Ctrl+S。它从不发布，所以在你发布之前玩家看不到任何变化。智能体可以为每次保存添加备注，例如“为PlayerController添加二段跳”。"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "图片来源：YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback让智能体向Studio团队发送简短报告：哪里出了问题，怎样会更好。报告绝不包含源代码、个人信息或凭据。下一步，Roblox将向MCP Server开放更多Studio APIs，包括发布功能。"
+                "x": "继Godot今年早些时候出台genAI政策之后，曾用于制作《Undertale》的引擎GameMaker背后的开发者也推出了自己的AI相关准则。"
+              },
+              {
+                "t": "p",
+                "x": "引擎开发方在一篇博客文章中解释说：“我们希望开发者帮助塑造GameMaker的未来，但我们也需要确保核心代码库尽可能稳定、易于维护。我们相信人类开发者应当站在软件开发的最前沿。在GameMaker中，人类应当是贡献的第一站，也是最后一站。”"
+              },
+              {
+                "t": "p",
+                "x": "他们还表示，“坚决不把AI辅助的工作流程强加给GameMaker用户。我们不会移除编辑器、用聊天机器人取而代之。”"
+              },
+              {
+                "t": "p",
+                "x": "根据这份准则，贡献者在与其他贡献者交流时不得使用AI生成（AI-generated）的文本，AI智能体也不得代表他们提交拉取请求。贡献者今后不应再“用AI生成大段代码”或“用AI生成面向用户的媒体内容”。"
+              },
+              {
+                "t": "p",
+                "x": "文章还补充道：“我们相信AI在软件开发中有其一席之地，由熟练的开发者恰当使用时，它可以成为强大的工具。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Roblox Studio MCP deja a agentes\ngrabar video de pruebas de juego",
-          "body": "El Studio MCP Server de Roblox deja que agentes de IA graben video de pruebas, guarden su lugar y reporten fallos.",
-          "mini_headline": "Agentes de Roblox graban pruebas",
+          "headline": "GameMaker fija reglas para las\naportaciones de código con IA",
+          "body": "GameMaker publicó pautas para aportar código con ayuda de IA y afirma que su núcleo debe seguir en manos humanas.",
+          "mini_headline": "Las reglas de IA de GameMaker",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Studio MCP Server suma tres herramientas nuevas: screen_capture, save_place y submit_feedback. Con ellas, tu agente puede encargarse de una mayor parte de una tarea de principio a fin: comprobar su propio trabajo en movimiento, guardar al terminar y avisarnos cuando una herramienta le estorba. Los agentes que accedan a tu lugar mediante MCP empezarán a usarlas automáticamente."
-              },
-              {
-                "t": "p",
-                "x": "screen_capture ahora puede grabar video durante una prueba de juego, para que el agente vea el movimiento por sí mismo. Combinado con la automatización de pruebas, el agente puede jugar, grabar, corregir y volver a grabar para confirmar la corrección. Las capturas de pantalla siguen siendo la opción predeterminada porque son mucho más baratas; solo graba video cuando el problema no se ve en imágenes fijas o cuando pides una grabación."
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place guarda tu lugar, igual que pulsar Ctrl+S. Nunca publica, así que los jugadores no ven nada hasta que publiques. El agente puede añadir una nota a cada guardado, como “Se añadió doble salto a PlayerController.”"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "Imagen: YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback permite que tu agente envíe un breve informe al equipo de Studio: qué salió mal y qué habría funcionado mejor. Los informes nunca incluyen código fuente, información personal ni credenciales. Como siguiente paso, Roblox abrirá muchas más APIs de Studio al MCP Server, incluida la capacidad de publicar."
+                "x": "Tras las políticas sobre genAI que Godot anunció a principios de este año, los desarrolladores de GameMaker, el motor con el que se creó Undertale, presentan sus propias pautas sobre la IA."
+              },
+              {
+                "t": "p",
+                "x": "\"Queremos que los desarrolladores ayuden a dar forma al futuro de GameMaker, pero también debemos garantizar que la base de código central sea lo más estable y mantenible posible. Creemos que los desarrolladores humanos deben estar al frente del desarrollo de software. Las personas deben ser la primera y la última parada de las aportaciones a GameMaker\", explican los creadores del motor en una entrada de blog."
+              },
+              {
+                "t": "p",
+                "x": "También tienen \"una postura firme sobre no imponer flujos de trabajo asistidos por IA (AI-assisted) a los usuarios de GameMaker. No vamos a eliminar los editores para sustituirlos por chatbots\"."
+              },
+              {
+                "t": "p",
+                "x": "Según las pautas, los colaboradores no pueden usar texto generado por IA (AI-generated) al comunicarse con otros colaboradores, y los agentes de IA no pueden enviar pull requests en su nombre. Los colaboradores ya no deberían \"usar la IA para generar fragmentos sustanciales de código\" ni \"usar la IA para generar contenido multimedia de cara al usuario\"."
+              },
+              {
+                "t": "p",
+                "x": "La entrada añade: \"Creemos que la IA tiene cabida en el desarrollo de software y que puede ser una herramienta potente cuando la usan adecuadamente desarrolladores capacitados\"."
               }
             ]
           }
@@ -489,137 +545,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Roblox MCP에서\n에이전트 테스트 녹화",
-          "body": "Roblox Studio MCP로 AI 에이전트가 플레이테스트 영상을 녹화한다.",
-          "mini_headline": "Roblox 에이전트, 플레이테스트 녹화",
+          "headline": "GameMaker, AI\n코드 기여 규칙 마련",
+          "body": "GameMaker가 AI-assisted 코드 기여 지침에 사람 주도를 명시했다.",
+          "mini_headline": "GameMaker의 AI 코드 규칙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Server에 screen_capture, save_place, submit_feedback 세 가지 도구가 새로 추가됐다. 이번 업데이트로 에이전트가 작업을 처음부터 끝까지 더 많이 맡을 수 있다. 움직이는 화면으로 자기 작업을 확인하고, 끝나면 저장하며, 도구가 방해가 될 때는 우리에게 알려 준다. MCP로 플레이스에 접근하는 에이전트는 자동으로 이 도구들을 쓰기 시작한다."
-              },
-              {
-                "t": "p",
-                "x": "screen_capture는 이제 플레이테스트 중 영상을 녹화할 수 있어, 에이전트가 움직임을 직접 볼 수 있다. 플레이테스트 자동화와 함께 쓰면 에이전트가 플레이하고, 녹화하고, 수정한 뒤 다시 녹화해 수정 결과를 확인한다. 비용이 훨씬 적은 스크린샷이 여전히 기본값이며, 정지 화면으로는 문제가 보이지 않거나 사용자가 녹화를 요청할 때만 영상을 녹화한다."
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place는 Ctrl+S를 누른 것처럼 플레이스를 저장한다. 게시는 하지 않으므로 사용자가 게시하기 전까지 플레이어에게는 아무것도 보이지 않는다. 에이전트는 저장할 때마다 “PlayerController에 더블 점프 추가” 같은 메모를 남길 수 있다."
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "이미지 출처: YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback은 무엇이 잘못됐고 무엇이 더 나았을지 담은 짧은 보고서를 Studio 팀에 보낸다. 보고서에는 소스 코드, 개인정보, 자격 증명이 절대 포함되지 않는다. Roblox는 다음 단계로 게시 기능을 포함해 훨씬 많은 Studio APIs를 MCP Server에 개방한다."
+                "x": "올해 초 Godot가 genAI 정책을 내놓은 데 이어, Undertale 제작에 쓰인 엔진 GameMaker의 개발진도 AI 관련 자체 지침을 도입한다."
+              },
+              {
+                "t": "p",
+                "x": "엔진 제작진은 블로그 글에서 \"개발자들이 GameMaker의 미래를 함께 만들어 가기를 바라지만, 핵심 코드베이스를 최대한 안정적이고 유지보수하기 쉽게 지키는 것도 중요하다. 우리는 소프트웨어 개발의 최전선에 사람 개발자가 있어야 한다고 믿는다. GameMaker에 대한 기여의 처음과 끝은 사람이어야 한다\"고 설명했다."
+              },
+              {
+                "t": "p",
+                "x": "또 \"AI 보조 워크플로를 GameMaker 사용자에게 강요하지 않겠다는 입장이 확고하다. 에디터를 없애고 챗봇으로 대체하지는 않을 것\"이라고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "지침에 따르면 기여자는 다른 기여자와 소통할 때 AI 생성(AI-generated) 텍스트를 쓸 수 없고, AI 에이전트가 기여자를 대신해 풀 리퀘스트를 제출할 수도 없다. 기여자는 앞으로 \"AI로 상당한 분량의 코드를 생성\"하거나 \"AI로 사용자에게 노출되는 미디어를 생성\"해서는 안 된다."
+              },
+              {
+                "t": "p",
+                "x": "글은 이렇게 덧붙였다. \"소프트웨어 개발에는 AI가 설 자리가 있으며, 숙련된 개발자가 적절히 쓰면 강력한 도구가 될 수 있다고 본다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "Roblox MCP、\nエージェントがテスト録画",
-          "body": "Roblox Studio MCPでAIエージェントがプレイテスト動画を録画できる。",
-          "mini_headline": "Robloxエージェントが試遊を録画",
+          "headline": "GameMakerが\nAIコード貢献に指針",
+          "body": "GameMakerがAI-assistedのコード貢献指針を公開し、中核は人間主導とした。",
+          "mini_headline": "GameMakerのAIコード規則",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Serverに、screen_capture、save_place、submit_feedbackの3つの新ツールが加わった。これにより、エージェントはタスクの始めから終わりまでをより多く担えるようになる。自分の作業を動きの中で確認し、終われば保存し、ツールが妨げになれば私たちに伝えられる。MCP経由でプレイスにアクセスするエージェントは、自動的にこれらのツールを使い始める。"
-              },
-              {
-                "t": "p",
-                "x": "screen_captureはプレイテスト中に動画を録画できるようになり、エージェントが自ら動きを確認できる。プレイテストの自動化と組み合わせれば、プレイし、録画し、修正し、再び録画して修正を確かめられる。コストがはるかに低いため既定はスクリーンショットのままで、静止画では問題が見えない場合か、ユーザーが録画を求めた場合にのみ動画を録画する。"
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_placeはCtrl+Sを押したのと同じようにプレイスを保存する。公開は一切行わないため、ユーザーが公開するまでプレイヤーには何も見えない。エージェントは保存ごとに「PlayerControllerにダブルジャンプを追加」のようなメモを付けられる。"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "画像クレジット：YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedbackは、何がうまくいかず、何があればうまくいったかを短いレポートにしてStudioチームへ送る。レポートにソースコード、個人情報、認証情報が含まれることはない。Robloxは次に、公開機能を含む多数のStudio APIsをMCP Serverに開放する予定だ。"
+                "x": "今年初めにGodotが生成AI（genAI）に関する方針を打ち出したのに続き、『Undertale』の制作に使われたエンジンGameMakerの開発陣も、AIをめぐる独自のガイドラインを導入する。"
+              },
+              {
+                "t": "p",
+                "x": "エンジンの開発陣はブログ記事で「開発者にはGameMakerの未来づくりに協力してほしいが、同時に中核となるコードベースをできる限り安定させ、保守しやすい状態に保つ必要もある。ソフトウェア開発の最前線に立つべきは人間の開発者だと考えている。GameMakerへの貢献の最初と最後の窓口は人間であるべきだ」と説明している。"
+              },
+              {
+                "t": "p",
+                "x": "また、「AI支援のワークフローをGameMakerユーザーに押し付けないことを強く意識している。エディタを取り除いてチャットボットに置き換えるつもりはない」とも述べている。"
+              },
+              {
+                "t": "p",
+                "x": "ガイドラインでは、貢献者は他の貢献者とやり取りする際にAI生成（AI-generated）のテキストを使えず、AIエージェントが貢献者に代わってプルリクエストを提出することもできない。また貢献者は今後、「AIを使ってまとまった量のコードを生成する」ことや「AIを使ってユーザー向けのメディアを生成する」ことを控えるべきだとしている。"
+              },
+              {
+                "t": "p",
+                "x": "記事はこう付け加えている。「ソフトウェア開発にはAIの居場所があり、熟練した開発者が適切に使えば強力なツールになりうると考えている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Roblox MCP\n让智能体录制试玩视频",
-          "body": "Roblox Studio MCP让AI智能体可录制试玩视频、保存场景并反馈问题。",
-          "mini_headline": "Roblox智能体录制试玩",
+          "headline": "GameMaker为AI\n代码贡献定下规则",
+          "body": "GameMaker发布AI-assisted代码贡献准则，称核心代码库须由人类主导。",
+          "mini_headline": "GameMaker的AI代码规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Studio MCP Server新增了三款工具：screen_capture、save_place和submit_feedback。这些更新让智能体能从头到尾承担更多任务：它可以在动态画面中检查自己的成果，完成后保存，并在工具碍事时告诉我们。通过MCP访问你的场景的智能体会自动开始使用这些工具。"
-              },
-              {
-                "t": "p",
-                "x": "screen_capture现在可在试玩测试中录制视频，让智能体亲眼看到动态效果。配合试玩自动化，智能体可以试玩、录制、修复，再录制一次确认修复。由于成本低得多，截图仍是默认方式；只有在静止画面看不出问题，或你要求录制时，它才会录制视频。"
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place会保存你的场景，效果等同于按下Ctrl+S。它从不发布，所以在你发布之前玩家看不到任何变化。智能体可以为每次保存添加备注，例如“为PlayerController添加二段跳”。"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "图片来源：YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback让智能体向Studio团队发送简短报告：哪里出了问题，怎样会更好。报告绝不包含源代码、个人信息或凭据。下一步，Roblox将向MCP Server开放更多Studio APIs，包括发布功能。"
+                "x": "继Godot今年早些时候出台genAI政策之后，曾用于制作《Undertale》的引擎GameMaker背后的开发者也推出了自己的AI相关准则。"
+              },
+              {
+                "t": "p",
+                "x": "引擎开发方在一篇博客文章中解释说：“我们希望开发者帮助塑造GameMaker的未来，但我们也需要确保核心代码库尽可能稳定、易于维护。我们相信人类开发者应当站在软件开发的最前沿。在GameMaker中，人类应当是贡献的第一站，也是最后一站。”"
+              },
+              {
+                "t": "p",
+                "x": "他们还表示，“坚决不把AI辅助的工作流程强加给GameMaker用户。我们不会移除编辑器、用聊天机器人取而代之。”"
+              },
+              {
+                "t": "p",
+                "x": "根据这份准则，贡献者在与其他贡献者交流时不得使用AI生成（AI-generated）的文本，AI智能体也不得代表他们提交拉取请求。贡献者今后不应再“用AI生成大段代码”或“用AI生成面向用户的媒体内容”。"
+              },
+              {
+                "t": "p",
+                "x": "文章还补充道：“我们相信AI在软件开发中有其一席之地，由熟练的开发者恰当使用时，它可以成为强大的工具。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Roblox Studio MCP deja a agentes\ngrabar video de pruebas de juego",
-          "body": "El Studio MCP Server de Roblox deja que agentes de IA graben video de pruebas, guarden su lugar y reporten fallos.",
-          "mini_headline": "Agentes de Roblox graban pruebas",
+          "headline": "GameMaker fija reglas para las\naportaciones de código con IA",
+          "body": "GameMaker publicó pautas para aportar código con ayuda de IA y afirma que su núcleo debe seguir en manos humanas.",
+          "mini_headline": "Las reglas de IA de GameMaker",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Studio MCP Server suma tres herramientas nuevas: screen_capture, save_place y submit_feedback. Con ellas, tu agente puede encargarse de una mayor parte de una tarea de principio a fin: comprobar su propio trabajo en movimiento, guardar al terminar y avisarnos cuando una herramienta le estorba. Los agentes que accedan a tu lugar mediante MCP empezarán a usarlas automáticamente."
-              },
-              {
-                "t": "p",
-                "x": "screen_capture ahora puede grabar video durante una prueba de juego, para que el agente vea el movimiento por sí mismo. Combinado con la automatización de pruebas, el agente puede jugar, grabar, corregir y volver a grabar para confirmar la corrección. Las capturas de pantalla siguen siendo la opción predeterminada porque son mucho más baratas; solo graba video cuando el problema no se ve en imágenes fijas o cuando pides una grabación."
-              },
-              {
-                "t": "video",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/c/d/decd6d5d7b981f55edf56bab220ab31f960aa9e6.mp4"
-              },
-              {
-                "t": "p",
-                "x": "save_place guarda tu lugar, igual que pulsar Ctrl+S. Nunca publica, así que los jugadores no ven nada hasta que publiques. El agente puede añadir una nota a cada guardado, como “Se añadió doble salto a PlayerController.”"
-              },
-              {
                 "t": "img",
-                "src": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/8/6/1/1861cb5318945aaa5d22ebcc5defa679510a0993.png"
+                "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+                "cap": "Imagen: YoYoGames"
               },
               {
                 "t": "p",
-                "x": "submit_feedback permite que tu agente envíe un breve informe al equipo de Studio: qué salió mal y qué habría funcionado mejor. Los informes nunca incluyen código fuente, información personal ni credenciales. Como siguiente paso, Roblox abrirá muchas más APIs de Studio al MCP Server, incluida la capacidad de publicar."
+                "x": "Tras las políticas sobre genAI que Godot anunció a principios de este año, los desarrolladores de GameMaker, el motor con el que se creó Undertale, presentan sus propias pautas sobre la IA."
+              },
+              {
+                "t": "p",
+                "x": "\"Queremos que los desarrolladores ayuden a dar forma al futuro de GameMaker, pero también debemos garantizar que la base de código central sea lo más estable y mantenible posible. Creemos que los desarrolladores humanos deben estar al frente del desarrollo de software. Las personas deben ser la primera y la última parada de las aportaciones a GameMaker\", explican los creadores del motor en una entrada de blog."
+              },
+              {
+                "t": "p",
+                "x": "También tienen \"una postura firme sobre no imponer flujos de trabajo asistidos por IA (AI-assisted) a los usuarios de GameMaker. No vamos a eliminar los editores para sustituirlos por chatbots\"."
+              },
+              {
+                "t": "p",
+                "x": "Según las pautas, los colaboradores no pueden usar texto generado por IA (AI-generated) al comunicarse con otros colaboradores, y los agentes de IA no pueden enviar pull requests en su nombre. Los colaboradores ya no deberían \"usar la IA para generar fragmentos sustanciales de código\" ni \"usar la IA para generar contenido multimedia de cara al usuario\"."
+              },
+              {
+                "t": "p",
+                "x": "La entrada añade: \"Creemos que la IA tiene cabida en el desarrollo de software y que puede ser una herramienta potente cuando la usan adecuadamente desarrolladores capacitados\"."
               }
             ]
           }
@@ -627,237 +687,363 @@
       }
     },
     {
-      "id": "kataris-ai-novel-launch",
+      "id": "imouto-unten-voice-ai-sim",
       "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
-      "body": "새로 나온 카타리스는 직접 입력한 말에 따라 이야기가 갈리는 AI 노벨 게임이다.",
-      "mini_headline": "AI 노벨 「카타리스」 출시",
+      "headline": "여동생 운전 교습 시뮬\n1월 19일 출시 확정",
+      "body": "데모 AI 이용료가 하루 16만 엔을 넘었고 정식판은 이용료를 게임값에 포함한다.",
+      "mini_headline": "음성 AI 시뮬 1월 발매",
       "tool": "Games",
-      "source": "4Gamer.net",
-      "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
+      "source": "Game*Spark",
+      "url": "http://www.gamespark.jp/article/2026/12/01/175533.html",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+            "t": "video",
+            "yt": "pc5lY9-AvYA"
           },
           {
             "t": "p",
-            "x": "Katarite가 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 즐길 수 있고 일본어와 번체 중국어를 지원한다."
+            "x": "Easy Fox는 12월 1일 방송된 'INDIE Live Expo 2026.12.1'에서 운전 교습 시뮬레이션 『여동생에게 운전을 가르친다』를 2027년 1월 19일 PC(Steam)용으로 발매한다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "AI가 대답하는 캐릭터와 대화를 나누며 이야기를 끌어가는 노벨 게임이다. 정해진 선택지 대신 플레이어가 자기 말로 등장인물에게 말을 걸거나 행동한다. 대화 중에 한 약속이나 거짓말, 놓친 단서 등이 이후 인간관계와 이야기 흐름을 바꾼다고 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+            "x": "조수석에 앉은 플레이어가 마이크에 대고 말로 지시해, AI로 움직이는 여동생에게 운전을 가르치는 시뮬레이션 게임이다."
           },
           {
             "t": "p",
-            "x": "엔딩에 이르면 그동안 만난 캐릭터가 카드로 바뀌어 「만남」 페이지에 올라가고, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터용 기능도 있다. 세계관과 규칙, 등장인물 등을 정해 두면 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있다."
+            "x": "여동생은 플레이어 목소리에 반응하지만 늘 시키는 대로 하지는 않고 말대꾸도 한다. 교습은 초보자용 코스에서 실제 도로까지 점점 어려워지며 예상치 못한 돌발 상황이 닥치면 재빨리 지시를 내려 대처해야 한다."
           },
           {
             "t": "img",
-            "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+            "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+            "cap": "멀티플레이도 곧 추가될 예정이라고 한다"
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
           },
           {
             "t": "p",
-            "x": "기본 플레이는 무료로, 하루 정해진 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버·골드·블랙 3가지 플랜이고 플랜별로 채팅 티켓과 이미지 생성 티켓 등이 주어진다."
+            "x": "개발사는 2026년 10월 데모 플레이어 수가 한 달 만에 약 20배로 늘었고 AI 서비스 이용료가 하루 1,000달러(약 16만 엔) 이상 든다고 밝혀 화제가 됐다. 운영비를 은행 대출로 마련하고 있다는 사실도 알려졌는데, 개발사는 Game*Spark 인터뷰에서 그 경위와 앞으로의 전망을 들려줬다."
+          },
+          {
+            "t": "p",
+            "x": "정식판에서는 예상 토큰 이용료를 게임 가격에 포함하고 따로 청구하지 않겠다는 방침도 이미 공지했다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+          },
+          {
+            "t": "p",
+            "x": "주요 특징: 음성 대화로 진행하는 게임 / 짜증을 유발하는 여동생 / 조수석 시점 / 다채로운 드라이빙 미션 / 캐릭터 커스터마이징"
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+          },
+          {
+            "t": "p",
+            "x": "『여동생에게 운전을 가르친다』는 PC(Steam)용으로 2027년 1월 19일 발매 예정이다. 데모는 무료로 배포 중이다."
           }
         ]
       },
       "text": {
         "ja": {
-          "headline": "自由入力で進むAIノベル\n「カタリス」が配信開始",
-          "body": "配信開始したカタリスは、自由に入力した言葉で物語の展開が変わるAIノベルゲームだ。",
-          "mini_headline": "AIノベル「カタリス」配信",
+          "headline": "妹に運転を教えるシム\n1月19日に発売決定",
+          "body": "デモ版のAI利用料が1日16万円を超え、製品版では利用料をゲーム価格に含める。",
+          "mini_headline": "音声AIシム1月発売",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katariteは本日（2026年11月30日），AI対話型ノベルゲーム「カタリス（Kataris）」の配信を開始した。スマートフォンアプリ（iOS / Android）とブラウザでプレイ可能で，日本語と繁体字中国語に対応している。"
+                "x": "Easy Foxは、運転教習シミュレーション『妹に運転を教える』を本日12月1日放送の「INDIE Live Expo 2026.12.1」にて、PC（Steam）向けに2027年1月19日に発売すると発表しました。"
               },
               {
                 "t": "p",
-                "x": "本作は，AIが応答するキャラクターとの会話を通じて，物語を進めていくノベルゲームだ。決められた選択肢に縛られず，プレイヤー自身の言葉で登場人物に話しかけたり，行動を起こしたりできる。会話のなかで交わした約束やついた嘘，見落とした手がかりなどが，その後の人間関係やストーリー展開に影響を及ぼすという。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "本作は助手席に座ったプレイヤーがマイクに向かって声で指示を出し、AIで動く妹に車の運転を教えるシミュレーションゲームです。"
               },
               {
                 "t": "p",
-                "x": "エンディングを迎えると，出会ったキャラクターがカードとなり「出会い」ページに登場し，別のシナリオにパートナーとして同行させることも可能だ。クリエイター向けには，世界観やルール，登場人物などを設定し，プレイヤーの言葉によって展開が変化する物語を制作できる仕組みも用意されている。"
+                "x": "妹はプレイヤーの声を聞いて反応するものの、指示どおりに動くとは限らず、口答えしてくることもあります。初心者向けのコースから実際の道路まで教習は段々と難しくなり、予想外のハプニングにも素早く指示を出して対処しなければなりません。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "マルチプレイも近日登場とのこと"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "基本プレイ無料で，毎日一定回数までシナリオを遊べる。有料のメンバーシップにはシルバー，ゴールド，ブラックの3種類のプランがあり，プランに応じてチャットチケットや画像生成チケットなどを受け取れる。"
+                "x": "2026年10月、開発元はデモ版のプレイヤー数が1か月で約20倍に増え、AIサービスの利用料が1日1,000ドル（約16万円）以上に達していると明かし、話題となりました。銀行から融資を受けて運営費用を確保していることも伝えられており、Game*Sparkのインタビューではその経緯や今後の展望が語られています。"
+              },
+              {
+                "t": "p",
+                "x": "なお、製品版では想定されるトークン利用料をゲーム価格に含め、別途請求はしない方針と告知されていました。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "主な特徴：音声会話によるゲーム進行／イライラさせてくる妹／助手席視点／多彩なドライビングミッション／キャラクターカスタマイズ"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "『妹に運転を教える』は、PC（Steam）向けに2027年1月19日発売予定。デモ版は無料で配信中です。"
               }
             ]
           }
         },
         "en": {
-          "headline": "AI novel game Kataris launches\nwith free-text player input",
-          "body": "Newly launched Kataris is an AI novel game in which the words players freely type change how the story unfolds.",
-          "mini_headline": "AI novel Kataris launches",
+          "headline": "Teaching My Sister to Drive\nlaunches January 19",
+          "body": "Demo AI costs topped ¥160,000 a day, so the full game will build usage fees into its price.",
+          "mini_headline": "Voice AI sim out in January",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite launched the AI conversational novel game Kataris (カタリス) today (November 30, 2026). It can be played through smartphone apps (iOS / Android) and in the browser, and supports Japanese and Traditional Chinese."
+                "x": "Easy Fox announced during INDIE Live Expo 2026.12.1, broadcast today, December 1, that its driving-lesson simulation Teaching My Sister to Drive will launch on PC (Steam) on January 19, 2027."
               },
               {
                 "t": "p",
-                "x": "The game is a novel in which the story advances through conversations with characters who respond via AI. Rather than being bound to fixed choices, players can speak to characters and take actions in their own words. Promises made, lies told and clues overlooked during conversations reportedly affect later relationships and how the story develops."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "In the game, the player sits in the passenger seat and gives spoken instructions into a microphone to teach an AI-driven younger sister how to drive."
               },
               {
                 "t": "p",
-                "x": "On reaching an ending, the characters a player met become cards that appear on the “Encounters” page, and they can be brought along as partners in other scenarios. For creators, there is also a system for building stories whose development changes with players' words, by setting a world, rules, characters and more."
+                "x": "The sister hears and responds to the player's voice, but she doesn't always do as she is told and sometimes talks back. The lessons grow steadily harder, from beginner courses to real roads, and the player must give quick instructions to deal with unexpected mishaps."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "Multiplayer is reportedly coming soon"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "The game is free to play, with scenarios playable up to a set number of times each day. Paid membership comes in three plans, Silver, Gold and Black, and depending on the plan, members receive chat tickets, image generation tickets and other items."
+                "x": "In October 2026, the developer drew attention when it revealed that the demo's player count had grown about 20-fold in a month and that its AI service fees had reached more than $1,000 (about ¥160,000) a day. It was also reported that the studio had taken out a bank loan to cover operating costs, and an interview with Game*Spark covers how that came about and its plans going forward."
+              },
+              {
+                "t": "p",
+                "x": "The studio had also announced that the full version would include the expected token usage fees in the game's price, with no separate charges."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "Key features: gameplay driven by voice conversation / an irritating younger sister / passenger-seat view / a variety of driving missions / character customization"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "Teaching My Sister to Drive is scheduled for release on PC (Steam) on January 19, 2027. A free demo is available now."
               }
             ]
           }
         },
         "ko": {
-          "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
-          "body": "새로 나온 카타리스는 직접 입력한 말에 따라 이야기가 갈리는 AI 노벨 게임이다.",
-          "mini_headline": "AI 노벨 「카타리스」 출시",
+          "headline": "여동생 운전 교습 시뮬\n1월 19일 출시 확정",
+          "body": "데모 AI 이용료가 하루 16만 엔을 넘었고 정식판은 이용료를 게임값에 포함한다.",
+          "mini_headline": "음성 AI 시뮬 1월 발매",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite가 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 즐길 수 있고 일본어와 번체 중국어를 지원한다."
+                "x": "Easy Fox는 12월 1일 방송된 'INDIE Live Expo 2026.12.1'에서 운전 교습 시뮬레이션 『여동생에게 운전을 가르친다』를 2027년 1월 19일 PC(Steam)용으로 발매한다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "AI가 대답하는 캐릭터와 대화를 나누며 이야기를 끌어가는 노벨 게임이다. 정해진 선택지 대신 플레이어가 자기 말로 등장인물에게 말을 걸거나 행동한다. 대화 중에 한 약속이나 거짓말, 놓친 단서 등이 이후 인간관계와 이야기 흐름을 바꾼다고 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "조수석에 앉은 플레이어가 마이크에 대고 말로 지시해, AI로 움직이는 여동생에게 운전을 가르치는 시뮬레이션 게임이다."
               },
               {
                 "t": "p",
-                "x": "엔딩에 이르면 그동안 만난 캐릭터가 카드로 바뀌어 「만남」 페이지에 올라가고, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터용 기능도 있다. 세계관과 규칙, 등장인물 등을 정해 두면 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있다."
+                "x": "여동생은 플레이어 목소리에 반응하지만 늘 시키는 대로 하지는 않고 말대꾸도 한다. 교습은 초보자용 코스에서 실제 도로까지 점점 어려워지며 예상치 못한 돌발 상황이 닥치면 재빨리 지시를 내려 대처해야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "멀티플레이도 곧 추가될 예정이라고 한다"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "기본 플레이는 무료로, 하루 정해진 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버·골드·블랙 3가지 플랜이고 플랜별로 채팅 티켓과 이미지 생성 티켓 등이 주어진다."
+                "x": "개발사는 2026년 10월 데모 플레이어 수가 한 달 만에 약 20배로 늘었고 AI 서비스 이용료가 하루 1,000달러(약 16만 엔) 이상 든다고 밝혀 화제가 됐다. 운영비를 은행 대출로 마련하고 있다는 사실도 알려졌는데, 개발사는 Game*Spark 인터뷰에서 그 경위와 앞으로의 전망을 들려줬다."
+              },
+              {
+                "t": "p",
+                "x": "정식판에서는 예상 토큰 이용료를 게임 가격에 포함하고 따로 청구하지 않겠다는 방침도 이미 공지했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "주요 특징: 음성 대화로 진행하는 게임 / 짜증을 유발하는 여동생 / 조수석 시점 / 다채로운 드라이빙 미션 / 캐릭터 커스터마이징"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "『여동생에게 운전을 가르친다』는 PC(Steam)용으로 2027년 1월 19일 발매 예정이다. 데모는 무료로 배포 중이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "自由输入推进的AI小说\n《Kataris》正式上线",
-          "body": "已上线的Kataris是一款AI小说游戏，玩家自由输入的话语会改变剧情走向。",
-          "mini_headline": "AI小说《Kataris》上线",
+          "headline": "教妹妹开车的模拟游戏\n定于1月19日发售",
+          "body": "试玩版AI使用费一天超过16万日元，正式版将把使用费计入游戏售价。",
+          "mini_headline": "语音AI模拟游戏1月发售",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite于今天（2026年11月30日）上线了AI对话型小说游戏《Kataris》（カタリス）。游戏可通过智能手机应用（iOS / Android）和浏览器游玩，支持日语和繁体中文。"
+                "x": "Easy Fox在今天12月1日播出的“INDIE Live Expo 2026.12.1”上宣布，驾驶教学模拟游戏《教妹妹开车》将于2027年1月19日登陆PC（Steam）。"
               },
               {
                 "t": "p",
-                "x": "本作是一款通过与由AI回应的角色对话来推进故事的小说游戏。玩家不受固定选项束缚，可以用自己的话与登场角色交谈或采取行动。据称，对话中许下的承诺、说过的谎言以及遗漏的线索等，都会影响之后的人际关系和剧情发展。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "在本作中，坐在副驾驶座的玩家对着麦克风用语音下达指令，教由AI驱动的妹妹开车。"
               },
               {
                 "t": "p",
-                "x": "迎来结局后，遇到的角色会变成卡片出现在“相遇”页面，还可以作为伙伴带入其他剧本。面向创作者，游戏还提供了一套机制，可设定世界观、规则和登场角色等，制作随玩家话语改变走向的故事。"
+                "x": "妹妹会听取玩家的声音并作出反应，但未必会按指令行事，有时还会顶嘴。从新手课程到真实道路，教学难度逐步提升，玩家还必须迅速下达指令，应对意外状况。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "据悉多人模式也即将推出"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "游戏基本免费，每天可游玩一定次数的剧本。付费会员分为白银、黄金和黑色3种方案，根据方案可获得聊天券和图像生成券等。"
+                "x": "2026年10月，开发商透露试玩版玩家数在一个月内增长了约20倍，AI服务的使用费每天达到1,000美元（约16万日元）以上，引发关注。据报道，开发商还通过银行贷款筹措运营费用，Game*Spark的采访中谈到了其中的经过和今后的展望。"
+              },
+              {
+                "t": "p",
+                "x": "此外，开发商此前已宣布，正式版将把预计的token使用费计入游戏售价，不另行收费。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "主要特色：通过语音对话推进游戏／让人火大的妹妹／副驾驶视角／丰富多样的驾驶任务／角色自定义"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "《教妹妹开车》预定于2027年1月19日登陆PC（Steam），试玩版正在免费发布中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kataris, novela con IA guiada\npor texto libre, ya disponible",
-          "body": "Ya disponible, Kataris es un juego de novela con IA en el que tus palabras libres cambian el rumbo de la historia.",
-          "mini_headline": "Llega la novela con IA Kataris",
+          "headline": "Enseñar a conducir a mi hermana\nsaldrá el 19 de enero",
+          "body": "El coste de la IA en la demo superó los 160.000 yenes al día y la versión final lo incluirá en el precio del juego.",
+          "mini_headline": "Simulador con IA de voz en enero",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite lanzó hoy (30 de noviembre de 2026) Kataris (カタリス), un juego de novela conversacional con IA. Se puede jugar en apps para smartphone (iOS / Android) y en el navegador, y está disponible en japonés y chino tradicional."
+                "x": "Easy Fox anunció en el INDIE Live Expo 2026.12.1, emitido hoy, 1 de diciembre, que su simulación de autoescuela Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "El juego es una novela en la que la historia avanza mediante conversaciones con personajes que responden con IA. Sin estar atado a opciones predefinidas, el jugador puede hablar con los personajes y actuar con sus propias palabras. Según se indica, las promesas hechas, las mentiras dichas y las pistas pasadas por alto en las conversaciones influyen después en las relaciones y en el desarrollo de la historia."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "En el juego, el jugador, sentado en el asiento del copiloto, da instrucciones por voz a través de un micrófono para enseñar a conducir a su hermana menor, controlada por IA."
               },
               {
                 "t": "p",
-                "x": "Al llegar a un final, los personajes conocidos se convierten en cartas que aparecen en la página «Encuentros» y pueden acompañar al jugador como compañeros en otros escenarios. Para creadores, también hay un sistema para construir historias cuyo desarrollo cambia según las palabras del jugador, definiendo el mundo, las reglas, los personajes y otros elementos."
+                "x": "La hermana escucha la voz del jugador y reacciona, pero no siempre hace lo que se le indica y a veces replica. Las clases se vuelven cada vez más difíciles, desde circuitos para principiantes hasta vías reales, y hay que dar instrucciones con rapidez para afrontar imprevistos."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "Según se indica, el multijugador llegará próximamente"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "Es gratuito en su modalidad básica y permite jugar escenarios hasta un número fijo de veces al día. La membresía de pago ofrece tres planes (Plata, Oro y Negro) y, según el plan, se reciben tickets de chat, tickets de generación de imágenes y otros."
+                "x": "En octubre de 2026, el estudio llamó la atención al revelar que el número de jugadores de la demo se había multiplicado por unas 20 en un mes y que el coste de los servicios de IA superaba los 1.000 dólares (unos 160.000 yenes) al día. También se informó de que había obtenido un préstamo bancario para cubrir los gastos operativos, y en una entrevista con Game*Spark se explican los detalles y sus planes de futuro."
+              },
+              {
+                "t": "p",
+                "x": "Además, se había anunciado que la versión final incluiría en el precio del juego el coste previsto de uso de tokens, sin cobros adicionales."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "Características principales: partidas basadas en conversación por voz / una hermana que saca de quicio / vista desde el asiento del copiloto / variedad de misiones de conducción / personalización de personajes"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027. La demo está disponible gratis."
               }
             ]
           }
@@ -865,153 +1051,237 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "AI novel game Kataris launches\nwith free-text player input",
-          "body": "Newly launched Kataris is an AI novel game in which the words players freely type change how the story unfolds.",
-          "mini_headline": "AI novel Kataris launches",
+          "headline": "Teaching My Sister to Drive\nlaunches January 19",
+          "body": "Demo AI costs topped ¥160,000 a day, so the full game will build usage fees into its price.",
+          "mini_headline": "Voice AI sim out in January",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite launched the AI conversational novel game Kataris (カタリス) today (November 30, 2026). It can be played through smartphone apps (iOS / Android) and in the browser, and supports Japanese and Traditional Chinese."
+                "x": "Easy Fox announced during INDIE Live Expo 2026.12.1, broadcast today, December 1, that its driving-lesson simulation Teaching My Sister to Drive will launch on PC (Steam) on January 19, 2027."
               },
               {
                 "t": "p",
-                "x": "The game is a novel in which the story advances through conversations with characters who respond via AI. Rather than being bound to fixed choices, players can speak to characters and take actions in their own words. Promises made, lies told and clues overlooked during conversations reportedly affect later relationships and how the story develops."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "In the game, the player sits in the passenger seat and gives spoken instructions into a microphone to teach an AI-driven younger sister how to drive."
               },
               {
                 "t": "p",
-                "x": "On reaching an ending, the characters a player met become cards that appear on the “Encounters” page, and they can be brought along as partners in other scenarios. For creators, there is also a system for building stories whose development changes with players' words, by setting a world, rules, characters and more."
+                "x": "The sister hears and responds to the player's voice, but she doesn't always do as she is told and sometimes talks back. The lessons grow steadily harder, from beginner courses to real roads, and the player must give quick instructions to deal with unexpected mishaps."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "Multiplayer is reportedly coming soon"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "The game is free to play, with scenarios playable up to a set number of times each day. Paid membership comes in three plans, Silver, Gold and Black, and depending on the plan, members receive chat tickets, image generation tickets and other items."
+                "x": "In October 2026, the developer drew attention when it revealed that the demo's player count had grown about 20-fold in a month and that its AI service fees had reached more than $1,000 (about ¥160,000) a day. It was also reported that the studio had taken out a bank loan to cover operating costs, and an interview with Game*Spark covers how that came about and its plans going forward."
+              },
+              {
+                "t": "p",
+                "x": "The studio had also announced that the full version would include the expected token usage fees in the game's price, with no separate charges."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "Key features: gameplay driven by voice conversation / an irritating younger sister / passenger-seat view / a variety of driving missions / character customization"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "Teaching My Sister to Drive is scheduled for release on PC (Steam) on January 19, 2027. A free demo is available now."
               }
             ]
           }
         },
         "ko": {
-          "headline": "자유 입력 AI 노벨\n「카타리스」 서비스 시작",
-          "body": "출시된 카타리스는 자유롭게 입력한 말로 이야기 전개가 바뀌는 AI 노벨 게임이다.",
-          "mini_headline": "AI 노벨 「카타리스」 출시",
+          "headline": "여동생 운전 교습 시뮬\n1월 19일 출시 확정",
+          "body": "데모 AI 이용료가 하루 16만 엔을 넘었고 정식판은 이용료를 게임값에 포함한다.",
+          "mini_headline": "음성 AI 시뮬 1월 발매",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite는 오늘(2026년 11월 30일) AI 대화형 노벨 게임 「카타리스(Kataris)」의 서비스를 시작했다. 스마트폰 앱(iOS / Android)과 브라우저에서 플레이할 수 있으며, 일본어와 번체 중국어를 지원한다."
+                "x": "Easy Fox는 오늘 12월 1일 방송된 'INDIE Live Expo 2026.12.1'에서 운전 교습 시뮬레이션 『여동생에게 운전을 가르친다』를 PC(Steam)용으로 2027년 1월 19일 발매한다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "이 작품은 AI가 응답하는 캐릭터와 대화하며 이야기를 진행하는 노벨 게임이다. 정해진 선택지에 얽매이지 않고 플레이어 자신의 말로 등장인물에게 말을 걸거나 행동할 수 있다. 대화 중 나눈 약속이나 한 거짓말, 놓친 단서 등이 이후의 인간관계와 스토리 전개에 영향을 미친다고 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "이 작품은 조수석에 앉은 플레이어가 마이크에 대고 음성으로 지시를 내려, AI로 움직이는 여동생에게 운전을 가르치는 시뮬레이션 게임이다."
               },
               {
                 "t": "p",
-                "x": "엔딩을 맞으면 만난 캐릭터가 카드가 되어 「만남」 페이지에 등장하며, 다른 시나리오에 파트너로 데려갈 수도 있다. 크리에이터를 위해서는 세계관과 규칙, 등장인물 등을 설정해 플레이어의 말에 따라 전개가 달라지는 이야기를 만들 수 있는 기능도 마련돼 있다."
+                "x": "여동생은 플레이어의 목소리를 듣고 반응하지만 늘 지시대로 움직이지는 않고, 말대꾸를 하기도 한다. 초보자용 코스부터 실제 도로까지 교습은 점점 어려워지며, 예상치 못한 돌발 상황에도 재빨리 지시를 내려 대처해야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "멀티플레이도 곧 추가될 예정이라고 한다"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "기본 플레이는 무료이며, 매일 일정 횟수까지 시나리오를 즐길 수 있다. 유료 멤버십은 실버, 골드, 블랙 3가지 플랜이 있으며, 플랜에 따라 채팅 티켓과 이미지 생성 티켓 등을 받을 수 있다."
+                "x": "2026년 10월 개발사는 데모 플레이어 수가 한 달 만에 약 20배로 늘었고 AI 서비스 이용료가 하루 1,000달러(약 16만 엔) 이상에 이른다고 밝혀 화제가 됐다. 은행 대출로 운영비를 마련하고 있다는 사실도 전해졌으며, Game*Spark 인터뷰에서 그 경위와 앞으로의 전망을 이야기했다."
+              },
+              {
+                "t": "p",
+                "x": "아울러 정식판에서는 예상되는 토큰 이용료를 게임 가격에 포함하고 별도로 청구하지 않겠다는 방침을 공지한 바 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "주요 특징: 음성 대화로 진행하는 게임 / 짜증을 유발하는 여동생 / 조수석 시점 / 다채로운 드라이빙 미션 / 캐릭터 커스터마이징"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "『여동생에게 운전을 가르친다』는 PC(Steam)용으로 2027년 1월 19일 발매 예정이다. 데모는 무료로 배포 중이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "自由输入推进的AI小说\n《Kataris》正式上线",
-          "body": "已上线的Kataris是一款AI小说游戏，玩家自由输入的话语会改变剧情走向。",
-          "mini_headline": "AI小说《Kataris》上线",
+          "headline": "教妹妹开车的模拟游戏\n定于1月19日发售",
+          "body": "试玩版AI使用费一天超过16万日元，正式版将把使用费计入游戏售价。",
+          "mini_headline": "语音AI模拟游戏1月发售",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite于今天（2026年11月30日）上线了AI对话型小说游戏《Kataris》（カタリス）。游戏可通过智能手机应用（iOS / Android）和浏览器游玩，支持日语和繁体中文。"
+                "x": "Easy Fox在今天12月1日播出的“INDIE Live Expo 2026.12.1”上宣布，驾驶教学模拟游戏《教妹妹开车》将于2027年1月19日登陆PC（Steam）。"
               },
               {
                 "t": "p",
-                "x": "本作是一款通过与由AI回应的角色对话来推进故事的小说游戏。玩家不受固定选项束缚，可以用自己的话与登场角色交谈或采取行动。据称，对话中许下的承诺、说过的谎言以及遗漏的线索等，都会影响之后的人际关系和剧情发展。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "在本作中，坐在副驾驶座的玩家对着麦克风用语音下达指令，教由AI驱动的妹妹开车。"
               },
               {
                 "t": "p",
-                "x": "迎来结局后，遇到的角色会变成卡片出现在“相遇”页面，还可以作为伙伴带入其他剧本。面向创作者，游戏还提供了一套机制，可设定世界观、规则和登场角色等，制作随玩家话语改变走向的故事。"
+                "x": "妹妹会听取玩家的声音并作出反应，但未必会按指令行事，有时还会顶嘴。从新手课程到真实道路，教学难度逐步提升，玩家还必须迅速下达指令，应对意外状况。"
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "据悉多人模式也即将推出"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "游戏基本免费，每天可游玩一定次数的剧本。付费会员分为白银、黄金和黑色3种方案，根据方案可获得聊天券和图像生成券等。"
+                "x": "2026年10月，开发商透露试玩版玩家数在一个月内增长了约20倍，AI服务的使用费每天达到1,000美元（约16万日元）以上，引发关注。据报道，开发商还通过银行贷款筹措运营费用，Game*Spark的采访中谈到了其中的经过和今后的展望。"
+              },
+              {
+                "t": "p",
+                "x": "此外，开发商此前已宣布，正式版将把预计的token使用费计入游戏售价，不另行收费。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "主要特色：通过语音对话推进游戏／让人火大的妹妹／副驾驶视角／丰富多样的驾驶任务／角色自定义"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "《教妹妹开车》预定于2027年1月19日登陆PC（Steam），试玩版正在免费发布中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kataris, novela con IA guiada\npor texto libre, ya disponible",
-          "body": "Ya disponible, Kataris es un juego de novela con IA en el que tus palabras libres cambian el rumbo de la historia.",
-          "mini_headline": "Llega la novela con IA Kataris",
+          "headline": "Enseñar a conducir a mi hermana\nsaldrá el 19 de enero",
+          "body": "El coste de la IA en la demo superó los 160.000 yenes al día y la versión final lo incluirá en el precio del juego.",
+          "mini_headline": "Simulador con IA de voz en enero",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/001.jpg"
+                "t": "video",
+                "yt": "pc5lY9-AvYA"
               },
               {
                 "t": "p",
-                "x": "Katarite lanzó hoy (30 de noviembre de 2026) Kataris (カタリス), un juego de novela conversacional con IA. Se puede jugar en apps para smartphone (iOS / Android) y en el navegador, y está disponible en japonés y chino tradicional."
+                "x": "Easy Fox anunció en el INDIE Live Expo 2026.12.1, emitido hoy, 1 de diciembre, que su simulación de autoescuela Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "El juego es una novela en la que la historia avanza mediante conversaciones con personajes que responden con IA. Sin estar atado a opciones predefinidas, el jugador puede hablar con los personajes y actuar con sus propias palabras. Según se indica, las promesas hechas, las mentiras dichas y las pistas pasadas por alto en las conversaciones influyen después en las relaciones y en el desarrollo de la historia."
-              },
-              {
-                "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/002.jpg"
+                "x": "En el juego, el jugador, sentado en el asiento del copiloto, da instrucciones por voz a través de un micrófono para enseñar a conducir a su hermana menor, controlada por IA."
               },
               {
                 "t": "p",
-                "x": "Al llegar a un final, los personajes conocidos se convierten en cartas que aparecen en la página «Encuentros» y pueden acompañar al jugador como compañeros en otros escenarios. Para creadores, también hay un sistema para construir historias cuyo desarrollo cambia según las palabras del jugador, definiendo el mundo, las reglas, los personajes y otros elementos."
+                "x": "La hermana escucha la voz del jugador y reacciona, pero no siempre hace lo que se le indica y a veces replica. Las clases se vuelven cada vez más difíciles, desde circuitos para principiantes hasta vías reales, y hay que dar instrucciones con rapidez para afrontar imprevistos."
               },
               {
                 "t": "img",
-                "src": "https://www.4gamer.net/games/044/G104423/20261130018/SS/004.jpg"
+                "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+                "cap": "Según se indica, el multijugador llegará próximamente"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
               },
               {
                 "t": "p",
-                "x": "Es gratuito en su modalidad básica y permite jugar escenarios hasta un número fijo de veces al día. La membresía de pago ofrece tres planes (Plata, Oro y Negro) y, según el plan, se reciben tickets de chat, tickets de generación de imágenes y otros."
+                "x": "En octubre de 2026, el estudio llamó la atención al revelar que el número de jugadores de la demo se había multiplicado por unas 20 en un mes y que el coste de los servicios de IA superaba los 1.000 dólares (unos 160.000 yenes) al día. También se informó de que había obtenido un préstamo bancario para cubrir los gastos operativos, y en una entrevista con Game*Spark se explican los detalles y sus planes de futuro."
+              },
+              {
+                "t": "p",
+                "x": "Además, se había anunciado que la versión final incluiría en el precio del juego el coste previsto de uso de tokens, sin cobros adicionales."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+              },
+              {
+                "t": "p",
+                "x": "Características principales: partidas basadas en conversación por voz / una hermana que saca de quicio / vista desde el asiento del copiloto / variedad de misiones de conducción / personalización de personajes"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+              },
+              {
+                "t": "p",
+                "x": "Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027. La demo está disponible gratis."
               }
             ]
           }
@@ -1019,15 +1289,15 @@
       }
     },
     {
-      "id": "kim2091-rtx-remix-llm",
+      "id": "irisgo-acer-predator-atlas",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
-      "body": "Kim2091은 LLM 덕에 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
-      "mini_headline": "모더 작업, LLMs로 100배 빨라져",
+      "headline": "IrisGo AI 비서,\nAcer 휴대용 기기에",
+      "body": "IrisGo가 Acer Atlas 8·7에 탑재돼 게임 중 음성 키로 돕는다.",
+      "mini_headline": "Acer 휴대기기에 AI 도우미",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/fallout-4-new-vegas-rtx-remix-modder-interview-kim2091/",
+      "source": "GamesBeat",
+      "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -1035,197 +1305,287 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
           },
           {
             "t": "p",
-            "x": "Kim2091이라는 이름으로도 활동하는 Sparkles는 공식 RTX Remix Discord 관리자다. Fallout: New Vegas와 Fallout 4의 RTX Remix 모드를 만들었다. AI 모델 훈련에도 밝아 업스케일링과 복원 전용 모델 28개를 훈련했고, RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
-          },
-          {
-            "t": "video",
-            "yt": "rfcLBXQsZQM"
+            "x": "PCs용 AI 운영체제(AI OS) IrisGo가 Acer의 새 휴대용 게임 기기 Predator Atlas 8과 Predator Atlas 7에 실린다. 게임 도중 기기의 어시스턴트 키를 눌러 IrisGo를 불러 질문하면 게임을 떠나지 않고 답을 받는다. 버튼을 누른 채 \"스크린샷 찍어 줘\", \"성능 통계 보여 줘\", \"볼륨 낮춰 줘\" 같은 명령을 말로 내려도 된다."
           },
           {
             "t": "p",
-            "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
+            "x": "IrisGo 공동 창업자이자 CEO인 Jeffrey Lai는 \"게임은 AI에 높은 기준을 요구한다. 플레이어는 모든 방해를 알아채고, 메뉴에 들어갈 때마다 게임에서 빠져나오게 된다\"고 말했다."
           },
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+            "cap": "OpenWorker를 선보이는 IrisGo와 Acer 경영진. 출처: IrisGo"
           },
           {
             "t": "p",
-            "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박에 시달린다. 한 친구는 2년을 들여 모드를 만들었는데, 바이브코딩으로 약 2주 만에 완성된 모드에 커뮤니티의 관심을 빼앗겼다."
+            "x": "Lai는 Apple에서 10년 넘게 일하며 중국어용 Siri 개발에 참여했고, 2025년 Carnegie Mellon University 친구들과 Mountain View에 본사를 둔 8명 규모의 회사를 세웠다. 올해 초 310만 달러 규모의 시드 라운드에는 Andrew Ng가 투자했다."
+          },
+          {
+            "t": "img",
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+            "cap": "IrisGo에 음성으로 명령해 기기 성능을 확인한다. 출처: IrisGo"
+          },
+          {
+            "t": "p",
+            "x": "IrisGo는 Acer의 MCP 도구로 시스템 모드를 제어한다. 게임 내 도움말과 팁은 \"첫 출시 물량에는 포함되지 않는다\"고 Lai는 말했다. 휴대용 기기도 PC와 같은 Open Worker 하네스를 쓰며 샌드박싱·사용자 승인 같은 에이전트 거버넌스를 갖췄다. 시스템 VPN이나 보안 기능은 끌 수 없다."
+          },
+          {
+            "t": "img",
+            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+            "cap": "IrisGo에 말로 명령할 수 있다. 출처: IrisGo"
+          },
+          {
+            "t": "p",
+            "x": "IrisGo는 기본 탑재된다. 요금은 무료 등급이 있는 구독제로 받고, 토큰을 소모하지 않고 로컬에서 도는 모델을 포함한 하이브리드 모델을 쓴다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "RTX Remix modder says LLMs\nmade work 100 times faster",
-          "body": "Kim2091 says LLM coding sped up RTX Remix community work about 100-fold, while vibe-coded slop mods pressure modders.",
-          "mini_headline": "Modder: LLMs 100x faster",
+          "headline": "IrisGo puts an AI assistant\non Acer's handhelds",
+          "body": "IrisGo's AI OS will ship on Acer's Predator Atlas 8 and Atlas 7, adding a voice key for mid-game help.",
+          "mini_headline": "AI help on Acer handhelds",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Sparkles, also known as Kim2091, is an administrator of the official RTX Remix Discord and the modder behind the Fallout: New Vegas and Fallout 4 RTX Remix mods. An expert trainer of AI models (she's trained 28 models dedicated to upscaling and restoration), she's also behind the RTX Remix Plus fork and a new cloud system called Numos."
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "IrisGo, an AI operating system (AI OS) for PCs, will become part of Acer's new Predator Atlas 8 and Predator Atlas 7 handheld gaming devices. A player can press the assistant key on the device mid-game to activate IrisGo, ask a question, and get an answer without leaving the game, or hold the button and say a command such as \"take a screenshot,\" \"show my performance stats,\" or \"turn the volume down.\""
               },
               {
                 "t": "p",
-                "x": "“The advent of competent LLM-based coding allowed development within the community to accelerate 100-fold on both the game compatibility side and the Remix development side.”"
+                "x": "\"Gaming sets a high bar for AI. Players notice every interruption, and every trip into a menu pulls them out of the game,\" said Jeffrey Lai, cofounder and CEO of IrisGo."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "IrisGo and Acer leaders show off OpenWorker. Source: IrisGo"
               },
               {
                 "t": "p",
-                "x": "“Even though I use LLM assistance in my own work, it's not purely vibecoded. I understand what I'm building.” But “LLMs have reached the point where the people guiding them don't actually have to understand what they're making,” leaving “a whole lot of ‘slop’ mods and programs that barely work” and immense pressure on modders. A friend spent two years on a mod, only for a vibecoded one to be completed in about two weeks and get the community's attention."
+                "x": "Lai, who worked at Apple for more than a decade and helped create Siri for Chinese languages, founded the eight-person, Mountain View-based company with Carnegie Mellon University friends in 2025. Andrew Ng funded it with a $3.1 million seed round earlier this year."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "You can check your machine's performance with a voice command with IrisGo. Source: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo taps Acer's MCP tools to control system modes. In-game help and tips are \"not shipping in the first wave,\" Lai said. The handheld uses the same Open Worker harness as the PC, with agent governance such as sandboxing and user approvals; it can't disable a system's VPN or security."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "You can speak commands to IrisGo. Source: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo will be preinstalled, charges a subscription with a free tier, and uses hybrid models, including ones that run locally without consuming tokens."
               }
             ]
           }
         },
         "ko": {
-          "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
-          "body": "Kim2091은 LLM 덕에 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
-          "mini_headline": "모더 작업, LLMs로 100배 빨라져",
+          "headline": "IrisGo AI 비서,\nAcer 휴대용 기기에",
+          "body": "IrisGo가 Acer Atlas 8·7에 탑재돼 게임 중 음성 키로 돕는다.",
+          "mini_headline": "Acer 휴대기기에 AI 도우미",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Kim2091이라는 이름으로도 활동하는 Sparkles는 공식 RTX Remix Discord 관리자다. Fallout: New Vegas와 Fallout 4의 RTX Remix 모드를 만들었다. AI 모델 훈련에도 밝아 업스케일링과 복원 전용 모델 28개를 훈련했고, RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "PCs용 AI 운영체제(AI OS) IrisGo가 Acer의 새 휴대용 게임 기기 Predator Atlas 8과 Predator Atlas 7에 실린다. 게임 도중 기기의 어시스턴트 키를 눌러 IrisGo를 불러 질문하면 게임을 떠나지 않고 답을 받는다. 버튼을 누른 채 \"스크린샷 찍어 줘\", \"성능 통계 보여 줘\", \"볼륨 낮춰 줘\" 같은 명령을 말로 내려도 된다."
               },
               {
                 "t": "p",
-                "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
+                "x": "IrisGo 공동 창업자이자 CEO인 Jeffrey Lai는 \"게임은 AI에 높은 기준을 요구한다. 플레이어는 모든 방해를 알아채고, 메뉴에 들어갈 때마다 게임에서 빠져나오게 된다\"고 말했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "OpenWorker를 선보이는 IrisGo와 Acer 경영진. 출처: IrisGo"
               },
               {
                 "t": "p",
-                "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박에 시달린다. 한 친구는 2년을 들여 모드를 만들었는데, 바이브코딩으로 약 2주 만에 완성된 모드에 커뮤니티의 관심을 빼앗겼다."
+                "x": "Lai는 Apple에서 10년 넘게 일하며 중국어용 Siri 개발에 참여했고, 2025년 Carnegie Mellon University 친구들과 Mountain View에 본사를 둔 8명 규모의 회사를 세웠다. 올해 초 310만 달러 규모의 시드 라운드에는 Andrew Ng가 투자했다."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "IrisGo에 음성으로 명령해 기기 성능을 확인한다. 출처: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo는 Acer의 MCP 도구로 시스템 모드를 제어한다. 게임 내 도움말과 팁은 \"첫 출시 물량에는 포함되지 않는다\"고 Lai는 말했다. 휴대용 기기도 PC와 같은 Open Worker 하네스를 쓰며 샌드박싱·사용자 승인 같은 에이전트 거버넌스를 갖췄다. 시스템 VPN이나 보안 기능은 끌 수 없다."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "IrisGo에 말로 명령할 수 있다. 출처: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo는 기본 탑재된다. 요금은 무료 등급이 있는 구독제로 받고, 토큰을 소모하지 않고 로컬에서 도는 모델을 포함한 하이브리드 모델을 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RTX Remixモッダー\nLLMsで作業が100倍速く",
-          "body": "Kim2091はLLMでRTX Remixの作業が約100倍速くなったと語った。",
-          "mini_headline": "モッダー「LLMsで100倍速く」",
+          "headline": "IrisGoのAI助手、\nAcer携帯機に搭載",
+          "body": "IrisGoがAcerのAtlas 8と7に搭載され、ゲーム中に音声で手助けする。",
+          "mini_headline": "Acer携帯機にAI支援",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Kim2091の名でも知られるSparklesは、公式RTX Remix Discordの管理者であり、Fallout: New VegasとFallout 4のRTX Remix MODを手がけたモッダーだ。AIモデルの訓練に長け（アップスケーリングと修復専用のモデルを28個訓練している）、RTX Remix PlusフォークやNumosという新しいクラウドシステムも手がけている。"
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "PCs向けのAIオペレーティングシステム（AI OS）であるIrisGoが、Acerの新しい携帯型ゲーム機Predator Atlas 8とPredator Atlas 7に搭載される。プレイヤーはゲーム中に本体のアシスタントキーを押してIrisGoを起動し、ゲームを離れずに質問して答えを得られる。ボタンを長押しして「スクリーンショットを撮って」「パフォーマンス統計を表示して」「音量を下げて」といったコマンドを話すこともできる。"
               },
               {
                 "t": "p",
-                "x": "「有能なLLMベース（LLM-based）のコーディングが登場したことで、コミュニティ内の開発はゲーム互換性とRemix開発の両面で100倍加速した」"
+                "x": "IrisGoの共同創業者兼CEOのJeffrey Lai氏は「ゲームはAIにとって高いハードルだ。プレイヤーはあらゆる中断に気づき、メニューに入るたびにゲームから引き離される」と語った。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "OpenWorkerを披露するIrisGoとAcerの幹部。出典：IrisGo"
               },
               {
                 "t": "p",
-                "x": "「自分の作業でもLLMの支援を使っているが、純粋なバイブコーディングではない。自分が何を作っているかは理解している」。だが「LLMsは、それを操る人が自分の作っているものを実際には理解しなくてもよい段階に達した」ため、「ほとんど動かない『スロップ』MODやプログラムが大量に」生まれ、モッダーには大きな圧力がかかっている。ある友人は2年かけてMODを作ったが、バイブコーディングで約2週間で完成したMODがコミュニティの注目を集めてしまったという。"
+                "x": "Lai氏はAppleで10年以上働き、中国語版Siriの開発に携わった人物で、2025年にCarnegie Mellon Universityの友人らとMountain Viewを拠点とする従業員8人の会社を設立した。今年初めにはAndrew Ng氏が310万ドルのシードラウンドで出資した。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "IrisGoでは音声コマンドでマシンのパフォーマンスを確認できる。出典：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGoはAcerのMCPツールを使ってシステムモードを制御する。ゲーム内のヘルプやヒントは「第1弾には含まれない」とLai氏は述べた。携帯機はPCと同じOpen Workerハーネスを使い、サンドボックス化やユーザー承認といったエージェントのガバナンスを備える。システムのVPNやセキュリティを無効にすることはできない。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "IrisGoには声でコマンドを伝えられる。出典：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGoはプリインストールされ、無料プランのあるサブスクリプション方式で課金し、トークンを消費せずにローカルで動くものを含むハイブリッドモデルを使う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RTX Remix模组作者：\nLLMs让工作快了100倍",
-          "body": "Kim2091称LLM编程让RTX Remix社区开发提速约100倍，粗制模组也带来压力。",
-          "mini_headline": "模组作者：LLMs提速100倍",
+          "headline": "IrisGo为Acer掌机\n装上AI助手",
+          "body": "IrisGo将登陆Acer Atlas 8与Atlas 7掌机，可按语音键在游戏中求助。",
+          "mini_headline": "Acer掌机加入AI助手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Sparkles（又名Kim2091）是官方RTX Remix Discord的管理员，也是Fallout: New Vegas和Fallout 4 RTX Remix模组的作者。她是AI模型训练专家（已训练28个专用于放大和修复的模型），还打造了RTX Remix Plus分支和名为Numos的新云系统。"
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "面向PCs的AI操作系统（AI OS）IrisGo将内置于Acer新款掌上游戏设备Predator Atlas 8和Predator Atlas 7。玩家可在游戏中按下设备上的助手键唤起IrisGo，提出问题并在不离开游戏的情况下获得解答；也可按住按钮，说出“截个图”“显示我的性能数据”或“调低音量”等指令。"
               },
               {
                 "t": "p",
-                "x": "“胜任的基于LLM（LLM-based）的编程出现后，社区在游戏兼容性和Remix开发两方面的开发速度都提升了100倍。”"
+                "x": "IrisGo联合创始人兼CEO Jeffrey Lai表示：“游戏对AI的要求很高。玩家会注意到每一次打断，每进一次菜单都会把他们拉出游戏。”"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "IrisGo与Acer高管展示OpenWorker。来源：IrisGo"
               },
               {
                 "t": "p",
-                "x": "“虽然我在自己的工作中也使用LLM辅助，但并非纯粹的氛围编程。我清楚自己在做什么。”但“LLMs已经到了引导它们的人实际上无需理解自己在做什么的地步”，由此出现了“大量几乎无法运行的‘粗制’模组和程序”，给模组作者带来巨大压力。一位朋友花了两年做一个模组，结果一个靠氛围编程在约两周内完成的模组夺走了社区的关注。"
+                "x": "Lai曾在Apple工作十余年，参与打造了中文版Siri。他于2025年与Carnegie Mellon University的朋友共同创立了这家总部位于Mountain View、仅有八名员工的公司。今年早些时候，Andrew Ng通过310万美元的种子轮为其提供了资金。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "通过IrisGo可以用语音指令查看设备性能。来源：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo借助Acer的MCP工具控制系统模式。Lai表示，游戏内帮助和提示“不会在第一波中推出”。掌机使用与PC相同的Open Worker框架，具备沙盒和用户审批等智能体治理机制；它无法关闭系统的VPN或安全功能。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "可以对IrisGo说出指令。来源：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo将预装在设备中，采用含免费档的订阅收费模式，并使用混合模型，其中包括无需消耗token、在本地运行的模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Modder de RTX Remix: los LLMs\naceleran 100 veces su trabajo",
-          "body": "Kim2091 dice que el código con LLM aceleró unas 100 veces RTX Remix, pero los mods basura presionan a los modders.",
-          "mini_headline": "Modder: LLMs, 100 veces más rápido",
+          "headline": "IrisGo lleva un asistente de IA\na las consolas de mano de Acer",
+          "body": "El sistema de IA IrisGo llegará a las Predator Atlas 8 y Atlas 7 de Acer con una tecla de voz para ayudar en partida.",
+          "mini_headline": "IA en las consolas de mano de Acer",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Sparkles, también conocida como Kim2091, es administradora del Discord oficial de RTX Remix y la modder detrás de los mods RTX Remix de Fallout: New Vegas y Fallout 4. Experta en entrenar modelos de IA (ha entrenado 28 modelos dedicados al escalado y la restauración), también está detrás del fork RTX Remix Plus y de un nuevo sistema en la nube llamado Numos."
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "IrisGo, un sistema operativo de IA (AI OS) para PCs, formará parte de las nuevas consolas portátiles Predator Atlas 8 y Predator Atlas 7 de Acer. Durante la partida, el jugador puede pulsar la tecla de asistente del dispositivo para activar IrisGo, hacer una pregunta y obtener una respuesta sin salir del juego, o mantener pulsado el botón y decir un comando como \"haz una captura de pantalla\", \"muestra mis estadísticas de rendimiento\" o \"baja el volumen\"."
               },
               {
                 "t": "p",
-                "x": "“La llegada de una programación competente basada en LLM (LLM-based) permitió que el desarrollo dentro de la comunidad se acelerara 100 veces, tanto en la compatibilidad de juegos como en el desarrollo de Remix.”"
+                "x": "\"Los videojuegos ponen el listón muy alto a la IA. Los jugadores notan cada interrupción, y cada visita a un menú los saca del juego\", afirmó Jeffrey Lai, cofundador y CEO de IrisGo."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "Directivos de IrisGo y Acer presentan OpenWorker. Fuente: IrisGo"
               },
               {
                 "t": "p",
-                "x": "“Aunque uso asistencia de LLM en mi propio trabajo, no está hecho puramente con vibe coding. Entiendo lo que estoy construyendo.” Pero “los LLMs han llegado al punto en que quienes los guían no necesitan entender realmente lo que están haciendo”, lo que deja “un montón de mods y programas ‘basura’ que apenas funcionan” y una presión enorme sobre los modders. Un amigo dedicó dos años a un mod, y uno hecho con vibe coding se completó en unas dos semanas y se llevó la atención de la comunidad."
+                "x": "Lai, que trabajó en Apple durante más de una década y ayudó a crear Siri para los idiomas chinos, fundó en 2025 la empresa, de ocho personas y con sede en Mountain View, junto con amigos de Carnegie Mellon University. Andrew Ng la financió con una ronda semilla de 3,1 millones de dólares a principios de este año."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "Con IrisGo se puede consultar el rendimiento del equipo mediante un comando de voz. Fuente: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo utiliza las herramientas MCP de Acer para controlar los modos del sistema. La ayuda y los consejos dentro del juego \"no llegarán en la primera oleada\", dijo Lai. La consola portátil usa el mismo arnés Open Worker que el PC, con mecanismos de gobernanza de agentes como el aislamiento en sandbox y la aprobación del usuario; no puede desactivar la VPN ni la seguridad del sistema."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "Se pueden dar comandos de voz a IrisGo. Fuente: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo vendrá preinstalado, se ofrecerá por suscripción con un nivel gratuito y usará modelos híbridos, incluidos algunos que se ejecutan localmente sin consumir tokens."
               }
             ]
           }
@@ -1233,137 +1593,197 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "RTX Remix 모더\nLLMs로 100배 빨라져",
-          "body": "Kim2091은 LLM으로 RTX Remix 작업이 약 100배 빨라졌다고 했다.",
-          "mini_headline": "모더: LLMs로 100배 빨라져",
+          "headline": "IrisGo AI 비서,\nAcer 휴대용 기기에",
+          "body": "IrisGo가 Acer Atlas 8·7에 탑재돼 게임 중 음성 키로 돕는다.",
+          "mini_headline": "Acer 휴대기기에 AI 도우미",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Kim2091로도 알려진 Sparkles는 공식 RTX Remix Discord의 관리자이자 Fallout: New Vegas와 Fallout 4 RTX Remix 모드를 만든 모더다. AI 모델 훈련 전문가로(업스케일링과 복원 전용 모델 28개를 훈련했다), RTX Remix Plus 포크와 새 클라우드 시스템 Numos도 만들었다."
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "PCs용 AI 운영체제(AI OS) IrisGo가 Acer의 새 휴대용 게임 기기 Predator Atlas 8과 Predator Atlas 7에 들어간다. 플레이어는 게임 도중 기기의 어시스턴트 키를 눌러 IrisGo를 불러내 질문하고, 게임을 떠나지 않은 채 답을 얻을 수 있다. 버튼을 누른 채 \"스크린샷 찍어 줘\", \"성능 통계 보여 줘\", \"볼륨 낮춰 줘\" 같은 명령을 말할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "“쓸 만한 LLM 기반(LLM-based) 코딩이 등장하면서 커뮤니티 안의 개발이 게임 호환성 쪽과 Remix 개발 쪽 모두에서 100배 빨라졌다.”"
+                "x": "IrisGo 공동 창업자이자 CEO인 Jeffrey Lai는 \"게임은 AI에 높은 기준을 요구한다. 플레이어는 모든 방해를 알아채고, 메뉴에 들어갈 때마다 게임에서 빠져나오게 된다\"고 말했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "IrisGo와 Acer 경영진이 OpenWorker를 선보이고 있다. 출처: IrisGo"
               },
               {
                 "t": "p",
-                "x": "“내 작업에도 LLM의 도움을 받지만, 순전히 바이브코딩한 것은 아니다. 나는 내가 무엇을 만드는지 이해한다.” 하지만 “LLMs는 이제 그것을 이끄는 사람이 자신이 무엇을 만드는지 실제로 이해하지 않아도 되는 수준에 이르렀다”며, 그 결과 “제대로 작동하지도 않는 ‘슬롭’ 모드와 프로그램이 엄청나게 많아졌고” 모더들은 막대한 압박을 받고 있다. 한 친구는 2년을 들여 모드를 만들었지만, 바이브코딩으로 약 2주 만에 완성된 모드가 커뮤니티의 관심을 가져갔다."
+                "x": "Apple에서 10년 넘게 일하며 중국어용 Siri 개발에 참여한 Lai는 2025년 Carnegie Mellon University 친구들과 함께 Mountain View에 본사를 둔 8명 규모의 회사를 세웠다. Andrew Ng가 올해 초 310만 달러 규모의 시드 라운드로 투자했다."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "IrisGo에서는 음성 명령으로 기기 성능을 확인할 수 있다. 출처: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo는 Acer의 MCP 도구를 활용해 시스템 모드를 제어한다. Lai는 게임 내 도움말과 팁은 \"첫 출시 물량에는 포함되지 않는다\"고 말했다. 휴대용 기기는 PC와 같은 Open Worker 하네스를 쓰며, 샌드박싱과 사용자 승인 같은 에이전트 거버넌스를 갖췄다. 시스템의 VPN이나 보안 기능은 끌 수 없다."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "IrisGo에 말로 명령할 수 있다. 출처: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo는 기본 탑재되며, 무료 등급이 있는 구독 방식으로 요금을 받고, 토큰을 소모하지 않고 로컬에서 돌아가는 모델을 포함한 하이브리드 모델을 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RTX Remixモッダー\nLLMsで作業が100倍速く",
-          "body": "Kim2091はLLMでRTX Remixの作業が約100倍速くなったと語った。",
-          "mini_headline": "モッダー「LLMsで100倍速く」",
+          "headline": "IrisGoのAI助手、\nAcer携帯機に搭載",
+          "body": "IrisGoがAcerのAtlas 8と7に搭載され、ゲーム中に音声で手助けする。",
+          "mini_headline": "Acer携帯機にAI支援",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Kim2091の名でも知られるSparklesは、公式RTX Remix Discordの管理者であり、Fallout: New VegasとFallout 4のRTX Remix MODを手がけたモッダーだ。AIモデルの訓練に長け（アップスケーリングと修復専用のモデルを28個訓練している）、RTX Remix PlusフォークやNumosという新しいクラウドシステムも手がけている。"
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "PCs向けのAIオペレーティングシステム（AI OS）であるIrisGoが、Acerの新しい携帯型ゲーム機Predator Atlas 8とPredator Atlas 7に搭載される。プレイヤーはゲーム中に本体のアシスタントキーを押してIrisGoを起動し、ゲームを離れずに質問して答えを得られる。ボタンを長押しして「スクリーンショットを撮って」「パフォーマンス統計を表示して」「音量を下げて」といったコマンドを話すこともできる。"
               },
               {
                 "t": "p",
-                "x": "「有能なLLMベース（LLM-based）のコーディングが登場したことで、コミュニティ内の開発はゲーム互換性とRemix開発の両面で100倍加速した」"
+                "x": "IrisGoの共同創業者兼CEOのJeffrey Lai氏は「ゲームはAIにとって高いハードルだ。プレイヤーはあらゆる中断に気づき、メニューに入るたびにゲームから引き離される」と語った。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "OpenWorkerを披露するIrisGoとAcerの幹部。出典：IrisGo"
               },
               {
                 "t": "p",
-                "x": "「自分の作業でもLLMの支援を使っているが、純粋なバイブコーディングではない。自分が何を作っているかは理解している」。だが「LLMsは、それを操る人が自分の作っているものを実際には理解しなくてもよい段階に達した」ため、「ほとんど動かない『スロップ』MODやプログラムが大量に」生まれ、モッダーには大きな圧力がかかっている。ある友人は2年かけてMODを作ったが、バイブコーディングで約2週間で完成したMODがコミュニティの注目を集めてしまったという。"
+                "x": "Lai氏はAppleで10年以上働き、中国語版Siriの開発に携わった人物で、2025年にCarnegie Mellon Universityの友人らとMountain Viewを拠点とする従業員8人の会社を設立した。今年初めにはAndrew Ng氏が310万ドルのシードラウンドで出資した。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "IrisGoでは音声コマンドでマシンのパフォーマンスを確認できる。出典：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGoはAcerのMCPツールを使ってシステムモードを制御する。ゲーム内のヘルプやヒントは「第1弾には含まれない」とLai氏は述べた。携帯機はPCと同じOpen Workerハーネスを使い、サンドボックス化やユーザー承認といったエージェントのガバナンスを備える。システムのVPNやセキュリティを無効にすることはできない。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "IrisGoには声でコマンドを伝えられる。出典：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGoはプリインストールされ、無料プランのあるサブスクリプション方式で課金し、トークンを消費せずにローカルで動くものを含むハイブリッドモデルを使う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RTX Remix模组作者：\nLLMs让工作快了100倍",
-          "body": "Kim2091称LLM编程让RTX Remix社区开发提速约100倍，粗制模组也带来压力。",
-          "mini_headline": "模组作者：LLMs提速100倍",
+          "headline": "IrisGo为Acer掌机\n装上AI助手",
+          "body": "IrisGo将登陆Acer Atlas 8与Atlas 7掌机，可按语音键在游戏中求助。",
+          "mini_headline": "Acer掌机加入AI助手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Sparkles（又名Kim2091）是官方RTX Remix Discord的管理员，也是Fallout: New Vegas和Fallout 4 RTX Remix模组的作者。她是AI模型训练专家（已训练28个专用于放大和修复的模型），还打造了RTX Remix Plus分支和名为Numos的新云系统。"
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "面向PCs的AI操作系统（AI OS）IrisGo将内置于Acer新款掌上游戏设备Predator Atlas 8和Predator Atlas 7。玩家可在游戏中按下设备上的助手键唤起IrisGo，提出问题并在不离开游戏的情况下获得解答；也可按住按钮，说出“截个图”“显示我的性能数据”或“调低音量”等指令。"
               },
               {
                 "t": "p",
-                "x": "“胜任的基于LLM（LLM-based）的编程出现后，社区在游戏兼容性和Remix开发两方面的开发速度都提升了100倍。”"
+                "x": "IrisGo联合创始人兼CEO Jeffrey Lai表示：“游戏对AI的要求很高。玩家会注意到每一次打断，每进一次菜单都会把他们拉出游戏。”"
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "IrisGo与Acer高管展示OpenWorker。来源：IrisGo"
               },
               {
                 "t": "p",
-                "x": "“虽然我在自己的工作中也使用LLM辅助，但并非纯粹的氛围编程。我清楚自己在做什么。”但“LLMs已经到了引导它们的人实际上无需理解自己在做什么的地步”，由此出现了“大量几乎无法运行的‘粗制’模组和程序”，给模组作者带来巨大压力。一位朋友花了两年做一个模组，结果一个靠氛围编程在约两周内完成的模组夺走了社区的关注。"
+                "x": "Lai曾在Apple工作十余年，参与打造了中文版Siri。他于2025年与Carnegie Mellon University的朋友共同创立了这家总部位于Mountain View、仅有八名员工的公司。今年早些时候，Andrew Ng通过310万美元的种子轮为其提供了资金。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "通过IrisGo可以用语音指令查看设备性能。来源：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo借助Acer的MCP工具控制系统模式。Lai表示，游戏内帮助和提示“不会在第一波中推出”。掌机使用与PC相同的Open Worker框架，具备沙盒和用户审批等智能体治理机制；它无法关闭系统的VPN或安全功能。"
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "可以对IrisGo说出指令。来源：IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo将预装在设备中，采用含免费档的订阅收费模式，并使用混合模型，其中包括无需消耗token、在本地运行的模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Modder de RTX Remix: los LLMs\naceleran 100 veces su trabajo",
-          "body": "Kim2091 dice que el código con LLM aceleró unas 100 veces RTX Remix, pero los mods basura presionan a los modders.",
-          "mini_headline": "Modder: LLMs, 100 veces más rápido",
+          "headline": "IrisGo lleva un asistente de IA\na las consolas de mano de Acer",
+          "body": "El sistema de IA IrisGo llegará a las Predator Atlas 8 y Atlas 7 de Acer con una tecla de voz para ayudar en partida.",
+          "mini_headline": "IA en las consolas de mano de Acer",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Fallout-4-Fallout-New-Vegas-RTX-1920x1080.jpg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
               },
               {
                 "t": "p",
-                "x": "Sparkles, también conocida como Kim2091, es administradora del Discord oficial de RTX Remix y la modder detrás de los mods RTX Remix de Fallout: New Vegas y Fallout 4. Experta en entrenar modelos de IA (ha entrenado 28 modelos dedicados al escalado y la restauración), también está detrás del fork RTX Remix Plus y de un nuevo sistema en la nube llamado Numos."
-              },
-              {
-                "t": "video",
-                "yt": "rfcLBXQsZQM"
+                "x": "IrisGo, un sistema operativo de IA (AI OS) para PCs, formará parte de las nuevas consolas portátiles Predator Atlas 8 y Predator Atlas 7 de Acer. Durante la partida, el jugador puede pulsar la tecla de asistente del dispositivo para activar IrisGo, hacer una pregunta y obtener una respuesta sin salir del juego, o mantener pulsado el botón y decir un comando como \"haz una captura de pantalla\", \"muestra mis estadísticas de rendimiento\" o \"baja el volumen\"."
               },
               {
                 "t": "p",
-                "x": "“La llegada de una programación competente basada en LLM (LLM-based) permitió que el desarrollo dentro de la comunidad se acelerara 100 veces, tanto en la compatibilidad de juegos como en el desarrollo de Remix.”"
+                "x": "\"Los videojuegos ponen el listón muy alto a la IA. Los jugadores notan cada interrupción, y cada visita a un menú los saca del juego\", afirmó Jeffrey Lai, cofundador y CEO de IrisGo."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Numos-HD-scaled.jpeg"
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+                "cap": "Directivos de IrisGo y Acer presentan OpenWorker. Fuente: IrisGo"
               },
               {
                 "t": "p",
-                "x": "“Aunque uso asistencia de LLM en mi propio trabajo, no está hecho puramente con vibe coding. Entiendo lo que estoy construyendo.” Pero “los LLMs han llegado al punto en que quienes los guían no necesitan entender realmente lo que están haciendo”, lo que deja “un montón de mods y programas ‘basura’ que apenas funcionan” y una presión enorme sobre los modders. Un amigo dedicó dos años a un mod, y uno hecho con vibe coding se completó en unas dos semanas y se llevó la atención de la comunidad."
+                "x": "Lai, que trabajó en Apple durante más de una década y ayudó a crear Siri para los idiomas chinos, fundó en 2025 la empresa, de ocho personas y con sede en Mountain View, junto con amigos de Carnegie Mellon University. Andrew Ng la financió con una ronda semilla de 3,1 millones de dólares a principios de este año."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+                "cap": "Con IrisGo se puede consultar el rendimiento del equipo mediante un comando de voz. Fuente: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo utiliza las herramientas MCP de Acer para controlar los modos del sistema. La ayuda y los consejos dentro del juego \"no llegarán en la primera oleada\", dijo Lai. La consola portátil usa el mismo arnés Open Worker que el PC, con mecanismos de gobernanza de agentes como el aislamiento en sandbox y la aprobación del usuario; no puede desactivar la VPN ni la seguridad del sistema."
+              },
+              {
+                "t": "img",
+                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+                "cap": "Se pueden dar comandos de voz a IrisGo. Fuente: IrisGo"
+              },
+              {
+                "t": "p",
+                "x": "IrisGo vendrá preinstalado, se ofrecerá por suscripción con un nivel gratuito y usará modelos híbridos, incluidos algunos que se ejecutan localmente sin consumir tokens."
               }
             ]
           }
@@ -1371,15 +1791,15 @@
       }
     },
     {
-      "id": "arkadium-ai-reasoning-bench",
+      "id": "wow-forever-spoken-voices",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Arkadium, AI를\n게임 100+개로 채점",
-      "body": "Arkadium이 캐주얼 게임 100+개를 동원해 AI 모델의 추론력을 채점했다.",
-      "mini_headline": "Arkadium 게임으로 AI 채점",
+      "headline": "WoW 애드온 Spoken\nAI 음성 교체",
+      "body": "WoW 애드온 Spoken이 법적 문제를 피하려는 듯 AI 음성을 교체한다.",
+      "mini_headline": "Spoken, AI 음성 교체",
       "tool": "Games",
-      "source": "GamesBeat",
-      "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1387,173 +1807,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+            "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
           },
           {
             "t": "p",
-            "x": "Arkadium CEO Kenny Rosenblatt는 GamesBeat Next 2026에서 회사가 MIT, Harvard와 함께 인간 인지를 일곱 가지 영역으로 정의했다고 밝혔다. 이어 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했고, 게임마다 인지 영역을 하나씩 맡겼다. 모델이 수마다 남긴 추론을 보면 좋은 수인지 나쁜 수인지, “어이없는 수”인지가 드러났다. Arkadium은 “최초의 인지 리더보드”를 내놓는다."
+            "x": "World of Warcraft: Forever에서 손꼽히게 인기 있는 플레이어 제작 애드온 Spoken이 법적 문제를 피하려는 듯 크게 바뀌고 있다. 무료인 이 애드온은 NPCs와 읽을 수 있는 아이템에 목소리를 입히며 다운로드 수가 600만 회를 넘는다."
           },
           {
             "t": "p",
-            "x": "물리 추론과 공간 추론, 전략적 의사결정에서는 모든 모델이 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞대결을 벌였다. 결승에서 Brock Lesnar를 맡은 Claude가 ChatGPT 6 Astra의 Roman Reigns를 꺾었지만, 이어 John Cena로 나선 사람에게는 졌다."
-          },
-          {
-            "t": "img",
-            "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+            "x": "Spoken은 그동안 실제 성우가 녹음한 게임 내 원본 음성 파일 일부를 바탕으로 AI를 써서 새 음성 대사를 만들어 왔다. 이제 그 음성이 \"완전히 디자인된\" 새 AI 음성으로 바뀌었다. 제작자 Rusty는 \"게임 내 파일을 바탕으로 한 음성 사용을 중단할 필요가 있었다\"며, 게임 원작 성우들이 동의하지 않으면 같은 음성을 담은 \"공식\" 음성 팩은 없을 것이라고 밝혔다."
           },
           {
             "t": "p",
-            "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt가 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
+            "x": "플레이어 반응은 좋지 않다. 새 음성을 두고 \"끔찍하다\", \"형편없다\", \"밋밋하다\"는 평이 나왔다. Rusty는 \"새 음성이 썩 좋지 않다는 건 인정한다\"며 \"하지만 나아질 것\"이라고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Rusty가 Blizzard나 게임 성우 측 대리인에게서 공식 법적 통지를 받았는지는 분명하지 않다. 새 음성은 \"추측에 기대다 프로젝트가 완전히 내려갈 위험을 피하기 위해\" 처음부터 새로 제작 중이며, 사용자는 새 음성 56종을 두고 투표할 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Arkadium grades AI reasoning\nwith 100+ casual games",
-          "body": "Arkadium mapped seven cognitive areas with MIT and Harvard, then graded AI models on its 100+ casual games.",
-          "mini_headline": "Arkadium games grade AI",
+          "headline": "WoW Forever add-on Spoken\nswaps its AI voices",
+          "body": "Spoken, a popular WoW: Forever voiceover add-on, is replacing its AI voices, apparently to avoid legal trouble.",
+          "mini_headline": "Spoken swaps AI voices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "At GamesBeat Next 2026, Arkadium CEO Kenny Rosenblatt said the company worked with MIT and Harvard to identify seven areas of human cognition, then measured AI foundation models against its library of over 100 casual games, mapping each game to a cognitive area. The models' move-by-move reasoning showed whether each move was good, bad or “a bonehead move.” Arkadium is announcing “the first cognitive leaderboard.”"
+                "x": "One of World of Warcraft: Forever's most popular player-made add-ons, Spoken, is undergoing a dramatic change in what appears to be an effort to avoid legal trouble. The free add-on voices NPCs and readable items and has been downloaded over 6 million times."
               },
               {
                 "t": "p",
-                "x": "All of the models struggled with physical reasoning, spatial reasoning, and strategic decision making. With Take-Two's WWE game, models fought each other: Claude, as Brock Lesnar, beat ChatGPT 6 Astra's Roman Reigns in the final, then lost to a human playing John Cena."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Until now, Spoken has used AI to generate new voiced dialogue based on snippets of original in-game voice files recorded by real voice actors. Those voices have now been replaced with new, \"fully designed\" AI voices. Creator Rusty said it was \"necessary to stop using voices based on in-game files\" and that there would not be an \"official\" voice pack with the same voices unless consent was given from the game's original voice actors."
               },
               {
                 "t": "p",
-                "x": "“These LLMs currently today, they're not great at real time. They're good at turn-based,” Rosenblatt said. “I think we should know before we trust AI in an operating room or in air traffic control.”"
+                "x": "Players have not reacted well, calling the new voices \"terrible,\" \"horrible,\" and \"generic.\" \"New voices are not great, I agree,\" Rusty said. \"But they will improve.\""
+              },
+              {
+                "t": "p",
+                "x": "It's unclear if Rusty received official legal notice from Blizzard or from someone representing the game's voice actors. The new voices are being built from scratch to \"avoid guessing and risking the project being taken down completely,\" and users can vote on 56 new voices."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Arkadium, AI를\n게임 100+개로 채점",
-          "body": "Arkadium이 캐주얼 게임 100+개를 동원해 AI 모델의 추론력을 채점했다.",
-          "mini_headline": "Arkadium 게임으로 AI 채점",
+          "headline": "WoW 애드온 Spoken\nAI 음성 교체",
+          "body": "WoW 애드온 Spoken이 법적 문제를 피하려는 듯 AI 음성을 교체한다.",
+          "mini_headline": "Spoken, AI 음성 교체",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "Arkadium CEO Kenny Rosenblatt는 GamesBeat Next 2026에서 회사가 MIT, Harvard와 함께 인간 인지를 일곱 가지 영역으로 정의했다고 밝혔다. 이어 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했고, 게임마다 인지 영역을 하나씩 맡겼다. 모델이 수마다 남긴 추론을 보면 좋은 수인지 나쁜 수인지, “어이없는 수”인지가 드러났다. Arkadium은 “최초의 인지 리더보드”를 내놓는다."
+                "x": "World of Warcraft: Forever에서 손꼽히게 인기 있는 플레이어 제작 애드온 Spoken이 법적 문제를 피하려는 듯 크게 바뀌고 있다. 무료인 이 애드온은 NPCs와 읽을 수 있는 아이템에 목소리를 입히며 다운로드 수가 600만 회를 넘는다."
               },
               {
                 "t": "p",
-                "x": "물리 추론과 공간 추론, 전략적 의사결정에서는 모든 모델이 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞대결을 벌였다. 결승에서 Brock Lesnar를 맡은 Claude가 ChatGPT 6 Astra의 Roman Reigns를 꺾었지만, 이어 John Cena로 나선 사람에게는 졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Spoken은 그동안 실제 성우가 녹음한 게임 내 원본 음성 파일 일부를 바탕으로 AI를 써서 새 음성 대사를 만들어 왔다. 이제 그 음성이 \"완전히 디자인된\" 새 AI 음성으로 바뀌었다. 제작자 Rusty는 \"게임 내 파일을 바탕으로 한 음성 사용을 중단할 필요가 있었다\"며, 게임 원작 성우들이 동의하지 않으면 같은 음성을 담은 \"공식\" 음성 팩은 없을 것이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt가 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
+                "x": "플레이어 반응은 좋지 않다. 새 음성을 두고 \"끔찍하다\", \"형편없다\", \"밋밋하다\"는 평이 나왔다. Rusty는 \"새 음성이 썩 좋지 않다는 건 인정한다\"며 \"하지만 나아질 것\"이라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Rusty가 Blizzard나 게임 성우 측 대리인에게서 공식 법적 통지를 받았는지는 분명하지 않다. 새 음성은 \"추측에 기대다 프로젝트가 완전히 내려갈 위험을 피하기 위해\" 처음부터 새로 제작 중이며, 사용자는 새 음성 56종을 두고 투표할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Arkadium、AI推論を\nゲーム100本超で採点",
-          "body": "Arkadiumは100本超のカジュアルゲームでAIモデルの推論を採点した。",
-          "mini_headline": "ArkadiumのゲームでAIを採点",
+          "headline": "WoWアドオンSpoken\nAI音声を差し替え",
+          "body": "WoWアドオンSpokenが、法的問題を避けるためかAI音声を差し替える。",
+          "mini_headline": "SpokenがAI音声を変更",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "GamesBeat Next 2026で、ArkadiumのCEOであるKenny Rosenblattは、同社がMITおよびHarvardと協力して人間の認知の7つの領域を特定し、100本を超える自社のカジュアルゲームのライブラリでAI基盤モデルを測定したと語った。各ゲームは認知領域の一つに対応づけられている。モデルが一手ごとに示す推論から、各手が良い手か、悪い手か、「間抜けな一手」かがわかった。Arkadiumは「初の認知リーダーボード」を発表する。"
+                "x": "『World of Warcraft: Forever』で特に人気の高いプレイヤー製アドオンのひとつ、Spokenが、法的トラブルを避けるためとみられる大幅な変更を進めている。この無料アドオンはNPCsや読めるアイテムに音声を付けるもので、ダウンロード数は600万回を超える。"
               },
               {
                 "t": "p",
-                "x": "すべてのモデルが物理的推論、空間的推論、戦略的意思決定に苦戦した。Take-TwoのWWEゲームではモデル同士が対戦し、Brock Lesnarを演じたClaudeが決勝でChatGPT 6 AstraのRoman Reignsを破ったが、その後John Cenaを操作する人間に敗れた。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Spokenはこれまで、実際の声優が収録したゲーム内のオリジナル音声ファイルの断片をもとに、AIで新たなボイス付きセリフを生成してきた。現在、それらの音声は新たな「完全にデザインされた」AI音声に置き換えられている。制作者のRusty氏は「ゲーム内ファイルに基づく音声の使用をやめる必要があった」と述べ、ゲームのオリジナル声優の同意が得られない限り、同じ音声を収めた「公式」ボイスパックは出さないとした。"
               },
               {
                 "t": "p",
-                "x": "「今のLLMsはリアルタイムが得意ではない。ターン制には強い」とRosenblattは述べた。「手術室や航空管制でAIを信頼する前に、それを知っておくべきだと思う」"
+                "x": "プレイヤーの反応は芳しくなく、新しい音声を「ひどい」「最悪」「ありきたり」と評している。Rusty氏は「新しい音声がいまひとつなのは同意する」としつつ、「でも改善していく」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Rusty氏がBlizzardやゲームの声優の代理人から正式な法的通知を受けたのかどうかは不明だ。新しい音声は「推測に頼ってプロジェクトが完全に削除されるリスクを避けるため」ゼロから作られており、ユーザーは56種類の新しい音声に投票できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Arkadium用100+款\n休闲游戏评测AI推理",
-          "body": "Arkadium与MIT和Harvard划定七个认知领域，再用100多款休闲游戏评测AI。",
-          "mini_headline": "Arkadium用游戏评测AI",
+          "headline": "WoW插件Spoken\n更换AI配音",
+          "body": "热门WoW: Forever配音插件Spoken正更换AI配音，似乎为规避法律风险。",
+          "mini_headline": "Spoken更换AI配音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "在GamesBeat Next 2026上，Arkadium CEO Kenny Rosenblatt表示，公司与MIT和Harvard合作确定了人类认知的七个领域，随后用旗下100多款休闲游戏组成的游戏库测评AI基础模型，并将每款游戏对应到一个认知领域。模型逐步给出的推理显示了每一步是好棋、坏棋还是“昏招”。Arkadium正在发布“首个认知排行榜”。"
+                "x": "Spoken是《World of Warcraft: Forever》最受欢迎的玩家自制插件之一，目前正在经历一场重大调整，看起来是为了规避法律麻烦。这款免费插件为NPCs和可阅读物品配音，下载量已超过600万次。"
               },
               {
                 "t": "p",
-                "x": "所有模型在物理推理、空间推理和战略决策上都表现吃力。在Take-Two的WWE游戏中，模型彼此对战：扮演Brock Lesnar的Claude在决赛中击败了ChatGPT 6 Astra操控的Roman Reigns，随后输给了一名操控John Cena的人类玩家。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "此前，Spoken一直利用AI，以真人配音演员录制的游戏内原始语音文件片段为基础，生成新的配音台词。如今这些声音已被新的“完全设计”的AI声音取代。制作者Rusty表示，“有必要停止使用基于游戏内文件的声音”，并称除非获得游戏原配音演员的同意，否则不会推出包含相同声音的“官方”语音包。"
               },
               {
                 "t": "p",
-                "x": "“这些LLMs目前在实时方面并不出色，它们擅长回合制。”Rosenblatt说，“我认为在手术室或空中交通管制中信任AI之前，我们应该先了解这一点。”"
+                "x": "玩家反应不佳，称新声音“糟糕”“可怕”“千篇一律”。Rusty说：“我承认新声音不太好。”“但它们会改进的。”"
+              },
+              {
+                "t": "p",
+                "x": "目前尚不清楚Rusty是否收到了来自Blizzard或游戏配音演员代表的正式法律通知。新声音正在从零开始打造，以“避免靠猜测行事，冒项目被彻底下架的风险”，用户可以对56个新声音进行投票。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arkadium evalúa el razonamiento\nde IA con más de 100 juegos",
-          "body": "Arkadium definió siete áreas cognitivas con el MIT y Harvard y evaluó modelos de IA en sus más de 100 juegos casuales.",
-          "mini_headline": "Los juegos de Arkadium evalúan a la IA",
+          "headline": "Spoken, add-on de WoW Forever,\ncambia sus voces de IA",
+          "body": "Spoken, popular add-on de voces de WoW: Forever, sustituye sus voces de IA, al parecer para evitar problemas legales.",
+          "mini_headline": "Spoken cambia sus voces de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "En GamesBeat Next 2026, el CEO de Arkadium, Kenny Rosenblatt, dijo que la compañía trabajó con el MIT y Harvard para identificar siete áreas de la cognición humana y luego midió modelos fundacionales de IA con su biblioteca de más de 100 juegos casuales, asignando cada juego a un área cognitiva. El razonamiento jugada a jugada de los modelos mostraba si cada movimiento era bueno, malo o “una jugada de tonto”. Arkadium anuncia “la primera tabla de clasificación cognitiva”."
+                "x": "Uno de los add-ons creados por jugadores más populares de World of Warcraft: Forever, Spoken, está experimentando un cambio drástico en lo que parece un intento de evitar problemas legales. Este add-on gratuito pone voz a los NPCs y a los objetos legibles, y se ha descargado más de 6 millones de veces."
               },
               {
                 "t": "p",
-                "x": "Todos los modelos tuvieron dificultades con el razonamiento físico, el razonamiento espacial y la toma de decisiones estratégicas. Con el juego de WWE de Take-Two, los modelos se enfrentaron entre sí: Claude, como Brock Lesnar, venció en la final al Roman Reigns de ChatGPT 6 Astra y luego perdió contra un humano que jugaba con John Cena."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Hasta ahora, Spoken usaba IA para generar nuevos diálogos con voz a partir de fragmentos de los archivos de voz originales del juego grabados por actores de doblaje reales. Esas voces se han sustituido ahora por nuevas voces de IA \"totalmente diseñadas\". Su creador, Rusty, afirmó que era \"necesario dejar de usar voces basadas en archivos del juego\" y que no habría un paquete de voces \"oficial\" con las mismas voces a menos que los actores de doblaje originales del juego dieran su consentimiento."
               },
               {
                 "t": "p",
-                "x": "“Estos LLMs, a día de hoy, no son buenos en tiempo real. Son buenos en juegos por turnos”, dijo Rosenblatt. “Creo que deberíamos saberlo antes de confiar en la IA en un quirófano o en el control del tráfico aéreo”."
+                "x": "Los jugadores no han reaccionado bien y califican las nuevas voces de \"terribles\", \"horribles\" y \"genéricas\". \"Las nuevas voces no son muy buenas, estoy de acuerdo\", dijo Rusty. \"Pero mejorarán\"."
+              },
+              {
+                "t": "p",
+                "x": "No está claro si Rusty recibió una notificación legal oficial de Blizzard o de alguien que represente a los actores de doblaje del juego. Las nuevas voces se están creando desde cero para \"evitar suposiciones y el riesgo de que el proyecto se retire por completo\", y los usuarios pueden votar entre 56 voces nuevas."
               }
             ]
           }
@@ -1561,121 +1981,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Arkadium, AI를\n게임 100+개로 채점",
-          "body": "Arkadium은 캐주얼 게임 100+개로 AI 모델의 추론력을 채점했다.",
-          "mini_headline": "Arkadium 게임으로 AI 채점",
+          "headline": "WoW 애드온 Spoken\nAI 음성 교체",
+          "body": "WoW 애드온 Spoken이 법적 문제를 피하려는 듯 AI 음성을 교체한다.",
+          "mini_headline": "Spoken, AI 음성 교체",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "GamesBeat Next 2026에서 Arkadium CEO Kenny Rosenblatt는 회사가 MIT, Harvard와 함께 인간 인지의 일곱 가지 영역을 정의한 뒤, 100개가 넘는 자사 캐주얼 게임 라이브러리로 AI 파운데이션 모델을 측정했으며 게임마다 인지 영역을 하나씩 대응시켰다고 말했다. 모델이 한 수마다 남긴 추론을 보면 각 수가 좋은 수인지, 나쁜 수인지, “어이없는 수”인지 드러났다. Arkadium은 “최초의 인지 리더보드”를 발표한다."
+                "x": "World of Warcraft: Forever에서 가장 인기 있는 플레이어 제작 애드온 중 하나인 Spoken이 법적 문제를 피하려는 것으로 보이는 큰 변화를 겪고 있다. 이 무료 애드온은 NPCs와 읽을 수 있는 아이템에 목소리를 입히며, 다운로드 수가 600만 회를 넘는다."
               },
               {
                 "t": "p",
-                "x": "모든 모델이 물리적 추론, 공간 추론, 전략적 의사결정에서 고전했다. Take-Two의 WWE 게임에서는 모델끼리 맞붙었다. Brock Lesnar를 맡은 Claude가 결승에서 ChatGPT 6 Astra의 Roman Reigns를 이겼지만, 이후 John Cena를 플레이한 사람에게 졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Spoken은 지금까지 실제 성우가 녹음한 게임 내 원본 음성 파일의 일부를 바탕으로 AI를 이용해 새로운 음성 대사를 만들어 왔다. 이제 그 음성은 새로운 \"완전히 디자인된\" AI 음성으로 바뀌었다. 제작자 Rusty는 \"게임 내 파일을 바탕으로 한 음성 사용을 중단할 필요가 있었다\"며, 게임 원작 성우들의 동의가 없으면 같은 음성을 담은 \"공식\" 음성 팩은 없을 것이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“지금 이 LLMs는 실시간에는 그다지 강하지 않다. 턴제에는 능하다”고 Rosenblatt는 말했다. “수술실이나 항공 관제에서 AI를 믿기 전에 알아야 한다고 생각한다.”"
+                "x": "플레이어 반응은 좋지 않다. 새 음성을 두고 \"끔찍하다\", \"형편없다\", \"밋밋하다\"는 평이 나왔다. Rusty는 \"새 음성이 썩 좋지 않다는 건 인정한다\"며 \"하지만 나아질 것\"이라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Rusty가 Blizzard나 게임 성우를 대리하는 누군가에게서 공식적인 법적 통지를 받았는지는 분명하지 않다. 새 음성은 \"추측에 기대다 프로젝트가 완전히 내려갈 위험을 피하기 위해\" 처음부터 새로 만들어지고 있으며, 사용자들은 새 음성 56종에 투표할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Arkadium、AI推論を\nゲーム100本超で採点",
-          "body": "Arkadiumは100本超のカジュアルゲームでAIモデルの推論を採点した。",
-          "mini_headline": "ArkadiumのゲームでAIを採点",
+          "headline": "WoWアドオンSpoken\nAI音声を差し替え",
+          "body": "WoWアドオンSpokenが、法的問題を避けるためかAI音声を差し替える。",
+          "mini_headline": "SpokenがAI音声を変更",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "GamesBeat Next 2026で、ArkadiumのCEOであるKenny Rosenblattは、同社がMITおよびHarvardと協力して人間の認知の7つの領域を特定し、100本を超える自社のカジュアルゲームのライブラリでAI基盤モデルを測定したと語った。各ゲームは認知領域の一つに対応づけられている。モデルが一手ごとに示す推論から、各手が良い手か、悪い手か、「間抜けな一手」かがわかった。Arkadiumは「初の認知リーダーボード」を発表する。"
+                "x": "『World of Warcraft: Forever』で特に人気の高いプレイヤー製アドオンのひとつ、Spokenが、法的トラブルを避けるためとみられる大幅な変更を進めている。この無料アドオンはNPCsや読めるアイテムに音声を付けるもので、ダウンロード数は600万回を超える。"
               },
               {
                 "t": "p",
-                "x": "すべてのモデルが物理的推論、空間的推論、戦略的意思決定に苦戦した。Take-TwoのWWEゲームではモデル同士が対戦し、Brock Lesnarを演じたClaudeが決勝でChatGPT 6 AstraのRoman Reignsを破ったが、その後John Cenaを操作する人間に敗れた。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Spokenはこれまで、実際の声優が収録したゲーム内のオリジナル音声ファイルの断片をもとに、AIで新たなボイス付きセリフを生成してきた。現在、それらの音声は新たな「完全にデザインされた」AI音声に置き換えられている。制作者のRusty氏は「ゲーム内ファイルに基づく音声の使用をやめる必要があった」と述べ、ゲームのオリジナル声優の同意が得られない限り、同じ音声を収めた「公式」ボイスパックは出さないとした。"
               },
               {
                 "t": "p",
-                "x": "「今のLLMsはリアルタイムが得意ではない。ターン制には強い」とRosenblattは述べた。「手術室や航空管制でAIを信頼する前に、それを知っておくべきだと思う」"
+                "x": "プレイヤーの反応は芳しくなく、新しい音声を「ひどい」「最悪」「ありきたり」と評している。Rusty氏は「新しい音声がいまひとつなのは同意する」としつつ、「でも改善していく」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Rusty氏がBlizzardやゲームの声優の代理人から正式な法的通知を受けたのかどうかは不明だ。新しい音声は「推測に頼ってプロジェクトが完全に削除されるリスクを避けるため」ゼロから作られており、ユーザーは56種類の新しい音声に投票できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Arkadium用100+款\n休闲游戏评测AI推理",
-          "body": "Arkadium与MIT和Harvard划定七个认知领域，再用100多款休闲游戏评测AI。",
-          "mini_headline": "Arkadium用游戏评测AI",
+          "headline": "WoW插件Spoken\n更换AI配音",
+          "body": "热门WoW: Forever配音插件Spoken正更换AI配音，似乎为规避法律风险。",
+          "mini_headline": "Spoken更换AI配音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "在GamesBeat Next 2026上，Arkadium CEO Kenny Rosenblatt表示，公司与MIT和Harvard合作确定了人类认知的七个领域，随后用旗下100多款休闲游戏组成的游戏库测评AI基础模型，并将每款游戏对应到一个认知领域。模型逐步给出的推理显示了每一步是好棋、坏棋还是“昏招”。Arkadium正在发布“首个认知排行榜”。"
+                "x": "Spoken是《World of Warcraft: Forever》最受欢迎的玩家自制插件之一，目前正在经历一场重大调整，看起来是为了规避法律麻烦。这款免费插件为NPCs和可阅读物品配音，下载量已超过600万次。"
               },
               {
                 "t": "p",
-                "x": "所有模型在物理推理、空间推理和战略决策上都表现吃力。在Take-Two的WWE游戏中，模型彼此对战：扮演Brock Lesnar的Claude在决赛中击败了ChatGPT 6 Astra操控的Roman Reigns，随后输给了一名操控John Cena的人类玩家。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "此前，Spoken一直利用AI，以真人配音演员录制的游戏内原始语音文件片段为基础，生成新的配音台词。如今这些声音已被新的“完全设计”的AI声音取代。制作者Rusty表示，“有必要停止使用基于游戏内文件的声音”，并称除非获得游戏原配音演员的同意，否则不会推出包含相同声音的“官方”语音包。"
               },
               {
                 "t": "p",
-                "x": "“这些LLMs目前在实时方面并不出色，它们擅长回合制。”Rosenblatt说，“我认为在手术室或空中交通管制中信任AI之前，我们应该先了解这一点。”"
+                "x": "玩家反应不佳，称新声音“糟糕”“可怕”“千篇一律”。Rusty说：“我承认新声音不太好。”“但它们会改进的。”"
+              },
+              {
+                "t": "p",
+                "x": "目前尚不清楚Rusty是否收到了来自Blizzard或游戏配音演员代表的正式法律通知。新声音正在从零开始打造，以“避免靠猜测行事，冒项目被彻底下架的风险”，用户可以对56个新声音进行投票。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arkadium evalúa el razonamiento\nde IA con más de 100 juegos",
-          "body": "Arkadium definió siete áreas cognitivas con el MIT y Harvard y evaluó modelos de IA en sus más de 100 juegos casuales.",
-          "mini_headline": "Los juegos de Arkadium evalúan a la IA",
+          "headline": "Spoken, add-on de WoW Forever,\ncambia sus voces de IA",
+          "body": "Spoken, popular add-on de voces de WoW: Forever, sustituye sus voces de IA, al parecer para evitar problemas legales.",
+          "mini_headline": "Spoken cambia sus voces de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/kenny-rosenblatt-2.jpg"
+                "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
               },
               {
                 "t": "p",
-                "x": "En GamesBeat Next 2026, el CEO de Arkadium, Kenny Rosenblatt, dijo que la compañía trabajó con el MIT y Harvard para identificar siete áreas de la cognición humana y luego midió modelos fundacionales de IA con su biblioteca de más de 100 juegos casuales, asignando cada juego a un área cognitiva. El razonamiento jugada a jugada de los modelos mostraba si cada movimiento era bueno, malo o “una jugada de tonto”. Arkadium anuncia “la primera tabla de clasificación cognitiva”."
+                "x": "Uno de los add-ons creados por jugadores más populares de World of Warcraft: Forever, Spoken, está experimentando un cambio drástico en lo que parece un intento de evitar problemas legales. Este add-on gratuito pone voz a los NPCs y a los objetos legibles, y se ha descargado más de 6 millones de veces."
               },
               {
                 "t": "p",
-                "x": "Todos los modelos tuvieron dificultades con el razonamiento físico, el razonamiento espacial y la toma de decisiones estratégicas. Con el juego de WWE de Take-Two, los modelos se enfrentaron entre sí: Claude, como Brock Lesnar, venció en la final al Roman Reigns de ChatGPT 6 Astra y luego perdió contra un humano que jugaba con John Cena."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/11/image001-5-1024x576.jpg"
+                "x": "Hasta ahora, Spoken usaba IA para generar nuevos diálogos con voz a partir de fragmentos de los archivos de voz originales del juego grabados por actores de doblaje reales. Esas voces se han sustituido ahora por nuevas voces de IA \"totalmente diseñadas\". Su creador, Rusty, afirmó que era \"necesario dejar de usar voces basadas en archivos del juego\" y que no habría un paquete de voces \"oficial\" con las mismas voces a menos que los actores de doblaje originales del juego dieran su consentimiento."
               },
               {
                 "t": "p",
-                "x": "“Estos LLMs, a día de hoy, no son buenos en tiempo real. Son buenos en juegos por turnos”, dijo Rosenblatt. “Creo que deberíamos saberlo antes de confiar en la IA en un quirófano o en el control del tráfico aéreo”."
+                "x": "Los jugadores no han reaccionado bien y califican las nuevas voces de \"terribles\", \"horribles\" y \"genéricas\". \"Las nuevas voces no son muy buenas, estoy de acuerdo\", dijo Rusty. \"Pero mejorarán\"."
+              },
+              {
+                "t": "p",
+                "x": "No está claro si Rusty recibió una notificación legal oficial de Blizzard o de alguien que represente a los actores de doblaje del juego. Las nuevas voces se están creando desde cero para \"evitar suposiciones y el riesgo de que el proyecto se retire por completo\", y los usuarios pueden votar entre 56 voces nuevas."
               }
             ]
           }

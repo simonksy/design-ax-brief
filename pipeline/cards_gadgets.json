@@ -1,287 +1,197 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "gadgets",
   "cards": [
     {
-      "id": "gadgets-fraimic-eink-frame",
+      "id": "meta-muse-charm-onsale",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Fraimic AI 액자\n구독료 없이 그린다",
-      "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 그리고 명화도 잘 어울린다.",
-      "mini_headline": "Fraimic, 구독 없는 AI 아트",
+      "headline": "Meta, $299에\nMuse Charm 판매",
+      "body": "Meta가 $299 Muse Charm 주문을 받고, 12월 3일 매장에 낸다.",
+      "mini_headline": "Muse Charm 판매 시작",
       "tool": "Gadgets",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-            "cap": "Fraimic AI 캔버스"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+            "cap": "Meta Connect 2026에서 선보인 Muse Charm 기기."
           },
           {
             "t": "p",
-            "x": "CES에서 특히 눈길을 끈 기기가 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독료를 받지 않는다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-            "cap": "Fraimic AI 캔버스"
+            "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 정했다. 지금 Muse AI 에이전트에게 말하면 바로 주문된다. Bloomberg에 따르면 목요일부터 Meta 매장에서 판다."
           },
           {
             "t": "p",
-            "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누른 채 화풍까지 넣어 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧제다. 해마다 무료 크레딧 100개가 다시 채워지고 이미지 한 장에 하나씩 든다. 더 사려면 크레딧당 12~20센트를 내야 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-            "cap": "Fraimic AI 캔버스"
+            "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓸 필요 없이, 이 기기로 Muse AI 에이전트와 대화하라는 구상이다."
           },
           {
             "t": "p",
-            "x": "E Ink 화면은 종이처럼 보인다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 쓰면 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-            "cap": "Fraimic AI 캔버스"
+            "x": "Muse Charm은 iPhone과 Android를 모두 지원한다. 휴대폰이 곁에 없거나 Wi-Fi가 안 잡혀도 쓰도록 Verizon 5G 서비스 12개월을 추가 비용 없이 준다. 배터리는 최대 24시간 간다. 카메라는 전면과 후면에 달렸고 IP54 생활 방수·방진 등급이다."
           },
           {
             "t": "p",
-            "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독료가 없으니 Fraimic 캔버스는 충분히 끌린다."
+            "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 해 두었고, 만드는 법을 담은 웹사이트도 따로 운영한다. 동료 Sean Hollister도 자기가 쓸 기기를 하나 만들었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Fraimic makes AI art frames\nwork without a subscription",
-          "body": "The Fraimic E Ink frame turns prompts into AI artwork without a subscription and works well for classic art.",
-          "mini_headline": "Fraimic AI art, no subscription",
+          "headline": "Meta puts Muse Charm\non sale at $299",
+          "body": "Meta opened orders for Muse Charm, a $299 pocketable gadget for its Muse AI agent, hitting stores on December 3.",
+          "mini_headline": "Muse Charm goes on sale",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AI canvas"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "A photo from Meta Connect 2026 of the Muse Charm gadget."
               },
               {
                 "t": "p",
-                "x": "One device that caught a lot of attention at CES was the Fraimic E Ink canvas: a picture frame that displays art or images of your choice, with a \"Voice-to-Vision\" AI creation mode. Unlike rival products, the AI generation doesn't require a subscription. The 13.3-inch \"Standard Canvas\" in a 14 x 18-inch frame costs $349; a 31.5-inch version in a 24 x 36-inch frame costs $1,199."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AI canvas"
+                "x": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta’s stores on Thursday, according to Bloomberg."
               },
               {
                 "t": "p",
-                "x": "The Standard Canvas uses E Ink's Spectra 6 at 1,600 x 1,200 and claims \"multi-year\" battery life. Tap the matte, describe what you want including artistic style, and less than a minute later (via OpenAI) you'll have your image. AI generation runs on credits: 100 free credits that replenish every year, one per image, with top-ups at 12 to 20 cents per credit."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AI canvas"
+                "x": "The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses."
               },
               {
                 "t": "p",
-                "x": "The E Ink display gives a paper-like experience; viewed from the couch you wouldn't know it was a digital rendering, though the six-color palette can reveal its limits. Via an API, tools like Tesserae and Home Assistant can automate the canvas. Rival SwitchBot Art Frame 2 needs a $4 per month subscription for AI, and Bloomin8 charges $10 a month."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AI canvas"
+                "x": "The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your phone or while you aren’t on Wi-Fi. The Muse Charm also offers up to 24 hours of battery, has a front and back camera, and has an IP54 splash and dust resistance rating."
               },
               {
                 "t": "p",
-                "x": "An E Ink display works surprisingly well for artwork, but stick to the masterpieces. AI results are unpredictable and can burn through free credits, but the lack of a subscription makes Fraimic's canvas more appealing."
+                "x": "Meta already lets you make Muse gadgets out of open-source hardware, with a whole website dedicated to showing how you can do it. My colleague Sean Hollister actually went ahead and made one for himself."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Fraimic AI 액자\n구독료 없이 그린다",
-          "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 그리고 명화도 잘 어울린다.",
-          "mini_headline": "Fraimic, 구독 없는 AI 아트",
+          "headline": "Meta, $299에\nMuse Charm 판매",
+          "body": "Meta가 $299 Muse Charm 주문을 받고, 12월 3일 매장에 낸다.",
+          "mini_headline": "Muse Charm 판매 시작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026에서 선보인 Muse Charm 기기."
               },
               {
                 "t": "p",
-                "x": "CES에서 특히 눈길을 끈 기기가 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독료를 받지 않는다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 정했다. 지금 Muse AI 에이전트에게 말하면 바로 주문된다. Bloomberg에 따르면 목요일부터 Meta 매장에서 판다."
               },
               {
                 "t": "p",
-                "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누른 채 화풍까지 넣어 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧제다. 해마다 무료 크레딧 100개가 다시 채워지고 이미지 한 장에 하나씩 든다. 더 사려면 크레딧당 12~20센트를 내야 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓸 필요 없이, 이 기기로 Muse AI 에이전트와 대화하라는 구상이다."
               },
               {
                 "t": "p",
-                "x": "E Ink 화면은 종이처럼 보인다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 쓰면 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Muse Charm은 iPhone과 Android를 모두 지원한다. 휴대폰이 곁에 없거나 Wi-Fi가 안 잡혀도 쓰도록 Verizon 5G 서비스 12개월을 추가 비용 없이 준다. 배터리는 최대 24시간 간다. 카메라는 전면과 후면에 달렸고 IP54 생활 방수·방진 등급이다."
               },
               {
                 "t": "p",
-                "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독료가 없으니 Fraimic 캔버스는 충분히 끌린다."
+                "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 해 두었고, 만드는 법을 담은 웹사이트도 따로 운영한다. 동료 Sean Hollister도 자기가 쓸 기기를 하나 만들었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FraimicのAI額縁\nサブスク不要で動く",
-          "body": "Fraimic E Ink額縁はサブスクなしでAIアートを生成し、名画の表示にも向く。",
-          "mini_headline": "Fraimic、サブスク不要のAIアート",
+          "headline": "Muse Charmを\nMetaが$299で発売",
+          "body": "Metaは$299のMuse Charmの受注を始め、12月3日に店頭に並ぶ。",
+          "mini_headline": "Muse Charmが発売",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026で撮影されたMuse Charm端末の写真。"
               },
               {
                 "t": "p",
-                "x": "CESで大きな注目を集めた機器の一つが、Fraimic E Inkキャンバスだ。好きなアートや画像を表示するフォトフレームで、\"Voice-to-Vision\"というAI生成モードを備える。競合製品と違い、AI生成にサブスクリプションは要らない。14 x 18インチの額に収めた13.3インチの\"Standard Canvas\"は$349、24 x 36インチの額に収めた31.5インチ版は$1,199である。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "MetaはAI端末Muse Charmの価格が$299であることを明らかにし、Muse AIエージェントに頼めば今すぐ注文できるとした。Bloombergによると、木曜日にMetaの店舗で発売される。"
               },
               {
                 "t": "p",
-                "x": "Standard Canvasは解像度1,600 x 1,200のE Ink Spectra 6を採用し、\"multi-year\"のバッテリー寿命をうたう。マットをタップし、画風も含めて欲しい絵を話すと、1分足らずで（OpenAI経由で）画像ができあがる。AI生成はクレジット制で、毎年補充される無料クレジット100個が付き、画像一枚につき一つを消費する。追加購入は1クレジットあたり12〜20セントだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "Muse Charmは画面付きの小さな端末で、AI-focusedなたまごっち(Tamagotchi)のような見た目だ。スマートフォンを取り出してアプリやブラウザに入力したり、スマートグラスを使ったりする代わりに、この端末でMuse AIエージェントと会話するという発想である。"
               },
               {
                 "t": "p",
-                "x": "E Inkディスプレイは紙のような見え方をする。ソファから眺めればデジタル表示だとは気づかないが、六色のパレットが限界を見せることもある。APIを通じて、TesseraeやHome Assistantなどのツールでキャンバスを自動化できる。競合のSwitchBot Art Frame 2はAI利用に月$4のサブスクリプションが必要で、Bloomin8は月$10を課す。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "Muse CharmはiPhoneとAndroidに対応する。ただし、スマートフォンから離れているときやWi-Fiにつながっていないときにも使えるよう、Verizon 5Gサービス12か月分が追加料金なしで付属する。バッテリーは最大24時間持ち、前面と背面にカメラを備え、IP54の防滴・防塵性能を持つ。"
               },
               {
                 "t": "p",
-                "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
+                "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Fraimic AI画框\n无需订阅即可使用",
-          "body": "Fraimic E Ink画框无需订阅即可把提示词变成AI画作，展示经典名画效果也不错。",
-          "mini_headline": "Fraimic AI艺术，无需订阅",
+          "headline": "Meta以$299\n开售Muse Charm",
+          "body": "Meta开放$299口袋设备Muse Charm预订，12月3日上市。",
+          "mini_headline": "Muse Charm开售",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AI画布"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026上展示的Muse Charm设备照片。"
               },
               {
                 "t": "p",
-                "x": "CES上备受关注的设备之一是Fraimic E Ink画布：这是一款可显示用户自选艺术作品或图片的画框，并带有\"Voice-to-Vision\" AI创作模式。与竞品不同，它的AI生成无需订阅。装在14 x 18英寸画框中的13.3英寸\"Standard Canvas\"售价$349；装在24 x 36英寸画框中的31.5英寸版本售价$1,199。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Meta公布其AI设备Muse Charm售价为$299，用户现在只需向Muse AI助手提出请求即可下单。据Bloomberg报道，该设备将于周四在Meta门店上市。"
               },
               {
                 "t": "p",
-                "x": "Standard Canvas采用分辨率为1,600 x 1,200的E Ink Spectra 6屏幕，号称电池续航\"multi-year\"。轻触卡纸，说出想要的画面和艺术风格，不到一分钟（借助OpenAI）就能得到图像。AI生成按积分计费：每年补充100个免费积分，每张图片消耗一个，额外购买每个积分12至20美分。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Muse Charm是一款带屏幕的小巧设备，外观颇像一只AI-focused的电子宠物Tamagotchi。其构想是让用户通过这台设备与Muse AI助手对话，而不必掏出手机、在应用或浏览器中输入，或使用智能眼镜。"
               },
               {
                 "t": "p",
-                "x": "E Ink显示屏带来类似纸张的观感；坐在沙发上看，几乎看不出是数字画面，不过六色调色板有时会暴露其局限。通过API，Tesserae和Home Assistant等工具可以自动控制画布。竞品SwitchBot Art Frame 2使用AI需每月$4的订阅，Bloomin8则每月收费$10。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Muse Charm兼容iPhone和Android。不过，Muse Charm附带12个月的Verizon 5G服务且不额外收费，因此在远离手机或没有Wi-Fi时也能使用。Muse Charm续航最长可达24小时，配有前后摄像头，并具备IP54防溅防尘等级。"
               },
               {
                 "t": "p",
-                "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
+                "x": "Meta此前已允许用户用开源硬件自制Muse设备，并专门建了一个网站展示制作方法。我的同事Sean Hollister就真的给自己做了一台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fraimic hace marcos de arte AI\nque funcionan sin suscripción",
-          "body": "El marco E Ink de Fraimic convierte prompts en arte con AI sin suscripción y funciona bien con el arte clásico.",
-          "mini_headline": "Fraimic: arte AI sin suscripción",
+          "headline": "Meta pone a la venta Muse Charm\npor $299",
+          "body": "Meta abrió pedidos de Muse Charm, un gadget de $299 para su agente Muse AI que llega a tiendas el 3 de diciembre.",
+          "mini_headline": "Muse Charm sale a la venta",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Una foto del gadget Muse Charm en Meta Connect 2026."
               },
               {
                 "t": "p",
-                "x": "Uno de los dispositivos que más atención atrajeron en CES fue el lienzo Fraimic E Ink: un marco que muestra arte o imágenes a elección del usuario, con un modo de creación con AI llamado \"Voice-to-Vision\". A diferencia de los productos rivales, la generación con AI no requiere suscripción. El \"Standard Canvas\" de 13.3 pulgadas en un marco de 14 x 18 pulgadas cuesta $349; una versión de 31.5 pulgadas en un marco de 24 x 36 pulgadas cuesta $1,199."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Meta ha revelado que su gadget de AI Muse Charm cuesta $299 y que ya se puede pedir solicitándolo a tu agente Muse AI. Según Bloomberg, llegará a las tiendas de Meta el jueves."
               },
               {
                 "t": "p",
-                "x": "El Standard Canvas usa una pantalla E Ink Spectra 6 de 1,600 x 1,200 y promete una batería de duración \"multi-year\". Basta con tocar el paspartú y describir lo que se desea, estilo artístico incluido, para obtener la imagen en menos de un minuto (a través de OpenAI). La generación con AI funciona con créditos: 100 créditos gratuitos que se renuevan cada año, uno por imagen, y recargas de 12 a 20 centavos por crédito."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Muse Charm es un pequeño gadget con pantalla que recuerda a una especie de Tamagotchi AI-focused. La idea es usarlo para conversar con tu agente Muse AI en lugar de sacar el teléfono, escribir en una app o un navegador, o usar gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "La pantalla E Ink ofrece una experiencia similar al papel; vista desde el sofá, nadie diría que es una imagen digital, aunque la paleta de seis colores puede revelar sus límites. Mediante una API, herramientas como Tesserae y Home Assistant pueden automatizar el lienzo. El rival SwitchBot Art Frame 2 exige una suscripción de $4 al mes para la AI, y Bloomin8 cobra $10 al mes."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Muse Charm es compatible con iPhone y Android. Aun así, incluye 12 meses de servicio Verizon 5G sin coste adicional para poder usarlo lejos del teléfono o sin Wi-Fi. Muse Charm ofrece además hasta 24 horas de batería, cámara frontal y trasera, y una certificación IP54 de resistencia a salpicaduras y polvo."
               },
               {
                 "t": "p",
-                "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
+                "x": "Meta ya permite fabricar gadgets Muse con hardware de código abierto, con un sitio web entero dedicado a mostrar cómo hacerlo. Mi colega Sean Hollister incluso se fabricó uno."
               }
             ]
           }
@@ -289,185 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Fraimic AI 액자\n구독료 없이 그린다",
-          "body": "Fraimic E Ink 액자는 구독 없이 AI 그림을 만들고 명화에도 어울린다.",
-          "mini_headline": "Fraimic, 구독 없는 AI 아트",
+          "headline": "Meta, $299에\nMuse Charm 판매",
+          "body": "Meta가 $299 Muse Charm 주문을 받고 12월 3일 매장에 나온다.",
+          "mini_headline": "Muse Charm 판매 시작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026에서 공개된 Muse Charm 기기 사진."
               },
               {
                 "t": "p",
-                "x": "CES에서 큰 관심을 모은 기기 중 하나는 Fraimic E Ink 캔버스였다. 원하는 그림이나 이미지를 띄우는 액자로, \"Voice-to-Vision\" AI 생성 모드를 갖췄다. 경쟁 제품과 달리 AI 생성에 구독이 필요 없다. 14 x 18인치 액자에 든 13.3인치 \"Standard Canvas\"는 $349, 24 x 36인치 액자에 든 31.5인치 모델은 $1,199다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 공개했고, 지금 Muse AI 에이전트에게 요청하면 바로 주문할 수 있다. Bloomberg에 따르면 이 기기는 목요일 Meta 매장에 출시된다."
               },
               {
                 "t": "p",
-                "x": "Standard Canvas는 1,600 x 1,200 해상도의 E Ink Spectra 6을 쓰며 \"multi-year\" 배터리 수명을 내세운다. 매트를 누르고 화풍까지 포함해 원하는 그림을 말하면 1분도 안 돼(OpenAI 기반) 이미지가 나온다. AI 생성은 크레딧으로 돌아간다. 매년 다시 채워지는 무료 크레딧 100개가 주어지고 이미지 한 장에 하나씩 쓰며, 추가 구매는 크레딧당 12~20센트다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓰는 대신, 이 기기로 Muse AI 에이전트와 대화하자는 것이 핵심 구상이다."
               },
               {
                 "t": "p",
-                "x": "E Ink 디스플레이는 종이 같은 느낌을 준다. 소파에서 보면 디지털 화면인 줄 모를 정도지만, 여섯 가지 색 팔레트는 한계를 드러내기도 한다. API를 통해 Tesserae, Home Assistant 같은 도구로 캔버스를 자동화할 수 있다. 경쟁 제품 SwitchBot Art Frame 2는 AI를 쓰려면 월 $4 구독이 필요하고, Bloomin8은 월 $10를 받는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AI 캔버스"
+                "x": "Muse Charm은 iPhone과 Android에서 모두 쓸 수 있다. 다만 휴대폰과 떨어져 있거나 Wi-Fi에 연결되지 않은 상태에서도 쓸 수 있도록 Verizon 5G 서비스 12개월이 추가 비용 없이 제공된다. 배터리는 최대 24시간 가며, 전면과 후면에 카메라가 있고 IP54 생활 방수·방진 등급을 갖췄다."
               },
               {
                 "t": "p",
-                "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독이 없다는 점이 Fraimic 캔버스의 매력을 높인다."
+                "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 하고 있으며, 그 방법을 보여 주는 웹사이트도 따로 운영한다. 동료 Sean Hollister는 실제로 자신이 쓸 기기를 하나 만들었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FraimicのAI額縁\nサブスク不要で動く",
-          "body": "Fraimic E Ink額縁はサブスクなしでAIアートを生成し、名画の表示にも向く。",
-          "mini_headline": "Fraimic、サブスク不要のAIアート",
+          "headline": "Muse Charmを\nMetaが$299で発売",
+          "body": "Metaは$299のMuse Charmの受注を始め、12月3日に店頭に並ぶ。",
+          "mini_headline": "Muse Charmが発売",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026で撮影されたMuse Charm端末の写真。"
               },
               {
                 "t": "p",
-                "x": "CESで大きな注目を集めた機器の一つが、Fraimic E Inkキャンバスだ。好きなアートや画像を表示するフォトフレームで、\"Voice-to-Vision\"というAI生成モードを備える。競合製品と違い、AI生成にサブスクリプションは要らない。14 x 18インチの額に収めた13.3インチの\"Standard Canvas\"は$349、24 x 36インチの額に収めた31.5インチ版は$1,199である。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "MetaはAI端末Muse Charmの価格が$299であることを明らかにし、Muse AIエージェントに頼めば今すぐ注文できるとした。Bloombergによると、木曜日にMetaの店舗で発売される。"
               },
               {
                 "t": "p",
-                "x": "Standard Canvasは解像度1,600 x 1,200のE Ink Spectra 6を採用し、\"multi-year\"のバッテリー寿命をうたう。マットをタップし、画風も含めて欲しい絵を話すと、1分足らずで（OpenAI経由で）画像ができあがる。AI生成はクレジット制で、毎年補充される無料クレジット100個が付き、画像一枚につき一つを消費する。追加購入は1クレジットあたり12〜20セントだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "Muse Charmは画面付きの小さな端末で、AI-focusedなたまごっち(Tamagotchi)のような見た目だ。スマートフォンを取り出してアプリやブラウザに入力したり、スマートグラスを使ったりする代わりに、この端末でMuse AIエージェントと会話するという発想である。"
               },
               {
                 "t": "p",
-                "x": "E Inkディスプレイは紙のような見え方をする。ソファから眺めればデジタル表示だとは気づかないが、六色のパレットが限界を見せることもある。APIを通じて、TesseraeやHome Assistantなどのツールでキャンバスを自動化できる。競合のSwitchBot Art Frame 2はAI利用に月$4のサブスクリプションが必要で、Bloomin8は月$10を課す。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AIキャンバス"
+                "x": "Muse CharmはiPhoneとAndroidに対応する。ただし、スマートフォンから離れているときやWi-Fiにつながっていないときにも使えるよう、Verizon 5Gサービス12か月分が追加料金なしで付属する。バッテリーは最大24時間持ち、前面と背面にカメラを備え、IP54の防滴・防塵性能を持つ。"
               },
               {
                 "t": "p",
-                "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
+                "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Fraimic AI画框\n无需订阅即可使用",
-          "body": "Fraimic E Ink画框无需订阅即可把提示词变成AI画作，展示经典名画效果也不错。",
-          "mini_headline": "Fraimic AI艺术，无需订阅",
+          "headline": "Meta以$299\n开售Muse Charm",
+          "body": "Meta开放$299口袋设备Muse Charm预订，12月3日上市。",
+          "mini_headline": "Muse Charm开售",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Fraimic AI画布"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Meta Connect 2026上展示的Muse Charm设备照片。"
               },
               {
                 "t": "p",
-                "x": "CES上备受关注的设备之一是Fraimic E Ink画布：这是一款可显示用户自选艺术作品或图片的画框，并带有\"Voice-to-Vision\" AI创作模式。与竞品不同，它的AI生成无需订阅。装在14 x 18英寸画框中的13.3英寸\"Standard Canvas\"售价$349；装在24 x 36英寸画框中的31.5英寸版本售价$1,199。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Meta公布其AI设备Muse Charm售价为$299，用户现在只需向Muse AI助手提出请求即可下单。据Bloomberg报道，该设备将于周四在Meta门店上市。"
               },
               {
                 "t": "p",
-                "x": "Standard Canvas采用分辨率为1,600 x 1,200的E Ink Spectra 6屏幕，号称电池续航\"multi-year\"。轻触卡纸，说出想要的画面和艺术风格，不到一分钟（借助OpenAI）就能得到图像。AI生成按积分计费：每年补充100个免费积分，每张图片消耗一个，额外购买每个积分12至20美分。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Muse Charm是一款带屏幕的小巧设备，外观颇像一只AI-focused的电子宠物Tamagotchi。其构想是让用户通过这台设备与Muse AI助手对话，而不必掏出手机、在应用或浏览器中输入，或使用智能眼镜。"
               },
               {
                 "t": "p",
-                "x": "E Ink显示屏带来类似纸张的观感；坐在沙发上看，几乎看不出是数字画面，不过六色调色板有时会暴露其局限。通过API，Tesserae和Home Assistant等工具可以自动控制画布。竞品SwitchBot Art Frame 2使用AI需每月$4的订阅，Bloomin8则每月收费$10。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Fraimic AI画布"
+                "x": "Muse Charm兼容iPhone和Android。不过，Muse Charm附带12个月的Verizon 5G服务且不额外收费，因此在远离手机或没有Wi-Fi时也能使用。Muse Charm续航最长可达24小时，配有前后摄像头，并具备IP54防溅防尘等级。"
               },
               {
                 "t": "p",
-                "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
+                "x": "Meta此前已允许用户用开源硬件自制Muse设备，并专门建了一个网站展示制作方法。我的同事Sean Hollister就真的给自己做了一台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fraimic hace marcos de arte AI\nque funcionan sin suscripción",
-          "body": "El marco E Ink de Fraimic convierte prompts en arte con AI sin suscripción y funciona bien con el arte clásico.",
-          "mini_headline": "Fraimic: arte AI sin suscripción",
+          "headline": "Meta pone a la venta Muse Charm\npor $299",
+          "body": "Meta abrió pedidos de Muse Charm, un gadget de $299 para su agente Muse AI que llega a tiendas el 3 de diciembre.",
+          "mini_headline": "Muse Charm sale a la venta",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Una foto del gadget Muse Charm en Meta Connect 2026."
               },
               {
                 "t": "p",
-                "x": "Uno de los dispositivos que más atención atrajeron en CES fue el lienzo Fraimic E Ink: un marco que muestra arte o imágenes a elección del usuario, con un modo de creación con AI llamado \"Voice-to-Vision\". A diferencia de los productos rivales, la generación con AI no requiere suscripción. El \"Standard Canvas\" de 13.3 pulgadas en un marco de 14 x 18 pulgadas cuesta $349; una versión de 31.5 pulgadas en un marco de 24 x 36 pulgadas cuesta $1,199."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Meta ha revelado que su gadget de AI Muse Charm cuesta $299 y que ya se puede pedir solicitándolo a tu agente Muse AI. Según Bloomberg, llegará a las tiendas de Meta el jueves."
               },
               {
                 "t": "p",
-                "x": "El Standard Canvas usa una pantalla E Ink Spectra 6 de 1,600 x 1,200 y promete una batería de duración \"multi-year\". Basta con tocar el paspartú y describir lo que se desea, estilo artístico incluido, para obtener la imagen en menos de un minuto (a través de OpenAI). La generación con AI funciona con créditos: 100 créditos gratuitos que se renuevan cada año, uno por imagen, y recargas de 12 a 20 centavos por crédito."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Muse Charm es un pequeño gadget con pantalla que recuerda a una especie de Tamagotchi AI-focused. La idea es usarlo para conversar con tu agente Muse AI en lugar de sacar el teléfono, escribir en una app o un navegador, o usar gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "La pantalla E Ink ofrece una experiencia similar al papel; vista desde el sofá, nadie diría que es una imagen digital, aunque la paleta de seis colores puede revelar sus límites. Mediante una API, herramientas como Tesserae y Home Assistant pueden automatizar el lienzo. El rival SwitchBot Art Frame 2 exige una suscripción de $4 al mes para la AI, y Bloomin8 cobra $10 al mes."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
-                "cap": "Lienzo Fraimic AI"
+                "x": "Muse Charm es compatible con iPhone y Android. Aun así, incluye 12 meses de servicio Verizon 5G sin coste adicional para poder usarlo lejos del teléfono o sin Wi-Fi. Muse Charm ofrece además hasta 24 horas de batería, cámara frontal y trasera, y una certificación IP54 de resistencia a salpicaduras y polvo."
               },
               {
                 "t": "p",
-                "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
+                "x": "Meta ya permite fabricar gadgets Muse con hardware de código abierto, con un sitio web entero dedicado a mostrar cómo hacerlo. Mi colega Sean Hollister incluso se fabricó uno."
               }
             ]
           }
@@ -475,201 +325,605 @@
       }
     },
     {
-      "id": "tensor-g6-gemini-nano-test",
+      "id": "tacit-silent-speech-headphones",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Tensor G6가\nSnapdragon 제쳤다",
-      "body": "G6 TPU가 Gemini Nano 4 Fast로 Qualcomm NPU를 꺾었다.",
-      "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
+      "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
+      "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
+      "mini_headline": "Tacit의 무음 발화 헤드폰",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/phones/tensor-g6-finally-proves-its-better-than-snapdragon-at-something/",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
+      "accent": "#0070f3",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+          },
+          {
+            "t": "p",
+            "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 투자를 유치하며 스텔스 모드를 벗고 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 소리 없이 입 모양으로만 말한 단어를 휴대폰이나 컴퓨터에 텍스트로 옮겨 준다. Tacit은 Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세웠고, 무음 발화를 컴퓨터와 AI를 다루는 차세대 인간 인터페이스로 키우는 중이다."
+          },
+          {
+            "t": "p",
+            "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트나 합성 음성, 명령으로 바꾼다. Tacit은 말할 때 생기는 미세한 움직임을 저전력 전파로 잰다. 헤드폰 속에 숨긴 센서가 혀와 입술, 턱의 작은 변화를 잡아내면 Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해를 말해야 채우는 분량이다. 회사는 헤드폰과 이어버드, 스마트 안경에 두루 쓸 Silent Speech 기능을 개발 중이다."
+          },
+          {
+            "t": "video",
+            "yt": "rzTe7a_wQxk"
+          },
+          {
+            "t": "p",
+            "x": "비공개 알파 참가자들은 벌써 Tacit 헤드폰으로 소리 없이 메시지를 쓰고 AI 비서에게 프롬프트를 넣고 코딩까지 한다. 미국 거주자는 오늘부터 환불 가능한 보증금 $99를 내고 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을부터 출하할 계획이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Tacit headphones turn\nsilent speech into text",
+          "body": "Tacit's Founder Edition headphones turn words you silently lip-sync into text, a new input method for AI assistants.",
+          "mini_headline": "Tacit's silent-speech headphones",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit, the world's first platform for silent speech, emerged from stealth with $93.5 million in funding and unveiled its first product: Tacit Founder Edition headphones, which turn any words a person silently lip syncs into text on a phone or computer. Founded by neuroscientists Tyler Benster and Guy Wilson, who met at Stanford, Tacit is building silent speech as the next human interface for computers and AI."
+              },
+              {
+                "t": "p",
+                "x": "Users lip sync words and Tacit turns those subtle movements into text, synthesized voice or commands. Tacit uses low-power radio waves to measure the subtle movements involved in speech: sensors concealed within the headphones detect small changes caused by the tongue, lips and jaw, and Tacit's models translate those signals into language in real time."
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit has collected over 80,000 hours of speech data from thousands of people, the equivalent of nine years of nonstop speech. It is developing Silent Speech capabilities across headphones, earbuds and smart glasses."
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "Closed alpha participants already use Tacit headphones to write messages, prompt AI assistants and code without making a sound. Starting today, people in the United States can reserve Tacit Founder Edition headphones with a refundable $99 deposit. Tacit expects to begin shipping Fall 2027."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
+          "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
+          "mini_headline": "Tacit의 무음 발화 헤드폰",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 투자를 유치하며 스텔스 모드를 벗고 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 소리 없이 입 모양으로만 말한 단어를 휴대폰이나 컴퓨터에 텍스트로 옮겨 준다. Tacit은 Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세웠고, 무음 발화를 컴퓨터와 AI를 다루는 차세대 인간 인터페이스로 키우는 중이다."
+              },
+              {
+                "t": "p",
+                "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트나 합성 음성, 명령으로 바꾼다. Tacit은 말할 때 생기는 미세한 움직임을 저전력 전파로 잰다. 헤드폰 속에 숨긴 센서가 혀와 입술, 턱의 작은 변화를 잡아내면 Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해를 말해야 채우는 분량이다. 회사는 헤드폰과 이어버드, 스마트 안경에 두루 쓸 Silent Speech 기능을 개발 중이다."
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "비공개 알파 참가자들은 벌써 Tacit 헤드폰으로 소리 없이 메시지를 쓰고 AI 비서에게 프롬프트를 넣고 코딩까지 한다. 미국 거주자는 오늘부터 환불 가능한 보증금 $99를 내고 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을부터 출하할 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Tacitのヘッドホン\n無声の発話を文字に",
+          "body": "Tacit Founder Editionは口パクを文字にしてAIへ入力するヘッドホンだ。",
+          "mini_headline": "Tacitの無声発話ヘッドホン",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "世界初のサイレントスピーチ(無声発話)プラットフォームを掲げるTacitが、$93.5M の資金調達とともにステルス状態から姿を現し、初の製品Tacit Founder Editionヘッドホンを発表した。声に出さず口の動きだけで発した言葉を、スマートフォンやコンピューター上の文字に変換する。Stanfordで出会った神経科学者Tyler BensterとGuy Wilsonが創業したTacitは、コンピューターとAIのための次世代のヒューマンインターフェースとして無声発話を築こうとしている。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーが口パクで言葉を発すると、Tacitはその微細な動きを文字、合成音声、コマンドに変換する。Tacitは低出力の電波で発話に伴う微細な動きを計測する。ヘッドホンに内蔵されたセンサーが舌、唇、あごによる小さな変化を検知し、Tacitのモデルがその信号をリアルタイムで言語に変換する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacitは数千人から80,000時間を超える発話データを集めた。休みなく話し続けて九年分に相当する量だ。同社はヘッドホン、イヤホン、スマートグラスにわたってSilent Speech機能を開発している。"
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "クローズドアルファの参加者は、すでにTacitのヘッドホンを使い、音を立てずにメッセージを書き、AIアシスタントに指示を出し、コードを書いている。本日から米国の人々は、返金可能な$99の予約金でTacit Founder Editionヘッドホンを予約できる。Tacitは2027年秋に出荷を始める見込みだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Tacit耳机\n把无声话语转成文字",
+          "body": "Tacit Founder Edition耳机把口型转成文字，成为AI助手新入口。",
+          "mini_headline": "Tacit无声语音耳机",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "全球首个无声语音平台Tacit结束隐身状态，宣布获得$93.5M 融资，并发布首款产品Tacit Founder Edition耳机，可将用户无声默念的任何词语转换为手机或电脑上的文字。Tacit由在Stanford相识的神经科学家Tyler Benster和Guy Wilson创立，正致力于把无声语音打造成计算机和AI的下一代人机交互界面。"
+              },
+              {
+                "t": "p",
+                "x": "用户只需做出说话的口型，Tacit就能将这些细微动作转换为文字、合成语音或指令。Tacit利用低功率无线电波测量说话时的细微动作：隐藏在耳机内的传感器捕捉舌头、嘴唇和下颌带来的微小变化，再由Tacit的模型实时把这些信号转译成语言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit已从数千人身上收集了超过80,000小时的语音数据，相当于不间断说话九年。公司正在头戴式耳机、入耳式耳机和智能眼镜上开发Silent Speech功能。"
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "封闭alpha测试的参与者已经在用Tacit耳机无声地写消息、向AI助手输入提示词和编写代码。即日起，美国用户可支付$99可退还订金预订Tacit Founder Edition耳机。Tacit预计于2027年秋季开始发货。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los auriculares Tacit pasan\nel habla silenciosa a texto",
+          "body": "Los auriculares Tacit Founder Edition transcriben el habla silenciosa, una nueva forma de usar asistentes de AI.",
+          "mini_headline": "Los auriculares de habla silenciosa de Tacit",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit, la primera plataforma del mundo para el habla silenciosa, salió del modo sigiloso con $93.5 millones de financiación y presentó su primer producto: los auriculares Tacit Founder Edition, que convierten en texto, en un teléfono o una computadora, cualquier palabra que una persona articule en silencio. Fundada por los neurocientíficos Tyler Benster y Guy Wilson, que se conocieron en Stanford, Tacit está desarrollando el habla silenciosa como la próxima interfaz humana para las computadoras y la AI."
+              },
+              {
+                "t": "p",
+                "x": "Los usuarios articulan las palabras sin voz y Tacit convierte esos movimientos sutiles en texto, voz sintetizada o comandos. Tacit usa ondas de radio de baja potencia para medir los movimientos sutiles del habla: sensores ocultos en los auriculares detectan pequeños cambios causados por la lengua, los labios y la mandíbula, y los modelos de Tacit traducen esas señales a lenguaje en tiempo real."
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit ha recopilado más de 80,000 horas de datos de habla de miles de personas, el equivalente a nueve años de habla ininterrumpida. La empresa desarrolla funciones de Silent Speech para auriculares de diadema, auriculares intrauditivos y gafas inteligentes."
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "Los participantes de la alfa cerrada ya usan los auriculares Tacit para escribir mensajes, dar instrucciones a asistentes de AI y programar sin emitir sonido. Desde hoy, las personas en Estados Unidos pueden reservar los auriculares Tacit Founder Edition con un depósito reembolsable de $99. Tacit prevé comenzar los envíos en otoño de 2027."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
+          "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
+          "mini_headline": "Tacit의 무음 발화 헤드폰",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 규모의 투자를 유치하며 스텔스 모드에서 벗어나 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 이 헤드폰은 사람이 소리 없이 입 모양으로 말한 단어를 휴대폰이나 컴퓨터의 텍스트로 바꿔 준다. Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세운 Tacit은 무음 발화를 컴퓨터와 AI를 위한 차세대 인간 인터페이스로 키우고 있다."
+              },
+              {
+                "t": "p",
+                "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트, 합성 음성, 명령으로 바꾼다. Tacit은 저전력 전파로 발화에 쓰이는 미세한 움직임을 측정한다. 헤드폰 안에 숨긴 센서가 혀, 입술, 턱이 만드는 작은 변화를 감지하고, Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해 동안 말한 분량이다. 회사는 헤드폰, 이어버드, 스마트 안경 전반에 걸쳐 Silent Speech 기능을 개발하고 있다."
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "비공개 알파 참가자들은 이미 Tacit 헤드폰으로 소리 없이 메시지를 쓰고, AI 비서에게 프롬프트를 입력하고, 코딩을 한다. 오늘부터 미국에 사는 사람은 환불 가능한 $99 보증금으로 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을 출하를 시작할 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Tacitのヘッドホン\n無声の発話を文字に",
+          "body": "Tacit Founder Editionは口パクを文字にしてAIへ入力するヘッドホンだ。",
+          "mini_headline": "Tacitの無声発話ヘッドホン",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "世界初のサイレントスピーチ(無声発話)プラットフォームを掲げるTacitが、$93.5M の資金調達とともにステルス状態から姿を現し、初の製品Tacit Founder Editionヘッドホンを発表した。声に出さず口の動きだけで発した言葉を、スマートフォンやコンピューター上の文字に変換する。Stanfordで出会った神経科学者Tyler BensterとGuy Wilsonが創業したTacitは、コンピューターとAIのための次世代のヒューマンインターフェースとして無声発話を築こうとしている。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーが口パクで言葉を発すると、Tacitはその微細な動きを文字、合成音声、コマンドに変換する。Tacitは低出力の電波で発話に伴う微細な動きを計測する。ヘッドホンに内蔵されたセンサーが舌、唇、あごによる小さな変化を検知し、Tacitのモデルがその信号をリアルタイムで言語に変換する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacitは数千人から80,000時間を超える発話データを集めた。休みなく話し続けて九年分に相当する量だ。同社はヘッドホン、イヤホン、スマートグラスにわたってSilent Speech機能を開発している。"
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "クローズドアルファの参加者は、すでにTacitのヘッドホンを使い、音を立てずにメッセージを書き、AIアシスタントに指示を出し、コードを書いている。本日から米国の人々は、返金可能な$99の予約金でTacit Founder Editionヘッドホンを予約できる。Tacitは2027年秋に出荷を始める見込みだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Tacit耳机\n把无声话语转成文字",
+          "body": "Tacit Founder Edition耳机把口型转成文字，成为AI助手新入口。",
+          "mini_headline": "Tacit无声语音耳机",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "全球首个无声语音平台Tacit结束隐身状态，宣布获得$93.5M 融资，并发布首款产品Tacit Founder Edition耳机，可将用户无声默念的任何词语转换为手机或电脑上的文字。Tacit由在Stanford相识的神经科学家Tyler Benster和Guy Wilson创立，正致力于把无声语音打造成计算机和AI的下一代人机交互界面。"
+              },
+              {
+                "t": "p",
+                "x": "用户只需做出说话的口型，Tacit就能将这些细微动作转换为文字、合成语音或指令。Tacit利用低功率无线电波测量说话时的细微动作：隐藏在耳机内的传感器捕捉舌头、嘴唇和下颌带来的微小变化，再由Tacit的模型实时把这些信号转译成语言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit已从数千人身上收集了超过80,000小时的语音数据，相当于不间断说话九年。公司正在头戴式耳机、入耳式耳机和智能眼镜上开发Silent Speech功能。"
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "封闭alpha测试的参与者已经在用Tacit耳机无声地写消息、向AI助手输入提示词和编写代码。即日起，美国用户可支付$99可退还订金预订Tacit Founder Edition耳机。Tacit预计于2027年秋季开始发货。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los auriculares Tacit pasan\nel habla silenciosa a texto",
+          "body": "Los auriculares Tacit Founder Edition transcriben el habla silenciosa, una nueva forma de usar asistentes de AI.",
+          "mini_headline": "Los auriculares de habla silenciosa de Tacit",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit, la primera plataforma del mundo para el habla silenciosa, salió del modo sigiloso con $93.5 millones de financiación y presentó su primer producto: los auriculares Tacit Founder Edition, que convierten en texto, en un teléfono o una computadora, cualquier palabra que una persona articule en silencio. Fundada por los neurocientíficos Tyler Benster y Guy Wilson, que se conocieron en Stanford, Tacit está desarrollando el habla silenciosa como la próxima interfaz humana para las computadoras y la AI."
+              },
+              {
+                "t": "p",
+                "x": "Los usuarios articulan las palabras sin voz y Tacit convierte esos movimientos sutiles en texto, voz sintetizada o comandos. Tacit usa ondas de radio de baja potencia para medir los movimientos sutiles del habla: sensores ocultos en los auriculares detectan pequeños cambios causados por la lengua, los labios y la mandíbula, y los modelos de Tacit traducen esas señales a lenguaje en tiempo real."
+              },
+              {
+                "t": "img",
+                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Tacit ha recopilado más de 80,000 horas de datos de habla de miles de personas, el equivalente a nueve años de habla ininterrumpida. La empresa desarrolla funciones de Silent Speech para auriculares de diadema, auriculares intrauditivos y gafas inteligentes."
+              },
+              {
+                "t": "video",
+                "yt": "rzTe7a_wQxk"
+              },
+              {
+                "t": "p",
+                "x": "Los participantes de la alfa cerrada ya usan los auriculares Tacit para escribir mensajes, dar instrucciones a asistentes de AI y programar sin emitir sonido. Desde hoy, las personas en Estados Unidos pueden reservar los auriculares Tacit Founder Edition con un depósito reembolsable de $99. Tacit prevé comenzar los envíos en otoño de 2027."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "bim-nanonode-ai-station",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
+      "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
+      "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
+      "tool": "Gadgets",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-            "cap": "Google"
+            "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
           },
           {
             "t": "p",
-            "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 실사용 벤치마크를 돌렸더니 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max의 온디바이스 AI 성능 격차가 컸다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 돌린다."
+            "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문을 받기 시작했다. NanoNode가 있으면 노트북이 꺼지거나 사무실 문을 닫아도 로컬에 둔 에이전트가 안전하게 일을 이어 간다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
           },
           {
             "t": "p",
-            "x": "두 기기는 AICore 앱에서 출력 한도를 8,000토큰으로 똑같이 맞추고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 뽑아냈고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
+            "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아간다. Omarchy(에이전트형 OS)가 기본 설치돼 있고 Windows, Android, macOS VMs도 지원한다(macOS는 사용자가 직접 설치). 에이전트는 사용자가 허용한 앱과 파일로 컴퓨터나 휴대폰에서처럼 24/7 일한다. NanoNode는 저장 데이터를 전용 보안 칩으로 암호화하고(Low 모델은 선택 사항), 작업을 전부 클라우드로 보내지 않고 서버에서 처리해 프라이버시를 온전히 지킨다."
           },
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-            "cap": "Nadeem Sarwar / Digital Trends"
+            "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
           },
           {
             "t": "p",
-            "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위였다. Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
+            "x": "Medium 이상 에디션에서는 Qwen3.8 Flash-Next가 프런티어급 인텔리전스를 로컬로 돌린다. Mixture-of-experts(전문가 혼합) 추론 방식이라 전문가 가중치 대부분은 RAM에 두고, 프리필과 디코딩은 GPU가 가속한다. 채팅·코딩·이미지·영상·음성용 오픈 모델이 기본으로 깔려 있고 토큰 제한도 없다."
+          },
+          {
+            "t": "p",
+            "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tensor G6 outpaces Snapdragon\nat on-device Gemini Nano",
-          "body": "A side-by-side AICore test running Gemini Nano 4 Fast shows Tensor G6's TPU clearly faster than Qualcomm's NPU.",
-          "mini_headline": "Tensor G6 beats Snapdragon on AI",
+          "headline": "BIM's NanoNode keeps\nAI agents running locally",
+          "body": "BIM Computing opened orders for NanoNode, a box from £799 that runs local AI agents around the clock, off the cloud.",
+          "mini_headline": "NanoNode, a local AI agent box",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "A real-world benchmark by tech analyst Max Weinbach highlights a substantial on-device AI performance gap between Google's Pixel 11 Pro XL and Xiaomi's 18 Pro Max, using the Google AI Edge Gallery app instead of synthetic tests. The Pixel offers both \"Gemini Nano 4 Fast\" (Gemma 4 E2B) and \"Gemini Nano 4 Full\" (Gemma 4 E4B) on its TPU, while the Xiaomi is limited to the \"Fast\" variant on the Snapdragon 8 Elite Extreme Gen 6's NPU."
+                "x": "BIM Computing, the computing and high-performance computing (HPC) division of BIM Groupe Holding International Limited, today opened orders for NanoNode. It keeps locally hosted agents working securely when a laptop shuts down or the office closes. BIM Computing is a member of the NVIDIA Inception program."
               },
               {
                 "t": "p",
-                "x": "Both devices were configured identically in the AICore app with an 8,000-token output limit and given the same prompt. Tensor G6 (TPU) generated 69.8 tokens per second (1,047 tokens), input at 63.7 tokens per second, 47 ms time-to-first-token and 15,086 ms total. Snapdragon 8 Elite Extreme Gen 6 (NPU) managed 50.7 tokens per second (921 tokens), 35.6 input, 179 ms and 19,226 ms."
+                "x": "NanoNode runs BIM OS (based on Ubuntu), also includes Omarchy (agentic OS) preinstalled, and supports Windows, Android and macOS VMs (macOS to be installed by the user). Agents work 24/7 with the apps and files you authorize, as on your computer and phone. NanoNode encrypts stored data with a dedicated security chip (optional on Low), so all work can be done on the server without ever going to the cloud, ensuring total privacy."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "In further testing, Apple's A20 Pro came on top with ~145 tok/s, followed by Tensor G6 at ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6 at ~48 tok/s and MediaTek Dimensity 9600 Pro at ~23 tok/s."
+                "x": "Medium and higher editions run local frontier intelligence with Qwen3.8 Flash-Next. Mixture-of-experts inference keeps most expert weights in RAM; the GPU accelerates prefill and decoding. Open models for chat, coding, images, video and voice come preinstalled, with no token limits."
+              },
+              {
+                "t": "p",
+                "x": "\"We refurbish used NVIDIA data center GPUs into accelerators for desktop use. Our software and drivers make large-model inference possible at a fraction of the cost of newer hardware,\" said Damian Py, founder of BIM Groupe."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Tensor G6가\nSnapdragon 제쳤다",
-          "body": "G6 TPU가 Gemini Nano 4 Fast로 Qualcomm NPU를 꺾었다.",
-          "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
+          "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
+          "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
+          "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 실사용 벤치마크를 돌렸더니 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max의 온디바이스 AI 성능 격차가 컸다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 돌린다."
+                "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문을 받기 시작했다. NanoNode가 있으면 노트북이 꺼지거나 사무실 문을 닫아도 로컬에 둔 에이전트가 안전하게 일을 이어 간다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
               },
               {
                 "t": "p",
-                "x": "두 기기는 AICore 앱에서 출력 한도를 8,000토큰으로 똑같이 맞추고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 뽑아냈고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
+                "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아간다. Omarchy(에이전트형 OS)가 기본 설치돼 있고 Windows, Android, macOS VMs도 지원한다(macOS는 사용자가 직접 설치). 에이전트는 사용자가 허용한 앱과 파일로 컴퓨터나 휴대폰에서처럼 24/7 일한다. NanoNode는 저장 데이터를 전용 보안 칩으로 암호화하고(Low 모델은 선택 사항), 작업을 전부 클라우드로 보내지 않고 서버에서 처리해 프라이버시를 온전히 지킨다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위였다. Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
+                "x": "Medium 이상 에디션에서는 Qwen3.8 Flash-Next가 프런티어급 인텔리전스를 로컬로 돌린다. Mixture-of-experts(전문가 혼합) 추론 방식이라 전문가 가중치 대부분은 RAM에 두고, 프리필과 디코딩은 GPU가 가속한다. 채팅·코딩·이미지·영상·음성용 오픈 모델이 기본으로 깔려 있고 토큰 제한도 없다."
+              },
+              {
+                "t": "p",
+                "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tensor G6が\nSnapdragonに勝つ",
-          "body": "Gemini Nano 4 Fastで、Tensor G6のTPUが他社NPUより速い。",
-          "mini_headline": "Tensor G6、AIでSnapdragonを上回る",
+          "headline": "BIMのNanoNode\nAIエージェント常時稼働",
+          "body": "BIM ComputingがローカルAI端末NanoNodeを£799から受注開始した。",
+          "mini_headline": "ローカルAIエージェント機NanoNode",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "テックアナリストのMax Weinbachが合成テストではなくGoogle AI Edge Galleryアプリで行った実使用ベンチマークで、GoogleのPixel 11 Pro XLとXiaomiの18 Pro Maxの間に、オンデバイスAI性能の大きな差が浮かび上がった。PixelはTPU上で\"Gemini Nano 4 Fast\"（Gemma 4 E2B）と\"Gemini Nano 4 Full\"（Gemma 4 E4B）の両方を使えるが、XiaomiはSnapdragon 8 Elite Extreme Gen 6のNPU上で\"Fast\"版に限られる。"
+                "x": "BIM Groupe Holding International Limitedのコンピューティング・高性能コンピューティング(HPC)部門であるBIM Computingは本日、NanoNodeの受注を開始した。ノートパソコンの電源が落ちたりオフィスが閉まったりしても、ローカルでホストされたエージェントが安全に動き続ける。BIM ComputingはNVIDIA Inceptionプログラムのメンバーである。"
               },
               {
                 "t": "p",
-                "x": "両機はAICoreアプリで出力上限8,000トークンと同一に設定し、同じプロンプトを与えた。Tensor G6（TPU）は毎秒69.8トークン（1,047トークン）を生成し、入力は毎秒63.7トークン、最初のトークンまで47 ms、合計15,086 msだった。Snapdragon 8 Elite Extreme Gen 6（NPU）は毎秒50.7トークン（921トークン）、入力35.6、179 ms、19,226 msにとどまった。"
+                "x": "NanoNodeはUbuntuベースのBIM OSで動作し、Omarchy(エージェント型OS)もプリインストールされており、Windows、Android、macOSのVMs(macOSはユーザー自身がインストール)に対応する。エージェントは、コンピューターやスマートフォンと同様に、ユーザーが許可したアプリやファイルを使って24/7稼働する。NanoNodeは専用のセキュリティチップで保存データを暗号化するため(Lowでは選択式)、すべての作業をクラウドに送ることなくサーバー上で完結でき、完全なプライバシーを確保する。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "追加テストでは、AppleのA20 Proが~145 tok/sで首位に立ち、Tensor G6が~80 tok/s、Snapdragon 8 Elite Extreme Gen 6が~48 tok/s、MediaTek Dimensity 9600 Proが~23 tok/sと続いた。"
+                "x": "Medium以上のエディションは、Qwen3.8 Flash-Nextでフロンティア級のインテリジェンスをローカルで動かす。Mixture-of-experts推論により専門家の重みの大半をRAMに置き、GPUがプリフィルとデコードを高速化する。チャット、コーディング、画像、動画、音声向けのオープンモデルがプリインストールされ、トークン制限はない。"
+              },
+              {
+                "t": "p",
+                "x": "「中古のNVIDIAデータセンター向けGPUsを、デスクトップ用のアクセラレーターに再生している。当社のソフトウェアとドライバーにより、新しいハードウェアのわずかなコストで大規模モデルの推論が可能になる」と、BIM Groupe創業者のDamian Pyは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tensor G6端侧AI\n胜过Snapdragon",
-          "body": "Gemini Nano 4 Fast实测中，G6的TPU明显快于Qualcomm NPU。",
-          "mini_headline": "Tensor G6 AI性能胜过Snapdragon",
+          "headline": "BIM NanoNode\n让AI智能体本地常驻",
+          "body": "BIM Computing开售£799起的NanoNode，不靠云端全天运行AI智能体。",
+          "mini_headline": "NanoNode本地AI智能体主机",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "科技分析师Max Weinbach用Google AI Edge Gallery应用而非合成测试做了一次实际基准测试，结果显示Google Pixel 11 Pro XL与Xiaomi 18 Pro Max之间存在明显的端侧AI性能差距。Pixel在TPU上同时提供\"Gemini Nano 4 Fast\"（Gemma 4 E2B）和\"Gemini Nano 4 Full\"（Gemma 4 E4B），而Xiaomi只能在Snapdragon 8 Elite Extreme Gen 6的NPU上运行\"Fast\"版本。"
+                "x": "BIM Groupe Holding International Limited旗下的计算与高性能计算（HPC）部门BIM Computing今天开放NanoNode订购。即使笔记本电脑关机或办公室下班，它也能让本地托管的智能体继续安全工作。BIM Computing是NVIDIA Inception计划成员。"
               },
               {
                 "t": "p",
-                "x": "两台设备在AICore应用中设置完全相同，输出上限为8,000个token，并使用同一提示词。Tensor G6（TPU）每秒生成69.8个token（共1,047个），输入速度为每秒63.7个token，首个token耗时47 ms，总耗时15,086 ms。Snapdragon 8 Elite Extreme Gen 6（NPU）为每秒50.7个token（共921个），输入35.6，179 ms，19,226 ms。"
+                "x": "NanoNode运行基于Ubuntu的BIM OS，并预装Omarchy（智能体OS），支持Windows、Android和macOS VMs（macOS需用户自行安装）。智能体会像在你的电脑和手机上一样，使用你授权的应用和文件24/7工作。NanoNode通过专用安全芯片加密存储数据（Low版为可选），因此所有工作都能在服务器上完成，无需上传云端，确保完全隐私。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "在进一步测试中，Apple A20 Pro以~145 tok/s居首，其后依次是Tensor G6（~80 tok/s）、Snapdragon 8 Elite Extreme Gen 6（~48 tok/s）和MediaTek Dimensity 9600 Pro（~23 tok/s）。"
+                "x": "Medium及以上版本可借助Qwen3.8 Flash-Next在本地运行前沿级智能。Mixture-of-experts推理将大部分专家权重放在RAM中，GPU负责加速预填充和解码。聊天、编程、图像、视频和语音等开放模型均已预装，且没有token限制。"
+              },
+              {
+                "t": "p",
+                "x": "“我们把二手NVIDIA数据中心GPUs翻新为桌面用加速器。借助我们的软件和驱动，只需新硬件一小部分的成本即可进行大模型推理。”BIM Groupe创始人Damian Py表示。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tensor G6 supera a Snapdragon\ncon Gemini Nano en local",
-          "body": "Una prueba en AICore con Gemini Nano 4 Fast muestra que la TPU del Tensor G6 es más rápida que la NPU de Qualcomm.",
-          "mini_headline": "Tensor G6 supera a Snapdragon en AI",
+          "headline": "NanoNode de BIM mantiene\nagentes de AI en local",
+          "body": "BIM Computing abrió pedidos de NanoNode, una caja desde £799 que ejecuta agentes de AI locales sin pausa y sin nube.",
+          "mini_headline": "NanoNode, una caja local para agentes de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "Una prueba de rendimiento real del analista tecnológico Max Weinbach, hecha con la app Google AI Edge Gallery en lugar de pruebas sintéticas, revela una diferencia notable de rendimiento de AI en el dispositivo entre el Pixel 11 Pro XL de Google y el 18 Pro Max de Xiaomi. El Pixel ofrece tanto \"Gemini Nano 4 Fast\" (Gemma 4 E2B) como \"Gemini Nano 4 Full\" (Gemma 4 E4B) en su TPU, mientras que el Xiaomi se limita a la variante \"Fast\" en la NPU del Snapdragon 8 Elite Extreme Gen 6."
+                "x": "BIM Computing, la división de computación y computación de alto rendimiento (HPC) de BIM Groupe Holding International Limited, abrió hoy los pedidos de NanoNode. El equipo mantiene trabajando de forma segura a los agentes alojados localmente cuando el portátil se apaga o la oficina cierra. BIM Computing es miembro del programa NVIDIA Inception."
               },
               {
                 "t": "p",
-                "x": "Ambos dispositivos se configuraron de forma idéntica en la app AICore, con un límite de salida de 8,000 tokens, y recibieron el mismo prompt. El Tensor G6 (TPU) generó 69.8 tokens por segundo (1,047 tokens), con una entrada de 63.7 tokens por segundo, 47 ms hasta el primer token y 15,086 ms en total. El Snapdragon 8 Elite Extreme Gen 6 (NPU) logró 50.7 tokens por segundo (921 tokens), 35.6 de entrada, 179 ms y 19,226 ms."
+                "x": "NanoNode funciona con BIM OS (basado en Ubuntu), incluye Omarchy (OS agéntico) preinstalado y admite VMs de Windows, Android y macOS (macOS debe instalarlo el usuario). Los agentes trabajan 24/7 con las apps y los archivos que el usuario autorice, como en su computadora y su teléfono. NanoNode cifra los datos almacenados con un chip de seguridad dedicado (opcional en Low), de modo que todo el trabajo puede hacerse en el servidor sin pasar nunca por la nube, lo que garantiza una privacidad total."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "En pruebas adicionales, el A20 Pro de Apple quedó primero con ~145 tok/s, seguido del Tensor G6 con ~80 tok/s, el Snapdragon 8 Elite Extreme Gen 6 con ~48 tok/s y el MediaTek Dimensity 9600 Pro con ~23 tok/s."
+                "x": "Las ediciones Medium y superiores ejecutan inteligencia de frontera en local con Qwen3.8 Flash-Next. La inferencia Mixture-of-experts mantiene la mayoría de los pesos de los expertos en RAM; la GPU acelera el prefill y la decodificación. Vienen preinstalados modelos abiertos para chat, programación, imágenes, video y voz, sin límites de tokens."
+              },
+              {
+                "t": "p",
+                "x": "«Reacondicionamos GPUs usadas de centros de datos de NVIDIA como aceleradores para uso de escritorio. Nuestro software y nuestros controladores hacen posible la inferencia de modelos grandes por una fracción del costo del hardware más nuevo», dijo Damian Py, fundador de BIM Groupe."
               }
             ]
           }
@@ -677,129 +931,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Tensor G6가\nSnapdragon 제쳤다",
-          "body": "Gemini Nano 4 Fast서 G6 TPU가 Qualcomm NPU 제쳤다.",
-          "mini_headline": "Tensor G6, AI서 Snapdragon 앞서",
+          "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
+          "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
+          "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "테크 애널리스트 Max Weinbach가 합성 테스트 대신 Google AI Edge Gallery 앱으로 진행한 실사용 벤치마크에서 Google Pixel 11 Pro XL과 Xiaomi 18 Pro Max 사이의 온디바이스 AI 성능 차이가 크게 드러났다. Pixel은 TPU에서 \"Gemini Nano 4 Fast\"(Gemma 4 E2B)와 \"Gemini Nano 4 Full\"(Gemma 4 E4B)을 모두 지원하지만, Xiaomi는 Snapdragon 8 Elite Extreme Gen 6의 NPU에서 \"Fast\" 버전만 쓸 수 있다."
+                "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문 접수를 시작했다. NanoNode는 노트북이 꺼지거나 사무실이 문을 닫아도 로컬에서 호스팅하는 에이전트가 안전하게 계속 일하게 해 준다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
               },
               {
                 "t": "p",
-                "x": "두 기기는 AICore 앱에서 출력 한도 8,000토큰으로 똑같이 설정하고 같은 프롬프트를 받았다. Tensor G6(TPU)는 초당 69.8토큰(1,047토큰)을 생성했고, 입력은 초당 63.7토큰, 첫 토큰까지 47 ms, 총 15,086 ms가 걸렸다. Snapdragon 8 Elite Extreme Gen 6(NPU)는 초당 50.7토큰(921토큰), 입력 35.6, 179 ms, 19,226 ms를 기록했다."
+                "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아가고, Omarchy(에이전트형 OS)도 기본 설치돼 있으며, Windows, Android, macOS VMs를 지원한다(macOS는 사용자가 직접 설치). 에이전트는 컴퓨터나 휴대폰에서처럼 사용자가 허용한 앱과 파일로 24/7 일한다. NanoNode는 전용 보안 칩으로 저장 데이터를 암호화하므로(Low 모델은 선택 사항) 모든 작업을 클라우드로 보내지 않고 서버에서 처리할 수 있어 완전한 프라이버시를 보장한다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "추가 테스트에서는 Apple A20 Pro가 ~145 tok/s로 1위에 올랐고, Tensor G6가 ~80 tok/s, Snapdragon 8 Elite Extreme Gen 6가 ~48 tok/s, MediaTek Dimensity 9600 Pro가 ~23 tok/s로 뒤를 이었다."
+                "x": "Medium 이상 에디션은 Qwen3.8 Flash-Next로 로컬에서 프런티어급 인텔리전스를 구동한다. Mixture-of-experts(전문가 혼합) 추론으로 전문가 가중치 대부분을 RAM에 두고, GPU가 프리필과 디코딩을 가속한다. 채팅, 코딩, 이미지, 영상, 음성용 오픈 모델이 기본 설치돼 있으며 토큰 제한은 없다."
+              },
+              {
+                "t": "p",
+                "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tensor G6が\nSnapdragonに勝つ",
-          "body": "Gemini Nano 4 Fastで、Tensor G6のTPUが他社NPUより速い。",
-          "mini_headline": "Tensor G6、AIでSnapdragonを上回る",
+          "headline": "BIMのNanoNode\nAIエージェント常時稼働",
+          "body": "BIM ComputingがローカルAI端末NanoNodeを£799から受注開始した。",
+          "mini_headline": "ローカルAIエージェント機NanoNode",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "テックアナリストのMax Weinbachが合成テストではなくGoogle AI Edge Galleryアプリで行った実使用ベンチマークで、GoogleのPixel 11 Pro XLとXiaomiの18 Pro Maxの間に、オンデバイスAI性能の大きな差が浮かび上がった。PixelはTPU上で\"Gemini Nano 4 Fast\"（Gemma 4 E2B）と\"Gemini Nano 4 Full\"（Gemma 4 E4B）の両方を使えるが、XiaomiはSnapdragon 8 Elite Extreme Gen 6のNPU上で\"Fast\"版に限られる。"
+                "x": "BIM Groupe Holding International Limitedのコンピューティング・高性能コンピューティング(HPC)部門であるBIM Computingは本日、NanoNodeの受注を開始した。ノートパソコンの電源が落ちたりオフィスが閉まったりしても、ローカルでホストされたエージェントが安全に動き続ける。BIM ComputingはNVIDIA Inceptionプログラムのメンバーである。"
               },
               {
                 "t": "p",
-                "x": "両機はAICoreアプリで出力上限8,000トークンと同一に設定し、同じプロンプトを与えた。Tensor G6（TPU）は毎秒69.8トークン（1,047トークン）を生成し、入力は毎秒63.7トークン、最初のトークンまで47 ms、合計15,086 msだった。Snapdragon 8 Elite Extreme Gen 6（NPU）は毎秒50.7トークン（921トークン）、入力35.6、179 ms、19,226 msにとどまった。"
+                "x": "NanoNodeはUbuntuベースのBIM OSで動作し、Omarchy(エージェント型OS)もプリインストールされており、Windows、Android、macOSのVMs(macOSはユーザー自身がインストール)に対応する。エージェントは、コンピューターやスマートフォンと同様に、ユーザーが許可したアプリやファイルを使って24/7稼働する。NanoNodeは専用のセキュリティチップで保存データを暗号化するため(Lowでは選択式)、すべての作業をクラウドに送ることなくサーバー上で完結でき、完全なプライバシーを確保する。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "追加テストでは、AppleのA20 Proが~145 tok/sで首位に立ち、Tensor G6が~80 tok/s、Snapdragon 8 Elite Extreme Gen 6が~48 tok/s、MediaTek Dimensity 9600 Proが~23 tok/sと続いた。"
+                "x": "Medium以上のエディションは、Qwen3.8 Flash-Nextでフロンティア級のインテリジェンスをローカルで動かす。Mixture-of-experts推論により専門家の重みの大半をRAMに置き、GPUがプリフィルとデコードを高速化する。チャット、コーディング、画像、動画、音声向けのオープンモデルがプリインストールされ、トークン制限はない。"
+              },
+              {
+                "t": "p",
+                "x": "「中古のNVIDIAデータセンター向けGPUsを、デスクトップ用のアクセラレーターに再生している。当社のソフトウェアとドライバーにより、新しいハードウェアのわずかなコストで大規模モデルの推論が可能になる」と、BIM Groupe創業者のDamian Pyは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tensor G6端侧AI\n胜过Snapdragon",
-          "body": "Gemini Nano 4 Fast实测中，G6的TPU明显快于Qualcomm NPU。",
-          "mini_headline": "Tensor G6 AI性能胜过Snapdragon",
+          "headline": "BIM NanoNode\n让AI智能体本地常驻",
+          "body": "BIM Computing开售£799起的NanoNode，不靠云端全天运行AI智能体。",
+          "mini_headline": "NanoNode本地AI智能体主机",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "科技分析师Max Weinbach用Google AI Edge Gallery应用而非合成测试做了一次实际基准测试，结果显示Google Pixel 11 Pro XL与Xiaomi 18 Pro Max之间存在明显的端侧AI性能差距。Pixel在TPU上同时提供\"Gemini Nano 4 Fast\"（Gemma 4 E2B）和\"Gemini Nano 4 Full\"（Gemma 4 E4B），而Xiaomi只能在Snapdragon 8 Elite Extreme Gen 6的NPU上运行\"Fast\"版本。"
+                "x": "BIM Groupe Holding International Limited旗下的计算与高性能计算（HPC）部门BIM Computing今天开放NanoNode订购。即使笔记本电脑关机或办公室下班，它也能让本地托管的智能体继续安全工作。BIM Computing是NVIDIA Inception计划成员。"
               },
               {
                 "t": "p",
-                "x": "两台设备在AICore应用中设置完全相同，输出上限为8,000个token，并使用同一提示词。Tensor G6（TPU）每秒生成69.8个token（共1,047个），输入速度为每秒63.7个token，首个token耗时47 ms，总耗时15,086 ms。Snapdragon 8 Elite Extreme Gen 6（NPU）为每秒50.7个token（共921个），输入35.6，179 ms，19,226 ms。"
+                "x": "NanoNode运行基于Ubuntu的BIM OS，并预装Omarchy（智能体OS），支持Windows、Android和macOS VMs（macOS需用户自行安装）。智能体会像在你的电脑和手机上一样，使用你授权的应用和文件24/7工作。NanoNode通过专用安全芯片加密存储数据（Low版为可选），因此所有工作都能在服务器上完成，无需上传云端，确保完全隐私。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "在进一步测试中，Apple A20 Pro以~145 tok/s居首，其后依次是Tensor G6（~80 tok/s）、Snapdragon 8 Elite Extreme Gen 6（~48 tok/s）和MediaTek Dimensity 9600 Pro（~23 tok/s）。"
+                "x": "Medium及以上版本可借助Qwen3.8 Flash-Next在本地运行前沿级智能。Mixture-of-experts推理将大部分专家权重放在RAM中，GPU负责加速预填充和解码。聊天、编程、图像、视频和语音等开放模型均已预装，且没有token限制。"
+              },
+              {
+                "t": "p",
+                "x": "“我们把二手NVIDIA数据中心GPUs翻新为桌面用加速器。借助我们的软件和驱动，只需新硬件一小部分的成本即可进行大模型推理。”BIM Groupe创始人Damian Py表示。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tensor G6 supera a Snapdragon\ncon Gemini Nano en local",
-          "body": "Una prueba en AICore con Gemini Nano 4 Fast muestra que la TPU del Tensor G6 es más rápida que la NPU de Qualcomm.",
-          "mini_headline": "Tensor G6 supera a Snapdragon en AI",
+          "headline": "NanoNode de BIM mantiene\nagentes de AI en local",
+          "body": "BIM Computing abrió pedidos de NanoNode, una caja desde £799 que ejecuta agentes de AI locales sin pausa y sin nube.",
+          "mini_headline": "NanoNode, una caja local para agentes de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Google"
+                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
               },
               {
                 "t": "p",
-                "x": "Una prueba de rendimiento real del analista tecnológico Max Weinbach, hecha con la app Google AI Edge Gallery en lugar de pruebas sintéticas, revela una diferencia notable de rendimiento de AI en el dispositivo entre el Pixel 11 Pro XL de Google y el 18 Pro Max de Xiaomi. El Pixel ofrece tanto \"Gemini Nano 4 Fast\" (Gemma 4 E2B) como \"Gemini Nano 4 Full\" (Gemma 4 E4B) en su TPU, mientras que el Xiaomi se limita a la variante \"Fast\" en la NPU del Snapdragon 8 Elite Extreme Gen 6."
+                "x": "BIM Computing, la división de computación y computación de alto rendimiento (HPC) de BIM Groupe Holding International Limited, abrió hoy los pedidos de NanoNode. El equipo mantiene trabajando de forma segura a los agentes alojados localmente cuando el portátil se apaga o la oficina cierra. BIM Computing es miembro del programa NVIDIA Inception."
               },
               {
                 "t": "p",
-                "x": "Ambos dispositivos se configuraron de forma idéntica en la app AICore, con un límite de salida de 8,000 tokens, y recibieron el mismo prompt. El Tensor G6 (TPU) generó 69.8 tokens por segundo (1,047 tokens), con una entrada de 63.7 tokens por segundo, 47 ms hasta el primer token y 15,086 ms en total. El Snapdragon 8 Elite Extreme Gen 6 (NPU) logró 50.7 tokens por segundo (921 tokens), 35.6 de entrada, 179 ms y 19,226 ms."
+                "x": "NanoNode funciona con BIM OS (basado en Ubuntu), incluye Omarchy (OS agéntico) preinstalado y admite VMs de Windows, Android y macOS (macOS debe instalarlo el usuario). Los agentes trabajan 24/7 con las apps y los archivos que el usuario autorice, como en su computadora y su teléfono. NanoNode cifra los datos almacenados con un chip de seguridad dedicado (opcional en Low), de modo que todo el trabajo puede hacerse en el servidor sin pasar nunca por la nube, lo que garantiza una privacidad total."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/09/google-edge-ai-gallery-1.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Nadeem Sarwar / Digital Trends"
+                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
               },
               {
                 "t": "p",
-                "x": "En pruebas adicionales, el A20 Pro de Apple quedó primero con ~145 tok/s, seguido del Tensor G6 con ~80 tok/s, el Snapdragon 8 Elite Extreme Gen 6 con ~48 tok/s y el MediaTek Dimensity 9600 Pro con ~23 tok/s."
+                "x": "Las ediciones Medium y superiores ejecutan inteligencia de frontera en local con Qwen3.8 Flash-Next. La inferencia Mixture-of-experts mantiene la mayoría de los pesos de los expertos en RAM; la GPU acelera el prefill y la decodificación. Vienen preinstalados modelos abiertos para chat, programación, imágenes, video y voz, sin límites de tokens."
+              },
+              {
+                "t": "p",
+                "x": "«Reacondicionamos GPUs usadas de centros de datos de NVIDIA como aceleradores para uso de escritorio. Nuestro software y nuestros controladores hacen posible la inferencia de modelos grandes por una fracción del costo del hardware más nuevo», dijo Damian Py, fundador de BIM Groupe."
               }
             ]
           }
@@ -807,669 +1069,15 @@
       }
     },
     {
-      "id": "motorola-qira-21-phones",
+      "id": "lenovo-thinkbook14-wildcat",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Android 17과 함께\nQira 받는 폰 21종",
-      "body": "Motorola AI 비서 Qira가 Android 17과 함께 폰 21종에 온다.",
-      "mini_headline": "Motorola 폰 21종에 Qira",
+      "headline": "ThinkBook 14,\nWildcat Lake로",
+      "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
+      "mini_headline": "ThinkBook 14 AI 가격 공개",
       "tool": "Gadgets",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
-      "accent": "#f5a623",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-            "cap": "motorola signature 27, motorola razr fold"
-          },
-          {
-            "t": "p",
-            "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에는 브라질 뉴스룸 게시물로 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종을 공개했다. 2024년에 나온 모델도 여럿 들어갔다."
-          },
-          {
-            "t": "p",
-            "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌다. 다만 시장마다 대상 기종은 조금 다를 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 가게 해 준다. 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약도 지원한다. Android 17로 업그레이드하면 Qira 소개 알림이 뜨고, 배포는 단계적으로 이뤄진다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Motorola lists 21 phones\ngetting Qira with Android 17",
-          "body": "Qira, Motorola's AI assistant, comes with Android 17 to 21 Signature, Edge and Razr phones but skips every Moto G.",
-          "mini_headline": "21 Motorola phones get Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27 motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola announced in September that it was bringing Qira to more smartphones with Android 17. Now, in a post on its Brazilian newsroom, it has published a list of 21 phones that support its cross-device AI assistant, including several that launched in 2024."
-              },
-              {
-                "t": "p",
-                "x": "The list covers the Motorola Signature and Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro and 50 Ultra; and Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra and Razr Fold. The Moto G series is missing, though other markets could get a slightly different selection."
-              },
-              {
-                "t": "p",
-                "x": "Introduced by Motorola and Lenovo at CES 2026, Qira lets you pick up where you left off across Motorola and Lenovo devices, and can record, transcribe, summarize and translate conversations, generate images and wallpapers, and summarize missed notifications. Owners get a notification introducing Qira after upgrading to Android 17; the rollout is gradual."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Android 17과 함께\nQira 받는 폰 21종",
-          "body": "Motorola AI 비서 Qira가 Android 17과 함께 폰 21종에 온다.",
-          "mini_headline": "Motorola 폰 21종에 Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27, motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에는 브라질 뉴스룸 게시물로 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종을 공개했다. 2024년에 나온 모델도 여럿 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌다. 다만 시장마다 대상 기종은 조금 다를 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 가게 해 준다. 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약도 지원한다. Android 17로 업그레이드하면 Qira 소개 알림이 뜨고, 배포는 단계적으로 이뤄진다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Android 17で\nQira対応の21機種",
-          "body": "MotorolaのAI QiraがAndroid 17で21機種に搭載される。",
-          "mini_headline": "Motorola 21機種にQira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27、motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorolaは九月、Android 17とともにQiraをより多くのスマートフォンに展開すると発表していた。今回、ブラジルのニュースルームへの投稿で、デバイス横断型AIアシスタントQiraに対応する21機種のリストを公開した。2024年に発売された機種もいくつか含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "リストに含まれるのは、Motorola SignatureとSignature 27、Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro、50 Ultra、そしてRazr 70、70 Ultra、60、60 Ultra、50、50 Ultra、Razr Foldだ。Moto Gシリーズは入っていないが、他の市場では対象機種が多少異なる可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "MotorolaとLenovoがCES 2026で発表したQiraは、MotorolaとLenovoのデバイス間で作業の続きを引き継げるほか、会話の録音・文字起こし・要約・翻訳、画像や壁紙の生成、見逃した通知の要約ができる。Android 17へのアップグレード後にQiraを紹介する通知が届き、配信は段階的に進む。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Android 17推送\nQira覆盖21款手机",
-          "body": "Motorola AI助手Qira随Android 17登陆21款机型，Moto G缺席。",
-          "mini_headline": "21款Motorola手机获Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27、motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola曾在九月宣布，将随Android 17把Qira带到更多智能手机上。如今，它在巴西新闻中心发文，公布了支持这款跨设备AI助手的21款手机名单，其中包括数款2024年发布的机型。"
-              },
-              {
-                "t": "p",
-                "x": "名单包括Motorola Signature和Signature 27；Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro和50 Ultra；以及Razr 70、70 Ultra、60、60 Ultra、50、50 Ultra和Razr Fold。Moto G系列不在其列，不过其他市场的机型名单可能略有不同。"
-              },
-              {
-                "t": "p",
-                "x": "Qira由Motorola和Lenovo在CES 2026上推出，可让用户在Motorola与Lenovo设备之间接续未完成的工作，还能录制、转写、总结和翻译对话，生成图片和壁纸，并汇总错过的通知。用户升级到Android 17后会收到介绍Qira的通知，推送将逐步进行。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Motorola enumera 21 teléfonos\nque tendrán Qira con Android 17",
-          "body": "Qira, asistente de AI de Motorola, llega con Android 17 a 21 teléfonos Signature, Edge y Razr, pero no a los Moto G.",
-          "mini_headline": "21 teléfonos Motorola reciben Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27 y motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola anunció en septiembre que llevaría Qira a más smartphones con Android 17. Ahora, en una publicación de su sala de prensa de Brasil, ha difundido una lista de 21 teléfonos compatibles con su asistente de AI multidispositivo, entre ellos varios lanzados en 2024."
-              },
-              {
-                "t": "p",
-                "x": "La lista incluye los Motorola Signature y Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro y 50 Ultra; y Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold. La serie Moto G no figura, aunque otros mercados podrían recibir una selección algo distinta."
-              },
-              {
-                "t": "p",
-                "x": "Presentado por Motorola y Lenovo en CES 2026, Qira permite retomar lo que se estaba haciendo entre dispositivos Motorola y Lenovo, y puede grabar, transcribir, resumir y traducir conversaciones, generar imágenes y fondos de pantalla, y resumir notificaciones perdidas. Los usuarios reciben una notificación que presenta Qira tras actualizar a Android 17; el despliegue es gradual."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Android 17과 함께\nQira 받는 폰 21종",
-          "body": "Motorola AI 비서 Qira는 Android 17로 21종에 온다.",
-          "mini_headline": "Motorola 폰 21종에 Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27, motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola는 구월에 Android 17과 함께 Qira를 더 많은 스마트폰에 제공하겠다고 발표했다. 이번에 브라질 뉴스룸 게시물을 통해 기기 간 연동 AI 비서 Qira를 지원하는 폰 21종의 목록을 공개했으며, 여기에는 2024년에 출시된 모델도 여럿 포함됐다."
-              },
-              {
-                "t": "p",
-                "x": "목록에는 Motorola Signature와 Signature 27, Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro, 50 Ultra, 그리고 Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra, Razr Fold가 들어 있다. Moto G 시리즈는 빠졌지만, 다른 시장에서는 대상 기종이 조금 다를 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Motorola와 Lenovo가 CES 2026에서 선보인 Qira는 Motorola와 Lenovo 기기를 오가며 하던 작업을 이어 갈 수 있게 해 주고, 대화 녹음·받아쓰기·요약·번역, 이미지와 배경화면 생성, 놓친 알림 요약 기능을 제공한다. Android 17로 업그레이드하면 Qira를 소개하는 알림이 뜨며, 배포는 단계적으로 진행된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Android 17で\nQira対応の21機種",
-          "body": "MotorolaのAI QiraがAndroid 17で21機種に搭載される。",
-          "mini_headline": "Motorola 21機種にQira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27、motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorolaは九月、Android 17とともにQiraをより多くのスマートフォンに展開すると発表していた。今回、ブラジルのニュースルームへの投稿で、デバイス横断型AIアシスタントQiraに対応する21機種のリストを公開した。2024年に発売された機種もいくつか含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "リストに含まれるのは、Motorola SignatureとSignature 27、Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro、50 Ultra、そしてRazr 70、70 Ultra、60、60 Ultra、50、50 Ultra、Razr Foldだ。Moto Gシリーズは入っていないが、他の市場では対象機種が多少異なる可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "MotorolaとLenovoがCES 2026で発表したQiraは、MotorolaとLenovoのデバイス間で作業の続きを引き継げるほか、会話の録音・文字起こし・要約・翻訳、画像や壁紙の生成、見逃した通知の要約ができる。Android 17へのアップグレード後にQiraを紹介する通知が届き、配信は段階的に進む。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Android 17推送\nQira覆盖21款手机",
-          "body": "Motorola AI助手Qira随Android 17登陆21款机型，Moto G缺席。",
-          "mini_headline": "21款Motorola手机获Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27、motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola曾在九月宣布，将随Android 17把Qira带到更多智能手机上。如今，它在巴西新闻中心发文，公布了支持这款跨设备AI助手的21款手机名单，其中包括数款2024年发布的机型。"
-              },
-              {
-                "t": "p",
-                "x": "名单包括Motorola Signature和Signature 27；Edge 70、70 Fusion、70 Fusion Plus、70 Pro、Edge 60、60 Neo、60 Fusion、60 Pro、Edge 50 Neo、50 Fusion、50 Pro和50 Ultra；以及Razr 70、70 Ultra、60、60 Ultra、50、50 Ultra和Razr Fold。Moto G系列不在其列，不过其他市场的机型名单可能略有不同。"
-              },
-              {
-                "t": "p",
-                "x": "Qira由Motorola和Lenovo在CES 2026上推出，可让用户在Motorola与Lenovo设备之间接续未完成的工作，还能录制、转写、总结和翻译对话，生成图片和壁纸，并汇总错过的通知。用户升级到Android 17后会收到介绍Qira的通知，推送将逐步进行。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Motorola enumera 21 teléfonos\nque tendrán Qira con Android 17",
-          "body": "Qira, asistente de AI de Motorola, llega con Android 17 a 21 teléfonos Signature, Edge y Razr, pero no a los Moto G.",
-          "mini_headline": "21 teléfonos Motorola reciben Qira",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/motorola-signature-27-motorola-razr-fold-scaled.jpg",
-                "cap": "motorola signature 27 y motorola razr fold"
-              },
-              {
-                "t": "p",
-                "x": "Motorola anunció en septiembre que llevaría Qira a más smartphones con Android 17. Ahora, en una publicación de su sala de prensa de Brasil, ha difundido una lista de 21 teléfonos compatibles con su asistente de AI multidispositivo, entre ellos varios lanzados en 2024."
-              },
-              {
-                "t": "p",
-                "x": "La lista incluye los Motorola Signature y Signature 27; Edge 70, 70 Fusion, 70 Fusion Plus, 70 Pro, Edge 60, 60 Neo, 60 Fusion, 60 Pro, Edge 50 Neo, 50 Fusion, 50 Pro y 50 Ultra; y Razr 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold. La serie Moto G no figura, aunque otros mercados podrían recibir una selección algo distinta."
-              },
-              {
-                "t": "p",
-                "x": "Presentado por Motorola y Lenovo en CES 2026, Qira permite retomar lo que se estaba haciendo entre dispositivos Motorola y Lenovo, y puede grabar, transcribir, resumir y traducir conversaciones, generar imágenes y fondos de pantalla, y resumir notificaciones perdidas. Los usuarios reciben una notificación que presenta Qira tras actualizar a Android 17; el despliegue es gradual."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "meta-glasses-dutch-lawsuit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
-      "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
-      "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
-      "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-            "cap": "Meta"
-          },
-          {
-            "t": "p",
-            "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 Meta의 AI-powered Ray-Ban 안경을 네덜란드에서 팔지 못하게 해 달라고 법원에 요청했다. 이 안경으로 남을 몰래 찍을 수 있고 유럽 개인정보 보호법에도 어긋난다는 주장이다."
-          },
-          {
-            "t": "p",
-            "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 찍은 영상을 AI 모델 학습에 쓰지 말고 우려가 풀릴 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-            "cap": "Andy Boxall / Digital Trends"
-          },
-          {
-            "t": "p",
-            "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 반박했다. 유럽 법을 어기고 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장도 부인했다. EssilorLuxottica는 판매 금지가 지나치다는 입장이다."
-          },
-          {
-            "t": "p",
-            "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원 결정은 십이월 중순(mid-December)께 나온다. 그때까지 판매는 이어진다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Dutch groups sue to halt\nMeta's Ray-Ban AI glasses",
-          "body": "Dutch rights groups sued to halt sales of Meta's Ray-Ban AI glasses, citing covert recording and AI training risks.",
-          "mini_headline": "Dutch suit targets Meta glasses",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "According to Reuters, Dutch consumer and digital rights groups have asked a court to halt sales of Meta's AI-powered Ray-Ban glasses in the Netherlands, arguing they let people record others without their knowledge and violate European privacy laws."
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond and Offlimits want Meta to prevent covert recording, stop using captured footage to train AI models, and suspend sales until it addresses their concerns, seeking penalties of €100,000 per day for each defendant, capped at €100 million."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimits' lawyer cited changing rooms, hospitals, swimming pools, hotel rooms and playgrounds. Meta says a recording indicator light alerts people and denied processing European footage or using it to train AI models in violation of European laws; EssilorLuxottica called a sales ban disproportionate."
-              },
-              {
-                "t": "p",
-                "x": "Germany's consumer federation has also announced legal action against Meta and Ray-Ban. The Dutch court is expected to issue a decision in mid-December; until then, the glasses remain on sale."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
-          "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
-          "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 Meta의 AI-powered Ray-Ban 안경을 네덜란드에서 팔지 못하게 해 달라고 법원에 요청했다. 이 안경으로 남을 몰래 찍을 수 있고 유럽 개인정보 보호법에도 어긋난다는 주장이다."
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 찍은 영상을 AI 모델 학습에 쓰지 말고 우려가 풀릴 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 반박했다. 유럽 법을 어기고 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장도 부인했다. EssilorLuxottica는 판매 금지가 지나치다는 입장이다."
-              },
-              {
-                "t": "p",
-                "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원 결정은 십이월 중순(mid-December)께 나온다. 그때까지 판매는 이어진다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "オランダ団体がMetaの\nRay-Ban販売停止を提訴",
-          "body": "オランダの団体が無断撮影とAI学習の懸念からMetaのAI眼鏡の販売停止を求め提訴した。",
-          "mini_headline": "オランダで訴訟、Meta眼鏡が標的に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Reutersによると、オランダの消費者団体とデジタル権利団体が、MetaのAI-powered Ray-Ban眼鏡のオランダ国内での販売差し止めを裁判所に求めた。他人に気づかれずに撮影でき、欧州のプライバシー法に違反するとの主張である。"
-              },
-              {
-                "t": "p",
-                "x": "ConsumentenbondとOfflimitsは、Metaに対し無断撮影の防止、撮影映像のAIモデル学習への利用停止、懸念が解消されるまでの販売停止を求めている。被告ごとに1日€100,000、上限€100 millionの制裁金も請求した。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimitsの弁護士は更衣室、病院、プール、ホテルの客室、遊び場を例に挙げた。Metaは録画表示ランプが周囲に知らせると説明し、欧州の法に反して欧州の映像を処理したりAIモデルの学習に使ったりしていないと否定した。EssilorLuxotticaは販売禁止を過剰だとした。"
-              },
-              {
-                "t": "p",
-                "x": "ドイツの消費者連盟もMetaとRay-Banに対する法的措置を表明している。オランダの裁判所は十二月中旬（mid-December）に判断を示す見通しで、それまで眼鏡の販売は続く。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "荷兰团体诉请叫停Meta\nRay-Ban AI眼镜",
-          "body": "荷兰权益团体以偷拍和AI训练风险为由，起诉要求停售Meta的Ray-Ban AI眼镜。",
-          "mini_headline": "荷兰诉讼矛头指向Meta眼镜",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "据Reuters报道，荷兰消费者和数字权利团体已请求法院叫停Meta的AI-powered Ray-Ban眼镜在荷兰的销售，理由是这款眼镜能让人在他人不知情的情况下录像，并违反欧洲隐私法。"
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond和Offlimits要求Meta防止偷拍、停止用拍摄的影像训练AI模型，并在回应其关切之前暂停销售；他们还要求对每名被告按每天€100,000处罚，上限为€100 million。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimits的律师列举了更衣室、医院、游泳池、酒店客房和游乐场。Meta表示录像指示灯会提醒周围的人，并否认违反欧洲法律处理欧洲影像或将其用于训练AI模型；EssilorLuxottica称禁售措施过当。"
-              },
-              {
-                "t": "p",
-                "x": "德国消费者联合会也已宣布对Meta和Ray-Ban采取法律行动。荷兰法院预计在十二月中旬（mid-December）作出裁决，在此之前这款眼镜仍在销售。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Grupos neerlandeses demandan\nfrenar las Ray-Ban AI de Meta",
-          "body": "Grupos neerlandeses demandaron para frenar la venta de las Ray-Ban de Meta por grabación oculta y entrenamiento de AI.",
-          "mini_headline": "Demanda neerlandesa contra las gafas de Meta",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Según Reuters, grupos neerlandeses de consumidores y de derechos digitales han pedido a un tribunal que detenga la venta en los Países Bajos de las gafas Ray-Ban AI-powered de Meta, al argumentar que permiten grabar a otras personas sin que lo sepan y vulneran las leyes europeas de privacidad."
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond y Offlimits quieren que Meta impida las grabaciones encubiertas, deje de usar las imágenes captadas para entrenar modelos de AI y suspenda las ventas hasta atender sus preocupaciones; piden sanciones de €100,000 por día para cada demandado, con un tope de €100 million."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "La abogada de Offlimits citó probadores, hospitales, piscinas, habitaciones de hotel y parques infantiles. Meta afirma que una luz indicadora de grabación alerta a las personas y negó procesar imágenes europeas o usarlas para entrenar modelos de AI en contra de las leyes europeas; EssilorLuxottica calificó de desproporcionada una prohibición de venta."
-              },
-              {
-                "t": "p",
-                "x": "La federación de consumidores de Alemania también ha anunciado acciones legales contra Meta y Ray-Ban. Se espera que el tribunal neerlandés se pronuncie a mediados de diciembre (mid-December); hasta entonces, las gafas siguen a la venta."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "네덜란드 단체들, Meta\nRay-Ban 금지 소송",
-          "body": "네덜란드 단체들이 몰래 촬영 위험을 들어 Meta AI 안경 판매중지 소송을 냈다.",
-          "mini_headline": "네덜란드 소송, Meta 안경 겨냥",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Reuters에 따르면 네덜란드 소비자·디지털 권리 단체들이 법원에 Meta의 AI-powered Ray-Ban 안경의 네덜란드 내 판매를 중지해 달라고 요청했다. 이 안경으로 다른 사람을 본인 모르게 촬영할 수 있고, 유럽 개인정보 보호법에도 어긋난다는 주장이다."
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond와 Offlimits는 Meta가 몰래 촬영을 막고, 촬영된 영상을 AI 모델 학습에 쓰지 말며, 우려가 해소될 때까지 판매를 멈추라고 요구했다. 피고별로 하루 €100,000, 최대 €100 million의 강제금도 청구했다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimits 측 변호사는 탈의실, 병원, 수영장, 호텔 객실, 놀이터를 예로 들었다. Meta는 녹화 표시등이 주변에 촬영 사실을 알린다고 밝히고, 유럽 법을 어겨 유럽 영상을 처리하거나 AI 모델 학습에 썼다는 주장을 부인했다. EssilorLuxottica는 판매 금지가 과도하다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "독일 소비자연맹도 Meta와 Ray-Ban을 상대로 법적 조치를 예고했다. 네덜란드 법원의 결정은 십이월 중순(mid-December)께 나올 전망이며, 그때까지 안경은 계속 판매된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "オランダ団体がMetaの\nRay-Ban販売停止を提訴",
-          "body": "オランダの団体が無断撮影とAI学習の懸念からMetaのAI眼鏡の販売停止を求め提訴した。",
-          "mini_headline": "オランダで訴訟、Meta眼鏡が標的に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Reutersによると、オランダの消費者団体とデジタル権利団体が、MetaのAI-powered Ray-Ban眼鏡のオランダ国内での販売差し止めを裁判所に求めた。他人に気づかれずに撮影でき、欧州のプライバシー法に違反するとの主張である。"
-              },
-              {
-                "t": "p",
-                "x": "ConsumentenbondとOfflimitsは、Metaに対し無断撮影の防止、撮影映像のAIモデル学習への利用停止、懸念が解消されるまでの販売停止を求めている。被告ごとに1日€100,000、上限€100 millionの制裁金も請求した。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimitsの弁護士は更衣室、病院、プール、ホテルの客室、遊び場を例に挙げた。Metaは録画表示ランプが周囲に知らせると説明し、欧州の法に反して欧州の映像を処理したりAIモデルの学習に使ったりしていないと否定した。EssilorLuxotticaは販売禁止を過剰だとした。"
-              },
-              {
-                "t": "p",
-                "x": "ドイツの消費者連盟もMetaとRay-Banに対する法的措置を表明している。オランダの裁判所は十二月中旬（mid-December）に判断を示す見通しで、それまで眼鏡の販売は続く。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "荷兰团体诉请叫停Meta\nRay-Ban AI眼镜",
-          "body": "荷兰权益团体以偷拍和AI训练风险为由，起诉要求停售Meta的Ray-Ban AI眼镜。",
-          "mini_headline": "荷兰诉讼矛头指向Meta眼镜",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "据Reuters报道，荷兰消费者和数字权利团体已请求法院叫停Meta的AI-powered Ray-Ban眼镜在荷兰的销售，理由是这款眼镜能让人在他人不知情的情况下录像，并违反欧洲隐私法。"
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond和Offlimits要求Meta防止偷拍、停止用拍摄的影像训练AI模型，并在回应其关切之前暂停销售；他们还要求对每名被告按每天€100,000处罚，上限为€100 million。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "Offlimits的律师列举了更衣室、医院、游泳池、酒店客房和游乐场。Meta表示录像指示灯会提醒周围的人，并否认违反欧洲法律处理欧洲影像或将其用于训练AI模型；EssilorLuxottica称禁售措施过当。"
-              },
-              {
-                "t": "p",
-                "x": "德国消费者联合会也已宣布对Meta和Ray-Ban采取法律行动。荷兰法院预计在十二月中旬（mid-December）作出裁决，在此之前这款眼镜仍在销售。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Grupos neerlandeses demandan\nfrenar las Ray-Ban AI de Meta",
-          "body": "Grupos neerlandeses demandaron para frenar la venta de las Ray-Ban de Meta por grabación oculta y entrenamiento de AI.",
-          "mini_headline": "Demanda neerlandesa contra las gafas de Meta",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Meta"
-              },
-              {
-                "t": "p",
-                "x": "Según Reuters, grupos neerlandeses de consumidores y de derechos digitales han pedido a un tribunal que detenga la venta en los Países Bajos de las gafas Ray-Ban AI-powered de Meta, al argumentar que permiten grabar a otras personas sin que lo sepan y vulneran las leyes europeas de privacidad."
-              },
-              {
-                "t": "p",
-                "x": "Consumentenbond y Offlimits quieren que Meta impida las grabaciones encubiertas, deje de usar las imágenes captadas para entrenar modelos de AI y suspenda las ventas hasta atender sus preocupaciones; piden sanciones de €100,000 por día para cada demandado, con un tope de €100 million."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/05/ray-ban-meta-front.jpg?resize=3000%2C2000&ssl=1",
-                "cap": "Andy Boxall / Digital Trends"
-              },
-              {
-                "t": "p",
-                "x": "La abogada de Offlimits citó probadores, hospitales, piscinas, habitaciones de hotel y parques infantiles. Meta afirma que una luz indicadora de grabación alerta a las personas y negó procesar imágenes europeas o usarlas para entrenar modelos de AI en contra de las leyes europeas; EssilorLuxottica calificó de desproporcionada una prohibición de venta."
-              },
-              {
-                "t": "p",
-                "x": "La federación de consumidores de Alemania también ha anunciado acciones legales contra Meta y Ray-Ban. Se espera que el tribunal neerlandés se pronuncie a mediados de diciembre (mid-December); hasta entonces, las gafas siguen a la venta."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "openai-apple-countersuit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
-      "body": "OpenAI는 Apple이 전 직원으로 설계를 빼내고 공급사를 압박했다고 주장했다.",
-      "mini_headline": "OpenAI, Apple에 맞소송",
-      "tool": "Gadgets",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1477,155 +1085,221 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-            "cap": "OpenAI vs Apple"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
           },
           {
             "t": "p",
-            "x": "OpenAI가 금요일 Apple에 맞소송을 내며 영업비밀 탈취를 문제 삼았다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보냈다고 한다. OpenAI는 그가 Apple 요청으로 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
+            "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매에 들어갔다. 현지 판매명은 ThinkBook 14 AI (2027)다. 프로세서는 최대 4.8 GHz로 도는 여섯 코어 Intel Core 7 350이고 17 TOPS NPU를 품었다. Lenovo는 여기에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 짝지었다."
           },
           {
             "t": "p",
-            "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박했다고 한다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
+            "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도에 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역이다. 배터리는 65 Wh이고 65 W USB-C 충전을 지원한다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
           },
           {
             "t": "p",
-            "x": "앞서 칠월에는 Apple이 먼저 OpenAI를 고소했다. 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어를 만들려고 영업비밀을 훔쳤다는 주장이었다. OpenAI는 영업비밀 유용, 공급사 계약 불법 간섭, 고용 제한의 불법 집행을 들어 구제를 청구했다."
+            "x": "Wi-Fi 7과 180도 힌지, IR 얼굴 인식과 물리적 프라이버시 셔터를 단 5MP 웹캠도 갖췄다. 중국 모델에는 Lenovo의 Tianxi AI 소프트웨어가 들어가 회의 기록과 실시간 번역, 문서 검색을 돕는다."
+          },
+          {
+            "t": "p",
+            "x": "중국 JD.com의 Lenovo 공식 스토어에는 ThinkBook 14 AI가 7,999위안(약 $1,200)에 올라왔다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI countersues Apple\nover AI hardware secrets",
-          "body": "OpenAI's countersuit says Apple got unreleased OpenAI device designs via an ex-employee and pressured suppliers.",
-          "mini_headline": "OpenAI countersues Apple",
+          "headline": "Lenovo's ThinkBook 14 AI\nruns on Wildcat Lake",
+          "body": "Lenovo opened reservations in China for the ThinkBook 14 AI at 7,999 yuan, with a 17 TOPS NPU for on-device AI.",
+          "mini_headline": "ThinkBook 14 AI gets a price",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI on Friday filed a countersuit against Apple, accusing the Cupertino company of trade secret theft. According to OpenAI, former Apple worker \"Employee X\" was hired at OpenAI then left after six months to return to Apple, allegedly sending confidential files to personal accounts, including device designs and manufacturing results of at least one unreleased OpenAI product. OpenAI claims he briefed senior Apple personnel on its hardware plans at Apple's request."
+                "x": "Lenovo has opened reservations for the ThinkBook 14 G10 IWC in China, where it is marketed as the ThinkBook 14 AI (2027). The configuration features an Intel Core 7 350, a six-core processor with a maximum clock speed of 4.8 GHz and a 17 TOPS NPU. Lenovo pairs the processor with 16 GB of DDR5-5600 RAM and a 1 TB PCIe 4.0 SSD."
               },
               {
                 "t": "p",
-                "x": "Apple allegedly pressured its suppliers to limit work for OpenAI to \"impede OpenAI's independent access to critical manufacturing services and talent.\" One manufacturer declined to continue OpenAI work; another moved it onto a nighttime shift of an anodizing process after Apple objected."
+                "x": "The 14-inch IPS display has a resolution of 2560 x 1600 pixels, a 120 Hz refresh rate, 500 nits of typical brightness and 100% sRGB coverage, alongside a 65 Wh battery that supports 65 W USB-C charging."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple first sued OpenAI in July, accusing employees Chang Liu and Tang Tan of stealing trade secrets to develop new AI hardware. OpenAI asks for relief for misappropriation of its trade secrets, unlawful interference with supplier contracts, and unlawful enforcement of employment restrictions."
+                "x": "Other features include Wi-Fi 7, a 5MP webcam with IR facial recognition and a physical privacy shutter, and a 180-degree hinge. The Chinese model also comes with Lenovo's Tianxi AI software, which supports meeting transcription, real-time translation and document search."
+              },
+              {
+                "t": "p",
+                "x": "Lenovo's official JD.com store has listed the ThinkBook 14 AI at 7,999 yuan (approximately $1,200) in China."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
-          "body": "OpenAI는 Apple이 전 직원으로 설계를 빼내고 공급사를 압박했다고 주장했다.",
-          "mini_headline": "OpenAI, Apple에 맞소송",
+          "headline": "ThinkBook 14,\nWildcat Lake로",
+          "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
+          "mini_headline": "ThinkBook 14 AI 가격 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 금요일 Apple에 맞소송을 내며 영업비밀 탈취를 문제 삼았다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보냈다고 한다. OpenAI는 그가 Apple 요청으로 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
+                "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매에 들어갔다. 현지 판매명은 ThinkBook 14 AI (2027)다. 프로세서는 최대 4.8 GHz로 도는 여섯 코어 Intel Core 7 350이고 17 TOPS NPU를 품었다. Lenovo는 여기에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 짝지었다."
               },
               {
                 "t": "p",
-                "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박했다고 한다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
+                "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도에 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역이다. 배터리는 65 Wh이고 65 W USB-C 충전을 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "앞서 칠월에는 Apple이 먼저 OpenAI를 고소했다. 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어를 만들려고 영업비밀을 훔쳤다는 주장이었다. OpenAI는 영업비밀 유용, 공급사 계약 불법 간섭, 고용 제한의 불법 집행을 들어 구제를 청구했다."
+                "x": "Wi-Fi 7과 180도 힌지, IR 얼굴 인식과 물리적 프라이버시 셔터를 단 5MP 웹캠도 갖췄다. 중국 모델에는 Lenovo의 Tianxi AI 소프트웨어가 들어가 회의 기록과 실시간 번역, 문서 검색을 돕는다."
+              },
+              {
+                "t": "p",
+                "x": "중국 JD.com의 Lenovo 공식 스토어에는 ThinkBook 14 AI가 7,999위안(약 $1,200)에 올라왔다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI、Appleを\nAI機器の機密で逆提訴",
-          "body": "OpenAIは、Appleが元社員経由で未発表の設計を得て供給元に圧力をかけたと反訴した。",
-          "mini_headline": "OpenAI、Appleを反訴",
+          "headline": "ThinkBook 14\nWildcat Lake搭載",
+          "body": "LenovoのThinkBook 14 AIは17 TOPS NPU搭載で7,999元だ。",
+          "mini_headline": "ThinkBook 14 AIの価格が判明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAIは金曜日、Appleを相手取って反訴を起こし、営業秘密の窃取を訴えた。OpenAIによると、Apple出身の\"Employee X\"はOpenAIに採用された後、半年で退職してAppleに戻り、その際に未発表のOpenAI製品少なくとも一つのデバイス設計や製造結果を含む機密ファイルを個人アカウントに送ったとされる。OpenAIは、彼がAppleの要請でApple幹部に自社のハードウェア計画を説明したと主張している。"
+                "x": "Lenovoは中国でThinkBook 14 G10 IWCの予約受付を開始した。同国ではThinkBook 14 AI (2027)の名称で販売される。この構成はIntel Core 7 350を搭載する。最大クロック4.8 GHzの六コアプロセッサーで、17 TOPSのNPUを備える。Lenovoはこのプロセッサーに16 GBのDDR5-5600 RAMと1 TBのPCIe 4.0 SSDを組み合わせている。"
               },
               {
                 "t": "p",
-                "x": "Appleは\"impede OpenAI's independent access to critical manufacturing services and talent\"ため、サプライヤーにOpenAI向けの作業を制限するよう圧力をかけたとされる。あるメーカーはOpenAIの作業継続を断り、別のメーカーはAppleの反対を受けてOpenAIの作業を陽極酸化工程の夜間シフトに移した。"
+                "x": "14インチのIPSディスプレイは解像度2560 x 1600ピクセル、リフレッシュレート120 Hz、標準輝度500ニト、sRGBカバー率100%で、65 WのUSB-C充電に対応する65 Whバッテリーを搭載する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "先に提訴したのはAppleで、七月に社員のChang LiuとTang Tanが新たなAIハードウェア開発のために営業秘密を盗んだとしてOpenAIを訴えていた。OpenAIは、営業秘密の不正使用、サプライヤー契約への不法な干渉、雇用制限の不法な執行について救済を求めている。"
+                "x": "そのほか、Wi-Fi 7、IR顔認証と物理プライバシーシャッター付きの5MPウェブカメラ、180度ヒンジを備える。中国モデルには、会議の文字起こし、リアルタイム翻訳、文書検索に対応するLenovoのTianxi AIソフトウェアも搭載される。"
+              },
+              {
+                "t": "p",
+                "x": "Lenovoの公式JD.comストアは、中国でThinkBook 14 AIを7,999元(約$1,200)で掲載している。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI反诉Apple\n指其窃取AI硬件机密",
-          "body": "OpenAI反诉称，Apple经前员工获取其未发布设备设计，并向供应商施压。",
-          "mini_headline": "OpenAI反诉Apple",
+          "headline": "ThinkBook 14\n搭载Wildcat Lake",
+          "body": "Lenovo ThinkBook 14 AI配17 TOPS NPU，售价7,999元。",
+          "mini_headline": "ThinkBook 14 AI定价公布",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI周五对Apple提起反诉，指控这家库比蒂诺公司窃取商业机密。据OpenAI称，前Apple员工\"Employee X\"受聘于OpenAI，六个月后离职重返Apple，据称曾将机密文件发送至个人账户，其中包括至少一款未发布OpenAI产品的设备设计和制造结果。OpenAI称，他应Apple要求向Apple高层介绍了OpenAI的硬件计划。"
+                "x": "Lenovo已在中国开启ThinkBook 14 G10 IWC预订，该机型在中国以ThinkBook 14 AI (2027)之名销售。此配置搭载Intel Core 7 350，这是一款最高频率4.8 GHz的六核处理器，并配备17 TOPS NPU。Lenovo为其搭配了16 GB DDR5-5600 RAM和1 TB PCIe 4.0 SSD。"
               },
               {
                 "t": "p",
-                "x": "据称Apple向供应商施压，要求限制为OpenAI提供的服务，以\"impede OpenAI's independent access to critical manufacturing services and talent\"。一家制造商拒绝继续承接OpenAI的业务；另一家在Apple反对后，把OpenAI的业务挪到了阳极氧化工序的夜班。"
+                "x": "这块14英寸IPS屏幕分辨率为2560 x 1600像素，刷新率120 Hz，典型亮度500尼特，sRGB色域覆盖100%，并配有支持65 W USB-C充电的65 Wh电池。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple于七月率先起诉OpenAI，指控员工Chang Liu和Tang Tan窃取商业机密以开发新的AI硬件。OpenAI请求法院就其商业机密被盗用、供应商合同遭非法干涉以及雇佣限制被非法执行给予救济。"
+                "x": "其他配置包括Wi-Fi 7、带IR人脸识别和物理隐私遮挡的5MP摄像头，以及180度铰链。中国版还预装Lenovo的Tianxi AI软件，支持会议转写、实时翻译和文档搜索。"
+              },
+              {
+                "t": "p",
+                "x": "Lenovo在JD.com的官方店将ThinkBook 14 AI在中国的售价标为7,999元（约合$1,200）。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI contrademanda a Apple\npor secretos de hardware de AI",
-          "body": "Según la contrademanda de OpenAI, Apple obtuvo diseños inéditos de OpenAI vía un exempleado y presionó a proveedores.",
-          "mini_headline": "OpenAI contrademanda a Apple",
+          "headline": "El ThinkBook 14 AI de Lenovo\nllega con Wildcat Lake",
+          "body": "Lenovo abrió las reservas en China del ThinkBook 14 AI por 7,999 yuanes, con una NPU de 17 TOPS para AI local.",
+          "mini_headline": "El ThinkBook 14 AI ya tiene precio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI presentó el viernes una contrademanda contra Apple en la que acusa a la empresa de Cupertino de robo de secretos comerciales. Según OpenAI, un antiguo trabajador de Apple, \"Employee X\", fue contratado por OpenAI y se marchó a los seis meses para volver a Apple, y presuntamente envió archivos confidenciales a cuentas personales, entre ellos diseños de dispositivos y resultados de fabricación de al menos un producto de OpenAI no lanzado. OpenAI afirma que, a petición de Apple, informó a altos cargos de Apple sobre sus planes de hardware."
+                "x": "Lenovo abrió las reservas del ThinkBook 14 G10 IWC en China, donde se comercializa como ThinkBook 14 AI (2027). La configuración incluye un Intel Core 7 350, un procesador de seis núcleos con una frecuencia máxima de 4.8 GHz y una NPU de 17 TOPS. Lenovo combina el procesador con 16 GB de RAM DDR5-5600 y un SSD PCIe 4.0 de 1 TB."
               },
               {
                 "t": "p",
-                "x": "Apple habría presionado a sus proveedores para limitar el trabajo para OpenAI con el fin de \"impede OpenAI's independent access to critical manufacturing services and talent\". Un fabricante se negó a seguir trabajando para OpenAI; otro trasladó ese trabajo a un turno nocturno de un proceso de anodizado después de que Apple se opusiera."
+                "x": "La pantalla IPS de 14 pulgadas tiene una resolución de 2560 x 1600 píxeles, una frecuencia de actualización de 120 Hz, 500 nits de brillo típico y una cobertura del 100% de sRGB, junto a una batería de 65 Wh compatible con carga USB-C de 65 W."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple demandó primero a OpenAI en julio, acusando a los empleados Chang Liu y Tang Tan de robar secretos comerciales para desarrollar nuevo hardware de AI. OpenAI pide reparación por la apropiación indebida de sus secretos comerciales, la interferencia ilícita en contratos con proveedores y la aplicación ilícita de restricciones laborales."
+                "x": "Otras características incluyen Wi-Fi 7, una cámara web de 5MP con reconocimiento facial por IR y obturador físico de privacidad, y una bisagra de 180 grados. El modelo chino también incluye el software Tianxi AI de Lenovo, que permite transcribir reuniones, traducir en tiempo real y buscar documentos."
+              },
+              {
+                "t": "p",
+                "x": "La tienda oficial de Lenovo en JD.com ha publicado el ThinkBook 14 AI a 7,999 yuanes (aproximadamente $1,200) en China."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
@@ -1633,109 +1307,565 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenAI, Apple에\nAI 하드웨어 기밀 맞소송",
-          "body": "OpenAI는 Apple이 전 직원으로 설계를 얻고 공급사를 압박했다고 밝혔다.",
-          "mini_headline": "OpenAI, Apple에 맞소송",
+          "headline": "ThinkBook 14,\nWildcat Lake로",
+          "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
+          "mini_headline": "ThinkBook 14 AI 가격 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI는 금요일 Apple을 상대로 맞소송을 내고 영업비밀 탈취 혐의를 제기했다. OpenAI에 따르면 Apple 출신 \"Employee X\"는 OpenAI에 채용됐다가 여섯 달 만에 퇴사해 Apple로 돌아갔으며, 그 과정에서 출시되지 않은 OpenAI 제품 최소 한 개의 기기 설계와 제조 결과 등 기밀 파일을 개인 계정으로 보낸 것으로 알려졌다. OpenAI는 그가 Apple의 요청에 따라 Apple 고위 인사들에게 자사 하드웨어 계획을 설명했다고 주장한다."
+                "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매를 시작했다. 중국에서는 ThinkBook 14 AI (2027)라는 이름으로 판매된다. 이 구성은 최대 클럭 4.8 GHz의 여섯 코어 프로세서 Intel Core 7 350과 17 TOPS NPU를 갖췄다. Lenovo는 이 프로세서에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 조합했다."
               },
               {
                 "t": "p",
-                "x": "Apple은 \"impede OpenAI's independent access to critical manufacturing services and talent\"하려고 공급사들에 OpenAI 관련 작업을 줄이라고 압박한 것으로 알려졌다. 한 제조사는 OpenAI 작업을 더 이어 가지 않기로 했고, 다른 제조사는 Apple이 반대하자 OpenAI 작업을 아노다이징 공정의 야간 교대조로 옮겼다."
+                "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도, 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역을 갖췄고, 65 W USB-C 충전을 지원하는 65 Wh 배터리를 넣었다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "앞서 칠월 Apple이 먼저 OpenAI를 고소하며, 직원 Chang Liu와 Tang Tan이 새 AI 하드웨어 개발을 위해 영업비밀을 훔쳤다고 주장했다. OpenAI는 영업비밀 유용, 공급사 계약에 대한 불법 간섭, 고용 제한의 불법 집행에 대한 구제를 요청했다."
+                "x": "그 밖에 Wi-Fi 7, IR 얼굴 인식과 물리적 프라이버시 셔터를 갖춘 5MP 웹캠, 180도 힌지를 갖췄다. 중국 모델에는 회의 기록, 실시간 번역, 문서 검색을 지원하는 Lenovo의 Tianxi AI 소프트웨어도 들어간다."
+              },
+              {
+                "t": "p",
+                "x": "Lenovo 공식 JD.com 스토어는 중국에서 ThinkBook 14 AI를 7,999위안(약 $1,200)에 올렸다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI、Appleを\nAI機器の機密で逆提訴",
-          "body": "OpenAIは、Appleが元社員経由で未発表の設計を得て供給元に圧力をかけたと反訴した。",
-          "mini_headline": "OpenAI、Appleを反訴",
+          "headline": "ThinkBook 14\nWildcat Lake搭載",
+          "body": "LenovoのThinkBook 14 AIは17 TOPS NPU搭載で7,999元だ。",
+          "mini_headline": "ThinkBook 14 AIの価格が判明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAIは金曜日、Appleを相手取って反訴を起こし、営業秘密の窃取を訴えた。OpenAIによると、Apple出身の\"Employee X\"はOpenAIに採用された後、半年で退職してAppleに戻り、その際に未発表のOpenAI製品少なくとも一つのデバイス設計や製造結果を含む機密ファイルを個人アカウントに送ったとされる。OpenAIは、彼がAppleの要請でApple幹部に自社のハードウェア計画を説明したと主張している。"
+                "x": "Lenovoは中国でThinkBook 14 G10 IWCの予約受付を開始した。同国ではThinkBook 14 AI (2027)の名称で販売される。この構成はIntel Core 7 350を搭載する。最大クロック4.8 GHzの六コアプロセッサーで、17 TOPSのNPUを備える。Lenovoはこのプロセッサーに16 GBのDDR5-5600 RAMと1 TBのPCIe 4.0 SSDを組み合わせている。"
               },
               {
                 "t": "p",
-                "x": "Appleは\"impede OpenAI's independent access to critical manufacturing services and talent\"ため、サプライヤーにOpenAI向けの作業を制限するよう圧力をかけたとされる。あるメーカーはOpenAIの作業継続を断り、別のメーカーはAppleの反対を受けてOpenAIの作業を陽極酸化工程の夜間シフトに移した。"
+                "x": "14インチのIPSディスプレイは解像度2560 x 1600ピクセル、リフレッシュレート120 Hz、標準輝度500ニト、sRGBカバー率100%で、65 WのUSB-C充電に対応する65 Whバッテリーを搭載する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "先に提訴したのはAppleで、七月に社員のChang LiuとTang Tanが新たなAIハードウェア開発のために営業秘密を盗んだとしてOpenAIを訴えていた。OpenAIは、営業秘密の不正使用、サプライヤー契約への不法な干渉、雇用制限の不法な執行について救済を求めている。"
+                "x": "そのほか、Wi-Fi 7、IR顔認証と物理プライバシーシャッター付きの5MPウェブカメラ、180度ヒンジを備える。中国モデルには、会議の文字起こし、リアルタイム翻訳、文書検索に対応するLenovoのTianxi AIソフトウェアも搭載される。"
+              },
+              {
+                "t": "p",
+                "x": "Lenovoの公式JD.comストアは、中国でThinkBook 14 AIを7,999元(約$1,200)で掲載している。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI反诉Apple\n指其窃取AI硬件机密",
-          "body": "OpenAI反诉称，Apple经前员工获取其未发布设备设计，并向供应商施压。",
-          "mini_headline": "OpenAI反诉Apple",
+          "headline": "ThinkBook 14\n搭载Wildcat Lake",
+          "body": "Lenovo ThinkBook 14 AI配17 TOPS NPU，售价7,999元。",
+          "mini_headline": "ThinkBook 14 AI定价公布",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI周五对Apple提起反诉，指控这家库比蒂诺公司窃取商业机密。据OpenAI称，前Apple员工\"Employee X\"受聘于OpenAI，六个月后离职重返Apple，据称曾将机密文件发送至个人账户，其中包括至少一款未发布OpenAI产品的设备设计和制造结果。OpenAI称，他应Apple要求向Apple高层介绍了OpenAI的硬件计划。"
+                "x": "Lenovo已在中国开启ThinkBook 14 G10 IWC预订，该机型在中国以ThinkBook 14 AI (2027)之名销售。此配置搭载Intel Core 7 350，这是一款最高频率4.8 GHz的六核处理器，并配备17 TOPS NPU。Lenovo为其搭配了16 GB DDR5-5600 RAM和1 TB PCIe 4.0 SSD。"
               },
               {
                 "t": "p",
-                "x": "据称Apple向供应商施压，要求限制为OpenAI提供的服务，以\"impede OpenAI's independent access to critical manufacturing services and talent\"。一家制造商拒绝继续承接OpenAI的业务；另一家在Apple反对后，把OpenAI的业务挪到了阳极氧化工序的夜班。"
+                "x": "这块14英寸IPS屏幕分辨率为2560 x 1600像素，刷新率120 Hz，典型亮度500尼特，sRGB色域覆盖100%，并配有支持65 W USB-C充电的65 Wh电池。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple于七月率先起诉OpenAI，指控员工Chang Liu和Tang Tan窃取商业机密以开发新的AI硬件。OpenAI请求法院就其商业机密被盗用、供应商合同遭非法干涉以及雇佣限制被非法执行给予救济。"
+                "x": "其他配置包括Wi-Fi 7、带IR人脸识别和物理隐私遮挡的5MP摄像头，以及180度铰链。中国版还预装Lenovo的Tianxi AI软件，支持会议转写、实时翻译和文档搜索。"
+              },
+              {
+                "t": "p",
+                "x": "Lenovo在JD.com的官方店将ThinkBook 14 AI在中国的售价标为7,999元（约合$1,200）。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI contrademanda a Apple\npor secretos de hardware de AI",
-          "body": "Según la contrademanda de OpenAI, Apple obtuvo diseños inéditos de OpenAI vía un exempleado y presionó a proveedores.",
-          "mini_headline": "OpenAI contrademanda a Apple",
+          "headline": "El ThinkBook 14 AI de Lenovo\nllega con Wildcat Lake",
+          "body": "Lenovo abrió las reservas en China del ThinkBook 14 AI por 7,999 yuanes, con una NPU de 17 TOPS para AI local.",
+          "mini_headline": "El ThinkBook 14 AI ya tiene precio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/TlCrSEYb_apobE302EvwVHP-JSc=/2763x/article-new/2026/05/OpenAI-vs-Apple-Feature.jpg",
-                "cap": "OpenAI vs Apple"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
               },
               {
                 "t": "p",
-                "x": "OpenAI presentó el viernes una contrademanda contra Apple en la que acusa a la empresa de Cupertino de robo de secretos comerciales. Según OpenAI, un antiguo trabajador de Apple, \"Employee X\", fue contratado por OpenAI y se marchó a los seis meses para volver a Apple, y presuntamente envió archivos confidenciales a cuentas personales, entre ellos diseños de dispositivos y resultados de fabricación de al menos un producto de OpenAI no lanzado. OpenAI afirma que, a petición de Apple, informó a altos cargos de Apple sobre sus planes de hardware."
+                "x": "Lenovo abrió las reservas del ThinkBook 14 G10 IWC en China, donde se comercializa como ThinkBook 14 AI (2027). La configuración incluye un Intel Core 7 350, un procesador de seis núcleos con una frecuencia máxima de 4.8 GHz y una NPU de 17 TOPS. Lenovo combina el procesador con 16 GB de RAM DDR5-5600 y un SSD PCIe 4.0 de 1 TB."
               },
               {
                 "t": "p",
-                "x": "Apple habría presionado a sus proveedores para limitar el trabajo para OpenAI con el fin de \"impede OpenAI's independent access to critical manufacturing services and talent\". Un fabricante se negó a seguir trabajando para OpenAI; otro trasladó ese trabajo a un turno nocturno de un proceso de anodizado después de que Apple se opusiera."
+                "x": "La pantalla IPS de 14 pulgadas tiene una resolución de 2560 x 1600 píxeles, una frecuencia de actualización de 120 Hz, 500 nits de brillo típico y una cobertura del 100% de sRGB, junto a una batería de 65 Wh compatible con carga USB-C de 65 W."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple demandó primero a OpenAI en julio, acusando a los empleados Chang Liu y Tang Tan de robar secretos comerciales para desarrollar nuevo hardware de AI. OpenAI pide reparación por la apropiación indebida de sus secretos comerciales, la interferencia ilícita en contratos con proveedores y la aplicación ilícita de restricciones laborales."
+                "x": "Otras características incluyen Wi-Fi 7, una cámara web de 5MP con reconocimiento facial por IR y obturador físico de privacidad, y una bisagra de 180 grados. El modelo chino también incluye el software Tianxi AI de Lenovo, que permite transcribir reuniones, traducir en tiempo real y buscar documentos."
+              },
+              {
+                "t": "p",
+                "x": "La tienda oficial de Lenovo en JD.com ha publicado el ThinkBook 14 AI a 7,999 yuanes (aproximadamente $1,200) en China."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "galaxy-book6-india-ai-laptop",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
+      "body": "삼성전자가 진입가를 약 41% 낮춘 New 갤럭시 북6을 인도에 출시했다.",
+      "mini_headline": "갤럭시 북6 인도 출시",
+      "tool": "Gadgets",
+      "source": "전자신문 (etnews)",
+      "url": "https://www.etnews.com/20261201000218",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+            "cap": "노태문 삼성전자 사장이 2021년 4월 28일(당시 MX사업부장) '삼성 갤럭시 언팩'에서 '갤럭시 북 프로' 시리즈를 소개하는 모습."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격 문턱을 낮춰 성장세가 가파른 인도 PC 수요를 흡수하겠다는 전략이다."
+          },
+          {
+            "t": "p",
+            "x": "신제품은 14형 단일 모델로 '인텔 코어 3 304' 또는 '코어 5 315' 프로세서를 탑재했다. 가격은 7만4990~10만990루피(부가세 포함)로, 3월 인도에 출시한 기존 갤럭시 북6(12만7990루피부터)보다 진입 가격이 약 41% 낮다. 국내에서는 119만~149만원, 미국에서는 799.99달러부터 판매 중이다."
+          },
+          {
+            "t": "p",
+            "x": "무게는 1.35㎏, 61.2Wh 배터리로 동영상 재생 기준 최대 25시간 사용가능하다. 'AI 셀렉트', 'AI 컷 아웃', '노트 어시스트' 등 갤럭시 AI 기능과 퀵 셰어, 세컨드 스크린 등 기기 연동 기능을 지원한다. 인도에서는 오피스 홈 2024와 마이크로소프트 365 1년 구독권을 기본 제공한다."
+          },
+          {
+            "t": "p",
+            "x": "시장조사업체 IDC에 따르면 지난해 인도 PC 출하량은 1590만대로 사상 최대를 기록했다. 올해 2분기에도 390만대로 전년 동기 대비 12.1% 늘었고, 같은 기간 AI 노트북 출하량은 109.9% 급증했다."
+          },
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+            "cap": "인도 시장 주요 노트북 진입가 비교 출처=각 사"
+          },
+          {
+            "t": "p",
+            "x": "지난해 인도 PC 시장 점유율은 HP(29.1%), 레노버(18.7%), 델(15.1%) 순이었다. 애플도 3월 보급형 '맥북 네오'를 6만9900루피에 내놨다. 삼성전자는 갤럭시 스마트폰·태블릿과 연동성을 앞세워 차별화를 꾀할 것으로 보인다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
+          "body": "삼성전자가 진입가를 약 41% 낮춘 New 갤럭시 북6을 인도에 출시했다.",
+          "mini_headline": "갤럭시 북6 인도 출시",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "노태문 삼성전자 사장이 2021년 4월 28일(당시 MX사업부장) '삼성 갤럭시 언팩'에서 '갤럭시 북 프로' 시리즈를 소개하는 모습."
+              },
+              {
+                "t": "p",
+                "x": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격 문턱을 낮춰 성장세가 가파른 인도 PC 수요를 흡수하겠다는 전략이다."
+              },
+              {
+                "t": "p",
+                "x": "신제품은 14형 단일 모델로 '인텔 코어 3 304' 또는 '코어 5 315' 프로세서를 탑재했다. 가격은 7만4990~10만990루피(부가세 포함)로, 3월 인도에 출시한 기존 갤럭시 북6(12만7990루피부터)보다 진입 가격이 약 41% 낮다. 국내에서는 119만~149만원, 미국에서는 799.99달러부터 판매 중이다."
+              },
+              {
+                "t": "p",
+                "x": "무게는 1.35㎏, 61.2Wh 배터리로 동영상 재생 기준 최대 25시간 사용가능하다. 'AI 셀렉트', 'AI 컷 아웃', '노트 어시스트' 등 갤럭시 AI 기능과 퀵 셰어, 세컨드 스크린 등 기기 연동 기능을 지원한다. 인도에서는 오피스 홈 2024와 마이크로소프트 365 1년 구독권을 기본 제공한다."
+              },
+              {
+                "t": "p",
+                "x": "시장조사업체 IDC에 따르면 지난해 인도 PC 출하량은 1590만대로 사상 최대를 기록했다. 올해 2분기에도 390만대로 전년 동기 대비 12.1% 늘었고, 같은 기간 AI 노트북 출하량은 109.9% 급증했다."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "인도 시장 주요 노트북 진입가 비교 출처=각 사"
+              },
+              {
+                "t": "p",
+                "x": "지난해 인도 PC 시장 점유율은 HP(29.1%), 레노버(18.7%), 델(15.1%) 순이었다. 애플도 3월 보급형 '맥북 네오'를 6만9900루피에 내놨다. 삼성전자는 갤럭시 스마트폰·태블릿과 연동성을 앞세워 차별화를 꾀할 것으로 보인다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Samsung's budget Galaxy Book6\ntargets India's PC market",
+          "body": "Samsung Electronics launched the New Galaxy Book6 in India with an entry price about 41% lower.",
+          "mini_headline": "Galaxy Book6 launches in India",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "Samsung Electronics President TM Roh (then head of the MX Business) introduces the 'Galaxy Book Pro' series at 'Samsung Galaxy Unpacked' on April 28, 2021."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics has launched the 'New Galaxy Book6', a value-oriented artificial intelligence (AI) laptop, in India as it pushes into emerging markets. After major markets including Korea, the United States and the United Kingdom, it has expanded sales to India. The strategy is to lower the price barrier of the premium-focused Galaxy Book6 series and absorb fast-growing PC demand in India."
+              },
+              {
+                "t": "p",
+                "x": "The new product comes as a single 14-inch model with an 'Intel Core 3 304' or 'Core 5 315' processor. It is priced at 7만4990 to 10만990 rupees (including VAT), an entry price about 41% lower than the existing Galaxy Book6 launched in India in March (from 12만7990 rupees). It sells for 119만–149만 won in Korea and from $799.99 in the United States."
+              },
+              {
+                "t": "p",
+                "x": "It weighs 1.35kg, and its 61.2Wh battery lasts up to 25 hours of video playback. It supports Galaxy AI features such as 'AI Select', 'AI Cut Out' and 'Note Assist', along with device-linking features such as Quick Share and Second Screen. In India, Office Home 2024 and a 1-year Microsoft 365 subscription come included."
+              },
+              {
+                "t": "p",
+                "x": "According to market research firm IDC, India's PC shipments reached a record 1590만 units last year. In Q2 this year they rose 12.1% year on year to 390만 units, while AI laptop shipments surged 109.9% over the same period."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "Entry prices of major laptops in the Indian market. Source: each company"
+              },
+              {
+                "t": "p",
+                "x": "Last year's Indian PC market share ranking was HP (29.1%), Lenovo (18.7%) and Dell (15.1%). Apple also released its entry-level 'MacBook Neo' in March at 6만9900 rupees. Samsung Electronics is expected to differentiate itself by highlighting connectivity with Galaxy smartphones and tablets."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "廉価Galaxy Book6\nインドPC市場を狙う",
+          "body": "Samsungが価格を約41%下げたNew Galaxy Book6をインドで発売した。",
+          "mini_headline": "Galaxy Book6がインドで発売",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "2021年4月28日の「Samsung Galaxy Unpacked」で「Galaxy Book Pro」シリーズを紹介するSamsung電子の盧泰文社長(当時MX事業部長)。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は実用型の人工知能(AI)ノートパソコン「New Galaxy Book6」をインドで発売し、新興市場の開拓に乗り出した。韓国、米国、英国などの主要国に続き、販売地域をインドに広げた。プレミアム中心だったGalaxy Book6シリーズの価格の敷居を下げ、成長著しいインドのPC需要を取り込む戦略だ。"
+              },
+              {
+                "t": "p",
+                "x": "新製品は14型の単一モデルで、「Intel Core 3 304」または「Core 5 315」プロセッサーを搭載した。価格は7万4990〜10万990ルピー(付加価値税込み)で、3月にインドで発売した既存のGalaxy Book6(12万7990ルピーから)より入門価格が約41%低い。韓国では119万〜149万ウォン、米国では799.99ドルから販売されている。"
+              },
+              {
+                "t": "p",
+                "x": "重量は1.35㎏で、61.2Whのバッテリーにより動画再生で最大25時間使える。「AI Select」「AI Cut Out」「Note Assist」などのGalaxy AI機能や、Quick Share、Second Screenなどの機器連携機能に対応する。インドではOffice Home 2024とMicrosoft 365の1年間サブスクリプションが標準で付属する。"
+              },
+              {
+                "t": "p",
+                "x": "調査会社IDCによると、昨年のインドのPC出荷台数は1590万台で過去最高を記録した。今年の第2四半期も390万台と前年同期比12.1%増え、同期間のAIノートパソコン出荷台数は109.9%急増した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "インド市場の主要ノートパソコンの入門価格比較 出典=各社"
+              },
+              {
+                "t": "p",
+                "x": "昨年のインドPC市場シェアはHP(29.1%)、Lenovo(18.7%)、Dell(15.1%)の順だった。Appleも3月に普及型の「MacBook Neo」を6万9900ルピーで投入した。Samsung電子はGalaxyスマートフォン・タブレットとの連携性を前面に出して差別化を図るとみられる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "平价Galaxy Book6\n瞄准印度PC市场",
+          "body": "Samsung在印度推出入门价降低约41%的New Galaxy Book6。",
+          "mini_headline": "Galaxy Book6登陆印度",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "Samsung电子总裁卢泰文（时任MX事业部负责人）于2021年4月28日在“Samsung Galaxy Unpacked”上介绍“Galaxy Book Pro”系列。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子在印度推出高性价比人工智能（AI）笔记本电脑“New Galaxy Book6”，进军新兴市场。继韩国、美国、英国等主要国家之后，其销售地区扩展至印度。此举旨在降低以高端为主的Galaxy Book6系列的价格门槛，吸收快速增长的印度PC需求。"
+              },
+              {
+                "t": "p",
+                "x": "新品为单一14英寸型号，搭载“Intel Core 3 304”或“Core 5 315”处理器。售价为7万4990~10万990卢比（含增值税），入门价比3月在印度推出的现有Galaxy Book6（12万7990卢比起）低约41%。在韩国售价为119万~149万韩元，在美国799.99美元起售。"
+              },
+              {
+                "t": "p",
+                "x": "重量为1.35㎏，搭载61.2Wh电池，视频播放最长可用25小时。支持“AI Select”“AI Cut Out”“Note Assist”等Galaxy AI功能，以及Quick Share、Second Screen等设备互联功能。在印度还默认附赠Office Home 2024和Microsoft 365 1年订阅。"
+              },
+              {
+                "t": "p",
+                "x": "据市场调研机构IDC数据，去年印度PC出货量达1590万台，创历史新高。今年第2季度出货量为390万台，同比增长12.1%，同期AI笔记本电脑出货量激增109.9%。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "印度市场主要笔记本电脑入门价格比较 来源=各公司"
+              },
+              {
+                "t": "p",
+                "x": "去年印度PC市场份额依次为HP（29.1%）、Lenovo（18.7%）、Dell（15.1%）。Apple也于3月以6万9900卢比推出入门级“MacBook Neo”。预计Samsung电子将凭借与Galaxy智能手机和平板电脑的联动性寻求差异化。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Samsung lleva un Galaxy Book6\nasequible al mercado de PC indio",
+          "body": "Samsung Electronics lanzó en India el New Galaxy Book6, con un precio de entrada cerca de un 41% más bajo.",
+          "mini_headline": "Galaxy Book6 llega a India",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "El presidente de Samsung Electronics, TM Roh (entonces jefe de la división MX), presenta la serie 'Galaxy Book Pro' en 'Samsung Galaxy Unpacked' el 28 de abril de 2021."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics lanzó en India el 'New Galaxy Book6', un portátil con inteligencia artificial (AI) de gama accesible, para ganar terreno en los mercados emergentes. Tras mercados clave como Corea, Estados Unidos y Reino Unido, amplió su venta a India. La estrategia es bajar la barrera de precio de la serie Galaxy Book6, centrada hasta ahora en la gama alta, para captar la demanda de PC de India, que crece con rapidez."
+              },
+              {
+                "t": "p",
+                "x": "El nuevo producto es un único modelo de 14 pulgadas con procesador 'Intel Core 3 304' o 'Core 5 315'. Su precio va de 7만4990 a 10만990 rupias (IVA incluido), un precio de entrada cerca de un 41% inferior al del Galaxy Book6 anterior, lanzado en India en marzo (desde 12만7990 rupias). En Corea se vende por 119만–149만 wones y en Estados Unidos desde $799.99."
+              },
+              {
+                "t": "p",
+                "x": "Pesa 1.35 kg y su batería de 61.2Wh ofrece hasta 25 horas de reproducción de video. Admite funciones de Galaxy AI como 'AI Select', 'AI Cut Out' y 'Note Assist', además de funciones de conexión entre dispositivos como Quick Share y Second Screen. En India incluye de serie Office Home 2024 y una suscripción de 1 año a Microsoft 365."
+              },
+              {
+                "t": "p",
+                "x": "Según la consultora IDC, los envíos de PC en India alcanzaron el año pasado un récord de 1590만 unidades. En el Q2 de este año crecieron un 12.1% interanual hasta 390만 unidades, y en el mismo periodo los envíos de portátiles con AI se dispararon un 109.9%."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "Comparación de precios de entrada de los principales portátiles en el mercado indio. Fuente: cada empresa"
+              },
+              {
+                "t": "p",
+                "x": "El año pasado, la cuota del mercado de PC en India la encabezaron HP (29.1%), Lenovo (18.7%) y Dell (15.1%). Apple también lanzó en marzo su 'MacBook Neo' de gama básica a 6만9900 rupias. Se espera que Samsung Electronics busque diferenciarse con la conectividad con los smartphones y tablets Galaxy."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Samsung's budget Galaxy Book6\ntargets India's PC market",
+          "body": "Samsung Electronics launched the New Galaxy Book6 in India with an entry price about 41% lower.",
+          "mini_headline": "Galaxy Book6 launches in India",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "Samsung Electronics President TM Roh (then head of the MX Business) introduces the 'Galaxy Book Pro' series at 'Samsung Galaxy Unpacked' on April 28, 2021."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics has launched the 'New Galaxy Book6', a value-oriented artificial intelligence (AI) laptop, in India as it pushes into emerging markets. After major markets including Korea, the United States and the United Kingdom, it has expanded sales to India. The strategy is to lower the price barrier of the premium-focused Galaxy Book6 series and absorb fast-growing PC demand in India."
+              },
+              {
+                "t": "p",
+                "x": "The new product comes as a single 14-inch model with an 'Intel Core 3 304' or 'Core 5 315' processor. It is priced at 7만4990 to 10만990 rupees (including VAT), an entry price about 41% lower than the existing Galaxy Book6 launched in India in March (from 12만7990 rupees). It sells for 119만–149만 won in Korea and from $799.99 in the United States."
+              },
+              {
+                "t": "p",
+                "x": "It weighs 1.35kg, and its 61.2Wh battery lasts up to 25 hours of video playback. It supports Galaxy AI features such as 'AI Select', 'AI Cut Out' and 'Note Assist', along with device-linking features such as Quick Share and Second Screen. In India, Office Home 2024 and a 1-year Microsoft 365 subscription come included."
+              },
+              {
+                "t": "p",
+                "x": "According to market research firm IDC, India's PC shipments reached a record 1590만 units last year. In Q2 this year they rose 12.1% year on year to 390만 units, while AI laptop shipments surged 109.9% over the same period."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "Entry prices of major laptops in the Indian market. Source: each company"
+              },
+              {
+                "t": "p",
+                "x": "Last year's Indian PC market share ranking was HP (29.1%), Lenovo (18.7%) and Dell (15.1%). Apple also released its entry-level 'MacBook Neo' in March at 6만9900 rupees. Samsung Electronics is expected to differentiate itself by highlighting connectivity with Galaxy smartphones and tablets."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "廉価Galaxy Book6\nインドPC市場を狙う",
+          "body": "Samsungが価格を約41%下げたNew Galaxy Book6をインドで発売した。",
+          "mini_headline": "Galaxy Book6がインドで発売",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "2021年4月28日の「Samsung Galaxy Unpacked」で「Galaxy Book Pro」シリーズを紹介するSamsung電子の盧泰文社長(当時MX事業部長)。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は実用型の人工知能(AI)ノートパソコン「New Galaxy Book6」をインドで発売し、新興市場の開拓に乗り出した。韓国、米国、英国などの主要国に続き、販売地域をインドに広げた。プレミアム中心だったGalaxy Book6シリーズの価格の敷居を下げ、成長著しいインドのPC需要を取り込む戦略だ。"
+              },
+              {
+                "t": "p",
+                "x": "新製品は14型の単一モデルで、「Intel Core 3 304」または「Core 5 315」プロセッサーを搭載した。価格は7万4990〜10万990ルピー(付加価値税込み)で、3月にインドで発売した既存のGalaxy Book6(12万7990ルピーから)より入門価格が約41%低い。韓国では119万〜149万ウォン、米国では799.99ドルから販売されている。"
+              },
+              {
+                "t": "p",
+                "x": "重量は1.35㎏で、61.2Whのバッテリーにより動画再生で最大25時間使える。「AI Select」「AI Cut Out」「Note Assist」などのGalaxy AI機能や、Quick Share、Second Screenなどの機器連携機能に対応する。インドではOffice Home 2024とMicrosoft 365の1年間サブスクリプションが標準で付属する。"
+              },
+              {
+                "t": "p",
+                "x": "調査会社IDCによると、昨年のインドのPC出荷台数は1590万台で過去最高を記録した。今年の第2四半期も390万台と前年同期比12.1%増え、同期間のAIノートパソコン出荷台数は109.9%急増した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "インド市場の主要ノートパソコンの入門価格比較 出典=各社"
+              },
+              {
+                "t": "p",
+                "x": "昨年のインドPC市場シェアはHP(29.1%)、Lenovo(18.7%)、Dell(15.1%)の順だった。Appleも3月に普及型の「MacBook Neo」を6万9900ルピーで投入した。Samsung電子はGalaxyスマートフォン・タブレットとの連携性を前面に出して差別化を図るとみられる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "平价Galaxy Book6\n瞄准印度PC市场",
+          "body": "Samsung在印度推出入门价降低约41%的New Galaxy Book6。",
+          "mini_headline": "Galaxy Book6登陆印度",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "Samsung电子总裁卢泰文（时任MX事业部负责人）于2021年4月28日在“Samsung Galaxy Unpacked”上介绍“Galaxy Book Pro”系列。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子在印度推出高性价比人工智能（AI）笔记本电脑“New Galaxy Book6”，进军新兴市场。继韩国、美国、英国等主要国家之后，其销售地区扩展至印度。此举旨在降低以高端为主的Galaxy Book6系列的价格门槛，吸收快速增长的印度PC需求。"
+              },
+              {
+                "t": "p",
+                "x": "新品为单一14英寸型号，搭载“Intel Core 3 304”或“Core 5 315”处理器。售价为7万4990~10万990卢比（含增值税），入门价比3月在印度推出的现有Galaxy Book6（12万7990卢比起）低约41%。在韩国售价为119万~149万韩元，在美国799.99美元起售。"
+              },
+              {
+                "t": "p",
+                "x": "重量为1.35㎏，搭载61.2Wh电池，视频播放最长可用25小时。支持“AI Select”“AI Cut Out”“Note Assist”等Galaxy AI功能，以及Quick Share、Second Screen等设备互联功能。在印度还默认附赠Office Home 2024和Microsoft 365 1年订阅。"
+              },
+              {
+                "t": "p",
+                "x": "据市场调研机构IDC数据，去年印度PC出货量达1590万台，创历史新高。今年第2季度出货量为390万台，同比增长12.1%，同期AI笔记本电脑出货量激增109.9%。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "印度市场主要笔记本电脑入门价格比较 来源=各公司"
+              },
+              {
+                "t": "p",
+                "x": "去年印度PC市场份额依次为HP（29.1%）、Lenovo（18.7%）、Dell（15.1%）。Apple也于3月以6万9900卢比推出入门级“MacBook Neo”。预计Samsung电子将凭借与Galaxy智能手机和平板电脑的联动性寻求差异化。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Samsung lleva un Galaxy Book6\nasequible al mercado de PC indio",
+          "body": "Samsung Electronics lanzó en India el New Galaxy Book6, con un precio de entrada cerca de un 41% más bajo.",
+          "mini_headline": "Galaxy Book6 llega a India",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+                "cap": "El presidente de Samsung Electronics, TM Roh (entonces jefe de la división MX), presenta la serie 'Galaxy Book Pro' en 'Samsung Galaxy Unpacked' el 28 de abril de 2021."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics lanzó en India el 'New Galaxy Book6', un portátil con inteligencia artificial (AI) de gama accesible, para ganar terreno en los mercados emergentes. Tras mercados clave como Corea, Estados Unidos y Reino Unido, amplió su venta a India. La estrategia es bajar la barrera de precio de la serie Galaxy Book6, centrada hasta ahora en la gama alta, para captar la demanda de PC de India, que crece con rapidez."
+              },
+              {
+                "t": "p",
+                "x": "El nuevo producto es un único modelo de 14 pulgadas con procesador 'Intel Core 3 304' o 'Core 5 315'. Su precio va de 7만4990 a 10만990 rupias (IVA incluido), un precio de entrada cerca de un 41% inferior al del Galaxy Book6 anterior, lanzado en India en marzo (desde 12만7990 rupias). En Corea se vende por 119만–149만 wones y en Estados Unidos desde $799.99."
+              },
+              {
+                "t": "p",
+                "x": "Pesa 1.35 kg y su batería de 61.2Wh ofrece hasta 25 horas de reproducción de video. Admite funciones de Galaxy AI como 'AI Select', 'AI Cut Out' y 'Note Assist', además de funciones de conexión entre dispositivos como Quick Share y Second Screen. En India incluye de serie Office Home 2024 y una suscripción de 1 año a Microsoft 365."
+              },
+              {
+                "t": "p",
+                "x": "Según la consultora IDC, los envíos de PC en India alcanzaron el año pasado un récord de 1590만 unidades. En el Q2 de este año crecieron un 12.1% interanual hasta 390만 unidades, y en el mismo periodo los envíos de portátiles con AI se dispararon un 109.9%."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+                "cap": "Comparación de precios de entrada de los principales portátiles en el mercado indio. Fuente: cada empresa"
+              },
+              {
+                "t": "p",
+                "x": "El año pasado, la cuota del mercado de PC en India la encabezaron HP (29.1%), Lenovo (18.7%) y Dell (15.1%). Apple también lanzó en marzo su 'MacBook Neo' de gama básica a 6만9900 rupias. Se espera que Samsung Electronics busque diferenciarse con la conectividad con los smartphones y tablets Galaxy."
               }
             ]
           }

@@ -13439,6 +13439,175 @@
           "x": "在Infinity Nikki中，NSS减少了布料纹理、亮片和配饰上的锯齿、闪烁与模糊，并大幅降低GPU负担，把省下的算力用于稳定帧率、提升画面表现和电源管理。"
         }
       ]
+    },
+    "games/gamemaker-ai-contrib-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+          "cap": "图片来源：YoYoGames"
+        },
+        {
+          "t": "p",
+          "x": "继Godot今年早些时候出台genAI政策之后，曾用于制作《Undertale》的引擎GameMaker背后的开发者也推出了自己的AI相关准则。"
+        },
+        {
+          "t": "p",
+          "x": "引擎开发方在一篇博客文章中解释说：“我们希望开发者帮助塑造GameMaker的未来，但我们也需要确保核心代码库尽可能稳定、易于维护。我们相信人类开发者应当站在软件开发的最前沿。在GameMaker中，人类应当是贡献的第一站，也是最后一站。”"
+        },
+        {
+          "t": "p",
+          "x": "他们还表示，“坚决不把AI辅助的工作流程强加给GameMaker用户。我们不会移除编辑器、用聊天机器人取而代之。”"
+        },
+        {
+          "t": "p",
+          "x": "根据这份准则，贡献者在与其他贡献者交流时不得使用AI生成（AI-generated）的文本，AI智能体也不得代表他们提交拉取请求。贡献者今后不应再“用AI生成大段代码”或“用AI生成面向用户的媒体内容”。"
+        },
+        {
+          "t": "p",
+          "x": "文章还补充道：“我们相信AI在软件开发中有其一席之地，由熟练的开发者恰当使用时，它可以成为强大的工具。”"
+        }
+      ]
+    },
+    "games/imouto-unten-voice-ai-sim": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "pc5lY9-AvYA"
+        },
+        {
+          "t": "p",
+          "x": "Easy Fox在今天12月1日播出的“INDIE Live Expo 2026.12.1”上宣布，驾驶教学模拟游戏《教妹妹开车》将于2027年1月19日登陆PC（Steam）。"
+        },
+        {
+          "t": "p",
+          "x": "在本作中，坐在副驾驶座的玩家对着麦克风用语音下达指令，教由AI驱动的妹妹开车。"
+        },
+        {
+          "t": "p",
+          "x": "妹妹会听取玩家的声音并作出反应，但未必会按指令行事，有时还会顶嘴。从新手课程到真实道路，教学难度逐步提升，玩家还必须迅速下达指令，应对意外状况。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+          "cap": "据悉多人模式也即将推出"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
+        },
+        {
+          "t": "p",
+          "x": "2026年10月，开发商透露试玩版玩家数在一个月内增长了约20倍，AI服务的使用费每天达到1,000美元（约16万日元）以上，引发关注。据报道，开发商还通过银行贷款筹措运营费用，Game*Spark的采访中谈到了其中的经过和今后的展望。"
+        },
+        {
+          "t": "p",
+          "x": "此外，开发商此前已宣布，正式版将把预计的token使用费计入游戏售价，不另行收费。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+        },
+        {
+          "t": "p",
+          "x": "主要特色：通过语音对话推进游戏／让人火大的妹妹／副驾驶视角／丰富多样的驾驶任务／角色自定义"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+        },
+        {
+          "t": "p",
+          "x": "《教妹妹开车》预定于2027年1月19日登陆PC（Steam），试玩版正在免费发布中。"
+        }
+      ]
+    },
+    "games/irisgo-acer-predator-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
+        },
+        {
+          "t": "p",
+          "x": "面向PCs的AI操作系统（AI OS）IrisGo将内置于Acer新款掌上游戏设备Predator Atlas 8和Predator Atlas 7。玩家可在游戏中按下设备上的助手键唤起IrisGo，提出问题并在不离开游戏的情况下获得解答；也可按住按钮，说出“截个图”“显示我的性能数据”或“调低音量”等指令。"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo联合创始人兼CEO Jeffrey Lai表示：“游戏对AI的要求很高。玩家会注意到每一次打断，每进一次菜单都会把他们拉出游戏。”"
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+          "cap": "IrisGo与Acer高管展示OpenWorker。来源：IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "Lai曾在Apple工作十余年，参与打造了中文版Siri。他于2025年与Carnegie Mellon University的朋友共同创立了这家总部位于Mountain View、仅有八名员工的公司。今年早些时候，Andrew Ng通过310万美元的种子轮为其提供了资金。"
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+          "cap": "通过IrisGo可以用语音指令查看设备性能。来源：IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo借助Acer的MCP工具控制系统模式。Lai表示，游戏内帮助和提示“不会在第一波中推出”。掌机使用与PC相同的Open Worker框架，具备沙盒和用户审批等智能体治理机制；它无法关闭系统的VPN或安全功能。"
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+          "cap": "可以对IrisGo说出指令。来源：IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo将预装在设备中，采用含免费档的订阅收费模式，并使用混合模型，其中包括无需消耗token、在本地运行的模型。"
+        }
+      ]
+    },
+    "games/wow-forever-spoken-voices": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Spoken是《World of Warcraft: Forever》最受欢迎的玩家自制插件之一，目前正在经历一场重大调整，看起来是为了规避法律麻烦。这款免费插件为NPCs和可阅读物品配音，下载量已超过600万次。"
+        },
+        {
+          "t": "p",
+          "x": "此前，Spoken一直利用AI，以真人配音演员录制的游戏内原始语音文件片段为基础，生成新的配音台词。如今这些声音已被新的“完全设计”的AI声音取代。制作者Rusty表示，“有必要停止使用基于游戏内文件的声音”，并称除非获得游戏原配音演员的同意，否则不会推出包含相同声音的“官方”语音包。"
+        },
+        {
+          "t": "p",
+          "x": "玩家反应不佳，称新声音“糟糕”“可怕”“千篇一律”。Rusty说：“我承认新声音不太好。”“但它们会改进的。”"
+        },
+        {
+          "t": "p",
+          "x": "目前尚不清楚Rusty是否收到了来自Blizzard或游戏配音演员代表的正式法律通知。新声音正在从零开始打造，以“避免靠猜测行事，冒项目被彻底下架的风险”，用户可以对56个新声音进行投票。"
+        }
+      ]
+    },
+    "games/unity-spark-closed-beta": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "xhs35yTpNl8"
+        },
+        {
+          "t": "p",
+          "x": "数十亿人在玩游戏，却很少有人亲手做过一款。我们想改变这一点。"
+        },
+        {
+          "t": "p",
+          "x": "Unity Spark是一种在浏览器中直接制作和分享游戏的新方式，无论你的水平如何。"
+        },
+        {
+          "t": "p",
+          "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
+        }
+      ]
     }
   }
 }

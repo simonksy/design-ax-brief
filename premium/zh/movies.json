@@ -12647,6 +12647,122 @@
           "x": "AGC International上个月为AFM买家和导演的粉丝放映了这部影片。London表示：“AI是帮助我们大规模讲述故事的工具，同时让我们能够坚持核心艺术愿景，无需妥协，也无需听命于他人。”"
         }
       ]
+    },
+    "movies/netflix-glownet-sdr-hdr": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GlowNet是一款图像与视频增强模型，可接收经过压缩、低保真、以显示为参照的SDR媒体，并重建出未压缩、高保真、以场景为参照（scene-referred）的表示。它在单一工作流中清除压缩伪影，将位深从8-bit提升到16-bit，扩展动态范围与色域，并把分辨率放大到4K。据团队所知，它是首个生成制作级场景参照HDR的视频模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+          "cap": "GlowNet将低保真SDR图像和视频转换为高保真、广色域的场景参照数据。"
+        },
+        {
+          "t": "p",
+          "x": "许多生成式图像与视频模型输出8-bit sRGB或Rec.709，缺乏专业调色所需的宽容度。GlowNet原生生成场景参照的ACES2065-1数据，修复后的媒体可直接进入ACES工作流。"
+        },
+        {
+          "t": "p",
+          "x": "它把工作拆分给三个协同模块：负责去除伪影、位深上采样和超分辨率的结构引擎，估算场景亮度与色彩的场景引擎，以及扩展动态范围与色域的色彩引擎。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*9MHLAKbgO2JofMHimE-qNQ.png",
+          "cap": "GlowNet的组成部分。"
+        },
+        {
+          "t": "p",
+          "x": "在EnergaCAMERIMAGE 2025与专业调色师进行的盲测中，GlowNet图像更易于调色，拒用率最低；调色师把4K视为基本门槛。最新版本支持−3至+3档的曝光调整。GlowNet正在少数制作项目中试用，并正通过Netflix的Media Production Suite Tool Library更广泛地开放。"
+        }
+      ]
+    },
+    "movies/bytedance-seed-audio-15": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance于11月30日发布Seed Audio 1.5，新增视频引导生成、音轨分离以及最长6分钟的输出。该模型面向电影、广告、有声书和播客等制作工作。"
+        },
+        {
+          "t": "p",
+          "x": "创作者可组合文本、视频以及最多6段音频参考，生成对白、音乐和音效。视频提供口型、物体接触和场景切换等时间线索，音频参考则引导人声。模型可按说话人或声音类别拆分输出，便于在后期制作中单独编辑各个元素。"
+        },
+        {
+          "t": "p",
+          "x": "最大生成时长从2分钟增至6分钟，时间戳控制扩展到音乐、音效和环境音。该模型还支持30多种语言的视频配音，在保留说话人音色与表达方式的同时，让译文语音贴合原有的说话时段。用户可通过Dreamina等平台使用。"
+        }
+      ]
+    },
+    "movies/ice-people-ai-hybrid-series": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Banijay Entertainment旗下挪威厂牌Rubicon TV正在制作The Ice People，这是一部改编自Margit Sandemo现象级畅销奇幻小说The Legend of the Ice People的“超自然浪漫奇幻”剧。制作将采用AI混合制作方法，把书中的超自然世界呈现出来。"
+        },
+        {
+          "t": "p",
+          "x": "该剧由打造Netflix剧集Lilyhammer的Anne Bjørnstad与Eilif Skodvin搭档创作并编剧，已获TV 2 Norway和TV4 Sweden预订，由Jarowskij/Yellow Bird联合制作，冰岛工作室New Media Arc和制作专业公司Reimagine参与。"
+        },
+        {
+          "t": "p",
+          "x": "Banijay表示：“为了实现小说中超自然世界的规模与复杂度，制作将采用AI-hybrid制作方法，把真人表演与AI-assisted视觉技术相结合，强化奇幻元素并营造大规模的历史场景，同时让表演、技艺和叙事始终处于制作的中心。”这部共47册的系列小说于1982年首次出版。"
+        }
+      ]
+    },
+    "movies/reallusion-voice-performer": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Reallusion宣布推出Voice Performer，这是一款内置于iClone的导演级音频转动画引擎，可根据文字脚本和录制的语音轨，生成富有表现力、包含多种情绪的3D面部表演。"
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=medium",
+          "cap": "Voice Performer是一款导演级音频转动画引擎，可根据文字脚本和录制的语音轨生成富有表现力、包含多种情绪的3D面部表演。"
+        },
+        {
+          "t": "p",
+          "x": "它在NVIDIA Audio2Face基础技术之上扩展，并整合ElevenLabs的语音生成服务和自定义音频文件支持，让创作者在iClone中进行情绪标记、情绪转换和精细的面部控制，无需动捕设备即可生成眉毛动作、眼神移动、头部动作和口型同步。"
+        },
+        {
+          "t": "video",
+          "yt": "k7bSc3Q_8-s"
+        },
+        {
+          "t": "p",
+          "x": "它提供7种内置情绪标签、12种表演配置、覆盖30+种语言的18,000+种声音的ElevenLabs TTS，并可通过FBX或USD导出到Blender、Unreal Engine、Maya和NVIDIA Omniverse。它作为最新版iClone的免费更新提供，采用Reallusion AI Points按次生成计费。"
+        }
+      ]
+    },
+    "movies/mckellen-deepfake-open-letter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
+          "cap": "左起：Ian McKellen、Kate Winslet、Brian Cox"
+        },
+        {
+          "t": "p",
+          "x": "Ian McKellen、Kate Winslet、Brian Cox等大牌明星敦促UK政府引入“人格权”，并终止AI公司“对艺术作品的工业规模盗窃”。三人与Olivia Colman、Judi Dench、Naomie Harris等人一道，在致文化大臣Lisa Nandy的公开信上签名。TV和电影中的数字复制人问题仍是舆论焦点。"
+        },
+        {
+          "t": "p",
+          "x": "Equity与制片行业组织Pact达成的新协议把AI作为核心内容。数字复制人的创建与使用保护是AI相关四项条款之一，不过Equity未能争取到针对“数字复制人删除”的合同保护。去年，英国演员以压倒性多数投票拒绝在片场接受数字扫描。"
+        },
+        {
+          "t": "p",
+          "x": "公开信呼吁政府“紧急引入‘人格权’，以打击未经授权、恶意的人工智能生成数字复制人”。信中写道：“任何人都能生成逼真的数字复制人，并让它做任何事。目前没有任何保护措施。”信中列举了损害表演者生计的复制人、针对女性的性侮辱视频以及政客的‘深度伪造’。"
+        },
+        {
+          "t": "p",
+          "x": "签名者还包括Cate Blanchett、Kenneth Branagh、Stephen Fry、Sally Hawkins、Emma Thompson以及Equity总书记Paul W Fleming。"
+        }
+      ]
     }
   }
 }

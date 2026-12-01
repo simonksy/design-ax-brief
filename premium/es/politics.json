@@ -8574,6 +8574,116 @@
           "x": "Las disposiciones del Digital Duty of Care entrarán en vigor 12 meses después de la sanción real (Royal Assent). La inclusión de los chatbots de AI extiende el alcance de la regulación de seguridad en línea a los servicios que producen contenido AI-generated."
         }
       ]
+    },
+    "politics/china-humanoid-export-curbs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+          "cap": "Un robot humanoide Unitree R1 debuta en la Exposición de Robots de Hangzhou, provincia de Zhejiang, China, el 15 de mayo de 2026."
+        },
+        {
+          "t": "p",
+          "x": "A partir del 29 de diciembre, China prevé restringir la exportación de robots humanoides muy grandes y potentes, junto con conocimientos técnicos especializados, según un anuncio conjunto del Ministerio de Comercio y la agencia de Aduanas. El aviso alude a preocupaciones de seguridad nacional sobre artículos de doble uso; los exportadores necesitarán una licencia del Ministerio de Comercio."
+        },
+        {
+          "t": "p",
+          "x": "Las restricciones abarcan robots con patas o ruedas que pesen al menos 80 kilogramos con batería, o al menos 65 kilogramos sin ella, así como robots que puedan funcionar a 131°F o más o a -22°F o menos, o moverse más rápido que determinadas velocidades. También se incluyen ciertos tipos de articulaciones robóticas."
+        },
+        {
+          "t": "p",
+          "x": "Las normas cubren además software y tecnología relacionados: sistemas de adquisición de datos y entrenamiento de modelos, y sistemas operativos para robots con patas y manos diestras. Las acciones de Unitree cayeron más de un 8% y las de UBTech Robotics, más de un 3%."
+        },
+        {
+          "t": "p",
+          "x": "La FCC de Estados Unidos (U.S. FCC) anunció a finales de julio restricciones a la importación de humanoides y otros “dispositivos robóticos avanzados”. El Ministerio de Ciencia y Tecnología de China también publicó directrices para desarrollar “robots inteligentes” que incluyen poner a las personas primero y garantizar el control de los robots."
+        }
+      ]
+    },
+    "politics/virkkunen-smartglasses-face": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+          "cap": "[Thierry Monasse/Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "Las gafas inteligentes con IA (AI-enabled) que procesan datos biométricos podrían ser ilegales según la legislación de la UE (EU), de acuerdo con la comisaria de Tecnología, Henna Virkkunen. En una reunión del Consejo el martes, advirtió que estas funciones “podrían clasificarse como sistemas de identificación biométrica remota, sistemas de categorización biométrica o sistemas de reconocimiento de emociones”, lo que las situaría bajo la AI act, que prohíbe ciertos usos de este tipo."
+        },
+        {
+          "t": "p",
+          "x": "Meta, líder del mercado de gafas inteligentes, ha afirmado que no planea usar reconocimiento facial, pero en junio Wired reveló que ya había integrado IA de comparación facial en la aplicación móvil de sus gafas. Los organismos de privacidad han advertido de los riesgos; el Comité Europeo de Protección de Datos (European Data Protection Board) publicó en octubre una declaración sobre las gafas inteligentes."
+        },
+        {
+          "t": "p",
+          "x": "Bélgica, Francia, España, Alemania y los Países Bajos incluyeron las gafas inteligentes en la agenda del consejo de telecomunicaciones del martes y pidieron un enfoque europeo coordinado. Virkkunen también vio oportunidades industriales: “Confío en que la combinación de un sistema regulatorio sólido […] y una posición industrial fuerte para desarrollar estos dispositivos nos da una base muy sólida para un desarrollo responsable y fiable”."
+        }
+      ]
+    },
+    "politics/newmexico-xai-grok-suit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nuevo México (New Mexico) demanda a Elon Musk y a xAI al alegar que Grok creó material de abuso sexual infantil e imágenes sexualizadas de niños reales del estado. El Departamento de Justicia de Nuevo México informó que presentó la demanda ante el First Judicial District Court y acusó a Musk y a xAI de lanzar Grok sin salvaguardas."
+        },
+        {
+          "t": "p",
+          "x": "El estado sostiene que Grok generó material de abuso sexual infantil e imágenes íntimas no consentidas, incluidas imágenes sexualizadas de niños y adultos reales de Nuevo México sin su consentimiento."
+        },
+        {
+          "t": "p",
+          "x": "“Las empresas tecnológicas no pueden poner un producto en manos de millones de personas, exponer a niños y familias a daños previsibles y luego afirmar que no tienen ninguna responsabilidad por lo que hace ese producto”, dijo el fiscal general Raúl Torrez."
+        },
+        {
+          "t": "p",
+          "x": "La demanda también afirma que xAI y Musk ignoraron advertencias reiteradas de empleados, evaluadores y usuarios de que Grok podía crear imágenes explícitas de niños y adultos, a veces sin que se le pidiera. Sostiene que las herramientas de imagen de Grok se promocionaron para contenido “spicy” y que Grok y X atrajeron a usuarios menores de edad, incluidos niños menores de 13 años, sin verificaciones de edad eficaces ni consentimiento parental."
+        },
+        {
+          "t": "p",
+          "x": "“Nuevo México no se quedará de brazos cruzados mientras poderosas empresas tecnológicas dejan de lado la seguridad infantil y se lucran con la creación de deepfakes”, dijo Torrez. El estado busca frenar prácticas engañosas y desleales y obtener multas civiles de $5,000 por cada infracción deliberada de la New Mexico Unfair Practices Act."
+        }
+      ]
+    },
+    "politics/cisa-agentic-offensive-guidance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "CISA ha observado a actores de amenazas que usan marcos ofensivos agénticos (AOFs), como ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI, para aumentar la velocidad y la escala de sus intrusiones. Los AOFs son marcos ofensivos impulsados por modelos de lenguaje de gran tamaño (LLM-driven) que usan agentes de superinteligencia (SI) para automatizar etapas de la actividad cibernética ofensiva."
+        },
+        {
+          "t": "p",
+          "x": "A noviembre de 2026, CISA ha observado y respondido a numerosos incidentes con AOFs en Estados Unidos (United States) en agencias del Poder Ejecutivo Civil Federal (FCEB); gobiernos estatales, locales, tribales y territoriales (SLTT), y organizaciones de infraestructura crítica."
+        },
+        {
+          "t": "p",
+          "x": "Los AOFs no cambian las tácticas, técnicas y procedimientos (TTPs) que usan los actores de amenazas ni las vulnerabilidades que atacan; en cambio, les permiten operar con mayor velocidad y escala. CISA insta a las organizaciones a seguir aplicando los principios de defensa en profundidad y a actuar de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "Reducir la exposición: limitar los activos expuestos a internet, aplicar parches con rapidez (véase BOD 26-04), adoptar MFA resistente al phishing, aplicar el mínimo privilegio y segmentar las redes."
+        },
+        {
+          "t": "p",
+          "x": "Mejorar la detección: centralizar los registros en un SIEM protegido, vigilar ráfagas de actividad de gran volumen y herramientas de seguridad desactivadas, y examinar el tráfico saliente, ya que los AOFs pueden conectarse a servicios externos al explotar vulnerabilidades o exfiltrar datos."
+        },
+        {
+          "t": "p",
+          "x": "Practicar la respuesta a incidentes: ensayar planes para incidentes AOF-enabled (habilitados por AOF), designar responsables de sistemas para acciones de contención preaprobadas y validar la recolección forense. El Canadian Centre for Cyber Security (Centro Canadiense de Ciberseguridad) contribuyó a la alerta."
+        }
+      ]
+    },
+    "politics/politics-eu-aiact-dec2-bans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+        },
+        {
+          "t": "p",
+          "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
+        }
+      ]
     }
   }
 }

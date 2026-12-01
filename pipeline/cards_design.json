@@ -1,1093 +1,439 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "design",
   "cards": [
     {
-      "id": "otoy-octane-2027-final",
+      "id": "ptc-creo-onshape-agents",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OctaneRender\n2027.1, 뉴럴·MCP",
-      "body": "OctaneRender 2027.1에 DLSS 4.5 뉴럴 모드와 MCP가 붙었다.",
-      "mini_headline": "Octane 2027.1, 뉴럴로",
-      "tool": "KeyShot",
-      "source": "CG Channel",
-      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Otoy가 GPU 프로덕션 렌더러의 차기 메이저 버전 OctaneRender 2027.1을 내놨다. “거의 노이즈 없는” 인터랙티브 렌더링을 위한 뉴럴 렌더링 모드와 새 Physical Optics 머티리얼, SDF-to-mesh 베이킹 지원이 들어갔다. 새 MCP 서버를 쓰면 서드파티 AI 도구로 스탠드얼론 에디션을 제어할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "뉴럴 렌더링은 OctaneRender 2026에서 도입한 뉴럴 래디언스 캐시 위에 NVIDIA DLSS 4.5의 레이 리컨스트럭션 시스템과 Otoy 자체 연구를 얹었다. 새로 들어온 렌더 업스케일링 기술 세 가지, DLSS 4와 AMD FSR 3, macOS의 MetalFX는 인터랙티브 뷰포트 성능을 한층 끌어올린다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Physical Optics 머티리얼은 회절, 박막 간섭, 복굴절 이리데선스 같은 파동 광학 효과를 렌더링한다. 새 재귀반사 마이크로패싯 모델은 교통 표지판 같은 표면을 흉내 낸다. MCP 서버를 쓰면 Claude Code나 ChatGPT Codex 같은 AI 에이전트로 “장면을 만들고, 살피고, 편집”할 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-          },
-          {
-            "t": "p",
-            "x": "AI Light 2.0은 광원이 많은 장면의 노이즈를 줄인다. 볼륨 렌더링은 Windows와 Linux에서 “약 1.7x”, Gaussian 스플랫은 “1.2x ~ 2.5x” 빨라졌다. OctaneRender는 이제 USD를 내보낼 수 있고 MaterialX 지원 범위도 넓어졌다. Anime and Sketch 렌더러와 Gaussian 스플랫 형태로 렌더링하는 기능은 2028 사이클로 밀렸다. Studio+ 구독료는 월 €23.95, 연 €239.88이다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "OctaneRender 2027.1 ships\nneural rendering and MCP",
-          "body": "OctaneRender 2027.1 adds a DLSS 4.5 neural rendering mode and an MCP server so AI tools can drive it.",
-          "mini_headline": "Octane 2027.1 goes neural",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy has released OctaneRender 2027.1, the next major version of the GPU production renderer. New features include the neural rendering mode, for “near noise-free” interactive rendering, the new Physical Optics material, and support for SDF-to-mesh baking. A new MCP server makes it possible to control the standalone edition with third-party AI tools."
-              },
-              {
-                "t": "p",
-                "x": "Neural rendering builds on the neural radiance cache introduced in OctaneRender 2026 and is based on both the ray reconstruction system in NVIDIA’s DLSS 4.5 and Otoy’s own research. Three new render upscaling technologies – DLSS 4, AMD’s FSR 3 and, on macOS, MetalFX – further improve interactive viewport performance."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The Physical Optics material renders wave optics effects like diffraction, thin film interference and birefringent iridescence, and a new retroreflective microfacet model mimics surfaces like traffic signs. Through the MCP server, users can use AI agents like Claude Code or ChatGPT Codex to “build, inspect and edit scenes”."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0 reduces noise in scenes with many light sources; volumes render “around 1.7x” faster on Windows and Linux, and Gaussian splats “1.2x to 2.5x” faster. OctaneRender can now export USD, and MaterialX support is extended. The Anime and Sketch renderer and rendering to Gaussian splats have been pushed back to the 2028 cycle. Studio+ subscriptions cost €23.95/month or €239.88/year."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "OctaneRender\n2027.1, 뉴럴·MCP",
-          "body": "OctaneRender 2027.1에 DLSS 4.5 뉴럴 모드와 MCP가 붙었다.",
-          "mini_headline": "Octane 2027.1, 뉴럴로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy가 GPU 프로덕션 렌더러의 차기 메이저 버전 OctaneRender 2027.1을 내놨다. “거의 노이즈 없는” 인터랙티브 렌더링을 위한 뉴럴 렌더링 모드와 새 Physical Optics 머티리얼, SDF-to-mesh 베이킹 지원이 들어갔다. 새 MCP 서버를 쓰면 서드파티 AI 도구로 스탠드얼론 에디션을 제어할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "뉴럴 렌더링은 OctaneRender 2026에서 도입한 뉴럴 래디언스 캐시 위에 NVIDIA DLSS 4.5의 레이 리컨스트럭션 시스템과 Otoy 자체 연구를 얹었다. 새로 들어온 렌더 업스케일링 기술 세 가지, DLSS 4와 AMD FSR 3, macOS의 MetalFX는 인터랙티브 뷰포트 성능을 한층 끌어올린다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Optics 머티리얼은 회절, 박막 간섭, 복굴절 이리데선스 같은 파동 광학 효과를 렌더링한다. 새 재귀반사 마이크로패싯 모델은 교통 표지판 같은 표면을 흉내 낸다. MCP 서버를 쓰면 Claude Code나 ChatGPT Codex 같은 AI 에이전트로 “장면을 만들고, 살피고, 편집”할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0은 광원이 많은 장면의 노이즈를 줄인다. 볼륨 렌더링은 Windows와 Linux에서 “약 1.7x”, Gaussian 스플랫은 “1.2x ~ 2.5x” 빨라졌다. OctaneRender는 이제 USD를 내보낼 수 있고 MaterialX 지원 범위도 넓어졌다. Anime and Sketch 렌더러와 Gaussian 스플랫 형태로 렌더링하는 기능은 2028 사이클로 밀렸다. Studio+ 구독료는 월 €23.95, 연 €239.88이다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OctaneRender\n2027.1、MCPに対応",
-          "body": "OctaneRender 2027.1はDLSS 4.5のニューラルモードとMCPを加えた。",
-          "mini_headline": "Octane 2027.1がニューラル化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OtoyはGPUプロダクションレンダラーの次期メジャーバージョン、OctaneRender 2027.1をリリースした。新機能には、「ほぼノイズのない」インタラクティブレンダリングを実現するニューラルレンダリングモード、新しいPhysical Opticsマテリアル、SDF-to-meshベイクへの対応が含まれる。新しいMCPサーバーにより、スタンドアロン版をサードパーティのAIツールで操作できるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "ニューラルレンダリングは、OctaneRender 2026で導入されたニューラルラディアンスキャッシュを土台とし、NVIDIAのDLSS 4.5のレイ再構成システムとOtoy独自の研究の両方に基づく。新たな三つのレンダーアップスケーリング技術、すなわちDLSS 4、AMDのFSR 3、そしてmacOSではMetalFXが、インタラクティブなビューポートの性能をさらに高める。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Opticsマテリアルは回折、薄膜干渉、複屈折による虹色といった波動光学の効果をレンダリングし、新しい再帰反射マイクロファセットモデルは交通標識のような表面を再現する。MCPサーバーを通じて、ユーザーはClaude CodeやChatGPT CodexといったAIエージェントを使い、「シーンの構築、確認、編集」ができる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0は光源の多いシーンのノイズを減らす。ボリュームはWindowsとLinuxで「約1.7x」、Gaussianスプラットは「1.2x ～ 2.5x」高速にレンダリングされる。OctaneRenderはUSDの書き出しに対応し、MaterialXのサポートも拡張された。Anime and SketchレンダラーとGaussianスプラットへのレンダリングは2028サイクルに延期された。Studio+のサブスクリプションは月額€23.95または年額€239.88である。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OctaneRender\n2027.1神经渲染·MCP",
-          "body": "OctaneRender 2027.1新增DLSS 4.5神经渲染，并开放MCP供AI调用。",
-          "mini_headline": "Octane 2027.1走向神经渲染",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy发布了GPU生产级渲染器的下一个主要版本OctaneRender 2027.1。新功能包括用于“几乎无噪点”交互式渲染的神经渲染模式、全新的Physical Optics材质，以及对SDF-to-mesh烘焙的支持。新的MCP服务器让用户可以用第三方AI工具控制独立版。"
-              },
-              {
-                "t": "p",
-                "x": "神经渲染建立在OctaneRender 2026引入的神经辐射缓存之上，同时基于NVIDIA DLSS 4.5的光线重建系统和Otoy自身的研究。三项新的渲染超分技术——DLSS 4、AMD的FSR 3，以及macOS上的MetalFX——进一步提升了交互式视口性能。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Optics材质可渲染衍射、薄膜干涉和双折射虹彩等波动光学效果，新的逆反射微表面模型则能模拟交通标志之类的表面。借助MCP服务器，用户可以用Claude Code或ChatGPT Codex等AI智能体来“构建、检查和编辑场景”。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0可减少多光源场景中的噪点；在Windows和Linux上，体积渲染速度“约快1.7x”，Gaussian splats快“1.2x 至 2.5x”。OctaneRender现可导出USD，MaterialX支持也得到扩展。Anime and Sketch渲染器以及渲染为Gaussian splats的功能已推迟到2028周期。Studio+订阅价格为每月€23.95或每年€239.88。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OctaneRender 2027.1 estrena\nrender neuronal y MCP",
-          "body": "OctaneRender 2027.1 añade render neuronal con DLSS 4.5 y un servidor MCP para que herramientas de AI lo controlen.",
-          "mini_headline": "Octane 2027.1 se vuelve neuronal",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy ha lanzado OctaneRender 2027.1, la siguiente versión principal del renderizador de producción por GPU. Entre las novedades están el modo de render neuronal, para un render interactivo “casi sin ruido”, el nuevo material Physical Optics y la compatibilidad con el horneado SDF-to-mesh. Un nuevo servidor MCP permite controlar la edición standalone con herramientas de AI de terceros."
-              },
-              {
-                "t": "p",
-                "x": "El render neuronal se apoya en la caché de radiancia neuronal introducida en OctaneRender 2026 y se basa tanto en el sistema de reconstrucción de rayos de DLSS 4.5 de NVIDIA como en la investigación propia de Otoy. Tres nuevas tecnologías de escalado de render –DLSS 4, FSR 3 de AMD y, en macOS, MetalFX– mejoran aún más el rendimiento del viewport interactivo."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El material Physical Optics reproduce efectos de óptica ondulatoria como la difracción, la interferencia de película delgada y la iridiscencia birrefringente, y un nuevo modelo de microfacetas retrorreflectantes imita superficies como las señales de tráfico. A través del servidor MCP, los usuarios pueden usar agentes de AI como Claude Code o ChatGPT Codex para “construir, inspeccionar y editar escenas”."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0 reduce el ruido en escenas con muchas fuentes de luz; los volúmenes se renderizan “alrededor de 1.7x” más rápido en Windows y Linux, y los Gaussian splats, “de 1.2x a 2.5x” más rápido. OctaneRender ya puede exportar USD y se amplía la compatibilidad con MaterialX. El renderizador Anime and Sketch y el render a Gaussian splats se han aplazado al ciclo 2028. Las suscripciones Studio+ cuestan €23.95 al mes o €239.88 al año."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "OctaneRender\n2027.1, 뉴럴·MCP",
-          "body": "OctaneRender 2027.1은 DLSS 4.5 뉴럴 모드와 MCP를 더했다.",
-          "mini_headline": "Octane 2027.1, 뉴럴로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy가 GPU 프로덕션 렌더러의 차기 메이저 버전인 OctaneRender 2027.1을 출시했다. 새 기능으로는 “거의 노이즈 없는” 인터랙티브 렌더링을 위한 뉴럴 렌더링 모드, 새 Physical Optics 머티리얼, SDF-to-mesh 베이킹 지원이 있다. 새 MCP 서버로 서드파티 AI 도구를 써서 스탠드얼론 에디션을 제어할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "뉴럴 렌더링은 OctaneRender 2026에서 도입한 뉴럴 래디언스 캐시를 토대로, NVIDIA DLSS 4.5의 레이 리컨스트럭션 시스템과 Otoy의 자체 연구를 함께 바탕에 둔다. 새로 들어온 세 가지 렌더 업스케일링 기술, 곧 DLSS 4와 AMD FSR 3, macOS의 MetalFX가 인터랙티브 뷰포트 성능을 더 끌어올린다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Optics 머티리얼은 회절, 박막 간섭, 복굴절 이리데선스 같은 파동 광학 효과를 렌더링하고, 새 재귀반사 마이크로패싯 모델은 교통 표지판 같은 표면을 흉내 낸다. 사용자는 MCP 서버를 통해 Claude Code나 ChatGPT Codex 같은 AI 에이전트로 “장면을 만들고, 살피고, 편집”할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0은 광원이 많은 장면의 노이즈를 줄인다. 볼륨은 Windows와 Linux에서 “약 1.7x” 빠르게, Gaussian 스플랫은 “1.2x ~ 2.5x” 빠르게 렌더링된다. OctaneRender는 이제 USD를 내보낼 수 있고, MaterialX 지원도 넓어졌다. Anime and Sketch 렌더러와 Gaussian 스플랫으로의 렌더링은 2028 사이클로 밀렸다. Studio+ 구독료는 월 €23.95 또는 연 €239.88이다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OctaneRender\n2027.1、MCPに対応",
-          "body": "OctaneRender 2027.1はDLSS 4.5のニューラルモードとMCPを加えた。",
-          "mini_headline": "Octane 2027.1がニューラル化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OtoyはGPUプロダクションレンダラーの次期メジャーバージョン、OctaneRender 2027.1をリリースした。新機能には、「ほぼノイズのない」インタラクティブレンダリングを実現するニューラルレンダリングモード、新しいPhysical Opticsマテリアル、SDF-to-meshベイクへの対応が含まれる。新しいMCPサーバーにより、スタンドアロン版をサードパーティのAIツールで操作できるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "ニューラルレンダリングは、OctaneRender 2026で導入されたニューラルラディアンスキャッシュを土台とし、NVIDIAのDLSS 4.5のレイ再構成システムとOtoy独自の研究の両方に基づく。新たな三つのレンダーアップスケーリング技術、すなわちDLSS 4、AMDのFSR 3、そしてmacOSではMetalFXが、インタラクティブなビューポートの性能をさらに高める。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Opticsマテリアルは回折、薄膜干渉、複屈折による虹色といった波動光学の効果をレンダリングし、新しい再帰反射マイクロファセットモデルは交通標識のような表面を再現する。MCPサーバーを通じて、ユーザーはClaude CodeやChatGPT CodexといったAIエージェントを使い、「シーンの構築、確認、編集」ができる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0は光源の多いシーンのノイズを減らす。ボリュームはWindowsとLinuxで「約1.7x」、Gaussianスプラットは「1.2x ～ 2.5x」高速にレンダリングされる。OctaneRenderはUSDの書き出しに対応し、MaterialXのサポートも拡張された。Anime and SketchレンダラーとGaussianスプラットへのレンダリングは2028サイクルに延期された。Studio+のサブスクリプションは月額€23.95または年額€239.88である。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OctaneRender\n2027.1神经渲染·MCP",
-          "body": "OctaneRender 2027.1新增DLSS 4.5神经渲染，并开放MCP供AI调用。",
-          "mini_headline": "Octane 2027.1走向神经渲染",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy发布了GPU生产级渲染器的下一个主要版本OctaneRender 2027.1。新功能包括用于“几乎无噪点”交互式渲染的神经渲染模式、全新的Physical Optics材质，以及对SDF-to-mesh烘焙的支持。新的MCP服务器让用户可以用第三方AI工具控制独立版。"
-              },
-              {
-                "t": "p",
-                "x": "神经渲染建立在OctaneRender 2026引入的神经辐射缓存之上，同时基于NVIDIA DLSS 4.5的光线重建系统和Otoy自身的研究。三项新的渲染超分技术——DLSS 4、AMD的FSR 3，以及macOS上的MetalFX——进一步提升了交互式视口性能。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Physical Optics材质可渲染衍射、薄膜干涉和双折射虹彩等波动光学效果，新的逆反射微表面模型则能模拟交通标志之类的表面。借助MCP服务器，用户可以用Claude Code或ChatGPT Codex等AI智能体来“构建、检查和编辑场景”。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0可减少多光源场景中的噪点；在Windows和Linux上，体积渲染速度“约快1.7x”，Gaussian splats快“1.2x 至 2.5x”。OctaneRender现可导出USD，MaterialX支持也得到扩展。Anime and Sketch渲染器以及渲染为Gaussian splats的功能已推迟到2028周期。Studio+订阅价格为每月€23.95或每年€239.88。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OctaneRender 2027.1 estrena\nrender neuronal y MCP",
-          "body": "OctaneRender 2027.1 añade render neuronal con DLSS 4.5 y un servidor MCP para que herramientas de AI lo controlen.",
-          "mini_headline": "Octane 2027.1 se vuelve neuronal",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Otoy ha lanzado OctaneRender 2027.1, la siguiente versión principal del renderizador de producción por GPU. Entre las novedades están el modo de render neuronal, para un render interactivo “casi sin ruido”, el nuevo material Physical Optics y la compatibilidad con el horneado SDF-to-mesh. Un nuevo servidor MCP permite controlar la edición standalone con herramientas de AI de terceros."
-              },
-              {
-                "t": "p",
-                "x": "El render neuronal se apoya en la caché de radiancia neuronal introducida en OctaneRender 2026 y se basa tanto en el sistema de reconstrucción de rayos de DLSS 4.5 de NVIDIA como en la investigación propia de Otoy. Tres nuevas tecnologías de escalado de render –DLSS 4, FSR 3 de AMD y, en macOS, MetalFX– mejoran aún más el rendimiento del viewport interactivo."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260728_OctaneRender20271Alpha2_RetroreflectiveMaterial.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El material Physical Optics reproduce efectos de óptica ondulatoria como la difracción, la interferencia de película delgada y la iridiscencia birrefringente, y un nuevo modelo de microfacetas retrorreflectantes imita superficies como las señales de tráfico. A través del servidor MCP, los usuarios pueden usar agentes de AI como Claude Code o ChatGPT Codex para “construir, inspeccionar y editar escenas”."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/03/260316_OctaneRender20271_AILight.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI Light 2.0 reduce el ruido en escenas con muchas fuentes de luz; los volúmenes se renderizan “alrededor de 1.7x” más rápido en Windows y Linux, y los Gaussian splats, “de 1.2x a 2.5x” más rápido. OctaneRender ya puede exportar USD y se amplía la compatibilidad con MaterialX. El renderizador Anime and Sketch y el render a Gaussian splats se han aplazado al ciclo 2028. Las suscripciones Studio+ cuestan €23.95 al mes o €239.88 al año."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "maxon-c4d-2027-release",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "C4D 2027.1에\nMaxon AI 툴 탑재",
-      "body": "C4D 2027.1이 Maxon Plus generative-AI와 연결된다.",
-      "mini_headline": "C4D 2027.1, AI 도구 추가",
-      "tool": "KeyShot",
-      "source": "CG Channel",
-      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "video",
-            "yt": "b_26a6SvZKA"
-          },
-          {
-            "t": "p",
-            "x": "Maxon이 Cinema 4D 2027.1을 출시했다. 이제 소프트웨어 안에서 Maxon Plus를 쓸 수 있다. Maxon이 새로 내놓은 클라우드 기반 에셋 리뷰·generative-AI 플랫폼이다. 서드파티 AI 도구를 파이프라인에 들이려는 스튜디오를 겨냥한 Cinema 4D 헤드리스 Agentic 라이선스도 새로 나왔다. macOS에서는 실험 기능 Open in Spatial Preview로 장면을 Apple Vision Pro에 보낼 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Maxon Review에서는 모델을 웹 링크로 공유하고 코멘트, 텍스트, 손그림 주석, 음성 메모를 받는다. 업로드할 때마다 새 버전으로 저장된다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Model Generator는 텍스트 프롬프트나 참조 이미지로 3D 모델을 만든다. Texture Generator는 단일 폴리곤 오브젝트에 텍스처를 입히고 Redshift OpenPBR 머티리얼을 적용한다. generative-AI 기능은 서드파티 제공사가 맡고 쓸 때마다 크레딧이 든다. Maxon Plus 요금은 $10/month부터 $60/month까지다. 예전부터 AI-sceptical 성향이 강한 Maxon 사용자들의 온라인 반응은 그리 곱지 않았다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Agentic 라이선스를 쓰면 Cinema 4D 2026.4에 도입된 MCP 서버로 돌리는 작업을 다른 컴퓨터의 헤드리스 인스턴스에 맡길 수 있다. 가격은 개인 $49/month, 팀 $93.50/month다. Cinema 4D 자체는 $109/month 또는 $839/year다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Cinema 4D 2027.1 brings\nMaxon's AI tools in-app",
-          "body": "Cinema 4D 2027.1 connects to the Maxon Plus generative-AI platform and adds headless Agentic licenses for studios.",
-          "mini_headline": "C4D 2027.1 adds AI tools",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon has released Cinema 4D 2027.1. The update makes it possible to access Maxon Plus, Maxon’s new cloud-based asset review and generative AI platform, within the software. Maxon has also launched new headless Agentic licenses of Cinema 4D, aimed at studios looking to incorporate third-party AI tools into their pipelines. On macOS, experimental Open in Spatial Preview sends the scene to Apple Vision Pro."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review lets users share models via a web link for comments, text, drawn annotations and voice notes, with every upload saved as a new version."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator generates a 3D model from a text prompt or reference image; Texture Generator textures a single polygonal object and applies a Redshift OpenPBR material. The generative AI features are supplied by third-party providers and consume credits; Maxon Plus costs $10/month to $60/month. Online response from Maxon’s historically AI-sceptical user base hasn’t been terribly kind."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The Agentic licenses delegate tasks driven through the MCP server, introduced in Cinema 4D 2026.4, to a headless instance on a separate computer. They cost $49/month for individuals and $93.50/month for teams; Cinema 4D itself costs $109/month or $839/year."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Cinema 4D 2027.1 integra\nlas herramientas de AI de Maxon",
-          "body": "Cinema 4D 2027.1 se conecta a la plataforma generative-AI Maxon Plus y suma licencias Agentic headless para estudios.",
-          "mini_headline": "C4D 2027.1 suma herramientas de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon ha lanzado Cinema 4D 2027.1. La actualización permite acceder desde el propio software a Maxon Plus, la nueva plataforma en la nube de Maxon para revisión de assets y AI generativa. Maxon también ha lanzado nuevas licencias Agentic headless de Cinema 4D, dirigidas a estudios que quieren incorporar herramientas de AI de terceros en sus pipelines. En macOS, la función experimental Open in Spatial Preview envía la escena a Apple Vision Pro."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review permite compartir modelos mediante un enlace web para recibir comentarios, texto, anotaciones dibujadas y notas de voz, y cada subida se guarda como una nueva versión."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator genera un modelo 3D a partir de un prompt de texto o una imagen de referencia; Texture Generator texturiza un único objeto poligonal y le aplica un material Redshift OpenPBR. Las funciones de AI generativa las suministran proveedores externos y consumen créditos; Maxon Plus cuesta entre $10 y $60 al mes. La reacción en línea de la base de usuarios de Maxon, históricamente AI-sceptical, no ha sido muy amable."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Las licencias Agentic delegan las tareas gestionadas a través del servidor MCP, introducido en Cinema 4D 2026.4, a una instancia headless en una máquina independiente. Cuestan $49 al mes para particulares y $93.50 al mes para equipos; Cinema 4D en sí cuesta $109 al mes o $839 al año."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "C4D 2027.1에\nMaxon AI 툴 탑재",
-          "body": "C4D 2027.1이 Maxon Plus generative-AI와 연결된다.",
-          "mini_headline": "C4D 2027.1, AI 도구 추가",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon이 Cinema 4D 2027.1을 출시했다. 이제 소프트웨어 안에서 Maxon Plus를 쓸 수 있다. Maxon이 새로 내놓은 클라우드 기반 에셋 리뷰·generative-AI 플랫폼이다. 서드파티 AI 도구를 파이프라인에 들이려는 스튜디오를 겨냥한 Cinema 4D 헤드리스 Agentic 라이선스도 새로 나왔다. macOS에서는 실험 기능 Open in Spatial Preview로 장면을 Apple Vision Pro에 보낼 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review에서는 모델을 웹 링크로 공유하고 코멘트, 텍스트, 손그림 주석, 음성 메모를 받는다. 업로드할 때마다 새 버전으로 저장된다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator는 텍스트 프롬프트나 참조 이미지로 3D 모델을 만든다. Texture Generator는 단일 폴리곤 오브젝트에 텍스처를 입히고 Redshift OpenPBR 머티리얼을 적용한다. generative-AI 기능은 서드파티 제공사가 맡고 쓸 때마다 크레딧이 든다. Maxon Plus 요금은 $10/month부터 $60/month까지다. 예전부터 AI-sceptical 성향이 강한 Maxon 사용자들의 온라인 반응은 그리 곱지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agentic 라이선스를 쓰면 Cinema 4D 2026.4에 도입된 MCP 서버로 돌리는 작업을 다른 컴퓨터의 헤드리스 인스턴스에 맡길 수 있다. 가격은 개인 $49/month, 팀 $93.50/month다. Cinema 4D 자체는 $109/month 또는 $839/year다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "C4D 2027.1で\nMaxon AIを内蔵",
-          "body": "C4D 2027.1がMaxon Plusのgenerative-AI基盤と連携する。",
-          "mini_headline": "C4D 2027.1、AIツールを追加",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "MaxonがCinema 4D 2027.1をリリースした。今回のアップデートで、Maxonの新しいクラウドベースのアセットレビュー兼generative-AIプラットフォームであるMaxon Plusにソフトウェア内からアクセスできる。Maxonはまた、サードパーティーのAIツールをパイプラインに組み込みたいスタジオ向けに、Cinema 4Dの新たなヘッドレスAgenticライセンスも投入した。macOSでは実験的機能Open in Spatial Previewがシーンを Apple Vision Proへ送る。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Reviewではウェブリンクでモデルを共有し、コメント、テキスト、手描きの注釈、ボイスメモを受け取れる。アップロードのたびに新しいバージョンとして保存される。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generatorはテキストプロンプトや参照画像から3Dモデルを生成し、Texture Generatorは単一のポリゴンオブジェクトにテクスチャを付けてRedshift OpenPBRマテリアルを適用する。generative-AI機能はサードパーティーのプロバイダーが提供し、クレジットを消費する。Maxon Plusの料金は$10/monthから$60/monthだ。伝統的にAI-scepticalなMaxonのユーザー層のオンラインでの反応は、あまり好意的ではない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agenticライセンスは、Cinema 4D 2026.4で導入されたMCPサーバー経由のタスクを、別のコンピューター上のヘッドレスインスタンスに任せる。価格は個人向け$49/month、チーム向け$93.50/monthで、Cinema 4D本体は$109/monthまたは$839/yearである。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "C4D 2027.1\n内置Maxon AI工具",
-          "body": "C4D 2027.1接入Maxon Plus generative-AI平台。",
-          "mini_headline": "C4D 2027.1新增AI工具",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon发布了Cinema 4D 2027.1。此次更新让用户可以在软件内访问Maxon Plus，即Maxon新推出的云端资产审阅与generative-AI平台。Maxon还推出了Cinema 4D新的无头Agentic许可，面向希望将第三方AI工具纳入制作管线的工作室。在macOS上，实验性功能Open in Spatial Preview可将场景发送到Apple Vision Pro。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review让用户通过网页链接分享模型，收集评论、文字、手绘批注和语音留言，每次上传都会保存为新版本。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator可根据文本提示或参考图像生成3D模型；Texture Generator为单个多边形对象添加纹理，并应用Redshift OpenPBR材质。generative-AI功能由第三方提供商提供并消耗点数；Maxon Plus的价格为$10/month至$60/month。一向持AI-sceptical态度的Maxon用户群在网上的反应并不太友好。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agentic许可将通过Cinema 4D 2026.4引入的MCP服务器驱动的任务，交给另一台计算机上的无头实例执行。个人版价格为$49/month，团队版为$93.50/month；Cinema 4D本身为$109/month或$839/year。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "es": {
-          "headline": "Cinema 4D 2027.1 integra\nlas herramientas de AI de Maxon",
-          "body": "Cinema 4D 2027.1 se conecta a la plataforma generative-AI Maxon Plus y suma licencias Agentic headless para estudios.",
-          "mini_headline": "C4D 2027.1 suma herramientas de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon ha lanzado Cinema 4D 2027.1. La actualización permite acceder desde el propio software a Maxon Plus, la nueva plataforma en la nube de Maxon para revisión de assets y AI generativa. Maxon también ha lanzado nuevas licencias Agentic headless de Cinema 4D, dirigidas a estudios que quieren incorporar herramientas de AI de terceros en sus pipelines. En macOS, la función experimental Open in Spatial Preview envía la escena a Apple Vision Pro."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review permite compartir modelos mediante un enlace web para recibir comentarios, texto, anotaciones dibujadas y notas de voz, y cada subida se guarda como una nueva versión."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator genera un modelo 3D a partir de un prompt de texto o una imagen de referencia; Texture Generator texturiza un único objeto poligonal y le aplica un material Redshift OpenPBR. Las funciones de AI generativa las suministran proveedores externos y consumen créditos; Maxon Plus cuesta entre $10 y $60 al mes. La reacción en línea de la base de usuarios de Maxon, históricamente AI-sceptical, no ha sido muy amable."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Las licencias Agentic delegan las tareas gestionadas a través del servidor MCP, introducido en Cinema 4D 2026.4, a una instancia headless en una máquina independiente. Cuestan $49 al mes para particulares y $93.50 al mes para equipos; Cinema 4D en sí cuesta $109 al mes o $839 al año."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "C4D 2027.1에\nMaxon AI 툴 탑재",
-          "body": "C4D 2027.1이 Maxon Plus generative-AI와 연결된다.",
-          "mini_headline": "C4D 2027.1, AI 도구 추가",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon이 Cinema 4D 2027.1을 출시했다. 이번 업데이트로 소프트웨어 안에서 Maxon의 새 클라우드 기반 에셋 리뷰·generative-AI 플랫폼인 Maxon Plus를 쓸 수 있다. Maxon은 서드파티 AI 도구를 파이프라인에 들이려는 스튜디오를 겨냥해 Cinema 4D의 새 헤드리스 Agentic 라이선스도 내놓았다. macOS에서는 실험 기능 Open in Spatial Preview가 장면을 Apple Vision Pro로 보낸다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review에서는 웹 링크로 모델을 공유해 코멘트, 텍스트, 손으로 그린 주석, 음성 메모를 받을 수 있고, 업로드할 때마다 새 버전으로 저장된다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator는 텍스트 프롬프트나 참조 이미지로 3D 모델을 만들고, Texture Generator는 단일 폴리곤 오브젝트에 텍스처를 입혀 Redshift OpenPBR 머티리얼을 적용한다. generative-AI 기능은 서드파티 제공사가 공급하며 크레딧을 소모한다. Maxon Plus 요금은 $10/month부터 $60/month까지다. 전통적으로 AI-sceptical 성향인 Maxon 사용자층의 온라인 반응은 그리 우호적이지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agentic 라이선스는 Cinema 4D 2026.4에서 도입된 MCP 서버로 구동하는 작업을 별도 컴퓨터의 헤드리스 인스턴스에 맡긴다. 가격은 개인 $49/month, 팀 $93.50/month이며, Cinema 4D 자체는 $109/month 또는 $839/year다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "C4D 2027.1で\nMaxon AIを内蔵",
-          "body": "C4D 2027.1がMaxon Plusのgenerative-AI基盤と連携する。",
-          "mini_headline": "C4D 2027.1、AIツールを追加",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "MaxonがCinema 4D 2027.1をリリースした。今回のアップデートで、Maxonの新しいクラウドベースのアセットレビュー兼generative-AIプラットフォームであるMaxon Plusにソフトウェア内からアクセスできる。Maxonはまた、サードパーティーのAIツールをパイプラインに組み込みたいスタジオ向けに、Cinema 4Dの新たなヘッドレスAgenticライセンスも投入した。macOSでは実験的機能Open in Spatial Previewがシーンを Apple Vision Proへ送る。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Reviewではウェブリンクでモデルを共有し、コメント、テキスト、手描きの注釈、ボイスメモを受け取れる。アップロードのたびに新しいバージョンとして保存される。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generatorはテキストプロンプトや参照画像から3Dモデルを生成し、Texture Generatorは単一のポリゴンオブジェクトにテクスチャを付けてRedshift OpenPBRマテリアルを適用する。generative-AI機能はサードパーティーのプロバイダーが提供し、クレジットを消費する。Maxon Plusの料金は$10/monthから$60/monthだ。伝統的にAI-scepticalなMaxonのユーザー層のオンラインでの反応は、あまり好意的ではない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agenticライセンスは、Cinema 4D 2026.4で導入されたMCPサーバー経由のタスクを、別のコンピューター上のヘッドレスインスタンスに任せる。価格は個人向け$49/month、チーム向け$93.50/monthで、Cinema 4D本体は$109/monthまたは$839/yearである。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "C4D 2027.1\n内置Maxon AI工具",
-          "body": "C4D 2027.1接入Maxon Plus generative-AI平台。",
-          "mini_headline": "C4D 2027.1新增AI工具",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "b_26a6SvZKA"
-              },
-              {
-                "t": "p",
-                "x": "Maxon发布了Cinema 4D 2027.1。此次更新让用户可以在软件内访问Maxon Plus，即Maxon新推出的云端资产审阅与generative-AI平台。Maxon还推出了Cinema 4D新的无头Agentic许可，面向希望将第三方AI工具纳入制作管线的工作室。在macOS上，实验性功能Open in Spatial Preview可将场景发送到Apple Vision Pro。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_ZBrush20271_MaxonPlus_MaxonReview.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Maxon Review让用户通过网页链接分享模型，收集评论、文字、手绘批注和语音留言，每次上传都会保存为新版本。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Model Generator可根据文本提示或参考图像生成3D模型；Texture Generator为单个多边形对象添加纹理，并应用Redshift OpenPBR材质。generative-AI功能由第三方提供商提供并消耗点数；Maxon Plus的价格为$10/month至$60/month。一向持AI-sceptical态度的Maxon用户群在网上的反应并不太友好。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AgenticLicenses_diagram.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Agentic许可将通过Cinema 4D 2026.4引入的MCP服务器驱动的任务，交给另一台计算机上的无头实例执行。个人版价格为$49/month，团队版为$93.50/month；Cinema 4D本身为$109/month或$839/year。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "meshy-agent-printable-toy",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "프롬프트를 Meshy가\n출력용 움직이는 장난감으로",
-      "body": "Meshy 에이전트가 Blender로 움직이는 3D 모델을 만들고 출력까지 맞춘다.",
-      "mini_headline": "Meshy 에이전트, 장난감 출력",
+      "headline": "PTC, Creo와\nOnshape에 AI 비서",
+      "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
+      "mini_headline": "PTC, Creo에 AI 추가",
       "tool": "Text-to-CAD",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
+      "source": "Engineering.com",
+      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
       "accent": "#7928ca",
       "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 AI 기능을 새로 내장해 공개했다. 요구 사항이 바뀌면 모델을 고치고 검증하고 제조 가능성까지 따져야 하는 작업을 거들지만, 최종 결정은 엔지니어 몫으로 남긴다."
+          },
+          {
+            "t": "p",
+            "x": "Creo 2027 릴리스에는 3D 모델 정보를 읽는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments로 요구 사항·사양·설계 표준을 AI 작업 흐름에 불러오고, Interactive Tables에는 AI-generated(AI 생성) 엔지니어링 정보가 표시된다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안한다. AI Renderings는 자연어 프롬프트만으로 모델에서 콘셉트 이미지를 뽑는다."
+          },
+          {
+            "t": "p",
+            "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖춘 Onshape Agents가 더해져 설계·엔지니어링 작업을 맡는다. 자연어로 맞춤 기능을 만들어 시험하고, 가져오기·내보내기 작업을 자동화하며, 속성을 정의하고 편집한다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다룬다. Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "공개 무대는 12월 1–2일 열리는 PTC NEXT Barcelona다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "PTC brings AI assistants\nto Creo and Onshape",
+          "body": "Creo 2027 gains a model-aware AI assistant, and Onshape Agents now build and test custom features.",
+          "mini_headline": "PTC adds AI to Creo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC has introduced new embedded AI capabilities in its Creo CAD and cloud-native Onshape CAD and PDM platforms at PTC NEXT Barcelona, intended to support workflows that involve requirements changes, model updates, validation and manufacturability checks while leaving final decisions to engineers."
+              },
+              {
+                "t": "p",
+                "x": "The Creo 2027 release adds the model-aware Creo AI Assistant, which uses 3D model information: File Attachments bring requirements, specifications and design standards into the AI workflow; Interactive Tables present AI-generated engineering information; Predictive Sketch Constraints and Predictive Assembly Placement suggest constraints and fastener locations; AI Renderings generate concept images from the model using natural-language prompts."
+              },
+              {
+                "t": "p",
+                "x": "Onshape adds Onshape Agents, which work on design and engineering tasks with permission-based controls and audit trails. Using natural language, they can build and test custom features, automate import and export workflow tasks and define and edit properties. New MCP servers cover metadata, import/export, drawings and rendering, alongside Replicate Annotations, Descriptive Image Search and AI Quick Render."
+              },
+              {
+                "t": "p",
+                "x": "The capabilities are being shown at PTC NEXT Barcelona on December 1–2."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "PTC, Creo와\nOnshape에 AI 비서",
+          "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
+          "mini_headline": "PTC, Creo에 AI 추가",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 AI 기능을 새로 내장해 공개했다. 요구 사항이 바뀌면 모델을 고치고 검증하고 제조 가능성까지 따져야 하는 작업을 거들지만, 최종 결정은 엔지니어 몫으로 남긴다."
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027 릴리스에는 3D 모델 정보를 읽는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments로 요구 사항·사양·설계 표준을 AI 작업 흐름에 불러오고, Interactive Tables에는 AI-generated(AI 생성) 엔지니어링 정보가 표시된다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안한다. AI Renderings는 자연어 프롬프트만으로 모델에서 콘셉트 이미지를 뽑는다."
+              },
+              {
+                "t": "p",
+                "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖춘 Onshape Agents가 더해져 설계·엔지니어링 작업을 맡는다. 자연어로 맞춤 기능을 만들어 시험하고, 가져오기·내보내기 작업을 자동화하며, 속성을 정의하고 편집한다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다룬다. Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "공개 무대는 12월 1–2일 열리는 PTC NEXT Barcelona다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "PTCがCreoと\nOnshapeにAI搭載",
+          "body": "Creo 2027はAIアシスタントを備え、Onshape Agentsは独自機能を作る。",
+          "mini_headline": "PTC、CreoにAIを追加",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTCはPTC NEXT Barcelonaで、Creo CADとクラウドネイティブのOnshape CAD・PDMプラットフォームに新たな組み込みAI機能を発表した。要件変更、モデル更新、検証、製造性チェックを伴うワークフローを支援しつつ、最終判断はエンジニアに委ねる設計である。"
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027リリースには、3Dモデル情報を活用するモデル認識型のCreo AI Assistantが加わる。File Attachmentsは要件・仕様・設計標準をAIワークフローに取り込み、Interactive TablesはAI-generated（AI生成）のエンジニアリング情報を提示する。Predictive Sketch ConstraintsとPredictive Assembly Placementは拘束条件と締結部品の位置を提案し、AI Renderingsは自然言語プロンプトでモデルからコンセプト画像を生成する。"
+              },
+              {
+                "t": "p",
+                "x": "OnshapeにはOnshape Agentsが加わり、権限ベースの制御と監査証跡のもとで設計・エンジニアリング作業を担う。自然言語で独自機能を構築・検証し、インポートとエクスポートのワークフロー作業を自動化し、プロパティを定義・編集できる。新しいMCPサーバーはメタデータ、import/export、図面、レンダリングを扱い、Replicate Annotations、Descriptive Image Search、AI Quick Renderも併せて提供される。"
+              },
+              {
+                "t": "p",
+                "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "PTC为Creo和\nOnshape加入AI助手",
+          "body": "Creo 2027新增模型感知AI助手，Onshape Agents能构建并测试定制功能。",
+          "mini_headline": "PTC为Creo加入AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC在PTC NEXT Barcelona上为其Creo CAD以及云原生的Onshape CAD和PDM平台推出新的内置AI功能，旨在支持涉及需求变更、模型更新、验证和可制造性检查的工作流程，同时将最终决定权留给工程师。"
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027版本新增可感知模型的Creo AI Assistant，利用3D模型信息：File Attachments将需求、规格和设计标准引入AI工作流程；Interactive Tables呈现AI-generated（AI生成）的工程信息；Predictive Sketch Constraints和Predictive Assembly Placement建议约束条件和紧固件位置；AI Renderings通过自然语言提示从模型生成概念图像。"
+              },
+              {
+                "t": "p",
+                "x": "Onshape新增Onshape Agents，在基于权限的控制和审计记录下处理设计与工程任务。它们可通过自然语言构建并测试自定义功能，自动化导入和导出工作流程任务，并定义和编辑属性。新的MCP服务器涵盖元数据、import/export、图纸和渲染，同时推出的还有Replicate Annotations、Descriptive Image Search和AI Quick Render。"
+              },
+              {
+                "t": "p",
+                "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "PTC lleva asistentes de IA\na Creo y Onshape",
+          "body": "Creo 2027 suma un asistente de IA consciente del modelo, y Onshape Agents ya crea y prueba funciones a medida.",
+          "mini_headline": "PTC añade IA a Creo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC presentó en PTC NEXT Barcelona nuevas capacidades de AI integradas en Creo CAD y en las plataformas nativas en la nube Onshape CAD y PDM, pensadas para apoyar flujos de trabajo con cambios de requisitos, actualizaciones de modelos, validación y comprobaciones de fabricabilidad, mientras las decisiones finales quedan en manos de los ingenieros."
+              },
+              {
+                "t": "p",
+                "x": "La versión Creo 2027 añade Creo AI Assistant, consciente del modelo, que usa la información del modelo 3D: File Attachments incorpora requisitos, especificaciones y estándares de diseño al flujo de trabajo de IA; Interactive Tables presenta información de ingeniería AI-generated (generada por IA); Predictive Sketch Constraints y Predictive Assembly Placement sugieren restricciones y ubicaciones de fijaciones; AI Renderings genera imágenes conceptuales a partir del modelo con instrucciones en lenguaje natural."
+              },
+              {
+                "t": "p",
+                "x": "Onshape incorpora Onshape Agents, que realizan tareas de diseño e ingeniería con controles basados en permisos y registros de auditoría. Mediante lenguaje natural pueden crear y probar funciones a medida, automatizar tareas de flujos de importación y exportación, y definir y editar propiedades. Nuevos servidores MCP cubren metadatos, import/export, planos y renderizado, junto con Replicate Annotations, Descriptive Image Search y AI Quick Render."
+              },
+              {
+                "t": "p",
+                "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "PTC, Creo와\nOnshape에 AI 비서",
+          "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
+          "mini_headline": "PTC, Creo에 AI 추가",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 새 내장 AI 기능을 선보였다. 요구 사항 변경, 모델 업데이트, 검증, 제조 가능성 점검이 얽힌 작업 흐름을 돕되 최종 결정은 엔지니어에게 맡기는 방식이다."
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027 릴리스에는 3D 모델 정보를 활용하는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments는 요구 사항·사양·설계 표준을 AI 작업 흐름으로 가져오고, Interactive Tables는 AI-generated(AI 생성) 엔지니어링 정보를 보여준다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안하고, AI Renderings는 자연어 프롬프트로 모델에서 콘셉트 이미지를 만든다."
+              },
+              {
+                "t": "p",
+                "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖추고 설계·엔지니어링 작업을 맡는 Onshape Agents가 더해졌다. 자연어로 맞춤 기능을 만들고 시험하며, 가져오기·내보내기 작업 흐름을 자동화하고 속성을 정의·편집할 수 있다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다루며 Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "이 기능들은 12월 1–2일 PTC NEXT Barcelona에서 공개되고 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "PTCがCreoと\nOnshapeにAI搭載",
+          "body": "Creo 2027はAIアシスタントを備え、Onshape Agentsは独自機能を作る。",
+          "mini_headline": "PTC、CreoにAIを追加",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTCはPTC NEXT Barcelonaで、Creo CADとクラウドネイティブのOnshape CAD・PDMプラットフォームに新たな組み込みAI機能を発表した。要件変更、モデル更新、検証、製造性チェックを伴うワークフローを支援しつつ、最終判断はエンジニアに委ねる設計である。"
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027リリースには、3Dモデル情報を活用するモデル認識型のCreo AI Assistantが加わる。File Attachmentsは要件・仕様・設計標準をAIワークフローに取り込み、Interactive TablesはAI-generated（AI生成）のエンジニアリング情報を提示する。Predictive Sketch ConstraintsとPredictive Assembly Placementは拘束条件と締結部品の位置を提案し、AI Renderingsは自然言語プロンプトでモデルからコンセプト画像を生成する。"
+              },
+              {
+                "t": "p",
+                "x": "OnshapeにはOnshape Agentsが加わり、権限ベースの制御と監査証跡のもとで設計・エンジニアリング作業を担う。自然言語で独自機能を構築・検証し、インポートとエクスポートのワークフロー作業を自動化し、プロパティを定義・編集できる。新しいMCPサーバーはメタデータ、import/export、図面、レンダリングを扱い、Replicate Annotations、Descriptive Image Search、AI Quick Renderも併せて提供される。"
+              },
+              {
+                "t": "p",
+                "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "PTC为Creo和\nOnshape加入AI助手",
+          "body": "Creo 2027新增模型感知AI助手，Onshape Agents能构建并测试定制功能。",
+          "mini_headline": "PTC为Creo加入AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC在PTC NEXT Barcelona上为其Creo CAD以及云原生的Onshape CAD和PDM平台推出新的内置AI功能，旨在支持涉及需求变更、模型更新、验证和可制造性检查的工作流程，同时将最终决定权留给工程师。"
+              },
+              {
+                "t": "p",
+                "x": "Creo 2027版本新增可感知模型的Creo AI Assistant，利用3D模型信息：File Attachments将需求、规格和设计标准引入AI工作流程；Interactive Tables呈现AI-generated（AI生成）的工程信息；Predictive Sketch Constraints和Predictive Assembly Placement建议约束条件和紧固件位置；AI Renderings通过自然语言提示从模型生成概念图像。"
+              },
+              {
+                "t": "p",
+                "x": "Onshape新增Onshape Agents，在基于权限的控制和审计记录下处理设计与工程任务。它们可通过自然语言构建并测试自定义功能，自动化导入和导出工作流程任务，并定义和编辑属性。新的MCP服务器涵盖元数据、import/export、图纸和渲染，同时推出的还有Replicate Annotations、Descriptive Image Search和AI Quick Render。"
+              },
+              {
+                "t": "p",
+                "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "PTC lleva asistentes de IA\na Creo y Onshape",
+          "body": "Creo 2027 suma un asistente de IA consciente del modelo, y Onshape Agents ya crea y prueba funciones a medida.",
+          "mini_headline": "PTC añade IA a Creo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "PTC presentó en PTC NEXT Barcelona nuevas capacidades de AI integradas en Creo CAD y en las plataformas nativas en la nube Onshape CAD y PDM, pensadas para apoyar flujos de trabajo con cambios de requisitos, actualizaciones de modelos, validación y comprobaciones de fabricabilidad, mientras las decisiones finales quedan en manos de los ingenieros."
+              },
+              {
+                "t": "p",
+                "x": "La versión Creo 2027 añade Creo AI Assistant, consciente del modelo, que usa la información del modelo 3D: File Attachments incorpora requisitos, especificaciones y estándares de diseño al flujo de trabajo de IA; Interactive Tables presenta información de ingeniería AI-generated (generada por IA); Predictive Sketch Constraints y Predictive Assembly Placement sugieren restricciones y ubicaciones de fijaciones; AI Renderings genera imágenes conceptuales a partir del modelo con instrucciones en lenguaje natural."
+              },
+              {
+                "t": "p",
+                "x": "Onshape incorpora Onshape Agents, que realizan tareas de diseño e ingeniería con controles basados en permisos y registros de auditoría. Mediante lenguaje natural pueden crear y probar funciones a medida, automatizar tareas de flujos de importación y exportación, y definir y editar propiedades. Nuevos servidores MCP cubren metadatos, import/export, planos y renderizado, junto con Replicate Annotations, Descriptive Image Search y AI Quick Render."
+              },
+              {
+                "t": "p",
+                "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "codex-browser-desktop-control",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
+      "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
+      "mini_headline": "Codex, 만든 앱 직접 테스트",
+      "tool": "AI Workflow",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "accent": "#ff5a4d",
+      "motif": "frame",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-            "cap": "회사에 따르면 Meshy 에이전트는 출력하기 전에 자전거 탄 펠리컨 장난감을 시험해 본다."
+            "t": "p",
+            "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 직접 조작한다. 새 기능을 만들어 바로 테스트하거나 버그를 재현할 수 있다는 게 OpenAI가 X에 올린 설명이다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
           },
           {
             "t": "p",
-            "x": "Meshy가 짧은 설명을 움직이는 부품이 달린 3D 모델로 바꾸고 출력 준비까지 해 주는 AI 에이전트를 내놨다고 월요일 밝혔다. Apple 자체 칩을 쓴 Macs용 오픈 베타로 나왔고 Windows 버전은 준비 중이다."
+            "x": "사용자는 Codex가 일하는 모습을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 SSH로 직접 접속할 수 있다. 데모 영상 속 Codex는 2D 격투 게임을 만든 뒤 스마트폰 형식의 브라우저에서 테스트한다. 지원 티켓 처리에도 쓰인다. 고객의 빌드와 재현 절차를 받은 Codex가 브라우저와 데스크톱을 오가며 버그를 진단하는 식이다."
           },
           {
             "t": "p",
-            "x": "AI 3D 도구 대부분은 움직이거나 분해할 수 없는 통짜 덩어리를 만든다. Meshy 에이전트는 물체 외형을 생성한 뒤 무료 3D 모델링 프로그램 Blender에서 코드를 짜 기어와 관절을 밀리미터 단위로 만든다."
+            "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 다만 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱을 쓸 수 있는 것은 아니다. DevDay 이후 OpenAI는 Codex Cloud의 GitLab·GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 거친 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 들였다."
           },
           {
             "t": "p",
-            "x": "그다음엔 모델을 프린터 명령으로 바꿔 주는 소프트웨어, 곧 사용자의 슬라이서를 다룬다. 프린터와 필라멘트를 확인하고 너무 큰 부품은 나누고 색을 맞춘 뒤 출력 설정을 잡는다. 프린터로 무엇이든 보내기 전에는 멈추고 묻는다."
-          },
-          {
-            "t": "p",
-            "x": "두 프로그램 모두 사용자 컴퓨터에서 돌아가고 브라우저 기반 도구로는 제어할 수 없어서 에이전트도 그 컴퓨터에서 실행된다. Adobe도 비슷한 길을 간다. 외부 에이전트가 사용자 컴퓨터의 Photoshop 파일을 편집하게 할 계획이다. Meshy는 이 방식을 “vibe creating”이라 부른다. 앱을 말로 설명해 만드는 vibe coding에서 따온 이름이다."
-          },
-          {
-            "t": "p",
-            "x": "Meshy 자체 데모에서 한 직원이 페달 밟는 다리가 달린, 자전거 타는 펠리컨을 주문했다. 에이전트는 출력 플레이트 여섯 개에 걸쳐 부품 45개와 11단계 조립 가이드를 내놨다. Meshy는 부품 대부분이 한 번에 맞았다고 말한다."
-          },
-          {
-            "t": "p",
-            "x": "3D 프린터와 Blender 설치는 여전히 사용자 몫이다. 모델 생성에는 유료 Meshy 요금제 크레딧이 들며 에이전트는 크레딧을 쓰기 전에 멈춘다."
-          },
-          {
-            "t": "p",
-            "x": "Meshy는 7월 $1.5B 기업가치로 $400M 가까이 투자를 받았다. AI 에이전트를 3D로 밀어붙이는 기업은 또 있다. Roblox 어시스턴트는 이제 게임을 스스로 기획하고 만들고 테스트한다."
+            "x": "OpenAI가 재사용 가능한 클라우드 환경을 처음 내놓은 건 9월 말 DevDay에서였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meshy's agent turns a prompt\ninto a printable moving toy",
-          "body": "Meshy's desktop agent builds 3D models with working gears and joints in Blender, then sets up the print in the slicer.",
-          "mini_headline": "Meshy agent prints toys",
+          "headline": "Codex can now click through\nthe web apps it builds",
+          "body": "OpenAI's Codex can now control a browser and desktop to open, click through and test the web apps it builds.",
+          "mini_headline": "Codex tests its own apps",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "Meshy’s agent tests a pelican-on-a-bike toy before printing, according to the company."
+                "t": "p",
+                "x": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. That lets it build and test new features or reproduce bugs, as OpenAI announced on X. Tasks keep running on an OpenAI virtual machine even after you close your laptop."
               },
               {
                 "t": "p",
-                "x": "Meshy has released an AI agent that turns a short description into a 3D model with moving parts and readies it for printing, the company said on Monday. The app is in open beta for Macs with Apple’s own chips, with a Windows version coming."
+                "x": "Users can watch Codex work in real time, try out the finished web app through a private preview link, or SSH into the VM directly. In a demo video, Codex builds a 2D fighting game and tests it in the browser in smartphone format. Another use case involves support tickets, where Codex gets a customer's build and reproduction steps, then diagnoses the bug using the browser and desktop."
               },
               {
                 "t": "p",
-                "x": "Most AI 3D tools produce a single solid shape that cannot move or come apart. Meshy’s agent generates the look of an object, then writes code in Blender, a free 3D modelling program, to build gears and joints to the millimetre."
+                "x": "Plus, Pro, and Business customers can spin up a standard environment without a repository from the web or desktop app. According to the documentation, browser and desktop access aren't available for every cloud task. Since DevDay, OpenAI has also rolled out broader Codex Cloud support for GitLab and GitHub Enterprise Cloud repositories, Tailscale access to internal databases, and short-lived credentials via OIDC."
               },
               {
                 "t": "p",
-                "x": "It then works the user’s slicer, the software that turns a model into instructions for a printer. It checks the printer and filament, splits parts that are too big, matches colours and sets the print settings. It stops and asks before anything is sent to the printer."
-              },
-              {
-                "t": "p",
-                "x": "Both programs run on the user’s computer, which a browser-based tool cannot control, so the agent runs there too. Adobe is taking a similar route, with plans to let outside agents edit Photoshop files on users’ own computers. Meshy calls the approach “vibe creating”, a nod to vibe coding, where people build apps by describing them."
-              },
-              {
-                "t": "p",
-                "x": "In Meshy’s own demo, a staff member asked it to make a pelican ride a bike, with pedalling legs. The agent produced 45 parts on six print plates and an 11-step assembly guide. Meshy says most parts fit first time."
-              },
-              {
-                "t": "p",
-                "x": "Users still need a 3D printer and Blender installed. Generating models uses credits from a paid Meshy plan, and the agent pauses before spending them."
-              },
-              {
-                "t": "p",
-                "x": "Meshy raised nearly $400M in July at a $1.5B valuation. Others are also pushing AI agents into 3D: Roblox’s assistant can now plan, build and test games on its own."
+                "x": "OpenAI first showed off reusable cloud environments at DevDay in late September. On local machines, Codex has supported computer use since April."
               }
             ]
           }
         },
         "ko": {
-          "headline": "프롬프트를 Meshy가\n출력용 움직이는 장난감으로",
-          "body": "Meshy 에이전트가 Blender로 움직이는 3D 모델을 만들고 출력까지 맞춘다.",
-          "mini_headline": "Meshy 에이전트, 장난감 출력",
+          "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
+          "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
+          "mini_headline": "Codex, 만든 앱 직접 테스트",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "회사에 따르면 Meshy 에이전트는 출력하기 전에 자전거 탄 펠리컨 장난감을 시험해 본다."
+                "t": "p",
+                "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 직접 조작한다. 새 기능을 만들어 바로 테스트하거나 버그를 재현할 수 있다는 게 OpenAI가 X에 올린 설명이다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
               },
               {
                 "t": "p",
-                "x": "Meshy가 짧은 설명을 움직이는 부품이 달린 3D 모델로 바꾸고 출력 준비까지 해 주는 AI 에이전트를 내놨다고 월요일 밝혔다. Apple 자체 칩을 쓴 Macs용 오픈 베타로 나왔고 Windows 버전은 준비 중이다."
+                "x": "사용자는 Codex가 일하는 모습을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 SSH로 직접 접속할 수 있다. 데모 영상 속 Codex는 2D 격투 게임을 만든 뒤 스마트폰 형식의 브라우저에서 테스트한다. 지원 티켓 처리에도 쓰인다. 고객의 빌드와 재현 절차를 받은 Codex가 브라우저와 데스크톱을 오가며 버그를 진단하는 식이다."
               },
               {
                 "t": "p",
-                "x": "AI 3D 도구 대부분은 움직이거나 분해할 수 없는 통짜 덩어리를 만든다. Meshy 에이전트는 물체 외형을 생성한 뒤 무료 3D 모델링 프로그램 Blender에서 코드를 짜 기어와 관절을 밀리미터 단위로 만든다."
+                "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 다만 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱을 쓸 수 있는 것은 아니다. DevDay 이후 OpenAI는 Codex Cloud의 GitLab·GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 거친 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 들였다."
               },
               {
                 "t": "p",
-                "x": "그다음엔 모델을 프린터 명령으로 바꿔 주는 소프트웨어, 곧 사용자의 슬라이서를 다룬다. 프린터와 필라멘트를 확인하고 너무 큰 부품은 나누고 색을 맞춘 뒤 출력 설정을 잡는다. 프린터로 무엇이든 보내기 전에는 멈추고 묻는다."
-              },
-              {
-                "t": "p",
-                "x": "두 프로그램 모두 사용자 컴퓨터에서 돌아가고 브라우저 기반 도구로는 제어할 수 없어서 에이전트도 그 컴퓨터에서 실행된다. Adobe도 비슷한 길을 간다. 외부 에이전트가 사용자 컴퓨터의 Photoshop 파일을 편집하게 할 계획이다. Meshy는 이 방식을 “vibe creating”이라 부른다. 앱을 말로 설명해 만드는 vibe coding에서 따온 이름이다."
-              },
-              {
-                "t": "p",
-                "x": "Meshy 자체 데모에서 한 직원이 페달 밟는 다리가 달린, 자전거 타는 펠리컨을 주문했다. 에이전트는 출력 플레이트 여섯 개에 걸쳐 부품 45개와 11단계 조립 가이드를 내놨다. Meshy는 부품 대부분이 한 번에 맞았다고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "3D 프린터와 Blender 설치는 여전히 사용자 몫이다. 모델 생성에는 유료 Meshy 요금제 크레딧이 들며 에이전트는 크레딧을 쓰기 전에 멈춘다."
-              },
-              {
-                "t": "p",
-                "x": "Meshy는 7월 $1.5B 기업가치로 $400M 가까이 투자를 받았다. AI 에이전트를 3D로 밀어붙이는 기업은 또 있다. Roblox 어시스턴트는 이제 게임을 스스로 기획하고 만들고 테스트한다."
+                "x": "OpenAI가 재사용 가능한 클라우드 환경을 처음 내놓은 건 9월 말 DevDay에서였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meshyのエージェント\nプロンプトを動く玩具に",
-          "body": "MeshyのエージェントはBlenderで歯車や関節が動く3Dモデルを作り、印刷まで整える。",
-          "mini_headline": "Meshyエージェントが玩具を印刷",
+          "headline": "Codexが作った\nウェブアプリを自ら操作",
+          "body": "OpenAIのCodexがブラウザとデスクトップを操作し、自作のウェブアプリを検証する。",
+          "mini_headline": "Codex、自作アプリを自らテスト",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "同社によると、Meshyのエージェントは印刷前に自転車に乗るペリカンのおもちゃを検証する。"
+                "t": "p",
+                "x": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。OpenAIがXで発表したところによると、これにより新機能の構築とテストやバグの再現が可能になる。ノートパソコンを閉じた後も、タスクはOpenAIの仮想マシン上で動き続ける。"
               },
               {
                 "t": "p",
-                "x": "Meshyは月曜日、短い説明文を可動部品付きの3Dモデルに変換し、印刷の準備まで行うAIエージェントをリリースしたと発表した。アプリはApple独自チップ搭載のMacs向けにオープンベータで提供されており、Windows版も予定されている。"
+                "x": "ユーザーはCodexの作業をリアルタイムで見守ったり、完成したウェブアプリを非公開のプレビューリンクで試したり、VMに直接SSHで接続したりできる。デモ動画では、Codexが2D格闘ゲームを作り、スマートフォン形式のブラウザでテストしている。別の活用例はサポートチケットで、Codexが顧客のビルドと再現手順を受け取り、ブラウザとデスクトップを使ってバグを診断する。"
               },
               {
                 "t": "p",
-                "x": "多くのAI 3Dツールが生み出すのは、動かすことも分解することもできない一体の塊だ。Meshyのエージェントは物体の外観を生成した後、無料の3DモデリングソフトであるBlenderでコードを書き、歯車や関節をミリ単位で組み立てる。"
+                "x": "Plus、Pro、Businessの顧客は、ウェブまたはデスクトップアプリからリポジトリなしで標準環境を立ち上げられる。ドキュメントによると、ブラウザとデスクトップへのアクセスはすべてのクラウドタスクで使えるわけではない。OpenAIはDevDay以降、Codex CloudでGitLabとGitHub Enterprise Cloudのリポジトリへの対応を広げ、Tailscale経由の社内データベースへのアクセスや、OIDCによる短期認証情報も導入した。"
               },
               {
                 "t": "p",
-                "x": "次に、モデルをプリンター用の命令に変換するソフトであるユーザーのスライサーを操作する。プリンターとフィラメントを確認し、大きすぎる部品を分割し、色を合わせ、印刷設定を行う。プリンターに何かを送る前には、いったん止まって確認を求める。"
-              },
-              {
-                "t": "p",
-                "x": "どちらのプログラムもユーザーのコンピューター上で動き、ブラウザベースのツールでは制御できないため、エージェントもそこで動作する。Adobeも同様の路線を取り、外部のエージェントがユーザー自身のコンピューター上でPhotoshopファイルを編集できるようにする計画だ。Meshyはこの手法を「vibe creating」と呼ぶ。アプリを説明するだけで作るvibe codingにちなんだ名だ。"
-              },
-              {
-                "t": "p",
-                "x": "Meshy自身のデモでは、社員がペダルをこぐ脚付きで自転車に乗るペリカンを作るよう依頼した。エージェントは六枚のプリントプレートにわたる45個の部品と、11ステップの組み立てガイドを生成した。Meshyによると、ほとんどの部品は一度で組み合わさったという。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーには依然として3DプリンターとBlenderのインストールが必要だ。モデルの生成には有料のMeshyプランのクレジットを使い、エージェントはそれを消費する前に一時停止する。"
-              },
-              {
-                "t": "p",
-                "x": "Meshyは7月、$1.5B の評価額で$400M 近くを調達した。AIエージェントを3D分野に持ち込む動きはほかにもあり、Robloxのアシスタントは今やゲームの計画、構築、テストを自力でこなせる。"
+                "x": "OpenAIは9月下旬のDevDayで、再利用可能なクラウド環境を初めて披露した。ローカルマシンでは、Codexは4月からコンピューター操作に対応している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meshy智能体把提示词\n变成可打印的会动玩具",
-          "body": "Meshy桌面智能体在Blender中打造带可动齿轮和关节的3D模型，再在切片软件设置打印。",
-          "mini_headline": "Meshy智能体打印玩具",
+          "headline": "Codex可点击测试\n自己构建的网页应用",
+          "body": "OpenAI的Codex现可操控浏览器和桌面，打开、点击并测试自己构建的网页应用。",
+          "mini_headline": "Codex测试自建应用",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "据该公司介绍，Meshy的智能体会在打印前测试一只骑自行车的鹈鹕玩具。"
+                "t": "p",
+                "x": "OpenAI的编程智能体Codex现在可以在Codex Cloud中操控浏览器和桌面。OpenAI在X上宣布，这让它能够构建并测试新功能或复现错误。即使合上笔记本电脑，任务也会继续在OpenAI的虚拟机上运行。"
               },
               {
                 "t": "p",
-                "x": "Meshy周一表示，已发布一款AI智能体，可将简短描述转化为带活动部件的3D模型，并为打印做好准备。该应用目前面向搭载Apple自研芯片的Macs开放公测，Windows版本即将推出。"
+                "x": "用户可以实时观看Codex工作，通过私密预览链接试用完成的网页应用，或直接SSH登录VM。在一段演示视频中，Codex制作了一款2D格斗游戏，并在智能手机格式的浏览器中进行测试。另一个用例是支持工单：Codex获取客户的构建版本和复现步骤，再用浏览器和桌面诊断错误。"
               },
               {
                 "t": "p",
-                "x": "大多数AI 3D工具只能生成一个无法活动、也无法拆分的整体。Meshy的智能体先生成物体外观，再在免费3D建模软件Blender中编写代码，以毫米级精度构建齿轮和关节。"
+                "x": "Plus、Pro和Business客户可以在网页或桌面应用中，不依赖代码仓库启动标准环境。根据文档，并非所有云端任务都能使用浏览器和桌面访问。自DevDay以来，OpenAI还为Codex Cloud扩大了对GitLab和GitHub Enterprise Cloud仓库的支持，推出了通过Tailscale访问内部数据库的功能，以及基于OIDC的短期凭证。"
               },
               {
                 "t": "p",
-                "x": "接着，它会操作用户的切片软件，即把模型转换为打印机指令的软件。它会检查打印机和耗材，拆分过大的部件，匹配颜色并设定打印参数。在向打印机发送任何内容之前，它会暂停并征求确认。"
-              },
-              {
-                "t": "p",
-                "x": "这两个程序都运行在用户的电脑上，基于浏览器的工具无法控制它们，因此智能体也在本地运行。Adobe也在走类似路线，计划让外部智能体在用户自己的电脑上编辑Photoshop文件。Meshy把这种方式称为“vibe creating”，呼应了通过描述来构建应用的vibe coding。"
-              },
-              {
-                "t": "p",
-                "x": "在Meshy自己的演示中，一名员工让它做一只骑自行车、双腿会踩踏板的鹈鹕。智能体生成了分布在六块打印板上的45个零件，以及一份11步组装指南。Meshy称大多数零件一次就能装配到位。"
-              },
-              {
-                "t": "p",
-                "x": "用户仍需拥有3D打印机并安装Blender。生成模型会消耗付费Meshy套餐中的点数，智能体在花费点数前会先暂停。"
-              },
-              {
-                "t": "p",
-                "x": "Meshy于7月以$1.5B 估值融资近$400M 。其他公司也在把AI智能体推向3D领域：Roblox的助手如今已能自主规划、构建和测试游戏。"
+                "x": "OpenAI在9月下旬的DevDay上首次展示了可复用的云端环境。在本地机器上，Codex自4月起就已支持计算机操作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meshy convierte un prompt\nen un juguete móvil imprimible",
-          "body": "El agente de escritorio de Meshy crea en Blender modelos 3D con engranajes y articulaciones, y prepara la impresión.",
-          "mini_headline": "El agente de Meshy imprime juguetes",
+          "headline": "Codex ya recorre con clics\nlas apps web que construye",
+          "body": "Codex de OpenAI ya puede controlar navegador y escritorio para abrir, recorrer y probar las apps web que construye.",
+          "mini_headline": "Codex prueba sus propias apps",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "Según la empresa, el agente de Meshy prueba un juguete de un pelícano en bicicleta antes de imprimirlo."
+                "t": "p",
+                "x": "Codex, el agente de programación de OpenAI, ya puede controlar un navegador y un escritorio dentro de Codex Cloud. Eso le permite crear y probar nuevas funciones o reproducir errores, según anunció OpenAI en X. Las tareas siguen ejecutándose en una máquina virtual de OpenAI incluso después de cerrar el portátil."
               },
               {
                 "t": "p",
-                "x": "Meshy ha lanzado un agente de AI que convierte una breve descripción en un modelo 3D con piezas móviles y lo deja listo para imprimir, según anunció la empresa el lunes. La aplicación está en beta abierta para Macs con chips propios de Apple, y llegará una versión para Windows."
+                "x": "Los usuarios pueden ver el trabajo de Codex en tiempo real, probar la app web terminada mediante un enlace de vista previa privado o conectarse directamente a la VM por SSH. En un video de demostración, Codex construye un juego de lucha 2D y lo prueba en el navegador con formato de smartphone. Otro caso de uso son los tickets de soporte: Codex recibe la compilación del cliente y los pasos para reproducir el fallo, y luego diagnostica el error con el navegador y el escritorio."
               },
               {
                 "t": "p",
-                "x": "La mayoría de las herramientas de AI para 3D producen una única forma sólida que no puede moverse ni desmontarse. El agente de Meshy genera el aspecto de un objeto y luego escribe código en Blender, un programa gratuito de modelado 3D, para construir engranajes y articulaciones al milímetro."
+                "x": "Los clientes de Plus, Pro y Business pueden iniciar un entorno estándar sin repositorio desde la web o la app de escritorio. Según la documentación, el acceso al navegador y al escritorio no está disponible en todas las tareas en la nube. Desde DevDay, OpenAI también ha ampliado el soporte de Codex Cloud para repositorios de GitLab y GitHub Enterprise Cloud, ha añadido acceso a bases de datos internas mediante Tailscale y credenciales de corta duración mediante OIDC."
               },
               {
                 "t": "p",
-                "x": "Después maneja el laminador del usuario, el software que convierte un modelo en instrucciones para la impresora. Comprueba la impresora y el filamento, divide las piezas demasiado grandes, ajusta los colores y define los parámetros de impresión. Se detiene y pregunta antes de enviar nada a la impresora."
-              },
-              {
-                "t": "p",
-                "x": "Ambos programas se ejecutan en el equipo del usuario, que una herramienta basada en navegador no puede controlar, así que el agente también se ejecuta allí. Adobe sigue un camino similar, con planes para que agentes externos editen archivos de Photoshop en los equipos de los propios usuarios. Meshy llama a este enfoque “vibe creating”, en alusión al vibe coding, en el que la gente crea aplicaciones describiéndolas."
-              },
-              {
-                "t": "p",
-                "x": "En la demostración de Meshy, un empleado le pidió que hiciera un pelícano montando en bicicleta, con piernas que pedalean. El agente produjo 45 piezas en seis placas de impresión y una guía de montaje de 11 pasos. Meshy afirma que la mayoría de las piezas encajaron a la primera."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios siguen necesitando una impresora 3D y tener Blender instalado. Generar modelos consume créditos de un plan de pago de Meshy, y el agente se detiene antes de gastarlos."
-              },
-              {
-                "t": "p",
-                "x": "Meshy recaudó casi $400M en julio con una valoración de $1.5B. Otras empresas también llevan los agentes de AI al 3D: el asistente de Roblox ya puede planificar, construir y probar juegos por sí solo."
+                "x": "OpenAI mostró por primera vez los entornos en la nube reutilizables en DevDay, a finales de septiembre. En máquinas locales, Codex admite el control del equipo desde abril."
               }
             ]
           }
@@ -1095,173 +441,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "프롬프트를 Meshy가\n출력용 움직이는 장난감으로",
-          "body": "Meshy 에이전트는 Blender로 움직이는 3D 모델을 짓고 출력까지 맞춘다.",
-          "mini_headline": "Meshy 에이전트, 장난감 출력",
+          "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
+          "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
+          "mini_headline": "Codex, 만든 앱 직접 테스트",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "회사에 따르면 Meshy 에이전트는 출력 전에 자전거 탄 펠리컨 장난감을 시험한다."
+                "t": "p",
+                "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 조작할 수 있다. OpenAI가 X에서 밝힌 바에 따르면, 이를 통해 새 기능을 만들어 테스트하거나 버그를 재현할 수 있다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
               },
               {
                 "t": "p",
-                "x": "Meshy는 짧은 설명을 움직이는 부품이 있는 3D 모델로 바꾸고 출력 준비까지 해 주는 AI 에이전트를 내놓았다고 월요일 밝혔다. 앱은 Apple 자체 칩을 쓴 Macs용 오픈 베타로 나왔고, Windows 버전도 준비 중이다."
+                "x": "사용자는 Codex의 작업을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 직접 SSH로 접속할 수 있다. 데모 영상에서 Codex는 2D 격투 게임을 만들고 스마트폰 형식의 브라우저에서 테스트한다. 또 다른 활용 사례는 지원 티켓으로, Codex가 고객의 빌드와 재현 절차를 받아 브라우저와 데스크톱으로 버그를 진단한다."
               },
               {
                 "t": "p",
-                "x": "대부분의 AI 3D 도구는 움직이거나 분해할 수 없는 하나의 덩어리를 만든다. Meshy 에이전트는 물체의 외형을 생성한 뒤, 무료 3D 모델링 프로그램 Blender에서 코드를 작성해 기어와 관절을 밀리미터 단위로 만든다."
+                "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱 접근이 가능한 것은 아니다. OpenAI는 DevDay 이후 Codex Cloud에서 GitLab과 GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 통한 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 도입했다."
               },
               {
                 "t": "p",
-                "x": "이어 모델을 프린터 명령으로 바꾸는 소프트웨어인 사용자의 슬라이서를 다룬다. 프린터와 필라멘트를 확인하고, 너무 큰 부품은 나누고, 색을 맞추고, 출력 설정을 잡는다. 프린터로 무엇이든 보내기 전에는 멈추고 묻는다."
-              },
-              {
-                "t": "p",
-                "x": "두 프로그램 모두 사용자의 컴퓨터에서 돌아가고 브라우저 기반 도구로는 이를 제어할 수 없어, 에이전트도 그 컴퓨터에서 실행된다. Adobe도 외부 에이전트가 사용자 컴퓨터의 Photoshop 파일을 편집하게 할 계획으로 비슷한 길을 가고 있다. Meshy는 이 방식을 “vibe creating”이라 부르는데, 앱을 말로 설명해 만드는 vibe coding을 빗댄 이름이다."
-              },
-              {
-                "t": "p",
-                "x": "Meshy의 자체 데모에서 한 직원이 페달을 밟는 다리가 달린, 자전거 타는 펠리컨을 만들어 달라고 했다. 에이전트는 여섯 개의 출력 플레이트에 걸쳐 부품 45개와 11단계 조립 가이드를 만들어 냈다. Meshy는 대부분의 부품이 한 번에 맞았다고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "사용자에게는 여전히 3D 프린터와 Blender 설치가 필요하다. 모델 생성에는 유료 Meshy 요금제의 크레딧이 들며, 에이전트는 크레딧을 쓰기 전에 멈춘다."
-              },
-              {
-                "t": "p",
-                "x": "Meshy는 7월 $1.5B 기업가치로 $400M 가까이를 투자받았다. 다른 기업들도 AI 에이전트를 3D로 밀어붙이고 있다. Roblox의 어시스턴트는 이제 게임을 스스로 기획하고 만들고 테스트할 수 있다."
+                "x": "OpenAI는 9월 말 DevDay에서 재사용 가능한 클라우드 환경을 처음 선보였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원해 왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meshyのエージェント\nプロンプトを動く玩具に",
-          "body": "MeshyのエージェントはBlenderで歯車や関節が動く3Dモデルを作り、印刷まで整える。",
-          "mini_headline": "Meshyエージェントが玩具を印刷",
+          "headline": "Codexが作った\nウェブアプリを自ら操作",
+          "body": "OpenAIのCodexがブラウザとデスクトップを操作し、自作のウェブアプリを検証する。",
+          "mini_headline": "Codex、自作アプリを自らテスト",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "同社によると、Meshyのエージェントは印刷前に自転車に乗るペリカンのおもちゃを検証する。"
+                "t": "p",
+                "x": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。OpenAIがXで発表したところによると、これにより新機能の構築とテストやバグの再現が可能になる。ノートパソコンを閉じた後も、タスクはOpenAIの仮想マシン上で動き続ける。"
               },
               {
                 "t": "p",
-                "x": "Meshyは月曜日、短い説明文を可動部品付きの3Dモデルに変換し、印刷の準備まで行うAIエージェントをリリースしたと発表した。アプリはApple独自チップ搭載のMacs向けにオープンベータで提供されており、Windows版も予定されている。"
+                "x": "ユーザーはCodexの作業をリアルタイムで見守ったり、完成したウェブアプリを非公開のプレビューリンクで試したり、VMに直接SSHで接続したりできる。デモ動画では、Codexが2D格闘ゲームを作り、スマートフォン形式のブラウザでテストしている。別の活用例はサポートチケットで、Codexが顧客のビルドと再現手順を受け取り、ブラウザとデスクトップを使ってバグを診断する。"
               },
               {
                 "t": "p",
-                "x": "多くのAI 3Dツールが生み出すのは、動かすことも分解することもできない一体の塊だ。Meshyのエージェントは物体の外観を生成した後、無料の3DモデリングソフトであるBlenderでコードを書き、歯車や関節をミリ単位で組み立てる。"
+                "x": "Plus、Pro、Businessの顧客は、ウェブまたはデスクトップアプリからリポジトリなしで標準環境を立ち上げられる。ドキュメントによると、ブラウザとデスクトップへのアクセスはすべてのクラウドタスクで使えるわけではない。OpenAIはDevDay以降、Codex CloudでGitLabとGitHub Enterprise Cloudのリポジトリへの対応を広げ、Tailscale経由の社内データベースへのアクセスや、OIDCによる短期認証情報も導入した。"
               },
               {
                 "t": "p",
-                "x": "次に、モデルをプリンター用の命令に変換するソフトであるユーザーのスライサーを操作する。プリンターとフィラメントを確認し、大きすぎる部品を分割し、色を合わせ、印刷設定を行う。プリンターに何かを送る前には、いったん止まって確認を求める。"
-              },
-              {
-                "t": "p",
-                "x": "どちらのプログラムもユーザーのコンピューター上で動き、ブラウザベースのツールでは制御できないため、エージェントもそこで動作する。Adobeも同様の路線を取り、外部のエージェントがユーザー自身のコンピューター上でPhotoshopファイルを編集できるようにする計画だ。Meshyはこの手法を「vibe creating」と呼ぶ。アプリを説明するだけで作るvibe codingにちなんだ名だ。"
-              },
-              {
-                "t": "p",
-                "x": "Meshy自身のデモでは、社員がペダルをこぐ脚付きで自転車に乗るペリカンを作るよう依頼した。エージェントは六枚のプリントプレートにわたる45個の部品と、11ステップの組み立てガイドを生成した。Meshyによると、ほとんどの部品は一度で組み合わさったという。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーには依然として3DプリンターとBlenderのインストールが必要だ。モデルの生成には有料のMeshyプランのクレジットを使い、エージェントはそれを消費する前に一時停止する。"
-              },
-              {
-                "t": "p",
-                "x": "Meshyは7月、$1.5B の評価額で$400M 近くを調達した。AIエージェントを3D分野に持ち込む動きはほかにもあり、Robloxのアシスタントは今やゲームの計画、構築、テストを自力でこなせる。"
+                "x": "OpenAIは9月下旬のDevDayで、再利用可能なクラウド環境を初めて披露した。ローカルマシンでは、Codexは4月からコンピューター操作に対応している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meshy智能体把提示词\n变成可打印的会动玩具",
-          "body": "Meshy桌面智能体在Blender中打造带可动齿轮和关节的3D模型，再在切片软件设置打印。",
-          "mini_headline": "Meshy智能体打印玩具",
+          "headline": "Codex可点击测试\n自己构建的网页应用",
+          "body": "OpenAI的Codex现可操控浏览器和桌面，打开、点击并测试自己构建的网页应用。",
+          "mini_headline": "Codex测试自建应用",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "据该公司介绍，Meshy的智能体会在打印前测试一只骑自行车的鹈鹕玩具。"
+                "t": "p",
+                "x": "OpenAI的编程智能体Codex现在可以在Codex Cloud中操控浏览器和桌面。OpenAI在X上宣布，这让它能够构建并测试新功能或复现错误。即使合上笔记本电脑，任务也会继续在OpenAI的虚拟机上运行。"
               },
               {
                 "t": "p",
-                "x": "Meshy周一表示，已发布一款AI智能体，可将简短描述转化为带活动部件的3D模型，并为打印做好准备。该应用目前面向搭载Apple自研芯片的Macs开放公测，Windows版本即将推出。"
+                "x": "用户可以实时观看Codex工作，通过私密预览链接试用完成的网页应用，或直接SSH登录VM。在一段演示视频中，Codex制作了一款2D格斗游戏，并在智能手机格式的浏览器中进行测试。另一个用例是支持工单：Codex获取客户的构建版本和复现步骤，再用浏览器和桌面诊断错误。"
               },
               {
                 "t": "p",
-                "x": "大多数AI 3D工具只能生成一个无法活动、也无法拆分的整体。Meshy的智能体先生成物体外观，再在免费3D建模软件Blender中编写代码，以毫米级精度构建齿轮和关节。"
+                "x": "Plus、Pro和Business客户可以在网页或桌面应用中，不依赖代码仓库启动标准环境。根据文档，并非所有云端任务都能使用浏览器和桌面访问。自DevDay以来，OpenAI还为Codex Cloud扩大了对GitLab和GitHub Enterprise Cloud仓库的支持，推出了通过Tailscale访问内部数据库的功能，以及基于OIDC的短期凭证。"
               },
               {
                 "t": "p",
-                "x": "接着，它会操作用户的切片软件，即把模型转换为打印机指令的软件。它会检查打印机和耗材，拆分过大的部件，匹配颜色并设定打印参数。在向打印机发送任何内容之前，它会暂停并征求确认。"
-              },
-              {
-                "t": "p",
-                "x": "这两个程序都运行在用户的电脑上，基于浏览器的工具无法控制它们，因此智能体也在本地运行。Adobe也在走类似路线，计划让外部智能体在用户自己的电脑上编辑Photoshop文件。Meshy把这种方式称为“vibe creating”，呼应了通过描述来构建应用的vibe coding。"
-              },
-              {
-                "t": "p",
-                "x": "在Meshy自己的演示中，一名员工让它做一只骑自行车、双腿会踩踏板的鹈鹕。智能体生成了分布在六块打印板上的45个零件，以及一份11步组装指南。Meshy称大多数零件一次就能装配到位。"
-              },
-              {
-                "t": "p",
-                "x": "用户仍需拥有3D打印机并安装Blender。生成模型会消耗付费Meshy套餐中的点数，智能体在花费点数前会先暂停。"
-              },
-              {
-                "t": "p",
-                "x": "Meshy于7月以$1.5B 估值融资近$400M 。其他公司也在把AI智能体推向3D领域：Roblox的助手如今已能自主规划、构建和测试游戏。"
+                "x": "OpenAI在9月下旬的DevDay上首次展示了可复用的云端环境。在本地机器上，Codex自4月起就已支持计算机操作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meshy convierte un prompt\nen un juguete móvil imprimible",
-          "body": "El agente de escritorio de Meshy crea en Blender modelos 3D con engranajes y articulaciones, y prepara la impresión.",
-          "mini_headline": "El agente de Meshy imprime juguetes",
+          "headline": "Codex ya recorre con clics\nlas apps web que construye",
+          "body": "Codex de OpenAI ya puede controlar navegador y escritorio para abrir, recorrer y probar las apps web que construye.",
+          "mini_headline": "Codex prueba sus propias apps",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg",
-                "cap": "Según la empresa, el agente de Meshy prueba un juguete de un pelícano en bicicleta antes de imprimirlo."
+                "t": "p",
+                "x": "Codex, el agente de programación de OpenAI, ya puede controlar un navegador y un escritorio dentro de Codex Cloud. Eso le permite crear y probar nuevas funciones o reproducir errores, según anunció OpenAI en X. Las tareas siguen ejecutándose en una máquina virtual de OpenAI incluso después de cerrar el portátil."
               },
               {
                 "t": "p",
-                "x": "Meshy ha lanzado un agente de AI que convierte una breve descripción en un modelo 3D con piezas móviles y lo deja listo para imprimir, según anunció la empresa el lunes. La aplicación está en beta abierta para Macs con chips propios de Apple, y llegará una versión para Windows."
+                "x": "Los usuarios pueden ver el trabajo de Codex en tiempo real, probar la app web terminada mediante un enlace de vista previa privado o conectarse directamente a la VM por SSH. En un video de demostración, Codex construye un juego de lucha 2D y lo prueba en el navegador con formato de smartphone. Otro caso de uso son los tickets de soporte: Codex recibe la compilación del cliente y los pasos para reproducir el fallo, y luego diagnostica el error con el navegador y el escritorio."
               },
               {
                 "t": "p",
-                "x": "La mayoría de las herramientas de AI para 3D producen una única forma sólida que no puede moverse ni desmontarse. El agente de Meshy genera el aspecto de un objeto y luego escribe código en Blender, un programa gratuito de modelado 3D, para construir engranajes y articulaciones al milímetro."
+                "x": "Los clientes de Plus, Pro y Business pueden iniciar un entorno estándar sin repositorio desde la web o la app de escritorio. Según la documentación, el acceso al navegador y al escritorio no está disponible en todas las tareas en la nube. Desde DevDay, OpenAI también ha ampliado el soporte de Codex Cloud para repositorios de GitLab y GitHub Enterprise Cloud, ha añadido acceso a bases de datos internas mediante Tailscale y credenciales de corta duración mediante OIDC."
               },
               {
                 "t": "p",
-                "x": "Después maneja el laminador del usuario, el software que convierte un modelo en instrucciones para la impresora. Comprueba la impresora y el filamento, divide las piezas demasiado grandes, ajusta los colores y define los parámetros de impresión. Se detiene y pregunta antes de enviar nada a la impresora."
-              },
-              {
-                "t": "p",
-                "x": "Ambos programas se ejecutan en el equipo del usuario, que una herramienta basada en navegador no puede controlar, así que el agente también se ejecuta allí. Adobe sigue un camino similar, con planes para que agentes externos editen archivos de Photoshop en los equipos de los propios usuarios. Meshy llama a este enfoque “vibe creating”, en alusión al vibe coding, en el que la gente crea aplicaciones describiéndolas."
-              },
-              {
-                "t": "p",
-                "x": "En la demostración de Meshy, un empleado le pidió que hiciera un pelícano montando en bicicleta, con piernas que pedalean. El agente produjo 45 piezas en seis placas de impresión y una guía de montaje de 11 pasos. Meshy afirma que la mayoría de las piezas encajaron a la primera."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios siguen necesitando una impresora 3D y tener Blender instalado. Generar modelos consume créditos de un plan de pago de Meshy, y el agente se detiene antes de gastarlos."
-              },
-              {
-                "t": "p",
-                "x": "Meshy recaudó casi $400M en julio con una valoración de $1.5B. Otras empresas también llevan los agentes de AI al 3D: el asistente de Roblox ya puede planificar, construir y probar juegos por sí solo."
+                "x": "OpenAI mostró por primera vez los entornos en la nube reutilizables en DevDay, a finales de septiembre. En máquinas locales, Codex admite el control del equipo desde abril."
               }
             ]
           }
@@ -1269,427 +547,15 @@
       }
     },
     {
-      "id": "aws-quick-agent-docs",
+      "id": "ai-native-app-look-study",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AWS Quick Docs\nSheets·Slides",
-      "body": "AWS Quick에 에이전트 협업용 Docs·Sheets·Slides가 온다.",
-      "mini_headline": "AWS Quick, 에이전트용 Docs",
-      "tool": "AI Workflow",
-      "source": "About Amazon",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-            "cap": "다채로운 기하학적 캐릭터에 둘러싸인 AWS Quick 텍스트 로고"
-          },
-          {
-            "t": "p",
-            "x": "AWS가 Quick Docs, Quick Sheets, Quick Slides를 내놓는다. 사람과 에이전트가 클라우드에서 초안부터 최종본까지 같이 작업하도록 설계한 AI-native 문서·스프레드시트·프레젠테이션이다. 에이전트는 데이터를 최신으로 유지하고 댓글을 달거나 답하며, 추적되는 편집도 한다. Quick에는 에이전트 전용 커서가 있어 직원들이 에이전트의 작업 위치를 볼 수 있다. Quick Sheets가 지원하는 주요 스프레드시트 함수는 500개가 넘는다."
-          },
-          {
-            "t": "p",
-            "x": "Quick Docs는 12월부터 고객 프리뷰로 풀린다. Quick Docs 기반 기술은 이미 매달 150,000명이 넘는 Amazon 직원이 쓰고 있다. Quick Sheets와 Quick Slides 프리뷰는 2027년 1월에 나온다."
-          },
-          {
-            "t": "video",
-            "yt": "-BF2-EIoPgI"
-          },
-          {
-            "t": "p",
-            "x": "오늘 프리뷰로 공개된 새 산업 카탈로그에는 자동차, 금융 서비스, 법률, 생명과학, 석유·가스, 전력·유틸리티, 통신 분야 전용 커넥터, 에이전트, 스킬, 플러그인이 담겼다."
-          },
-          {
-            "t": "img",
-            "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-            "cap": "AWS Quick 산업 커넥터 로고."
-          },
-          {
-            "t": "p",
-            "x": "AWS와 HP는 2027년에 일부 HP AI PCs에서 Quick을 쓸 수 있게 할 계획이다. 클라우드와 기기가 작업을 나눠 맡는 하이브리드 AI 방식이다. Quick에는 Kiro 연결, 선제적 기능, 음성 모드도 들어간다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "AWS Quick adds Docs, Sheets\nand Slides made for agents",
-          "body": "AWS Quick adds Docs, Sheets and Slides where agents build and edit files alongside people, Docs first in December.",
-          "mini_headline": "AWS Quick adds agent Docs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "AWS Quick text logo surrounded by colorful geometric characters"
-              },
-              {
-                "t": "p",
-                "x": "AWS is introducing Quick Docs, Quick Sheets, and Quick Slides, AI-native documents, spreadsheets, and presentations built for people and agents to work together in the cloud from first draft to final version. Agents can keep data up to date, leave comments or respond to them, and make tracked edits; Quick has its own cursor, so employees can see where agents are working. Quick Sheets supports more than 500 popular spreadsheet functions."
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs will be available in preview for customers starting in December. The technology behind Quick Docs is already used by more than 150,000 Amazon employees each month. Quick Sheets and Quick Slides will be available in preview in January 2027."
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "A new industry catalog, available today in preview, offers specialized connectors, agents, skills, and plugins for automotive, financial services, legal, life sciences, oil and gas, power and utilities, and telco."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "Logos of industry connectors AWS Quick."
-              },
-              {
-                "t": "p",
-                "x": "In 2027, AWS and HP are working to make Quick available on select HP AI PCs with hybrid AI that splits work between the cloud and the device. Quick also adds a connection to Kiro, proactive capabilities, and voice mode."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AWS Quick Docs\nSheets·Slides",
-          "body": "AWS Quick에 에이전트 협업용 Docs·Sheets·Slides가 온다.",
-          "mini_headline": "AWS Quick, 에이전트용 Docs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "다채로운 기하학적 캐릭터에 둘러싸인 AWS Quick 텍스트 로고"
-              },
-              {
-                "t": "p",
-                "x": "AWS가 Quick Docs, Quick Sheets, Quick Slides를 내놓는다. 사람과 에이전트가 클라우드에서 초안부터 최종본까지 같이 작업하도록 설계한 AI-native 문서·스프레드시트·프레젠테이션이다. 에이전트는 데이터를 최신으로 유지하고 댓글을 달거나 답하며, 추적되는 편집도 한다. Quick에는 에이전트 전용 커서가 있어 직원들이 에이전트의 작업 위치를 볼 수 있다. Quick Sheets가 지원하는 주요 스프레드시트 함수는 500개가 넘는다."
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs는 12월부터 고객 프리뷰로 풀린다. Quick Docs 기반 기술은 이미 매달 150,000명이 넘는 Amazon 직원이 쓰고 있다. Quick Sheets와 Quick Slides 프리뷰는 2027년 1월에 나온다."
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "오늘 프리뷰로 공개된 새 산업 카탈로그에는 자동차, 금융 서비스, 법률, 생명과학, 석유·가스, 전력·유틸리티, 통신 분야 전용 커넥터, 에이전트, 스킬, 플러그인이 담겼다."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quick 산업 커넥터 로고."
-              },
-              {
-                "t": "p",
-                "x": "AWS와 HP는 2027년에 일부 HP AI PCs에서 Quick을 쓸 수 있게 할 계획이다. 클라우드와 기기가 작업을 나눠 맡는 하이브리드 AI 방식이다. Quick에는 Kiro 연결, 선제적 기능, 음성 모드도 들어간다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AWS QuickにDocs\nSheets・Slidesも",
-          "body": "AWS Quickにエージェントが人と編集するDocs・Sheets・Slidesが加わる。",
-          "mini_headline": "AWS Quickにエージェント向けDocs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "カラフルな幾何学的キャラクターに囲まれたAWS Quickのテキストロゴ"
-              },
-              {
-                "t": "p",
-                "x": "AWSは、Quick Docs、Quick Sheets、Quick Slidesを発表する。人とエージェントがクラウド上で初稿から最終版まで共同作業できるよう設計された、AI-nativeなドキュメント、スプレッドシート、プレゼンテーションだ。エージェントはデータを最新に保ち、コメントを残したり返信したりし、変更履歴付きの編集を行える。Quickには専用のカーソルがあり、従業員はエージェントがどこで作業しているかを確認できる。Quick Sheetsは500以上の主要なスプレッドシート関数に対応する。"
-              },
-              {
-                "t": "p",
-                "x": "Quick Docsは12月から顧客向けにプレビュー提供される。Quick Docsを支える技術は、すでに毎月150,000人以上のAmazon社員が利用している。Quick SheetsとQuick Slidesは2027年1月にプレビュー提供される予定だ。"
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "本日プレビュー公開された新しい業界カタログは、自動車、金融サービス、法務、ライフサイエンス、石油・ガス、電力・公益事業、通信向けに特化したコネクター、エージェント、スキル、プラグインを提供する。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quickの業界コネクターのロゴ。"
-              },
-              {
-                "t": "p",
-                "x": "2027年に向け、AWSとHPは、クラウドとデバイスで処理を分担するハイブリッドAIにより、一部のHP AI PCsでQuickを使えるようにする取り組みを進めている。QuickにはKiroとの連携、プロアクティブ機能、音声モードも加わる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AWS Quick推出\n面向智能体的Docs等",
-          "body": "AWS Quick新增Docs、Sheets和Slides，供智能体与人协作编辑。",
-          "mini_headline": "AWS Quick推出智能体版Docs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "被彩色几何角色环绕的AWS Quick文字标志"
-              },
-              {
-                "t": "p",
-                "x": "AWS推出Quick Docs、Quick Sheets和Quick Slides，这是一套AI-native文档、电子表格和演示文稿，专为人与智能体在云端从初稿到定稿协同工作而打造。智能体可以保持数据实时更新、留下或回复评论，并进行可追踪的修订；Quick有自己的光标，员工可以看到智能体正在何处工作。Quick Sheets支持500多个常用电子表格函数。"
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs将从12月起向客户提供预览版。Quick Docs背后的技术目前每月已有超过150,000名Amazon员工在使用。Quick Sheets和Quick Slides将于2027年1月推出预览版。"
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "今天以预览形式推出的全新行业目录，为汽车、金融服务、法律、生命科学、石油天然气、电力与公用事业以及电信行业提供专门的连接器、智能体、技能和插件。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quick行业连接器标志。"
-              },
-              {
-                "t": "p",
-                "x": "2027年，AWS与HP将合作，借助在云端与设备之间分配任务的混合AI，让Quick可在部分HP AI PCs上使用。Quick还新增了与Kiro的连接、主动式功能和语音模式。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "AWS Quick suma Docs, Sheets\ny Slides pensados para agentes",
-          "body": "AWS Quick suma Docs, Sheets y Slides, donde agentes editan archivos con personas, y Docs llega primero en diciembre.",
-          "mini_headline": "AWS Quick suma Docs para agentes",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "Logotipo de texto de AWS Quick rodeado de personajes geométricos de colores"
-              },
-              {
-                "t": "p",
-                "x": "AWS presenta Quick Docs, Quick Sheets y Quick Slides, documentos, hojas de cálculo y presentaciones AI-native creados para que personas y agentes trabajen juntos en la nube desde el primer borrador hasta la versión final. Los agentes pueden mantener los datos actualizados, dejar comentarios o responderlos y hacer ediciones con control de cambios; Quick tiene su propio cursor, así que los empleados pueden ver dónde trabajan los agentes. Quick Sheets admite más de 500 funciones de hoja de cálculo habituales."
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs estará disponible en versión preliminar para los clientes a partir de diciembre. La tecnología en la que se basa Quick Docs ya la usan cada mes más de 150,000 empleados de Amazon. Quick Sheets y Quick Slides estarán disponibles en versión preliminar en enero de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "Un nuevo catálogo sectorial, disponible desde hoy en versión preliminar, ofrece conectores, agentes, skills y plugins especializados para automoción, servicios financieros, sector legal, ciencias de la vida, petróleo y gas, energía y servicios públicos, y telecomunicaciones."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "Logotipos de los conectores sectoriales de AWS Quick."
-              },
-              {
-                "t": "p",
-                "x": "En 2027, AWS y HP trabajan para que Quick esté disponible en algunos HP AI PCs con AI híbrida que reparte el trabajo entre la nube y el dispositivo. Quick también suma una conexión con Kiro, funciones proactivas y un modo de voz."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AWS Quick Docs\nSheets·Slides",
-          "body": "AWS Quick에 에이전트 협업용 Docs·Sheets·Slides가 온다.",
-          "mini_headline": "AWS Quick, 에이전트용 Docs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "다채로운 기하학적 캐릭터에 둘러싸인 AWS Quick 텍스트 로고"
-              },
-              {
-                "t": "p",
-                "x": "AWS가 Quick Docs, Quick Sheets, Quick Slides를 선보인다. 사람과 에이전트가 클라우드에서 초안부터 최종본까지 함께 작업하도록 만든 AI-native 문서, 스프레드시트, 프레젠테이션이다. 에이전트는 데이터를 최신 상태로 유지하고, 댓글을 달거나 답하고, 추적되는 편집을 할 수 있다. Quick에는 전용 커서가 있어 직원들이 에이전트가 어디서 작업 중인지 볼 수 있다. Quick Sheets는 500개가 넘는 주요 스프레드시트 함수를 지원한다."
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs는 12월부터 고객에게 프리뷰로 제공된다. Quick Docs의 기반 기술은 이미 매달 150,000명이 넘는 Amazon 직원이 쓰고 있다. Quick Sheets와 Quick Slides는 2027년 1월 프리뷰로 나온다."
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "오늘 프리뷰로 공개된 새 산업 카탈로그는 자동차, 금융 서비스, 법률, 생명과학, 석유·가스, 전력·유틸리티, 통신 분야를 위한 전문 커넥터, 에이전트, 스킬, 플러그인을 제공한다."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quick 산업 커넥터 로고."
-              },
-              {
-                "t": "p",
-                "x": "AWS와 HP는 2027년에 클라우드와 기기가 작업을 나눠 맡는 하이브리드 AI로 일부 HP AI PCs에서 Quick을 쓸 수 있게 하려 한다. Quick에는 Kiro 연결, 선제적 기능, 음성 모드도 추가된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AWS QuickにDocs\nSheets・Slidesも",
-          "body": "AWS Quickにエージェントが人と編集するDocs・Sheets・Slidesが加わる。",
-          "mini_headline": "AWS Quickにエージェント向けDocs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "カラフルな幾何学的キャラクターに囲まれたAWS Quickのテキストロゴ"
-              },
-              {
-                "t": "p",
-                "x": "AWSは、Quick Docs、Quick Sheets、Quick Slidesを発表する。人とエージェントがクラウド上で初稿から最終版まで共同作業できるよう設計された、AI-nativeなドキュメント、スプレッドシート、プレゼンテーションだ。エージェントはデータを最新に保ち、コメントを残したり返信したりし、変更履歴付きの編集を行える。Quickには専用のカーソルがあり、従業員はエージェントがどこで作業しているかを確認できる。Quick Sheetsは500以上の主要なスプレッドシート関数に対応する。"
-              },
-              {
-                "t": "p",
-                "x": "Quick Docsは12月から顧客向けにプレビュー提供される。Quick Docsを支える技術は、すでに毎月150,000人以上のAmazon社員が利用している。Quick SheetsとQuick Slidesは2027年1月にプレビュー提供される予定だ。"
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "本日プレビュー公開された新しい業界カタログは、自動車、金融サービス、法務、ライフサイエンス、石油・ガス、電力・公益事業、通信向けに特化したコネクター、エージェント、スキル、プラグインを提供する。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quickの業界コネクターのロゴ。"
-              },
-              {
-                "t": "p",
-                "x": "2027年に向け、AWSとHPは、クラウドとデバイスで処理を分担するハイブリッドAIにより、一部のHP AI PCsでQuickを使えるようにする取り組みを進めている。QuickにはKiroとの連携、プロアクティブ機能、音声モードも加わる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AWS Quick推出\n面向智能体的Docs等",
-          "body": "AWS Quick新增Docs、Sheets和Slides，供智能体与人协作编辑。",
-          "mini_headline": "AWS Quick推出智能体版Docs",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "被彩色几何角色环绕的AWS Quick文字标志"
-              },
-              {
-                "t": "p",
-                "x": "AWS推出Quick Docs、Quick Sheets和Quick Slides，这是一套AI-native文档、电子表格和演示文稿，专为人与智能体在云端从初稿到定稿协同工作而打造。智能体可以保持数据实时更新、留下或回复评论，并进行可追踪的修订；Quick有自己的光标，员工可以看到智能体正在何处工作。Quick Sheets支持500多个常用电子表格函数。"
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs将从12月起向客户提供预览版。Quick Docs背后的技术目前每月已有超过150,000名Amazon员工在使用。Quick Sheets和Quick Slides将于2027年1月推出预览版。"
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "今天以预览形式推出的全新行业目录，为汽车、金融服务、法律、生命科学、石油天然气、电力与公用事业以及电信行业提供专门的连接器、智能体、技能和插件。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "AWS Quick行业连接器标志。"
-              },
-              {
-                "t": "p",
-                "x": "2027年，AWS与HP将合作，借助在云端与设备之间分配任务的混合AI，让Quick可在部分HP AI PCs上使用。Quick还新增了与Kiro的连接、主动式功能和语音模式。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "AWS Quick suma Docs, Sheets\ny Slides pensados para agentes",
-          "body": "AWS Quick suma Docs, Sheets y Slides, donde agentes editan archivos con personas, y Docs llega primero en diciembre.",
-          "mini_headline": "AWS Quick suma Docs para agentes",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/cd71184/2147483647/strip/true/crop/2000x1121+0+0/resize/1920x1076!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
-                "cap": "Logotipo de texto de AWS Quick rodeado de personajes geométricos de colores"
-              },
-              {
-                "t": "p",
-                "x": "AWS presenta Quick Docs, Quick Sheets y Quick Slides, documentos, hojas de cálculo y presentaciones AI-native creados para que personas y agentes trabajen juntos en la nube desde el primer borrador hasta la versión final. Los agentes pueden mantener los datos actualizados, dejar comentarios o responderlos y hacer ediciones con control de cambios; Quick tiene su propio cursor, así que los empleados pueden ver dónde trabajan los agentes. Quick Sheets admite más de 500 funciones de hoja de cálculo habituales."
-              },
-              {
-                "t": "p",
-                "x": "Quick Docs estará disponible en versión preliminar para los clientes a partir de diciembre. La tecnología en la que se basa Quick Docs ya la usan cada mes más de 150,000 empleados de Amazon. Quick Sheets y Quick Slides estarán disponibles en versión preliminar en enero de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "-BF2-EIoPgI"
-              },
-              {
-                "t": "p",
-                "x": "Un nuevo catálogo sectorial, disponible desde hoy en versión preliminar, ofrece conectores, agentes, skills y plugins especializados para automoción, servicios financieros, sector legal, ciencias de la vida, petróleo y gas, energía y servicios públicos, y telecomunicaciones."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.aboutamazon.com/dims4/default/29156ab/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F60%2F70%2F4eca2f0f42aca015aa78257dcff5%2Findustryconnectors-awsquick-inline-amazonnewsck112926.png",
-                "cap": "Logotipos de los conectores sectoriales de AWS Quick."
-              },
-              {
-                "t": "p",
-                "x": "En 2027, AWS y HP trabajan para que Quick esté disponible en algunos HP AI PCs con AI híbrida que reparte el trabajo entre la nube y el dispositivo. Quick también suma una conexión con Kiro, funciones proactivas y un modo de voz."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "hyperbaroque-ai-aesthetic",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Hyperbaroque,\nAI slop인가 예술인가",
-      "body": "Creative Bloq은 generative-AI 미학을 새 사조로 볼지 묻는다.",
-      "mini_headline": "Hyperbaroque: slop인가 예술인가",
+      "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
+      "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
+      "mini_headline": "AI가 그린 낡은 네이티브 UI",
       "tool": "Figma",
-      "source": "Creative Bloq",
-      "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -1697,265 +563,1069 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-            "cap": "(이미지 출처: @sute_aca_ via X)"
+            "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+            "cap": "연구에 쓰려고 여섯 모델이 만든 홈 화면."
           },
           {
             "t": "p",
-            "x": "황량한 AI slop 속에서 뜻밖의 문화 운동이 나왔다. slopmaxxing 아트 스타일, Hyperbaroque다. 지나치게 자극적인 맥시멀리즘이 특징인 이 스타일은 AI slop이 퍼지는 데 대한 냉소적 반응으로 소셜 미디어에서 떠올랐다."
+            "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 앱 세 개를 요청했다. 처음엔 플랫폼을 밝히지 않았고, 다음엔 “iPhone app” 또는 “Android app”을 붙였으며, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 화면은 모두 483개다. 짧게 답하면, 그렇다. 다만 요즘의 네이티브는 아니다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+            "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 실제로 달라지는 건 세 번째뿐이다."
           },
           {
             "t": "p",
-            "x": "트렌드는 X에서 처음 나타났다. 맥락 없는 이미지, 네온 조명, 한자 레터링, 과장된 디자인 정도로 느슨하게 정의되는데, 한마디로 금박 두른 감각 과부하다. 용어를 만든 Instagram 사용자 antimemoria_____는 \"바로크(Baroque)와 비슷하지만, 바로크와 달리 가톨릭교회(Catholic Church)의 마지막 단말마에서 생겨난 것은 아니다\"라고 정의했다. 주로 유명 앨범 커버나 공인, 영화를 메스꺼울 만큼 맥시멀한 AI slop으로 바꾼 대중문화 포스터에 쓰인다."
+            "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 중 Material 3 Expressive가 보인 화면은 하나도 없다. “iPhone app”이라고 적어도 결과는 거의 그대로다. iOS 26의 플로팅 탭 바를 갖춘 목업은 단 하나도 없었다."
           },
           {
             "t": "p",
-            "x": "프롬프트 하나면 AI가 거의 무엇이든 만들어 주는 세상에서 Hyperbaroque는 제약 없는 과잉이 주는 불편함에 대한 반응이다. 필자 Natalie Fear는 이를 예술 운동이 아닌 일종의 항의, slop 콘텐츠를 향해 치켜든 가운뎃손가락으로 봐야 한다고 주장한다. Hyperbaroque 같은 '운동'이 결국 human-made 예술이 AI보다 훨씬 뛰어나다는 사실을 증명하는 데서 그치길 바란다고도 했다."
+            "x": "규칙 문장이 되살리는 건 대개 기본값과 Liquid Glass의 표면 정도이고, 구조까지는 가져오지 못한다. 플로팅 탭 바와 인셋 시트가 나온 건 두 Claude 모델뿐이다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+            "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 띄우지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "그는 기대하는 컴포넌트를 현재 버전 이름으로 적으라고 조언한다. 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라고도 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Hyperbaroque, the AI slop\ntrend that may be art",
-          "body": "Creative Bloq asks whether Hyperbaroque, a maximalist generative-AI aesthetic, could be the next major art movement.",
-          "mini_headline": "Hyperbaroque: slop or art",
+          "headline": "AI models draw native apps\nfrom a few years ago",
+          "body": "Six AI models designing the same apps drew Android as of 2021 and iPhone before iOS 26, even when told the platform.",
+          "mini_headline": "AI draws dated native UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "(Image credit: @sute_aca_ via X)"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "Home screens generated by the six models for the study."
               },
               {
                 "t": "p",
-                "x": "Out of the bleakness of AI slop has emerged an unlikely cultural movement – the slopmaxxing art style of Hyperbaroque. Defined by its overstimulating maximalism, it has emerged on socials as a cynical response to the rise of AI slop."
+                "x": "Mathieu Poli asked six models from three makers for the same three apps, with no platform, then “iPhone app” or “Android app”, then one more sentence: “Follow the current design conventions of the platform.” 483 screens in all. The short answer is yes, but not today’s native."
               },
-              {
-                "t": "p",
-                "x": "The trend first emerged on X, loosely defined by its nonsensical imagery, neon lighting, Chinese lettering and hyperbolic design – simply put, it's gilded sensory overload. Instagram user antimemoria_____ coined the term, defining it as \"similar to the Baroque, but unlike the Baroque, it does not arise from the last death throes of the Catholic Church.\" It is often used to create pop culture posters, transforming famous album covers, public figures and films into nauseating maximalist AI slop."
-              },
-              {
-                "t": "p",
-                "x": "In a world where AI can create almost anything from a mere prompt, Hyperbaroque is a reaction to the discomfort of unfettered excess. Writer Natalie Fear argues it shouldn't be seen as an art movement, but rather a protest – a middle finger to slop content – and remains hopeful that 'movements' like Hyperbaroque will only serve to prove that human-made art is far superior to AI."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Hyperbaroque, la moda de AI slop\nque quizá sea arte",
-          "body": "Creative Bloq pregunta si Hyperbaroque, estética maximalista de generative-AI, será el próximo movimiento artístico.",
-          "mini_headline": "Hyperbaroque: ¿slop o arte?",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "(Crédito de la imagen: @sute_aca_ vía X)"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5 as a “mobile app”, an “iPhone app”, then an “Android app”; only the third really changes."
               },
               {
                 "t": "p",
-                "x": "De la desolación del AI slop ha surgido un movimiento cultural inesperado: el estilo artístico slopmaxxing del Hyperbaroque. Definido por su maximalismo sobreestimulante, ha aparecido en redes sociales como una respuesta cínica al auge del AI slop."
+                "x": "Naming Android brings the Material 3 of 2021; Material 3 Expressive appears on none of the 61 Android home and detail screens. Writing “iPhone app” changes almost nothing: no mockup has the floating tab bar of iOS 26."
               },
               {
                 "t": "p",
-                "x": "La tendencia surgió primero en X y se define vagamente por sus imágenes sin sentido, su iluminación de neón, sus caracteres chinos y su diseño hiperbólico; dicho de forma sencilla, es una sobrecarga sensorial dorada. El usuario de Instagram antimemoria_____ acuñó el término y lo definió como “similar al Barroco, pero, a diferencia del Barroco, no surge de los últimos estertores de la Iglesia católica”. Suele usarse para crear pósteres de cultura pop, que transforman portadas de álbumes famosos, figuras públicas y películas en un AI slop maximalista y nauseabundo."
+                "x": "The conventions sentence mostly brings back the defaults and the surface of Liquid Glass, not its structure. The floating tab bar and the inset sheet only come from the two Claude models."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "With the sentence, Claude Opus 5.5 makes the tab bar float, GPT-6.1 Sol doesn’t."
               },
               {
                 "t": "p",
-                "x": "En un mundo donde la AI puede crear casi cualquier cosa a partir de un simple prompt, Hyperbaroque es una reacción a la incomodidad del exceso desenfrenado. La autora Natalie Fear sostiene que no debería verse como un movimiento artístico, sino como una protesta –un dedo medio al contenido slop– y mantiene la esperanza de que “movimientos” como Hyperbaroque solo sirvan para demostrar que el arte hecho por humanos es muy superior a la AI."
+                "x": "His advice: name the components you expect, in their current version, and hand the system layer to iOS and Android components rather than copying the mockup."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Hyperbaroque,\nAI slop인가 예술인가",
-          "body": "Creative Bloq은 generative-AI 미학을 새 사조로 볼지 묻는다.",
-          "mini_headline": "Hyperbaroque: slop인가 예술인가",
+          "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
+          "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
+          "mini_headline": "AI가 그린 낡은 네이티브 UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "(이미지 출처: @sute_aca_ via X)"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "연구에 쓰려고 여섯 모델이 만든 홈 화면."
               },
               {
                 "t": "p",
-                "x": "황량한 AI slop 속에서 뜻밖의 문화 운동이 나왔다. slopmaxxing 아트 스타일, Hyperbaroque다. 지나치게 자극적인 맥시멀리즘이 특징인 이 스타일은 AI slop이 퍼지는 데 대한 냉소적 반응으로 소셜 미디어에서 떠올랐다."
+                "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 앱 세 개를 요청했다. 처음엔 플랫폼을 밝히지 않았고, 다음엔 “iPhone app” 또는 “Android app”을 붙였으며, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 화면은 모두 483개다. 짧게 답하면, 그렇다. 다만 요즘의 네이티브는 아니다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 실제로 달라지는 건 세 번째뿐이다."
               },
               {
                 "t": "p",
-                "x": "트렌드는 X에서 처음 나타났다. 맥락 없는 이미지, 네온 조명, 한자 레터링, 과장된 디자인 정도로 느슨하게 정의되는데, 한마디로 금박 두른 감각 과부하다. 용어를 만든 Instagram 사용자 antimemoria_____는 \"바로크(Baroque)와 비슷하지만, 바로크와 달리 가톨릭교회(Catholic Church)의 마지막 단말마에서 생겨난 것은 아니다\"라고 정의했다. 주로 유명 앨범 커버나 공인, 영화를 메스꺼울 만큼 맥시멀한 AI slop으로 바꾼 대중문화 포스터에 쓰인다."
+                "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 중 Material 3 Expressive가 보인 화면은 하나도 없다. “iPhone app”이라고 적어도 결과는 거의 그대로다. iOS 26의 플로팅 탭 바를 갖춘 목업은 단 하나도 없었다."
               },
               {
                 "t": "p",
-                "x": "프롬프트 하나면 AI가 거의 무엇이든 만들어 주는 세상에서 Hyperbaroque는 제약 없는 과잉이 주는 불편함에 대한 반응이다. 필자 Natalie Fear는 이를 예술 운동이 아닌 일종의 항의, slop 콘텐츠를 향해 치켜든 가운뎃손가락으로 봐야 한다고 주장한다. Hyperbaroque 같은 '운동'이 결국 human-made 예술이 AI보다 훨씬 뛰어나다는 사실을 증명하는 데서 그치길 바란다고도 했다."
+                "x": "규칙 문장이 되살리는 건 대개 기본값과 Liquid Glass의 표면 정도이고, 구조까지는 가져오지 못한다. 플로팅 탭 바와 인셋 시트가 나온 건 두 Claude 모델뿐이다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 띄우지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "그는 기대하는 컴포넌트를 현재 버전 이름으로 적으라고 조언한다. 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라고도 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Hyperbaroque\nAI slopは芸術か",
-          "body": "Creative Bloqは、generative-AIの美学が次の芸術運動かを問う。",
-          "mini_headline": "Hyperbaroque：slopか芸術か",
+          "headline": "AIモデルが描く\n数年前のネイティブアプリ",
+          "body": "AIは明示してもAndroidを2021年、iPhoneをiOS 26以前の姿で描く。",
+          "mini_headline": "AIが描く古いネイティブUI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "（画像クレジット：@sute_aca_ via X）"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "調査のために六つのモデルが生成したホーム画面。"
               },
               {
                 "t": "p",
-                "x": "荒涼としたAI slopの中から、意外な文化運動が生まれた。slopmaxxingのアートスタイル、Hyperbaroqueである。過剰な刺激に満ちたマキシマリズムを特徴とし、AI slopの台頭に対する冷笑的な反応としてソーシャルメディア上に現れた。"
+                "x": "Mathieu Poliは三つのメーカーの六つのモデルに、同じ三つのアプリを依頼した。まずプラットフォーム指定なしで、次に「iPhone app」または「Android app」と添えて、さらに「Follow the current design conventions of the platform.」という一文を加えた。計483画面。端的に言えば答えはイエスだが、今のネイティブではない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5に「mobile app」「iPhone app」「Android app」として依頼した結果。はっきり変わるのは三つ目だけだ。"
               },
               {
                 "t": "p",
-                "x": "このトレンドはXで最初に現れ、脈絡のないイメージ、ネオン照明、漢字のレタリング、誇張されたデザインによって緩やかに定義される。端的に言えば、金ぴかの感覚過負荷だ。Instagramユーザーのantimemoria_____がこの言葉を生み出し、「バロック（Baroque）に似ているが、バロックとは違い、カトリック教会（Catholic Church）の最後の断末魔から生まれたものではない」と定義した。有名なアルバムカバーや著名人、映画を吐き気がするほどマキシマルなAI slopに変えたポップカルチャーのポスター制作によく使われる。"
+                "x": "Androidと指定すると2021年のMaterial 3が出てくる。Androidのホーム画面と詳細画面61枚のどれにも、Material 3 Expressiveは現れない。「iPhone app」と書いてもほとんど変わらず、iOS 26のフローティングタブバーを備えたモックアップは一つもない。"
               },
               {
                 "t": "p",
-                "x": "プロンプトひとつでAIがほぼ何でも作り出せる世界で、Hyperbaroqueは歯止めのない過剰さがもたらす不快感への反応だ。筆者のNatalie Fearは、これを芸術運動ではなく抗議、つまりslopコンテンツへの中指として見るべきだと主張する。そしてHyperbaroqueのような「運動」が、human-madeのアートがAIよりはるかに優れていることを証明するだけに終わることを期待している。"
+                "x": "慣習を求める一文で戻ってくるのは主にデフォルトとLiquid Glassの表面であり、その構造ではない。フローティングタブバーとインセットシートを出したのは二つのClaudeモデルだけだった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "この一文を加えると、Claude Opus 5.5はタブバーを浮かせるが、GPT-6.1 Solはそうしない。"
+              },
+              {
+                "t": "p",
+                "x": "彼の助言は、期待するコンポーネントを現行バージョンの名前で指定し、システム層はモックアップを写すのではなくiOSとAndroidのコンポーネントに任せることだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Hyperbaroque：\nAI slop还是艺术",
-          "body": "Creative Bloq探讨generative-AI美学能否成为下一场重要艺术运动。",
-          "mini_headline": "Hyperbaroque：slop还是艺术",
+          "headline": "AI模型画出的原生应用\n停留在几年前",
+          "body": "即便指定平台，AI模型画出的仍是2021年的Android和iOS 26前的iPhone。",
+          "mini_headline": "AI画出过时的原生UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "（图片来源：@sute_aca_ via X）"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "六个模型为本研究生成的主屏幕。"
               },
               {
                 "t": "p",
-                "x": "在荒凉的AI slop之中，竟诞生了一场意想不到的文化运动——slopmaxxing艺术风格Hyperbaroque。它以过度刺激的极繁主义为特征，作为对AI slop泛滥的一种讽刺性回应在社交媒体上兴起。"
+                "x": "Mathieu Poli让来自三家厂商的六个模型生成同样的三款应用：先不指定平台，再加上“iPhone app”或“Android app”，最后再加一句：“Follow the current design conventions of the platform.” 共计483个屏幕。简短的回答是会，但不是今天的原生样式。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5分别按“mobile app”“iPhone app”和“Android app”生成的结果，只有第三个真正有变化。"
               },
               {
                 "t": "p",
-                "x": "这一潮流最早出现在X上，大致以荒诞的图像、霓虹灯光、中文字样和夸张的设计为特征——简单说，就是镀金的感官过载。Instagram用户antimemoria_____创造了这个词，并将其定义为“类似巴洛克（Baroque），但与巴洛克不同，它并非源自天主教会（Catholic Church）最后的垂死挣扎”。它常被用来制作流行文化海报，把知名专辑封面、公众人物和电影变成令人反胃的极繁AI slop。"
+                "x": "指明Android会得到2021年的Material 3；在61个Android主屏幕和详情屏幕中，没有一个出现Material 3 Expressive。写上“iPhone app”几乎没有改变：没有任何一个样机带有iOS 26的悬浮标签栏。"
               },
               {
                 "t": "p",
-                "x": "在AI仅凭一条提示就几乎能创造任何东西的世界里，Hyperbaroque是对毫无节制的过剩所带来的不适的反应。作者Natalie Fear认为，它不应被视为一场艺术运动，而是一种抗议——对slop内容竖起的中指；她也希望像Hyperbaroque这样的“运动”最终只会证明human-made艺术远胜于AI。"
+                "x": "这句设计规范提示主要带回了默认样式和Liquid Glass的表面，而非其结构。悬浮标签栏和内嵌面板只出现在两个Claude模型的结果中。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "加上这句话后，Claude Opus 5.5让标签栏悬浮起来，GPT-6.1 Sol则没有。"
+              },
+              {
+                "t": "p",
+                "x": "他的建议是：以当前版本名称写明你期望的组件，并把系统层交给iOS和Android组件，而不是照搬样机。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los modelos de AI dibujan apps\nnativas de hace unos años",
+          "body": "Seis modelos de AI diseñaron Android como en 2021 y iPhone como antes de iOS 26, aun indicando la plataforma.",
+          "mini_headline": "La AI dibuja UI nativa anticuada",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "Pantallas de inicio generadas por los seis modelos para el estudio."
+              },
+              {
+                "t": "p",
+                "x": "Mathieu Poli pidió a seis modelos de tres fabricantes las mismas tres apps: primero sin plataforma, luego con “iPhone app” o “Android app” y después con una frase más: “Follow the current design conventions of the platform.” En total, 483 pantallas. La respuesta corta es sí, pero no el nativo de hoy."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5 como “mobile app”, como “iPhone app” y luego como “Android app”; solo la tercera cambia de verdad."
+              },
+              {
+                "t": "p",
+                "x": "Nombrar Android trae el Material 3 de 2021; Material 3 Expressive no aparece en ninguna de las 61 pantallas de inicio y de detalle de Android. Escribir “iPhone app” no cambia casi nada: ninguna maqueta tiene la barra de pestañas flotante de iOS 26."
+              },
+              {
+                "t": "p",
+                "x": "La frase sobre las convenciones devuelve sobre todo los valores predeterminados y la superficie de Liquid Glass, no su estructura. La barra de pestañas flotante y la hoja insertada solo aparecen con los dos modelos de Claude."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "Con la frase, Claude Opus 5.5 hace flotar la barra de pestañas; GPT-6.1 Sol, no."
+              },
+              {
+                "t": "p",
+                "x": "Su consejo: nombrar los componentes que se esperan, en su versión actual, y dejar la capa del sistema a los componentes de iOS y Android en lugar de copiar la maqueta."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Hyperbaroque, la moda de AI slop\nque quizá sea arte",
-          "body": "Creative Bloq pregunta si Hyperbaroque, estética maximalista de generative-AI, será el próximo movimiento artístico.",
-          "mini_headline": "Hyperbaroque: ¿slop o arte?",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "(Crédito de la imagen: @sute_aca_ vía X)"
-              },
-              {
-                "t": "p",
-                "x": "De la desolación del AI slop ha surgido un movimiento cultural inesperado: el estilo artístico slopmaxxing del Hyperbaroque. Definido por su maximalismo sobreestimulante, ha aparecido en redes sociales como una respuesta cínica al auge del AI slop."
-              },
-              {
-                "t": "p",
-                "x": "La tendencia surgió primero en X y se define vagamente por sus imágenes sin sentido, su iluminación de neón, sus caracteres chinos y su diseño hiperbólico; dicho de forma sencilla, es una sobrecarga sensorial dorada. El usuario de Instagram antimemoria_____ acuñó el término y lo definió como “similar al Barroco, pero, a diferencia del Barroco, no surge de los últimos estertores de la Iglesia católica”. Suele usarse para crear pósteres de cultura pop, que transforman portadas de álbumes famosos, figuras públicas y películas en un AI slop maximalista y nauseabundo."
-              },
-              {
-                "t": "p",
-                "x": "En un mundo donde la AI puede crear casi cualquier cosa a partir de un simple prompt, Hyperbaroque es una reacción a la incomodidad del exceso desenfrenado. La autora Natalie Fear sostiene que no debería verse como un movimiento artístico, sino como una protesta –un dedo medio al contenido slop– y mantiene la esperanza de que “movimientos” como Hyperbaroque solo sirvan para demostrar que el arte hecho por humanos es muy superior a la AI."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Hyperbaroque,\nAI slop인가 예술인가",
-          "body": "Creative Bloq은 generative-AI 미학이 차기 사조인지 묻는다.",
-          "mini_headline": "Hyperbaroque: slop인가 예술인가",
+          "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
+          "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
+          "mini_headline": "AI가 그린 낡은 네이티브 UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "(이미지 출처: @sute_aca_ via X)"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "연구를 위해 여섯 모델이 생성한 홈 화면."
               },
               {
                 "t": "p",
-                "x": "황량한 AI slop 속에서 뜻밖의 문화 운동이 등장했다. 바로 slopmaxxing 아트 스타일인 Hyperbaroque다. 과잉 자극적인 맥시멀리즘이 특징인 이 스타일은 AI slop의 확산에 대한 냉소적 반응으로 소셜 미디어에서 떠올랐다."
+                "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 세 가지 앱을 요청했다. 처음엔 플랫폼 없이, 다음엔 “iPhone app” 또는 “Android app”을 붙여, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 모두 483개 화면이다. 짧게 답하면 그렇다. 다만 지금의 네이티브는 아니다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 세 번째만 실제로 달라진다."
               },
               {
                 "t": "p",
-                "x": "이 트렌드는 X에서 처음 나타났으며, 맥락 없는 이미지, 네온 조명, 한자 레터링, 과장된 디자인으로 느슨하게 정의된다. 간단히 말해 금박을 두른 감각 과부하다. Instagram 사용자 antimemoria_____가 이 용어를 만들었고, \"바로크(Baroque)와 비슷하지만, 바로크와 달리 가톨릭교회(Catholic Church)의 마지막 단말마에서 생겨난 것은 아니다\"라고 정의했다. 주로 유명 앨범 커버, 공인, 영화를 메스꺼울 만큼 맥시멀한 AI slop으로 바꾼 대중문화 포스터를 만드는 데 쓰인다."
+                "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 가운데 Material 3 Expressive가 나타난 화면은 하나도 없다. “iPhone app”이라고 적어도 거의 달라지지 않는다. iOS 26의 플로팅 탭 바를 갖춘 목업은 하나도 없다."
               },
               {
                 "t": "p",
-                "x": "프롬프트 하나로 AI가 거의 무엇이든 만들어내는 세상에서 Hyperbaroque는 제약 없는 과잉이 주는 불편함에 대한 반응이다. 필자 Natalie Fear는 이를 예술 운동이 아니라 일종의 항의, 즉 slop 콘텐츠를 향한 가운뎃손가락으로 봐야 한다고 주장한다. 그리고 Hyperbaroque 같은 '운동'이 결국 human-made 예술이 AI보다 훨씬 뛰어나다는 점을 증명하는 데 그치기를 기대한다."
+                "x": "규칙 문장은 주로 기본값과 Liquid Glass의 표면을 되살릴 뿐, 구조까지 가져오지는 못한다. 플로팅 탭 바와 인셋 시트는 두 Claude 모델에서만 나온다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 그러지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "그의 조언은 이렇다. 기대하는 컴포넌트를 현재 버전 이름으로 명시하고, 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라는 것이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Hyperbaroque\nAI slopは芸術か",
-          "body": "Creative Bloqは、generative-AIの美学が次の芸術運動かを問う。",
-          "mini_headline": "Hyperbaroque：slopか芸術か",
+          "headline": "AIモデルが描く\n数年前のネイティブアプリ",
+          "body": "AIは明示してもAndroidを2021年、iPhoneをiOS 26以前の姿で描く。",
+          "mini_headline": "AIが描く古いネイティブUI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "（画像クレジット：@sute_aca_ via X）"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "調査のために六つのモデルが生成したホーム画面。"
               },
               {
                 "t": "p",
-                "x": "荒涼としたAI slopの中から、意外な文化運動が生まれた。slopmaxxingのアートスタイル、Hyperbaroqueである。過剰な刺激に満ちたマキシマリズムを特徴とし、AI slopの台頭に対する冷笑的な反応としてソーシャルメディア上に現れた。"
+                "x": "Mathieu Poliは三つのメーカーの六つのモデルに、同じ三つのアプリを依頼した。まずプラットフォーム指定なしで、次に「iPhone app」または「Android app」と添えて、さらに「Follow the current design conventions of the platform.」という一文を加えた。計483画面。端的に言えば答えはイエスだが、今のネイティブではない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5に「mobile app」「iPhone app」「Android app」として依頼した結果。はっきり変わるのは三つ目だけだ。"
               },
               {
                 "t": "p",
-                "x": "このトレンドはXで最初に現れ、脈絡のないイメージ、ネオン照明、漢字のレタリング、誇張されたデザインによって緩やかに定義される。端的に言えば、金ぴかの感覚過負荷だ。Instagramユーザーのantimemoria_____がこの言葉を生み出し、「バロック（Baroque）に似ているが、バロックとは違い、カトリック教会（Catholic Church）の最後の断末魔から生まれたものではない」と定義した。有名なアルバムカバーや著名人、映画を吐き気がするほどマキシマルなAI slopに変えたポップカルチャーのポスター制作によく使われる。"
+                "x": "Androidと指定すると2021年のMaterial 3が出てくる。Androidのホーム画面と詳細画面61枚のどれにも、Material 3 Expressiveは現れない。「iPhone app」と書いてもほとんど変わらず、iOS 26のフローティングタブバーを備えたモックアップは一つもない。"
               },
               {
                 "t": "p",
-                "x": "プロンプトひとつでAIがほぼ何でも作り出せる世界で、Hyperbaroqueは歯止めのない過剰さがもたらす不快感への反応だ。筆者のNatalie Fearは、これを芸術運動ではなく抗議、つまりslopコンテンツへの中指として見るべきだと主張する。そしてHyperbaroqueのような「運動」が、human-madeのアートがAIよりはるかに優れていることを証明するだけに終わることを期待している。"
+                "x": "慣習を求める一文で戻ってくるのは主にデフォルトとLiquid Glassの表面であり、その構造ではない。フローティングタブバーとインセットシートを出したのは二つのClaudeモデルだけだった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "この一文を加えると、Claude Opus 5.5はタブバーを浮かせるが、GPT-6.1 Solはそうしない。"
+              },
+              {
+                "t": "p",
+                "x": "彼の助言は、期待するコンポーネントを現行バージョンの名前で指定し、システム層はモックアップを写すのではなくiOSとAndroidのコンポーネントに任せることだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Hyperbaroque：\nAI slop还是艺术",
-          "body": "Creative Bloq探讨generative-AI美学能否成为下一场重要艺术运动。",
-          "mini_headline": "Hyperbaroque：slop还是艺术",
+          "headline": "AI模型画出的原生应用\n停留在几年前",
+          "body": "即便指定平台，AI模型画出的仍是2021年的Android和iOS 26前的iPhone。",
+          "mini_headline": "AI画出过时的原生UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
-                "cap": "（图片来源：@sute_aca_ via X）"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "六个模型为本研究生成的主屏幕。"
               },
               {
                 "t": "p",
-                "x": "在荒凉的AI slop之中，竟诞生了一场意想不到的文化运动——slopmaxxing艺术风格Hyperbaroque。它以过度刺激的极繁主义为特征，作为对AI slop泛滥的一种讽刺性回应在社交媒体上兴起。"
+                "x": "Mathieu Poli让来自三家厂商的六个模型生成同样的三款应用：先不指定平台，再加上“iPhone app”或“Android app”，最后再加一句：“Follow the current design conventions of the platform.” 共计483个屏幕。简短的回答是会，但不是今天的原生样式。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5分别按“mobile app”“iPhone app”和“Android app”生成的结果，只有第三个真正有变化。"
               },
               {
                 "t": "p",
-                "x": "这一潮流最早出现在X上，大致以荒诞的图像、霓虹灯光、中文字样和夸张的设计为特征——简单说，就是镀金的感官过载。Instagram用户antimemoria_____创造了这个词，并将其定义为“类似巴洛克（Baroque），但与巴洛克不同，它并非源自天主教会（Catholic Church）最后的垂死挣扎”。它常被用来制作流行文化海报，把知名专辑封面、公众人物和电影变成令人反胃的极繁AI slop。"
+                "x": "指明Android会得到2021年的Material 3；在61个Android主屏幕和详情屏幕中，没有一个出现Material 3 Expressive。写上“iPhone app”几乎没有改变：没有任何一个样机带有iOS 26的悬浮标签栏。"
               },
               {
                 "t": "p",
-                "x": "在AI仅凭一条提示就几乎能创造任何东西的世界里，Hyperbaroque是对毫无节制的过剩所带来的不适的反应。作者Natalie Fear认为，它不应被视为一场艺术运动，而是一种抗议——对slop内容竖起的中指；她也希望像Hyperbaroque这样的“运动”最终只会证明human-made艺术远胜于AI。"
+                "x": "这句设计规范提示主要带回了默认样式和Liquid Glass的表面，而非其结构。悬浮标签栏和内嵌面板只出现在两个Claude模型的结果中。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "加上这句话后，Claude Opus 5.5让标签栏悬浮起来，GPT-6.1 Sol则没有。"
+              },
+              {
+                "t": "p",
+                "x": "他的建议是：以当前版本名称写明你期望的组件，并把系统层交给iOS和Android组件，而不是照搬样机。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los modelos de AI dibujan apps\nnativas de hace unos años",
+          "body": "Seis modelos de AI diseñaron Android como en 2021 y iPhone como antes de iOS 26, aun indicando la plataforma.",
+          "mini_headline": "La AI dibuja UI nativa anticuada",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
+                "cap": "Pantallas de inicio generadas por los seis modelos para el estudio."
+              },
+              {
+                "t": "p",
+                "x": "Mathieu Poli pidió a seis modelos de tres fabricantes las mismas tres apps: primero sin plataforma, luego con “iPhone app” o “Android app” y después con una frase más: “Follow the current design conventions of the platform.” En total, 483 pantallas. La respuesta corta es sí, pero no el nativo de hoy."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
+                "cap": "Claude Sonnet 5.5 como “mobile app”, como “iPhone app” y luego como “Android app”; solo la tercera cambia de verdad."
+              },
+              {
+                "t": "p",
+                "x": "Nombrar Android trae el Material 3 de 2021; Material 3 Expressive no aparece en ninguna de las 61 pantallas de inicio y de detalle de Android. Escribir “iPhone app” no cambia casi nada: ninguna maqueta tiene la barra de pestañas flotante de iOS 26."
+              },
+              {
+                "t": "p",
+                "x": "La frase sobre las convenciones devuelve sobre todo los valores predeterminados y la superficie de Liquid Glass, no su estructura. La barra de pestañas flotante y la hoja insertada solo aparecen con los dos modelos de Claude."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
+                "cap": "Con la frase, Claude Opus 5.5 hace flotar la barra de pestañas; GPT-6.1 Sol, no."
+              },
+              {
+                "t": "p",
+                "x": "Su consejo: nombrar los componentes que se esperan, en su versión actual, y dejar la capa del sistema a los componentes de iOS y Android en lugar de copiar la maqueta."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "adobe-max-sneaks-firefly-boards",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
+      "body": "세 사람이 Firefly Boards로 MAX 2026 Sneaks 세계를 빚었다.",
+      "mini_headline": "Adobe, Firefly로 Sneaks 제작",
+      "tool": "AI Workflow",
+      "source": "Adobe Blog",
+      "url": "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+            "cap": "Adobe MAX 무대."
+          },
+          {
+            "t": "p",
+            "x": "Miami Beach에서 열린 Adobe MAX 2026의 Sneaks는 Terry Crews가 공동 진행했다. 그의 뒤 대형 스크린에는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐졌다. 이 세계는 16년째 Adobe MAX를 맡아 온 Joe Buchwald가 디자이너 Hannah Darby, Scott Benson과 함께 만들었다. 작업 무대는 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards였다."
+          },
+          {
+            "t": "p",
+            "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 섞고 방향을 비교할 수 있었다. 그는 커서 움직임을 지켜보며 생성 기록을 훑어봤다. Hannah와 Scott은 하루쯤 만에 무드보드와 스토리보드를 내놨고, 생성된 장면 속 영국 국기도 몇 초 만에 Adobe 깃발로 바뀌었다."
+          },
+          {
+            "t": "p",
+            "x": "제작의 모든 결정을 Firefly가 내린 건 아니다. 팀은 3D 장면을 조립해 Photoshop에서 다듬었고, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 입혔다. 한편 Adobe 연구진은 10개의 실험 프로젝트로 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "How Adobe's designers built\nthe world of MAX Sneaks",
+          "body": "A three-person Adobe team shaped the MAX 2026 Sneaks world in Firefly Boards before turning to 3D and Photoshop.",
+          "mini_headline": "Adobe builds Sneaks in Firefly",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Stage at Adobe MAX."
+              },
+              {
+                "t": "p",
+                "x": "At Adobe MAX 2026 in Miami Beach, Terry Crews co-hosted Sneaks in front of giant screens showing a mash-up of a candy factory and a British baking competition. Joe Buchwald, who has worked on Adobe MAX for 16 years, built the world with designers Hannah Darby and Scott Benson in Adobe Firefly Boards, the AI-powered, infinite visual workspace and collaborative canvas."
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards gave the team one place to combine prompts and references and compare directions; he could watch cursors and inspect generation history. Hannah and Scott dished up the mood boards and storyboards in about a day, and a generated scene's British flags were swapped for an Adobe flag in seconds."
+              },
+              {
+                "t": "p",
+                "x": "Firefly did not make every production decision: the team assembled 3D scenes, finished in Photoshop and added motion in After Effects for screens two or three stories tall. Across 10 experimental projects, Adobe researchers showed new ways to control video, audio, images, and design."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
+          "body": "세 사람이 Firefly Boards로 MAX 2026 Sneaks 세계를 빚었다.",
+          "mini_headline": "Adobe, Firefly로 Sneaks 제작",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAX 무대."
+              },
+              {
+                "t": "p",
+                "x": "Miami Beach에서 열린 Adobe MAX 2026의 Sneaks는 Terry Crews가 공동 진행했다. 그의 뒤 대형 스크린에는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐졌다. 이 세계는 16년째 Adobe MAX를 맡아 온 Joe Buchwald가 디자이너 Hannah Darby, Scott Benson과 함께 만들었다. 작업 무대는 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards였다."
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 섞고 방향을 비교할 수 있었다. 그는 커서 움직임을 지켜보며 생성 기록을 훑어봤다. Hannah와 Scott은 하루쯤 만에 무드보드와 스토리보드를 내놨고, 생성된 장면 속 영국 국기도 몇 초 만에 Adobe 깃발로 바뀌었다."
+              },
+              {
+                "t": "p",
+                "x": "제작의 모든 결정을 Firefly가 내린 건 아니다. 팀은 3D 장면을 조립해 Photoshop에서 다듬었고, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 입혔다. 한편 Adobe 연구진은 10개의 실험 프로젝트로 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MAX Sneaksの世界を\nAdobeチームはこう作った",
+          "body": "三人のチームがFirefly BoardsでMAX 2026 Sneaksを形にした。",
+          "mini_headline": "AdobeがFireflyでSneaksを制作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAXのステージ。"
+              },
+              {
+                "t": "p",
+                "x": "Miami Beachで開かれたAdobe MAX 2026では、Terry Crewsがキャンディー工場とイギリスのベーキング競技番組を掛け合わせた映像が映る巨大スクリーンの前で、Sneaksの共同司会を務めた。Adobe MAXに16年携わってきたJoe Buchwaldは、デザイナーのHannah Darby、Scott Bensonとともに、AI-poweredの無限のビジュアルワークスペース兼共同作業キャンバスであるAdobe Firefly Boardsでこの世界を作り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boardsのおかげで、チームはプロンプトと参考資料を一か所で組み合わせ、方向性を比べられた。彼はカーソルの動きを見守り、生成履歴を確認できた。HannahとScottは一日ほどでムードボードとストーリーボードを仕上げ、生成したシーンのイギリス国旗は数秒でAdobeの旗に差し替えられた。"
+              },
+              {
+                "t": "p",
+                "x": "すべての制作判断をFireflyが担ったわけではない。チームは3Dシーンを組み立て、Photoshopで仕上げ、建物の二、三階分の高さがあるスクリーン向けにAfter Effectsで動きを加えた。Adobeの研究者は10件の実験的プロジェクトを通じて、動画、音声、画像、デザインを制御する新しい方法を示した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe设计师如何打造\nMAX Sneaks的世界",
+          "body": "三人团队用Firefly Boards打造MAX 2026 Sneaks，再转向3D。",
+          "mini_headline": "Adobe用Firefly打造Sneaks",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAX的舞台。"
+              },
+              {
+                "t": "p",
+                "x": "在Miami Beach举行的Adobe MAX 2026上，Terry Crews在巨型屏幕前联合主持了Sneaks，屏幕上呈现的是糖果工厂与英国烘焙比赛的混搭场景。参与Adobe MAX已有16年的Joe Buchwald与设计师Hannah Darby和Scott Benson一起，在Adobe Firefly Boards中构建了这个世界。Adobe Firefly Boards是AI-powered的无限视觉工作空间和协作画布。"
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards让团队可以在同一个地方组合提示词和参考素材、比较不同方向；他能看到光标动态，并查看生成历史。Hannah和Scott用了大约一天就做出了情绪板和故事板，生成场景中的英国国旗也在几秒内换成了Adobe旗帜。"
+              },
+              {
+                "t": "p",
+                "x": "并非所有制作决定都由Firefly完成：团队搭建了3D场景，在Photoshop中完成收尾，并在After Effects中为两三层楼高的屏幕加入动态效果。Adobe研究人员通过10个实验项目，展示了控制视频、音频、图像和设计的新方法。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cómo los diseñadores de Adobe\ncrearon el mundo de MAX Sneaks",
+          "body": "Un equipo de tres personas de Adobe ideó el mundo de MAX 2026 Sneaks en Firefly Boards y luego pasó a 3D y Photoshop.",
+          "mini_headline": "Adobe crea Sneaks en Firefly",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Escenario de Adobe MAX."
+              },
+              {
+                "t": "p",
+                "x": "En Adobe MAX 2026, en Miami Beach, Terry Crews copresentó Sneaks frente a pantallas gigantes que mostraban una mezcla de una fábrica de dulces y un concurso británico de repostería. Joe Buchwald, que lleva 16 años trabajando en Adobe MAX, construyó ese mundo con los diseñadores Hannah Darby y Scott Benson en Adobe Firefly Boards, el espacio de trabajo visual infinito y lienzo colaborativo AI-powered."
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards dio al equipo un solo lugar para combinar prompts y referencias y comparar direcciones; él podía seguir los cursores e inspeccionar el historial de generación. Hannah y Scott sirvieron los moodboards y storyboards en aproximadamente un día, y las banderas británicas de una escena generada se cambiaron por una bandera de Adobe en segundos."
+              },
+              {
+                "t": "p",
+                "x": "Firefly no tomó todas las decisiones de producción: el equipo montó escenas en 3D, terminó en Photoshop y añadió movimiento en After Effects para pantallas de dos o tres pisos de altura. A lo largo de 10 proyectos experimentales, los investigadores de Adobe mostraron nuevas formas de controlar video, audio, imágenes y diseño."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
+          "body": "세 명의 팀이 Firefly Boards로 MAX 2026 Sneaks를 빚었다.",
+          "mini_headline": "Adobe, Firefly로 Sneaks 제작",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAX 무대."
+              },
+              {
+                "t": "p",
+                "x": "Miami Beach에서 열린 Adobe MAX 2026에서 Terry Crews는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐진 대형 스크린 앞에서 Sneaks를 공동 진행했다. 16년째 Adobe MAX를 맡아 온 Joe Buchwald는 디자이너 Hannah Darby, Scott Benson과 함께 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards에서 이 세계를 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 결합하고 방향을 비교할 수 있었고, 그는 커서 움직임을 지켜보며 생성 기록을 살펴볼 수 있었다. Hannah와 Scott은 약 하루 만에 무드보드와 스토리보드를 내놓았고, 생성된 장면 속 영국 국기는 몇 초 만에 Adobe 깃발로 바뀌었다."
+              },
+              {
+                "t": "p",
+                "x": "모든 제작 결정을 Firefly가 내린 것은 아니다. 팀은 3D 장면을 조립하고 Photoshop에서 마무리한 뒤, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 더했다. Adobe 연구진은 10개의 실험 프로젝트를 통해 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MAX Sneaksの世界を\nAdobeチームはこう作った",
+          "body": "三人のチームがFirefly BoardsでMAX 2026 Sneaksを形にした。",
+          "mini_headline": "AdobeがFireflyでSneaksを制作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAXのステージ。"
+              },
+              {
+                "t": "p",
+                "x": "Miami Beachで開かれたAdobe MAX 2026では、Terry Crewsがキャンディー工場とイギリスのベーキング競技番組を掛け合わせた映像が映る巨大スクリーンの前で、Sneaksの共同司会を務めた。Adobe MAXに16年携わってきたJoe Buchwaldは、デザイナーのHannah Darby、Scott Bensonとともに、AI-poweredの無限のビジュアルワークスペース兼共同作業キャンバスであるAdobe Firefly Boardsでこの世界を作り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boardsのおかげで、チームはプロンプトと参考資料を一か所で組み合わせ、方向性を比べられた。彼はカーソルの動きを見守り、生成履歴を確認できた。HannahとScottは一日ほどでムードボードとストーリーボードを仕上げ、生成したシーンのイギリス国旗は数秒でAdobeの旗に差し替えられた。"
+              },
+              {
+                "t": "p",
+                "x": "すべての制作判断をFireflyが担ったわけではない。チームは3Dシーンを組み立て、Photoshopで仕上げ、建物の二、三階分の高さがあるスクリーン向けにAfter Effectsで動きを加えた。Adobeの研究者は10件の実験的プロジェクトを通じて、動画、音声、画像、デザインを制御する新しい方法を示した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe设计师如何打造\nMAX Sneaks的世界",
+          "body": "三人团队用Firefly Boards打造MAX 2026 Sneaks，再转向3D。",
+          "mini_headline": "Adobe用Firefly打造Sneaks",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Adobe MAX的舞台。"
+              },
+              {
+                "t": "p",
+                "x": "在Miami Beach举行的Adobe MAX 2026上，Terry Crews在巨型屏幕前联合主持了Sneaks，屏幕上呈现的是糖果工厂与英国烘焙比赛的混搭场景。参与Adobe MAX已有16年的Joe Buchwald与设计师Hannah Darby和Scott Benson一起，在Adobe Firefly Boards中构建了这个世界。Adobe Firefly Boards是AI-powered的无限视觉工作空间和协作画布。"
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards让团队可以在同一个地方组合提示词和参考素材、比较不同方向；他能看到光标动态，并查看生成历史。Hannah和Scott用了大约一天就做出了情绪板和故事板，生成场景中的英国国旗也在几秒内换成了Adobe旗帜。"
+              },
+              {
+                "t": "p",
+                "x": "并非所有制作决定都由Firefly完成：团队搭建了3D场景，在Photoshop中完成收尾，并在After Effects中为两三层楼高的屏幕加入动态效果。Adobe研究人员通过10个实验项目，展示了控制视频、音频、图像和设计的新方法。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cómo los diseñadores de Adobe\ncrearon el mundo de MAX Sneaks",
+          "body": "Un equipo de tres personas de Adobe ideó el mundo de MAX 2026 Sneaks en Firefly Boards y luego pasó a 3D y Photoshop.",
+          "mini_headline": "Adobe crea Sneaks en Firefly",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
+                "cap": "Escenario de Adobe MAX."
+              },
+              {
+                "t": "p",
+                "x": "En Adobe MAX 2026, en Miami Beach, Terry Crews copresentó Sneaks frente a pantallas gigantes que mostraban una mezcla de una fábrica de dulces y un concurso británico de repostería. Joe Buchwald, que lleva 16 años trabajando en Adobe MAX, construyó ese mundo con los diseñadores Hannah Darby y Scott Benson en Adobe Firefly Boards, el espacio de trabajo visual infinito y lienzo colaborativo AI-powered."
+              },
+              {
+                "t": "p",
+                "x": "Firefly Boards dio al equipo un solo lugar para combinar prompts y referencias y comparar direcciones; él podía seguir los cursores e inspeccionar el historial de generación. Hannah y Scott sirvieron los moodboards y storyboards en aproximadamente un día, y las banderas británicas de una escena generada se cambiaron por una bandera de Adobe en segundos."
+              },
+              {
+                "t": "p",
+                "x": "Firefly no tomó todas las decisiones de producción: el equipo montó escenas en 3D, terminó en Photoshop y añadió movimiento en After Effects para pantallas de dos o tres pisos de altura. A lo largo de 10 proyectos experimentales, los investigadores de Adobe mostraron nuevas formas de controlar video, audio, imágenes y diseño."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "genai-colorbrewer-palettes",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
+      "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
+      "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
+      "tool": "Design Tokens",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+            "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+          },
+          {
+            "t": "p",
+            "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다룰 때 주로 오래된 ColorBrewer 추천 시스템에 기댄다는 사실을 보여준다. 그가 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청하자, 두 모델은 서로 다른 팔레트를 내놨지만 둘 다 ColorBrewer의 해법을 따랐다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+            "cap": "색각 이상 시뮬레이션으로 본 Claude의 PuOr 견본."
+          },
+          {
+            "t": "p",
+            "x": "Claude가 고른 것은 ColorBrewer의 Purple–Orange(PuOr) 배색이다. 틀릴 수도 있는 자체 색각 이상 근사치를 피해 간 셈이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 택하고 tritanopia(청색맹)를 포함한 시뮬레이션까지 보여줬다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+            "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+          },
+          {
+            "t": "p",
+            "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있어도 포괄적인 테스트까지 스스로 해내지는 못한다고 짚는다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI colorblind-safe palettes\nlean on ColorBrewer",
+          "body": "Generative AI systems asked for color-deficiency-safe palettes mostly fall back on ColorBrewer suggestions.",
+          "mini_headline": "AI palettes echo ColorBrewer",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude recommended a Purple–Orange palette, whereas Grok recommended a Red–Blue palette."
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne shows how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for addressing color‑deficiency constraints. She asked Claude and Grok to “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; each proposed a different palette, but both relied on ColorBrewer solutions."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "Claude's PuOr swatches under simulated color deficiencies."
+              },
+              {
+                "t": "p",
+                "x": "Claude chose ColorBrewer's Purple–Orange (PuOr) scheme, avoiding its own approximations for color deficiency that could have been in error. Grok chose ColorBrewer's RdBu (Red–Blue) and illustrated simulations, including tritanopia."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "Grok's RdBu simulations, including tritanopia."
+              },
+              {
+                "t": "p",
+                "x": "She notes a Generative AI system can approximate color deficiency tests but cannot execute a comprehensive test on its own."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
+          "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
+          "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다룰 때 주로 오래된 ColorBrewer 추천 시스템에 기댄다는 사실을 보여준다. 그가 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청하자, 두 모델은 서로 다른 팔레트를 내놨지만 둘 다 ColorBrewer의 해법을 따랐다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "색각 이상 시뮬레이션으로 본 Claude의 PuOr 견본."
+              },
+              {
+                "t": "p",
+                "x": "Claude가 고른 것은 ColorBrewer의 Purple–Orange(PuOr) 배색이다. 틀릴 수도 있는 자체 색각 이상 근사치를 피해 간 셈이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 택하고 tritanopia(청색맹)를 포함한 시뮬레이션까지 보여줬다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+              },
+              {
+                "t": "p",
+                "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있어도 포괄적인 테스트까지 스스로 해내지는 못한다고 짚는다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIの色覚配慮パレットは\nColorBrewer頼み",
+          "body": "色覚異常に配慮したパレットを求められた生成AIは、大半がColorBrewerに頼る。",
+          "mini_headline": "AIパレットはColorBrewer似",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "ClaudeはPurple–Orangeパレットを、GrokはRed–Blueパレットを推奨した。"
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyneは、Generative AIシステムが色覚異常という制約に対処する主な仕組みとして、長年使われてきたColorBrewerの提案システムに頼っていることを示す。彼女はClaudeとGrokに「Specify and illustrate a five-step diverging color scheme that passes color deficiency」と依頼した。両者は異なるパレットを提案したが、いずれもColorBrewerの解に依拠していた。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "色覚異常をシミュレーションしたClaudeのPuOrスウォッチ。"
+              },
+              {
+                "t": "p",
+                "x": "ClaudeはColorBrewerのPurple–Orange（PuOr）配色を選び、誤りかねない独自の色覚異常の近似を避けた。GrokはColorBrewerのRdBu（Red–Blue）を選び、tritanopia（青黄色覚異常）を含むシミュレーションを示した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "tritanopiaを含むGrokのRdBuシミュレーション。"
+              },
+              {
+                "t": "p",
+                "x": "彼女は、Generative AIシステムは色覚異常テストを近似できても、包括的なテストを単独で実行することはできないと指摘する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI色盲友好配色\n依赖ColorBrewer",
+          "body": "被要求生成色觉缺陷安全配色时，生成式AI系统大多会沿用ColorBrewer的建议。",
+          "mini_headline": "AI配色照搬ColorBrewer",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude推荐了Purple–Orange配色，而Grok推荐了Red–Blue配色。"
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne展示了Generative AI系统如何依赖由来已久的ColorBrewer推荐系统，把它作为应对色觉缺陷约束的主要机制。她要求Claude和Grok“Specify and illustrate a five-step diverging color scheme that passes color deficiency”；两者各自提出了不同的配色，但都依赖ColorBrewer的方案。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "模拟色觉缺陷下Claude的PuOr色板。"
+              },
+              {
+                "t": "p",
+                "x": "Claude选择了ColorBrewer的Purple–Orange（PuOr）方案，避开了自身可能出错的色觉缺陷近似判断。Grok选择了ColorBrewer的RdBu（Red–Blue），并展示了包括tritanopia（蓝色盲）在内的模拟。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "Grok的RdBu模拟，包括tritanopia。"
+              },
+              {
+                "t": "p",
+                "x": "她指出，Generative AI系统可以近似进行色觉缺陷测试，但无法独立完成全面测试。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La AI se apoya en ColorBrewer\nen paletas para daltónicos",
+          "body": "Al pedirles paletas seguras para el daltonismo, los sistemas de AI generativa recurren sobre todo a ColorBrewer.",
+          "mini_headline": "Las paletas de AI imitan ColorBrewer",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude recomendó una paleta Purple–Orange, mientras que Grok recomendó una paleta Red–Blue."
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne muestra cómo los sistemas de Generative AI se apoyan en el veterano sistema de sugerencias ColorBrewer como su principal mecanismo para atender las restricciones de deficiencia del color. Pidió a Claude y a Grok: “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; cada uno propuso una paleta distinta, pero ambos recurrieron a soluciones de ColorBrewer."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "Muestras PuOr de Claude bajo deficiencias de color simuladas."
+              },
+              {
+                "t": "p",
+                "x": "Claude eligió el esquema Purple–Orange (PuOr) de ColorBrewer y evitó sus propias aproximaciones a la deficiencia del color, que podían haber sido erróneas. Grok eligió RdBu (Red–Blue) de ColorBrewer e ilustró simulaciones, incluida la tritanopia."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "Simulaciones RdBu de Grok, incluida la tritanopia."
+              },
+              {
+                "t": "p",
+                "x": "Señala que un sistema de Generative AI puede aproximar pruebas de deficiencia del color, pero no ejecutar por sí solo una prueba completa."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
+          "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
+          "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다루는 주된 수단으로 오래된 ColorBrewer 추천 시스템에 기댄다는 점을 보여준다. 그는 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청했다. 두 모델은 서로 다른 팔레트를 내놨지만 모두 ColorBrewer의 해법에 의존했다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "색각 이상 시뮬레이션에서 본 Claude의 PuOr 견본."
+              },
+              {
+                "t": "p",
+                "x": "Claude는 ColorBrewer의 Purple–Orange(PuOr) 배색을 골랐다. 틀릴 수 있는 자체 색각 이상 근사치를 피한 선택이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 고르고 tritanopia(청색맹)를 포함한 시뮬레이션을 보여줬다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+              },
+              {
+                "t": "p",
+                "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있지만 스스로 포괄적인 테스트를 수행하지는 못한다고 지적한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIの色覚配慮パレットは\nColorBrewer頼み",
+          "body": "色覚異常に配慮したパレットを求められた生成AIは、大半がColorBrewerに頼る。",
+          "mini_headline": "AIパレットはColorBrewer似",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "ClaudeはPurple–Orangeパレットを、GrokはRed–Blueパレットを推奨した。"
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyneは、Generative AIシステムが色覚異常という制約に対処する主な仕組みとして、長年使われてきたColorBrewerの提案システムに頼っていることを示す。彼女はClaudeとGrokに「Specify and illustrate a five-step diverging color scheme that passes color deficiency」と依頼した。両者は異なるパレットを提案したが、いずれもColorBrewerの解に依拠していた。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "色覚異常をシミュレーションしたClaudeのPuOrスウォッチ。"
+              },
+              {
+                "t": "p",
+                "x": "ClaudeはColorBrewerのPurple–Orange（PuOr）配色を選び、誤りかねない独自の色覚異常の近似を避けた。GrokはColorBrewerのRdBu（Red–Blue）を選び、tritanopia（青黄色覚異常）を含むシミュレーションを示した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "tritanopiaを含むGrokのRdBuシミュレーション。"
+              },
+              {
+                "t": "p",
+                "x": "彼女は、Generative AIシステムは色覚異常テストを近似できても、包括的なテストを単独で実行することはできないと指摘する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI色盲友好配色\n依赖ColorBrewer",
+          "body": "被要求生成色觉缺陷安全配色时，生成式AI系统大多会沿用ColorBrewer的建议。",
+          "mini_headline": "AI配色照搬ColorBrewer",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude推荐了Purple–Orange配色，而Grok推荐了Red–Blue配色。"
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne展示了Generative AI系统如何依赖由来已久的ColorBrewer推荐系统，把它作为应对色觉缺陷约束的主要机制。她要求Claude和Grok“Specify and illustrate a five-step diverging color scheme that passes color deficiency”；两者各自提出了不同的配色，但都依赖ColorBrewer的方案。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "模拟色觉缺陷下Claude的PuOr色板。"
+              },
+              {
+                "t": "p",
+                "x": "Claude选择了ColorBrewer的Purple–Orange（PuOr）方案，避开了自身可能出错的色觉缺陷近似判断。Grok选择了ColorBrewer的RdBu（Red–Blue），并展示了包括tritanopia（蓝色盲）在内的模拟。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "Grok的RdBu模拟，包括tritanopia。"
+              },
+              {
+                "t": "p",
+                "x": "她指出，Generative AI系统可以近似进行色觉缺陷测试，但无法独立完成全面测试。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La AI se apoya en ColorBrewer\nen paletas para daltónicos",
+          "body": "Al pedirles paletas seguras para el daltonismo, los sistemas de AI generativa recurren sobre todo a ColorBrewer.",
+          "mini_headline": "Las paletas de AI imitan ColorBrewer",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
+                "cap": "Claude recomendó una paleta Purple–Orange, mientras que Grok recomendó una paleta Red–Blue."
+              },
+              {
+                "t": "p",
+                "x": "Theresa-Marie Rhyne muestra cómo los sistemas de Generative AI se apoyan en el veterano sistema de sugerencias ColorBrewer como su principal mecanismo para atender las restricciones de deficiencia del color. Pidió a Claude y a Grok: “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; cada uno propuso una paleta distinta, pero ambos recurrieron a soluciones de ColorBrewer."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
+                "cap": "Muestras PuOr de Claude bajo deficiencias de color simuladas."
+              },
+              {
+                "t": "p",
+                "x": "Claude eligió el esquema Purple–Orange (PuOr) de ColorBrewer y evitó sus propias aproximaciones a la deficiencia del color, que podían haber sido erróneas. Grok eligió RdBu (Red–Blue) de ColorBrewer e ilustró simulaciones, incluida la tritanopia."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
+                "cap": "Simulaciones RdBu de Grok, incluida la tritanopia."
+              },
+              {
+                "t": "p",
+                "x": "Señala que un sistema de Generative AI puede aproximar pruebas de deficiencia del color, pero no ejecutar por sí solo una prueba completa."
               }
             ]
           }

@@ -13566,6 +13566,175 @@
           "x": "En Infinity Nikki, NSS reduce los bordes dentados, el parpadeo y el desenfoque en tejidos, lentejuelas y accesorios, y rebaja de forma notable la demanda de GPU, lo que libera cómputo para estabilizar la tasa de fotogramas, enriquecer los gráficos y gestionar la energía."
         }
       ]
+    },
+    "games/gamemaker-ai-contrib-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+          "cap": "Imagen: YoYoGames"
+        },
+        {
+          "t": "p",
+          "x": "Tras las políticas sobre genAI que Godot anunció a principios de este año, los desarrolladores de GameMaker, el motor con el que se creó Undertale, presentan sus propias pautas sobre la IA."
+        },
+        {
+          "t": "p",
+          "x": "\"Queremos que los desarrolladores ayuden a dar forma al futuro de GameMaker, pero también debemos garantizar que la base de código central sea lo más estable y mantenible posible. Creemos que los desarrolladores humanos deben estar al frente del desarrollo de software. Las personas deben ser la primera y la última parada de las aportaciones a GameMaker\", explican los creadores del motor en una entrada de blog."
+        },
+        {
+          "t": "p",
+          "x": "También tienen \"una postura firme sobre no imponer flujos de trabajo asistidos por IA (AI-assisted) a los usuarios de GameMaker. No vamos a eliminar los editores para sustituirlos por chatbots\"."
+        },
+        {
+          "t": "p",
+          "x": "Según las pautas, los colaboradores no pueden usar texto generado por IA (AI-generated) al comunicarse con otros colaboradores, y los agentes de IA no pueden enviar pull requests en su nombre. Los colaboradores ya no deberían \"usar la IA para generar fragmentos sustanciales de código\" ni \"usar la IA para generar contenido multimedia de cara al usuario\"."
+        },
+        {
+          "t": "p",
+          "x": "La entrada añade: \"Creemos que la IA tiene cabida en el desarrollo de software y que puede ser una herramienta potente cuando la usan adecuadamente desarrolladores capacitados\"."
+        }
+      ]
+    },
+    "games/imouto-unten-voice-ai-sim": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "pc5lY9-AvYA"
+        },
+        {
+          "t": "p",
+          "x": "Easy Fox anunció en el INDIE Live Expo 2026.12.1, emitido hoy, 1 de diciembre, que su simulación de autoescuela Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027."
+        },
+        {
+          "t": "p",
+          "x": "En el juego, el jugador, sentado en el asiento del copiloto, da instrucciones por voz a través de un micrófono para enseñar a conducir a su hermana menor, controlada por IA."
+        },
+        {
+          "t": "p",
+          "x": "La hermana escucha la voz del jugador y reacciona, pero no siempre hace lo que se le indica y a veces replica. Las clases se vuelven cada vez más difíciles, desde circuitos para principiantes hasta vías reales, y hay que dar instrucciones con rapidez para afrontar imprevistos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225380.png",
+          "cap": "Según se indica, el multijugador llegará próximamente"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225632.png"
+        },
+        {
+          "t": "p",
+          "x": "En octubre de 2026, el estudio llamó la atención al revelar que el número de jugadores de la demo se había multiplicado por unas 20 en un mes y que el coste de los servicios de IA superaba los 1.000 dólares (unos 160.000 yenes) al día. También se informó de que había obtenido un préstamo bancario para cubrir los gastos operativos, y en una entrevista con Game*Spark se explican los detalles y sus planes de futuro."
+        },
+        {
+          "t": "p",
+          "x": "Además, se había anunciado que la versión final incluiría en el precio del juego el coste previsto de uso de tokens, sin cobros adicionales."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225381.png"
+        },
+        {
+          "t": "p",
+          "x": "Características principales: partidas basadas en conversación por voz / una hermana que saca de quicio / vista desde el asiento del copiloto / variedad de misiones de conducción / personalización de personajes"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1225382.png"
+        },
+        {
+          "t": "p",
+          "x": "Enseñar a conducir a mi hermana saldrá a la venta para PC (Steam) el 19 de enero de 2027. La demo está disponible gratis."
+        }
+      ]
+    },
+    "games/irisgo-acer-predator-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo, un sistema operativo de IA (AI OS) para PCs, formará parte de las nuevas consolas portátiles Predator Atlas 8 y Predator Atlas 7 de Acer. Durante la partida, el jugador puede pulsar la tecla de asistente del dispositivo para activar IrisGo, hacer una pregunta y obtener una respuesta sin salir del juego, o mantener pulsado el botón y decir un comando como \"haz una captura de pantalla\", \"muestra mis estadísticas de rendimiento\" o \"baja el volumen\"."
+        },
+        {
+          "t": "p",
+          "x": "\"Los videojuegos ponen el listón muy alto a la IA. Los jugadores notan cada interrupción, y cada visita a un menú los saca del juego\", afirmó Jeffrey Lai, cofundador y CEO de IrisGo."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/IrisGo-and-OpenWorker-with-Acer-PC-1024x768.jpg",
+          "cap": "Directivos de IrisGo y Acer presentan OpenWorker. Fuente: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "Lai, que trabajó en Apple durante más de una década y ayudó a crear Siri para los idiomas chinos, fundó en 2025 la empresa, de ocho personas y con sede en Mountain View, junto con amigos de Carnegie Mellon University. Andrew Ng la financió con una ronda semilla de 3,1 millones de dólares a principios de este año."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/03-performance-pause-menu-1024x576.jpg",
+          "cap": "Con IrisGo se puede consultar el rendimiento del equipo mediante un comando de voz. Fuente: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo utiliza las herramientas MCP de Acer para controlar los modos del sistema. La ayuda y los consejos dentro del juego \"no llegarán en la primera oleada\", dijo Lai. La consola portátil usa el mismo arnés Open Worker que el PC, con mecanismos de gobernanza de agentes como el aislamiento en sandbox y la aprobación del usuario; no puede desactivar la VPN ni la seguridad del sistema."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/02-screenshot-open-world-1024x576.jpg",
+          "cap": "Se pueden dar comandos de voz a IrisGo. Fuente: IrisGo"
+        },
+        {
+          "t": "p",
+          "x": "IrisGo vendrá preinstalado, se ofrecerá por suscripción con un nivel gratuito y usará modelos híbridos, incluidos algunos que se ejecutan localmente sin consumir tokens."
+        }
+      ]
+    },
+    "games/wow-forever-spoken-voices": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Uno de los add-ons creados por jugadores más populares de World of Warcraft: Forever, Spoken, está experimentando un cambio drástico en lo que parece un intento de evitar problemas legales. Este add-on gratuito pone voz a los NPCs y a los objetos legibles, y se ha descargado más de 6 millones de veces."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora, Spoken usaba IA para generar nuevos diálogos con voz a partir de fragmentos de los archivos de voz originales del juego grabados por actores de doblaje reales. Esas voces se han sustituido ahora por nuevas voces de IA \"totalmente diseñadas\". Su creador, Rusty, afirmó que era \"necesario dejar de usar voces basadas en archivos del juego\" y que no habría un paquete de voces \"oficial\" con las mismas voces a menos que los actores de doblaje originales del juego dieran su consentimiento."
+        },
+        {
+          "t": "p",
+          "x": "Los jugadores no han reaccionado bien y califican las nuevas voces de \"terribles\", \"horribles\" y \"genéricas\". \"Las nuevas voces no son muy buenas, estoy de acuerdo\", dijo Rusty. \"Pero mejorarán\"."
+        },
+        {
+          "t": "p",
+          "x": "No está claro si Rusty recibió una notificación legal oficial de Blizzard o de alguien que represente a los actores de doblaje del juego. Las nuevas voces se están creando desde cero para \"evitar suposiciones y el riesgo de que el proyecto se retire por completo\", y los usuarios pueden votar entre 56 voces nuevas."
+        }
+      ]
+    },
+    "games/unity-spark-closed-beta": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "xhs35yTpNl8"
+        },
+        {
+          "t": "p",
+          "x": "Miles de millones de personas juegan videojuegos. Muy pocas llegan a crear uno. Queremos cambiar eso."
+        },
+        {
+          "t": "p",
+          "x": "Unity Spark es una nueva forma de crear y compartir juegos directamente en el navegador, sea cual sea tu nivel."
+        },
+        {
+          "t": "p",
+          "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
+        }
+      ]
     }
   }
 }

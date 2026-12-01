@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "medicine",
   "cards": [
     {
-      "id": "medicine-skin-cancer-apps-annals",
+      "id": "medicine-acr-ai-accreditation",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "피부암 AI 앱 10종\n모두 정확도 기준 미달",
-      "body": "피부암 AI 앱 10종 모두 흑색종 민감도 90%·특이도 80%를 함께 못 맞췄다.",
-      "mini_headline": "피부암 AI 앱, 기준 미달",
+      "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
+      "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
+      "mini_headline": "ACR, 영상의학 AI 인증 도입",
       "tool": "Medicine",
-      "source": "MedPage Today",
-      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+      "source": "Radiology Business",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,179 +19,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-            "cap": "스마트폰 AI 피부 스캐너 앱으로 점을 찍는 모습."
+            "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
           },
           {
             "t": "p",
-            "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 만큼 정확하게 전암성·악성 병변을 가려내지 못했다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80%였다."
+            "x": "미국영상의학회(American College of Radiology)가 월요일, 영상의학 기관이 인공지능을 어떻게 고르고 도입하고 모니터링하는지 평가하는 인증 프로그램을 내놓는다고 발표했다."
           },
           {
             "t": "p",
-            "x": "흑색종 민감도는 0%에서 100%까지 갈렸다. 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도가 15%에 못 미쳤다고 Northwestern University의 Murad Alam, MD 연구팀은 보고했다. 전암성·악성 병변이든 흑색종이든 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 하나도 없었다."
+            "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
           },
           {
             "t": "p",
-            "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구진은 Northwestern과 Memorial Sloan Kettering에서 생검으로 병변이 확진된 환자 193명의 이미지로 시중에 공개된 앱 10개를 평가했다."
+            "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 출발한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 기준으로 삼고, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 함께 다룬다."
           },
           {
             "t": "p",
-            "x": "Stanford의 Eleni Linos, MD는 같은 호에 실린 사설에서 이 앱들이 아직 쓸 단계는 아니라면서도 \"기술은 빠르게 개선되고 있다\"고 짚었다."
+            "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구 목록을 관리하고 문제가 생기면 쓸 보고 체계와 롤백 절차도 갖춰야 한다."
+          },
+          {
+            "t": "p",
+            "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Skin cancer AI apps fall short\nin a 10-app accuracy test",
-          "body": "None of 10 consumer AI skin-cancer apps met both 90% sensitivity and 80% specificity thresholds for melanoma.",
-          "mini_headline": "Skin cancer apps miss the mark",
+          "headline": "First accreditation program\nfor radiology AI use",
+          "body": "The ACR will assess how imaging facilities select, deploy and monitor AI, starting with 10 pilot sites in early 2027.",
+          "mini_headline": "ACR accredits radiology AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "A photo of a person using an AI skin scanner app on a smartphone to take a photo of a mole."
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "Artificial intelligence (AI)-based mobile skin cancer applications were unable to detect premalignant and malignant lesions with the accuracy necessary for screening, researchers found. In a cross-sectional diagnostic test accuracy study in Annals of Internal Medicine, sensitivity ranged from 42.2% to 96.4% and specificity from 0% to 80% for premalignant and malignant lesions."
+                "x": "The American College of Radiology is launching an accreditation program aimed at evaluating how radiology facilities select, deploy and monitor artificial intelligence, according to a Monday announcement."
               },
               {
                 "t": "p",
-                "x": "For melanoma, sensitivity ranged from 0% to 100%, with two of the 10 apps achieving 100% sensitivity but less than 15% specificity, reported Murad Alam, MD, of Northwestern University, and colleagues. None of the apps achieved both the 90% sensitivity and 80% specificity thresholds for premalignant and malignant lesions or for melanoma."
+                "x": "“AI has tremendous potential to improve patient care, but deploying an AI solution is only the beginning,” said Tessa S. Cook, MD, PhD, chair of the ACR Commission on Informatics."
               },
               {
                 "t": "p",
-                "x": "\"Our findings suggest that their performance is insufficient to support reliance on them as standalone screening or triage tools,\" the authors wrote. The study used images from 193 patients with biopsy-confirmed lesions at Northwestern and Memorial Sloan Kettering to evaluate 10 publicly available apps."
+                "x": "The ACR AI Accreditation program will begin with 10 pilot sites in early 2027. It builds on the ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI and will address both FDA-regulated imaging AI and certain applications not regulated as software as a medical device."
               },
               {
                 "t": "p",
-                "x": "In an accompanying editorial, Eleni Linos, MD, of Stanford wrote that the apps are not ready for use but \"the technology is improving quickly.\""
+                "x": "The process will assess governance, security and privacy, technical integration, local acceptance testing, staff training and continuous performance monitoring. Facilities will be expected to maintain an inventory of deployed AI tools and establish escalation and rollback protocols for when issues emerge."
+              },
+              {
+                "t": "p",
+                "x": "“AI quality cannot be a one-time check,” said Christoph Wald, MD, PhD, MBA, chair of the ACR Board of Chancellors."
               }
             ]
           }
         },
         "ko": {
-          "headline": "피부암 AI 앱 10종\n모두 정확도 기준 미달",
-          "body": "피부암 AI 앱 10종 모두 흑색종 민감도 90%·특이도 80%를 함께 못 맞췄다.",
-          "mini_headline": "피부암 AI 앱, 기준 미달",
+          "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
+          "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
+          "mini_headline": "ACR, 영상의학 AI 인증 도입",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "스마트폰 AI 피부 스캐너 앱으로 점을 찍는 모습."
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 만큼 정확하게 전암성·악성 병변을 가려내지 못했다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80%였다."
+                "x": "미국영상의학회(American College of Radiology)가 월요일, 영상의학 기관이 인공지능을 어떻게 고르고 도입하고 모니터링하는지 평가하는 인증 프로그램을 내놓는다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "흑색종 민감도는 0%에서 100%까지 갈렸다. 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도가 15%에 못 미쳤다고 Northwestern University의 Murad Alam, MD 연구팀은 보고했다. 전암성·악성 병변이든 흑색종이든 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 하나도 없었다."
+                "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
               },
               {
                 "t": "p",
-                "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구진은 Northwestern과 Memorial Sloan Kettering에서 생검으로 병변이 확진된 환자 193명의 이미지로 시중에 공개된 앱 10개를 평가했다."
+                "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 출발한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 기준으로 삼고, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 함께 다룬다."
               },
               {
                 "t": "p",
-                "x": "Stanford의 Eleni Linos, MD는 같은 호에 실린 사설에서 이 앱들이 아직 쓸 단계는 아니라면서도 \"기술은 빠르게 개선되고 있다\"고 짚었다."
+                "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구 목록을 관리하고 문제가 생기면 쓸 보고 체계와 롤백 절차도 갖춰야 한다."
+              },
+              {
+                "t": "p",
+                "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "皮膚がんAIアプリ10種\n精度試験で基準に届かず",
-          "body": "AI皮膚がんアプリ10種は、いずれも黒色腫で感度90%と特異度80%を両立できなかった。",
-          "mini_headline": "皮膚がんアプリ、基準に届かず",
+          "headline": "放射線科AI利用に\n初の認定制度",
+          "body": "ACRは2027年初めに10の試行施設から、画像施設のAI選定・導入・監視を評価する。",
+          "mini_headline": "ACR、放射線科AIを認定へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "スマートフォンのAI皮膚スキャナーアプリでほくろを撮影する人の写真。"
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "人工知能（AI）を用いたモバイル皮膚がんアプリは、スクリーニングに必要な精度で前がん病変や悪性病変を検出できなかったと研究チームが報告した。Annals of Internal Medicineに掲載された横断的診断精度研究では、前がん・悪性病変に対する感度は42.2%から96.4%、特異度は0%から80%の範囲だった。"
+                "x": "米国放射線学会(American College of Radiology)は月曜日、放射線科施設が人工知能をどのように選定・導入・監視しているかを評価する認定プログラムを開始すると発表した。"
               },
               {
                 "t": "p",
-                "x": "黒色腫では感度が0%から100%まで幅があり、10のアプリのうち二つは感度100%を達成したものの特異度は15%未満だったと、Northwestern UniversityのMurad Alam, MDらが報告した。前がん・悪性病変でも黒色腫でも、感度90%と特異度80%の基準を両方満たしたアプリはなかった。"
+                "x": "「AIには患者ケアを改善する大きな可能性があるが、AIソリューションの導入は始まりにすぎない」と、ACR Commission on Informatics委員長のTessa S. Cook, MD, PhDは述べた。"
               },
               {
                 "t": "p",
-                "x": "「今回の結果は、これらのアプリの性能が単独のスクリーニングやトリアージのツールとして頼るには不十分であることを示唆している」と著者らは記している。研究ではNorthwesternとMemorial Sloan Ketteringで生検により確定した病変を持つ患者193人の画像を用い、一般に公開された10のアプリを評価した。"
+                "x": "ACR AI Accreditationプログラムは2027年初めに10の試行施設で始まる。ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AIを基盤とし、FDA規制対象(FDA-regulated)の画像AIと、医療機器としてのソフトウェアとして規制されない一部のアプリケーションの両方を対象とする。"
               },
               {
                 "t": "p",
-                "x": "付随する論説でStanfordのEleni Linos, MDは、これらのアプリはまだ実用段階にないが「技術は急速に進歩している」と述べた。"
+                "x": "評価対象は、ガバナンス、セキュリティとプライバシー、技術的統合、現場での受け入れテスト、スタッフ教育、継続的な性能監視である。施設には、導入済みAIツールの一覧を管理し、問題発生時のエスカレーションとロールバックの手順を整えることが求められる。"
+              },
+              {
+                "t": "p",
+                "x": "「AIの品質は一度きりの確認で済むものではない」と、ACR Board of Chancellors議長のChristoph Wald, MD, PhD, MBAは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "10款皮肤癌AI应用\n准确性测试均未达标",
-          "body": "10款消费级AI皮肤癌应用均未在黑色素瘤上同时达到90%灵敏度与80%特异度门槛。",
-          "mini_headline": "皮肤癌应用未达标",
+          "headline": "放射科AI应用\n迎来首个认证项目",
+          "body": "ACR将从2027年初的10家试点机构起，评估影像机构如何选择、部署和监测AI。",
+          "mini_headline": "ACR推出放射科AI认证",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "有人用智能手机上的AI皮肤扫描应用拍摄痣的照片。"
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "研究人员发现，基于人工智能（AI）的移动皮肤癌应用无法以筛查所需的准确性检出癌前病变和恶性病变。在发表于Annals of Internal Medicine的横断面诊断准确性研究中，针对癌前和恶性病变的灵敏度为42.2%至96.4%，特异度为0%至80%。"
+                "x": "美国放射学会（American College of Radiology）周一宣布，将推出一项认证项目，评估放射科机构如何选择、部署和监测人工智能。"
               },
               {
                 "t": "p",
-                "x": "Northwestern University的Murad Alam, MD及其同事报告称，对于黑色素瘤，灵敏度从0%到100%不等，10款应用中有两款灵敏度达到100%，但特异度低于15%。没有任何应用在癌前和恶性病变或黑色素瘤上同时达到90%灵敏度和80%特异度的门槛。"
+                "x": "“AI在改善患者照护方面潜力巨大，但部署AI解决方案只是开始。”ACR Commission on Informatics主席Tessa S. Cook, MD, PhD表示。"
               },
               {
                 "t": "p",
-                "x": "作者写道：“我们的研究结果表明，其性能不足以支持将其作为独立的筛查或分诊工具来依赖。”该研究使用在Northwestern和Memorial Sloan Kettering经活检确诊病变的193名患者的图像，评估了10款公开可用的应用。"
+                "x": "ACR AI Accreditation项目将于2027年初在10家试点机构启动。该项目以ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI为基础，既覆盖受FDA监管（FDA-regulated）的影像AI，也涵盖部分不作为医疗器械软件监管的应用。"
               },
               {
                 "t": "p",
-                "x": "Stanford的Eleni Linos, MD在随刊社论中写道，这些应用尚不能投入使用，但“技术正在迅速改进”。"
+                "x": "评估内容包括治理、安全与隐私、技术集成、本地验收测试、人员培训和持续性能监测。机构需维护已部署AI工具的清单，并建立问题出现时的上报与回滚机制。"
+              },
+              {
+                "t": "p",
+                "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Apps de AI para cáncer de piel\nfallan en una prueba de 10 apps",
-          "body": "Ninguna de 10 apps de AI para cáncer de piel logró a la vez 90% de sensibilidad y 80% de especificidad en melanoma.",
-          "mini_headline": "Las apps de cáncer de piel no dan la talla",
+          "headline": "Primer programa de acreditación\npara el uso de IA en radiología",
+          "body": "El ACR evaluará cómo los centros de imagen eligen, implantan y vigilan la IA, con 10 sitios piloto a inicios de 2027.",
+          "mini_headline": "El ACR acredita la IA en radiología",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "Una persona usa una app de escáner de piel con AI en su teléfono para fotografiar un lunar."
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "Las aplicaciones móviles de cáncer de piel basadas en inteligencia artificial (AI) no lograron detectar lesiones premalignas y malignas con la precisión necesaria para el cribado, según los investigadores. En un estudio transversal de precisión diagnóstica publicado en Annals of Internal Medicine, la sensibilidad osciló entre el 42.2% y el 96.4%, y la especificidad entre el 0% y el 80% para lesiones premalignas y malignas."
+                "x": "El American College of Radiology lanzará un programa de acreditación para evaluar cómo los centros de radiología seleccionan, implantan y supervisan la inteligencia artificial, según un anuncio del lunes."
               },
               {
                 "t": "p",
-                "x": "En melanoma, la sensibilidad osciló entre el 0% y el 100%; dos de las 10 apps alcanzaron un 100% de sensibilidad pero menos de un 15% de especificidad, informaron Murad Alam, MD, de Northwestern University, y sus colegas. Ninguna app alcanzó a la vez los umbrales de 90% de sensibilidad y 80% de especificidad para lesiones premalignas y malignas ni para melanoma."
+                "x": "«La IA tiene un enorme potencial para mejorar la atención al paciente, pero implantar una solución de IA es solo el comienzo», afirmó Tessa S. Cook, MD, PhD, presidenta de la ACR Commission on Informatics."
               },
               {
                 "t": "p",
-                "x": "\"Nuestros hallazgos sugieren que su rendimiento es insuficiente para confiar en ellas como herramientas independientes de cribado o triaje\", escribieron los autores. El estudio usó imágenes de 193 pacientes con lesiones confirmadas por biopsia en Northwestern y Memorial Sloan Kettering para evaluar 10 apps disponibles públicamente."
+                "x": "El programa ACR AI Accreditation comenzará con 10 sitios piloto a inicios de 2027. Se basa en el ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI y abarcará tanto la IA de imagen regulada por la FDA (FDA-regulated) como ciertas aplicaciones no reguladas como software como dispositivo médico."
               },
               {
                 "t": "p",
-                "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
+                "x": "El proceso evaluará la gobernanza, la seguridad y la privacidad, la integración técnica, las pruebas de aceptación locales, la formación del personal y la supervisión continua del rendimiento. Los centros deberán mantener un inventario de las herramientas de IA implantadas y establecer protocolos de escalado y reversión para cuando surjan problemas."
+              },
+              {
+                "t": "p",
+                "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
               }
             ]
           }
@@ -199,125 +217,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "피부암 AI 앱 10종\n정확도 시험 기준 미달",
-          "body": "AI 피부암 앱 10종 중 흑색종 민감도 90%·특이도 80% 동시 충족은 없었다.",
-          "mini_headline": "피부암 AI 앱, 기준 미달",
+          "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
+          "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
+          "mini_headline": "ACR, 영상의학 AI 인증 도입",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "스마트폰의 AI 피부 스캐너 앱으로 점을 촬영하는 모습."
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "인공지능(AI) 기반 모바일 피부암 앱은 선별검사에 필요한 정확도로 전암성·악성 병변을 찾아내지 못했다고 연구진이 밝혔다. Annals of Internal Medicine에 실린 횡단 진단검사 정확도 연구에서 전암성·악성 병변에 대한 민감도는 42.2%에서 96.4%, 특이도는 0%에서 80% 사이였다."
+                "x": "미국영상의학회(American College of Radiology)는 영상의학 기관이 인공지능을 어떻게 선정·도입·모니터링하는지 평가하는 인증 프로그램을 시작한다고 월요일 발표했다."
               },
               {
                 "t": "p",
-                "x": "흑색종의 경우 민감도는 0%에서 100%까지 분포했으며, 10개 앱 중 두 개는 민감도 100%를 기록했지만 특이도는 15% 미만이었다고 Northwestern University의 Murad Alam, MD 연구팀이 보고했다. 전암성·악성 병변이나 흑색종에서 민감도 90%와 특이도 80% 기준을 모두 충족한 앱은 없었다."
+                "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
               },
               {
                 "t": "p",
-                "x": "저자들은 \"우리 결과는 이 앱들의 성능이 단독 선별 또는 분류 도구로 의존하기에는 불충분함을 시사한다\"고 썼다. 연구는 Northwestern과 Memorial Sloan Kettering에서 생검으로 확진된 병변을 가진 환자 193명의 이미지로 공개된 앱 10개를 평가했다."
+                "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 시작한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 토대로 하며, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 모두 다룬다."
               },
               {
                 "t": "p",
-                "x": "Stanford의 Eleni Linos, MD는 함께 실린 사설에서 이 앱들이 아직 쓸 준비가 되지 않았지만 \"기술은 빠르게 개선되고 있다\"고 썼다."
+                "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구의 목록을 관리하고, 문제가 생겼을 때 쓸 보고 체계와 롤백 절차를 갖춰야 한다."
+              },
+              {
+                "t": "p",
+                "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "皮膚がんAIアプリ10種\n精度試験で基準に届かず",
-          "body": "AI皮膚がんアプリ10種は、いずれも黒色腫で感度90%と特異度80%を両立できなかった。",
-          "mini_headline": "皮膚がんアプリ、基準に届かず",
+          "headline": "放射線科AI利用に\n初の認定制度",
+          "body": "ACRは2027年初めに10の試行施設から、画像施設のAI選定・導入・監視を評価する。",
+          "mini_headline": "ACR、放射線科AIを認定へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "スマートフォンのAI皮膚スキャナーアプリでほくろを撮影する人の写真。"
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "人工知能（AI）を用いたモバイル皮膚がんアプリは、スクリーニングに必要な精度で前がん病変や悪性病変を検出できなかったと研究チームが報告した。Annals of Internal Medicineに掲載された横断的診断精度研究では、前がん・悪性病変に対する感度は42.2%から96.4%、特異度は0%から80%の範囲だった。"
+                "x": "米国放射線学会(American College of Radiology)は月曜日、放射線科施設が人工知能をどのように選定・導入・監視しているかを評価する認定プログラムを開始すると発表した。"
               },
               {
                 "t": "p",
-                "x": "黒色腫では感度が0%から100%まで幅があり、10のアプリのうち二つは感度100%を達成したものの特異度は15%未満だったと、Northwestern UniversityのMurad Alam, MDらが報告した。前がん・悪性病変でも黒色腫でも、感度90%と特異度80%の基準を両方満たしたアプリはなかった。"
+                "x": "「AIには患者ケアを改善する大きな可能性があるが、AIソリューションの導入は始まりにすぎない」と、ACR Commission on Informatics委員長のTessa S. Cook, MD, PhDは述べた。"
               },
               {
                 "t": "p",
-                "x": "「今回の結果は、これらのアプリの性能が単独のスクリーニングやトリアージのツールとして頼るには不十分であることを示唆している」と著者らは記している。研究ではNorthwesternとMemorial Sloan Ketteringで生検により確定した病変を持つ患者193人の画像を用い、一般に公開された10のアプリを評価した。"
+                "x": "ACR AI Accreditationプログラムは2027年初めに10の試行施設で始まる。ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AIを基盤とし、FDA規制対象(FDA-regulated)の画像AIと、医療機器としてのソフトウェアとして規制されない一部のアプリケーションの両方を対象とする。"
               },
               {
                 "t": "p",
-                "x": "付随する論説でStanfordのEleni Linos, MDは、これらのアプリはまだ実用段階にないが「技術は急速に進歩している」と述べた。"
+                "x": "評価対象は、ガバナンス、セキュリティとプライバシー、技術的統合、現場での受け入れテスト、スタッフ教育、継続的な性能監視である。施設には、導入済みAIツールの一覧を管理し、問題発生時のエスカレーションとロールバックの手順を整えることが求められる。"
+              },
+              {
+                "t": "p",
+                "x": "「AIの品質は一度きりの確認で済むものではない」と、ACR Board of Chancellors議長のChristoph Wald, MD, PhD, MBAは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "10款皮肤癌AI应用\n准确性测试均未达标",
-          "body": "10款消费级AI皮肤癌应用均未在黑色素瘤上同时达到90%灵敏度与80%特异度门槛。",
-          "mini_headline": "皮肤癌应用未达标",
+          "headline": "放射科AI应用\n迎来首个认证项目",
+          "body": "ACR将从2027年初的10家试点机构起，评估影像机构如何选择、部署和监测AI。",
+          "mini_headline": "ACR推出放射科AI认证",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "有人用智能手机上的AI皮肤扫描应用拍摄痣的照片。"
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "研究人员发现，基于人工智能（AI）的移动皮肤癌应用无法以筛查所需的准确性检出癌前病变和恶性病变。在发表于Annals of Internal Medicine的横断面诊断准确性研究中，针对癌前和恶性病变的灵敏度为42.2%至96.4%，特异度为0%至80%。"
+                "x": "美国放射学会（American College of Radiology）周一宣布，将推出一项认证项目，评估放射科机构如何选择、部署和监测人工智能。"
               },
               {
                 "t": "p",
-                "x": "Northwestern University的Murad Alam, MD及其同事报告称，对于黑色素瘤，灵敏度从0%到100%不等，10款应用中有两款灵敏度达到100%，但特异度低于15%。没有任何应用在癌前和恶性病变或黑色素瘤上同时达到90%灵敏度和80%特异度的门槛。"
+                "x": "“AI在改善患者照护方面潜力巨大，但部署AI解决方案只是开始。”ACR Commission on Informatics主席Tessa S. Cook, MD, PhD表示。"
               },
               {
                 "t": "p",
-                "x": "作者写道：“我们的研究结果表明，其性能不足以支持将其作为独立的筛查或分诊工具来依赖。”该研究使用在Northwestern和Memorial Sloan Kettering经活检确诊病变的193名患者的图像，评估了10款公开可用的应用。"
+                "x": "ACR AI Accreditation项目将于2027年初在10家试点机构启动。该项目以ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI为基础，既覆盖受FDA监管（FDA-regulated）的影像AI，也涵盖部分不作为医疗器械软件监管的应用。"
               },
               {
                 "t": "p",
-                "x": "Stanford的Eleni Linos, MD在随刊社论中写道，这些应用尚不能投入使用，但“技术正在迅速改进”。"
+                "x": "评估内容包括治理、安全与隐私、技术集成、本地验收测试、人员培训和持续性能监测。机构需维护已部署AI工具的清单，并建立问题出现时的上报与回滚机制。"
+              },
+              {
+                "t": "p",
+                "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Apps de AI para cáncer de piel\nfallan en una prueba de 10 apps",
-          "body": "Ninguna de 10 apps de AI para cáncer de piel logró a la vez 90% de sensibilidad y 80% de especificidad en melanoma.",
-          "mini_headline": "Las apps de cáncer de piel no dan la talla",
+          "headline": "Primer programa de acreditación\npara el uso de IA en radiología",
+          "body": "El ACR evaluará cómo los centros de imagen eligen, implantan y vigilan la IA, con 10 sitios piloto a inicios de 2027.",
+          "mini_headline": "El ACR acredita la IA en radiología",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-                "cap": "Una persona usa una app de escáner de piel con AI en su teléfono para fotografiar un lunar."
+                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
               },
               {
                 "t": "p",
-                "x": "Las aplicaciones móviles de cáncer de piel basadas en inteligencia artificial (AI) no lograron detectar lesiones premalignas y malignas con la precisión necesaria para el cribado, según los investigadores. En un estudio transversal de precisión diagnóstica publicado en Annals of Internal Medicine, la sensibilidad osciló entre el 42.2% y el 96.4%, y la especificidad entre el 0% y el 80% para lesiones premalignas y malignas."
+                "x": "El American College of Radiology lanzará un programa de acreditación para evaluar cómo los centros de radiología seleccionan, implantan y supervisan la inteligencia artificial, según un anuncio del lunes."
               },
               {
                 "t": "p",
-                "x": "En melanoma, la sensibilidad osciló entre el 0% y el 100%; dos de las 10 apps alcanzaron un 100% de sensibilidad pero menos de un 15% de especificidad, informaron Murad Alam, MD, de Northwestern University, y sus colegas. Ninguna app alcanzó a la vez los umbrales de 90% de sensibilidad y 80% de especificidad para lesiones premalignas y malignas ni para melanoma."
+                "x": "«La IA tiene un enorme potencial para mejorar la atención al paciente, pero implantar una solución de IA es solo el comienzo», afirmó Tessa S. Cook, MD, PhD, presidenta de la ACR Commission on Informatics."
               },
               {
                 "t": "p",
-                "x": "\"Nuestros hallazgos sugieren que su rendimiento es insuficiente para confiar en ellas como herramientas independientes de cribado o triaje\", escribieron los autores. El estudio usó imágenes de 193 pacientes con lesiones confirmadas por biopsia en Northwestern y Memorial Sloan Kettering para evaluar 10 apps disponibles públicamente."
+                "x": "El programa ACR AI Accreditation comenzará con 10 sitios piloto a inicios de 2027. Se basa en el ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI y abarcará tanto la IA de imagen regulada por la FDA (FDA-regulated) como ciertas aplicaciones no reguladas como software como dispositivo médico."
               },
               {
                 "t": "p",
-                "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
+                "x": "El proceso evaluará la gobernanza, la seguridad y la privacidad, la integración técnica, las pruebas de aceptación locales, la formación del personal y la supervisión continua del rendimiento. Los centros deberán mantener un inventario de las herramientas de IA implantadas y establecer protocolos de escalado y reversión para cuando surjan problemas."
+              },
+              {
+                "t": "p",
+                "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
               }
             ]
           }
@@ -325,136 +355,297 @@
       }
     },
     {
-      "id": "ge-sonic-dl-2d-fda",
+      "id": "medicine-fda-genai-radiology-rsna",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "GE HealthCare's Sonic DL\nclears FDA for 2D MRI",
-      "body": "Sonic DL's FDA clearance for 2D covers about 85% of routine MRI exams and cuts 2D scan time by up to 73%.",
-      "mini_headline": "Sonic DL speeds 2D MRI",
+      "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
+      "body": "RSNA에 나온 FDA 관계자들은 생성형 AI 규제 경로가 아직 미정이라고 했다.",
+      "mini_headline": "FDA genAI 규제 경로 미정",
       "tool": "Medicine",
-      "source": "GE HealthCare",
-      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+            "t": "img",
+            "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+            "cap": "북미영상의학회 연례 학술대회가 열리는 시카고 McCormick Place 컨벤션 센터."
           },
           {
             "t": "p",
-            "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+            "x": "화요일 시카고 북미영상의학회(RSNA) 연례 학술대회 회의장은 영상의학과 의사, 벤처 투자자, 기기 개발자들로 가득 찼다. 이들은 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 흐름을 들었다."
           },
           {
             "t": "p",
-            "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+            "x": "규제 대상 의료 인공지능 기기는 오랫동안 영상의학이 이끌어 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야 업무를 지원하고, 그 우위는 여전하다."
           },
           {
             "t": "p",
-            "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+            "x": "지금까지 AI는 대부분 중간 위험군으로 분류돼 FDA의 510(k) 허가 경로를 밟았다. FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan의 설명이다. 그런데 생성형 AI가 나오면서 이 패러다임이 크게 바뀌는 중이다. 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 중심에는 대형 비전-언어 모델이 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "GE HealthCare's Sonic DL\nclears FDA for 2D MRI",
-          "body": "Sonic DL's FDA clearance for 2D covers about 85% of routine MRI exams and cuts 2D scan time by up to 73%.",
-          "mini_headline": "Sonic DL speeds 2D MRI",
+          "headline": "FDA's path for generative AI\nin radiology remains open",
+          "body": "At RSNA, FDA officials said generative AI regulation remains open, though radiology holds 76% of 1,614 AI devices.",
+          "mini_headline": "FDA genAI path still open",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "GE HealthCare announced U.S. FDA 510(k) clearance of Sonic DL for 2D imaging, the latest expansion of its deep learning reconstruction technology. It joins AIR Recon DL for 3D Time-of-Flight imaging and AIR Recon DL for Zero Echo Time imaging, commercialized in the past 90 days."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "The McCormick Place convention center in Chicago, where the annual meeting of the Radiological Society of North America is being held."
               },
               {
                 "t": "p",
-                "x": "Sonic DL imaging delivers up to 86% scan time reduction compared to fully sampled acquisitions, enables up to 55% acquired voxel size reduction, and can complete a comprehensive knee examination in as little as 241 seconds. Per the release, 73% scan time reduction is possible with Sonic DL 2D."
+                "x": "At the annual meeting of the Radiological Society of North America in Chicago, a full room of radiologists, venture capitalists, and device developers assembled Tuesday to hear the latest on the regulation of artificial intelligence in medical devices from three representatives of the Food and Drug Administration."
               },
               {
                 "t": "p",
-                "x": "Sonic DL for 2D enables high-speed, high-resolution imaging across brain, spine, orthopedic, body and cardiac applications, covering approximately 85% of routine MR exams, and completes the Sonic DL portfolio alongside Sonic DL for 3D and Cardiac Cine."
+                "x": "Radiology has long dominated regulated artificial intelligence devices in medicine. As of November, 76% of products on the FDA’s list of 1,614 authorized AI and machine learning-enabled devices support work done by this specialty — and that lead isn’t diminishing."
               },
               {
                 "t": "p",
-                "x": "\"We believe AI has the power to fundamentally reshape medical imaging,\" said Kelly Londy, President & CEO, MR and Women's Healthcare. The technologies run on the SIGNA One software platform and are shown at RSNA 2026."
+                "x": "Over time, most AI has presented moderate risk, falling under the FDA’s 510(k) clearance pathway, said Julie Sullivan, director of the division of radiological imaging and radiation therapy devices at the FDA’s Center for Devices and Radiological Health. But that paradigm is in the middle of a significant shift with the introduction of generative AI. Large vision-language models are at the heart of a suite of new tools being developed in radiology, including a new generation of automatic report drafting tools."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
+          "body": "RSNA에 나온 FDA 관계자들은 생성형 AI 규제 경로가 아직 미정이라고 했다.",
+          "mini_headline": "FDA genAI 규제 경로 미정",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "북미영상의학회 연례 학술대회가 열리는 시카고 McCormick Place 컨벤션 센터."
+              },
+              {
+                "t": "p",
+                "x": "화요일 시카고 북미영상의학회(RSNA) 연례 학술대회 회의장은 영상의학과 의사, 벤처 투자자, 기기 개발자들로 가득 찼다. 이들은 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 흐름을 들었다."
+              },
+              {
+                "t": "p",
+                "x": "규제 대상 의료 인공지능 기기는 오랫동안 영상의학이 이끌어 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야 업무를 지원하고, 그 우위는 여전하다."
+              },
+              {
+                "t": "p",
+                "x": "지금까지 AI는 대부분 중간 위험군으로 분류돼 FDA의 510(k) 허가 경로를 밟았다. FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan의 설명이다. 그런데 생성형 AI가 나오면서 이 패러다임이 크게 바뀌는 중이다. 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 중심에는 대형 비전-언어 모델이 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "放射線科の生成AI\nFDAの規制方針は未定",
+          "body": "RSNAでFDA当局者は、生成AIの規制は依然として定まっていないと述べた。",
+          "mini_headline": "FDAの生成AI規制は未定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "北米放射線学会の年次総会が開かれているシカゴのMcCormick Placeコンベンションセンター。"
+              },
+              {
+                "t": "p",
+                "x": "火曜日、シカゴで開かれた北米放射線学会(RSNA)の年次総会で、放射線科医、ベンチャーキャピタリスト、機器開発者が会場を埋め尽くし、米食品医薬品局(FDA)の担当者三人から医療機器における人工知能規制の最新動向を聞いた。"
+              },
+              {
+                "t": "p",
+                "x": "放射線科は長年、医療分野で規制対象となる人工知能機器の中心を占めてきた。11月時点で、FDAが認可したAI・機械学習搭載機器1,614件のリストのうち76%がこの診療科の業務を支援するもので、その優位は縮まっていない。"
+              },
+              {
+                "t": "p",
+                "x": "これまでAIの大半は中程度のリスクとされ、FDAの510(k)クリアランス経路に該当してきたと、FDA医療機器・放射線保健センターの放射線画像・放射線治療機器部門ディレクター、Julie Sullivanは語った。だが生成AIの登場により、その枠組みは大きな転換の最中にある。大規模な視覚言語モデルは、新世代の読影レポート自動作成ツールを含め、放射線科で開発が進む一連の新ツールの中核をなしている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "放射科生成式AI\nFDA监管路径仍未定",
+          "body": "FDA官员在RSNA上表示，生成式AI监管仍未定，而放射科占1,614款AI器械的76%。",
+          "mini_headline": "FDA生成式AI监管路径未定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "芝加哥McCormick Place会展中心，北美放射学会年会正在此举行。"
+              },
+              {
+                "t": "p",
+                "x": "周二，在芝加哥举行的北美放射学会（RSNA）年会上，放射科医生、风险投资人和器械开发者挤满了会场，听取美国食品药品监督管理局（FDA）三位代表介绍医疗器械人工智能监管的最新进展。"
+              },
+              {
+                "t": "p",
+                "x": "长期以来，放射科一直在医疗领域受监管的人工智能器械中占据主导。截至11月，在FDA已授权的1,614款AI和机器学习器械清单中，76%的产品服务于这一专科，而且这一领先优势并未缩小。"
+              },
+              {
+                "t": "p",
+                "x": "FDA器械与放射健康中心放射成像与放射治疗器械部门主任Julie Sullivan表示，长期以来，大多数AI属于中等风险，适用FDA的510(k)许可路径。但随着生成式AI的出现，这一范式正处于重大转变之中。大型视觉语言模型是放射科正在开发的一系列新工具的核心，其中包括新一代报告自动起草工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sonic DL de GE HealthCare\nobtiene aval FDA para MRI 2D",
-          "body": "El aval FDA de Sonic DL para 2D cubre cerca del 85% de las MRI de rutina y recorta hasta un 73% el tiempo de escaneo.",
-          "mini_headline": "Sonic DL acelera la MRI 2D",
+          "headline": "La FDA aún no fija la vía para\nla IA generativa en radiología",
+          "body": "En la RSNA, responsables de la FDA dijeron que la regulación de la IA generativa sigue abierta.",
+          "mini_headline": "La vía de la FDA para la IA generativa, abierta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "GE HealthCare anunció la autorización 510(k) de la U.S. FDA para Sonic DL for 2D, la ampliación más reciente de su tecnología de reconstrucción por deep learning. Se suma a AIR Recon DL para imágenes 3D Time-of-Flight y AIR Recon DL para imágenes Zero Echo Time, comercializadas en los últimos 90 días."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "El centro de convenciones McCormick Place de Chicago, donde se celebra la reunión anual de la Radiological Society of North America."
               },
               {
                 "t": "p",
-                "x": "Las imágenes con Sonic DL reducen hasta un 86% el tiempo de escaneo frente a adquisiciones con muestreo completo, permiten reducir hasta un 55% el tamaño del vóxel adquirido y pueden completar un examen integral de rodilla en solo 241 segundos. Según el comunicado, Sonic DL 2D permite reducir un 73% el tiempo de escaneo."
+                "x": "En la reunión anual de la Radiological Society of North America (RSNA) en Chicago, una sala llena de radiólogos, inversores de capital riesgo y desarrolladores de dispositivos se reunió el martes para escuchar a tres representantes de la Food and Drug Administration (FDA) sobre las novedades en la regulación de la inteligencia artificial en dispositivos médicos."
               },
               {
                 "t": "p",
-                "x": "Sonic DL for 2D permite imágenes de alta velocidad y alta resolución en aplicaciones cerebrales, de columna, ortopédicas, corporales y cardíacas, cubre aproximadamente el 85% de los estudios de MR de rutina y completa la cartera de Sonic DL junto con Sonic DL for 3D y Cardiac Cine."
+                "x": "La radiología domina desde hace tiempo los dispositivos de inteligencia artificial regulados en medicina. A noviembre, el 76 % de los productos de la lista de la FDA de 1.614 dispositivos autorizados con IA y aprendizaje automático respaldan el trabajo de esta especialidad, y esa ventaja no disminuye."
               },
               {
                 "t": "p",
-                "x": "\"Creemos que la AI tiene el poder de transformar de raíz la imagen médica\", dijo Kelly Londy, President & CEO, MR and Women's Healthcare. Las tecnologías funcionan en la plataforma de software SIGNA One y se presentan en RSNA 2026."
+                "x": "Con el tiempo, la mayoría de la IA ha presentado un riesgo moderado y se ha acogido a la vía de autorización 510(k) de la FDA, dijo Julie Sullivan, directora de la división de dispositivos de imagen radiológica y radioterapia del Center for Devices and Radiological Health de la FDA. Pero ese paradigma está en pleno cambio con la llegada de la IA generativa. Los grandes modelos de visión y lenguaje están en el centro de un conjunto de nuevas herramientas que se desarrollan en radiología, incluida una nueva generación de herramientas de redacción automática de informes."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Sonic DL de GE HealthCare\nobtiene aval FDA para MRI 2D",
-          "body": "El aval FDA de Sonic DL para 2D cubre cerca del 85% de las MRI de rutina y recorta hasta un 73% el tiempo de escaneo.",
-          "mini_headline": "Sonic DL acelera la MRI 2D",
+        "ko": {
+          "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
+          "body": "FDA 관계자들은 RSNA에서 생성형 AI 규제가 아직 미정이라고 밝혔다.",
+          "mini_headline": "FDA genAI 규제 경로 미정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "GE HealthCare anunció la autorización 510(k) de la U.S. FDA para Sonic DL for 2D, la ampliación más reciente de su tecnología de reconstrucción por deep learning. Se suma a AIR Recon DL para imágenes 3D Time-of-Flight y AIR Recon DL para imágenes Zero Echo Time, comercializadas en los últimos 90 días."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "북미영상의학회 연례 학술대회가 열리고 있는 시카고 McCormick Place 컨벤션 센터."
               },
               {
                 "t": "p",
-                "x": "Las imágenes con Sonic DL reducen hasta un 86% el tiempo de escaneo frente a adquisiciones con muestreo completo, permiten reducir hasta un 55% el tamaño del vóxel adquirido y pueden completar un examen integral de rodilla en solo 241 segundos. Según el comunicado, Sonic DL 2D permite reducir un 73% el tiempo de escaneo."
+                "x": "화요일 시카고에서 열린 북미영상의학회(RSNA) 연례 학술대회에서 영상의학과 의사, 벤처 투자자, 기기 개발자들이 회의장을 가득 메우고 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 동향을 들었다."
               },
               {
                 "t": "p",
-                "x": "Sonic DL for 2D permite imágenes de alta velocidad y alta resolución en aplicaciones cerebrales, de columna, ortopédicas, corporales y cardíacas, cubre aproximadamente el 85% de los estudios de MR de rutina y completa la cartera de Sonic DL junto con Sonic DL for 3D y Cardiac Cine."
+                "x": "영상의학은 오랫동안 의료 분야의 규제 대상 인공지능 기기를 주도해 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야의 업무를 지원하며, 그 우위는 줄어들지 않고 있다."
               },
               {
                 "t": "p",
-                "x": "\"Creemos que la AI tiene el poder de transformar de raíz la imagen médica\", dijo Kelly Londy, President & CEO, MR and Women's Healthcare. Las tecnologías funcionan en la plataforma de software SIGNA One y se presentan en RSNA 2026."
+                "x": "지금까지 대부분의 AI는 중간 수준의 위험으로 분류돼 FDA의 510(k) 허가 경로를 밟았다고 FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan은 말했다. 그러나 생성형 AI가 등장하면서 이 패러다임은 큰 전환의 한가운데에 있다. 대형 비전-언어 모델은 새로운 세대의 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 핵심이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "放射線科の生成AI\nFDAの規制方針は未定",
+          "body": "RSNAでFDA当局者は、生成AIの規制は依然として定まっていないと述べた。",
+          "mini_headline": "FDAの生成AI規制は未定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "北米放射線学会の年次総会が開かれているシカゴのMcCormick Placeコンベンションセンター。"
+              },
+              {
+                "t": "p",
+                "x": "火曜日、シカゴで開かれた北米放射線学会(RSNA)の年次総会で、放射線科医、ベンチャーキャピタリスト、機器開発者が会場を埋め尽くし、米食品医薬品局(FDA)の担当者三人から医療機器における人工知能規制の最新動向を聞いた。"
+              },
+              {
+                "t": "p",
+                "x": "放射線科は長年、医療分野で規制対象となる人工知能機器の中心を占めてきた。11月時点で、FDAが認可したAI・機械学習搭載機器1,614件のリストのうち76%がこの診療科の業務を支援するもので、その優位は縮まっていない。"
+              },
+              {
+                "t": "p",
+                "x": "これまでAIの大半は中程度のリスクとされ、FDAの510(k)クリアランス経路に該当してきたと、FDA医療機器・放射線保健センターの放射線画像・放射線治療機器部門ディレクター、Julie Sullivanは語った。だが生成AIの登場により、その枠組みは大きな転換の最中にある。大規模な視覚言語モデルは、新世代の読影レポート自動作成ツールを含め、放射線科で開発が進む一連の新ツールの中核をなしている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "放射科生成式AI\nFDA监管路径仍未定",
+          "body": "FDA官员在RSNA上表示，生成式AI监管仍未定，而放射科占1,614款AI器械的76%。",
+          "mini_headline": "FDA生成式AI监管路径未定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "芝加哥McCormick Place会展中心，北美放射学会年会正在此举行。"
+              },
+              {
+                "t": "p",
+                "x": "周二，在芝加哥举行的北美放射学会（RSNA）年会上，放射科医生、风险投资人和器械开发者挤满了会场，听取美国食品药品监督管理局（FDA）三位代表介绍医疗器械人工智能监管的最新进展。"
+              },
+              {
+                "t": "p",
+                "x": "长期以来，放射科一直在医疗领域受监管的人工智能器械中占据主导。截至11月，在FDA已授权的1,614款AI和机器学习器械清单中，76%的产品服务于这一专科，而且这一领先优势并未缩小。"
+              },
+              {
+                "t": "p",
+                "x": "FDA器械与放射健康中心放射成像与放射治疗器械部门主任Julie Sullivan表示，长期以来，大多数AI属于中等风险，适用FDA的510(k)许可路径。但随着生成式AI的出现，这一范式正处于重大转变之中。大型视觉语言模型是放射科正在开发的一系列新工具的核心，其中包括新一代报告自动起草工具。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La FDA aún no fija la vía para\nla IA generativa en radiología",
+          "body": "En la RSNA, responsables de la FDA dijeron que la regulación de la IA generativa sigue abierta.",
+          "mini_headline": "La vía de la FDA para la IA generativa, abierta",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+                "cap": "El centro de convenciones McCormick Place de Chicago, donde se celebra la reunión anual de la Radiological Society of North America."
+              },
+              {
+                "t": "p",
+                "x": "En la reunión anual de la Radiological Society of North America (RSNA) en Chicago, una sala llena de radiólogos, inversores de capital riesgo y desarrolladores de dispositivos se reunió el martes para escuchar a tres representantes de la Food and Drug Administration (FDA) sobre las novedades en la regulación de la inteligencia artificial en dispositivos médicos."
+              },
+              {
+                "t": "p",
+                "x": "La radiología domina desde hace tiempo los dispositivos de inteligencia artificial regulados en medicina. A noviembre, el 76 % de los productos de la lista de la FDA de 1.614 dispositivos autorizados con IA y aprendizaje automático respaldan el trabajo de esta especialidad, y esa ventaja no disminuye."
+              },
+              {
+                "t": "p",
+                "x": "Con el tiempo, la mayoría de la IA ha presentado un riesgo moderado y se ha acogido a la vía de autorización 510(k) de la FDA, dijo Julie Sullivan, directora de la división de dispositivos de imagen radiológica y radioterapia del Center for Devices and Radiological Health de la FDA. Pero ese paradigma está en pleno cambio con la llegada de la IA generativa. Los grandes modelos de visión y lenguaje están en el centro de un conjunto de nuevas herramientas que se desarrollan en radiología, incluida una nueva generación de herramientas de redacción automática de informes."
               }
             ]
           }
         }
-      },
-      "i18n_status": {
-        "ko": "fallback",
-        "ja": "fallback",
-        "zh": "fallback"
       }
     },
     {
-      "id": "mhra-trial-protocol-checker",
+      "id": "medicine-nhs-llm-medication-safety",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
-      "body": "MHRA 새 AI 도구가 추가정보 요청을 부를 계획서 문제를 제출 전에 짚어준다.",
-      "mini_headline": "MHRA의 AI 계획서 점검기",
+      "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
+      "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
+      "mini_headline": "NHS 진료 속 LLM 약물 검토",
       "tool": "Medicine",
-      "source": "MHRA (GOV.UK)",
-      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03457-w",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -462,125 +653,101 @@
         "blocks": [
           {
             "t": "p",
-            "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 미리 점검할 수 있다. 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 만한 문제를 먼저 걸러내는 셈이다."
+            "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 자주 내지만 실제 임상 데이터로 검증받는 일은 드물다. 연구진은 NHS 1차 진료 현장에서 LLM 기반 약물 안전 시스템을 평가했다."
           },
           {
             "t": "p",
-            "x": "도구는 흔한 임상 영역 네 곳에서 RFIs를 부르기 쉬운 요소를 살핀다. 임상 응급 상황의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례·중대한 이상사례의 기록과 보고다."
-          },
-          {
-            "t": "p",
-            "x": "Clinical Trial Protocol Checker는 지금 통제된 단계적 도입 중이라 일부 기관과 개인만 쓸 수 있다. 계획서와 프롬프트, 모델 출력은 30일 뒤 삭제된다. 데이터는 UK에서 저장·처리되며 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
+            "x": "문제 탐지 성능은 뛰어났다. 다만 임상적으로 복잡한 사례를 늘린 평가 표본에서 문제와 중재를 모두 맞힌 쌍은 46.9%뿐이었다. 오류는 약물 지식 부족보다 맥락 추론 실패에서 더 많이 나왔다. 연구진이 내놓은 분류 체계와 비식별화 사례는 안전한 임상 도입을 막는 주요 장벽을 보여 준다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MHRA releases an AI checker\nfor clinical trial protocols",
-          "body": "MHRA's new AI tool helps sponsors catch protocol issues that draw further-information requests before submission.",
-          "mini_headline": "MHRA's AI protocol checker",
+          "headline": "LLM medication reviews tested\nin real NHS primary care",
+          "body": "The LLM spotted issues well but got only 46.9% of issue-intervention pairs fully right in a complexity-enriched sample.",
+          "mini_headline": "LLM med reviews in NHS care",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Clinical Trial sponsors and their representatives can use this AI-powered tool to check their draft protocols for potential issues that could lead to Requests for Further Information (RFIs) prior to submission."
+                "x": "Large language models often match clinician-level performance on benchmarks but are rarely tested using real clinical data. We evaluated an LLM medication safety system in NHS primary care."
               },
               {
                 "t": "p",
-                "x": "The tool checks for possible causes of RFIs in four common clinical areas: unblinding in case of clinical emergency; eligibility criteria; contraceptive requirements; and adverse event and serious adverse event recording and reporting."
-              },
-              {
-                "t": "p",
-                "x": "The Clinical Trial Protocol Checker is currently available to a limited number of organisations and individuals as part of a controlled roll-out. Protocols, prompts and model outputs are deleted after 30 days, data is stored and processed in the UK, and submitted protocols will not be used for any AI model training."
+                "x": "Issue detection was strong, but fully correct issue–intervention pairs occurred in only 46.9% of an evaluation sample enriched for clinical complexity. Contextual reasoning failures predominated over medication knowledge gaps. Our taxonomy and de-identified vignettes expose major barriers to safe clinical deployment."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
-          "body": "MHRA 새 AI 도구가 추가정보 요청을 부를 계획서 문제를 제출 전에 짚어준다.",
-          "mini_headline": "MHRA의 AI 계획서 점검기",
+          "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
+          "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
+          "mini_headline": "NHS 진료 속 LLM 약물 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 미리 점검할 수 있다. 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 만한 문제를 먼저 걸러내는 셈이다."
+                "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 자주 내지만 실제 임상 데이터로 검증받는 일은 드물다. 연구진은 NHS 1차 진료 현장에서 LLM 기반 약물 안전 시스템을 평가했다."
               },
               {
                 "t": "p",
-                "x": "도구는 흔한 임상 영역 네 곳에서 RFIs를 부르기 쉬운 요소를 살핀다. 임상 응급 상황의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례·중대한 이상사례의 기록과 보고다."
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker는 지금 통제된 단계적 도입 중이라 일부 기관과 개인만 쓸 수 있다. 계획서와 프롬프트, 모델 출력은 30일 뒤 삭제된다. 데이터는 UK에서 저장·처리되며 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
+                "x": "문제 탐지 성능은 뛰어났다. 다만 임상적으로 복잡한 사례를 늘린 평가 표본에서 문제와 중재를 모두 맞힌 쌍은 46.9%뿐이었다. 오류는 약물 지식 부족보다 맥락 추론 실패에서 더 많이 나왔다. 연구진이 내놓은 분류 체계와 비식별화 사례는 안전한 임상 도입을 막는 주요 장벽을 보여 준다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MHRA、治験実施計画書の\nAIチェッカーを公開",
-          "body": "MHRAの新AIツールは、追加情報要求を招く計画書の問題を提出前に見つける手助けをする。",
-          "mini_headline": "MHRAのAI計画書チェッカー",
+          "headline": "LLMの服薬レビュー\n実際のNHS一次医療で検証",
+          "body": "LLMは問題検出に優れたが、問題と介入の組を完全に正解したのは46.9%にとどまった。",
+          "mini_headline": "NHS診療でLLMの服薬レビュー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "治験依頼者とその代理人は、このAI-poweredのツールを使い、提出前に計画書の草案を点検して、追加情報要求（Requests for Further Information、RFIs）につながりかねない問題を確認できる。"
+                "x": "大規模言語モデルはベンチマークで臨床医並みの性能を示すことが多いが、実際の臨床データで検証されることはまれだ。我々はNHSのプライマリケアでLLMによる服薬安全システムを評価した。"
               },
               {
                 "t": "p",
-                "x": "このツールは、よくある四つの臨床領域でRFIsの原因となりうる点を確認する。臨床上の緊急時の盲検解除、適格基準、避妊に関する要件、そして有害事象と重篤な有害事象の記録・報告である。"
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checkerは現在、管理された段階的展開の一環として、限られた数の組織と個人のみが利用できる。計画書、プロンプト、モデル出力は30日後に削除され、データはUKで保存・処理され、提出された計画書がAIモデルの学習に使われることはない。"
+                "x": "問題の検出は優れていたが、臨床的に複雑な症例を多く含めた評価サンプルで、問題と介入の組が完全に正しかったのは46.9%にとどまった。服薬知識の不足よりも文脈的推論の失敗が多かった。我々の分類体系と匿名化した症例は、安全な臨床導入に向けた大きな障壁を示している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MHRA推出临床试验\n方案AI检查工具",
-          "body": "MHRA的新AI工具可帮助申办方在提交前发现可能引发补充信息要求的方案问题。",
-          "mini_headline": "MHRA的AI方案检查工具",
+          "headline": "LLM用药审查\n在NHS真实基层医疗中检验",
+          "body": "LLM善于发现问题，但问题与干预配对完全正确的比例仅为46.9%。",
+          "mini_headline": "LLM在NHS中审查用药",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "临床试验申办方及其代表可使用这款AI-powered工具，在提交前检查方案草稿中可能导致补充信息要求（Requests for Further Information，RFIs）的潜在问题。"
+                "x": "大语言模型在基准测试中往往能达到临床医生水平，却很少用真实临床数据检验。我们在NHS基层医疗中评估了一套LLM用药安全系统。"
               },
               {
                 "t": "p",
-                "x": "该工具针对四个常见临床领域检查可能引发RFIs的原因：临床紧急情况下的揭盲；入选标准；避孕要求；以及不良事件和严重不良事件的记录与报告。"
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker目前作为受控推广的一部分，仅向有限数量的机构和个人开放。方案、提示词和模型输出将在30天后删除，数据在UK存储和处理，提交的方案不会用于任何AI模型训练。"
+                "x": "该系统的问题识别能力很强，但在一份侧重临床复杂病例的评估样本中，问题与干预配对完全正确的仅占46.9%。情境推理失误多于用药知识缺口。我们的分类体系和去标识化病例揭示了安全临床部署面临的重大障碍。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MHRA lanza un revisor con AI\nde protocolos de ensayo clínico",
-          "body": "La nueva AI de la MHRA ayuda a los promotores a hallar antes del envío fallos que motivan solicitudes de más datos.",
-          "mini_headline": "El revisor de protocolos con AI de la MHRA",
+          "headline": "Prueban un LLM de medicación\nen la atención primaria del NHS",
+          "body": "El LLM detectó bien los problemas, pero solo acertó del todo el 46,9 % de los pares problema-intervención.",
+          "mini_headline": "Un LLM revisa fármacos en el NHS",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los promotores de ensayos clínicos y sus representantes pueden usar esta herramienta AI-powered para revisar sus borradores de protocolo en busca de posibles problemas que podrían dar lugar a solicitudes de información adicional (Requests for Further Information, RFIs) antes de su presentación."
+                "x": "Los grandes modelos de lenguaje suelen igualar el rendimiento de los clínicos en pruebas de referencia, pero rara vez se evalúan con datos clínicos reales. Evaluamos un sistema de seguridad de la medicación basado en un LLM en la atención primaria del NHS."
               },
               {
                 "t": "p",
-                "x": "La herramienta busca posibles causas de RFIs en cuatro áreas clínicas comunes: desenmascaramiento en caso de emergencia clínica; criterios de elegibilidad; requisitos anticonceptivos; y registro y notificación de eventos adversos y eventos adversos graves."
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker está disponible por ahora para un número limitado de organizaciones y personas como parte de un despliegue controlado. Los protocolos, los prompts y los resultados del modelo se eliminan a los 30 días, los datos se almacenan y procesan en el UK, y los protocolos enviados no se usarán para entrenar ningún modelo de AI."
+                "x": "La detección de problemas fue sólida, pero los pares problema-intervención totalmente correctos solo se dieron en el 46,9 % de una muestra de evaluación enriquecida en complejidad clínica. Predominaron los fallos de razonamiento contextual sobre las lagunas de conocimiento farmacológico. Nuestra taxonomía y las viñetas anonimizadas revelan obstáculos importantes para un despliegue clínico seguro."
               }
             ]
           }
@@ -588,89 +755,73 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MHRA 임상시험 계획서\nAI 점검 도구 공개",
-          "body": "MHRA의 새 AI 도구는 제출 전 추가정보 요청을 부를 계획서 문제를 찾아준다.",
-          "mini_headline": "MHRA의 AI 계획서 점검기",
+          "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
+          "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
+          "mini_headline": "NHS 진료 속 LLM 약물 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "임상시험 의뢰자와 대리인은 이 AI-powered 도구로 계획서 초안을 제출 전에 점검해, 추가 정보 요청(Requests for Further Information, RFIs)으로 이어질 수 있는 잠재적 문제를 찾을 수 있다."
+                "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 내는 경우가 많지만, 실제 임상 데이터로 검증되는 일은 드물다. 연구진은 NHS 1차 진료에서 LLM 기반 약물 안전 시스템을 평가했다."
               },
               {
                 "t": "p",
-                "x": "이 도구는 흔한 임상 영역 네 곳에서 RFIs의 원인이 될 수 있는 요소를 점검한다. 임상 응급 상황에서의 눈가림 해제, 적격성 기준, 피임 요건, 이상사례 및 중대한 이상사례의 기록·보고다."
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker는 현재 통제된 단계적 도입의 일환으로 제한된 수의 기관과 개인만 이용할 수 있다. 계획서, 프롬프트, 모델 출력은 30일 뒤 삭제되고, 데이터는 UK에서 저장·처리되며, 제출된 계획서는 어떤 AI 모델 학습에도 쓰이지 않는다."
+                "x": "문제 탐지 성능은 뛰어났지만, 임상적 복잡성이 높은 사례를 늘린 평가 표본에서 문제와 중재가 모두 맞은 쌍은 46.9%에 불과했다. 약물 지식 부족보다 맥락 추론 실패가 더 많았다. 연구진이 제시한 분류 체계와 비식별화 사례는 안전한 임상 도입을 가로막는 주요 장벽을 드러낸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MHRA、治験実施計画書の\nAIチェッカーを公開",
-          "body": "MHRAの新AIツールは、追加情報要求を招く計画書の問題を提出前に見つける手助けをする。",
-          "mini_headline": "MHRAのAI計画書チェッカー",
+          "headline": "LLMの服薬レビュー\n実際のNHS一次医療で検証",
+          "body": "LLMは問題検出に優れたが、問題と介入の組を完全に正解したのは46.9%にとどまった。",
+          "mini_headline": "NHS診療でLLMの服薬レビュー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "治験依頼者とその代理人は、このAI-poweredのツールを使い、提出前に計画書の草案を点検して、追加情報要求（Requests for Further Information、RFIs）につながりかねない問題を確認できる。"
+                "x": "大規模言語モデルはベンチマークで臨床医並みの性能を示すことが多いが、実際の臨床データで検証されることはまれだ。我々はNHSのプライマリケアでLLMによる服薬安全システムを評価した。"
               },
               {
                 "t": "p",
-                "x": "このツールは、よくある四つの臨床領域でRFIsの原因となりうる点を確認する。臨床上の緊急時の盲検解除、適格基準、避妊に関する要件、そして有害事象と重篤な有害事象の記録・報告である。"
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checkerは現在、管理された段階的展開の一環として、限られた数の組織と個人のみが利用できる。計画書、プロンプト、モデル出力は30日後に削除され、データはUKで保存・処理され、提出された計画書がAIモデルの学習に使われることはない。"
+                "x": "問題の検出は優れていたが、臨床的に複雑な症例を多く含めた評価サンプルで、問題と介入の組が完全に正しかったのは46.9%にとどまった。服薬知識の不足よりも文脈的推論の失敗が多かった。我々の分類体系と匿名化した症例は、安全な臨床導入に向けた大きな障壁を示している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MHRA推出临床试验\n方案AI检查工具",
-          "body": "MHRA的新AI工具可帮助申办方在提交前发现可能引发补充信息要求的方案问题。",
-          "mini_headline": "MHRA的AI方案检查工具",
+          "headline": "LLM用药审查\n在NHS真实基层医疗中检验",
+          "body": "LLM善于发现问题，但问题与干预配对完全正确的比例仅为46.9%。",
+          "mini_headline": "LLM在NHS中审查用药",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "临床试验申办方及其代表可使用这款AI-powered工具，在提交前检查方案草稿中可能导致补充信息要求（Requests for Further Information，RFIs）的潜在问题。"
+                "x": "大语言模型在基准测试中往往能达到临床医生水平，却很少用真实临床数据检验。我们在NHS基层医疗中评估了一套LLM用药安全系统。"
               },
               {
                 "t": "p",
-                "x": "该工具针对四个常见临床领域检查可能引发RFIs的原因：临床紧急情况下的揭盲；入选标准；避孕要求；以及不良事件和严重不良事件的记录与报告。"
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker目前作为受控推广的一部分，仅向有限数量的机构和个人开放。方案、提示词和模型输出将在30天后删除，数据在UK存储和处理，提交的方案不会用于任何AI模型训练。"
+                "x": "该系统的问题识别能力很强，但在一份侧重临床复杂病例的评估样本中，问题与干预配对完全正确的仅占46.9%。情境推理失误多于用药知识缺口。我们的分类体系和去标识化病例揭示了安全临床部署面临的重大障碍。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MHRA lanza un revisor con AI\nde protocolos de ensayo clínico",
-          "body": "La nueva AI de la MHRA ayuda a los promotores a hallar antes del envío fallos que motivan solicitudes de más datos.",
-          "mini_headline": "El revisor de protocolos con AI de la MHRA",
+          "headline": "Prueban un LLM de medicación\nen la atención primaria del NHS",
+          "body": "El LLM detectó bien los problemas, pero solo acertó del todo el 46,9 % de los pares problema-intervención.",
+          "mini_headline": "Un LLM revisa fármacos en el NHS",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los promotores de ensayos clínicos y sus representantes pueden usar esta herramienta AI-powered para revisar sus borradores de protocolo en busca de posibles problemas que podrían dar lugar a solicitudes de información adicional (Requests for Further Information, RFIs) antes de su presentación."
+                "x": "Los grandes modelos de lenguaje suelen igualar el rendimiento de los clínicos en pruebas de referencia, pero rara vez se evalúan con datos clínicos reales. Evaluamos un sistema de seguridad de la medicación basado en un LLM en la atención primaria del NHS."
               },
               {
                 "t": "p",
-                "x": "La herramienta busca posibles causas de RFIs en cuatro áreas clínicas comunes: desenmascaramiento en caso de emergencia clínica; criterios de elegibilidad; requisitos anticonceptivos; y registro y notificación de eventos adversos y eventos adversos graves."
-              },
-              {
-                "t": "p",
-                "x": "Clinical Trial Protocol Checker está disponible por ahora para un número limitado de organizaciones y personas como parte de un despliegue controlado. Los protocolos, los prompts y los resultados del modelo se eliminan a los 30 días, los datos se almacenan y procesan en el UK, y los protocolos enviados no se usarán para entrenar ningún modelo de AI."
+                "x": "La detección de problemas fue sólida, pero los pares problema-intervención totalmente correctos solo se dieron en el 46,9 % de una muestra de evaluación enriquecida en complejidad clínica. Predominaron los fallos de razonamiento contextual sobre las lagunas de conocimiento farmacológico. Nuestra taxonomía y las viñetas anonimizadas revelan obstáculos importantes para un despliegue clínico seguro."
               }
             ]
           }
@@ -678,15 +829,15 @@
       }
     },
     {
-      "id": "parp-ovarian-histopath-ai",
+      "id": "memorial-incidental-nodule-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
-      "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 읽어낸다.",
-      "mini_headline": "슬라이드로 PARP 반응 예측",
+      "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
+      "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
+      "mini_headline": "검진 밖 폐암 찾는 AI",
       "tool": "Medicine",
-      "source": "Nature Communications",
-      "url": "https://www.nature.com/articles/s41467-026-79239-5",
+      "source": "PR Newswire (Memorial Healthcare System)",
+      "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -694,185 +845,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-            "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행·사망 위험을 예측하는 그래프 신경망 접근법 개요."
+            "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+            "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
           },
           {
             "t": "p",
-            "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았다. 하지만 지금 쓰는 예측 바이오마커는 정확성과 확장성, 접근성이 모두 모자라다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 곧바로 추론하는 AI 프레임워크를 내놨다."
+            "x": "교통사고 뒤나 복통으로 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 보일 때가 있다. Memorial Healthcare System은 인공지능의 도움을 받아 이런 소견을 빠짐없이 찾고 추적한다."
           },
           {
             "t": "p",
-            "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 이 치료를 받은 환자 519명으로 모델을 학습시켰고, 총 3,905명 규모의 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-            "cap": "Fig. 3: PARPi 코호트의 AI 예측(AI-predicted) 위험군별 Kaplan Meier 곡선."
+            "x": "Memorial은 Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 뒤, 다른 의료 목적의 영상 검사에서 나온 폐결절을 검토·추적해 폐암 140건을 진단했다. 환자 절반은 일반 폐암 검진 대상이 아니었다. Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 이 결과를 발표했다."
           },
           {
             "t": "p",
-            "x": "일차 치료로 niraparib을 쓴 BRCA-wildtype 환자 118명의 독립 코호트에 적용하자 모델의 위험 예측은 임상 공변량과 상관없이 무진행 생존·전체 생존과 연관됐다."
+            "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾고 추적하는 일을 돕는다. 소견은 의사와 진료팀이 검토하고, 환자에게 추가 영상 검사나 경과 관찰, 진단 검사가 필요한지도 이들이 판단한다. 폐암 진단은 AI가 하지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI on routine slides predicts\nPARP inhibitor response",
-          "body": "A deep-learning model infers PARP-inhibitor response in high-grade serous ovarian cancer from routine H&E slides.",
-          "mini_headline": "Slides predict PARP response",
+          "headline": "AI nodule program finds\nlung cancers outside screening",
+          "body": "Memorial Healthcare's AI nodule program found 140 lung cancers, half in patients who didn't qualify for screening.",
+          "mini_headline": "AI finds unscreened lung cancers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: Overview of our graph neural network approach to predict risk of cancer progression or death from histopathology slide images."
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Dr. Luis Raez, Medical Director and Chief Scientific Officer, Memorial Cancer Institute"
               },
               {
                 "t": "p",
-                "x": "PARP inhibitors (PARPi) have transformed the treatment of high-grade serous tubo-ovarian cancer (HGSOC), but current predictive biomarkers lack accuracy, scalability, and availability. Here, we present an AI framework that infers PARPi response directly from routine hematoxylin and eosin (H&E)-stained slides."
+                "x": "A CT scan ordered after a car accident or for abdominal pain can also reveal a spot on the lung that may need further evaluation. At Memorial Healthcare System, artificial intelligence is helping make sure findings like these are identified and tracked."
               },
               {
                 "t": "p",
-                "x": "Using platinum–taxane chemotherapy response as a surrogate endpoint, we train on 519 platinum–taxane-treated patients and validate in two independent cohorts comprising 3,905 patients, where the model stratifies patients into risk groups based on overall survival."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: Kaplan Meier curves associated with AI-predicted risk groups in the PARPi cohort."
+                "x": "Since launching the Memorial Cancer Institute Incidental Pulmonary Nodule Program, Memorial has identified 140 lung cancer diagnoses through the review and follow-up of pulmonary nodules discovered during imaging performed for other medical reasons. Half of these patients would not have qualified for routine lung cancer screening. The findings were presented by Luis E. Raez, MD, at the 2026 World Conference on Lung Cancer in Seoul."
               },
               {
                 "t": "p",
-                "x": "Applied to an independent cohort of 118 BRCA-wildtype patients receiving first-line niraparib, the model's risk predictions are associated with progression-free and overall survival, independent of clinical covariates."
+                "x": "Memorial's AI-supported system works with its electronic medical records to help identify and track findings from CT scans. Physicians and care teams review those findings and determine whether patients need additional imaging, monitoring or diagnostic testing. AI does not diagnose lung cancer."
+              },
+              {
+                "t": "p",
+                "x": "“Without a coordinated way to identify and track those findings, patients can fall through the cracks,” Raez said."
               }
             ]
           }
         },
         "ko": {
-          "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
-          "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 읽어낸다.",
-          "mini_headline": "슬라이드로 PARP 반응 예측",
+          "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
+          "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
+          "mini_headline": "검진 밖 폐암 찾는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행·사망 위험을 예측하는 그래프 신경망 접근법 개요."
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
               },
               {
                 "t": "p",
-                "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았다. 하지만 지금 쓰는 예측 바이오마커는 정확성과 확장성, 접근성이 모두 모자라다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 곧바로 추론하는 AI 프레임워크를 내놨다."
+                "x": "교통사고 뒤나 복통으로 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 보일 때가 있다. Memorial Healthcare System은 인공지능의 도움을 받아 이런 소견을 빠짐없이 찾고 추적한다."
               },
               {
                 "t": "p",
-                "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 이 치료를 받은 환자 519명으로 모델을 학습시켰고, 총 3,905명 규모의 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPi 코호트의 AI 예측(AI-predicted) 위험군별 Kaplan Meier 곡선."
+                "x": "Memorial은 Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 뒤, 다른 의료 목적의 영상 검사에서 나온 폐결절을 검토·추적해 폐암 140건을 진단했다. 환자 절반은 일반 폐암 검진 대상이 아니었다. Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 이 결과를 발표했다."
               },
               {
                 "t": "p",
-                "x": "일차 치료로 niraparib을 쓴 BRCA-wildtype 환자 118명의 독립 코호트에 적용하자 모델의 위험 예측은 임상 공변량과 상관없이 무진행 생존·전체 생존과 연관됐다."
+                "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾고 추적하는 일을 돕는다. 소견은 의사와 진료팀이 검토하고, 환자에게 추가 영상 검사나 경과 관찰, 진단 검사가 필요한지도 이들이 판단한다. 폐암 진단은 AI가 하지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "通常のスライドからAIが\nPARP阻害薬の奏効を予測",
-          "body": "深層学習が通常のH&Eスライドから卵巣がんのPARP-inhibitor反応を推定する。",
-          "mini_headline": "スライドでPARP反応を予測",
+          "headline": "AI結節プログラム、\n検診対象外の肺がん発見",
+          "body": "MemorialのAI結節プログラムは肺がん140例を見つけ、半数は検診対象外だった。",
+          "mini_headline": "AIが検診外の肺がんを発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 病理スライド画像からがんの進行または死亡のリスクを予測するグラフニューラルネットワーク手法の概要。"
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Memorial Cancer Institute メディカルディレクター兼最高科学責任者のLuis Raez医師"
               },
               {
                 "t": "p",
-                "x": "PARP阻害薬（PARPi）は高異型度漿液性卵管・卵巣がん（HGSOC）の治療を一変させたが、現在の予測バイオマーカーは精度、拡張性、入手しやすさに欠ける。本研究では、通常のヘマトキシリン・エオジン（H&E）染色スライドからPARPiへの反応を直接推定するAIフレームワークを提示する。"
+                "x": "交通事故の後や腹痛で撮影したCTでも、追加の評価が必要な肺の影が見つかることがある。Memorial Healthcare Systemでは、こうした所見を確実に特定し追跡するために人工知能が役立っている。"
               },
               {
                 "t": "p",
-                "x": "白金製剤–タキサン系化学療法への反応を代替エンドポイントとし、白金製剤–タキサン系で治療された患者519人で学習させ、計3,905人からなる二つの独立コホートで検証した。モデルは全生存期間に基づいて患者をリスク群に層別化した。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPiコホートにおけるAI予測（AI-predicted）リスク群別のKaplan Meier曲線。"
+                "x": "Memorial Cancer InstituteのIncidental Pulmonary Nodule Program(偶発肺結節プログラム)の開始以来、Memorialは他の医療目的で行われた画像検査で見つかった肺結節を検討・追跡し、140件の肺がん診断につなげた。これらの患者の半数は、通常の肺がん検診の対象外だった。この結果は、ソウルで開かれた2026年の世界肺がん会議でLuis E. Raez, MDが発表した。"
               },
               {
                 "t": "p",
-                "x": "一次治療でniraparibを投与されたBRCA-wildtype患者118人の独立コホートに適用すると、モデルのリスク予測は臨床的共変量とは独立して無増悪生存期間および全生存期間と関連していた。"
+                "x": "MemorialのAI支援(AI-supported)システムは電子カルテと連携し、CT検査の所見の特定と追跡を助ける。医師とケアチームが所見を確認し、追加の画像検査、経過観察、診断検査が必要かを判断する。AIが肺がんを診断するわけではない。"
+              },
+              {
+                "t": "p",
+                "x": "「こうした所見を特定し追跡する組織的な仕組みがなければ、患者が見落とされかねない」とRaezは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "常规切片AI可预测\nPARP抑制剂疗效",
-          "body": "深度学习模型可从常规H&E切片推断高级别浆液性卵巢癌的PARP-inhibitor反应。",
-          "mini_headline": "切片预测PARP疗效",
+          "headline": "AI肺结节项目\n发现筛查之外的肺癌",
+          "body": "Memorial的AI结节项目发现140例肺癌，其中一半患者不符合筛查条件。",
+          "mini_headline": "AI发现筛查之外的肺癌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 基于组织病理切片图像预测癌症进展或死亡风险的图神经网络方法概览。"
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Memorial Cancer Institute医疗总监兼首席科学官Luis Raez博士"
               },
               {
                 "t": "p",
-                "x": "PARP抑制剂（PARPi）改变了高级别浆液性输卵管-卵巢癌（HGSOC）的治疗格局，但现有预测性生物标志物在准确性、可扩展性和可及性方面均有不足。我们提出一个AI框架，可直接从常规苏木精-伊红（H&E）染色切片推断PARPi疗效。"
+                "x": "因车祸或腹痛而做的CT扫描，也可能发现需要进一步评估的肺部阴影。在Memorial Healthcare System，人工智能正帮助确保这类发现得到识别和追踪。"
               },
               {
                 "t": "p",
-                "x": "以铂类–紫杉烷化疗反应作为替代终点，我们在519名接受铂类–紫杉烷治疗的患者中训练模型，并在共计3,905名患者的两个独立队列中验证，模型依据总生存期将患者分为不同风险组。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPi队列中AI预测（AI-predicted）风险组对应的Kaplan Meier曲线。"
+                "x": "自Memorial Cancer Institute偶发肺结节项目（Incidental Pulmonary Nodule Program）启动以来，Memorial通过审查和随访因其他医疗原因进行影像检查时发现的肺结节，确诊了140例肺癌。其中一半患者本不符合常规肺癌筛查条件。Luis E. Raez, MD在首尔举行的2026年世界肺癌大会上公布了这些结果。"
               },
               {
                 "t": "p",
-                "x": "在118名接受一线niraparib治疗的BRCA-wildtype患者组成的独立队列中，模型的风险预测与无进展生存期和总生存期相关，且独立于临床协变量。"
+                "x": "Memorial的AI辅助（AI-supported）系统与电子病历协同，帮助识别和追踪CT扫描中的发现。医生和护理团队审阅这些发现，判断患者是否需要进一步影像检查、监测或诊断检测。AI并不诊断肺癌。"
+              },
+              {
+                "t": "p",
+                "x": "“如果没有协调一致的方法来识别和追踪这些发现，患者就可能被遗漏。”Raez说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AI en láminas de rutina predice\nla respuesta a inhibidores PARP",
-          "body": "Un modelo de deep learning infiere con láminas H&E la respuesta PARP-inhibitor en cáncer ovárico seroso de alto grado.",
-          "mini_headline": "Láminas que predicen la respuesta a PARP",
+          "headline": "Un programa con IA halla cáncer\nde pulmón fuera del cribado",
+          "body": "El programa de nódulos con IA de Memorial halló 140 cánceres de pulmón, la mitad en pacientes no aptos para cribado.",
+          "mini_headline": "La IA halla cánceres de pulmón no cribados",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: Resumen de nuestro enfoque de red neuronal de grafos para predecir el riesgo de progresión del cáncer o muerte a partir de imágenes de láminas histopatológicas."
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Dr. Luis Raez, director médico y director científico del Memorial Cancer Institute"
               },
               {
                 "t": "p",
-                "x": "Los inhibidores de PARP (PARPi) han transformado el tratamiento del cáncer tubo-ovárico seroso de alto grado (HGSOC), pero los biomarcadores predictivos actuales carecen de precisión, escalabilidad y disponibilidad. Aquí presentamos un marco de AI que infiere la respuesta a PARPi directamente a partir de láminas de rutina teñidas con hematoxilina y eosina (H&E)."
+                "x": "Una tomografía (CT) pedida tras un accidente de tráfico o por dolor abdominal también puede revelar una mancha en el pulmón que quizá requiera más evaluación. En Memorial Healthcare System, la inteligencia artificial ayuda a garantizar que estos hallazgos se identifiquen y se sigan."
               },
               {
                 "t": "p",
-                "x": "Usando la respuesta a la quimioterapia con platino–taxano como criterio de valoración sustituto, entrenamos con 519 pacientes tratados con platino–taxano y validamos en dos cohortes independientes que suman 3,905 pacientes, donde el modelo estratifica a los pacientes en grupos de riesgo según la supervivencia global."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: Curvas de Kaplan Meier asociadas a los grupos de riesgo predichos por AI (AI-predicted) en la cohorte PARPi."
+                "x": "Desde el lanzamiento del Incidental Pulmonary Nodule Program del Memorial Cancer Institute, Memorial ha identificado 140 diagnósticos de cáncer de pulmón mediante la revisión y el seguimiento de nódulos pulmonares hallados en pruebas de imagen realizadas por otros motivos médicos. La mitad de estos pacientes no habría cumplido los requisitos para el cribado habitual de cáncer de pulmón. Luis E. Raez, MD, presentó los resultados en la World Conference on Lung Cancer 2026, celebrada en Seúl."
               },
               {
                 "t": "p",
-                "x": "Aplicadas a una cohorte independiente de 118 pacientes BRCA-wildtype que recibieron niraparib en primera línea, las predicciones de riesgo del modelo se asocian con la supervivencia libre de progresión y la supervivencia global, con independencia de las covariables clínicas."
+                "x": "El sistema con apoyo de IA (AI-supported) de Memorial funciona con su historia clínica electrónica para ayudar a identificar y seguir los hallazgos de las CT. Los médicos y los equipos asistenciales revisan esos hallazgos y deciden si los pacientes necesitan más pruebas de imagen, seguimiento o pruebas diagnósticas. La IA no diagnostica el cáncer de pulmón."
+              },
+              {
+                "t": "p",
+                "x": "«Sin una forma coordinada de identificar y seguir esos hallazgos, los pacientes pueden quedar desatendidos», dijo Raez."
               }
             ]
           }
@@ -880,129 +1025,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "일반 슬라이드 AI가\nPARP 억제제 반응 예측",
-          "body": "딥러닝이 일반 H&E 슬라이드로 난소암 PARP-inhibitor 반응을 추론한다.",
-          "mini_headline": "슬라이드로 PARP 반응 예측",
+          "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
+          "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
+          "mini_headline": "검진 밖 폐암 찾는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 병리 슬라이드 이미지로 암 진행 또는 사망 위험을 예측하는 그래프 신경망 접근법 개요."
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
               },
               {
                 "t": "p",
-                "x": "PARP 억제제(PARPi)는 고등급 장액성 난관-난소암(HGSOC) 치료를 바꿔 놓았지만, 현재의 예측 바이오마커는 정확성, 확장성, 접근성이 부족하다. 연구진은 일반 헤마톡실린·에오신(H&E) 염색 슬라이드에서 PARPi 반응을 직접 추론하는 AI 프레임워크를 제시한다."
+                "x": "교통사고 뒤나 복통 때문에 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 드러날 수 있다. Memorial Healthcare System에서는 인공지능이 이런 소견을 빠짐없이 찾아 추적하도록 돕고 있다."
               },
               {
                 "t": "p",
-                "x": "백금–탁산 항암화학요법 반응을 대리 평가변수로 삼아 백금–탁산 치료를 받은 환자 519명으로 학습하고, 총 3,905명으로 구성된 독립 코호트 두 곳에서 검증했다. 모델은 전체 생존을 기준으로 환자를 위험군으로 나눴다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPi 코호트에서 AI가 예측한(AI-predicted) 위험군별 Kaplan Meier 곡선."
+                "x": "Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 이후, Memorial은 다른 의료 목적으로 시행한 영상 검사에서 발견된 폐결절을 검토하고 추적해 폐암 140건을 진단했다. 이 환자의 절반은 일반 폐암 검진 대상에 해당하지 않았다. 이 결과는 Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 발표했다."
               },
               {
                 "t": "p",
-                "x": "일차 치료로 niraparib을 투여받은 BRCA-wildtype 환자 118명의 독립 코호트에 적용한 결과, 모델의 위험 예측은 임상 공변량과 무관하게 무진행 생존 및 전체 생존과 연관됐다."
+                "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾아내고 추적하도록 돕는다. 의사와 진료팀이 이 소견을 검토해 환자에게 추가 영상 검사, 경과 관찰, 진단 검사가 필요한지 판단한다. AI가 폐암을 진단하지는 않는다."
+              },
+              {
+                "t": "p",
+                "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "通常のスライドからAIが\nPARP阻害薬の奏効を予測",
-          "body": "深層学習が通常のH&Eスライドから卵巣がんのPARP-inhibitor反応を推定する。",
-          "mini_headline": "スライドでPARP反応を予測",
+          "headline": "AI結節プログラム、\n検診対象外の肺がん発見",
+          "body": "MemorialのAI結節プログラムは肺がん140例を見つけ、半数は検診対象外だった。",
+          "mini_headline": "AIが検診外の肺がんを発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 病理スライド画像からがんの進行または死亡のリスクを予測するグラフニューラルネットワーク手法の概要。"
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Memorial Cancer Institute メディカルディレクター兼最高科学責任者のLuis Raez医師"
               },
               {
                 "t": "p",
-                "x": "PARP阻害薬（PARPi）は高異型度漿液性卵管・卵巣がん（HGSOC）の治療を一変させたが、現在の予測バイオマーカーは精度、拡張性、入手しやすさに欠ける。本研究では、通常のヘマトキシリン・エオジン（H&E）染色スライドからPARPiへの反応を直接推定するAIフレームワークを提示する。"
+                "x": "交通事故の後や腹痛で撮影したCTでも、追加の評価が必要な肺の影が見つかることがある。Memorial Healthcare Systemでは、こうした所見を確実に特定し追跡するために人工知能が役立っている。"
               },
               {
                 "t": "p",
-                "x": "白金製剤–タキサン系化学療法への反応を代替エンドポイントとし、白金製剤–タキサン系で治療された患者519人で学習させ、計3,905人からなる二つの独立コホートで検証した。モデルは全生存期間に基づいて患者をリスク群に層別化した。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPiコホートにおけるAI予測（AI-predicted）リスク群別のKaplan Meier曲線。"
+                "x": "Memorial Cancer InstituteのIncidental Pulmonary Nodule Program(偶発肺結節プログラム)の開始以来、Memorialは他の医療目的で行われた画像検査で見つかった肺結節を検討・追跡し、140件の肺がん診断につなげた。これらの患者の半数は、通常の肺がん検診の対象外だった。この結果は、ソウルで開かれた2026年の世界肺がん会議でLuis E. Raez, MDが発表した。"
               },
               {
                 "t": "p",
-                "x": "一次治療でniraparibを投与されたBRCA-wildtype患者118人の独立コホートに適用すると、モデルのリスク予測は臨床的共変量とは独立して無増悪生存期間および全生存期間と関連していた。"
+                "x": "MemorialのAI支援(AI-supported)システムは電子カルテと連携し、CT検査の所見の特定と追跡を助ける。医師とケアチームが所見を確認し、追加の画像検査、経過観察、診断検査が必要かを判断する。AIが肺がんを診断するわけではない。"
+              },
+              {
+                "t": "p",
+                "x": "「こうした所見を特定し追跡する組織的な仕組みがなければ、患者が見落とされかねない」とRaezは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "常规切片AI可预测\nPARP抑制剂疗效",
-          "body": "深度学习模型可从常规H&E切片推断高级别浆液性卵巢癌的PARP-inhibitor反应。",
-          "mini_headline": "切片预测PARP疗效",
+          "headline": "AI肺结节项目\n发现筛查之外的肺癌",
+          "body": "Memorial的AI结节项目发现140例肺癌，其中一半患者不符合筛查条件。",
+          "mini_headline": "AI发现筛查之外的肺癌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: 基于组织病理切片图像预测癌症进展或死亡风险的图神经网络方法概览。"
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Memorial Cancer Institute医疗总监兼首席科学官Luis Raez博士"
               },
               {
                 "t": "p",
-                "x": "PARP抑制剂（PARPi）改变了高级别浆液性输卵管-卵巢癌（HGSOC）的治疗格局，但现有预测性生物标志物在准确性、可扩展性和可及性方面均有不足。我们提出一个AI框架，可直接从常规苏木精-伊红（H&E）染色切片推断PARPi疗效。"
+                "x": "因车祸或腹痛而做的CT扫描，也可能发现需要进一步评估的肺部阴影。在Memorial Healthcare System，人工智能正帮助确保这类发现得到识别和追踪。"
               },
               {
                 "t": "p",
-                "x": "以铂类–紫杉烷化疗反应作为替代终点，我们在519名接受铂类–紫杉烷治疗的患者中训练模型，并在共计3,905名患者的两个独立队列中验证，模型依据总生存期将患者分为不同风险组。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: PARPi队列中AI预测（AI-predicted）风险组对应的Kaplan Meier曲线。"
+                "x": "自Memorial Cancer Institute偶发肺结节项目（Incidental Pulmonary Nodule Program）启动以来，Memorial通过审查和随访因其他医疗原因进行影像检查时发现的肺结节，确诊了140例肺癌。其中一半患者本不符合常规肺癌筛查条件。Luis E. Raez, MD在首尔举行的2026年世界肺癌大会上公布了这些结果。"
               },
               {
                 "t": "p",
-                "x": "在118名接受一线niraparib治疗的BRCA-wildtype患者组成的独立队列中，模型的风险预测与无进展生存期和总生存期相关，且独立于临床协变量。"
+                "x": "Memorial的AI辅助（AI-supported）系统与电子病历协同，帮助识别和追踪CT扫描中的发现。医生和护理团队审阅这些发现，判断患者是否需要进一步影像检查、监测或诊断检测。AI并不诊断肺癌。"
+              },
+              {
+                "t": "p",
+                "x": "“如果没有协调一致的方法来识别和追踪这些发现，患者就可能被遗漏。”Raez说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AI en láminas de rutina predice\nla respuesta a inhibidores PARP",
-          "body": "Un modelo de deep learning infiere con láminas H&E la respuesta PARP-inhibitor en cáncer ovárico seroso de alto grado.",
-          "mini_headline": "Láminas que predicen la respuesta a PARP",
+          "headline": "Un programa con IA halla cáncer\nde pulmón fuera del cribado",
+          "body": "El programa de nódulos con IA de Memorial halló 140 cánceres de pulmón, la mitad en pacientes no aptos para cribado.",
+          "mini_headline": "La IA halla cánceres de pulmón no cribados",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-                "cap": "Fig. 1: Resumen de nuestro enfoque de red neuronal de grafos para predecir el riesgo de progresión del cáncer o muerte a partir de imágenes de láminas histopatológicas."
+                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+                "cap": "Dr. Luis Raez, director médico y director científico del Memorial Cancer Institute"
               },
               {
                 "t": "p",
-                "x": "Los inhibidores de PARP (PARPi) han transformado el tratamiento del cáncer tubo-ovárico seroso de alto grado (HGSOC), pero los biomarcadores predictivos actuales carecen de precisión, escalabilidad y disponibilidad. Aquí presentamos un marco de AI que infiere la respuesta a PARPi directamente a partir de láminas de rutina teñidas con hematoxilina y eosina (H&E)."
+                "x": "Una tomografía (CT) pedida tras un accidente de tráfico o por dolor abdominal también puede revelar una mancha en el pulmón que quizá requiera más evaluación. En Memorial Healthcare System, la inteligencia artificial ayuda a garantizar que estos hallazgos se identifiquen y se sigan."
               },
               {
                 "t": "p",
-                "x": "Usando la respuesta a la quimioterapia con platino–taxano como criterio de valoración sustituto, entrenamos con 519 pacientes tratados con platino–taxano y validamos en dos cohortes independientes que suman 3,905 pacientes, donde el modelo estratifica a los pacientes en grupos de riesgo según la supervivencia global."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig3_HTML.png",
-                "cap": "Fig. 3: Curvas de Kaplan Meier asociadas a los grupos de riesgo predichos por AI (AI-predicted) en la cohorte PARPi."
+                "x": "Desde el lanzamiento del Incidental Pulmonary Nodule Program del Memorial Cancer Institute, Memorial ha identificado 140 diagnósticos de cáncer de pulmón mediante la revisión y el seguimiento de nódulos pulmonares hallados en pruebas de imagen realizadas por otros motivos médicos. La mitad de estos pacientes no habría cumplido los requisitos para el cribado habitual de cáncer de pulmón. Luis E. Raez, MD, presentó los resultados en la World Conference on Lung Cancer 2026, celebrada en Seúl."
               },
               {
                 "t": "p",
-                "x": "Aplicadas a una cohorte independiente de 118 pacientes BRCA-wildtype que recibieron niraparib en primera línea, las predicciones de riesgo del modelo se asocian con la supervivencia libre de progresión y la supervivencia global, con independencia de las covariables clínicas."
+                "x": "El sistema con apoyo de IA (AI-supported) de Memorial funciona con su historia clínica electrónica para ayudar a identificar y seguir los hallazgos de las CT. Los médicos y los equipos asistenciales revisan esos hallazgos y deciden si los pacientes necesitan más pruebas de imagen, seguimiento o pruebas diagnósticas. La IA no diagnostica el cáncer de pulmón."
+              },
+              {
+                "t": "p",
+                "x": "«Sin una forma coordinada de identificar y seguir esos hallazgos, los pacientes pueden quedar desatendidos», dijo Raez."
               }
             ]
           }
@@ -1010,234 +1151,325 @@
       }
     },
     {
-      "id": "deephealth-prostate-mri-rsna",
+      "id": "medicine-duly-body-shape-risk",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DeepHealth's prostate MRI AI\nraises detection by nearly 16%",
-      "body": "In a blinded RSNA multi-reader study, DeepHealth's AI cut variability in lesion delineation across scanners and readers.",
-      "mini_headline": "Prostate MRI AI lifts detection",
+      "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
+      "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
+      "mini_headline": "체형으로 질병 위험 예측",
       "tool": "Medicine",
       "source": "AuntMinnie",
-      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+      "url": "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "AI 모델이 복부의 3D 표면 형태 측정값만 보고 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다는 연구가 나왔다. 일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표했다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 환자 18,701명의 복부 CT 23,479건에서 환자별 외부 체표면 메시를 뽑아내고, 스캔마다 165개 기하학적 특징을 다중 작업 신경망에 넣었다. 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 썼다."
+          },
+          {
             "t": "img",
-            "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-            "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
+            "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+            "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
           },
           {
             "t": "p",
-            "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
+            "x": "CT 바이오마커 예측에서는 체표면 형태만 쓴 쪽이 인구통계 정보만 쓴 쪽보다 앞섰다(평균 r = 0.736 대 0.497). 형태만으로 낸 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787이었다."
           },
           {
             "t": "p",
-            "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
-          },
-          {
-            "t": "p",
-            "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
+            "x": "연구진은 3D 센서를 단 스마트폰 시제품도 만들었다. 다음 단계는 같은 환자의 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "DeepHealth's prostate MRI AI\nraises detection by nearly 16%",
-          "body": "In a blinded RSNA multi-reader study, DeepHealth's AI cut variability in lesion delineation across scanners and readers.",
-          "mini_headline": "Prostate MRI AI lifts detection",
+          "headline": "AI reads disease risk\nfrom 3D body shape alone",
+          "body": "A model using only body-surface geometry predicted 13 disease risks, externally validated on 24,913 CT scans.",
+          "mini_headline": "Body shape predicts disease risk",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "An AI model can estimate a person's risk for heart failure, kidney disease, hypertension and other conditions using only measurements from the 3D surface shape of the abdomen, according to a study presented November 30 at the RSNA annual meeting by researchers from Duly Health and Care in Illinois and partner institutions."
+              },
+              {
+                "t": "p",
+                "x": "The researchers gathered 23,479 abdominal CT scans from 18,701 patients, extracted each patient's external body surface mesh and fed 165 geometric features per scan into a multi-task neural network. It predicted 10 CT-derived biomarkers and 13 disease probabilities with no age or sex input. External validation used 24,913 independent scans from the Merlin Abdominal CT Dataset at Stanford University."
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "X-ray pelvic scan with red-highlighted prostate area showing medical imaging"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "Five 3D body surface renderings reconstructed from abdominal CT, ordered by total body fat. Ayis Pyrros, MD, and RSNA"
               },
               {
                 "t": "p",
-                "x": "Prostate MRI read with AI assistance improved cancer detection by nearly 16% and reduced variability in lesion delineation across diverse patient demographics, imaging equipment, and radiologist experience levels, according to a study presented November 30 at the RSNA annual meeting by a team from RadNet and subsidiary DeepHealth."
+                "x": "Body surface geometry alone outperformed demographics alone in predicting CT biomarkers (mean r = 0.736 versus 0.497). Using shape only, AUROC reached 0.951 for visceral obesity, 0.801 for mortality risk, 0.799 for heart failure and 0.787 for chronic kidney disease."
               },
               {
                 "t": "p",
-                "x": "The blinded, fully crossed multi-reader study comprised 247 prostate MRI exams; twelve board-certified radiologists reviewed every exam with and without AI. Mean AUC-LROC rose from 0.626 to 0.724, and all 12 readers improved, with gains from 4.6% to 33.6%."
-              },
-              {
-                "t": "p",
-                "x": "Inter-reader segmentation agreement surged 115%, from a median DSC of 0.465 to 1.000. \"The AI helps me with about one in eight lesions that I would probably miss,\" said lead author John Melnick, MD. The retrospective reader study requires real-world validation, he concluded."
+                "x": "The researchers have built a smartphone prototype using a 3D sensor; the next step is a prospective study comparing smartphone scans with CT measurements in the same patients."
               }
             ]
           }
         },
-        "es": {
-          "headline": "La AI de DeepHealth para MRI\nde próstata detecta casi 16% más",
-          "body": "En un estudio ciego multilector en RSNA, la AI de DeepHealth redujo la variabilidad al delimitar lesiones.",
-          "mini_headline": "La AI en MRI de próstata mejora la detección",
+        "ko": {
+          "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
+          "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
+          "mini_headline": "체형으로 질병 위험 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "AI 모델이 복부의 3D 표면 형태 측정값만 보고 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다는 연구가 나왔다. 일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표했다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 환자 18,701명의 복부 CT 23,479건에서 환자별 외부 체표면 메시를 뽑아내고, 스캔마다 165개 기하학적 특징을 다중 작업 신경망에 넣었다. 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 썼다."
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "Imagen médica de una exploración pélvica por X-ray con la zona de la próstata resaltada en rojo"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "La MRI de próstata leída con ayuda de AI mejoró la detección de cáncer en casi un 16% y redujo la variabilidad en la delimitación de lesiones en distintos perfiles demográficos de pacientes, equipos de imagen y niveles de experiencia de los radiólogos, según un estudio presentado el 30 de noviembre en la reunión anual de RSNA por un equipo de RadNet y su filial DeepHealth."
+                "x": "CT 바이오마커 예측에서는 체표면 형태만 쓴 쪽이 인구통계 정보만 쓴 쪽보다 앞섰다(평균 r = 0.736 대 0.497). 형태만으로 낸 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787이었다."
               },
               {
                 "t": "p",
-                "x": "El estudio multilector ciego y totalmente cruzado incluyó 247 exámenes de MRI de próstata; doce radiólogos certificados revisaron cada examen con y sin AI. El AUC-LROC medio subió de 0.626 a 0.724, y los 12 lectores mejoraron, con ganancias de entre el 4.6% y el 33.6%."
-              },
-              {
-                "t": "p",
-                "x": "La concordancia de segmentación entre lectores aumentó un 115%, de una DSC mediana de 0.465 a 1.000. \"La AI me ayuda con aproximadamente una de cada ocho lesiones que probablemente pasaría por alto\", dijo el autor principal, John Melnick, MD. El estudio retrospectivo de lectores requiere validación en el mundo real, concluyó."
+                "x": "연구진은 3D 센서를 단 스마트폰 시제품도 만들었다. 다음 단계는 같은 환자의 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DeepHealthのAI\n前立腺MRI検出約16%向上",
-          "body": "RSNAの盲検多読影者研究で、DeepHealthのAIは病変描出のばらつきを減らした。",
-          "mini_headline": "前立腺MRI AIが検出を向上",
+          "headline": "3D体形だけで\nAIが病気リスクを読む",
+          "body": "体表面形状だけのモデルが13疾患のリスクを予測し、CT 24,913件で外部検証された。",
+          "mini_headline": "体形から病気リスクを予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "イリノイ州のDuly Health and Careと提携機関の研究者が11月30日にRSNA年次総会で発表した研究によると、AIモデルは腹部の3D表面形状の測定値だけで、心不全、腎疾患、高血圧などのリスクを推定できる。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは18,701人の患者から腹部CT 23,479件を集め、各患者の体表面メッシュを抽出し、1スキャンあたり165の幾何学的特徴をマルチタスクのニューラルネットワークに入力した。モデルは年齢や性別の入力なしに、CT由来(CT-derived)のバイオマーカー10種と13疾患の確率を予測した。外部検証には、Stanford UniversityのMerlin Abdominal CT Datasetから得た独立した24,913件のスキャンを用いた。"
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "前立腺領域を赤く強調したX-ray骨盤画像"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "腹部CTから再構成した五つの3D体表面レンダリング。総体脂肪量の順に並べている。Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "AI支援で読影した前立腺MRIは、がん検出を16%近く改善し、患者属性、撮像装置、放射線科医の経験レベルの違いを超えて病変描出のばらつきを減らした。RadNetと子会社DeepHealthのチームが11月30日にRSNA年次総会で発表した研究による。"
+                "x": "CTバイオマーカーの予測では、体表面形状のみの方が人口統計情報のみより優れていた(平均r = 0.736対0.497)。形状だけでAUROCは内臓肥満で0.951、死亡リスクで0.801、心不全で0.799、慢性腎臓病で0.787に達した。"
               },
               {
                 "t": "p",
-                "x": "盲検・完全交差型の多読影者研究で、対象は前立腺MRI検査247件。専門医資格を持つ十二人の放射線科医が、全検査をAIあり・なしの両方で読影した。平均AUC-LROCは0.626から0.724に上昇し、読影者12人全員が4.6%から33.6%の幅で向上した。"
-              },
-              {
-                "t": "p",
-                "x": "読影者間のセグメンテーション一致度は、DSC中央値0.465から1.000へと115%急上昇した。筆頭著者のJohn Melnick, MDは「おそらく見落としていたであろう病変の約八つに一つをAIが助けてくれる」と語った。後ろ向きの読影者研究であり、実臨床での検証が必要だと結論づけている。"
+                "x": "研究者らは3Dセンサーを使ったスマートフォンの試作機を作っており、次の段階は同じ患者でスマートフォンのスキャンとCT測定を比較する前向き研究となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DeepHealth的AI\n前列腺MRI检出提升近16%",
-          "body": "在RSNA盲法多读者研究中，DeepHealth的AI降低了跨设备与读者的病灶勾画差异。",
-          "mini_headline": "前列腺MRI AI提升检出",
+          "headline": "AI仅凭3D体形\n读出疾病风险",
+          "body": "仅用体表几何形状的模型预测了13种疾病风险，并在24,913例CT上完成外部验证。",
+          "mini_headline": "体形可预测疾病风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "伊利诺伊州Duly Health and Care及合作机构的研究人员于11月30日在RSNA年会上发表的研究显示，一个AI模型仅凭腹部3D表面形状的测量数据，就能估算一个人罹患心力衰竭、肾病、高血压等疾病的风险。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员收集了18,701名患者的23,479份腹部CT扫描，提取每位患者的体表网格，并将每次扫描的165项几何特征输入多任务神经网络。该模型在不输入年龄和性别的情况下，预测了10项源自CT（CT-derived）的生物标志物和13种疾病概率。外部验证使用了Stanford University的Merlin Abdominal CT Dataset中的24,913份独立扫描。"
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "以红色突出前列腺区域的X-ray骨盆影像"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "由腹部CT重建的五个3D体表渲染图，按全身脂肪总量排序。Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "RadNet及其子公司DeepHealth的团队于11月30日在RSNA年会上发表的研究显示，借助AI判读前列腺MRI，可将癌症检出率提升近16%，并在不同患者人群、影像设备和放射科医生经验水平之间减少病灶勾画的差异。"
+                "x": "在预测CT生物标志物方面，仅用体表几何形状优于仅用人口统计学信息（平均r = 0.736对0.497）。仅凭形状，AUROC在内脏肥胖上达到0.951，死亡风险0.801，心力衰竭0.799，慢性肾病0.787。"
               },
               {
                 "t": "p",
-                "x": "这项盲法、完全交叉的多读者研究纳入247例前列腺MRI检查；十二名获得委员会认证的放射科医生分别在使用和不使用AI的情况下判读了全部检查。平均AUC-LROC从0.626升至0.724，12名读者全部有所提升，增幅在4.6%至33.6%之间。"
+                "x": "研究人员已用3D传感器制作了智能手机原型，下一步将开展前瞻性研究，在同一批患者中比较智能手机扫描与CT测量结果。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La IA lee el riesgo de enfermar\nsolo con la forma 3D del cuerpo",
+          "body": "Un modelo que solo usa la forma corporal predijo el riesgo de 13 enfermedades y se validó con 24.913 TC externas.",
+          "mini_headline": "La forma del cuerpo predice riesgos de salud",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Un modelo de IA puede estimar el riesgo de una persona de sufrir insuficiencia cardíaca, enfermedad renal, hipertensión y otras afecciones usando solo mediciones de la forma de la superficie 3D del abdomen, según un estudio presentado el 30 de noviembre en la reunión anual de la RSNA por investigadores de Duly Health and Care, en Illinois, y de instituciones asociadas."
               },
               {
                 "t": "p",
-                "x": "读者间分割一致性大幅提升115%，DSC中位数从0.465升至1.000。第一作者John Melnick, MD表示：“AI大约能帮我发现八分之一我可能会漏掉的病灶。”他总结称，这项回顾性读者研究仍需真实世界验证。"
+                "x": "Los investigadores reunieron 23.479 TC abdominales de 18.701 pacientes, extrajeron la malla de la superficie corporal externa de cada paciente e introdujeron 165 características geométricas por estudio en una red neuronal multitarea. El modelo predijo 10 biomarcadores derivados de la CT (CT-derived) y 13 probabilidades de enfermedad sin datos de edad ni sexo. La validación externa usó 24.913 estudios independientes del Merlin Abdominal CT Dataset de la Stanford University."
+              },
+              {
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "Cinco representaciones 3D de la superficie corporal reconstruidas a partir de TC abdominales, ordenadas por grasa corporal total. Ayis Pyrros, MD, y RSNA"
+              },
+              {
+                "t": "p",
+                "x": "La geometría de la superficie corporal por sí sola superó a los datos demográficos por sí solos en la predicción de biomarcadores de TC (r media = 0,736 frente a 0,497). Con solo la forma, el AUROC alcanzó 0,951 en obesidad visceral, 0,801 en riesgo de mortalidad, 0,799 en insuficiencia cardíaca y 0,787 en enfermedad renal crónica."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores han creado un prototipo para smartphone con un sensor 3D; el siguiente paso es un estudio prospectivo que compare los escaneos con smartphone y las mediciones de TC en los mismos pacientes."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "La AI de DeepHealth para MRI\nde próstata detecta casi 16% más",
-          "body": "En un estudio ciego multilector en RSNA, la AI de DeepHealth redujo la variabilidad al delimitar lesiones.",
-          "mini_headline": "La AI en MRI de próstata mejora la detección",
+        "ko": {
+          "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
+          "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
+          "mini_headline": "체형으로 질병 위험 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표한 연구에 따르면, AI 모델은 복부의 3D 표면 형태 측정값만으로 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 환자 18,701명의 복부 CT 23,479건을 모아 각 환자의 외부 체표면 메시를 추출하고, 스캔당 165개의 기하학적 특징을 다중 작업 신경망에 입력했다. 이 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 사용했다."
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "Imagen médica de una exploración pélvica por X-ray con la zona de la próstata resaltada en rojo"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "La MRI de próstata leída con ayuda de AI mejoró la detección de cáncer en casi un 16% y redujo la variabilidad en la delimitación de lesiones en distintos perfiles demográficos de pacientes, equipos de imagen y niveles de experiencia de los radiólogos, según un estudio presentado el 30 de noviembre en la reunión anual de RSNA por un equipo de RadNet y su filial DeepHealth."
+                "x": "CT 바이오마커 예측에서 체표면 형태만 쓴 경우가 인구통계 정보만 쓴 경우보다 나았다(평균 r = 0.736 대 0.497). 형태만으로 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787에 이르렀다."
               },
               {
                 "t": "p",
-                "x": "El estudio multilector ciego y totalmente cruzado incluyó 247 exámenes de MRI de próstata; doce radiólogos certificados revisaron cada examen con y sin AI. El AUC-LROC medio subió de 0.626 a 0.724, y los 12 lectores mejoraron, con ganancias de entre el 4.6% y el 33.6%."
-              },
-              {
-                "t": "p",
-                "x": "La concordancia de segmentación entre lectores aumentó un 115%, de una DSC mediana de 0.465 a 1.000. \"La AI me ayuda con aproximadamente una de cada ocho lesiones que probablemente pasaría por alto\", dijo el autor principal, John Melnick, MD. El estudio retrospectivo de lectores requiere validación en el mundo real, concluyó."
+                "x": "연구진은 3D 센서를 쓴 스마트폰 시제품을 만들었으며, 다음 단계는 같은 환자에서 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DeepHealthのAI\n前立腺MRI検出約16%向上",
-          "body": "RSNAの盲検多読影者研究で、DeepHealthのAIは病変描出のばらつきを減らした。",
-          "mini_headline": "前立腺MRI AIが検出を向上",
+          "headline": "3D体形だけで\nAIが病気リスクを読む",
+          "body": "体表面形状だけのモデルが13疾患のリスクを予測し、CT 24,913件で外部検証された。",
+          "mini_headline": "体形から病気リスクを予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "イリノイ州のDuly Health and Careと提携機関の研究者が11月30日にRSNA年次総会で発表した研究によると、AIモデルは腹部の3D表面形状の測定値だけで、心不全、腎疾患、高血圧などのリスクを推定できる。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは18,701人の患者から腹部CT 23,479件を集め、各患者の体表面メッシュを抽出し、1スキャンあたり165の幾何学的特徴をマルチタスクのニューラルネットワークに入力した。モデルは年齢や性別の入力なしに、CT由来(CT-derived)のバイオマーカー10種と13疾患の確率を予測した。外部検証には、Stanford UniversityのMerlin Abdominal CT Datasetから得た独立した24,913件のスキャンを用いた。"
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "前立腺領域を赤く強調したX-ray骨盤画像"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "腹部CTから再構成した五つの3D体表面レンダリング。総体脂肪量の順に並べている。Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "AI支援で読影した前立腺MRIは、がん検出を16%近く改善し、患者属性、撮像装置、放射線科医の経験レベルの違いを超えて病変描出のばらつきを減らした。RadNetと子会社DeepHealthのチームが11月30日にRSNA年次総会で発表した研究による。"
+                "x": "CTバイオマーカーの予測では、体表面形状のみの方が人口統計情報のみより優れていた(平均r = 0.736対0.497)。形状だけでAUROCは内臓肥満で0.951、死亡リスクで0.801、心不全で0.799、慢性腎臓病で0.787に達した。"
               },
               {
                 "t": "p",
-                "x": "盲検・完全交差型の多読影者研究で、対象は前立腺MRI検査247件。専門医資格を持つ十二人の放射線科医が、全検査をAIあり・なしの両方で読影した。平均AUC-LROCは0.626から0.724に上昇し、読影者12人全員が4.6%から33.6%の幅で向上した。"
-              },
-              {
-                "t": "p",
-                "x": "読影者間のセグメンテーション一致度は、DSC中央値0.465から1.000へと115%急上昇した。筆頭著者のJohn Melnick, MDは「おそらく見落としていたであろう病変の約八つに一つをAIが助けてくれる」と語った。後ろ向きの読影者研究であり、実臨床での検証が必要だと結論づけている。"
+                "x": "研究者らは3Dセンサーを使ったスマートフォンの試作機を作っており、次の段階は同じ患者でスマートフォンのスキャンとCT測定を比較する前向き研究となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DeepHealth的AI\n前列腺MRI检出提升近16%",
-          "body": "在RSNA盲法多读者研究中，DeepHealth的AI降低了跨设备与读者的病灶勾画差异。",
-          "mini_headline": "前列腺MRI AI提升检出",
+          "headline": "AI仅凭3D体形\n读出疾病风险",
+          "body": "仅用体表几何形状的模型预测了13种疾病风险，并在24,913例CT上完成外部验证。",
+          "mini_headline": "体形可预测疾病风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "伊利诺伊州Duly Health and Care及合作机构的研究人员于11月30日在RSNA年会上发表的研究显示，一个AI模型仅凭腹部3D表面形状的测量数据，就能估算一个人罹患心力衰竭、肾病、高血压等疾病的风险。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员收集了18,701名患者的23,479份腹部CT扫描，提取每位患者的体表网格，并将每次扫描的165项几何特征输入多任务神经网络。该模型在不输入年龄和性别的情况下，预测了10项源自CT（CT-derived）的生物标志物和13种疾病概率。外部验证使用了Stanford University的Merlin Abdominal CT Dataset中的24,913份独立扫描。"
+              },
+              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=1200",
-                "cap": "以红色突出前列腺区域的X-ray骨盆影像"
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "由腹部CT重建的五个3D体表渲染图，按全身脂肪总量排序。Ayis Pyrros, MD, RSNA"
               },
               {
                 "t": "p",
-                "x": "RadNet及其子公司DeepHealth的团队于11月30日在RSNA年会上发表的研究显示，借助AI判读前列腺MRI，可将癌症检出率提升近16%，并在不同患者人群、影像设备和放射科医生经验水平之间减少病灶勾画的差异。"
+                "x": "在预测CT生物标志物方面，仅用体表几何形状优于仅用人口统计学信息（平均r = 0.736对0.497）。仅凭形状，AUROC在内脏肥胖上达到0.951，死亡风险0.801，心力衰竭0.799，慢性肾病0.787。"
               },
               {
                 "t": "p",
-                "x": "这项盲法、完全交叉的多读者研究纳入247例前列腺MRI检查；十二名获得委员会认证的放射科医生分别在使用和不使用AI的情况下判读了全部检查。平均AUC-LROC从0.626升至0.724，12名读者全部有所提升，增幅在4.6%至33.6%之间。"
+                "x": "研究人员已用3D传感器制作了智能手机原型，下一步将开展前瞻性研究，在同一批患者中比较智能手机扫描与CT测量结果。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La IA lee el riesgo de enfermar\nsolo con la forma 3D del cuerpo",
+          "body": "Un modelo que solo usa la forma corporal predijo el riesgo de 13 enfermedades y se validó con 24.913 TC externas.",
+          "mini_headline": "La forma del cuerpo predice riesgos de salud",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Un modelo de IA puede estimar el riesgo de una persona de sufrir insuficiencia cardíaca, enfermedad renal, hipertensión y otras afecciones usando solo mediciones de la forma de la superficie 3D del abdomen, según un estudio presentado el 30 de noviembre en la reunión anual de la RSNA por investigadores de Duly Health and Care, en Illinois, y de instituciones asociadas."
               },
               {
                 "t": "p",
-                "x": "读者间分割一致性大幅提升115%，DSC中位数从0.465升至1.000。第一作者John Melnick, MD表示：“AI大约能帮我发现八分之一我可能会漏掉的病灶。”他总结称，这项回顾性读者研究仍需真实世界验证。"
+                "x": "Los investigadores reunieron 23.479 TC abdominales de 18.701 pacientes, extrajeron la malla de la superficie corporal externa de cada paciente e introdujeron 165 características geométricas por estudio en una red neuronal multitarea. El modelo predijo 10 biomarcadores derivados de la CT (CT-derived) y 13 probabilidades de enfermedad sin datos de edad ni sexo. La validación externa usó 24.913 estudios independientes del Merlin Abdominal CT Dataset de la Stanford University."
+              },
+              {
+                "t": "img",
+                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+                "cap": "Cinco representaciones 3D de la superficie corporal reconstruidas a partir de TC abdominales, ordenadas por grasa corporal total. Ayis Pyrros, MD, y RSNA"
+              },
+              {
+                "t": "p",
+                "x": "La geometría de la superficie corporal por sí sola superó a los datos demográficos por sí solos en la predicción de biomarcadores de TC (r media = 0,736 frente a 0,497). Con solo la forma, el AUROC alcanzó 0,951 en obesidad visceral, 0,801 en riesgo de mortalidad, 0,799 en insuficiencia cardíaca y 0,787 en enfermedad renal crónica."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores han creado un prototipo para smartphone con un sensor 3D; el siguiente paso es un estudio prospectivo que compare los escaneos con smartphone y las mediciones de TC en los mismos pacientes."
               }
             ]
           }
         }
-      },
-      "i18n_status": {
-        "ko": "fallback"
       }
     }
   ]

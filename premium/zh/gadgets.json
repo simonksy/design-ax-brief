@@ -13836,6 +13836,172 @@
           "x": "内置AI搜索可按片名、演员、角色、一句台词或剧情描述查找影视剧，并能识别中国各地方言。Lenovo尚未公布处理器、内存、存储和Wi-Fi规格，也未宣布在中国以外销售的计划。"
         }
       ]
+    },
+    "gadgets/tacit-silent-speech-headphones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+        },
+        {
+          "t": "p",
+          "x": "全球首个无声语音平台Tacit结束隐身状态，宣布获得$93.5M 融资，并发布首款产品Tacit Founder Edition耳机，可将用户无声默念的任何词语转换为手机或电脑上的文字。Tacit由在Stanford相识的神经科学家Tyler Benster和Guy Wilson创立，正致力于把无声语音打造成计算机和AI的下一代人机交互界面。"
+        },
+        {
+          "t": "p",
+          "x": "用户只需做出说话的口型，Tacit就能将这些细微动作转换为文字、合成语音或指令。Tacit利用低功率无线电波测量说话时的细微动作：隐藏在耳机内的传感器捕捉舌头、嘴唇和下颌带来的微小变化，再由Tacit的模型实时把这些信号转译成语言。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Tacit已从数千人身上收集了超过80,000小时的语音数据，相当于不间断说话九年。公司正在头戴式耳机、入耳式耳机和智能眼镜上开发Silent Speech功能。"
+        },
+        {
+          "t": "video",
+          "yt": "rzTe7a_wQxk"
+        },
+        {
+          "t": "p",
+          "x": "封闭alpha测试的参与者已经在用Tacit耳机无声地写消息、向AI助手输入提示词和编写代码。即日起，美国用户可支付$99可退还订金预订Tacit Founder Edition耳机。Tacit预计于2027年秋季开始发货。"
+        }
+      ]
+    },
+    "gadgets/bim-nanonode-ai-station": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
+        },
+        {
+          "t": "p",
+          "x": "BIM Groupe Holding International Limited旗下的计算与高性能计算（HPC）部门BIM Computing今天开放NanoNode订购。即使笔记本电脑关机或办公室下班，它也能让本地托管的智能体继续安全工作。BIM Computing是NVIDIA Inception计划成员。"
+        },
+        {
+          "t": "p",
+          "x": "NanoNode运行基于Ubuntu的BIM OS，并预装Omarchy（智能体OS），支持Windows、Android和macOS VMs（macOS需用户自行安装）。智能体会像在你的电脑和手机上一样，使用你授权的应用和文件24/7工作。NanoNode通过专用安全芯片加密存储数据（Low版为可选），因此所有工作都能在服务器上完成，无需上传云端，确保完全隐私。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Medium及以上版本可借助Qwen3.8 Flash-Next在本地运行前沿级智能。Mixture-of-experts推理将大部分专家权重放在RAM中，GPU负责加速预填充和解码。聊天、编程、图像、视频和语音等开放模型均已预装，且没有token限制。"
+        },
+        {
+          "t": "p",
+          "x": "“我们把二手NVIDIA数据中心GPUs翻新为桌面用加速器。借助我们的软件和驱动，只需新硬件一小部分的成本即可进行大模型推理。”BIM Groupe创始人Damian Py表示。"
+        }
+      ]
+    },
+    "gadgets/lenovo-thinkbook14-wildcat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo已在中国开启ThinkBook 14 G10 IWC预订，该机型在中国以ThinkBook 14 AI (2027)之名销售。此配置搭载Intel Core 7 350，这是一款最高频率4.8 GHz的六核处理器，并配备17 TOPS NPU。Lenovo为其搭配了16 GB DDR5-5600 RAM和1 TB PCIe 4.0 SSD。"
+        },
+        {
+          "t": "p",
+          "x": "这块14英寸IPS屏幕分辨率为2560 x 1600像素，刷新率120 Hz，典型亮度500尼特，sRGB色域覆盖100%，并配有支持65 W USB-C充电的65 Wh电池。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+        },
+        {
+          "t": "p",
+          "x": "其他配置包括Wi-Fi 7、带IR人脸识别和物理隐私遮挡的5MP摄像头，以及180度铰链。中国版还预装Lenovo的Tianxi AI软件，支持会议转写、实时翻译和文档搜索。"
+        },
+        {
+          "t": "p",
+          "x": "Lenovo在JD.com的官方店将ThinkBook 14 AI在中国的售价标为7,999元（约合$1,200）。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+        }
+      ]
+    },
+    "gadgets/galaxy-book6-india-ai-laptop": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
+          "cap": "Samsung电子总裁卢泰文（时任MX事业部负责人）于2021年4月28日在“Samsung Galaxy Unpacked”上介绍“Galaxy Book Pro”系列。"
+        },
+        {
+          "t": "p",
+          "x": "Samsung电子在印度推出高性价比人工智能（AI）笔记本电脑“New Galaxy Book6”，进军新兴市场。继韩国、美国、英国等主要国家之后，其销售地区扩展至印度。此举旨在降低以高端为主的Galaxy Book6系列的价格门槛，吸收快速增长的印度PC需求。"
+        },
+        {
+          "t": "p",
+          "x": "新品为单一14英寸型号，搭载“Intel Core 3 304”或“Core 5 315”处理器。售价为7万4990~10万990卢比（含增值税），入门价比3月在印度推出的现有Galaxy Book6（12万7990卢比起）低约41%。在韩国售价为119万~149万韩元，在美国799.99美元起售。"
+        },
+        {
+          "t": "p",
+          "x": "重量为1.35㎏，搭载61.2Wh电池，视频播放最长可用25小时。支持“AI Select”“AI Cut Out”“Note Assist”等Galaxy AI功能，以及Quick Share、Second Screen等设备互联功能。在印度还默认附赠Office Home 2024和Microsoft 365 1年订阅。"
+        },
+        {
+          "t": "p",
+          "x": "据市场调研机构IDC数据，去年印度PC出货量达1590万台，创历史新高。今年第2季度出货量为390万台，同比增长12.1%，同期AI笔记本电脑出货量激增109.9%。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
+          "cap": "印度市场主要笔记本电脑入门价格比较 来源=各公司"
+        },
+        {
+          "t": "p",
+          "x": "去年印度PC市场份额依次为HP（29.1%）、Lenovo（18.7%）、Dell（15.1%）。Apple也于3月以6万9900卢比推出入门级“MacBook Neo”。预计Samsung电子将凭借与Galaxy智能手机和平板电脑的联动性寻求差异化。"
+        }
+      ]
+    },
+    "gadgets/gadgets-fraimic-eink-frame": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/intro-1796062877.jpg",
+          "cap": "Fraimic AI画布"
+        },
+        {
+          "t": "p",
+          "x": "CES上备受关注的设备之一是Fraimic E Ink画布：这是一款可显示用户自选艺术作品或图片的画框，并带有\"Voice-to-Vision\" AI创作模式。与竞品不同，它的AI生成无需订阅。装在14 x 18英寸画框中的13.3英寸\"Standard Canvas\"售价$349；装在24 x 36英寸画框中的31.5英寸版本售价$1,199。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/what-exactly-is-the-fraimic-ai-art-frame-1796062878.jpg",
+          "cap": "Fraimic AI画布"
+        },
+        {
+          "t": "p",
+          "x": "Standard Canvas采用分辨率为1,600 x 1,200的E Ink Spectra 6屏幕，号称电池续航\"multi-year\"。轻触卡纸，说出想要的画面和艺术风格，不到一分钟（借助OpenAI）就能得到图像。AI生成按积分计费：每年补充100个免费积分，每张图片消耗一个，额外购买每个积分12至20美分。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/the-display-1796062879.jpg",
+          "cap": "Fraimic AI画布"
+        },
+        {
+          "t": "p",
+          "x": "E Ink显示屏带来类似纸张的观感；坐在沙发上看，几乎看不出是数字画面，不过六色调色板有时会暴露其局限。通过API，Tesserae和Home Assistant等工具可以自动控制画布。竞品SwitchBot Art Frame 2使用AI需每月$4的订阅，Bloomin8则每月收费$10。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/wrap-up-1796062882.jpg",
+          "cap": "Fraimic AI画布"
+        },
+        {
+          "t": "p",
+          "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
+        }
+      ]
     }
   }
 }

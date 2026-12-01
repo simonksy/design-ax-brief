@@ -13149,6 +13149,137 @@
           "x": "With AI music taking No. 1 on a terrestrial music show, voices inside and outside the music industry are growing louder that broadcast ranking criteria accounting for fairness to real singers, and an overhaul of the copyright system, are urgently needed."
         }
       ]
+    },
+    "music/shaggy-umanitek-deepfakes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/2025-10-15-SGY-0292-1-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Shaggy"
+        },
+        {
+          "t": "p",
+          "x": "It took someone posing as his “Shaggy Make a Difference Foundation” to warn the dancehall icon about the risk of deepfakes, after people went online trying to get donations to his cause while posing as him."
+        },
+        {
+          "t": "p",
+          "x": "The Grammy winner worked with his lawyers at Granderson Des Rochers and the AI firm Umanitek to identify how widely his likeness was being exploited. Umanitek has helped spur the takedown of 79 Shaggy impersonator accounts across social media platforms, 13 AI-generated songs and videos and more than 100 of Shaggy’s songs uploaded to YouTube without his permission."
+        },
+        {
+          "t": "p",
+          "x": "Shaggy clarified that he wasn’t completely against AI, calling AI music platforms like Suno another addition to his arsenal of music production tools. AI lets him demo songs for collaborator Lavbbe using an AI version of her vocals before she records her own."
+        },
+        {
+          "t": "p",
+          "x": "“It’s here. You either gonna get with it, use it as a tool, use it to your advantage, or you just gonna sit there and fight and be left out, and everybody’s gonna move past you,” he said. “If somebody is seriously trying to use my voice to make money and sell records and stuff like that, then I have a problem with that.”"
+        }
+      ]
+    },
+    "music/seoulphil-gemini-carol": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201147800017_01_i_P4.jpg",
+          "cap": "Google and the Seoul Philharmonic Orchestra sign an MOU to expand the AI music creation ecosystem"
+        },
+        {
+          "t": "p",
+          "x": "The Seoul Philharmonic Orchestra will give the world premiere of 'Silent Night in Seoul,' an orchestral carol made with Google's artificial intelligence (AI), on the 12th."
+        },
+        {
+          "t": "p",
+          "x": "Google said on the 1st that it had signed a memorandum of understanding (MOU) with the Seoul Philharmonic for music creation using AI."
+        },
+        {
+          "t": "p",
+          "x": "The collaborative work 'Silent Night in Seoul' was completed after Song Min-gyu, associate conductor of the Seoul Philharmonic, shaped his musical ideas with Google's AI 'Gemini' and then arranged for orchestra the output suggested by the AI music generation tool 'Flow Music.'"
+        },
+        {
+          "t": "p",
+          "x": "The piece will premiere at the 'Seoul Phil Miracle Seoul' concert at the Starfield Library in COEX, Seoul."
+        },
+        {
+          "t": "p",
+          "x": "After the performance, the early drafts and work logs will be released through the official channels of the Seoul Philharmonic and Google Korea."
+        },
+        {
+          "t": "p",
+          "x": "The two sides also agreed to work together on AI-assisted music creation and orchestral arrangement over the next 2 years, and to present the joint works through free public concerts and online broadcasts."
+        },
+        {
+          "t": "p",
+          "x": "The co-created recordings will be released and donated as public cultural assets."
+        },
+        {
+          "t": "p",
+          "x": "Chris Turner, Google's vice president of external affairs for policy, knowledge and information, said, \"I hope AI becomes a tool of inspiration that, on top of artists' own creativity, helps explore new ideas and broaden the horizons of creation.\""
+        }
+      ]
+    },
+    "music/vibresia-ai-visualizer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.synthtopia.com/wp-content/uploads/2026/11/warp.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Vibresia, a free music visualizer from Minith Labs, turns the audio playing on a Mac or PC into animated visuals, and lets users create their own visual scenes with help from an AI assistant. The app listens to system audio, analyzes the music and changes scenes in time with the beat."
+        },
+        {
+          "t": "p",
+          "x": "The visual scenes, which Vibresia calls “vibescapes,” range from abstract effects and geometric patterns to pixel-art characters. Its Auto Scan feature cycles through scenes every few bars, with transitions timed to the music."
+        },
+        {
+          "t": "p",
+          "x": "A vibescape is written as a GLSL function, and users can create one themselves or describe what they want to an AI assistant. The app compiles the code, renders a preview and explains errors in plain language. Nothing is saved until the visual works."
+        },
+        {
+          "t": "p",
+          "x": "The app includes an MCP server that allows a compatible AI assistant to create, inspect and revise vibescapes, including viewing the rendered result. It ships with 18 built-in vibescapes, and its source code is available under the MIT license."
+        },
+        {
+          "t": "p",
+          "x": "Vibresia is available now as a free download for Apple silicon Macs running macOS 14.2 or later, with a community-built Windows beta for 64-bit Windows 10 and 11."
+        }
+      ]
+    },
+    "music/chiptune-nes-text-to-music": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Modern text-to-music (T2M) models can generate music across different genres, but few have been explored for video game music. In this paper, we investigate autoregressive T2M models for Nintendo Entertainment System (NES) music, as the NES provides a standardized video game music space where all pieces are composed for four synthesizers. NES music is accessible in multiple representations: audio signal, MIDI, and synth machine code (NLM). Thus, we propose three transformer models with a shared architecture: an audio model and two symbolic models for MIDI and NLM."
+        },
+        {
+          "t": "p",
+          "x": "To support our audio model, we first evaluate EnCodec and DAC as neural audio codecs for NES music. While DAC outperforms EnCodec, both codecs perform worse on NES music than on general non-chiptune music (MTG-Jamendo). Using DAC as the neural codec for the audio model, we compare our three models against a MusicGen baseline. Results show that all of them outperform the baseline, and that the symbolic models outperform the audio-based one, even when it is pre-trained on MTG-Jamendo, suggesting that state-of-the-art neural codecs struggle to reconstruct chiptune video game music."
+        }
+      ]
+    },
+    "music/aimro-ai-royalty-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+          "cap": "AIMRO logo and execs"
+        },
+        {
+          "t": "p",
+          "x": "The AI Music Rights Organization (AIMRO) is a new alternative to publishing companies including ASCAP and BMI for AI music creators to register their songs and collect royalties. Launched in May by music industry veterans Steve Stewart, a former personal manager for Stone Temple Pilots, and Joe Berman, who’s worked in music publishing, it aims to let those using AI tools to generate tunes turn those tracks into revenue-generating opportunities."
+        },
+        {
+          "t": "p",
+          "x": "“We saw a huge gap in the way that new creators are being treated versus people that were having the inefficiencies hit them from the old collection mechanisms in the industry,” Stewart said."
+        },
+        {
+          "t": "p",
+          "x": "Users can access AIMRO through two tiers: a free one to register tracks and a $9.99 monthly tier that adds the ability to actively license content and unlimited distribution to services including Apple Music and Spotify. The licensing and royalty collection technology is backed by Word Collections, and tracks are registered on a blockchain that verifies the creator ID biometrically."
+        },
+        {
+          "t": "p",
+          "x": "AIMRO arrives as the industry builds infrastructure around AI generators such as Suno and Udio, while artists such as SZA and Jack Antonoff have criticized the models. Stewart called ASCAP and BMI “immovable”: “We’re the picks and shovels of the underlying rights management system.”"
+        }
+      ]
     }
   }
 }

@@ -6331,6 +6331,114 @@
           "x": "Ante los principales exámenes nacionales de médicos, médicos de medicina coreana y enfermeros de principios del próximo año, la ministra Jeong pidió “analizar con precisión los resultados, investigar a fondo los casos sospechosos de trampa, sancionar con rigor los que se detecten y poner en marcha sin fisuras el sistema de control posterior”."
         }
       ]
+    },
+    "medicine/medicine-fda-genai-radiology-rsna": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+          "cap": "El centro de convenciones McCormick Place de Chicago, donde se celebra la reunión anual de la Radiological Society of North America."
+        },
+        {
+          "t": "p",
+          "x": "En la reunión anual de la Radiological Society of North America (RSNA) en Chicago, una sala llena de radiólogos, inversores de capital riesgo y desarrolladores de dispositivos se reunió el martes para escuchar a tres representantes de la Food and Drug Administration (FDA) sobre las novedades en la regulación de la inteligencia artificial en dispositivos médicos."
+        },
+        {
+          "t": "p",
+          "x": "La radiología domina desde hace tiempo los dispositivos de inteligencia artificial regulados en medicina. A noviembre, el 76 % de los productos de la lista de la FDA de 1.614 dispositivos autorizados con IA y aprendizaje automático respaldan el trabajo de esta especialidad, y esa ventaja no disminuye."
+        },
+        {
+          "t": "p",
+          "x": "Con el tiempo, la mayoría de la IA ha presentado un riesgo moderado y se ha acogido a la vía de autorización 510(k) de la FDA, dijo Julie Sullivan, directora de la división de dispositivos de imagen radiológica y radioterapia del Center for Devices and Radiological Health de la FDA. Pero ese paradigma está en pleno cambio con la llegada de la IA generativa. Los grandes modelos de visión y lenguaje están en el centro de un conjunto de nuevas herramientas que se desarrollan en radiología, incluida una nueva generación de herramientas de redacción automática de informes."
+        }
+      ]
+    },
+    "medicine/medicine-nhs-llm-medication-safety": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los grandes modelos de lenguaje suelen igualar el rendimiento de los clínicos en pruebas de referencia, pero rara vez se evalúan con datos clínicos reales. Evaluamos un sistema de seguridad de la medicación basado en un LLM en la atención primaria del NHS."
+        },
+        {
+          "t": "p",
+          "x": "La detección de problemas fue sólida, pero los pares problema-intervención totalmente correctos solo se dieron en el 46,9 % de una muestra de evaluación enriquecida en complejidad clínica. Predominaron los fallos de razonamiento contextual sobre las lagunas de conocimiento farmacológico. Nuestra taxonomía y las viñetas anonimizadas revelan obstáculos importantes para un despliegue clínico seguro."
+        }
+      ]
+    },
+    "medicine/memorial-incidental-nodule-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+          "cap": "Dr. Luis Raez, director médico y director científico del Memorial Cancer Institute"
+        },
+        {
+          "t": "p",
+          "x": "Una tomografía (CT) pedida tras un accidente de tráfico o por dolor abdominal también puede revelar una mancha en el pulmón que quizá requiera más evaluación. En Memorial Healthcare System, la inteligencia artificial ayuda a garantizar que estos hallazgos se identifiquen y se sigan."
+        },
+        {
+          "t": "p",
+          "x": "Desde el lanzamiento del Incidental Pulmonary Nodule Program del Memorial Cancer Institute, Memorial ha identificado 140 diagnósticos de cáncer de pulmón mediante la revisión y el seguimiento de nódulos pulmonares hallados en pruebas de imagen realizadas por otros motivos médicos. La mitad de estos pacientes no habría cumplido los requisitos para el cribado habitual de cáncer de pulmón. Luis E. Raez, MD, presentó los resultados en la World Conference on Lung Cancer 2026, celebrada en Seúl."
+        },
+        {
+          "t": "p",
+          "x": "El sistema con apoyo de IA (AI-supported) de Memorial funciona con su historia clínica electrónica para ayudar a identificar y seguir los hallazgos de las CT. Los médicos y los equipos asistenciales revisan esos hallazgos y deciden si los pacientes necesitan más pruebas de imagen, seguimiento o pruebas diagnósticas. La IA no diagnostica el cáncer de pulmón."
+        },
+        {
+          "t": "p",
+          "x": "«Sin una forma coordinada de identificar y seguir esos hallazgos, los pacientes pueden quedar desatendidos», dijo Raez."
+        }
+      ]
+    },
+    "medicine/medicine-duly-body-shape-risk": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Un modelo de IA puede estimar el riesgo de una persona de sufrir insuficiencia cardíaca, enfermedad renal, hipertensión y otras afecciones usando solo mediciones de la forma de la superficie 3D del abdomen, según un estudio presentado el 30 de noviembre en la reunión anual de la RSNA por investigadores de Duly Health and Care, en Illinois, y de instituciones asociadas."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores reunieron 23.479 TC abdominales de 18.701 pacientes, extrajeron la malla de la superficie corporal externa de cada paciente e introdujeron 165 características geométricas por estudio en una red neuronal multitarea. El modelo predijo 10 biomarcadores derivados de la CT (CT-derived) y 13 probabilidades de enfermedad sin datos de edad ni sexo. La validación externa usó 24.913 estudios independientes del Merlin Abdominal CT Dataset de la Stanford University."
+        },
+        {
+          "t": "img",
+          "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
+          "cap": "Cinco representaciones 3D de la superficie corporal reconstruidas a partir de TC abdominales, ordenadas por grasa corporal total. Ayis Pyrros, MD, y RSNA"
+        },
+        {
+          "t": "p",
+          "x": "La geometría de la superficie corporal por sí sola superó a los datos demográficos por sí solos en la predicción de biomarcadores de TC (r media = 0,736 frente a 0,497). Con solo la forma, el AUROC alcanzó 0,951 en obesidad visceral, 0,801 en riesgo de mortalidad, 0,799 en insuficiencia cardíaca y 0,787 en enfermedad renal crónica."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores han creado un prototipo para smartphone con un sensor 3D; el siguiente paso es un estudio prospectivo que compare los escaneos con smartphone y las mediciones de TC en los mismos pacientes."
+        }
+      ]
+    },
+    "medicine/medicine-skin-cancer-apps-annals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
+          "cap": "Una persona usa una app de escáner de piel con AI en su teléfono para fotografiar un lunar."
+        },
+        {
+          "t": "p",
+          "x": "Las aplicaciones móviles de cáncer de piel basadas en inteligencia artificial (AI) no lograron detectar lesiones premalignas y malignas con la precisión necesaria para el cribado, según los investigadores. En un estudio transversal de precisión diagnóstica publicado en Annals of Internal Medicine, la sensibilidad osciló entre el 42.2% y el 96.4%, y la especificidad entre el 0% y el 80% para lesiones premalignas y malignas."
+        },
+        {
+          "t": "p",
+          "x": "En melanoma, la sensibilidad osciló entre el 0% y el 100%; dos de las 10 apps alcanzaron un 100% de sensibilidad pero menos de un 15% de especificidad, informaron Murad Alam, MD, de Northwestern University, y sus colegas. Ninguna app alcanzó a la vez los umbrales de 90% de sensibilidad y 80% de especificidad para lesiones premalignas y malignas ni para melanoma."
+        },
+        {
+          "t": "p",
+          "x": "\"Nuestros hallazgos sugieren que su rendimiento es insuficiente para confiar en ellas como herramientas independientes de cribado o triaje\", escribieron los autores. El estudio usó imágenes de 193 pacientes con lesiones confirmadas por biopsia en Northwestern y Memorial Sloan Kettering para evaluar 10 apps disponibles públicamente."
+        },
+        {
+          "t": "p",
+          "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
+        }
+      ]
     }
   }
 }

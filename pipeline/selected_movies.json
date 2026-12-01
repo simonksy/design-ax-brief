@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "movies",
   "items": [
     {
-      "title": "McKellen, Winslet & Cox Sign Open Letter Against AI Deepfakes",
-      "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
-      "source": "Deadline",
-      "published_iso": "2026-11-30T12:22:10+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg?w=1000",
-      "excerpt": "Ian McKellen, Kate Winslet, Brian Cox, Olivia Colman, Cate Blanchett and other UK actors sign an open letter urging the UK government to end malicious AI deepfakes and 'industrial-scale theft' of performers' art.",
+      "title": "Kling 4.0 AI Video Model Now Outputs 4K With 10-Bit HDR",
+      "url": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-01T17:00:51+00:00",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky",
+      "excerpt": "Kling 4.0 shots can now come out at delivery resolution (native 4K) with 10-bit color depth for the grade, so no upscaling pass is needed; HDR also works at 1080p (reported alongside a Dolby Vision integration). This is a new capability update, not the October 4.0 launch.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "New, high-profile collective action by top UK actors pressing the government on deepfakes and performer likeness rights; distinct from the Equity-Pact deal and NO FAKES Act cards."
+      "rationale": "Follow-up with a concrete new release: native 4K 10-bit HDR output removes the upscale pass and makes AI shots gradable in a finishing pipeline (binding brief: movies only)."
     },
     {
-      "title": "David Fincher Defends AI Use, Reveals Brad Pitt Was Digitally Added to 'Cliff Booth' Scene",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-11-30T14:53:45+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Scott-Caan-Cliff-Booth-3-publicity-H-2026.png?w=1296&h=730&crop=1",
-      "excerpt": "Fincher details AI use on Netflix's 'The Further Mis-Adventures of Cliff Booth' and reveals Brad Pitt was digitally added to a scene via a digital double; AI also adjusted wigs and eye lines.",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "source": "Netflix TechBlog",
+      "published_iso": "2026-11-30T17:01:05+00:00",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
+      "excerpt": "Netflix (team incl. Paul Debevec) details GlowNet, a video enhancement model that turns compressed 8-bit SDR footage into uncompressed, scene-referred 16-bit HDR. In one pass it removes artifacts, expands dynamic range and gamut, and upscales to 4K for compositing and grading; Netflix calls it the first video model to produce production-grade scene-referred HDR.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "Follow-up with a concrete new disclosure: a Brad Pitt digital double and shot-level AI fixes, beyond the 11-22 general defense; THR chosen over Variety (same cluster c0) for outlet spread."
+      "rationale": "Primary-source studio disclosure of a production-grade SDR-to-scene-referred-HDR model; directly relevant to archival/finishing and VFX plate work."
     },
     {
-      "title": "AI-Assisted Editing Tools",
-      "url": "https://www.provideocoalition.com/ai-assisted-editing-tools/",
-      "source": "ProVideo Coalition",
-      "published_iso": "2026-11-30T07:25:39-08:00",
-      "og_image": "https://www.provideocoalition.com/wp-content/uploads/doza-export-986x800.png",
-      "excerpt": "Iain Anderson tests AI-assisted editing tools on real multi-camera interview footage - some driven by Claude Code or OpenAI Codex, others by local Qwen models - to see whether they can organize footage and cut down interviews for working editors.",
+      "title": "ByteDance launches Seed Audio 1.5 with video references and separate audio tracks",
+      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+      "source": "TechNode",
+      "published_iso": "2026-12-01T06:58:17+00:00",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "excerpt": "ByteDance released Seed Audio 1.5 on November 30: audio generation guided by a reference video, separate (stem) audio tracks, and outputs up to six minutes. This is a sound-design and dubbing tool for video work.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "Most actionable item: hands-on test of agent-driven and local-model editing tools on real interview footage, useful to working editors tomorrow."
+      "rationale": "Launched (not rumored) video-referenced audio model with separate stems, useful for sound design and temp mixes; preferred over the 'reportedly' Seedance 3.0 item per brief."
     },
     {
-      "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
-      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
-      "source": "postPerspective",
-      "published_iso": "2026-11-30T21:36:49+00:00",
-      "og_image": "https://postperspective.com/wp-content/uploads/2026/11/PR-Image_Vizrt-Gaussian-Splatting-Locker-room-copy.jpg",
-      "excerpt": "Vizrt integrates Gaussian Splatting into Viz Engine 5.6, letting broadcasters and virtual productions capture photorealistic real-world locations and use them as real-time virtual environments.",
+      "title": "Fantasy Hit 'Legend of the Ice People' Getting AI-Hybrid Series Treatment From 'Lilyhammer' Creatives (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-01T16:10:00+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "excerpt": "Banijay's Norwegian label Rubicon TV is producing 'The Ice People', a supernatural romantasy based on Margit Sandemo's bestselling saga. It will use AI-hybrid production methods to build the books' supernatural world. Lilyhammer creators Anne Bjornstad and Eilif Skodvin are behind it, and TV 2 Norway and TV4 Sweden have ordered the series.",
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "New shipping tool release (Viz Engine 5.6) bringing neural Gaussian-splat capture into real-time virtual production."
+      "rationale": "New commissioned AI-hybrid scripted series from a major producer (Banijay) with broadcaster orders; adds an industry/production angle to the tool-heavy slate."
     },
     {
-      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
-      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
-      "source": "Variety",
-      "published_iso": "2026-11-30T08:32:31+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
-      "excerpt": "At JAFF Market, MNC Digital Entertainment walked through its AI microdrama workflow under '100% human-controlled supervision'; V+Short tops 10 million downloads and CapCut cites 85+ AI tools for creators.",
+      "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance",
+      "url": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
+      "source": "Reallusion (PR Newswire)",
+      "published_iso": "2026-12-01T13:03:00+00:00",
+      "og_image": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=facebook",
+      "excerpt": "Reallusion launched Voice Performer, an audio-to-animation engine built into iClone. It builds on NVIDIA Audio2Face to generate expressive facial performance from voice, with director-level control (AI facial mocap/animation).",
       "tool": "Movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "Concrete Indonesian AI microdrama production workflow and platform numbers from JAFF Market; new region and event versus prior microdrama cards."
+      "rationale": "New shipping product: voice-driven facial performance inside iClone with director controls, actionable for animators; distinct from the 10-14 Reallusion card (different product)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/": {
-        "verdict": "new",
-        "nearest": "https://variety.com/2026/biz/news/caa-bryan-lourd-congress-no-fakes-act-ai-deepfakes-1236954989/",
-        "new_action": ""
-      },
-      "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/": {
+      "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr": {
         "verdict": "follow-up",
-        "nearest": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
-        "new_action": "Fincher discloses a Brad Pitt digital double was added to a scene and details shot-level AI fixes (wigs, eye lines) - new disclosure beyond the 11-22 defense."
+        "nearest": "https://www.youtube.com/watch?v=sh4bkvZQ1WE",
+        "new_action": "Kling 4.0 capability release: native 4K output with 10-bit HDR (also HDR at 1080p, Dolby Vision integration) - new release beyond the 11-16 Kling 4.0 test and the 11-19 Kling Image 4.0 8K card."
       },
-      "https://www.provideocoalition.com/ai-assisted-editing-tools/": {
+      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
+        "nearest": "https://www.kentertechhub.com/4by4-ai-pixell-macos-inter-bee-2026-en/",
         "new_action": ""
       },
-      "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/": {
+      "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/": {
+        "verdict": "new",
+        "nearest": "https://www.youtube.com/watch?v=u78B727zbRI",
+        "new_action": ""
+      },
+      "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/": {
+        "verdict": "new",
+        "nearest": "https://deadline.com/2026/11/lionsgate-play-eklavya-ai-series-tiger-tv-1237232555/",
+        "new_action": ""
+      },
+      "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/": {
-        "verdict": "new",
-        "nearest": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
-        "new_action": ""
       }
     },
-    "note": "Dropped: #1 Variety Fincher (same cluster c0 as the THR pick; kept one). #6 AWN EBS gen-AI block (= movies 11-26 yna EBS slate; binding brief). #8 CG Channel OctaneRender 2027.1 (assigned to design only; binding brief). #10 Broadcast Equity opinion (commentary on the Equity-Pact deal carded 11-17; no new action). Not picked on merit: #5 Ventana Sur 10 takes (AI only one of ten takes), #11 Liz Watts Q&A (AI incidental), #12 Luc Besson 'Furious Five' (off-whitelist outlet, no og_image, 11-26 date)."
+    "note": "Dropped as duplicates: #14 AWN EBS gen-AI animation block (= movies 11-26 yna EBS slate; binding brief, nobody picks). #10 Korea Times 'AI opens new creative possibilities' (The Collaboration 2026 / SIFF AI shorts already carded 11-05 JoongAng, 11-27 ElevenLabs, 11-28 4BY4 - screening report, no new release). #12 Curious Refuge Project Genie short (Genie 4 already covered; tutorial; brief says do not pick). Not picked on merit: #1 Seedance 3.0 (only a 'reportedly' plan per brief), #5 Gengis AI YAM Writer's Room beta (close to 11-14 Screenburn microdrama writing tool and microdrama saturation), #6 CJ Shortnapse/FlareFlow (distribution deal, AI secondary), #7 Massif locations database (sound but lower novelty; next backup), #11 Motionographer essay (opinion), #13 KLab Magic thief RAN (off-list, announcement of a slate). Reallusion: brief flags 10-14 movies-reallusion-escape-ai; Voice Performer is a different new product, so verdict new (predecessor is outside the 30-day digest, URL not available to curator). Cross-section: Kling assigned to movies only by orchestrator brief; published_urls.json not exhaustively grep-able from this agent - orchestrator archive scan should confirm GlowNet, Seed Audio, Ice People and Reallusion are not carded elsewhere."
   }
 }

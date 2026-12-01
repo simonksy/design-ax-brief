@@ -8574,6 +8574,116 @@
           "x": "The Digital Duty of Care provisions will take effect 12 months after Royal Assent. The inclusion of AI chatbots extends the scope of online safety regulation to services that produce AI-generated content."
         }
       ]
+    },
+    "politics/china-humanoid-export-curbs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+          "cap": "A Unitree R1 humanoid robot makes its debut at the Robot Exhibition in Hangzhou, Zhejiang Province, China, on May 15, 2026."
+        },
+        {
+          "t": "p",
+          "x": "Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement. The notice cited national security concerns for dual-use items; exporters will need a license from the Commerce Ministry."
+        },
+        {
+          "t": "p",
+          "x": "The restrictions cover robots with legs or wheels that weigh at least 80 kilograms with a battery, or at least 65 kilograms without one, as well as robots that can operate at 131°F or above or at -22°F or below, or move faster than specified speeds. Specific kinds of robotic joints are also covered."
+        },
+        {
+          "t": "p",
+          "x": "The rules also cover related software and technology: data acquisition and model training systems, and operating systems for robots with legs and dexterous hand capabilities. Unitree's stock fell more than 8% and UBTech Robotics more than 3%."
+        },
+        {
+          "t": "p",
+          "x": "The U.S. FCC in late July announced restrictions on imports of humanoids and other \"advanced robotic devices\". China's Ministry of Science and Technology also announced guidelines for developing \"smart robots\" that include putting humans first and ensuring control of the robots."
+        }
+      ]
+    },
+    "politics/virkkunen-smartglasses-face": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+          "cap": "[Thierry Monasse/Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "AI-enabled smart glasses that process biometric data could be illegal under EU law, according to Tech Commissioner Henna Virkkunen. Speaking at a Council meeting on Tuesday, she warned such features \"could be classified as remote biometric identification systems, biometric categorisation systems, or emotion recognitions systems\", bringing them under the AI act, which bans certain such uses."
+        },
+        {
+          "t": "p",
+          "x": "Meta, the market leader in smart glasses, has claimed not to plan facial recognition, but in June Wired revealed it had already encoded face-matching AI into its glasses' phone app. Privacy bodies have warned of risks; the European Data Protection Board published a statement on smart glasses in October."
+        },
+        {
+          "t": "p",
+          "x": "Belgium, France, Spain, Germany and the Netherlands put smart glasses on Tuesday's telecoms council agenda, calling for a coordinated European approach. Virkkunen also saw industrial opportunities: \"I'm confident that the combination of having a robust regulatory system […] and a strong industrial position to develop these devices gives us a very solid base for responsible and trustworthy development.\""
+        }
+      ]
+    },
+    "politics/newmexico-xai-grok-suit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "New Mexico is suing Elon Musk and xAI, alleging Grok created child sexual abuse material and sexualized images of real children in the state. The New Mexico Department of Justice said it filed the lawsuit in First Judicial District Court and accused Musk and xAI of launching Grok without safeguards."
+        },
+        {
+          "t": "p",
+          "x": "The state alleges Grok generated child sexual abuse material and nonconsensual intimate imagery, including sexualized images of real New Mexico children and adults without consent."
+        },
+        {
+          "t": "p",
+          "x": "“Technology companies cannot put a product into the hands of millions of people, expose children and families to foreseeable harm, and then claim they have no responsibility for what that product does,” said Attorney General Raúl Torrez."
+        },
+        {
+          "t": "p",
+          "x": "The complaint also alleges xAI and Musk ignored repeated warnings from employees, testers and users that Grok could create explicit images of children and adults, sometimes without prompting. It claims Grok's image tools were marketed for “spicy” content, and that Grok and X attracted underage users, including children under 13, without effective age checks and parental consent."
+        },
+        {
+          "t": "p",
+          "x": "“New Mexico will not stand by while powerful tech companies sideline children’s safety and profit from the creation of deepfakes,” said Torrez. The state seeks to block deceptive and unfair practices and $5,000 civil penalties for each willful violation of the New Mexico Unfair Practices Act."
+        }
+      ]
+    },
+    "politics/cisa-agentic-offensive-guidance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities."
+        },
+        {
+          "t": "p",
+          "x": "As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations."
+        },
+        {
+          "t": "p",
+          "x": "AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target; instead they let actors operate at greater speed and scale. CISA urges organizations to continue applying defense-in-depth principles and to take immediate action."
+        },
+        {
+          "t": "p",
+          "x": "Reduce exposure: limit internet-facing assets, patch promptly (see BOD 26-04), adopt phishing-resistant MFA, use least privilege, and segment networks."
+        },
+        {
+          "t": "p",
+          "x": "Enhance detection: centralize logs in a protected SIEM, monitor for high-volume bursts of activity and disabled security tools, and examine outgoing traffic, as AOFs may connect to external services while exploiting vulnerabilities or exfiltrating data."
+        },
+        {
+          "t": "p",
+          "x": "Practice incident response: rehearse playbooks for AOF-enabled incidents, designate system owners for preapproved containment actions, and validate forensic collection. The Canadian Centre for Cyber Security contributed to the alert."
+        }
+      ]
+    },
+    "politics/politics-eu-aiact-dec2-bans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+        },
+        {
+          "t": "p",
+          "x": "Additional provisions under the EU's Artificial Intelligence Act (AI Act) will begin on 02 December. These include an expansion of the list of prohibited AI practices and the conclusion of the transition period regarding the technical labeling of AI-generated content."
+        }
+      ]
     }
   }
 }

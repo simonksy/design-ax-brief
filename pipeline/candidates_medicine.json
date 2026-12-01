@@ -1,151 +1,160 @@
 {
  "section": "medicine",
- "now_iso": "2026-11-30T22:00:35Z",
+ "now_iso": "2026-12-01T22:00:34Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "GE HealthCare wins FDA clearance for Sonic DL 2D deep-learning MRI acceleration",
-   "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
-   "source": "GE HealthCare",
-   "category": "medicine",
-   "published_iso": "2026-11-30T13:00:00Z",
-   "excerpt": "At RSNA 2026, GE HealthCare announced FDA 510(k) clearance of Sonic DL for 2D, extending its deep-learning MR reconstruction to about 85% of routine exams with up to 73% shorter 2D scans (86% for 3D/cardiac cine); a comprehensive knee exam can take as little as 241 seconds.",
-   "og_image": null
-  },
-  {
-   "title": "AI model predicts disease risk using only a patient's body shape",
-   "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-model-predicts-disease-risk-using-only-patients-body-shape",
+   "title": "ACR launches first accreditation program for radiology AI use",
+   "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
    "source": "Radiology Business",
-   "category": "medicine",
-   "published_iso": "2026-11-30T06:03:57Z",
-   "excerpt": "RSNA 2026 study: a model developed on 23,479 abdominal CT scans and validated on 24,913 Stanford scans predicts visceral obesity, mortality, heart failure, kidney disease and hypertension from a 3D body-surface shape alone, approaching CT-level body-composition information without CT or MRI.",
-   "og_image": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2024-01/microsoftteams-image_59.png.webp?itok=2XW40YiA"
+   "published_iso": "2026-12-01T03:59:36+00:00",
+   "excerpt": "The American College of Radiology is launching ACR AI Accreditation, assessing how facilities select, deploy and monitor imaging AI (governance, local acceptance testing, inventory, continuous performance monitoring, rollback protocols); it starts with 10 pilot sites in early 2027.",
+   "og_image": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO",
+   "category": "medicine"
   },
   {
-   "title": "RSNA: Prostate MRI AI boosts cancer detection",
-   "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+   "title": "FDA grants 'Breakthrough Device' status to Harrison.ai foundation model for drafting radiology reports",
+   "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-grants-breakthrough-device-status-harrisonai-foundation-model-drafting-radiology-reports",
+   "source": "Radiology Business",
+   "published_iso": "2026-12-01T12:28:14+00:00",
+   "excerpt": "Harrison.Rad 2, which uses current and prior images plus patient history to draft radiology reports, received FDA Breakthrough Device designation; it remains investigational and uncleared, with a pilot reader study showing 49% shorter reporting times. Note: report-drafting topic saturated (11-25, 11-30) - regulatory angle only.",
+   "og_image": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2025-02/2024-01-agsm-dimitryaengus-tran-62467.jpeg?h=6b6c6ba8&itok=VCGQDLDt",
+   "category": "medicine"
+  },
+  {
+   "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+   "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+   "source": "STAT",
+   "published_iso": "2026-12-01T19:44:05+00:00",
+   "excerpt": "At RSNA 2026, three FDA representatives addressed regulation of AI medical devices; radiology accounts for 76% of the 1,614 AI/ML-enabled devices on FDA's list as of November, but how generative AI will be regulated remains open. STAT+ paywalled beyond the lede.",
+   "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+   "category": "medicine"
+  },
+  {
+   "title": "RSNA: AI predicts disease risk from 3D body shape alone",
+   "url": "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone",
    "source": "AuntMinnie",
-   "category": "medicine",
-   "published_iso": "2026-11-30T20:59:56Z",
-   "excerpt": "In a blinded multi-reader study presented Nov. 30 at RSNA, RadNet/DeepHealth's prostate MRI AI raised cancer detection by nearly 16% and reduced variability in lesion delineation across patient demographics, scanner types and reader experience. (Different study from the earlier RadNet biopsy-avoidance card.)",
-   "og_image": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=400"
+   "published_iso": "2026-11-30T16:15:21+00:00",
+   "excerpt": "A Duly Health and Care-led neural network trained on 23,479 abdominal CTs (18,701 patients) used 165 surface-geometry features to predict 10 CT biomarkers and 13 disease risks (heart failure, kidney disease, hypertension), externally validated on 24,913 scans; a smartphone 3D-sensor prototype is next for prospective testing.",
+   "og_image": "https://img.auntminnie.com/files/base/smg/all/image/2023/07/am.2020_06_15_23_55_8696_patient_elderly_woman_400.png?auto=format%2Ccompress&fit=crop&h=167&q=70&w=250",
+   "category": "medicine"
   },
   {
-   "title": "삼성, RSNA 2026서 영상진단 풀라인업 출격…AI로 '검사 편차' 정면 돌파",
-   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017726",
-   "source": "의학신문",
-   "category": "medicine",
-   "published_iso": "2026-11-30T19:51:30+09:00",
-   "excerpt": "삼성전자·삼성메디슨이 RSNA 2026에서 초음파·디지털 엑스레이·이동형 CT 라인업을 공개했다. 프리미엄 초음파 R20의 AI 간 지방 정량화 'DeepUSFF'는 다기관 연구에서 MRI-PDFF와 상관계수 0.89를 기록했고, 응급실·수술실용 POC 초음파 'EVO X10'도 첫 공개됐다.",
-   "og_image": "https://cdn.bosa.co.kr/news/photo/202611/3017726_418557_4955.jpg"
+   "title": "Qure.ai launches new AI care coordination platform",
+   "url": "https://www.auntminnie.com/industry-news/news/16579518/qureai-launches-new-ai-care-coordination-platform",
+   "source": "AuntMinnie",
+   "published_iso": "2026-12-01T17:27:39+00:00",
+   "excerpt": "Qure.ai unveiled an updated qTrack that uses agentic AI to turn hospital protocols into automated follow-up pathways for AI-flagged findings, plus an investigational, non-FDA-cleared chest X-ray report drafting tool, at RSNA 2026.",
+   "og_image": null,
+   "category": "medicine"
   },
   {
-   "title": "의료 AI 정식등재 앞둔 심평원, 독립형 AI 보상·기존 행위 퇴출까지 검토",
-   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017718",
-   "source": "의학신문",
-   "category": "medicine",
-   "published_iso": "2026-12-01T06:00:00+09:00",
-   "excerpt": "의료 AI 건강보험 정식등재를 앞두고 심평원이 AI 독립성 수준에 따른 보상 차등화, 독립형 AI 보상, AI로 대체되는 기존 행위의 퇴출까지 검토하고 있다. (검토 단계 — 최종 결정 아님.)",
-   "og_image": "https://cdn.bosa.co.kr/news/photo/202611/3017718_418548_3847.jpg"
+   "title": "Siemens Healthineers highlights interventional MRI, agentic AI assistant",
+   "url": "https://www.auntminnie.com/industry-news/news/16579247/siemens-healthineers-siemens-healthineers-highlights-interventional-mri-agentic-ai-assistant",
+   "source": "AuntMinnie",
+   "published_iso": "2026-11-29T19:10:58+00:00",
+   "excerpt": "At RSNA 2026 Siemens Healthineers showed a helium-free interventional MRI and a teamplay AI Assistant built with Microsoft on an agentic architecture that answers natural-language queries on scanner performance and recommends scheduling changes to use idle capacity.",
+   "og_image": null,
+   "category": "medicine"
   },
   {
-   "title": "범용 의료AI 시대, 신의료기술평가도 바뀌어야...NECA '생애주기 평가' 제안",
-   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017701",
-   "source": "의학신문",
-   "category": "medicine",
-   "published_iso": "2026-12-01T06:00:00+09:00",
-   "excerpt": "하나의 모델이 여러 의료 과업을 수행하는 범용 의료AI가 등장하면서, 한국보건의료연구원(NECA)이 기존 신의료기술평가 대신 도입 전후를 아우르는 '생애주기 평가' 체계를 제안했다. (제안 단계.)",
-   "og_image": "https://cdn.bosa.co.kr/news/photo/202611/3017701_418533_5112.jpg"
+   "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
+   "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+   "source": "PR Newswire (Memorial Healthcare System)",
+   "published_iso": "2026-12-01T19:07:00+00:00",
+   "excerpt": "Memorial Healthcare System's AI-assisted Incidental Pulmonary Nodule Program has identified 140 lung cancer diagnoses from nodules found on imaging done for other reasons; half the patients would not have qualified for routine lung cancer screening.",
+   "og_image": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+   "category": "medicine"
   },
   {
-   "title": "Knowledge-grounded artificial intelligence guides personalized practice in medical examination preparation",
-   "url": "https://www.nature.com/articles/s41746-026-03522-4",
+   "title": "MCG Launches AI Solution to Help Hospitals Overturn Inappropriate Medical Necessity Denials",
+   "url": "https://www.prnewswire.com/news-releases/mcg-launches-ai-solution-to-help-hospitals-overturn-inappropriate-medical-necessity-denials-302950729.html",
+   "source": "PR Newswire (MCG Health)",
+   "published_iso": "2026-12-01T14:40:00+00:00",
+   "excerpt": "MCG's Indicia Appeals drafts evidence-grounded appeal letters against medical-necessity denials inside Epic; early adopter Stormont Vail Health reports up to 57% less drafting time and 50% more appeals filed.",
+   "og_image": "https://mmx.prnewswire.com/media/MS1800646/MCG-Logo.jpg?id=OA3099777&p=facebook",
+   "category": "medicine"
+  },
+  {
+   "title": "Norbert Health Receives First FDA Clearance, Validating the Contactless Sensing at the Core of Its Healthcare Robot Platform",
+   "url": "https://www.prnewswire.com/news-releases/norbert-health-receives-first-fda-clearance-validating-the-contactless-sensing-at-the-core-of-its-healthcare-robot-platform-302953151.html",
+   "source": "PR Newswire (Norbert Health)",
+   "published_iso": "2026-12-01T13:00:00+00:00",
+   "excerpt": "Norbert Health, which builds AI and sensing to turn robots into clinical care assistants, received FDA 510(k) K261172 for a device that measures pulse rate contactlessly from several feet, meeting accuracy endpoints against ECG across all skin tones studied.",
+   "og_image": "https://mmx.prnewswire.com/media/MS1978926/Norbert-Health-logo.jpg?id=OA3106290&p=facebook",
+   "category": "medicine"
+  },
+  {
+   "title": "A real-world evaluation of LLM medication safety reviews in NHS primary care",
+   "url": "https://www.nature.com/articles/s41746-026-03457-w",
    "source": "npj Digital Medicine",
-   "category": "medicine",
-   "published_iso": "2026-11-30T11:15:00Z",
-   "excerpt": "Prospective stratified randomized educational evaluation in 500 Chinese medical undergraduates preparing for the Western Medicine Comprehensive exam: an LLM-assisted, clinician-validated knowledge-graph practice system doubled remediation-targeted practice (49.6% vs 24.8%) and raised post-test accuracy 70.2% vs 65.1%. (Medical-education rotation lead; new action, not cheating.)",
-   "og_image": null
+   "published_iso": "2026-12-01T00:00:00+00:00",
+   "excerpt": "An LLM medication-safety system tested on real NHS primary-care records detected issues well, but fully correct issue-intervention pairs occurred in only 46.9% of a complexity-enriched sample; contextual reasoning failures dominated over drug-knowledge gaps.",
+   "og_image": null,
+   "category": "medicine"
   },
   {
-   "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
-   "url": "https://www.nature.com/articles/s41467-026-79239-5",
-   "source": "Nature Communications",
-   "category": "medicine",
-   "published_iso": "2026-11-30T10:03:00Z",
-   "excerpt": "An AI framework infers PARP-inhibitor response directly from routine H&E slides in high-grade serous ovarian cancer: trained on 519 patients, validated in two independent cohorts of 3,905, and its risk scores tracked progression-free and overall survival in 118 BRCA-wildtype patients on first-line niraparib. (UBC-led.)",
-   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png"
+   "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+   "url": "https://www.nature.com/articles/s41551-026-01830-4",
+   "source": "Nature Biomedical Engineering",
+   "published_iso": "2026-12-01T00:00:00+00:00",
+   "excerpt": "A transformer model reading one night of sleep data from a consumer wearable or contactless sensor detected antidepressant intake with AUROC 0.84 across 62,606 nights from 20,013 people, scaling with dose and tracking real-world initiation, tapering and lapses.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_Fig1_HTML.png",
+   "category": "medicine"
   },
   {
-   "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
-   "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
-   "source": "MHRA (GOV.UK)",
-   "category": "medicine",
-   "published_iso": "2026-11-30T09:00:01Z",
-   "excerpt": "The MHRA published an AI-powered Clinical Trial Protocol Checker that sponsors can use to scan draft protocols for issues likely to trigger Requests for Further Information before submission. (New MHRA action, distinct from the AI Airlock.)",
-   "og_image": null
+   "title": "A validated digital prostate model for clinical decision support",
+   "url": "https://www.nature.com/articles/s41551-026-01839-9",
+   "source": "Nature Biomedical Engineering",
+   "published_iso": "2026-12-01T00:00:00+00:00",
+   "excerpt": "A 'digital organ' AI model for the prostate, built on data from 200,000+ people integrating records, multi-omics, MRI and digital pathology, was accurate across diagnosis, staging, onset prediction, treatment efficacy and long-term prognosis, and held up on external validation. Note: prostate MRI AI ran 12-01 (different angle).",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01839-9/MediaObjects/41551_2026_1839_Fig1_HTML.png",
+   "category": "medicine"
   },
   {
-   "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
-   "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
-   "source": "PR Newswire (Qure.ai)",
-   "category": "medicine",
-   "published_iso": "2026-11-30T17:41:00Z",
-   "excerpt": "Qure.ai won FDA 510(k) clearances for qCT Lung (CADe/CADx nodule detection and characterization) and qCT CAC (coronary calcium scoring on dedicated and routine chest CT), taking it past 40 FDA-cleared findings across 250+ US sites. (Lung-nodule overlap with 11-21; curator check.)",
-   "og_image": null
-  },
-  {
-   "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
-   "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
-   "source": "MedPage Today",
-   "category": "medicine",
-   "published_iso": "2026-11-30T17:00:00-05:00",
-   "excerpt": "An Annals of Internal Medicine study of 10 consumer AI skin-cancer apps found melanoma sensitivity ranging from 0% to 100%; none met both 90% sensitivity and 80% specificity thresholds, so the authors warn against relying on them as standalone screening or triage tools.",
-   "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg"
+   "title": "\"도입 넘어 운영·워크플로우 장악으로\" K-의료 AI, 'RSNA 2026'서 글로벌 진화 입증",
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017842",
+   "source": "의학신문",
+   "published_iso": "2026-12-02T05:50:00+09:00",
+   "excerpt": "RSNA 2026 현장: 코어라인소프트가 폴란드 라드포인트(약 600개 기관, 영상의학 전문의 43% 사용)와 AVIEW 클라우드 PACS 통합 주요 조건 합의서에 서명했고, FDA 510(k)를 받은 마이허브는 도입 기관 약 2,000곳으로 늘어난 플랫폼 '마이링크'를 공개했다.",
+   "og_image": "https://cdn.bosa.co.kr/news/photo/202612/3017842_418661_563.jpg",
+   "category": "medicine"
   },
   {
    "title": "[RSNA 2026] Korean firms push AI into autonomous reading and report drafting at RSNA 2026",
    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34024",
    "source": "Korea Biomedical Review",
-   "category": "medicine",
    "published_iso": "2026-11-30T12:56:21+09:00",
-   "excerpt": "Lunit, Soombit.ai and Coreline Soft are showing AI for autonomous mammography reading, generative chest X-ray report drafting and lung-function estimates from chest CT at RSNA 2026. (Mostly excluded themes — breast/report drafting; low priority.)",
-   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202611/34024_37227_1922_v150.jpg"
+   "excerpt": "Korean medical AI companies at RSNA 2026 showcased autonomous reading and report-drafting AI. Overlaps the 의학신문 RSNA roundup; report drafting is saturated.",
+   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202611/34024_37227_1922_v150.jpg",
+   "category": "medicine"
   },
   {
-   "title": "KHIDI chief calls for AI reimbursement reform, stronger support for physician-scientists",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34026",
-   "source": "Korea Biomedical Review",
-   "category": "medicine",
-   "published_iso": "2026-11-30T13:27:12+09:00",
-   "excerpt": "New KHIDI president Koh Sang-baek proposed additional national health insurance payments for providers adopting AI, alongside incentives for physician-scientists. (Policy proposal, not a final decision; low priority.)",
-   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202611/34026_37237_2346_v150.jpg"
+   "title": "트라이얼인포매틱스, AI 약물감시 '씨세이퍼 2.0' 출시",
+   "url": "https://www.dailypharm.com/user/news/345212",
+   "source": "데일리팜",
+   "published_iso": "2026-12-01T09:26:11+09:00",
+   "excerpt": "씨엔알리서치 자회사 트라이얼인포매틱스가 임상시험 중대한 이상사례(SAE) 보고서에서 AI로 정보를 추출하고 ICH E2B(R3) 항목 연결을 자동 제안하는 약물감시 안전성 DB 'Csafer 2.0'을 출시했다. 담당자가 원본과 대조해 확정하는 구조다.",
+   "og_image": null,
+   "category": "medicine"
   },
   {
-   "title": "카이헬스, 분당서울대병원에 '비타 엠브리오' 도입",
-   "url": "https://www.medigatenews.com/news/369611955",
+   "title": "의료진 근무표 작성부터 진료기록까지 AI가…英 의료계, 행정부담 줄여 번아웃 막는다",
+   "url": "https://www.medigatenews.com/news/1472660530",
    "source": "메디게이트뉴스",
-   "category": "medicine",
-   "published_iso": "2026-11-29T10:56:00+09:00",
-   "excerpt": "난임 AI 기업 카이헬스가 식약처 3등급 허가를 받은 AI 배아 분석 소프트웨어 '비타 엠브리오'를 분당서울대병원에 정식 도입했다. 시험관 시술 포배기 배아 이미지를 분석해 태아 심박동 가능성 점수와 이식 우선순위를 의료진에게 제공한다.",
-   "og_image": "https://medigatenews.com/file/news/546933"
+   "published_iso": "2026-12-01T18:04:00+09:00",
+   "excerpt": "CNBC 보도를 인용해 영국에서 AI가 의료진 근무표를 짜고 진료 중 의무기록 초안을 만드는 사례가 늘고 있으며, AI 활용 의료평가가 건당 평균 112분 단축됐다고 전했다. 2차 보도.",
+   "og_image": "https://medigatenews.com/file/news/547575",
+   "category": "medicine"
   },
   {
-   "title": "Coreline Soft secures 13th FDA 510(k) clearance with aorta AI software",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33922",
-   "source": "Korea Biomedical Review",
-   "category": "medicine",
-   "published_iso": "2026-11-19T18:24:25+09:00",
-   "excerpt": "Coreline Soft received FDA 510(k) clearance for AVIEW Aorta Metrics, AI software that automatically measures aortic diameter on chest CT, its 13th U.S. clearance ahead of RSNA 2026.",
-   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202611/33922_37112_1358_v150.jpg"
-  },
-  {
-   "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
-   "url": "https://www.nature.com/articles/s41586-026-11338-1",
-   "source": "Nature",
-   "category": "medicine",
-   "published_iso": "2026-11-25T00:00:00Z",
-   "excerpt": "Tencent-led researchers' AI platform ORIDTP designed dual-target therapeutic peptides de novo, yielding anti-obesity, antidiabetic and anticancer candidates with strong in vivo efficacy in animal models. (Preclinical, disease-specified; check science-section overlap.)",
-   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11338-1/MediaObjects/41586_2026_11338_Fig1_HTML.png"
+   "title": "How NHS in the UK is Leveraging Agentic AI",
+   "url": "https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/",
+   "source": "MedCity News",
+   "published_iso": "2026-11-30T23:24:06+00:00",
+   "excerpt": "Great Ormond Street Hospital launched an 'Agentic Hospital' program with Hyland and AWS, starting with administrative, non-clinical use cases under human-oversight checkpoints; each phase gets a formal safety/accuracy review and findings are due October 2027.",
+   "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175.jpg",
+   "category": "medicine"
   }
  ]
 }

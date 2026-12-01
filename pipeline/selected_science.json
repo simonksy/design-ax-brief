@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "science",
   "items": [
     {
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "source": "Nature (News Explainer)",
-      "published_iso": "2026-11-26T00:00:00Z",
-      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026084.jpg",
-      "excerpt": "Computer scientists say leading labs such as OpenAI and Anthropic may have found AI-generated algorithms that threaten public-key cryptography; Nature explains what is known and what evidence exists (research automation / math).",
+      "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
+      "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+      "source": "Scientific American",
+      "published_iso": "2026-11-30T17:50:00-05:00",
+      "og_image": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+      "excerpt": "After days of rumours, Anthropic says unreleased Claude models found a new theoretical attack on the lattice problems behind post-quantum encryption and published four papers; the company says there are no practical consequences for current systems.",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Highest-novelty item: Nature's sourced explainer on a rumoured AI-found attack on public-key cryptography (Nov 2026), a separate event from the 08-08 Claude cryptanalysis card; copy must keep it framed as unconfirmed."
+      "rationale": "Follow-up to the 12-01 Nature rumour card with a concrete new event: Anthropic's official statement plus four published papers on an AI-found lattice attack (theoretical, no practical break) - copy must say so."
     },
     {
-      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
-      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
-      "source": "Singularity Hub",
-      "published_iso": "2026-11-30T13:08:55-08:00",
-      "og_image": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp",
-      "excerpt": "HHMI Janelia and collaborators linked the fruit-fly connectome to a virtual body, training connectome-wired AI models on real fly tasks guided by video and neural recordings (presented at SfN, not yet peer reviewed; cognition/neuroscience).",
+      "title": "AI nearly quadruples promising crystal designs for electronics on same computing budget",
+      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "source": "Phys.org (EPFL)",
+      "published_iso": "2026-12-01T15:00:10-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+      "excerpt": "EPFL's open-source MatInvent pairs a crystal-generating diffusion model with reinforcement learning; on a 250-calculation budget it found 43 stable, unique, novel ~3 eV band-gap candidates versus 11 from Microsoft's MatterGen (Nature Machine Intelligence). Structures still await experimental synthesis.",
       "tool": "Science",
-      "accent": "#3b6bff",
+      "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "Freshest item (11-30): connectome-constrained AI driving a virtual fly body, a new neuroscience result; no connectome/embodiment card in the 30-day history. Not peer reviewed, so say so."
+      "rationale": "Fresh (12-01) open-source generative materials method with a clear head-to-head number vs MatterGen (43 vs 11 candidates at equal budget); not yet synthesized - say so."
     },
     {
-      "title": "AI-guided design yields a fast halide solid electrolyte for long-life all-solid-state batteries",
-      "url": "https://www.eurekalert.org/news-releases/1153743",
-      "source": "EurekAlert! (Tianjin University / KeAi)",
-      "published_iso": "2026-11-29T00:00:00Z",
-      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-      "excerpt": "Tianjin University and CAS used LLMs to mine halide-electrolyte data from 100+ papers and ML to find three conductivity descriptors, then synthesized and tested Al-doped LiTa0.9Al0.1O0.5Cl4.8 with high room-temperature conductivity and long cycling (eScience; experimentally validated material).",
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "rationale": "LLM literature mining plus ML descriptors leading to a synthesized, lab-tested solid electrolyte; differs from the 11-24 Li-O2 LiOH card (different chemistry and battery type)."
-    },
-    {
-      "title": "A new model helps AI and humans team up effectively",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "source": "MIT News",
-      "published_iso": "2026-11-30T05:00:00Z",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202611/MIT-CorrelationNeglect-01-press.jpg",
-      "excerpt": "An MIT model predicts when an AI assistant will improve or degrade the accuracy of a human-AI team, tied to correlation neglect, and how to intervene so the team does better (psychology/decision science).",
+      "title": "OpenAI made another stunning math breakthrough last week - and you probably missed it",
+      "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+      "source": "Scientific American",
+      "published_iso": "2026-12-01T12:15:00-05:00",
+      "og_image": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+      "excerpt": "Mathematicians have struggled for generations to set bounds on matrix multiplication, a fundamental operation; an OpenAI system has now delivered a surprisingly elegant answer.",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "Decision-science model (correlation neglect) that predicts when AI help hurts human-AI team accuracy and how to fix it. Different from the 11-30 'Disliking AI' and 11-23 advice-preference cards."
+      "rationale": "New AI-produced math result on matrix-multiplication bounds; distinct from the 11-12 OpenAI physics 'shepherds' card and 11-21 Navier-Stokes card (different problem)."
     },
     {
-      "title": "잘모르는 화학물질 구조 예측 AI 성능 3배 향상",
-      "url": "https://www.dongascience.com/news/81136",
-      "source": "동아사이언스 (DongA Science)",
-      "published_iso": "2026-11-30T12:10:48+09:00",
-      "og_image": "https://image.dongascience.com/Photo/2026/11/17960074396781.jpg",
-      "excerpt": "KRICT (Na Kyung-seok) and KAIST (Park Chan-young) built an AI that identifies the atomic structure of unknown compounds from IR/Raman spectra and diffraction by reproducing vibrational properties, reaching 45% identification (3x prior methods), aimed at self-driving labs; NeurIPS 2026 (materials/chemistry).",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
+      "published_iso": "2026-11-30T12:00:00Z",
+      "og_image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "excerpt": "GenFocal, a probabilistic generative ML framework (Nature Machine Intelligence), maps coarse global climate simulations to 2-hourly ~25 km regional weather; it produced 80 North Atlantic tropical cyclones for 2010-2019 versus 17 in the raw simulation and 78 observed.",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "rationale": "Primary-source release of a peer-reviewed generative downscaling model for climate risk with a striking validation (80 vs 78 observed cyclones); different from the 11-05 Ai2-Google climate partnership and 11-23 hurricane-model test cards."
+    },
+    {
+      "title": "Collective wisdom and pernicious groupthink may share a common origin",
+      "url": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
+      "source": "Phys.org (PNAS Nexus)",
+      "published_iso": "2026-12-01T14:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+      "excerpt": "Gao and Bai ran simulated hiring experiments with Bayesian agents, LLM-based agents, human participants and hiring professionals watching peers' choices; when options were equally good, early picks became entrenched, and the large language model agents were the most biased of all (PNAS Nexus).",
       "tool": "Science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "rationale": "Korean KRICT/KAIST spectra-to-structure model that triples identification of unknown compounds (NeurIPS 2026). Different from the 11-26 DeepMind Mass Spec Skills card (IR/Raman/diffraction plus vibrational simulation, not mass spec)."
+      "rationale": "Psychology/social-learning result (PNAS Nexus) finding LLM agents herd harder than humans in hiring choices; adds a behavioural-science card to balance the math/materials/climate picks."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/d41586-026-03875-6": {
+      "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.nature.com/articles/d41586-026-03875-6",
+        "new_action": "Anthropic's official disclosure and publication of four papers describing the AI-found lattice attack (the 12-01 card covered only the unconfirmed rumour)."
+      },
+      "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://techxplore.com/news/2026-11-unknown-robust-approach-ai-extrapolate.html",
         "new_action": ""
       },
-      "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/": {
+      "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/": {
         "verdict": "new",
-        "nearest": "https://www.psypost.org/scientists-built-an-ai-called-concept2brain-that-simulates-human-brain-waves-from-pictures-and-text/",
+        "nearest": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
         "new_action": ""
       },
-      "https://www.eurekalert.org/news-releases/1153743": {
+      "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41467-026-79335-6",
+        "nearest": "https://allenai.org/blog/google-climate-partnership",
         "new_action": ""
       },
-      "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130": {
+      "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
-        "new_action": ""
-      },
-      "https://www.dongascience.com/news/81136": {
-        "verdict": "new",
-        "nearest": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "nearest": "https://www.nature.com/articles/s43588-026-01080-z",
         "new_action": ""
       }
     },
-    "note": "Per curator brief, skipped #1 (ProDiT protein design), #4 (GPT-6/Claude protein design), #8 (AI-designed CRISPR rice) for classifier risk. Dropped as duplicates/running stories, same as the 11-30 run: #10 DeepMind 'faster quantum algorithms with agents and formal verification' (history_match related; same Lean-verified Google quantum-resource work as TQI 11-11 google-researchers-use-ai-and-mathematical-proofs) and #11 SciAm amateur dwarf planet (history_match related; same amateur-astronomers-with-Claude story as Nature 11-22 d41586-026-03790-w, no new discovery confirmation). #3 encryption checked against science 08-08 science-claude-novel-cryptanalysis (outside the 30-day digest): that card was a cryptanalysis demo, while this is the late-November rumour of a public-key break, so it is a separate event and treated as new. Not picked on merit/diversity: #2 MatInvent (second materials item after #9), #6 KRISS cell-imaging uncertainty (minor), #12 CHIME FRB arXiv (no image), #13 El Agente qubit (computational only, no image), #15 dialect bias (topic close to 11-04 accent-bias card), #16 AI influencers (AI only part of the stimulus). Cross-section: published_urls.json is too large to grep from this Read-only agent. The orchestrator should exact-grep the 5 URLs and the terms 'encryption'/'public-key'/'cryptography', 'connectome'/'fruit fly', 'halide electrolyte', 'correlation neglect' and 'KRICT' across all sections, especially politics/gadgets for the encryption rumour. Outlets: Nature, Singularity Hub, EurekAlert, MIT News, DongA Science (5 distinct)."
+    "note": "Dropped as duplicates/running stories: #10 MIT Technology Review 'Anthropic's bombshell cryptography breakthrough is kind of fine' (same Anthropic lattice-attack story as pick #7; explainer, keep only one per brief), #18 DeepMind 'faster quantum algorithms with agents and formal verification' (same Lean-verified Google quantum-resource work as TQI 11-11; dropped on 11-30 and 12-01 runs too), #9 SciAm amateur dwarf planet (same amateur-astronomers-with-LLMs story as Nature 11-22 d41586-026-03790-w, no confirmed discovery). Not picked on merit/diversity: #3 Plate-YOLO (solid backup), #4 Pasqal and #6 Atom Computing (quantum-industry, weaker science), #5 UVA GNN, #11 Wurzburg neuromorphic device, #12 Princeton living-cell computer, #13 Stanford ADHD (medicine boundary, no image), #14 AI-scientist quantum microscopy / #15 QuakeGPT / #16 CHIME FRB (arXiv, no image). No protein/genome/pathogen items picked. Cross-section: published_urls.json is too large to grep from this Read-only agent; orchestrator should exact-grep the 5 URLs and terms 'lattice'/'post-quantum'/'encryption', 'MatInvent', 'matrix multiplication', 'GenFocal', 'groupthink' across all sections. Outlets: Scientific American 2, Phys.org 2, Google Research 1 (3 distinct)."
   }
 }

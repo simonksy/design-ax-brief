@@ -12536,6 +12536,137 @@
           "x": "A raíz de que una canción de AI llegara al n.º 1 en un programa musical de televisión abierta, crecen las voces dentro y fuera de la industria que piden con urgencia criterios de clasificación que tengan en cuenta la equidad con los cantantes reales y una reforma del sistema de derechos de autor."
         }
       ]
+    },
+    "music/shaggy-umanitek-deepfakes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/2025-10-15-SGY-0292-1-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Shaggy"
+        },
+        {
+          "t": "p",
+          "x": "Hizo falta que alguien se hiciera pasar por su “Shaggy Make a Difference Foundation” para que el icono del dancehall se diera cuenta del riesgo de los deepfakes, después de que hubiera personas en internet que intentaban conseguir donaciones para su causa haciéndose pasar por él."
+        },
+        {
+          "t": "p",
+          "x": "El ganador del Grammy trabajó con sus abogados de Granderson Des Rochers y con la firma de AI Umanitek para determinar hasta qué punto se estaba explotando su imagen. Umanitek ha contribuido a la retirada de 79 cuentas que suplantaban a Shaggy en distintas redes sociales, 13 canciones y videos generados con AI (AI-generated) y más de 100 canciones de Shaggy subidas a YouTube sin su permiso."
+        },
+        {
+          "t": "p",
+          "x": "Shaggy aclaró que no está completamente en contra de la AI y describió plataformas de música con AI como Suno como una herramienta más en su arsenal de producción musical. La AI le permite hacer maquetas de canciones para su colaboradora Lavbbe con una versión AI de su voz antes de que ella grabe la suya."
+        },
+        {
+          "t": "p",
+          "x": "“Ya está aquí. O te subes, la usas como herramienta, la aprovechas a tu favor, o te quedas sentado peleando y te quedas fuera, y todos te van a pasar por delante”, dijo. “Si alguien de verdad intenta usar mi voz para ganar dinero y vender discos y cosas así, entonces eso sí me parece un problema.”"
+        }
+      ]
+    },
+    "music/seoulphil-gemini-carol": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201147800017_01_i_P4.jpg",
+          "cap": "Google y la Orquesta Filarmónica de Seúl firman un MOU para ampliar el ecosistema de creación musical con AI"
+        },
+        {
+          "t": "p",
+          "x": "La Orquesta Filarmónica de Seúl interpretará por primera vez en el mundo, el día 12, 'Noche de paz en Seúl', un villancico orquestal creado con la inteligencia artificial (AI) de Google."
+        },
+        {
+          "t": "p",
+          "x": "Google anunció el día 1 que firmó un memorando de entendimiento (MOU) con la Filarmónica de Seúl para la creación musical con AI."
+        },
+        {
+          "t": "p",
+          "x": "La obra conjunta 'Noche de paz en Seúl' se completó después de que Song Min-gyu, director asociado de la Filarmónica de Seúl, concretara ideas musicales con la AI de Google 'Gemini' y luego arreglara para orquesta el resultado propuesto por la herramienta de generación musical con AI 'Flow Music'."
+        },
+        {
+          "t": "p",
+          "x": "La pieza se estrenará en el concierto 'Seoul Phil Miracle Seoul', que se celebrará en la biblioteca Starfield de COEX, en Seúl."
+        },
+        {
+          "t": "p",
+          "x": "Tras el concierto, está previsto publicar las versiones iniciales y el diario de trabajo a través de los canales oficiales de la Filarmónica de Seúl y de Google Korea."
+        },
+        {
+          "t": "p",
+          "x": "Además, ambas partes acordaron colaborar durante los próximos 2 años en la creación musical y los arreglos orquestales con AI, y presentar las obras conjuntas en conciertos gratuitos para el público y transmisiones en línea."
+        },
+        {
+          "t": "p",
+          "x": "Las grabaciones creadas en conjunto se publicarán y donarán como patrimonio cultural público."
+        },
+        {
+          "t": "p",
+          "x": "Chris Turner, vicepresidente de conocimiento e información de políticas de asuntos externos de Google, dijo: \"Espero que la AI se convierta en una herramienta de inspiración que, sumada a la creatividad propia de los artistas, ayude a explorar nuevas ideas y ampliar los horizontes de la creación\"."
+        }
+      ]
+    },
+    "music/vibresia-ai-visualizer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.synthtopia.com/wp-content/uploads/2026/11/warp.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Vibresia, un visualizador musical gratuito de Minith Labs, convierte el audio que suena en un Mac o PC en imágenes animadas y permite a los usuarios crear sus propias escenas visuales con ayuda de un asistente de AI. La aplicación escucha el audio del sistema, analiza la música y cambia de escena al ritmo del compás."
+        },
+        {
+          "t": "p",
+          "x": "Las escenas visuales, que Vibresia llama “vibescapes”, van desde efectos abstractos y patrones geométricos hasta personajes en pixel art. Su función Auto Scan recorre las escenas cada pocos compases, con transiciones sincronizadas con la música."
+        },
+        {
+          "t": "p",
+          "x": "Cada vibescape se escribe como una función GLSL, y los usuarios pueden crearla ellos mismos o describir lo que quieren a un asistente de AI. La aplicación compila el código, genera una vista previa y explica los errores en lenguaje sencillo. No se guarda nada hasta que el visual funciona."
+        },
+        {
+          "t": "p",
+          "x": "La aplicación incluye un servidor MCP que permite a un asistente de AI compatible crear, inspeccionar y revisar vibescapes, incluida la visualización del resultado renderizado. Incluye 18 vibescapes integrados y su código fuente está disponible bajo la licencia MIT."
+        },
+        {
+          "t": "p",
+          "x": "Vibresia ya está disponible como descarga gratuita para Mac con Apple silicon que ejecuten macOS 14.2 o posterior, y hay una beta para Windows creada por la comunidad para Windows 10 y 11 de 64-bit."
+        }
+      ]
+    },
+    "music/chiptune-nes-text-to-music": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los modelos modernos de texto a música (T2M) pueden generar música de distintos géneros, pero pocos se han explorado para la música de videojuegos. En este artículo investigamos modelos T2M autorregresivos para la música de la Nintendo Entertainment System (NES), ya que la NES ofrece un espacio estandarizado de música de videojuegos en el que todas las piezas se componen para cuatro sintetizadores. La música de la NES está disponible en varias representaciones: señal de audio, MIDI y código máquina del sintetizador (NLM). Por ello, proponemos tres modelos transformer con una arquitectura compartida: un modelo de audio y dos modelos simbólicos para MIDI y NLM."
+        },
+        {
+          "t": "p",
+          "x": "Para respaldar nuestro modelo de audio, primero evaluamos EnCodec y DAC como códecs de audio neuronales para la música de la NES. Aunque DAC supera a EnCodec, ambos códecs rinden peor con la música de la NES que con música general que no es chiptune (MTG-Jamendo). Usando DAC como códec neuronal del modelo de audio, comparamos nuestros tres modelos con una línea base de MusicGen. Los resultados muestran que todos superan a la línea base y que los modelos simbólicos superan al basado en audio, incluso cuando este se preentrena con MTG-Jamendo, lo que sugiere que los códecs neuronales más avanzados tienen dificultades para reconstruir la música chiptune de videojuegos."
+        }
+      ]
+    },
+    "music/aimro-ai-royalty-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/11/AIMRO.jpg?w=1000&h=667&crop=1",
+          "cap": "Logotipo y directivos de AIMRO"
+        },
+        {
+          "t": "p",
+          "x": "La AI Music Rights Organization (AIMRO) es una nueva alternativa a entidades editoras como ASCAP y BMI para que los creadores de música con AI registren sus canciones y cobren regalías. Lanzada en mayo por los veteranos de la industria musical Steve Stewart, exmánager personal de Stone Temple Pilots, y Joe Berman, que ha trabajado en edición musical, busca que quienes usan herramientas de AI para generar temas conviertan esas pistas en oportunidades de ingresos."
+        },
+        {
+          "t": "p",
+          "x": "“Vimos una enorme brecha entre el trato que reciben los nuevos creadores y el de quienes sufrían las ineficiencias de los viejos mecanismos de recaudación de la industria”, dijo Stewart."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios pueden acceder a AIMRO mediante dos niveles: uno gratuito para registrar pistas y otro de $9.99 al mes que añade la posibilidad de licenciar contenido de forma activa y la distribución ilimitada a servicios como Apple Music y Spotify. La tecnología de licencias y recaudación de regalías está respaldada por Word Collections, y las pistas se registran en una blockchain que verifica biométricamente el ID del creador."
+        },
+        {
+          "t": "p",
+          "x": "AIMRO llega mientras la industria construye infraestructura en torno a generadores de AI como Suno y Udio, y artistas como SZA y Jack Antonoff han criticado esos modelos. Stewart calificó a ASCAP y BMI de “inamovibles”: “Somos los picos y las palas del sistema de gestión de derechos subyacente”."
+        }
+      ]
     }
   }
 }

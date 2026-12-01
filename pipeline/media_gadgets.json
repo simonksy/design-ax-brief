@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "gadgets",
   "media": [
     {
-      "id": "gadgets-fraimic-eink-frame",
+      "id": "meta-muse-charm-onsale",
       "type": "image",
-      "src": "pipeline/media/gadgets-fraimic-eink-frame.jpg"
+      "src": "pipeline/media/meta-muse-charm-onsale.jpg"
     },
     {
-      "id": "tensor-g6-gemini-nano-test",
+      "id": "tacit-silent-speech-headphones",
       "type": "image",
-      "src": "pipeline/media/tensor-g6-gemini-nano-test.jpg"
+      "src": "pipeline/media/tacit-silent-speech-headphones.jpg"
     },
     {
-      "id": "motorola-qira-21-phones",
+      "id": "bim-nanonode-ai-station",
       "type": "image",
-      "src": "pipeline/media/motorola-qira-21-phones.jpg"
+      "src": "pipeline/media/bim-nanonode-ai-station.jpg"
     },
     {
-      "id": "meta-glasses-dutch-lawsuit",
+      "id": "lenovo-thinkbook14-wildcat",
       "type": "image",
-      "src": "pipeline/media/meta-glasses-dutch-lawsuit.jpg"
+      "src": "pipeline/media/lenovo-thinkbook14-wildcat.png"
     },
     {
-      "id": "openai-apple-countersuit",
+      "id": "galaxy-book6-india-ai-laptop",
       "type": "image",
-      "src": "pipeline/media/openai-apple-countersuit.jpg"
+      "src": "pipeline/media/galaxy-book6-india-ai-laptop.jpg"
     }
   ]
 }

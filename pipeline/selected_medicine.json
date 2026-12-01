@@ -1,158 +1,96 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "medicine",
   "items": [
     {
-      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
-      "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
-      "source": "MedPage Today",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
+      "title": "ACR launches first accreditation program for radiology AI use",
+      "source": "Radiology Business",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-30T17:00:00-05:00",
-      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-      "excerpt": "An Annals of Internal Medicine study of 10 consumer AI skin-cancer apps found melanoma sensitivity ranging from 0% to 100%; none met both 90% sensitivity and 80% specificity thresholds, so the authors warn against relying on them as standalone screening or triage tools.",
-      "rationale": "Patient-facing safety finding: none of the 10 consumer skin-cancer apps tested met basic accuracy thresholds. This directly shapes what clinicians tell patients."
+      "published_iso": "2026-12-01T03:59:36+00:00",
+      "og_image": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO",
+      "excerpt": "The American College of Radiology is launching ACR AI Accreditation, assessing how facilities select, deploy and monitor imaging AI (governance, local acceptance testing, inventory, continuous performance monitoring, rollback protocols); it starts with 10 pilot sites in early 2027.",
+      "rationale": "The first accreditation for how imaging sites govern and monitor AI. It sets the bar hospitals will be audited against, with 10 pilot sites starting in early 2027."
     },
     {
-      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
-      "title": "GE HealthCare wins FDA clearance for Sonic DL 2D deep-learning MRI acceleration",
-      "source": "GE HealthCare",
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+      "source": "STAT",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-11-30T13:00:00Z",
-      "og_image": null,
-      "excerpt": "At RSNA 2026, GE HealthCare announced FDA 510(k) clearance of Sonic DL for 2D, extending its deep-learning MR reconstruction to about 85% of routine exams with up to 73% shorter 2D scans (86% for 3D/cardiac cine); a comprehensive knee exam can take as little as 241 seconds.",
-      "rationale": "A new FDA 510(k) clearance, from the primary source, that extends deep-learning MRI acceleration to most routine exams. It changes scan times in everyday practice."
+      "published_iso": "2026-12-01T19:44:05+00:00",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+      "excerpt": "At RSNA 2026, three FDA representatives addressed regulation of AI medical devices; radiology accounts for 76% of the 1,614 AI/ML-enabled devices on FDA's list as of November, but how generative AI will be regulated remains open. STAT+ paywalled beyond the lede.",
+      "rationale": "FDA officials say on the record that the generative-AI device pathway is still unsettled, even though radiology holds 76% of 1,614 AI devices. This is the regulator-facing context for every report-drafting launch at RSNA."
     },
     {
-      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
-      "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
-      "source": "MHRA (GOV.UK)",
+      "url": "https://www.nature.com/articles/s41746-026-03457-w",
+      "title": "A real-world evaluation of LLM medication safety reviews in NHS primary care",
+      "source": "npj Digital Medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-30T09:00:01Z",
+      "published_iso": "2026-12-01T00:00:00+00:00",
       "og_image": null,
-      "excerpt": "The MHRA published an AI-powered Clinical Trial Protocol Checker that sponsors can use to scan draft protocols for issues likely to trigger Requests for Further Information before submission.",
-      "rationale": "A regulator-released AI tool that trial sponsors can use before submission. It is a new MHRA action, separate from the AI Airlock and the 11-22 paperwork guidance."
+      "excerpt": "An LLM medication-safety system tested on real NHS primary-care records detected issues well, but fully correct issue-intervention pairs occurred in only 46.9% of a complexity-enriched sample; contextual reasoning failures dominated over drug-knowledge gaps.",
+      "rationale": "A real-record patient-safety evaluation: the LLM flagged medication problems well but got the issue and the intervention both right in only 46.9% of complex cases. It shows exactly where clinicians still need to check."
     },
     {
-      "url": "https://www.nature.com/articles/s41467-026-79239-5",
-      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
-      "source": "Nature Communications",
+      "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+      "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
+      "source": "PR Newswire (Memorial Healthcare System)",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-11-30T10:03:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-      "excerpt": "An AI framework infers PARP-inhibitor response directly from routine H&E slides in high-grade serous ovarian cancer: trained on 519 patients, validated in two independent cohorts of 3,905, and its risk scores tracked progression-free and overall survival in 118 BRCA-wildtype patients on first-line niraparib.",
-      "rationale": "Peer-reviewed treatment-selection AI for a named cancer and drug class, validated on large external cohorts. Adds pathology to an imaging-heavy day."
+      "published_iso": "2026-12-01T19:07:00+00:00",
+      "og_image": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
+      "excerpt": "Memorial Healthcare System's AI-assisted Incidental Pulmonary Nodule Program has identified 140 lung cancer diagnoses from nodules found on imaging done for other reasons; half the patients would not have qualified for routine lung cancer screening.",
+      "rationale": "A health system's AI incidental-nodule program found 140 lung cancers, and half of those patients fell outside screening criteria. These are care outcomes from deployment, not a lab benchmark."
     },
     {
-      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
-      "title": "RSNA: Prostate MRI AI boosts cancer detection",
+      "url": "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone",
+      "title": "RSNA: AI predicts disease risk from 3D body shape alone",
       "source": "AuntMinnie",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-30T20:59:56Z",
-      "og_image": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=400",
-      "excerpt": "In a blinded multi-reader study presented Nov. 30 at RSNA, RadNet/DeepHealth's prostate MRI AI raised cancer detection by nearly 16% and reduced variability in lesion delineation across patient demographics, scanner types and reader experience.",
-      "rationale": "New RSNA multi-reader evidence that prostate MRI AI raises detection by about 16%. This is a different study and product from the 11-16 Quibim/Microsoft network card."
-    }
-  ],
-  "picks": [
-    {
-      "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
-      "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
-      "source": "MedPage Today",
-      "tool": "Medicine",
-      "accent": "#00897b",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T17:00:00-05:00",
-      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124083.jpg",
-      "excerpt": "An Annals of Internal Medicine study of 10 consumer AI skin-cancer apps found melanoma sensitivity ranging from 0% to 100%; none met both 90% sensitivity and 80% specificity thresholds, so the authors warn against relying on them as standalone screening or triage tools.",
-      "rationale": "Patient-facing safety finding: none of the 10 consumer skin-cancer apps tested met basic accuracy thresholds. This directly shapes what clinicians tell patients."
-    },
-    {
-      "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology",
-      "title": "GE HealthCare wins FDA clearance for Sonic DL 2D deep-learning MRI acceleration",
-      "source": "GE HealthCare",
-      "tool": "Medicine",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T13:00:00Z",
-      "og_image": null,
-      "excerpt": "At RSNA 2026, GE HealthCare announced FDA 510(k) clearance of Sonic DL for 2D, extending its deep-learning MR reconstruction to about 85% of routine exams with up to 73% shorter 2D scans (86% for 3D/cardiac cine); a comprehensive knee exam can take as little as 241 seconds.",
-      "rationale": "A new FDA 510(k) clearance, from the primary source, that extends deep-learning MRI acceleration to most routine exams. It changes scan times in everyday practice."
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker",
-      "title": "Clinical trials for medicines: Clinical Trial Protocol Checker",
-      "source": "MHRA (GOV.UK)",
-      "tool": "Medicine",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T09:00:01Z",
-      "og_image": null,
-      "excerpt": "The MHRA published an AI-powered Clinical Trial Protocol Checker that sponsors can use to scan draft protocols for issues likely to trigger Requests for Further Information before submission.",
-      "rationale": "A regulator-released AI tool that trial sponsors can use before submission. It is a new MHRA action, separate from the AI Airlock and the 11-22 paperwork guidance."
-    },
-    {
-      "url": "https://www.nature.com/articles/s41467-026-79239-5",
-      "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
-      "source": "Nature Communications",
-      "tool": "Medicine",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T10:03:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
-      "excerpt": "An AI framework infers PARP-inhibitor response directly from routine H&E slides in high-grade serous ovarian cancer: trained on 519 patients, validated in two independent cohorts of 3,905, and its risk scores tracked progression-free and overall survival in 118 BRCA-wildtype patients on first-line niraparib.",
-      "rationale": "Peer-reviewed treatment-selection AI for a named cancer and drug class, validated on large external cohorts. Adds pathology to an imaging-heavy day."
-    },
-    {
-      "url": "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
-      "title": "RSNA: Prostate MRI AI boosts cancer detection",
-      "source": "AuntMinnie",
-      "tool": "Medicine",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "published_iso": "2026-11-30T20:59:56Z",
-      "og_image": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/prostate-imaging.4JoaCim5Lv.jpg?auto=format%2Ccompress&q=70&w=400",
-      "excerpt": "In a blinded multi-reader study presented Nov. 30 at RSNA, RadNet/DeepHealth's prostate MRI AI raised cancer detection by nearly 16% and reduced variability in lesion delineation across patient demographics, scanner types and reader experience.",
-      "rationale": "New RSNA multi-reader evidence that prostate MRI AI raises detection by about 16%. This is a different study and product from the 11-16 Quibim/Microsoft network card."
+      "published_iso": "2026-11-30T16:15:21+00:00",
+      "og_image": "https://img.auntminnie.com/files/base/smg/all/image/2023/07/am.2020_06_15_23_55_8696_patient_elderly_woman_400.png?auto=format%2Ccompress&fit=crop&h=167&q=70&w=250",
+      "excerpt": "A Duly Health and Care-led neural network trained on 23,479 abdominal CTs (18,701 patients) used 165 surface-geometry features to predict 10 CT biomarkers and 13 disease risks (heart failure, kidney disease, hypertension), externally validated on 24,913 scans; a smartphone 3D-sensor prototype is next for prospective testing.",
+      "rationale": "An externally validated model that predicts 13 disease risks from body surface shape alone, with a smartphone-sensor prototype up next. It points to opportunistic screening with no scan at all."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.medpagetoday.com/hematologyoncology/skincancer/124083": {
+      "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use": {
         "verdict": "new",
-        "nearest": "https://clpmag.com/disease-states/cancer/melanoma/fda-breakthrough-designation-cleo-skin-ai-dermatopathology/",
+        "nearest": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/",
         "new_action": ""
       },
-      "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-leadership-in-deep-learning-solutions-to-accelerate-magnetic-resonance-imaging-technology": {
+      "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/": {
         "verdict": "new",
-        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16541813/ge-healthcare-gehc-gets-fda-clearance-for-feeding-tube-ai-on-mobile-xray",
+        "nearest": "https://www.nature.com/articles/s41746-026-03475-8",
         "new_action": ""
       },
-      "https://www.gov.uk/government/publications/clinical-trials-for-medicines-clinical-trial-protocol-checker": {
+      "https://www.nature.com/articles/s41746-026-03457-w": {
         "verdict": "new",
-        "nearest": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
+        "nearest": "https://www.nature.com/articles/s41746-026-03444-1",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41467-026-79239-5": {
+      "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16542141/revealdx-revealdx-launches-lung-nodule-viewer-ai-monitoring-dashboard",
         "new_action": ""
       },
-      "https://www.auntminnie.com/home/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection": {
+      "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone": {
         "verdict": "new",
-        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16425030/quibim-quibims-prostate-mri-ai-joins-microsoft-imaging-ai-network",
+        "nearest": "https://www.nature.com/articles/s41746-026-03509-1",
         "new_action": ""
       }
     },
-    "note": "Pool of 10, all fresh (11-25 to 11-30), and story_dedup removed nothing. Skipped per the binding brief: #10 ORIDTP peptides (closer to science, and classifier risk). Checked against history_match and not duplicates: #3 prostate MRI (a RadNet/DeepHealth reader study, not the 11-16 Quibim/Microsoft network news), #6 MHRA protocol checker (the 'related' tag only matched the word 'protocol' in the 11-11 MRI protocoling card), #2 body-shape risk model (a different study from the 11-28 ICU chest-CT body-composition paper) and #7 Qure.ai (new FDA clearances, a different company from the 11-21 RevealDx card). Passed over on score or diversity, not as duplicates: #2 body shape (would make a third imaging study), #7 Qure.ai (vendor PR on PR Newswire, and the day is already imaging-heavy), #4 LLM exam-prep (medical education, not clinical care), #9 KaiHealth Vita Embryo hospital rollout (a single-hospital adoption). Outlets: MedPage, GE HealthCare, GOV.UK/MHRA, Nature Communications, AuntMinnie (5 distinct). Cross-section: no binding assignment touches these picks. I could not exact-grep published_urls.json (no grep tool, file too large to read in full), so the orchestrator should grep for the 5 URLs and for 'Sonic DL', 'Protocol Checker', 'skin cancer app', 'PARP' and 'DeepHealth prostate' before roll."
+    "note": "Pool of 15; story_dedup dropped nothing and no clusters. Checked history_match tags; none is the same story. #3 STAT FDA (tag: 11-20 EU MDR reform paper; also differs from 11-10 Endpoints autonomous-AI regulation and 11-25 STAT report-drafting piece, since this one is FDA officials' RSNA remarks on genAI). #10 NHS LLM medication safety (tag: 11-02 missed-referral safety system, a different system and task). #7 Memorial nodule program (tag: 11-21 RevealDx viewer launch, a different organisation and an outcomes report). #4 body shape was in the 12-01 pool and passed over on diversity, not published. Passed over, not duplicates: #2 Harrison.ai breakthrough and #6 Siemens agentic assistant (saturated report-drafting/agentic topics per the brief); #5 Qure.ai qTrack (vendor RSNA launch, same theme); #9 Norbert FDA clearance (the cleared device is contactless pulse sensing and AI looks incidental to the clearance, so there is non-AI risk); #8 MCG appeals (vendor PR, and a second PR Newswire card); #11 antidepressant wearable and #12 prostate digital model (prostate AI ran 12-01); #13 Csafer, #14 Medigate CNBC rewrite (secondary), #15 GOSH agentic (admin-only pilot). Outlets: Radiology Business, STAT, npj Digital Medicine, PR Newswire, AuntMinnie (5 distinct). No binding cross-section assignment touches these picks; the brief puts the Stanford ADHD item in science. I could not exact-grep published_urls.json because I have no grep tool, so the orchestrator should grep the 5 URLs plus 'ACR AI Accreditation', 'Incidental Pulmonary Nodule', 'medication safety' and 'body shape' before roll."
   }
 }

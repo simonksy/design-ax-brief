@@ -1,96 +1,106 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "books",
   "items": [
     {
+      "rank": 1,
       "tool": "Books",
+      "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "title": "日経「星新一賞」今期で終了のお知らせ (Nikkei Hoshi Shinichi Award, which accepted AI-assisted entries, to end)",
-      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
-      "source": "Nikkei Hoshi Shinichi Award (official)",
-      "published_iso": "2026-11-30T00:00:00+09:00",
-      "og_image": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14",
-      "excerpt": "Nikkei's Hoshi Shinichi Award, a literary prize that accepted AI-assisted entries from its first edition and wrote the first AI-use entry rules, will end after its 14th edition. 491 entries in the 13th edition were recognised as partly AI-created.",
-      "rationale": "Primary-source announcement that the prize that pioneered AI-use entry rules is ending, with hard numbers on AI-assisted entries. A new event that appears nowhere in the 30-day history."
+      "title": "Oxford University Press names 'slopaganda' its word of the year",
+      "url": "https://www.thebookseller.com/news/oxford-university-press-names-slopaganda-its-word-of-the-year",
+      "source": "The Bookseller",
+      "published_iso": "2026-12-01T12:00:00Z",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+      "excerpt": "OUP named 'slopaganda' -- low-quality propaganda produced with generative AI and spread on social media -- Oxford Word of the Year 2026; usage rose 1,300% in 12 months.",
+      "rationale": "Fresh, citable language-industry milestone from a whitelisted trade outlet; distinct from Cambridge's 'human' WOTY (11-21) and OUP's ChatGPT Edu licensing test (11-05)."
     },
     {
+      "rank": 2,
       "tool": "Books",
+      "category": "books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "title": "Bokhandlerne vil ha merking av KI-bruk i bøker",
-      "url": "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315",
-      "source": "Samtiden",
-      "published_iso": "2026-11-27T13:10:29+00:00",
-      "og_image": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-      "excerpt": "Norway's Booksellers Association, ARK and Norli have drafted a guideline for labelling books when AI was used to produce them.",
-      "rationale": "A concrete trade guideline from Norway's booksellers and its two largest chains on labelling AI use. This is a new country and a new action, separate from the Belgian 'sans IA' label card of 11-27."
+      "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
+      "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/",
+      "source": "National Post",
+      "published_iso": "2026-11-30T22:17:02+00:00",
+      "og_image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+      "excerpt": "A Canadian court struck the proposed authors' class action against Meta over books used in AI training for lack of jurisdiction; plaintiffs had sought at least $20,000 per copyrighted work.",
+      "rationale": "A new court ruling (class action struck on jurisdiction) in the Canadian authors v. Meta training-data case; concrete legal outcome for authors outside the US."
     },
     {
+      "rank": 3,
       "tool": "Books",
+      "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "title": "KI-Einsatz? Rowohlt veröffentlicht Orélien nicht",
-      "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
-      "source": "Börsenblatt",
-      "published_iso": "2026-11-23T08:10:37+01:00",
-      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3",
-      "excerpt": "Rowohlt has dropped its planned German edition of Thélyson Orélien's novel after allegations of AI use and plagiarism (follow-up to the 10-22 CBC card on the Quebec publisher splitting with him).",
-      "rationale": "A follow-up with its own new action: a major German publisher cancelling a foreign edition over AI allegations shows the Orélien affair has crossed borders."
+      "title": "Amazon (AMZN) Curbs AI-Generated Book Payouts Through Stablecoin Fintechs",
+      "url": "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs",
+      "source": "GuruFocus (via The Information)",
+      "published_iso": "2026-12-01T14:51:30Z",
+      "og_image": "https://static.gurufocus.com/news-cards/0C000009EB.jpg",
+      "excerpt": "Amazon is restricting several Stripe-powered stablecoin payout providers used by self-publishers, a move aimed at operations mass-uploading AI-generated books to KDP.",
+      "rationale": "New KDP enforcement lever against AI book farms (cutting payout rails), directly actionable for self-publishers; distinct from the 09-25 KDP weekly title cap."
     },
     {
+      "rank": 4,
       "tool": "Books",
+      "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "title": "『みんな使ってる』ってことはないと思います――漫画家たちが相次いで生成AI不使用を宣言",
-      "url": "https://hashout.jp/ai/15108/",
-      "source": "shiritomo (hashout.jp)",
-      "published_iso": "2026-11-30T23:32:02+09:00",
-      "og_image": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png",
-      "excerpt": "After an X post claimed every professional mangaka already uses AI, a string of Japanese manga artists publicly declared that they do not use generative AI.",
-      "rationale": "A wave of public no-AI declarations from working Japanese manga artists is a new collective creator response, distinct from the single-creator Vinland Saga controversy of 11-09."
+      "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+      "url": "https://www.hani.co.kr/arti/culture/book/1289768.html",
+      "source": "한겨레",
+      "published_iso": "2026-11-30T15:49:00+09:00",
+      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+      "excerpt": "Pachinko author Min Jin Lee, in Seoul for her new novel American Hagwon, says she opted out of Anthropic's settlement because the company never apologised or admitted infringement: 'This is a crime.'",
+      "rationale": "Exclusive: a major author reveals she opted out of the Anthropic settlement — a new first-hand fact, not covered by the 11-27 payout-start card."
     },
     {
+      "rank": 5,
       "tool": "Books",
+      "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "title": "AI is reshaping the role of academic librarians, Elsevier study finds",
-      "url": "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124",
-      "source": "InPublishing",
-      "published_iso": "2026-11-30T09:08:23+00:00",
-      "og_image": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-      "excerpt": "In an Elsevier study, 83% of academic librarians name AI as the biggest driver of change in research, and 81% name AI misuse as the top threat to the scholarly record.",
-      "rationale": "New survey data on how AI is changing academic librarianship. It covers the library and scholarly side and is not in any prior card."
+      "title": "アンソロピックへ書籍大量販売、出版社団体「著作者対応窓口設置を」",
+      "url": "https://www.nikkei.com/article/DGXZQOUC2571K0V21C26A1000000/",
+      "source": "日本経済新聞",
+      "published_iso": "2026-11-25T17:45:14+09:00",
+      "og_image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77",
+      "excerpt": "The Japan Book Publishers Association sent distributor Nippan a second inquiry over bulk book sales to Anthropic, asking it to confirm whether the books were used for AI training and to set up a contact window for authors.",
+      "rationale": "Follow-up with a new formal action: the Japan Book Publishers Association's second written inquiry to Nippan demanding confirmation of AI-training use and an author contact window."
     }
   ],
   "dedup": {
     "checks": {
-      "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130": {
+      "https://www.thebookseller.com/news/oxford-university-press-names-slopaganda-its-word-of-the-year": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.publishersweekly.com/pw/by-topic/industry-news/libraries/article/101680-oxford-university-press-tests-connecting-its-content-to-chatgpt-edu.html",
         "new_action": ""
       },
-      "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315": {
-        "verdict": "new",
-        "nearest": "https://www.rtl.be/actu/les-editeurs-belges-veulent-un-label-sans-ia-pour-rassurer-les-lecteurs/2026-11-26/article/807924",
-        "new_action": ""
-      },
-      "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389": {
+      "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/": {
         "verdict": "follow-up",
-        "nearest": "https://www.cbc.ca/news/canada/montreal/quebec-authour-ai-scandal-thelyson-orelien-9.7390119",
-        "new_action": "Rowohlt cancels its planned German edition of Orélien's novel over the AI and plagiarism allegations"
+        "nearest": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
+        "new_action": "Canadian court ruling striking the authors' proposed class action against Meta for lack of jurisdiction"
       },
-      "https://hashout.jp/ai/15108/": {
+      "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs": {
         "verdict": "new",
-        "nearest": "https://comicbook.com/anime/news/ai-controversy-puts-critically-acclaimed-vinland-saga-creator-in-the-spotlight/",
+        "nearest": "https://janefriedman.com/amazon-kdp-limits-authors-to-two-titles-per-format-per-week/",
         "new_action": ""
       },
-      "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124": {
+      "https://www.hani.co.kr/arti/culture/book/1289768.html": {
         "verdict": "new",
-        "nearest": "https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/",
+        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1043087/anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
         "new_action": ""
+      },
+      "https://www.nikkei.com/article/DGXZQOUC2571K0V21C26A1000000/": {
+        "verdict": "follow-up",
+        "nearest": "https://japannews.yomiuri.co.jp/society/general-news/20261007-352595/",
+        "new_action": "Japan Book Publishers Association's second formal inquiry to Nippan demanding confirmation of AI-training use and an author contact window"
       }
     },
-    "note": "Dropped as duplicates or follow-ups with no new action: #7 Caine Prize clearance (= books 11-12 BBC, binding brief); #3 Radio-Canada Montreal fair and #21 Livres Hebdo op-ed (same Orélien cluster as the #2 pick; one per cluster); #5 Scholarly Kitchen ROSS analysis (commentary on the Third Circuit ROSS ruling, already carded 10-06 via PW 'AAP, Authors Guild applaud decision in ROSS case'); #1 ActuaLitte Audible Ask/recap (feature extension of the 10-02 and 11-17 Audible cards, no distinct new release; the 11-30 run dropped it for the same reason); #6 Jane Friedman process notes (analysis of the 11-27 Bookseller agent-drop story); #4 PW ALTA translators filing (one of the amicus briefs in the OpenAI case, carded 11-13); #14 NDR Carlsen NEINhorn (no new court step since 08-26); #13 Vartland (opinion, same Norway labelling theme as the #12 pick). Not picked on merit: #16 El Pais Scientific Reports (AI is only part of the story; ranked below the Elsevier data); #9 TechCrunch OpenAI sketchbook (borderline books fit, possible science overlap); #8, #17, #18, #19, #20 (explainer, celebrity, local, interview or feature pieces). Cross-section: published_urls.json is too large to read in full. Its books block was checked: none of the 5 pick URLs appear there, and the ROSS hit came from it. The orchestrator should exact-grep the 5 pick URLs and the key terms (Hoshi / 星新一賞, Bokhandlerforeningen / AI labelling Norway, Rowohlt / Orelien, mangaka no-AI declarations, Elsevier librarian study) across all sections before roll."
+    "note": "Dropped per curator brief: #6 WIRED 'Major Artists ... Pissing Off Fans With AI' (assigned to music). Dropped as same running story / commentary: #7 Jane Friedman process-notes essay (opinion on the 11-27 Bookseller 'author dropped by agent' story); #9 동아 헌책 6000권 (same running story as 08-05 B&P, 11-08 TechTimes, 11-15 Taiwan, 11-27 eanews 166톤 used-book buy-ups; anonymous inquiry, no distinct new buyer/action). Not picked on merit: #3 ActuaLitté 'Livres sans IA' (overview overlapping 11-27 RTL Belgian label and 11-07 Proudly Human), #4 and #8 opinion pieces, #11 윤고은 interview (commentary), #2 IPG/LBF training event (minor), #5 Livres Hebdo Assises (conference debate), #16 Wisevoter Spines (weak aggregator), #10 승정원일기 AI (good runner-up; first backfill if any pick is swapped). Nikkei nearest is assumed to be the 10-14 'books-nippan-anthropic-sales' card (Yomiuri URL in published_urls books, dated 10-14); orchestrator should confirm. Cross-section: no exact-grep tool available to this agent; slopaganda / KDP stablecoin / Min Jin Lee / Meta Canada should be verified against other sections' archive by the orchestrator."
   }
 }

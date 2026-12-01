@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "books",
   "cards": [
     {
-      "id": "books-hoshi-award-ends",
-      "source_lang": "ja",
+      "id": "books-oup-slopaganda-woty",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 응모 받아온 문학상\n호시 신이치상 14회로 끝",
-      "body": "1회부터 AI 응모를 받아온 닛케이 '호시 신이치상'이 14회로 끝난다.",
-      "mini_headline": "호시 신이치상 종료",
+      "headline": "Oxford 올해의 단어는\nslopaganda",
+      "body": "OUP 올해의 단어는 AI-made 선전물, 사용이 한 해 새 1,300% 늘었다.",
+      "mini_headline": "Oxford 올해의 단어, Slopaganda",
       "tool": "Books",
-      "source": "Nikkei Hoshi Shinichi Award (official)",
-      "url": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
+      "source": "The Bookseller",
+      "url": "https://www.thebookseller.com/news/oxford-university-press-names-slopaganda-its-word-of-the-year",
       "accent": "#f5a623",
       "motif": "swatch",
       "full": {
@@ -19,295 +19,185 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+            "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+            "cap": "© Shutterstock"
           },
           {
             "t": "p",
-            "x": "2013년 시작한 닛케이 '호시 신이치상'이 26년 제14회를 끝으로 막을 내린다. 제13회까지 응모작은 모두 2만9587편, 수상작은 152편에 이른다."
-          },
-          {
-            "t": "p",
-            "x": "출범 때부터 '인간 이외(인공지능 등)의 작품도 응모할 수 있다'고 못 박은 점이 이 상의 큰 특징이었다. 새 기술과 표현의 가능성에 눈을 돌리고 시대마다 달라지는 창작 방식을 받아들여, 다양한 발상과 상상력이 태어나는 자리가 되고자 했다. 14회를 이어 오며 창설 때 내건 역할을 어느 정도 해냈다고 보고 상을 마무리한다."
-          },
-          {
-            "t": "p",
-            "x": "호시 마리나 씨는 메시지에서 “제1회부터 AI를 쓴 작품을 받았고, 당시 영국 신문 가디언에 그 일이 기사로 실렸다”고 돌아봤다. ChatGPT4가 급속히 퍼진 제11회에는 아시자와 카모메 씨(제9회 수상자, 현재 게이오 SF센터 소속)가 AI 활용 작품을 위한 응모 요강을 고안했고, “그런 응모 요강도 세계 최초였다고 생각한다”고 했다."
-          },
-          {
-            "t": "p",
-            "x": "심사는 1월까지 이어지고 마지막 수상자는 2월 시상식에서 상을 받는다."
+            "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 골랐다. OUP는 이 단어를 “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의한다. 출판사 집계로는 지난 12개월 동안 사용이 1,300% 늘었다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "AI応募を認めた星新一賞\n第14回で終了へ",
-          "body": "第1回からAI作品の応募を認めてきた日経「星新一賞」が、第14回で終了する。",
-          "mini_headline": "星新一賞が終了へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
-              },
-              {
-                "t": "p",
-                "x": "2013年にスタートした日経「星新一賞」を、26年の第14回を最後に終了する。第13回までの応募作は合計2万9587作品、受賞作は152作品に上る。"
-              },
-              {
-                "t": "p",
-                "x": "発足当初より「人間以外（人工知能等）の作品も応募できる」としたことも、大きな特徴だった。新しい技術や表現の可能性にも目を向け、時代とともに変化する創作のあり方を受け入れながら、多様な発想や想像力が生まれる場を目指してきた。14回にわたる取り組みを通じて、創設当初に掲げた役割を一定程度果たすことができたとして、本賞の幕を下ろす。"
-              },
-              {
-                "t": "p",
-                "x": "星マリナ氏はメッセージで「第1回よりAIを使った作品を受けつけ、当時イギリスの新聞ガーディアンで、そのことが記事になりました」と振り返った。ChatGPT4が急速に普及した第11回では、葦沢かもめさん（第9回受賞者で、現在慶應SFセンター所属）がAIを利用した作品の応募要項を考案し、「そのような応募要項も世界初であったと思います」としている。"
-              },
-              {
-                "t": "p",
-                "x": "これから1月にかけて審査を行い、2月の授賞式で最後の受賞者を表彰する。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Hoshi Award that accepted AI\nto end with 14th edition",
-          "body": "Nikkei's Hoshi Shinichi Award, open to AI entries since its 1st edition, will end with its 14th.",
-          "mini_headline": "Hoshi Award to end",
+          "headline": "Oxford names slopaganda\nits word of the year",
+          "body": "Oxford University Press picked 'slopaganda', AI-made propaganda spread online, as usage rose 1,300% in a year.",
+          "mini_headline": "Slopaganda is Oxford's word",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Nikkei's Hoshi Shinichi Award, launched in 2013, will end with its 14th edition in '26. Entries through the 13th edition totaled 29,587 works, and 152 works have won."
-              },
-              {
-                "t": "p",
-                "x": "From the start, a defining feature was its rule that “works by non-humans (such as artificial intelligence) may also be submitted.” Looking to the possibilities of new technology and expression, and accepting ways of creating that change with the times, it aimed to be a place where diverse ideas and imagination could emerge. Having fulfilled, to a certain degree, the role it set out at its founding over 14 editions, the award will close."
-              },
-              {
-                "t": "p",
-                "x": "In a message, Marina Hoshi recalled: “From the 1st edition we accepted works made with AI, and at the time the British newspaper the Guardian ran an article about it.” At the 11th edition, as ChatGPT4 spread rapidly, Kamome Ashizawa (a 9th-edition winner, now with the Keio SF Center) devised entry guidelines for works using AI, and says, “I think those entry guidelines were also a world first.”"
-              },
-              {
-                "t": "p",
-                "x": "Judging will run through January, and the final winners will be honored at the awards ceremony in February."
+                "x": "Oxford University Press (OUP) has named ‘slopaganda’ as the Oxford Word of the Year 2026. Defined as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media”, its usage has increased by 1,300% in the past 12 months, according to the publisher."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 응모 받아온 문학상\n호시 신이치상 14회로 끝",
-          "body": "1회부터 AI 응모를 받아온 닛케이 '호시 신이치상'이 14회로 끝난다.",
-          "mini_headline": "호시 신이치상 종료",
+          "headline": "Oxford 올해의 단어는\nslopaganda",
+          "body": "OUP 올해의 단어는 AI-made 선전물, 사용이 한 해 새 1,300% 늘었다.",
+          "mini_headline": "Oxford 올해의 단어, Slopaganda",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "2013년 시작한 닛케이 '호시 신이치상'이 26년 제14회를 끝으로 막을 내린다. 제13회까지 응모작은 모두 2만9587편, 수상작은 152편에 이른다."
+                "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 골랐다. OUP는 이 단어를 “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의한다. 출판사 집계로는 지난 12개월 동안 사용이 1,300% 늘었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Oxford、今年の言葉に\nslopagandaを選出",
+          "body": "OUP今年の言葉はAI-madeのプロパガンダを指し、使用は一年で1,300%増えた。",
+          "mini_headline": "Oxfordの言葉はSlopaganda",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "출범 때부터 '인간 이외(인공지능 등)의 작품도 응모할 수 있다'고 못 박은 점이 이 상의 큰 특징이었다. 새 기술과 표현의 가능성에 눈을 돌리고 시대마다 달라지는 창작 방식을 받아들여, 다양한 발상과 상상력이 태어나는 자리가 되고자 했다. 14회를 이어 오며 창설 때 내건 역할을 어느 정도 해냈다고 보고 상을 마무리한다."
-              },
-              {
-                "t": "p",
-                "x": "호시 마리나 씨는 메시지에서 “제1회부터 AI를 쓴 작품을 받았고, 당시 영국 신문 가디언에 그 일이 기사로 실렸다”고 돌아봤다. ChatGPT4가 급속히 퍼진 제11회에는 아시자와 카모메 씨(제9회 수상자, 현재 게이오 SF센터 소속)가 AI 활용 작품을 위한 응모 요강을 고안했고, “그런 응모 요강도 세계 최초였다고 생각한다”고 했다."
-              },
-              {
-                "t": "p",
-                "x": "심사는 1월까지 이어지고 마지막 수상자는 2월 시상식에서 상을 받는다."
+                "x": "Oxford University Press（OUP）は「slopaganda」をOxford Word of the Year 2026に選んだ。「生成人工知能を使って作られ、オンラインで、とりわけソーシャルメディアを通じて広く拡散される低品質なプロパガンダ」と定義されるこの語の使用は、同社によると過去12か月で1,300%増加した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "曾接受AI投稿的星新一奖\n将于第14届后停办",
-          "body": "自第1届起就接受AI作品投稿的日经“星新一奖”，将在第14届后停办。",
-          "mini_headline": "星新一奖将停办",
+          "headline": "Oxford年度词汇\n选定slopaganda",
+          "body": "OUP选出slopaganda，指AI-made的网络宣传，一年内使用量增长1,300%。",
+          "mini_headline": "Slopaganda成为Oxford年度词",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "2013年创立的日经“星新一奖”，将于26年第14届后停办。截至第13届，投稿作品累计2万9587部，获奖作品达152部。"
-              },
-              {
-                "t": "p",
-                "x": "该奖自创立之初便规定“人类以外（人工智能等）的作品也可投稿”，这也是它的一大特色。它关注新技术与新表达的可能，接纳随时代变化的创作方式，力求成为孕育多样构想与想象力的平台。主办方认为，经过14届的耕耘，已在一定程度上完成了创立时设定的使命，因此让该奖落幕。"
-              },
-              {
-                "t": "p",
-                "x": "星マリナ在致辞中回顾说：“我们从第1届起就接受使用AI的作品，当时英国《卫报》还为此刊发了报道。”在ChatGPT4迅速普及的第11届，葦沢かもめ（第9届获奖者，现属庆应SF中心）设计了使用AI作品的投稿规则，并表示：“我想这样的投稿规则也是世界首创。”"
-              },
-              {
-                "t": "p",
-                "x": "评审将持续到1月，并在2月的颁奖典礼上表彰最后一届获奖者。"
+                "x": "Oxford University Press（OUP）将“slopaganda”评为Oxford Word of the Year 2026。该词被定义为“利用生成式人工智能制作、在网上尤其是通过社交媒体广泛传播的低质量宣传”，据该出版社称，其使用量在过去12个月内增长了1,300%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El premio Hoshi, que aceptó AI,\ncerrará en su 14.ª edición",
-          "body": "El premio Hoshi Shinichi de Nikkei, que admite obras de AI desde su 1.ª edición, terminará con la 14.ª.",
-          "mini_headline": "Fin del premio Hoshi",
+          "headline": "Oxford elige slopaganda\ncomo su palabra del año",
+          "body": "Oxford University Press eligió 'slopaganda', propaganda AI-made difundida en línea, cuyo uso subió 1,300% en un año.",
+          "mini_headline": "Slopaganda, la palabra de Oxford",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "El premio Hoshi Shinichi de Nikkei, creado en 2013, terminará con su 14.ª edición en el '26. Hasta la 13.ª edición recibió en total 29587 obras, y las premiadas suman 152."
-              },
-              {
-                "t": "p",
-                "x": "Desde el inicio se distinguió por establecer que «también pueden presentarse obras de no humanos (inteligencia artificial, etc.)». Atento a las posibilidades de nuevas tecnologías y formas de expresión, y aceptando modos de crear que cambian con los tiempos, aspiró a ser un espacio donde surgieran ideas e imaginación diversas. Tras 14 ediciones, considera que ha cumplido en cierta medida el papel que se fijó al nacer y pone fin al premio."
-              },
-              {
-                "t": "p",
-                "x": "En un mensaje, Marina Hoshi recordó: «Desde la 1.ª edición aceptamos obras hechas con AI, y entonces el periódico británico The Guardian publicó un artículo sobre ello». En la 11.ª edición, cuando ChatGPT4 se extendió con rapidez, Kamome Ashizawa (premiado en la 9.ª edición y hoy en el Centro SF de Keio) ideó las bases para obras que usan AI, y afirma: «Creo que esas bases también fueron las primeras del mundo»."
-              },
-              {
-                "t": "p",
-                "x": "El jurado deliberará hasta enero, y los últimos ganadores recibirán su premio en la ceremonia de febrero."
+                "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Hoshi Award that accepted AI\nto end with 14th edition",
-          "body": "Nikkei's Hoshi Shinichi Award, open to AI entries since its 1st edition, will end with its 14th.",
-          "mini_headline": "Hoshi Award to end",
+        "ko": {
+          "headline": "Oxford 올해의 단어\nslopaganda 선정",
+          "body": "OUP 올해의 단어는 AI-made 선전물로, 한 해 사용이 1,300% 늘었다.",
+          "mini_headline": "Oxford 올해의 단어는 Slopaganda",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Nikkei's Hoshi Shinichi Award, launched in 2013, will end with its 14th edition in '26. Entries through the 13th edition totaled 29,587 works, and 152 works have won."
-              },
-              {
-                "t": "p",
-                "x": "From the start, a defining feature was its rule that “works by non-humans (such as artificial intelligence) may also be submitted.” Looking to the possibilities of new technology and expression, and accepting ways of creating that change with the times, it aimed to be a place where diverse ideas and imagination could emerge. Having fulfilled, to a certain degree, the role it set out at its founding over 14 editions, the award will close."
-              },
-              {
-                "t": "p",
-                "x": "In a message, Marina Hoshi recalled: “From the 1st edition we accepted works made with AI, and at the time the British newspaper the Guardian ran an article about it.” At the 11th edition, as ChatGPT4 spread rapidly, Kamome Ashizawa (a 9th-edition winner, now with the Keio SF Center) devised entry guidelines for works using AI, and says, “I think those entry guidelines were also a world first.”"
-              },
-              {
-                "t": "p",
-                "x": "Judging will run through January, and the final winners will be honored at the awards ceremony in February."
+                "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 선정했다. “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의되는 이 단어는 출판사에 따르면 지난 12개월 동안 사용이 1,300% 늘었다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 응모 받아온 문학상\n호시 신이치상 14회로 끝",
-          "body": "1회부터 AI 응모를 받아온 닛케이 '호시 신이치상'이 14회로 끝난다.",
-          "mini_headline": "호시 신이치상 종료",
+        "ja": {
+          "headline": "Oxford、今年の言葉に\nslopagandaを選出",
+          "body": "OUP今年の言葉はAI-madeのプロパガンダを指し、使用は一年で1,300%増えた。",
+          "mini_headline": "Oxfordの言葉はSlopaganda",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "2013년 시작한 닛케이 '호시 신이치상'이 26년 제14회를 끝으로 막을 내린다. 제13회까지 응모작은 모두 2만9587편, 수상작은 152편에 이른다."
-              },
-              {
-                "t": "p",
-                "x": "출범 때부터 '인간 이외(인공지능 등)의 작품도 응모할 수 있다'고 한 점도 큰 특징이었다. 새로운 기술과 표현의 가능성에 눈을 돌리고, 시대에 따라 바뀌는 창작 방식을 받아들이며 다양한 발상과 상상력이 태어나는 자리를 지향해 왔다. 14회에 걸친 활동으로 창설 때 내건 역할을 어느 정도 해냈다고 보고 상을 마무리한다."
-              },
-              {
-                "t": "p",
-                "x": "호시 마리나 씨는 메시지에서 “제1회부터 AI를 쓴 작품을 받았고, 당시 영국 신문 가디언에 그 일이 기사로 실렸다”고 돌아봤다. ChatGPT4가 빠르게 퍼진 제11회에는 아시자와 카모메 씨(제9회 수상자, 현재 게이오 SF센터 소속)가 AI를 활용한 작품의 응모 요강을 고안했고, “그런 응모 요강도 세계 최초였다고 생각한다”고 했다."
-              },
-              {
-                "t": "p",
-                "x": "앞으로 1월까지 심사를 진행하고, 2월 시상식에서 마지막 수상자를 시상한다."
+                "x": "Oxford University Press（OUP）は「slopaganda」をOxford Word of the Year 2026に選んだ。「生成人工知能を使って作られ、オンラインで、とりわけソーシャルメディアを通じて広く拡散される低品質なプロパガンダ」と定義されるこの語の使用は、同社によると過去12か月で1,300%増加した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "曾接受AI投稿的星新一奖\n将于第14届后停办",
-          "body": "自第1届起就接受AI作品投稿的日经“星新一奖”，将在第14届后停办。",
-          "mini_headline": "星新一奖将停办",
+          "headline": "Oxford年度词汇\n选定slopaganda",
+          "body": "OUP选出slopaganda，指AI-made的网络宣传，一年内使用量增长1,300%。",
+          "mini_headline": "Slopaganda成为Oxford年度词",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "2013年创立的日经“星新一奖”，将于26年第14届后停办。截至第13届，投稿作品累计2万9587部，获奖作品达152部。"
-              },
-              {
-                "t": "p",
-                "x": "该奖自创立之初便规定“人类以外（人工智能等）的作品也可投稿”，这也是它的一大特色。它关注新技术与新表达的可能，接纳随时代变化的创作方式，力求成为孕育多样构想与想象力的平台。主办方认为，经过14届的耕耘，已在一定程度上完成了创立时设定的使命，因此让该奖落幕。"
-              },
-              {
-                "t": "p",
-                "x": "星マリナ在致辞中回顾说：“我们从第1届起就接受使用AI的作品，当时英国《卫报》还为此刊发了报道。”在ChatGPT4迅速普及的第11届，葦沢かもめ（第9届获奖者，现属庆应SF中心）设计了使用AI作品的投稿规则，并表示：“我想这样的投稿规则也是世界首创。”"
-              },
-              {
-                "t": "p",
-                "x": "评审将持续到1月，并在2月的颁奖典礼上表彰最后一届获奖者。"
+                "x": "Oxford University Press（OUP）将“slopaganda”评为Oxford Word of the Year 2026。该词被定义为“利用生成式人工智能制作、在网上尤其是通过社交媒体广泛传播的低质量宣传”，据该出版社称，其使用量在过去12个月内增长了1,300%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El premio Hoshi, que aceptó AI,\ncerrará en su 14.ª edición",
-          "body": "El premio Hoshi Shinichi de Nikkei, que admite obras de AI desde su 1.ª edición, terminará con la 14.ª.",
-          "mini_headline": "Fin del premio Hoshi",
+          "headline": "Oxford elige slopaganda\ncomo su palabra del año",
+          "body": "Oxford University Press eligió 'slopaganda', propaganda AI-made difundida en línea, cuyo uso subió 1,300% en un año.",
+          "mini_headline": "Slopaganda, la palabra de Oxford",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hoshiaward.nikkei.co.jp/information/images/hoshiaward.jpg?v14"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+                "cap": "© Shutterstock"
               },
               {
                 "t": "p",
-                "x": "El premio Hoshi Shinichi de Nikkei, creado en 2013, terminará con su 14.ª edición en el '26. Hasta la 13.ª edición recibió en total 29587 obras, y las premiadas suman 152."
-              },
-              {
-                "t": "p",
-                "x": "Desde el inicio se distinguió por establecer que «también pueden presentarse obras de no humanos (inteligencia artificial, etc.)». Atento a las posibilidades de nuevas tecnologías y formas de expresión, y aceptando modos de crear que cambian con los tiempos, aspiró a ser un espacio donde surgieran ideas e imaginación diversas. Tras 14 ediciones, considera que ha cumplido en cierta medida el papel que se fijó al nacer y pone fin al premio."
-              },
-              {
-                "t": "p",
-                "x": "En un mensaje, Marina Hoshi recordó: «Desde la 1.ª edición aceptamos obras hechas con AI, y entonces el periódico británico The Guardian publicó un artículo sobre ello». En la 11.ª edición, cuando ChatGPT4 se extendió con rapidez, Kamome Ashizawa (premiado en la 9.ª edición y hoy en el Centro SF de Keio) ideó las bases para obras que usan AI, y afirma: «Creo que esas bases también fueron las primeras del mundo»."
-              },
-              {
-                "t": "p",
-                "x": "El jurado deliberará hasta enero, y los últimos ganadores recibirán su premio en la ceremonia de febrero."
+                "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
               }
             ]
           }
@@ -315,15 +205,15 @@
       }
     },
     {
-      "id": "books-norway-ki-labelling",
-      "source_lang": "no",
+      "id": "books-meta-canada-authors-ruling",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "서점업계, 책 속\nAI(KI-bruk) 표시",
-      "body": "Bokhandlerforeningen·ARK·Norli가 KI 표시안을 냈다.",
-      "mini_headline": "KI 사용 도서에 표시",
+      "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
+      "body": "캐나다 법원이 관할권이 없다며 작가들의 Meta AI 집단소송을 각하했다.",
+      "mini_headline": "Meta, 캐나다 작가 소송서 이겨",
       "tool": "Books",
-      "source": "Samtiden",
-      "url": "https://www.samtiden.no/bok/bokhandlerne-vil-ha-merking-av-ki-bruk-i-boker/1473315",
+      "source": "National Post",
+      "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/",
       "accent": "#0070f3",
       "motif": "swatch",
       "full": {
@@ -331,272 +221,345 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-            "cap": "Bokhandlerforeningen 대표 Anne Schiøtz, ARK 마케팅 책임자 Hedda Kongtorp, Norli 마케팅·홍보 이사 Caroline Heitmann."
+            "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+            "cap": "2023년 1월 12일 프랑스에서 찍은 사진. 태블릿 화면에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
           },
           {
             "t": "p",
-            "x": "Bokhandlerforeningen, ARK, Norli가 책 제작에 KI(AI)를 썼을 때 이를 어떻게 표시할지 담은 지침안을 내놓았다."
+            "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들의 집단소송 시도를 무산시켰다. 작가들은 Meta가 인공지능 애플리케이션을 만들면서 자신들의 글을 허락 없이 썼다고 주장해 왔다."
           },
           {
             "t": "p",
-            "x": "ARK, Norli, Bokhandlerforeningen은 KI-generert(AI 생성) 텍스트·삽화·표지·번역이 들어간 책에 표시를 붙이자고 했다. 업계가 함께 쓰는 표시 제도를 만드는 게 목표다."
+            "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델을 학습시키려고 “섀도 라이브러리”에서 자신들의 책을 모았다고 주장했다. 손해배상과 Meta 수익 산정을 요구했고, 사용이 확인된 저작물마다 최소 $20,000를 청구했다."
+          },
+          {
+            "t": "p",
+            "x": "연방법원 심리에서 Meta는 이를 부인하지 않았다. 대신 그 어떤 일도 캐나다에서 벌어지지 않았다고 맞섰다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 했다."
+          },
+          {
+            "t": "p",
+            "x": "Meta는 소장을 각하해 달라고 신청했고, 연방법원 Jocelyne Gagné 판사가 이를 받아들였다. 판사는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
+          },
+          {
+            "t": "p",
+            "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 짚었다."
           }
         ]
       },
       "text": {
-        "_src": {
-          "headline": "Bokhandlerne vil merke\nKI-bruk i bøker",
-          "body": "Bokhandlerforeningen, ARK og Norli har laget utkast til en veileder for merking av bøker der KI er brukt.",
-          "mini_headline": "Bøker skal merkes for KI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Anne Schiøtz, direktør i Bokhandlerforeningen, Hedda Kongtorp, markedssjef i ARK og Caroline Heitmann, markeds- og informasjonsdirektør i Norli."
-              },
-              {
-                "t": "p",
-                "x": "Bokhandlerforeningen, ARK og Norli har laget forslag til en veileder for hvordan bøker skal merkes, dersom KI er brukt ved fremstilling av bøker."
-              },
-              {
-                "t": "p",
-                "x": "ARK, Norli og Bokhandlerforeningen foreslår merking av bøker med KI-generert tekst, illustrasjoner, omslag eller oversettelser. Målet er en felles merkeordning for bokbransjen."
-              }
-            ]
-          },
-          "lang": "no"
-        },
         "en": {
-          "headline": "Booksellers plan labels for\nAI use (KI-bruk) in books",
-          "body": "Bokhandlerforeningen, ARK and Norli have drafted a guide for labelling books where AI (KI) is used.",
-          "mini_headline": "Books to be labelled for AI (KI)",
+          "headline": "Canadian court strikes authors'\nAI class action against Meta",
+          "body": "A Canadian court struck authors' proposed class action over books used to train Meta's AI for lack of jurisdiction.",
+          "mini_headline": "Meta beats Canadian authors' suit",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Anne Schiøtz, director of Bokhandlerforeningen; Hedda Kongtorp, marketing manager at ARK; and Caroline Heitmann, marketing and communications director at Norli."
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "This picture taken on January 12, 2023 in France shows a tablet displaying the logo of the company Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen, ARK and Norli have drafted a proposed guide for how books should be labelled if AI (KI) is used in producing them."
+                "x": "Global technology giant Meta, owner of Facebook, successfully killed a proposed class-action lawsuit launched by Canadian authors over unauthorized use of their writing to build artificial intelligence applications."
               },
               {
                 "t": "p",
-                "x": "ARK, Norli and Bokhandlerforeningen propose labelling books with AI-generated (KI-generert) text, illustrations, covers or translations. The goal is a common labelling scheme for the book trade."
+                "x": "Four authors launched the suit against Facebook Canada Ltd. and Meta Platforms, Inc. in April 2025, alleging Meta gathered their books through “shadow libraries” to train its Llama models. They sought damages and an accounting of Meta profits, or at least $20,000 for each copyrighted work found to have been used."
+              },
+              {
+                "t": "p",
+                "x": "At Federal Court proceedings, Meta didn’t deny doing that — but said none of it happened in Canada. “The datasets were downloaded in the United States. They were not used in Canada, and they were not trained on in Canada,” Meta’s James Beldock told court."
+              },
+              {
+                "t": "p",
+                "x": "Federal Court Judge Jocelyne Gagné granted Meta’s motion to strike the statement of claim. “I am of the view that it is plain and obvious that the plaintiffs’ claim is doomed to fail for lack of subject-matter jurisdiction,” she wrote."
+              },
+              {
+                "t": "p",
+                "x": "Laura Rock Gaughan of the Association of Canadian Publishers said: “Our understanding is that it’s solely about jurisdiction — there’s been no finding about copyright infringement.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "서점업계, 책 속\nAI(KI-bruk) 표시",
-          "body": "Bokhandlerforeningen·ARK·Norli가 KI 표시안을 냈다.",
-          "mini_headline": "KI 사용 도서에 표시",
+          "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
+          "body": "캐나다 법원이 관할권이 없다며 작가들의 Meta AI 집단소송을 각하했다.",
+          "mini_headline": "Meta, 캐나다 작가 소송서 이겨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 대표 Anne Schiøtz, ARK 마케팅 책임자 Hedda Kongtorp, Norli 마케팅·홍보 이사 Caroline Heitmann."
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "2023년 1월 12일 프랑스에서 찍은 사진. 태블릿 화면에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen, ARK, Norli가 책 제작에 KI(AI)를 썼을 때 이를 어떻게 표시할지 담은 지침안을 내놓았다."
+                "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들의 집단소송 시도를 무산시켰다. 작가들은 Meta가 인공지능 애플리케이션을 만들면서 자신들의 글을 허락 없이 썼다고 주장해 왔다."
               },
               {
                 "t": "p",
-                "x": "ARK, Norli, Bokhandlerforeningen은 KI-generert(AI 생성) 텍스트·삽화·표지·번역이 들어간 책에 표시를 붙이자고 했다. 업계가 함께 쓰는 표시 제도를 만드는 게 목표다."
+                "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델을 학습시키려고 “섀도 라이브러리”에서 자신들의 책을 모았다고 주장했다. 손해배상과 Meta 수익 산정을 요구했고, 사용이 확인된 저작물마다 최소 $20,000를 청구했다."
+              },
+              {
+                "t": "p",
+                "x": "연방법원 심리에서 Meta는 이를 부인하지 않았다. 대신 그 어떤 일도 캐나다에서 벌어지지 않았다고 맞섰다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 했다."
+              },
+              {
+                "t": "p",
+                "x": "Meta는 소장을 각하해 달라고 신청했고, 연방법원 Jocelyne Gagné 판사가 이를 받아들였다. 판사는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "書店業界が本の\nAI(KI-bruk)を表示",
-          "body": "Bokhandlerforeningen・ARK・Norliが KI 表示指針案を作った。",
-          "mini_headline": "KI 利用の本に表示",
+          "headline": "カナダ裁判所、作家の\nMetaへのAI訴訟退ける",
+          "body": "カナダの裁判所は管轄権がないとして、MetaのAI学習を巡る作家の集団訴訟を退けた。",
+          "mini_headline": "Meta、カナダ作家の訴訟に勝つ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 代表 Anne Schiøtz、ARK マーケティング責任者 Hedda Kongtorp、Norli マーケティング・広報担当ディレクター Caroline Heitmann。"
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "2023年1月12日にフランスで撮影された、Metaのロゴを表示したタブレット。(LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen、ARK、Norli は、本の制作に KI(AI)が使われた場合の表示方法を定める指針案をまとめた。"
+                "x": "Facebookを傘下に持つ世界的テック大手Metaは、人工知能アプリケーションの構築に作品を無断で使われたとしてカナダの作家たちが起こそうとした集団訴訟を退けることに成功した。"
               },
               {
                 "t": "p",
-                "x": "ARK、Norli、Bokhandlerforeningen は、KI-generert(AI 生成)の本文、挿絵、表紙、翻訳を含む本への表示を提案している。目標は書籍業界共通の表示制度だ。"
+                "x": "四人の作家は2025年4月、Facebook Canada Ltd.とMeta Platforms, Inc.を相手取って提訴し、MetaがLlamaモデルの学習のために「シャドーライブラリー」経由で自分たちの本を集めたと主張した。損害賠償とMetaの利益の算定、あるいは使用が確認された著作物ごとに少なくとも$20,000を求めていた。"
+              },
+              {
+                "t": "p",
+                "x": "連邦裁判所での審理で、Metaはその行為を否定しなかったが、いずれもカナダでは起きていないと主張した。Meta側のJames Beldockは法廷で「データセットは米国でダウンロードされた。カナダでは使われておらず、カナダで学習にも使われていない」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "連邦裁判所のJocelyne Gagné判事は、訴状の却下を求めるMetaの申し立てを認めた。「原告の請求が事物管轄の欠如により失敗に終わることは明白だと考える」と判事は記した。"
+              },
+              {
+                "t": "p",
+                "x": "Association of Canadian Publishers（カナダ出版社協会）のLaura Rock Gaughanは「我々の理解では、これはもっぱら管轄権の問題であり、著作権侵害についての判断は示されていない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "书商拟在图书上标注\nKI-bruk(AI 使用)",
-          "body": "Bokhandlerforeningen、ARK、Norli 起草 KI 使用标注指南。",
-          "mini_headline": "使用 KI 的图书将被标注",
+          "headline": "加拿大法院驳回作家\n针对Meta的AI集体诉讼",
+          "body": "加拿大法院以缺乏管辖权为由，驳回作家就Meta用书训练AI提起的拟议集体诉讼。",
+          "mini_headline": "Meta胜诉加拿大作家诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 总监 Anne Schiøtz、ARK 市场主管 Hedda Kongtorp 和 Norli 市场与信息总监 Caroline Heitmann。"
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "这张照片摄于2023年1月12日的法国，平板电脑上显示着Meta公司的标志。（LIONEL BONAVENTURE / AFP via Getty Images）"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen、ARK 和 Norli 拟定了一份指南草案，说明图书制作中使用 KI(AI)时应如何标注。"
+                "x": "Facebook母公司、全球科技巨头Meta成功驳回了一起由加拿大作家发起的拟议集体诉讼，作家们指控其未经授权使用他们的作品开发人工智能应用。"
               },
               {
                 "t": "p",
-                "x": "ARK、Norli 和 Bokhandlerforeningen 提议，对含有 KI-generert(AI 生成)文本、插图、封面或译文的图书进行标注。目标是建立图书行业统一的标注制度。"
+                "x": "四位作家于2025年4月起诉Facebook Canada Ltd.和Meta Platforms, Inc.，指控Meta通过“影子图书馆”获取他们的书籍来训练Llama模型。他们要求损害赔偿并核算Meta的利润，或对每部被认定使用过的受版权保护作品至少赔偿$20,000。"
+              },
+              {
+                "t": "p",
+                "x": "在联邦法院的审理中，Meta并未否认这一点，但表示这些行为都不是在加拿大发生的。Meta方面的James Beldock在法庭上说：“数据集是在美国下载的。它们没有在加拿大使用，也没有在加拿大用于训练。”"
+              },
+              {
+                "t": "p",
+                "x": "联邦法院法官Jocelyne Gagné批准了Meta撤销起诉书的动议。她写道：“我认为，原告的诉求因缺乏事物管辖权而注定失败，这一点显而易见。”"
+              },
+              {
+                "t": "p",
+                "x": "加拿大出版商协会（Association of Canadian Publishers）的Laura Rock Gaughan表示：“据我们理解，这只涉及管辖权问题，并未就版权侵权作出任何认定。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las librerías quieren etiquetar\nla IA (KI-bruk) en los libros",
-          "body": "Bokhandlerforeningen, ARK y Norli han redactado una guía para etiquetar libros en los que se usa IA (KI).",
-          "mini_headline": "Etiquetas para libros con IA (KI)",
+          "headline": "Tribunal de Canadá anula demanda\nde autores sobre AI contra Meta",
+          "body": "Un tribunal canadiense anuló por falta de jurisdicción la demanda de autores contra Meta por entrenar su AI con libros.",
+          "mini_headline": "Meta gana a autores canadienses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Anne Schiøtz, directora de Bokhandlerforeningen; Hedda Kongtorp, jefa de marketing de ARK, y Caroline Heitmann, directora de marketing e información de Norli."
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "Esta imagen, tomada el 12 de enero de 2023 en Francia, muestra una tableta con el logotipo de la empresa Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen, ARK y Norli han elaborado una propuesta de guía sobre cómo etiquetar los libros cuando se ha usado IA (KI) en su producción."
+                "x": "El gigante tecnológico Meta, propietario de Facebook, logró frenar una propuesta de demanda colectiva presentada por autores canadienses por el uso no autorizado de sus textos para crear aplicaciones de inteligencia artificial."
               },
               {
                 "t": "p",
-                "x": "ARK, Norli y Bokhandlerforeningen proponen etiquetar los libros con texto, ilustraciones, cubiertas o traducciones KI-generert (generados con IA). El objetivo es un sistema de etiquetado común para el sector del libro."
+                "x": "Cuatro autores presentaron la demanda contra Facebook Canada Ltd. y Meta Platforms, Inc. en abril de 2025, alegando que Meta reunió sus libros a través de “bibliotecas en la sombra” para entrenar sus modelos Llama. Reclamaban daños y una rendición de cuentas de los beneficios de Meta, o al menos $20,000 por cada obra protegida que se demostrara utilizada."
+              },
+              {
+                "t": "p",
+                "x": "En el proceso ante el Tribunal Federal, Meta no negó haberlo hecho, pero afirmó que nada de ello ocurrió en Canadá. “Los conjuntos de datos se descargaron en Estados Unidos. No se usaron en Canadá ni se entrenó con ellos en Canadá”, dijo ante el tribunal James Beldock, de Meta."
+              },
+              {
+                "t": "p",
+                "x": "La jueza del Tribunal Federal Jocelyne Gagné aceptó la moción de Meta para desestimar la demanda. “Considero evidente y manifiesto que la pretensión de los demandantes está condenada al fracaso por falta de competencia material”, escribió."
+              },
+              {
+                "t": "p",
+                "x": "Laura Rock Gaughan, de la Association of Canadian Publishers, dijo: “Entendemos que se trata únicamente de la jurisdicción; no ha habido ningún pronunciamiento sobre infracción de derechos de autor”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Booksellers plan labels for\nAI use (KI-bruk) in books",
-          "body": "Bokhandlerforeningen, ARK and Norli have drafted a guide for labelling books where AI (KI) is used.",
-          "mini_headline": "Books to be labelled for AI (KI)",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Anne Schiøtz, director of Bokhandlerforeningen; Hedda Kongtorp, marketing manager at ARK; and Caroline Heitmann, marketing and communications director at Norli."
-              },
-              {
-                "t": "p",
-                "x": "Bokhandlerforeningen, ARK and Norli have drafted a proposed guide for how books should be labelled if AI (KI) is used in producing them."
-              },
-              {
-                "t": "p",
-                "x": "ARK, Norli and Bokhandlerforeningen propose labelling books with AI-generated (KI-generert) text, illustrations, covers or translations. The goal is a common labelling scheme for the book trade."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "서점업계, 책 속\nAI(KI-bruk) 표시",
-          "body": "Bokhandlerforeningen·ARK·Norli가 KI 표시안을 냈다.",
-          "mini_headline": "KI 사용 도서에 표시",
+          "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
+          "body": "캐나다 법원이 관할권 부족을 들어 작가들의 Meta AI 집단소송을 각하했다.",
+          "mini_headline": "Meta, 캐나다 작가 소송 이겨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 대표 Anne Schiøtz, ARK 마케팅 책임자 Hedda Kongtorp, Norli 마케팅·홍보 이사 Caroline Heitmann."
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "2023년 1월 12일 프랑스에서 촬영한 사진으로, 태블릿에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen, ARK, Norli는 책을 만들 때 KI(AI)를 썼다면 어떻게 표시할지 정한 지침안을 마련했다."
+                "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들이 인공지능 애플리케이션을 만드는 데 자신들의 글을 무단으로 썼다며 제기한 집단소송 시도를 무산시켰다."
               },
               {
                 "t": "p",
-                "x": "ARK, Norli, Bokhandlerforeningen은 KI-generert(AI 생성) 텍스트, 삽화, 표지, 번역이 들어간 책에 표시를 붙이자고 제안했다. 목표는 도서 업계 공통의 표시 제도다."
+                "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델 학습을 위해 “섀도 라이브러리”에서 자신들의 책을 모았다는 주장이다. 이들은 손해배상과 Meta 수익 산정을 요구했고, 최소한 사용이 확인된 저작물마다 $20,000를 청구했다."
+              },
+              {
+                "t": "p",
+                "x": "연방법원 심리에서 Meta는 그 사실을 부인하지 않았다. 다만 어느 것도 캐나다에서 일어나지 않았다고 했다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "연방법원 Jocelyne Gagné 판사는 소장을 각하해 달라는 Meta의 신청을 받아들였다. 그는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "書店業界が本の\nAI(KI-bruk)を表示",
-          "body": "Bokhandlerforeningen・ARK・Norliが KI 表示指針案を作った。",
-          "mini_headline": "KI 利用の本に表示",
+          "headline": "カナダ裁判所、作家の\nMetaへのAI訴訟退ける",
+          "body": "カナダの裁判所は管轄権がないとして、MetaのAI学習を巡る作家の集団訴訟を退けた。",
+          "mini_headline": "Meta、カナダ作家の訴訟に勝つ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 代表 Anne Schiøtz、ARK マーケティング責任者 Hedda Kongtorp、Norli マーケティング・広報担当ディレクター Caroline Heitmann。"
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "2023年1月12日にフランスで撮影された、Metaのロゴを表示したタブレット。(LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen、ARK、Norli は、本の制作に KI(AI)が使われた場合の表示方法を定める指針案をまとめた。"
+                "x": "Facebookを傘下に持つ世界的テック大手Metaは、人工知能アプリケーションの構築に作品を無断で使われたとしてカナダの作家たちが起こそうとした集団訴訟を退けることに成功した。"
               },
               {
                 "t": "p",
-                "x": "ARK、Norli、Bokhandlerforeningen は、KI-generert(AI 生成)の本文、挿絵、表紙、翻訳を含む本への表示を提案している。目標は書籍業界共通の表示制度だ。"
+                "x": "四人の作家は2025年4月、Facebook Canada Ltd.とMeta Platforms, Inc.を相手取って提訴し、MetaがLlamaモデルの学習のために「シャドーライブラリー」経由で自分たちの本を集めたと主張した。損害賠償とMetaの利益の算定、あるいは使用が確認された著作物ごとに少なくとも$20,000を求めていた。"
+              },
+              {
+                "t": "p",
+                "x": "連邦裁判所での審理で、Metaはその行為を否定しなかったが、いずれもカナダでは起きていないと主張した。Meta側のJames Beldockは法廷で「データセットは米国でダウンロードされた。カナダでは使われておらず、カナダで学習にも使われていない」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "連邦裁判所のJocelyne Gagné判事は、訴状の却下を求めるMetaの申し立てを認めた。「原告の請求が事物管轄の欠如により失敗に終わることは明白だと考える」と判事は記した。"
+              },
+              {
+                "t": "p",
+                "x": "Association of Canadian Publishers（カナダ出版社協会）のLaura Rock Gaughanは「我々の理解では、これはもっぱら管轄権の問題であり、著作権侵害についての判断は示されていない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "书商拟在图书上标注\nKI-bruk(AI 使用)",
-          "body": "Bokhandlerforeningen、ARK、Norli 起草 KI 使用标注指南。",
-          "mini_headline": "使用 KI 的图书将被标注",
+          "headline": "加拿大法院驳回作家\n针对Meta的AI集体诉讼",
+          "body": "加拿大法院以缺乏管辖权为由，驳回作家就Meta用书训练AI提起的拟议集体诉讼。",
+          "mini_headline": "Meta胜诉加拿大作家诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Bokhandlerforeningen 总监 Anne Schiøtz、ARK 市场主管 Hedda Kongtorp 和 Norli 市场与信息总监 Caroline Heitmann。"
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "这张照片摄于2023年1月12日的法国，平板电脑上显示着Meta公司的标志。（LIONEL BONAVENTURE / AFP via Getty Images）"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen、ARK 和 Norli 拟定了一份指南草案，说明图书制作中使用 KI(AI)时应如何标注。"
+                "x": "Facebook母公司、全球科技巨头Meta成功驳回了一起由加拿大作家发起的拟议集体诉讼，作家们指控其未经授权使用他们的作品开发人工智能应用。"
               },
               {
                 "t": "p",
-                "x": "ARK、Norli 和 Bokhandlerforeningen 提议，对含有 KI-generert(AI 生成)文本、插图、封面或译文的图书进行标注。目标是建立图书行业统一的标注制度。"
+                "x": "四位作家于2025年4月起诉Facebook Canada Ltd.和Meta Platforms, Inc.，指控Meta通过“影子图书馆”获取他们的书籍来训练Llama模型。他们要求损害赔偿并核算Meta的利润，或对每部被认定使用过的受版权保护作品至少赔偿$20,000。"
+              },
+              {
+                "t": "p",
+                "x": "在联邦法院的审理中，Meta并未否认这一点，但表示这些行为都不是在加拿大发生的。Meta方面的James Beldock在法庭上说：“数据集是在美国下载的。它们没有在加拿大使用，也没有在加拿大用于训练。”"
+              },
+              {
+                "t": "p",
+                "x": "联邦法院法官Jocelyne Gagné批准了Meta撤销起诉书的动议。她写道：“我认为，原告的诉求因缺乏事物管辖权而注定失败，这一点显而易见。”"
+              },
+              {
+                "t": "p",
+                "x": "加拿大出版商协会（Association of Canadian Publishers）的Laura Rock Gaughan表示：“据我们理解，这只涉及管辖权问题，并未就版权侵权作出任何认定。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las librerías quieren etiquetar\nla IA (KI-bruk) en los libros",
-          "body": "Bokhandlerforeningen, ARK y Norli han redactado una guía para etiquetar libros en los que se usa IA (KI).",
-          "mini_headline": "Etiquetas para libros con IA (KI)",
+          "headline": "Tribunal de Canadá anula demanda\nde autores sobre AI contra Meta",
+          "body": "Un tribunal canadiense anuló por falta de jurisdicción la demanda de autores contra Meta por entrenar su AI con libros.",
+          "mini_headline": "Meta gana a autores canadienses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.samtiden.no/1473332.jpg?imageId=1473332&x=0&y=23.15&cropw=100&croph=63.55&panox=0&panoy=23.15&panow=100&panoh=63.55&width=1200&height=683",
-                "cap": "Anne Schiøtz, directora de Bokhandlerforeningen; Hedda Kongtorp, jefa de marketing de ARK, y Caroline Heitmann, directora de marketing e información de Norli."
+                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
+                "cap": "Esta imagen, tomada el 12 de enero de 2023 en Francia, muestra una tableta con el logotipo de la empresa Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Bokhandlerforeningen, ARK y Norli han elaborado una propuesta de guía sobre cómo etiquetar los libros cuando se ha usado IA (KI) en su producción."
+                "x": "El gigante tecnológico Meta, propietario de Facebook, logró frenar una propuesta de demanda colectiva presentada por autores canadienses por el uso no autorizado de sus textos para crear aplicaciones de inteligencia artificial."
               },
               {
                 "t": "p",
-                "x": "ARK, Norli y Bokhandlerforeningen proponen etiquetar los libros con texto, ilustraciones, cubiertas o traducciones KI-generert (generados con IA). El objetivo es un sistema de etiquetado común para el sector del libro."
+                "x": "Cuatro autores presentaron la demanda contra Facebook Canada Ltd. y Meta Platforms, Inc. en abril de 2025, alegando que Meta reunió sus libros a través de “bibliotecas en la sombra” para entrenar sus modelos Llama. Reclamaban daños y una rendición de cuentas de los beneficios de Meta, o al menos $20,000 por cada obra protegida que se demostrara utilizada."
+              },
+              {
+                "t": "p",
+                "x": "En el proceso ante el Tribunal Federal, Meta no negó haberlo hecho, pero afirmó que nada de ello ocurrió en Canadá. “Los conjuntos de datos se descargaron en Estados Unidos. No se usaron en Canadá ni se entrenó con ellos en Canadá”, dijo ante el tribunal James Beldock, de Meta."
+              },
+              {
+                "t": "p",
+                "x": "La jueza del Tribunal Federal Jocelyne Gagné aceptó la moción de Meta para desestimar la demanda. “Considero evidente y manifiesto que la pretensión de los demandantes está condenada al fracaso por falta de competencia material”, escribió."
+              },
+              {
+                "t": "p",
+                "x": "Laura Rock Gaughan, de la Association of Canadian Publishers, dijo: “Entendemos que se trata únicamente de la jurisdicción; no ha habido ningún pronunciamiento sobre infracción de derechos de autor”."
               }
             ]
           }
@@ -604,15 +567,15 @@
       }
     },
     {
-      "id": "books-rowohlt-orelien-cancel",
-      "source_lang": "de",
+      "id": "books-kdp-stablecoin-payouts",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Orélien-Roman\nRowohlt가 출간 포기",
-      "body": "Rowohlt가 KI·표절 의혹 속 Orélien 소설 독일어판을 취소했다.",
-      "mini_headline": "Rowohlt, Orélien 출간 중단",
+      "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
+      "body": "Amazon이 KDP의 AI 책 대량 등록을 막으려 스테이블코인 지급사를 제한한다.",
+      "mini_headline": "Amazon, AI 책 지급 조인다",
       "tool": "Books",
-      "source": "Börsenblatt",
-      "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+      "source": "GuruFocus (via The Information)",
+      "url": "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs",
       "accent": "#7928ca",
       "motif": "swatch",
       "full": {
@@ -620,404 +583,255 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+            "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
           },
           {
             "t": "p",
-            "x": "Rowohlt Verlag가 봄 출간 목록에 올려 두었던 Thélyson Orélien의 소설 „Es war das oder sterben“을 내지 않겠다고 밝혔다."
+            "x": "Amazon.com Inc.가 2026년 12월 1일 자가출판 창작자 상당수가 기대던 결제 채널을 끊었다. 여러 결제 처리업체는 이제 Kindle Direct Publishing으로 인세를 보낼 수 없다."
           },
           {
             "t": "p",
-            "x": "프랑스어판이 나온 뒤 Orélien에게는 소설 \"C'était ça ou mourir\"를 생성형 KI(AI)의 도움을 받아 썼다는 의혹이 따라붙었다. 이전에 쓴 글에는 표절 의혹까지 있다."
+            "x": "Amazon은 이들 업체의 지급 경로를 막아 쏟아지는 저품질 AI-generated 도서를 더 세게 단속한다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라를 썼고 주로 아프리카 고객을 상대했다. 생성형 AI 도구가 퍼지면서 의심스러운 책을 무더기로 올리기도 쉬워졌다. 한 연구에서는 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수가 약 세 배로 늘었다."
           },
           {
             "t": "p",
-            "x": "캐나다 원출판사 Les Éditions du Boréal은 협업을 끝냈다. 출판사가 맡긴 분석과 추가 정보를 보면 집필에 KI가 쓰인 정황이 있다는 것이다. Orélien은 의혹 일부를 인정했지만 KI가 실제로 얼마나 관여했는지는 분명하지 않다."
-          },
-          {
-            "t": "p",
-            "x": "Rowohlt는 예술적 성과를 지킬 책임이 있다며 결정 이유를 밝혔다. 문학 창작은 저자의 창조적 성과로 귀속돼야 하는데, 생성형 KI 사용을 밝히지 않으면 그 연결이 흔들린다는 설명이다."
-          },
-          {
-            "t": "p",
-            "x": "한편 Rowohlt-Verlegerin(발행인) Nicola Bartels는 Orélien에게 쏟아진, 인종차별적 동기로 보이는 대규모 공격을 강하게 비판했다. Bartels는 업계에 투명성이 꼭 필요하다고 본다. 그래야 저자와 출판사가 서로 믿고 함께 일할 수 있다는 것이다."
+            "x": "정당한 작가와 카탈로그 품질을 지키려는 안전장치도 새로 더했다. 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등이다."
           }
         ]
       },
       "text": {
-        "_src": {
-          "headline": "Rowohlt verzichtet\nauf Orélien-Roman",
-          "body": "Nach KI- und Plagiatsvorwürfen hat Rowohlt die geplante deutsche Ausgabe von Thélyson Oréliens Roman abgesagt.",
-          "mini_headline": "Rowohlt stoppt Orélien",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
-              },
-              {
-                "t": "p",
-                "x": "Der Rowohlt Verlag veröffentlicht den ursprünglich fürs Frühjahrsprogramm eingeplanten Roman „Es war das oder sterben“ von Thélyson Orélien nun doch nicht. Diese Entscheidung teilte der Verlag mit."
-              },
-              {
-                "t": "p",
-                "x": "Der Hintergrund: Nach der Publikation der französischen Ausgabe sah Orélien sich Vorwürfen ausgesetzt, seinen Roman \"C'était ça ou mourir\" mit Hilfe generativer KI verfasst zu haben. Dazu gibt es Plagiatsvorwürfe gegen frühere Texte des Autors."
-              },
-              {
-                "t": "p",
-                "x": "Der kanadische Originalverlag Les Éditions du Boréal beendete die Zusammenarbeit. Eine in Auftrag gegebene Analyse und weitere Informationen deuten laut Verlag darauf hin, dass KI im Schreibprozess eingesetzt wurde. Einen Teil der Vorwürfe hat Orélien eingeräumt, wie viel KI aber wirklich im Spiel war, ist nicht klar."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt begründet die Entscheidung mit der Verantwortung für den Schutz künstlerischer Leistungen. Literarisches Schreiben bleibe an die schöpferische Leistung von Autor:innen gebunden. Ein nicht offengelegter Einsatz generativer KI untergrabe diese Zuschreibung."
-              },
-              {
-                "t": "p",
-                "x": "Zugleich verurteilte Rowohlt-Verlegerin Nicola Bartels die massiven, scheinbar rassistisch motivierten Anfeindungen gegen Orélien scharf. Für die Branche hält Bartels Transparenz für unverzichtbar. Nur so bleibe die vertrauensvolle Zusammenarbeit zwischen Autor:innen und Verlag tragfähig."
-              }
-            ]
-          },
-          "lang": "de"
-        },
         "en": {
-          "headline": "Rowohlt drops the planned\nOrélien-Roman (novel)",
-          "body": "After KI (AI) and plagiarism allegations, Rowohlt cancelled the planned German edition of Thélyson Orélien's novel.",
-          "mini_headline": "Rowohlt stops Orélien",
+          "headline": "Amazon curbs stablecoin payouts\nto hit AI book farms",
+          "body": "Amazon is restricting several stablecoin payout providers, aiming at operations that mass-upload AI books to KDP.",
+          "mini_headline": "Amazon squeezes AI book payouts",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag will not publish Thélyson Orélien's novel „Es war das oder sterben“ after all, which had originally been scheduled for its spring list. The publisher announced the decision."
+                "x": "On December 01, 2026, Amazon.com Inc. moved to cut off a payment channel that many self-publishing creators depend on, restricting several payment processors from sending royalties through Kindle Direct Publishing."
               },
               {
                 "t": "p",
-                "x": "Background: after the French edition was published, Orélien faced allegations that he had written his novel \"C'était ça ou mourir\" with the help of generative AI (KI). There are also plagiarism allegations concerning the author's earlier texts."
+                "x": "Amazon is tightening controls on a wave of low-quality, AI-generated books by cutting off a payment route used by several payment processors. According to the report, those processors relied on stablecoin infrastructure from Bridge and mainly served customers in Africa. Generative AI tools have made it easy to upload large volumes of questionable titles. One study found that monthly new book releases on Amazon roughly tripled after ChatGPT launched."
               },
               {
                 "t": "p",
-                "x": "The original Canadian publisher, Les Éditions du Boréal, ended the collaboration. According to the publisher, a commissioned analysis and further information indicate that KI (AI) was used in the writing process. Orélien has admitted to some of the allegations, but how much AI was actually involved is unclear."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt justifies the decision by citing its responsibility to protect artistic work. Literary writing, it says, remains tied to the creative work of authors. Undisclosed use of generative KI (AI) undermines this attribution."
-              },
-              {
-                "t": "p",
-                "x": "At the same time, Rowohlt-Verlegerin (publisher) Nicola Bartels sharply condemned the massive, apparently racially motivated hostility toward Orélien. Bartels considers transparency indispensable for the industry. Only then, she says, can the trusting collaboration between authors and publisher remain viable."
+                "x": "The company has added new safeguards, including weekly upload limits for publishers and disclosure requirements for AI-assisted writing, to protect legitimate authors and its catalog quality."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Orélien-Roman\nRowohlt가 출간 포기",
-          "body": "Rowohlt가 KI·표절 의혹 속 Orélien 소설 독일어판을 취소했다.",
-          "mini_headline": "Rowohlt, Orélien 출간 중단",
+          "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
+          "body": "Amazon이 KDP의 AI 책 대량 등록을 막으려 스테이블코인 지급사를 제한한다.",
+          "mini_headline": "Amazon, AI 책 지급 조인다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag가 봄 출간 목록에 올려 두었던 Thélyson Orélien의 소설 „Es war das oder sterben“을 내지 않겠다고 밝혔다."
+                "x": "Amazon.com Inc.가 2026년 12월 1일 자가출판 창작자 상당수가 기대던 결제 채널을 끊었다. 여러 결제 처리업체는 이제 Kindle Direct Publishing으로 인세를 보낼 수 없다."
               },
               {
                 "t": "p",
-                "x": "프랑스어판이 나온 뒤 Orélien에게는 소설 \"C'était ça ou mourir\"를 생성형 KI(AI)의 도움을 받아 썼다는 의혹이 따라붙었다. 이전에 쓴 글에는 표절 의혹까지 있다."
+                "x": "Amazon은 이들 업체의 지급 경로를 막아 쏟아지는 저품질 AI-generated 도서를 더 세게 단속한다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라를 썼고 주로 아프리카 고객을 상대했다. 생성형 AI 도구가 퍼지면서 의심스러운 책을 무더기로 올리기도 쉬워졌다. 한 연구에서는 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수가 약 세 배로 늘었다."
               },
               {
                 "t": "p",
-                "x": "캐나다 원출판사 Les Éditions du Boréal은 협업을 끝냈다. 출판사가 맡긴 분석과 추가 정보를 보면 집필에 KI가 쓰인 정황이 있다는 것이다. Orélien은 의혹 일부를 인정했지만 KI가 실제로 얼마나 관여했는지는 분명하지 않다."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt는 예술적 성과를 지킬 책임이 있다며 결정 이유를 밝혔다. 문학 창작은 저자의 창조적 성과로 귀속돼야 하는데, 생성형 KI 사용을 밝히지 않으면 그 연결이 흔들린다는 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "한편 Rowohlt-Verlegerin(발행인) Nicola Bartels는 Orélien에게 쏟아진, 인종차별적 동기로 보이는 대규모 공격을 강하게 비판했다. Bartels는 업계에 투명성이 꼭 필요하다고 본다. 그래야 저자와 출판사가 서로 믿고 함께 일할 수 있다는 것이다."
+                "x": "정당한 작가와 카탈로그 품질을 지키려는 안전장치도 새로 더했다. 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Orélien-Roman\nRowohlt が刊行断念",
-          "body": "Rowohlt は KI・盗作疑惑を受け Orélien の小説ドイツ語版を中止した。",
-          "mini_headline": "Rowohlt、Orélien 刊行中止",
+          "headline": "Amazon、AI本量産狙い\nステーブルコイン支払い制限",
+          "body": "AmazonはKDPへのAI本大量投稿を狙い、複数のステーブルコイン支払い業者を制限する。",
+          "mini_headline": "Amazon、AI本の支払いを締め付け",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag は、当初春の刊行予定に組み込んでいた Thélyson Orélien の小説„Es war das oder sterben“を結局出版しないことにした。出版社がこの決定を発表した。"
+                "x": "2026年12月1日、Amazon.com Inc.は多くのセルフパブリッシングの作り手が頼る決済経路を断つ措置に踏み切り、複数の決済代行業者がKindle Direct Publishingを通じて印税を送ることを制限した。"
               },
               {
                 "t": "p",
-                "x": "背景として、フランス語版の刊行後、Orélien は小説 \"C'était ça ou mourir\" を生成 KI(AI)の助けを借りて書いたとの疑惑を受けた。さらに、著者の過去の文章にも盗作疑惑がある。"
+                "x": "Amazonは、複数の決済代行業者が使っていた支払い経路を遮断することで、低品質なAI-generated書籍の氾濫への管理を強めている。報道によると、これらの業者はBridgeのステーブルコイン基盤に依存し、主にアフリカの顧客を相手にしていた。生成AIツールにより、疑わしいタイトルを大量にアップロードすることが容易になった。ある調査では、ChatGPTの公開後、Amazonで毎月刊行される新刊の数はおよそ三倍に増えた。"
               },
               {
                 "t": "p",
-                "x": "カナダの原出版社 Les Éditions du Boréal は協力関係を打ち切った。同社によると、依頼した分析とその他の情報は、執筆過程で KI が使われたことを示しているという。Orélien は疑惑の一部を認めたが、実際に KI がどの程度関与したかは明らかでない。"
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt は、芸術的な成果を守る責任を決定の理由に挙げた。文学的な執筆は著者の創造的な成果に結びついたものであり、生成 KI の使用を開示しなければその帰属が損なわれるという。"
-              },
-              {
-                "t": "p",
-                "x": "同時に、Rowohlt-Verlegerin(発行人)の Nicola Bartels は、Orélien に向けられた大規模で、人種差別的な動機によるとみられる攻撃を強く非難した。Bartels は業界にとって透明性が不可欠だと考えている。そうしてこそ著者と出版社の信頼に基づく協力が成り立つという。"
+                "x": "同社は正当な著者とカタログの品質を守るため、出版者ごとの週間アップロード上限や、AI-assisted執筆の開示義務などの新たな安全策を導入した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Rowohlt 放弃出版\nOrélien-Roman",
-          "body": "因 KI 与抄袭指控，Rowohlt 取消了 Orélien 小说的德文版计划。",
-          "mini_headline": "Rowohlt 叫停 Orélien 小说",
+          "headline": "Amazon限制稳定币支付\n打击AI刷书工厂",
+          "body": "Amazon限制多家稳定币支付服务商，矛头指向向KDP批量上传AI书籍的团伙。",
+          "mini_headline": "Amazon收紧AI书籍付款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag 最终决定不出版原定列入春季书目的 Thélyson Orélien 小说„Es war das oder sterben“。出版社公布了这一决定。"
+                "x": "2026年12月1日，Amazon.com Inc.着手切断许多自出版创作者所依赖的一条支付渠道，限制多家支付处理商通过Kindle Direct Publishing发放版税。"
               },
               {
                 "t": "p",
-                "x": "背景是：法文版出版后，Orélien 被指借助生成式 KI(AI)写作小说 \"C'était ça ou mourir\"。此外，作者此前的文字也遭到抄袭指控。"
+                "x": "Amazon正通过切断多家支付处理商使用的付款通道，加强对大量低质量AI-generated书籍的管控。据报道，这些处理商依赖Bridge的稳定币基础设施，主要服务非洲客户。生成式AI工具让大批量上传可疑书籍变得容易。一项研究发现，ChatGPT推出后，Amazon每月新书发行量增加到约三倍。"
               },
               {
                 "t": "p",
-                "x": "加拿大原出版社 Les Éditions du Boréal 已终止合作。该社称，一项委托分析和其他信息表明，写作过程中使用了 KI。Orélien 承认了部分指控，但 KI 实际参与了多少尚不清楚。"
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt 解释称，这一决定出于保护艺术成果的责任。文学写作仍应与作者的创造性成果挂钩，未公开使用生成式 KI 会削弱这种归属。"
-              },
-              {
-                "t": "p",
-                "x": "与此同时，Rowohlt-Verlegerin(出版人)Nicola Bartels 严厉谴责了针对 Orélien 的大规模、看似出于种族主义动机的攻击。Bartels 认为透明度对行业不可或缺，只有这样，作者与出版社之间的信任合作才能维持。"
+                "x": "该公司新增了多项保障措施，包括出版商每周上传上限以及AI-assisted写作的披露要求，以保护正当作者和目录质量。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rowohlt renuncia al\nOrélien-Roman (novela)",
-          "body": "Tras acusaciones de KI (IA) y plagio, Rowohlt canceló la edición alemana prevista de la novela de Thélyson Orélien.",
-          "mini_headline": "Rowohlt frena la novela de Orélien",
+          "headline": "Amazon limita pagos stablecoin\ncontra granjas de libros de AI",
+          "body": "Amazon restringe a varios proveedores de pagos en stablecoin para frenar a quienes suben libros de AI en masa a KDP.",
+          "mini_headline": "Amazon aprieta pagos de libros AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag finalmente no publicará la novela „Es war das oder sterben“ de Thélyson Orélien, prevista originalmente para su programa de primavera. La editorial comunicó esta decisión."
+                "x": "El 1 de diciembre de 2026, Amazon.com Inc. decidió cortar un canal de pago del que dependen muchos creadores autopublicados, al impedir que varios procesadores de pagos enviaran regalías a través de Kindle Direct Publishing."
               },
               {
                 "t": "p",
-                "x": "El contexto: tras la publicación de la edición francesa, Orélien fue acusado de haber escrito su novela \"C'était ça ou mourir\" con ayuda de KI (IA) generativa. Además, hay acusaciones de plagio contra textos anteriores del autor."
+                "x": "Amazon endurece el control sobre una ola de libros AI-generated de baja calidad al cortar una vía de pago que usaban varios procesadores de pagos. Según el informe, esos procesadores dependían de la infraestructura de stablecoins de Bridge y atendían sobre todo a clientes de África. Las herramientas de AI generativa han facilitado subir grandes volúmenes de títulos dudosos. Un estudio halló que los lanzamientos mensuales de libros nuevos en Amazon se triplicaron aproximadamente tras el lanzamiento de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "La editorial canadiense original, Les Éditions du Boréal, puso fin a la colaboración. Según la editorial, un análisis encargado y otras informaciones indican que se utilizó KI en el proceso de escritura. Orélien ha admitido parte de las acusaciones, pero no está claro cuánta KI intervino realmente."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt justifica la decisión con su responsabilidad de proteger los logros artísticos. La escritura literaria sigue vinculada a la labor creativa de autoras y autores. Un uso no declarado de KI generativa socava esa atribución."
-              },
-              {
-                "t": "p",
-                "x": "Al mismo tiempo, la Rowohlt-Verlegerin (editora) Nicola Bartels condenó con dureza los ataques masivos y aparentemente racistas contra Orélien. Para el sector, Bartels considera imprescindible la transparencia. Solo así seguirá siendo viable la colaboración basada en la confianza entre autores y editorial."
+                "x": "La empresa ha añadido nuevas salvaguardas, como límites semanales de subida para los editores y la obligación de declarar la escritura AI-assisted, para proteger a los autores legítimos y la calidad de su catálogo."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Rowohlt drops the planned\nOrélien-Roman (novel)",
-          "body": "After KI (AI) and plagiarism allegations, Rowohlt cancelled the planned German edition of Thélyson Orélien's novel.",
-          "mini_headline": "Rowohlt stops Orélien",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt Verlag will not publish Thélyson Orélien's novel „Es war das oder sterben“ after all, which had originally been scheduled for its spring list. The publisher announced the decision."
-              },
-              {
-                "t": "p",
-                "x": "Background: after the French edition was published, Orélien faced allegations that he had written his novel \"C'était ça ou mourir\" with the help of generative AI (KI). There are also plagiarism allegations concerning the author's earlier texts."
-              },
-              {
-                "t": "p",
-                "x": "The original Canadian publisher, Les Éditions du Boréal, ended the collaboration. According to the publisher, a commissioned analysis and further information indicate that KI (AI) was used in the writing process. Orélien has admitted to some of the allegations, but how much AI was actually involved is unclear."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt justifies the decision by citing its responsibility to protect artistic work. Literary writing, it says, remains tied to the creative work of authors. Undisclosed use of generative KI (AI) undermines this attribution."
-              },
-              {
-                "t": "p",
-                "x": "At the same time, Rowohlt-Verlegerin (publisher) Nicola Bartels sharply condemned the massive, apparently racially motivated hostility toward Orélien. Bartels considers transparency indispensable for the industry. Only then, she says, can the trusting collaboration between authors and publisher remain viable."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Orélien-Roman\nRowohlt가 출간 포기",
-          "body": "Rowohlt가 KI·표절 의혹 속 Orélien 소설 독일어판을 취소했다.",
-          "mini_headline": "Rowohlt, Orélien 출간 중단",
+          "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
+          "body": "Amazon이 KDP AI 책 대량 등록을 겨냥해 스테이블코인 지급사들을 제한한다.",
+          "mini_headline": "Amazon, AI 책 지급 조인다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag는 원래 봄 출간 목록에 넣었던 Thélyson Orélien의 소설 „Es war das oder sterben“을 결국 내지 않기로 했다. 출판사가 이 결정을 밝혔다."
+                "x": "2026년 12월 1일 Amazon.com Inc.는 많은 자가출판 창작자가 의존하는 결제 채널을 끊는 조치에 나서, 여러 결제 처리업체가 Kindle Direct Publishing을 통해 인세를 보내지 못하도록 제한했다."
               },
               {
                 "t": "p",
-                "x": "배경은 이렇다. 프랑스어판이 나온 뒤 Orélien은 소설 \"C'était ça ou mourir\"를 생성형 KI(AI)의 도움으로 썼다는 의혹을 받았다. 저자의 이전 글을 두고는 표절 의혹도 있다."
+                "x": "Amazon은 여러 결제 처리업체가 쓰던 지급 경로를 막아 저품질 AI-generated 도서의 범람을 더 강하게 통제하고 있다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라에 의존했고 주로 아프리카 고객을 상대했다. 생성형 AI 도구 덕분에 의심스러운 책을 대량으로 올리기가 쉬워졌다. 한 연구에 따르면 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수는 약 세 배로 늘었다."
               },
               {
                 "t": "p",
-                "x": "캐나다 원출판사 Les Éditions du Boréal은 협업을 끝냈다. 이 출판사에 따르면 의뢰한 분석과 추가 정보는 집필 과정에 KI가 쓰였음을 시사한다. Orélien은 의혹 일부를 인정했지만, 실제로 KI가 얼마나 관여했는지는 분명하지 않다."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt는 예술적 성과를 보호할 책임을 결정 이유로 들었다. 문학 창작은 저자의 창조적 성과에 묶여 있어야 하며, 생성형 KI 사용을 밝히지 않으면 이 귀속이 흔들린다는 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "동시에 Rowohlt-Verlegerin(발행인) Nicola Bartels는 Orélien을 향한 대규모의, 인종차별적 동기로 보이는 공격을 강하게 비판했다. Bartels는 업계에 투명성이 꼭 필요하다고 본다. 그래야만 저자와 출판사 사이의 신뢰 협력이 유지된다는 것이다."
+                "x": "회사는 정당한 작가와 카탈로그 품질을 지키기 위해 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등 새로운 안전장치를 더했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Orélien-Roman\nRowohlt が刊行断念",
-          "body": "Rowohlt は KI・盗作疑惑を受け Orélien の小説ドイツ語版を中止した。",
-          "mini_headline": "Rowohlt、Orélien 刊行中止",
+          "headline": "Amazon、AI本量産狙い\nステーブルコイン支払い制限",
+          "body": "AmazonはKDPへのAI本大量投稿を狙い、複数のステーブルコイン支払い業者を制限する。",
+          "mini_headline": "Amazon、AI本の支払いを締め付け",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag は、当初春の刊行予定に組み込んでいた Thélyson Orélien の小説„Es war das oder sterben“を結局出版しないことにした。出版社がこの決定を発表した。"
+                "x": "2026年12月1日、Amazon.com Inc.は多くのセルフパブリッシングの作り手が頼る決済経路を断つ措置に踏み切り、複数の決済代行業者がKindle Direct Publishingを通じて印税を送ることを制限した。"
               },
               {
                 "t": "p",
-                "x": "背景として、フランス語版の刊行後、Orélien は小説 \"C'était ça ou mourir\" を生成 KI(AI)の助けを借りて書いたとの疑惑を受けた。さらに、著者の過去の文章にも盗作疑惑がある。"
+                "x": "Amazonは、複数の決済代行業者が使っていた支払い経路を遮断することで、低品質なAI-generated書籍の氾濫への管理を強めている。報道によると、これらの業者はBridgeのステーブルコイン基盤に依存し、主にアフリカの顧客を相手にしていた。生成AIツールにより、疑わしいタイトルを大量にアップロードすることが容易になった。ある調査では、ChatGPTの公開後、Amazonで毎月刊行される新刊の数はおよそ三倍に増えた。"
               },
               {
                 "t": "p",
-                "x": "カナダの原出版社 Les Éditions du Boréal は協力関係を打ち切った。同社によると、依頼した分析とその他の情報は、執筆過程で KI が使われたことを示しているという。Orélien は疑惑の一部を認めたが、実際に KI がどの程度関与したかは明らかでない。"
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt は、芸術的な成果を守る責任を決定の理由に挙げた。文学的な執筆は著者の創造的な成果に結びついたものであり、生成 KI の使用を開示しなければその帰属が損なわれるという。"
-              },
-              {
-                "t": "p",
-                "x": "同時に、Rowohlt-Verlegerin(発行人)の Nicola Bartels は、Orélien に向けられた大規模で、人種差別的な動機によるとみられる攻撃を強く非難した。Bartels は業界にとって透明性が不可欠だと考えている。そうしてこそ著者と出版社の信頼に基づく協力が成り立つという。"
+                "x": "同社は正当な著者とカタログの品質を守るため、出版者ごとの週間アップロード上限や、AI-assisted執筆の開示義務などの新たな安全策を導入した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Rowohlt 放弃出版\nOrélien-Roman",
-          "body": "因 KI 与抄袭指控，Rowohlt 取消了 Orélien 小说的德文版计划。",
-          "mini_headline": "Rowohlt 叫停 Orélien 小说",
+          "headline": "Amazon限制稳定币支付\n打击AI刷书工厂",
+          "body": "Amazon限制多家稳定币支付服务商，矛头指向向KDP批量上传AI书籍的团伙。",
+          "mini_headline": "Amazon收紧AI书籍付款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag 最终决定不出版原定列入春季书目的 Thélyson Orélien 小说„Es war das oder sterben“。出版社公布了这一决定。"
+                "x": "2026年12月1日，Amazon.com Inc.着手切断许多自出版创作者所依赖的一条支付渠道，限制多家支付处理商通过Kindle Direct Publishing发放版税。"
               },
               {
                 "t": "p",
-                "x": "背景是：法文版出版后，Orélien 被指借助生成式 KI(AI)写作小说 \"C'était ça ou mourir\"。此外，作者此前的文字也遭到抄袭指控。"
+                "x": "Amazon正通过切断多家支付处理商使用的付款通道，加强对大量低质量AI-generated书籍的管控。据报道，这些处理商依赖Bridge的稳定币基础设施，主要服务非洲客户。生成式AI工具让大批量上传可疑书籍变得容易。一项研究发现，ChatGPT推出后，Amazon每月新书发行量增加到约三倍。"
               },
               {
                 "t": "p",
-                "x": "加拿大原出版社 Les Éditions du Boréal 已终止合作。该社称，一项委托分析和其他信息表明，写作过程中使用了 KI。Orélien 承认了部分指控，但 KI 实际参与了多少尚不清楚。"
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt 解释称，这一决定出于保护艺术成果的责任。文学写作仍应与作者的创造性成果挂钩，未公开使用生成式 KI 会削弱这种归属。"
-              },
-              {
-                "t": "p",
-                "x": "与此同时，Rowohlt-Verlegerin(出版人)Nicola Bartels 严厉谴责了针对 Orélien 的大规模、看似出于种族主义动机的攻击。Bartels 认为透明度对行业不可或缺，只有这样，作者与出版社之间的信任合作才能维持。"
+                "x": "该公司新增了多项保障措施，包括出版商每周上传上限以及AI-assisted写作的披露要求，以保护正当作者和目录质量。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rowohlt renuncia al\nOrélien-Roman (novela)",
-          "body": "Tras acusaciones de KI (IA) y plagio, Rowohlt canceló la edición alemana prevista de la novela de Thélyson Orélien.",
-          "mini_headline": "Rowohlt frena la novela de Orélien",
+          "headline": "Amazon limita pagos stablecoin\ncontra granjas de libros de AI",
+          "body": "Amazon restringe a varios proveedores de pagos en stablecoin para frenar a quienes suben libros de AI en masa a KDP.",
+          "mini_headline": "Amazon aprieta pagos de libros AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-10/bbl-nachlese-1260x840-neu.jpg?h=1d86ca3f&itok=TvomuLa3"
+                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
               },
               {
                 "t": "p",
-                "x": "Rowohlt Verlag finalmente no publicará la novela „Es war das oder sterben“ de Thélyson Orélien, prevista originalmente para su programa de primavera. La editorial comunicó esta decisión."
+                "x": "El 1 de diciembre de 2026, Amazon.com Inc. decidió cortar un canal de pago del que dependen muchos creadores autopublicados, al impedir que varios procesadores de pagos enviaran regalías a través de Kindle Direct Publishing."
               },
               {
                 "t": "p",
-                "x": "El contexto: tras la publicación de la edición francesa, Orélien fue acusado de haber escrito su novela \"C'était ça ou mourir\" con ayuda de KI (IA) generativa. Además, hay acusaciones de plagio contra textos anteriores del autor."
+                "x": "Amazon endurece el control sobre una ola de libros AI-generated de baja calidad al cortar una vía de pago que usaban varios procesadores de pagos. Según el informe, esos procesadores dependían de la infraestructura de stablecoins de Bridge y atendían sobre todo a clientes de África. Las herramientas de AI generativa han facilitado subir grandes volúmenes de títulos dudosos. Un estudio halló que los lanzamientos mensuales de libros nuevos en Amazon se triplicaron aproximadamente tras el lanzamiento de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "La editorial canadiense original, Les Éditions du Boréal, puso fin a la colaboración. Según la editorial, un análisis encargado y otras informaciones indican que se utilizó KI en el proceso de escritura. Orélien ha admitido parte de las acusaciones, pero no está claro cuánta KI intervino realmente."
-              },
-              {
-                "t": "p",
-                "x": "Rowohlt justifica la decisión con su responsabilidad de proteger los logros artísticos. La escritura literaria sigue vinculada a la labor creativa de autoras y autores. Un uso no declarado de KI generativa socava esa atribución."
-              },
-              {
-                "t": "p",
-                "x": "Al mismo tiempo, la Rowohlt-Verlegerin (editora) Nicola Bartels condenó con dureza los ataques masivos y aparentemente racistas contra Orélien. Para el sector, Bartels considera imprescindible la transparencia. Solo así seguirá siendo viable la colaboración basada en la confianza entre autores y editorial."
+                "x": "La empresa ha añadido nuevas salvaguardas, como límites semanales de subida para los editores y la obligación de declarar la escritura AI-assisted, para proteger a los autores legítimos y la calidad de su catálogo."
               }
             ]
           }
@@ -1025,15 +839,15 @@
       }
     },
     {
-      "id": "books-mangaka-noai-declarations",
-      "source_lang": "ja",
+      "id": "books-minjinlee-anthropic-optout",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "만화가들 잇따라\n생성형 AI 안 쓴다 선언",
-      "body": "'프로는 다 AI 쓴다'는 X 글에 만화가들이 잇따라 AI 미사용을 선언했다.",
-      "mini_headline": "만화가들 AI 미사용 선언",
+      "headline": "파친코 이민진\n앤트로픽 합의 거부",
+      "body": "이민진은 앤트로픽이 사과도 침해 인정도 하지 않아 합의에서 빠졌다고 밝혔다.",
+      "mini_headline": "이민진, 합의 거부",
       "tool": "Books",
-      "source": "shiritomo (hashout.jp)",
-      "url": "https://hashout.jp/ai/15108/",
+      "source": "한겨레",
+      "url": "https://www.hani.co.kr/arti/culture/book/1289768.html",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -1041,173 +855,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+            "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+            "cap": "9년 만의 신작 ‘아메리칸 학원’을 들고 방한한 한국계 미국 작가 이민진(58)이 30일 오전 서울 여의도 63빌딩 세미나실에서 열린 신간 출간 기자 간담회에서 발언하고 있다. 현대문학 제공"
           },
           {
             "t": "p",
-            "x": "“프로 만화가는 다들 이미 AI를 쓰고 있다.” 이런 글이 X에 올라오자 도야마현에 사는 만화가 욧시 씨(@dmyosshie)는 “아무리 그래도 '다 쓴다'는 건 아니라고 생각한다. 나는 모든 공정에서 쓰지 않고, 쓰지 않는 작가도 많이 안다”고 답했다."
+            "x": "“너무나 충격을 받았습니다. 앤트로픽의 합의 보상안에도 전 동의할 수 없어서 동참하지 않았어요. 이건 범죄예요.” 한국계 미국 작가 이민진(58)이 지난해부터 불거진 앤트로픽의 저작권 침해 사건에 대해 30일 이렇게 밝혔다. 피해 당사자로서 첫 입장 표명이다."
           },
           {
             "t": "p",
-            "x": "이 답글을 시작으로 X에는 만화가들이 직접 '쓰지 않는다'고 밝히는 글이 잇따랐다. 『귀공자에게 의심받은 숙녀』 등을 그린 오구라 쓰쿠시 씨도 2일 뒤 “전혀 쓰지 않는다. 프로 만화가가 쓰는 걸 괜찮다고 하는 편집부가 있기는 한가 싶다”고 올렸다. 원고를 전부 아날로그로 그리는 작가, 클립스튜디오로 채색만 하는 작가 등 작업 방식이 제각각인 이들도 '쓰지 않는다'며 목소리를 보탰다."
+            "x": "앤트로픽은 인공지능 클로드의 학습을 위해 2021~22년 700만종의 전세계 도서 디지털 해적판을 무단으로 내려받고, 이 가운데 영문으로 된 48만권 남짓에 대해서만 피해 작가들과 합의에 따라 보상하는 절차를 현재 진행하고 있다."
           },
           {
             "t": "p",
-            "x": "반면 『AI의 유전자』 작가 야마다 큐리 씨는 “나는 만화가이고 평소 AI를 쓴다”고 밝히면서, 학습과 생성·공개는 따로 따져야 할 문제라고 짚었다."
+            "x": "이 작가는 앤트로픽의 집단 보상 합의안(총 15억달러 규모, 작품당 3천달러꼴)을 거부했으나, 개별 소송 여부 등은 아직 결정하지 못했다. ‘파친코’(2017)와 ‘백만장자를 위한 공짜 음식’(2007) 등 단독 저서 3종이 앤트로픽에 의해 무단 편취되었다."
           },
           {
             "t": "p",
-            "x": "배경에는 2025년 10월 31일 고단샤, 쇼가쿠칸 등 출판사 17곳과 일본만화가협회, 일본동화협회 2개 단체 등 모두 19개 단체가 발표한 '생성형 AI 시대의 창작과 권리에 관한 공동성명'이 있다. 성명은 AI 사업자에게 학습할 때도, 생성·공개할 때도 권리자의 허락을 받으라고 요구한다."
+            "x": "그는 “허락 없이 창작물을 가져가고서 제시한 합의안은 우리의 노력이나 시장 가치에 상응하는 조처가 아니라고 생각한다”며 “우리의 아이피(IP·지적 재산)를 통해 엄청난 부를 앤트로픽의 주주들이 취하는 것에 대해 전혀 사과가 없다”고 비판했다."
+          },
+          {
+            "t": "p",
+            "x": "‘아메리칸 학원’은 ‘파친코’ 이후 9년 만의 신작으로, 올해 아마존 선정 ‘올해의 책 1위’에 꼽히기도 했다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "漫画家たちが相次ぎ\n生成AI不使用を宣言",
-          "body": "「プロは皆AIを使う」とのX投稿を受け、漫画家が相次いで生成AI不使用を宣言した。",
-          "mini_headline": "漫画家がAI不使用宣言",
+        "ko": {
+          "headline": "파친코 이민진\n앤트로픽 합의 거부",
+          "body": "이민진은 앤트로픽이 사과도 침해 인정도 하지 않아 합의에서 빠졌다고 밝혔다.",
+          "mini_headline": "이민진, 합의 거부",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "9년 만의 신작 ‘아메리칸 학원’을 들고 방한한 한국계 미국 작가 이민진(58)이 30일 오전 서울 여의도 63빌딩 세미나실에서 열린 신간 출간 기자 간담회에서 발언하고 있다. 현대문학 제공"
               },
               {
                 "t": "p",
-                "x": "「プロの漫画家はみんなとっくにAIを使っている」。そんな一文がXに流れてきたとき、富山県在住の漫画家・よっしーさん（@dmyosshie）は「さすがに『みんな使ってる』ってことはないと思います。私は全工程で使ってないですし、使ってない先生もたくさん知っています」と返した。"
+                "x": "“너무나 충격을 받았습니다. 앤트로픽의 합의 보상안에도 전 동의할 수 없어서 동참하지 않았어요. 이건 범죄예요.” 한국계 미국 작가 이민진(58)이 지난해부터 불거진 앤트로픽의 저작권 침해 사건에 대해 30일 이렇게 밝혔다. 피해 당사자로서 첫 입장 표명이다."
               },
               {
                 "t": "p",
-                "x": "この投稿をきっかけに、Xでは漫画家本人による「使っていません」宣言が相次いだ。『貴公子に疑われた淑女』などを手がける小倉つくしさんも、2日後に「まったく使ってません　プロの漫画家が使ってそれを良しとする編集部って存在するの？って感じです」と投稿。原稿をフルアナログで描く漫画家、クリスタで彩色だけをする漫画家など、立場の異なる複数の作家が同様に「使っていない」と言葉を重ねた。"
+                "x": "앤트로픽은 인공지능 클로드의 학습을 위해 2021~22년 700만종의 전세계 도서 디지털 해적판을 무단으로 내려받고, 이 가운데 영문으로 된 48만권 남짓에 대해서만 피해 작가들과 합의에 따라 보상하는 절차를 현재 진행하고 있다."
               },
               {
                 "t": "p",
-                "x": "一方、『AIの遺電子』の作者である山田胡瓜さんは「私は漫画家で普段からAIを使っています」と発言し、学習と生成・公表は別の問題として分けて考えるべきだという立場を取った。"
+                "x": "이 작가는 앤트로픽의 집단 보상 합의안(총 15억달러 규모, 작품당 3천달러꼴)을 거부했으나, 개별 소송 여부 등은 아직 결정하지 못했다. ‘파친코’(2017)와 ‘백만장자를 위한 공짜 음식’(2007) 등 단독 저서 3종이 앤트로픽에 의해 무단 편취되었다."
               },
               {
                 "t": "p",
-                "x": "背景には、2025年10月31日に講談社や小学館など出版社17社と日本漫画家協会、日本動画協会の2団体、合わせて19団体が発表した「生成AI時代の創作と権利のあり方に関する共同声明」がある。声明はAI事業者に対し、学習段階と生成・公表段階の両方で権利者から許諾を得ることなどを求めている。"
+                "x": "그는 “허락 없이 창작물을 가져가고서 제시한 합의안은 우리의 노력이나 시장 가치에 상응하는 조처가 아니라고 생각한다”며 “우리의 아이피(IP·지적 재산)를 통해 엄청난 부를 앤트로픽의 주주들이 취하는 것에 대해 전혀 사과가 없다”고 비판했다."
+              },
+              {
+                "t": "p",
+                "x": "‘아메리칸 학원’은 ‘파친코’ 이후 9년 만의 신작으로, 올해 아마존 선정 ‘올해의 책 1위’에 꼽히기도 했다."
               }
             ]
           }
         },
         "en": {
-          "headline": "Manga artists declare\nthey don't use generative AI",
-          "body": "After an X post claimed all pros use AI, manga artists one after another declared they do not use generative AI.",
-          "mini_headline": "Manga artists say no to AI",
+          "headline": "Pachinko author Min Jin Lee\nrejects Anthropic settlement",
+          "body": "Min Jin Lee said she opted out of the settlement because Anthropic neither apologized nor admitted infringement.",
+          "mini_headline": "Min Jin Lee rejects settlement",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "Korean American author Min Jin Lee (58), visiting Korea with ‘American Hagwon’, her first new book in 9 years, speaks at a press conference for the book held in a seminar room at the 63 Building in Yeouido, Seoul, on the morning of the 30th. Courtesy of Hyundae Munhak"
               },
               {
                 "t": "p",
-                "x": "“Professional manga artists have all been using AI for ages.” When that line came across X, Toyama Prefecture-based manga artist Yosshii (@dmyosshie) replied: “I really don't think ‘everyone uses it.’ I don't use it at any stage, and I know plenty of artists who don't either.”"
+                "x": "“I was deeply shocked. I couldn’t agree to Anthropic’s settlement compensation plan either, so I didn’t join it. This is a crime.” Korean American author Min Jin Lee (58) said this on the 30th about Anthropic’s copyright infringement case, which came to light last year. It is her first public statement as one of the affected parties."
               },
               {
                 "t": "p",
-                "x": "Prompted by this post, manga artists themselves posted one declaration after another on X that they do not use it. Tsukushi Ogura, whose works include “The Lady Suspected by the Noble,” posted 2 days later: “I don't use it at all. Does an editorial department that would be fine with professional manga artists using it even exist?” Several creators in different positions, including artists who draw their manuscripts fully in analog and artists who use Clip Studio only for coloring, likewise added that they do not use it."
+                "x": "To train its artificial intelligence Claude, Anthropic downloaded digital pirated copies of 700만 (seven million) books from around the world without permission in 2021~22, and is now compensating affected authors under a settlement that covers only just over 48만 (four hundred eighty thousand) of them written in English."
               },
               {
                 "t": "p",
-                "x": "Meanwhile, Kyuri Yamada, creator of “AI no Idenshi,” said “I am a manga artist and I use AI regularly,” taking the position that training and generation/publication are separate issues to be considered apart."
+                "x": "Lee rejected Anthropic’s class settlement (15억달러, one and a half billion dollars, in total; about 3천달러, three thousand dollars, per work), but has not yet decided whether to sue on her own. 3 books she wrote alone, including ‘Pachinko’ (2017) and ‘Free Food for Millionaires’ (2007), were taken by Anthropic without permission."
               },
               {
                 "t": "p",
-                "x": "The backdrop is the “Joint Statement on Creation and Rights in the Age of Generative AI,” issued on October 31, 2025 by 19 organizations in total: 17 publishers including Kodansha and Shogakukan, plus 2 groups, the Japan Cartoonists Association and the Association of Japanese Animations. The statement asks AI companies, among other things, to obtain permission from rights holders at both the training stage and the generation/publication stage."
+                "x": "She criticized the deal, saying, “I think a settlement offered after taking our creative work without permission does not match our effort or market value,” and “there has been no apology at all for Anthropic’s shareholders taking enormous wealth through our IP (intellectual property).”"
+              },
+              {
+                "t": "p",
+                "x": "‘American Hagwon’ is her first new book in 9 years since ‘Pachinko’, and was also named No. 1 on Amazon’s Best Books of the Year list this year."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "만화가들 잇따라\n생성형 AI 안 쓴다 선언",
-          "body": "'프로는 다 AI 쓴다'는 X 글에 만화가들이 잇따라 AI 미사용을 선언했다.",
-          "mini_headline": "만화가들 AI 미사용 선언",
+        "ja": {
+          "headline": "パチンコのミン・ジン・リー\nAnthropic和解を拒否",
+          "body": "ミン・ジン・リーはAnthropicが謝罪も侵害認定もしないため和解から離脱したと述べた。",
+          "mini_headline": "ミン・ジン・リー、和解拒否",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "9年ぶりの新作『アメリカン・ハグォン』を携えて来韓した韓国系米国人作家ミン・ジン・リー（58）が、30日午前、ソウル・汝矣島の63ビルのセミナー室で開かれた新刊刊行記者懇談会で発言している。現代文学提供"
               },
               {
                 "t": "p",
-                "x": "“프로 만화가는 다들 이미 AI를 쓰고 있다.” 이런 글이 X에 올라오자 도야마현에 사는 만화가 욧시 씨(@dmyosshie)는 “아무리 그래도 '다 쓴다'는 건 아니라고 생각한다. 나는 모든 공정에서 쓰지 않고, 쓰지 않는 작가도 많이 안다”고 답했다."
+                "x": "「本当に衝撃を受けました。Anthropicの和解補償案にも同意できず、参加しませんでした。これは犯罪です」。韓国系米国人作家ミン・ジン・リー（58）は30日、昨年から問題となっているAnthropicの著作権侵害事件についてこう語った。被害当事者として初めての立場表明である。"
               },
               {
                 "t": "p",
-                "x": "이 답글을 시작으로 X에는 만화가들이 직접 '쓰지 않는다'고 밝히는 글이 잇따랐다. 『귀공자에게 의심받은 숙녀』 등을 그린 오구라 쓰쿠시 씨도 2일 뒤 “전혀 쓰지 않는다. 프로 만화가가 쓰는 걸 괜찮다고 하는 편집부가 있기는 한가 싶다”고 올렸다. 원고를 전부 아날로그로 그리는 작가, 클립스튜디오로 채색만 하는 작가 등 작업 방식이 제각각인 이들도 '쓰지 않는다'며 목소리를 보탰다."
+                "x": "Anthropicは人工知能Claudeの学習のため、2021~22年に世界の書籍700万点のデジタル海賊版を無断でダウンロードし、そのうち英語で書かれた48万冊余りについてのみ、被害を受けた作家との和解に基づいて補償する手続きを現在進めている。"
               },
               {
                 "t": "p",
-                "x": "반면 『AI의 유전자』 작가 야마다 큐리 씨는 “나는 만화가이고 평소 AI를 쓴다”고 밝히면서, 학습과 생성·공개는 따로 따져야 할 문제라고 짚었다."
+                "x": "リー氏はAnthropicの集団補償和解案（総額15億ドル規模、作品当たり3千ドル程度）を拒否したが、個別に訴訟を起こすかどうかなどはまだ決めていない。『パチンコ』（2017）や『Free Food for Millionaires』（2007）など単独著書3点がAnthropicに無断で取得された。"
               },
               {
                 "t": "p",
-                "x": "배경에는 2025년 10월 31일 고단샤, 쇼가쿠칸 등 출판사 17곳과 일본만화가협회, 일본동화협회 2개 단체 등 모두 19개 단체가 발표한 '생성형 AI 시대의 창작과 권리에 관한 공동성명'이 있다. 성명은 AI 사업자에게 학습할 때도, 생성·공개할 때도 권리자의 허락을 받으라고 요구한다."
+                "x": "リー氏は「許可なく創作物を持ち去ったうえで示された和解案は、私たちの努力や市場価値に見合う措置ではないと思う」とし、「私たちのIP（知的財産）を通じてAnthropicの株主が莫大な富を得ていることについて、まったく謝罪がない」と批判した。"
+              },
+              {
+                "t": "p",
+                "x": "『アメリカン・ハグォン』は『パチンコ』以来9年ぶりの新作で、今年Amazonが選ぶ「今年の本」の1位にも選ばれた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "漫画家接连宣布\n不使用生成式AI",
-          "body": "针对“职业漫画家都用AI”的X帖子，多位漫画家接连宣布不使用生成式AI。",
-          "mini_headline": "漫画家宣布不用AI",
+          "headline": "《弹子球游戏》作者李敏金\n拒绝Anthropic和解",
+          "body": "李敏金表示，因Anthropic既未道歉也未承认侵权，她退出了和解。",
+          "mini_headline": "李敏金拒绝和解",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "携时隔9年的新作《American Hagwon》访韩的韩裔美国作家李敏金（58岁）30日上午在首尔汝矣岛63大厦研讨室举行的新书发布记者会上发言。现代文学供图"
               },
               {
                 "t": "p",
-                "x": "“职业漫画家早就都在用AI了。”看到X上流传的这句话，住在富山县的漫画家よっしー（@dmyosshie）回应说：“再怎么说也不至于‘大家都在用’吧。我在所有环节都没用，也认识很多不用的老师。”"
+                "x": "“我非常震惊。我也无法同意Anthropic的和解赔偿方案，所以没有参与。这是犯罪。”韩裔美国作家李敏金（58岁）30日就去年以来曝出的Anthropic版权侵权事件如此表示。这是她作为受害当事人首次表态。"
               },
               {
                 "t": "p",
-                "x": "以这条帖子为契机，X上接连出现漫画家本人“我没用”的声明。创作《被贵公子怀疑的淑女》等作品的小倉つくし也在2天后发帖：“完全没用。真的存在认可职业漫画家用它的编辑部吗？我是这么觉得的。”从全程手绘原稿的漫画家，到只用クリスタ上色的漫画家，多位立场不同的作者也纷纷表示“没有使用”。"
+                "x": "Anthropic为训练人工智能Claude，在2021~22年擅自下载了全球700万种图书的数字盗版，目前仅就其中48万余册英文图书，按照与受害作家达成的和解进行赔偿。"
               },
               {
                 "t": "p",
-                "x": "另一方面，《AI的遗电子》作者山田胡瓜表示“我是漫画家，平时就在用AI”，主张训练与生成、发布是不同的问题，应分开考虑。"
+                "x": "李敏金拒绝了Anthropic的集体赔偿和解方案（总额15亿美元，每部作品约3千美元），但尚未决定是否单独提起诉讼。她的《弹子球游戏》（2017）和《Free Food for Millionaires》（2007）等3部独著作品遭Anthropic擅自获取。"
               },
               {
                 "t": "p",
-                "x": "这背后是2025年10月31日，讲谈社、小学馆等17家出版社与日本漫画家协会、日本动画协会2个团体，共计19个团体联合发表的《关于生成式AI时代创作与权利的共同声明》。声明要求AI企业在训练阶段和生成、发布阶段均须获得权利人许可。"
+                "x": "她批评说：“未经许可拿走创作成果后提出的和解方案，我认为与我们的努力或市场价值并不相称”，“对于Anthropic股东通过我们的IP（知识产权）获取巨额财富，没有任何道歉”。"
+              },
+              {
+                "t": "p",
+                "x": "《American Hagwon》是继《弹子球游戏》之后时隔9年的新作，今年还被Amazon评为“年度好书第1名”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mangakas declaran uno tras otro\nque no usan AI generativa",
-          "body": "Tras un mensaje en X que decía que todos los profesionales usan AI, varios mangakas declararon no usar AI generativa.",
-          "mini_headline": "Mangakas sin AI",
+          "headline": "Min Jin Lee, de Pachinko,\nrechaza el acuerdo de Anthropic",
+          "body": "Min Jin Lee dijo que dejó el acuerdo porque Anthropic no se disculpó ni reconoció la infracción.",
+          "mini_headline": "Min Jin Lee rechaza el acuerdo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "La escritora estadounidense de origen coreano Min Jin Lee (58), de visita en Corea con ‘American Hagwon’, su primer libro nuevo en 9 años, habla en la rueda de prensa de presentación celebrada la mañana del día 30 en una sala de seminarios del edificio 63 de Yeouido, en Seúl. Cortesía de Hyundae Munhak"
               },
               {
                 "t": "p",
-                "x": "«Todos los mangakas profesionales usan AI desde hace tiempo». Cuando esa frase apareció en X, el mangaka Yosshii (@dmyosshie), residente en la prefectura de Toyama, respondió: «No creo que de verdad “todos la usen”. Yo no la uso en ninguna fase y conozco a muchos autores que tampoco»."
+                "x": "“Me quedé muy impactada. Tampoco pude aceptar la propuesta de compensación del acuerdo de Anthropic, así que no me sumé. Esto es un delito.” Así se pronunció el día 30 la escritora estadounidense de origen coreano Min Jin Lee (58) sobre el caso de infracción de derechos de autor de Anthropic, que salió a la luz el año pasado. Es su primera declaración como afectada."
               },
               {
                 "t": "p",
-                "x": "A raíz de esta publicación, en X se sucedieron las declaraciones de los propios mangakas de que no la usan. Tsukushi Ogura, responsable de obras como «La dama sospechada por el noble», publicó 2 días después: «No la uso en absoluto. ¿Existe siquiera una redacción que vea bien que un mangaka profesional la use?». Varios autores en distintas situaciones, desde quienes dibujan sus originales de forma totalmente analógica hasta quienes usan Clip Studio solo para colorear, añadieron igualmente que no la usan."
+                "x": "Para entrenar su inteligencia artificial Claude, Anthropic descargó sin permiso en 2021~22 copias digitales piratas de 700만 (siete millones de) libros de todo el mundo, y ahora tramita la compensación a los autores afectados mediante un acuerdo que cubre solo algo más de 48만 (cuatrocientos ochenta mil) títulos en inglés."
               },
               {
                 "t": "p",
-                "x": "Por su parte, Kyuri Yamada, autor de «AI no Idenshi», afirmó: «Soy mangaka y uso AI habitualmente», y defendió que el entrenamiento y la generación o publicación son cuestiones distintas que deben considerarse por separado."
+                "x": "Lee rechazó el acuerdo de compensación colectiva de Anthropic (15억달러, mil quinientos millones de dólares, en total; unos 3천달러, tres mil dólares, por obra), pero aún no ha decidido si presentará una demanda individual. Anthropic tomó sin permiso 3 libros de su autoría exclusiva, entre ellos ‘Pachinko’ (2017) y ‘Free Food for Millionaires’ (2007)."
               },
               {
                 "t": "p",
-                "x": "De fondo está la «Declaración conjunta sobre la creación y los derechos en la era de la AI generativa», publicada el 31 de octubre de 2025 por 19 organizaciones en total: 17 editoriales, entre ellas Kodansha y Shogakukan, y 2 entidades, la Asociación de Mangakas de Japón y la Asociación de Animación de Japón. La declaración pide a las empresas de AI, entre otras cosas, obtener el permiso de los titulares de derechos tanto en la fase de entrenamiento como en la de generación y publicación."
+                "x": "“Creo que el acuerdo que ofrecieron después de llevarse nuestras obras sin permiso no corresponde a nuestro esfuerzo ni a su valor de mercado”, criticó, y añadió: “No ha habido ninguna disculpa por que los accionistas de Anthropic obtengan una enorme riqueza a través de nuestra IP (propiedad intelectual)”."
+              },
+              {
+                "t": "p",
+                "x": "‘American Hagwon’, su primer libro nuevo en 9 años desde ‘Pachinko’, fue elegido este año el número 1 en la lista de libros del año de Amazon."
               }
             ]
           }
@@ -1215,121 +1059,141 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Manga artists declare\nthey don't use generative AI",
-          "body": "After an X post claimed all pros use AI, manga artists one after another declared they do not use generative AI.",
-          "mini_headline": "Manga artists say no to AI",
+          "headline": "Pachinko author Min Jin Lee\nrejects Anthropic settlement",
+          "body": "Min Jin Lee said she opted out of the settlement because Anthropic neither apologized nor admitted infringement.",
+          "mini_headline": "Min Jin Lee rejects settlement",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "Korean American author Min Jin Lee (58), visiting Korea with ‘American Hagwon’, her first new book in 9 years, speaks at a press conference for the book held in a seminar room at the 63 Building in Yeouido, Seoul, on the morning of the 30th. Courtesy of Hyundae Munhak"
               },
               {
                 "t": "p",
-                "x": "“Professional manga artists have all been using AI for ages.” When that line came across X, Toyama Prefecture-based manga artist Yosshii (@dmyosshie) replied: “I really don't think ‘everyone uses it.’ I don't use it at any stage, and I know plenty of artists who don't either.”"
+                "x": "“I was deeply shocked. I couldn’t agree to Anthropic’s settlement compensation plan either, so I didn’t join it. This is a crime.” Korean American author Min Jin Lee (58) said this on the 30th about Anthropic’s copyright infringement case, which came to light last year. It is her first public statement as one of the affected parties."
               },
               {
                 "t": "p",
-                "x": "Prompted by this post, manga artists themselves posted one declaration after another on X that they do not use it. Tsukushi Ogura, whose works include “The Lady Suspected by the Noble,” posted 2 days later: “I don't use it at all. Does an editorial department that would be fine with professional manga artists using it even exist?” Several creators in different positions, including artists who draw their manuscripts fully in analog and artists who use Clip Studio only for coloring, likewise added that they do not use it."
+                "x": "To train its artificial intelligence Claude, Anthropic downloaded digital pirated copies of 700만 (seven million) books from around the world without permission in 2021~22, and is now compensating affected authors under a settlement that covers only just over 48만 (four hundred eighty thousand) of them written in English."
               },
               {
                 "t": "p",
-                "x": "Meanwhile, Kyuri Yamada, creator of “AI no Idenshi,” said “I am a manga artist and I use AI regularly,” taking the position that training and generation/publication are separate issues to be considered apart."
+                "x": "Lee rejected Anthropic’s class settlement (15억달러, one and a half billion dollars, in total; about 3천달러, three thousand dollars, per work), but has not yet decided whether to sue on her own. 3 books she wrote alone, including ‘Pachinko’ (2017) and ‘Free Food for Millionaires’ (2007), were taken by Anthropic without permission."
               },
               {
                 "t": "p",
-                "x": "The backdrop is the “Joint Statement on Creation and Rights in the Age of Generative AI,” issued on October 31, 2025 by 19 organizations in total: 17 publishers including Kodansha and Shogakukan, plus 2 groups, the Japan Cartoonists Association and the Association of Japanese Animations. The statement asks AI companies, among other things, to obtain permission from rights holders at both the training stage and the generation/publication stage."
+                "x": "She criticized the deal, saying, “I think a settlement offered after taking our creative work without permission does not match our effort or market value,” and “there has been no apology at all for Anthropic’s shareholders taking enormous wealth through our IP (intellectual property).”"
+              },
+              {
+                "t": "p",
+                "x": "‘American Hagwon’ is her first new book in 9 years since ‘Pachinko’, and was also named No. 1 on Amazon’s Best Books of the Year list this year."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "만화가들 잇따라\n생성형 AI 안 쓴다 선언",
-          "body": "'프로는 다 AI 쓴다'는 X 글에 만화가들이 잇따라 AI 미사용을 선언했다.",
-          "mini_headline": "만화가들 AI 미사용 선언",
+        "ja": {
+          "headline": "パチンコのミン・ジン・リー\nAnthropic和解を拒否",
+          "body": "ミン・ジン・リーはAnthropicが謝罪も侵害認定もしないため和解から離脱したと述べた。",
+          "mini_headline": "ミン・ジン・リー、和解拒否",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "9年ぶりの新作『アメリカン・ハグォン』を携えて来韓した韓国系米国人作家ミン・ジン・リー（58）が、30日午前、ソウル・汝矣島の63ビルのセミナー室で開かれた新刊刊行記者懇談会で発言している。現代文学提供"
               },
               {
                 "t": "p",
-                "x": "“프로 만화가는 다들 이미 AI를 쓰고 있다.” 이런 글이 X에 올라오자 도야마현에 사는 만화가 욧시 씨(@dmyosshie)는 “아무리 그래도 '다 쓴다'는 건 아니라고 생각한다. 나는 모든 공정에서 쓰지 않고, 쓰지 않는 작가도 많이 안다”고 답했다."
+                "x": "「本当に衝撃を受けました。Anthropicの和解補償案にも同意できず、参加しませんでした。これは犯罪です」。韓国系米国人作家ミン・ジン・リー（58）は30日、昨年から問題となっているAnthropicの著作権侵害事件についてこう語った。被害当事者として初めての立場表明である。"
               },
               {
                 "t": "p",
-                "x": "이 글을 계기로 X에서는 만화가 본인들의 '쓰지 않는다' 선언이 잇따랐다. 『귀공자에게 의심받은 숙녀』 등을 그린 오구라 쓰쿠시 씨도 2일 뒤 “전혀 쓰지 않는다. 프로 만화가가 쓰는 걸 괜찮다고 하는 편집부가 있기는 한가 싶다”고 올렸다. 원고를 완전히 아날로그로 그리는 만화가, 클립스튜디오로 채색만 하는 만화가 등 처지가 다른 여러 작가가 같은 취지로 '쓰지 않는다'고 거들었다."
+                "x": "Anthropicは人工知能Claudeの学習のため、2021~22年に世界の書籍700万点のデジタル海賊版を無断でダウンロードし、そのうち英語で書かれた48万冊余りについてのみ、被害を受けた作家との和解に基づいて補償する手続きを現在進めている。"
               },
               {
                 "t": "p",
-                "x": "한편 『AI의 유전자』 작가 야마다 큐리 씨는 “나는 만화가이고 평소 AI를 쓴다”고 말하며, 학습과 생성·공개는 별개 문제로 나눠 봐야 한다는 입장을 보였다."
+                "x": "リー氏はAnthropicの集団補償和解案（総額15億ドル規模、作品当たり3千ドル程度）を拒否したが、個別に訴訟を起こすかどうかなどはまだ決めていない。『パチンコ』（2017）や『Free Food for Millionaires』（2007）など単独著書3点がAnthropicに無断で取得された。"
               },
               {
                 "t": "p",
-                "x": "배경에는 2025년 10월 31일 고단샤, 쇼가쿠칸 등 출판사 17곳과 일본만화가협회, 일본동화협회 2개 단체 등 모두 19개 단체가 발표한 '생성형 AI 시대의 창작과 권리에 관한 공동성명'이 있다. 성명은 AI 사업자에게 학습 단계와 생성·공개 단계 모두에서 권리자의 허락을 받으라고 요구한다."
+                "x": "リー氏は「許可なく創作物を持ち去ったうえで示された和解案は、私たちの努力や市場価値に見合う措置ではないと思う」とし、「私たちのIP（知的財産）を通じてAnthropicの株主が莫大な富を得ていることについて、まったく謝罪がない」と批判した。"
+              },
+              {
+                "t": "p",
+                "x": "『アメリカン・ハグォン』は『パチンコ』以来9年ぶりの新作で、今年Amazonが選ぶ「今年の本」の1位にも選ばれた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "漫画家接连宣布\n不使用生成式AI",
-          "body": "针对“职业漫画家都用AI”的X帖子，多位漫画家接连宣布不使用生成式AI。",
-          "mini_headline": "漫画家宣布不用AI",
+          "headline": "《弹子球游戏》作者李敏金\n拒绝Anthropic和解",
+          "body": "李敏金表示，因Anthropic既未道歉也未承认侵权，她退出了和解。",
+          "mini_headline": "李敏金拒绝和解",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "携时隔9年的新作《American Hagwon》访韩的韩裔美国作家李敏金（58岁）30日上午在首尔汝矣岛63大厦研讨室举行的新书发布记者会上发言。现代文学供图"
               },
               {
                 "t": "p",
-                "x": "“职业漫画家早就都在用AI了。”看到X上流传的这句话，住在富山县的漫画家よっしー（@dmyosshie）回应说：“再怎么说也不至于‘大家都在用’吧。我在所有环节都没用，也认识很多不用的老师。”"
+                "x": "“我非常震惊。我也无法同意Anthropic的和解赔偿方案，所以没有参与。这是犯罪。”韩裔美国作家李敏金（58岁）30日就去年以来曝出的Anthropic版权侵权事件如此表示。这是她作为受害当事人首次表态。"
               },
               {
                 "t": "p",
-                "x": "以这条帖子为契机，X上接连出现漫画家本人“我没用”的声明。创作《被贵公子怀疑的淑女》等作品的小倉つくし也在2天后发帖：“完全没用。真的存在认可职业漫画家用它的编辑部吗？我是这么觉得的。”从全程手绘原稿的漫画家，到只用クリスタ上色的漫画家，多位立场不同的作者也纷纷表示“没有使用”。"
+                "x": "Anthropic为训练人工智能Claude，在2021~22年擅自下载了全球700万种图书的数字盗版，目前仅就其中48万余册英文图书，按照与受害作家达成的和解进行赔偿。"
               },
               {
                 "t": "p",
-                "x": "另一方面，《AI的遗电子》作者山田胡瓜表示“我是漫画家，平时就在用AI”，主张训练与生成、发布是不同的问题，应分开考虑。"
+                "x": "李敏金拒绝了Anthropic的集体赔偿和解方案（总额15亿美元，每部作品约3千美元），但尚未决定是否单独提起诉讼。她的《弹子球游戏》（2017）和《Free Food for Millionaires》（2007）等3部独著作品遭Anthropic擅自获取。"
               },
               {
                 "t": "p",
-                "x": "这背后是2025年10月31日，讲谈社、小学馆等17家出版社与日本漫画家协会、日本动画协会2个团体，共计19个团体联合发表的《关于生成式AI时代创作与权利的共同声明》。声明要求AI企业在训练阶段和生成、发布阶段均须获得权利人许可。"
+                "x": "她批评说：“未经许可拿走创作成果后提出的和解方案，我认为与我们的努力或市场价值并不相称”，“对于Anthropic股东通过我们的IP（知识产权）获取巨额财富，没有任何道歉”。"
+              },
+              {
+                "t": "p",
+                "x": "《American Hagwon》是继《弹子球游戏》之后时隔9年的新作，今年还被Amazon评为“年度好书第1名”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mangakas declaran uno tras otro\nque no usan AI generativa",
-          "body": "Tras un mensaje en X que decía que todos los profesionales usan AI, varios mangakas declararon no usar AI generativa.",
-          "mini_headline": "Mangakas sin AI",
+          "headline": "Min Jin Lee, de Pachinko,\nrechaza el acuerdo de Anthropic",
+          "body": "Min Jin Lee dijo que dejó el acuerdo porque Anthropic no se disculpó ni reconoció la infracción.",
+          "mini_headline": "Min Jin Lee rechaza el acuerdo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://hashout.jp/wp-content/uploads/2026/11/2126939685591343257-img-1200x675.png"
+                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
+                "cap": "La escritora estadounidense de origen coreano Min Jin Lee (58), de visita en Corea con ‘American Hagwon’, su primer libro nuevo en 9 años, habla en la rueda de prensa de presentación celebrada la mañana del día 30 en una sala de seminarios del edificio 63 de Yeouido, en Seúl. Cortesía de Hyundae Munhak"
               },
               {
                 "t": "p",
-                "x": "«Todos los mangakas profesionales usan AI desde hace tiempo». Cuando esa frase apareció en X, el mangaka Yosshii (@dmyosshie), residente en la prefectura de Toyama, respondió: «No creo que de verdad “todos la usen”. Yo no la uso en ninguna fase y conozco a muchos autores que tampoco»."
+                "x": "“Me quedé muy impactada. Tampoco pude aceptar la propuesta de compensación del acuerdo de Anthropic, así que no me sumé. Esto es un delito.” Así se pronunció el día 30 la escritora estadounidense de origen coreano Min Jin Lee (58) sobre el caso de infracción de derechos de autor de Anthropic, que salió a la luz el año pasado. Es su primera declaración como afectada."
               },
               {
                 "t": "p",
-                "x": "A raíz de esta publicación, en X se sucedieron las declaraciones de los propios mangakas de que no la usan. Tsukushi Ogura, responsable de obras como «La dama sospechada por el noble», publicó 2 días después: «No la uso en absoluto. ¿Existe siquiera una redacción que vea bien que un mangaka profesional la use?». Varios autores en distintas situaciones, desde quienes dibujan sus originales de forma totalmente analógica hasta quienes usan Clip Studio solo para colorear, añadieron igualmente que no la usan."
+                "x": "Para entrenar su inteligencia artificial Claude, Anthropic descargó sin permiso en 2021~22 copias digitales piratas de 700만 (siete millones de) libros de todo el mundo, y ahora tramita la compensación a los autores afectados mediante un acuerdo que cubre solo algo más de 48만 (cuatrocientos ochenta mil) títulos en inglés."
               },
               {
                 "t": "p",
-                "x": "Por su parte, Kyuri Yamada, autor de «AI no Idenshi», afirmó: «Soy mangaka y uso AI habitualmente», y defendió que el entrenamiento y la generación o publicación son cuestiones distintas que deben considerarse por separado."
+                "x": "Lee rechazó el acuerdo de compensación colectiva de Anthropic (15억달러, mil quinientos millones de dólares, en total; unos 3천달러, tres mil dólares, por obra), pero aún no ha decidido si presentará una demanda individual. Anthropic tomó sin permiso 3 libros de su autoría exclusiva, entre ellos ‘Pachinko’ (2017) y ‘Free Food for Millionaires’ (2007)."
               },
               {
                 "t": "p",
-                "x": "De fondo está la «Declaración conjunta sobre la creación y los derechos en la era de la AI generativa», publicada el 31 de octubre de 2025 por 19 organizaciones en total: 17 editoriales, entre ellas Kodansha y Shogakukan, y 2 entidades, la Asociación de Mangakas de Japón y la Asociación de Animación de Japón. La declaración pide a las empresas de AI, entre otras cosas, obtener el permiso de los titulares de derechos tanto en la fase de entrenamiento como en la de generación y publicación."
+                "x": "“Creo que el acuerdo que ofrecieron después de llevarse nuestras obras sin permiso no corresponde a nuestro esfuerzo ni a su valor de mercado”, criticó, y añadió: “No ha habido ninguna disculpa por que los accionistas de Anthropic obtengan una enorme riqueza a través de nuestra IP (propiedad intelectual)”."
+              },
+              {
+                "t": "p",
+                "x": "‘American Hagwon’, su primer libro nuevo en 9 años desde ‘Pachinko’, fue elegido este año el número 1 en la lista de libros del año de Amazon."
               }
             ]
           }
@@ -1337,15 +1201,15 @@
       }
     },
     {
-      "id": "books-elsevier-librarian-survey",
-      "source_lang": "en",
+      "id": "books-jbpa-nippan-inquiry",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "AI가 바꾸는\n대학 사서의 역할",
-      "body": "Elsevier 조사: 사서 83%가 AI를 변화 동력, 81%는 오용을 경계했다.",
-      "mini_headline": "AI가 바꾸는 사서",
+      "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
+      "body": "일본서적출판협회가 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 거듭 요구했다.",
+      "mini_headline": "출판협회, 닛판에 재질의",
       "tool": "Books",
-      "source": "InPublishing",
-      "url": "https://www.inpublishing.co.uk/articles/ai-is-reshaping-the-role-of-academic-librarians-elsevier-study-finds-29124",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC2571K0V21C26A1000000/",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
@@ -1353,345 +1217,215 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-            "cap": "사진: Michal Balog, Unsplash."
+            "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
           },
           {
             "t": "p",
-            "x": "Elsevier 조사에 따르면 대학 사서의 83%는 AI를 연구 분야의 가장 큰 변화 동력으로 보면서도, 81%는 AI 오용을 학술 기록을 위협하는 가장 큰 요인으로 꼽았다."
+            "x": "일본서적출판협회(서협)가 대형 출판 도매상 닛판그룹홀딩스(GHD)에 재질의서를 보냈다. 미국 인공지능(AI) 개발사 Anthropic에 서적을 판 일을 두고서다. Anthropic이 사들인 서적을 AI 학습에 썼는지 확인해 달라는 내용이다. 저작자와 저작권자가 문의할 창구를 닛판 그룹 안에 마련해 달라는 요청도 담았다."
           },
           {
             "t": "p",
-            "x": "Elsevier의 Librarian of the Future 보고서는 88개국 대학 사서 1,100명의 의견과 연구자·학계 리더 인터뷰를 담았다. 보고서 속 사서는 AI를 활용하는 한편, 기관이 그 위험을 헤쳐 나가도록 돕는 더 큰 역할을 내다보는 직업이다."
-          },
-          {
-            "t": "p",
-            "x": "응답자 거의 모두(95%)가 앞으로 다섯 해 동안 AI 지원 수요가 늘 것으로 예상했다. 82%는 사서가 연구자 대상 AI 리터러시 활동을 이끌어야 한다고, 76%는 AI 거버넌스에도 참여해야 한다고 답했다. 그런데 소속 기관이 AI 정책을 시행 중이라는 응답은 30%에 그쳤다."
-          },
-          {
-            "t": "p",
-            "x": "Elsevier의 Global Strategic Networks 담당 수석부사장 Ann Gabriel은 “AI가 연구를 발견하고 수행하고 평가하는 방식을 바꾸는 가운데, 사서는 기술 전문성과 윤리적 판단, 기관 전반에 걸친 신뢰 관계를 독특하게 결합한다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "네 명 중 세 명 이상(76%)은 앞으로 다섯 해 동안 도서관이 다른 부서와 협업할 일이 늘고, 오픈 액세스·연구 데이터 관리·연구 윤리 분야 전문성을 찾는 수요도 커질 것으로 내다봤다."
+            "x": "재질의서 날짜는 24일이다. 앞서 서협이 9월 17일 닛판 측에 문서를 냈고, 닛판 측은 10월 5일자로 답했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI is reshaping the role\nof academic librarians",
-          "body": "Elsevier found 83% of academic librarians see AI as the main driver of change, and 81% call its misuse the top threat.",
-          "mini_headline": "AI reshapes librarians",
+        "ja": {
+          "headline": "アンソロピック向け販売で\n出版社団体が日販に再質問",
+          "body": "日本書籍出版協会は日販に再質問し、AI学習への利用確認と著作者窓口の設置を求めた。",
+          "mini_headline": "書協、日販に再質問",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "Photograph: Michal Balog on Unsplash."
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevier study finds 83% of academic librarians see AI as research’s biggest driver of change, but 81% identify AI’s misuse as the top threat to the scholarly record."
+                "x": "日本書籍出版協会（書協）は出版取次大手の日販グループホールディングス（GHD）に対し、人工知能（AI）開発の米アンソロピックへの書籍販売を巡り、再質問書を送った。アンソロピックが購入した書籍をAI学習に利用したかを確認するよう求めた。著作者や著作権者向け問い合わせ窓口を日販グループ内に設けることも要望した。"
               },
               {
                 "t": "p",
-                "x": "Drawing on insights from 1,100 academic librarians across 88 countries, alongside interviews with researchers and academic leaders, Elsevier’s Librarian of the Future report reveals a profession harnessing AI while also anticipating a greater role in helping institutions navigate its risks."
+                "x": "再質問書は24日付。書協は9月17日に日販側へ文書を提出し、日販側は10月5日付で回答していた。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Japan publishers press Nippan\nagain on sales to Anthropic",
+          "body": "The Japan Book Publishers Association asked Nippan again to check AI training use and open an author contact point.",
+          "mini_headline": "Publishers press Nippan again",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Almost all (95%) expect demand for AI support to increase over the next five years, while 82% believe librarians should lead AI literacy initiatives for researchers and 76% believe they should play a role in AI governance. Yet only 30% report their institution has implemented an AI policy."
+                "x": "The Japan Book Publishers Association sent a follow-up letter of inquiry to major book distributor Nippan Group Holdings (GHD) over its sales of books to American artificial intelligence (AI) developer Anthropic. It asked Nippan to confirm whether Anthropic used the books it bought for AI training. It also requested that a contact point for authors and copyright holders be set up within the Nippan group."
               },
               {
                 "t": "p",
-                "x": "Ann Gabriel, senior vice president, Global Strategic Networks at Elsevier, said: “As AI transforms how research is discovered, conducted and evaluated, librarians bring a unique combination of technical expertise, ethical judgement and trusted relationships across their institutions.”"
-              },
-              {
-                "t": "p",
-                "x": "More than three-quarters (76%) expect collaboration between the library and other departments to increase over the next five years, alongside growing demand for expertise in open access, research data management and research integrity."
+                "x": "The follow-up letter is dated the 24th. The association had submitted a document to Nippan on September 17, and Nippan replied in a letter dated October 5."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI가 바꾸는\n대학 사서의 역할",
-          "body": "Elsevier 조사: 사서 83%가 AI를 변화 동력, 81%는 오용을 경계했다.",
-          "mini_headline": "AI가 바꾸는 사서",
+          "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
+          "body": "일본서적출판협회가 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 거듭 요구했다.",
+          "mini_headline": "출판협회, 닛판에 재질의",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "사진: Michal Balog, Unsplash."
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevier 조사에 따르면 대학 사서의 83%는 AI를 연구 분야의 가장 큰 변화 동력으로 보면서도, 81%는 AI 오용을 학술 기록을 위협하는 가장 큰 요인으로 꼽았다."
+                "x": "일본서적출판협회(서협)가 대형 출판 도매상 닛판그룹홀딩스(GHD)에 재질의서를 보냈다. 미국 인공지능(AI) 개발사 Anthropic에 서적을 판 일을 두고서다. Anthropic이 사들인 서적을 AI 학습에 썼는지 확인해 달라는 내용이다. 저작자와 저작권자가 문의할 창구를 닛판 그룹 안에 마련해 달라는 요청도 담았다."
               },
               {
                 "t": "p",
-                "x": "Elsevier의 Librarian of the Future 보고서는 88개국 대학 사서 1,100명의 의견과 연구자·학계 리더 인터뷰를 담았다. 보고서 속 사서는 AI를 활용하는 한편, 기관이 그 위험을 헤쳐 나가도록 돕는 더 큰 역할을 내다보는 직업이다."
-              },
-              {
-                "t": "p",
-                "x": "응답자 거의 모두(95%)가 앞으로 다섯 해 동안 AI 지원 수요가 늘 것으로 예상했다. 82%는 사서가 연구자 대상 AI 리터러시 활동을 이끌어야 한다고, 76%는 AI 거버넌스에도 참여해야 한다고 답했다. 그런데 소속 기관이 AI 정책을 시행 중이라는 응답은 30%에 그쳤다."
-              },
-              {
-                "t": "p",
-                "x": "Elsevier의 Global Strategic Networks 담당 수석부사장 Ann Gabriel은 “AI가 연구를 발견하고 수행하고 평가하는 방식을 바꾸는 가운데, 사서는 기술 전문성과 윤리적 판단, 기관 전반에 걸친 신뢰 관계를 독특하게 결합한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "네 명 중 세 명 이상(76%)은 앞으로 다섯 해 동안 도서관이 다른 부서와 협업할 일이 늘고, 오픈 액세스·연구 데이터 관리·연구 윤리 분야 전문성을 찾는 수요도 커질 것으로 내다봤다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIで変わる\n大学図書館員の役割",
-          "body": "Elsevier調査で図書館員の83%がAIを変化の主因、81%が悪用を最大の脅威とした。",
-          "mini_headline": "AIが変える図書館員",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "写真：Michal Balog（Unsplash）"
-              },
-              {
-                "t": "p",
-                "x": "Elsevierの調査によると、大学図書館員の83%がAIを研究における最大の変化の原動力とみなす一方、81%がAIの悪用を学術記録に対する最大の脅威に挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "88カ国の大学図書館員1,100人の知見に加え、研究者や学術機関のリーダーへのインタビューに基づくElsevierの報告書「Librarian of the Future」は、AIを活用しつつ、機関がそのリスクに対処するのを支えるより大きな役割を見据える職業の姿を描いている。"
-              },
-              {
-                "t": "p",
-                "x": "ほぼ全員（95%）が今後五年間でAI支援の需要が高まると予想し、82%が図書館員は研究者向けのAIリテラシーの取り組みを主導すべきだと、76%がAIガバナンスに関与すべきだと考えている。しかし、所属機関がAIポリシーを導入していると答えたのは30%にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "ElsevierのGlobal Strategic Networks担当シニアバイスプレジデント、Ann Gabriel氏は「AIが研究の発見、実施、評価のあり方を変えるなか、図書館員は技術的な専門性、倫理的判断、そして機関全体にわたる信頼関係を独自に兼ね備えている」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "四分の三を超える回答者（76%）が、今後五年間で図書館と他部門との連携が増えると予想し、オープンアクセス、研究データ管理、研究公正に関する専門性への需要も高まるとみている。"
+                "x": "재질의서 날짜는 24일이다. 앞서 서협이 9월 17일 닛판 측에 문서를 냈고, 닛판 측은 10월 5일자로 답했다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI正重塑\n高校图书馆员的角色",
-          "body": "Elsevier调查显示，83%的高校馆员视AI为变革主因，81%视其滥用为最大威胁。",
-          "mini_headline": "AI重塑图书馆员",
+          "headline": "就向Anthropic售书\n出版团体再次质询日贩",
+          "body": "日本书籍出版协会再次质询日贩，要求确认是否用于AI训练并设立作者窗口。",
+          "mini_headline": "书协再次质询日贩",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "摄影：Michal Balog，来自Unsplash。"
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevier研究发现，83%的高校图书馆员认为AI是推动科研变革的最大力量，但81%认为AI滥用是学术记录面临的首要威胁。"
+                "x": "日本书籍出版协会（书协）就向美国人工智能（AI）开发商Anthropic销售书籍一事，向出版发行巨头日贩集团控股公司（GHD）发出了再质询函，要求其确认Anthropic是否将所购书籍用于AI训练，并希望在日贩集团内部设立面向著作者和著作权人的咨询窗口。"
               },
               {
                 "t": "p",
-                "x": "Elsevier的Librarian of the Future报告汇集了来自88个国家的1,100名高校图书馆员的见解，并结合对研究人员和学术领导者的访谈。报告显示，这一职业在运用AI的同时，也预期将在帮助机构应对其风险方面发挥更大作用。"
-              },
-              {
-                "t": "p",
-                "x": "几乎所有人（95%）预计未来五年对AI支持的需求将增加；82%认为图书馆员应牵头面向研究人员的AI素养项目，76%认为他们应参与AI治理。然而，只有30%表示所在机构已实施AI政策。"
-              },
-              {
-                "t": "p",
-                "x": "Elsevier的Global Strategic Networks高级副总裁Ann Gabriel表示：“随着AI改变研究的发现、开展和评估方式，图书馆员将技术专长、伦理判断以及遍及整个机构的信任关系独特地结合在一起。”"
-              },
-              {
-                "t": "p",
-                "x": "超过四分之三（76%）的受访者预计，未来五年图书馆与其他部门的合作将增加，对开放获取、科研数据管理和科研诚信方面专业知识的需求也在增长。"
+                "x": "再质询函落款日期为24日。书协曾于9月17日向日贩方面提交文件，日贩方面于10月5日作出答复。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI transforma el papel\nde bibliotecarios académicos",
-          "body": "Según Elsevier, el 83% de los bibliotecarios universitarios ve en la AI el motor del cambio; el 81% teme su mal uso.",
-          "mini_headline": "La AI y los bibliotecarios",
+          "headline": "Editores japoneses vuelven a\npreguntar a Nippan por Anthropic",
+          "body": "La Asociación de Editores de Libros de Japón pidió de nuevo a Nippan aclarar el uso en AI y crear un canal de autores.",
+          "mini_headline": "Editores vuelven a preguntar a Nippan",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "Fotografía: Michal Balog en Unsplash."
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Un estudio de Elsevier concluye que el 83% de los bibliotecarios académicos considera la AI el mayor motor de cambio en la investigación, pero el 81% señala el mal uso de la AI como la principal amenaza para el registro académico."
+                "x": "La Asociación de Editores de Libros de Japón envió una nueva carta de preguntas a la gran distribuidora editorial Nippan Group Holdings (GHD) sobre la venta de libros a la estadounidense Anthropic, desarrolladora de inteligencia artificial (AI). Le pidió confirmar si Anthropic utilizó los libros comprados para entrenar AI. También solicitó crear dentro del grupo Nippan un punto de contacto para autores y titulares de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "Basado en las aportaciones de 1100 bibliotecarios académicos de 88 países, junto con entrevistas a investigadores y responsables académicos, el informe Librarian of the Future de Elsevier muestra una profesión que aprovecha la AI y que, a la vez, prevé un papel mayor en ayudar a las instituciones a gestionar sus riesgos."
-              },
-              {
-                "t": "p",
-                "x": "Casi todos (95%) prevén que la demanda de apoyo en AI aumente en los próximos cinco años, mientras que el 82% cree que los bibliotecarios deberían liderar iniciativas de alfabetización en AI para investigadores y el 76% opina que deberían participar en la gobernanza de la AI. Sin embargo, solo el 30% afirma que su institución ha implantado una política de AI."
-              },
-              {
-                "t": "p",
-                "x": "Ann Gabriel, vicepresidenta sénior de Global Strategic Networks en Elsevier, afirmó: «A medida que la AI transforma la forma en que se descubre, se realiza y se evalúa la investigación, los bibliotecarios aportan una combinación única de conocimientos técnicos, criterio ético y relaciones de confianza en toda su institución»."
-              },
-              {
-                "t": "p",
-                "x": "Más de tres cuartas partes (76%) esperan que la colaboración entre la biblioteca y otros departamentos aumente en los próximos cinco años, junto con una creciente demanda de conocimientos en acceso abierto, gestión de datos de investigación e integridad de la investigación."
+                "x": "La nueva carta está fechada el día 24. La asociación había entregado un documento a Nippan el 17 de septiembre, y Nippan respondió con fecha del 5 de octubre."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI가 바꾸는\n대학 사서의 역할",
-          "body": "Elsevier 조사: 사서 83%가 AI를 변화 동력, 81%는 오용을 경계했다.",
-          "mini_headline": "AI가 바꾸는 사서",
+        "en": {
+          "headline": "Japan publishers press Nippan\nagain on sales to Anthropic",
+          "body": "The Japan Book Publishers Association asked Nippan again to check AI training use and open an author contact point.",
+          "mini_headline": "Publishers press Nippan again",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "사진: Michal Balog, Unsplash."
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevier 조사에 따르면 대학 사서의 83%는 AI를 연구 분야의 가장 큰 변화 동력으로 보지만, 81%는 AI 오용을 학술 기록에 대한 최대 위협으로 꼽았다."
+                "x": "The Japan Book Publishers Association sent a follow-up letter of inquiry to major book distributor Nippan Group Holdings (GHD) over its sales of books to American artificial intelligence (AI) developer Anthropic. It asked Nippan to confirm whether Anthropic used the books it bought for AI training. It also requested that a contact point for authors and copyright holders be set up within the Nippan group."
               },
               {
                 "t": "p",
-                "x": "88개국 대학 사서 1,100명의 의견과 연구자·학계 리더 인터뷰를 바탕으로 한 Elsevier의 Librarian of the Future 보고서는, AI를 활용하면서도 기관이 그 위험을 헤쳐 나가도록 돕는 더 큰 역할을 내다보는 직업의 모습을 보여 준다."
-              },
-              {
-                "t": "p",
-                "x": "거의 모두(95%)가 앞으로 다섯 해 동안 AI 지원 수요가 늘 것으로 예상했고, 82%는 사서가 연구자 대상 AI 리터러시 활동을 이끌어야 한다고, 76%는 AI 거버넌스에 참여해야 한다고 답했다. 하지만 소속 기관이 AI 정책을 시행하고 있다고 답한 비율은 30%에 그쳤다."
-              },
-              {
-                "t": "p",
-                "x": "Elsevier의 Global Strategic Networks 담당 수석부사장 Ann Gabriel은 “AI가 연구를 발견하고 수행하고 평가하는 방식을 바꾸는 가운데, 사서는 기술 전문성과 윤리적 판단, 기관 전반에 걸친 신뢰 관계를 독특하게 결합한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "네 명 중 세 명 이상(76%)은 앞으로 다섯 해 동안 도서관과 다른 부서의 협업이 늘 것으로 내다봤고, 오픈 액세스, 연구 데이터 관리, 연구 윤리 분야 전문성에 대한 수요도 커질 것으로 봤다."
+                "x": "The follow-up letter is dated the 24th. The association had submitted a document to Nippan on September 17, and Nippan replied in a letter dated October 5."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "AIで変わる\n大学図書館員の役割",
-          "body": "Elsevier調査で図書館員の83%がAIを変化の主因、81%が悪用を最大の脅威とした。",
-          "mini_headline": "AIが変える図書館員",
+        "ko": {
+          "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
+          "body": "일본서적출판협회는 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 다시 요구했다.",
+          "mini_headline": "출판협회, 닛판에 재질의",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "写真：Michal Balog（Unsplash）"
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevierの調査によると、大学図書館員の83%がAIを研究における最大の変化の原動力とみなす一方、81%がAIの悪用を学術記録に対する最大の脅威に挙げた。"
+                "x": "일본서적출판협회(서협)는 대형 출판 도매상 닛판그룹홀딩스(GHD)에 미국 인공지능(AI) 개발사 Anthropic에 대한 서적 판매를 두고 재질의서를 보냈다. Anthropic이 구입한 서적을 AI 학습에 썼는지 확인해 달라고 요구했다. 저작자와 저작권자를 위한 문의 창구를 닛판 그룹 안에 마련해 달라는 요청도 했다."
               },
               {
                 "t": "p",
-                "x": "88カ国の大学図書館員1,100人の知見に加え、研究者や学術機関のリーダーへのインタビューに基づくElsevierの報告書「Librarian of the Future」は、AIを活用しつつ、機関がそのリスクに対処するのを支えるより大きな役割を見据える職業の姿を描いている。"
-              },
-              {
-                "t": "p",
-                "x": "ほぼ全員（95%）が今後五年間でAI支援の需要が高まると予想し、82%が図書館員は研究者向けのAIリテラシーの取り組みを主導すべきだと、76%がAIガバナンスに関与すべきだと考えている。しかし、所属機関がAIポリシーを導入していると答えたのは30%にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "ElsevierのGlobal Strategic Networks担当シニアバイスプレジデント、Ann Gabriel氏は「AIが研究の発見、実施、評価のあり方を変えるなか、図書館員は技術的な専門性、倫理的判断、そして機関全体にわたる信頼関係を独自に兼ね備えている」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "四分の三を超える回答者（76%）が、今後五年間で図書館と他部門との連携が増えると予想し、オープンアクセス、研究データ管理、研究公正に関する専門性への需要も高まるとみている。"
+                "x": "재질의서는 24일자다. 서협은 9월 17일 닛판 측에 문서를 제출했고, 닛판 측은 10월 5일자로 답변했다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI正重塑\n高校图书馆员的角色",
-          "body": "Elsevier调查显示，83%的高校馆员视AI为变革主因，81%视其滥用为最大威胁。",
-          "mini_headline": "AI重塑图书馆员",
+          "headline": "就向Anthropic售书\n出版团体再次质询日贩",
+          "body": "日本书籍出版协会再次质询日贩，要求确认是否用于AI训练并设立作者窗口。",
+          "mini_headline": "书协再次质询日贩",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "摄影：Michal Balog，来自Unsplash。"
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Elsevier研究发现，83%的高校图书馆员认为AI是推动科研变革的最大力量，但81%认为AI滥用是学术记录面临的首要威胁。"
+                "x": "日本书籍出版协会（书协）就向美国人工智能（AI）开发商Anthropic销售书籍一事，向出版发行巨头日贩集团控股公司（GHD）发出了再质询函，要求其确认Anthropic是否将所购书籍用于AI训练，并希望在日贩集团内部设立面向著作者和著作权人的咨询窗口。"
               },
               {
                 "t": "p",
-                "x": "Elsevier的Librarian of the Future报告汇集了来自88个国家的1,100名高校图书馆员的见解，并结合对研究人员和学术领导者的访谈。报告显示，这一职业在运用AI的同时，也预期将在帮助机构应对其风险方面发挥更大作用。"
-              },
-              {
-                "t": "p",
-                "x": "几乎所有人（95%）预计未来五年对AI支持的需求将增加；82%认为图书馆员应牵头面向研究人员的AI素养项目，76%认为他们应参与AI治理。然而，只有30%表示所在机构已实施AI政策。"
-              },
-              {
-                "t": "p",
-                "x": "Elsevier的Global Strategic Networks高级副总裁Ann Gabriel表示：“随着AI改变研究的发现、开展和评估方式，图书馆员将技术专长、伦理判断以及遍及整个机构的信任关系独特地结合在一起。”"
-              },
-              {
-                "t": "p",
-                "x": "超过四分之三（76%）的受访者预计，未来五年图书馆与其他部门的合作将增加，对开放获取、科研数据管理和科研诚信方面专业知识的需求也在增长。"
+                "x": "再质询函落款日期为24日。书协曾于9月17日向日贩方面提交文件，日贩方面于10月5日作出答复。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI transforma el papel\nde bibliotecarios académicos",
-          "body": "Según Elsevier, el 83% de los bibliotecarios universitarios ve en la AI el motor del cambio; el 81% teme su mal uso.",
-          "mini_headline": "La AI y los bibliotecarios",
+          "headline": "Editores japoneses vuelven a\npreguntar a Nippan por Anthropic",
+          "body": "La Asociación de Editores de Libros de Japón pidió de nuevo a Nippan aclarar el uso en AI y crear un canal de autores.",
+          "mini_headline": "Editores vuelven a preguntar a Nippan",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.inpublishing.co.uk/images/articles/main/michal-balog-ruoqhwziybg-unsplash-33822.jpg",
-                "cap": "Fotografía: Michal Balog en Unsplash."
+                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
               },
               {
                 "t": "p",
-                "x": "Un estudio de Elsevier concluye que el 83% de los bibliotecarios académicos considera la AI el mayor motor de cambio en la investigación, pero el 81% señala el mal uso de la AI como la principal amenaza para el registro académico."
+                "x": "La Asociación de Editores de Libros de Japón envió una nueva carta de preguntas a la gran distribuidora editorial Nippan Group Holdings (GHD) sobre la venta de libros a la estadounidense Anthropic, desarrolladora de inteligencia artificial (AI). Le pidió confirmar si Anthropic utilizó los libros comprados para entrenar AI. También solicitó crear dentro del grupo Nippan un punto de contacto para autores y titulares de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "Basado en las aportaciones de 1100 bibliotecarios académicos de 88 países, junto con entrevistas a investigadores y responsables académicos, el informe Librarian of the Future de Elsevier muestra una profesión que aprovecha la AI y que, a la vez, prevé un papel mayor en ayudar a las instituciones a gestionar sus riesgos."
-              },
-              {
-                "t": "p",
-                "x": "Casi todos (95%) prevén que la demanda de apoyo en AI aumente en los próximos cinco años, mientras que el 82% cree que los bibliotecarios deberían liderar iniciativas de alfabetización en AI para investigadores y el 76% opina que deberían participar en la gobernanza de la AI. Sin embargo, solo el 30% afirma que su institución ha implantado una política de AI."
-              },
-              {
-                "t": "p",
-                "x": "Ann Gabriel, vicepresidenta sénior de Global Strategic Networks en Elsevier, afirmó: «A medida que la AI transforma la forma en que se descubre, se realiza y se evalúa la investigación, los bibliotecarios aportan una combinación única de conocimientos técnicos, criterio ético y relaciones de confianza en toda su institución»."
-              },
-              {
-                "t": "p",
-                "x": "Más de tres cuartas partes (76%) esperan que la colaboración entre la biblioteca y otros departamentos aumente en los próximos cinco años, junto con una creciente demanda de conocimientos en acceso abierto, gestión de datos de investigación e integridad de la investigación."
+                "x": "La nueva carta está fechada el día 24. La asociación había entregado un documento a Nippan el 17 de septiembre, y Nippan respondió con fecha del 5 de octubre."
               }
             ]
           }

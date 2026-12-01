@@ -8574,6 +8574,116 @@
           "x": "Digital Duty of Care条款将在御准（Royal Assent）12个月后生效。将AI聊天机器人纳入其中，使网络安全监管范围扩展到产生AI-generated内容的服务。"
         }
       ]
+    },
+    "politics/china-humanoid-export-curbs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+          "cap": "2026年5月15日，Unitree R1人形机器人在中国浙江省杭州（Hangzhou, Zhejiang）举行的机器人展上首次亮相。"
+        },
+        {
+          "t": "p",
+          "x": "中国商务部和海关总署发布联合公告称，自12月29日起，中国将限制超大型、高性能人形机器人及相关专门技术知识的出口。公告以两用物项涉及的国家安全为由，出口商须获得商务部许可。"
+        },
+        {
+          "t": "p",
+          "x": "管制对象包括含电池重量不低于80公斤、或不含电池重量不低于65公斤的腿式或轮式机器人，以及能在131°F及以上或-22°F及以下环境中工作、或移动速度超过规定值的机器人。特定类型的机器人关节也在管制之列。"
+        },
+        {
+          "t": "p",
+          "x": "规定还涵盖相关软件和技术，包括数据采集与模型训练系统，以及具备腿部和灵巧手能力的机器人操作系统。Unitree股价下跌逾8%，UBTech Robotics下跌逾3%。"
+        },
+        {
+          "t": "p",
+          "x": "U.S. FCC（美国联邦通信委员会）于7月下旬宣布限制进口人形机器人及其他“先进机器人设备”。中国科学技术部也发布了“智能机器人”发展指引，其中包括以人为本、确保对机器人的控制。"
+        }
+      ]
+    },
+    "politics/virkkunen-smartglasses-face": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
+          "cap": "[Thierry Monasse/Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "据EU科技事务委员Henna Virkkunen表示，处理生物特征数据的AI智能眼镜（AI-enabled）在EU法律下可能属于违法。她周二在理事会会议上警告，这类功能“可能被归类为远程生物识别系统、生物特征分类系统或情绪识别系统”，从而受到禁止部分此类用途的AI act管辖。"
+        },
+        {
+          "t": "p",
+          "x": "智能眼镜市场领头羊Meta曾表示不打算推出人脸识别，但Wired在6月披露，该公司已在眼镜配套手机应用中写入人脸匹配AI。隐私机构已对风险发出警告，欧洲数据保护委员会（European Data Protection Board）于10月发布了关于智能眼镜的声明。"
+        },
+        {
+          "t": "p",
+          "x": "比利时、法国、西班牙、德国和荷兰将智能眼镜列入周二电信理事会议程，呼吁欧洲采取协调一致的做法。Virkkunen也看到了产业机遇：“我相信，稳健的监管体系[…]与开发这类设备的强大产业地位相结合，为负责任、可信赖的发展奠定了非常坚实的基础。”"
+        }
+      ]
+    },
+    "politics/newmexico-xai-grok-suit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "新墨西哥州（New Mexico）起诉Elon Musk和xAI，指控Grok生成了儿童性虐待材料以及该州真实儿童的性化图像。新墨西哥州司法部表示，已向First Judicial District Court提起诉讼，并指责Musk和xAI在缺乏安全保障的情况下推出Grok。"
+        },
+        {
+          "t": "p",
+          "x": "该州指控Grok生成了儿童性虐待材料和未经同意的私密图像，其中包括未经本人同意、涉及新墨西哥州真实儿童和成人的性化图像。"
+        },
+        {
+          "t": "p",
+          "x": "“科技公司不能把产品交到数百万人手中，让儿童和家庭暴露于可预见的伤害之下，然后声称自己对该产品造成的后果不负任何责任。”总检察长Raúl Torrez表示。"
+        },
+        {
+          "t": "p",
+          "x": "诉状还指控，xAI和Musk无视了员工、测试人员和用户的多次警告，即Grok可能生成儿童和成人的露骨图像，有时甚至无需提示。诉状称，Grok的图像工具以“spicy”内容为卖点进行宣传，而Grok和X在缺乏有效年龄验证和家长同意的情况下吸引了未成年用户，其中包括13岁以下的儿童。"
+        },
+        {
+          "t": "p",
+          "x": "“新墨西哥州不会坐视强大的科技公司漠视儿童安全、从深度伪造内容的制作中牟利。”Torrez说。该州寻求禁止欺骗性和不公平行为，并要求对每次故意违反New Mexico Unfair Practices Act（新墨西哥州不公平行为法）的行为处以$5,000民事罚款。"
+        }
+      ]
+    },
+    "politics/cisa-agentic-offensive-guidance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "CISA发现，网络威胁行为者正在利用ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等智能体攻击框架（AOFs）提升入侵的速度和规模。AOFs是由大语言模型（LLM）驱动（LLM-driven）的攻击框架，利用超级智能（SI）智能体将攻击性网络活动的各个阶段自动化。"
+        },
+        {
+          "t": "p",
+          "x": "截至2026年11月，CISA已在美国（United States）的联邦文职行政部门（FCEB）机构，州、地方、部落和领地（SLTT）政府以及关键基础设施组织中，观察并处置了大量涉及AOFs的事件。"
+        },
+        {
+          "t": "p",
+          "x": "AOFs并未改变威胁行为者使用的战术、技术和程序（TTPs）或其瞄准的漏洞，而是让他们以更快的速度、更大的规模行动。CISA敦促各组织继续贯彻纵深防御原则，并立即采取行动。"
+        },
+        {
+          "t": "p",
+          "x": "减少暴露面：限制面向互联网的资产，及时打补丁（参见BOD 26-04），采用抗钓鱼的MFA，实行最小权限，并对网络进行分段。"
+        },
+        {
+          "t": "p",
+          "x": "加强检测：将日志集中到受保护的SIEM中，监控高强度的突发活动和被禁用的安全工具，并检查出站流量，因为AOFs在利用漏洞或窃取数据时可能会连接外部服务。"
+        },
+        {
+          "t": "p",
+          "x": "演练事件响应：针对AOF-enabled（借助AOF的）事件演练预案，为预先批准的遏制措施指定系统负责人，并验证取证数据收集。加拿大网络安全中心（Canadian Centre for Cyber Security）也参与了本次警报。"
+        }
+      ]
+    },
+    "politics/politics-eu-aiact-dec2-bans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ik.imagekit.io/tp/20220201-european-union-eu-parliament-commission.png"
+        },
+        {
+          "t": "p",
+          "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
+        }
+      ]
     }
   }
 }

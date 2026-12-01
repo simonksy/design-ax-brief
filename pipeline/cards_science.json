@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "section": "science",
   "cards": [
     {
-      "id": "nature-pubkey-crypto-rumour",
+      "id": "anthropic-lattice-attack-papers",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI가 공개키 암호를\n깼다는 소문",
-      "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 확인 전이다.",
-      "mini_headline": "AI 암호 해독 소문",
+      "headline": "Anthropic AI,\n양자내성 수학에 새 공격법",
+      "body": "Anthropic AI가 격자 문제에 더 빠른 양자 공격을 찾았지만 실효는 없다.",
+      "mini_headline": "AI가 찾은 격자 공격",
       "tool": "Science",
-      "source": "Nature (News Explainer)",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,179 +19,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-            "cap": "온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지, 공개키 암호는 거의 모든 것을 지키는 데 쓰인다."
+            "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+            "cap": "연구진이 AI로 양자컴퓨터에 맞선 방어선을 넘을 새 길을 찾았다. 적어도 이론상으로는 그렇다. Cagkan Sayin/Shutterstock"
           },
           {
             "t": "p",
-            "x": "OpenAI, Anthropic 같은 선두 AI 연구소가 인터넷(Internet) 통신 보안을 무너뜨릴 알고리즘을 찾아냈다는 암시가 여러 컴퓨터과학자의 소셜미디어에 올라왔다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 그 구체적 성격은 세부 내용을 보기 전까지 훨씬 덜 확신한다고 덧붙였다."
+            "x": "AI가 암호를 깬다는 추측이 며칠 이어진 끝에 Anthropic이 돌파구를 내놨다. 다만 의미는 실용보다 이론 쪽에 가깝다. Anthropic 논문을 보면 연구진은 14년 묵은 문제를 푸는 알고리즘을 찾았다. 강력한 양자컴퓨터를 견디도록 설계한 암호 체계가 바로 이 문제를 토대로 삼는다."
           },
           {
             "t": "p",
-            "x": "소문대로라면 이 알고리즘은 소수의 수학 위에 선 RSA와 그보다 발전된 기술을 겨냥한다. 확인된 내용은 아니다."
+            "x": "암호학자 그룹이 확인한 바로는 Anthropic이 모듈 오류 학습(module learning with errors)이라는 격자 문제를 예상보다 빨리 풀었다. 양자컴퓨터에서만 돌아가는 ‘은하급(galactic)’ 알고리즘이다. 실제 암호에 쓰는 문제 크기에서는 무차별 대입으로 비밀값을 맞히는 쪽보다 아직 훨씬 느리다. Anthropic은 수학적 가정을 깼지만 그 위에 세운 체계의 보안까지 꼭 무너뜨린 건 아니다."
           },
           {
             "t": "p",
-            "x": "주장대로라면 공개키 암호는 ‘다항 시간’ 안에 깨진다. 물론 다항 시간 알고리즘도 예컨대 n^10000 단계가 필요하면 쓸모가 없을 수 있다. 하지만 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "모든 공개키 암호가 무너질지는 미해결 문제 ‘P = NP’에 달렸는데, 연구자 대부분은 그럴 가능성을 낮게 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있다는 이론 컴퓨터과학 성과를 내놨다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
+            "x": "암호 사고 검토 그룹(Cryptography Incident Review Group, CIRG) 일원인 미시간대학교(University of Michigan)의 Chris Peikert는 격자가 아직 유망하다고 본다. Anthropic이 원래의 LWE 문제를 공격하지는 않았다는 점이 크다. 그는 “이 알고리즘을 대뜸 무시해서는 안 된다”면서도 실질적 위협이 되려면 “상당히 새로운 아이디어”가 필요하다고 했다. 7월에는 연구진이 Anthropic의 Claude Mythos 모델 프리뷰의 도움으로, NIST가 유망하게 보던 서명 체계 HAWK의 공격법을 찾아냈다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Rumoured AI break of\npublic-key encryption",
-          "body": "Unconfirmed rumours say labs such as OpenAI and Anthropic may have AI-found attacks on public-key cryptography.",
-          "mini_headline": "AI encryption break rumour",
+          "headline": "Anthropic AI finds a new\nattack on quantum-safe math",
+          "body": "An Anthropic AI model found a faster quantum attack on a lattice problem, but it's impractical against real encryption.",
+          "mini_headline": "AI finds a lattice attack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "Public-key cryptography helps to secure everything from online banking and private messages to sensitive government communications."
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "Using AI, researchers found a new way over the defenses built up against quantum computers—at least, in theory. Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Several computer scientists have suggested on social media that the leading AI laboratories — companies such as OpenAI and Anthropic — have discovered algorithms that could derail the security of Internet communications. “I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells,” Scott Aaronson wrote on his blog, adding that until he sees details he feels much less confident about their specific nature."
+                "x": "After days of speculation about AI breaking encryption, Anthropic has revealed a breakthrough—albeit one whose implications are more theoretical than practical. According to a paper from Anthropic, researchers have found an algorithm that solves a 14-year-old problem that underpins encryption schemes designed to withstand powerful quantum computers."
               },
               {
                 "t": "p",
-                "x": "The algorithms are rumoured to target RSA, which relies on the mathematics of prime numbers, as well as more-advanced technologies. The rumours could not be confirmed."
+                "x": "Anthropic, as confirmed by a group of cryptographers, solved a type of lattice problem called module learning with errors faster than expected. The algorithm could only be run on a quantum computer, and it is “galactic”: at the problem sizes used in cryptography it’s still much slower than guessing the secret by brute force. Anthropic broke a mathematical assumption without necessarily compromising the security of the schemes built on it."
               },
               {
                 "t": "p",
-                "x": "The claim is that public-key cryptography could be broken in ‘polynomial time’. Even a polynomial-time algorithm could be impractical — one requiring n^10000 steps, for example — but such proofs have usually been followed by improvements. “The idea that [the problem] was hard — because of needing exponential time — is dead,” Aaronson tells Nature."
-              },
-              {
-                "t": "p",
-                "x": "Whether all public-key cryptography is doomed hinges on the open question ‘P = NP’, and most researchers think that is unlikely. Earlier this week, Anthropic and OpenAI announced results in theoretical computer science suggesting many similar problems could be hard to solve; MIT’s Ryan Williams says one result “seems to provide a brand-new framework for proving limitations on efficient computation”."
+                "x": "Chris Peikert of the University of Michigan, a member of the Cryptography Incident Review Group (CIRG), believes lattices remain promising, especially because Anthropic did not attack the original LWE problem. “This algorithm should not be dismissed out of hand,” he says, though “substantial new ideas” would be needed for it to be anything near a practical threat. In July a preview of Anthropic’s Claude Mythos model helped researchers uncover an attack against HAWK, a signature scheme NIST had considered promising."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI가 공개키 암호를\n깼다는 소문",
-          "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 확인 전이다.",
-          "mini_headline": "AI 암호 해독 소문",
+          "headline": "Anthropic AI,\n양자내성 수학에 새 공격법",
+          "body": "Anthropic AI가 격자 문제에 더 빠른 양자 공격을 찾았지만 실효는 없다.",
+          "mini_headline": "AI가 찾은 격자 공격",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지, 공개키 암호는 거의 모든 것을 지키는 데 쓰인다."
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "연구진이 AI로 양자컴퓨터에 맞선 방어선을 넘을 새 길을 찾았다. 적어도 이론상으로는 그렇다. Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "OpenAI, Anthropic 같은 선두 AI 연구소가 인터넷(Internet) 통신 보안을 무너뜨릴 알고리즘을 찾아냈다는 암시가 여러 컴퓨터과학자의 소셜미디어에 올라왔다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 그 구체적 성격은 세부 내용을 보기 전까지 훨씬 덜 확신한다고 덧붙였다."
+                "x": "AI가 암호를 깬다는 추측이 며칠 이어진 끝에 Anthropic이 돌파구를 내놨다. 다만 의미는 실용보다 이론 쪽에 가깝다. Anthropic 논문을 보면 연구진은 14년 묵은 문제를 푸는 알고리즘을 찾았다. 강력한 양자컴퓨터를 견디도록 설계한 암호 체계가 바로 이 문제를 토대로 삼는다."
               },
               {
                 "t": "p",
-                "x": "소문대로라면 이 알고리즘은 소수의 수학 위에 선 RSA와 그보다 발전된 기술을 겨냥한다. 확인된 내용은 아니다."
+                "x": "암호학자 그룹이 확인한 바로는 Anthropic이 모듈 오류 학습(module learning with errors)이라는 격자 문제를 예상보다 빨리 풀었다. 양자컴퓨터에서만 돌아가는 ‘은하급(galactic)’ 알고리즘이다. 실제 암호에 쓰는 문제 크기에서는 무차별 대입으로 비밀값을 맞히는 쪽보다 아직 훨씬 느리다. Anthropic은 수학적 가정을 깼지만 그 위에 세운 체계의 보안까지 꼭 무너뜨린 건 아니다."
               },
               {
                 "t": "p",
-                "x": "주장대로라면 공개키 암호는 ‘다항 시간’ 안에 깨진다. 물론 다항 시간 알고리즘도 예컨대 n^10000 단계가 필요하면 쓸모가 없을 수 있다. 하지만 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "모든 공개키 암호가 무너질지는 미해결 문제 ‘P = NP’에 달렸는데, 연구자 대부분은 그럴 가능성을 낮게 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있다는 이론 컴퓨터과학 성과를 내놨다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
+                "x": "암호 사고 검토 그룹(Cryptography Incident Review Group, CIRG) 일원인 미시간대학교(University of Michigan)의 Chris Peikert는 격자가 아직 유망하다고 본다. Anthropic이 원래의 LWE 문제를 공격하지는 않았다는 점이 크다. 그는 “이 알고리즘을 대뜸 무시해서는 안 된다”면서도 실질적 위협이 되려면 “상당히 새로운 아이디어”가 필요하다고 했다. 7월에는 연구진이 Anthropic의 Claude Mythos 모델 프리뷰의 도움으로, NIST가 유망하게 보던 서명 체계 HAWK의 공격법을 찾아냈다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが公開鍵暗号を\n破ったとの噂",
-          "body": "OpenAIやAnthropicがAI-foundの公開鍵攻撃法を持つとの噂は未確認だ。",
-          "mini_headline": "AIによる暗号破りの噂",
+          "headline": "Anthropic AIが\n耐量子暗号の数学に新攻撃",
+          "body": "Anthropic AIが格子問題でより速い量子攻撃を発見したが、実用性はない。",
+          "mini_headline": "AIが格子攻撃を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "公開鍵暗号は、オンラインバンキングや個人のメッセージから機密性の高い政府の通信まで、あらゆるものの安全を支えている。"
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "研究者らはAIを使い、量子コンピューターに備えて築かれた防御を越える新たな道を見つけた。少なくとも理論上は。Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "複数のコンピューター科学者がソーシャルメディア上で、OpenAIやAnthropicといった主要なAI研究所が、インターネット（Internet）通信の安全性を揺るがしかねないアルゴリズムを発見したと示唆した。スコット・アーロンソン（Scott Aaronson）はブログに「複数の信頼できる情報源から、AI研究所がいま一つ以上の爆弾を抱えていることはほぼ確実だと思う」と書いた。ただし、詳細を見るまではその具体的な中身についてはずっと自信が持てないとも付け加えた。"
+                "x": "AIが暗号を破るという憶測が数日続いた末、Anthropicがブレークスルーを明らかにした。ただし、その意味は実用的というより理論的なものだ。Anthropicの論文によると、研究者らは強力な量子コンピューターに耐えるよう設計された暗号方式の土台にある、14年来の問題を解くアルゴリズムを見つけた。"
               },
               {
                 "t": "p",
-                "x": "このアルゴリズムは、素数の数学に基づくRSAや、より高度な技術を標的にしているとうわさされている。うわさは確認できなかった。"
+                "x": "暗号学者のグループが確認したところでは、Anthropicはmodule learning with errors（モジュールLWE）と呼ばれる格子問題を予想より速く解いた。このアルゴリズムは量子コンピューター上でしか動かず、「銀河級（galactic）」である。暗号で使われる問題サイズでは、総当たりで秘密を推測するよりなお大幅に遅い。Anthropicは数学的な仮定を崩したが、その上に築かれた方式の安全性を必ずしも損なったわけではない。"
               },
               {
                 "t": "p",
-                "x": "主張の要点は、公開鍵暗号が「多項式時間」で破られうるというものだ。多項式時間のアルゴリズムでも、たとえばn^10000ステップを要するなら実用的でない可能性はあるが、こうした証明の後には通常、改良が続いてきた。アーロンソンはNatureに「［この問題が］指数時間を要するから難しいという考えは死んだ」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "あらゆる公開鍵暗号が終わるかどうかは「P = NP」という未解決問題にかかっており、大半の研究者はその可能性は低いと考えている。今週初め、AnthropicとOpenAIは、似た問題の多くが解くのに難しい可能性を示す理論計算機科学の成果を発表した。MITのライアン・ウィリアムズ（Ryan Williams）は、その一つが「効率的な計算の限界を証明するためのまったく新しい枠組みを提供するように見える」と述べた。"
+                "x": "Cryptography Incident Review Group（CIRG）のメンバーであるUniversity of Michigan（ミシガン大学）のChris Peikertは、格子は依然として有望だとみる。とりわけAnthropicが元のLWE問題を攻撃していないためだ。「このアルゴリズムを頭ごなしに退けるべきではない」と彼は言うが、実用的な脅威に近づくには「相当に新しいアイデア」が必要だという。7月には、AnthropicのClaude Mythosモデルのプレビュー版が、NISTが有望視していた署名方式HAWKへの攻撃を研究者らが見つける手助けをした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "传闻AI已能破解\n公钥加密",
-          "body": "传闻OpenAI和Anthropic等握有AI-found的公钥密码攻击法，尚未证实。",
-          "mini_headline": "AI破解加密传闻",
+          "headline": "Anthropic AI\n找到抗量子数学新攻击",
+          "body": "Anthropic AI找到一种更快的格问题量子攻击，但对实际加密并不实用。",
+          "mini_headline": "AI找到格攻击",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "从网上银行、私人消息到敏感的政府通信，公钥密码学为各类信息提供安全保障。"
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "研究人员借助AI，找到了一条越过为抵御量子计算机而筑起的防线的新路径——至少在理论上如此。Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "数位计算机科学家在社交媒体上暗示，OpenAI和Anthropic等领先的AI实验室已发现可能动摇互联网（Internet）通信安全的算法。斯科特·阿伦森（Scott Aaronson）在博客中写道：“根据多个可靠来源，我几乎可以确定，AI实验室现在正握着一枚或多枚重磅炸弹。”他补充说，在看到细节之前，他对其具体性质远没有那么有把握。"
+                "x": "在外界猜测AI破解加密数日之后，Anthropic公布了一项突破，不过其意义更多是理论上的，而非实际上的。根据Anthropic的一篇论文，研究人员找到了一种算法，解决了一个已有14年历史的问题，而这个问题正是旨在抵御强大量子计算机的加密方案的基础。"
               },
               {
                 "t": "p",
-                "x": "据传这些算法针对的是依赖素数数学的RSA，以及更先进的技术。这些传闻尚无法证实。"
+                "x": "经一组密码学家确认，Anthropic以快于预期的速度解决了一类名为module learning with errors（模块带误差学习）的格问题。该算法只能在量子计算机上运行，而且是“银河级”（galactic）的：在密码学所用的问题规模下，它仍远慢于暴力猜测密钥。Anthropic打破了一个数学假设，但并不一定损害建立在其上的方案的安全性。"
               },
               {
                 "t": "p",
-                "x": "其说法是，公钥密码可以在“多项式时间”内被破解。即便是多项式时间算法也可能不切实际——例如需要n^10000步——但此类证明通常会随后迎来改进。阿伦森对Nature表示：“认为[这个问题]因为需要指数时间而很难的观念，已经死了。”"
-              },
-              {
-                "t": "p",
-                "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
+                "x": "Cryptography Incident Review Group（CIRG）成员、University of Michigan（密歇根大学）的Chris Peikert认为格依然前景可期，尤其是因为Anthropic并未攻击原始的LWE问题。他说：“这个算法不应被轻易否定。”但要接近实际威胁，还需要“实质性的新想法”。七月，Anthropic的Claude Mythos模型预览版曾帮助研究人员发现了针对HAWK的攻击，HAWK是NIST曾看好的一种签名方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rumores de que la AI rompió\nel cifrado de clave pública",
-          "body": "Rumores sin confirmar dicen que OpenAI y Anthropic tendrían ataques AI-found contra la criptografía de clave pública.",
-          "mini_headline": "Rumor de AI que rompe el cifrado",
+          "headline": "IA de Anthropic halla un nuevo\nataque a matemática poscuántica",
+          "body": "Una IA de Anthropic halló un ataque cuántico más rápido a un problema de retículos, inviable contra cifrados reales.",
+          "mini_headline": "Una IA halla un ataque a retículos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "La criptografía de clave pública ayuda a proteger todo, desde la banca en línea y los mensajes privados hasta las comunicaciones gubernamentales sensibles."
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "Con ayuda de la IA, los investigadores hallaron una nueva forma de superar las defensas levantadas contra los ordenadores cuánticos, al menos en teoría. Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Varios informáticos han sugerido en redes sociales que los principales laboratorios de AI —empresas como OpenAI y Anthropic— han descubierto algoritmos capaces de desbaratar la seguridad de las comunicaciones en Internet. “Estoy prácticamente seguro, por múltiples fuentes fiables, de que los laboratorios de AI tienen ahora en sus manos una o más bombas”, escribió Scott Aaronson en su blog, y añadió que, hasta ver los detalles, se siente mucho menos seguro sobre su naturaleza concreta."
+                "x": "Tras días de especulación sobre una IA capaz de romper el cifrado, Anthropic ha dado a conocer un avance, aunque sus implicaciones son más teóricas que prácticas. Según un artículo de Anthropic, los investigadores encontraron un algoritmo que resuelve un problema de hace 14 años que sustenta los esquemas de cifrado diseñados para resistir ordenadores cuánticos potentes."
               },
               {
                 "t": "p",
-                "x": "Según los rumores, los algoritmos apuntan a RSA, que se basa en las matemáticas de los números primos, así como a tecnologías más avanzadas. Los rumores no pudieron confirmarse."
+                "x": "Según confirmó un grupo de criptógrafos, Anthropic resolvió más rápido de lo esperado un tipo de problema de retículos llamado module learning with errors (aprendizaje con errores en módulos). El algoritmo solo puede ejecutarse en un ordenador cuántico y es “galáctico” (galactic): con los tamaños de problema que se usan en criptografía sigue siendo mucho más lento que adivinar el secreto por fuerza bruta. Anthropic rompió un supuesto matemático sin comprometer necesariamente la seguridad de los esquemas basados en él."
               },
               {
                 "t": "p",
-                "x": "La afirmación es que la criptografía de clave pública podría romperse en ‘tiempo polinómico’. Incluso un algoritmo de tiempo polinómico podría ser poco práctico —uno que requiera n^10000 pasos, por ejemplo—, pero a este tipo de pruebas suelen seguirles mejoras. “La idea de que [el problema] era difícil —por necesitar tiempo exponencial— está muerta”, dice Aaronson a Nature."
-              },
-              {
-                "t": "p",
-                "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
+                "x": "Chris Peikert, de la University of Michigan y miembro del Cryptography Incident Review Group (CIRG), cree que los retículos siguen siendo prometedores, sobre todo porque Anthropic no atacó el problema LWE original. “Este algoritmo no debe descartarse de entrada”, afirma, aunque harían falta “ideas nuevas sustanciales” para que se acercara a ser una amenaza práctica. En julio, una versión preliminar del modelo Claude Mythos de Anthropic ayudó a los investigadores a descubrir un ataque contra HAWK, un esquema de firma que el NIST había considerado prometedor."
               }
             ]
           }
@@ -199,125 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI가 공개키 암호를\n깼다는 소문",
-          "body": "OpenAI·Anthropic의 AI-found 공개키 공격법 소문은 미확인이다.",
-          "mini_headline": "AI 암호 해독 소문",
+          "headline": "Anthropic AI,\n양자내성 수학에 새 공격법",
+          "body": "Anthropic AI가 격자 문제의 더 빠른 양자 공격을 찾았지만 실효는 없다.",
+          "mini_headline": "AI가 찾은 격자 공격",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "공개키 암호는 온라인 뱅킹과 개인 메시지부터 민감한 정부 통신까지 거의 모든 것을 보호하는 데 쓰인다."
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "연구진은 AI를 이용해 양자컴퓨터에 맞서 쌓아 온 방어를 넘는 새 길을 찾았다. 적어도 이론상으로는 그렇다. Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "여러 컴퓨터과학자가 소셜미디어에서 OpenAI, Anthropic 같은 선두 AI 연구소들이 인터넷(Internet) 통신의 보안을 무너뜨릴 수 있는 알고리즘을 발견했다고 시사했다. 스콧 애런슨(Scott Aaronson)은 블로그에 “여러 믿을 만한 소식통에 비춰 AI 연구소들이 지금 하나 이상의 폭탄을 깔고 앉아 있다고 거의 확신한다”고 썼다. 다만 세부 내용을 보기 전까지는 그 구체적 성격에 대해 훨씬 덜 확신한다고 덧붙였다."
+                "x": "AI가 암호를 깨뜨린다는 추측이 며칠간 이어진 끝에 Anthropic이 돌파구를 공개했다. 다만 그 의미는 실용적이라기보다 이론적이다. Anthropic 논문에 따르면 연구진은 강력한 양자컴퓨터를 견디도록 설계된 암호 체계의 토대인 14년 묵은 문제를 푸는 알고리즘을 찾았다."
               },
               {
                 "t": "p",
-                "x": "이 알고리즘은 소수의 수학에 기반한 RSA와 더 발전된 기술들을 겨냥한다는 소문이다. 소문은 확인되지 않았다."
+                "x": "암호학자 그룹의 확인에 따르면 Anthropic은 모듈 오류 학습(module learning with errors)이라는 격자 문제를 예상보다 빠르게 풀었다. 이 알고리즘은 양자컴퓨터에서만 돌릴 수 있고 ‘은하급(galactic)’이다. 암호에 쓰이는 문제 크기에서는 무차별 대입으로 비밀값을 맞히는 것보다 여전히 훨씬 느리다. Anthropic은 수학적 가정을 깨뜨렸지만, 그 위에 세운 체계의 보안까지 반드시 무너뜨린 것은 아니다."
               },
               {
                 "t": "p",
-                "x": "공개키 암호를 ‘다항 시간’ 안에 깰 수 있다는 것이 주장의 요지다. 다항 시간 알고리즘이라도 예컨대 n^10000 단계가 필요하다면 실용성이 없을 수 있지만, 이런 증명 뒤에는 대개 개선이 뒤따랐다. 애런슨은 Nature에 “[이 문제가] 지수 시간이 필요해 어렵다는 생각은 끝났다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "모든 공개키 암호가 무너질지는 ‘P = NP’라는 미해결 문제에 달려 있고, 대부분의 연구자는 그럴 가능성이 낮다고 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있음을 시사하는 이론 컴퓨터과학 성과를 발표했다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
+                "x": "암호 사고 검토 그룹(Cryptography Incident Review Group, CIRG) 일원인 미시간대학교(University of Michigan)의 Chris Peikert는 격자가 여전히 유망하다고 본다. 특히 Anthropic이 원래의 LWE 문제를 공격하지 않았기 때문이다. 그는 “이 알고리즘을 대뜸 무시해서는 안 된다”고 말하면서도, 실질적 위협에 가까워지려면 “상당히 새로운 아이디어”가 필요하다고 했다. 7월에는 Anthropic의 Claude Mythos 모델 프리뷰가, NIST가 유망하게 보던 서명 체계 HAWK에 대한 공격을 연구진이 찾아내는 데 도움을 줬다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが公開鍵暗号を\n破ったとの噂",
-          "body": "OpenAIやAnthropicがAI-foundの公開鍵攻撃法を持つとの噂は未確認だ。",
-          "mini_headline": "AIによる暗号破りの噂",
+          "headline": "Anthropic AIが\n耐量子暗号の数学に新攻撃",
+          "body": "Anthropic AIが格子問題でより速い量子攻撃を発見したが、実用性はない。",
+          "mini_headline": "AIが格子攻撃を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "公開鍵暗号は、オンラインバンキングや個人のメッセージから機密性の高い政府の通信まで、あらゆるものの安全を支えている。"
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "研究者らはAIを使い、量子コンピューターに備えて築かれた防御を越える新たな道を見つけた。少なくとも理論上は。Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "複数のコンピューター科学者がソーシャルメディア上で、OpenAIやAnthropicといった主要なAI研究所が、インターネット（Internet）通信の安全性を揺るがしかねないアルゴリズムを発見したと示唆した。スコット・アーロンソン（Scott Aaronson）はブログに「複数の信頼できる情報源から、AI研究所がいま一つ以上の爆弾を抱えていることはほぼ確実だと思う」と書いた。ただし、詳細を見るまではその具体的な中身についてはずっと自信が持てないとも付け加えた。"
+                "x": "AIが暗号を破るという憶測が数日続いた末、Anthropicがブレークスルーを明らかにした。ただし、その意味は実用的というより理論的なものだ。Anthropicの論文によると、研究者らは強力な量子コンピューターに耐えるよう設計された暗号方式の土台にある、14年来の問題を解くアルゴリズムを見つけた。"
               },
               {
                 "t": "p",
-                "x": "このアルゴリズムは、素数の数学に基づくRSAや、より高度な技術を標的にしているとうわさされている。うわさは確認できなかった。"
+                "x": "暗号学者のグループが確認したところでは、Anthropicはmodule learning with errors（モジュールLWE）と呼ばれる格子問題を予想より速く解いた。このアルゴリズムは量子コンピューター上でしか動かず、「銀河級（galactic）」である。暗号で使われる問題サイズでは、総当たりで秘密を推測するよりなお大幅に遅い。Anthropicは数学的な仮定を崩したが、その上に築かれた方式の安全性を必ずしも損なったわけではない。"
               },
               {
                 "t": "p",
-                "x": "主張の要点は、公開鍵暗号が「多項式時間」で破られうるというものだ。多項式時間のアルゴリズムでも、たとえばn^10000ステップを要するなら実用的でない可能性はあるが、こうした証明の後には通常、改良が続いてきた。アーロンソンはNatureに「［この問題が］指数時間を要するから難しいという考えは死んだ」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "あらゆる公開鍵暗号が終わるかどうかは「P = NP」という未解決問題にかかっており、大半の研究者はその可能性は低いと考えている。今週初め、AnthropicとOpenAIは、似た問題の多くが解くのに難しい可能性を示す理論計算機科学の成果を発表した。MITのライアン・ウィリアムズ（Ryan Williams）は、その一つが「効率的な計算の限界を証明するためのまったく新しい枠組みを提供するように見える」と述べた。"
+                "x": "Cryptography Incident Review Group（CIRG）のメンバーであるUniversity of Michigan（ミシガン大学）のChris Peikertは、格子は依然として有望だとみる。とりわけAnthropicが元のLWE問題を攻撃していないためだ。「このアルゴリズムを頭ごなしに退けるべきではない」と彼は言うが、実用的な脅威に近づくには「相当に新しいアイデア」が必要だという。7月には、AnthropicのClaude Mythosモデルのプレビュー版が、NISTが有望視していた署名方式HAWKへの攻撃を研究者らが見つける手助けをした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "传闻AI已能破解\n公钥加密",
-          "body": "传闻OpenAI和Anthropic等握有AI-found的公钥密码攻击法，尚未证实。",
-          "mini_headline": "AI破解加密传闻",
+          "headline": "Anthropic AI\n找到抗量子数学新攻击",
+          "body": "Anthropic AI找到一种更快的格问题量子攻击，但对实际加密并不实用。",
+          "mini_headline": "AI找到格攻击",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "从网上银行、私人消息到敏感的政府通信，公钥密码学为各类信息提供安全保障。"
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "研究人员借助AI，找到了一条越过为抵御量子计算机而筑起的防线的新路径——至少在理论上如此。Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "数位计算机科学家在社交媒体上暗示，OpenAI和Anthropic等领先的AI实验室已发现可能动摇互联网（Internet）通信安全的算法。斯科特·阿伦森（Scott Aaronson）在博客中写道：“根据多个可靠来源，我几乎可以确定，AI实验室现在正握着一枚或多枚重磅炸弹。”他补充说，在看到细节之前，他对其具体性质远没有那么有把握。"
+                "x": "在外界猜测AI破解加密数日之后，Anthropic公布了一项突破，不过其意义更多是理论上的，而非实际上的。根据Anthropic的一篇论文，研究人员找到了一种算法，解决了一个已有14年历史的问题，而这个问题正是旨在抵御强大量子计算机的加密方案的基础。"
               },
               {
                 "t": "p",
-                "x": "据传这些算法针对的是依赖素数数学的RSA，以及更先进的技术。这些传闻尚无法证实。"
+                "x": "经一组密码学家确认，Anthropic以快于预期的速度解决了一类名为module learning with errors（模块带误差学习）的格问题。该算法只能在量子计算机上运行，而且是“银河级”（galactic）的：在密码学所用的问题规模下，它仍远慢于暴力猜测密钥。Anthropic打破了一个数学假设，但并不一定损害建立在其上的方案的安全性。"
               },
               {
                 "t": "p",
-                "x": "其说法是，公钥密码可以在“多项式时间”内被破解。即便是多项式时间算法也可能不切实际——例如需要n^10000步——但此类证明通常会随后迎来改进。阿伦森对Nature表示：“认为[这个问题]因为需要指数时间而很难的观念，已经死了。”"
-              },
-              {
-                "t": "p",
-                "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
+                "x": "Cryptography Incident Review Group（CIRG）成员、University of Michigan（密歇根大学）的Chris Peikert认为格依然前景可期，尤其是因为Anthropic并未攻击原始的LWE问题。他说：“这个算法不应被轻易否定。”但要接近实际威胁，还需要“实质性的新想法”。七月，Anthropic的Claude Mythos模型预览版曾帮助研究人员发现了针对HAWK的攻击，HAWK是NIST曾看好的一种签名方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Rumores de que la AI rompió\nel cifrado de clave pública",
-          "body": "Rumores sin confirmar dicen que OpenAI y Anthropic tendrían ataques AI-found contra la criptografía de clave pública.",
-          "mini_headline": "Rumor de AI que rompe el cifrado",
+          "headline": "IA de Anthropic halla un nuevo\nataque a matemática poscuántica",
+          "body": "Una IA de Anthropic halló un ataque cuántico más rápido a un problema de retículos, inviable contra cifrados reales.",
+          "mini_headline": "Una IA halla un ataque a retículos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.nature.com/lw767/magazine-assets/d41586-026-03875-6/d41586-026-03875-6_54026088.jpg",
-                "cap": "La criptografía de clave pública ayuda a proteger todo, desde la banca en línea y los mensajes privados hasta las comunicaciones gubernamentales sensibles."
+                "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+                "cap": "Con ayuda de la IA, los investigadores hallaron una nueva forma de superar las defensas levantadas contra los ordenadores cuánticos, al menos en teoría. Cagkan Sayin/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Varios informáticos han sugerido en redes sociales que los principales laboratorios de AI —empresas como OpenAI y Anthropic— han descubierto algoritmos capaces de desbaratar la seguridad de las comunicaciones en Internet. “Estoy prácticamente seguro, por múltiples fuentes fiables, de que los laboratorios de AI tienen ahora en sus manos una o más bombas”, escribió Scott Aaronson en su blog, y añadió que, hasta ver los detalles, se siente mucho menos seguro sobre su naturaleza concreta."
+                "x": "Tras días de especulación sobre una IA capaz de romper el cifrado, Anthropic ha dado a conocer un avance, aunque sus implicaciones son más teóricas que prácticas. Según un artículo de Anthropic, los investigadores encontraron un algoritmo que resuelve un problema de hace 14 años que sustenta los esquemas de cifrado diseñados para resistir ordenadores cuánticos potentes."
               },
               {
                 "t": "p",
-                "x": "Según los rumores, los algoritmos apuntan a RSA, que se basa en las matemáticas de los números primos, así como a tecnologías más avanzadas. Los rumores no pudieron confirmarse."
+                "x": "Según confirmó un grupo de criptógrafos, Anthropic resolvió más rápido de lo esperado un tipo de problema de retículos llamado module learning with errors (aprendizaje con errores en módulos). El algoritmo solo puede ejecutarse en un ordenador cuántico y es “galáctico” (galactic): con los tamaños de problema que se usan en criptografía sigue siendo mucho más lento que adivinar el secreto por fuerza bruta. Anthropic rompió un supuesto matemático sin comprometer necesariamente la seguridad de los esquemas basados en él."
               },
               {
                 "t": "p",
-                "x": "La afirmación es que la criptografía de clave pública podría romperse en ‘tiempo polinómico’. Incluso un algoritmo de tiempo polinómico podría ser poco práctico —uno que requiera n^10000 pasos, por ejemplo—, pero a este tipo de pruebas suelen seguirles mejoras. “La idea de que [el problema] era difícil —por necesitar tiempo exponencial— está muerta”, dice Aaronson a Nature."
-              },
-              {
-                "t": "p",
-                "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
+                "x": "Chris Peikert, de la University of Michigan y miembro del Cryptography Incident Review Group (CIRG), cree que los retículos siguen siendo prometedores, sobre todo porque Anthropic no atacó el problema LWE original. “Este algoritmo no debe descartarse de entrada”, afirma, aunque harían falta “ideas nuevas sustanciales” para que se acercara a ser una amenaza práctica. En julio, una versión preliminar del modelo Claude Mythos de Anthropic ayudó a los investigadores a descubrir un ataque contra HAWK, un esquema de firma que el NIST había considerado prometedor."
               }
             ]
           }
@@ -325,189 +285,171 @@
       }
     },
     {
-      "id": "janelia-connectome-virtual-fly",
+      "id": "epfl-matinvent-crystals",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
-      "body": "Janelia가 초파리 커넥톰을 가상 몸에 붙인 심사 전 연구를 SfN에 냈다.",
-      "mini_headline": "걷는 디지털 초파리 뇌",
+      "headline": "AI, 같은 예산으로\n결정 설계 네 배 가까이",
+      "body": "결정 43개를 찾은 EPFL MatInvent가 MatterGen 11개를 앞섰다.",
+      "mini_headline": "AI 결정 탐색 네 배",
       "tool": "Science",
-      "source": "Singularity Hub",
-      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
-      "accent": "#3b6bff",
+      "source": "Phys.org (EPFL)",
+      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+            "cap": "MatInvent 개념도. 제공: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
           },
           {
             "t": "p",
-            "x": "Science 보도에 따르면 HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀은 초파리 커넥톰을 근육과 감각기관까지 가상으로 재현한 몸에 연결했다. 모델은 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 공개됐다."
+            "x": "EPFL Philippe Schwaller 연구진이 오픈소스 AI MatInvent를 개발했다. 소재 탐색용 AI 모델이 추가 데이터를 대량으로 모으지 않고도 원하는 특성의 소재를 만들어 내도록 학습을 돕는 도구다. 연구 결과는 Nature Machine Intelligence에 실렸다."
           },
           {
             "t": "p",
-            "x": "커넥톰만 봐서는 신경 신호의 타이밍도, 어떤 세포가 특정 행동에 중요한지도 알 수 없다. 그래서 Janelia 연구진은 실제 신경계와 똑같이 배선한 AI 모델을 만들어 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 가상 몸은 암컷 초파리의 현미경 이미지로 만들었다. 67개 신체 부위가 66개 관절로 이어져 물리 시뮬레이터 안에서 움직이고, 96개 다리 근육은 저마다 자신을 움직이는 운동 뉴런과 연결됐다."
+            "x": "MatInvent는 강화학습으로 확산 모델이 결정 구조를 제안하도록 이끈다. 제안한 구조는 안정성과 새로움을 따진 뒤 원하는 특성에 얼마나 맞는지 평가한다. 성능이 좋을수록 보상이 크다. AI는 이 피드백을 받아 다음 설계를 고친다. 제1저자 Junwu Chen은 “강화학습을 쓰면 모델에 큰 레이블 데이터셋이 필요 없다”고 말했다."
           },
           {
             "t": "p",
-            "x": "기계학습에 움직이는 초파리 영상, 신경 기록 같은 데이터를 더해 가상 초파리에게 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 본 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "결과는 아직 동료 심사 전이다. Ellis-Joyce도 모델의 예측이 때로 틀릴 게 거의 확실하다고 인정했다. 그래도 동물이 그토록 능숙하게 움직이는 원리를 밝히고 로봇 설계에 참고가 될 여지가 있다."
+            "x": "속성 계산 250회라는 같은 예산으로 MatInvent는 안정적이면서 고유하고 새로운 결정 구조 43개를 찾았다. 모두 LEDs와 전력 전자에 쓰이는 3전자볼트 근처의 밴드갭을 지녔다. Microsoft의 MatterGen은 11개에 그쳤다. 희토류 없는 영구자석 탐색에서는 계산 200회 안에 유망한 구조 14개를 찾았다(비교 대상은 11개). 제안된 구조는 아직 실험 검증을 거치지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A digital fly brain\nwalks a virtual body",
-          "body": "Janelia researchers wired the fruit-fly connectome to a virtual body, in work shown at SfN and not yet peer reviewed.",
-          "mini_headline": "Digital fly brain walks",
+          "headline": "AI nearly quadruples\ncrystal designs per budget",
+          "body": "EPFL's MatInvent found 43 stable crystal candidates to MatterGen's 11 on equal compute, none yet synthesized.",
+          "mini_headline": "AI quadruples crystal finds",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "A concept illustration of MatInvent. Credit: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "A multi-institution team led by HHMI’s Janelia Research Campus plugged the fruit fly’s connectome into a virtual re-creation of its muscles and sensory organs, and presented the model at the annual Society for Neuroscience meeting earlier this month, Science reported."
+                "x": "Researchers led by Philippe Schwaller at EPFL have developed MatInvent, an open-source AI that helps material-seeking AI models learn to generate materials with desired properties without large collections of additional data. The research is published in Nature Machine Intelligence."
               },
               {
                 "t": "p",
-                "x": "Because a connectome doesn’t capture the timing of nerve impulses or which cells matter for a behavior, Janelia researchers have been building AI models wired exactly like a real nervous system and training them on tasks a living fly performs. The virtual body, built from microscope images of a female fly, has 67 body parts linked by 66 joints and runs in a physics simulator; each of its 96 leg muscles was hooked up to the motor neurons that trigger it."
+                "x": "MatInvent uses reinforcement learning to guide a diffusion model in proposing crystal structures, which are checked for stability and novelty and evaluated against the desired properties. Structures that perform well receive higher rewards, and the AI uses this feedback to improve its next round of designs. “With reinforcement learning, the model doesn't need a big labeled dataset,” says first author Junwu Chen."
               },
               {
                 "t": "p",
-                "x": "Guided by machine learning and data such as video of flies in motion and neural recordings, instructing the virtual fly to walk left or right sparked activity in neurons resembling those seen in living flies — and switching on those neurons made the walking digital fly veer. “That, to me, was amazing,” said Justin Ellis-Joyce."
-              },
-              {
-                "t": "p",
-                "x": "The results have yet to be peer reviewed, and Ellis-Joyce acknowledged that the model’s predictions will almost certainly be wrong at times. The work could help explain how animals move so deftly and inform robot design."
+                "x": "With the same budget of 250 property calculations, MatInvent found 43 stable, unique and novel crystal structures with a band gap close to 3 electronvolts, relevant for LEDs and power electronics, compared with 11 for Microsoft's MatterGen. Searching for permanent magnets without rare-earth elements, it identified 14 promising structures within 200 calculations, versus 11. The proposed structures still require experimental validation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
-          "body": "Janelia가 초파리 커넥톰을 가상 몸에 붙인 심사 전 연구를 SfN에 냈다.",
-          "mini_headline": "걷는 디지털 초파리 뇌",
+          "headline": "AI, 같은 예산으로\n결정 설계 네 배 가까이",
+          "body": "결정 43개를 찾은 EPFL MatInvent가 MatterGen 11개를 앞섰다.",
+          "mini_headline": "AI 결정 탐색 네 배",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInvent 개념도. 제공: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "Science 보도에 따르면 HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀은 초파리 커넥톰을 근육과 감각기관까지 가상으로 재현한 몸에 연결했다. 모델은 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 공개됐다."
+                "x": "EPFL Philippe Schwaller 연구진이 오픈소스 AI MatInvent를 개발했다. 소재 탐색용 AI 모델이 추가 데이터를 대량으로 모으지 않고도 원하는 특성의 소재를 만들어 내도록 학습을 돕는 도구다. 연구 결과는 Nature Machine Intelligence에 실렸다."
               },
               {
                 "t": "p",
-                "x": "커넥톰만 봐서는 신경 신호의 타이밍도, 어떤 세포가 특정 행동에 중요한지도 알 수 없다. 그래서 Janelia 연구진은 실제 신경계와 똑같이 배선한 AI 모델을 만들어 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 가상 몸은 암컷 초파리의 현미경 이미지로 만들었다. 67개 신체 부위가 66개 관절로 이어져 물리 시뮬레이터 안에서 움직이고, 96개 다리 근육은 저마다 자신을 움직이는 운동 뉴런과 연결됐다."
+                "x": "MatInvent는 강화학습으로 확산 모델이 결정 구조를 제안하도록 이끈다. 제안한 구조는 안정성과 새로움을 따진 뒤 원하는 특성에 얼마나 맞는지 평가한다. 성능이 좋을수록 보상이 크다. AI는 이 피드백을 받아 다음 설계를 고친다. 제1저자 Junwu Chen은 “강화학습을 쓰면 모델에 큰 레이블 데이터셋이 필요 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "기계학습에 움직이는 초파리 영상, 신경 기록 같은 데이터를 더해 가상 초파리에게 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 본 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "결과는 아직 동료 심사 전이다. Ellis-Joyce도 모델의 예측이 때로 틀릴 게 거의 확실하다고 인정했다. 그래도 동물이 그토록 능숙하게 움직이는 원리를 밝히고 로봇 설계에 참고가 될 여지가 있다."
+                "x": "속성 계산 250회라는 같은 예산으로 MatInvent는 안정적이면서 고유하고 새로운 결정 구조 43개를 찾았다. 모두 LEDs와 전력 전자에 쓰이는 3전자볼트 근처의 밴드갭을 지녔다. Microsoft의 MatterGen은 11개에 그쳤다. 희토류 없는 영구자석 탐색에서는 계산 200회 안에 유망한 구조 14개를 찾았다(비교 대상은 11개). 제안된 구조는 아직 실험 검증을 거치지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "デジタルのハエの脳が\n仮想の体で歩く",
-          "body": "Janeliaがハエのコネクトームを仮想の体につなぎ、未査読ながらSfNで発表した。",
-          "mini_headline": "歩くデジタルのハエの脳",
+          "headline": "AIが同じ予算で\n結晶設計を約四倍に",
+          "body": "EPFLのMatInventは結晶43個を発見し、MatterGenの11個を上回った。",
+          "mini_headline": "AI、結晶発見が約四倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInventのコンセプト図。提供：2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "HHMIのJanelia Research Campusが率いる複数機関のチームが、ショウジョウバエのコネクトームを筋肉と感覚器官を仮想的に再現した体に組み込み、今月初めの北米神経科学学会（Society for Neuroscience）年次大会でこのモデルを発表したと、Scienceが報じた。"
+                "x": "EPFLのPhilippe Schwaller率いる研究チームは、オープンソースのAI「MatInvent」を開発した。材料を探索するAIモデルが、大量の追加データなしで望む特性を持つ材料を生成できるよう学習を助ける。研究成果はNature Machine Intelligenceに掲載された。"
               },
               {
                 "t": "p",
-                "x": "コネクトームだけでは神経インパルスのタイミングや、ある行動にどの細胞が重要かはわからない。そのためJaneliaの研究者は、実際の神経系とまったく同じ配線のAIモデルを構築し、生きたハエが行う課題で訓練してきた。雌のハエの顕微鏡画像から作った仮想の体は、66の関節でつながる67の部位を持ち、物理シミュレーター上で動く。96本の脚の筋肉はそれぞれ、それを動かす運動ニューロンに接続された。"
+                "x": "MatInventは強化学習によって拡散モデルを導き、結晶構造を提案させる。提案された構造は安定性と新規性を確認され、望む特性に照らして評価される。成績のよい構造ほど高い報酬を受け、AIはこのフィードバックを使って次の設計を改善する。筆頭著者のJunwu Chenは「強化学習を使えば、モデルに大きなラベル付きデータセットは要らない」と話す。"
               },
               {
                 "t": "p",
-                "x": "機械学習と、動くハエの動画や神経記録といったデータを手がかりに、仮想のハエに左右へ歩くよう指示すると、生きたハエで見られるものに似たニューロンが活動した。さらにそのニューロンを作動させると、歩くデジタルのハエは向きを変えた。ジャスティン・エリス＝ジョイス（Justin Ellis-Joyce）は「これには本当に驚いた」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "結果はまだ査読を経ておらず、Ellis-Joyceはモデルの予測がときに誤ることはほぼ確実だと認めた。この研究は、動物がなぜこれほど巧みに動けるのかの解明やロボット設計に役立つ可能性がある。"
+                "x": "物性計算250回という同じ予算で、MatInventはLEDsやパワーエレクトロニクスに関わる3電子ボルト付近のバンドギャップを持つ、安定で固有かつ新規な結晶構造を43個見つけた。MicrosoftのMatterGenは11個だった。希土類を使わない永久磁石の探索では、200回の計算で有望な構造を14個特定した（比較対象は11個）。提案された構造には、なお実験による検証が必要である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "数字果蝇大脑\n驱动虚拟身体行走",
-          "body": "Janelia研究人员将果蝇连接组接入虚拟身体，成果在SfN展示，尚未经同行评审。",
-          "mini_headline": "数字果蝇大脑会走路",
+          "headline": "AI在同等预算下\n晶体设计产出近四倍",
+          "body": "EPFL的MatInvent找到43个稳定晶体，MatterGen仅11个，均未合成。",
+          "mini_headline": "AI晶体发现近四倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInvent概念图。图片来源：2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "据Science报道，由HHMI旗下Janelia Research Campus牵头的多机构团队，将果蝇连接组接入一个虚拟重建其肌肉和感觉器官的身体，并于本月早些时候在神经科学学会（Society for Neuroscience）年会上展示了该模型。"
+                "x": "EPFL的Philippe Schwaller领导的研究团队开发了开源AI MatInvent，它能帮助寻找材料的AI模型在无需大量额外数据的情况下，学会生成具有所需特性的材料。该研究发表于Nature Machine Intelligence。"
               },
               {
                 "t": "p",
-                "x": "由于连接组无法反映神经冲动的时序，也无法说明哪些细胞对某种行为至关重要，Janelia的研究人员一直在构建与真实神经系统布线完全相同的AI模型，并用活果蝇执行的任务来训练它们。这具虚拟身体依据一只雌性果蝇的显微图像构建，拥有由66个关节相连的67个身体部位，在物理模拟器中运行；其96块腿部肌肉各自连接到驱动它的运动神经元。"
+                "x": "MatInvent利用强化学习引导扩散模型提出晶体结构，这些结构会接受稳定性和新颖性检验，并按所需特性进行评估。表现好的结构获得更高奖励，AI再利用这些反馈改进下一轮设计。第一作者Junwu Chen说：“有了强化学习，模型就不需要大型标注数据集。”"
               },
               {
                 "t": "p",
-                "x": "在机器学习以及果蝇运动视频、神经记录等数据的引导下，指示虚拟果蝇向左或向右走时，会激活与活果蝇中所见相似的神经元；而开启这些神经元，正在行走的数字果蝇便会转向。贾斯汀·埃利斯-乔伊斯（Justin Ellis-Joyce）说：“这让我感到惊叹。”"
-              },
-              {
-                "t": "p",
-                "x": "这些结果尚未经过同行评审，Ellis-Joyce也承认，模型的预测几乎肯定有时会出错。这项研究有助于解释动物为何能如此灵巧地运动，并为机器人设计提供参考。"
+                "x": "在同样250次性质计算的预算下，MatInvent找到了43个稳定、独特且新颖的晶体结构，其带隙接近3电子伏特，可用于LEDs和电力电子；Microsoft的MatterGen则为11个。在寻找不含稀土元素的永磁体时，它在200次计算内找到14个有前景的结构，对比为11个。这些结构仍需实验验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un cerebro digital de mosca\ncamina en un cuerpo virtual",
-          "body": "Janelia conectó el conectoma de la mosca a un cuerpo virtual y lo mostró en SfN, aún sin revisión por pares.",
-          "mini_headline": "Un cerebro digital de mosca camina",
+          "headline": "La IA casi cuadruplica\nlos cristales por presupuesto",
+          "body": "MatInvent, de la EPFL, halló 43 cristales estables frente a 11 de MatterGen con igual cómputo, aún sin sintetizar.",
+          "mini_headline": "La IA cuadruplica hallazgos de cristales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "Ilustración conceptual de MatInvent. Crédito: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "Un equipo de varias instituciones liderado por el Janelia Research Campus del HHMI conectó el conectoma de la mosca de la fruta a una recreación virtual de sus músculos y órganos sensoriales, y presentó el modelo en la reunión anual de la Society for Neuroscience a principios de este mes, informó Science."
+                "x": "Investigadores dirigidos por Philippe Schwaller en la EPFL han desarrollado MatInvent, una IA de código abierto que ayuda a los modelos de IA que buscan materiales a aprender a generar materiales con las propiedades deseadas sin grandes colecciones de datos adicionales. La investigación se publicó en Nature Machine Intelligence."
               },
               {
                 "t": "p",
-                "x": "Como un conectoma no recoge el momento de los impulsos nerviosos ni qué células importan para una conducta, los investigadores de Janelia han construido modelos de AI cableados exactamente como un sistema nervioso real y los han entrenado en tareas que realiza una mosca viva. El cuerpo virtual, creado a partir de imágenes de microscopio de una mosca hembra, tiene 67 partes unidas por 66 articulaciones y funciona en un simulador físico; cada uno de sus 96 músculos de las patas se conectó a las neuronas motoras que lo activan."
+                "x": "MatInvent usa aprendizaje por refuerzo para guiar a un modelo de difusión que propone estructuras cristalinas, cuya estabilidad y novedad se comprueban y que se evalúan según las propiedades deseadas. Las estructuras con buen desempeño reciben recompensas mayores, y la IA usa esa retroalimentación para mejorar su siguiente ronda de diseños. “Con aprendizaje por refuerzo, el modelo no necesita un gran conjunto de datos etiquetados”, explica el primer autor, Junwu Chen."
               },
               {
                 "t": "p",
-                "x": "Con la guía del aprendizaje automático y de datos como vídeos de moscas en movimiento y registros neuronales, ordenar a la mosca virtual que caminara a la izquierda o a la derecha activó neuronas parecidas a las observadas en moscas vivas, y al encender esas neuronas la mosca digital cambió de dirección mientras caminaba. “Eso, para mí, fue asombroso”, dijo Justin Ellis-Joyce."
-              },
-              {
-                "t": "p",
-                "x": "Los resultados aún no han pasado una revisión por pares, y Ellis-Joyce reconoció que las predicciones del modelo casi con certeza fallarán a veces. El trabajo podría ayudar a explicar cómo se mueven los animales con tanta destreza y orientar el diseño de robots."
+                "x": "Con el mismo presupuesto de 250 cálculos de propiedades, MatInvent encontró 43 estructuras cristalinas estables, únicas y nuevas con una banda prohibida cercana a 3 electronvoltios, relevante para LEDs y electrónica de potencia, frente a 11 de MatterGen, de Microsoft. En la búsqueda de imanes permanentes sin tierras raras, identificó 14 estructuras prometedoras en 200 cálculos, frente a 11. Las estructuras propuestas aún requieren validación experimental."
               }
             ]
           }
@@ -515,121 +457,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "디지털 초파리 뇌가\n가상 몸으로 걷다",
-          "body": "Janelia가 초파리 커넥톰을 가상 몸에 이은 미심사 연구를 SfN에서 냈다.",
-          "mini_headline": "걷는 디지털 초파리 뇌",
+          "headline": "AI, 같은 예산으로\n결정 설계 네 배 가까이",
+          "body": "EPFL MatInvent는 결정 43개를 찾아 MatterGen 11개를 앞섰다.",
+          "mini_headline": "AI 결정 탐색 네 배",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInvent 개념도. 제공: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "HHMI 산하 Janelia Research Campus가 이끄는 다기관 연구팀이 초파리 커넥톰을 근육과 감각기관을 가상으로 재현한 몸에 연결하고, 이달 초 연례 신경과학회(Society for Neuroscience) 학술대회에서 이 모델을 발표했다고 Science가 보도했다."
+                "x": "EPFL의 Philippe Schwaller가 이끄는 연구진이 오픈소스 AI MatInvent를 개발했다. 소재를 탐색하는 AI 모델이 대규모 추가 데이터 없이도 원하는 특성을 지닌 소재를 생성하도록 학습을 돕는다. 연구 결과는 Nature Machine Intelligence에 실렸다."
               },
               {
                 "t": "p",
-                "x": "커넥톰만으로는 신경 신호의 타이밍이나 어떤 세포가 특정 행동에 중요한지 알 수 없어, Janelia 연구진은 실제 신경계와 똑같이 배선된 AI 모델을 만들고 살아 있는 초파리가 하는 과제로 학습시켜 왔다. 암컷 초파리의 현미경 이미지로 만든 가상 몸은 66개 관절로 이어진 67개 신체 부위를 갖추고 물리 시뮬레이터에서 작동하며, 96개 다리 근육은 각각 이를 움직이는 운동 뉴런에 연결됐다."
+                "x": "MatInvent는 강화학습으로 확산 모델을 이끌어 결정 구조를 제안하게 한다. 제안된 구조는 안정성과 새로움을 점검받고 원하는 특성에 비춰 평가된다. 성능이 좋은 구조일수록 높은 보상을 받고, AI는 이 피드백으로 다음 설계를 개선한다. 제1저자 Junwu Chen은 “강화학습을 쓰면 모델에 큰 레이블 데이터셋이 필요 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "기계학습과 움직이는 초파리 영상, 신경 기록 같은 데이터를 바탕으로 가상 초파리에 왼쪽이나 오른쪽으로 걸으라고 지시하자 살아 있는 초파리에서 관찰된 것과 닮은 뉴런이 활성화됐다. 그 뉴런을 켜자 걷던 디지털 초파리가 방향을 틀었다. 저스틴 엘리스-조이스(Justin Ellis-Joyce)는 “그건 정말 놀라웠다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "결과는 아직 동료 심사를 거치지 않았고, Ellis-Joyce는 모델의 예측이 때로 틀릴 것이 거의 확실하다고 인정했다. 이 연구는 동물이 어떻게 그토록 능숙하게 움직이는지 설명하고 로봇 설계에 참고가 될 수 있다."
+                "x": "속성 계산 250회라는 같은 예산에서 MatInvent는 LEDs와 전력 전자에 쓰이는 3전자볼트 근처의 밴드갭을 지닌, 안정적이고 고유하며 새로운 결정 구조 43개를 찾았다. Microsoft의 MatterGen은 11개였다. 희토류 없는 영구자석 탐색에서는 계산 200회 안에 유망한 구조 14개를 찾았다(비교 대상은 11개). 제안된 구조는 아직 실험 검증이 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "デジタルのハエの脳が\n仮想の体で歩く",
-          "body": "Janeliaがハエのコネクトームを仮想の体につなぎ、未査読ながらSfNで発表した。",
-          "mini_headline": "歩くデジタルのハエの脳",
+          "headline": "AIが同じ予算で\n結晶設計を約四倍に",
+          "body": "EPFLのMatInventは結晶43個を発見し、MatterGenの11個を上回った。",
+          "mini_headline": "AI、結晶発見が約四倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInventのコンセプト図。提供：2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "HHMIのJanelia Research Campusが率いる複数機関のチームが、ショウジョウバエのコネクトームを筋肉と感覚器官を仮想的に再現した体に組み込み、今月初めの北米神経科学学会（Society for Neuroscience）年次大会でこのモデルを発表したと、Scienceが報じた。"
+                "x": "EPFLのPhilippe Schwaller率いる研究チームは、オープンソースのAI「MatInvent」を開発した。材料を探索するAIモデルが、大量の追加データなしで望む特性を持つ材料を生成できるよう学習を助ける。研究成果はNature Machine Intelligenceに掲載された。"
               },
               {
                 "t": "p",
-                "x": "コネクトームだけでは神経インパルスのタイミングや、ある行動にどの細胞が重要かはわからない。そのためJaneliaの研究者は、実際の神経系とまったく同じ配線のAIモデルを構築し、生きたハエが行う課題で訓練してきた。雌のハエの顕微鏡画像から作った仮想の体は、66の関節でつながる67の部位を持ち、物理シミュレーター上で動く。96本の脚の筋肉はそれぞれ、それを動かす運動ニューロンに接続された。"
+                "x": "MatInventは強化学習によって拡散モデルを導き、結晶構造を提案させる。提案された構造は安定性と新規性を確認され、望む特性に照らして評価される。成績のよい構造ほど高い報酬を受け、AIはこのフィードバックを使って次の設計を改善する。筆頭著者のJunwu Chenは「強化学習を使えば、モデルに大きなラベル付きデータセットは要らない」と話す。"
               },
               {
                 "t": "p",
-                "x": "機械学習と、動くハエの動画や神経記録といったデータを手がかりに、仮想のハエに左右へ歩くよう指示すると、生きたハエで見られるものに似たニューロンが活動した。さらにそのニューロンを作動させると、歩くデジタルのハエは向きを変えた。ジャスティン・エリス＝ジョイス（Justin Ellis-Joyce）は「これには本当に驚いた」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "結果はまだ査読を経ておらず、Ellis-Joyceはモデルの予測がときに誤ることはほぼ確実だと認めた。この研究は、動物がなぜこれほど巧みに動けるのかの解明やロボット設計に役立つ可能性がある。"
+                "x": "物性計算250回という同じ予算で、MatInventはLEDsやパワーエレクトロニクスに関わる3電子ボルト付近のバンドギャップを持つ、安定で固有かつ新規な結晶構造を43個見つけた。MicrosoftのMatterGenは11個だった。希土類を使わない永久磁石の探索では、200回の計算で有望な構造を14個特定した（比較対象は11個）。提案された構造には、なお実験による検証が必要である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "数字果蝇大脑\n驱动虚拟身体行走",
-          "body": "Janelia研究人员将果蝇连接组接入虚拟身体，成果在SfN展示，尚未经同行评审。",
-          "mini_headline": "数字果蝇大脑会走路",
+          "headline": "AI在同等预算下\n晶体设计产出近四倍",
+          "body": "EPFL的MatInvent找到43个稳定晶体，MatterGen仅11个，均未合成。",
+          "mini_headline": "AI晶体发现近四倍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "MatInvent概念图。图片来源：2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "据Science报道，由HHMI旗下Janelia Research Campus牵头的多机构团队，将果蝇连接组接入一个虚拟重建其肌肉和感觉器官的身体，并于本月早些时候在神经科学学会（Society for Neuroscience）年会上展示了该模型。"
+                "x": "EPFL的Philippe Schwaller领导的研究团队开发了开源AI MatInvent，它能帮助寻找材料的AI模型在无需大量额外数据的情况下，学会生成具有所需特性的材料。该研究发表于Nature Machine Intelligence。"
               },
               {
                 "t": "p",
-                "x": "由于连接组无法反映神经冲动的时序，也无法说明哪些细胞对某种行为至关重要，Janelia的研究人员一直在构建与真实神经系统布线完全相同的AI模型，并用活果蝇执行的任务来训练它们。这具虚拟身体依据一只雌性果蝇的显微图像构建，拥有由66个关节相连的67个身体部位，在物理模拟器中运行；其96块腿部肌肉各自连接到驱动它的运动神经元。"
+                "x": "MatInvent利用强化学习引导扩散模型提出晶体结构，这些结构会接受稳定性和新颖性检验，并按所需特性进行评估。表现好的结构获得更高奖励，AI再利用这些反馈改进下一轮设计。第一作者Junwu Chen说：“有了强化学习，模型就不需要大型标注数据集。”"
               },
               {
                 "t": "p",
-                "x": "在机器学习以及果蝇运动视频、神经记录等数据的引导下，指示虚拟果蝇向左或向右走时，会激活与活果蝇中所见相似的神经元；而开启这些神经元，正在行走的数字果蝇便会转向。贾斯汀·埃利斯-乔伊斯（Justin Ellis-Joyce）说：“这让我感到惊叹。”"
-              },
-              {
-                "t": "p",
-                "x": "这些结果尚未经过同行评审，Ellis-Joyce也承认，模型的预测几乎肯定有时会出错。这项研究有助于解释动物为何能如此灵巧地运动，并为机器人设计提供参考。"
+                "x": "在同样250次性质计算的预算下，MatInvent找到了43个稳定、独特且新颖的晶体结构，其带隙接近3电子伏特，可用于LEDs和电力电子；Microsoft的MatterGen则为11个。在寻找不含稀土元素的永磁体时，它在200次计算内找到14个有前景的结构，对比为11个。这些结构仍需实验验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un cerebro digital de mosca\ncamina en un cuerpo virtual",
-          "body": "Janelia conectó el conectoma de la mosca a un cuerpo virtual y lo mostró en SfN, aún sin revisión por pares.",
-          "mini_headline": "Un cerebro digital de mosca camina",
+          "headline": "La IA casi cuadruplica\nlos cristales por presupuesto",
+          "body": "MatInvent, de la EPFL, halló 43 cristales estables frente a 11 de MatterGen con igual cómputo, aún sin sintetizar.",
+          "mini_headline": "La IA cuadruplica hallazgos de cristales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://singularityhub.com/uploads/2026/11/fruit-fly-close-up-1.jpeg?auto=webp"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
+                "cap": "Ilustración conceptual de MatInvent. Crédito: 2026 EPFL/Junwu Chen - CC-BY-SA 4.0"
               },
               {
                 "t": "p",
-                "x": "Un equipo de varias instituciones liderado por el Janelia Research Campus del HHMI conectó el conectoma de la mosca de la fruta a una recreación virtual de sus músculos y órganos sensoriales, y presentó el modelo en la reunión anual de la Society for Neuroscience a principios de este mes, informó Science."
+                "x": "Investigadores dirigidos por Philippe Schwaller en la EPFL han desarrollado MatInvent, una IA de código abierto que ayuda a los modelos de IA que buscan materiales a aprender a generar materiales con las propiedades deseadas sin grandes colecciones de datos adicionales. La investigación se publicó en Nature Machine Intelligence."
               },
               {
                 "t": "p",
-                "x": "Como un conectoma no recoge el momento de los impulsos nerviosos ni qué células importan para una conducta, los investigadores de Janelia han construido modelos de AI cableados exactamente como un sistema nervioso real y los han entrenado en tareas que realiza una mosca viva. El cuerpo virtual, creado a partir de imágenes de microscopio de una mosca hembra, tiene 67 partes unidas por 66 articulaciones y funciona en un simulador físico; cada uno de sus 96 músculos de las patas se conectó a las neuronas motoras que lo activan."
+                "x": "MatInvent usa aprendizaje por refuerzo para guiar a un modelo de difusión que propone estructuras cristalinas, cuya estabilidad y novedad se comprueban y que se evalúan según las propiedades deseadas. Las estructuras con buen desempeño reciben recompensas mayores, y la IA usa esa retroalimentación para mejorar su siguiente ronda de diseños. “Con aprendizaje por refuerzo, el modelo no necesita un gran conjunto de datos etiquetados”, explica el primer autor, Junwu Chen."
               },
               {
                 "t": "p",
-                "x": "Con la guía del aprendizaje automático y de datos como vídeos de moscas en movimiento y registros neuronales, ordenar a la mosca virtual que caminara a la izquierda o a la derecha activó neuronas parecidas a las observadas en moscas vivas, y al encender esas neuronas la mosca digital cambió de dirección mientras caminaba. “Eso, para mí, fue asombroso”, dijo Justin Ellis-Joyce."
-              },
-              {
-                "t": "p",
-                "x": "Los resultados aún no han pasado una revisión por pares, y Ellis-Joyce reconoció que las predicciones del modelo casi con certeza fallarán a veces. El trabajo podría ayudar a explicar cómo se mueven los animales con tanta destreza y orientar el diseño de robots."
+                "x": "Con el mismo presupuesto de 250 cálculos de propiedades, MatInvent encontró 43 estructuras cristalinas estables, únicas y nuevas con una banda prohibida cercana a 3 electronvoltios, relevante para LEDs y electrónica de potencia, frente a 11 de MatterGen, de Microsoft. En la búsqueda de imanes permanentes sin tierras raras, identificó 14 estructuras prometedoras en 200 cálculos, frente a 11. Las estructuras propuestas aún requieren validación experimental."
               }
             ]
           }
@@ -637,297 +567,15 @@
       }
     },
     {
-      "id": "tianjin-halide-electrolyte-ai",
+      "id": "openai-matrix-multiplication-bound",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
-      "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
-      "mini_headline": "AI가 찾은 고속 전해질",
+      "headline": "OpenAI, 행렬 곱셈의\n오랜 난제에 답하다",
+      "body": "행렬 곱셈 한계라는 오랜 난제에 OpenAI 시스템이 뜻밖의 우아한 답을 냈다.",
+      "mini_headline": "OpenAI, 행렬 곱셈 한계에 답",
       "tool": "Science",
-      "source": "EurekAlert! (Tianjin University / KeAi)",
-      "url": "https://www.eurekalert.org/news-releases/1153743",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-            "cap": "그래픽 초록"
-          },
-          {
-            "t": "p",
-            "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 엮은 데이터 기반 워크플로가 여기저기 흩어진 할라이드 고체전해질(HSSE) 문헌에서 설계 규칙과 신소재를 끌어낼 수 있다. 연구진은 이온 전도도를 좌우하는 핵심 특성으로 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 짚었고, 이 기준으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 찾아냈다."
-          },
-          {
-            "t": "p",
-            "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로가 100편 넘는 논문에서 HSSE 기록 수백 건을 뽑아내자, ML 회귀 모델이 금속 도핑 Li–Ta–O–Cl 조성을 걸러 Al을 가장 유망한 도펀트로 꼽았다."
-          },
-          {
-            "t": "p",
-            "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았다. Ni90 전고체전지에서는 긴 수명과 고로딩 셀을 뒷받침했다. 빠른 이온 이동의 열쇠는 비정질 구조로 보인다. 실제로 쓰기 전에 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 따져 봐야 한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "AI-guided design finds\na fast solid electrolyte",
-          "body": "Tianjin researchers used LLM text mining and machine learning to find a fast, long-cycling halide solid electrolyte.",
-          "mini_headline": "AI finds a fast electrolyte",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "Graphical abstract"
-              },
-              {
-                "t": "p",
-                "x": "A data-driven workflow that combines large language models (LLMs) and machine learning (ML) can turn scattered halide solid-state electrolyte (HSSE) literature into design rules and new materials. Researchers identified cationic potential, lithium content and cationic charge density as key features governing ionic conductivity, guiding the discovery of LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
-              },
-              {
-                "t": "p",
-                "x": "Researchers at Tianjin University, with the Institute of Chemistry, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences, published the study in eScience. The workflow extracted hundreds of HSSE records from more than 100 research articles; an ML regression model screened metal-doped Li–Ta–O–Cl compositions and identified Al as the most promising dopant."
-              },
-              {
-                "t": "p",
-                "x": "LTAOC delivered high room-temperature ionic conductivity and lower activation energy than undoped LiTaO₀.₅Cl₅, and in Ni90 all-solid-state batteries supported long cycling and high-loading cells. Its amorphous structure appears central to fast ion transport. Before deployment, researchers will need to assess scalability, cost, moisture stability, interfacial compatibility and manufacturing."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
-          "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
-          "mini_headline": "AI가 찾은 고속 전해질",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "그래픽 초록"
-              },
-              {
-                "t": "p",
-                "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 엮은 데이터 기반 워크플로가 여기저기 흩어진 할라이드 고체전해질(HSSE) 문헌에서 설계 규칙과 신소재를 끌어낼 수 있다. 연구진은 이온 전도도를 좌우하는 핵심 특성으로 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 짚었고, 이 기준으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 찾아냈다."
-              },
-              {
-                "t": "p",
-                "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로가 100편 넘는 논문에서 HSSE 기록 수백 건을 뽑아내자, ML 회귀 모델이 금속 도핑 Li–Ta–O–Cl 조성을 걸러 Al을 가장 유망한 도펀트로 꼽았다."
-              },
-              {
-                "t": "p",
-                "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았다. Ni90 전고체전지에서는 긴 수명과 고로딩 셀을 뒷받침했다. 빠른 이온 이동의 열쇠는 비정질 구조로 보인다. 실제로 쓰기 전에 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 따져 봐야 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI-guided設計で\n高速固体電解質を発見",
-          "body": "TianjinのチームがLLMと機械学習で高速・長寿命のハロゲン化物固体電解質を見つけた。",
-          "mini_headline": "AIが高速電解質を発見",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "グラフィカルアブストラクト"
-              },
-              {
-                "t": "p",
-                "x": "大規模言語モデル（LLMs）と機械学習（ML）を組み合わせたデータ駆動型のワークフローにより、散在するハロゲン化物固体電解質（HSSE）の文献を設計指針と新材料に変えられる。研究者らは陽イオンポテンシャル、リチウム含有量、陽イオン電荷密度をイオン伝導度を左右する主要な特徴として特定し、それを手がかりにLiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)を発見した。"
-              },
-              {
-                "t": "p",
-                "x": "Tianjin Universityの研究者は、中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）および中国科学院大学（University of Chinese Academy of Sciences）と共同で、この研究をeScienceに発表した。ワークフローは100本を超える論文から数百件のHSSEデータを抽出し、ML回帰モデルが金属をドープしたLi–Ta–O–Cl組成をスクリーニングして、Alを最も有望なドーパントと特定した。"
-              },
-              {
-                "t": "p",
-                "x": "LTAOCは、ドープしていないLiTaO₀.₅Cl₅より室温イオン伝導度が高く活性化エネルギーが低かった。Ni90全固体電池では長期サイクルと高負荷セルを支えた。非晶質構造が速いイオン輸送の鍵とみられる。実用化の前に、研究者はスケーラビリティ、コスト、耐湿性、界面適合性、製造性を評価する必要がある。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI-guided设计\n找到快速固态电解质",
-          "body": "Tianjin研究人员借助LLM文本挖掘和机器学习，找到快速长循环卤化物固态电解质。",
-          "mini_headline": "AI找到快速电解质",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "图文摘要"
-              },
-              {
-                "t": "p",
-                "x": "一种结合大语言模型（LLMs）与机器学习（ML）的数据驱动工作流程，可将零散的卤化物固态电解质（HSSE）文献转化为设计规则和新材料。研究人员确定阳离子势、锂含量和阳离子电荷密度是决定离子电导率的关键特征，并据此发现了LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)。"
-              },
-              {
-                "t": "p",
-                "x": "天津大学（Tianjin University）的研究人员与中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）、中国科学院大学（University of Chinese Academy of Sciences）合作，在eScience上发表了这项研究。该工作流程从100多篇研究论文中提取了数百条HSSE记录；一个ML回归模型筛选了金属掺杂的Li–Ta–O–Cl组分，确定Al为最有前景的掺杂剂。"
-              },
-              {
-                "t": "p",
-                "x": "与未掺杂的LiTaO₀.₅Cl₅相比，LTAOC具有更高的室温离子电导率和更低的活化能，并在Ni90全固态电池中支撑了长循环和高负载电池。其非晶结构似乎是快速离子传输的关键。在投入应用之前，研究人员还需评估其可扩展性、成本、耐湿稳定性、界面兼容性和制造工艺。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un diseño AI-guided halla\nun electrolito sólido rápido",
-          "body": "Un equipo de Tianjin halló con LLM y aprendizaje automático un electrolito sólido de haluro rápido y duradero.",
-          "mini_headline": "La AI halla un electrolito rápido",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "Resumen gráfico"
-              },
-              {
-                "t": "p",
-                "x": "Un flujo de trabajo basado en datos que combina grandes modelos de lenguaje (LLMs) y aprendizaje automático (ML) puede convertir la literatura dispersa sobre electrolitos sólidos de haluro (HSSE) en reglas de diseño y nuevos materiales. Los investigadores identificaron el potencial catiónico, el contenido de litio y la densidad de carga catiónica como rasgos clave de la conductividad iónica, lo que guió el descubrimiento de LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de la Tianjin University, junto con el Institute of Chemistry, Chinese Academy of Sciences, y la University of Chinese Academy of Sciences, publicaron el estudio en eScience. El flujo de trabajo extrajo cientos de registros de HSSE de más de 100 artículos científicos; un modelo de regresión de ML evaluó composiciones Li–Ta–O–Cl dopadas con metales e identificó el Al como el dopante más prometedor."
-              },
-              {
-                "t": "p",
-                "x": "LTAOC ofreció una alta conductividad iónica a temperatura ambiente y una energía de activación menor que el LiTaO₀.₅Cl₅ sin dopar, y en baterías de estado sólido Ni90 permitió ciclos largos y celdas de alta carga. Su estructura amorfa parece clave para el transporte rápido de iones. Antes de su uso, los investigadores deberán evaluar la escalabilidad, el coste, la estabilidad frente a la humedad, la compatibilidad interfacial y la fabricación."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI-guided 설계로\n빠른 고체전해질 발견",
-          "body": "Tianjin 팀이 LLM·기계학습으로 고속·장수명 할라이드 고체전해질을 찾았다.",
-          "mini_headline": "AI가 찾은 고속 전해질",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "그래픽 초록"
-              },
-              {
-                "t": "p",
-                "x": "대규모 언어모델(LLMs)과 기계학습(ML)을 결합한 데이터 기반 워크플로가 흩어져 있던 할라이드 고체전해질(HSSE) 문헌을 설계 규칙과 신소재로 바꿀 수 있다. 연구진은 양이온 퍼텐셜, 리튬 함량, 양이온 전하 밀도를 이온 전도도를 좌우하는 핵심 특성으로 찾아냈고, 이를 바탕으로 LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)를 발견했다."
-              },
-              {
-                "t": "p",
-                "x": "Tianjin University 연구진은 중국과학원 화학연구소(Institute of Chemistry, Chinese Academy of Sciences), 중국과학원대학(University of Chinese Academy of Sciences)과 함께 이 연구를 eScience에 발표했다. 워크플로는 100편이 넘는 논문에서 수백 건의 HSSE 기록을 추출했고, ML 회귀 모델이 금속을 도핑한 Li–Ta–O–Cl 조성을 선별해 Al을 가장 유망한 도펀트로 꼽았다."
-              },
-              {
-                "t": "p",
-                "x": "LTAOC는 도핑하지 않은 LiTaO₀.₅Cl₅보다 상온 이온 전도도가 높고 활성화 에너지가 낮았으며, Ni90 전고체전지에서 긴 수명과 고로딩 셀을 뒷받침했다. 비정질 구조가 빠른 이온 이동의 핵심으로 보인다. 실제 적용에 앞서 연구진은 확장성, 비용, 수분 안정성, 계면 호환성, 제조 공정을 평가해야 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI-guided設計で\n高速固体電解質を発見",
-          "body": "TianjinのチームがLLMと機械学習で高速・長寿命のハロゲン化物固体電解質を見つけた。",
-          "mini_headline": "AIが高速電解質を発見",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "グラフィカルアブストラクト"
-              },
-              {
-                "t": "p",
-                "x": "大規模言語モデル（LLMs）と機械学習（ML）を組み合わせたデータ駆動型のワークフローにより、散在するハロゲン化物固体電解質（HSSE）の文献を設計指針と新材料に変えられる。研究者らは陽イオンポテンシャル、リチウム含有量、陽イオン電荷密度をイオン伝導度を左右する主要な特徴として特定し、それを手がかりにLiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)を発見した。"
-              },
-              {
-                "t": "p",
-                "x": "Tianjin Universityの研究者は、中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）および中国科学院大学（University of Chinese Academy of Sciences）と共同で、この研究をeScienceに発表した。ワークフローは100本を超える論文から数百件のHSSEデータを抽出し、ML回帰モデルが金属をドープしたLi–Ta–O–Cl組成をスクリーニングして、Alを最も有望なドーパントと特定した。"
-              },
-              {
-                "t": "p",
-                "x": "LTAOCは、ドープしていないLiTaO₀.₅Cl₅より室温イオン伝導度が高く活性化エネルギーが低かった。Ni90全固体電池では長期サイクルと高負荷セルを支えた。非晶質構造が速いイオン輸送の鍵とみられる。実用化の前に、研究者はスケーラビリティ、コスト、耐湿性、界面適合性、製造性を評価する必要がある。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI-guided设计\n找到快速固态电解质",
-          "body": "Tianjin研究人员借助LLM文本挖掘和机器学习，找到快速长循环卤化物固态电解质。",
-          "mini_headline": "AI找到快速电解质",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "图文摘要"
-              },
-              {
-                "t": "p",
-                "x": "一种结合大语言模型（LLMs）与机器学习（ML）的数据驱动工作流程，可将零散的卤化物固态电解质（HSSE）文献转化为设计规则和新材料。研究人员确定阳离子势、锂含量和阳离子电荷密度是决定离子电导率的关键特征，并据此发现了LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)。"
-              },
-              {
-                "t": "p",
-                "x": "天津大学（Tianjin University）的研究人员与中国科学院化学研究所（Institute of Chemistry, Chinese Academy of Sciences）、中国科学院大学（University of Chinese Academy of Sciences）合作，在eScience上发表了这项研究。该工作流程从100多篇研究论文中提取了数百条HSSE记录；一个ML回归模型筛选了金属掺杂的Li–Ta–O–Cl组分，确定Al为最有前景的掺杂剂。"
-              },
-              {
-                "t": "p",
-                "x": "与未掺杂的LiTaO₀.₅Cl₅相比，LTAOC具有更高的室温离子电导率和更低的活化能，并在Ni90全固态电池中支撑了长循环和高负载电池。其非晶结构似乎是快速离子传输的关键。在投入应用之前，研究人员还需评估其可扩展性、成本、耐湿稳定性、界面兼容性和制造工艺。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un diseño AI-guided halla\nun electrolito sólido rápido",
-          "body": "Un equipo de Tianjin halló con LLM y aprendizaje automático un electrolito sólido de haluro rápido y duradero.",
-          "mini_headline": "La AI halla un electrolito rápido",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d9bc6a9d-2d6e-4af2-86bf-ae98eb1774b2/Rendition/low-res/Content/Public",
-                "cap": "Resumen gráfico"
-              },
-              {
-                "t": "p",
-                "x": "Un flujo de trabajo basado en datos que combina grandes modelos de lenguaje (LLMs) y aprendizaje automático (ML) puede convertir la literatura dispersa sobre electrolitos sólidos de haluro (HSSE) en reglas de diseño y nuevos materiales. Los investigadores identificaron el potencial catiónico, el contenido de litio y la densidad de carga catiónica como rasgos clave de la conductividad iónica, lo que guió el descubrimiento de LiTa₀.₉Al₀.₁O₀.₅Cl₄.₈ (LTAOC)."
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de la Tianjin University, junto con el Institute of Chemistry, Chinese Academy of Sciences, y la University of Chinese Academy of Sciences, publicaron el estudio en eScience. El flujo de trabajo extrajo cientos de registros de HSSE de más de 100 artículos científicos; un modelo de regresión de ML evaluó composiciones Li–Ta–O–Cl dopadas con metales e identificó el Al como el dopante más prometedor."
-              },
-              {
-                "t": "p",
-                "x": "LTAOC ofreció una alta conductividad iónica a temperatura ambiente y una energía de activación menor que el LiTaO₀.₅Cl₅ sin dopar, y en baterías de estado sólido Ni90 permitió ciclos largos y celdas de alta carga. Su estructura amorfa parece clave para el transporte rápido de iones. Antes de su uso, los investigadores deberán evaluar la escalabilidad, el coste, la estabilidad frente a la humedad, la compatibilidad interfacial y la fabricación."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "mit-correlation-neglect-teams",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
-      "body": "MIT 모델이 상관관계 무시로 human-AI 팀 속 AI 조수의 득실을 가린다.",
-      "mini_headline": "AI가 팀을 돕는 조건",
-      "tool": "Science",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -935,155 +583,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-            "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤의 의사들은 미심쩍어하거나 들뜬 표정이다."
+            "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+            "cap": "natrot/Shutterstock"
           },
           {
             "t": "p",
-            "x": "AI 비서가 아무리 뛰어나도 AI가 자기가 이미 아는 내용을 되풀이한다는 걸 사람이 알아채지 못하면 의사결정은 더 정확해지지 않는다. MIT의 새 연구에 따르면 이런 오해는 오히려 팀 성과를 끌어내릴 수 있다."
+            "x": "11월 24일 OpenAI가 수수한 증명 하나를 조용히 공개해 수학자들을 놀라게 했다. 수학자들은 1960년대부터 자명한 상한인 3에서 행렬 곱셈 지수를 끌어내리려 애써 왔다. OpenAI의 증명에 따르면 이 지수는 9⁄4, 즉 2.25이고 더 낮아질 수 없다. 수학자들은 아직 이 증명을 완전히 이해하고 검증하지 못했다."
           },
           {
             "t": "p",
-            "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 어떻게 함께 결과를 정하는지 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시와 모델에 대한 과잉·과소 신뢰다. 상관관계 무시란 AI의 정보가 자기 정보와 얼마나 겹치는지 모른 채 같은 근거를 두 번 세는 현상이다. 상관관계 무시와 정보 중복이 크면 팀은 사람이나 AI 혼자일 때보다 성과가 나빴고, 어느 정도 과소 신뢰하면 이를 상쇄할 수 있었다."
+            "x": "OpenAI는 10월에 오메가(omega)가 2.25 이하임을 증명했다. 8월 기록 2.371177에서 크게 도약한 결과다. 지난주 나온 하한 증명이 그 짝이다. 원소 구별성 문제의 하한을 먼저 세우고 귀류법으로 오메가가 2.25여야 함을 보였다. Cornell University의 Alex Townsend는 “정말 충격적이다”라고 했다."
           },
           {
             "t": "p",
-            "x": "참가자가 AI 도움을 받거나 받지 않고 물리, 수학, 도덕 문제를 푼 사례 연구에서 참가자들은 대체로 AI를 덜 활용했다. 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 연구 결과는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
+            "x": "알고리즘의 상수가 ‘은하급(galactic)’이어서 당장 실용에 영향을 주기는 어렵다. 그래도 Townsend는 상수를 줄일 수 있기를 기대한다. “그렇게 된다면 이것은 AI가 정말로 스스로를 개선하는 것”이라고 그는 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A model predicts when\nAI helps human teams",
-          "body": "An MIT model uses correlation neglect to predict when an AI assistant helps or hurts a human-AI team's accuracy.",
-          "mini_headline": "When AI helps a team",
+          "headline": "OpenAI system answers an old\nmatrix multiplication question",
+          "body": "An OpenAI system gave a surprisingly elegant answer to the generations-old puzzle of bounding matrix multiplication.",
+          "mini_headline": "OpenAI tackles matrix bounds",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "An AI doctor has an “AI” chip for a head. Suspicious and excited doctors react in background."
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s performance, a new MIT study finds."
+                "x": "On November 24 OpenAI quietly dropped an unglamorous proof that has astounded mathematicians. Since the 1960s mathematicians have strived to reduce the matrix multiplication exponent from a trivially known upper bound of 3. OpenAI’s proof, which is yet to be fully understood and verified by mathematicians, shows that the exponent is 9⁄4, or 2.25, and cannot go any lower."
               },
               {
                 "t": "p",
-                "x": "The researchers built a modeling framework capturing how human behavioral biases and an AI model’s mechanisms jointly determine the outcome. It focuses on correlation neglect — when the human is unaware how much the AI’s information overlaps their own, double-counting shared evidence — and on over- or under-trust in the model. When correlation neglect and overlap are high, the team performs worse than either alone; some undertrust can counteract it."
+                "x": "In October OpenAI proved omega had to be less than or equal to 2.25, a big jump from the August record of 2.371177. Last week’s proof of a matching lower bound first established a lower bound for the element distinctness problem, then showed by contradiction that omega must be 2.25. “I'm very shocked,” says Alex Townsend of Cornell University."
               },
               {
                 "t": "p",
-                "x": "In a case study where participants answered physics, math and moral questions with and without AI, participants generally underutilized AI, and calibrating their trust boosted team performance by 2.6 percentage points. The research will be presented at the Conference on Neural Information Processing Systems."
+                "x": "The results are unlikely to have an immediate practical impact because the constants in these algorithms are “galactic.” Still, Townsend hopes the constants can be squeezed down: “in which case, this is AI really improving itself.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
-          "body": "MIT 모델이 상관관계 무시로 human-AI 팀 속 AI 조수의 득실을 가린다.",
-          "mini_headline": "AI가 팀을 돕는 조건",
+          "headline": "OpenAI, 행렬 곱셈의\n오랜 난제에 답하다",
+          "body": "행렬 곱셈 한계라는 오랜 난제에 OpenAI 시스템이 뜻밖의 우아한 답을 냈다.",
+          "mini_headline": "OpenAI, 행렬 곱셈 한계에 답",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤의 의사들은 미심쩍어하거나 들뜬 표정이다."
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "AI 비서가 아무리 뛰어나도 AI가 자기가 이미 아는 내용을 되풀이한다는 걸 사람이 알아채지 못하면 의사결정은 더 정확해지지 않는다. MIT의 새 연구에 따르면 이런 오해는 오히려 팀 성과를 끌어내릴 수 있다."
+                "x": "11월 24일 OpenAI가 수수한 증명 하나를 조용히 공개해 수학자들을 놀라게 했다. 수학자들은 1960년대부터 자명한 상한인 3에서 행렬 곱셈 지수를 끌어내리려 애써 왔다. OpenAI의 증명에 따르면 이 지수는 9⁄4, 즉 2.25이고 더 낮아질 수 없다. 수학자들은 아직 이 증명을 완전히 이해하고 검증하지 못했다."
               },
               {
                 "t": "p",
-                "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 어떻게 함께 결과를 정하는지 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시와 모델에 대한 과잉·과소 신뢰다. 상관관계 무시란 AI의 정보가 자기 정보와 얼마나 겹치는지 모른 채 같은 근거를 두 번 세는 현상이다. 상관관계 무시와 정보 중복이 크면 팀은 사람이나 AI 혼자일 때보다 성과가 나빴고, 어느 정도 과소 신뢰하면 이를 상쇄할 수 있었다."
+                "x": "OpenAI는 10월에 오메가(omega)가 2.25 이하임을 증명했다. 8월 기록 2.371177에서 크게 도약한 결과다. 지난주 나온 하한 증명이 그 짝이다. 원소 구별성 문제의 하한을 먼저 세우고 귀류법으로 오메가가 2.25여야 함을 보였다. Cornell University의 Alex Townsend는 “정말 충격적이다”라고 했다."
               },
               {
                 "t": "p",
-                "x": "참가자가 AI 도움을 받거나 받지 않고 물리, 수학, 도덕 문제를 푼 사례 연구에서 참가자들은 대체로 AI를 덜 활용했다. 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 연구 결과는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
+                "x": "알고리즘의 상수가 ‘은하급(galactic)’이어서 당장 실용에 영향을 주기는 어렵다. 그래도 Townsend는 상수를 줄일 수 있기를 기대한다. “그렇게 된다면 이것은 AI가 정말로 스스로를 개선하는 것”이라고 그는 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが人間のチームを\n助ける時を予測",
-          "body": "MITモデルは相関無視を軸に、AIがhuman-AIチームに益か害かを予測する。",
-          "mini_headline": "AIがチームを助けるとき",
+          "headline": "OpenAIが行列積の\n古い難問に答える",
+          "body": "OpenAIのシステムが、行列積の限界を巡る長年の難問に意外にも優雅な答えを出した。",
+          "mini_headline": "OpenAI、行列積の限界に挑む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "頭が「AI」チップになったAI医師。背景では医師たちが疑わしげに、あるいは興奮して反応している。"
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "どれほど有能なAIアシスタントでも、人間がAIは自分がすでに知っていることを伝えているだけだと気づかなければ、意思決定者の精度は上がらない。むしろこの誤解はチームの成績を下げうると、MITの新しい研究が示した。"
+                "x": "11月24日、OpenAIは数学者たちを驚かせた地味な証明をひっそりと公開した。1960年代以来、数学者たちは自明に知られた上限3から行列積の指数を下げようと努めてきた。数学者がまだ完全には理解・検証していないOpenAIの証明は、この指数が9⁄4、つまり2.25であり、それ以上は下がらないことを示している。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、人間の行動バイアスとAIモデルの仕組みが組み合わさって結果を決める過程を捉えるモデリングの枠組みを構築した。焦点は、AIの情報が自分の情報とどれだけ重なるかに気づかず共有された証拠を二重に数えてしまう「相関の無視」と、モデルへの過信や不信だ。相関の無視と重なりが大きいと、チームは人間単独やAI単独よりも成績が悪くなり、ある程度の不信がそれを打ち消しうる。"
+                "x": "10月、OpenAIはomega（オメガ）が2.25以下でなければならないことを証明した。8月の記録2.371177からの大きな飛躍である。先週の、これに一致する下限の証明は、まず要素の相異性問題の下限を確立し、続いて背理法でomegaが2.25でなければならないことを示した。Cornell UniversityのAlex Townsendは「非常に衝撃を受けている」と話す。"
               },
               {
                 "t": "p",
-                "x": "参加者がAIあり・なしで物理、数学、道徳の問題に答えた事例研究では、参加者は全般にAIを十分に活用しておらず、信頼を較正するとチームの成績は2.6ポイント向上した。この研究は神経情報処理システム会議（Conference on Neural Information Processing Systems）で発表される。"
+                "x": "これらのアルゴリズムの定数は「銀河級（galactic）」であるため、すぐに実用的な影響が出る可能性は低い。それでもTownsendは定数を絞り込めることを期待しており、「その場合、これはAIが本当に自らを改良していることになる」と語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "预测AI何时能\n帮到人类团队",
-          "body": "MIT模型借助相关性忽视，预测AI助手何时提升或损害human-AI团队的准确度。",
-          "mini_headline": "AI何时能帮到团队",
+          "headline": "OpenAI系统回答\n矩阵乘法的老问题",
+          "body": "OpenAI的一个系统为矩阵乘法界限这一延续数代的难题给出了出人意料的优雅答案。",
+          "mini_headline": "OpenAI攻克矩阵乘法界限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "一位AI医生的头部是一枚“AI”芯片，背景中的医生们或怀疑或兴奋地作出反应。"
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "即便是最强大的AI助手，如果人类没有意识到AI告诉他们的是自己已知的信息，也无法提高人类决策者的准确度。MIT的一项新研究发现，这种误解甚至会损害团队表现。"
+                "x": "11月24日，OpenAI悄然发布了一项朴实无华却令数学家震惊的证明。自1960年代以来，数学家一直努力把矩阵乘法指数从显而易见的上界3往下压。OpenAI的证明尚待数学家完全理解和验证，它表明该指数为9⁄4，即2.25，且不能再低。"
               },
               {
                 "t": "p",
-                "x": "研究人员构建了一个建模框架，刻画人类的行为偏差与AI模型的机制如何共同决定结果。其重点是相关性忽视——人类不清楚AI的信息与自己的信息有多少重叠，从而重复计算共同证据——以及对模型的过度信任或信任不足。当相关性忽视和信息重叠都很高时，团队表现比任何一方单独行动都差；一定程度的信任不足可以抵消这一点。"
+                "x": "10月，OpenAI证明了omega必须小于或等于2.25，较8月的纪录2.371177是一大跃进。上周给出的匹配下界证明，先为元素互异性问题建立了下界，再用反证法表明omega必须等于2.25。Cornell University的Alex Townsend说：“我非常震惊。”"
               },
               {
                 "t": "p",
-                "x": "在一项案例研究中，参与者在有无AI辅助的情况下回答物理、数学和道德问题，他们总体上未充分利用AI，而校准信任后团队表现提升了2.6个百分点。该研究将在神经信息处理系统大会（Conference on Neural Information Processing Systems）上发表。"
+                "x": "由于这些算法中的常数是“银河级”（galactic）的，这些结果不太可能立即产生实际影响。不过Townsend希望常数能被压缩下来：“那样的话，这就是AI真正在改进自己。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un modelo predice cuándo la\nAI ayuda a equipos humanos",
-          "body": "Un modelo del MIT basado en la desatención a la correlación predice si una AI ayuda o perjudica a un equipo human-AI.",
-          "mini_headline": "Cuándo la AI ayuda a un equipo",
+          "headline": "Un sistema de OpenAI responde\na un viejo enigma de matrices",
+          "body": "Un sistema de OpenAI dio una respuesta inesperadamente elegante al viejo enigma de acotar el producto de matrices.",
+          "mini_headline": "OpenAI aborda las cotas de matrices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "Un médico de AI tiene por cabeza un chip con la palabra “AI”. Al fondo, médicos recelosos y entusiasmados reaccionan."
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ni el asistente de AI más capaz mejorará la precisión de quien toma una decisión si esa persona no se da cuenta de que la AI le está diciendo algo que ya sabe. De hecho, este malentendido puede perjudicar el rendimiento del equipo, según un nuevo estudio del MIT."
+                "x": "El 24 de noviembre, OpenAI publicó discretamente una demostración poco vistosa que ha asombrado a los matemáticos. Desde la década de 1960, los matemáticos se han esforzado por reducir el exponente de la multiplicación de matrices desde una cota superior trivialmente conocida de 3. La demostración de OpenAI, que los matemáticos aún no han comprendido ni verificado del todo, muestra que el exponente es 9⁄4, o 2.25, y que no puede bajar más."
               },
               {
                 "t": "p",
-                "x": "Los investigadores crearon un marco de modelado que capta cómo los sesgos de conducta humanos y los mecanismos de un modelo de AI determinan conjuntamente el resultado. Se centra en la desatención a la correlación —cuando la persona no sabe cuánto se solapa la información de la AI con la suya y cuenta dos veces la evidencia compartida— y en el exceso o la falta de confianza en el modelo. Cuando la desatención a la correlación y el solapamiento son altos, el equipo rinde peor que cualquiera de las partes por separado; cierta desconfianza puede contrarrestarlo."
+                "x": "En octubre, OpenAI demostró que omega debía ser menor o igual que 2.25, un gran salto respecto al récord de agosto de 2.371177. La demostración de la semana pasada de una cota inferior coincidente estableció primero una cota inferior para el problema de distinción de elementos y luego mostró por contradicción que omega debe ser 2.25. “Estoy muy impactado”, dice Alex Townsend, de la Cornell University."
               },
               {
                 "t": "p",
-                "x": "En un estudio de caso en el que los participantes respondieron preguntas de física, matemáticas y moral con y sin AI, los participantes en general infrautilizaron la AI, y calibrar su confianza mejoró el rendimiento del equipo en 2.6 puntos porcentuales. La investigación se presentará en la Conference on Neural Information Processing Systems."
+                "x": "Es poco probable que los resultados tengan un impacto práctico inmediato, porque las constantes de estos algoritmos son “galácticas” (galactic). Aun así, Townsend espera que las constantes puedan reducirse: “en cuyo caso, esto es la IA mejorándose de verdad a sí misma”."
               }
             ]
           }
@@ -1091,109 +739,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI가 팀에 도움 될 때를\n예측하는 모델",
-          "body": "MIT 모델이 상관관계 무시로 AI 조수의 human-AI 팀 득실을 예측한다.",
-          "mini_headline": "AI가 팀을 돕는 조건",
+          "headline": "OpenAI, 행렬 곱셈의\n오랜 난제에 답하다",
+          "body": "OpenAI 시스템이 행렬 곱셈 한계라는 오랜 난제에 뜻밖의 우아한 답을 냈다.",
+          "mini_headline": "OpenAI, 행렬 곱셈 한계에 답",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "머리 대신 “AI” 칩을 단 AI 의사. 뒤에서 의사들이 의심스러워하거나 들뜬 표정으로 반응한다."
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "아무리 뛰어난 AI 비서라도 사람이 AI가 자신이 이미 아는 것을 말해 주고 있다는 사실을 깨닫지 못하면 의사결정의 정확도를 높이지 못한다. 오히려 이런 오해는 팀의 성과를 떨어뜨릴 수 있다고 MIT의 새 연구가 밝혔다."
+                "x": "11월 24일 OpenAI는 수학자들을 놀라게 한 수수한 증명을 조용히 공개했다. 1960년대 이후 수학자들은 자명하게 알려진 상한 3에서 행렬 곱셈 지수를 끌어내리려 애써 왔다. 수학자들이 아직 완전히 이해하고 검증하지 못한 OpenAI의 증명은 이 지수가 9⁄4, 즉 2.25이며 더 낮아질 수 없음을 보여 준다."
               },
               {
                 "t": "p",
-                "x": "연구진은 사람의 행동 편향과 AI 모델의 작동 방식이 함께 결과를 결정하는 과정을 담은 모델링 프레임워크를 만들었다. 핵심은 상관관계 무시, 즉 AI의 정보가 자신의 정보와 얼마나 겹치는지 모른 채 공유된 근거를 이중으로 계산하는 현상과, 모델에 대한 과잉 신뢰나 과소 신뢰다. 상관관계 무시와 정보 중복이 클 때 팀은 사람이나 AI 단독보다 못한 성과를 냈고, 어느 정도의 과소 신뢰는 이를 상쇄할 수 있었다."
+                "x": "10월 OpenAI는 오메가(omega)가 2.25 이하여야 함을 증명했다. 8월 기록인 2.371177에서 크게 도약한 결과다. 지난주 나온 짝을 이루는 하한 증명은 먼저 원소 구별성 문제의 하한을 세운 뒤, 귀류법으로 오메가가 2.25여야 함을 보였다. Cornell University의 Alex Townsend는 “정말 충격적이다”라고 말했다."
               },
               {
                 "t": "p",
-                "x": "참가자들이 AI의 도움을 받거나 받지 않고 물리, 수학, 도덕 문제에 답한 사례 연구에서 참가자들은 대체로 AI를 덜 활용했고, 신뢰를 보정하자 팀 성과가 2.6퍼센트포인트 올랐다. 이 연구는 신경정보처리시스템학회(Conference on Neural Information Processing Systems)에서 발표된다."
+                "x": "이 알고리즘들의 상수가 ‘은하급(galactic)’이라 당장 실용적 영향을 줄 가능성은 낮다. 그래도 Townsend는 상수를 줄일 수 있기를 바란다. “그렇게 된다면 이것은 AI가 정말로 스스로를 개선하는 것”이라는 설명이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIが人間のチームを\n助ける時を予測",
-          "body": "MITモデルは相関無視を軸に、AIがhuman-AIチームに益か害かを予測する。",
-          "mini_headline": "AIがチームを助けるとき",
+          "headline": "OpenAIが行列積の\n古い難問に答える",
+          "body": "OpenAIのシステムが、行列積の限界を巡る長年の難問に意外にも優雅な答えを出した。",
+          "mini_headline": "OpenAI、行列積の限界に挑む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "頭が「AI」チップになったAI医師。背景では医師たちが疑わしげに、あるいは興奮して反応している。"
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "どれほど有能なAIアシスタントでも、人間がAIは自分がすでに知っていることを伝えているだけだと気づかなければ、意思決定者の精度は上がらない。むしろこの誤解はチームの成績を下げうると、MITの新しい研究が示した。"
+                "x": "11月24日、OpenAIは数学者たちを驚かせた地味な証明をひっそりと公開した。1960年代以来、数学者たちは自明に知られた上限3から行列積の指数を下げようと努めてきた。数学者がまだ完全には理解・検証していないOpenAIの証明は、この指数が9⁄4、つまり2.25であり、それ以上は下がらないことを示している。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、人間の行動バイアスとAIモデルの仕組みが組み合わさって結果を決める過程を捉えるモデリングの枠組みを構築した。焦点は、AIの情報が自分の情報とどれだけ重なるかに気づかず共有された証拠を二重に数えてしまう「相関の無視」と、モデルへの過信や不信だ。相関の無視と重なりが大きいと、チームは人間単独やAI単独よりも成績が悪くなり、ある程度の不信がそれを打ち消しうる。"
+                "x": "10月、OpenAIはomega（オメガ）が2.25以下でなければならないことを証明した。8月の記録2.371177からの大きな飛躍である。先週の、これに一致する下限の証明は、まず要素の相異性問題の下限を確立し、続いて背理法でomegaが2.25でなければならないことを示した。Cornell UniversityのAlex Townsendは「非常に衝撃を受けている」と話す。"
               },
               {
                 "t": "p",
-                "x": "参加者がAIあり・なしで物理、数学、道徳の問題に答えた事例研究では、参加者は全般にAIを十分に活用しておらず、信頼を較正するとチームの成績は2.6ポイント向上した。この研究は神経情報処理システム会議（Conference on Neural Information Processing Systems）で発表される。"
+                "x": "これらのアルゴリズムの定数は「銀河級（galactic）」であるため、すぐに実用的な影響が出る可能性は低い。それでもTownsendは定数を絞り込めることを期待しており、「その場合、これはAIが本当に自らを改良していることになる」と語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "预测AI何时能\n帮到人类团队",
-          "body": "MIT模型借助相关性忽视，预测AI助手何时提升或损害human-AI团队的准确度。",
-          "mini_headline": "AI何时能帮到团队",
+          "headline": "OpenAI系统回答\n矩阵乘法的老问题",
+          "body": "OpenAI的一个系统为矩阵乘法界限这一延续数代的难题给出了出人意料的优雅答案。",
+          "mini_headline": "OpenAI攻克矩阵乘法界限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "一位AI医生的头部是一枚“AI”芯片，背景中的医生们或怀疑或兴奋地作出反应。"
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "即便是最强大的AI助手，如果人类没有意识到AI告诉他们的是自己已知的信息，也无法提高人类决策者的准确度。MIT的一项新研究发现，这种误解甚至会损害团队表现。"
+                "x": "11月24日，OpenAI悄然发布了一项朴实无华却令数学家震惊的证明。自1960年代以来，数学家一直努力把矩阵乘法指数从显而易见的上界3往下压。OpenAI的证明尚待数学家完全理解和验证，它表明该指数为9⁄4，即2.25，且不能再低。"
               },
               {
                 "t": "p",
-                "x": "研究人员构建了一个建模框架，刻画人类的行为偏差与AI模型的机制如何共同决定结果。其重点是相关性忽视——人类不清楚AI的信息与自己的信息有多少重叠，从而重复计算共同证据——以及对模型的过度信任或信任不足。当相关性忽视和信息重叠都很高时，团队表现比任何一方单独行动都差；一定程度的信任不足可以抵消这一点。"
+                "x": "10月，OpenAI证明了omega必须小于或等于2.25，较8月的纪录2.371177是一大跃进。上周给出的匹配下界证明，先为元素互异性问题建立了下界，再用反证法表明omega必须等于2.25。Cornell University的Alex Townsend说：“我非常震惊。”"
               },
               {
                 "t": "p",
-                "x": "在一项案例研究中，参与者在有无AI辅助的情况下回答物理、数学和道德问题，他们总体上未充分利用AI，而校准信任后团队表现提升了2.6个百分点。该研究将在神经信息处理系统大会（Conference on Neural Information Processing Systems）上发表。"
+                "x": "由于这些算法中的常数是“银河级”（galactic）的，这些结果不太可能立即产生实际影响。不过Townsend希望常数能被压缩下来：“那样的话，这就是AI真正在改进自己。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un modelo predice cuándo la\nAI ayuda a equipos humanos",
-          "body": "Un modelo del MIT basado en la desatención a la correlación predice si una AI ayuda o perjudica a un equipo human-AI.",
-          "mini_headline": "Cuándo la AI ayuda a un equipo",
+          "headline": "Un sistema de OpenAI responde\na un viejo enigma de matrices",
+          "body": "Un sistema de OpenAI dio una respuesta inesperadamente elegante al viejo enigma de acotar el producto de matrices.",
+          "mini_headline": "OpenAI aborda las cotas de matrices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-CorrelationNeglect-01-press_0.jpg?itok=1SkIsd7o",
-                "cap": "Un médico de AI tiene por cabeza un chip con la palabra “AI”. Al fondo, médicos recelosos y entusiasmados reaccionan."
+                "src": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+                "cap": "natrot/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ni el asistente de AI más capaz mejorará la precisión de quien toma una decisión si esa persona no se da cuenta de que la AI le está diciendo algo que ya sabe. De hecho, este malentendido puede perjudicar el rendimiento del equipo, según un nuevo estudio del MIT."
+                "x": "El 24 de noviembre, OpenAI publicó discretamente una demostración poco vistosa que ha asombrado a los matemáticos. Desde la década de 1960, los matemáticos se han esforzado por reducir el exponente de la multiplicación de matrices desde una cota superior trivialmente conocida de 3. La demostración de OpenAI, que los matemáticos aún no han comprendido ni verificado del todo, muestra que el exponente es 9⁄4, o 2.25, y que no puede bajar más."
               },
               {
                 "t": "p",
-                "x": "Los investigadores crearon un marco de modelado que capta cómo los sesgos de conducta humanos y los mecanismos de un modelo de AI determinan conjuntamente el resultado. Se centra en la desatención a la correlación —cuando la persona no sabe cuánto se solapa la información de la AI con la suya y cuenta dos veces la evidencia compartida— y en el exceso o la falta de confianza en el modelo. Cuando la desatención a la correlación y el solapamiento son altos, el equipo rinde peor que cualquiera de las partes por separado; cierta desconfianza puede contrarrestarlo."
+                "x": "En octubre, OpenAI demostró que omega debía ser menor o igual que 2.25, un gran salto respecto al récord de agosto de 2.371177. La demostración de la semana pasada de una cota inferior coincidente estableció primero una cota inferior para el problema de distinción de elementos y luego mostró por contradicción que omega debe ser 2.25. “Estoy muy impactado”, dice Alex Townsend, de la Cornell University."
               },
               {
                 "t": "p",
-                "x": "En un estudio de caso en el que los participantes respondieron preguntas de física, matemáticas y moral con y sin AI, los participantes en general infrautilizaron la AI, y calibrar su confianza mejoró el rendimiento del equipo en 2.6 puntos porcentuales. La investigación se presentará en la Conference on Neural Information Processing Systems."
+                "x": "Es poco probable que los resultados tengan un impacto práctico inmediato, porque las constantes de estos algoritmos son “galácticas” (galactic). Aun así, Townsend espera que las constantes puedan reducirse: “en cuyo caso, esto es la IA mejorándose de verdad a sí misma”."
               }
             ]
           }
@@ -1201,321 +849,783 @@
       }
     },
     {
-      "id": "krict-kaist-spectra-structure-ai",
-      "source_lang": "ko",
+      "id": "google-genfocal-climate",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "미지 화합물 구조 찾는\nAI 성능 3배 향상",
-      "body": "화학연·KAIST AI가 분광 데이터로 미지 화합물 구조 식별률을 45%로 높였다.",
-      "mini_headline": "미지 물질 구조 AI 3배",
+      "headline": "GenFocal, 기후위험\n지역 단위로 선명히",
+      "body": "GenFocal은 약 25km 날씨로 사이클론 80개를 재현했고 관측은 78개였다.",
+      "mini_headline": "GenFocal, 기후 위험을 지역화",
       "tool": "Science",
-      "source": "동아사이언스 (DongA Science)",
-      "url": "https://www.dongascience.com/news/81136",
-      "accent": "#eb367f",
+      "source": "Google Research",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Nature Machine Intelligence에 발표된 GenFocal은 엔드투엔드 확률적 머신러닝 프레임워크다. 해상도가 거친 전 지구 기후 시뮬레이션을 선명한 지역 기상 궤적으로 곧바로 옮긴다. 기후 시뮬레이션과 과거 기상 재분석 자료로 학습했으며 약 25킬로미터 격자에서 2시간 단위 지역 날씨를 만든다. Google은 이를 GitHub에 오픈소스로 공개한다."
+          },
+          {
             "t": "img",
-            "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-            "cap": "나경석 화학AI연구팀장, 한국과학기술원(KAIST) 산업및시스템공학과 박찬영 교수"
+            "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+            "cap": "GenFocal은 정류 흐름 모델과 조건부 확산 모델로 거친 일 단위 기후 시뮬레이션(~150 km)을 2시간 단위 지역 기상 시퀀스(~25 km)로 옮긴다."
           },
           {
             "t": "p",
-            "x": "인공지능(AI)이 분석 데이터만 보고 미지 화학물질의 원자구조를 식별하고 물질 특성을 파악하는 기술이 개발됐다. 미지 원자구조를 식별하는 성능은 45%로 기존 기술 대비 3배 넘게 향상됐다."
+            "x": "CESM2-LENS2 앙상블의 2010–2019 시뮬레이션으로 시험해 보니 차이가 뚜렷했다. 10년짜리 원본 LENS2 시뮬레이션 하나는 왜곡된 폭풍을 17개밖에 잡지 못했다. GenFocal은 열대성 사이클론 80개를 생성해 ERA5 관측치 78개와 거의 맞아떨어졌다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+            "cap": "GenFocal이 모의한 북대서양 열대성 사이클론의 수와 경로는 2010–2019 기간의 과거 자료를 가깝게 따른다."
           },
           {
             "t": "p",
-            "x": "한국화학연구원 나경석 화학AI연구팀장과 박찬영 KAIST 교수 공동연구팀은 분석 데이터를 활용해 원자구조의 진동 특성을 재현해 미지 물질의 원자구조를 찾아내는 AI 기술을 개발하고, 연구결과를 12월 초 국제 AI 학술대회 '뉴립스(NeurIPS) 2026'에서 발표할 예정이다."
+            "x": "GenFocal은 STAR-ESDM, BCSD보다 극단(99번째 백분위) 열지수 편향을 35% 넘게 줄인다. 더위와 습도가 함께 닥치는 극한 현상의 오차도 44% 줄인다. 2050–2059년에는 US 걸프 연안과 동부 연안에 열대성 폭풍과 허리케인 상륙이 더 잦아질 것으로 내다봤다."
           },
           {
-            "t": "p",
-            "x": "자율실험실에서 새로 합성된 물질은 원자구조를 모르는 ‘미지 시료’라 적외선, 라만 스펙트럼, 회절 이미지 등 간접적인 분석 데이터만 얻을 수 있다. 연구팀의 AI 모델은 라만 스펙트럼을 토대로 유사한 진동 특성을 보이는 분자 구조 후보를 여럿 작성한 뒤 회절 이미지나 적외선 데이터와 교차검증해 가장 가능성이 높은 구조를 찾는다."
-          },
-          {
-            "t": "p",
-            "x": "약 4000만 개 분자 후보 가운데 구조 식별 성능은 45%로 기존 12% 대비 3배 넘게 향상됐고, 찾아낸 구조를 활용한 분자 특성 예측 성능은 96%로 기존 61% 대비 약 57% 개선됐다. 신약, 촉매, 배터리 등 신물질을 반복 합성·평가하는 분야에서 활용될 전망이다."
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+            "cap": "US 서부 다섯 도시에서 가장 더운 10% 여름날의 예상 온난화(2020–2080)."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "미지 화합물 구조 찾는\nAI 성능 3배 향상",
-          "body": "화학연·KAIST AI가 분광 데이터로 미지 화합물 구조 식별률을 45%로 높였다.",
-          "mini_headline": "미지 물질 구조 AI 3배",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "나경석 화학AI연구팀장, 한국과학기술원(KAIST) 산업및시스템공학과 박찬영 교수"
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)이 분석 데이터만 보고 미지 화학물질의 원자구조를 식별하고 물질 특성을 파악하는 기술이 개발됐다. 미지 원자구조를 식별하는 성능은 45%로 기존 기술 대비 3배 넘게 향상됐다."
-              },
-              {
-                "t": "p",
-                "x": "한국화학연구원 나경석 화학AI연구팀장과 박찬영 KAIST 교수 공동연구팀은 분석 데이터를 활용해 원자구조의 진동 특성을 재현해 미지 물질의 원자구조를 찾아내는 AI 기술을 개발하고, 연구결과를 12월 초 국제 AI 학술대회 '뉴립스(NeurIPS) 2026'에서 발표할 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "자율실험실에서 새로 합성된 물질은 원자구조를 모르는 ‘미지 시료’라 적외선, 라만 스펙트럼, 회절 이미지 등 간접적인 분석 데이터만 얻을 수 있다. 연구팀의 AI 모델은 라만 스펙트럼을 토대로 유사한 진동 특성을 보이는 분자 구조 후보를 여럿 작성한 뒤 회절 이미지나 적외선 데이터와 교차검증해 가장 가능성이 높은 구조를 찾는다."
-              },
-              {
-                "t": "p",
-                "x": "약 4000만 개 분자 후보 가운데 구조 식별 성능은 45%로 기존 12% 대비 3배 넘게 향상됐고, 찾아낸 구조를 활용한 분자 특성 예측 성능은 96%로 기존 61% 대비 약 57% 개선됐다. 신약, 촉매, 배터리 등 신물질을 반복 합성·평가하는 분야에서 활용될 전망이다."
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "AI that finds unknown compound\nstructures gets 3 times better",
-          "body": "KAIST and a Korean chemistry institute built an AI that identifies unknown structures from spectra 45% of the time.",
-          "mini_headline": "Unknown-structure AI, 3 times better",
+          "headline": "Google's GenFocal sharpens\nclimate risk to local scale",
+          "body": "GenFocal turned coarse climate simulations into about 25 km weather, yielding 80 Atlantic cyclones against 78 observed.",
+          "mini_headline": "GenFocal localizes climate risk",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Published in Nature Machine Intelligence, GenFocal is an end-to-end probabilistic machine learning framework that maps coarse global climate simulations directly to sharp, local weather trajectories. Trained on climate simulations and historical weather reanalyses, it generates 2-hourly regional weather on an approximately 25-kilometer grid, and Google is open-sourcing it on GitHub."
+              },
+              {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "Na Kyung-seok, head of the Chemical AI Research Team, and Professor Park Chan-young of the Department of Industrial and Systems Engineering at the Korea Advanced Institute of Science and Technology (KAIST)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal maps coarse daily climate simulations (~150 km) to 2-hourly regional weather sequences (~25 km) with a rectified flow model and a conditional diffusion model."
               },
               {
                 "t": "p",
-                "x": "A technology has been developed that lets artificial intelligence (AI) identify the atomic structure of unknown chemicals and determine their properties from analytical data alone. Its performance in identifying unknown atomic structures reached 45%, more than 3 times that of existing technology."
+                "x": "Tested on 2010–2019 simulations from the CESM2-LENS2 ensemble, a single 10-year raw LENS2 simulation resolves only 17 distorted storms, while GenFocal generates 80 tropical cyclones, closely matching the 78 observed in ERA5."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "The number and tracks of North Atlantic tropical cyclones simulated by GenFocal closely follow historical data over 2010–2019."
               },
               {
                 "t": "p",
-                "x": "A joint team led by Na Kyung-seok, head of the Chemical AI Research Team at the Korea Research Institute of Chemical Technology, and KAIST Professor Park Chan-young developed an AI technology that finds the atomic structure of unknown substances by reproducing the vibrational characteristics of atomic structures from analytical data. The team plans to present the results in early December at the international AI conference NeurIPS 2026."
+                "x": "Against STAR-ESDM and BCSD, GenFocal cuts extreme (99th-percentile) heat index bias by over 35% and reduces errors in concurrent heat-and-humidity extremes by 44%. For 2050–2059 it projects more frequent tropical storm and hurricane landfalls along the US Gulf and East Coasts."
               },
               {
-                "t": "p",
-                "x": "Materials newly synthesized in autonomous labs are ‘unknown samples’ whose atomic structure is not known, so only indirect analytical data such as infrared and Raman spectra and diffraction images can be obtained. The team’s AI model drafts several candidate molecular structures with similar vibrational characteristics based on the Raman spectrum, then cross-checks them against diffraction images or infrared data to find the most likely structure."
-              },
-              {
-                "t": "p",
-                "x": "Among about 40 million candidate molecules, structure identification performance reached 45%, more than 3 times the previous 12%, and molecular property prediction using the identified structures reached 96%, an improvement of about 57% over the previous 61%. The technology is expected to be used in fields that repeatedly synthesize and evaluate new materials, such as new drugs, catalysts and batteries."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "Projected warming (2020–2080) of the hottest 10% of summer days across five Western US cities."
               }
             ]
           }
         },
         "ja": {
-          "headline": "未知化合物の構造を探す\nAIの性能が3倍に",
-          "body": "韓国化学研究院とKAISTのAIが分光データで未知化合物の構造識別率を45%に高めた。",
-          "mini_headline": "未知物質の構造AIが3倍",
+          "headline": "Google、気候リスクを\nGenFocalで地域規模に",
+          "body": "GenFocalは約25kmの気象で大西洋サイクロン80個を再現し、観測は78個だった。",
+          "mini_headline": "GenFocal、気候リスクを地域化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "ナ・ギョンソク化学AI研究チーム長、韓国科学技術院（KAIST）産業・システム工学科のパク・チャニョン教授"
-              },
-              {
                 "t": "p",
-                "x": "人工知能（AI）が分析データだけを見て未知の化学物質の原子構造を識別し、物質の特性を把握する技術が開発された。未知の原子構造を識別する性能は45%で、既存技術の3倍以上に向上した。"
+                "x": "Nature Machine Intelligenceに掲載されたGenFocalは、粗い全球気候シミュレーションを鮮明な局地の気象の推移へ直接写し取る、エンドツーエンドの確率的機械学習フレームワークである。気候シミュレーションと過去の気象再解析データで学習し、約25キロメートルの格子で2時間ごとの地域気象を生成する。GoogleはこれをGitHubでオープンソース化する。"
               },
-              {
-                "t": "p",
-                "x": "韓国化学研究院のナ・ギョンソク化学AI研究チーム長とパク・チャニョンKAIST教授の共同研究チームは、分析データを用いて原子構造の振動特性を再現し、未知物質の原子構造を突き止めるAI技術を開発した。研究成果は12月上旬、国際AI学術会議「NeurIPS 2026」で発表する予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "自律実験室で新たに合成された物質は原子構造がわからない「未知試料」であるため、赤外線やラマンスペクトル、回折画像といった間接的な分析データしか得られない。研究チームのAIモデルは、ラマンスペクトルをもとに似た振動特性を示す分子構造の候補を複数作成し、回折画像や赤外線データと照合して最も可能性の高い構造を見つける。"
-              },
-              {
-                "t": "p",
-                "x": "約4000万個の分子候補のうち構造識別性能は45%と、従来の12%から3倍以上に向上し、見つけた構造を用いた分子特性の予測性能は96%と、従来の61%から約57%改善した。新薬、触媒、電池など、新物質の合成と評価を繰り返す分野での活用が見込まれる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "寻找未知化合物结构的\nAI性能提升3倍",
-          "body": "韩国化学研究院与KAIST的AI利用光谱数据，将未知化合物结构识别率提高到45%。",
-          "mini_headline": "未知物质结构AI提升3倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "化学AI研究组组长Na Kyung-seok、韩国科学技术院（KAIST）产业与系统工程系教授Park Chan-young"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocalは整流フローモデルと条件付き拡散モデルにより、粗い日単位の気候シミュレーション（~150 km）を2時間ごとの地域気象シーケンス（~25 km）に変換する。"
               },
               {
                 "t": "p",
-                "x": "一项让人工智能（AI）仅凭分析数据就能识别未知化学物质原子结构并掌握其特性的技术已经问世。其识别未知原子结构的性能达到45%，比现有技术提高了3倍以上。"
+                "x": "CESM2-LENS2アンサンブルの2010–2019年のシミュレーションで検証したところ、10年分の生のLENS2シミュレーション1本は歪んだ嵐を17個しか再現できなかったが、GenFocalは熱帯低気圧を80個生成し、ERA5で観測された78個とよく一致した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocalがシミュレーションした北大西洋の熱帯低気圧の数と進路は、2010–2019年の過去データによく沿っている。"
               },
               {
                 "t": "p",
-                "x": "韩国化学研究院化学AI研究组组长Na Kyung-seok与KAIST教授Park Chan-young的联合研究团队开发出一项AI技术，利用分析数据重现原子结构的振动特性，从而找出未知物质的原子结构。研究成果计划于12月初在国际AI学术会议“NeurIPS 2026”上发表。"
+                "x": "STAR-ESDMやBCSDと比べ、GenFocalは極端な（99パーセンタイルの）暑さ指数の偏りを35%超削減し、高温と高湿が同時に起きる極端現象の誤差を44%減らした。2050–2059年については、US湾岸と東海岸沿いで熱帯暴風雨やハリケーンの上陸が増えると予測している。"
               },
               {
-                "t": "p",
-                "x": "在自主实验室中新合成的物质是原子结构未知的“未知样品”，只能获得红外、拉曼光谱、衍射图像等间接分析数据。该团队的AI模型以拉曼光谱为基础，生成多个具有相似振动特性的分子结构候选，再与衍射图像或红外数据交叉验证，找出可能性最高的结构。"
-              },
-              {
-                "t": "p",
-                "x": "在约4000万个分子候选中，结构识别性能达到45%，比此前的12%提高了3倍以上；利用所找到结构进行的分子特性预测性能达到96%，比此前的61%改善约57%。该技术有望应用于新药、催化剂、电池等需要反复合成与评估新物质的领域。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US西部の五つの都市における、夏の最も暑い10%の日の予測昇温（2020–2080年）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI que halla estructuras\ndesconocidas mejora 3 veces",
-          "body": "Una AI de KAIST y un instituto químico coreano eleva al 45% la identificación de estructuras desconocidas.",
-          "mini_headline": "AI de estructuras desconocidas, 3 veces mejor",
+          "headline": "GenFocal de Google afina el\nriesgo climático a escala local",
+          "body": "GenFocal llevó simulaciones climáticas gruesas a unos 25 km y generó 80 ciclones atlánticos frente a 78 observados.",
+          "mini_headline": "GenFocal localiza el riesgo climático",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Publicado en Nature Machine Intelligence, GenFocal es un marco probabilístico de aprendizaje automático de extremo a extremo que traslada simulaciones climáticas globales gruesas directamente a trayectorias meteorológicas locales y nítidas. Entrenado con simulaciones climáticas y reanálisis meteorológicos históricos, genera el tiempo regional cada 2 horas en una cuadrícula de aproximadamente 25 kilómetros, y Google lo está publicando como código abierto en GitHub."
+              },
+              {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "Na Kyung-seok, jefe del Equipo de Investigación de AI Química, y el profesor Park Chan-young, del Departamento de Ingeniería Industrial y de Sistemas del Instituto Avanzado de Ciencia y Tecnología de Corea (KAIST)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal traslada simulaciones climáticas diarias gruesas (~150 km) a secuencias meteorológicas regionales cada 2 horas (~25 km) con un modelo de flujo rectificado y un modelo de difusión condicional."
               },
               {
                 "t": "p",
-                "x": "Se ha desarrollado una tecnología que permite a la inteligencia artificial (AI) identificar la estructura atómica de sustancias químicas desconocidas y determinar sus propiedades solo a partir de datos analíticos. Su rendimiento al identificar estructuras atómicas desconocidas alcanzó el 45%, más de 3 veces el de la tecnología existente."
+                "x": "Probado con simulaciones de 2010–2019 del conjunto CESM2-LENS2, una sola simulación LENS2 bruta de 10 años resuelve solo 17 tormentas distorsionadas, mientras que GenFocal genera 80 ciclones tropicales, muy cerca de los 78 observados en ERA5."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "El número y las trayectorias de los ciclones tropicales del Atlántico Norte simulados por GenFocal siguen de cerca los datos históricos de 2010–2019."
               },
               {
                 "t": "p",
-                "x": "Un equipo conjunto dirigido por Na Kyung-seok, jefe del Equipo de Investigación de AI Química del Instituto Coreano de Investigación en Tecnología Química, y el profesor de KAIST Park Chan-young desarrolló una tecnología de AI que encuentra la estructura atómica de sustancias desconocidas reproduciendo las características vibracionales de las estructuras atómicas a partir de datos analíticos. El equipo prevé presentar los resultados a principios de diciembre en la conferencia internacional de AI NeurIPS 2026."
+                "x": "Frente a STAR-ESDM y BCSD, GenFocal reduce en más de un 35% el sesgo del índice de calor extremo (percentil 99) y en un 44% los errores en extremos simultáneos de calor y humedad. Para 2050–2059 proyecta más tormentas tropicales y huracanes tocando tierra en las costas del Golfo y del Este de Estados Unidos (US)."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "Calentamiento proyectado (2020–2080) del 10% de días de verano más calurosos en cinco ciudades del oeste de Estados Unidos (US)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "GenFocal, 기후위험\n지역 단위로 선명히",
+          "body": "GenFocal은 약 25km 날씨로 사이클론 80개를 재현했고 관측은 78개였다.",
+          "mini_headline": "GenFocal, 기후 위험을 지역화",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Nature Machine Intelligence에 발표된 GenFocal은 엔드투엔드 확률적 머신러닝 프레임워크다. 해상도가 거친 전 지구 기후 시뮬레이션을 선명한 지역 기상 궤적으로 곧바로 옮긴다. 기후 시뮬레이션과 과거 기상 재분석 자료로 학습했으며 약 25킬로미터 격자에서 2시간 단위 지역 날씨를 만든다. Google은 이를 GitHub에 오픈소스로 공개한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal은 정류 흐름 모델과 조건부 확산 모델로 거친 일 단위 기후 시뮬레이션(~150 km)을 2시간 단위 지역 기상 시퀀스(~25 km)로 옮긴다."
               },
               {
                 "t": "p",
-                "x": "Los materiales recién sintetizados en laboratorios autónomos son ‘muestras desconocidas’ cuya estructura atómica se ignora, por lo que solo se pueden obtener datos analíticos indirectos como espectros infrarrojos y Raman o imágenes de difracción. El modelo de AI del equipo genera varias estructuras moleculares candidatas con características vibracionales similares a partir del espectro Raman y luego las contrasta con imágenes de difracción o datos infrarrojos para hallar la estructura más probable."
+                "x": "CESM2-LENS2 앙상블의 2010–2019 시뮬레이션으로 시험해 보니 차이가 뚜렷했다. 10년짜리 원본 LENS2 시뮬레이션 하나는 왜곡된 폭풍을 17개밖에 잡지 못했다. GenFocal은 열대성 사이클론 80개를 생성해 ERA5 관측치 78개와 거의 맞아떨어졌다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocal이 모의한 북대서양 열대성 사이클론의 수와 경로는 2010–2019 기간의 과거 자료를 가깝게 따른다."
               },
               {
                 "t": "p",
-                "x": "Entre unos 40 millones de moléculas candidatas, el rendimiento en identificación de estructuras alcanzó el 45%, más de 3 veces el 12% anterior, y la predicción de propiedades moleculares con las estructuras halladas llegó al 96%, una mejora de alrededor del 57% frente al 61% anterior. Se espera que se aplique en campos que sintetizan y evalúan repetidamente nuevos materiales, como fármacos, catalizadores y baterías."
+                "x": "GenFocal은 STAR-ESDM, BCSD보다 극단(99번째 백분위) 열지수 편향을 35% 넘게 줄인다. 더위와 습도가 함께 닥치는 극한 현상의 오차도 44% 줄인다. 2050–2059년에는 US 걸프 연안과 동부 연안에 열대성 폭풍과 허리케인 상륙이 더 잦아질 것으로 내다봤다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US 서부 다섯 도시에서 가장 더운 10% 여름날의 예상 온난화(2020–2080)."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "GenFocal把气候风险\n细化到本地尺度",
+          "body": "GenFocal将粗糙气候模拟转为约25 km天气，生成80个大西洋气旋，观测为78个。",
+          "mini_headline": "GenFocal让气候风险本地化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "GenFocal发表于Nature Machine Intelligence，是一个端到端的概率机器学习框架，可将粗糙的全球气候模拟直接映射为清晰的本地天气轨迹。它基于气候模拟和历史天气再分析数据训练，能在约25公里的网格上生成每2小时的区域天气，Google正将其在GitHub上开源。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal借助整流流模型和条件扩散模型，将粗糙的逐日气候模拟（~150 km）映射为每2小时的区域天气序列（~25 km）。"
+              },
+              {
+                "t": "p",
+                "x": "在CESM2-LENS2集合的2010–2019年模拟上测试时，单次10年的原始LENS2模拟只能解析出17个失真的风暴，而GenFocal生成了80个热带气旋，与ERA5中观测到的78个高度吻合。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocal模拟的北大西洋热带气旋数量和路径，与2010–2019年的历史数据高度吻合。"
+              },
+              {
+                "t": "p",
+                "x": "与STAR-ESDM和BCSD相比，GenFocal将极端热指数（百分位第99位）的偏差降低了35%以上，并将同时出现的高温高湿极端事件误差降低了44%。对于2050–2059年，它预测US墨西哥湾沿岸和东海岸的热带风暴与飓风登陆将更加频繁。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US西部五座城市夏季最热10%日子的预计升温（2020–2080）。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI that finds unknown compound\nstructures gets 3 times better",
-          "body": "KAIST and a Korean chemistry institute built an AI that identifies unknown structures from spectra 45% of the time.",
-          "mini_headline": "Unknown-structure AI, 3 times better",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "Na Kyung-seok, head of the Chemical AI Research Team, and Professor Park Chan-young of the Department of Industrial and Systems Engineering at the Korea Advanced Institute of Science and Technology (KAIST)"
-              },
-              {
-                "t": "p",
-                "x": "A technology has been developed that lets artificial intelligence (AI) identify the atomic structure of unknown chemicals and determine their properties from analytical data alone. Its performance in identifying unknown atomic structures reached 45%, more than 3 times that of existing technology."
-              },
-              {
-                "t": "p",
-                "x": "A joint team led by Na Kyung-seok, head of the Chemical AI Research Team at the Korea Research Institute of Chemical Technology, and KAIST Professor Park Chan-young developed an AI technology that finds the atomic structure of unknown substances by reproducing the vibrational characteristics of atomic structures from analytical data. The team plans to present the results in early December at the international AI conference NeurIPS 2026."
-              },
-              {
-                "t": "p",
-                "x": "Materials newly synthesized in autonomous labs are ‘unknown samples’ whose atomic structure is not known, so only indirect analytical data such as infrared and Raman spectra and diffraction images can be obtained. The team’s AI model drafts several candidate molecular structures with similar vibrational characteristics based on the Raman spectrum, then cross-checks them against diffraction images or infrared data to find the most likely structure."
-              },
-              {
-                "t": "p",
-                "x": "Among about 40 million candidate molecules, structure identification performance reached 45%, more than 3 times the previous 12%, and molecular property prediction using the identified structures reached 96%, an improvement of about 57% over the previous 61%. The technology is expected to be used in fields that repeatedly synthesize and evaluate new materials, such as new drugs, catalysts and batteries."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "未知化合物の構造を探す\nAIの性能が3倍に",
-          "body": "韓国化学研究院とKAISTのAIが分光データで未知化合物の構造識別率を45%に高めた。",
-          "mini_headline": "未知物質の構造AIが3倍",
+          "headline": "Google、気候リスクを\nGenFocalで地域規模に",
+          "body": "GenFocalは約25kmの気象で大西洋サイクロン80個を再現し、観測は78個だった。",
+          "mini_headline": "GenFocal、気候リスクを地域化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "ナ・ギョンソク化学AI研究チーム長、韓国科学技術院（KAIST）産業・システム工学科のパク・チャニョン教授"
-              },
-              {
                 "t": "p",
-                "x": "人工知能（AI）が分析データだけを見て未知の化学物質の原子構造を識別し、物質の特性を把握する技術が開発された。未知の原子構造を識別する性能は45%で、既存技術の3倍以上に向上した。"
+                "x": "Nature Machine Intelligenceに掲載されたGenFocalは、粗い全球気候シミュレーションを鮮明な局地の気象の推移へ直接写し取る、エンドツーエンドの確率的機械学習フレームワークである。気候シミュレーションと過去の気象再解析データで学習し、約25キロメートルの格子で2時間ごとの地域気象を生成する。GoogleはこれをGitHubでオープンソース化する。"
               },
-              {
-                "t": "p",
-                "x": "韓国化学研究院のナ・ギョンソク化学AI研究チーム長とパク・チャニョンKAIST教授の共同研究チームは、分析データを用いて原子構造の振動特性を再現し、未知物質の原子構造を突き止めるAI技術を開発した。研究成果は12月上旬、国際AI学術会議「NeurIPS 2026」で発表する予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "自律実験室で新たに合成された物質は原子構造がわからない「未知試料」であるため、赤外線やラマンスペクトル、回折画像といった間接的な分析データしか得られない。研究チームのAIモデルは、ラマンスペクトルをもとに似た振動特性を示す分子構造の候補を複数作成し、回折画像や赤外線データと照合して最も可能性の高い構造を見つける。"
-              },
-              {
-                "t": "p",
-                "x": "約4000万個の分子候補のうち構造識別性能は45%と、従来の12%から3倍以上に向上し、見つけた構造を用いた分子特性の予測性能は96%と、従来の61%から約57%改善した。新薬、触媒、電池など、新物質の合成と評価を繰り返す分野での活用が見込まれる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "寻找未知化合物结构的\nAI性能提升3倍",
-          "body": "韩国化学研究院与KAIST的AI利用光谱数据，将未知化合物结构识别率提高到45%。",
-          "mini_headline": "未知物质结构AI提升3倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "化学AI研究组组长Na Kyung-seok、韩国科学技术院（KAIST）产业与系统工程系教授Park Chan-young"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocalは整流フローモデルと条件付き拡散モデルにより、粗い日単位の気候シミュレーション（~150 km）を2時間ごとの地域気象シーケンス（~25 km）に変換する。"
               },
               {
                 "t": "p",
-                "x": "一项让人工智能（AI）仅凭分析数据就能识别未知化学物质原子结构并掌握其特性的技术已经问世。其识别未知原子结构的性能达到45%，比现有技术提高了3倍以上。"
+                "x": "CESM2-LENS2アンサンブルの2010–2019年のシミュレーションで検証したところ、10年分の生のLENS2シミュレーション1本は歪んだ嵐を17個しか再現できなかったが、GenFocalは熱帯低気圧を80個生成し、ERA5で観測された78個とよく一致した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocalがシミュレーションした北大西洋の熱帯低気圧の数と進路は、2010–2019年の過去データによく沿っている。"
               },
               {
                 "t": "p",
-                "x": "韩国化学研究院化学AI研究组组长Na Kyung-seok与KAIST教授Park Chan-young的联合研究团队开发出一项AI技术，利用分析数据重现原子结构的振动特性，从而找出未知物质的原子结构。研究成果计划于12月初在国际AI学术会议“NeurIPS 2026”上发表。"
+                "x": "STAR-ESDMやBCSDと比べ、GenFocalは極端な（99パーセンタイルの）暑さ指数の偏りを35%超削減し、高温と高湿が同時に起きる極端現象の誤差を44%減らした。2050–2059年については、US湾岸と東海岸沿いで熱帯暴風雨やハリケーンの上陸が増えると予測している。"
               },
               {
-                "t": "p",
-                "x": "在自主实验室中新合成的物质是原子结构未知的“未知样品”，只能获得红外、拉曼光谱、衍射图像等间接分析数据。该团队的AI模型以拉曼光谱为基础，生成多个具有相似振动特性的分子结构候选，再与衍射图像或红外数据交叉验证，找出可能性最高的结构。"
-              },
-              {
-                "t": "p",
-                "x": "在约4000万个分子候选中，结构识别性能达到45%，比此前的12%提高了3倍以上；利用所找到结构进行的分子特性预测性能达到96%，比此前的61%改善约57%。该技术有望应用于新药、催化剂、电池等需要反复合成与评估新物质的领域。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US西部の五つの都市における、夏の最も暑い10%の日の予測昇温（2020–2080年）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI que halla estructuras\ndesconocidas mejora 3 veces",
-          "body": "Una AI de KAIST y un instituto químico coreano eleva al 45% la identificación de estructuras desconocidas.",
-          "mini_headline": "AI de estructuras desconocidas, 3 veces mejor",
+          "headline": "GenFocal de Google afina el\nriesgo climático a escala local",
+          "body": "GenFocal llevó simulaciones climáticas gruesas a unos 25 km y generó 80 ciclones atlánticos frente a 78 observados.",
+          "mini_headline": "GenFocal localiza el riesgo climático",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Publicado en Nature Machine Intelligence, GenFocal es un marco probabilístico de aprendizaje automático de extremo a extremo que traslada simulaciones climáticas globales gruesas directamente a trayectorias meteorológicas locales y nítidas. Entrenado con simulaciones climáticas y reanálisis meteorológicos históricos, genera el tiempo regional cada 2 horas en una cuadrícula de aproximadamente 25 kilómetros, y Google lo está publicando como código abierto en GitHub."
+              },
+              {
                 "t": "img",
-                "src": "https://image.dongascience.com/Photo/2026/11/8f4ac0c058f9144d11c4258ba2e4ee97.jpg",
-                "cap": "Na Kyung-seok, jefe del Equipo de Investigación de AI Química, y el profesor Park Chan-young, del Departamento de Ingeniería Industrial y de Sistemas del Instituto Avanzado de Ciencia y Tecnología de Corea (KAIST)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal traslada simulaciones climáticas diarias gruesas (~150 km) a secuencias meteorológicas regionales cada 2 horas (~25 km) con un modelo de flujo rectificado y un modelo de difusión condicional."
               },
               {
                 "t": "p",
-                "x": "Se ha desarrollado una tecnología que permite a la inteligencia artificial (AI) identificar la estructura atómica de sustancias químicas desconocidas y determinar sus propiedades solo a partir de datos analíticos. Su rendimiento al identificar estructuras atómicas desconocidas alcanzó el 45%, más de 3 veces el de la tecnología existente."
+                "x": "Probado con simulaciones de 2010–2019 del conjunto CESM2-LENS2, una sola simulación LENS2 bruta de 10 años resuelve solo 17 tormentas distorsionadas, mientras que GenFocal genera 80 ciclones tropicales, muy cerca de los 78 observados en ERA5."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "El número y las trayectorias de los ciclones tropicales del Atlántico Norte simulados por GenFocal siguen de cerca los datos históricos de 2010–2019."
               },
               {
                 "t": "p",
-                "x": "Un equipo conjunto dirigido por Na Kyung-seok, jefe del Equipo de Investigación de AI Química del Instituto Coreano de Investigación en Tecnología Química, y el profesor de KAIST Park Chan-young desarrolló una tecnología de AI que encuentra la estructura atómica de sustancias desconocidas reproduciendo las características vibracionales de las estructuras atómicas a partir de datos analíticos. El equipo prevé presentar los resultados a principios de diciembre en la conferencia internacional de AI NeurIPS 2026."
+                "x": "Frente a STAR-ESDM y BCSD, GenFocal reduce en más de un 35% el sesgo del índice de calor extremo (percentil 99) y en un 44% los errores en extremos simultáneos de calor y humedad. Para 2050–2059 proyecta más tormentas tropicales y huracanes tocando tierra en las costas del Golfo y del Este de Estados Unidos (US)."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "Calentamiento proyectado (2020–2080) del 10% de días de verano más calurosos en cinco ciudades del oeste de Estados Unidos (US)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "GenFocal, 기후위험\n지역 단위로 선명히",
+          "body": "GenFocal은 약 25km 날씨로 사이클론 80개를 재현했고 관측은 78개다.",
+          "mini_headline": "GenFocal, 기후 위험을 지역화",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Nature Machine Intelligence에 발표된 GenFocal은 거친 전 지구 기후 시뮬레이션을 선명한 지역 기상 궤적으로 곧바로 옮기는 엔드투엔드 확률적 머신러닝 프레임워크다. 기후 시뮬레이션과 과거 기상 재분석 자료로 학습했고, 약 25킬로미터 격자에서 2시간 단위 지역 날씨를 생성한다. Google은 이를 GitHub에 오픈소스로 공개한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal은 정류 흐름 모델과 조건부 확산 모델로 거친 일 단위 기후 시뮬레이션(~150 km)을 2시간 단위 지역 기상 시퀀스(~25 km)로 옮긴다."
               },
               {
                 "t": "p",
-                "x": "Los materiales recién sintetizados en laboratorios autónomos son ‘muestras desconocidas’ cuya estructura atómica se ignora, por lo que solo se pueden obtener datos analíticos indirectos como espectros infrarrojos y Raman o imágenes de difracción. El modelo de AI del equipo genera varias estructuras moleculares candidatas con características vibracionales similares a partir del espectro Raman y luego las contrasta con imágenes de difracción o datos infrarrojos para hallar la estructura más probable."
+                "x": "CESM2-LENS2 앙상블의 2010–2019 시뮬레이션으로 시험한 결과, 단일 10년 원본 LENS2 시뮬레이션은 왜곡된 폭풍 17개만 포착했지만 GenFocal은 열대성 사이클론 80개를 생성해 ERA5에서 관측된 78개와 거의 일치했다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocal이 모의한 북대서양 열대성 사이클론의 수와 경로는 2010–2019 기간의 과거 자료를 가깝게 따른다."
               },
               {
                 "t": "p",
-                "x": "Entre unos 40 millones de moléculas candidatas, el rendimiento en identificación de estructuras alcanzó el 45%, más de 3 veces el 12% anterior, y la predicción de propiedades moleculares con las estructuras halladas llegó al 96%, una mejora de alrededor del 57% frente al 61% anterior. Se espera que se aplique en campos que sintetizan y evalúan repetidamente nuevos materiales, como fármacos, catalizadores y baterías."
+                "x": "STAR-ESDM, BCSD와 비교해 GenFocal은 극단(99번째 백분위) 열지수 편향을 35% 넘게 줄이고, 더위와 습도가 동시에 나타나는 극한 현상의 오차를 44% 줄인다. 2050–2059년에는 US 걸프 연안과 동부 연안에 열대성 폭풍과 허리케인 상륙이 더 잦아질 것으로 전망한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US 서부 다섯 도시에서 가장 더운 10% 여름날의 예상 온난화(2020–2080)."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "GenFocal把气候风险\n细化到本地尺度",
+          "body": "GenFocal将粗糙气候模拟转为约25 km天气，生成80个大西洋气旋，观测为78个。",
+          "mini_headline": "GenFocal让气候风险本地化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "GenFocal发表于Nature Machine Intelligence，是一个端到端的概率机器学习框架，可将粗糙的全球气候模拟直接映射为清晰的本地天气轨迹。它基于气候模拟和历史天气再分析数据训练，能在约25公里的网格上生成每2小时的区域天气，Google正将其在GitHub上开源。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal2-DownscalingPipeline.gif",
+                "cap": "GenFocal借助整流流模型和条件扩散模型，将粗糙的逐日气候模拟（~150 km）映射为每2小时的区域天气序列（~25 km）。"
+              },
+              {
+                "t": "p",
+                "x": "在CESM2-LENS2集合的2010–2019年模拟上测试时，单次10年的原始LENS2模拟只能解析出17个失真的风暴，而GenFocal生成了80个热带气旋，与ERA5中观测到的78个高度吻合。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal4-TropicalCycloneTracks.gif",
+                "cap": "GenFocal模拟的北大西洋热带气旋数量和路径，与2010–2019年的历史数据高度吻合。"
+              },
+              {
+                "t": "p",
+                "x": "与STAR-ESDM和BCSD相比，GenFocal将极端热指数（百分位第99位）的偏差降低了35%以上，并将同时出现的高温高湿极端事件误差降低了44%。对于2050–2059年，它预测US墨西哥湾沿岸和东海岸的热带风暴与飓风登陆将更加频繁。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/GenFocal6-ProjectedSummerWarming.width-1250.png",
+                "cap": "US西部五座城市夏季最热10%日子的预计升温（2020–2080）。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pnas-groupthink-llm-agents",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "지혜와 집단사고는\n뿌리가 같을 수 있다",
+      "body": "모의 채용에서 대등한 후보 사이 첫 선택이 굳었고 LLM 에이전트가 가장 편향됐다.",
+      "mini_headline": "LLM 에이전트, 가장 강한 쏠림",
+      "tool": "Science",
+      "source": "Phys.org (PNAS Nexus)",
+      "url": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+            "cap": "사진: Tima Miroshnichenko, Pexels"
+          },
+          {
+            "t": "p",
+            "x": "채용 결정을 다룬 한 연구가 집단이 개인보다 더 효율적이면서도 더 편향될 수 있는 이유를 짚었다. 집단은 지식과 기술을 모아 더 나은 결정을 내리기도 하지만 ‘집단사고’는 편향을 되풀이하고 창의성을 억누른다. Bufan Gao와 Xuechunzi Bai는 이 효과가 모두 집단 의사결정의 한 측면, 곧 선택지 탐색을 일찍 끝내는 데서 나온다는 가설을 세웠다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 베이즈(Bayesian) 에이전트, 대규모 언어 모델 기반 에이전트, 인간 참가자, 채용 전문가에게 모의 채용을 맡겼다. 연구 결과는 PNAS Nexus에 실렸다."
+          },
+          {
+            "t": "p",
+            "x": "네 경우 모두 다른 이들의 채용 장면과 그 결정이 직원 생산성에 낳은 결과를 지켜본 경험이 누구를 뽑을지에 영향을 미쳤다."
+          },
+          {
+            "t": "p",
+            "x": "직원은 화면 아이콘에 칠한 임의의 색 10가지 중 하나로 구분됐다. 특정 유형이 확실히 더 생산적이면 채용자들은 금세 이를 알아채고 그 유형부터 뽑았다. 최적의 선택지가 여럿일 때는 달랐다. 집단이 생산적인 직원과 처음 짝지은 색이 그대로 선호 대상으로 굳었다. 채용 현장의 편견이 되풀이되는 모습과 같다."
+          },
+          {
+            "t": "p",
+            "x": "인간이든 아니든 모든 유형의 채용자에게서 이런 양상이 나타났다. 가장 편향된 쪽은 대규모 언어 모델 에이전트였다. 공정하고 차별하지 않도록 명시적으로 훈련받았는데도 그랬다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 집단 지성과 집단 편향이 별개의 메커니즘이 아니라고 본다. 탐색과 활용 사이에서 균형을 잡으며 사회적 정보를 합리적으로 통합하는 하나의 과정에서 둘 다 함께 나올 수 있다는 것이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Wisdom and groupthink may\nshare a common origin",
+          "body": "In simulated hiring, early picks among equal options became entrenched, and LLM agents were the most biased.",
+          "mini_headline": "LLM agents herd hardest",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "Credit: Tima Miroshnichenko from Pexels"
+              },
+              {
+                "t": "p",
+                "x": "A study of hiring decisions shows why groups can be more efficient—but also more biased—than individuals. Groups can pool knowledge and skills to make better decisions, but \"groupthink\" is also responsible for replicating biases and stifling creativity. Bufan Gao and Xuechunzi Bai hypothesized that all these effects emerge from the same aspect of group decision-making: ending the exploration of options early."
+              },
+              {
+                "t": "p",
+                "x": "The authors asked Bayesian agents, large language model–based agents, human participants and hiring professionals to make simulated hiring decisions. The work has been published in PNAS Nexus."
+              },
+              {
+                "t": "p",
+                "x": "In all four cases, watching others make hires and seeing the outcomes of those decisions in terms of employee productivity influenced who was hired."
+              },
+              {
+                "t": "p",
+                "x": "When a certain type of employee—characterized by one of 10 arbitrary colors used for the employee's onscreen icon—was clearly more productive, the type was quickly identified and prioritized for hiring. But when multiple options were optimal, the first colors the group found to be associated with productive employees tended to become locked in as the preferred choices, a pattern that replicates prejudices in hiring."
+              },
+              {
+                "t": "p",
+                "x": "All types of hirers, human and nonhuman, showed this pattern. Despite being explicitly trained to be fair and nondiscriminatory, the large language model agents were the most biased."
+              },
+              {
+                "t": "p",
+                "x": "According to the authors, the findings indicate that collective intelligence and collective bias can both result from the same process of rationally integrating social information under the exploration-exploitation trade-off, rather than from separate mechanisms."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "지혜와 집단사고는\n뿌리가 같을 수 있다",
+          "body": "모의 채용에서 대등한 후보 사이 첫 선택이 굳었고 LLM 에이전트가 가장 편향됐다.",
+          "mini_headline": "LLM 에이전트, 가장 강한 쏠림",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "사진: Tima Miroshnichenko, Pexels"
+              },
+              {
+                "t": "p",
+                "x": "채용 결정을 다룬 한 연구가 집단이 개인보다 더 효율적이면서도 더 편향될 수 있는 이유를 짚었다. 집단은 지식과 기술을 모아 더 나은 결정을 내리기도 하지만 ‘집단사고’는 편향을 되풀이하고 창의성을 억누른다. Bufan Gao와 Xuechunzi Bai는 이 효과가 모두 집단 의사결정의 한 측면, 곧 선택지 탐색을 일찍 끝내는 데서 나온다는 가설을 세웠다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 베이즈(Bayesian) 에이전트, 대규모 언어 모델 기반 에이전트, 인간 참가자, 채용 전문가에게 모의 채용을 맡겼다. 연구 결과는 PNAS Nexus에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "네 경우 모두 다른 이들의 채용 장면과 그 결정이 직원 생산성에 낳은 결과를 지켜본 경험이 누구를 뽑을지에 영향을 미쳤다."
+              },
+              {
+                "t": "p",
+                "x": "직원은 화면 아이콘에 칠한 임의의 색 10가지 중 하나로 구분됐다. 특정 유형이 확실히 더 생산적이면 채용자들은 금세 이를 알아채고 그 유형부터 뽑았다. 최적의 선택지가 여럿일 때는 달랐다. 집단이 생산적인 직원과 처음 짝지은 색이 그대로 선호 대상으로 굳었다. 채용 현장의 편견이 되풀이되는 모습과 같다."
+              },
+              {
+                "t": "p",
+                "x": "인간이든 아니든 모든 유형의 채용자에게서 이런 양상이 나타났다. 가장 편향된 쪽은 대규모 언어 모델 에이전트였다. 공정하고 차별하지 않도록 명시적으로 훈련받았는데도 그랬다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 집단 지성과 집단 편향이 별개의 메커니즘이 아니라고 본다. 탐색과 활용 사이에서 균형을 잡으며 사회적 정보를 합리적으로 통합하는 하나의 과정에서 둘 다 함께 나올 수 있다는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "知恵と集団浅慮は\n根が同じかもしれない",
+          "body": "模擬採用では同等の選択肢から早く選んだものが定着し、LLMエージェントが最も偏った。",
+          "mini_headline": "LLMエージェントが最も同調",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "写真：Tima Miroshnichenko／Pexels"
+              },
+              {
+                "t": "p",
+                "x": "採用の意思決定に関する研究が、集団が個人より効率的になりうる一方で、より偏りやすくもなる理由を示した。集団は知識や技能を持ち寄ってよりよい判断を下せるが、「集団浅慮」は偏見を再生産し、創造性を抑え込む原因にもなる。Bufan GaoとXuechunzi Baiは、これらの効果がすべて集団の意思決定の同じ側面、つまり選択肢の探索を早々に打ち切ることから生じるという仮説を立てた。"
+              },
+              {
+                "t": "p",
+                "x": "著者らは、ベイズ型（Bayesian）エージェント、大規模言語モデルに基づくエージェント、人間の参加者、採用の専門家に模擬的な採用判断をさせた。研究はPNAS Nexusに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "四つのケースすべてで、他者が採用する様子と、その判断が従業員の生産性という形でもたらした結果を見ることが、誰を採用するかに影響した。"
+              },
+              {
+                "t": "p",
+                "x": "画面上の従業員アイコンに使われる任意の10色のうちの一色で区別される特定タイプの従業員が明らかに生産的な場合、そのタイプはすぐに見抜かれ、優先して採用された。しかし最適な選択肢が複数あるときは、集団が生産的な従業員と最初に結びつけた色が好まれる選択として固定されがちだった。採用における偏見を再生産するパターンである。"
+              },
+              {
+                "t": "p",
+                "x": "人間か否かを問わず、あらゆるタイプの採用者がこのパターンを示した。公平で差別しないよう明示的に訓練されているにもかかわらず、大規模言語モデルのエージェントが最も偏っていた。"
+              },
+              {
+                "t": "p",
+                "x": "著者らによれば、今回の結果は、集合知と集合的偏りが別々の仕組みからではなく、探索と活用のトレードオフの下で社会的情報を合理的に統合するという同じ過程から生じうることを示している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "智慧与群体思维\n或许同出一源",
+          "body": "在模拟招聘中，同等选项里的早期选择会被固化，LLM智能体偏见最重。",
+          "mini_headline": "LLM智能体从众最严重",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "图片来源：Tima Miroshnichenko，Pexels"
+              },
+              {
+                "t": "p",
+                "x": "一项关于招聘决策的研究揭示了为何群体可能比个人更高效，却也更有偏见。群体可以汇集知识和技能做出更好的决定，但“群体思维”也会复制偏见、扼杀创造力。Bufan Gao和Xuechunzi Bai提出假设：这些效应都源于群体决策的同一个方面——过早结束对选项的探索。"
+              },
+              {
+                "t": "p",
+                "x": "作者让贝叶斯（Bayesian）智能体、基于大语言模型的智能体、人类参与者和招聘专业人士做出模拟招聘决策。该研究发表于PNAS Nexus。"
+              },
+              {
+                "t": "p",
+                "x": "在全部四种情况下，观察他人招聘以及这些决定在员工生产力上带来的结果，都影响了最终录用谁。"
+              },
+              {
+                "t": "p",
+                "x": "当某类员工（以屏幕图标所用的10种任意颜色之一来区分）明显更高效时，这一类型会被迅速识别并优先录用。但当存在多个最优选项时，群体最先发现与高效员工相关联的颜色，往往会被锁定为首选，这种模式复制了招聘中的偏见。"
+              },
+              {
+                "t": "p",
+                "x": "所有类型的招聘者，无论是人类还是非人类，都表现出这一模式。尽管经过明确训练以保持公平、不歧视，大语言模型智能体的偏见却最为严重。"
+              },
+              {
+                "t": "p",
+                "x": "作者认为，研究结果表明，集体智慧和集体偏见都可能源自同一过程，即在探索与利用的权衡下理性整合社会信息，而非来自不同的机制。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Sabiduría y pensamiento grupal\npodrían tener un origen común",
+          "body": "En contratación simulada, la elección temprana entre iguales se afianzó y los agentes LLM fueron los más sesgados.",
+          "mini_headline": "Los agentes LLM, los más gregarios",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "Crédito: Tima Miroshnichenko de Pexels"
+              },
+              {
+                "t": "p",
+                "x": "Un estudio sobre decisiones de contratación muestra por qué los grupos pueden ser más eficientes, pero también más sesgados, que los individuos. Los grupos pueden reunir conocimientos y habilidades para tomar mejores decisiones, pero el “pensamiento grupal” también es responsable de replicar sesgos y sofocar la creatividad. Bufan Gao y Xuechunzi Bai plantearon la hipótesis de que todos estos efectos surgen del mismo aspecto de la toma de decisiones en grupo: dar por terminada pronto la exploración de opciones."
+              },
+              {
+                "t": "p",
+                "x": "Los autores pidieron a agentes bayesianos (Bayesian), agentes basados en grandes modelos de lenguaje, participantes humanos y profesionales de la contratación que tomaran decisiones de contratación simuladas. El trabajo se publicó en PNAS Nexus."
+              },
+              {
+                "t": "p",
+                "x": "En los cuatro casos, observar a otros contratar y ver los resultados de esas decisiones en términos de productividad de los empleados influyó en a quién se contrataba."
+              },
+              {
+                "t": "p",
+                "x": "Cuando un tipo de empleado, caracterizado por uno de 10 colores arbitrarios usados en su icono en pantalla, era claramente más productivo, ese tipo se identificaba con rapidez y se priorizaba en la contratación. Pero cuando varias opciones eran óptimas, los primeros colores que el grupo asociaba con empleados productivos tendían a quedar fijados como preferidos, un patrón que replica los prejuicios en la contratación."
+              },
+              {
+                "t": "p",
+                "x": "Todos los tipos de contratantes, humanos y no humanos, mostraron este patrón. Pese a haber sido entrenados explícitamente para ser justos y no discriminar, los agentes de grandes modelos de lenguaje fueron los más sesgados."
+              },
+              {
+                "t": "p",
+                "x": "Según los autores, los hallazgos indican que la inteligencia colectiva y el sesgo colectivo pueden surgir del mismo proceso de integrar racionalmente la información social bajo el equilibrio entre exploración y explotación, y no de mecanismos separados."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "지혜와 집단사고는\n뿌리가 같을 수 있다",
+          "body": "모의 채용에서 대등한 후보 중 초기 선택이 굳었고 LLM 에이전트가 가장 편향됐다.",
+          "mini_headline": "LLM 에이전트, 가장 강한 쏠림",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "사진: Tima Miroshnichenko, Pexels"
+              },
+              {
+                "t": "p",
+                "x": "채용 결정에 관한 한 연구는 집단이 개인보다 더 효율적일 수 있지만 더 편향될 수도 있는 이유를 보여 준다. 집단은 지식과 기술을 모아 더 나은 결정을 내릴 수 있지만, ‘집단사고’는 편향을 되풀이하고 창의성을 억누르는 원인이기도 하다. Bufan Gao와 Xuechunzi Bai는 이 모든 효과가 집단 의사결정의 같은 측면, 곧 선택지 탐색을 일찍 끝내는 데서 나온다는 가설을 세웠다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 베이즈(Bayesian) 에이전트, 대규모 언어 모델 기반 에이전트, 인간 참가자, 채용 전문가에게 모의 채용 결정을 내리게 했다. 연구 결과는 PNAS Nexus에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "네 경우 모두, 다른 이들이 채용하는 모습과 그 결정이 직원 생산성 면에서 낳은 결과를 지켜본 것이 누구를 뽑을지에 영향을 줬다."
+              },
+              {
+                "t": "p",
+                "x": "직원 화면 아이콘에 쓰인 임의의 색 10가지 중 하나로 구분되는 특정 유형의 직원이 확실히 더 생산적일 때는, 그 유형이 빠르게 파악돼 우선 채용됐다. 그러나 최적의 선택지가 여럿일 때는 집단이 생산적인 직원과 처음 연결한 색이 선호 대상으로 굳어지는 경향을 보였다. 채용에서의 편견을 그대로 되풀이하는 양상이다."
+              },
+              {
+                "t": "p",
+                "x": "인간이든 아니든 모든 유형의 채용자가 이 양상을 보였다. 공정하고 차별하지 않도록 명시적으로 훈련받았는데도 대규모 언어 모델 에이전트가 가장 편향됐다."
+              },
+              {
+                "t": "p",
+                "x": "연구진에 따르면 이번 결과는 집단 지성과 집단 편향이 별개의 메커니즘이 아니라, 탐색과 활용 사이의 균형 속에서 사회적 정보를 합리적으로 통합하는 같은 과정에서 함께 나올 수 있음을 시사한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "知恵と集団浅慮は\n根が同じかもしれない",
+          "body": "模擬採用では同等の選択肢から早く選んだものが定着し、LLMエージェントが最も偏った。",
+          "mini_headline": "LLMエージェントが最も同調",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "写真：Tima Miroshnichenko／Pexels"
+              },
+              {
+                "t": "p",
+                "x": "採用の意思決定に関する研究が、集団が個人より効率的になりうる一方で、より偏りやすくもなる理由を示した。集団は知識や技能を持ち寄ってよりよい判断を下せるが、「集団浅慮」は偏見を再生産し、創造性を抑え込む原因にもなる。Bufan GaoとXuechunzi Baiは、これらの効果がすべて集団の意思決定の同じ側面、つまり選択肢の探索を早々に打ち切ることから生じるという仮説を立てた。"
+              },
+              {
+                "t": "p",
+                "x": "著者らは、ベイズ型（Bayesian）エージェント、大規模言語モデルに基づくエージェント、人間の参加者、採用の専門家に模擬的な採用判断をさせた。研究はPNAS Nexusに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "四つのケースすべてで、他者が採用する様子と、その判断が従業員の生産性という形でもたらした結果を見ることが、誰を採用するかに影響した。"
+              },
+              {
+                "t": "p",
+                "x": "画面上の従業員アイコンに使われる任意の10色のうちの一色で区別される特定タイプの従業員が明らかに生産的な場合、そのタイプはすぐに見抜かれ、優先して採用された。しかし最適な選択肢が複数あるときは、集団が生産的な従業員と最初に結びつけた色が好まれる選択として固定されがちだった。採用における偏見を再生産するパターンである。"
+              },
+              {
+                "t": "p",
+                "x": "人間か否かを問わず、あらゆるタイプの採用者がこのパターンを示した。公平で差別しないよう明示的に訓練されているにもかかわらず、大規模言語モデルのエージェントが最も偏っていた。"
+              },
+              {
+                "t": "p",
+                "x": "著者らによれば、今回の結果は、集合知と集合的偏りが別々の仕組みからではなく、探索と活用のトレードオフの下で社会的情報を合理的に統合するという同じ過程から生じうることを示している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "智慧与群体思维\n或许同出一源",
+          "body": "在模拟招聘中，同等选项里的早期选择会被固化，LLM智能体偏见最重。",
+          "mini_headline": "LLM智能体从众最严重",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "图片来源：Tima Miroshnichenko，Pexels"
+              },
+              {
+                "t": "p",
+                "x": "一项关于招聘决策的研究揭示了为何群体可能比个人更高效，却也更有偏见。群体可以汇集知识和技能做出更好的决定，但“群体思维”也会复制偏见、扼杀创造力。Bufan Gao和Xuechunzi Bai提出假设：这些效应都源于群体决策的同一个方面——过早结束对选项的探索。"
+              },
+              {
+                "t": "p",
+                "x": "作者让贝叶斯（Bayesian）智能体、基于大语言模型的智能体、人类参与者和招聘专业人士做出模拟招聘决策。该研究发表于PNAS Nexus。"
+              },
+              {
+                "t": "p",
+                "x": "在全部四种情况下，观察他人招聘以及这些决定在员工生产力上带来的结果，都影响了最终录用谁。"
+              },
+              {
+                "t": "p",
+                "x": "当某类员工（以屏幕图标所用的10种任意颜色之一来区分）明显更高效时，这一类型会被迅速识别并优先录用。但当存在多个最优选项时，群体最先发现与高效员工相关联的颜色，往往会被锁定为首选，这种模式复制了招聘中的偏见。"
+              },
+              {
+                "t": "p",
+                "x": "所有类型的招聘者，无论是人类还是非人类，都表现出这一模式。尽管经过明确训练以保持公平、不歧视，大语言模型智能体的偏见却最为严重。"
+              },
+              {
+                "t": "p",
+                "x": "作者认为，研究结果表明，集体智慧和集体偏见都可能源自同一过程，即在探索与利用的权衡下理性整合社会信息，而非来自不同的机制。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Sabiduría y pensamiento grupal\npodrían tener un origen común",
+          "body": "En contratación simulada, la elección temprana entre iguales se afianzó y los agentes LLM fueron los más sesgados.",
+          "mini_headline": "Los agentes LLM, los más gregarios",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
+                "cap": "Crédito: Tima Miroshnichenko de Pexels"
+              },
+              {
+                "t": "p",
+                "x": "Un estudio sobre decisiones de contratación muestra por qué los grupos pueden ser más eficientes, pero también más sesgados, que los individuos. Los grupos pueden reunir conocimientos y habilidades para tomar mejores decisiones, pero el “pensamiento grupal” también es responsable de replicar sesgos y sofocar la creatividad. Bufan Gao y Xuechunzi Bai plantearon la hipótesis de que todos estos efectos surgen del mismo aspecto de la toma de decisiones en grupo: dar por terminada pronto la exploración de opciones."
+              },
+              {
+                "t": "p",
+                "x": "Los autores pidieron a agentes bayesianos (Bayesian), agentes basados en grandes modelos de lenguaje, participantes humanos y profesionales de la contratación que tomaran decisiones de contratación simuladas. El trabajo se publicó en PNAS Nexus."
+              },
+              {
+                "t": "p",
+                "x": "En los cuatro casos, observar a otros contratar y ver los resultados de esas decisiones en términos de productividad de los empleados influyó en a quién se contrataba."
+              },
+              {
+                "t": "p",
+                "x": "Cuando un tipo de empleado, caracterizado por uno de 10 colores arbitrarios usados en su icono en pantalla, era claramente más productivo, ese tipo se identificaba con rapidez y se priorizaba en la contratación. Pero cuando varias opciones eran óptimas, los primeros colores que el grupo asociaba con empleados productivos tendían a quedar fijados como preferidos, un patrón que replica los prejuicios en la contratación."
+              },
+              {
+                "t": "p",
+                "x": "Todos los tipos de contratantes, humanos y no humanos, mostraron este patrón. Pese a haber sido entrenados explícitamente para ser justos y no discriminar, los agentes de grandes modelos de lenguaje fueron los más sesgados."
+              },
+              {
+                "t": "p",
+                "x": "Según los autores, los hallazgos indican que la inteligencia colectiva y el sesgo colectivo pueden surgir del mismo proceso de integrar racionalmente la información social bajo el equilibrio entre exploración y explotación, y no de mecanismos separados."
               }
             ]
           }

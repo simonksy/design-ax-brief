@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "section": "politics",
+  "cards": [
+    {
+      "id": "cisa-agentic-offensive-guidance",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "CISA flags agentic attack\nframeworks hitting agencies",
+      "body": "CISA says attackers have used LLM-driven offensive frameworks against agencies and critical infrastructure.",
+      "mini_headline": "CISA warns of AI attack agents",
+      "tool": "Politics",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {"t": "p", "x": "CISA says it has observed and responded to numerous incidents in which threat actors used LLM-driven \"agentic offensive frameworks\" against federal civilian agencies, state, local, tribal and territorial (SLTT) governments, and critical infrastructure."},
+          {"t": "p", "x": "The frameworks named in the alert include ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI."},
+          {"t": "p", "x": "Alongside the alert, CISA issues defensive guidance for organizations facing these AI-driven attack tools."}
+        ]
+      }
+    }
+  ]
+}
