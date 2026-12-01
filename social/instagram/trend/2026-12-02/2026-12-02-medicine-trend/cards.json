@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI, 판독문 앞까지",
+    "date": "2026.12.02",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(GRACIE·Philips는 아카이브 11.29였으나 원문 11.19, RADPAIR 11.29, STAT 12.01). AuntMinnie는 Cloudflare로 막혀 GRACIE 수치(하루 약 40분·사례당 5분·93%·109건)는 후보 excerpt와 보강 단계 전문으로 확인. Philips 인용·의사 최종 책임, RADPAIR Synapse 7.6·음성 판독, STAT 1,614개·76%·510(k)·판독문 자동 작성 확인. 사진은 RADPAIR 한 장만 남기고 나머지는 stat·quote.",
+    "sources": [
+      "AuntMinnie — AI patient summary tool yields significant time savings (2026.11.19)",
+      "Philips — Philips introduces Advanced Image Insights at RSNA (2026.11.19)",
+      "PR Newswire (RADPAIR) — RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS (2026.11.29)",
+      "STAT — FDA approach to regulating gen AI in radiology is 'open question' (2026.12.01)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 11.19~12.01",
+      "thread": [
+        {
+          "d": "11.19",
+          "t": "병력 요약",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "11.19",
+          "t": "AI 허브",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "11.29",
+          "t": "판독문",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.1",
+          "t": "FDA 미정",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "AI가 영상 판독문을 쓰는 자리까지 들어왔는데, 규제의 길은 아직 없다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "AI, 판독문 앞까지\n규제는 아직 뒤에",
+      "body": "하나씩 보면 신제품 발표다. 병력 요약, AI 허브, 판독문 에이전트가 판독 화면에 모이는 사이 FDA는 길을 못 정했다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.19",
+      "headline": "판독 직전 병력,\nLLM이 요약",
+      "body": "Mayo의 GRACIE는 흩어진 EHR로 시간순 병력을 띄운다. 응답자 약 93%가 썼고, 요약 하나에 중앙값 109건이 담겼다.",
+      "foot": "2026.11.19",
+      "_src": "https://www.auntminnie.com/resources/conference/rsna/2026/imaging-informatics-preview/article/16542072/ai-patient-summary-tool-yields-significant-time-savings",
+      "_id": "mayo-gracie-ehr-summary",
+      "stat_top": "사례당 5분",
+      "stat_arrow": "판독의 하루로 치면",
+      "stat_bottom": "약 40분",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.19",
+      "headline": "흩어진 영상 AI,\n한 허브로",
+      "body": "Philips는 외부 영상 AI를 클라우드에서 묶고 결과를 구조화된 판독문에 담게 했다. 최종 판독 책임은 의사에게 남는다.",
+      "foot": "2026.11.19",
+      "_src": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-advanced-image-insights-for-advanced-visualization-and-ai-orchestration.html",
+      "_id": "philips-advanced-image-insights",
+      "quote": "기회는 AI 앱을\n더 늘리는 데 있지 않습니다.\n진단 전반에서 지능이 더 잘\n작동하게 하는 데 있습니다.",
+      "quote_by": "Madhuri Sebastian · Philips 영상 인포매틱스 사업 리더"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.29",
+      "headline": "에이전트 판독문,\nPACS 안으로",
+      "body": "RADPAIR Genesis가 곧 나올 Fujifilm Synapse PACS 7.6에 들어간다. 영상을 보던 화면에서 음성으로 판독문을 쓰고 고친다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "_id": "radpair-fujifilm-synapse",
+      "media": "pipeline/media/radpair-fujifilm-synapse.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "생성형 AI 규제,\nFDA도 아직 미정",
+      "body": "영상 AI는 대부분 510(k)로 허가됐다. 판독문 자동 작성 같은 생성형 도구를 어떻게 다룰지는 FDA도 열린 질문이라 했다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "_id": "medicine-fda-genai-radiology-rsna",
+      "stat_top": "AI 기기 1,614개",
+      "stat_arrow": "FDA 허가 목록 중 영상의학",
+      "stat_bottom": "76%",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

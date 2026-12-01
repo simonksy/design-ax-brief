@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "Suno 압박, 법정에서 입법으로",
+    "date": "2026.12.02",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 4건 대조: Billboard DistroKid 기사는 11.17 게재(아카이브 11.29는 늦게 잡힘)라 맨 앞으로, DMN 11.27(아카이브 11.28), CMU 11.26으로 날짜를 원문 기준으로 고침. MBW는 403이라 enrichment 본문(dpa 보도)으로 확인. 원고 16명 추가·기각 신청 기각, 정오 최후통첩·2월 19일 헤이그 가처분 심리, 첫 거부 뒤 자료 제출, 생성 시점 보상·관리단체 경유 확인. 사진은 Suno 법봉 한 장만 두고(Suno 로고 사진 중복) 나머지는 stat.",
+    "sources": [
+      "Billboard — DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal (2026.11.17)",
+      "CMU — Judge declines to dismiss Suno publicity rights case, as sixteen more musicians join the legal battle (2026.11.26)",
+      "Digital Music News — BumaStemra Officially Takes Legal Action Against YourNeuroTune (2026.11.27)",
+      "Music Business Worldwide — Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music: report (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 음악 · 11.17~12.02",
+      "thread": [
+        {
+          "d": "11.17",
+          "t": "자료 제출",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "11.26",
+          "t": "퍼블리시티권",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "11.27",
+          "t": "결과물",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "보상권",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "Suno를 향한 압박이 소송에서 입법으로 번진다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "Suno 압박,\n법정에서 입법으로",
+      "body": "한 건씩 보면 각기 다른 다툼이다. 보름 새 미국 소송 두 건, 네덜란드, 독일 정부가 AI 음악의 값을 묻기 시작했다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.17",
+      "headline": "유통사 자료가\n소송 증거로",
+      "body": "UMG·Sony는 Suno가 시장과 저작권료를 잠식한다는 증거로 DistroKid의 AI 업로드 자료를 받아냈다.",
+      "foot": "2026.11.17",
+      "_src": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+      "_id": "distrokid-suno-data-handover",
+      "stat_top": "처음엔 제출 거부",
+      "stat_arrow": "UMG·Sony가 법적 조치에 나서자",
+      "stat_bottom": "AI 업로드 자료",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "Suno 기각 신청,\n받아들여지지 않았다",
+      "body": "원고 16명이 더해진 수정 소장 뒤 판사가 Isbell 소송 기각 신청을 기각했다. 저작권 아닌 퍼블리시티권 소송이다.",
+      "foot": "2026.11.26",
+      "_src": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
+      "_id": "music-suno-dismissal-denied",
+      "media": "pipeline/media/music-suno-dismissal-denied.png"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "headline": "Suno 결과물에도\n소송이 번졌다",
+      "body": "네덜란드 BumaStemra가 Suno로 만든 매장용 음악을 판다는 의혹으로 YourNeuroTune을 제소했다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
+      "_id": "bumastemra-yourneurotune-lawsuit",
+      "stat_top": "다음 날 정오까지 폐쇄",
+      "stat_arrow": "최후통첩 거부, 가처분 심리",
+      "stat_bottom": "2월 19일 헤이그",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "이제는 입법으로,\nEU 보상권 제안",
+      "body": "독일은 AI 기업이 콘텐츠를 생성할 때 돈을 내고 관리단체가 권리자에게 나누는 EU 보상권을 제안했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+      "_id": "germany-ai-remuneration-right",
+      "stat_top": "지금은 개별 라이선스",
+      "stat_arrow": "독일이 EU에 낸 제안",
+      "stat_bottom": "생성 때마다 보상",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
