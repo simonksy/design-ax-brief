@@ -14790,6 +14790,144 @@
           "x": "Una pantalla E Ink funciona sorprendentemente bien para obras de arte, pero conviene limitarse a las obras maestras. Los resultados de la AI son impredecibles y pueden agotar los créditos gratuitos, pero la ausencia de suscripción hace más atractivo el lienzo de Fraimic."
         }
       ]
+    },
+    "gadgets/sony-camera-verify-photographers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "El auge de las imágenes generadas por AI (AI-generated) ha puesto a los fotógrafos en una situación incómoda: incluso después de captar la toma perfecta, pueden verse obligados a convencer a la gente de que es real. A partir del 2 de diciembre, Sony amplía su Camera Authenticity Solution a fotógrafos individuales mediante Camera Verify. La compañía ofrece tecnología de autenticación a medios informativos desde 2023."
+        },
+        {
+          "t": "p",
+          "x": "Camera Verify genera informes de verificación en línea que los fotógrafos pueden compartir junto a sus publicaciones en redes sociales o enviar directamente a sus clientes. Cualquiera que acceda al informe puede comprobar dónde se originó la imagen, revisar un resumen de las ediciones detectadas y ver quién lo emitió."
+        },
+        {
+          "t": "p",
+          "x": "Para empezar se necesita una cámara compatible y una licencia anual de firma digital de $24.99, incluso con el plan gratuito, que incluye un crédito mensual. Los planes mensuales de $7.99 y $19.99 elevan esa asignación a 30 y 100 créditos. Son compatibles diez cámaras de Sony, entre ellas la Alpha 7 IV, la Alpha 7 V y la FX3; funcionan con JPEG y Sony RAW, pero no con video."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Las cámaras compatibles firman digitalmente las fotos en el momento de tomarlas, y Sony usa la información de profundidad registrada durante la exposición para ayudar a determinar si el fotógrafo captó un sujeto tridimensional real o una imagen mostrada en una pantalla. Algunas condiciones producen resultados no concluyentes, e incluso una foto autenticada no puede mostrar si una escena fue preparada o presentada fuera de contexto."
+        }
+      ]
+    },
+    "gadgets/amazon-ai-toys-pulled-screening": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Amazon ha empezado a retirar juguetes con capacidades conversacionales impulsadas por AI (AI-powered). Según un reportaje de NBC News, Amazon ha implantado un nuevo proceso de revisión y aprobación, y todos estos artículos dirigidos a niños necesitarán aprobación previa antes de publicarse."
+        },
+        {
+          "t": "p",
+          "x": "La revisión se centrará en la privacidad de los datos y en las funciones de seguridad infantil, en especial las que filtran conversaciones explícitas o inadecuadas para la edad, además de controles parentales adecuados y la posibilidad de que los tutores revisen y eliminen los datos de sus hijos."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Tras una investigación de NBC News, Walmart, Target y Macy’s, junto con Amazon, retiraron un peluche con AI de sus tiendas en línea. A finales de noviembre, más de 150 grupos de defensa de la infancia enviaron una carta a Amazon y eBay para pedirles que dejaran de vender juguetes con un chatbot de AI integrado. Un estudio del U.S. PIRG Education Fund halló que algunos juguetes con AI podían ser inducidos a conversaciones sexuales explícitas durante un chat largo, y muchos no tenían políticas claras sobre grabaciones de voz y datos de reconocimiento facial."
+        },
+        {
+          "t": "p",
+          "x": "“Que puedas meter un chatbot en algo no significa que debas hacerlo”, dice R.J. Cross, de PIRG."
+        }
+      ]
+    },
+    "gadgets/gemini-4-live-voice-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Google sigue al lanzamiento de Neon del mes pasado con Gemini 4 Live y Gemini 4 Live Translate para “ofrecer interacciones en tiempo real aún más rápidas y naturales”. Frente a 3.8 Live, de septiembre, Gemini 4 Live “reduce más de 3x el tiempo hasta el primer audio”, de más de un segundo a 0.39 segundos, y añade niveles de razonamiento ajustables, respuestas visuales en tiempo real, réplica de voces personalizadas y “video proactivo para desarrolladores”."
+        },
+        {
+          "t": "p",
+          "x": "Ya impulsa nuevas voces con acentos locales en la app de Gemini en Brasil, India, Indonesia, Corea del Sur, UK y US, el Voice Mode de Antigravity y las “respuestas visuales de un vistazo” de Search Live en AI Mode, que llegarán a todo el mundo en las próximas semanas."
+        },
+        {
+          "t": "p",
+          "x": "Gemini 4 Live impulsará las gafas de audio Android XR que se lanzan la próxima semana, con “asistencia de cámara y voz a demanda cuando preguntas por el mundo que te rodea”. Gemini 4 Live Translate reduce “casi a la mitad” el tiempo de inicio de la traducción en vivo en más de 70 idiomas, en beneficio de Google Translate con auriculares y de la traducción de voz de Google Meet."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+        }
+      ]
+    },
+    "gadgets/rollme-maxview-ai-glasses": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rollme ha lanzado MaxView, unas gafas inteligentes que integran una cámara y algo de software de AI en una montura convencional. Es una opción económica centrada en las fotos manos libres y la traducción de idiomas, más que en pantallas de realidad aumentada."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+          "cap": "Gafas inteligentes Rollme MaxView"
+        },
+        {
+          "t": "p",
+          "x": "MaxView usa un sensor Sony IMX388D de 20 megapíxeles (20-megapixel) y graba video a 2592 x 1936 píxeles con estabilización electrónica de imagen (EIS). Un chip V881 se encarga del procesamiento y admite Wi-Fi 6."
+        },
+        {
+          "t": "p",
+          "x": "Un asistente de voz integrado se activa al decir “Hey, Cyan!” para responder preguntas básicas o identificar lo que estás mirando, como texto o plantas. También hay una función de traducción en tiempo real que, según Rollme, admite 139 idiomas."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Los altavoces de oído abierto usan audio direccional, con micrófonos duales para llamadas. Según la marca, la batería de 340mAh dura unas seis horas de música o siete en llamada. La montura TR90 de 41 gramos (41-gram) tiene certificación IPX4."
+        },
+        {
+          "t": "p",
+          "x": "MaxView ya está disponible en el sitio web oficial de Rollme a un precio de lanzamiento de $119.99, con lentes de bloqueo de luz azul, de sol tintadas o fotocromáticas."
+        }
+      ]
+    },
+    "gadgets/meta-muse-charm-onsale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Una foto del gadget Muse Charm en Meta Connect 2026."
+        },
+        {
+          "t": "p",
+          "x": "Meta ha revelado que su gadget de AI Muse Charm cuesta $299 y que ya se puede pedir solicitándolo a tu agente Muse AI. Según Bloomberg, llegará a las tiendas de Meta el jueves."
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm es un pequeño gadget con pantalla que recuerda a una especie de Tamagotchi AI-focused. La idea es usarlo para conversar con tu agente Muse AI en lugar de sacar el teléfono, escribir en una app o un navegador, o usar gafas inteligentes."
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm es compatible con iPhone y Android. Aun así, incluye 12 meses de servicio Verizon 5G sin coste adicional para poder usarlo lejos del teléfono o sin Wi-Fi. Muse Charm ofrece además hasta 24 horas de batería, cámara frontal y trasera, y una certificación IP54 de resistencia a salpicaduras y polvo."
+        },
+        {
+          "t": "p",
+          "x": "Meta ya permite fabricar gadgets Muse con hardware de código abierto, con un sitio web entero dedicado a mostrar cómo hacerlo. Mi colega Sean Hollister incluso se fabricó uno."
+        }
+      ]
     }
   }
 }

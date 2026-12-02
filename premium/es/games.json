@@ -13735,6 +13735,151 @@
           "x": "La beta cerrada empieza el 2 de diciembre. Únete a la lista de espera."
         }
       ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft lanzó oficialmente DirectX 12 Agility SDK 1.621 y Shader Model 6.10, otro hito importante en la transición hacia el renderizado neural en los juegos de PC."
+        },
+        {
+          "t": "p",
+          "x": "La pieza central es LinAlg Matrix, la API de álgebra lineal de Microsoft común a todos los fabricantes. Al exponer el hardware especializado de aceleración de matrices mediante una interfaz HLSL común, permite a los desarrolladores integrar cargas de aprendizaje automático directamente en sus pipelines de renderizado sin implementaciones específicas para cada fabricante: compresión neural de texturas, materiales neurales, eliminación de ruido en trazado de rayos y Neural Radiance Caching (NRC)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "El benchmark de GPU Evolve de Traverse Research logra una inferencia de Neural Radiance Caching de 4X a 10X más rápida con la API LinAlg Matrix."
+        },
+        {
+          "t": "p",
+          "x": "Traverse Research afirma que las nuevas capacidades de matrices aceleraron de 4X a 10X la inferencia NRC en su benchmark Evolve. Compatibilidad: todas las GPUs NVIDIA RTX (controlador para desarrolladores), la serie AMD Radeon RX 9000, Intel Arc B-Series y algunos chips Core/Core Ultra; Qualcomm, prevista."
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "La versión también añade Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth y DebugBreak. No mejorará los juegos existentes, pero sienta las bases del renderizado neural bajo una API estandarizada."
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ONE store anunció el día 1 que ha presentado el \"ONE store Plugin\", que permite llevar el trabajo desde las herramientas de programación con IA usadas para crear un juego hasta la preparación de su lanzamiento."
+        },
+        {
+          "t": "p",
+          "x": "El ONE store Plugin se instala en herramientas de programación con IA como Claude Code y Codex. Los desarrolladores reciben orientación sobre el proceso de lanzamiento conversando con la IA, y pueden integrar funciones de pago y publicidad, introducir la información del producto y solicitar la revisión de lanzamiento. El plugin conecta las herramientas de programación con IA con ONEconsole, el centro para desarrolladores de ONE store, a través de \"ONEconsole MCP\"."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[Foto=ONE store]"
+        },
+        {
+          "t": "p",
+          "x": "Cualquiera puede publicar juegos en la sección dedicada a juegos creados con IA que ONE store abrió en agosto. Los juegos de IA registrados en ONE store pasaron de 78 a principios de octubre a 749 a finales de noviembre, unas 10 veces más. Además, a través de ONE store Global, los juegos de IA pueden distribuirse en 123 países y regiones del extranjero."
+        },
+        {
+          "t": "p",
+          "x": "También siguen llegando juegos de desarrolladores individuales. Títulos ya en servicio como Tiny Defense, Gecko Masters y Paven fueron creados con IA por personas como un desarrollador de servidores y estudiantes de secundaria que nunca habían usado un motor de juego."
+        },
+        {
+          "t": "p",
+          "x": "Chang Hyun-guk, CEO de ONE store, afirmó: \"Así como la IA ha cambiado la forma de crear juegos, también debe cambiar la forma de lanzarlos\", y añadió: \"En medio del cambio de paradigma por el que la IA transforma la vida cotidiana, ONE store será la plataforma que brinde el apoyo más avanzado, desde el lanzamiento de los juegos hasta su monetización\"."
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "Chris Green, exdirector de Música y Audio de Crytek, ha lanzado Khaos, una empresa londinense que permite a los compositores entrenar un modelo de IA con su propia música, en su propio equipo, y ser sus dueños absolutos. Su herramienta de entrenamiento, Khaos Workshop, se abre esta semana a unos 200 compositores de su lista de acceso anticipado."
+        },
+        {
+          "t": "p",
+          "x": "Cada resultado de un modelo de Khaos lleva marca de agua, queda registrado y se rastrea hasta las pistas que lo moldearon, y los autores e intérpretes de esas pistas cobran cuando se usa el modelo. Green ha conversado con desarrolladores de juegos y empresas de middleware de audio sobre modelos propiedad de los artistas que se ejecuten localmente dentro de un juego y generen música en tiempo real, una dirección más que una función ya disponible."
+        },
+        {
+          "t": "p",
+          "x": "\"Un modelo de IA es, en efecto, un sistema avanzado de música interactiva\", dijo Green."
+        },
+        {
+          "t": "p",
+          "x": "Workshop es gratuito y se ejecuta localmente; en Listening Space, fans y clientes usan el modelo de un compositor dentro de los límites que este fija. Los compositores conservan al menos el 90% de esos ingresos. En pruebas prerregistradas, el método de atribución de Khaos asignó entre 87p y 90p de cada £1 a la pista de origen correcta. PRS for Music es el socio oficial."
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ante la ausencia de la Steam Next Fest de Valve en febrero, Itch.io confirmó sus planes para el festival New Games, Demos, and More."
+        },
+        {
+          "t": "p",
+          "x": "La cancelación de Valve se vio agravada por la enorme cantidad de juegos de baja calidad hechos con IA que llegaban al festival. Menos de un día después, Itch anunció su festival, que se celebrará en febrero, con las inscripciones ya abiertas para primeros lanzamientos o actualizaciones de contenido importantes."
+        },
+        {
+          "t": "p",
+          "x": "El anuncio especifica \"nada de páginas de basura de IA generadas en masa\" y añade que \"revisaremos las inscripciones para comprobar que cumplen los requisitos\". Pero pese a la abrumadora opinión de los jugadores, parece que se permitirán juegos con IA, ya que las preguntas frecuentes (FAQ) indican que \"todas las páginas deben incluir una declaración de uso de IA\"."
+        },
+        {
+          "t": "p",
+          "x": "En Bluesky, Itch señaló: \"Es la primera vez que organizamos algo así, así que tengan paciencia\". Sin embargo, la mayoría de las respuestas cuestionan la decisión de Itch de seguir permitiendo la IA en el festival; una de ellas dice: \"Me pregunto para qué se molestaron en preguntar qué quería ver la gente. Aquí tenían una oportunidad\"."
+        },
+        {
+          "t": "p",
+          "x": "Así que queda por ver si este evento enfrentará los mismos problemas que siempre ha tenido Steam Next Fest."
+        }
+      ]
+    },
+    "games/valve-nextfest-cancel-feb27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "Imagen: Valve"
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest, el evento trimestral de una semana de Valve en Steam para fomentar y promocionar demos en la tienda digital, se cancelará en febrero, ya que la compañía tiene dificultades para gestionar un aluvión de envíos, muchos de ellos producidos rápidamente con IA generativa."
+        },
+        {
+          "t": "p",
+          "x": "La noticia procede de un blog de Steamworks Development que evita culpar a nada en concreto, más allá de un problema amplio y difuso: el aumento del número de envíos. Valve ya había advertido de que las aprobaciones en Steam serían más lentas por un número abrumador de envíos, lo que hizo que muchos no llegaran a sus fechas de lanzamiento previstas."
+        },
+        {
+          "t": "p",
+          "x": "Valve está contratando personal adicional e incorporando nuevas herramientas para agilizar los procesos de revisión y aprobación, y estudia otros cambios en el proceso de envío \"para aumentar la probabilidad de que las builds superen la revisión en el primer envío\"."
+        },
+        {
+          "t": "p",
+          "x": "La cancelación supone un quebradero de cabeza para los desarrolladores, muchos de los cuales ven crecer mucho sus listas de deseos durante el evento. Valve no puede decir cuándo volverá Steam Next Fest, ni si volverá; su único comentario sobre el futuro es que habrá una actualización a principios de 2027."
+        }
+      ]
     }
   }
 }

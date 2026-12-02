@@ -13233,6 +13233,143 @@
           "x": "Que toda la criptografía de clave pública esté condenada depende de la cuestión abierta ‘P = NP’, y la mayoría de los investigadores lo considera improbable. A principios de esta semana, Anthropic y OpenAI anunciaron resultados en informática teórica que sugieren que muchos problemas similares podrían ser difíciles de resolver; Ryan Williams, del MIT, afirma que uno de ellos “parece ofrecer un marco completamente nuevo para demostrar límites de la computación eficiente”."
         }
       ]
+    },
+    "science/robotic-2d-heterostack-lab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
+          "cap": "Fig. 1: Automatización AI-assisted (asistida por IA) para el ensamblaje de materiales 2D twistrónicos."
+        },
+        {
+          "t": "p",
+          "x": "Los nanomateriales apilados a demanda, como los compuestos laminares de van der Waals bidimensionales (2D) ensamblados con rotación, ofrecen una plataforma versátil para la simulación cuántica y la exploración de fases electrónicas exóticas. Sin embargo, estos nanoensamblajes siguen limitados en gran medida a procesos ineficientes y manuales."
+        },
+        {
+          "t": "p",
+          "x": "Aquí presentamos un sistema de automatización inteligente dedicado a fabricar apilamientos de van der Waals, que sigue el protocolo más avanzado para la transferencia en seco de materiales 2D exfoliados. El sistema emplea además los metadatos generados en cada procedimiento de apilamiento automatizado para realizar aprendizaje por refuerzo y mejorar así su rendimiento de forma continua."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig3_HTML.png",
+          "cap": "Fig. 3: Aprendizaje por refuerzo basado en los metadatos de apilamientos vdW."
+        },
+        {
+          "t": "p",
+          "x": "Como demostración concreta, fabricamos grafeno bicapa retorcido, conocido por su difícil preparación, y mostramos su superconductividad no convencional cerca del ángulo mágico. Nuestro trabajo podría allanar el camino para la fabricación de alto rendimiento de nanomateriales de baja dimensión, incluidas heteroestructuras twistrónicas, en las que la minería de datos integrada y la inteligencia artificial podrían acelerar el descubrimiento de nuevos fenómenos físicos."
+        }
+      ]
+    },
+    "science/princeton-living-neuron-computer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+          "cap": "Científicos han creado un dispositivo de computación alimentado por células cerebrales vivas que podría ser clave para una IA mucho más eficiente en energía. Crédito: Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de Princeton University desarrollaron un dispositivo de computación que integra células cerebrales vivas con electrónica avanzada en una estructura tridimensional. En lugar de cultivos planos o agrupaciones estimuladas desde fuera, el equipo incrustó la electrónica directamente en la red neuronal viva: una malla 3D de cables metálicos microscópicos y electrodos sobre un recubrimiento de epoxi fino y flexible permitió que decenas de miles de neuronas crecieran hasta formar una red extensa. Los resultados se publicaron en Nature Electronics."
+        },
+        {
+          "t": "p",
+          "x": "El equipo observó el desarrollo de la red durante más de seis meses y entrenó un algoritmo para identificar distintos patrones de pulsos eléctricos. El sistema distinguió con éxito patrones que diferían en su disposición espacial y en su temporización."
+        },
+        {
+          "t": "p",
+          "x": "“El verdadero cuello de botella de la IA en el futuro cercano es la energía”, dijo Fu. “Nuestro cerebro consume solo una fracción diminuta, alrededor de una millonésima, de la energía que consumen los sistemas de IA actuales para realizar tareas similares”."
+        }
+      ]
+    },
+    "science/melbourne-diffxp3-landslide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
+          "cap": "Antiguo deslizamiento en la aldea de Kimtang, en el centro de Nepal. Crédito: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "En un estudio publicado en ISPRS Journal of Photogrammetry and Remote Sensing, investigadores de la University of Melbourne describen DiƒƒX-P3, un marco de IA generativa que aprovecha lo aprendido en taludes monitorizados previamente para prever cómo podría evolucionar la inestabilidad del terreno en un lugar nuevo."
+        },
+        {
+          "t": "p",
+          "x": "“Un gran problema es que los registros de monitoreo de deslizamientos suelen ser cortos, ruidosos o estar espaciados de forma irregular”, dijo la investigadora principal, Antoinette Tordesillas."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo-1.jpg",
+          "cap": "Aldea de Kimtang, en el centro de Nepal. Crédito: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "DiƒƒX-P3 combina la física del comportamiento de los taludes, el conocimiento previo de deslizamientos históricos y la predicción probabilística para generar múltiples escenarios futuros posibles. Con datos de radar terrestre y de satélite, predijo movimientos acelerados de taludes en cuatro lugares que nunca había visto, entre ellos Cape Tribulation, en Australia, y Xinmo, en China, y superó a los enfoques más avanzados actuales."
+        },
+        {
+          "t": "p",
+          "x": "“Los pronósticos siempre conllevan incertidumbre, sobre todo en eventos raros y en regiones con pocas observaciones”, dijo Tordesillas. La investigación la dirigió la University of Melbourne junto con GroundProbe (Orica) y la University of Florence."
+        }
+      ]
+    },
+    "science/chime-frb-ml-repeaters": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Las ráfagas rápidas de radio que destellan una sola vez y las que se repiten podrían estar más emparentadas de lo que parece. Al analizar con aprendizaje automático no supervisado 4,527 ráfagas del segundo catálogo CHIME/FRB, un equipo dirigido por el Prof. Xin Zhang, de la Northeastern University (China), descubrió que las fuentes repetidoras conocidas a veces producen ráfagas brillantes y de banda ancha casi indistinguibles de los eventos únicos. El estudio se publicó en SCIENCE CHINA Physics, Mechanics & Astronomy."
+        },
+        {
+          "t": "p",
+          "x": "Ocho propiedades medidas por subráfaga se introdujeron en UMAP, que las proyectó en un mapa 2D, y luego HDBSCAN encontró agrupaciones naturales. A los algoritmos nunca se les indicó qué ráfagas procedían de fuentes repetidoras."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+          "cap": "Proyección UMAP bidimensional de 4,527 ráfagas (subráfagas) del segundo catálogo CHIME/FRB, con los grupos identificados por HDBSCAN."
+        },
+        {
+          "t": "p",
+          "x": "De las 1,154 ráfagas procedentes de 83 fuentes repetidoras confirmadas, 1,090, alrededor del 94 por ciento, quedaron en un grupo «de tipo repetidor». Unas 64, alrededor del 6 por ciento, cayeron en el grupo de tipo no repetidor; los investigadores las llaman «repetidoras atípicas»."
+        },
+        {
+          "t": "p",
+          "x": "El estudio señala dos filtros observacionales. El primero es la distancia: a mayor distancia, solo las ráfagas más brillantes superan el límite de detección, y las más brillantes tienen más probabilidades de parecer de banda ancha."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8857d654-f810-47bd-87e2-5e96d7d69a3b/Rendition/low-res/Content/Public",
+          "cap": "Las ráfagas rápidas de radio lejanas deben ser más brillantes para detectarse, lo que favorece las ráfagas brillantes de banda ancha que parecen eventos únicos"
+        },
+        {
+          "t": "p",
+          "x": "El segundo es el tiempo de observación limitado: el 88.1 por ciento de los candidatos únicos del grupo de tipo repetidor tiene una probabilidad de pasar inadvertido superior a 0.8, que sube al 95.5 por ciento al considerar el umbral de detección. Los autores subrayan que esto no demuestra que todas las FRBs compartan un origen ni descarta eventos genuinamente únicos."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/eec4cb5b-5b9b-452b-80f1-4657bc10a2da/Rendition/low-res/Content/Public",
+          "cap": "Con las condiciones de observación actuales, probablemente se habrían pasado por alto las segundas ráfagas de la mayoría de las candidatas a ráfagas rápidas de radio repetidoras"
+        }
+      ]
+    },
+    "science/anthropic-lattice-attack-papers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+          "cap": "Con ayuda de la IA, los investigadores hallaron una nueva forma de superar las defensas levantadas contra los ordenadores cuánticos, al menos en teoría. Cagkan Sayin/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Tras días de especulación sobre una IA capaz de romper el cifrado, Anthropic ha dado a conocer un avance, aunque sus implicaciones son más teóricas que prácticas. Según un artículo de Anthropic, los investigadores encontraron un algoritmo que resuelve un problema de hace 14 años que sustenta los esquemas de cifrado diseñados para resistir ordenadores cuánticos potentes."
+        },
+        {
+          "t": "p",
+          "x": "Según confirmó un grupo de criptógrafos, Anthropic resolvió más rápido de lo esperado un tipo de problema de retículos llamado module learning with errors (aprendizaje con errores en módulos). El algoritmo solo puede ejecutarse en un ordenador cuántico y es “galáctico” (galactic): con los tamaños de problema que se usan en criptografía sigue siendo mucho más lento que adivinar el secreto por fuerza bruta. Anthropic rompió un supuesto matemático sin comprometer necesariamente la seguridad de los esquemas basados en él."
+        },
+        {
+          "t": "p",
+          "x": "Chris Peikert, de la University of Michigan y miembro del Cryptography Incident Review Group (CIRG), cree que los retículos siguen siendo prometedores, sobre todo porque Anthropic no atacó el problema LWE original. “Este algoritmo no debe descartarse de entrada”, afirma, aunque harían falta “ideas nuevas sustanciales” para que se acercara a ser una amenaza práctica. En julio, una versión preliminar del modelo Claude Mythos de Anthropic ayudó a los investigadores a descubrir un ataque contra HAWK, un esquema de firma que el NIST había considerado prometedor."
+        }
+      ]
     }
   }
 }

@@ -12794,6 +12794,143 @@
           "x": "所有公钥密码是否注定失效，取决于悬而未决的“P = NP”问题，而大多数研究者认为这不太可能。本周早些时候，Anthropic和OpenAI公布了理论计算机科学方面的成果，表明许多类似问题可能难以求解；MIT的瑞安·威廉姆斯（Ryan Williams）说，其中一项结果“似乎为证明高效计算的局限提供了全新的框架”。"
         }
       ]
+    },
+    "science/robotic-2d-heterostack-lab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
+          "cap": "Fig. 1: 用于组装转角电子学2D材料的AI-assisted（AI辅助）自动化。"
+        },
+        {
+          "t": "p",
+          "x": "按需堆叠的纳米材料，例如经旋转组装的二维（2D）van der Waals（范德华）层状化合物，为量子模拟和奇异电子相的探索提供了多用途平台。然而，此类纳米组装在很大程度上仍局限于低效的人工操作流程。"
+        },
+        {
+          "t": "p",
+          "x": "我们在此提出一套专门用于制备van der Waals堆叠结构的智能自动化系统，它遵循剥离2D材料干法转移的最先进流程。该系统还利用每次自动堆叠过程生成的元数据进行强化学习，从而持续提升自身性能。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig3_HTML.png",
+          "cap": "Fig. 3: 基于vdW堆叠元数据的强化学习。"
+        },
+        {
+          "t": "p",
+          "x": "作为具体演示，我们制备了以制备难度大著称的转角双层石墨烯，并展示了其在魔角附近的非常规超导性。我们的工作可能为包括转角异质结构在内的低维纳米材料的高通量制备铺平道路，其中集成的数据挖掘与人工智能有望加速新物理现象的发现。"
+        }
+      ]
+    },
+    "science/princeton-living-neuron-computer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+          "cap": "科学家打造了一种由活体脑细胞驱动的计算设备，或可成为大幅提升AI能效的关键。图片来源：Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Princeton University的研究人员开发出一种计算设备，在立体结构中将活体脑细胞与先进电子器件融为一体。团队没有采用平面培养或外部刺激的细胞团，而是把电子器件直接嵌入活体神经网络：在薄而柔韧的环氧树脂涂层上，用微型金属导线和电极构成3D网格，让数万个神经元长成庞大的网络。研究结果发表于Nature Electronics。"
+        },
+        {
+          "t": "p",
+          "x": "团队观察网络发育超过六个月，并训练算法识别不同的电脉冲模式。系统成功区分了空间排布和时间上不同的模式。"
+        },
+        {
+          "t": "p",
+          "x": "“近期AI真正的瓶颈是能源，”Fu说，“我们的大脑完成类似任务所消耗的电力，只是当今AI系统的极小一部分——约百万分之一。”"
+        }
+      ]
+    },
+    "science/melbourne-diffxp3-landslide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
+          "cap": "Nepal（尼泊尔）中部Kimtang村的历史滑坡遗址。图片来源：The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "在发表于ISPRS Journal of Photogrammetry and Remote Sensing的一项研究中，University of Melbourne的研究人员介绍了生成式AI框架DiƒƒX-P3。它利用从以往监测过的边坡中获得的经验，预测新地点的地面失稳可能如何演变。"
+        },
+        {
+          "t": "p",
+          "x": "“一大问题在于，滑坡监测记录往往很短、噪声多或间隔不均，”首席研究员Antoinette Tordesillas说。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo-1.jpg",
+          "cap": "Nepal（尼泊尔）中部Kimtang村。图片来源：The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "DiƒƒX-P3结合了边坡行为的物理规律、历史滑坡的先验知识和概率预测，生成多种可能的未来情景。借助地基雷达和卫星数据，它预测了四个从未见过的地点的边坡加速移动，包括Australia（澳大利亚）的Cape Tribulation和China（中国）的Xinmo，表现优于当前最先进的方法。"
+        },
+        {
+          "t": "p",
+          "x": "“预测总伴随着不确定性，尤其是对罕见事件和观测稀少的地区，”Tordesillas说。该研究由University of Melbourne牵头，GroundProbe（Orica）和University of Florence参与。"
+        }
+      ]
+    },
+    "science/chime-frb-ml-repeaters": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "只闪一次的快速射电暴与会重复的快速射电暴，关系可能比看上去更近。China（中国）Northeastern University（东北大学）的Prof. Xin Zhang带领团队，用无监督机器学习分析了第二版CHIME/FRB星表中的4,527个暴发，发现已知重复源有时会产生明亮的宽带暴发，几乎与单次事件无法区分。该研究发表于SCIENCE CHINA Physics, Mechanics & Astronomy。"
+        },
+        {
+          "t": "p",
+          "x": "每个子暴的八项测量属性被输入UMAP，投影到2D图上，随后由HDBSCAN找出自然分组。算法从未被告知哪些暴发来自重复源。"
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+          "cap": "第二版CHIME/FRB星表中4,527个暴发（子暴）的二维UMAP投影，聚类由HDBSCAN识别。"
+        },
+        {
+          "t": "p",
+          "x": "在来自83个已确认重复源的1,154个暴发中，有1,090个、约94%落入“类重复”组。另有约64个、约百分之六落入类非重复组，研究人员称之为“非典型重复源”。"
+        },
+        {
+          "t": "p",
+          "x": "研究指出了两种观测筛选效应。其一是距离：距离越远，只有最亮的暴发才能越过探测极限，而越亮的暴发越可能呈现宽带特征。"
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8857d654-f810-47bd-87e2-5e96d7d69a3b/Rendition/low-res/Content/Public",
+          "cap": "遥远的快速射电暴必须更亮才能被探测到，这使看起来像单次事件的明亮宽带暴发更占优势"
+        },
+        {
+          "t": "p",
+          "x": "其二是有限的观测时间：类重复组中88.1%的单次候选体漏检概率高于0.8，计入探测阈值后升至95.5%。作者强调，这既不能证明所有FRBs同源，也不能排除真正的单次事件。"
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/eec4cb5b-5b9b-452b-80f1-4657bc10a2da/Rendition/low-res/Content/Public",
+          "cap": "在当前观测条件下，大多数候选重复快速射电暴的第二次暴发很可能被漏掉了"
+        }
+      ]
+    },
+    "science/anthropic-lattice-attack-papers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+          "cap": "研究人员借助AI，找到了一条越过为抵御量子计算机而筑起的防线的新路径——至少在理论上如此。Cagkan Sayin/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "在外界猜测AI破解加密数日之后，Anthropic公布了一项突破，不过其意义更多是理论上的，而非实际上的。根据Anthropic的一篇论文，研究人员找到了一种算法，解决了一个已有14年历史的问题，而这个问题正是旨在抵御强大量子计算机的加密方案的基础。"
+        },
+        {
+          "t": "p",
+          "x": "经一组密码学家确认，Anthropic以快于预期的速度解决了一类名为module learning with errors（模块带误差学习）的格问题。该算法只能在量子计算机上运行，而且是“银河级”（galactic）的：在密码学所用的问题规模下，它仍远慢于暴力猜测密钥。Anthropic打破了一个数学假设，但并不一定损害建立在其上的方案的安全性。"
+        },
+        {
+          "t": "p",
+          "x": "Cryptography Incident Review Group（CIRG）成员、University of Michigan（密歇根大学）的Chris Peikert认为格依然前景可期，尤其是因为Anthropic并未攻击原始的LWE问题。他说：“这个算法不应被轻易否定。”但要接近实际威胁，还需要“实质性的新想法”。七月，Anthropic的Claude Mythos模型预览版曾帮助研究人员发现了针对HAWK的攻击，HAWK是NIST曾看好的一种签名方案。"
+        }
+      ]
     }
   }
 }

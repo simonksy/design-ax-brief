@@ -1,102 +1,102 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "design",
   "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "PTC adds AI tools to Creo and Onshape workflows",
-      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
-      "source": "Engineering.com",
+      "title": "Arkio 3.0: VR’s second act starts in the browser",
+      "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+      "source": "AEC Magazine",
+      "category": "vr",
+      "tool": "VR Prototype",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "published_iso": "2026-12-02T16:55:21+00:00",
+      "og_image": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+      "excerpt": "Arkio 3.0: VR’s second act starts in the browser. Pairs a purpose-built volumetric modelling kernel with agentic AI.",
+      "rationale": "New major release: Arkio moves spatial/VR massing into the browser with an AI design agent (massing from plans, sketches, briefs) and a rendering agent. A concrete tool change for architects, and it covers the vr category."
+    },
+    {
+      "title": "November 2026 Product Update – What’s New",
+      "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+      "source": "Autodesk Fusion Blog",
       "category": "cad",
       "tool": "Text-to-CAD",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-12-01T14:09:04Z",
-      "og_image": null,
-      "excerpt": "At PTC NEXT Barcelona, PTC added a model-aware Creo AI Assistant to Creo 2027 (reads 3D model data plus attached specs, AI-generated tables, prompt-based AI renderings for design review) and Onshape Agents that build and test custom features, automate import/export and edit properties under permission controls and audit trails, plus prompt-driven AI Quick Render.",
-      "rationale": "Major CAD vendor ships a model-aware AI assistant in Creo 2027 and its own Onshape Agents. A direct change to product-design workflows, and distinct from the 09-17 third-party SimScale agent inside Onshape."
+      "published_iso": "2026-11-30T18:21:31-08:00",
+      "og_image": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg",
+      "excerpt": "Autodesk Assistant expands in Fusion: swap components by natural language, search Fusion data and turn a design into a PowerPoint deck; plus collaborative editing and model-based definition updates.",
+      "rationale": "Primary vendor release notes: Autodesk Assistant in Fusion gains natural-language component replacement, data search and design-to-deck generation. Product designers can use it the next day."
     },
     {
-      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "source": "The Decoder",
+      "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+      "url": "https://bfl.ai/blog/textur1-graswald",
+      "source": "Black Forest Labs",
+      "category": "render",
+      "tool": "KeyShot",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-12-02T11:00:00.000Z",
+      "og_image": "https://bfl.ai/api/og/blog/textur1-graswald",
+      "excerpt": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image.",
+      "rationale": "New product launch from the FLUX maker: on-model fashion imagery that keeps garment detail (texture, print). Relevant to fashion and product-visualisation designers, and it covers the render category."
+    },
+    {
+      "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+      "source": "Engadget",
       "category": "workflow",
       "tool": "AI Workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "published_iso": "2026-12-01T12:28:12Z",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
-      "excerpt": "OpenAI's Codex can now control a browser and desktop inside Codex Cloud, so it can build a web app, open it, click through the UI and test it on its own. Agent-driven front-end build/QA loop.",
-      "rationale": "New capability release: the coding agent now clicks through and tests the UI it built. That closes the front-end build-and-QA loop for designers who prototype in code."
+      "published_iso": "2026-12-02T16:00:00+00:00",
+      "og_image": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+      "excerpt": "Creators who don’t disclose AI use will have their reach reduced on Facebook and Instagram.",
+      "rationale": "New platform rule: designers and creators who post realistic AI imagery on Instagram/Facebook without the AI label will lose reach. It directly changes how AI-made visual work is published. Assigned to design only by the orchestrator."
     },
     {
-      "title": "Do AI models design apps that look native?",
-      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
-      "source": "UX Collective",
-      "category": "figma",
-      "tool": "Figma",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "published_iso": "2026-12-01T11:49:27Z",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-      "excerpt": "A designer asked six AI models to design the same apps and measured the screens: they draw 'native', but dated: Android as of 2021 and iPhone before iOS 26, even when prompted with the platform, as design-with-AI guides advise.",
-      "rationale": "An original small study with a takeaway designers can use right away: AI-generated UI defaults to outdated platform conventions even when you prompt for the platform, so check the output against current platform guidelines."
-    },
-    {
-      "title": "Adobe's design team used Firefly Boards and Photoshop to create the vivid world of MAX Sneaks — in record time",
-      "url": "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks",
-      "source": "Adobe Blog",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "published_iso": "2026-12-01T15:20:00Z",
-      "og_image": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-      "excerpt": "Adobe's event design lead describes how a three-person team used Firefly Boards as a shared AI canvas (live cursors, generation history) to explore the candy-factory x bake-off world for MAX 2026 Sneaks before moving to 3D, Photoshop and After Effects for multi-storey screens.",
-      "rationale": "A first-hand case study of a design team using an AI moodboard canvas for ideation before handing off to 3D and Photoshop. A different story from the 11-11 MAX product-launch card: this is how the tools were used, not what was released."
-    },
-    {
-      "title": "When GenAIs color brew for color deficiency",
-      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
-      "source": "UX Collective",
-      "category": "tokens",
-      "tool": "Design Tokens",
+      "title": "Aircad: back to first principles",
+      "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+      "source": "AEC Magazine",
+      "category": "cad",
+      "tool": "Text-to-CAD",
       "accent": "#2ec5c5",
-      "motif": "swatch",
-      "published_iso": "2026-12-01T11:49:00Z",
-      "og_image": "https://cdn-images-1.medium.com/max/1836/1*2HeaP8Djgt2QICRiBfw69A.png",
-      "excerpt": "Shows that generative AI systems asked for color-deficiency-safe palettes mostly fall back on the long-standing ColorBrewer suggestions. AI and accessible color/palette tokens.",
-      "rationale": "Practical accessibility finding for palette and token work: AI tools asked for colour-blind-safe palettes mostly fall back to ColorBrewer, so designers know what they are really getting. Covers the tokens category."
+      "motif": "cube",
+      "published_iso": "2026-12-02T16:28:26+00:00",
+      "og_image": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg",
+      "excerpt": "Browser-based 2D drafting, 3D solid modelling, visual version diffs, and an agentic command line",
+      "rationale": "A new browser CAD tool whose 'Ask' agent edits drawings via its JS API and shows a visual diff before applying the change. That gives designers a reviewable way to let an agent edit drawings. Second cad card, so it gets palette accent #2ec5c5."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/": {
+      "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/": {
         "verdict": "new",
-        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-agent-within-onshape/",
+        "nearest": "https://aecmag.com/cad/rayon-v4-a-different-bet-on-the-future-of-cad/",
         "new_action": ""
       },
-      "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": {
+      "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/": {
         "verdict": "new",
-        "nearest": "https://cursor.com/changelog/build-live-apps",
+        "nearest": "https://develop3d.com/ai/autodesks-most-ambitious-ai-play-yet/",
         "new_action": ""
       },
-      "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a": {
+      "https://bfl.ai/blog/textur1-graswald": {
         "verdict": "new",
-        "nearest": "https://uxdesign.cc/native-is-a-floor-not-a-ceiling-09bc4f27ddce",
+        "nearest": "https://microsoft.ai/news/introducing-mai-image-2-7/",
         "new_action": ""
       },
-      "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks": {
-        "verdict": "new",
-        "nearest": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
-        "new_action": ""
+      "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/": {
+        "verdict": "follow-up",
+        "nearest": "https://techcrunch.com/2026/11/17/instagrams-new-tool-for-creators-targets-unauthorized-reposts-and-ai-modified-videos/",
+        "new_action": "Meta announces a new enforcement policy: Facebook/Instagram accounts that post realistic AI content without the AI label will have their recommendation reach reduced."
       },
-      "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6": {
+      "https://aecmag.com/cad/aircad-back-to-first-principles/": {
         "verdict": "new",
-        "nearest": "https://uxdesign.cc/perplexity-diverges-with-color-cad28cbe7bad",
+        "nearest": "https://www.voxelmatters.com/tripo-ai-launches-agentic-canvas-for-node-based-3d-workflows/",
         "new_action": ""
       }
     },
-    "note": "Dropped per the binding brief: #1 Kling 4.0 4K HDR (assigned to movies only), #2 CineD roundup (leads with Kling, and MAGI-2 was already carded 11-26), #3 EBS AI animation block (already carded in movies 11-26), #17 ChatGPT optical-illusion ad critique (advertising opinion). Skipped on quality or overlap: #4 Dataland residency (would be an acceptable follow-up of the 06-27 Dataland card but scored lower than the preferred picks; Google Blog), #7 AWS Amplify/Kiro (developer-leaning, would make a third workflow card, and AWS Quick ran 12-01), #9 Figma Australia survey (vendor survey), #11/#12 DEV opinion/tutorial, #14 sherotree breakpoint tokens (same author's spacing token post ran 11-24 and the Select post 11-30; near-duplicate angle), #15/#16 ditoday analysis/column, #18 Runway Seedance tutorial (related to the 11-09 Seedance card), #19 AI Advantage short (no substance). Checked against design published_urls: no PTC/Creo, Codex browser-control, or the two UX Collective URLs. Outlets: Engineering.com, The Decoder, UX Collective x2, Adobe Blog (4 distinct). Categories: cad, workflow x2 (second gets palette accent #3b6bff), figma, tokens. Orchestrator: please confirm 'Codex browser/desktop control' and 'PTC Creo/Onshape Agents' are not in another section's archive (curator cannot grep cross-section)."
+    "note": "Dropped per the binding brief: #4 CineD Kling 4.0 roundup (Kling 4.0 ran in movies 12-02; MAGI-2 carded 11-26), #12 Slopaganda WOTY (already carded in books 12-02), #16 Gemini 4 Live (assigned to gadgets only). Skipped on score or overlap: #2 Cursor to Grok Build (corporate rebrand/business noise), #3 AWS Amplify/Kiro (developer-leaning; AWS Quick ran 12-01), #8 PLIERA at BIM World (same platform as the 11-20 aecmag 'Pliera: a new BIM 2.0' card, no new release, so dropped as a duplicate), #10/#11 DEV MCP tutorials (same author; #11 is close to the 11-28 dev.to real-components post and to the sherotree token posts), #1 Figma Australia survey (vendor survey), #13 Spotify Wrapped BTS opinion, #14 daa Copilot case study, #17 Art&Graft branding case, #18 Margin concept, #19 Premiere Automation Agent plugin, #20 Dataland residency (acceptable follow-up of the 06-27 Dataland card and assigned design-only, but it scored below Aircad on actionability). Outlets: AEC Magazine x2, Autodesk, Black Forest Labs, Engadget (4 distinct). Categories: vr, cad x2 (second gets #2ec5c5), render, workflow. Cross-section: the orchestrator assigned Meta AI-label penalty to design only. Curator could not grep archive.json for 'Arkio', 'Aircad', 'TEXTUR/Graswald' or 'Fusion November update'. Orchestrator please confirm none of these ran in another section."
   }
 }

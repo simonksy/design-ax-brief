@@ -14002,6 +14002,144 @@
           "x": "E Ink显示屏展示艺术作品的效果出奇地好，但最好还是只放名作。AI生成结果难以预料，还可能耗光免费积分，不过无需订阅这一点让Fraimic画布更具吸引力。"
         }
       ]
+    },
+    "gadgets/sony-camera-verify-photographers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "AI-generated图像的兴起让摄影师陷入尴尬境地：即便拍到了完美的照片，他们也可能不得不说服别人相信照片是真的。从December 2起，Sony通过Camera Verify将其Camera Authenticity Solution扩展至个人摄影师。该公司自2023年起一直向新闻机构提供认证技术。"
+        },
+        {
+          "t": "p",
+          "x": "Camera Verify会生成在线验证报告，摄影师可将其随社交媒体帖子一同分享，或直接发给客户。任何查看报告的人都能核实图像来源、查看检测到的编辑摘要，并了解报告由谁签发。"
+        },
+        {
+          "t": "p",
+          "x": "开始使用需要一台兼容相机和每年$24.99的数字签名许可，即便是每月含一个点数的免费方案也不例外。每月$7.99和$19.99的方案分别将额度提高到30和100个点数。共支持十款Sony相机，包括Alpha 7 IV、Alpha 7 V和FX3；支持JPEG和Sony RAW，不支持视频。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "兼容相机在拍摄时为照片添加数字签名，Sony还利用曝光时记录的深度信息，帮助判断摄影师拍下的是真实的三维主体，还是屏幕上显示的图像。某些条件下结果无法确定，而且即便是经过认证的照片，也无法表明场景是否经过摆拍或被断章取义地呈现。"
+        }
+      ]
+    },
+    "gadgets/amazon-ai-toys-pulled-screening": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Amazon已开始下架具备AI-powered对话功能的玩具。据NBC News报道，Amazon已建立新的筛查与审批流程，今后所有面向儿童的此类商品在上架前都需事先获批。"
+        },
+        {
+          "t": "p",
+          "x": "审核将聚焦数据隐私和儿童安全功能，特别是能过滤不适龄及露骨对话的功能，以及完善的家长控制和监护人查看、删除孩子数据的能力。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "在NBC News调查之后，Walmart、Target和Macy’s与Amazon一起，从各自网店下架了一款AI毛绒玩具。November下旬，150多个儿童权益组织致信Amazon和eBay，敦促其停止销售内置AI聊天机器人的玩具。U.S. PIRG Education Fund的一项研究发现，一些AI玩具在长时间聊天中可能被引导进入露骨的性对话，许多产品对语音录音和人脸识别数据也没有明确政策。"
+        },
+        {
+          "t": "p",
+          "x": "“能把聊天机器人塞进某样东西，并不意味着就应该这么做。”PIRG的R.J. Cross说。"
+        }
+      ]
+    },
+    "gadgets/gemini-4-live-voice-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "继上月推出Neon之后，Google又发布Gemini 4 Live和Gemini 4 Live Translate，以“提供更快、更自然的实时互动”。与September推出的3.8 Live相比，Gemini 4 Live“将首个音频响应时间缩短3x 以上”，从超过一秒降至0.39秒，并新增可调思考级别、实时视觉响应、自定义声音复制和“面向开发者的主动视频”。"
+        },
+        {
+          "t": "p",
+          "x": "它已在巴西、印度、印度尼西亚、韩国、UK和US的Gemini应用中支持带当地口音的新声音，还驱动Antigravity的Voice Mode，以及AI Mode中Search Live的“一目了然的视觉响应”，未来几周将在全球推出。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini 4 Live将随下周发布的Android XR音频眼镜上线，提供“当你询问周围世界时，按需的摄像头与语音协助”。Gemini 4 Live Translate将70多种语言的实时翻译启动时间缩短“近一半”，惠及搭配耳机使用的Google Translate和Google Meet语音翻译。"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+        }
+      ]
+    },
+    "gadgets/rollme-maxview-ai-glasses": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rollme发布了MaxView智能眼镜，在普通镜框中装入摄像头和一些AI软件。这是一款平价产品，主打免手持拍照和语言翻译，而非增强现实显示。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+          "cap": "Rollme MaxView智能眼镜"
+        },
+        {
+          "t": "p",
+          "x": "MaxView采用20-megapixel Sony IMX388D传感器，可拍摄2592 x 1936像素视频，并支持电子防抖（EIS）。处理由V881芯片负责，支持Wi-Fi 6。"
+        },
+        {
+          "t": "p",
+          "x": "说出“Hey, Cyan!”即可唤醒内置语音助手，它能回答基本问题，或识别你正在看的东西，如文字或植物。Rollme称其实时翻译功能支持139种语言。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+        },
+        {
+          "t": "p",
+          "x": "开放式扬声器采用定向音频，并配有用于通话的双麦克风。据称340mAh电池可支持约六小时音乐播放或七小时通话。41-gram的TR90镜框具备IPX4防护等级。"
+        },
+        {
+          "t": "p",
+          "x": "MaxView现已在Rollme官网上架，首发价$119.99，可选防蓝光镜片、有色太阳镜片或变色镜片。"
+        }
+      ]
+    },
+    "gadgets/meta-muse-charm-onsale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Meta Connect 2026上展示的Muse Charm设备照片。"
+        },
+        {
+          "t": "p",
+          "x": "Meta公布其AI设备Muse Charm售价为$299，用户现在只需向Muse AI助手提出请求即可下单。据Bloomberg报道，该设备将于周四在Meta门店上市。"
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm是一款带屏幕的小巧设备，外观颇像一只AI-focused的电子宠物Tamagotchi。其构想是让用户通过这台设备与Muse AI助手对话，而不必掏出手机、在应用或浏览器中输入，或使用智能眼镜。"
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm兼容iPhone和Android。不过，Muse Charm附带12个月的Verizon 5G服务且不额外收费，因此在远离手机或没有Wi-Fi时也能使用。Muse Charm续航最长可达24小时，配有前后摄像头，并具备IP54防溅防尘等级。"
+        },
+        {
+          "t": "p",
+          "x": "Meta此前已允许用户用开源硬件自制Muse设备，并专门建了一个网站展示制作方法。我的同事Sean Hollister就真的给自己做了一台。"
+        }
+      ]
     }
   }
 }

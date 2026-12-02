@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-02",
-  "section": "books",
-  "media": [
-    {
-      "id": "books-oup-slopaganda-woty",
-      "type": "image",
-      "src": "pipeline/media/books-oup-slopaganda-woty.jpg"
-    },
-    {
-      "id": "books-meta-canada-authors-ruling",
-      "type": "image",
-      "src": "pipeline/media/books-meta-canada-authors-ruling.jpg"
-    },
-    {
-      "id": "books-kdp-stablecoin-payouts",
-      "type": "image",
-      "src": "pipeline/media/books-kdp-stablecoin-payouts.jpg"
-    },
-    {
-      "id": "books-minjinlee-anthropic-optout",
-      "type": "image",
-      "src": "pipeline/media/books-minjinlee-anthropic-optout.jpg"
-    },
-    {
-      "id": "books-jbpa-nippan-inquiry",
-      "type": "image",
-      "src": "pipeline/media/books-jbpa-nippan-inquiry.jpg"
-    }
-  ]
-}
+{"date":"2026-12-03","section":"books","media":[
+{"id":"books-idf-manuels-ia-tender","type":"image","src":"pipeline/media/books-idf-manuels-ia-tender.jpg"},
+{"id":"ichitaro2027-enpitsu","type":"image","src":"pipeline/media/ichitaro2027-enpitsu.png"},
+{"id":"books-sacem-ia-livre","type":"image","src":"pipeline/media/books-sacem-ia-livre.jpg"},
+{"id":"ai-agent-directories-friedman","type":"svg"},
+{"id":"epub-builder-by-ai","type":"image","src":"pipeline/media/epub-builder-by-ai.png"}
+]}

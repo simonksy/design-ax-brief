@@ -1,53 +1,87 @@
 {
   "section": "marketing",
-  "now_iso": "2026-12-01T22:00:34Z",
+  "now_iso": "2026-12-02T22:00:59Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Cyber Monday raked in sales as shoppers sought out electronics",
-      "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
-      "source": "Retail Dive",
-      "published_iso": "2026-12-01T17:15:00+00:00",
-      "excerpt": "Adobe's final count puts U.S. Cyber Monday online spend at a record $15.6B (+9.5%); AI-referred traffic to retail sites rose sharply and converted 72% better than non-AI traffic, while Salesforce saw global AI referral traffic up 138% in the first half of the day.",
-      "og_image": "https://imgproxy.divecdn.com/zCrWl4eisy4fijhnyaPYxMfBNcElviCTcVxIj1Pqd4w/g:nowe:107:24/c:3066:1732/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTc2NzAzLmpwZw==.webp",
-      "category": "marketing",
-      "history_match": {
-        "score": 0.195,
-        "date": "2026-11-27",
-        "url": "https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/",
-        "title": "AI Agent Traffic to Surge 150x This Cyber Week, Driven Mostly by Meta Muse",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
-      "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+      "title": "Google AI Disclosure: Ad Created Or Edited With AI",
+      "url": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
       "source": "Search Engine Roundtable",
-      "published_iso": "2026-12-01T07:41:00-05:00",
-      "excerpt": "Google's UCP-powered agentic checkout inside AI Mode, previously U.S.-only, now lets searchers in Australia and India buy products without leaving Search.",
-      "og_image": "https://images.seroundtable.com/google-ai-mode-checkout-WjsqpTyP.png",
+      "published_iso": "2026-12-02T07:31:00-05:00",
+      "excerpt": "Google Ads is showing a new label format on ads reading 'AI Disclosure: Ad created or edited with AI', extending its existing made-with-AI / edited-with-AI labelling.",
+      "og_image": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg",
       "category": "marketing",
       "history_match": {
-        "score": 0.338,
-        "date": "2026-11-07",
-        "url": "https://www.searchenginejournal.com/google-brings-ucp-direct-checkout-to-ai-mode-in-canada/595882/",
-        "title": "Google Brings UCP Direct Checkout To AI Mode In Canada",
+        "score": 0.185,
+        "date": "2026-11-21",
+        "url": "https://www.seroundtable.com/bing-ads-made-with-ai-label-42579.html",
+        "title": "Bing & Microsoft Ads With Made With AI Label",
         "band": "related"
       }
     },
     {
-      "title": "Shopify merchants sell $18.1bn over Black Friday weekend, up 24%",
-      "url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-01T21:51:13+01:00",
-      "excerpt": "Shopify's BFCM total hit $18.1bn (+24%) and orders arriving from AI channels rose 6.6x year over year, though Shopify gives no base for the AI-channel figure.",
-      "og_image": "https://ppc.land/content/images/2026/12/shopify-bfcm-2026-18-1-billion-ai-channel-orders-robot-butler-growth-chart-hidden-base.jpg",
+      "title": "OpenAI hasn't ruled out ads in 'dots', its always-on AI assistant",
+      "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+      "source": "Digiday",
+      "published_iso": "2026-12-02T14:30:00+00:00",
+      "excerpt": "As dots rolls out to ChatGPT Plus, OpenAI said it is prioritising the organic experience for now but hasn't ruled out commercial placements in the assistant's proactive suggestions.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/05/openai-infrastructure-digiday.jpg",
       "category": "marketing",
       "history_match": {
-        "score": 0.265,
-        "date": "2026-11-28",
-        "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
-        "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
+        "score": 0.165,
+        "date": "2026-11-14",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
+        "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
+        "band": "related"
+      }
+    },
+    {
+      "title": "As brands chase cheaper ads, AI celebrity clones move from experiment to repeatable playbook",
+      "url": "https://digiday.com/podcasts/as-brands-chase-cheaper-ads-ai-celebrity-clones-move-from-experiment-to-repeatable-playbook/",
+      "source": "Digiday",
+      "published_iso": "2026-12-01T05:01:00+00:00",
+      "excerpt": "AI celebrity clones are becoming a scalable ad play as brands cut production costs and test consumer trust with disclosures.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday-Podcast_AI-Clone.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "published_iso": "2026-12-01T16:30:00Z",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing and revenue-operations workflows into ChatGPT and the dots agent through an updated Salesforce plugin.",
+      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.324,
+        "date": "2026-11-18",
+        "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+        "title": "Salesforce and Microsoft Announce Copilotforce, Bringing Salesforce Customer Context and Sales Workflows to Microsoft Copilot",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Former PubMatic Execs Launch A Startup To Connect Buying And Selling Agents",
+      "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+      "source": "AdExchanger",
+      "published_iso": "2026-12-02T11:00:19+00:00",
+      "excerpt": "Railu launched Wednesday to build neutral 'rails' for agentic advertising, letting buy-side and sell-side AI agents transact with pricing transparency for both sides.",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-featured.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
+      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
+      "source": "AdExchanger",
+      "published_iso": "2026-11-30T07:00:01+00:00",
+      "excerpt": "OpenAI's ChatGPT ads stack relies on an LLM 'orchestrator' that balances user value against advertiser value when deciding which ad to serve.",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2022/08/robot-comic-e1781757528159.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.243,
+        "date": "2026-11-24",
+        "url": "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
+        "title": "ChatGPT's Agent Writes Its Own Queries to Serve Ads. Advertisers Don't Get to See Them",
         "band": "related"
       }
     },
@@ -56,146 +90,89 @@
       "url": "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/",
       "source": "PPC Land",
       "published_iso": "2026-12-01T03:43:40+01:00",
-      "excerpt": "DataDome measured AI-agent traffic to retailers growing faster than human visits over Black Friday; Meta's Muse made 53% of agent traffic and 58% of weekend cart and checkout requests.",
+      "excerpt": "DataDome's Black Friday data: AI agent traffic on protected retail sites rose 47% vs 28% for humans, agent requests to checkout pages rose 77%, Meta's Muse made up 53% of agent traffic and ChatGPT drove 95% of AI-assistant-referred shopping sessions.",
       "og_image": "https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg",
       "category": "marketing",
       "history_match": {
-        "score": 0.232,
-        "date": "2026-11-14",
-        "url": "https://ppc.land/ai-agent-traffic-is-now-a-two-company-town-meta-and-openai/",
-        "title": "AI agent traffic is now a two-company town: Meta and OpenAI",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Clutch: 69% of marketers budget to show up inside AI assistants in 2027",
-      "url": "https://ppc.land/clutch-69-of-marketers-budget-to-show-up-inside-ai-assistants-in-2027/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-01T20:38:10+01:00",
-      "excerpt": "A Clutch survey of 411 U.S. marketers finds 69% plan 2027 budget to appear inside AI assistants, yet only 17% have a dedicated GEO budget and leadership backing sits at 48%.",
-      "og_image": "https://ppc.land/content/images/2026/12/clutch-2027-marketing-budgets-69-percent-ai-assistants-17-percent-geo-pitch-room-answer-machine-coins.jpg",
-      "category": "marketing"
-    },
-    {
-      "title": "As brands chase cheaper ads, AI celebrity clones move from experiment to repeatable playbook",
-      "url": "https://digiday.com/podcasts/as-brands-chase-cheaper-ads-ai-celebrity-clones-move-from-experiment-to-repeatable-playbook/",
-      "source": "Digiday",
-      "published_iso": "2026-12-01T05:01:00+00:00",
-      "excerpt": "AI clones of celebrities are becoming a scalable ad production play as brands cut costs and test consumer trust with disclosures.",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday-Podcast_AI-Clone.jpg",
-      "category": "marketing"
-    },
-    {
-      "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
-      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
-      "source": "AdExchanger",
-      "published_iso": "2026-11-30T07:00:01+00:00",
-      "excerpt": "OpenAI's ads stack relies on an LLM 'orchestrator' that balances user value against advertiser value when choosing which ChatGPT ad to serve. Note: orchestrator was carded 11-24; only new mechanics are new.",
-      "og_image": "https://www.adexchanger.com/wp-content/uploads/2022/08/robot-comic-e1781757528159.jpg",
-      "category": "marketing",
-      "history_match": {
-        "score": 0.245,
-        "date": "2026-11-24",
-        "url": "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "title": "ChatGPT's Agent Writes Its Own Queries to Serve Ads. Advertisers Don't Get to See Them",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "source": "The Decoder",
-      "published_iso": "2026-12-01T18:19:21+00:00",
-      "excerpt": "An internal strategy paper reported by Business Insider says Google wants Search to become a personal AI agent from 2027 that shops and calls businesses, raising open questions for Google's ad business.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
-      "category": "marketing",
-      "history_match": {
-        "score": 0.208,
-        "date": "2026-11-18",
-        "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-        "title": "Daydream's new AI agent acts as your personal stylist — and can shop for you, too",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Retailers See AI Shoppers but Still Can’t Connect Visits to Sales",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/retailers-see-ai-shoppers-but-still-cant-connect-visits-to-sales/",
-      "source": "PYMNTS",
-      "published_iso": "2026-12-01T09:01:46+00:00",
-      "excerpt": "Shoppers increasingly discover retailers via AI agents but complete purchases elsewhere, leaving retailers unable to attribute AI-driven visits to sales.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB3-AI-shoppers-prompt-economy.jpg",
-      "category": "marketing",
-      "history_match": {
-        "score": 0.221,
+        "score": 0.342,
         "date": "2026-11-03",
-        "url": "https://www.searchenginejournal.com/google-search-chatgpt-ad-revenue-per-visit/595596/",
-        "title": "Google Search Ad Visits Out-Earned ChatGPT Ads In U.S.",
+        "url": "https://ppc.land/checkout-appears-in-25-of-ai-agent-sessions-vs-15-for-humans-clarity-finds/",
+        "title": "Checkout appears in 25% of AI agent sessions vs 15% for humans, Clarity finds",
         "band": "related"
       }
     },
     {
-      "title": "Black Friday’s Biggest Spenders Let AI Lead the Way",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/",
-      "source": "PYMNTS",
-      "published_iso": "2026-11-30T20:48:21+00:00",
-      "excerpt": "PYMNTS data: shoppers who used AI for all or most of their Black Friday purchases brought bigger budgets and filled bigger carts than other shoppers.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/11/Black-Friday-AI-shopping-1.jpg",
+      "title": "Similarweb's new AI agent tells marketers what to do, not just what happened",
+      "url": "https://ppc.land/similarwebs-new-ai-agent-tells-marketers-what-to-do-not-just-what-happened/",
+      "source": "PPC Land",
+      "published_iso": "2026-12-01T21:06:42+01:00",
+      "excerpt": "Similarweb launched Similarweb Cue, which turns its market estimates into recommendations, plans and draft marketing materials with agents that can carry out actions; early access now, full launch early 2027, pricing undisclosed.",
+      "og_image": "https://ppc.land/content/images/2026/12/similarweb-cue-ai-agent-marketing-recommendations-no-price-fortune-booth-automaton-disclaimer-scroll.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "Stripe and PayPal among 140-plus firms testing Visa's AI agent payments",
+      "url": "https://ppc.land/stripe-and-paypal-among-140-plus-firms-testing-visas-ai-agent-payments/",
+      "source": "PPC Land",
+      "published_iso": "2026-11-30T22:19:23+01:00",
+      "excerpt": "Visa expanded its Agentic Ready program (Visa Intelligent Commerce) to card-accepting businesses, with 140+ initial participants including Stripe, PayPal and Adyen, on top of 175+ issuers in 45 markets.",
+      "og_image": "https://ppc.land/content/images/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
       "category": "marketing",
       "history_match": {
-        "score": 0.229,
-        "date": "2026-11-30",
-        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "score": 0.242,
+        "date": "2026-11-08",
+        "url": "https://thepaypers.com/payments/news/visa-benchmark-tests-how-well-ai-agents-handle-shopping-tasks",
+        "title": "Visa launches benchmark for AI shopping agents",
         "band": "related"
       }
     },
     {
-      "title": "How Danone’s new CMO will integrate media with recommendation-led model",
-      "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/",
-      "source": "Marketing Dive",
-      "published_iso": "2026-11-30T14:00:00+00:00",
-      "excerpt": "Danone's new CMO Patricia Oliva explains how the food giant is adapting media and marketing for creators and LLM-driven recommendation.",
-      "og_image": "https://imgproxy.divecdn.com/CPWN7xi0-9-j_i2-9mplpLuTa3cpldXL3XyDqskN8Kg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm9kdWN0aW9uX3NpdGVfRGFub25lX1JvdHNlbGFhcl8tX091dHNpZGVfMi5qcGc=.webp",
+      "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4",
+      "url": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
+      "source": "Search Engine Journal",
+      "published_iso": "2026-11-30T17:30:50+00:00",
+      "excerpt": "New Performance Max campaigns will have landing-page image extraction on by default from Dec. 4, even when the account-level setting is off; advertisers must opt out per campaign.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/pmax-google-ads-featured.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.226,
+        "date": "2026-11-13",
+        "url": "https://ppc.land/google-ads-editor-2-14-turns-on-ai-max-by-default-for-new-search-campaigns/",
+        "title": "Google Ads Editor 2.14 turns on AI Max by default for new Search campaigns",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Apple Looks to Chatbots to Sell iPhones",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-looks-to-ai-chatbots-to-help-sell-its-devices/",
+      "source": "PYMNTS",
+      "published_iso": "2026-12-02T11:45:19+00:00",
+      "excerpt": "Apple is reportedly considering ways to let consumers buy its devices through AI chat interfaces, according to an Axios report.",
+      "og_image": "https://www.pymnts.com/wp-content/uploads/2025/12/Apple-Execs1.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "[단독] 'AI 피클' 결제에 카드사 골머리…대책 회의 열었지만 '고심'",
+      "url": "https://www.etnews.com/20261202000320",
+      "source": "전자신문",
+      "published_iso": "2026-12-02T14:22:43+09:00",
+      "excerpt": "여신금융협회가 2일 9개 카드사와 AI 에이전트 '피클'을 통한 카드결제 보안 대책 회의를 열었다. 피클 이용자가 빠르게 늘면서 대리 쇼핑·결제가 문제로 떠올랐다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.66367b5544294c23a6803b56a9b4d7d2_P1.png",
       "category": "marketing"
     }
   ],
   "dedup": {
-    "dropped": 4,
-    "kept": 11,
+    "dropped": 3,
+    "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 8,
+    "review": 7,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-02",
-      "title": "Microsoft lets advertisers set up to 40 guidelines for AI-written ads",
-      "url": "https://ppc.land/microsoft-lets-advertisers-set-up-to-40-guidelines-for-ai-written-ads/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Shopify Now Lets Stores Pay The Company Behind Your AI Shopping Agent",
-      "url": "https://www.searchenginejournal.com/shopify-now-lets-stores-pay-the-company-behind-your-ai-shopping-agent/594544/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Microsoft Bing Showing Ads Within Copilot AI Overviews",
-      "url": "https://www.seroundtable.com/bing-ads-copilot-ai-overviews-42416.html"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "OpenAI's ChatGPT Gets Wider Ads, Multi-Image Ads Expands, Expansion & More",
-      "url": "https://www.seroundtable.com/chatgpt-ads-update-42427.html"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Starbucks wants to use AI to show you a 'personalized digital menu' at the drive-thru",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1023440/starbucks-ai-personalized-menu-drive-thru"
-    },
     {
       "date": "2026-11-03",
       "title": "Amazon says more than 400M customers have used Alexa for Shopping in the last 12 months",
@@ -915,6 +892,31 @@
       "date": "2026-12-01",
       "title": "AI 에이전트로 티켓·체험단 선점?…형평성 논란에 플랫폼 '빗장'",
       "url": "https://www.etnews.com/20261130000307"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Clutch: 69% of marketers budget to show up inside AI assistants in 2027",
+      "url": "https://ppc.land/clutch-69-of-marketers-budget-to-show-up-inside-ai-assistants-in-2027/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Shopify merchants sell $18.1bn over Black Friday weekend, up 24%",
+      "url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+      "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
+      "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html"
     }
   ]
 }

@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-02",
-  "section": "science",
-  "media": [
-    {
-      "id": "anthropic-lattice-attack-papers",
-      "type": "image",
-      "src": "pipeline/media/anthropic-lattice-attack-papers.jpg"
-    },
-    {
-      "id": "epfl-matinvent-crystals",
-      "type": "image",
-      "src": "pipeline/media/epfl-matinvent-crystals.jpg"
-    },
-    {
-      "id": "openai-matrix-multiplication-bound",
-      "type": "image",
-      "src": "pipeline/media/openai-matrix-multiplication-bound.png"
-    },
-    {
-      "id": "google-genfocal-climate",
-      "type": "image",
-      "src": "pipeline/media/google-genfocal-climate.jpg"
-    },
-    {
-      "id": "pnas-groupthink-llm-agents",
-      "type": "image",
-      "src": "pipeline/media/pnas-groupthink-llm-agents.jpg"
-    }
-  ]
-}
+{"date":"2026-12-03","section":"science","media":[
+{"id":"epfl-luna-tissue-map","type":"image","src":"pipeline/media/epfl-luna-tissue-map.jpg"},
+{"id":"robotic-2d-heterostack-lab","type":"image","src":"pipeline/media/robotic-2d-heterostack-lab.png"},
+{"id":"princeton-living-neuron-computer","type":"image","src":"pipeline/media/princeton-living-neuron-computer.jpg"},
+{"id":"melbourne-diffxp3-landslide","type":"image","src":"pipeline/media/melbourne-diffxp3-landslide.jpg"},
+{"id":"chime-frb-ml-repeaters","type":"image","src":"pipeline/media/chime-frb-ml-repeaters.jpg"}
+]}

@@ -7127,6 +7127,121 @@
           "x": "Wix App Marketの掲載情報には四つのプランが並ぶ。Free(10クレジット、透かし入り)、Standard(55クレジット、月$10.00)、Pro(280クレジット、月$38.00)、Max(730クレジット、月$66.00)だ。動画一本に何クレジット使うかはリリースにも掲載情報にも記載がなく、リリースはアバター広告のAI表示にも触れていない。"
         }
       ]
+    },
+    "marketing/openai-salesforce-dots-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIはSalesforceとの提携を拡大し、新たな営業、マーケティング、収益運用のワークフローをChatGPTに取り込むとともに、より多くのSalesforce製品をOpenAIのモデルで動かす。Salesforceはまた、ChatGPT EnterpriseとCodexを全開発者とナレッジワーカーに提供する。"
+        },
+        {
+          "t": "p",
+          "x": "ベータ版として提供中の強化版Salesforceプラグインにより、ゴートゥーマーケット(go-to-market)チームはChatGPT上で音声を使って顧客情報を確認でき、継続中の業務をChatGPTまたはSlack上でOpenAIの能動的エージェントであるdotsに任せられる。プラグインはMarketing CloudとRevenue Cloudのワークフローに加え、新たなSales Cloudのスキルを追加する。パイプラインのリスク確認とフォローアップの下書き、ターゲットキャンペーンのレビュー用準備と成果の評価、Salesforceの承認プロセスを経る見積もりの作成・修正だ。"
+        },
+        {
+          "t": "p",
+          "x": "広告主はSalesforce Data 360を使い、ChatGPT Adsに起因するコンバージョンを測定することもできる。OpenAIのGPT-Liveモデルを搭載したSlack Voiceにより、誰もがSlackbotと会話できるようになる。ChatGPTワークスペースの管理者がプラグインへのアクセスと書き込み操作を管理し、Salesforceは既存の権限を適用し、ユーザーは提案されたレコード更新を画面上で承認する。"
+        }
+      ]
+    },
+    "marketing/railu-agentic-ad-rails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": "コミック:Tin Cannes"
+        },
+        {
+          "t": "p",
+          "x": "エージェントが中立的なインフラ上で動かない限り、エージェント型の買い付けが標準になることはない。水曜日に始動したRailuの根底にあるのは、この考えだ。同社はエージェント型広告のための中立的な「レール」を構築する。PubMaticの元CCOで、CEO兼共同創業者のJeffrey Hirsch氏は、これを取引の両端にいるエージェントをつなぐ「結合組織」と表現する。"
+        },
+        {
+          "t": "p",
+          "x": "Railuにはバイサイドとセルサイドの両方に顧客がいるが、初期テスターの大半はパブリッシャーだ。同社はウェブサイトで料金表を公開し、買い手と売り手は常に、同社の手数料とメディア種別ごとの支出額を示す単一の共有レシートを確認できる。レールが整えば「買い付けエージェントを持つ買い手は、世の中のどの販売エージェントとも出会い、協働できる」とHirsch氏は語った。"
+        },
+        {
+          "t": "p",
+          "x": "Railuは広告関連のMCPsとエージェントのデータベースを毎時更新し、LLMを使ってどれがアドテクに関係するかを判断する。六つのレールは、発見、在庫の検証、取引、広告配信、共有インプレッション台帳による証明、そして精算をカバーし、精算は資金に触れずに支援する。サンドボックスで顧客は本番前に取引を模擬でき、RailuはAdCPとIABのARTFのどちらの標準にも依存しない。"
+        }
+      ]
+    },
+    "marketing/visa-agentic-ready-merchants": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
+          "cap": "Stripe、PayPal、Adyenなど140超の企業が、175の発行会社と並んでVisaのAIエージェント決済を試験"
+        },
+        {
+          "t": "p",
+          "x": "Visaは2026年11月17日、カード発行会社のみを対象としていたAgentic Readyプログラムを、カード決済を受け付ける事業者へ拡大した。Adyen、Antom、Billtrust、Checkout.com、Fiserv、Global Payments、PayPal、Stripeは「140を超える初期参加企業の一部」だ。すでに45市場で175を超える発行会社が参加している。"
+        },
+        {
+          "t": "p",
+          "x": "今回のアクセプタンス段階では、加盟店、決済サービス事業者、アクワイアラー、B2Bプラットフォームが、AIエージェントが開始した購入を既存の決済インフラ上でどのように認識・認証・処理するかを試験する。dLocal、Getnet、Moneris、Spreedlyなどのアクワイアラーはエージェント型ネットワークトークン取引を、Billtrust、HighRadius、Versapayはエージェントの識別と管理を試験している。Stripeは承認率も試験項目の一つだとしている。"
+        },
+        {
+          "t": "p",
+          "x": "Agentic Readyは、AIエージェントが人に代わって商品を探し、選び、支払う製品群を束ねるVisa Intelligent Commerceの一部だ。Visaは手数料、取引量、承認率、参加企業の全リスト、対象国を公表していない。"
+        }
+      ]
+    },
+    "marketing/google-ads-ai-disclosure-label": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google Adsが一部の地域で、一部の広告に「AIで作成」や「AIで編集」といったAIラベルを付けていることは知られている。今回見つかった新しいラベル形式は「AI Disclosure: Ad created or edited with AI(AI開示:AIで作成または編集された広告)」と表示する。"
+        },
+        {
+          "t": "p",
+          "x": "Google AdsのAIラベルのこの新形式は、Govind Singh氏が見つけ、X上にこのスクリーンショットを投稿した。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Googleのヘルプ文書(新しいものではない)には次のようにある。"
+        },
+        {
+          "t": "p",
+          "x": "「広告のAIラベル設定では、アセットがAIで生成または編集されたものであることを開示できます。AI-generated(AI生成)または編集済みとして指定したアセットを含む広告には、My Ad Centerパネルの『この広告の作成方法』セクションに開示が表示されます。これは世界中で利用でき、広告で使用されたアセットがAIで作成または編集されたかどうかを含め、広告におけるAIの使用に関する詳細を提供します。ユーザーはSearch、YouTube、Discoverの広告で三点メニューをクリックできます。」"
+        },
+        {
+          "t": "p",
+          "x": "議論はXで行われている。"
+        }
+      ]
+    },
+    "marketing/shopify-bfcm-18bn-ai-orders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/shopify-bfcm-2026-18-1-billion-ai-channel-orders-robot-butler-growth-chart-hidden-base.jpg",
+          "cap": "Shopify BFCMの売上は24%増の$18.1bn に達し、AIチャネル経由の注文は非公表の基準から6.6x に増えた"
+        },
+        {
+          "t": "p",
+          "x": "Shopifyによると、Black Friday Cyber Monday 2026の期間に出店者が販売した額は$18.1 billion で、24%増（固定為替ベースでは25%増）だった。販売のピークはBlack Friday当日の12:01 p.m. Eastern（米東部時間）で、1分あたり$6.8 million に達し、2025年の$5.1 million を上回った。"
+        },
+        {
+          "t": "p",
+          "x": "Shopifyは、買い物客が94 million 人を超え、過去最高の1日を記録した出店者が127,600を超え、平均カート額は$118.11だったと報告している。"
+        },
+        {
+          "t": "p",
+          "x": "AIチャネル経由の注文は2025年比で6.6倍に増えたが、Shopifyは基準となる数値を公表しておらず、このチャネルの実際の規模はわからない。"
+        },
+        {
+          "t": "p",
+          "x": "Shop Payは注文の46%を占めたが、Shopifyは新たな手法で2025年の基準値を再計算したため、昨年公表された数字とは直接比較できない。週末の開始・終了時刻は定義されておらず、手法は年ごとに変わり、数値は概算で監査を経ていない。"
+        }
+      ]
     }
   }
 }

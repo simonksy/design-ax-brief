@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "section": "science",
+  "cards": [
+    {
+      "id": "chime-frb-ml-repeaters",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Clustering blurs the repeater\nsplit in fast radio bursts",
+      "body": "Unsupervised clustering of 4,527 CHIME sub-bursts put about 6% of repeater bursts among one-off-like ones.",
+      "mini_headline": "Clustering blurs FRB types",
+      "tool": "Science",
+      "source": "EurekAlert! (Science China Press)",
+      "url": "https://www.eurekalert.org/news-releases/1153789",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Fast radio bursts that flash only once and those that repeat may be closer relatives than they appear. Analyzing 4,527 bursts from the second CHIME/FRB catalog with unsupervised machine learning, a team led by Prof. Xin Zhang at Northeastern University, China, found that known repeaters sometimes produce bright, broadband bursts almost indistinguishable from one-off events. The study is published in SCIENCE CHINA Physics, Mechanics & Astronomy."
+          },
+          {
+            "t": "p",
+            "x": "Eight measured properties per sub-burst were fed to UMAP, which projected them onto a 2D map, and HDBSCAN then found natural groups. The algorithms were never told which bursts came from repeating sources."
+          },
+          {
+            "t": "img",
+            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+            "cap": "Two-dimensional UMAP projection of 4,527 bursts (sub-bursts) from the second CHIME/FRB catalog, with clusters identified by HDBSCAN."
+          },
+          {
+            "t": "p",
+            "x": "Of the 1,154 bursts from 83 confirmed repeating sources, 1,090, or about 94 percent, fell into a \"repeater-like\" group. Some 64, about 6 percent, landed in the nonrepeater-like group; the researchers call these \"atypical repeaters\"."
+          },
+          {
+            "t": "p",
+            "x": "The study points to two observational filters. First, distance: at greater distances only the brightest bursts clear the detection limit, and brighter bursts are more likely to look broadband."
+          },
+          {
+            "t": "img",
+            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8857d654-f810-47bd-87e2-5e96d7d69a3b/Rendition/low-res/Content/Public",
+            "cap": "Distant fast radio bursts must be brighter to be detected, which favors bright broadband bursts that look like one-off events"
+          },
+          {
+            "t": "p",
+            "x": "Second, limited observing time: 88.1 percent of one-off candidates in the repeater-like group have a miss probability above 0.8, rising to 95.5 percent with the detection threshold. The authors stress this neither proves all FRBs share one origin nor rules out genuinely one-off events."
+          },
+          {
+            "t": "img",
+            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/eec4cb5b-5b9b-452b-80f1-4657bc10a2da/Rendition/low-res/Content/Public",
+            "cap": "Second bursts from most candidate repeating fast radio bursts would likely have been missed under current observing conditions"
+          }
+        ]
+      }
+    }
+  ]
+}

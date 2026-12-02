@@ -14688,6 +14688,148 @@
           "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
         }
       ]
+    },
+    "design/fusion-assistant-nov26": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "TphSb513DF0"
+        },
+        {
+          "t": "p",
+          "x": "Fusionの11月アップデート(v.2707.1.23、2026年11月30日)は、大規模アセンブリでの作業高速化、電子部品へのアクセス改善、より賢い製造ツール、設計作業を自動化・共有する新たな手段をもたらす。"
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistantは、自然言語で動く三つの機能が加わり拡張される。Searchはハブ全体からFusionのデータを探し、Replace Componentは設計ワークフローを離れずにアセンブリ内の部品やコンポーネントを差し替える。さらに、元のモデルを変更せずにBOMへCADコンポーネントを追加・管理できる。"
+        },
+        {
+          "t": "p",
+          "x": "Autodesk AssistantはFusionの設計をPowerPointのプレゼンテーションに変換することもできる。目的、対象者、長さを伝え、提案されたスライド構成を確認・調整し、対話しながら内容を修正すると、.pptxファイルが生成される。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ほかにもCommand Shortcut Manager(Preview)、時間のかかる処理をEscで中止する機能、読み込んだ形状をより多く再構築するAutoTimeline(Tech Preview)、Fusion Electronicsで使える20 million 点以上のAvnet電子部品などがある。2027年1月、FusionはAI容量を含む四つのプランに移行する。"
+        }
+      ]
+    },
+    "design/graswald-textur1-flux": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TEXTUR 1は、FLUX 3 Imageを基盤にモデル着用（on-model）のファッション画像をつくるGraswald AIの製品だ。Black Forest Labsのフォワードデプロイドエンジニアが Graswald AIのファッションチームと個別に開発を進め、ロゴやグラフィック、生地を元の製品どおりに保てるようにした。"
+        },
+        {
+          "t": "p",
+          "x": "汎用の画像モデルが生地の織りを変えたり、ロゴをゆがめたり、カットごとにアバターを変えたりすれば、その画像は製品を誤って伝えることになる。TEXTUR 1は元の製品のディテールを4K 解像度のまま引き継ぎ、デジタル撮影全体を通じて同じAIアバターを一貫して保つ。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+        },
+        {
+          "t": "p",
+          "x": "ブラインドの一対一評価で、TEXTUR 1はNano Banana 2.1、Seedream 5.5、Muse Image、GPT Imageなど主要な画像モデルに対し、69%のケースで選ばれた。評価者は正確さで68%、ディテールで70%の比較においてこのモデルを選んだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+        },
+        {
+          "t": "p",
+          "x": "G-STARのEelco Falkenaは「デニムはディテールに宿る。織り、ウォッシュ、ステッチだ」と語った。両社は次に、あらゆる承認、却下、レタッチがモデルに還元される学習ループを構築している。TEXTUR 1はGraswald AIを通じてファッションブランドに提供されている。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+        }
+      ]
+    },
+    "design/meta-ai-label-penalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "MetaはFacebookとInstagramにおける「リアルな」AI-generatedコンテンツ(AI生成コンテンツ)のルールを変更する。これまでは曖昧な「AI info」ラベルと任意の「AI creator」表示に頼り、ラベルを付けないアカウントにペナルティを科していなかった。"
+        },
+        {
+          "t": "p",
+          "x": "同社は「AI-generatedコンテンツが本物の写真、動画、録音と無理なく見間違えられるなら、ラベルが必要だ」としている。リアルなAI画像、動画、音声で「AI label」オプションを選ばないクリエイターはリーチが制限され、違反を繰り返せばアカウント単位の制限を受ける可能性がある。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "対象となった投稿には「AI content」のラベルが付き、Facebookでは「AI creator」が「AI-generated Page」に変わる。Instagramは投稿時に透かしなどのシグナルを検出するとクリエイターに警告し、アプリ内カメラで撮影した投稿には「captured with a camera」ラベルを付ける。一部のAI-editingツール(AI編集ツール)も警告の対象になる。Metaは自社技術が「間違えることがある」と認めており、ユーザーは異議を申し立てられる。"
+        }
+      ]
+    },
+    "design/aircad-browser-cad-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Higharcの共同創業者で元CTOのPeter Boyerが九カ月かけて単独で開発したAircadは、2D製図、3Dソリッドモデリング、視覚的なバージョン差分、エージェント型コマンドラインをブラウザにもたらす。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
+        },
+        {
+          "t": "p",
+          "x": "WebAssemblyにコンパイルしたC++エンジンがWebGL2で描画し、オープンソースのOpen Cascadeカーネル上に構築した3D NURBSモデラーを備える。DWG、DXF、STEP、Rhino 3DMの読み書きに対応する。保存済みの二つのバージョンを比較すると、追加・変更・削除された要素が視覚的な「diff」ビューで色分けされる。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Askと入力すると、Aircadのツール開発に使われたのと同じJavaScript APIにつながるAIエージェントが呼び出される。デモでは四フィートを超える寸法を184個見つけ、適用前に削除対象をローズピンクでプレビューした。ユーザーはプロンプトで永続的なツールを書かせることができ、MCPによってClaudeやChatGPTも同じレビュー手順を経て図面を操作できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Aircadは三ファイルまでの無料プラン、月額$29のProプラン、編集者ごとに月額$35のTeamプランを提供する。"
+        }
+      ]
+    },
+    "design/ptc-creo-onshape-agents": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PTCはPTC NEXT Barcelonaで、Creo CADとクラウドネイティブのOnshape CAD・PDMプラットフォームに新たな組み込みAI機能を発表した。要件変更、モデル更新、検証、製造性チェックを伴うワークフローを支援しつつ、最終判断はエンジニアに委ねる設計である。"
+        },
+        {
+          "t": "p",
+          "x": "Creo 2027リリースには、3Dモデル情報を活用するモデル認識型のCreo AI Assistantが加わる。File Attachmentsは要件・仕様・設計標準をAIワークフローに取り込み、Interactive TablesはAI-generated（AI生成）のエンジニアリング情報を提示する。Predictive Sketch ConstraintsとPredictive Assembly Placementは拘束条件と締結部品の位置を提案し、AI Renderingsは自然言語プロンプトでモデルからコンセプト画像を生成する。"
+        },
+        {
+          "t": "p",
+          "x": "OnshapeにはOnshape Agentsが加わり、権限ベースの制御と監査証跡のもとで設計・エンジニアリング作業を担う。自然言語で独自機能を構築・検証し、インポートとエクスポートのワークフロー作業を自動化し、プロパティを定義・編集できる。新しいMCPサーバーはメタデータ、import/export、図面、レンダリングを扱い、Replicate Annotations、Descriptive Image Search、AI Quick Renderも併せて提供される。"
+        },
+        {
+          "t": "p",
+          "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
+        }
+      ]
     }
   }
 }

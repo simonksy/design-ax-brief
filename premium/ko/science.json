@@ -17676,6 +17676,143 @@
           "x": "모든 공개키 암호가 무너질지는 미해결 문제 ‘P = NP’에 달렸는데, 연구자 대부분은 그럴 가능성을 낮게 본다. 이번 주 초 Anthropic과 OpenAI는 비슷한 문제 상당수가 풀기 어려울 수 있다는 이론 컴퓨터과학 성과를 내놨다. MIT의 라이언 윌리엄스(Ryan Williams)는 그중 한 결과가 “효율적 계산의 한계를 증명하는 완전히 새로운 틀을 제공하는 것으로 보인다”고 말했다."
         }
       ]
+    },
+    "science/robotic-2d-heterostack-lab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
+          "cap": "Fig. 1: 트위스트로닉스용 2D 소재를 조립하는 AI-assisted(AI 지원) 자동화."
+        },
+        {
+          "t": "p",
+          "x": "필요에 맞춰 쌓아 올린 나노소재는 양자 시뮬레이션과 특이한 전자 상태 연구에 두루 쓸 수 있는 플랫폼이다. 층을 회전시켜 조립한 이차원(2D) van der Waals(반데르발스) 층상 화합물이 대표적이다. 하지만 이런 나노 조립은 아직 대부분 손으로 하는 비효율적인 공정에 머물러 있다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 박리한 2D 소재를 건식 전사하는 최신 프로토콜을 따라 van der Waals 적층 제작 전용 지능형 자동화 시스템을 내놓았다. 시스템은 자동 적층을 한 번 할 때마다 나오는 메타데이터로 강화학습을 해 성능을 꾸준히 끌어올린다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig3_HTML.png",
+          "cap": "Fig. 3: vdW 적층 메타데이터로 하는 강화학습."
+        },
+        {
+          "t": "p",
+          "x": "실증 사례로는 만들기 까다롭기로 이름난 꼬인 이중층 그래핀을 제작해 매직 앵글 부근에서 나타나는 비전형적 초전도성을 보여 줬다. 트위스트로닉 이종구조를 비롯한 저차원 나노소재의 고처리량 제작에 길이 열릴 수 있다. 함께 묶인 데이터 마이닝과 인공지능은 새 물리 현상의 발견을 앞당길 수 있다."
+        }
+      ]
+    },
+    "science/princeton-living-neuron-computer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+          "cap": "과학자들이 살아 있는 뇌세포로 돌아가는 컴퓨팅 장치를 만들었다. 에너지를 훨씬 덜 쓰는 AI의 열쇠가 될 수도 있다. 제공: Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Princeton University 연구진이 살아 있는 뇌세포와 첨단 전자장치를 입체로 엮은 컴퓨팅 장치를 개발했다. 연구팀은 평평한 배양체나 바깥에서 자극하는 세포 덩어리 대신 살아 있는 신경망 속에 전자장치를 바로 심었다. 얇고 유연한 에폭시 코팅 위에 미세한 금속 와이어와 전극으로 3D 그물망을 짜 넣자 뉴런 수만 개가 넓은 네트워크로 자랐다. 결과는 Nature Electronics에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "여섯 달 넘게 네트워크가 자라는 과정을 지켜보면서 서로 다른 전기 펄스 패턴을 가려내도록 알고리즘도 훈련했다. 시스템은 공간 배치와 타이밍이 다른 패턴을 제대로 구별해 냈다."
+        },
+        {
+          "t": "p",
+          "x": "Fu는 “가까운 미래에 AI의 진짜 병목은 에너지”라며 “우리 뇌는 비슷한 작업을 할 때 오늘날 AI 시스템이 쓰는 전력의 극히 일부, 약 백만분의 일만 소비한다”고 말했다."
+        }
+      ]
+    },
+    "science/melbourne-diffxp3-landslide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
+          "cap": "과거 산사태가 난 네팔(Nepal) 중부 Kimtang 마을. 제공: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "University of Melbourne 연구진이 ISPRS Journal of Photogrammetry and Remote Sensing에 생성형 AI 프레임워크 DiƒƒX-P3를 발표했다. 앞서 모니터링한 사면에서 배운 것을 살려 새로운 장소의 지반이 어떻게 불안정해질지 예측한다."
+        },
+        {
+          "t": "p",
+          "x": "수석 연구자 Antoinette Tordesillas는 “큰 문제는 산사태 모니터링 기록이 짧거나, 잡음이 많거나, 간격이 고르지 않은 경우가 많다는 점”이라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo-1.jpg",
+          "cap": "네팔(Nepal) 중부 Kimtang 마을. 제공: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "DiƒƒX-P3는 사면 거동의 물리, 과거 산사태에서 쌓인 사전 지식, 확률 예측을 한데 묶어 일어날 법한 미래 시나리오를 여럿 만든다. 지상 레이더와 위성 자료로 처음 보는 네 곳의 사면 이동 가속을 예측했는데, 오스트레일리아(Australia)의 Cape Tribulation과 중국(China)의 Xinmo도 여기에 들어간다. 현재 최고 수준의 기법보다 성능이 좋았다."
+        },
+        {
+          "t": "p",
+          "x": "Tordesillas는 “예측에는 언제나 불확실성이 따르며, 특히 드문 사건이나 관측이 희박한 지역에서 그렇다”고 말했다. 연구는 University of Melbourne이 주도했고 GroundProbe(Orica)와 University of Florence가 참여했다."
+        }
+      ]
+    },
+    "science/chime-frb-ml-repeaters": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "한 번만 번쩍이는 고속 전파 폭발과 반복되는 폭발은 보기보다 가까운 친척일지도 모른다. 중국(China) Northeastern University의 Prof. Xin Zhang 팀이 두 번째 CHIME/FRB 카탈로그에 실린 폭발 4,527개를 비지도 머신러닝으로 분석했다. 알려진 반복원도 이따금 단발성 사건과 거의 구별되지 않는 밝은 광대역 폭발을 낸다는 사실이 드러났다. 연구는 SCIENCE CHINA Physics, Mechanics & Astronomy에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "하위 폭발마다 잰 여덟 가지 속성을 UMAP으로 2D 지도에 투영하고 HDBSCAN으로 자연스러운 무리를 찾았다. 어떤 폭발이 반복원에서 나왔는지는 알고리즘에 전혀 알려 주지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+          "cap": "두 번째 CHIME/FRB 카탈로그의 폭발(하위 폭발) 4,527개를 UMAP으로 이차원에 투영하고 HDBSCAN으로 군집을 찾은 결과."
+        },
+        {
+          "t": "p",
+          "x": "확인된 반복원 83개에서 나온 폭발 1,154개 가운데 1,090개, 약 94퍼센트가 ‘반복형’ 그룹에 들어갔다. 나머지 64개가량(약 6퍼센트)은 비반복형 그룹에 놓였다. 연구진은 이들을 ‘비전형 반복원’이라 부른다."
+        },
+        {
+          "t": "p",
+          "x": "연구진이 꼽은 관측 필터는 두 가지다. 하나는 거리다. 멀리 있을수록 가장 밝은 폭발만 검출 한계를 넘는데, 밝은 폭발일수록 광대역으로 보이기 쉽다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8857d654-f810-47bd-87e2-5e96d7d69a3b/Rendition/low-res/Content/Public",
+          "cap": "먼 고속 전파 폭발은 더 밝아야 검출돼 단발성 사건처럼 보이는 밝은 광대역 폭발이 유리해진다"
+        },
+        {
+          "t": "p",
+          "x": "다른 하나는 제한된 관측 시간이다. 반복형 그룹에 든 단발성 후보의 88.1퍼센트는 놓칠 확률이 0.8을 넘고, 검출 문턱값까지 반영하면 95.5퍼센트로 올라간다. 다만 저자들은 이 결과가 모든 FRBs의 기원이 같다는 증거는 아니며 진짜 단발성 사건을 배제하지도 않는다고 강조한다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/eec4cb5b-5b9b-452b-80f1-4657bc10a2da/Rendition/low-res/Content/Public",
+          "cap": "현재 관측 조건에서는 반복 후보 고속 전파 폭발 대부분의 두 번째 폭발을 놓쳤을 가능성이 크다"
+        }
+      ]
+    },
+    "science/anthropic-lattice-attack-papers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
+          "cap": "연구진이 AI로 양자컴퓨터에 맞선 방어선을 넘을 새 길을 찾았다. 적어도 이론상으로는 그렇다. Cagkan Sayin/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "AI가 암호를 깬다는 추측이 며칠 이어진 끝에 Anthropic이 돌파구를 내놨다. 다만 의미는 실용보다 이론 쪽에 가깝다. Anthropic 논문을 보면 연구진은 14년 묵은 문제를 푸는 알고리즘을 찾았다. 강력한 양자컴퓨터를 견디도록 설계한 암호 체계가 바로 이 문제를 토대로 삼는다."
+        },
+        {
+          "t": "p",
+          "x": "암호학자 그룹이 확인한 바로는 Anthropic이 모듈 오류 학습(module learning with errors)이라는 격자 문제를 예상보다 빨리 풀었다. 양자컴퓨터에서만 돌아가는 ‘은하급(galactic)’ 알고리즘이다. 실제 암호에 쓰는 문제 크기에서는 무차별 대입으로 비밀값을 맞히는 쪽보다 아직 훨씬 느리다. Anthropic은 수학적 가정을 깼지만 그 위에 세운 체계의 보안까지 꼭 무너뜨린 건 아니다."
+        },
+        {
+          "t": "p",
+          "x": "암호 사고 검토 그룹(Cryptography Incident Review Group, CIRG) 일원인 미시간대학교(University of Michigan)의 Chris Peikert는 격자가 아직 유망하다고 본다. Anthropic이 원래의 LWE 문제를 공격하지는 않았다는 점이 크다. 그는 “이 알고리즘을 대뜸 무시해서는 안 된다”면서도 실질적 위협이 되려면 “상당히 새로운 아이디어”가 필요하다고 했다. 7월에는 연구진이 Anthropic의 Claude Mythos 모델 프리뷰의 도움으로, NIST가 유망하게 보던 서명 체계 HAWK의 공격법을 찾아냈다."
+        }
+      ]
     }
   }
 }

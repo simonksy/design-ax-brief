@@ -1,181 +1,61 @@
 {
   "section": "music",
-  "now_iso": "2026-12-01T22:00:34Z",
+  "now_iso": "2026-12-02T22:00:59Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
-      "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
-      "source": "Music Business Worldwide",
-      "category": "music",
-      "published_iso": "2026-12-01T19:45:14+00:00",
-      "excerpt": "In its submission to a European Commission copyright consultation, Berlin proposes a new EU-wide remuneration right so generative AI providers pay rightsholders, via collecting societies, at the point AI output (including music) is generated. It also wants AI models sold in the EU to prove copyright compliance wherever trained, plus easier, verifiable training opt-outs.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.205,
-        "date": "2026-11-20",
-        "url": "https://completemusicupdate.com/eu-member-states-call-for-more-ai-copyright-protections-and-european-ownership-for-tiktok-europe/",
-        "title": "EU member states call for more AI copyright protections and European ownership for TikTok Europe",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Shaggy Says Musicians Should Embrace AI Tools to Not 'Be Left Out' as He Moves to Clamp Down on Deepfakes",
-      "url": "https://variety.com/2026/music/news/shaggy-ai-music-deepfakes-1236961932/",
+      "title": "Suno Tries to Tie Christmas to AI With Holiday Remixes",
+      "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
       "source": "Variety",
       "category": "music",
-      "published_iso": "2026-12-01T15:05:32+00:00",
-      "excerpt": "Shaggy worked with his lawyers and AI firm Umanitek to map how widely his likeness was being exploited, leading to takedowns of 79 impersonator accounts, 13 AI-generated songs and videos and 100+ re-uploaded tracks, while urging musicians to adopt AI tools themselves.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/2025-10-15-SGY-0292-1-2.jpg?w=1000&h=563&crop=1"
+      "published_iso": "2026-12-02T15:00:00+00:00",
+      "excerpt": "Suno is adding more than 40 public-domain holiday songs (e.g. 'Jingle Bells', 'Silent Night') to its platform for users to remix with its AI tools, a seasonal push into AI remixing.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1"
     },
     {
-      "title": "제미나이로 만든 관현악캐럴 '서울의 고요한 밤'…서울시향 초연",
-      "url": "https://www.yna.co.kr/view/AKR20261201147800017",
-      "source": "연합뉴스",
+      "title": "Udio ordered to hand Sony Music a sample of its 'prompt and output logs' by December 18",
+      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "source": "Music Business Worldwide",
       "category": "music",
-      "published_iso": "2026-12-01T16:04:36+09:00",
-      "excerpt": "서울시립교향악단이 구글과 AI 기반 음악 창작 업무협약을 맺고, 구글 제미나이를 활용해 만든 관현악 캐럴 '서울의 고요한 밤'을 12일 세계 초연한다.",
-      "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201147800017_01_i_P4.jpg"
+      "published_iso": "2026-12-02T11:18:09+00:00",
+      "excerpt": "In Sony Music's copyright suit against Udio (Judge Hellerstein, SDNY), Udio must produce a statistically representative sample of its prompt and output logs, designed with a neutral statistician, by December 18.",
+      "og_image": null
     },
     {
-      "title": "Vibresia Turns Your Music Into AI-Customizable Visuals",
-      "url": "https://www.synthtopia.com/content/2026/12/01/vibresia-turns-your-music-into-ai-customizable-visuals/",
+      "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
+      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
+      "source": "Complete Music Update",
+      "category": "music",
+      "published_iso": "2026-12-02T16:37:28Z",
+      "excerpt": "Days after 5,000 performers signed an open letter seeking legal control over their voice and likeness in the AI era, IP expert Hayleigh Bosher launched a UK parliamentary petition for a personality right covering AI digital replicas.",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+    },
+    {
+      "title": "Taylor Swift Is Playing 'Whack-a-Mole' Against AI Music and the Wedding Details She Won't Share",
+      "url": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
+      "source": "Rolling Stone",
+      "category": "music",
+      "published_iso": "2026-12-02T15:36:58+00:00",
+      "excerpt": "In a Hollywood Reporter interview with Julia Roberts, Taylor Swift said she constantly fights AI fakes of her music and likeness and that the industry still needs 'guardrails and gatekeeping' against AI misuse.",
+      "og_image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Taylor-AI.jpg?w=1600&h=900&crop=1",
+      "history_match": {
+        "score": 0.169,
+        "date": "2026-11-23",
+        "url": "https://americansongwriter.com/travis-tritt-slams-obviously-fake-ai-video-that-appeared-to-show-him-criticizing-taylor-swift-at-the-cmas/",
+        "title": "Travis Tritt Slams 'Obviously Fake' AI Video That Appeared to Show Him Criticizing Taylor Swift at the CMAs",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
+      "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
       "source": "Synthtopia",
       "category": "music",
-      "published_iso": "2026-12-01T15:44:05+00:00",
-      "excerpt": "Vibresia is a free Mac/Windows music visualizer that turns system audio into beat-synced animated scenes; users can describe a look to a built-in AI assistant, which writes, compiles and previews custom GLSL shader visuals.",
-      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/11/warp.jpg",
+      "published_iso": "2026-12-02T20:55:47+00:00",
+      "excerpt": "Sample is a Mac/Windows app that searches a producer's local sample library from plain-English descriptions and audio similarity, analyzing files locally, suggesting complementary sounds and sending results to the DAW.",
+      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/1-search.png",
       "history_match": {
-        "score": 0.205,
-        "date": "2026-11-18",
-        "url": "https://suno.com/blog/introducing-visuals",
-        "title": "Suno introduces Visuals: turn songs into video clips, lyric videos and artwork",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Major Artists and Creatives Are Pissing Off Fans With AI",
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "source": "WIRED",
-      "category": "music",
-      "published_iso": "2026-12-01T16:08:37.921Z",
-      "excerpt": "Admissions from singer Alanis Morissette, director David Fincher and Margaret Atwood that they use generative AI in their work are drawing hostility from fans who feel betrayed.",
-      "og_image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/191:100/w_1280,c_limit/Losing-Our-Greats-Culture.jpg"
-    },
-    {
-      "title": "Con Raso of Tuned Global Shares His 2027 Music Industry Predictions",
-      "url": "https://www.hypebot.com/con-raso-of-tuned-global-shares-his-2027-music-industry-predictions/",
-      "source": "Hypebot",
-      "category": "music",
-      "published_iso": "2026-12-01T17:32:38.000Z",
-      "excerpt": "The Tuned Global chief argues 2027 growth will come from what surrounds streaming: expanded AI use, adaptive music, stronger AI-fraud controls and portable personalization, with the AI debate moving past whether models can generate songs.",
-      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/12-1-Con-Raso.jpg"
-    },
-    {
-      "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
-      "url": "https://arxiv.org/abs/2611.38394",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-11-28T00:00:00Z",
-      "excerpt": "Researchers build autoregressive text-to-music models for NES chiptune (audio via the DAC neural codec, plus MIDI and symbolic variants) and compare them against a MusicGen baseline, finding general codecs struggle more on chiptune than mainstream music.",
-      "og_image": null
-    },
-    {
-      "title": "When Good Harmony Is Not Enough: Preserving Human Intention in Explainable Music Generation",
-      "url": "https://arxiv.org/abs/2611.38263",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "A study of AI automatic harmonization asks whether explicit guidance toward harmonic intent makes generated chord progressions reflect what human users actually wanted, beyond mere technical correctness.",
-      "og_image": null
-    },
-    {
-      "title": "VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization",
-      "url": "https://arxiv.org/abs/2611.38813",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-11-28T00:00:00Z",
-      "excerpt": "VoicePalette assigns each lyric line of a multi-singer song to the member who sings it, embedding lines with song-level context rather than in isolation as the prior ECAPA2-plus-Viterbi pipeline did.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.498,
-        "date": "2026-11-30",
-        "url": "https://arxiv.org/abs/2611.33247",
-        "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
-        "band": "likely-repeat"
-      }
-    },
-    {
-      "title": "Aussie MPs' new AI proposals 'disguise' pro-big tech copyright reforms as 'a favour to creators', says ARIA boss",
-      "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
-      "source": "CMU",
-      "category": "music",
-      "published_iso": "2026-11-24T15:22:22.000Z",
-      "excerpt": "An Australian parliamentary committee report on AI proposes making it easier for creators to get paid for training use but also copyright reforms giving AI firms 'certainty' to train locally; ARIA's Annabelle Herd says it disguises concessions to foreign AI companies.",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/11/aussie-ai.png"
-    },
-    {
-      "title": "Artificial Intelligence Trending Topic at 2026 ARIA Awards",
-      "url": "https://themusicnetwork.com/news/ai-theme-at-2026-aria-awards",
-      "source": "The Music Network",
-      "category": "music",
-      "published_iso": "2026-11-18T08:55:52.338Z",
-      "excerpt": "The Australian music industry used the 2026 ARIA Awards stage to make its stance on AI and copyright abundantly clear, with multiple speeches targeting AI training on artists' work.",
-      "og_image": "https://images-r2-1.thebrag.com/tmn/uploads/2026/11/%40Rubyboland_ARIAs_2026_--125.jpg?v=1794992128581",
-      "history_match": {
-        "score": 0.151,
-        "date": "2026-11-17",
-        "url": "https://www.ausleisure.com.au/news/australian-creative-sector-launches-campaign-against-unauthorised-ai-use-of-copyright-material",
-        "title": "ARIA and PPCA launch 'Not AI's to Take' campaign for permission-first AI copyright rules in Australia",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Kenny Beats Invites Suno CEO to Fight: 'I Hate Your Company. I Hate What You Stand For'",
-      "url": "https://www.complex.com/music/a/jadegomez510/kenny-beats-suno-offer-stands-mikey-shulman",
-      "source": "Complex",
-      "category": "music",
-      "published_iso": "2026-12-01T03:59:46.566Z",
-      "excerpt": "Producer Kenneth Blume (formerly Kenny Beats), feuding with Suno since June over training on artists' work, challenged CEO Mikey Shulman to a fight on Anthony Fantano's show.",
-      "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_607,w_1063,x_99,y_10/g_auto:aoi_426_244_213_121,ar_1.91,c_fill,q_auto/sanity-new/d7z5t4uqndvzai5cngth"
-    },
-    {
-      "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
-      "url": "https://www.complex.com/music/a/will-lavin/ja-rule-ai-music-support-remake-old-album",
-      "source": "Complex",
-      "category": "music",
-      "published_iso": "2026-11-28T17:18:15.662Z",
-      "excerpt": "After an AI app reimagined his 2001 hit 'Put It On Me' as a '70s record, Ja Rule says he may let AI rework a whole album that way and could use AI vocals for songwriting demos.",
-      "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_1878,w_3333,x_0,y_0/g_auto:aoi_1389_264_667_376,ar_1.91,c_fill,q_auto,w_1200/sanity-new/davj1rb2mbcaflkgmdhs"
-    },
-    {
-      "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
-      "url": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
-      "source": "Consequence",
-      "category": "music",
-      "published_iso": "2026-11-28T10:37:47-05:00",
-      "excerpt": "Ginuwine endorsed 'My Ride: The Ginuwine Story Game', an AI-generated video game from LMG Games in which he battles Sony Music to recover his masters.",
-      "og_image": "https://consequence.net/wp-content/uploads/2026/11/My-Ride-The-Ginuwine-Story-Game-scaled.jpg"
-    },
-    {
-      "title": "신촌블루스 엄인호 \"AI 시대 좌절감도…그럴수록 나만의 음악을\"",
-      "url": "https://www.yna.co.kr/view/AKR20261127117100005",
-      "source": "연합뉴스",
-      "category": "music",
-      "published_iso": "2026-11-28T08:00:03+09:00",
-      "excerpt": "신촌블루스 엄인호가 AI로 음악이 쉽게 만들어지는 시대에 창작자로서 느끼는 좌절감과, 그럴수록 자신만의 음악을 하겠다는 생각을 밝혔다.",
-      "og_image": "https://img7.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112713080001300_P4.jpg"
-    },
-    {
-      "title": "Sampleson Releases Free Version of Local AI Audio Search Tool Wavefinder",
-      "url": "https://mixing.co.kr/en/44851",
-      "source": "Monthly Mixing",
-      "category": "music",
-      "published_iso": "2026-11-27T15:11:35+09:00",
-      "excerpt": "Wavefinder finds sounds in a local library by describing them in text or loading a reference file, ranking matches in ~0.5s with an on-device AI model; the new free tier shows the top 3 results, available standalone and as VST3/AU.",
-      "og_image": "https://mmagimg.speedgabia.com/2026/11/img-1795759207356-54a8f01955d05bf5.webp",
-      "history_match": {
-        "score": 0.482,
+        "score": 0.424,
         "date": "2026-11-08",
         "url": "https://www.synthtopia.com/content/2026/11/07/sampleson-wavefinder-uses-local-ai-to-search-audio-libraries-by-sound/",
         "title": "Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound",
@@ -183,52 +63,131 @@
       }
     },
     {
-      "title": "Ministry of Culture, Sports and Tourism Releases Draft Standard Contracts for Licensing Works for AI Training",
-      "url": "https://mixing.co.kr/en/44785",
-      "source": "Monthly Mixing",
+      "title": "Algoriddim djay Pro 6: Track Sense Breaks Songs Into Sections",
+      "url": "https://www.gearnews.com/algoriddim-djay-pro-dj/",
+      "source": "Gearnews",
       "category": "music",
-      "published_iso": "2026-11-25T14:12:52+09:00",
-      "excerpt": "Korea's MCST released two draft standard contracts (licensing and assignment of works for AI training) covering scope of works, permitted period, fee calculation and payment, and moral-rights protection, ahead of a 26 Nov public hearing.",
-      "og_image": "https://mmagimg.speedgabia.com/2026/09/img-1789615910838-e0a1de6186847fae.jpg"
+      "published_iso": "2026-12-01T16:00:48+01:00",
+      "excerpt": "djay Pro 6 adds Track Sense, on-device AI analysis that segments songs into sections, plus Neural Mix stem routing and a Neural Mix crossfader for mixing stems from different songs live (stem separation built with AudioShake).",
+      "og_image": "https://cdn-uploads.gearnews.com/uploads/2025/09/algoriddim-djay-pro-6-T.jpg",
+      "history_match": {
+        "score": 0.211,
+        "date": "2026-11-06",
+        "url": "https://musictech.com/news/pro-tools-now-features-ai-stem-separation/",
+        "title": "Pro Tools now features AI stem separation",
+        "band": "related"
+      }
+    },
+    {
+      "title": "How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
+      "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+      "source": "MusicRadar",
+      "category": "music",
+      "published_iso": "2026-12-01T13:33:42Z",
+      "excerpt": "Swiss drummer Arthur Hnatek trained a RAVE (IRCAM) neural audio model on years of his own drum recordings and uses it in a hybrid live/production workflow with Ableton and hardware samplers.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn-2560-80.jpg"
+    },
+    {
+      "title": "Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels'",
+      "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "source": "Music Week",
+      "category": "music",
+      "published_iso": "2026-12-02T12:00:00+00:00",
+      "excerpt": "MP Tom Morrison has asked the Competition and Markets Authority to investigate Suno's impact on UK music (citing SIQA data that 92.8% of registered AI tracks were Suno-made) and is seeking a Westminster Hall debate on AI music.",
+      "og_image": "https://www.musicweek.com/cimages/915808afcdb6ca44a65ef576b7311444.jpg"
+    },
+    {
+      "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
+      "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
+      "source": "Hypebot",
+      "category": "music",
+      "published_iso": "2026-12-02T17:32:00Z",
+      "excerpt": "UK platform Gig Lab won Innovate UK funding to build AI-assisted booking tools for grassroots venues and promoters, with a 12-month test programme with Northumbria University in 2027; the piece flags bias toward established acts.",
+      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+    },
+    {
+      "title": "Korea's music copyright chief pushes royalties for AI-assisted songs after Meomuru's chart-topping hit earns nothing",
+      "url": "https://www.koreajoongangdaily.com/entertainment/koreas-music-copyright-chief-pushes-royalties-for-aiassisted-songs-after-meomurus-charttopping-hit-earns-nothing/13002002",
+      "source": "Korea JoongAng Daily",
+      "category": "music",
+      "published_iso": "2026-12-02T22:00:00Z",
+      "excerpt": "KOMCA chairman Lee Si-ha says the society is revising rules so AI-assisted songs can collect royalties, with mandatory disclosure and penalties for false registration, and will put it to the February general assembly.",
+      "og_image": "https://image.koreajoongangdaily.com/13002248.jpg?imageId=13002248&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "title": "Celia Cruz, Salsa Icon Who Died in 2003, Thanks Her 2026 Spotify Top Listeners With AI Message",
+      "url": "https://www.complex.com/music/a/alex-ocho/celia-cruz-ai-voice-spotify-wrapped-2026",
+      "source": "Complex",
+      "category": "music",
+      "published_iso": "2026-12-02T21:00:26Z",
+      "excerpt": "A Spotify Wrapped user reports receiving an AI-generated Spanish voice message from the late Celia Cruz thanking top listeners; the estate has authorized an ElevenLabs model of her speaking voice.",
+      "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_1079,w_1920,x_0,y_0/g_auto:aoi_782_157_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/hv1zbhknibnvlbirscng"
+    },
+    {
+      "title": "How CyberAgent Legit Made Dance Music With ElevenMusic",
+      "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+      "source": "ElevenLabs",
+      "category": "music",
+      "published_iso": "2026-12-01T12:00:00Z",
+      "excerpt": "Japanese D.LEAGUE dance team CyberAgent Legit made three original show tracks with ElevenMusic, iterating prompts on rhythm, arrangement and vocal delivery and finishing in their own editor (vendor customer story).",
+      "og_image": "https://elevenlabs.io/cover.png"
+    },
+    {
+      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+      "url": "https://arxiv.org/abs/2612.01638",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-01T12:03:45Z",
+      "excerpt": "A full-song generator from lyrics and style prompts using dual-codebook audio tokens and cascaded acoustic refinement for high-fidelity stereo, also supporting rearrangement of existing songs.",
+      "og_image": null
+    },
+    {
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "url": "https://arxiv.org/abs/2612.00553",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-11-30T23:40:53Z",
+      "excerpt": "A multi-turn piano music system where users play a prompt, the model continues it and users steer structure in a chat-like loop; methods for structural reasoning in symbolic music models.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.184,
+        "date": "2026-11-06",
+        "url": "http://arxiv.org/abs/2611.03839v1",
+        "title": "PianoBench: Evaluating Musical Perception and Reasoning in Language Models",
+        "band": "related"
+      }
+    },
+    {
+      "title": "STRAdi: Real-Time Violin Transcription for Score Following",
+      "url": "https://arxiv.org/abs/2612.01513",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-01T10:48:58Z",
+      "excerpt": "A real-time neural violin transcription model for score following, tackling weak onsets, vibrato and portamento that defeat piano-centric transcription systems.",
+      "og_image": null
+    },
+    {
+      "title": "4 artists debut works from our first Dataland residency",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "source": "Google Blog",
+      "category": "music",
+      "published_iso": "2026-12-01T17:00:00Z",
+      "excerpt": "Google Arts & Culture x Refik Anadol's Dataland 'Plus Ultra' show includes Maya Man's AI karaoke piece whose instrumental soundtrack is generated in real time by an AI model; runs in LA to March 15, 2027.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x1182.width-1300.jpg"
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 17,
+    "kept": 16,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 5,
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-02",
-      "title": "MiDiff: MIDI-Conditioned Diffusion Models for Drum Audio Enhancement",
-      "url": "https://arxiv.org/abs/2610.38619"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Introducing SFX v3 in ElevenCreative and ElevenAPI",
-      "url": "https://elevenlabs.io/blog/sound-effects-v3"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "UMG talks AI music: 'The volume is growing faster than the safeguards'",
-      "url": "https://musically.com/2026/10/30/umg-talks-ai-music-the-volume-is-growing-faster-than-the-safeguards/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Zeds Dead on two decades of sampling: “The interest is in the history; AI has no history”",
-      "url": "https://musictech.com/features/interviews/zeds-dead-interview-sampling-ai/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Spotify Reportedly Set to Debut AI Cover & Remix Tool in Early '27",
-      "url": "https://www.digitalmusicnews.com/2026/10/30/spotify-ai-cover-remix-tool-launch/"
-    },
     {
       "date": "2026-11-03",
       "title": "Kid Rock Reveals He Used AI on New Song with Eminem",
@@ -943,6 +902,31 @@
       "date": "2026-12-01",
       "title": "음악창작자 73% \"AI 썼거나 쓸 것\"…음저협 \"양지서 관리하자\"(종합)",
       "url": "https://www.yna.co.kr/view/AKR20261130119051005"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
+      "url": "https://arxiv.org/abs/2611.38394"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Shaggy Says Musicians Should Embrace AI Tools to Not 'Be Left Out' as He Moves to Clamp Down on Deepfakes",
+      "url": "https://variety.com/2026/music/news/shaggy-ai-music-deepfakes-1236961932/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+      "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Vibresia Turns Your Music Into AI-Customizable Visuals",
+      "url": "https://www.synthtopia.com/content/2026/12/01/vibresia-turns-your-music-into-ai-customizable-visuals/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "제미나이로 만든 관현악캐럴 '서울의 고요한 밤'…서울시향 초연",
+      "url": "https://www.yna.co.kr/view/AKR20261201147800017"
     }
   ]
 }

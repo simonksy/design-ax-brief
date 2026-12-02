@@ -1,7 +1,31 @@
-{"date":"2026-12-02","section":"politics","media":[
-{"id":"politics-eu-copyright-abroad","type":"svg"},
-{"id":"china-humanoid-export-curbs","type":"image","src":"pipeline/media/china-humanoid-export-curbs.jpg"},
-{"id":"virkkunen-smartglasses-face","type":"svg"},
-{"id":"newmexico-xai-grok-suit","type":"image","src":"pipeline/media/newmexico-xai-grok-suit.png"},
-{"id":"cisa-agentic-offensive-guidance","type":"svg"}
-]}
+{
+  "date": "2026-12-03",
+  "section": "politics",
+  "media": [
+    {
+      "id": "eu-aiact-intimate-image-guidance",
+      "type": "image",
+      "src": "pipeline/media/eu-aiact-intimate-image-guidance.jpg"
+    },
+    {
+      "id": "menendez-ai-claim-denials-bill",
+      "type": "image",
+      "src": "pipeline/media/menendez-ai-claim-denials-bill.jpg"
+    },
+    {
+      "id": "google-gemini-schools-class-action",
+      "type": "image",
+      "src": "pipeline/media/google-gemini-schools-class-action.jpg"
+    },
+    {
+      "id": "uk-sovereign-ai-arondite-doubleword",
+      "type": "image",
+      "src": "pipeline/media/uk-sovereign-ai-arondite-doubleword.jpg"
+    },
+    {
+      "id": "doj-nvidia-smuggling-subpoenas",
+      "type": "image",
+      "src": "pipeline/media/doj-nvidia-smuggling-subpoenas.jpg"
+    }
+  ]
+}

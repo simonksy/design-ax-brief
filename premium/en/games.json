@@ -14134,6 +14134,151 @@
           "x": "Closed beta starts Dec 2nd. Join the waitlist."
         }
       ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming."
+        },
+        {
+          "t": "p",
+          "x": "The centerpiece is LinAlg Matrix, Microsoft's cross-vendor linear algebra API. By exposing specialized matrix acceleration hardware through a common HLSL interface, it lets developers integrate machine learning workloads directly into their rendering pipelines without separate vendor-specific implementations — for neural texture compression, neural materials, ray tracing denoising and Neural Radiance Caching (NRC)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "Traverse Research's Evolve GPU benchmark achieves 4X to 10X faster Neural Radiance Caching inference with the LinAlg Matrix API."
+        },
+        {
+          "t": "p",
+          "x": "Traverse Research says the new matrix capabilities accelerated NRC inference in its Evolve benchmark by 4X to 10X. Support: all NVIDIA RTX GPUs (developer driver), AMD Radeon RX 9000 series, Intel Arc B-Series and select Core/Core Ultra chips; Qualcomm planned."
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "The release also adds Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth and DebugBreak. It won't boost existing games, but lays groundwork for neural rendering under a standardized API."
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ONE store said on the 1st that it has released the \"ONE store Plugin,\" which lets developers carry the AI coding tools they used to make a game through to launch preparation."
+        },
+        {
+          "t": "p",
+          "x": "The ONE store Plugin is installed in AI coding tools such as Claude Code and Codex. Developers get guidance on the launch process by chatting with the AI, and can link payment and advertising features, enter product information and request a launch review. The plugin connects AI coding tools to ONE store's developer center, ONEconsole, through \"ONEconsole MCP.\""
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[Photo=ONE store]"
+        },
+        {
+          "t": "p",
+          "x": "Anyone can list a game in the dedicated AI-created games section ONE store opened in August. AI games registered on ONE store grew about tenfold, from 78 at the start of October to 749 at the end of November. Through ONE store Global, AI games can also be distributed to 123 countries and regions overseas."
+        },
+        {
+          "t": "p",
+          "x": "Solo-developed titles also keep launching. Games now in service such as Tiny Defense, Gecko Masters and Paven were made with AI by people including a server developer and high school students who had never used a game engine."
+        },
+        {
+          "t": "p",
+          "x": "ONE store CEO Chang Hyun-guk said, \"As AI has changed the way games are made, the way they are released must change too,\" adding, \"Amid the paradigm shift of AI changing everyday life, ONE store will become the platform that leads in supporting everything from game launch to monetization.\""
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "Chris Green, formerly Director of Music and Audio at Crytek, has launched Khaos, a London company that lets composers train an AI model on their own music, on their own machine, and own it outright. Its training tool, the Khaos Workshop, opens this week to roughly 200 composers on its early-access list."
+        },
+        {
+          "t": "p",
+          "x": "Every output from a Khaos model is watermarked, logged and traced back to the tracks that shaped it, and the writers and performers behind those tracks are paid when the model is used. Green has been talking with game developers and audio middleware companies about artist-owned models running locally inside a game and generating music in real time — a direction rather than a shipping feature."
+        },
+        {
+          "t": "p",
+          "x": "\"An AI model is effectively an advanced interactive music system,\" said Green."
+        },
+        {
+          "t": "p",
+          "x": "The Workshop is free and runs locally; in the Listening Space fans and clients use a composer's model within limits the composer sets. Composers keep at least 90% of that revenue. In pre-registered tests, Khaos's attribution method placed 87p to 90p of every £1 on the correct source track. PRS for Music is the official partner."
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In the absence of Valve hosting Steam Next Fest in February, Itch.io has confirmed its plans for the New Games, Demos, and More festival."
+        },
+        {
+          "t": "p",
+          "x": "Valve's cancellation was made worse by the sheer amount of low-quality games using AI being fed into the festival. Less than a day later, Itch announced its festival, taking place in February, with submissions now open for first-time releases or substantial content updates."
+        },
+        {
+          "t": "p",
+          "x": "The post does specify \"no bulk generated AI slop pages,\" adding that \"we'll be doing a pass over the submissions for eligibility.\" But despite the overwhelming feedback from players, it looks like AI games will be allowed, with the FAQ noting that \"all pages must include an AI disclosure.\""
+        },
+        {
+          "t": "p",
+          "x": "On Bluesky, Itch notes, \"This is our first time running something like this, so bear with us.\" The majority of the responses, however, are questioning Itch's decision to still allow AI in the festival, with one saying, \"I have to wonder why you bothered asking what people would like to see. You had an opportunity here.\""
+        },
+        {
+          "t": "p",
+          "x": "So it remains to be seen whether this event will face the same issues Steam Next Fest always has."
+        }
+      ]
+    },
+    "games/valve-nextfest-cancel-feb27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "Image via Valve"
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest, Valve's quarterly weeklong Steam event to encourage and promote demos on the digital store, will be cancelled for February as the company struggles to deal with a glut of submissions, many of which have been rapidly produced using generative AI."
+        },
+        {
+          "t": "p",
+          "x": "The news comes from a Steamworks Development blog that stops short of assigning blame to anything in particular besides a broad and amorphous issue of an increased number of submissions. Valve had previously warned of slower Steam approvals due to an overwhelming number of submissions, causing many to miss their intended launch dates."
+        },
+        {
+          "t": "p",
+          "x": "Valve is actively hiring additional staff and adding new tools for streamlining the review and approval processes, and is exploring other changes to the submission process \"to increase the likelihood of builds passing review on the first submission.\""
+        },
+        {
+          "t": "p",
+          "x": "The cancellation presents a headache for developers, many of whom see big boosts to wishlist numbers during the event. Valve cannot say when, or if, Steam Next Fest will return; its only comment on the future is that an update is coming in early 2027."
+        }
+      ]
     }
   }
 }

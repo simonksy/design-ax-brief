@@ -169857,6 +169857,1383 @@
           "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
         }
       ]
+    },
+    "design/fusion-assistant-nov26": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "TphSb513DF0"
+        },
+        {
+          "t": "p",
+          "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업을 빠르게 하고 전자 부품을 다루기 쉽게 했다. 제조 도구는 한층 똑똑해졌고, 설계 작업을 자동화하고 공유하는 방법도 새로 생겼다."
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant에는 자연어로 쓰는 기능 세 가지가 새로 들어왔다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 끊지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 원본 모델을 고치지 않고 BOM에 CAD 컴포넌트를 넣고 관리하는 기능도 있다."
+        },
+        {
+          "t": "p",
+          "x": "Fusion 설계를 PowerPoint 프레젠테이션으로 만드는 일도 Autodesk Assistant가 맡는다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 다듬으면 .pptx 파일이 나온다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview)도 추가됐다. Fusion Electronics에는 20 million 개가 넘는 Avnet 전자 부품이 들어왔다. 2027년 1월부터 Fusion은 AI 사용량을 포함한 네 가지 요금제로 바뀐다."
+        }
+      ]
+    },
+    "design/graswald-textur1-flux": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TEXTUR 1은 Graswald AI가 FLUX 3 Image를 바탕으로 만든 모델 착용(on-model) 패션 이미지 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 해서, 로고와 그래픽, 원단이 원래 제품과 똑같이 나오게 했다."
+        },
+        {
+          "t": "p",
+          "x": "범용 이미지 모델이 원단 짜임을 바꾸거나 로고를 일그러뜨리거나 컷마다 다른 아바타를 쓰면, 그 이미지는 제품을 잘못 보여 준다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 옮기고, 디지털 촬영 내내 같은 AI 아바타를 유지한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+        },
+        {
+          "t": "p",
+          "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 맞붙어 69%의 경우 선호됐다. 정확도에서는 68%, 디테일에서는 70%의 비교에서 평가자들이 이 모델을 골랐다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+        },
+        {
+          "t": "p",
+          "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 승인과 반려, 리터칭이 모두 모델에 다시 반영되는 학습 루프를 만들고 있다. 패션 브랜드는 Graswald AI에서 TEXTUR 1을 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+        }
+      ]
+    },
+    "design/meta-ai-label-penalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 라벨을 달지 않은 계정에도 불이익은 없었다."
+        },
+        {
+          "t": "p",
+          "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 고르지 않은 크리에이터는 도달이 제한되고, 반복해서 어기면 계정 단위 제한을 받을 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시하는 도중 워터마크 같은 신호를 잡으면 크리에이터에게 알리고, 앱 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 단다. 일부 AI 편집(AI-editing) 도구에서도 경고가 뜬다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했고, 사용자는 이의를 제기할 수 있다."
+        }
+      ]
+    },
+    "design/aircad-browser-cad-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저 안에 담았다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
+        },
+        {
+          "t": "p",
+          "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 화면을 그리고, 오픈소스 Open Cascade 커널로 만든 3D NURBS 모델러가 들어 있다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에 색으로 구분돼 나타난다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ask를 입력하면 AI 에이전트가 불려 나온다. 이 에이전트는 Aircad의 도구를 만들 때 쓴 것과 같은 JavaScript API에 연결돼 있다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아냈고, 적용하기 전에 지울 대상을 로즈 핑크로 미리 보여 줬다. 프롬프트로 영구적인 도구를 만들게 할 수도 있고, Claude와 ChatGPT도 MCP로 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "요금제는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜으로 나뉜다."
+        }
+      ]
+    },
+    "music/suno-holiday-carol-remixes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "캐럴이라는 성역도 AI 음악 생성기 Suno를 비켜 가지 못한다."
+        },
+        {
+          "t": "p",
+          "x": "Suno는 수요일 블로그 게시물에서 “Jingle Bells”, “Deck the Halls”, “Silent Night”를 비롯해 여러 언어의 고전 곡까지, 퍼블릭 도메인에 속한 홀리데이 곡 40곡 이상을 플랫폼에 들여와 사용자가 리믹스하게 하겠다고 밝혔다. 커버든 새 가사든 다른 곡과의 매시업이든, 사용자가 원하는 대로 곡을 바꿔 보게 하는 게 목표라고 회사는 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "“우리가 업계 파트너들과 함께 만들어 가는 궁극적인 비전은 팬들이 좋아하는 아티스트의 음악을 새롭게 상상할 수 있는 공간을 만드는 것”이라고 Suno는 게시물에서 밝혔다. “아티스트는 직접 참여(opt-in)를 선택해야 하며, 참여하면 팬이 그들의 곡을 새롭게 해석할 때마다 대가를 받는다. 홀리데이 고전은 즐거운 출발점이자, Suno에서 리믹스가 나아갈 방향을 처음 맛보게 하는 시도다.”"
+        },
+        {
+          "t": "p",
+          "x": "Warner Music Group, BMG, Believe는 Suno와 계약을 맺고 자사 카탈로그로 “v6” 모델을 뒷받침한다. 반면 Universal Music Group과 Sony Music Entertainment는 저작권 침해를 둘러싸고 새 법정 다툼을 벌이는 중이다. 지난달에는 Elvis Presley와 Eminem 곡의 권리자들이 Suno를 상대로 소송 두 건을 새로 냈다."
+        },
+        {
+          "t": "p",
+          "x": "Suno는 소송에서 아티스트 저작권을 침해했다거나 음악가의 정체성을 이용했다는 주장을 줄곧 부인했다. 다만 공개된 음악 파일 가운데 품질이 적정한 것은 전부 모델 학습에 썼다고 인정했다."
+        }
+      ]
+    },
+    "music/tom-morrison-cma-suno-probe": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Liberal Democrat 소속 MP Tom Morrison이 Competition & Markets Authority에 Suno가 UK 음악 산업에 끼치는 영향을 조사해 달라고 요구했다. Music Week에 기고문을 낸 Morrison은 AI 음악을 다룰 Westminster Hall 토론도 추진 중이다."
+        },
+        {
+          "t": "p",
+          "x": "“[AI 차트 서비스 SIQA에 등록된] AI-generated 트랙을 분석한 결과, 이 트랙의 92.8%가 Suno로 만들어진 것으로 나타났다”고 그는 썼다. 사기범들은 Suno-generated 트랙을 대량으로 올린 뒤 AI 봇으로 스트리밍해 본래 인간 아티스트 몫이던 로열티를 빼 간다. 분석가들은 스트리밍 사기 피해를 연간 최대 $2.2bn 규모로 추산한다."
+        },
+        {
+          "t": "p",
+          "x": "그는 Suno를 둘러싼 여러 소송과 Italy 경쟁당국의 이용약관 조사, MiniMax와 맺은 파트너십도 짚었다. “Competition and Markets Authority는 Suno가 초래하는 시장 피해에 대해 조사에 착수할 수 있다”고 쓴 그는 British IP로 학습하려면 Suno가 상업 라이선스를 받아야 한다는 점을 정부(Government)가 분명히 할 수 있다고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Suno 대변인은 “우리 플랫폼은 기존 곡을 복제하려는 것이 아니라 새롭고 독창적인 곡을 만들도록 설계됐다”고 말했다. 회사는 WMG 파트너십 덕분에 권리자에게 수익을 배분한 첫 AI 음악 플랫폼이 됐다고 밝혔다."
+        }
+      ]
+    },
+    "music/sample-app-ai-library-search": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "20QVaKe26Ws"
+        },
+        {
+          "t": "p",
+          "x": "Sample은 Mac·Windows용 데스크톱 앱이다. 프로듀서가 원하는 사운드를 plain-English 문장, 곧 쉬운 영어로 묘사하면 자기 샘플 라이브러리에서 찾아 준다."
+        },
+        {
+          "t": "p",
+          "x": "파일명이나 폴더, 직접 붙인 태그에는 기대지 않는다. 오디오 자체를 분석해 악기, 질감, 분위기, 프로덕션 성격 같은 특성으로 사운드를 찾는다."
+        },
+        {
+          "t": "p",
+          "x": "기준 샘플과 비슷하거나 잘 어울리는 사운드를 고를 수 있고, 기준 샘플 두 개를 섞어 양쪽 특성을 함께 지닌 소재를 찾기도 한다. 결과는 키, BPM, 악기로 좁힌 뒤 DAW로 바로 끌어다 놓거나 복사하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "Sample은 DAW 플러그인이 아닌 독립 실행형 앱이다. 오디오를 로컬에서 분석하므로 원본 파일은 사용자 컴퓨터에 그대로 남고, 새 사운드가 들어오면 연결된 폴더를 동기화한다. 활성화 후에는 오프라인으로 쓸 수 있지만, 활성화와 업데이트에는 인터넷 연결이 있어야 한다."
+        },
+        {
+          "t": "p",
+          "x": "가격과 출시: Sample은 macOS와 Windows용이며 구독 없이 한 번만 사면 된다. $129 출시가는 2026년 12월 1일까지이고, 12월 2일부터 $179로 오른다. 14일 환불 보장도 붙는다."
+        }
+      ]
+    },
+    "music/arthur-hnatek-rave-drums": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
+          "cap": "(이미지 출처: Nadine Nutzi)"
+        },
+        {
+          "t": "p",
+          "x": "Arthur Hnatek은 새 Undertow EP를 프로듀싱하지 않았다. 연주했다. 스위스 재즈 드러머인 그는 Tigran Hamasyan, Erik Truffaz, Shai Maestro와 투어를 다녔다. 요즘은 Torso Electronics S4와 Cycle Instruments Tetrachords 시퀀서 같은 하드웨어 신시사이저와 샘플러를 드럼 키트에 엮은 라이브 세트를 연주한다."
+        },
+        {
+          "t": "video",
+          "yt": "SsHklnxb8sU"
+        },
+        {
+          "t": "p",
+          "x": "10월 30일 Hessle Audio에서 나온 Undertow를 만들려고 그는 New York의 The Bunker와 Berlin의 한 스튜디오에서 드럼 연주를 몇 시간 분량 녹음했고, 그 세션을 라이브 세트 장비에 통과시켰다. Sunder는 처음부터 끝까지 S4를 거친 드럼이고, Ableton 세션 트랙은 다섯 개뿐이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
+          "cap": "(이미지 출처: Nadine Nutzi)"
+        },
+        {
+          "t": "p",
+          "x": "Hnatek은 같은 드럼 녹음으로 직접 만든 RAVE-based AI 모델도 실험했다. ACIDS-IRCAM이 처음 쓴 RAVE Audio Models가 바탕이다. 모델에는 이번 세션의 드럼 녹음 전부에 앞선 수년 치 녹음까지 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "“사실 Beethoven 교향곡을 넣을 수도 있고, 그러면 모델은 그 소리를 재현하려고 하죠. 하지만 자기가 아는 것, 그러니까 오직 제 드럼 연주만 가지고 하니까 정말 이상한 비트를 만들기 시작해요”라고 Hnatek은 말한다. 그렇게 나온 오디오 조각은 Sunder에 들어가 글리치와 지터를 한 겹 더 입혔다."
+        }
+      ]
+    },
+    "movies/massif-ai-locations-db": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Massif가 AI-powered 로케이션 데이터베이스 솔루션이자 제작 플랫폼을 내놓았다. 유럽과 북미 전역의 촬영지를 담았고, 자연어로 찾을 수 있다. 촬영지 사진, 조사 자료, 허가, 연락처, 제작 노하우까지 한곳에 저장한다."
+        },
+        {
+          "t": "p",
+          "x": "팀은 기존 폴더와 아카이브를 비공개 구조화 데이터베이스로 옮길 수 있다. AI가 이미지와 문서, 촬영지 정보를 자동으로 색인·분석하므로 일상 언어로 검색하고, 시각적으로 비슷한 장소를 찾고, 지역별로 후보를 훑어볼 수 있다. 발표용 촬영지 셀렉션은 몇 분이면 나온다. 한 작업 공간에서 후보를 추리고 의견을 달고 함께 투표하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "제품은 프로듀서와 로케이션 전문가를 상대로 한 인터뷰 100건 이상을 거쳐 나왔다. 아이슬란드 국가 혁신·연구 지원 기관 Rannís와 영화·관광 업계 민간 투자자들이 Massif를 지원한다. 무료 플랜과 유료 구독이 있다."
+        },
+        {
+          "t": "p",
+          "x": "CEO이자 공동 창업자인 Lilja Ósk Diðriksdóttir는 \"영화 제작의 마법은 촬영 현장에서 일어난다. Massif는 그 창의성을 대체하려는 것이 아니라 뒷받침하려고 만들었다\"고 말했다."
+        }
+      ]
+    },
+    "movies/gengis-yam-writers-room": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "영화·TV 제작자용 AI 도구를 만드는 싱가포르 기업 Gengis AI가 Asia TV Forum & Market (ATF) 개막에 맞춰 12월 1일 YAM Writer's Room을 비공개 베타로 내놓았다. 초기 이용자는 마이크로드라마와 숏폼 브랜디드 콘텐츠를 쓰는 시나리오 작가와 프로듀서로 한정된다."
+        },
+        {
+          "t": "p",
+          "x": "이 도구는 회사의 AI 제작 플랫폼 YAM에 들어갈 일곱 개 모듈('스테이션') 가운데 첫 번째다. 회사는 2027년 3월까지 일곱 개를 모두 갖출 계획이다. 로그라인만 있는 작가는 AI 에이전트와 이야기를 넓혀 가고, 대본을 완성한 작가는 올려서 고치면 된다. 도구는 대본마다 평가해 수정안을 내놓고 테이블 리딩을 연출하며, 사용자가 등장인물에게 직접 질문하게 해 준다."
+        },
+        {
+          "t": "p",
+          "x": "자매회사 Refinery Media는 \"SupermodelMe\", \"No-Volley Zone\" 등 마이크로드라마 네 편을 YAM으로 만들었고, 이 작품들은 TikTok에서 조회수 85M 회를 올렸다."
+        },
+        {
+          "t": "p",
+          "x": "Gengis AI 공동 창업자 겸 CEO Karen Seah는 \"마이크로드라마의 성패는 대본에 달려 있다\"며 \"Writer's Room은 작가들에게 이 포맷을 이해하는 파트너를 준다... 이야기의 주도권은 작가가 그대로 쥔 채로\"라고 말했다."
+        }
+      ]
+    },
+    "movies/kaix-2026-ai-films": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
+          "cap": "국제 AI·XR 컨퍼런스 'KAIX 2026'"
+        },
+        {
+          "t": "p",
+          "x": "(서울=연합뉴스) 박원희 기자 = 인공지능(AI)과 확장현실(XR) 시대를 맞아 콘텐츠 산업을 조명하는 국제 콘퍼런스 '코리아 AI XR 콘퍼런스'(KAIX)가 오는 3∼5일 서울 CGV대학로 일대에서 개최된다."
+        },
+        {
+          "t": "p",
+          "x": "콘퍼런스는 과학과 예술의 융합을 목표로 하는 창작·제작 연구소 '한국예술종합학교 아크앤테크놀로지랩'(AT랩)과 한예종 AI 연구소 '카이랩'(KKAI랩)이 공동 주최하는 행사로, 첨단 기술과 예술 창작을 다루던 한예종 국제 행사 '이머시브 데이'를 확장했다."
+        },
+        {
+          "t": "p",
+          "x": "영화 '광해, 왕이 된 남자'(2012)의 추창민 감독을 비롯해 '폭설'의 홍의정 감독, '해적: 바다로 간 산적'(2014)의 이석훈 감독, 드라마 '선재 업고 튀어'(2024)의 김태엽 감독, 배우 차서원 등 현업 창작자 43인이 참여했다. 창작자들은 상영 후 관객들과 만나 작품에 관한 얘기를 나눈다."
+        },
+        {
+          "t": "p",
+          "x": "주요 영화제에서 성과를 거둔 해외 작품도 상영한다. 일본 국제 AI 영화제에서 상을 받은 '더 파인딩'(The Finding)과 '도쿄 비'(TOKYO 雨) 등 5편이 초청됐다."
+        },
+        {
+          "t": "p",
+          "x": "한예종 학생과 연구진이 만든 4편도 관객을 만난다. 허민·손민호·김한인 감독의 '티켓 투 네버랜드', 오세아 감독의 '에로스!'(EROS!) 등이다."
+        },
+        {
+          "t": "p",
+          "x": "AI 기술과 관련 콘텐츠 산업의 전문가들은 'AI가 바꾸는 콘텐츠 산업'을 주제로 의견을 나눈다. 에릭 위버 서던캘리포니아대학교(USC) 엔터테인먼트 테크놀로지 센터 의장과 정근욱 KT 스튜디오 지니 대표가 참여한다."
+        },
+        {
+          "t": "p",
+          "x": "'더 파인딩'의 빈첸조 로 레 감독과 선선 뤄 베이징 영화학교 지능영상공학원 부교수, 프레드 그린스타인 USC 영화예술대학 겸임교수 등은 'AI 시대의 창의성'을 주제로 대담한다."
+        },
+        {
+          "t": "p",
+          "x": "3일 JCC아트센터에서 막을 여는 전시 '다시 열린 세계'는 AI 영상, 게임, 시뮬레이션 등으로 구성돼 관객이 참여하고 체험하도록 했다. 전시는 6일까지다."
+        },
+        {
+          "t": "p",
+          "x": "폐막공연 '사람을 찾습니다'는 5일 CGV대학로에서 진행된다. 막대 인형, 국악, 크로마키(화면 합성 기술) 등을 활용한 관객 참여형 공연이다."
+        },
+        {
+          "t": "p",
+          "x": "이승무 한예종 AT랩 소장은 \"이번 'KAIX 2026'은 대한민국을 대표하는 창작자 43인의 실험적 AI 신작과 세계 주요 교육·산업 기관의 통찰을 한자리에서 만나는 뜻깊은 무대\"라며 \"작품 상영과 전시, 학술 논의를 아우르며 AI 시대의 창의성과 콘텐츠 산업의 새로운 미래를 제시할 것\"이라고 말했다."
+        }
+      ]
+    },
+    "movies/bytedance-seed-tts-3": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance가 음성 합성(text-to-speech) 모델 Seed TTS 3.0을 내놓았다. 음성은 1,000개가 넘고, 100개 이상의 언어와 17개 중국어 방언을 지원한다. 개발자는 Volcano Engine에서 이 모델을 쓸 수 있고, 콘텐츠 제작(content-creation) 서비스에도 붙고 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
+          "cap": "감정, 비언어적 소리, 음색을 제어하는 Seed TTS 3.0 태그 (Volcano Engine, ITHome 경유)"
+        },
+        {
+          "t": "p",
+          "x": "이번 업데이트로 감정, 비언어적 소리, 음색을 제어하는 태그가 80개 넘게 늘었다. 제작자는 고정된 톤 하나로 음성을 뽑는 대신 텍스트 안에 지시를 넣어 전달 방식을 다듬으면 된다. 화자 목소리를 유지한 채 언어를 바꾸는 기능도 있어, 영상의 여러 현지화 버전에 같은 목소리를 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Seed TTS 3.0은 몇 초 분량의 녹음만으로 목소리를 복제하고, 배경 소음을 줄이고 전달력을 높이는 처리도 거친다. 오디오북, 브랜드 캐릭터, 디지털 진행자 같은 용도에 맞춰 더 많이 학습시킨 맞춤형 음성도 ByteDance가 따로 제공한다. Jimeng, Jianying, LibTV, TapNow가 이 모델을 지원한다."
+        }
+      ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft가 DirectX 12 Agility SDK 1.621과 Shader Model 6.10을 정식 출시했다. PC 게임이 뉴럴 렌더링으로 넘어가는 길목에 중요한 이정표를 하나 더 세운 셈이다."
+        },
+        {
+          "t": "p",
+          "x": "핵심은 Microsoft가 내놓은 벤더 공통 선형대수 API, LinAlg Matrix다. 특수 행렬 가속 하드웨어를 공통 HLSL 인터페이스로 열어 주므로 개발자는 벤더별 구현을 따로 만들지 않고도 머신러닝 작업을 렌더링 파이프라인에 바로 넣는다. 쓰임새는 뉴럴 텍스처 압축, 뉴럴 머티리얼, 레이 트레이싱 디노이징, Neural Radiance Caching(NRC) 등이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "Traverse Research의 Evolve GPU 벤치마크에서 LinAlg Matrix API를 쓰자 Neural Radiance Caching 추론 속도가 4X~10X 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "Traverse Research에 따르면 새 행렬 기능을 쓴 Evolve 벤치마크에서 NRC 추론이 4X~10X 빨라졌다. 모든 NVIDIA RTX GPUs(개발자 드라이버), AMD Radeon RX 9000 시리즈, Intel Arc B-Series, 일부 Core/Core Ultra 칩을 지원하고 Qualcomm도 지원할 예정이다."
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "이번 릴리스에는 Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth, DebugBreak도 들어갔다. 기존 게임 성능이 오르지는 않는다. 대신 표준화된 API 위에서 뉴럴 렌더링의 토대를 놓는다."
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "원스토어는 게임 제작에 사용한 AI 코딩 도구에서 출시 준비까지 이어갈 수 있는 '원스토어 플러그인'을 공개했다고 1일 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "원스토어 플러그인은 클로드 코드(Claude Code)와 코덱스(Codex) 등 AI 코딩 도구에 설치해 사용한다. 개발자는 AI와 대화하며 출시 절차를 안내받고, 결제·광고 기능을 연동하거나 상품 정보를 입력하고 출시 검수를 요청할 수 있다. 플러그인은 '원콘솔 MCP'를 통해 AI 코딩 도구와 원스토어 개발자 센터 '원콘솔(ONEconsole)'을 연결한다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[사진=원스토어]"
+        },
+        {
+          "t": "p",
+          "x": "원스토어가 지난 8월 오픈한 AI 창작 게임 전용관에는 누구나 게임을 등록할 수 있다. 원스토어에 등록된 AI 게임은 10월 초 78종에서 11월 말 749종으로 약 10배 증가했다. 아울러 원스토어 글로벌을 통해 AI 게임을 해외 123개 국가·지역에도 배포할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "1인 개발작도 꾸준히 출시되고 있다. 현재 서비스 중인 △타이니 디펜스 △게코 마스터즈 △페이븐 등은 게임 엔진을 다뤄본 적 없는 서버 개발자와 고등학생 등이 AI를 활용해 만든 게임이다."
+        },
+        {
+          "t": "p",
+          "x": "장현국 원스토어 CEO는 \"AI가 게임을 만드는 방식을 바꾼 만큼 출시하는 방식도 달라져야 한다\"며 \"AI가 일상을 바꾸는 패러다임 전환 속에서 원스토어는 게임 출시부터 수익화까지 가장 앞서 지원하는 플랫폼이 될 것\"이라고 말했다."
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "Crytek에서 음악·오디오 디렉터를 지낸 Chris Green이 런던 기업 Khaos를 세웠다. 작곡가가 자기 음악으로, 자기 컴퓨터에서 AI 모델을 학습시키고 그 모델을 온전히 소유하게 하는 회사다. 학습 도구 Khaos Workshop은 이번 주 얼리 액세스 명단에 오른 작곡가 약 200명에게 열린다."
+        },
+        {
+          "t": "p",
+          "x": "Khaos 모델이 내놓는 출력물에는 모두 워터마크가 붙고 기록이 남는다. 그 결과를 만든 트랙까지 추적된다. 모델을 쓸 때마다 해당 트랙의 작곡가와 연주자가 대가를 받는다. Green은 아티스트가 소유한 모델이 게임 안에서 로컬로 돌며 실시간으로 음악을 만드는 방식을 두고 게임 개발사, 오디오 미들웨어 기업과 논의해 왔다. 아직 출시된 기능은 아니고 방향성일 뿐이다."
+        },
+        {
+          "t": "p",
+          "x": "Green은 \"AI 모델은 사실상 고급 인터랙티브 음악 시스템\"이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Workshop은 무료이고 로컬에서 돈다. Listening Space에서는 팬과 고객이 작곡가가 정한 한도 안에서 그 작곡가의 모델을 쓰고, 작곡가는 여기서 나온 수익의 최소 90%를 가져간다. 사전 등록 테스트에서 Khaos의 귀속 방식은 £1당 87p~90p를 제 출처 트랙에 배분했다. 공식 파트너는 PRS for Music이다."
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Valve가 2월 Steam Next Fest를 열지 않기로 하자 Itch.io가 New Games, Demos, and More 페스티벌 계획을 확정했다."
+        },
+        {
+          "t": "p",
+          "x": "AI로 만든 저품질 게임이 페스티벌에 대거 몰려들면서 Valve의 취소를 둘러싼 상황은 더 나빠졌다. 그로부터 하루도 지나지 않아 Itch는 2월 자체 페스티벌을 발표했다. 첫 출시작이나 대규모 콘텐츠 업데이트를 대상으로 지금 출품을 받는다."
+        },
+        {
+          "t": "p",
+          "x": "공지는 \"AI로 대량 생성한 저질 페이지는 안 된다\"고 못 박으며 \"출품작의 자격 요건을 검토할 것\"이라고 덧붙였다. 하지만 플레이어 의견이 압도적이었는데도 AI 게임은 허용되는 분위기다. FAQ에는 \"모든 페이지에 AI 사용 고지를 포함해야 한다\"고 적혀 있다."
+        },
+        {
+          "t": "p",
+          "x": "Itch는 Bluesky에서 \"이런 행사는 처음이니 너그럽게 봐 달라\"고 했다. 그러나 답글 대부분은 Itch가 여전히 페스티벌에 AI를 허용한 결정을 문제 삼았다. 한 이용자는 \"사람들이 뭘 보고 싶은지 왜 굳이 물어봤는지 모르겠다. 여기서 기회가 있었는데\"라고 썼다."
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest가 늘 겪어 온 문제를 이 행사도 똑같이 겪을지는 두고 볼 일이다."
+        }
+      ]
+    },
+    "books/ichitaro2027-enpitsu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+        },
+        {
+          "t": "p",
+          "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
+        },
+        {
+          "t": "p",
+          "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+        },
+        {
+          "t": "p",
+          "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
+        },
+        {
+          "t": "p",
+          "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+        }
+      ]
+    },
+    "books/books-sacem-ia-livre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+        },
+        {
+          "t": "p",
+          "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
+        },
+        {
+          "t": "p",
+          "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+        },
+        {
+          "t": "p",
+          "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+        },
+        {
+          "t": "p",
+          "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
+        }
+      ]
+    },
+    "books/ai-agent-directories-friedman": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
+        },
+        {
+          "t": "p",
+          "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
+        }
+      ]
+    },
+    "books/epub-builder-by-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+          "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
+        },
+        {
+          "t": "p",
+          "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+          "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
+        },
+        {
+          "t": "p",
+          "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
+        }
+      ]
+    },
+    "gadgets/sony-camera-verify-photographers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "AI-generated 이미지가 늘면서 사진가들은 곤란해졌다. 완벽한 장면을 담아도 진짜라는 걸 사람들에게 납득시켜야 한다. Sony는 December 2부터 Camera Verify로 Camera Authenticity Solution을 개인 사진가에게 넓힌다. 언론사에는 2023년부터 인증 기술을 제공해 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Camera Verify가 만드는 온라인 검증 보고서는 소셜 미디어 게시물에 붙여 공유하거나 고객에게 바로 보낼 수 있다. 보고서를 열면 누구나 이미지 출처와 감지된 편집 내역 요약, 발급자를 확인한다."
+        },
+        {
+          "t": "p",
+          "x": "시작하려면 호환 카메라와 연 $24.99짜리 디지털 서명 라이선스가 있어야 한다. 매월 한 크레딧을 주는 무료 플랜도 예외가 아니다. 월 $7.99와 $19.99 플랜을 쓰면 크레딧이 각각 30개, 100개로 늘어난다. 지원 기종은 Alpha 7 IV, Alpha 7 V, FX3 등 Sony 카메라 열 종이고, JPEG와 Sony RAW는 되지만 영상은 안 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "호환 카메라는 촬영하는 순간 사진에 디지털 서명을 넣는다. Sony는 노출 중 기록된 심도 정보를 보고 실제 삼차원 피사체를 찍었는지, 화면에 띄운 이미지를 찍었는지 가린다. 조건에 따라 결론이 나지 않기도 하고, 인증된 사진이라도 장면을 연출했는지, 맥락에서 떼어 내 보여 주는지는 알 수 없다."
+        }
+      ]
+    },
+    "gadgets/amazon-ai-toys-pulled-screening": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Amazon이 AI-powered 대화 기능이 들어간 장난감을 내리기 시작했다. NBC News 보도에 따르면 Amazon은 새 심사·승인 절차를 만들었고, 어린이를 겨냥한 이런 제품은 앞으로 모두 등록 전에 승인을 받아야 한다."
+        },
+        {
+          "t": "p",
+          "x": "심사 대상은 데이터 프라이버시와 아동 안전 기능이다. 연령에 맞지 않는 노골적 대화를 걸러내는지, 보호자 통제 기능을 제대로 갖췄는지, 보호자가 자녀 데이터를 검토하고 지울 수 있는지를 특히 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "NBC News 조사가 나온 뒤 Walmart, Target, Macy’s는 Amazon과 함께 한 AI 봉제 인형을 온라인 스토어에서 내렸다. November 말에는 150개가 넘는 아동 권익 단체가 Amazon과 eBay에 AI 챗봇 내장 장난감을 그만 팔라는 서한을 보냈다. U.S. PIRG Education Fund 연구를 보면 일부 AI 장난감은 대화가 길어지면 노골적인 성적 대화로 흘러갈 수 있었고, 상당수는 음성 녹음과 얼굴 인식 데이터 정책이 분명하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "“무언가에 챗봇을 넣을 수 있다고 해서 꼭 넣어야 하는 것은 아니다”라고 PIRG의 R.J. Cross는 말했다."
+        }
+      ]
+    },
+    "gadgets/gemini-4-live-voice-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Google은 지난달 Neon 출시에 이어 Gemini 4 Live와 Gemini 4 Live Translate를 내놓으며 “더 빠르고 자연스러운 실시간 상호작용을 제공한다”고 밝혔다. Gemini 4 Live는 September에 나온 3.8 Live보다 “첫 오디오까지 걸리는 시간을 3x 넘게 줄여” 한 초가 넘던 시간을 0.39초로 단축했다. 조절 가능한 사고 수준, 실시간 시각 응답, 맞춤형 음성 복제, “개발자용 선제적 비디오”도 더했다."
+        },
+        {
+          "t": "p",
+          "x": "브라질, 인도, 인도네시아, 한국, UK, US의 Gemini 앱에서는 이미 현지 억양을 살린 새 음성을 이 모델이 구동한다. Antigravity의 Voice Mode, AI Mode의 Search Live에 들어간 “한눈에 보는 시각 응답”도 마찬가지다. 전 세계 배포는 앞으로 몇 주에 걸쳐 진행된다."
+        },
+        {
+          "t": "p",
+          "x": "다음 주 나오는 Android XR 오디오 안경에도 Gemini 4 Live가 들어가 “주변 세계에 대해 물을 때 카메라와 음성으로 필요할 때마다 돕는” 역할을 한다. Gemini 4 Live Translate는 70개 이상 언어에서 실시간 번역이 시작되기까지 걸리는 시간을 “거의 절반으로” 줄였다. 헤드폰을 낀 채 쓰는 Google Translate와 Google Meet 음성 번역이 덕을 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+        }
+      ]
+    },
+    "gadgets/rollme-maxview-ai-glasses": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rollme가 평범한 안경테에 카메라와 AI 소프트웨어를 넣은 스마트 안경 MaxView를 내놨다. 증강현실 디스플레이보다는 핸즈프리 촬영과 언어 번역에 무게를 둔 저가형 제품이다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+          "cap": "Rollme MaxView 스마트 안경"
+        },
+        {
+          "t": "p",
+          "x": "MaxView에는 20-megapixel Sony IMX388D 센서와 전자식 손떨림 보정(EIS)이 들어가 2592 x 1936 픽셀로 영상을 찍는다. 처리는 V881 칩이 맡으며 Wi-Fi 6도 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "내장 음성 비서는 “Hey, Cyan!”이라고 부르면 깨어난다. 간단한 질문에 답하고, 텍스트나 식물처럼 눈앞의 대상을 알아본다. Rollme 설명으로는 139개 언어 실시간 번역도 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+        },
+        {
+          "t": "p",
+          "x": "오픈형 스피커는 지향성 오디오 방식이고, 통화용 듀얼 마이크가 달렸다. 340mAh 배터리로 음악은 약 여섯 시간, 통화는 일곱 시간 쓸 수 있다고 한다. 41-gram TR90 프레임은 IPX4 등급이다."
+        },
+        {
+          "t": "p",
+          "x": "MaxView는 지금 Rollme 공식 웹사이트에서 출시가 $119.99에 팔린다. 렌즈는 블루라이트 차단, 틴트 선글라스, 변색 중에서 고르면 된다."
+        }
+      ]
+    },
+    "science/robotic-2d-heterostack-lab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
+          "cap": "Fig. 1: 트위스트로닉스용 2D 소재를 조립하는 AI-assisted(AI 지원) 자동화."
+        },
+        {
+          "t": "p",
+          "x": "필요에 맞춰 쌓아 올린 나노소재는 양자 시뮬레이션과 특이한 전자 상태 연구에 두루 쓸 수 있는 플랫폼이다. 층을 회전시켜 조립한 이차원(2D) van der Waals(반데르발스) 층상 화합물이 대표적이다. 하지만 이런 나노 조립은 아직 대부분 손으로 하는 비효율적인 공정에 머물러 있다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 박리한 2D 소재를 건식 전사하는 최신 프로토콜을 따라 van der Waals 적층 제작 전용 지능형 자동화 시스템을 내놓았다. 시스템은 자동 적층을 한 번 할 때마다 나오는 메타데이터로 강화학습을 해 성능을 꾸준히 끌어올린다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig3_HTML.png",
+          "cap": "Fig. 3: vdW 적층 메타데이터로 하는 강화학습."
+        },
+        {
+          "t": "p",
+          "x": "실증 사례로는 만들기 까다롭기로 이름난 꼬인 이중층 그래핀을 제작해 매직 앵글 부근에서 나타나는 비전형적 초전도성을 보여 줬다. 트위스트로닉 이종구조를 비롯한 저차원 나노소재의 고처리량 제작에 길이 열릴 수 있다. 함께 묶인 데이터 마이닝과 인공지능은 새 물리 현상의 발견을 앞당길 수 있다."
+        }
+      ]
+    },
+    "science/princeton-living-neuron-computer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+          "cap": "과학자들이 살아 있는 뇌세포로 돌아가는 컴퓨팅 장치를 만들었다. 에너지를 훨씬 덜 쓰는 AI의 열쇠가 될 수도 있다. 제공: Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Princeton University 연구진이 살아 있는 뇌세포와 첨단 전자장치를 입체로 엮은 컴퓨팅 장치를 개발했다. 연구팀은 평평한 배양체나 바깥에서 자극하는 세포 덩어리 대신 살아 있는 신경망 속에 전자장치를 바로 심었다. 얇고 유연한 에폭시 코팅 위에 미세한 금속 와이어와 전극으로 3D 그물망을 짜 넣자 뉴런 수만 개가 넓은 네트워크로 자랐다. 결과는 Nature Electronics에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "여섯 달 넘게 네트워크가 자라는 과정을 지켜보면서 서로 다른 전기 펄스 패턴을 가려내도록 알고리즘도 훈련했다. 시스템은 공간 배치와 타이밍이 다른 패턴을 제대로 구별해 냈다."
+        },
+        {
+          "t": "p",
+          "x": "Fu는 “가까운 미래에 AI의 진짜 병목은 에너지”라며 “우리 뇌는 비슷한 작업을 할 때 오늘날 AI 시스템이 쓰는 전력의 극히 일부, 약 백만분의 일만 소비한다”고 말했다."
+        }
+      ]
+    },
+    "science/melbourne-diffxp3-landslide": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
+          "cap": "과거 산사태가 난 네팔(Nepal) 중부 Kimtang 마을. 제공: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "University of Melbourne 연구진이 ISPRS Journal of Photogrammetry and Remote Sensing에 생성형 AI 프레임워크 DiƒƒX-P3를 발표했다. 앞서 모니터링한 사면에서 배운 것을 살려 새로운 장소의 지반이 어떻게 불안정해질지 예측한다."
+        },
+        {
+          "t": "p",
+          "x": "수석 연구자 Antoinette Tordesillas는 “큰 문제는 산사태 모니터링 기록이 짧거나, 잡음이 많거나, 간격이 고르지 않은 경우가 많다는 점”이라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo-1.jpg",
+          "cap": "네팔(Nepal) 중부 Kimtang 마을. 제공: The University of Melbourne"
+        },
+        {
+          "t": "p",
+          "x": "DiƒƒX-P3는 사면 거동의 물리, 과거 산사태에서 쌓인 사전 지식, 확률 예측을 한데 묶어 일어날 법한 미래 시나리오를 여럿 만든다. 지상 레이더와 위성 자료로 처음 보는 네 곳의 사면 이동 가속을 예측했는데, 오스트레일리아(Australia)의 Cape Tribulation과 중국(China)의 Xinmo도 여기에 들어간다. 현재 최고 수준의 기법보다 성능이 좋았다."
+        },
+        {
+          "t": "p",
+          "x": "Tordesillas는 “예측에는 언제나 불확실성이 따르며, 특히 드문 사건이나 관측이 희박한 지역에서 그렇다”고 말했다. 연구는 University of Melbourne이 주도했고 GroundProbe(Orica)와 University of Florence가 참여했다."
+        }
+      ]
+    },
+    "science/chime-frb-ml-repeaters": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "한 번만 번쩍이는 고속 전파 폭발과 반복되는 폭발은 보기보다 가까운 친척일지도 모른다. 중국(China) Northeastern University의 Prof. Xin Zhang 팀이 두 번째 CHIME/FRB 카탈로그에 실린 폭발 4,527개를 비지도 머신러닝으로 분석했다. 알려진 반복원도 이따금 단발성 사건과 거의 구별되지 않는 밝은 광대역 폭발을 낸다는 사실이 드러났다. 연구는 SCIENCE CHINA Physics, Mechanics & Astronomy에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "하위 폭발마다 잰 여덟 가지 속성을 UMAP으로 2D 지도에 투영하고 HDBSCAN으로 자연스러운 무리를 찾았다. 어떤 폭발이 반복원에서 나왔는지는 알고리즘에 전혀 알려 주지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+          "cap": "두 번째 CHIME/FRB 카탈로그의 폭발(하위 폭발) 4,527개를 UMAP으로 이차원에 투영하고 HDBSCAN으로 군집을 찾은 결과."
+        },
+        {
+          "t": "p",
+          "x": "확인된 반복원 83개에서 나온 폭발 1,154개 가운데 1,090개, 약 94퍼센트가 ‘반복형’ 그룹에 들어갔다. 나머지 64개가량(약 6퍼센트)은 비반복형 그룹에 놓였다. 연구진은 이들을 ‘비전형 반복원’이라 부른다."
+        },
+        {
+          "t": "p",
+          "x": "연구진이 꼽은 관측 필터는 두 가지다. 하나는 거리다. 멀리 있을수록 가장 밝은 폭발만 검출 한계를 넘는데, 밝은 폭발일수록 광대역으로 보이기 쉽다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8857d654-f810-47bd-87e2-5e96d7d69a3b/Rendition/low-res/Content/Public",
+          "cap": "먼 고속 전파 폭발은 더 밝아야 검출돼 단발성 사건처럼 보이는 밝은 광대역 폭발이 유리해진다"
+        },
+        {
+          "t": "p",
+          "x": "다른 하나는 제한된 관측 시간이다. 반복형 그룹에 든 단발성 후보의 88.1퍼센트는 놓칠 확률이 0.8을 넘고, 검출 문턱값까지 반영하면 95.5퍼센트로 올라간다. 다만 저자들은 이 결과가 모든 FRBs의 기원이 같다는 증거는 아니며 진짜 단발성 사건을 배제하지도 않는다고 강조한다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/eec4cb5b-5b9b-452b-80f1-4657bc10a2da/Rendition/low-res/Content/Public",
+          "cap": "현재 관측 조건에서는 반복 후보 고속 전파 폭발 대부분의 두 번째 폭발을 놓쳤을 가능성이 크다"
+        }
+      ]
+    },
+    "politics/menendez-ai-claim-denials-bill": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 막는 법안이다. 보험사가 AI 심사 시스템에 기대는 관행을 두고 감시가 강해지는 가운데 나왔다. 최근 조사에서는 건강보험사의 84%가 이미 사전 승인, 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
+        },
+        {
+          "t": "p",
+          "x": "법안에 따르면 AI-generated 또는 AI-assisted 방식의 거부 결정은 모두 확정 전에 해당 의학 분야 전문성을 갖춘 면허 전문가가 독립적으로 검토해야 한다. 보험사는 알고리즘만 보고 진료를 거부할 수 없고, AI로 청구를 심사할 때마다 환자와 의료진에게 알려야 한다. GAO는 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사한다."
+        },
+        {
+          "t": "p",
+          "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원도 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 했다."
+        }
+      ]
+    },
+    "politics/google-gemini-schools-class-action": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+          "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+        },
+        {
+          "t": "p",
+          "x": "학교에 인공지능 도구를 들이려는 Google을 향한 반발이 거세다. 여덟 개 주 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 냈다. 금전 배상은 청구하지 않았다. 대신 Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 구했다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용까지 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근하지 못한다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”고 설명했다. 학교에 기술 통제권을 주고 있다며 “이번 소장의 주장을 검토하겠다”고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교가 학생의 AI 접근을 제한하지 못하게 막는다며 DOJ와 FTC에 조사를 요청했다."
+        }
+      ]
+    },
+    "politics/uk-sovereign-ai-arondite-doubleword": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+          "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+        },
+        {
+          "t": "p",
+          "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 첫 고객으로 나서는 제도다. 기업은 자기가 만든 지적재산권을 그대로 갖고, 두 곳 모두 프로젝트 개발을 전부 UK에서 한다."
+        },
+        {
+          "t": "p",
+          "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 이미 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야에서 하부 시스템은 그대로 둔 채 여러 공급업체의 AI 모델을 바꿔 끼우게 하려는 사업이다."
+        },
+        {
+          "t": "p",
+          "x": "Doubleword는 £2 million 계약을 따냈다. 18개월 동안 UK 소버린 인프라에서 돌아가는 주요 open-weight AI 모델을 정부가 쓰게 하고, AI 출력 단위당 비용을 50% 줄이는 게 목표다."
+        },
+        {
+          "t": "p",
+          "x": "Narayan 장관은 “AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 말했다. 다음 라운드는 12월 7일 열린다."
+        }
+      ]
+    },
+    "politics/doj-nvidia-smuggling-subpoenas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+          "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+        },
+        {
+          "t": "p",
+          "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 받으려 Nvidia에 소환장을 보냈다고 사안을 잘 아는 인물이 Reuters에 말했다. 첨단 컴퓨터 칩의 중국 밀수 가능성을 두고 감시를 한층 강화한 셈이다."
+        },
+        {
+          "t": "p",
+          "x": "이 인물에 따르면 Nvidia는 수사 초점이 아니다. 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소하는 데 도움을 줄 증인으로 Nvidia를 본다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품 전용 의혹과 Singapore-based 클라우드 기업 Megaspeed 수사를 두고 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어 계약을 $13.3 billion 규모로 기록했다."
+        },
+        {
+          "t": "p",
+          "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔다. 그래도 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식으로 이 프로세서를 쓸 수 있었다."
+        }
+      ]
+    },
+    "marketing/openai-salesforce-dots-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI가 Salesforce와의 파트너십을 넓혔다. 영업·마케팅·매출 운영 워크플로를 새로 ChatGPT에 들이고 더 많은 Salesforce 제품을 OpenAI 모델로 돌린다. Salesforce는 모든 개발자와 지식 근로자에게 ChatGPT Enterprise와 Codex를 쓰게 한다."
+        },
+        {
+          "t": "p",
+          "x": "베타로 나온 새 Salesforce 플러그인을 쓰면 고투마켓(go-to-market) 팀은 ChatGPT에서 말로 고객 정보를 확인하고 진행 중인 업무를 ChatGPT나 Slack에서 OpenAI의 선제형 에이전트 dots에 넘길 수 있다. Marketing Cloud와 Revenue Cloud 워크플로가 들어오고 Sales Cloud 기능도 새로 붙는다. 파이프라인 리스크를 살펴 후속 연락을 쓰고, 타깃 캠페인을 검토용으로 준비해 성과를 평가하고, Salesforce 승인 절차를 거치는 견적을 만들거나 고치는 일이다."
+        },
+        {
+          "t": "p",
+          "x": "광고주는 Salesforce Data 360으로 ChatGPT Ads에서 나온 전환도 측정할 수 있다. Slack Voice로는 누구나 Slackbot과 대화하게 되는데, 이 기능은 OpenAI의 GPT-Live 모델로 돌아간다. 플러그인 접근과 쓰기 작업은 ChatGPT 워크스페이스 관리자가 통제하고 Salesforce는 기존 권한을 그대로 적용한다. 제안된 레코드 업데이트는 사용자가 화면에서 승인한다."
+        }
+      ]
+    },
+    "marketing/railu-agentic-ad-rails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": "만화: Tin Cannes"
+        },
+        {
+          "t": "p",
+          "x": "에이전트가 중립 인프라 위에서 돌지 않으면 에이전틱 구매는 끝내 표준이 되지 못한다. 수요일 출범한 Railu는 이 문제에서 출발했다. Railu는 에이전틱 광고용 중립 “레일”을 만든다. PubMatic의 전 CCO인 CEO 겸 공동창업자 Jeffrey Hirsch는 이를 거래 양 끝의 에이전트를 잇는 “결합 조직”이라고 부른다."
+        },
+        {
+          "t": "p",
+          "x": "Railu의 고객은 바이사이드와 셀사이드 양쪽이지만 초기 테스터는 대부분 퍼블리셔다. Railu는 요율표를 웹사이트에 공개한다. 구매자와 판매자는 늘 영수증 하나를 공유하는데, 여기에 Railu의 수수료와 미디어 유형별 지출액이 찍힌다. Hirsch는 레일이 갖춰지면 “구매 에이전트를 가진 구매자는 세상의 어떤 판매 에이전트든 보고 함께 일할 수 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Railu는 광고 관련 MCPs와 에이전트 데이터베이스를 매시간 갱신하고 그중 무엇이 애드테크와 관련 있는지는 LLM으로 가린다. 레일은 여섯 개다. 탐색, 인벤토리 검증, 거래, 광고 송출, 공유 노출 원장으로 하는 증명, 정산이다. 정산은 돈을 직접 만지지 않고 지원만 한다. 고객은 실제 가동 전에 샌드박스에서 거래를 시뮬레이션해 볼 수 있다. Railu는 AdCP와 IAB의 ARTF 중 어느 표준에도 묶이지 않는다."
+        }
+      ]
+    },
+    "marketing/visa-agentic-ready-merchants": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
+          "cap": "Stripe, PayPal, Adyen 등 140여 곳이 175개 발급사와 함께 Visa의 AI 에이전트 결제를 시험한다"
+        },
+        {
+          "t": "p",
+          "x": "Visa가 2026년 11월 17일 카드 발급사만 대상으로 하던 Agentic Ready 프로그램을 카드 결제를 받는 기업까지 넓혔다. Adyen, Antom, Billtrust, Checkout.com, Fiserv, Global Payments, PayPal, Stripe는 “140곳이 넘는 초기 참여사 중” 일부다. 발급사 쪽은 이미 45개 시장에서 175곳 넘게 참여 중이다."
+        },
+        {
+          "t": "p",
+          "x": "이번 결제 수용(acceptance) 단계에서는 가맹점, 결제 서비스 제공업체, 매입사, B2B 플랫폼이 시험에 나선다. AI 에이전트가 시작한 구매를 지금 쓰는 결제 인프라가 어떻게 인식·인증·처리하는지 살핀다. dLocal, Getnet, Moneris, Spreedly 같은 매입사는 에이전틱 네트워크 토큰 거래를, Billtrust, HighRadius, Versapay는 에이전트 식별과 통제를 시험한다. Stripe는 승인율도 시험 항목에 넣었다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Agentic Ready는 Visa Intelligent Commerce의 일부다. AI 에이전트가 사람 대신 상품을 찾고 고르고 결제하게 하는 제품들을 묶은 이름이다. Visa는 수수료, 거래량, 승인율, 전체 참여사 명단, 대상 국가를 공개하지 않았다."
+        }
+      ]
+    },
+    "marketing/google-ads-ai-disclosure-label": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google Ads가 일부 지역의 일부 광고에 ‘AI로 제작됨’, ‘AI로 편집됨’ 같은 AI 라벨을 붙인다는 건 이미 알려졌다. 이번에 등장한 새 라벨 형식에는 “AI Disclosure: Ad created or edited with AI(AI 공개: AI로 제작 또는 편집된 광고)”라고 적혀 있다."
+        },
+        {
+          "t": "p",
+          "x": "Google Ads의 새 AI 라벨 형식은 Govind Singh가 발견해 X에 스크린샷을 올렸다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google 도움말 문서(새 문서는 아니다)의 설명은 이렇다."
+        },
+        {
+          "t": "p",
+          "x": "“광고 AI 라벨 설정을 사용하면 애셋을 AI로 생성 또는 편집된 것으로 공개할 수 있습니다. AI-generated(AI 생성) 또는 편집된 것으로 지정한 애셋이 포함된 광고에는 My Ad Center 패널의 ‘이 광고가 만들어진 방식’ 섹션에 공개 문구가 표시됩니다. 이는 전 세계에서 확인할 수 있으며, 광고에 사용된 애셋이 AI로 생성 또는 편집되었는지를 포함해 광고의 AI 사용에 관한 세부 정보를 제공합니다. 사용자는 Search, YouTube, Discover 전반의 광고에서 점 세 개 메뉴를 클릭할 수 있습니다.”"
+        },
+        {
+          "t": "p",
+          "x": "관련 논의는 X에 올라와 있다."
+        }
+      ]
+    },
+    "medicine/mfds-simbi-exaone-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+        },
+        {
+          "t": "p",
+          "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
+        },
+        {
+          "t": "p",
+          "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
+        },
+        {
+          "t": "p",
+          "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+        },
+        {
+          "t": "p",
+          "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+        },
+        {
+          "t": "p",
+          "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
+        }
+      ]
+    },
+    "medicine/qureai-qct-fda-clearances": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
+        },
+        {
+          "t": "p",
+          "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+        },
+        {
+          "t": "p",
+          "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+        },
+        {
+          "t": "p",
+          "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
+        }
+      ]
+    },
+    "medicine/nccn-guidelines-ai-search": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
+        },
+        {
+          "t": "p",
+          "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
+        },
+        {
+          "t": "p",
+          "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
+        },
+        {
+          "t": "p",
+          "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
+        }
+      ]
+    },
+    "medicine/carrot-good-answers-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+          "cap": "사진: Knape, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
+        },
+        {
+          "t": "p",
+          "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+        },
+        {
+          "t": "p",
+          "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
+        }
+      ]
+    },
+    "design/arkio-3-browser-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udio가 12월 18일까지 Sony Music에 ‘프롬프트 및 출력 로그’ 표본을 넘기라는 명령을 받았다. 기한을 정한 사람은 US 뉴욕남부연방지방법원의 Jeannette A. Vargas 판사다. 명령은 화요일(12월 1일) 사건 기록에 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "로그에는 사용자가 Udio의 AI 음악 생성기에 입력한 프롬프트와 그 결과로 나온 트랙이 담긴다. 이번 명령은 Sony와 Udio가 11월 18일 낸 공동 서한을 따랐다. 두 회사는 서한에서 11월 20일이던 기한을 미뤄 달라고 법원에 요청했다."
+        },
+        {
+          "t": "p",
+          "x": "“양측이 앞서 법원에 알린 대로, 제출할 Udio 프롬프트 및 출력 로그의 대표 표본을 도출하기 위해 중립적인 통계 전문가를 공동으로 선임했다”고 서한은 밝혔다. 표본 규모는 밝히지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainment와 산하 레이블 Arista Music, Arista Records는 Udio가 AI 모델을 학습시키려고 자사 음원을 무단 복제했다고 주장한다. Udio는 학습이 “공정 이용(fair use)”이라고 맞선다. 원래 소송에 걸린 음원은 333곡이고, Sony가 낸 두 번째 소송은 30,117곡을 문제 삼는다."
+        },
+        {
+          "t": "p",
+          "x": "2024년부터 원래 사건을 맡아 온 Hellerstein 판사는 10월 28일 92세로 별세했다. Udio와 아직 소송 중인 메이저 음반사는 Sony 하나다."
+        }
+      ]
+    },
+    "movies/equity-pact-ai-ratified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+          "cap": "Equity 사무총장 Paul W Fleming"
+        },
+        {
+          "t": "p",
+          "x": "영국(UK) 배우 노조 Equity 조합원들이 제작사 단체 Pact와의 새 계약안을 압도적 찬성으로 받아들였다. Equity의 영화·TV 배우 조합원 8,000명 가운데 거의 전원(98%)이 \"찬성\"에 표를 던졌다. 계약은 2027년 1월 1일부터 3년간 효력을 갖는다."
+        },
+        {
+          "t": "p",
+          "x": "새 계약에는 \"판도를 바꿀\" AI 조항이 담겼다. 제작비 £50M ($66M) 이상 영화의 배우 출연료는 24%, £30M ~ £50M 영화는 13%, TV 프로그램은 9% 오른다. Equity는 \"스트리밍 플랫폼 사용료\"를 3퍼센트포인트 올리기로 합의했고, Netflix, Disney, Apple과는 별도 \"사이드 레터\" 협약을 따로 협상할 계획이다. Self-tape(셀프 테이프) 규정에는 72시간 사전 통지 기간이 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "걸림돌도 하나 남았다. 촬영하지 않은 리허설의 스턴트 연기자 사용료를 둘러싼 오랜 분쟁은 독립 중재로 넘어간다."
+        },
+        {
+          "t": "p",
+          "x": "Pact의 Max Rumney Deputy CEO는 이번 조건을 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 설명했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
+        }
+      ]
+    },
+    "games/xbox-devkit-ai-workflows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Xbox Series X"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft가 Xbox 플랫폼 개발자 업데이트를 잇달아 내놨다. 게임 제출 때 거치던 첫 승인 단계를 없애고 리테일 콘솔을 devkit으로 바꿀 수 있게 했다. PlayFab 크로스플랫폼 무료 버전, 얼리 액세스 빌드를 플레이테스터와 리뷰어에게 안전하게 배포하는 새 Playtest 시스템도 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "전체 목록은 Xbox CTO Scott Van Vliet이 쓴 Xbox Wire 게시물에 실렸다. 반복되는 설정 작업은 AI가 다룰 수 있는 명령줄 인터페이스로 옮겨 \"게임 설정, 샌드박스 구성, 테스트 계정, 첫 로그인 같은 수동 Partner Center 작업을 스크립트로 처리할 수 있고 에이전트가 다루기 쉬운 워크플로로\" 바꾼다."
+        },
+        {
+          "t": "p",
+          "x": "사전 콘셉트 승인 단계는 사라졌다. 회사는 이 덕분에 \"추가 심사 기간을 최대 14영업일 줄인다\"고 밝혔다. 신원·법률·안전·출시 인증 심사는 그대로다. 소식통에 따르면 Xbox는 Steam을 뒤덮은 AI-coded 게임 문제를 피할 수 있다고 자신한다. 이 밖의 변경 사항으로는 AMD FSR 4.1.2 업스케일링, 더 빠른 Mesa 기반 셰이더 컴파일러, 최대 10,000명 규모의 Playtest 빌드, 12월 4일부터 제공되는 일회용 리뷰 코드가 있다."
+        },
+        {
+          "t": "p",
+          "x": "Van Vliet은 이번 변경이 \"시작\"이라며 몇 달에 걸쳐 개선이 더 이어진다고 말했다."
+        }
+      ]
+    },
+    "books/books-idf-manuels-ia-tender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+          "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
+        },
+        {
+          "t": "p",
+          "x": "Région Île-de-France가 11월 초 입찰 공고를 냈다. 2027년 3월부터 고등학교에 들어갈 교과서와 학습 자료 공급 건인데, 등재되는 디지털 교과서와 소모성 자료는 모두 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%는 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 한다. 이 IA는 콘텐츠를 복제하고 일부를 발췌할 뿐 아니라 각색·수정·번역하거나 다른 문서에 넣을 수도 있어야 한다."
+        },
+        {
+          "t": "p",
+          "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 한다. 못 갖춘 교과서는 더는 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하며 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+        },
+        {
+          "t": "p",
+          "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1 가격 명세서에는 이 권리를 따로 매긴 작업 단위가 없다. 안전장치는 있다. 콘텐츠를 로트 2의 IA 학습에 쓰지 않고, 생성한 자료에는 출처를 밝혀야 한다."
+        },
+        {
+          "t": "p",
+          "x": "추산 사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11이다. 입찰은 12월 11일에 마감한다."
+        }
+      ]
+    },
+    "gadgets/kindle-scribe-handwriting-refine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazon이 지난해 선보인 11-inch Kindle Scribe에 대규모 업데이트를 내놨다. 기능과 문서를 찾아가는 방식이 새로워졌고, 악필 사용자가 반길 필기 개선과 새 주석 도구도 들어갔다. 무선 업데이트는 오늘부터 배포된다."
+        },
+        {
+          "t": "p",
+          "x": "새 내비게이션의 중심은 왼쪽 사이드바다. 홈 화면, Library, Workspace, Store, Search, 클라우드 드라이브처럼 자주 쓰는 탭을 한곳에 모았다. 화면 아래에서 위로 쓸어 올리면 프로젝트에서 나가고, 비슷하게 위로 쓸면 노트북·문서·책을 스크롤 격자로 보여 주는 새 작업 전환기가 뜬다."
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "자기 손글씨를 못 알아보겠다면? Kindle Scribe가 쓰는 동안 글씨를 보기 좋고 읽기 쉽게 다듬는다."
+        },
+        {
+          "t": "p",
+          "x": "노트북에 필기하면 개선된 자동 정리 기능이 손글씨 메모를 실시간으로 정돈해 반듯하게 편다. 자기 글씨체가 정말 싫은 사람을 위해 Scribe는 2027년 초 음성 받아쓰기도 넣는다. 지금 음성 기능은 단어나 문구로 메모를 찾거나, 질문하면 직접 쓴 내용을 근거로 AI 답변을 받는 정도다. 자동 정리 개선은 US에서만, 음성 검색은 US와 UK에서만 된다."
+        },
+        {
+          "t": "p",
+          "x": "형광펜을 칠하거나 밑줄을 긋거나 동그라미를 치면 Scribe가 주석을 반듯하게 펴 제자리에 맞추므로 PDFs도 깔끔하게 남는다. 오늘 업데이트에는 손글씨 스티키 노트와, PDFs 여백을 넓혀 메모할 자리를 늘리는 핀치 줌 제스처도 함께 들어간다."
+        }
+      ]
+    },
+    "science/epfl-luna-tissue-map": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
+          "cap": "흩어진 구름에서 흘러든 세포가 모여 쥐 뇌 절편을 이룬다. 제공: Tingyang Yu / 2026 EPFL, LUNA로 AI 생성, CC BY-SA"
+        },
+        {
+          "t": "p",
+          "x": "단일세포 RNA 시퀀싱은 세포를 주변 조직에서 떼어 내므로 원래 자리를 알 수 없게 된다. EPFL의 Machine Learning for Biomedicine Laboratory(MLBio)가 이 빈틈을 메우려고 만든 것이 생성형 AI 모델 LUNA다. Nature Methods에 실린 설명을 보면 LUNA는 확산 모델이다. 학습 때 세포 좌표에 노이즈를 넣고 되돌리는 법을 익힌 덕에 유전자 발현만으로 세포가 있어야 할 자리를 예측한다."
+        },
+        {
+          "t": "p",
+          "x": "쥐 뇌세포 285만 개의 데이터로 학습한 LUNA는 MERFISH 쥐 뇌 아틀라스에서 다른 쥐 한 마리의 뇌 절편을 재구성했다. 이 절편은 세포 120만 개 이상으로 이뤄져 있다. 주요 뇌 영역 11개의 해부학적 특징이 그대로 살아났고, 학습 때 본 적 없는 세포 유형의 위치까지 예측했다."
+        },
+        {
+          "t": "video",
+          "yt": "AIkNA3dbMlQ"
+        },
+        {
+          "t": "p",
+          "x": "파킨슨병 쥐 모델에서는 유전자 발현이 바뀐 영역을 찾는 데 쓰였다. 실험실에서 확인해 보니 그곳에 비정상 알파-시누클레인이 더 많았다. 아직은 평면 절편에서만 작동해 연구팀은 입체 재구성 방법을 찾는 중이다."
+        }
+      ]
+    },
+    "politics/eu-aiact-intimate-image-guidance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "집행위원회가 비동의 성적 콘텐츠와 아동 성학대물을 만드는 AI 시스템을 금지 관행으로 다룬 지침 추가 초안을 내놓고 의견을 받는다."
+        },
+        {
+          "t": "img",
+          "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "대상은 AI Omnibus가 새로 넣은 금지 조항 두 개다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 만들거나 조작하는 AI 시스템(AI Act Article 5(1)(ba)), 다른 하나는 Directive 2011/93/EU가 정의한 콘텐츠나 퍼포먼스를 만들거나 조작하는 AI 시스템(AI Act Article 5(bb))이다."
+        },
+        {
+          "t": "p",
+          "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+        },
+        {
+          "t": "p",
+          "x": "이런 AI 시스템을 개발하고 쓰는 과정에서 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리가 심각한 위험에 놓인다는 판단에서 나온 조항이다."
+        },
+        {
+          "t": "p",
+          "x": "지침 초안은 이 조항을 일관되게 해석하고 현장에서 적용하도록 돕는다. 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들거나 빠지는 경우, 적절한 완화 조치가 무엇인지를 짚었다."
+        },
+        {
+          "t": "p",
+          "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
+        }
+      ]
+    },
+    "marketing/similarweb-cue-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/similarweb-cue-ai-agent-marketing-recommendations-no-price-fortune-booth-automaton-disclaimer-scroll.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Similarweb은 2026년 12월 1일 Similarweb Cue를 발표하며 이를 “기업이 효율적으로 성장하도록 돕는 에이전틱 디지털 성장 플랫폼”이라고 소개했다. Cue는 웹사이트·앱·검색엔진·AI 챗봇 트래픽을 Similarweb이 추정한 값으로 추천과 계획, 마케팅 자료 초안을 만든다."
+        },
+        {
+          "t": "p",
+          "x": "제품이 내세우는 기능은 세 가지다. 비즈니스 질문에 답하고 인사이트를 “우선순위를 매긴 계획, 브리프, 에셋”으로 바꾸며 성과에서 배워 다음 주기를 최적화한다. 제품 페이지에서는 AI 에이전트가 대시보드를 만들고 광고 문구와 블로그 글 초안을 쓰고 콘텐츠를 최적화한다. 다만 이 작업을 사람이 승인하는지, 에이전트가 어떤 시스템에 접근하는지는 밝히지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Cue는 Similarweb이 이미 보유한 데이터셋을 쓴다. 100M+ 웹사이트, 5M+ 앱, 235M+ 제품 SKUs, 2.5B 건의 AI 프롬프트, 250M 건의 디스플레이 광고다. 최고제품책임자(Chief Product Officer) Benjamin Seror는 “지금까지는 마케팅 투자를 어디로 돌릴지 파악하려면 팀이 서로 흩어진 여러 보고서를 끼워 맞춰야 했다”며 “이는 기업이 Similarweb을 쓰는 방식의 근본적인 변화”라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Similarweb은 지금 얼리 액세스 신청을 받는 중이며 플랫폼은 2027년 초에 나온다. 초기 사용자로 Puma와 Graphite를 들었지만 성과 수치는 내놓지 않았다. 가격도 밝히지 않았다. Similarweb의 데이터는 여전히 추정치다."
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
+        },
+        {
+          "t": "p",
+          "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
+        },
+        {
+          "t": "p",
+          "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
+        },
+        {
+          "t": "p",
+          "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
+        },
+        {
+          "t": "p",
+          "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
+        }
+      ]
     }
   }
 }

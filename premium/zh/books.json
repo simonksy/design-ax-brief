@@ -12272,6 +12272,121 @@
           "x": "评审将持续到1月，并在2月的颁奖典礼上表彰最后一届获奖者。"
         }
       ]
+    },
+    "books/ichitaro2027-enpitsu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+        },
+        {
+          "t": "p",
+          "x": "JustSystems株式会社于11月25日宣布，将于2027年2月5日发售日语文字处理软件“一太郎2027［ATOK 45周年纪念版］”和“一太郎2027 白金版［ATOK 45周年纪念版］”。建议零售价为29,700日元，白金版为49,500日元等。"
+        },
+        {
+          "t": "p",
+          "x": "软件搭载了运用生成式AI技术的功能［援笔］。它支持文档写作中的“准备”“写作”“润色”各个环节，只需输入要点即可生成草稿，还能一键改写文章或续写。它还具备从读者视角审阅文档的功能。由于采用不与外部通信、在PC上运行的本地LLM，即便是含有机密信息或个人信息的文档，也可以放心使用，无需担心信息泄露。"
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+        },
+        {
+          "t": "p",
+          "x": "此外还新增了“不当表达”校对功能、支持负值的注音假名排布，以及7种着重号等。白金版附带转写工具“JUSTボイスライター2”，可将AI摘要内容直接导出为［援笔］的草稿数据。"
+        },
+        {
+          "t": "p",
+          "x": "最新的“ATOK for Windows（Tech Ver.37）”搭载了基于［ATOK智能核心］的新转换引擎，该核心用LLM分析了海量日语。使用［援笔］需要8GB以上内存。"
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+        }
+      ]
+    },
+    "books/books-sacem-ia-livre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+        },
+        {
+          "t": "p",
+          "x": "著作权及邻接权管理机构监督委员会（CCOGDA）于12月2日发布的2026年年度报告，审视了12家集体管理组织十年来的运营情况。10年间，受调查的作者协会的数字收入（以百万欧元计）从67.1增至811.7。Sofia和CFC均不在主要调查范围之内。"
+        },
+        {
+          "t": "p",
+          "x": "SACD、Spedidam、Scam和Sacem已修改章程，明确涵盖IA的使用。然而，opt-out“并未对任何OGC产生明显效果”。报告仅记录了两项协议：“目前还没有任何类似大语言模型训练许可的东西。”"
+        },
+        {
+          "t": "p",
+          "x": "CFC正将IA集体许可的研究扩展到图书领域，相关提案预计于2026年提出，但其账目中没有任何因IA使用图书而收取的款项。在Royaume-Uni（英国），CLA、ALCS和PLS已在为IA的使用支付报酬，而训练许可须同时获得出版商和作者的同意。"
+        },
+        {
+          "t": "p",
+          "x": "SGDL向2027年总统选举的候选人提议，建立由IA开发者与集体管理组织协商许可的制度，并明确点名Sofia和CFC。"
+        }
+      ]
+    },
+    "books/ai-agent-directories-friedman": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "出版商、经纪人、比赛等各类名录和清单越来越多，却很少说明背后是谁。PairPi是一个收录US和UK 1,600+名文学经纪人的名录，称其数据取自经纪人的网站，并将自己宣传为QueryTracker的替代品。"
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs及同类名录如今面临生存问题：如果数据可以被抓取，任何人都能用AI在几天内搭建一个看似可信的竞争名录。一位软件工程师估计，有人大约15分钟就能让一个看似正规的投稿数据库网站上线。"
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs联合创始人Benjamin Davis表示，并排对比可以看出Poetry Marketplace抄袭了其设计和功能；公开承认在重建中使用AI的创始人Ama-Bemma则表示，她研究过QueryTracker、Duotrope、the Grinder和Chill Subs。"
+        },
+        {
+          "t": "p",
+          "x": "这些数据库的质量未必更好，也未必更可靠，而法律帮不上什么忙：事实不受版权保护。Davis担心如果足够多的作者被分流会发生什么；Chill Subs正在进一步投资社区功能。"
+        }
+      ]
+    },
+    "books/epub-builder-by-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Books & Company将于2026年12月3日推出电子书制作服务“EPUB Builder by AI”（EPUBビルダー by AI），利用AI将EPUB制作流程几乎全部自动化。只需输入纸质版印刷所用的定稿PDF及必要数据，约1小时即可输出接近可交付水平的流式EPUB。过去需要约1周的电子版交付周期，最快可缩短至定稿当天。"
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+          "cap": "流式电子书的制作流程将发生巨大变化"
+        },
+        {
+          "t": "p",
+          "x": "若当天10点前收到定稿PDF，即可于当天18点交付。AI会读取正文、标题、注音假名等结构并组装EPUB。输出的EPUB符合電書協《EPUB 3 制作指南》最新版，并经过EPUBCheck和自有EPUB检查工具检测后交付。无需InDesign等排版数据，也为数据已不存在的旧书电子化打开了通路。"
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+          "cap": "电子版可与纸质版同日发行"
+        },
+        {
+          "t": "p",
+          "x": "朗读功能等无障碍支持也在推进中。受托稿件不会用于AI训练。费用为每种30,000～45,000日元（不含税，300页以内）。"
+        }
+      ]
+    },
+    "books/books-oup-slopaganda-woty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+          "cap": "© Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Oxford University Press（OUP）将“slopaganda”评为Oxford Word of the Year 2026。该词被定义为“利用生成式人工智能制作、在网上尤其是通过社交媒体广泛传播的低质量宣传”，据该出版社称，其使用量在过去12个月内增长了1,300%。"
+        }
+      ]
     }
   }
 }

@@ -18428,6 +18428,151 @@
           "x": "비공개 베타는 12월 2일 시작한다. 대기자 명단에 이름을 올려 두면 된다."
         }
       ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft가 DirectX 12 Agility SDK 1.621과 Shader Model 6.10을 정식 출시했다. PC 게임이 뉴럴 렌더링으로 넘어가는 길목에 중요한 이정표를 하나 더 세운 셈이다."
+        },
+        {
+          "t": "p",
+          "x": "핵심은 Microsoft가 내놓은 벤더 공통 선형대수 API, LinAlg Matrix다. 특수 행렬 가속 하드웨어를 공통 HLSL 인터페이스로 열어 주므로 개발자는 벤더별 구현을 따로 만들지 않고도 머신러닝 작업을 렌더링 파이프라인에 바로 넣는다. 쓰임새는 뉴럴 텍스처 압축, 뉴럴 머티리얼, 레이 트레이싱 디노이징, Neural Radiance Caching(NRC) 등이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "Traverse Research의 Evolve GPU 벤치마크에서 LinAlg Matrix API를 쓰자 Neural Radiance Caching 추론 속도가 4X~10X 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "Traverse Research에 따르면 새 행렬 기능을 쓴 Evolve 벤치마크에서 NRC 추론이 4X~10X 빨라졌다. 모든 NVIDIA RTX GPUs(개발자 드라이버), AMD Radeon RX 9000 시리즈, Intel Arc B-Series, 일부 Core/Core Ultra 칩을 지원하고 Qualcomm도 지원할 예정이다."
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "이번 릴리스에는 Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth, DebugBreak도 들어갔다. 기존 게임 성능이 오르지는 않는다. 대신 표준화된 API 위에서 뉴럴 렌더링의 토대를 놓는다."
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "원스토어는 게임 제작에 사용한 AI 코딩 도구에서 출시 준비까지 이어갈 수 있는 '원스토어 플러그인'을 공개했다고 1일 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "원스토어 플러그인은 클로드 코드(Claude Code)와 코덱스(Codex) 등 AI 코딩 도구에 설치해 사용한다. 개발자는 AI와 대화하며 출시 절차를 안내받고, 결제·광고 기능을 연동하거나 상품 정보를 입력하고 출시 검수를 요청할 수 있다. 플러그인은 '원콘솔 MCP'를 통해 AI 코딩 도구와 원스토어 개발자 센터 '원콘솔(ONEconsole)'을 연결한다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[사진=원스토어]"
+        },
+        {
+          "t": "p",
+          "x": "원스토어가 지난 8월 오픈한 AI 창작 게임 전용관에는 누구나 게임을 등록할 수 있다. 원스토어에 등록된 AI 게임은 10월 초 78종에서 11월 말 749종으로 약 10배 증가했다. 아울러 원스토어 글로벌을 통해 AI 게임을 해외 123개 국가·지역에도 배포할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "1인 개발작도 꾸준히 출시되고 있다. 현재 서비스 중인 △타이니 디펜스 △게코 마스터즈 △페이븐 등은 게임 엔진을 다뤄본 적 없는 서버 개발자와 고등학생 등이 AI를 활용해 만든 게임이다."
+        },
+        {
+          "t": "p",
+          "x": "장현국 원스토어 CEO는 \"AI가 게임을 만드는 방식을 바꾼 만큼 출시하는 방식도 달라져야 한다\"며 \"AI가 일상을 바꾸는 패러다임 전환 속에서 원스토어는 게임 출시부터 수익화까지 가장 앞서 지원하는 플랫폼이 될 것\"이라고 말했다."
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "Crytek에서 음악·오디오 디렉터를 지낸 Chris Green이 런던 기업 Khaos를 세웠다. 작곡가가 자기 음악으로, 자기 컴퓨터에서 AI 모델을 학습시키고 그 모델을 온전히 소유하게 하는 회사다. 학습 도구 Khaos Workshop은 이번 주 얼리 액세스 명단에 오른 작곡가 약 200명에게 열린다."
+        },
+        {
+          "t": "p",
+          "x": "Khaos 모델이 내놓는 출력물에는 모두 워터마크가 붙고 기록이 남는다. 그 결과를 만든 트랙까지 추적된다. 모델을 쓸 때마다 해당 트랙의 작곡가와 연주자가 대가를 받는다. Green은 아티스트가 소유한 모델이 게임 안에서 로컬로 돌며 실시간으로 음악을 만드는 방식을 두고 게임 개발사, 오디오 미들웨어 기업과 논의해 왔다. 아직 출시된 기능은 아니고 방향성일 뿐이다."
+        },
+        {
+          "t": "p",
+          "x": "Green은 \"AI 모델은 사실상 고급 인터랙티브 음악 시스템\"이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Workshop은 무료이고 로컬에서 돈다. Listening Space에서는 팬과 고객이 작곡가가 정한 한도 안에서 그 작곡가의 모델을 쓰고, 작곡가는 여기서 나온 수익의 최소 90%를 가져간다. 사전 등록 테스트에서 Khaos의 귀속 방식은 £1당 87p~90p를 제 출처 트랙에 배분했다. 공식 파트너는 PRS for Music이다."
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Valve가 2월 Steam Next Fest를 열지 않기로 하자 Itch.io가 New Games, Demos, and More 페스티벌 계획을 확정했다."
+        },
+        {
+          "t": "p",
+          "x": "AI로 만든 저품질 게임이 페스티벌에 대거 몰려들면서 Valve의 취소를 둘러싼 상황은 더 나빠졌다. 그로부터 하루도 지나지 않아 Itch는 2월 자체 페스티벌을 발표했다. 첫 출시작이나 대규모 콘텐츠 업데이트를 대상으로 지금 출품을 받는다."
+        },
+        {
+          "t": "p",
+          "x": "공지는 \"AI로 대량 생성한 저질 페이지는 안 된다\"고 못 박으며 \"출품작의 자격 요건을 검토할 것\"이라고 덧붙였다. 하지만 플레이어 의견이 압도적이었는데도 AI 게임은 허용되는 분위기다. FAQ에는 \"모든 페이지에 AI 사용 고지를 포함해야 한다\"고 적혀 있다."
+        },
+        {
+          "t": "p",
+          "x": "Itch는 Bluesky에서 \"이런 행사는 처음이니 너그럽게 봐 달라\"고 했다. 그러나 답글 대부분은 Itch가 여전히 페스티벌에 AI를 허용한 결정을 문제 삼았다. 한 이용자는 \"사람들이 뭘 보고 싶은지 왜 굳이 물어봤는지 모르겠다. 여기서 기회가 있었는데\"라고 썼다."
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest가 늘 겪어 온 문제를 이 행사도 똑같이 겪을지는 두고 볼 일이다."
+        }
+      ]
+    },
+    "games/valve-nextfest-cancel-feb27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "이미지: Valve"
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest가 2월에는 열리지 않는다. Valve가 디지털 스토어의 데모를 장려하고 홍보하려고 분기마다 일주일간 여는 Steam 행사다. 생성형 AI로 빠르게 만든 작품이 다수 섞인 신청작이 쏟아지자 Valve가 대응에 애를 먹고 있어서다."
+        },
+        {
+          "t": "p",
+          "x": "소식의 출처는 Steamworks Development 블로그다. 블로그는 신청작이 늘었다는 폭넓고 모호한 이유 말고는 구체적인 원인을 들지 않았다. Valve는 감당하기 어려울 만큼 신청작이 몰려 Steam 승인이 늦어질 거라고 이미 경고했고, 그 여파로 많은 작품이 예정한 출시일을 놓쳤다."
+        },
+        {
+          "t": "p",
+          "x": "Valve는 심사·승인 절차를 간소화하려고 인력을 더 뽑고 새 도구를 들이는 중이다. \"빌드가 첫 제출에서 심사를 통과할 가능성을 높이기 위해\" 제출 절차를 달리 손보는 방안도 검토하고 있다."
+        },
+        {
+          "t": "p",
+          "x": "이번 취소는 개발자에게 골칫거리다. 행사 기간에 위시리스트 수를 크게 늘려 온 개발자가 많아서다. Valve는 Steam Next Fest가 언제 돌아올지, 돌아오기는 할지도 밝히지 못했다. 2027년 초에 향후 계획을 업데이트하겠다고만 했다."
+        }
+      ]
     }
   }
 }

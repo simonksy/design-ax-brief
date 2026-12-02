@@ -1,106 +1,96 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "music",
   "items": [
     {
-      "rank": 1,
-      "category": "music",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
-      "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+      "title": "Udio ordered to hand Sony Music a sample of its 'prompt and output logs' by December 18",
+      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
       "source": "Music Business Worldwide",
-      "published_iso": "2026-12-01T19:45:14+00:00",
+      "published_iso": "2026-12-02T11:18:09+00:00",
       "og_image": null,
-      "excerpt": "In its submission to a European Commission copyright consultation, Berlin proposes a new EU-wide remuneration right so generative AI providers pay rightsholders, via collecting societies, at the point AI output (including music) is generated. It also wants AI models sold in the EU to prove copyright compliance wherever trained, plus easier, verifiable training opt-outs.",
-      "rationale": "A national government's formal submission proposing an output-level remuneration right for AI music, which would change how rightsholders get paid in the EU."
+      "excerpt": "In Sony Music's copyright suit against Udio (Judge Hellerstein, SDNY), Udio must produce a statistically representative sample of its prompt and output logs, designed with a neutral statistician, by December 18.",
+      "rationale": "New court order in a live AI-music copyright case: first compelled look at what users actually prompt and what Udio outputs."
     },
     {
-      "rank": 2,
-      "category": "music",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "Shaggy Says Musicians Should Embrace AI Tools to Not 'Be Left Out' as He Moves to Clamp Down on Deepfakes",
-      "url": "https://variety.com/2026/music/news/shaggy-ai-music-deepfakes-1236961932/",
+      "title": "Suno Tries to Tie Christmas to AI With Holiday Remixes",
+      "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
       "source": "Variety",
-      "published_iso": "2026-12-01T15:05:32+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/2025-10-15-SGY-0292-1-2.jpg?w=1000&h=563&crop=1",
-      "excerpt": "Shaggy worked with his lawyers and AI firm Umanitek to map how widely his likeness was being exploited, leading to takedowns of 79 impersonator accounts, 13 AI-generated songs and videos and 100+ re-uploaded tracks, while urging musicians to adopt AI tools themselves.",
-      "rationale": "A concrete artist-side playbook for AI likeness enforcement, with hard takedown numbers, that other artists can copy."
+      "published_iso": "2026-12-02T15:00:00+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
+      "excerpt": "Suno is adding more than 40 public-domain holiday songs (e.g. 'Jingle Bells', 'Silent Night') to its platform for users to remix with its AI tools, a seasonal push into AI remixing.",
+      "rationale": "New Suno feature: 40+ public-domain carols as remixable stems, a usable, copyright-safe starting point for creators."
     },
     {
-      "rank": 3,
-      "category": "music",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "제미나이로 만든 관현악캐럴 '서울의 고요한 밤'…서울시향 초연",
-      "url": "https://www.yna.co.kr/view/AKR20261201147800017",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-01T16:04:36+09:00",
-      "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201147800017_01_i_P4.jpg",
-      "excerpt": "서울시립교향악단이 구글과 AI 기반 음악 창작 업무협약을 맺고, 구글 제미나이를 활용해 만든 관현악 캐럴 '서울의 고요한 밤'을 12일 세계 초연한다.",
-      "rationale": "A major orchestra signs an AI-creation MOU with Google and premieres a Gemini-assisted orchestral work, bringing AI into classical programming."
+      "title": "Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels'",
+      "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "source": "Music Week",
+      "published_iso": "2026-12-02T12:00:00+00:00",
+      "og_image": "https://www.musicweek.com/cimages/915808afcdb6ca44a65ef576b7311444.jpg",
+      "excerpt": "MP Tom Morrison has asked the Competition and Markets Authority to investigate Suno's impact on UK music (citing SIQA data that 92.8% of registered AI tracks were Suno-made) and is seeking a Westminster Hall debate on AI music.",
+      "rationale": "Concrete new action: a formal request for a CMA competition probe into Suno plus a Westminster Hall debate bid, with hard market-share data."
     },
     {
-      "rank": 4,
-      "category": "music",
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Vibresia Turns Your Music Into AI-Customizable Visuals",
-      "url": "https://www.synthtopia.com/content/2026/12/01/vibresia-turns-your-music-into-ai-customizable-visuals/",
+      "title": "Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
+      "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
       "source": "Synthtopia",
-      "published_iso": "2026-12-01T15:44:05+00:00",
-      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/11/warp.jpg",
-      "excerpt": "Vibresia is a free Mac/Windows music visualizer that turns system audio into beat-synced animated scenes; users can describe a look to a built-in AI assistant, which writes, compiles and previews custom GLSL shader visuals.",
-      "rationale": "A new free tool where musicians describe a look and the AI writes the GLSL shader for beat-synced visuals, usable right away for live sets and streams."
+      "published_iso": "2026-12-02T20:55:47+00:00",
+      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/1-search.png",
+      "excerpt": "Sample is a Mac/Windows app that searches a producer's local sample library from plain-English descriptions and audio similarity, analyzing files locally, suggesting complementary sounds and sending results to the DAW.",
+      "rationale": "New producer tool release: local, plain-English and similarity search over your own sample library with DAW drag-out, directly workflow-changing."
     },
     {
-      "rank": 5,
-      "category": "music",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
-      "url": "https://arxiv.org/abs/2611.38394",
-      "source": "arXiv",
-      "published_iso": "2026-11-28T00:00:00Z",
-      "og_image": null,
-      "excerpt": "Researchers build autoregressive text-to-music models for NES chiptune (audio via the DAC neural codec, plus MIDI and symbolic variants) and compare them against a MusicGen baseline, finding general codecs struggle more on chiptune than mainstream music.",
-      "rationale": "Genre-specific generation research showing that general neural codecs handle chiptune poorly, which matters for game-music tooling."
+      "title": "How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
+      "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+      "source": "MusicRadar",
+      "published_iso": "2026-12-01T13:33:42Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn-2560-80.jpg",
+      "excerpt": "Swiss drummer Arthur Hnatek trained a RAVE (IRCAM) neural audio model on years of his own drum recordings and uses it in a hybrid live/production workflow with Ableton and hardware samplers.",
+      "rationale": "Artist-side workflow: training an open RAVE model on your own recordings and integrating it with Ableton and hardware, a replicable consent-clean approach."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/": {
-        "verdict": "follow-up",
-        "nearest": "https://completemusicupdate.com/eu-member-states-call-for-more-ai-copyright-protections-and-european-ownership-for-tiktok-europe/",
-        "new_action": "Germany's formal submission to the European Commission copyright consultation proposing an EU-wide remuneration right collected at the point AI output is generated, plus compliance-wherever-trained and verifiable opt-outs"
-      },
-      "https://variety.com/2026/music/news/shaggy-ai-music-deepfakes-1236961932/": {
+      "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/": {
         "verdict": "new",
-        "nearest": "https://americansongwriter.com/travis-tritt-slams-obviously-fake-ai-video-that-appeared-to-show-him-criticizing-taylor-swift-at-the-cmas/",
+        "nearest": "https://www.digitalmusicnews.com/2026/11/03/udio-mlc-subpoena-opposition/",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261201147800017": {
-        "verdict": "new",
-        "nearest": "https://www.semafor.com/article/11/17/2026/inside-googles-push-to-make-ai-the-new-auto-tune",
-        "new_action": ""
-      },
-      "https://www.synthtopia.com/content/2026/12/01/vibresia-turns-your-music-into-ai-customizable-visuals/": {
+      "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/": {
         "verdict": "new",
         "nearest": "https://suno.com/blog/introducing-visuals",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2611.38394": {
+      "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2611.01047",
+        "nearest": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+        "new_action": ""
+      },
+      "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/": {
+        "verdict": "new",
+        "nearest": "https://www.synthtopia.com/content/2026/11/07/sampleson-wavefinder-uses-local-ai-to-search-audio-libraries-by-sound/",
+        "new_action": ""
+      },
+      "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai": {
+        "verdict": "new",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: Monthly Mixing MCST draft AI-training licence contracts (same event as 11-24 Newsis '정부, AI 학습용 저작물 거래 기준…26일 공청회'); Monthly Mixing Wavefinder free tier (likely-repeat of 11-08 Synthtopia Wavefinder; a free tier is a pricing change, not a new product); arXiv VoicePalette (likely-repeat band vs 11-30 line-level singer diarization paper, same task); CMU ARIA vs Australian Joint Select Committee report (already dropped 11-30 as cross-section dup of books 11-26; ARIA reaction only); The Music Network ARIA Awards speeches (11-18, related to 11-17 'Not AI's to Take', reactions only). Not picked (low priority): WIRED artists-vs-fans opinion (music-only per brief, but opinion), Hypebot 2027 predictions (opinion), Kenny Beats vs Suno CEO (feud/gossip), Ja Rule (comments), Ginuwine AI game (novelty endorsement), 엄인호 interview, arXiv harmonization-intent paper (kept arXiv to 1). Vibresia is a different product from Suno Visuals (third-party shader visualizer, not a Suno feature). Seoul Phil/Gemini is distinct from the Semafor Google piece and from the 12-01 KOMCA item. Could not grep published_urls.json cross-section (too large); key terms for orchestrator scan: Germany remuneration consultation, Shaggy/Umanitek, 서울시향 서울의 고요한 밤, Vibresia, chiptune NES."
+    "note": "Pool 16, no URL repeats. Dropped: #16 Google Dataland residency (cross-section assignment: design only); #10 KOMCA royalty-rule push (same running story as 12-01 yna 음저협 '양지서 관리하자' card; rule change only proposed for the February assembly, not adopted); #12 ElevenLabs CyberAgent Legit (vendor customer story); #11 Celia Cruz Wrapped message (single-user report). Sample (#5) carries a likely-repeat tag vs 11-08 Sampleson Wavefinder: different developer and product, separate release, so kept as new. Ranked out but not duplicates: #3 Bosher personality-rights petition (second UK-policy item alongside Morrison), #4 Taylor Swift interview (commentary; related to 11-23 Tritt deepfake), #6 djay Pro 6 Track Sense (product dates to 2025, feature not clearly new), #9 Gig Lab booking (grant-stage), #13/#14/#15 arXiv papers."
   }
 }

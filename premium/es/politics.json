@@ -8684,6 +8684,118 @@
           "x": "Nuevas disposiciones de la ley de inteligencia artificial de la EU (Artificial Intelligence Act, AI Act) entrarán en vigor el 2 de diciembre. Incluyen una ampliación de la lista de prácticas de AI prohibidas y el fin del periodo de transición para el etiquetado técnico del contenido AI-generated (generado por AI)."
         }
       ]
+    },
+    "politics/menendez-ai-claim-denials-bill": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los representantes Rob Menendez (NJ-08), Judy Chu (CA-28) y Greg Landsman (OH-01) presentaron la Patients Before Algorithms Act, una ley para impedir que las aseguradoras de salud privadas usen sistemas automatizados de AI para negar la atención prescrita por los profesionales sanitarios. Llega en medio de un creciente escrutinio sobre la dependencia de las aseguradoras de sistemas de revisión con AI; una encuesta reciente reveló que el 84% de las aseguradoras de salud ya usa AI o aprendizaje automático en procesos como las autorizaciones previas y la gestión de utilización."
+        },
+        {
+          "t": "p",
+          "x": "El proyecto exigiría que toda denegación AI-generated o AI-assisted sea revisada de forma independiente por un profesional con licencia y experiencia médica pertinente antes de emitir una decisión final; prohibiría a las aseguradoras usar un algoritmo como única base para negar atención; obligaría a las aseguradoras a notificar a pacientes y proveedores cada vez que se use AI para revisar una reclamación, y encargaría a la GAO examinar cómo usan la AI las aseguradoras para aprobar o negar atención."
+        },
+        {
+          "t": "p",
+          "x": "“Las decisiones médicas deben estar en manos de profesionales médicos cualificados, no de software de AI”, dijo el congresista Rob Menendez. “Un algoritmo de AI nunca debería tener la última palabra para negar atención médica a los estadounidenses”, dijo el congresista Greg Landsman."
+        }
+      ]
+    },
+    "politics/google-gemini-schools-class-action": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+          "cap": "Estudiantes, docentes y padres se reúnen frente a una oficina de Google en Chicago para protestar contra la política de la empresa, 11 de noviembre de 2026. John J. Kim/Chicago Tribune via TNS"
+        },
+        {
+          "t": "p",
+          "x": "Google enfrenta una reacción creciente por su impulso para integrar herramientas de inteligencia artificial en las escuelas. Padres de ocho estados presentaron el martes una demanda colectiva ante un tribunal federal en Marshall, Texas, en la que no reclaman daños económicos, sino una orden para “eliminar” la tecnología Gemini AI de Google de sus productos educativos."
+        },
+        {
+          "t": "p",
+          "x": "Hace menos de un mes, Google dijo que los estudiantes que usan su software en el aula no podrán acceder a su buscador a menos que su sistema escolar también acepte usar AI. Según la demanda, más de 150 millones de estudiantes usan productos de Google en escuelas de todo el mundo."
+        },
+        {
+          "t": "p",
+          "x": "Google afirmó que crea herramientas “diseñadas para apoyar el aprendizaje en el aula, no para maximizar el tiempo de pantalla ni la interacción”, y añadió que da a las escuelas el control sobre la tecnología y que “revisaremos las afirmaciones de esta demanda”."
+        },
+        {
+          "t": "p",
+          "x": "Los Angeles Unified desactivó AI Overview y AI Mode en los dispositivos que las escuelas entregan a los estudiantes. Los representantes demócratas Greg Casar, Becca Balint y Pramila Jayapal pidieron al DOJ y a la FTC investigar que Google impida a las escuelas limitar el acceso de los estudiantes a la AI."
+        }
+      ]
+    },
+    "politics/uk-sovereign-ai-arondite-doubleword": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+          "cap": "(De izquierda a derecha) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, ministro de AI"
+        },
+        {
+          "t": "p",
+          "x": "El ministro de AI, Kanishka Narayan, anunció el 2 de diciembre los dos primeros adjudicatarios del Sovereign AI R&D Procurement Scheme, dotado con £180 million, que convierte al gobierno en cliente temprano de start-ups y SMEs de AI del UK. Las empresas conservan la propiedad intelectual que crean, y ambas adjudicatarias realizarán todo el desarrollo del proyecto en el UK."
+        },
+        {
+          "t": "p",
+          "x": "El proyecto de Arondite de £3.1 million, Sovereign Harness, amplía su plataforma de orquestación de misiones Cobalt, ya utilizada por la Royal Navy, la 16 Air Assault Brigade y la UK Commando Force, para que defensa pueda intercambiar modelos de AI de una amplia gama de proveedores sin sustituir los sistemas subyacentes."
+        },
+        {
+          "t": "p",
+          "x": "Doubleword ha obtenido un contrato de £2 million para dar al gobierno acceso, durante 18 meses, a modelos de AI open-weight líderes que funcionan sobre infraestructura soberana del UK, con el objetivo de reducir en un 50% el coste de cada unidad de producción de AI."
+        },
+        {
+          "t": "p",
+          "x": "“La AI tiene que ser una herramienta al servicio de los británicos”, dijo Narayan. La próxima ronda se abrirá el 7 de diciembre."
+        }
+      ]
+    },
+    "politics/doj-nvidia-smuggling-subpoenas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+          "cap": "Un hombre visita la sala de exposiciones de la conferencia GTC de Nvidia en Washington, D.C., el miércoles 2 de diciembre de 2026. Evelyn Hockstein, REUTERS"
+        },
+        {
+          "t": "p",
+          "x": "Las autoridades de U.S. enviaron citaciones a Nvidia para que colabore en investigaciones penales en curso, lo que intensifica el escrutinio sobre el posible contrabando de chips informáticos avanzados a China, dijo a Reuters una persona familiarizada con el asunto."
+        },
+        {
+          "t": "p",
+          "x": "Nvidia no es el foco de esas investigaciones; los fiscales la tratan como testigo para ayudar a investigar y, posiblemente, imputar presuntas violaciones penales de las leyes de control de exportaciones de U.S., según esa persona. \"Cooperamos con todas las solicitudes de información del gobierno\", dijo Nvidia en un comunicado."
+        },
+        {
+          "t": "p",
+          "x": "El fiscal general Todd Blanche describió a Nvidia en una entrevista con Fox News como un \"buen ciudadano corporativo. Están cumpliendo y cooperando, y no son objetivo de una investigación\"."
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News, que informó primero de la noticia, dijo que los fiscales pidieron información a Nvidia en relación con el presunto desvío de productos de Super Micro Computer y una investigación sobre Megaspeed, empresa de nube Singapore-based. Megaspeed, socio de nube de Nvidia, registró $13.3 billion en contratos por hardware de AI del fabricante de chips sujeto a los controles de exportación de U.S. sobre China, informó Reuters."
+        },
+        {
+          "t": "p",
+          "x": "Aunque los controles de exportación de U.S. impedían en gran medida la venta directa de los procesadores más avanzados de Nvidia a China, las empresas chinas podían hasta hace poco acceder a ellos mediante centros de datos en el extranjero y acuerdos de computación en la nube que las normas anteriores no cubrían por completo."
+        }
+      ]
+    },
+    "politics/politics-eu-copyright-abroad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+          "cap": "[Edwin Tan vía Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "El Consejo (Council) estudia aclarar si las normas de copyright de la UE (EU) cubren a los modelos de IA (AI) entrenados en el extranjero. Un documento del Consejo expone opciones para la próxima reforma del copyright de la UE."
+        },
+        {
+          "t": "p",
+          "x": "(El artículo completo está tras el muro de pago de Rapporteur Pro.)"
+        }
+      ]
     }
   }
 }

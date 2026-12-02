@@ -1,25 +1,51 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "gadgets",
   "cards": [
     {
-      "id": "galaxy-book6-india-ai-laptop",
-      "source_lang": "ko",
+      "id": "rollme-maxview-ai-glasses",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
-      "body": "삼성전자가 기존 모델보다 최대 41% 싼 New 갤럭시 북6을 인도에 출시했다.",
-      "mini_headline": "갤럭시 북6 인도 출시",
+      "headline": "Rollme MaxView AI glasses\ntranslate 139 languages",
+      "body": "Rollme's MaxView glasses pair a 20MP Sony camera with an assistant that identifies text and plants, at $119.99.",
+      "mini_headline": "Rollme MaxView AI glasses",
       "tool": "Gadgets",
-      "source": "전자신문 (etnews)",
-      "url": "https://www.etnews.com/20261201000218",
-      "accent": "#eb367f",
+      "source": "Gizmochina",
+      "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
-          {"t": "img", "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg"},
-          {"t": "p", "x": "삼성전자가 실속형 AI 노트북 'New 갤럭시 북6'를 인도에 출시했다."},
-          {"t": "p", "x": "한국·미국·영국에 이어 판매국을 넓혔고, 기존 갤럭시 북6보다 최대 41% 싼 가격으로 인도 PC 수요를 노린다."}
+          {
+            "t": "p",
+            "x": "Rollme has released the MaxView, a pair of smart glasses that puts a camera and some AI software into a standard glasses frame. It is a budget-friendly option that focuses on hands-free photos and language translation rather than augmented reality displays."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+            "cap": "Rollme MaxView smart glasses"
+          },
+          {
+            "t": "p",
+            "x": "The MaxView uses a 20-megapixel Sony IMX388D sensor and shoots video at 2592 x 1936 pixels with electronic image stabilization (EIS). A V881 chip handles the processing and supports Wi-Fi 6."
+          },
+          {
+            "t": "p",
+            "x": "A built-in voice assistant wakes up when you say “Hey, Cyan!” to answer basic questions or identify things you are looking at, like text or plants. There is also a real-time translation feature that Rollme says supports 139 languages."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Open-ear speakers use directional audio, with dual microphones for calls. The 340mAh battery is claimed to last about six hours of music or seven hours on a call. The 41-gram TR90 frames are IPX4 rated."
+          },
+          {
+            "t": "p",
+            "x": "The MaxView is now available on Rollme’s official website at a launch price of $119.99, with blue-light-blocking, tinted sunglasses or photochromic lenses."
+          }
         ]
       }
     }

@@ -16180,6 +16180,121 @@
           "x": "심사는 1월까지 이어지고 마지막 수상자는 2월 시상식에서 상을 받는다."
         }
       ]
+    },
+    "books/ichitaro2027-enpitsu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+        },
+        {
+          "t": "p",
+          "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
+        },
+        {
+          "t": "p",
+          "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+        },
+        {
+          "t": "p",
+          "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
+        },
+        {
+          "t": "p",
+          "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+        }
+      ]
+    },
+    "books/books-sacem-ia-livre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+        },
+        {
+          "t": "p",
+          "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
+        },
+        {
+          "t": "p",
+          "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+        },
+        {
+          "t": "p",
+          "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+        },
+        {
+          "t": "p",
+          "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
+        }
+      ]
+    },
+    "books/ai-agent-directories-friedman": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
+        },
+        {
+          "t": "p",
+          "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
+        }
+      ]
+    },
+    "books/epub-builder-by-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+          "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
+        },
+        {
+          "t": "p",
+          "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+          "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
+        },
+        {
+          "t": "p",
+          "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
+        }
+      ]
+    },
+    "books/books-oup-slopaganda-woty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+          "cap": "© Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 골랐다. OUP는 이 단어를 “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의한다. 출판사 집계로는 지난 12개월 동안 사용이 1,300% 늘었다."
+        }
+      ]
     }
   }
 }

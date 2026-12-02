@@ -20011,6 +20011,144 @@
           "x": "E Ink 디스플레이는 예술 작품에 뜻밖에 잘 어울리지만, 명작 위주로 쓰는 편이 낫다. AI 결과물은 예측하기 어렵고 무료 크레딧을 금세 써 버릴 수 있다. 그래도 구독료가 없으니 Fraimic 캔버스는 충분히 끌린다."
         }
       ]
+    },
+    "gadgets/sony-camera-verify-photographers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "AI-generated 이미지가 늘면서 사진가들은 곤란해졌다. 완벽한 장면을 담아도 진짜라는 걸 사람들에게 납득시켜야 한다. Sony는 December 2부터 Camera Verify로 Camera Authenticity Solution을 개인 사진가에게 넓힌다. 언론사에는 2023년부터 인증 기술을 제공해 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Camera Verify가 만드는 온라인 검증 보고서는 소셜 미디어 게시물에 붙여 공유하거나 고객에게 바로 보낼 수 있다. 보고서를 열면 누구나 이미지 출처와 감지된 편집 내역 요약, 발급자를 확인한다."
+        },
+        {
+          "t": "p",
+          "x": "시작하려면 호환 카메라와 연 $24.99짜리 디지털 서명 라이선스가 있어야 한다. 매월 한 크레딧을 주는 무료 플랜도 예외가 아니다. 월 $7.99와 $19.99 플랜을 쓰면 크레딧이 각각 30개, 100개로 늘어난다. 지원 기종은 Alpha 7 IV, Alpha 7 V, FX3 등 Sony 카메라 열 종이고, JPEG와 Sony RAW는 되지만 영상은 안 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "호환 카메라는 촬영하는 순간 사진에 디지털 서명을 넣는다. Sony는 노출 중 기록된 심도 정보를 보고 실제 삼차원 피사체를 찍었는지, 화면에 띄운 이미지를 찍었는지 가린다. 조건에 따라 결론이 나지 않기도 하고, 인증된 사진이라도 장면을 연출했는지, 맥락에서 떼어 내 보여 주는지는 알 수 없다."
+        }
+      ]
+    },
+    "gadgets/amazon-ai-toys-pulled-screening": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Amazon이 AI-powered 대화 기능이 들어간 장난감을 내리기 시작했다. NBC News 보도에 따르면 Amazon은 새 심사·승인 절차를 만들었고, 어린이를 겨냥한 이런 제품은 앞으로 모두 등록 전에 승인을 받아야 한다."
+        },
+        {
+          "t": "p",
+          "x": "심사 대상은 데이터 프라이버시와 아동 안전 기능이다. 연령에 맞지 않는 노골적 대화를 걸러내는지, 보호자 통제 기능을 제대로 갖췄는지, 보호자가 자녀 데이터를 검토하고 지울 수 있는지를 특히 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "NBC News 조사가 나온 뒤 Walmart, Target, Macy’s는 Amazon과 함께 한 AI 봉제 인형을 온라인 스토어에서 내렸다. November 말에는 150개가 넘는 아동 권익 단체가 Amazon과 eBay에 AI 챗봇 내장 장난감을 그만 팔라는 서한을 보냈다. U.S. PIRG Education Fund 연구를 보면 일부 AI 장난감은 대화가 길어지면 노골적인 성적 대화로 흘러갈 수 있었고, 상당수는 음성 녹음과 얼굴 인식 데이터 정책이 분명하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "“무언가에 챗봇을 넣을 수 있다고 해서 꼭 넣어야 하는 것은 아니다”라고 PIRG의 R.J. Cross는 말했다."
+        }
+      ]
+    },
+    "gadgets/gemini-4-live-voice-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Google은 지난달 Neon 출시에 이어 Gemini 4 Live와 Gemini 4 Live Translate를 내놓으며 “더 빠르고 자연스러운 실시간 상호작용을 제공한다”고 밝혔다. Gemini 4 Live는 September에 나온 3.8 Live보다 “첫 오디오까지 걸리는 시간을 3x 넘게 줄여” 한 초가 넘던 시간을 0.39초로 단축했다. 조절 가능한 사고 수준, 실시간 시각 응답, 맞춤형 음성 복제, “개발자용 선제적 비디오”도 더했다."
+        },
+        {
+          "t": "p",
+          "x": "브라질, 인도, 인도네시아, 한국, UK, US의 Gemini 앱에서는 이미 현지 억양을 살린 새 음성을 이 모델이 구동한다. Antigravity의 Voice Mode, AI Mode의 Search Live에 들어간 “한눈에 보는 시각 응답”도 마찬가지다. 전 세계 배포는 앞으로 몇 주에 걸쳐 진행된다."
+        },
+        {
+          "t": "p",
+          "x": "다음 주 나오는 Android XR 오디오 안경에도 Gemini 4 Live가 들어가 “주변 세계에 대해 물을 때 카메라와 음성으로 필요할 때마다 돕는” 역할을 한다. Gemini 4 Live Translate는 70개 이상 언어에서 실시간 번역이 시작되기까지 걸리는 시간을 “거의 절반으로” 줄였다. 헤드폰을 낀 채 쓰는 Google Translate와 Google Meet 음성 번역이 덕을 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+        }
+      ]
+    },
+    "gadgets/rollme-maxview-ai-glasses": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rollme가 평범한 안경테에 카메라와 AI 소프트웨어를 넣은 스마트 안경 MaxView를 내놨다. 증강현실 디스플레이보다는 핸즈프리 촬영과 언어 번역에 무게를 둔 저가형 제품이다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+          "cap": "Rollme MaxView 스마트 안경"
+        },
+        {
+          "t": "p",
+          "x": "MaxView에는 20-megapixel Sony IMX388D 센서와 전자식 손떨림 보정(EIS)이 들어가 2592 x 1936 픽셀로 영상을 찍는다. 처리는 V881 칩이 맡으며 Wi-Fi 6도 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "내장 음성 비서는 “Hey, Cyan!”이라고 부르면 깨어난다. 간단한 질문에 답하고, 텍스트나 식물처럼 눈앞의 대상을 알아본다. Rollme 설명으로는 139개 언어 실시간 번역도 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+        },
+        {
+          "t": "p",
+          "x": "오픈형 스피커는 지향성 오디오 방식이고, 통화용 듀얼 마이크가 달렸다. 340mAh 배터리로 음악은 약 여섯 시간, 통화는 일곱 시간 쓸 수 있다고 한다. 41-gram TR90 프레임은 IPX4 등급이다."
+        },
+        {
+          "t": "p",
+          "x": "MaxView는 지금 Rollme 공식 웹사이트에서 출시가 $119.99에 팔린다. 렌즈는 블루라이트 차단, 틴트 선글라스, 변색 중에서 고르면 된다."
+        }
+      ]
+    },
+    "gadgets/meta-muse-charm-onsale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Meta Connect 2026에서 선보인 Muse Charm 기기."
+        },
+        {
+          "t": "p",
+          "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 정했다. 지금 Muse AI 에이전트에게 말하면 바로 주문된다. Bloomberg에 따르면 목요일부터 Meta 매장에서 판다."
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓸 필요 없이, 이 기기로 Muse AI 에이전트와 대화하라는 구상이다."
+        },
+        {
+          "t": "p",
+          "x": "Muse Charm은 iPhone과 Android를 모두 지원한다. 휴대폰이 곁에 없거나 Wi-Fi가 안 잡혀도 쓰도록 Verizon 5G 서비스 12개월을 추가 비용 없이 준다. 배터리는 최대 24시간 간다. 카메라는 전면과 후면에 달렸고 IP54 생활 방수·방진 등급이다."
+        },
+        {
+          "t": "p",
+          "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 해 두었고, 만드는 법을 담은 웹사이트도 따로 운영한다. 동료 Sean Hollister도 자기가 쓸 기기를 하나 만들었다."
+        }
+      ]
     }
   }
 }

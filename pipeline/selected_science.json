@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "science",
   "items": [
     {
-      "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
-      "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
-      "source": "Scientific American",
-      "published_iso": "2026-11-30T17:50:00-05:00",
-      "og_image": "https://static.scientificamerican.com/dam/asset/1c14b443-daf4-4530-836c-575145a3a168/ladder-climbs-over-maze-new-cryptography-attack.jpg?m=1796079990.934&w=1200",
-      "excerpt": "After days of rumours, Anthropic says unreleased Claude models found a new theoretical attack on the lattice problems behind post-quantum encryption and published four papers; the company says there are no practical consequences for current systems.",
-      "tool": "Science",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "rationale": "Follow-up to the 12-01 Nature rumour card with a concrete new event: Anthropic's official statement plus four published papers on an AI-found lattice attack (theoretical, no practical break) - copy must say so."
-    },
-    {
-      "title": "AI nearly quadruples promising crystal designs for electronics on same computing budget",
-      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "title": "Generative AI can predict how millions of cells are arranged within tissue",
+      "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
       "source": "Phys.org (EPFL)",
-      "published_iso": "2026-12-01T15:00:10-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-designs-new-materia.jpg",
-      "excerpt": "EPFL's open-source MatInvent pairs a crystal-generating diffusion model with reinforcement learning; on a 250-calculation budget it found 43 stable, unique, novel ~3 eV band-gap candidates versus 11 from Microsoft's MatterGen (Nature Machine Intelligence). Structures still await experimental synthesis.",
+      "published_iso": "2026-12-02T16:30:04-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
+      "excerpt": "EPFL's LUNA diffusion model (Nature Methods) learns spatial priors from spatial-transcriptomics data to place dissociated single cells back into tissue; on 1.2M-cell mouse brain slices it reproduced anatomy and placed unseen cell types, and in a Parkinson's mouse model flagged regions later confirmed to carry more abnormal alpha-synuclein.",
       "tool": "Science",
       "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "Fresh (12-01) open-source generative materials method with a clear head-to-head number vs MatterGen (43 vs 11 candidates at equal budget); not yet synthesized - say so."
+      "rationale": "Freshest item (12-02), peer-reviewed Nature Methods method with concrete scale (1.2M cells) and a validated Parkinson's-model finding."
     },
     {
-      "title": "OpenAI made another stunning math breakthrough last week - and you probably missed it",
-      "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
-      "source": "Scientific American",
-      "published_iso": "2026-12-01T12:15:00-05:00",
-      "og_image": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
-      "excerpt": "Mathematicians have struggled for generations to set bounds on matrix multiplication, a fundamental operation; an OpenAI system has now delivered a surprisingly elegant answer.",
+      "title": "An AI-driven robotic system for two-dimensional hetero-assemblies",
+      "url": "https://www.nature.com/articles/s44460-026-00144-x",
+      "source": "Nature Sensors",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
+      "excerpt": "An intelligent automation system fabricates van der Waals stacks of 2D materials and keeps improving its own performance through reinforcement learning — a self-driving-lab result for quantum heterostructure assembly (also reported by Chinese media as 'AI-made' quantum heterostructures).",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "New AI-produced math result on matrix-multiplication bounds; distinct from the 11-12 OpenAI physics 'shepherds' card and 11-21 Navier-Stokes card (different problem)."
+      "rationale": "Primary paper: self-improving (RL) robotic lab for 2D-material van der Waals stacking - materials/physics spread away from the biology picks."
     },
     {
-      "title": "Bringing climate risk into focus with GenFocal",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "source": "Google Research",
-      "published_iso": "2026-11-30T12:00:00Z",
-      "og_image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "excerpt": "GenFocal, a probabilistic generative ML framework (Nature Machine Intelligence), maps coarse global climate simulations to 2-hourly ~25 km regional weather; it produced 80 North Atlantic tropical cyclones for 2010-2019 versus 17 in the raw simulation and 78 observed.",
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "source": "ScienceDaily (Princeton)",
+      "published_iso": "2026-11-30T19:06:49-05:00",
+      "og_image": null,
+      "excerpt": "Princeton researchers grew tens of thousands of neurons through a flexible 3D electrode mesh, creating a living-neuron computing device that learned to distinguish patterns of electrical signals (Nature Electronics).",
       "tool": "Science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "Primary-source release of a peer-reviewed generative downscaling model for climate risk with a striking validation (80 vs 78 observed cyclones); different from the 11-05 Ai2-Google climate partnership and 11-23 hurricane-model test cards."
+      "rationale": "Biocomputing hardware result (Nature Electronics) - distinct from the 12-01 digital fruit-fly brain card; brief explicitly clears it. No og_image, ax-media must source one."
     },
     {
-      "title": "Collective wisdom and pernicious groupthink may share a common origin",
-      "url": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
-      "source": "Phys.org (PNAS Nexus)",
-      "published_iso": "2026-12-01T14:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/interview-1.jpg",
-      "excerpt": "Gao and Bai ran simulated hiring experiments with Bayesian agents, LLM-based agents, human participants and hiring professionals watching peers' choices; when options were equally good, early picks became entrenched, and the large language model agents were the most biased of all (PNAS Nexus).",
+      "title": "How the physics of slope failure helps AI forecast instability at new sites",
+      "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
+      "source": "Phys.org (University of Melbourne)",
+      "published_iso": "2026-12-02T08:20:02-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
+      "excerpt": "University of Melbourne's DiffX-P3 generative framework combines slope-failure physics with learned landslide patterns to produce probabilistic forecasts from early ground-movement radar and satellite data; it predicted accelerating movement at four held-out sites including Xinmo, China (ISPRS J. Photogrammetry & Remote Sensing).",
       "tool": "Science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "rationale": "Psychology/social-learning result (PNAS Nexus) finding LLM agents herd harder than humans in hiring choices; adds a behavioural-science card to balance the math/materials/climate picks."
+      "rationale": "Fresh (12-02) physics-informed generative model for landslide forecasting validated on four unseen sites - adds an earth-science/hazard card."
+    },
+    {
+      "title": "Machine learning finds a bridge between repeating and one-off fast radio bursts",
+      "url": "https://www.eurekalert.org/news-releases/1153789",
+      "source": "EurekAlert! (Science China Press)",
+      "published_iso": "2026-11-30T00:00:00Z",
+      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
+      "excerpt": "Unsupervised UMAP + HDBSCAN on 4,527 sub-bursts from the second CHIME/FRB catalog put ~94% of known repeater bursts in a 'repeater-like' cluster but ~6% among one-off-like bursts, suggesting distance and limited observing time partly explain the apparent split (Science China Physics, Mechanics & Astronomy).",
+      "tool": "Science",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "rationale": "Replacement for CellGemma (safety-classifier swap): peer-reviewed astrophysics result applying unsupervised ML to 4,527 CHIME/FRB sub-bursts - adds astronomy to the spread and a new outlet (EurekAlert)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.nature.com/articles/d41586-026-03875-6",
-        "new_action": "Anthropic's official disclosure and publication of four papers describing the AI-found lattice attack (the 12-01 card covered only the unconfirmed rumour)."
-      },
-      "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html": {
+      "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-unknown-robust-approach-ai-extrapolate.html",
+        "nearest": "https://medicalxpress.com/news/2026-11-generative-ai-gaps-brain-wiring.html",
         "new_action": ""
       },
-      "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/": {
+      "https://www.nature.com/articles/s44460-026-00144-x": {
         "verdict": "new",
-        "nearest": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
+        "nearest": "https://techxplore.com/news/2026-11-robot-platform-combines-ai-rapid.html",
         "new_action": ""
       },
-      "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/": {
+      "https://www.sciencedaily.com/releases/2026/11/261128193125.htm": {
         "verdict": "new",
-        "nearest": "https://allenai.org/blog/google-climate-partnership",
+        "nearest": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html": {
+      "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s43588-026-01080-z",
+        "nearest": "https://phys.org/news/2026-11-physics-ai-reconstructs-fluid-sparse.html",
+        "new_action": ""
+      },
+      "https://www.eurekalert.org/news-releases/1153789": {
+        "verdict": "new",
+        "nearest": "https://phys.org/news/2026-11-artificial-intelligence-tools-astrophysical.html",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/running stories: #10 MIT Technology Review 'Anthropic's bombshell cryptography breakthrough is kind of fine' (same Anthropic lattice-attack story as pick #7; explainer, keep only one per brief), #18 DeepMind 'faster quantum algorithms with agents and formal verification' (same Lean-verified Google quantum-resource work as TQI 11-11; dropped on 11-30 and 12-01 runs too), #9 SciAm amateur dwarf planet (same amateur-astronomers-with-LLMs story as Nature 11-22 d41586-026-03790-w, no confirmed discovery). Not picked on merit/diversity: #3 Plate-YOLO (solid backup), #4 Pasqal and #6 Atom Computing (quantum-industry, weaker science), #5 UVA GNN, #11 Wurzburg neuromorphic device, #12 Princeton living-cell computer, #13 Stanford ADHD (medicine boundary, no image), #14 AI-scientist quantum microscopy / #15 QuakeGPT / #16 CHIME FRB (arXiv, no image). No protein/genome/pathogen items picked. Cross-section: published_urls.json is too large to grep from this Read-only agent; orchestrator should exact-grep the 5 URLs and terms 'lattice'/'post-quantum'/'encryption', 'MatInvent', 'matrix multiplication', 'GenFocal', 'groupthink' across all sections. Outlets: Scientific American 2, Phys.org 2, Google Research 1 (3 distinct)."
+    "note": "REPLACEMENT 2026-12-03: removed #7 DeepMind CellGemma (tumor-antigen / CAR T screening content trips the translation-step safety classifier; standing rule = swap, never reword) and replaced it with #10 EurekAlert FRB clustering (no history_match; no FRB story in the 30-day digest; nearest is the 11-09 phys.org AI-for-astrophysics-tools card, a different story). Replacement chosen over #9 quasars because that would make 3 Phys.org cards. Avoided all protein/genome/cell/immunology items (#2, #3, #5, #6). Earlier drops unchanged: #11 SciAm dwarf-planet candidate = same running story as Nature 11-22 d41586-026-03790-w (no new action). Outlets now: Phys.org 2, Nature 1, ScienceDaily 1, EurekAlert 1 (4 distinct). Cross-section: orchestrator should exact-grep https://www.eurekalert.org/news-releases/1153789 and 'fast radio burst'/'CHIME' in published_urls.json/archive.json (this agent is Read/Write only)."
   }
 }

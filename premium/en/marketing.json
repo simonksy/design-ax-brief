@@ -7127,6 +7127,121 @@
           "x": "The Wix App Market listing shows four tiers: Free (10 credits, watermark), Standard (55 credits, $10.00 a month), Pro (280 credits, $38.00 a month) and Max (730 credits, $66.00 a month). Neither the release nor the listing says how many credits one video uses, and the release does not address AI labeling of avatar ads."
         }
       ]
+    },
+    "marketing/openai-salesforce-dots-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI is expanding its partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Salesforce will also make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers."
+        },
+        {
+          "t": "p",
+          "x": "With the enhanced Salesforce plugin, now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI's proactive agents, in ChatGPT or Slack. The plugin adds Marketing Cloud and Revenue Cloud workflows alongside new Sales Cloud skills: reviewing pipeline risks and drafting follow-ups, preparing targeted campaigns for review and assessing performance, and building or revising quotes routed through Salesforce's approval process."
+        },
+        {
+          "t": "p",
+          "x": "Advertisers can also use Salesforce Data 360 to measure conversions attributed to their ChatGPT Ads. Slack Voice, powered by OpenAI's GPT-Live models, will let everyone talk with Slackbot. ChatGPT workspace admins control plugin access and write actions, Salesforce applies existing permissions, and users approve proposed record updates on screen."
+        }
+      ]
+    },
+    "marketing/railu-agentic-ad-rails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": "Comic: Tin Cannes"
+        },
+        {
+          "t": "p",
+          "x": "Agentic buying will never become the norm unless agents can run on neutral infrastructure. That's the thesis behind Railu, which launched on Wednesday to build neutral \"rails\" for agentic advertising. CEO and co-founder Jeffrey Hirsch, former CCO of PubMatic, describes them as the \"connective tissue\" between agents on opposite ends of a transaction."
+        },
+        {
+          "t": "p",
+          "x": "Railu has clients on both the buy side and the sell side, though most early testers are publishers. It will share its rate card on its website, and buyers and sellers will always see a single, shared receipt showing its charges and how much was spent on each type of media. With rails in place, \"a buyer with a buying agent can see and work with any selling agent out there,\" Hirsch said."
+        },
+        {
+          "t": "p",
+          "x": "Railu keeps an hourly-updated database of ad-related MCPs and agents, using an LLM to judge which are relevant to ad tech. Its six rails cover discovery, verifying inventory, the transaction, ad serving, proof via a shared impression ledger, and settlement, which it supports without touching the money. A sandbox lets clients mimic transactions before going live, and Railu is standard-agnostic across AdCP and the IAB's ARTF."
+        }
+      ]
+    },
+    "marketing/visa-agentic-ready-merchants": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
+          "cap": "Stripe, PayPal and Adyen among 140-plus firms testing Visa's AI agent payments, beside 175 issuers"
+        },
+        {
+          "t": "p",
+          "x": "On November 17, 2026, Visa expanded its Agentic Ready program, which had covered only card issuers, to businesses that accept card payments. Adyen, Antom, Billtrust, Checkout.com, Fiserv, Global Payments, PayPal and Stripe are \"among more than 140 initial participants.\" More than 175 issuers in 45 markets are already taking part."
+        },
+        {
+          "t": "p",
+          "x": "In this acceptance phase, merchants, payment service providers, acquirers and B2B platforms test how purchases started by AI agents are recognized, authenticated and processed on the payment infrastructure they already run. Acquirers such as dLocal, Getnet, Moneris and Spreedly are testing agentic network token transactions, while Billtrust, HighRadius and Versapay test agent identification and controls. Stripe says approval rates are among the things it is testing."
+        },
+        {
+          "t": "p",
+          "x": "Agentic Ready sits within Visa Intelligent Commerce, Visa's umbrella for products in which AI agents find, select and pay for goods on a person's behalf. Visa has not published fees, transaction volumes, approval rates, the full participant list or the countries covered."
+        }
+      ]
+    },
+    "marketing/google-ads-ai-disclosure-label": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We know Google Ads labels some ads with AI labels, such as made with AI or edited with AI in some regions. Here is a new label format that says \"AI Disclosure: Ad created or edited with AI.\""
+        },
+        {
+          "t": "p",
+          "x": "This new format for AI labels on Google Ads was spotted by Govind Singh who posted this screenshot on X:"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google's help document (which is not new) says:"
+        },
+        {
+          "t": "p",
+          "x": "\"The Ads AI label setting allows you to disclose assets as AI generated or edited. Ads that contain assets that you designate as AI-generated or edited will then include a disclosure in the “How this ad was made” section in the My Ad Center panel. This will be accessible globally and will provide details on AI usage in ads, including whether the assets used in the ads were AI created or edited. Users can click on the three-dot menu on ads across Search, YouTube and Discover.\""
+        },
+        {
+          "t": "p",
+          "x": "Forum discussion at X."
+        }
+      ]
+    },
+    "marketing/shopify-bfcm-18bn-ai-orders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/shopify-bfcm-2026-18-1-billion-ai-channel-orders-robot-butler-growth-chart-hidden-base.jpg",
+          "cap": "Shopify BFCM sales hit $18.1bn, up 24%, with AI channel orders up 6.6x from an undisclosed base"
+        },
+        {
+          "t": "p",
+          "x": "Shopify says merchants sold $18.1 billion over Black Friday Cyber Monday 2026, up 24% (25% in constant currency). Peak sales reached $6.8 million a minute at 12:01 p.m. Eastern on Black Friday, up from $5.1 million in 2025."
+        },
+        {
+          "t": "p",
+          "x": "Shopify reports more than 94 million shoppers, more than 127,600 merchants with their best day ever, and an average cart of $118.11."
+        },
+        {
+          "t": "p",
+          "x": "Orders from AI channels rose 6.6 times from 2025, but Shopify does not disclose the base, so the actual size of the channel is unknown."
+        },
+        {
+          "t": "p",
+          "x": "Shop Pay accounted for 46% of orders, but Shopify restated its 2025 baseline using a new method, so the comparison with last year's published figures is not direct. The start and end times of the weekend are not defined, the methodology changes year to year, and the figures are approximate and unaudited."
+        }
+      ]
     }
   }
 }

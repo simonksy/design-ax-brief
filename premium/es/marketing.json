@@ -7127,6 +7127,121 @@
           "x": "La ficha del Wix App Market muestra cuatro planes: Free (10 créditos, marca de agua), Standard (55 créditos, $10.00 al mes), Pro (280 créditos, $38.00 al mes) y Max (730 créditos, $66.00 al mes). Ni el anuncio ni la ficha indican cuántos créditos consume un video, y el anuncio no aborda el etiquetado AI de los anuncios con avatares."
         }
       ]
+    },
+    "marketing/openai-salesforce-dots-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI amplía su alianza con Salesforce para llevar nuevos flujos de trabajo de ventas, marketing y operaciones de ingresos a ChatGPT e impulsar más productos de Salesforce con modelos de OpenAI. Salesforce también pondrá ChatGPT Enterprise y Codex a disposición de todos sus desarrolladores y trabajadores del conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Con el plugin mejorado de Salesforce, ahora en beta, los equipos de go-to-market pueden repasar por voz la información de clientes en ChatGPT y delegar trabajo continuo a dots, los agentes proactivos de OpenAI, en ChatGPT o Slack. El plugin añade flujos de Marketing Cloud y Revenue Cloud junto con nuevas habilidades de Sales Cloud: revisar riesgos del pipeline y redactar seguimientos, preparar campañas segmentadas para revisión y evaluar su rendimiento, y crear o revisar cotizaciones que pasan por el proceso de aprobación de Salesforce."
+        },
+        {
+          "t": "p",
+          "x": "Los anunciantes también pueden usar Salesforce Data 360 para medir las conversiones atribuidas a sus ChatGPT Ads. Slack Voice, impulsado por los modelos GPT-Live de OpenAI, permitirá que todos hablen con Slackbot. Los administradores de espacios de trabajo de ChatGPT controlan el acceso al plugin y las acciones de escritura, Salesforce aplica los permisos existentes y los usuarios aprueban en pantalla las actualizaciones de registros propuestas."
+        }
+      ]
+    },
+    "marketing/railu-agentic-ad-rails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": "Cómic: Tin Cannes"
+        },
+        {
+          "t": "p",
+          "x": "La compra agéntica nunca será la norma a menos que los agentes puedan funcionar sobre una infraestructura neutral. Esa es la tesis de Railu, que se lanzó el miércoles para construir “vías” neutrales para la publicidad agéntica. Su CEO y cofundador, Jeffrey Hirsch, ex CCO de PubMatic, las describe como el “tejido conectivo” entre agentes situados en extremos opuestos de una transacción."
+        },
+        {
+          "t": "p",
+          "x": "Railu tiene clientes tanto en el lado de la compra como en el de la venta, aunque la mayoría de los primeros probadores son editores. Publicará su tarifa en su sitio web, y compradores y vendedores verán siempre un único recibo compartido con sus cargos y lo gastado en cada tipo de medio. Con las vías en marcha, “un comprador con un agente de compra puede ver y trabajar con cualquier agente de venta que exista”, dijo Hirsch."
+        },
+        {
+          "t": "p",
+          "x": "Railu mantiene una base de datos, actualizada cada hora, de MCPs y agentes relacionados con la publicidad, y usa un LLM para juzgar cuáles son relevantes para la tecnología publicitaria. Sus seis vías cubren el descubrimiento, la verificación del inventario, la transacción, la entrega de anuncios, la prueba mediante un registro compartido de impresiones y la liquidación, que respalda sin tocar el dinero. Un sandbox permite a los clientes simular transacciones antes de operar en real, y Railu es agnóstico respecto a estándares como AdCP y el ARTF del IAB."
+        }
+      ]
+    },
+    "marketing/visa-agentic-ready-merchants": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
+          "cap": "Stripe, PayPal y Adyen, entre más de 140 empresas que prueban los pagos con agentes de IA de Visa, junto a 175 emisores"
+        },
+        {
+          "t": "p",
+          "x": "El 17 de noviembre de 2026, Visa amplió su programa Agentic Ready, que solo abarcaba a emisores de tarjetas, a las empresas que aceptan pagos con tarjeta. Adyen, Antom, Billtrust, Checkout.com, Fiserv, Global Payments, PayPal y Stripe están “entre los más de 140 participantes iniciales”. Más de 175 emisores en 45 mercados ya participan."
+        },
+        {
+          "t": "p",
+          "x": "En esta fase de aceptación, comercios, proveedores de servicios de pago, adquirentes y plataformas B2B prueban cómo se reconocen, autentican y procesan las compras iniciadas por agentes de IA en la infraestructura de pagos que ya operan. Adquirentes como dLocal, Getnet, Moneris y Spreedly prueban transacciones agénticas con tokens de red, mientras que Billtrust, HighRadius y Versapay prueban la identificación y los controles de agentes. Stripe afirma que las tasas de aprobación están entre los aspectos que prueba."
+        },
+        {
+          "t": "p",
+          "x": "Agentic Ready forma parte de Visa Intelligent Commerce, el paraguas de Visa para productos en los que agentes de IA buscan, seleccionan y pagan bienes en nombre de una persona. Visa no ha publicado comisiones, volúmenes de transacciones, tasas de aprobación, la lista completa de participantes ni los países cubiertos."
+        }
+      ]
+    },
+    "marketing/google-ads-ai-disclosure-label": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Sabemos que Google Ads marca algunos anuncios con etiquetas de IA, como creado con IA o editado con IA, en algunas regiones. Este es un nuevo formato de etiqueta que dice “AI Disclosure: Ad created or edited with AI” (Divulgación de IA: anuncio creado o editado con IA)."
+        },
+        {
+          "t": "p",
+          "x": "Este nuevo formato de etiquetas de IA en Google Ads lo detectó Govind Singh, quien publicó esta captura de pantalla en X:"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El documento de ayuda de Google (que no es nuevo) dice:"
+        },
+        {
+          "t": "p",
+          "x": "“La configuración de etiqueta de IA de Ads permite divulgar recursos como generados o editados con IA. Los anuncios que contengan recursos que usted designe como AI-generated (generados con IA) o editados incluirán una divulgación en la sección ‘Cómo se creó este anuncio’ del panel My Ad Center. Será accesible en todo el mundo y ofrecerá detalles sobre el uso de IA en los anuncios, incluido si los recursos utilizados fueron creados o editados con IA. Los usuarios pueden hacer clic en el menú de tres puntos de los anuncios en Search, YouTube y Discover.”"
+        },
+        {
+          "t": "p",
+          "x": "Debate en el foro en X."
+        }
+      ]
+    },
+    "marketing/shopify-bfcm-18bn-ai-orders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/shopify-bfcm-2026-18-1-billion-ai-channel-orders-robot-butler-growth-chart-hidden-base.jpg",
+          "cap": "Las ventas BFCM de Shopify alcanzaron $18.1bn, un 24% más, y los pedidos de canales AI crecieron 6.6x desde una base no revelada"
+        },
+        {
+          "t": "p",
+          "x": "Shopify afirma que sus comerciantes vendieron $18.1 billion durante Black Friday Cyber Monday 2026, un 24% más (25% a tipo de cambio constante). El pico de ventas llegó a $6.8 million por minuto a las 12:01 p.m. Eastern del Black Friday, frente a $5.1 million en 2025."
+        },
+        {
+          "t": "p",
+          "x": "Shopify reporta más de 94 million de compradores, más de 127,600 comerciantes con su mejor día de la historia y un carrito medio de $118.11."
+        },
+        {
+          "t": "p",
+          "x": "Los pedidos desde canales de AI crecieron 6.6 veces respecto a 2025, pero Shopify no revela la base, por lo que se desconoce el tamaño real del canal."
+        },
+        {
+          "t": "p",
+          "x": "Shop Pay representó el 46% de los pedidos, pero Shopify recalculó su base de 2025 con un nuevo método, así que la comparación con las cifras publicadas el año pasado no es directa. No se definen las horas de inicio y fin del fin de semana, la metodología cambia cada año y las cifras son aproximadas y no auditadas."
+        }
+      ]
     }
   }
 }

@@ -14302,6 +14302,148 @@
           "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
         }
       ]
+    },
+    "design/fusion-assistant-nov26": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "TphSb513DF0"
+        },
+        {
+          "t": "p",
+          "x": "Fusion 11月更新（v.2707.1.23，2026年11月30日）让大型装配体中的工作更快，电子元件更易获取，制造工具更智能，并带来自动化和共享设计工作的新方式。"
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant新增三项通过自然语言运作的功能：Search可在整个中心内查找Fusion数据；Replace Component可在不离开设计流程的情况下替换装配体中的零件或组件；用户还能在不改动源模型的前提下，在BOM中添加和管理CAD组件。"
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant还能把Fusion设计转成PowerPoint演示文稿。用户说明目的、受众和篇幅，审阅并调整建议的幻灯片结构，再以对话方式修改内容，之后它会生成.pptx文件。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+        },
+        {
+          "t": "p",
+          "x": "其他亮点包括Command Shortcut Manager（Preview）、可用Esc取消耗时操作、能重建更多导入几何体的AutoTimeline（Tech Preview），以及Fusion Electronics中超过20 million 个Avnet电子元件。2027年1月起，Fusion将改为四种包含AI用量的方案。"
+        }
+      ]
+    },
+    "design/graswald-textur1-flux": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TEXTUR 1 是 Graswald AI 面向上身时装图像的产品，由 FLUX 3 Image 驱动。Black Forest Labs 的前线部署工程师与 Graswald AI 的时装团队进行了定制开发，使其能忠实保留原商品的标志、图案和面料。"
+        },
+        {
+          "t": "p",
+          "x": "当通用图像模型改变面料织纹、扭曲标志，或在不同镜头间改换虚拟模特时，图像就无法真实呈现商品。TEXTUR 1 以 4K 分辨率完整承接原商品的细节，并在整场数字拍摄中保持同一个 AI 虚拟模特的一致。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+        },
+        {
+          "t": "p",
+          "x": "在盲测一对一评估中，TEXTUR 1 与 Nano Banana 2.1、Seedream 5.5、Muse Image 和 GPT Image 等主流图像模型相比，在 69% 的情况下胜出。评估者在 68% 的比较中更认可其准确度，在 70% 的比较中更认可其细节。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+        },
+        {
+          "t": "p",
+          "x": "G-STAR 的 Eelco Falkena 表示：“牛仔的灵魂在于细节：织纹、水洗、缝线。”接下来，双方正在搭建一个学习闭环，让每一次通过、驳回和修图都能回馈到模型中。时装品牌可通过 Graswald AI 使用 TEXTUR 1。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+        }
+      ]
+    },
+    "design/meta-ai-label-penalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Meta正在调整Facebook和Instagram上“逼真”AI-generated内容（AI生成内容）的规则。此前，它依赖含糊的“AI info”标签和可选的“AI creator”标识，也不会处罚未给内容加标签的账号。"
+        },
+        {
+          "t": "p",
+          "x": "该公司表示：“如果有人可能合理地把AI-generated内容误认为真实的照片、视频或录音，就需要加标签。”未在逼真的AI图像、视频或音频上选择“AI label”选项的创作者，其触达将受到限制；屡次违规者可能面临账号层面的限制。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "被标记的帖子将标注“AI content”，在Facebook上“AI creator”将改为“AI-generated Page”。Instagram在发布过程中检测到水印等信号时会提醒创作者，并为应用内相机拍摄的帖子加上“captured with a camera”标签。部分AI-editing（AI编辑）工具也会触发警告；Meta承认其技术“可能出错”，用户可以申诉。"
+        }
+      ]
+    },
+    "design/aircad-browser-cad-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Aircad由Higharc联合创始人、前CTO Peter Boyer独自用九个月打造，把2D绘图、3D实体建模、可视化版本差异和智能体命令行带进浏览器。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
+        },
+        {
+          "t": "p",
+          "x": "其C++引擎编译为WebAssembly，通过WebGL2渲染，并配有基于开源Open Cascade内核的3D NURBS建模器。它可读写DWG、DXF、STEP和Rhino 3DM。比较两个已保存的版本时，新增、修改或删除的对象会在可视化“diff”视图中以颜色区分。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "输入Ask即可调用一个AI智能体，它接入的正是构建Aircad各项工具所用的同一套JavaScript API。在演示中，它找出184个超过四英尺的尺寸标注，并在执行前以玫瑰粉色预览删除效果。用户可通过提示让它编写可长期使用的工具，MCP则让Claude和ChatGPT经由同样的审核流程操作图纸。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Aircad提供可用三个文件的免费方案、每月$29的Pro方案，以及每位编辑者每月$35的Team方案。"
+        }
+      ]
+    },
+    "design/ptc-creo-onshape-agents": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PTC在PTC NEXT Barcelona上为其Creo CAD以及云原生的Onshape CAD和PDM平台推出新的内置AI功能，旨在支持涉及需求变更、模型更新、验证和可制造性检查的工作流程，同时将最终决定权留给工程师。"
+        },
+        {
+          "t": "p",
+          "x": "Creo 2027版本新增可感知模型的Creo AI Assistant，利用3D模型信息：File Attachments将需求、规格和设计标准引入AI工作流程；Interactive Tables呈现AI-generated（AI生成）的工程信息；Predictive Sketch Constraints和Predictive Assembly Placement建议约束条件和紧固件位置；AI Renderings通过自然语言提示从模型生成概念图像。"
+        },
+        {
+          "t": "p",
+          "x": "Onshape新增Onshape Agents，在基于权限的控制和审计记录下处理设计与工程任务。它们可通过自然语言构建并测试自定义功能，自动化导入和导出工作流程任务，并定义和编辑属性。新的MCP服务器涵盖元数据、import/export、图纸和渲染，同时推出的还有Replicate Annotations、Descriptive Image Search和AI Quick Render。"
+        },
+        {
+          "t": "p",
+          "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
+        }
+      ]
     }
   }
 }

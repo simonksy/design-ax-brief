@@ -8684,6 +8684,118 @@
           "x": "EU《人工智能法》(Artificial Intelligence Act，AI Act)的更多条款将于12月2日开始实施，包括扩大被禁止的AI做法清单，以及结束AI-generated内容(AI生成内容)技术标注的过渡期。"
         }
       ]
+    },
+    "politics/menendez-ai-claim-denials-bill": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "众议员Rob Menendez（NJ-08）、Judy Chu（CA-28）和Greg Landsman（OH-01）提出了Patients Before Algorithms Act，旨在阻止私营健康保险公司使用自动化AI系统拒绝医疗服务提供者开具的医疗服务。此前，外界对保险公司依赖AI审核系统的审视日益加强；最近一项调查发现，84%的健康保险公司已在事先授权和使用管理等流程中使用AI或机器学习。"
+        },
+        {
+          "t": "p",
+          "x": "该法案要求，任何AI-generated或AI-assisted的拒绝决定在作出最终决定前，须由具备相关医学专业知识的持证专业人员独立审核；禁止保险公司仅以算法作为拒绝医疗的唯一依据；要求保险公司在使用AI审核理赔时通知患者和医疗服务提供者；并指示GAO调查保险公司如何使用AI批准或拒绝医疗服务。"
+        },
+        {
+          "t": "p",
+          "x": "“医疗决定应掌握在合格的医疗专业人员手中，而不是AI软件，”众议员Rob Menendez表示。众议员Greg Landsman表示：“AI算法绝不应在拒绝为美国人提供医疗服务上拥有最终决定权。”"
+        }
+      ]
+    },
+    "politics/google-gemini-schools-class-action": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+          "cap": "2026年11月11日，学生、教师和家长聚集在Chicago一处Google办公室对面，抗议该公司的政策。John J. Kim/Chicago Tribune via TNS"
+        },
+        {
+          "t": "p",
+          "x": "Google因推动将人工智能工具嵌入学校而面临日益强烈的反对。来自八个州的家长周二在Texas州Marshall的联邦法院提起集体诉讼，不寻求经济赔偿，而是要求法院下令从Google的教育产品中“清除”其Gemini AI技术。"
+        },
+        {
+          "t": "p",
+          "x": "不到一个月前，Google表示，除非学校系统也选择启用AI，否则在课堂上使用其软件的学生将无法访问其搜索引擎。诉状称，全球有超过150M 名学生在学校使用Google产品。"
+        },
+        {
+          "t": "p",
+          "x": "Google表示，其工具“旨在支持课堂学习——而非最大化屏幕时间或参与度”，并称它让学校掌控这项技术，“我们将审查这份诉状中的主张”。"
+        },
+        {
+          "t": "p",
+          "x": "Los Angeles Unified已在学校配发的学生设备上停用AI Overview和AI Mode。民主党众议员Greg Casar、Becca Balint和Pramila Jayapal要求DOJ和FTC调查Google阻止学校限制学生使用AI一事。"
+        }
+      ]
+    },
+    "politics/uk-sovereign-ai-arondite-doubleword": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+          "cap": "左起：Will Blyth，Arondite；Meryem Arik，Doubleword；Kanishka Narayan，AI大臣"
+        },
+        {
+          "t": "p",
+          "x": "AI大臣Kanishka Narayan于12月2日公布了£180 million Sovereign AI R&D Procurement Scheme的首批两家获选企业。该计划让政府成为UK AI初创企业和SMEs的早期客户。企业保留其创造的知识产权，两家获选企业都将在UK完成全部项目开发。"
+        },
+        {
+          "t": "p",
+          "x": "Arondite的£3.1 million项目Sovereign Harness将扩展其Cobalt任务编排平台。该平台已被Royal Navy、16 Air Assault Brigade和UK Commando Force使用，扩展后国防部门无需更换底层系统，即可接入或替换来自众多供应商的AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "Doubleword赢得一份£2 million合同，将在18个月内让政府使用运行在UK主权基础设施上的领先open-weight AI模型，目标是将每单位AI产出的成本降低50%。"
+        },
+        {
+          "t": "p",
+          "x": "“AI需要成为服务英国民众的工具，”Narayan表示。下一轮将于12月7日开放。"
+        }
+      ]
+    },
+    "politics/doj-nvidia-smuggling-subpoenas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+          "cap": "2026年12月2日（周三），一名男子在Washington, D.C.举行的Nvidia GTC大会上参观展厅。Evelyn Hockstein, REUTERS"
+        },
+        {
+          "t": "p",
+          "x": "一位知情人士告诉Reuters，U.S.当局已向Nvidia发出传票，要求其协助正在进行的刑事调查，加强了对先进计算机芯片可能被走私至中国的审查。"
+        },
+        {
+          "t": "p",
+          "x": "该人士说，Nvidia并非这些调查的重点，检方而是将其视为证人，以协助调查并可能起诉涉嫌违反U.S.出口管制法的犯罪行为。Nvidia在声明中表示：\"我们配合政府的所有信息请求。\""
+        },
+        {
+          "t": "p",
+          "x": "司法部长Todd Blanche在接受Fox News采访时称Nvidia是\"良好的企业公民。他们在遵守规定，也很配合，他们不是调查对象。\""
+        },
+        {
+          "t": "p",
+          "x": "率先报道此事的Bloomberg News称，检方就涉嫌转移Super Micro Computer产品一事以及对Singapore-based云计算公司Megaspeed的调查，向Nvidia索取信息。据Reuters报道，Nvidia云合作伙伴Megaspeed就这家芯片制造商受U.S.对华出口管制的AI硬件签下了$13.3 billion的合同。"
+        },
+        {
+          "t": "p",
+          "x": "虽然U.S.出口管制在很大程度上禁止向中国直接销售Nvidia最先进的处理器，但直到最近，中国企业仍可通过此前规则未完全覆盖的海外数据中心和云计算安排使用这些处理器。"
+        }
+      ]
+    },
+    "politics/politics-eu-copyright-abroad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+          "cap": "[Edwin Tan via Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "EU理事会（Council）正考虑明确EU版权规则是否适用于在境外训练的AI模型。理事会的一份文件为即将进行的EU版权改革列出了多种方案。"
+        },
+        {
+          "t": "p",
+          "x": "（全文为Rapporteur Pro付费内容。）"
+        }
+      ]
     }
   }
 }

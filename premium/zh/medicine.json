@@ -6439,6 +6439,127 @@
           "x": "Stanford的Eleni Linos, MD在随刊社论中写道，这些应用尚不能投入使用，但“技术正在迅速改进”。"
         }
       ]
+    },
+    "medicine/mfds-simbi-exaone-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+        },
+        {
+          "t": "p",
+          "x": "韩国食品医药品安全处（食药处）全面启用药品AI审查辅助系统“Simbi”，主导系统建设的组织、底层AI模型以及各阶段开发进展等具体运营轮廓随之浮出水面。"
+        },
+        {
+          "t": "p",
+          "x": "“食品医药人工智能转型推进团”是调用现有人员、最多20人组成的TF形式组织。在2026年至2028年为期3年、总投入223亿韩元的项目中，食药处负责业务分析、训练数据构建、成果验证及性能评估，实际系统建设则借助外部承包商的能力。"
+        },
+        {
+          "t": "p",
+          "x": "食药处顺应政府“主权AI”方针，在可部署于内部GPU服务器规模（30B 左右）的模型中，选定了LG AI研究院的“EXAONE 4.5”。“Simbi”模型和许可申请材料仅在与互联网隔离的政府内部网络中运行和处理。"
+        },
+        {
+          "t": "p",
+          "x": "该系统自10月30日起面向内部用户试运行；在55类审查报告中，今年已完成许可审查报告、原料药及制剂质量审查报告、生物等效性试验结果审查报告等13类的草稿撰写功能开发。AI对提交材料进行摘要、翻译和提取并填入模板，审查意见及科学性、专业性判断仍与以往一样由审查员负责。"
+        },
+        {
+          "t": "p",
+          "x": "12月2日公开的面向申请人的申请材料核查功能，是在提交许可申请前检查提交材料是否有遗漏等的预检功能，并不替代对能否获批的判断。"
+        }
+      ]
+    },
+    "medicine/qureai-qct-fda-clearances": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Qure.ai今日宣布，其用于胸部CT影像（CTs）肺结节评估和冠状动脉钙化分析的AI产品qCT Lung与qCT CAC获得美国食品药品监督管理局（FDA）510(k)许可。此次许可使Qure.ai获FDA许可（FDA-cleared）的发现项超过40项，平台覆盖范围扩展至肺部、神经和心血管诊疗，也标志着其美国扩张进入新阶段。"
+        },
+        {
+          "t": "p",
+          "x": "qCT Lung同时获得检测和诊断（CADe/CADx）许可，单次判定即可涵盖10项发现。它可协助医生检测4至30 mm的肺结节，按质地、毛刺和钙化进行特征描述，并通过体积和直径测量进行量化。"
+        },
+        {
+          "t": "p",
+          "x": "qCT CAC可在专用心脏扫描和常规胸部CT扫描上测量心脏动脉中的钙沉积。它为医生提供总体钙化评分，将患者归入四个风险组之一，并显示各主要心脏动脉中的钙含量。"
+        },
+        {
+          "t": "p",
+          "x": "美国每年发现的肺结节超过160万个，其中多达一半从未接受指南建议的随访。Qure.ai通过其护理协调软件qTrack支持随访和治疗规划。Qure.ai与美国超过20个医疗系统合作，覆盖美国250多个站点。"
+        }
+      ]
+    },
+    "medicine/nccn-guidelines-ai-search": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "美国国家综合癌症网络（NCCN®）推出了NCCN指南交付方式的新进展：NCCN Guidelines Navigator™现已纳入首个AI聊天工具，仅使用直接来自NCCN Guidelines®的经审核信息作答。"
+        },
+        {
+          "t": "p",
+          "x": "这款免费工具现在为所有用户每月提供两次AI聊天会话，持有有效National Provider Identifier（NPI）的医疗服务提供者可获得更多使用权限。新推出的NCCN Guidelines Navigator™ Plus AI订阅则增加了更多AI使用权限和继续教育学分。"
+        },
+        {
+          "t": "p",
+          "x": "NCCN执行副总裁兼首席运营官Gary Weyhmuller解释说：“AI聊天仅使用NCCN指南中直接包含的内容提供答案。”答案会直接链接到Navigator中相关的信息节点，包括决策树、原则、脚注和参考文献。"
+        },
+        {
+          "t": "p",
+          "x": "NCCN还推出了Model Context Protocol（MCP）Tool Set，将NCCN内容与外部平台连接，以可靠、透明的数据为AI应用及其他数字工具提供支持。"
+        }
+      ]
+    },
+    "medicine/carrot-good-answers-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+          "cap": "图片来源：Knape, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "生育与家庭护理平台Carrot于周二推出名为Good Answers的全新AI智能体。这是一款面向孕产妇健康的对话式AI伙伴，也是该公司AI平台Carrot Intelligence的一项新功能。"
+        },
+        {
+          "t": "p",
+          "x": "用户可以向这款AI智能体提出健康相关问题，它会依据临床实践指南和同行评审研究作答。每个答案都附有证据强度标签，说明所依据研究的可靠程度，同时提供支持性引文，并说明现有研究的局限或空白。该智能体不会引用博客或网络论坛作为来源。"
+        },
+        {
+          "t": "p",
+          "x": "如果母亲提出更紧急的问题，例如超过24小时未感到胎动该怎么办，Good Answers会提示她尽快就医。"
+        },
+        {
+          "t": "p",
+          "x": "Good Answers的早期数据显示，59%的提问发生在正常工作时间之外，34%的用户借助该AI智能体添加了要在下次OB/GYN就诊时讨论的重要健康问题。Carrot计划未来扩展到生育和更年期等其他领域。"
+        }
+      ]
+    },
+    "medicine/medicine-acr-ai-accreditation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+        },
+        {
+          "t": "p",
+          "x": "美国放射学会（American College of Radiology）周一宣布，将推出一项认证项目，评估放射科机构如何选择、部署和监测人工智能。"
+        },
+        {
+          "t": "p",
+          "x": "“AI在改善患者照护方面潜力巨大，但部署AI解决方案只是开始。”ACR Commission on Informatics主席Tessa S. Cook, MD, PhD表示。"
+        },
+        {
+          "t": "p",
+          "x": "ACR AI Accreditation项目将于2027年初在10家试点机构启动。该项目以ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI为基础，既覆盖受FDA监管（FDA-regulated）的影像AI，也涵盖部分不作为医疗器械软件监管的应用。"
+        },
+        {
+          "t": "p",
+          "x": "评估内容包括治理、安全与隐私、技术集成、本地验收测试、人员培训和持续性能监测。机构需维护已部署AI工具的清单，并建立问题出现时的上报与回滚机制。"
+        },
+        {
+          "t": "p",
+          "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
+        }
+      ]
     }
   }
 }

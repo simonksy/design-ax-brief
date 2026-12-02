@@ -12739,6 +12739,121 @@
           "x": "Judging will run through January, and the final winners will be honored at the awards ceremony in February."
         }
       ]
+    },
+    "books/ichitaro2027-enpitsu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+        },
+        {
+          "t": "p",
+          "x": "JustSystems Corporation announced on November 25 that it will release the Japanese word processors “Ichitaro 2027 [ATOK 45th Anniversary Edition]” and “Ichitaro 2027 Platinum [ATOK 45th Anniversary Edition]” on February 5, 2027. Suggested retail prices include 29,700 yen, and 49,500 yen for Platinum."
+        },
+        {
+          "t": "p",
+          "x": "It includes [Enpitsu], a feature built on generative AI technology. It supports each stage of document creation, “preparation,” “writing” and “finishing”: it can generate a draft from just the key points entered, and rewrite text or continue it with a single button. It also offers a document review function from the reader’s perspective. Because it uses a local LLM that runs on the PC without communicating externally, it can be used even for documents containing confidential or personal information without concern about leaks."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+        },
+        {
+          "t": "p",
+          "x": "Other additions include proofreading for “inappropriate expressions,” furigana placement that supports negative values, and 7 new types of emphasis dots. The Platinum edition bundles the transcription tool “JUST Voice Writer 2,” which can output AI summaries directly as draft data for [Enpitsu]."
+        },
+        {
+          "t": "p",
+          "x": "The latest “ATOK for Windows (Tech Ver.37)” features a new conversion engine based on [ATOK Intelligent Core], built by analyzing a vast body of Japanese with an LLM. Using [Enpitsu] requires 8GB or more of memory."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+        }
+      ]
+    },
+    "books/books-sacem-ia-livre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The 2026 annual report of the commission overseeing copyright and related-rights management organisations (CCOGDA), presented on 2 December, reviewed ten years of activity at 12 collective management organisations. Over 10 years, the digital revenues of the authors' societies studied rose, in millions of euros, from 67.1 to 811.7. Neither Sofia nor CFC falls within the scope of the main investigation."
+        },
+        {
+          "t": "p",
+          "x": "SACD, Spedidam, Scam and Sacem have amended their statutes to explicitly cover uses of AI. Yet the opt-out “has not produced a noticeable effect for any OGC.” Only two agreements are recorded: “Nothing that yet resembles a training licence for large language models.”"
+        },
+        {
+          "t": "p",
+          "x": "CFC is extending its thinking on collective licences for AI to books, with proposals expected in 2026, but its accounts show no amount collected for the use of books by AI. In the United Kingdom (Royaume-Uni), CLA, ALCS and PLS already pay for uses of AI, and a training licence requires the agreement of both publisher and author."
+        },
+        {
+          "t": "p",
+          "x": "SGDL is proposing to candidates in the 2027 presidential election a system of licences negotiated between AI developers and collective management organisations, expressly naming Sofia and CFC."
+        }
+      ]
+    },
+    "books/ai-agent-directories-friedman": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Directories and lists of publishers, agents, contests, and more are multiplying—rarely with an indication of who’s behind them. PairPi, a directory of 1,600+ literary agents in the US and UK, says its data is pulled from agents’ websites and promotes itself as a QueryTracker alternative."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs and directories like it now face an existential problem: if their data is scrapable, anyone can use AI to build a credible-looking, competing directory in a matter of days. A software engineer estimated someone could have a legitimate-looking market database site online in about 15 minutes."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs cofounder Benjamin Davis says a side-by-side comparison shows Poetry Marketplace copied its design and features; founder Ama-Bemma, open about using AI in the rebuild, says she studied QueryTracker, Duotrope, the Grinder, and Chill Subs."
+        },
+        {
+          "t": "p",
+          "x": "These databases aren’t necessarily better quality or more reliable, and the law doesn’t offer much help: facts aren’t protected by copyright. Davis fears what happens if enough writers are peeled away; Chill Subs is investing further in community features."
+        }
+      ]
+    },
+    "books/epub-builder-by-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "On December 3, 2026, Books & Company launches “EPUB Builder by AI,” an e-book production service that uses AI to almost fully automate the EPUB production process. Given the final print-ready PDF used to print the paper edition and the necessary data, it outputs a reflowable EPUB at a nearly deliverable level in about 1 hour. Delivery of the digital edition, which used to take about 1 week, can now be as soon as the day the print files are finalized."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+          "cap": "The workflow for producing reflowable e-books changes dramatically"
+        },
+        {
+          "t": "p",
+          "x": "If the final PDF arrives by 10 a.m., the EPUB is delivered at 18:00 the same day. AI reads the structure of the body text, headings, ruby and so on, and assembles the EPUB. The output EPUB complies with the latest edition of Denshokyo’s “EPUB 3 Production Guide” and is delivered after passing EPUBCheck and the company’s own EPUB checker. Typesetting data such as InDesign files is not required, which opens a path to digitizing backlist titles whose data no longer exists."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+          "cap": "The digital edition can be released on the paper edition’s release date"
+        },
+        {
+          "t": "p",
+          "x": "Accessibility support, such as read-aloud functions, is also in progress. Manuscripts entrusted to the company are never used for AI training. The price is 30,000–45,000 yen per title (excluding tax, up to 300 pages)."
+        }
+      ]
+    },
+    "books/books-oup-slopaganda-woty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+          "cap": "© Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Oxford University Press (OUP) has named ‘slopaganda’ as the Oxford Word of the Year 2026. Defined as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media”, its usage has increased by 1,300% in the past 12 months, according to the publisher."
+        }
+      ]
     }
   }
 }

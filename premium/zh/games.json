@@ -13608,6 +13608,151 @@
           "x": "封闭测试将于12月2日开始。欢迎加入候补名单。"
         }
       ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft正式发布DirectX 12 Agility SDK 1.621和Shader Model 6.10，标志着PC游戏向神经渲染转型的又一重要里程碑。"
+        },
+        {
+          "t": "p",
+          "x": "核心是Microsoft的跨厂商线性代数API LinAlg Matrix。它通过通用的HLSL接口开放专用矩阵加速硬件，让开发者无需针对各厂商单独实现，就能把机器学习负载直接整合进渲染管线，用于神经纹理压缩、神经材质、光线追踪降噪和Neural Radiance Caching（NRC）。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "Traverse Research的Evolve GPU基准测试借助LinAlg Matrix API，将Neural Radiance Caching推理速度提升4X至10X。"
+        },
+        {
+          "t": "p",
+          "x": "Traverse Research表示，新的矩阵功能使其Evolve基准测试中的NRC推理提速4X至10X。支持范围：所有NVIDIA RTX GPUs（开发者驱动）、AMD Radeon RX 9000系列、Intel Arc B-Series及部分Core/Core Ultra芯片；Qualcomm已在计划中。"
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "此次发布还新增了Variable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth和DebugBreak。它不会提升现有游戏的性能，但为标准化API下的神经渲染奠定了基础。"
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ONE store于1日宣布，推出可从游戏制作所用的AI编程工具直接延伸至上架准备的“ONE store插件”。"
+        },
+        {
+          "t": "p",
+          "x": "ONE store插件安装在Claude Code、Codex等AI编程工具中使用。开发者可一边与AI对话一边获得上架流程指引，并可对接支付和广告功能、输入商品信息、申请上架审核。该插件通过“ONEconsole MCP”将AI编程工具与ONE store开发者中心“ONEconsole”相连。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[图片=ONE store]"
+        },
+        {
+          "t": "p",
+          "x": "ONE store于8月开设的AI创作游戏专区允许任何人上架游戏。ONE store上登记的AI游戏从10月初的78款增至11月底的749款，增长约10倍。此外，通过ONE store Global，AI游戏还可发行至海外123个国家和地区。"
+        },
+        {
+          "t": "p",
+          "x": "个人开发作品也在持续上线。目前正在运营的《Tiny Defense》《Gecko Masters》《Paven》等，都是从未接触过游戏引擎的服务器开发者和高中生等借助AI制作的游戏。"
+        },
+        {
+          "t": "p",
+          "x": "ONE store CEO张贤国表示：“既然AI改变了游戏的制作方式，发行方式也应随之改变。”他还说：“在AI改变日常生活的范式转变中，ONE store将成为从游戏上架到变现提供最领先支持的平台。”"
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "曾任Crytek音乐与音频总监的Chris Green创立了伦敦公司Khaos，让作曲家用自己的音乐、在自己的机器上训练AI模型，并完全拥有该模型。其训练工具Khaos Workshop本周向抢先体验名单上的约200名作曲家开放。"
+        },
+        {
+          "t": "p",
+          "x": "Khaos模型的每一项输出都带有水印、被记录在案，并可追溯到塑造它的曲目；模型被使用时，这些曲目背后的词曲作者和表演者都会获得报酬。Green一直在与游戏开发商和音频中间件公司讨论，让艺术家拥有的模型在游戏内本地运行、实时生成音乐——这是一个方向，而非已上线的功能。"
+        },
+        {
+          "t": "p",
+          "x": "Green表示：“AI模型实际上就是一套先进的互动音乐系统。”"
+        },
+        {
+          "t": "p",
+          "x": "Workshop免费且在本地运行；在Listening Space中，粉丝和客户可在作曲家设定的限度内使用其模型。作曲家至少保留该收入的90%。在预先登记的测试中，Khaos的归属方法将每£1中的87p至90p分配给了正确的源曲目。PRS for Music是官方合作伙伴。"
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "由于Valve不在2月举办Steam Next Fest，Itch.io已确认举办New Games, Demos, and More节的计划。"
+        },
+        {
+          "t": "p",
+          "x": "大量使用AI的低质量游戏涌入，令Valve的取消雪上加霜。不到一天后，Itch便宣布将于2月举办自己的活动，目前已开放首次发行作品或重大内容更新的报名。"
+        },
+        {
+          "t": "p",
+          "x": "公告明确写道“不接受批量生成的AI垃圾页面”，并补充称“我们会对报名作品进行资格审核”。但尽管玩家反馈压倒性地反对，AI游戏看来仍将获准参加，FAQ中写明“所有页面都必须包含AI披露声明”。"
+        },
+        {
+          "t": "p",
+          "x": "Itch在Bluesky上表示：“这是我们第一次举办这类活动，请多包涵。”然而大多数回复都在质疑Itch仍允许AI参展的决定，有人写道：“我真想知道你们为什么还要费心询问大家想看什么。你们本来有机会的。”"
+        },
+        {
+          "t": "p",
+          "x": "因此，这次活动是否会遇到Steam Next Fest一贯存在的问题，仍有待观察。"
+        }
+      ]
+    },
+    "games/valve-nextfest-cancel-feb27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "图片来源：Valve"
+        },
+        {
+          "t": "p",
+          "x": "Steam Next Fest是Valve每季度举办、为期一周的Steam活动，旨在鼓励和推广数字商店上的试玩版。由于公司难以应对大量涌入的投稿，其中许多是借助生成式AI快速制作的，2月的活动将被取消。"
+        },
+        {
+          "t": "p",
+          "x": "这一消息来自Steamworks Development博客。博客除了笼统而模糊地提到投稿数量增加之外，并未将问题归咎于任何具体原因。Valve此前曾警告，由于投稿数量过多，Steam审批将会放缓，导致许多作品错过了原定发售日期。"
+        },
+        {
+          "t": "p",
+          "x": "Valve正在积极招聘更多员工，并加入新工具以简化审核和审批流程，同时还在探讨对投稿流程进行其他调整，“以提高构建版本首次提交即通过审核的可能性”。"
+        },
+        {
+          "t": "p",
+          "x": "此次取消让开发者头疼，因为许多开发者的愿望单数量会在活动期间大幅增长。Valve无法说明Steam Next Fest何时回归，甚至是否会回归；对于未来，它唯一的表态是将在2027年初发布更新。"
+        }
+      ]
     }
   }
 }
