@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "issue": "AI를 '쓰는 방식'을 인증한다 — ACR 영상의학 AI 인증",
+    "date": "2026.11.30",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "Radiology Business 기사(radiologybusiness.com, 사이트는 Cloudflare로 막혀 RSS pubDate와 리더 프록시로 본문 확보: 2026-12-01 03:59 UTC = 미 동부 11.30 월요일 밤, 기사 본문도 'Monday announcement')를 1차 출처인 ACR 보도자료(Newswise 게재, 'Chicago (Nov. 30, 2026)', 11.30 10:00 EST 엠바고 해제)와 대조. Healthcare Innovation(2026.11.30)도 같은 내용. 확인: 2027년 초 시범 기관 10곳, ACR-SIIM 영상 AI 진료 지침(Practice Parameter for Imaging AI) 기반, FDA 규제 AI와 의료기기로 규제되지 않는 일부 AI 모두 대상, 평가 항목 6개(거버넌스·보안과 개인정보·기술 통합·현장 수용 검사·직원 교육·지속 성능 모니터링), AI 목록 유지·문제 시 오프라인 전환·에스컬레이션과 롤백 절차, 알고리즘 하나가 아니라 기관의 AI 관리 방식을 본다는 점, Tessa S. Cook(ACR 정보학위원회 의장)·Christoph Wald(ACR 이사회 의장) 인용. '세계 첫' 은 ACR 자체 주장이라 ACR 발언으로 귀속. 정정: 초안 날짜 2026.12.02 → 기사 게재일 2026.11.30. 초안 썸네일(pipeline/media/medicine-acr-ai-accreditation.jpg)은 Radiology Business가 2024-04에 올린 범용 ACR 로고 사진(acr.jpeg)이라 출처·저작권 확인 불가 — 쓰지 않고 전 장 stat·quote(외부 미디어 없음).",
+    "sources": [
+      "Radiology Business — ACR launches first accreditation program for radiology AI use (2026.11.30)",
+      "American College of Radiology — ACR Launches World's First Radiology Facility AI Accreditation Program (2026.11.30, Newswise)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "알고리즘 하나",
+      "stat_arrow": "심사 대상이 바뀐다",
+      "stat_bottom": "기관의 AI 운영",
+      "stat_strike": false,
+      "eyebrow": "AI × 의료 · 2026.11.30",
+      "headline": "AI 운영을 인증한다",
+      "body": "미국영상의학회(ACR)가 AI를 쓰는 영상의학 기관을 심사하는 인증을 내놨다. ACR은 세계 첫 사례라고 밝혔다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "2027년 초",
+      "stat_arrow": "시범 기관부터 출발",
+      "stat_bottom": "10곳",
+      "stat_strike": false,
+      "eyebrow": "언제부터",
+      "headline": "내년 초 10곳서 시범",
+      "body": "ACR·SIIM 영상 AI 진료 지침이 바탕이다. FDA 규제 AI는 물론 의료기기로 규제받지 않는 일부 AI도 다룬다.",
+      "foot": "2026.11.30",
+      "n": 2
+    },
+    {
+      "kind": "quote",
+      "quote": "AI를 도입하는 건\n시작일 뿐입니다.",
+      "quote_by": "테사 쿡 · ACR 정보학위원회 의장",
+      "eyebrow": "무엇을 보나",
+      "headline": "도입 그다음을 본다",
+      "body": "거버넌스, 보안·개인정보, 시스템 연동, 현장 수용 검사, 직원 교육, 성능 모니터링까지 여섯 갈래를 심사한다.",
+      "foot": "2026.11.30",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "AI 가동 중",
+      "stat_arrow": "문제가 생기면",
+      "stat_bottom": "내리고 되돌린다",
+      "stat_strike": false,
+      "eyebrow": "기관이 할 일",
+      "headline": "끌 줄도 알아야 한다",
+      "body": "쓰는 AI 목록을 관리하고 실제 성능과 오류를 추적한다. 문제가 나면 도구를 내리고 되돌릴 절차도 갖춰야 한다.",
+      "foot": "2026.11.30",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "AI 품질은 한 번 점검하고\n끝낼 수 있는 게 아닙니다.",
+      "quote_by": "크리스토프 왈드 · ACR 이사회 의장",
+      "eyebrow": "그래서 지금",
+      "headline": "도입 뒤가 진짜 심사",
+      "body": "고를 때부터 시험, 도입, 감시, 퇴출까지 계속 지켜보라는 주문이다. 무엇을 샀느냐보다 어떻게 돌보느냐다.",
+      "foot": "2026.11.30",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "issue": "Google 검색, 사 주는 쪽으로",
+    "date": "2026.12.02",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 4건 curl 재대조(12-02), 게재일은 JSON-LD 기준: PPC Land 2026-11-29T08:37Z, Google Blog 11-30T19:00Z, SER 12-01 07:41 ET, The Decoder 12-01T18:19Z. 확인: 약관 제목 '(US only)'→'(US, Canada, Australia, and United Kingdom)', 캐나다·호주는 온보딩 문서상 '내년', UK는 다른 페이지에 없음; '할인(deals)' 검색 관심 11.27에 5년 새 최고, 'let AI handle the heavy lifting of product research'; 도움말 'eligible U.S. retailers'→'eligible US, Australia, and India retailers'; BI 보도 Liz Reid 내부 문서·2027년 이후·이메일·쇼핑·업체 통화, Google 논평 거부. 고침: 4장은 SER 제목처럼 '호주·인도 이용자 결제'로 읽히지 않게 '판매자'로 한정하고, 도움말상 이용자는 여전히 미국 18세 이상 로그인 사용자임을 명시(1장 본문·타임라인 '결제 개시'→'판매자 추가/확대'). 2장 '판매 개시일 없음'은 원문대로 '세 나라 판매 개시는 아직'으로. 미디어: 4장 SER 장바구니 이미지는 매체가 고른 스톡풍 일러스트라 빼고 quote로 바꿈 → 사진 없음(2·5장 stat, 3·4장 quote).",
+    "sources": [
+      "PPC Land — Google adds the UK, Canada and Australia to its AI checkout terms (2026.11.29)",
+      "Google Blog — What this year's Black Friday trends say about how people shop (2026.11.30)",
+      "Search Engine Roundtable — Google Expands AI Mode Checkout From US To Include Australia & India (2026.12.01)",
+      "The Decoder — Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses (2026.12.01)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 마케팅 · 11.29~12.01",
+      "thread": [
+        {
+          "d": "11.29",
+          "t": "약관",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "11.30",
+          "t": "블프",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.01",
+          "t": "판매자 확대",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.01",
+          "t": "에이전트",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "Google Search가 찾는 곳에서 사는 곳, 대신 사 주는 곳으로 옮겨 간다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "Google 검색,\n사 주는 쪽으로",
+      "body": "약관 한 줄만 보면 문서 수정이다. 사흘 새 블프 AI 쇼핑 집계, 호주·인도 판매자 추가, 2027 에이전트 구상이 이어졌다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "결제 약관,\n4개국으로",
+      "body": "AI Mode·Gemini 결제 약관이 US 전용에서 캐나다·호주·UK까지 넓어졌다. 세 나라 판매 개시는 아직이다.",
+      "foot": "2026.11.29",
+      "_src": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
+      "_id": "google-ucp-uk-australia-terms",
+      "stat_top": "US only",
+      "stat_arrow": "UCP 결제 약관 적용 범위",
+      "stat_bottom": "4개국",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "블프 쇼핑객,\nAI로 비교했다",
+      "body": "Google 집계로 블프 '할인' 검색 관심은 5년 새 최고. 쇼핑객은 Search·Gemini로 후보를 비교했다.",
+      "foot": "2026.11.30",
+      "_src": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "_id": "google-blackfriday-ai-shopping-2026",
+      "quote": "상품 조사의 힘든 일은\nAI에 맡겼다",
+      "quote_by": "Google · Black Friday 트렌드 블로그"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.01",
+      "headline": "AI Mode 결제,\n호주·인도 판매자로",
+      "body": "Google 도움말 문구가 'U.S. 판매자'에서 바뀌었다. 결제하는 쪽은 여전히 미국의 18세 이상 로그인 사용자다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+      "_id": "ai-mode-checkout-india-australia",
+      "quote": "이제 미국·호주·인도의\n적격 판매자 상품을\nAI Mode에서 바로 결제",
+      "quote_by": "Google 검색 도움말 · SER 인용"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "다음은 대신\n사 주는 Search",
+      "body": "BI 보도로, Liz Reid의 내부 문서엔 2027년 이후 Search가 이메일·쇼핑·업체 통화까지 맡는 구상이 담겼다.",
+      "foot": "2026.12.01",
+      "_src": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "_id": "google-search-agent-plan-2027",
+      "stat_top": "검색 엔진",
+      "stat_arrow": "2027년 이후 내부 구상",
+      "stat_bottom": "개인 에이전트",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
