@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "issue": "엔진이 에이전트에게 손을 내주다",
+    "date": "2026.12.02",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 5건 대조(12-02): 3장 출처를 Wccftech(11.22) 대신 1차 자료인 Epic 포럼 Preview 2 공지(Epic 직원 RaghibK, 2026-11-19 14:11 UTC, 'UE-412135 AllToolsets plugin now enabled by default'; Preview 1 알려진 문제는 새 프로젝트에서 툴셋 플러그인이 꺼져 에이전트가 레벨·Blueprint를 못 고친다는 것)로 바꾸고 날짜 11.22→11.19, 순서를 맨 앞으로. Roblox DevForum 11.20(Roblox Staff xwail4, screen_capture·save_place·submit_feedback, play·record·fix·record again), Unity Blog 11.23(datePublished, Claude Code·Codex·Grok Build·Antigravity, 60+ 생성기, 오픈 베타), Unity 공식 YouTube(인증 채널 UCG08EqOAXJk_YXPDsAvReSg) Annotate 11.25·Spark 베타 11.30(PST, 'Closed beta starts Dec 2nd') 확인. 열흘→열이틀(11.19~11.30). 4장 제목 'Unity 에이전트'는 에이전트가 Unity 것이 아니라 '코딩 에이전트'로. 마지막 장을 '비개발자에게'로 닫음. 미디어 출처 확인: Roblox 영상은 공지 본문의 Roblox 공식 업로드와 같은 화면, Unity CLI 이미지는 Unity Blog CMS(sanity) 원본과 같은 그림, Spark 영상 2개는 Unity 공식 채널. UE 5.9 이미지(Wccftech FI-60.jpg)는 Epic 원본임을 입증 못 해 빼고 stat으로.",
+    "sources": [
+      "Epic Developer Community Forums — [Preview 2] Unreal Engine 5.9 Preview: Preview 2 known issues and fixes (2026.11.19)",
+      "Roblox Developer Forum — Studio MCP Server Updates: Video Capture, save_place, and submit_feedback (2026.11.20)",
+      "Unity Blog — Access Asset Store and AI Generators using the Unity CLI (2026.11.23)",
+      "Unity (YouTube) — Instead of just describing where things go, you can annotate (draw, select, point) in the scene (2026.11.25)",
+      "Unity (YouTube) — Unity Spark Closed Beta starts Dec 2nd (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 게임 · 11.19~11.30",
+      "thread": [
+        {
+          "d": "11.19",
+          "t": "툴셋",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.20",
+          "t": "녹화",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.23",
+          "t": "에셋",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.25",
+          "t": "주석",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "11.30",
+          "t": "베타",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "Unreal·Roblox·Unity가 열이틀 새 AI 에이전트에게 편집기를 열었다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "엔진이 에이전트에게\n손을 내주다",
+      "body": "하나씩 보면 기능 업데이트다. 열이틀 새 Unreal·Roblox·Unity가 모두 에이전트에게 편집기를 열었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.19",
+      "headline": "Unreal 5.9,\nAI 툴셋 기본 켜짐",
+      "body": "Epic이 Preview 2에서 AllToolsets 플러그인을 기본으로 켰다. 연결된 에이전트가 설정 없이 레벨·Blueprint를 고친다.",
+      "foot": "2026.11.19",
+      "_src": "https://forums.unrealengine.com/t/2852840/42",
+      "_id": "ue59-preview2-alltoolsets",
+      "stat_top": "새 프로젝트, 툴셋 꺼짐",
+      "stat_arrow": "5.9 Preview 1 → Preview 2",
+      "stat_bottom": "AllToolsets 기본 켜짐",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.20",
+      "headline": "에이전트가 직접\n플레이테스트 녹화",
+      "body": "Roblox Studio MCP의 screen_capture가 영상도 찍는다. 에이전트가 플레이하고 녹화해 고친 뒤 다시 녹화해 확인한다.",
+      "foot": "2026.11.20",
+      "_src": "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177",
+      "_id": "roblox-mcp-playtest-capture",
+      "video": "pipeline/media/roblox-mcp-playtest-capture.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.23",
+      "headline": "코딩 에이전트가\n에셋도 직접 찾는다",
+      "body": "Unity CLI가 Claude Code·Codex 같은 에이전트를 Asset Store와 60개 넘는 AI 생성기에 이었다.",
+      "foot": "2026.11.23",
+      "_src": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+      "_id": "unity-cli-assetstore-agents",
+      "media": "pipeline/media/unity-cli-assetstore-agents.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.11.25",
+      "headline": "말 대신 장면에\n그려서 지시",
+      "body": "Unity Spark의 Annotate. 장면에 그리고 고르고 가리켜, 어디를 고칠지 AI에 눈으로 보여준다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.youtube.com/watch?v=QmX2VKa1_24",
+      "_id": "unity-spark-annotate",
+      "video": "pipeline/media/unity-spark-annotate.mp4"
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.11.30",
+      "headline": "비개발자에게도\n편집기를 연다",
+      "body": "에이전트에게 연 편집기가 비개발자 앞에도 선다. 브라우저에서 실력 무관하게 만드는 Unity Spark, 12월 2일 비공개 베타.",
+      "foot": "2026.11.30",
+      "_src": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+      "_id": "unity-spark-closed-beta",
+      "video": "pipeline/media/unity-spark-closed-beta.mp4"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
