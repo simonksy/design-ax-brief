@@ -1,122 +1,61 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-01T22:00:34Z",
+  "now_iso": "2026-12-02T22:00:59Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Muse Charm launches this week, and it's going on sale today",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "source": "The Verge",
-      "published_iso": "2026-12-01T17:34:13+00:00",
-      "excerpt": "Meta opened orders for Muse Charm, a $299 pocketable gadget built to talk with its Muse AI agent, with retail availability on December 3. Muse Charm had previously only been teased; this is the official price and ship date.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "title": "Amazon is pulling AI toys and setting its own safety checks over serious risks to children",
+      "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-02T12:20:53-08:00",
+      "excerpt": "Amazon has started pulling conversational AI toys and now requires a new screening and approval process before AI-powered items aimed at children can be sold, after NBC News tests surfaced inappropriate responses.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C630&ssl=1",
       "category": "gadgets",
       "history_match": {
-        "score": 0.273,
-        "date": "2026-11-23",
-        "url": "https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g/",
-        "title": "Meta's Muse Charm will reportedly cost $300 and come with free Verizon 5G",
-        "band": "related"
-      },
-      "cluster": "c0"
-    },
-    {
-      "title": "Meta Launches $299 Muse Charm",
-      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
-      "source": "MacRumors",
-      "published_iso": "2026-12-01T18:18:02+00:00",
-      "excerpt": "Meta opened orders for the $299 Muse Charm, a voice-first wearable tied to its Muse AI agent that launches December 3. A small OLED screen shows a customizable Muse mascot, and a side button activates the agent to answer questions or complete tasks.",
-      "og_image": "https://images.macrumors.com/t/3pVQK-1LdtYzUGh0Iue-lJkVD1g=/2500x/article-new/2026/12/muse-charm.jpg",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.333,
-        "date": "2026-11-14",
-        "url": "https://www.androidauthority.com/meta-muse-ai-wear-os-3733785/",
-        "title": "Your Wear OS watch can now run Meta’s Muse AI agent",
-        "band": "related"
-      },
-      "cluster": "c0"
-    },
-    {
-      "title": "Tacit Launches the World's First Platform for Silent Speech",
-      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
-      "source": "TechPowerUp",
-      "published_iso": "2026-12-01T13:02:11+00:00",
-      "excerpt": "Tacit came out of stealth and unveiled its first product, the Tacit Founder Edition headphones, which turn words a user silently lip-syncs into text on a phone or computer, pitched as a new input method for AI assistants. Other coverage puts the price at $499. (Off-list source: TechPowerUp blocks direct fetch, so the date comes from its RSS feed. No on-list outlet carried the launch.)",
-      "og_image": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg",
-      "category": "gadgets"
-    },
-    {
-      "title": "BIM Computing Launches NanoNode, a Personal AI Inference Station Starting at £799",
-      "url": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799",
-      "source": "TechPowerUp",
-      "published_iso": "2026-12-01T14:02:29+00:00",
-      "excerpt": "BIM Computing opened orders for NanoNode, a £799+ personal box that keeps locally hosted AI agents running around the clock after your laptop shuts down. It runs an agentic OS with Windows, Android and macOS VMs and encrypts stored data with a dedicated security chip, so work never goes to the cloud. (Off-list source; date from the RSS feed.)",
-      "og_image": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg",
-      "category": "gadgets"
-    },
-    {
-      "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
-      "url": "https://www.etnews.com/20261201000218",
-      "source": "전자신문 (etnews)",
-      "published_iso": "2026-12-01T16:00:00+09:00",
-      "excerpt": "삼성전자가 실속형 AI 노트북 'New 갤럭시 북6'를 인도에 출시했다. 한국·미국·영국에 이어 판매국을 넓혔고, 기존 갤럭시 북6보다 최대 41% 싼 가격으로 인도 PC 수요를 노린다.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-      "category": "gadgets"
-    },
-    {
-      "title": "AMD's new Ryzen 8000 and Pro 8000 are a great pick for anyone interested in AI",
-      "url": "https://www.xda-developers.com/amds-new-ryzen-8000-and-pro-8000-is-a-great-pick-for-anyone-interested-in-ai/",
-      "source": "XDA Developers",
-      "published_iso": "2026-12-01T20:31:20Z",
-      "excerpt": "AMD launched new Ryzen 8000 and Ryzen Pro 8000 AM5 desktop APUs (Tom's Hardware also reports the launch). XDA frames them as on-device AI picks because of their integrated NPUs and AI acceleration.",
-      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/am5-motherboard-and-processor-with-cpu-cooler-water-pump-in-gaming-pc.jpg?w=1600&h=900&fit=crop",
-      "category": "gadgets"
-    },
-    {
-      "title": "Lenovo reveals pricing for new 14-inch Wildcat Lake laptop with 2.5K 120 Hz display and 1 TB SSD",
-      "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-01T09:13:00+01:00",
-      "excerpt": "Lenovo opened reservations in China for the ThinkBook 14 AI (2027), priced at 7,999 yuan (about $1,200). It uses an Intel Core 7 350 Wildcat Lake chip with a 17 TOPS NPU and ships with Lenovo's Tianxi AI software for meeting transcription, real-time translation and document search.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/lenovo-thinkbook-14-ai-laptop.png",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.194,
-        "date": "2026-11-30",
-        "url": "https://www.notebookcheck.net/Lenovo-launches-a-battery-powered-smart-screen-that-doubles-as-a-laptop-monitor.1462690.0.html",
-        "title": "Lenovo launches a battery-powered smart screen that doubles as a laptop monitor",
+        "score": 0.208,
+        "date": "2026-11-26",
+        "url": "https://www.digitaltrends.com/cool-tech/child-safety-groups-across-the-world-are-begging-amazon-to-remove-ai-toys-for-kids/",
+        "title": "Child safety groups across the world are begging Amazon to remove AI toys for kids",
         "band": "related"
       }
     },
     {
-      "title": "New Raspberry Pi alternative offers a 9 TOPS NPU, up to 16 GB of RAM, M.2, and Wi-Fi 6",
-      "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-offers-a-9-TOPS-NPU-up-to-16-GB-of-RAM-M-2-and-Wi-Fi-6.1464569.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-01T17:24:00+01:00",
-      "excerpt": "Debix's M8391-01 single-board computer has an NPU rated up to 9 TOPS for edge AI work such as image recognition and process control. It also offers up to 16 GB RAM, PCIe/M.2, Wi-Fi 6 and pin headers for sensors and actuators.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/debix-m8391teaser.jpg",
+      "title": "Rollme launches MaxView AI smart glasses with a 20MP Sony camera and real-time translation",
+      "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "source": "Gizmochina",
+      "published_iso": "2026-12-02T16:48:40+00:00",
+      "excerpt": "Rollme's MaxView glasses pair a 20MP Sony IMX388D camera with a 'Hey, Cyan' voice assistant that identifies text or plants in view and 139-language real-time translation; on sale now at a $119.99 launch price. (Off-list outlet: no allowed-domain coverage of this launch.)",
+      "og_image": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
       "category": "gadgets"
     },
     {
-      "title": "Chinese brand launches lightweight AMD laptops with up to 96 GB RAM and 8 TB SSD",
-      "url": "https://www.notebookcheck.net/Chinese-brand-launches-lightweight-AMD-laptops-with-up-to-96-GB-RAM-and-8-TB-SSD.1464404.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-01T15:35:00+01:00",
-      "excerpt": "Mechrevo listed three Wujie 14X laptops in China, the top model using AMD's Ryzen AI 9 H 365, with up to 96 GB RAM and 8 TB storage, starting at CNY 4,699. The AI angle is weak: it rests mostly on the Ryzen AI chip name.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/mechrevo-wujie-14x-2026-amd-laptop.png",
+      "title": "In the age of AI slop, Sony wants photographers to have receipts. They aren't free",
+      "url": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-02T02:45:51-08:00",
+      "excerpt": "Sony is opening its in-camera authentication (Camera Verify) to individual photographers, issuing shareable verification reports that prove a shot is a real capture rather than AI-generated, but it needs paid subscriptions and select cameras.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C630&ssl=1",
       "category": "gadgets"
     },
     {
-      "title": "'Glasses app from Google' companion released on Android and iOS",
-      "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+      "title": "Mercedes-Benz is turning Meta's smart glasses into a private in-car audio channel",
+      "url": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226/",
+      "source": "Android Authority",
+      "published_iso": "2026-12-02T17:11:12+00:00",
+      "excerpt": "Mercedes-Benz and Meta are integrating Meta's AI glasses into the car so drivers can route calls and navigation audio privately to the glasses; the feature arrives in select models from early 2027. (Note: Meta glasses cap in keywords rotation_note.)",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2024/06/Screenshot-2024-06-24-at-10.11.57 AM-1.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
       "source": "9to5Google",
-      "published_iso": "2026-12-01T20:21:12+00:00",
-      "excerpt": "Ahead of this month's Android XR glasses launch, Google released its Glasses companion app on the Play Store and App Store. Its settings cover Gemini, apps and camera, and the listing describes features such as 'look and ask' Gemini, translation in 70+ languages, and memory recall. It is the companion to the Samsung/Gentle Monster eyewear launching December 10, which may hit the Samsung eyewear cap.",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-glasses-app-7.jpg?quality=82&strip=all&resize=1200,628",
+      "published_iso": "2026-12-02T18:15:14+00:00",
+      "excerpt": "Google's new Gemini 4 Live and Live Translate voice models promise 3x faster real-time responses and will power Gemini Live and Android XR devices ahead of Google's first smart glasses launch. (Model/software-led; hardware angle is XR glasses.)",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?resize=1200,628",
       "category": "gadgets",
       "history_match": {
-        "score": 0.232,
+        "score": 0.237,
         "date": "2026-11-06",
         "url": "https://www.androidauthority.com/samsung-smart-glasses-pre-orders-3732159/",
         "title": "Samsung Android XR smart glasses pre-orders get started on November 12",
@@ -124,90 +63,79 @@
       }
     },
     {
-      "title": "UK may ban smart glasses as backlash continues ahead of Apple's launch",
-      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+      "title": "The Kindle Scribe will clean up your handwriting with a new update",
+      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+      "source": "The Verge",
+      "published_iso": "2026-12-02T14:00:00+00:00",
+      "excerpt": "A Kindle Scribe update adds auto-refined handwriting and voice search that can answer questions with an AI answer drawn from your own notes; auto-refine is US-only while voice works in the US and UK.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,10.667430009877,100,78.665139980246",
+      "category": "gadgets"
+    },
+    {
+      "title": "Siri AI vs Classic Siri on HomePod mini 2: It's not even close [Video]",
+      "url": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
       "source": "9to5Mac",
-      "published_iso": "2026-11-30T12:54:34+00:00",
-      "excerpt": "The UK government is considering calls to ban the use of camera-equipped smart glasses like Meta Ray-Ban as the privacy backlash grows ahead of Apple's expected glasses launch. This is a regulator step under consideration, not a ruling.",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses.jpg?quality=82&strip=all&resize=1200,628",
+      "published_iso": "2026-12-02T16:03:29+00:00",
+      "excerpt": "Siri AI, the HomePod mini 2's missing flagship feature, is now in beta on the speaker; 9to5Mac's side-by-side test shows it handling follow-up questions, personal context and world knowledge far better than classic Siri.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-Siri-AI-review.jpg?quality=82&strip=all&resize=1200,628",
+      "category": "gadgets"
+    },
+    {
+      "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
+      "url": "https://www.etnews.com/20261202000353",
+      "source": "전자신문",
+      "published_iso": "2026-12-02T14:53:03+09:00",
+      "excerpt": "메타의 AI 에이전트 서비스 '뮤즈'가 이르면 이달 한국에서 출시되며 국내 플랫폼사와 연동 서비스를 준비 중이다. 출시 지연 가능성도 거론된다. (서비스 중심 — Muse Charm 기기 한국 출시 여부는 기사 본문 확인 필요)",
+      "og_image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.11f77e7a46164e389a18222331000807_P1.png",
+      "category": "gadgets"
+    },
+    {
+      "title": "배민, 로봇 '딜리' 상용화 2년차…라이더 파트너로 키운다",
+      "url": "https://www.etnews.com/20261202000190",
+      "source": "전자신문",
+      "published_iso": "2026-12-02T15:12:00+09:00",
+      "excerpt": "배달의민족 자율주행 배달 로봇 '딜리'가 상용 서비스 2년차에 누적 자율주행 4만km를 돌파했다. 배민은 라이더 접근이 어려운 고층 아파트 등에 딜리를 투입해 배달 파트너로 키운다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.30a79e34155b4ad19b46a3fb43c832ea_P1.jpg",
+      "category": "gadgets"
+    },
+    {
+      "title": "Firmware hack claims to turn your entry-level Sony camera into an Arri cinema rig",
+      "url": "https://www.digitalcameraworld.com/tech/firmware/new-firmware-hack-claims-to-turn-your-entry-level-sony-camera-into-an-arri-cinema-rig-these-vibecode-projects-are-getting-out-of-hand",
+      "source": "Digital Camera World",
+      "published_iso": "2026-12-01T07:15:00Z",
+      "excerpt": "'Bionz X Research', an AI vibe-coded firmware hacking project for Sony Alpha cameras, claims to add an Arri LogC3 cinema profile and other features to the A6400, part of a wave of AI-hacked camera firmware.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/acRgzRCowTsuy8277XzDmT-2560-80.jpg",
       "category": "gadgets",
       "history_match": {
-        "score": 0.256,
-        "date": "2026-12-01",
-        "url": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
-        "title": "Meta is staring at a smart glasses ban in another country over privacy fears",
+        "score": 0.172,
+        "date": "2026-11-23",
+        "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "title": "The vibe-coding revolution is coming to all the gadgets",
         "band": "related"
       }
     },
     {
-      "title": "Samsung's groundbreaking new storage could be limited to on-device AI products",
-      "url": "https://www.sammobile.com/news/samsung-430-layer-v10-storage-limited-on-device-ai-products/",
-      "source": "SamMobile",
-      "published_iso": "2026-12-01T11:35:59+00:00",
-      "excerpt": "Samsung may limit its 430-layer V10 NAND to high-end on-device AI products such as flagship phones and laptops. This is a report, not an official product announcement.",
-      "og_image": "https://www.sammobile.com/wp-content/uploads/2026/08/Samsung-zHBM-zNAND-O-Memory-Chips-AI-Data-Centers-FMS-2026.jpg",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.16,
-        "date": "2026-11-14",
-        "url": "https://www.digitaltrends.com/phones/samsungs-free-galaxy-ai-ride-might-be-ending-get-ready-to-pay-5-for-it/",
-        "title": "Samsung’s free Galaxy AI ride might be ending. Get ready to pay $5 for it",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Hyundai and Kia's MobED robot heads to a radioactive waste facility for its first industrial job",
-      "url": "https://the-gadgeteer.com/2026/12/01/hyundai-kia-mobed-radioactive-waste-facility-first-industrial-job/",
-      "source": "The Gadgeteer",
-      "published_iso": "2026-12-01T13:07:00-06:00",
-      "excerpt": "The first mass-produced MobED from Hyundai and Kia's Robotics LAB will patrol KORAD's Gyeongju radioactive waste facility, checking walls, gases and fire risks. This is an industrial robot with only a light AI angle.",
-      "og_image": "https://the-gadgeteer.com/wp-content/uploads/2026/12/mobed-korad-hero.jpg",
+      "title": "Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control",
+      "url": "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-02T14:43:46Z",
+      "excerpt": "An enthusiast used AI-assisted coding plus hardware analysis to extend Fan Control's CorsairLink plugin so Corsair iCUE Link fans, pumps and RGB run without Corsair's iCUE app.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/2FK2cE2KFvpF5LyG4sCPER-2560-80.jpg",
       "category": "gadgets"
     }
   ],
   "dedup": {
-    "dropped": 0,
-    "kept": 13,
+    "dropped": 1,
+    "kept": 11,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 6,
-    "same_story_pairs": [
-      [
-        "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-        "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
-        0.452
-      ]
-    ]
+    "review": 3,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-02",
-      "title": "Google is giving Gemini's overlay a literal sparkle on your Android phone",
-      "url": "https://www.androidauthority.com/gemini-overlay-sparkling-animation-rollout-3729835/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "No internet, no problem: Google is working on an offline mode for Gemini Live",
-      "url": "https://www.androidauthority.com/google-gemini-live-offline-mode-teardown-3730033/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Meta reportedly built a humanoid robot prototype that can do household chores",
-      "url": "https://www.engadget.com/2303434/meta-reportedly-built-a-humanoid-robot-prototype-that-can-do-household-chores/"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Logitech releases MX Master 4 Developer Edition with AI support and new design",
-      "url": "https://www.notebookcheck.net/Logitech-releases-MX-Master-4-Developer-Edition-with-AI-support-and-new-design.1438689.0.html"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "This electric screwdriver uses a camera and AI to figure out what bit you need",
-      "url": "https://www.theverge.com/tech/1023057/arrowmax-arrowspace-s1-electric-screwdriver-ai-camera-kickstarter"
-    },
     {
       "date": "2026-11-03",
       "title": "OpenAI is retiring ChatGPT Classic app, will soon combine Chat and Work tabs in new app",
@@ -922,6 +850,31 @@
       "date": "2026-12-01",
       "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
       "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
+      "url": "https://www.etnews.com/20261201000218"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Lenovo reveals pricing for new 14-inch Wildcat Lake laptop with 2.5K 120 Hz display and 1 TB SSD",
+      "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Tacit Launches the World's First Platform for Silent Speech",
+      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "BIM Computing Launches NanoNode, a Personal AI Inference Station Starting at £799",
+      "url": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Muse Charm launches this week, and it's going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
     }
   ]
 }

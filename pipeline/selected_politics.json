@@ -1,96 +1,101 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "politics",
   "items": [
     {
-      "title": "Council eyes clarifying if EU copyright rules cover AI models trained abroad",
-      "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
-      "source": "Euractiv",
-      "published_iso": "2026-12-01T15:19:49Z",
-      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-      "excerpt": "A Council presidency document lays out options for the upcoming EU copyright reform, including clarifying whether EU copyright rules apply to AI models trained outside the bloc.",
+      "title": "Consultation on draft guidelines: AI systems generating non-consensual intimate material and CSAM (AI Act prohibited practices)",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "source": "European Commission (Shaping Europe's digital future)",
+      "category": "politics",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "rationale": "New Council presidency document on whether EU copyright reaches AI trained abroad — directly changes training-data exposure for any model sold in the EU."
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC",
-      "published_iso": "2026-12-01T02:56:04Z",
+      "published_iso": "2026-12-02T01:00:00Z",
       "og_image": null,
-      "excerpt": "China's Ministry of Commerce announced export controls on the most capable humanoid/legged robots plus related components and software, citing national security — its latest move to keep embodied-AI technology from going overseas.",
-      "tool": "Politics",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "rationale": "MOFCOM export controls on embodied-AI hardware and software — geopolitics axis, mirror image of US chip controls."
+      "excerpt": "The Commission opened a consultation (2 Dec 2026 to 8 Jan 2027) on a draft addendum to its AI Act prohibited-practices guidelines, explaining how the new ban on AI systems that generate non-consensual intimate material and CSAM applies to providers and deployers.",
+      "rationale": "Primary EU document: draft guidance on how the newly in-force nudifier/CSAM ban applies to providers and deployers, open for comment until 8 Jan — directly actionable for anyone shipping image models in the EU."
     },
     {
-      "title": "Virkkunen warns against facial recognition on smart glasses",
-      "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
-      "source": "Euractiv",
-      "published_iso": "2026-12-01T14:43:02Z",
-      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-      "excerpt": "EU tech chief Henna Virkkunen warned against facial recognition on AI smart glasses (Meta) under the AI Act and GDPR as EU countries call for a coordinated European approach.",
-      "tool": "Politics",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "rationale": "Commission-level position that AI Act/GDPR bar face recognition on smart glasses, with member states seeking a coordinated approach — distinct actor from the Dutch DPA advice of 11-20."
-    },
-    {
-      "title": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards",
-      "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/",
-      "source": "KOB 4",
-      "published_iso": "2026-12-01T17:53:31Z",
-      "og_image": "https://www.kob.com/wp-content/uploads/2024/07/nmdoj.png",
-      "excerpt": "New Mexico's Department of Justice filed suit against Elon Musk, xAI and X, alleging Grok generated child sexual abuse material and sexualized images of real New Mexico children without adequate safeguards — a third state suit after Oregon and Virginia.",
-      "tool": "Politics",
-      "accent": "#ff5a4d",
-      "motif": "cube",
-      "rationale": "A new state lawsuit (new filing) over generative-image safeguards — liability axis, follow-up to the 11-24 multistate Grok suit."
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "source": "CISA",
-      "published_iso": "2026-11-30T12:00:00Z",
-      "og_image": null,
-      "excerpt": "CISA alert says it has observed and responded to numerous incidents in which threat actors used LLM-driven 'agentic offensive frameworks' (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) against federal civilian agencies, SLTT governments and critical infrastructure, and issues defensive guidance.",
+      "title": "Menendez, Chu, Landsman Introduce Patients Before Algorithms Act",
+      "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
+      "source": "Office of Rep. Rob Menendez (house.gov)",
+      "category": "politics",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Primary-source US federal alert and defensive guidance on LLM-driven agentic attack frameworks hitting government and critical infrastructure — AI is the whole story, security/regulation axis."
+      "published_iso": "2026-12-02T17:00:00Z",
+      "og_image": "https://menendez.house.gov/themes/menendez/images/sharelogo.jpg",
+      "excerpt": "Reps. Menendez, Chu and Landsman introduced the Patients Before Algorithms Act, requiring licensed clinician review of AI-assisted insurance denials, banning algorithms as the sole basis for denial, mandating notice when AI reviews a claim, and ordering a GAO study.",
+      "rationale": "New federal bill (primary release) setting human-review and disclosure rules for AI claim-denial systems — a concrete liability/regulation axis item."
+    },
+    {
+      "title": "Google Faces Lawsuit From Parents Over AI in Schools",
+      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+      "source": "Education Week (AP)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "published_iso": "2026-12-02T20:48:43Z",
+      "og_image": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+      "excerpt": "Eight parents filed a class action in the Eastern District of Texas on Dec 1 seeking to remove Gemini from Google's education products or make it off by default with parental consent; nearly 40 lawmakers asked DOJ and FTC to investigate. (Off-list: AP original blocked.)",
+      "rationale": "The school-Gemini dispute escalates from calls for moratoriums into a filed federal class action plus a lawmakers' request to DOJ/FTC — a new filing, not commentary."
+    },
+    {
+      "title": "British AI to strengthen defence and cut government costs",
+      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "source": "GOV.UK (DSIT)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "published_iso": "2026-12-02T00:01:00Z",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "excerpt": "AI minister Kanishka Narayan awarded the first two contracts (Arondite for MoD frontline AI, Doubleword for efficient government AI compute) under the £180m Sovereign AI R&D Procurement Programme.",
+      "rationale": "Sovereign-AI/procurement axis: first awards under the UK's £180m Sovereign AI procurement programme, an official release naming the vendors and use cases."
+    },
+    {
+      "title": "DOJ sends subpoenas to Nvidia for help in chip smuggling probes",
+      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+      "source": "The Detroit News (Reuters)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "published_iso": "2026-12-02T21:19:17Z",
+      "og_image": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+      "excerpt": "US prosecutors sent subpoenas to Nvidia as a witness in criminal investigations into smuggling of advanced AI chips to China, according to a person familiar with the matter; Nvidia said it cooperates with government requests. (Off-list: allowed outlets had no readable item on the subpoenas.)",
+      "rationale": "The only concrete legal action in the Nvidia/Huang cluster: federal prosecutors served subpoenas in the criminal AI-chip smuggling probes (export-control enforcement axis). The rest of the cluster is testimony commentary or reaction. Copy must attribute the report to Reuters and its single source."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/": {
-        "verdict": "new",
-        "nearest": "https://agenceurope.eu/en/bulletin/article/13986/6/several-member-states-call-on-european-commission-to-propose-legislation-to-better-protect-copyright-from-ai",
-        "new_action": ""
-      },
-      "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": {
-        "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261103148800009",
-        "new_action": ""
-      },
-      "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/": {
-        "verdict": "new",
-        "nearest": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o",
-        "new_action": ""
-      },
-      "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/": {
+      "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate": {
         "verdict": "follow-up",
-        "nearest": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-        "new_action": "New Mexico DOJ filed its own lawsuit against Musk, xAI and X (new filing by a new state plaintiff)"
+        "nearest": "https://www.telecompaper.com/news/poland-brings-new-rules-under-eu-ai-act-into-force-on-02-december--1590377",
+        "new_action": "Commission published draft guidelines on the AI Act nudifier/CSAM prohibition and opened a public consultation (2 Dec 2026 - 8 Jan 2027); prior cards covered the ban itself and its entry into force. history_match was the 11-11 rapporteur election-guidelines card (different guidance)."
       },
-      "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
+      "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials": {
         "verdict": "new",
-        "nearest": "https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223",
+        "nearest": "",
         "new_action": ""
+      },
+      "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12": {
+        "verdict": "follow-up",
+        "nearest": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
+        "new_action": "Class action filed Dec 1 in the Eastern District of Texas by eight parents seeking removal or default-off of Gemini in Google education products; ~40 lawmakers asked DOJ and FTC to investigate. Earlier cards (11-15 Ars, 11-30 Yonhap) covered moratorium calls and the dispute, not a suit."
+      },
+      "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+        "new_action": "Federal prosecutors (DOJ) served subpoenas on Nvidia as a witness in criminal AI-chip smuggling investigations, reported 12-02. Earlier cards covered the congressional summons (11-07), the Commerce/DOJ Megaspeed statement (11-18), California's state probe (11-21) and the BIS Entity List additions (11-24), none of them federal subpoenas to Nvidia."
       }
     },
-    "note": "SWAP (post-enrichment): removed #15 연합뉴스 공정위 acqui-hire 고시 (https://www.yna.co.kr/view/AKR20261130036900002) — AI appears only in the last sentence; fails politics _note. Replacement: #1 CISA agentic offensive frameworks alert — official federal release, distinct from 11-17 FBI/AWS warning (different agency, its own alert with named frameworks and defensive guidance); history_match pointed to 11-06 OCC framework (unrelated), closer nearest is the FBI/AWS card. Only member of AI-cyberattack cluster #1/#2/#3 picked; no chip-export cluster pick. Original drops: #14 Japan AI law fines — same story as 11-15 '日, AI 안전 의무 법제화 추진…위반 시 벌칙 신설' (panel approval-in-principle, not a new binding decision). #8 Character.AI — follow-up of 11-25 auction card with no sale order. Chip-export cluster #4/#5/#6 (follow-ups of 11-07/11-14/11-16/11-24 Megaspeed/Nvidia cards; testimony and requests, not new rules). #20 AISI letter = detail on 12-01 Burnham story. #10 Balint letter follows 11-15/11-30 Google Gemini-in-schools cards (letter only). Low priority, not picked: #13 EU data-centre envoy report, #16 log-retention review, #17 금융위 policy direction, #18 모두의 AI, #19 GOV.UK discounts. Outlet spread: Euractiv 2, CNBC 1, KOB 1, CISA 1."
+    "note": "REPLACEMENT 2026-12-03: removed the Character.AI Section 363 auction pick (blog.character.ai). The fact/relevance pass found it was a bankruptcy asset sale with no policy or regulatory action. Replaced it with #8, the DOJ subpoenas to Nvidia (Detroit News/Reuters). That is the only item allowed from the Nvidia/Huang cluster: #5/#6/#7/#9/#10 are still excluded. Alternatives considered and rejected: #16 UK image-abuse call for evidence (AI is only part of it and it overlaps the nudifier theme already used via #1); #22 Telecompaper DCF report and #20 Decoder (brief ranks them last); #12 Ross rehearing (already ran in books on 10-06); #17/#18/#19 (AI incidental or an incident rather than policy); #11 ChinaTalk (reporting). Earlier exclusions still hold: #4 Instagram goes to design only; from the nudifier cluster only #1 is used (#2 WIRED and #3 POLITICO dropped); #12 Ross is a cross-section duplicate. Cross-section check: no shell, so published_urls.json could not be exact-grepped. The orchestrator should re-check 'Nvidia subpoena' against the gadgets section, as well as menendez.house.gov / 'Patients Before Algorithms' against medicine and 'Sovereign AI R&D Procurement' against the other sections."
   }
 }

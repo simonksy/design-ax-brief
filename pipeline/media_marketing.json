@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-02",
-  "section": "marketing",
-  "media": [
-    {
-      "id": "shopify-bfcm-18bn-ai-orders",
-      "type": "image",
-      "src": "pipeline/media/shopify-bfcm-18bn-ai-orders.jpg"
-    },
-    {
-      "id": "cybermonday-adobe-ai-conversion",
-      "type": "image",
-      "src": "pipeline/media/cybermonday-adobe-ai-conversion.jpg"
-    },
-    {
-      "id": "ai-mode-checkout-india-australia",
-      "type": "image",
-      "src": "pipeline/media/ai-mode-checkout-india-australia.jpg"
-    },
-    {
-      "id": "clutch-geo-budget-2027",
-      "type": "image",
-      "src": "pipeline/media/clutch-geo-budget-2027.jpg"
-    },
-    {
-      "id": "google-search-agent-plan-2027",
-      "type": "image",
-      "src": "pipeline/media/google-search-agent-plan-2027.png"
-    }
-  ]
-}
+{"date":"2026-12-03","section":"marketing","media":[
+{"id":"similarweb-cue-agent","type":"image","src":"pipeline/media/similarweb-cue-agent.jpg"},
+{"id":"openai-salesforce-dots-plugin","type":"video","src":"pipeline/media/openai-salesforce-dots-plugin.mp4","poster":"pipeline/media/openai-salesforce-dots-plugin.jpg"},
+{"id":"railu-agentic-ad-rails","type":"image","src":"pipeline/media/railu-agentic-ad-rails.jpg"},
+{"id":"visa-agentic-ready-merchants","type":"image","src":"pipeline/media/visa-agentic-ready-merchants.jpg"},
+{"id":"google-ads-ai-disclosure-label","type":"image","src":"pipeline/media/google-ads-ai-disclosure-label.jpg"}
+]}

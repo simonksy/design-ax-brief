@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "medicine",
   "items": [
     {
-      "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
-      "title": "ACR launches first accreditation program for radiology AI use",
-      "source": "Radiology Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
+      "title": "AI heart attack predictor developed in Oxford approved for NHS use",
+      "source": "BBC News",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-01T03:59:36+00:00",
-      "og_image": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO",
-      "excerpt": "The American College of Radiology is launching ACR AI Accreditation, assessing how facilities select, deploy and monitor imaging AI (governance, local acceptance testing, inventory, continuous performance monitoring, rollback protocols); it starts with 10 pilot sites in early 2027.",
-      "rationale": "The first accreditation for how imaging sites govern and monitor AI. It sets the bar hospitals will be audited against, with 10 pilot sites starting in early 2027."
+      "published_iso": "2026-12-02T06:10:18Z",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+      "excerpt": "NICE has approved Caristo Diagnostics' CaRi-Heart AI, which reads coronary inflammation on cardiac CT to predict heart attacks a decade ahead, for all patients in England who have chest pain and a cardiac CT. Oxford data project 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 patients scanned.",
+      "rationale": "NICE approved CaRi-Heart for NHS use. A regulator decision now puts AI coronary-inflammation scoring on every chest-pain cardiac CT in England, with projected outcome gains."
     },
     {
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
-      "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
-      "source": "STAT",
+      "url": "https://www.dailypharm.com/user/news/345295",
+      "title": "AI '심비' 가동…엑사원4.5 기반 검토서 13종 우선 구현",
+      "source": "데일리팜",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-01T19:44:05+00:00",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-      "excerpt": "At RSNA 2026, three FDA representatives addressed regulation of AI medical devices; radiology accounts for 76% of the 1,614 AI/ML-enabled devices on FDA's list as of November, but how generative AI will be regulated remains open. STAT+ paywalled beyond the lede.",
-      "rationale": "FDA officials say on the record that the generative-AI device pathway is still unsettled, even though radiology holds 76% of 1,614 AI devices. This is the regulator-facing context for every report-drafting launch at RSNA."
+      "published_iso": "2026-12-03T06:00:33+09:00",
+      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg",
+      "excerpt": "식약처가 의약품 AI 심사 보조시스템 '심비'를 정식 가동하며 최대 20명 TF 운영, 국산 모델 엑사원 4.5 채택, 검토서 초안 13종 우선 구현 등 구체적 운영 윤곽을 공개했다.",
+      "rationale": "Korea's drug regulator has put its AI review assistant into operation. The announcement names the model (EXAONE 4.5), a task force of up to 20 people and 13 review-report drafts built first, so it is now a live system rather than a preview."
     },
     {
-      "url": "https://www.nature.com/articles/s41746-026-03457-w",
-      "title": "A real-world evaluation of LLM medication safety reviews in NHS primary care",
-      "source": "npj Digital Medicine",
+      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
+      "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
+      "source": "PR Newswire (Qure.ai)",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-01T00:00:00+00:00",
+      "published_iso": "2026-11-30T17:41:00Z",
       "og_image": null,
-      "excerpt": "An LLM medication-safety system tested on real NHS primary-care records detected issues well, but fully correct issue-intervention pairs occurred in only 46.9% of a complexity-enriched sample; contextual reasoning failures dominated over drug-knowledge gaps.",
-      "rationale": "A real-record patient-safety evaluation: the LLM flagged medication problems well but got the issue and the intervention both right in only 46.9% of complex cases. It shows exactly where clinicians still need to check."
+      "excerpt": "FDA 510(k) clearances for qCT Lung (CADe/CADx, 10 findings for 4-30 mm nodules) and qCT CAC (coronary calcium on chest CT) take Qure.ai past 40 FDA-cleared findings as it expands to 250+ U.S. sites.",
+      "rationale": "Two new FDA 510(k) clearances: lung-nodule detection and characterisation, plus coronary calcium scoring on chest CT. The platform passes 40 cleared findings across 250+ U.S. sites."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
-      "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
-      "source": "PR Newswire (Memorial Healthcare System)",
+      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
+      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance",
+      "source": "PR Newswire (NCCN)",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-01T19:07:00+00:00",
-      "og_image": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-      "excerpt": "Memorial Healthcare System's AI-assisted Incidental Pulmonary Nodule Program has identified 140 lung cancer diagnoses from nodules found on imaging done for other reasons; half the patients would not have qualified for routine lung cancer screening.",
-      "rationale": "A health system's AI incidental-nodule program found 140 lung cancers, and half of those patients fell outside screening criteria. These are care outcomes from deployment, not a lab benchmark."
+      "published_iso": "2026-12-01T14:04:00Z",
+      "og_image": "https://mmx.prnewswire.com/media/MS842165/NCCN-Logo.jpg?id=OA3105401&p=facebook",
+      "excerpt": "The National Comprehensive Cancer Network released AI-powered search across its online NCCN Guidelines, the next step in how clinicians query the oncology treatment standards.",
+      "rationale": "The body that publishes the U.S. oncology treatment standard has added AI search to its guidelines. This changes how oncologists look up care pathways from now on."
     },
     {
-      "url": "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone",
-      "title": "RSNA: AI predicts disease risk from 3D body shape alone",
-      "source": "AuntMinnie",
+      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+      "source": "MedCity News",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-11-30T16:15:21+00:00",
-      "og_image": "https://img.auntminnie.com/files/base/smg/all/image/2023/07/am.2020_06_15_23_55_8696_patient_elderly_woman_400.png?auto=format%2Ccompress&fit=crop&h=167&q=70&w=250",
-      "excerpt": "A Duly Health and Care-led neural network trained on 23,479 abdominal CTs (18,701 patients) used 165 surface-geometry features to predict 10 CT biomarkers and 13 disease risks (heart failure, kidney disease, hypertension), externally validated on 24,913 scans; a smartphone 3D-sensor prototype is next for prospective testing.",
-      "rationale": "An externally validated model that predicts 13 disease risks from body surface shape alone, with a smartphone-sensor prototype up next. It points to opportunistic screening with no scan at all."
+      "published_iso": "2026-12-01T23:08:55Z",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+      "excerpt": "Fertility-benefits company Carrot launched Good Answers, an AI agent that finds and grades clinical evidence to answer pregnancy and postpartum questions.",
+      "rationale": "A new patient-facing AI agent for pregnancy and postpartum questions. It grades the clinical evidence behind each answer, an approach meant to address the safety worry about consumer health chatbots."
     }
   ],
   "dedup": {
     "checks": {
-      "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use": {
+      "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o": {
         "verdict": "new",
-        "nearest": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/",
+        "nearest": "https://www.auntminnie.com/clinical-news/ct/article/16424554/deeplearning-model-predicts-mortality-from-cta-scans",
         "new_action": ""
       },
-      "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/": {
+      "https://www.dailypharm.com/user/news/345295": {
+        "verdict": "follow-up",
+        "nearest": "https://www.dailypharm.com/user/news/345117",
+        "new_action": "MFDS formally launched Simbi (operation started, not announced): EXAONE 4.5 adopted, TF of up to 20 people, 13 review-report drafts implemented first"
+      },
+      "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03475-8",
+        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41746-026-03457-w": {
+      "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03444-1",
+        "nearest": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-platforms-new-clinical-decision-support-solution-provides-trusted-medical-information-to-enhance-individualized-patient-care/",
         "new_action": ""
       },
-      "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html": {
+      "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/": {
         "verdict": "new",
-        "nearest": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/news/16542141/revealdx-revealdx-launches-lung-nodule-viewer-ai-monitoring-dashboard",
-        "new_action": ""
-      },
-      "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone": {
-        "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03509-1",
+        "nearest": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.41062",
         "new_action": ""
       }
     },
-    "note": "Pool of 15; story_dedup dropped nothing and no clusters. Checked history_match tags; none is the same story. #3 STAT FDA (tag: 11-20 EU MDR reform paper; also differs from 11-10 Endpoints autonomous-AI regulation and 11-25 STAT report-drafting piece, since this one is FDA officials' RSNA remarks on genAI). #10 NHS LLM medication safety (tag: 11-02 missed-referral safety system, a different system and task). #7 Memorial nodule program (tag: 11-21 RevealDx viewer launch, a different organisation and an outcomes report). #4 body shape was in the 12-01 pool and passed over on diversity, not published. Passed over, not duplicates: #2 Harrison.ai breakthrough and #6 Siemens agentic assistant (saturated report-drafting/agentic topics per the brief); #5 Qure.ai qTrack (vendor RSNA launch, same theme); #9 Norbert FDA clearance (the cleared device is contactless pulse sensing and AI looks incidental to the clearance, so there is non-AI risk); #8 MCG appeals (vendor PR, and a second PR Newswire card); #11 antidepressant wearable and #12 prostate digital model (prostate AI ran 12-01); #13 Csafer, #14 Medigate CNBC rewrite (secondary), #15 GOSH agentic (admin-only pilot). Outlets: Radiology Business, STAT, npj Digital Medicine, PR Newswire, AuntMinnie (5 distinct). No binding cross-section assignment touches these picks; the brief puts the Stanford ADHD item in science. I could not exact-grep published_urls.json because I have no grep tool, so the orchestrator should grep the 5 URLs plus 'ACR AI Accreditation', 'Incidental Pulmonary Nodule', 'medication safety' and 'body shape' before roll."
+    "note": "The pool had 11 items; story_dedup dropped nothing and found no clusters. REPLACEMENT: #3 npj 'Large language models for medical history-taking' (s41746-026-03626-x) was dropped after the orchestrator's archive scan. It is an editorial on the same Luo et al. ophthalmology RCT already carded in medicine on 2026-10-11 (llm-ophtho-preconsult-rct, s41746-026-03232-x) and reports no new action. #10 Carrot Good Answers (MedCity News) replaces it. It is a new product release. Its nearest is the 11-05 JAMA maternal-health chatbot RCT, which is a different study and a different product. Why not the other suggestions: #9 Legion and #5/#6 Dailypharm would each be a third card from one outlet, and #6 is also only a workshop with no decision. #2 STAT codemaxxing ('related' tag to 11-13 FDA/CMS state collaboration) is newsletter commentary with no new decision. #4 Simbi is kept as a follow-up of 11-30 dailypharm/345117 (and 11-09 344134). The Qure.ai pick is the FDA clearances, a different event from the qTrack RSNA launch passed over on 12-01 and from Memorial's 12-02 nodule card. Also passed over: #11 CHAI CEO interview (commentary). Outlets: BBC, Dailypharm, PR Newswire x2, MedCity News (4 distinct, at most 2 per outlet). I had no grep tool, so the orchestrator should exact-grep the 5 URLs plus 'CaRi-Heart', 'Caristo', '심비', 'qCT', 'NCCN' and 'Carrot'/'Good Answers' across sections before roll."
   }
 }

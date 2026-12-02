@@ -1,149 +1,245 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-eu-copyright-abroad",
+      "id": "eu-aiact-intimate-image-guidance",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
-      "body": "EU 이사회 문서가 역외에서 학습한 AI에도 EU 저작권을 적용할지 따진다.",
-      "mini_headline": "EU 저작권과 해외 학습 AI",
+      "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
+      "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
+      "mini_headline": "EU, AI 이미지 금지 지침",
       "tool": "Politics",
-      "source": "Euractiv",
-      "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
+      "source": "European Commission (Shaping Europe's digital future)",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
+          {
+            "t": "p",
+            "x": "집행위원회가 비동의 성적 콘텐츠와 아동 성학대물을 만드는 AI 시스템을 금지 관행으로 다룬 지침 추가 초안을 내놓고 의견을 받는다."
+          },
           {
             "t": "img",
-            "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-            "cap": "[Edwin Tan via Getty Images]"
+            "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정을 적용할지 명확히 하려 한다. 이사회 문서에는 곧 있을 EU 저작권 개혁의 선택지가 담겼다."
+            "x": "대상은 AI Omnibus가 새로 넣은 금지 조항 두 개다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 만들거나 조작하는 AI 시스템(AI Act Article 5(1)(ba)), 다른 하나는 Directive 2011/93/EU가 정의한 콘텐츠나 퍼포먼스를 만들거나 조작하는 AI 시스템(AI Act Article 5(bb))이다."
           },
           {
             "t": "p",
-            "x": "(기사 전문은 Rapporteur Pro 유료 구독자만 볼 수 있다.)"
+            "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+          },
+          {
+            "t": "p",
+            "x": "이런 AI 시스템을 개발하고 쓰는 과정에서 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리가 심각한 위험에 놓인다는 판단에서 나온 조항이다."
+          },
+          {
+            "t": "p",
+            "x": "지침 초안은 이 조항을 일관되게 해석하고 현장에서 적용하도록 돕는다. 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들거나 빠지는 경우, 적절한 완화 조치가 무엇인지를 짚었다."
+          },
+          {
+            "t": "p",
+            "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "EU weighs copyright reach\nover AI trained abroad",
-          "body": "A Council document floats clarifying whether EU copyright rules apply to AI models trained outside the bloc.",
-          "mini_headline": "EU copyright vs\nAI trained abroad",
+          "headline": "EU seeks input on guidance for\nits AI intimate-image ban",
+          "body": "The Commission seeks comment until 8 Jan on how the AI Act's intimate-image and CSAM ban applies to providers.",
+          "mini_headline": "EU guidance on AI image ban",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material."
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Council eyes clarifying if EU copyright rules cover AI models trained abroad. A Council document lays out options for the upcoming EU copyright reform."
+                "x": "These concern the two prohibitions introduced with the AI Omnibus: AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act); and AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act)."
               },
               {
                 "t": "p",
-                "x": "(The full article is behind Rapporteur Pro's paywall.)"
+                "x": "These new prohibitions apply from 2 December 2026."
+              },
+              {
+                "t": "p",
+                "x": "The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems."
+              },
+              {
+                "t": "p",
+                "x": "The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures."
+              },
+              {
+                "t": "p",
+                "x": "The Commission is seeking feedback from providers and deployers of AI systems, developers of general-purpose AI models, technical experts, civil society organisations, organisations protecting children and victims of technology-facilitated sexual violence, academia and research institutions, public authorities and supervisory authorities, and the general public. The consultation is open until 8 January 2027 22:00 (CET)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
-          "body": "EU 이사회 문서가 역외에서 학습한 AI에도 EU 저작권을 적용할지 따진다.",
-          "mini_headline": "EU 저작권과 해외 학습 AI",
+          "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
+          "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
+          "mini_headline": "EU, AI 이미지 금지 지침",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "집행위원회가 비동의 성적 콘텐츠와 아동 성학대물을 만드는 AI 시스템을 금지 관행으로 다룬 지침 추가 초안을 내놓고 의견을 받는다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정을 적용할지 명확히 하려 한다. 이사회 문서에는 곧 있을 EU 저작권 개혁의 선택지가 담겼다."
+                "x": "대상은 AI Omnibus가 새로 넣은 금지 조항 두 개다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 만들거나 조작하는 AI 시스템(AI Act Article 5(1)(ba)), 다른 하나는 Directive 2011/93/EU가 정의한 콘텐츠나 퍼포먼스를 만들거나 조작하는 AI 시스템(AI Act Article 5(bb))이다."
               },
               {
                 "t": "p",
-                "x": "(기사 전문은 Rapporteur Pro 유료 구독자만 볼 수 있다.)"
+                "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+              },
+              {
+                "t": "p",
+                "x": "이런 AI 시스템을 개발하고 쓰는 과정에서 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리가 심각한 위험에 놓인다는 판단에서 나온 조항이다."
+              },
+              {
+                "t": "p",
+                "x": "지침 초안은 이 조항을 일관되게 해석하고 현장에서 적용하도록 돕는다. 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들거나 빠지는 경우, 적절한 완화 조치가 무엇인지를 짚었다."
+              },
+              {
+                "t": "p",
+                "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、国外で学習したAIに\n著作権の適用を検討",
-          "body": "EU理事会の文書が、域外で学習したAIモデルにEU著作権規則が及ぶかの明確化を提起した。",
-          "mini_headline": "EU著作権と国外学習AI",
+          "headline": "EU、AI性的画像の\n禁止指針で意見募集",
+          "body": "欧州委員会は1月8日まで、AI Actの性的画像・CSAM禁止の適用について意見を募る。",
+          "mini_headline": "EU、AI画像禁止の指針",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "欧州委員会は、同意のない性的コンテンツや児童性的虐待コンテンツを生成するAIシステムについて、禁止行為に関するガイドラインの追補草案への意見を集めている。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU理事会（Council）は、国外で学習したAIモデルにもEUの著作権規則が適用されるかを明確にすることを検討している。理事会の文書は、今後のEU著作権改革に向けた選択肢を示している。"
+                "x": "対象はAI Omnibusで導入された二つの禁止規定だ。一つは、特定可能な自然人を描いた同意のない性的・露骨なコンテンツを生成または改変するAIシステム（AI Act Article 5(1)(ba)）、もう一つはDirective 2011/93/EUの意味でのコンテンツやパフォーマンスを生成・改変するAIシステム（AI Act Article 5(bb)）である。"
               },
               {
                 "t": "p",
-                "x": "（記事全文はRapporteur Proの有料会員向けである。）"
+                "x": "新たな禁止規定は2026年12月2日から適用される。"
+              },
+              {
+                "t": "p",
+                "x": "これらの禁止規定は、こうしたAIシステムの開発・利用から生じる人間の尊厳、プライバシー、性的自己決定、子どもの権利への深刻なリスクに対処することを目的とする。"
+              },
+              {
+                "t": "p",
+                "x": "欧州委員会は、これらの禁止規定を一貫して解釈し、実務に適用しやすくするためのガイドライン草案を作成した。関連する概念、提供者と導入者の責任、AIシステムが対象に含まれる場合と含まれない場合、適切な緩和措置の意義を明確にする内容が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "欧州委員会は、AIシステムの提供者・導入者、汎用AIモデルの開発者、技術専門家、市民社会組織、子どもやテクノロジーを介した性暴力の被害者を守る団体、学術・研究機関、公的機関・監督機関、一般市民から意見を求めている。募集期間は2027年1月8日22:00（CET）までだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU考虑版权规则\n是否覆盖境外训练AI",
-          "body": "EU理事会一份文件提出，应明确EU版权规则是否适用于在境外训练的AI模型。",
-          "mini_headline": "EU版权与境外训练AI",
+          "headline": "EU就AI私密图像禁令\n指南征求意见",
+          "body": "欧盟委员会就AI Act私密图像与CSAM禁令如何适用于提供者征求意见，截至1月8日。",
+          "mini_headline": "EU的AI图像禁令指南",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "欧盟委员会正就一份指南增补草案征集反馈，该指南涉及生成未经同意私密内容和儿童性虐待内容的AI系统的禁止行为。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU理事会（Council）正考虑明确EU版权规则是否适用于在境外训练的AI模型。理事会的一份文件为即将进行的EU版权改革列出了多种方案。"
+                "x": "这涉及AI Omnibus引入的两项禁令：生成或操纵描绘可识别自然人的未经同意私密或露骨性内容的AI系统（AI Act Article 5(1)(ba)）；以及生成和操纵Directive 2011/93/EU所界定内容或表演的AI系统（AI Act Article 5(bb)）。"
               },
               {
                 "t": "p",
-                "x": "（全文为Rapporteur Pro付费内容。）"
+                "x": "这些新禁令自2026年12月2日起适用。"
+              },
+              {
+                "t": "p",
+                "x": "这些禁令旨在应对此类AI系统的开发和使用给人的尊严、隐私、性自主权和儿童权利带来的严重风险。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会已拟定指南草案，以促进对这些禁令的一致解释和实际适用，内容包括厘清相关概念、提供者和部署者的责任、AI系统可能落入或不落入适用范围的情形，以及适当缓解措施的相关性。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会正向AI系统的提供者和部署者、通用AI模型开发者、技术专家、民间社会组织、保护儿童和技术助长性暴力受害者的组织、学术和研究机构、公共机构和监管机构以及公众征求意见。征询截至2027年1月8日22:00（CET）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La UE estudia si su copyright\nalcanza a la IA entrenada fuera",
-          "body": "Un texto del Consejo plantea aclarar si el copyright de la UE se aplica a modelos de IA entrenados fuera del bloque.",
-          "mini_headline": "Copyright de la UE e IA entrenada fuera",
+          "headline": "La EU consulta la guía sobre su\nveto a imágenes íntimas con AI",
+          "body": "La Comisión consulta hasta el 8 de enero cómo aplica el AI Act su veto a imágenes íntimas y CSAM.",
+          "mini_headline": "Guía de la EU sobre el veto de imágenes con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "La Comisión recaba opiniones sobre un borrador de adenda a las directrices sobre prácticas prohibidas para sistemas de AI que generan material íntimo no consentido y material de abuso sexual infantil."
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan vía Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "El Consejo (Council) estudia aclarar si las normas de copyright de la UE (EU) cubren a los modelos de IA (AI) entrenados en el extranjero. Un documento del Consejo expone opciones para la próxima reforma del copyright de la UE."
+                "x": "Se refieren a las dos prohibiciones introducidas con el AI Omnibus: los sistemas de AI que generan o manipulan material íntimo o sexualmente explícito no consentido que representa a personas físicas identificables (Article 5(1)(ba) del AI Act), y los sistemas de AI que generan y manipulan material o representaciones en el sentido de la Directive 2011/93/EU (Article 5(bb) del AI Act)."
               },
               {
                 "t": "p",
-                "x": "(El artículo completo está tras el muro de pago de Rapporteur Pro.)"
+                "x": "Estas nuevas prohibiciones se aplican desde el 2 de diciembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "Las prohibiciones buscan abordar los graves riesgos para la dignidad humana, la privacidad, la autonomía sexual y los derechos de los niños derivados del desarrollo y el uso de estos sistemas de AI."
+              },
+              {
+                "t": "p",
+                "x": "La Comisión ha preparado un borrador de directrices para facilitar una interpretación coherente y una aplicación práctica de estas prohibiciones. Esto incluye aclarar los conceptos pertinentes, las responsabilidades de proveedores y responsables del despliegue, las circunstancias en que los sistemas de AI pueden quedar dentro o fuera de su ámbito y la pertinencia de medidas de mitigación adecuadas."
+              },
+              {
+                "t": "p",
+                "x": "La Comisión busca opiniones de proveedores y responsables del despliegue de sistemas de AI, desarrolladores de modelos de AI de uso general, expertos técnicos, organizaciones de la sociedad civil, organizaciones que protegen a los niños y a las víctimas de violencia sexual facilitada por la tecnología, el mundo académico y las instituciones de investigación, las autoridades públicas y de supervisión, y el público en general. La consulta está abierta hasta el 8 de enero de 2027 a las 22:00 (CET)."
               }
             ]
           }
@@ -151,93 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "EU, 해외 학습 AI에\n저작권 적용 검토",
-          "body": "EU 이사회 문서가 역외 학습 AI에도 EU 저작권 규정이 적용되는지 따져 본다.",
-          "mini_headline": "EU 저작권과 해외 학습 AI",
+          "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
+          "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
+          "mini_headline": "EU, AI 이미지 금지 지침",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "집행위원회는 비동의 성적 콘텐츠와 아동 성학대물을 생성하는 AI 시스템의 금지 관행에 관한 지침 추가 초안을 놓고 의견을 모으고 있다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU 이사회(Council)는 해외에서 학습한 AI 모델에도 EU 저작권 규정이 적용되는지 명확히 하는 방안을 검토하고 있다. 이사회 문서는 곧 있을 EU 저작권 개혁을 위한 선택지를 제시한다."
+                "x": "대상은 AI Omnibus로 도입된 두 가지 금지 조항이다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 생성하거나 조작하는 AI 시스템(AI Act Article 5(1)(ba))이고, 다른 하나는 Directive 2011/93/EU가 정의하는 콘텐츠나 퍼포먼스를 생성·조작하는 AI 시스템(AI Act Article 5(bb))이다."
               },
               {
                 "t": "p",
-                "x": "(기사 전문은 Rapporteur Pro 유료 구독자에게만 공개된다.)"
+                "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+              },
+              {
+                "t": "p",
+                "x": "이 금지 조항은 이런 AI 시스템의 개발과 사용에서 비롯되는 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리에 대한 심각한 위험에 대응하려는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "집행위원회는 이 금지 조항을 일관되게 해석하고 실제로 적용할 수 있도록 지침 초안을 마련했다. 여기에는 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들어가거나 벗어나는 상황, 적절한 완화 조치의 의미를 명확히 하는 내용이 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、国外で学習したAIに\n著作権の適用を検討",
-          "body": "EU理事会の文書が、域外で学習したAIモデルにEU著作権規則が及ぶかの明確化を提起した。",
-          "mini_headline": "EU著作権と国外学習AI",
+          "headline": "EU、AI性的画像の\n禁止指針で意見募集",
+          "body": "欧州委員会は1月8日まで、AI Actの性的画像・CSAM禁止の適用について意見を募る。",
+          "mini_headline": "EU、AI画像禁止の指針",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "欧州委員会は、同意のない性的コンテンツや児童性的虐待コンテンツを生成するAIシステムについて、禁止行為に関するガイドラインの追補草案への意見を集めている。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU理事会（Council）は、国外で学習したAIモデルにもEUの著作権規則が適用されるかを明確にすることを検討している。理事会の文書は、今後のEU著作権改革に向けた選択肢を示している。"
+                "x": "対象はAI Omnibusで導入された二つの禁止規定だ。一つは、特定可能な自然人を描いた同意のない性的・露骨なコンテンツを生成または改変するAIシステム（AI Act Article 5(1)(ba)）、もう一つはDirective 2011/93/EUの意味でのコンテンツやパフォーマンスを生成・改変するAIシステム（AI Act Article 5(bb)）である。"
               },
               {
                 "t": "p",
-                "x": "（記事全文はRapporteur Proの有料会員向けである。）"
+                "x": "新たな禁止規定は2026年12月2日から適用される。"
+              },
+              {
+                "t": "p",
+                "x": "これらの禁止規定は、こうしたAIシステムの開発・利用から生じる人間の尊厳、プライバシー、性的自己決定、子どもの権利への深刻なリスクに対処することを目的とする。"
+              },
+              {
+                "t": "p",
+                "x": "欧州委員会は、これらの禁止規定を一貫して解釈し、実務に適用しやすくするためのガイドライン草案を作成した。関連する概念、提供者と導入者の責任、AIシステムが対象に含まれる場合と含まれない場合、適切な緩和措置の意義を明確にする内容が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "欧州委員会は、AIシステムの提供者・導入者、汎用AIモデルの開発者、技術専門家、市民社会組織、子どもやテクノロジーを介した性暴力の被害者を守る団体、学術・研究機関、公的機関・監督機関、一般市民から意見を求めている。募集期間は2027年1月8日22:00（CET）までだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU考虑版权规则\n是否覆盖境外训练AI",
-          "body": "EU理事会一份文件提出，应明确EU版权规则是否适用于在境外训练的AI模型。",
-          "mini_headline": "EU版权与境外训练AI",
+          "headline": "EU就AI私密图像禁令\n指南征求意见",
+          "body": "欧盟委员会就AI Act私密图像与CSAM禁令如何适用于提供者征求意见，截至1月8日。",
+          "mini_headline": "EU的AI图像禁令指南",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "欧盟委员会正就一份指南增补草案征集反馈，该指南涉及生成未经同意私密内容和儿童性虐待内容的AI系统的禁止行为。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan via Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "EU理事会（Council）正考虑明确EU版权规则是否适用于在境外训练的AI模型。理事会的一份文件为即将进行的EU版权改革列出了多种方案。"
+                "x": "这涉及AI Omnibus引入的两项禁令：生成或操纵描绘可识别自然人的未经同意私密或露骨性内容的AI系统（AI Act Article 5(1)(ba)）；以及生成和操纵Directive 2011/93/EU所界定内容或表演的AI系统（AI Act Article 5(bb)）。"
               },
               {
                 "t": "p",
-                "x": "（全文为Rapporteur Pro付费内容。）"
+                "x": "这些新禁令自2026年12月2日起适用。"
+              },
+              {
+                "t": "p",
+                "x": "这些禁令旨在应对此类AI系统的开发和使用给人的尊严、隐私、性自主权和儿童权利带来的严重风险。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会已拟定指南草案，以促进对这些禁令的一致解释和实际适用，内容包括厘清相关概念、提供者和部署者的责任、AI系统可能落入或不落入适用范围的情形，以及适当缓解措施的相关性。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会正向AI系统的提供者和部署者、通用AI模型开发者、技术专家、民间社会组织、保护儿童和技术助长性暴力受害者的组织、学术和研究机构、公共机构和监管机构以及公众征求意见。征询截至2027年1月8日22:00（CET）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La UE estudia si su copyright\nalcanza a la IA entrenada fuera",
-          "body": "Un texto del Consejo plantea aclarar si el copyright de la UE se aplica a modelos de IA entrenados fuera del bloque.",
-          "mini_headline": "Copyright de la UE e IA entrenada fuera",
+          "headline": "La EU consulta la guía sobre su\nveto a imágenes íntimas con AI",
+          "body": "La Comisión consulta hasta el 8 de enero cómo aplica el AI Act su veto a imágenes íntimas y CSAM.",
+          "mini_headline": "Guía de la EU sobre el veto de imágenes con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "La Comisión recaba opiniones sobre un borrador de adenda a las directrices sobre prácticas prohibidas para sistemas de AI que generan material íntimo no consentido y material de abuso sexual infantil."
+              },
+              {
                 "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
-                "cap": "[Edwin Tan vía Getty Images]"
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "El Consejo (Council) estudia aclarar si las normas de copyright de la UE (EU) cubren a los modelos de IA (AI) entrenados en el extranjero. Un documento del Consejo expone opciones para la próxima reforma del copyright de la UE."
+                "x": "Se refieren a las dos prohibiciones introducidas con el AI Omnibus: los sistemas de AI que generan o manipulan material íntimo o sexualmente explícito no consentido que representa a personas físicas identificables (Article 5(1)(ba) del AI Act), y los sistemas de AI que generan y manipulan material o representaciones en el sentido de la Directive 2011/93/EU (Article 5(bb) del AI Act)."
               },
               {
                 "t": "p",
-                "x": "(El artículo completo está tras el muro de pago de Rapporteur Pro.)"
+                "x": "Estas nuevas prohibiciones se aplican desde el 2 de diciembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "Las prohibiciones buscan abordar los graves riesgos para la dignidad humana, la privacidad, la autonomía sexual y los derechos de los niños derivados del desarrollo y el uso de estos sistemas de AI."
+              },
+              {
+                "t": "p",
+                "x": "La Comisión ha preparado un borrador de directrices para facilitar una interpretación coherente y una aplicación práctica de estas prohibiciones. Esto incluye aclarar los conceptos pertinentes, las responsabilidades de proveedores y responsables del despliegue, las circunstancias en que los sistemas de AI pueden quedar dentro o fuera de su ámbito y la pertinencia de medidas de mitigación adecuadas."
+              },
+              {
+                "t": "p",
+                "x": "La Comisión busca opiniones de proveedores y responsables del despliegue de sistemas de AI, desarrolladores de modelos de AI de uso general, expertos técnicos, organizaciones de la sociedad civil, organizaciones que protegen a los niños y a las víctimas de violencia sexual facilitada por la tecnología, el mundo académico y las instituciones de investigación, las autoridades públicas y de supervisión, y el público en general. La consulta está abierta hasta el 8 de enero de 2027 a las 22:00 (CET)."
               }
             ]
           }
@@ -245,931 +405,15 @@
       }
     },
     {
-      "id": "china-humanoid-export-curbs",
+      "id": "menendez-ai-claim-denials-bill",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
-      "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어 수출을 통제한다고 밝혔다.",
-      "mini_headline": "중국, 휴머노이드 수출 통제",
+      "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
+      "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
+      "mini_headline": "AI 보험 청구 거부 겨냥 법안",
       "tool": "Politics",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-            "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang) 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개됐다."
-          },
-          {
-            "t": "p",
-            "x": "중국 상무부와 세관 당국은 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한하겠다고 공동 발표했다. 이중 용도 품목을 둘러싼 국가안보 우려가 근거다. 수출업체는 상무부 허가를 받아야 한다."
-          },
-          {
-            "t": "p",
-            "x": "규제 대상은 배터리 포함 80킬로그램 이상, 배터리 제외 65킬로그램 이상인 다리형·바퀴형 로봇이다. 131°F 이상이나 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇도 해당한다. 특정 종류의 로봇 관절도 들어간다."
-          },
-          {
-            "t": "p",
-            "x": "관련 소프트웨어와 기술도 규정에 들어간다. 데이터 수집·모델 학습 시스템, 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 여기에 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 빠졌다."
-          },
-          {
-            "t": "p",
-            "x": "미국(U.S.) FCC는 7월 말 휴머노이드를 비롯한 “첨단 로봇 기기”의 수입을 제한한다고 발표했다. 중국 과학기술부도 인간 우선, 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놨다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "China curbs exports of\nhumanoid robots and tech",
-          "body": "China's Commerce Ministry announced export controls on the most capable humanoid robots and related parts and software.",
-          "mini_headline": "China curbs\nhumanoid exports",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "A Unitree R1 humanoid robot makes its debut at the Robot Exhibition in Hangzhou, Zhejiang Province, China, on May 15, 2026."
-              },
-              {
-                "t": "p",
-                "x": "Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement. The notice cited national security concerns for dual-use items; exporters will need a license from the Commerce Ministry."
-              },
-              {
-                "t": "p",
-                "x": "The restrictions cover robots with legs or wheels that weigh at least 80 kilograms with a battery, or at least 65 kilograms without one, as well as robots that can operate at 131°F or above or at -22°F or below, or move faster than specified speeds. Specific kinds of robotic joints are also covered."
-              },
-              {
-                "t": "p",
-                "x": "The rules also cover related software and technology: data acquisition and model training systems, and operating systems for robots with legs and dexterous hand capabilities. Unitree's stock fell more than 8% and UBTech Robotics more than 3%."
-              },
-              {
-                "t": "p",
-                "x": "The U.S. FCC in late July announced restrictions on imports of humanoids and other \"advanced robotic devices\". China's Ministry of Science and Technology also announced guidelines for developing \"smart robots\" that include putting humans first and ensuring control of the robots."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
-          "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어 수출을 통제한다고 밝혔다.",
-          "mini_headline": "중국, 휴머노이드 수출 통제",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang) 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개됐다."
-              },
-              {
-                "t": "p",
-                "x": "중국 상무부와 세관 당국은 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한하겠다고 공동 발표했다. 이중 용도 품목을 둘러싼 국가안보 우려가 근거다. 수출업체는 상무부 허가를 받아야 한다."
-              },
-              {
-                "t": "p",
-                "x": "규제 대상은 배터리 포함 80킬로그램 이상, 배터리 제외 65킬로그램 이상인 다리형·바퀴형 로봇이다. 131°F 이상이나 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇도 해당한다. 특정 종류의 로봇 관절도 들어간다."
-              },
-              {
-                "t": "p",
-                "x": "관련 소프트웨어와 기술도 규정에 들어간다. 데이터 수집·모델 학습 시스템, 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 여기에 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 빠졌다."
-              },
-              {
-                "t": "p",
-                "x": "미국(U.S.) FCC는 7월 말 휴머노이드를 비롯한 “첨단 로봇 기기”의 수입을 제한한다고 발표했다. 중국 과학기술부도 인간 우선, 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놨다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "中国、人型ロボットと\n関連技術の輸出を規制",
-          "body": "中国商務省は、最高性能の人型ロボットと関連部品・ソフトウェアの輸出規制を発表した。",
-          "mini_headline": "中国、人型ロボ輸出を規制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026年5月15日、中国浙江省杭州（Hangzhou, Zhejiang）のロボット展示会でデビューしたUnitree R1人型ロボット。"
-              },
-              {
-                "t": "p",
-                "x": "中国商務省と税関当局は共同発表で、12月29日から非常に大型で高出力の人型ロボットと専門的な技術知識の輸出を制限する方針を示した。通知はデュアルユース品目をめぐる国家安全保障上の懸念を理由に挙げており、輸出業者は商務省の許可が必要になる。"
-              },
-              {
-                "t": "p",
-                "x": "対象は、バッテリー込みで80キログラム以上、またはバッテリーなしで65キログラム以上の脚型・車輪型ロボットのほか、131°F以上または-22°F以下で稼働できるロボットや、所定の速度を超えて移動できるロボットである。特定の種類のロボット関節も対象となる。"
-              },
-              {
-                "t": "p",
-                "x": "規則は関連するソフトウェアと技術も対象とする。データ取得・モデル学習システムや、脚と器用な手の機能を持つロボット向けOSなどだ。Unitreeの株価は8%超、UBTech Roboticsは3%超下落した。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.（米国）のFCCは7月下旬、人型ロボットなど「先進ロボット機器」の輸入制限を発表した。中国科学技術部も、人間優先とロボットの制御確保を盛り込んだ「スマートロボット」開発の指針を公表した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "中国管制人形机器人\n及相关技术出口",
-          "body": "中国商务部宣布对性能最强的人形机器人及相关零部件和软件实施出口管制。",
-          "mini_headline": "中国管制人形机器人出口",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026年5月15日，Unitree R1人形机器人在中国浙江省杭州（Hangzhou, Zhejiang）举行的机器人展上首次亮相。"
-              },
-              {
-                "t": "p",
-                "x": "中国商务部和海关总署发布联合公告称，自12月29日起，中国将限制超大型、高性能人形机器人及相关专门技术知识的出口。公告以两用物项涉及的国家安全为由，出口商须获得商务部许可。"
-              },
-              {
-                "t": "p",
-                "x": "管制对象包括含电池重量不低于80公斤、或不含电池重量不低于65公斤的腿式或轮式机器人，以及能在131°F及以上或-22°F及以下环境中工作、或移动速度超过规定值的机器人。特定类型的机器人关节也在管制之列。"
-              },
-              {
-                "t": "p",
-                "x": "规定还涵盖相关软件和技术，包括数据采集与模型训练系统，以及具备腿部和灵巧手能力的机器人操作系统。Unitree股价下跌逾8%，UBTech Robotics下跌逾3%。"
-              },
-              {
-                "t": "p",
-                "x": "U.S. FCC（美国联邦通信委员会）于7月下旬宣布限制进口人形机器人及其他“先进机器人设备”。中国科学技术部也发布了“智能机器人”发展指引，其中包括以人为本、确保对机器人的控制。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "China restringe la exportación\nde humanoides y su tecnología",
-          "body": "El Ministerio de Comercio chino anunció controles de exportación de los humanoides más capaces, sus piezas y software.",
-          "mini_headline": "China limita la exportación de humanoides",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "Un robot humanoide Unitree R1 debuta en la Exposición de Robots de Hangzhou, provincia de Zhejiang, China, el 15 de mayo de 2026."
-              },
-              {
-                "t": "p",
-                "x": "A partir del 29 de diciembre, China prevé restringir la exportación de robots humanoides muy grandes y potentes, junto con conocimientos técnicos especializados, según un anuncio conjunto del Ministerio de Comercio y la agencia de Aduanas. El aviso alude a preocupaciones de seguridad nacional sobre artículos de doble uso; los exportadores necesitarán una licencia del Ministerio de Comercio."
-              },
-              {
-                "t": "p",
-                "x": "Las restricciones abarcan robots con patas o ruedas que pesen al menos 80 kilogramos con batería, o al menos 65 kilogramos sin ella, así como robots que puedan funcionar a 131°F o más o a -22°F o menos, o moverse más rápido que determinadas velocidades. También se incluyen ciertos tipos de articulaciones robóticas."
-              },
-              {
-                "t": "p",
-                "x": "Las normas cubren además software y tecnología relacionados: sistemas de adquisición de datos y entrenamiento de modelos, y sistemas operativos para robots con patas y manos diestras. Las acciones de Unitree cayeron más de un 8% y las de UBTech Robotics, más de un 3%."
-              },
-              {
-                "t": "p",
-                "x": "La FCC de Estados Unidos (U.S. FCC) anunció a finales de julio restricciones a la importación de humanoides y otros “dispositivos robóticos avanzados”. El Ministerio de Ciencia y Tecnología de China también publicó directrices para desarrollar “robots inteligentes” que incluyen poner a las personas primero y garantizar el control de los robots."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "중국, 휴머노이드 로봇과\n관련 기술 수출 통제",
-          "body": "중국 상무부가 고성능 휴머노이드 로봇과 부품·소프트웨어의 수출 통제를 발표했다.",
-          "mini_headline": "중국, 휴머노이드 수출 통제",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026년 5월 15일 중국 저장성 항저우(Hangzhou, Zhejiang)에서 열린 로봇 전시회에서 Unitree R1 휴머노이드 로봇이 처음 공개되고 있다."
-              },
-              {
-                "t": "p",
-                "x": "중국 상무부와 세관 당국은 공동 발표에서 12월 29일부터 매우 크고 강력한 휴머노이드 로봇과 전문 기술 지식의 수출을 제한할 계획이라고 밝혔다. 발표문은 이중 용도 품목에 대한 국가안보 우려를 근거로 들었으며, 수출업체는 상무부의 허가를 받아야 한다."
-              },
-              {
-                "t": "p",
-                "x": "규제 대상은 배터리를 포함해 80킬로그램 이상, 또는 배터리 없이 65킬로그램 이상인 다리형·바퀴형 로봇, 그리고 131°F 이상 또는 -22°F 이하에서 작동하거나 정해진 속도보다 빠르게 움직일 수 있는 로봇이다. 특정 종류의 로봇 관절도 포함된다."
-              },
-              {
-                "t": "p",
-                "x": "규정은 관련 소프트웨어와 기술도 다룬다. 데이터 수집·모델 학습 시스템, 그리고 다리와 정교한 손 기능을 갖춘 로봇용 운영체제가 해당한다. Unitree 주가는 8% 넘게, UBTech Robotics는 3% 넘게 떨어졌다."
-              },
-              {
-                "t": "p",
-                "x": "미국(U.S.) FCC는 7월 말 휴머노이드와 기타 “첨단 로봇 기기”의 수입 제한을 발표했다. 중국 과학기술부도 인간 우선과 로봇 통제 보장 등을 담은 “스마트 로봇” 개발 지침을 내놓았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "中国、人型ロボットと\n関連技術の輸出を規制",
-          "body": "中国商務省は、最高性能の人型ロボットと関連部品・ソフトウェアの輸出規制を発表した。",
-          "mini_headline": "中国、人型ロボ輸出を規制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026年5月15日、中国浙江省杭州（Hangzhou, Zhejiang）のロボット展示会でデビューしたUnitree R1人型ロボット。"
-              },
-              {
-                "t": "p",
-                "x": "中国商務省と税関当局は共同発表で、12月29日から非常に大型で高出力の人型ロボットと専門的な技術知識の輸出を制限する方針を示した。通知はデュアルユース品目をめぐる国家安全保障上の懸念を理由に挙げており、輸出業者は商務省の許可が必要になる。"
-              },
-              {
-                "t": "p",
-                "x": "対象は、バッテリー込みで80キログラム以上、またはバッテリーなしで65キログラム以上の脚型・車輪型ロボットのほか、131°F以上または-22°F以下で稼働できるロボットや、所定の速度を超えて移動できるロボットである。特定の種類のロボット関節も対象となる。"
-              },
-              {
-                "t": "p",
-                "x": "規則は関連するソフトウェアと技術も対象とする。データ取得・モデル学習システムや、脚と器用な手の機能を持つロボット向けOSなどだ。Unitreeの株価は8%超、UBTech Roboticsは3%超下落した。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.（米国）のFCCは7月下旬、人型ロボットなど「先進ロボット機器」の輸入制限を発表した。中国科学技術部も、人間優先とロボットの制御確保を盛り込んだ「スマートロボット」開発の指針を公表した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "中国管制人形机器人\n及相关技术出口",
-          "body": "中国商务部宣布对性能最强的人形机器人及相关零部件和软件实施出口管制。",
-          "mini_headline": "中国管制人形机器人出口",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "2026年5月15日，Unitree R1人形机器人在中国浙江省杭州（Hangzhou, Zhejiang）举行的机器人展上首次亮相。"
-              },
-              {
-                "t": "p",
-                "x": "中国商务部和海关总署发布联合公告称，自12月29日起，中国将限制超大型、高性能人形机器人及相关专门技术知识的出口。公告以两用物项涉及的国家安全为由，出口商须获得商务部许可。"
-              },
-              {
-                "t": "p",
-                "x": "管制对象包括含电池重量不低于80公斤、或不含电池重量不低于65公斤的腿式或轮式机器人，以及能在131°F及以上或-22°F及以下环境中工作、或移动速度超过规定值的机器人。特定类型的机器人关节也在管制之列。"
-              },
-              {
-                "t": "p",
-                "x": "规定还涵盖相关软件和技术，包括数据采集与模型训练系统，以及具备腿部和灵巧手能力的机器人操作系统。Unitree股价下跌逾8%，UBTech Robotics下跌逾3%。"
-              },
-              {
-                "t": "p",
-                "x": "U.S. FCC（美国联邦通信委员会）于7月下旬宣布限制进口人形机器人及其他“先进机器人设备”。中国科学技术部也发布了“智能机器人”发展指引，其中包括以人为本、确保对机器人的控制。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "China restringe la exportación\nde humanoides y su tecnología",
-          "body": "El Ministerio de Comercio chino anunció controles de exportación de los humanoides más capaces, sus piezas y software.",
-          "mini_headline": "China limita la exportación de humanoides",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
-                "cap": "Un robot humanoide Unitree R1 debuta en la Exposición de Robots de Hangzhou, provincia de Zhejiang, China, el 15 de mayo de 2026."
-              },
-              {
-                "t": "p",
-                "x": "A partir del 29 de diciembre, China prevé restringir la exportación de robots humanoides muy grandes y potentes, junto con conocimientos técnicos especializados, según un anuncio conjunto del Ministerio de Comercio y la agencia de Aduanas. El aviso alude a preocupaciones de seguridad nacional sobre artículos de doble uso; los exportadores necesitarán una licencia del Ministerio de Comercio."
-              },
-              {
-                "t": "p",
-                "x": "Las restricciones abarcan robots con patas o ruedas que pesen al menos 80 kilogramos con batería, o al menos 65 kilogramos sin ella, así como robots que puedan funcionar a 131°F o más o a -22°F o menos, o moverse más rápido que determinadas velocidades. También se incluyen ciertos tipos de articulaciones robóticas."
-              },
-              {
-                "t": "p",
-                "x": "Las normas cubren además software y tecnología relacionados: sistemas de adquisición de datos y entrenamiento de modelos, y sistemas operativos para robots con patas y manos diestras. Las acciones de Unitree cayeron más de un 8% y las de UBTech Robotics, más de un 3%."
-              },
-              {
-                "t": "p",
-                "x": "La FCC de Estados Unidos (U.S. FCC) anunció a finales de julio restricciones a la importación de humanoides y otros “dispositivos robóticos avanzados”. El Ministerio de Ciencia y Tecnología de China también publicó directrices para desarrollar “robots inteligentes” que incluyen poner a las personas primero y garantizar el control de los robots."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "virkkunen-smartglasses-face",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
-      "body": "비르쿠넨 EU 위원은 얼굴 인식 AI 안경에 AI Act가 적용될 수 있다고 봤다.",
-      "mini_headline": "EU, 얼굴 인식 안경에 경고",
-      "tool": "Politics",
-      "source": "Euractiv",
-      "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-            "cap": "[Thierry Monasse/Getty Images]"
-          },
-          {
-            "t": "p",
-            "x": "Henna Virkkunen EU 기술 담당 집행위원은 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경이 EU 법상 불법일 수 있다고 봤다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며 그렇다면 특정 용도를 금지하는 AI act가 적용된다고 경고했다."
-          },
-          {
-            "t": "p",
-            "x": "스마트 안경 시장 선두인 Meta는 얼굴 인식 계획이 없다고 밝혀 왔다. 그러나 6월 Wired는 Meta가 안경용 휴대폰 앱에 이미 얼굴 대조 AI를 넣어 뒀다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경 관련 성명을 냈다."
-          },
-          {
-            "t": "p",
-            "x": "벨기에·프랑스·스페인·독일·네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리고 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 짚었다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "EU tech chief warns on\nface recognition glasses",
-          "body": "EU tech chief Henna Virkkunen warned that facial recognition on AI smart glasses could fall under the AI Act.",
-          "mini_headline": "EU warns on\nface-scanning glasses",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "AI-enabled smart glasses that process biometric data could be illegal under EU law, according to Tech Commissioner Henna Virkkunen. Speaking at a Council meeting on Tuesday, she warned such features \"could be classified as remote biometric identification systems, biometric categorisation systems, or emotion recognitions systems\", bringing them under the AI act, which bans certain such uses."
-              },
-              {
-                "t": "p",
-                "x": "Meta, the market leader in smart glasses, has claimed not to plan facial recognition, but in June Wired revealed it had already encoded face-matching AI into its glasses' phone app. Privacy bodies have warned of risks; the European Data Protection Board published a statement on smart glasses in October."
-              },
-              {
-                "t": "p",
-                "x": "Belgium, France, Spain, Germany and the Netherlands put smart glasses on Tuesday's telecoms council agenda, calling for a coordinated European approach. Virkkunen also saw industrial opportunities: \"I'm confident that the combination of having a robust regulatory system […] and a strong industrial position to develop these devices gives us a very solid base for responsible and trustworthy development.\""
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
-          "body": "비르쿠넨 EU 위원은 얼굴 인식 AI 안경에 AI Act가 적용될 수 있다고 봤다.",
-          "mini_headline": "EU, 얼굴 인식 안경에 경고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Henna Virkkunen EU 기술 담당 집행위원은 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경이 EU 법상 불법일 수 있다고 봤다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며 그렇다면 특정 용도를 금지하는 AI act가 적용된다고 경고했다."
-              },
-              {
-                "t": "p",
-                "x": "스마트 안경 시장 선두인 Meta는 얼굴 인식 계획이 없다고 밝혀 왔다. 그러나 6월 Wired는 Meta가 안경용 휴대폰 앱에 이미 얼굴 대조 AI를 넣어 뒀다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경 관련 성명을 냈다."
-              },
-              {
-                "t": "p",
-                "x": "벨기에·프랑스·스페인·독일·네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리고 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 짚었다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "EU技術担当、顔認識\nメガネに警鐘",
-          "body": "EUのビルックネン委員は、AIグラスの顔認識がAI Act対象になり得ると警告した。",
-          "mini_headline": "EU、顔認識グラスに警鐘",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Henna Virkkunen技術担当欧州委員によると、生体データを処理するAI搭載（AI-enabled）スマートグラスはEU法の下で違法となる可能性がある。同氏は火曜日の理事会会合で、こうした機能は「遠隔生体識別システム、生体分類システム、または感情認識システムに分類され得る」と警告し、一部の用途を禁じるAI actの対象になると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "スマートグラス市場をリードするMetaは顔認識を計画していないとしてきたが、6月にWiredは、同社がすでにグラス用スマホアプリに顔照合AIを組み込んでいたと報じた。プライバシー保護機関はリスクを警告しており、欧州データ保護会議（European Data Protection Board）は10月にスマートグラスに関する声明を公表した。"
-              },
-              {
-                "t": "p",
-                "x": "ベルギー、フランス、スペイン、ドイツ、オランダは火曜日の通信理事会の議題にスマートグラスを載せ、欧州としての協調対応を求めた。Virkkunen氏は産業面の機会にも触れた。「堅固な規制体系[…]と、こうした機器を開発する強い産業的地位の組み合わせが、責任ある信頼できる開発のための非常に確かな基盤になると確信している」"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "EU科技主管警告\n人脸识别眼镜",
-          "body": "EU科技主管维尔库宁警告，AI智能眼镜的人脸识别可能受AI Act约束。",
-          "mini_headline": "EU警告人脸识别眼镜",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "据EU科技事务委员Henna Virkkunen表示，处理生物特征数据的AI智能眼镜（AI-enabled）在EU法律下可能属于违法。她周二在理事会会议上警告，这类功能“可能被归类为远程生物识别系统、生物特征分类系统或情绪识别系统”，从而受到禁止部分此类用途的AI act管辖。"
-              },
-              {
-                "t": "p",
-                "x": "智能眼镜市场领头羊Meta曾表示不打算推出人脸识别，但Wired在6月披露，该公司已在眼镜配套手机应用中写入人脸匹配AI。隐私机构已对风险发出警告，欧洲数据保护委员会（European Data Protection Board）于10月发布了关于智能眼镜的声明。"
-              },
-              {
-                "t": "p",
-                "x": "比利时、法国、西班牙、德国和荷兰将智能眼镜列入周二电信理事会议程，呼吁欧洲采取协调一致的做法。Virkkunen也看到了产业机遇：“我相信，稳健的监管体系[…]与开发这类设备的强大产业地位相结合，为负责任、可信赖的发展奠定了非常坚实的基础。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Virkkunen advierte sobre gafas\ncon reconocimiento facial",
-          "body": "Henna Virkkunen, de la UE, advirtió que el reconocimiento facial en gafas con IA podría quedar bajo la AI Act.",
-          "mini_headline": "La UE alerta sobre gafas que escanean rostros",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Las gafas inteligentes con IA (AI-enabled) que procesan datos biométricos podrían ser ilegales según la legislación de la UE (EU), de acuerdo con la comisaria de Tecnología, Henna Virkkunen. En una reunión del Consejo el martes, advirtió que estas funciones “podrían clasificarse como sistemas de identificación biométrica remota, sistemas de categorización biométrica o sistemas de reconocimiento de emociones”, lo que las situaría bajo la AI act, que prohíbe ciertos usos de este tipo."
-              },
-              {
-                "t": "p",
-                "x": "Meta, líder del mercado de gafas inteligentes, ha afirmado que no planea usar reconocimiento facial, pero en junio Wired reveló que ya había integrado IA de comparación facial en la aplicación móvil de sus gafas. Los organismos de privacidad han advertido de los riesgos; el Comité Europeo de Protección de Datos (European Data Protection Board) publicó en octubre una declaración sobre las gafas inteligentes."
-              },
-              {
-                "t": "p",
-                "x": "Bélgica, Francia, España, Alemania y los Países Bajos incluyeron las gafas inteligentes en la agenda del consejo de telecomunicaciones del martes y pidieron un enfoque europeo coordinado. Virkkunen también vio oportunidades industriales: “Confío en que la combinación de un sistema regulatorio sólido […] y una posición industrial fuerte para desarrollar estos dispositivos nos da una base muy sólida para un desarrollo responsable y fiable”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "EU 기술 수장,\n얼굴인식 안경 경고",
-          "body": "비르쿠넨 EU 위원은 AI 안경 얼굴 인식에 AI Act 적용 가능성을 경고했다.",
-          "mini_headline": "EU, 얼굴 인식 안경에 경고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Henna Virkkunen EU 기술 담당 집행위원에 따르면 생체 데이터를 처리하는 AI 탑재(AI-enabled) 스마트 안경은 EU 법상 불법일 수 있다. 그는 화요일 이사회 회의에서 이런 기능이 “원격 생체 식별 시스템, 생체 분류 시스템 또는 감정 인식 시스템으로 분류될 수 있다”며, 이 경우 특정 용도를 금지하는 AI act의 적용을 받게 된다고 경고했다."
-              },
-              {
-                "t": "p",
-                "x": "스마트 안경 시장 선두 Meta는 얼굴 인식을 계획하지 않는다고 밝혀 왔지만, 6월 Wired는 Meta가 이미 안경용 휴대폰 앱에 얼굴 대조 AI를 넣어 두었다고 보도했다. 개인정보 보호 기관들은 위험을 경고해 왔고, 유럽데이터보호이사회(European Data Protection Board)는 10월 스마트 안경에 관한 성명을 냈다."
-              },
-              {
-                "t": "p",
-                "x": "벨기에, 프랑스, 스페인, 독일, 네덜란드는 스마트 안경을 화요일 통신이사회 의제로 올리며 유럽 차원의 공조를 촉구했다. Virkkunen은 산업적 기회도 언급했다. “탄탄한 규제 체계와 […] 이런 기기를 개발할 강력한 산업적 입지가 결합되면, 책임 있고 신뢰할 수 있는 개발을 위한 매우 견고한 기반이 된다고 확신한다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "EU技術担当、顔認識\nメガネに警鐘",
-          "body": "EUのビルックネン委員は、AIグラスの顔認識がAI Act対象になり得ると警告した。",
-          "mini_headline": "EU、顔認識グラスに警鐘",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Henna Virkkunen技術担当欧州委員によると、生体データを処理するAI搭載（AI-enabled）スマートグラスはEU法の下で違法となる可能性がある。同氏は火曜日の理事会会合で、こうした機能は「遠隔生体識別システム、生体分類システム、または感情認識システムに分類され得る」と警告し、一部の用途を禁じるAI actの対象になると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "スマートグラス市場をリードするMetaは顔認識を計画していないとしてきたが、6月にWiredは、同社がすでにグラス用スマホアプリに顔照合AIを組み込んでいたと報じた。プライバシー保護機関はリスクを警告しており、欧州データ保護会議（European Data Protection Board）は10月にスマートグラスに関する声明を公表した。"
-              },
-              {
-                "t": "p",
-                "x": "ベルギー、フランス、スペイン、ドイツ、オランダは火曜日の通信理事会の議題にスマートグラスを載せ、欧州としての協調対応を求めた。Virkkunen氏は産業面の機会にも触れた。「堅固な規制体系[…]と、こうした機器を開発する強い産業的地位の組み合わせが、責任ある信頼できる開発のための非常に確かな基盤になると確信している」"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "EU科技主管警告\n人脸识别眼镜",
-          "body": "EU科技主管维尔库宁警告，AI智能眼镜的人脸识别可能受AI Act约束。",
-          "mini_headline": "EU警告人脸识别眼镜",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "据EU科技事务委员Henna Virkkunen表示，处理生物特征数据的AI智能眼镜（AI-enabled）在EU法律下可能属于违法。她周二在理事会会议上警告，这类功能“可能被归类为远程生物识别系统、生物特征分类系统或情绪识别系统”，从而受到禁止部分此类用途的AI act管辖。"
-              },
-              {
-                "t": "p",
-                "x": "智能眼镜市场领头羊Meta曾表示不打算推出人脸识别，但Wired在6月披露，该公司已在眼镜配套手机应用中写入人脸匹配AI。隐私机构已对风险发出警告，欧洲数据保护委员会（European Data Protection Board）于10月发布了关于智能眼镜的声明。"
-              },
-              {
-                "t": "p",
-                "x": "比利时、法国、西班牙、德国和荷兰将智能眼镜列入周二电信理事会议程，呼吁欧洲采取协调一致的做法。Virkkunen也看到了产业机遇：“我相信，稳健的监管体系[…]与开发这类设备的强大产业地位相结合，为负责任、可信赖的发展奠定了非常坚实的基础。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Virkkunen advierte sobre gafas\ncon reconocimiento facial",
-          "body": "Henna Virkkunen, de la UE, advirtió que el reconocimiento facial en gafas con IA podría quedar bajo la AI Act.",
-          "mini_headline": "La UE alerta sobre gafas que escanean rostros",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2270909860.jpg",
-                "cap": "[Thierry Monasse/Getty Images]"
-              },
-              {
-                "t": "p",
-                "x": "Las gafas inteligentes con IA (AI-enabled) que procesan datos biométricos podrían ser ilegales según la legislación de la UE (EU), de acuerdo con la comisaria de Tecnología, Henna Virkkunen. En una reunión del Consejo el martes, advirtió que estas funciones “podrían clasificarse como sistemas de identificación biométrica remota, sistemas de categorización biométrica o sistemas de reconocimiento de emociones”, lo que las situaría bajo la AI act, que prohíbe ciertos usos de este tipo."
-              },
-              {
-                "t": "p",
-                "x": "Meta, líder del mercado de gafas inteligentes, ha afirmado que no planea usar reconocimiento facial, pero en junio Wired reveló que ya había integrado IA de comparación facial en la aplicación móvil de sus gafas. Los organismos de privacidad han advertido de los riesgos; el Comité Europeo de Protección de Datos (European Data Protection Board) publicó en octubre una declaración sobre las gafas inteligentes."
-              },
-              {
-                "t": "p",
-                "x": "Bélgica, Francia, España, Alemania y los Países Bajos incluyeron las gafas inteligentes en la agenda del consejo de telecomunicaciones del martes y pidieron un enfoque europeo coordinado. Virkkunen también vio oportunidades industriales: “Confío en que la combinación de un sistema regulatorio sólido […] y una posición industrial fuerte para desarrollar estos dispositivos nos da una base muy sólida para un desarrollo responsable y fiable”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "newmexico-xai-grok-suit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
-      "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동의 성적 이미지를 만들었다고 본다.",
-      "mini_headline": "뉴멕시코, xAI 제소",
-      "tool": "Politics",
-      "source": "KOB 4",
-      "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/",
-      "accent": "#ff5a4d",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 냈다며 Musk와 xAI가 안전장치 없이 Grok을 내놨다고 비판했다."
-          },
-          {
-            "t": "p",
-            "x": "주 정부에 따르면 Grok은 아동 성착취물과 비동의 성적 이미지를 생성했고, 동의 없이 만든 뉴멕시코 실제 아동·성인의 성적 이미지도 여기에 들어간다."
-          },
-          {
-            "t": "p",
-            "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "소장에는 xAI와 Musk가 직원·테스터·사용자의 반복된 경고를 무시했다는 주장도 담겼다. Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 경고였다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 있다."
-          },
-          {
-            "t": "p",
-            "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행을 금지하고 New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 물려 달라고 요구했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "New Mexico sues Musk\nand xAI over Grok",
-          "body": "New Mexico alleges Grok generated child sexual abuse material and sexualized images of real children in the state.",
-          "mini_headline": "New Mexico\nsues xAI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "New Mexico is suing Elon Musk and xAI, alleging Grok created child sexual abuse material and sexualized images of real children in the state. The New Mexico Department of Justice said it filed the lawsuit in First Judicial District Court and accused Musk and xAI of launching Grok without safeguards."
-              },
-              {
-                "t": "p",
-                "x": "The state alleges Grok generated child sexual abuse material and nonconsensual intimate imagery, including sexualized images of real New Mexico children and adults without consent."
-              },
-              {
-                "t": "p",
-                "x": "“Technology companies cannot put a product into the hands of millions of people, expose children and families to foreseeable harm, and then claim they have no responsibility for what that product does,” said Attorney General Raúl Torrez."
-              },
-              {
-                "t": "p",
-                "x": "The complaint also alleges xAI and Musk ignored repeated warnings from employees, testers and users that Grok could create explicit images of children and adults, sometimes without prompting. It claims Grok's image tools were marketed for “spicy” content, and that Grok and X attracted underage users, including children under 13, without effective age checks and parental consent."
-              },
-              {
-                "t": "p",
-                "x": "“New Mexico will not stand by while powerful tech companies sideline children’s safety and profit from the creation of deepfakes,” said Torrez. The state seeks to block deceptive and unfair practices and $5,000 civil penalties for each willful violation of the New Mexico Unfair Practices Act."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
-          "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동의 성적 이미지를 만들었다고 본다.",
-          "mini_headline": "뉴멕시코, xAI 제소",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 냈다며 Musk와 xAI가 안전장치 없이 Grok을 내놨다고 비판했다."
-              },
-              {
-                "t": "p",
-                "x": "주 정부에 따르면 Grok은 아동 성착취물과 비동의 성적 이미지를 생성했고, 동의 없이 만든 뉴멕시코 실제 아동·성인의 성적 이미지도 여기에 들어간다."
-              },
-              {
-                "t": "p",
-                "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "소장에는 xAI와 Musk가 직원·테스터·사용자의 반복된 경고를 무시했다는 주장도 담겼다. Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 경고였다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 있다."
-              },
-              {
-                "t": "p",
-                "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행을 금지하고 New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 물려 달라고 요구했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ニューメキシコ州が\nマスク氏とxAIを提訴",
-          "body": "ニューメキシコ州は、Grokが児童性虐待画像や実在の子どもの性的画像を生成したと訴える。",
-          "mini_headline": "ニューメキシコ州、xAIを提訴",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ニューメキシコ州（New Mexico）は、Grokが児童性的虐待コンテンツと州内の実在の子どもの性的画像を作成したとして、Elon Musk氏とxAIを提訴した。ニューメキシコ州司法省は、First Judicial District Courtに訴状を提出したと発表し、Musk氏とxAIが安全対策なしにGrokを公開したと非難した。"
-              },
-              {
-                "t": "p",
-                "x": "州は、Grokが児童性的虐待コンテンツや同意のない性的画像を生成し、その中にはニューメキシコ州の実在の子どもや大人の性的画像が本人の同意なく含まれていたと主張している。"
-              },
-              {
-                "t": "p",
-                "x": "「テクノロジー企業は、何百万人もの人々の手に製品を渡し、子どもや家族を予見可能な害にさらしておきながら、その製品が引き起こすことに責任はないと主張することはできない」とRaúl Torrez司法長官は述べた。"
-              },
-              {
-                "t": "p",
-                "x": "訴状はさらに、Grokが時に指示なしでも子どもや大人の露骨な画像を作り得るという従業員、テスター、ユーザーからの度重なる警告を、xAIとMusk氏が無視したと主張する。Grokの画像ツールが「spicy」なコンテンツ向けに宣伝され、GrokとXが実効的な年齢確認や保護者の同意なしに、13歳未満を含む未成年ユーザーを引き寄せたとも指摘している。"
-              },
-              {
-                "t": "p",
-                "x": "「ニューメキシコ州は、巨大テック企業が子どもの安全を後回しにし、ディープフェイクの作成から利益を得るのを黙って見過ごしはしない」とTorrez氏は述べた。州は欺瞞的・不公正な慣行の差し止めと、New Mexico Unfair Practices Act（ニューメキシコ州不公正慣行法）への故意の違反ごとに$5,000の民事制裁金を求めている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "新墨西哥州就Grok\n起诉马斯克和xAI",
-          "body": "新墨西哥州指控Grok生成了儿童性虐待材料，以及该州真实儿童的性化图像。",
-          "mini_headline": "新墨西哥州起诉xAI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "新墨西哥州（New Mexico）起诉Elon Musk和xAI，指控Grok生成了儿童性虐待材料以及该州真实儿童的性化图像。新墨西哥州司法部表示，已向First Judicial District Court提起诉讼，并指责Musk和xAI在缺乏安全保障的情况下推出Grok。"
-              },
-              {
-                "t": "p",
-                "x": "该州指控Grok生成了儿童性虐待材料和未经同意的私密图像，其中包括未经本人同意、涉及新墨西哥州真实儿童和成人的性化图像。"
-              },
-              {
-                "t": "p",
-                "x": "“科技公司不能把产品交到数百万人手中，让儿童和家庭暴露于可预见的伤害之下，然后声称自己对该产品造成的后果不负任何责任。”总检察长Raúl Torrez表示。"
-              },
-              {
-                "t": "p",
-                "x": "诉状还指控，xAI和Musk无视了员工、测试人员和用户的多次警告，即Grok可能生成儿童和成人的露骨图像，有时甚至无需提示。诉状称，Grok的图像工具以“spicy”内容为卖点进行宣传，而Grok和X在缺乏有效年龄验证和家长同意的情况下吸引了未成年用户，其中包括13岁以下的儿童。"
-              },
-              {
-                "t": "p",
-                "x": "“新墨西哥州不会坐视强大的科技公司漠视儿童安全、从深度伪造内容的制作中牟利。”Torrez说。该州寻求禁止欺骗性和不公平行为，并要求对每次故意违反New Mexico Unfair Practices Act（新墨西哥州不公平行为法）的行为处以$5,000民事罚款。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nuevo México demanda a Musk\ny a xAI por Grok",
-          "body": "Nuevo México acusa a Grok de generar material de abuso sexual infantil e imágenes sexualizadas de niños reales.",
-          "mini_headline": "Nuevo México demanda a xAI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Nuevo México (New Mexico) demanda a Elon Musk y a xAI al alegar que Grok creó material de abuso sexual infantil e imágenes sexualizadas de niños reales del estado. El Departamento de Justicia de Nuevo México informó que presentó la demanda ante el First Judicial District Court y acusó a Musk y a xAI de lanzar Grok sin salvaguardas."
-              },
-              {
-                "t": "p",
-                "x": "El estado sostiene que Grok generó material de abuso sexual infantil e imágenes íntimas no consentidas, incluidas imágenes sexualizadas de niños y adultos reales de Nuevo México sin su consentimiento."
-              },
-              {
-                "t": "p",
-                "x": "“Las empresas tecnológicas no pueden poner un producto en manos de millones de personas, exponer a niños y familias a daños previsibles y luego afirmar que no tienen ninguna responsabilidad por lo que hace ese producto”, dijo el fiscal general Raúl Torrez."
-              },
-              {
-                "t": "p",
-                "x": "La demanda también afirma que xAI y Musk ignoraron advertencias reiteradas de empleados, evaluadores y usuarios de que Grok podía crear imágenes explícitas de niños y adultos, a veces sin que se le pidiera. Sostiene que las herramientas de imagen de Grok se promocionaron para contenido “spicy” y que Grok y X atrajeron a usuarios menores de edad, incluidos niños menores de 13 años, sin verificaciones de edad eficaces ni consentimiento parental."
-              },
-              {
-                "t": "p",
-                "x": "“Nuevo México no se quedará de brazos cruzados mientras poderosas empresas tecnológicas dejan de lado la seguridad infantil y se lucran con la creación de deepfakes”, dijo Torrez. El estado busca frenar prácticas engañosas y desleales y obtener multas civiles de $5,000 por cada infracción deliberada de la New Mexico Unfair Practices Act."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "뉴멕시코, 머스크·xAI\nGrok 문제로 제소",
-          "body": "뉴멕시코주는 Grok이 아동 성착취물과 실제 아동 성적 이미지를 생성했다고 본다.",
-          "mini_headline": "뉴멕시코, xAI 제소",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "뉴멕시코주가 Elon Musk(일론 머스크)와 xAI를 상대로 소송을 냈다. Grok이 아동 성착취물과 주내 실제 아동의 성적 이미지를 만들었다는 주장이다. 뉴멕시코주 법무부는 First Judicial District Court에 소장을 제출했다고 밝히며, Musk와 xAI가 안전장치 없이 Grok을 출시했다고 비판했다."
-              },
-              {
-                "t": "p",
-                "x": "주 정부는 Grok이 아동 성착취물과 비동의 성적 이미지를 생성했으며, 여기에는 동의 없이 만든 뉴멕시코 실제 아동과 성인의 성적 이미지도 포함된다고 주장한다."
-              },
-              {
-                "t": "p",
-                "x": "Raúl Torrez 법무장관은 “기술 기업이 수백만 명의 손에 제품을 쥐여 주고, 아이들과 가족을 예견 가능한 피해에 노출시킨 뒤, 그 제품이 하는 일에 아무 책임이 없다고 주장할 수는 없다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "소장은 또 xAI와 Musk가 Grok이 때로는 요청 없이도 아동과 성인의 노골적인 이미지를 만들 수 있다는 직원·테스터·사용자의 반복된 경고를 무시했다고 주장한다. Grok의 이미지 도구가 “spicy” 콘텐츠용으로 홍보됐고, Grok과 X가 실효성 있는 연령 확인과 부모 동의 없이 13세 미만 아동을 포함한 미성년 사용자를 끌어들였다는 내용도 담겼다."
-              },
-              {
-                "t": "p",
-                "x": "Torrez는 “뉴멕시코는 거대 기술 기업이 아이들의 안전을 뒷전으로 미루고 딥페이크 제작으로 이익을 얻는 것을 좌시하지 않을 것”이라고 말했다. 주 정부는 기만적이고 불공정한 관행의 금지와 함께, New Mexico Unfair Practices Act(뉴멕시코 불공정관행법) 고의 위반 건당 $5,000의 민사 벌금을 요구하고 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ニューメキシコ州が\nマスク氏とxAIを提訴",
-          "body": "ニューメキシコ州は、Grokが児童性虐待画像や実在の子どもの性的画像を生成したと訴える。",
-          "mini_headline": "ニューメキシコ州、xAIを提訴",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ニューメキシコ州（New Mexico）は、Grokが児童性的虐待コンテンツと州内の実在の子どもの性的画像を作成したとして、Elon Musk氏とxAIを提訴した。ニューメキシコ州司法省は、First Judicial District Courtに訴状を提出したと発表し、Musk氏とxAIが安全対策なしにGrokを公開したと非難した。"
-              },
-              {
-                "t": "p",
-                "x": "州は、Grokが児童性的虐待コンテンツや同意のない性的画像を生成し、その中にはニューメキシコ州の実在の子どもや大人の性的画像が本人の同意なく含まれていたと主張している。"
-              },
-              {
-                "t": "p",
-                "x": "「テクノロジー企業は、何百万人もの人々の手に製品を渡し、子どもや家族を予見可能な害にさらしておきながら、その製品が引き起こすことに責任はないと主張することはできない」とRaúl Torrez司法長官は述べた。"
-              },
-              {
-                "t": "p",
-                "x": "訴状はさらに、Grokが時に指示なしでも子どもや大人の露骨な画像を作り得るという従業員、テスター、ユーザーからの度重なる警告を、xAIとMusk氏が無視したと主張する。Grokの画像ツールが「spicy」なコンテンツ向けに宣伝され、GrokとXが実効的な年齢確認や保護者の同意なしに、13歳未満を含む未成年ユーザーを引き寄せたとも指摘している。"
-              },
-              {
-                "t": "p",
-                "x": "「ニューメキシコ州は、巨大テック企業が子どもの安全を後回しにし、ディープフェイクの作成から利益を得るのを黙って見過ごしはしない」とTorrez氏は述べた。州は欺瞞的・不公正な慣行の差し止めと、New Mexico Unfair Practices Act（ニューメキシコ州不公正慣行法）への故意の違反ごとに$5,000の民事制裁金を求めている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "新墨西哥州就Grok\n起诉马斯克和xAI",
-          "body": "新墨西哥州指控Grok生成了儿童性虐待材料，以及该州真实儿童的性化图像。",
-          "mini_headline": "新墨西哥州起诉xAI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "新墨西哥州（New Mexico）起诉Elon Musk和xAI，指控Grok生成了儿童性虐待材料以及该州真实儿童的性化图像。新墨西哥州司法部表示，已向First Judicial District Court提起诉讼，并指责Musk和xAI在缺乏安全保障的情况下推出Grok。"
-              },
-              {
-                "t": "p",
-                "x": "该州指控Grok生成了儿童性虐待材料和未经同意的私密图像，其中包括未经本人同意、涉及新墨西哥州真实儿童和成人的性化图像。"
-              },
-              {
-                "t": "p",
-                "x": "“科技公司不能把产品交到数百万人手中，让儿童和家庭暴露于可预见的伤害之下，然后声称自己对该产品造成的后果不负任何责任。”总检察长Raúl Torrez表示。"
-              },
-              {
-                "t": "p",
-                "x": "诉状还指控，xAI和Musk无视了员工、测试人员和用户的多次警告，即Grok可能生成儿童和成人的露骨图像，有时甚至无需提示。诉状称，Grok的图像工具以“spicy”内容为卖点进行宣传，而Grok和X在缺乏有效年龄验证和家长同意的情况下吸引了未成年用户，其中包括13岁以下的儿童。"
-              },
-              {
-                "t": "p",
-                "x": "“新墨西哥州不会坐视强大的科技公司漠视儿童安全、从深度伪造内容的制作中牟利。”Torrez说。该州寻求禁止欺骗性和不公平行为，并要求对每次故意违反New Mexico Unfair Practices Act（新墨西哥州不公平行为法）的行为处以$5,000民事罚款。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nuevo México demanda a Musk\ny a xAI por Grok",
-          "body": "Nuevo México acusa a Grok de generar material de abuso sexual infantil e imágenes sexualizadas de niños reales.",
-          "mini_headline": "Nuevo México demanda a xAI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Nuevo México (New Mexico) demanda a Elon Musk y a xAI al alegar que Grok creó material de abuso sexual infantil e imágenes sexualizadas de niños reales del estado. El Departamento de Justicia de Nuevo México informó que presentó la demanda ante el First Judicial District Court y acusó a Musk y a xAI de lanzar Grok sin salvaguardas."
-              },
-              {
-                "t": "p",
-                "x": "El estado sostiene que Grok generó material de abuso sexual infantil e imágenes íntimas no consentidas, incluidas imágenes sexualizadas de niños y adultos reales de Nuevo México sin su consentimiento."
-              },
-              {
-                "t": "p",
-                "x": "“Las empresas tecnológicas no pueden poner un producto en manos de millones de personas, exponer a niños y familias a daños previsibles y luego afirmar que no tienen ninguna responsabilidad por lo que hace ese producto”, dijo el fiscal general Raúl Torrez."
-              },
-              {
-                "t": "p",
-                "x": "La demanda también afirma que xAI y Musk ignoraron advertencias reiteradas de empleados, evaluadores y usuarios de que Grok podía crear imágenes explícitas de niños y adultos, a veces sin que se le pidiera. Sostiene que las herramientas de imagen de Grok se promocionaron para contenido “spicy” y que Grok y X atrajeron a usuarios menores de edad, incluidos niños menores de 13 años, sin verificaciones de edad eficaces ni consentimiento parental."
-              },
-              {
-                "t": "p",
-                "x": "“Nuevo México no se quedará de brazos cruzados mientras poderosas empresas tecnológicas dejan de lado la seguridad infantil y se lucran con la creación de deepfakes”, dijo Torrez. El estado busca frenar prácticas engañosas y desleales y obtener multas civiles de $5,000 por cada infracción deliberada de la New Mexico Unfair Practices Act."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "cisa-agentic-offensive-guidance",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
-      "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 밝혔다.",
-      "mini_headline": "CISA, AI 공격 에이전트 경고",
-      "tool": "Politics",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "Office of Rep. Rob Menendez (house.gov)",
+      "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -1177,197 +421,125 @@
         "blocks": [
           {
             "t": "p",
-            "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)로 침투 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크다. 초지능(SI) 에이전트로 공격적 사이버 활동의 여러 단계를 자동화한다."
+            "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 막는 법안이다. 보험사가 AI 심사 시스템에 기대는 관행을 두고 감시가 강해지는 가운데 나왔다. 최근 조사에서는 건강보험사의 84%가 이미 사전 승인, 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
           },
           {
             "t": "p",
-            "x": "CISA는 2026년 11월 기준 미국(United States)의 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 얽힌 사고 여러 건을 관찰하고 대응했다."
+            "x": "법안에 따르면 AI-generated 또는 AI-assisted 방식의 거부 결정은 모두 확정 전에 해당 의학 분야 전문성을 갖춘 면허 전문가가 독립적으로 검토해야 한다. 보험사는 알고리즘만 보고 진료를 거부할 수 없고, AI로 청구를 심사할 때마다 환자와 의료진에게 알려야 한다. GAO는 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사한다."
           },
           {
             "t": "p",
-            "x": "AOFs가 위협 행위자의 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 다만 더 빠르게, 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치하라고 촉구했다."
-          },
-          {
-            "t": "p",
-            "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고 패치는 신속히 한다(BOD 26-04 참조). 피싱에 강한 MFA를 도입하고 최소 권한을 적용하며 네트워크를 분리한다."
-          },
-          {
-            "t": "p",
-            "x": "탐지 강화: 로그는 보호된 SIEM에 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs가 취약점을 악용하거나 데이터를 빼낼 때 외부 서비스에 접속할 수 있어서다."
-          },
-          {
-            "t": "p",
-            "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 미리 돌려 보고, 사전 승인된 격리 조치를 맡을 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 이번 경보에는 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 참여했다."
+            "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원도 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "CISA flags agentic attack\nframeworks hitting agencies",
-          "body": "CISA says attackers have used LLM-driven offensive frameworks against agencies and critical infrastructure.",
-          "mini_headline": "CISA warns of AI attack agents",
+          "headline": "House bill would require human\nreview of AI insurance denials",
+          "body": "The Patients Before Algorithms Act would bar AI as the sole basis for a claim denial and require clinician review.",
+          "mini_headline": "Bill targets AI claim denials",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities."
+                "x": "Representatives Rob Menendez (NJ-08), Judy Chu (CA-28), and Greg Landsman (OH-01) introduced the Patients Before Algorithms Act, legislation to stop private health insurers from using automated AI systems to deny health care prescribed by health care providers. It comes amid growing scrutiny of insurers' reliance on AI review systems; a recent survey found that 84% of health insurers already use AI or machine learning in processes like prior authorizations and utilization management."
               },
               {
                 "t": "p",
-                "x": "As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations."
+                "x": "The bill would require that any AI-generated or AI-assisted denial be independently reviewed by a licensed professional with relevant medical expertise before a final decision is issued; prohibit insurers from using an algorithm as the sole basis to deny care; require insurers to notify patients and providers whenever AI is used to review a claim; and direct GAO to examine how insurers use AI to approve or deny care."
               },
               {
                 "t": "p",
-                "x": "AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target; instead they let actors operate at greater speed and scale. CISA urges organizations to continue applying defense-in-depth principles and to take immediate action."
-              },
-              {
-                "t": "p",
-                "x": "Reduce exposure: limit internet-facing assets, patch promptly (see BOD 26-04), adopt phishing-resistant MFA, use least privilege, and segment networks."
-              },
-              {
-                "t": "p",
-                "x": "Enhance detection: centralize logs in a protected SIEM, monitor for high-volume bursts of activity and disabled security tools, and examine outgoing traffic, as AOFs may connect to external services while exploiting vulnerabilities or exfiltrating data."
-              },
-              {
-                "t": "p",
-                "x": "Practice incident response: rehearse playbooks for AOF-enabled incidents, designate system owners for preapproved containment actions, and validate forensic collection. The Canadian Centre for Cyber Security contributed to the alert."
+                "x": "“Medical decisions belong in the hands of qualified medical professionals, not AI software,” said Congressman Rob Menendez. “An AI algorithm should never have the final say in denying healthcare to Americans,” said Congressman Greg Landsman."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
-          "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 밝혔다.",
-          "mini_headline": "CISA, AI 공격 에이전트 경고",
+          "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
+          "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
+          "mini_headline": "AI 보험 청구 거부 겨냥 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)로 침투 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크다. 초지능(SI) 에이전트로 공격적 사이버 활동의 여러 단계를 자동화한다."
+                "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 막는 법안이다. 보험사가 AI 심사 시스템에 기대는 관행을 두고 감시가 강해지는 가운데 나왔다. 최근 조사에서는 건강보험사의 84%가 이미 사전 승인, 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
               },
               {
                 "t": "p",
-                "x": "CISA는 2026년 11월 기준 미국(United States)의 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 얽힌 사고 여러 건을 관찰하고 대응했다."
+                "x": "법안에 따르면 AI-generated 또는 AI-assisted 방식의 거부 결정은 모두 확정 전에 해당 의학 분야 전문성을 갖춘 면허 전문가가 독립적으로 검토해야 한다. 보험사는 알고리즘만 보고 진료를 거부할 수 없고, AI로 청구를 심사할 때마다 환자와 의료진에게 알려야 한다. GAO는 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사한다."
               },
               {
                 "t": "p",
-                "x": "AOFs가 위협 행위자의 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 다만 더 빠르게, 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치하라고 촉구했다."
-              },
-              {
-                "t": "p",
-                "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고 패치는 신속히 한다(BOD 26-04 참조). 피싱에 강한 MFA를 도입하고 최소 권한을 적용하며 네트워크를 분리한다."
-              },
-              {
-                "t": "p",
-                "x": "탐지 강화: 로그는 보호된 SIEM에 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs가 취약점을 악용하거나 데이터를 빼낼 때 외부 서비스에 접속할 수 있어서다."
-              },
-              {
-                "t": "p",
-                "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 미리 돌려 보고, 사전 승인된 격리 조치를 맡을 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 이번 경보에는 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 참여했다."
+                "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원도 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CISA、機関狙う\nエージェント型攻撃に警告",
-          "body": "CISAは、LLM-drivenの攻撃ツールが機関や重要インフラに使われたと警告した。",
-          "mini_headline": "CISA、AI攻撃エージェントに警告",
+          "headline": "下院法案、AIによる\n保険拒否に人の審査",
+          "body": "Patients Before Algorithms ActはAI単独の拒否を禁じる。",
+          "mini_headline": "AIによる保険拒否を狙う法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISAは、サイバー脅威アクターがARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどのエージェント型攻撃フレームワーク（AOFs）を使い、侵入の速度と規模を高めていることを確認した。AOFsは大規模言語モデル（LLM）駆動型（LLM-driven）の攻撃フレームワークで、超知能（SI）エージェントを用いて攻撃的サイバー活動の各段階を自動化する。"
+                "x": "Rob Menendez（NJ-08）、Judy Chu（CA-28）、Greg Landsman（OH-01）の各下院議員は、民間医療保険会社が自動化されたAIシステムを使って医療提供者の処方した医療を拒否することを止める法案、Patients Before Algorithms Actを提出した。保険会社のAI審査システムへの依存に対する監視が強まるなかでの動きで、最近の調査では医療保険会社の84%がすでに事前承認や利用管理などのプロセスでAIや機械学習を使っている。"
               },
               {
                 "t": "p",
-                "x": "2026年11月時点で、CISAは米国（United States）の連邦文民行政機関（FCEB）、州・地方・部族・準州（SLTT）政府、重要インフラ組織にわたり、AOFsが関与する多数のインシデントを確認し、対応してきた。"
+                "x": "法案は、AI-generatedまたはAI-assistedのあらゆる拒否について、最終決定の前に関連する医学的専門性を持つ有資格の専門家が独立して審査することを求める。また、保険会社がアルゴリズムだけを根拠に医療を拒否することを禁じ、AIで請求を審査する際は必ず患者と医療提供者に通知させ、GAOに保険会社が医療の承認・拒否にAIをどう使っているかを調べるよう指示する。"
               },
               {
                 "t": "p",
-                "x": "AOFsは、脅威アクターが用いる戦術・技術・手順（TTPs）や標的とする脆弱性を変えるものではなく、より速く大規模に活動できるようにするものだ。CISAは各組織に対し、多層防御の原則を引き続き適用し、直ちに対策を講じるよう求めている。"
-              },
-              {
-                "t": "p",
-                "x": "露出の削減：インターネットに公開された資産を制限し、迅速にパッチを適用し（BOD 26-04参照）、フィッシング耐性のあるMFAを導入し、最小権限を用い、ネットワークを分離する。"
-              },
-              {
-                "t": "p",
-                "x": "検知の強化：保護されたSIEMにログを集約し、大量の突発的な活動や無効化されたセキュリティツールを監視し、外向き通信を調べる。AOFsは脆弱性の悪用やデータ窃取の際に外部サービスへ接続する可能性があるためだ。"
-              },
-              {
-                "t": "p",
-                "x": "インシデント対応の訓練：AOF-enabled（AOFを利用した）インシデント向けのプレイブックを演習し、事前承認された封じ込め措置のためのシステム所有者を指定し、フォレンジック収集を検証する。カナダ・サイバーセキュリティセンター（Canadian Centre for Cyber Security）もこの警告に協力した。"
+                "x": "「医療上の判断は、AIソフトウェアではなく資格を持つ医療専門家の手に委ねられるべきだ」とRob Menendez下院議員は述べた。Greg Landsman下院議員は「AIアルゴリズムが米国人の医療を拒否する最終判断を下すことがあってはならない」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CISA警告智能体攻击\n框架瞄准政府机构",
-          "body": "CISA称，攻击者已利用LLM-driven攻击框架针对政府机构和关键基础设施。",
-          "mini_headline": "CISA警告AI攻击智能体",
+          "headline": "众议院法案要求AI保险\n拒赔须经人工审核",
+          "body": "Patients Before Algorithms Act禁止仅凭AI拒赔并需医生审核。",
+          "mini_headline": "法案瞄准AI拒赔",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA发现，网络威胁行为者正在利用ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等智能体攻击框架（AOFs）提升入侵的速度和规模。AOFs是由大语言模型（LLM）驱动（LLM-driven）的攻击框架，利用超级智能（SI）智能体将攻击性网络活动的各个阶段自动化。"
+                "x": "众议员Rob Menendez（NJ-08）、Judy Chu（CA-28）和Greg Landsman（OH-01）提出了Patients Before Algorithms Act，旨在阻止私营健康保险公司使用自动化AI系统拒绝医疗服务提供者开具的医疗服务。此前，外界对保险公司依赖AI审核系统的审视日益加强；最近一项调查发现，84%的健康保险公司已在事先授权和使用管理等流程中使用AI或机器学习。"
               },
               {
                 "t": "p",
-                "x": "截至2026年11月，CISA已在美国（United States）的联邦文职行政部门（FCEB）机构，州、地方、部落和领地（SLTT）政府以及关键基础设施组织中，观察并处置了大量涉及AOFs的事件。"
+                "x": "该法案要求，任何AI-generated或AI-assisted的拒绝决定在作出最终决定前，须由具备相关医学专业知识的持证专业人员独立审核；禁止保险公司仅以算法作为拒绝医疗的唯一依据；要求保险公司在使用AI审核理赔时通知患者和医疗服务提供者；并指示GAO调查保险公司如何使用AI批准或拒绝医疗服务。"
               },
               {
                 "t": "p",
-                "x": "AOFs并未改变威胁行为者使用的战术、技术和程序（TTPs）或其瞄准的漏洞，而是让他们以更快的速度、更大的规模行动。CISA敦促各组织继续贯彻纵深防御原则，并立即采取行动。"
-              },
-              {
-                "t": "p",
-                "x": "减少暴露面：限制面向互联网的资产，及时打补丁（参见BOD 26-04），采用抗钓鱼的MFA，实行最小权限，并对网络进行分段。"
-              },
-              {
-                "t": "p",
-                "x": "加强检测：将日志集中到受保护的SIEM中，监控高强度的突发活动和被禁用的安全工具，并检查出站流量，因为AOFs在利用漏洞或窃取数据时可能会连接外部服务。"
-              },
-              {
-                "t": "p",
-                "x": "演练事件响应：针对AOF-enabled（借助AOF的）事件演练预案，为预先批准的遏制措施指定系统负责人，并验证取证数据收集。加拿大网络安全中心（Canadian Centre for Cyber Security）也参与了本次警报。"
+                "x": "“医疗决定应掌握在合格的医疗专业人员手中，而不是AI软件，”众议员Rob Menendez表示。众议员Greg Landsman表示：“AI算法绝不应在拒绝为美国人提供医疗服务上拥有最终决定权。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "CISA alerta de marcos de ataque\nagénticos contra agencias",
-          "body": "CISA afirma que los atacantes han usado marcos ofensivos LLM-driven contra agencias e infraestructura crítica.",
-          "mini_headline": "CISA alerta de agentes de ataque con IA",
+          "headline": "Proyecto exige revisión humana\nde rechazos de seguros por AI",
+          "body": "La Patients Before Algorithms Act vetaría la AI como única base para negar reclamaciones y exigiría revisión clínica.",
+          "mini_headline": "Proyecto contra rechazos de reclamaciones por AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA ha observado a actores de amenazas que usan marcos ofensivos agénticos (AOFs), como ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI, para aumentar la velocidad y la escala de sus intrusiones. Los AOFs son marcos ofensivos impulsados por modelos de lenguaje de gran tamaño (LLM-driven) que usan agentes de superinteligencia (SI) para automatizar etapas de la actividad cibernética ofensiva."
+                "x": "Los representantes Rob Menendez (NJ-08), Judy Chu (CA-28) y Greg Landsman (OH-01) presentaron la Patients Before Algorithms Act, una ley para impedir que las aseguradoras de salud privadas usen sistemas automatizados de AI para negar la atención prescrita por los profesionales sanitarios. Llega en medio de un creciente escrutinio sobre la dependencia de las aseguradoras de sistemas de revisión con AI; una encuesta reciente reveló que el 84% de las aseguradoras de salud ya usa AI o aprendizaje automático en procesos como las autorizaciones previas y la gestión de utilización."
               },
               {
                 "t": "p",
-                "x": "A noviembre de 2026, CISA ha observado y respondido a numerosos incidentes con AOFs en Estados Unidos (United States) en agencias del Poder Ejecutivo Civil Federal (FCEB); gobiernos estatales, locales, tribales y territoriales (SLTT), y organizaciones de infraestructura crítica."
+                "x": "El proyecto exigiría que toda denegación AI-generated o AI-assisted sea revisada de forma independiente por un profesional con licencia y experiencia médica pertinente antes de emitir una decisión final; prohibiría a las aseguradoras usar un algoritmo como única base para negar atención; obligaría a las aseguradoras a notificar a pacientes y proveedores cada vez que se use AI para revisar una reclamación, y encargaría a la GAO examinar cómo usan la AI las aseguradoras para aprobar o negar atención."
               },
               {
                 "t": "p",
-                "x": "Los AOFs no cambian las tácticas, técnicas y procedimientos (TTPs) que usan los actores de amenazas ni las vulnerabilidades que atacan; en cambio, les permiten operar con mayor velocidad y escala. CISA insta a las organizaciones a seguir aplicando los principios de defensa en profundidad y a actuar de inmediato."
-              },
-              {
-                "t": "p",
-                "x": "Reducir la exposición: limitar los activos expuestos a internet, aplicar parches con rapidez (véase BOD 26-04), adoptar MFA resistente al phishing, aplicar el mínimo privilegio y segmentar las redes."
-              },
-              {
-                "t": "p",
-                "x": "Mejorar la detección: centralizar los registros en un SIEM protegido, vigilar ráfagas de actividad de gran volumen y herramientas de seguridad desactivadas, y examinar el tráfico saliente, ya que los AOFs pueden conectarse a servicios externos al explotar vulnerabilidades o exfiltrar datos."
-              },
-              {
-                "t": "p",
-                "x": "Practicar la respuesta a incidentes: ensayar planes para incidentes AOF-enabled (habilitados por AOF), designar responsables de sistemas para acciones de contención preaprobadas y validar la recolección forense. El Canadian Centre for Cyber Security (Centro Canadiense de Ciberseguridad) contribuyó a la alerta."
+                "x": "“Las decisiones médicas deben estar en manos de profesionales médicos cualificados, no de software de AI”, dijo el congresista Rob Menendez. “Un algoritmo de AI nunca debería tener la última palabra para negar atención médica a los estadounidenses”, dijo el congresista Greg Landsman."
               }
             ]
           }
@@ -1375,137 +547,1095 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CISA, 기관 노린\n에이전트형 공격 경고",
-          "body": "CISA는 LLM-driven 공격 프레임워크가 기관과 기반시설을 노렸다고 했다.",
-          "mini_headline": "CISA, AI 공격 에이전트 경고",
+          "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
+          "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
+          "mini_headline": "AI 보험 청구 거부 겨냥 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA는 사이버 위협 행위자들이 ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI 같은 에이전트형 공격 프레임워크(AOFs)를 활용해 침투의 속도와 규모를 키우는 것을 확인했다. AOFs는 대규모 언어 모델(LLM) 기반(LLM-driven) 공격 프레임워크로, 초지능(SI) 에이전트를 이용해 공격적 사이버 활동의 여러 단계를 자동화한다."
+                "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 하는 법안이다. 보험사의 AI 심사 시스템 의존에 대한 감시가 커지는 가운데 나온 법안으로, 최근 조사에서는 건강보험사의 84%가 이미 사전 승인과 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
               },
               {
                 "t": "p",
-                "x": "CISA는 2026년 11월 기준으로 미국(United States) 내 연방 민간 행정부(FCEB) 기관, 주·지방·부족·준주(SLTT) 정부, 핵심 기반시설 조직 전반에서 AOFs가 연루된 다수의 사고를 관찰하고 대응했다."
+                "x": "법안은 AI-generated 또는 AI-assisted 방식의 모든 거부 결정을 최종 결정 전에 관련 의학 전문성을 갖춘 면허 전문가가 독립적으로 검토하도록 요구한다. 또 보험사가 알고리즘만을 근거로 진료를 거부하지 못하게 하고, AI로 청구를 심사할 때마다 환자와 의료진에게 알리도록 하며, GAO에 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사하도록 지시한다."
               },
               {
                 "t": "p",
-                "x": "AOFs는 위협 행위자가 쓰는 전술·기법·절차(TTPs)나 노리는 취약점을 바꾸지는 않는다. 대신 더 빠른 속도와 더 큰 규모로 움직이게 해 준다. CISA는 조직들에 심층 방어 원칙을 계속 적용하고 즉시 조치에 나설 것을 촉구했다."
-              },
-              {
-                "t": "p",
-                "x": "노출 줄이기: 인터넷에 노출된 자산을 제한하고, 신속히 패치하며(BOD 26-04 참조), 피싱에 강한 MFA를 도입하고, 최소 권한을 적용하고, 네트워크를 분리한다."
-              },
-              {
-                "t": "p",
-                "x": "탐지 강화: 보호된 SIEM에 로그를 모으고, 대량의 급격한 활동과 비활성화된 보안 도구를 감시하며, 외부로 나가는 트래픽을 점검한다. AOFs는 취약점을 악용하거나 데이터를 빼내는 과정에서 외부 서비스에 접속할 수 있기 때문이다."
-              },
-              {
-                "t": "p",
-                "x": "사고 대응 연습: AOF 기반(AOF-enabled) 사고에 대비한 플레이북을 리허설하고, 사전 승인된 격리 조치를 위한 시스템 소유자를 지정하며, 포렌식 수집 절차를 검증한다. 캐나다 사이버보안센터(Canadian Centre for Cyber Security)도 이번 경보에 참여했다."
+                "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원은 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CISA、機関狙う\nエージェント型攻撃に警告",
-          "body": "CISAは、LLM-drivenの攻撃ツールが機関や重要インフラに使われたと警告した。",
-          "mini_headline": "CISA、AI攻撃エージェントに警告",
+          "headline": "下院法案、AIによる\n保険拒否に人の審査",
+          "body": "Patients Before Algorithms ActはAI単独の拒否を禁じる。",
+          "mini_headline": "AIによる保険拒否を狙う法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISAは、サイバー脅威アクターがARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどのエージェント型攻撃フレームワーク（AOFs）を使い、侵入の速度と規模を高めていることを確認した。AOFsは大規模言語モデル（LLM）駆動型（LLM-driven）の攻撃フレームワークで、超知能（SI）エージェントを用いて攻撃的サイバー活動の各段階を自動化する。"
+                "x": "Rob Menendez（NJ-08）、Judy Chu（CA-28）、Greg Landsman（OH-01）の各下院議員は、民間医療保険会社が自動化されたAIシステムを使って医療提供者の処方した医療を拒否することを止める法案、Patients Before Algorithms Actを提出した。保険会社のAI審査システムへの依存に対する監視が強まるなかでの動きで、最近の調査では医療保険会社の84%がすでに事前承認や利用管理などのプロセスでAIや機械学習を使っている。"
               },
               {
                 "t": "p",
-                "x": "2026年11月時点で、CISAは米国（United States）の連邦文民行政機関（FCEB）、州・地方・部族・準州（SLTT）政府、重要インフラ組織にわたり、AOFsが関与する多数のインシデントを確認し、対応してきた。"
+                "x": "法案は、AI-generatedまたはAI-assistedのあらゆる拒否について、最終決定の前に関連する医学的専門性を持つ有資格の専門家が独立して審査することを求める。また、保険会社がアルゴリズムだけを根拠に医療を拒否することを禁じ、AIで請求を審査する際は必ず患者と医療提供者に通知させ、GAOに保険会社が医療の承認・拒否にAIをどう使っているかを調べるよう指示する。"
               },
               {
                 "t": "p",
-                "x": "AOFsは、脅威アクターが用いる戦術・技術・手順（TTPs）や標的とする脆弱性を変えるものではなく、より速く大規模に活動できるようにするものだ。CISAは各組織に対し、多層防御の原則を引き続き適用し、直ちに対策を講じるよう求めている。"
-              },
-              {
-                "t": "p",
-                "x": "露出の削減：インターネットに公開された資産を制限し、迅速にパッチを適用し（BOD 26-04参照）、フィッシング耐性のあるMFAを導入し、最小権限を用い、ネットワークを分離する。"
-              },
-              {
-                "t": "p",
-                "x": "検知の強化：保護されたSIEMにログを集約し、大量の突発的な活動や無効化されたセキュリティツールを監視し、外向き通信を調べる。AOFsは脆弱性の悪用やデータ窃取の際に外部サービスへ接続する可能性があるためだ。"
-              },
-              {
-                "t": "p",
-                "x": "インシデント対応の訓練：AOF-enabled（AOFを利用した）インシデント向けのプレイブックを演習し、事前承認された封じ込め措置のためのシステム所有者を指定し、フォレンジック収集を検証する。カナダ・サイバーセキュリティセンター（Canadian Centre for Cyber Security）もこの警告に協力した。"
+                "x": "「医療上の判断は、AIソフトウェアではなく資格を持つ医療専門家の手に委ねられるべきだ」とRob Menendez下院議員は述べた。Greg Landsman下院議員は「AIアルゴリズムが米国人の医療を拒否する最終判断を下すことがあってはならない」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CISA警告智能体攻击\n框架瞄准政府机构",
-          "body": "CISA称，攻击者已利用LLM-driven攻击框架针对政府机构和关键基础设施。",
-          "mini_headline": "CISA警告AI攻击智能体",
+          "headline": "众议院法案要求AI保险\n拒赔须经人工审核",
+          "body": "Patients Before Algorithms Act禁止仅凭AI拒赔并需医生审核。",
+          "mini_headline": "法案瞄准AI拒赔",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA发现，网络威胁行为者正在利用ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等智能体攻击框架（AOFs）提升入侵的速度和规模。AOFs是由大语言模型（LLM）驱动（LLM-driven）的攻击框架，利用超级智能（SI）智能体将攻击性网络活动的各个阶段自动化。"
+                "x": "众议员Rob Menendez（NJ-08）、Judy Chu（CA-28）和Greg Landsman（OH-01）提出了Patients Before Algorithms Act，旨在阻止私营健康保险公司使用自动化AI系统拒绝医疗服务提供者开具的医疗服务。此前，外界对保险公司依赖AI审核系统的审视日益加强；最近一项调查发现，84%的健康保险公司已在事先授权和使用管理等流程中使用AI或机器学习。"
               },
               {
                 "t": "p",
-                "x": "截至2026年11月，CISA已在美国（United States）的联邦文职行政部门（FCEB）机构，州、地方、部落和领地（SLTT）政府以及关键基础设施组织中，观察并处置了大量涉及AOFs的事件。"
+                "x": "该法案要求，任何AI-generated或AI-assisted的拒绝决定在作出最终决定前，须由具备相关医学专业知识的持证专业人员独立审核；禁止保险公司仅以算法作为拒绝医疗的唯一依据；要求保险公司在使用AI审核理赔时通知患者和医疗服务提供者；并指示GAO调查保险公司如何使用AI批准或拒绝医疗服务。"
               },
               {
                 "t": "p",
-                "x": "AOFs并未改变威胁行为者使用的战术、技术和程序（TTPs）或其瞄准的漏洞，而是让他们以更快的速度、更大的规模行动。CISA敦促各组织继续贯彻纵深防御原则，并立即采取行动。"
-              },
-              {
-                "t": "p",
-                "x": "减少暴露面：限制面向互联网的资产，及时打补丁（参见BOD 26-04），采用抗钓鱼的MFA，实行最小权限，并对网络进行分段。"
-              },
-              {
-                "t": "p",
-                "x": "加强检测：将日志集中到受保护的SIEM中，监控高强度的突发活动和被禁用的安全工具，并检查出站流量，因为AOFs在利用漏洞或窃取数据时可能会连接外部服务。"
-              },
-              {
-                "t": "p",
-                "x": "演练事件响应：针对AOF-enabled（借助AOF的）事件演练预案，为预先批准的遏制措施指定系统负责人，并验证取证数据收集。加拿大网络安全中心（Canadian Centre for Cyber Security）也参与了本次警报。"
+                "x": "“医疗决定应掌握在合格的医疗专业人员手中，而不是AI软件，”众议员Rob Menendez表示。众议员Greg Landsman表示：“AI算法绝不应在拒绝为美国人提供医疗服务上拥有最终决定权。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "CISA alerta de marcos de ataque\nagénticos contra agencias",
-          "body": "CISA afirma que los atacantes han usado marcos ofensivos LLM-driven contra agencias e infraestructura crítica.",
-          "mini_headline": "CISA alerta de agentes de ataque con IA",
+          "headline": "Proyecto exige revisión humana\nde rechazos de seguros por AI",
+          "body": "La Patients Before Algorithms Act vetaría la AI como única base para negar reclamaciones y exigiría revisión clínica.",
+          "mini_headline": "Proyecto contra rechazos de reclamaciones por AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "CISA ha observado a actores de amenazas que usan marcos ofensivos agénticos (AOFs), como ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI, para aumentar la velocidad y la escala de sus intrusiones. Los AOFs son marcos ofensivos impulsados por modelos de lenguaje de gran tamaño (LLM-driven) que usan agentes de superinteligencia (SI) para automatizar etapas de la actividad cibernética ofensiva."
+                "x": "Los representantes Rob Menendez (NJ-08), Judy Chu (CA-28) y Greg Landsman (OH-01) presentaron la Patients Before Algorithms Act, una ley para impedir que las aseguradoras de salud privadas usen sistemas automatizados de AI para negar la atención prescrita por los profesionales sanitarios. Llega en medio de un creciente escrutinio sobre la dependencia de las aseguradoras de sistemas de revisión con AI; una encuesta reciente reveló que el 84% de las aseguradoras de salud ya usa AI o aprendizaje automático en procesos como las autorizaciones previas y la gestión de utilización."
               },
               {
                 "t": "p",
-                "x": "A noviembre de 2026, CISA ha observado y respondido a numerosos incidentes con AOFs en Estados Unidos (United States) en agencias del Poder Ejecutivo Civil Federal (FCEB); gobiernos estatales, locales, tribales y territoriales (SLTT), y organizaciones de infraestructura crítica."
+                "x": "El proyecto exigiría que toda denegación AI-generated o AI-assisted sea revisada de forma independiente por un profesional con licencia y experiencia médica pertinente antes de emitir una decisión final; prohibiría a las aseguradoras usar un algoritmo como única base para negar atención; obligaría a las aseguradoras a notificar a pacientes y proveedores cada vez que se use AI para revisar una reclamación, y encargaría a la GAO examinar cómo usan la AI las aseguradoras para aprobar o negar atención."
               },
               {
                 "t": "p",
-                "x": "Los AOFs no cambian las tácticas, técnicas y procedimientos (TTPs) que usan los actores de amenazas ni las vulnerabilidades que atacan; en cambio, les permiten operar con mayor velocidad y escala. CISA insta a las organizaciones a seguir aplicando los principios de defensa en profundidad y a actuar de inmediato."
+                "x": "“Las decisiones médicas deben estar en manos de profesionales médicos cualificados, no de software de AI”, dijo el congresista Rob Menendez. “Un algoritmo de AI nunca debería tener la última palabra para negar atención médica a los estadounidenses”, dijo el congresista Greg Landsman."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "google-gemini-schools-class-action",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
+      "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
+      "mini_headline": "학부모, Gemini 두고 Google 제소",
+      "tool": "Politics",
+      "source": "Education Week (AP)",
+      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+            "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+          },
+          {
+            "t": "p",
+            "x": "학교에 인공지능 도구를 들이려는 Google을 향한 반발이 거세다. 여덟 개 주 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 냈다. 금전 배상은 청구하지 않았다. 대신 Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 구했다."
+          },
+          {
+            "t": "p",
+            "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용까지 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근하지 못한다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+          },
+          {
+            "t": "p",
+            "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”고 설명했다. 학교에 기술 통제권을 주고 있다며 “이번 소장의 주장을 검토하겠다”고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교가 학생의 AI 접근을 제한하지 못하게 막는다며 DOJ와 FTC에 조사를 요청했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Parents sue Google over Gemini\nin its school products",
+          "body": "Parents from eight states filed a class action in Texas seeking an order to remove Gemini from Google's school tools.",
+          "mini_headline": "Parents sue Google over Gemini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "Students, teachers and parents gather across the street from a Google office in Chicago to protest the company's policy, Nov. 11, 2026. John J. Kim/Chicago Tribune via TNS"
               },
               {
                 "t": "p",
-                "x": "Reducir la exposición: limitar los activos expuestos a internet, aplicar parches con rapidez (véase BOD 26-04), adoptar MFA resistente al phishing, aplicar el mínimo privilegio y segmentar las redes."
+                "x": "Google is facing a growing backlash over its push to embed artificial intelligence tools into schools. Parents from eight states filed a class-action lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products."
               },
               {
                 "t": "p",
-                "x": "Mejorar la detección: centralizar los registros en un SIEM protegido, vigilar ráfagas de actividad de gran volumen y herramientas de seguridad desactivadas, y examinar el tráfico saliente, ya que los AOFs pueden conectarse a servicios externos al explotar vulnerabilidades o exfiltrar datos."
+                "x": "Less than a month ago, Google said students using its software in the classroom will not be allowed to access its search engine unless their school system also opts in to using AI. The lawsuit says more than 150 million students use Google products in schools worldwide."
               },
               {
                 "t": "p",
-                "x": "Practicar la respuesta a incidentes: ensayar planes para incidentes AOF-enabled (habilitados por AOF), designar responsables de sistemas para acciones de contención preaprobadas y validar la recolección forense. El Canadian Centre for Cyber Security (Centro Canadiense de Ciberseguridad) contribuyó a la alerta."
+                "x": "Google said it builds tools “designed to support classroom learning—not maximize screen time or engagement,” adding that it gives schools control over the technology and “we will review the claims in this filing.”"
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified has disabled AI Overview and AI Mode on school-issued student devices. Democratic Reps. Greg Casar, Becca Balint and Pramila Jayapal asked the DOJ and FTC to investigate Google preventing schools from limiting students’ access to AI."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
+          "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
+          "mini_headline": "학부모, Gemini 두고 Google 제소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "학교에 인공지능 도구를 들이려는 Google을 향한 반발이 거세다. 여덟 개 주 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 냈다. 금전 배상은 청구하지 않았다. 대신 Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 구했다."
+              },
+              {
+                "t": "p",
+                "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용까지 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근하지 못한다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”고 설명했다. 학교에 기술 통제권을 주고 있다며 “이번 소장의 주장을 검토하겠다”고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교가 학생의 AI 접근을 제한하지 못하게 막는다며 DOJ와 FTC에 조사를 요청했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Gemini学校導入で\n保護者がGoogle提訴",
+          "body": "八つの州の保護者がTexasで集団提訴し、GoogleにGemini削除を求めた。",
+          "mini_headline": "保護者、Geminiめぐり Googleを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026年11月11日、ChicagoのGoogleオフィスの向かいに集まり、同社の方針に抗議する生徒、教師、保護者。John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Googleは、学校に人工知能ツールを組み込む取り組みをめぐり、高まる反発に直面している。八つの州の保護者が火曜日、Texas州Marshallの連邦裁判所に集団訴訟を起こした。金銭的な損害賠償は求めず、Googleの教育製品からGemini AI技術を「排除」する命令を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "Googleはひと月足らず前、学校システムがAIの利用にもオプトインしない限り、教室で同社ソフトウェアを使う生徒は検索エンジンにアクセスできなくなると表明した。訴状によると、世界の学校で150M 人を超える生徒がGoogle製品を使っている。"
+              },
+              {
+                "t": "p",
+                "x": "Googleは、自社のツールは「スクリーンタイムやエンゲージメントの最大化ではなく、授業での学習を支えるよう設計されている」とし、学校に技術の管理権限を与えていると説明したうえで、「この訴状の主張を精査する」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unifiedは、学校が配布した生徒用端末でAI OverviewとAI Modeを無効にした。民主党のGreg Casar、Becca Balint、Pramila Jayapal各下院議員は、Googleが学校による生徒のAI利用制限を妨げているとして、DOJとFTCに調査を求めた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "因Gemini进校园\n家长起诉Google",
+          "body": "八个州的家长在Texas提起集体诉讼，要求将Gemini从Google学校工具中移除。",
+          "mini_headline": "家长就Gemini起诉Google",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026年11月11日，学生、教师和家长聚集在Chicago一处Google办公室对面，抗议该公司的政策。John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Google因推动将人工智能工具嵌入学校而面临日益强烈的反对。来自八个州的家长周二在Texas州Marshall的联邦法院提起集体诉讼，不寻求经济赔偿，而是要求法院下令从Google的教育产品中“清除”其Gemini AI技术。"
+              },
+              {
+                "t": "p",
+                "x": "不到一个月前，Google表示，除非学校系统也选择启用AI，否则在课堂上使用其软件的学生将无法访问其搜索引擎。诉状称，全球有超过150M 名学生在学校使用Google产品。"
+              },
+              {
+                "t": "p",
+                "x": "Google表示，其工具“旨在支持课堂学习——而非最大化屏幕时间或参与度”，并称它让学校掌控这项技术，“我们将审查这份诉状中的主张”。"
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified已在学校配发的学生设备上停用AI Overview和AI Mode。民主党众议员Greg Casar、Becca Balint和Pramila Jayapal要求DOJ和FTC调查Google阻止学校限制学生使用AI一事。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Padres demandan a Google por\nGemini en productos escolares",
+          "body": "Padres de ocho estados piden en una demanda colectiva en Texas retirar Gemini de las herramientas escolares de Google.",
+          "mini_headline": "Padres demandan a Google por Gemini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "Estudiantes, docentes y padres se reúnen frente a una oficina de Google en Chicago para protestar contra la política de la empresa, 11 de noviembre de 2026. John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Google enfrenta una reacción creciente por su impulso para integrar herramientas de inteligencia artificial en las escuelas. Padres de ocho estados presentaron el martes una demanda colectiva ante un tribunal federal en Marshall, Texas, en la que no reclaman daños económicos, sino una orden para “eliminar” la tecnología Gemini AI de Google de sus productos educativos."
+              },
+              {
+                "t": "p",
+                "x": "Hace menos de un mes, Google dijo que los estudiantes que usan su software en el aula no podrán acceder a su buscador a menos que su sistema escolar también acepte usar AI. Según la demanda, más de 150 millones de estudiantes usan productos de Google en escuelas de todo el mundo."
+              },
+              {
+                "t": "p",
+                "x": "Google afirmó que crea herramientas “diseñadas para apoyar el aprendizaje en el aula, no para maximizar el tiempo de pantalla ni la interacción”, y añadió que da a las escuelas el control sobre la tecnología y que “revisaremos las afirmaciones de esta demanda”."
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified desactivó AI Overview y AI Mode en los dispositivos que las escuelas entregan a los estudiantes. Los representantes demócratas Greg Casar, Becca Balint y Pramila Jayapal pidieron al DOJ y a la FTC investigar que Google impida a las escuelas limitar el acceso de los estudiantes a la AI."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
+          "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
+          "mini_headline": "학부모, Gemini 두고 Google 제소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Google이 학교에 인공지능 도구를 심으려는 행보로 거세지는 반발에 직면했다. 여덟 개 주의 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 제기했다. 금전적 손해배상은 청구하지 않고, Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 요구했다."
+              },
+              {
+                "t": "p",
+                "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용에도 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근할 수 없다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”며, 학교에 기술 통제권을 주고 있고 “이번 소장의 주장을 검토하겠다”고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교의 학생 AI 접근 제한을 막고 있다며 DOJ와 FTC에 조사를 요청했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Gemini学校導入で\n保護者がGoogle提訴",
+          "body": "八つの州の保護者がTexasで集団提訴し、GoogleにGemini削除を求めた。",
+          "mini_headline": "保護者、Geminiめぐり Googleを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026年11月11日、ChicagoのGoogleオフィスの向かいに集まり、同社の方針に抗議する生徒、教師、保護者。John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Googleは、学校に人工知能ツールを組み込む取り組みをめぐり、高まる反発に直面している。八つの州の保護者が火曜日、Texas州Marshallの連邦裁判所に集団訴訟を起こした。金銭的な損害賠償は求めず、Googleの教育製品からGemini AI技術を「排除」する命令を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "Googleはひと月足らず前、学校システムがAIの利用にもオプトインしない限り、教室で同社ソフトウェアを使う生徒は検索エンジンにアクセスできなくなると表明した。訴状によると、世界の学校で150M 人を超える生徒がGoogle製品を使っている。"
+              },
+              {
+                "t": "p",
+                "x": "Googleは、自社のツールは「スクリーンタイムやエンゲージメントの最大化ではなく、授業での学習を支えるよう設計されている」とし、学校に技術の管理権限を与えていると説明したうえで、「この訴状の主張を精査する」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unifiedは、学校が配布した生徒用端末でAI OverviewとAI Modeを無効にした。民主党のGreg Casar、Becca Balint、Pramila Jayapal各下院議員は、Googleが学校による生徒のAI利用制限を妨げているとして、DOJとFTCに調査を求めた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "因Gemini进校园\n家长起诉Google",
+          "body": "八个州的家长在Texas提起集体诉讼，要求将Gemini从Google学校工具中移除。",
+          "mini_headline": "家长就Gemini起诉Google",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "2026年11月11日，学生、教师和家长聚集在Chicago一处Google办公室对面，抗议该公司的政策。John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Google因推动将人工智能工具嵌入学校而面临日益强烈的反对。来自八个州的家长周二在Texas州Marshall的联邦法院提起集体诉讼，不寻求经济赔偿，而是要求法院下令从Google的教育产品中“清除”其Gemini AI技术。"
+              },
+              {
+                "t": "p",
+                "x": "不到一个月前，Google表示，除非学校系统也选择启用AI，否则在课堂上使用其软件的学生将无法访问其搜索引擎。诉状称，全球有超过150M 名学生在学校使用Google产品。"
+              },
+              {
+                "t": "p",
+                "x": "Google表示，其工具“旨在支持课堂学习——而非最大化屏幕时间或参与度”，并称它让学校掌控这项技术，“我们将审查这份诉状中的主张”。"
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified已在学校配发的学生设备上停用AI Overview和AI Mode。民主党众议员Greg Casar、Becca Balint和Pramila Jayapal要求DOJ和FTC调查Google阻止学校限制学生使用AI一事。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Padres demandan a Google por\nGemini en productos escolares",
+          "body": "Padres de ocho estados piden en una demanda colectiva en Texas retirar Gemini de las herramientas escolares de Google.",
+          "mini_headline": "Padres demandan a Google por Gemini",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+                "cap": "Estudiantes, docentes y padres se reúnen frente a una oficina de Google en Chicago para protestar contra la política de la empresa, 11 de noviembre de 2026. John J. Kim/Chicago Tribune via TNS"
+              },
+              {
+                "t": "p",
+                "x": "Google enfrenta una reacción creciente por su impulso para integrar herramientas de inteligencia artificial en las escuelas. Padres de ocho estados presentaron el martes una demanda colectiva ante un tribunal federal en Marshall, Texas, en la que no reclaman daños económicos, sino una orden para “eliminar” la tecnología Gemini AI de Google de sus productos educativos."
+              },
+              {
+                "t": "p",
+                "x": "Hace menos de un mes, Google dijo que los estudiantes que usan su software en el aula no podrán acceder a su buscador a menos que su sistema escolar también acepte usar AI. Según la demanda, más de 150 millones de estudiantes usan productos de Google en escuelas de todo el mundo."
+              },
+              {
+                "t": "p",
+                "x": "Google afirmó que crea herramientas “diseñadas para apoyar el aprendizaje en el aula, no para maximizar el tiempo de pantalla ni la interacción”, y añadió que da a las escuelas el control sobre la tecnología y que “revisaremos las afirmaciones de esta demanda”."
+              },
+              {
+                "t": "p",
+                "x": "Los Angeles Unified desactivó AI Overview y AI Mode en los dispositivos que las escuelas entregan a los estudiantes. Los representantes demócratas Greg Casar, Becca Balint y Pramila Jayapal pidieron al DOJ y a la FTC investigar que Google impida a las escuelas limitar el acceso de los estudiantes a la AI."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "uk-sovereign-ai-arondite-doubleword",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
+      "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
+      "mini_headline": "UK 첫 소버린 AI 계약",
+      "tool": "Politics",
+      "source": "GOV.UK (DSIT)",
+      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+            "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+          },
+          {
+            "t": "p",
+            "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 첫 고객으로 나서는 제도다. 기업은 자기가 만든 지적재산권을 그대로 갖고, 두 곳 모두 프로젝트 개발을 전부 UK에서 한다."
+          },
+          {
+            "t": "p",
+            "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 이미 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야에서 하부 시스템은 그대로 둔 채 여러 공급업체의 AI 모델을 바꿔 끼우게 하려는 사업이다."
+          },
+          {
+            "t": "p",
+            "x": "Doubleword는 £2 million 계약을 따냈다. 18개월 동안 UK 소버린 인프라에서 돌아가는 주요 open-weight AI 모델을 정부가 쓰게 하고, AI 출력 단위당 비용을 50% 줄이는 게 목표다."
+          },
+          {
+            "t": "p",
+            "x": "Narayan 장관은 “AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 말했다. 다음 라운드는 12월 7일 열린다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "UK awards first contracts in\n£180m sovereign AI programme",
+          "body": "The first awards went to Arondite for frontline defence AI and to Doubleword for efficient government AI compute.",
+          "mini_headline": "UK's first sovereign AI awards",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "(L to R) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, AI Minister"
+              },
+              {
+                "t": "p",
+                "x": "Minister for AI Kanishka Narayan announced on 2 December the first two winners of the £180 million Sovereign AI R&D Procurement Scheme, which makes government an early customer for UK AI start-ups and SMEs. Companies keep the intellectual property they create, and both winners will carry out all project development in the UK."
+              },
+              {
+                "t": "p",
+                "x": "Arondite’s £3.1 million project, Sovereign Harness, extends its Cobalt mission orchestration platform, already used by the Royal Navy, 16 Air Assault Brigade and UK Commando Force, so defence can swap AI models in and out from a wide range of suppliers without replacing the systems underneath."
+              },
+              {
+                "t": "p",
+                "x": "Doubleword has won a £2 million contract to give government access, over 18 months, to leading open-weight AI models running on UK sovereign infrastructure, aiming to cut the cost of each unit of AI output by 50%."
+              },
+              {
+                "t": "p",
+                "x": "“AI needs to be a tool that serves British people,” Narayan said. The next round will open on 7th December."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
+          "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
+          "mini_headline": "UK 첫 소버린 AI 계약",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+              },
+              {
+                "t": "p",
+                "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 첫 고객으로 나서는 제도다. 기업은 자기가 만든 지적재산권을 그대로 갖고, 두 곳 모두 프로젝트 개발을 전부 UK에서 한다."
+              },
+              {
+                "t": "p",
+                "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 이미 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야에서 하부 시스템은 그대로 둔 채 여러 공급업체의 AI 모델을 바꿔 끼우게 하려는 사업이다."
+              },
+              {
+                "t": "p",
+                "x": "Doubleword는 £2 million 계약을 따냈다. 18개월 동안 UK 소버린 인프라에서 돌아가는 주요 open-weight AI 모델을 정부가 쓰게 하고, AI 출력 단위당 비용을 50% 줄이는 게 목표다."
+              },
+              {
+                "t": "p",
+                "x": "Narayan 장관은 “AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 말했다. 다음 라운드는 12월 7일 열린다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "£180m 主権AI事業\nUKが初の契約授与",
+          "body": "初の契約は防衛AIのAronditeと政府AI計算のDoublewordが得た。",
+          "mini_headline": "UK初の主権AI契約",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "左から：Will Blyth（Arondite）、Meryem Arik（Doubleword）、Kanishka Narayan AI担当相"
+              },
+              {
+                "t": "p",
+                "x": "Kanishka Narayan AI担当相は12月2日、£180 millionのSovereign AI R&D Procurement Schemeで最初の受注企業二社を発表した。政府がUKのAIスタートアップやSMEsの早期顧客となる制度だ。企業は自ら生み出した知的財産を保持し、二社ともプロジェクト開発のすべてをUK国内で行う。"
+              },
+              {
+                "t": "p",
+                "x": "Aronditeの£3.1 millionのプロジェクト「Sovereign Harness」は、すでにRoyal Navy、16 Air Assault Brigade、UK Commando Forceが使うミッション・オーケストレーション基盤Cobaltを拡張する。これにより防衛部門は、基盤システムを入れ替えずに幅広い供給業者のAIモデルを差し替えられるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "Doublewordは£2 millionの契約を獲得し、18カ月にわたり、UKの主権インフラ上で動く主要なopen-weight AIモデルを政府が利用できるようにする。AI出力の単位あたりコストを50%削減することを目指す。"
+              },
+              {
+                "t": "p",
+                "x": "「AIは英国の人々に奉仕する道具でなければならない」とNarayan氏は述べた。次のラウンドは12月7日に始まる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UK £180m 主权AI\n计划授出首批合同",
+          "body": "首批合同授予一线国防AI的Arondite和政府高效AI算力的Doubleword。",
+          "mini_headline": "UK首批主权AI合同",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "左起：Will Blyth，Arondite；Meryem Arik，Doubleword；Kanishka Narayan，AI大臣"
+              },
+              {
+                "t": "p",
+                "x": "AI大臣Kanishka Narayan于12月2日公布了£180 million Sovereign AI R&D Procurement Scheme的首批两家获选企业。该计划让政府成为UK AI初创企业和SMEs的早期客户。企业保留其创造的知识产权，两家获选企业都将在UK完成全部项目开发。"
+              },
+              {
+                "t": "p",
+                "x": "Arondite的£3.1 million项目Sovereign Harness将扩展其Cobalt任务编排平台。该平台已被Royal Navy、16 Air Assault Brigade和UK Commando Force使用，扩展后国防部门无需更换底层系统，即可接入或替换来自众多供应商的AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "Doubleword赢得一份£2 million合同，将在18个月内让政府使用运行在UK主权基础设施上的领先open-weight AI模型，目标是将每单位AI产出的成本降低50%。"
+              },
+              {
+                "t": "p",
+                "x": "“AI需要成为服务英国民众的工具，”Narayan表示。下一轮将于12月7日开放。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "UK da los primeros contratos de\nsu plan de AI soberana de £180m",
+          "body": "Arondite ganó por AI de defensa en primera línea y Doubleword por cómputo eficiente de AI para el gobierno.",
+          "mini_headline": "Primeros contratos de AI soberana del UK",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "(De izquierda a derecha) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, ministro de AI"
+              },
+              {
+                "t": "p",
+                "x": "El ministro de AI, Kanishka Narayan, anunció el 2 de diciembre los dos primeros adjudicatarios del Sovereign AI R&D Procurement Scheme, dotado con £180 million, que convierte al gobierno en cliente temprano de start-ups y SMEs de AI del UK. Las empresas conservan la propiedad intelectual que crean, y ambas adjudicatarias realizarán todo el desarrollo del proyecto en el UK."
+              },
+              {
+                "t": "p",
+                "x": "El proyecto de Arondite de £3.1 million, Sovereign Harness, amplía su plataforma de orquestación de misiones Cobalt, ya utilizada por la Royal Navy, la 16 Air Assault Brigade y la UK Commando Force, para que defensa pueda intercambiar modelos de AI de una amplia gama de proveedores sin sustituir los sistemas subyacentes."
+              },
+              {
+                "t": "p",
+                "x": "Doubleword ha obtenido un contrato de £2 million para dar al gobierno acceso, durante 18 meses, a modelos de AI open-weight líderes que funcionan sobre infraestructura soberana del UK, con el objetivo de reducir en un 50% el coste de cada unidad de producción de AI."
+              },
+              {
+                "t": "p",
+                "x": "“La AI tiene que ser una herramienta al servicio de los británicos”, dijo Narayan. La próxima ronda se abrirá el 7 de diciembre."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
+          "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
+          "mini_headline": "UK 첫 소버린 AI 계약",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+              },
+              {
+                "t": "p",
+                "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 초기 고객이 되는 제도다. 기업은 자신이 만든 지적재산권을 보유하며, 두 기업 모두 프로젝트 개발 전부를 UK에서 진행한다."
+              },
+              {
+                "t": "p",
+                "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 이미 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야가 하부 시스템을 바꾸지 않고도 다양한 공급업체의 AI 모델을 바꿔 끼울 수 있게 하려는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "Doubleword는 £2 million 계약을 따내 18개월 동안 UK 소버린 인프라에서 구동되는 주요 open-weight AI 모델을 정부가 이용할 수 있게 한다. AI 출력 단위당 비용을 50% 줄이는 것이 목표다."
+              },
+              {
+                "t": "p",
+                "x": "“AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 Narayan 장관은 말했다. 다음 라운드는 12월 7일에 열린다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "£180m 主権AI事業\nUKが初の契約授与",
+          "body": "初の契約は防衛AIのAronditeと政府AI計算のDoublewordが得た。",
+          "mini_headline": "UK初の主権AI契約",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "左から：Will Blyth（Arondite）、Meryem Arik（Doubleword）、Kanishka Narayan AI担当相"
+              },
+              {
+                "t": "p",
+                "x": "Kanishka Narayan AI担当相は12月2日、£180 millionのSovereign AI R&D Procurement Schemeで最初の受注企業二社を発表した。政府がUKのAIスタートアップやSMEsの早期顧客となる制度だ。企業は自ら生み出した知的財産を保持し、二社ともプロジェクト開発のすべてをUK国内で行う。"
+              },
+              {
+                "t": "p",
+                "x": "Aronditeの£3.1 millionのプロジェクト「Sovereign Harness」は、すでにRoyal Navy、16 Air Assault Brigade、UK Commando Forceが使うミッション・オーケストレーション基盤Cobaltを拡張する。これにより防衛部門は、基盤システムを入れ替えずに幅広い供給業者のAIモデルを差し替えられるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "Doublewordは£2 millionの契約を獲得し、18カ月にわたり、UKの主権インフラ上で動く主要なopen-weight AIモデルを政府が利用できるようにする。AI出力の単位あたりコストを50%削減することを目指す。"
+              },
+              {
+                "t": "p",
+                "x": "「AIは英国の人々に奉仕する道具でなければならない」とNarayan氏は述べた。次のラウンドは12月7日に始まる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UK £180m 主权AI\n计划授出首批合同",
+          "body": "首批合同授予一线国防AI的Arondite和政府高效AI算力的Doubleword。",
+          "mini_headline": "UK首批主权AI合同",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "左起：Will Blyth，Arondite；Meryem Arik，Doubleword；Kanishka Narayan，AI大臣"
+              },
+              {
+                "t": "p",
+                "x": "AI大臣Kanishka Narayan于12月2日公布了£180 million Sovereign AI R&D Procurement Scheme的首批两家获选企业。该计划让政府成为UK AI初创企业和SMEs的早期客户。企业保留其创造的知识产权，两家获选企业都将在UK完成全部项目开发。"
+              },
+              {
+                "t": "p",
+                "x": "Arondite的£3.1 million项目Sovereign Harness将扩展其Cobalt任务编排平台。该平台已被Royal Navy、16 Air Assault Brigade和UK Commando Force使用，扩展后国防部门无需更换底层系统，即可接入或替换来自众多供应商的AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "Doubleword赢得一份£2 million合同，将在18个月内让政府使用运行在UK主权基础设施上的领先open-weight AI模型，目标是将每单位AI产出的成本降低50%。"
+              },
+              {
+                "t": "p",
+                "x": "“AI需要成为服务英国民众的工具，”Narayan表示。下一轮将于12月7日开放。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "UK da los primeros contratos de\nsu plan de AI soberana de £180m",
+          "body": "Arondite ganó por AI de defensa en primera línea y Doubleword por cómputo eficiente de AI para el gobierno.",
+          "mini_headline": "Primeros contratos de AI soberana del UK",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+                "cap": "(De izquierda a derecha) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, ministro de AI"
+              },
+              {
+                "t": "p",
+                "x": "El ministro de AI, Kanishka Narayan, anunció el 2 de diciembre los dos primeros adjudicatarios del Sovereign AI R&D Procurement Scheme, dotado con £180 million, que convierte al gobierno en cliente temprano de start-ups y SMEs de AI del UK. Las empresas conservan la propiedad intelectual que crean, y ambas adjudicatarias realizarán todo el desarrollo del proyecto en el UK."
+              },
+              {
+                "t": "p",
+                "x": "El proyecto de Arondite de £3.1 million, Sovereign Harness, amplía su plataforma de orquestación de misiones Cobalt, ya utilizada por la Royal Navy, la 16 Air Assault Brigade y la UK Commando Force, para que defensa pueda intercambiar modelos de AI de una amplia gama de proveedores sin sustituir los sistemas subyacentes."
+              },
+              {
+                "t": "p",
+                "x": "Doubleword ha obtenido un contrato de £2 million para dar al gobierno acceso, durante 18 meses, a modelos de AI open-weight líderes que funcionan sobre infraestructura soberana del UK, con el objetivo de reducir en un 50% el coste de cada unidad de producción de AI."
+              },
+              {
+                "t": "p",
+                "x": "“La AI tiene que ser una herramienta al servicio de los británicos”, dijo Narayan. La próxima ronda se abrirá el 7 de diciembre."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "doj-nvidia-smuggling-subpoenas",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
+      "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
+      "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+      "tool": "Politics",
+      "source": "The Detroit News (Reuters)",
+      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+            "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+          },
+          {
+            "t": "p",
+            "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 받으려 Nvidia에 소환장을 보냈다고 사안을 잘 아는 인물이 Reuters에 말했다. 첨단 컴퓨터 칩의 중국 밀수 가능성을 두고 감시를 한층 강화한 셈이다."
+          },
+          {
+            "t": "p",
+            "x": "이 인물에 따르면 Nvidia는 수사 초점이 아니다. 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소하는 데 도움을 줄 증인으로 Nvidia를 본다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품 전용 의혹과 Singapore-based 클라우드 기업 Megaspeed 수사를 두고 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어 계약을 $13.3 billion 규모로 기록했다."
+          },
+          {
+            "t": "p",
+            "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔다. 그래도 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식으로 이 프로세서를 쓸 수 있었다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "DOJ subpoenas Nvidia as witness\nin AI chip smuggling probes",
+          "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
+          "mini_headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "A man visits the exhibition hall at the Nvidia’s GTC conference in Washington, D.C., on Wednesday, Dec. 2, 2026. Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "U.S. authorities sent subpoenas to Nvidia for help in ongoing criminal investigations, ramping up scrutiny of potential smuggling of advanced computer chips to China, a person familiar with the matter told Reuters."
+              },
+              {
+                "t": "p",
+                "x": "Nvidia is not the focus of those probes and instead, prosecutors are treating it as a witness to help investigate and potentially charge alleged criminal violations of U.S. export control laws, the person said. \"We cooperate with all government requests for information,\" Nvidia said in a statement."
+              },
+              {
+                "t": "p",
+                "x": "Attorney General Todd Blanche described Nvidia in a Fox News interview as a \"good corporate citizen. They're complying and they're cooperative, and they're not a target of an investigation.\""
+              },
+              {
+                "t": "p",
+                "x": "Bloomberg News, which first reported the development, said prosecutors sought information from Nvidia in relation to the alleged diversion of Super Micro Computer products and a probe of Singapore-based cloud company Megaspeed. Megaspeed, an Nvidia cloud partner, recorded $13.3 billion in contracts for the chipmaker's AI hardware subject to U.S. export controls on China, Reuters reported."
+              },
+              {
+                "t": "p",
+                "x": "While U.S. export controls largely barred direct sales of Nvidia's most advanced processors to China, Chinese firms could until recently access them through overseas data centers and cloud-computing arrangements that were not fully covered by earlier rules."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
+          "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
+          "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 받으려 Nvidia에 소환장을 보냈다고 사안을 잘 아는 인물이 Reuters에 말했다. 첨단 컴퓨터 칩의 중국 밀수 가능성을 두고 감시를 한층 강화한 셈이다."
+              },
+              {
+                "t": "p",
+                "x": "이 인물에 따르면 Nvidia는 수사 초점이 아니다. 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소하는 데 도움을 줄 증인으로 Nvidia를 본다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품 전용 의혹과 Singapore-based 클라우드 기업 Megaspeed 수사를 두고 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어 계약을 $13.3 billion 규모로 기록했다."
+              },
+              {
+                "t": "p",
+                "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔다. 그래도 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식으로 이 프로세서를 쓸 수 있었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "DOJ、Nvidiaに召喚状\nAIチップ密輸の証人",
+          "body": "Reutersによると、US検察はAIチップ密輸捜査でNvidiaを証人として召喚した。",
+          "mini_headline": "DOJ、Nvidiaに召喚状\nチップ密輸捜査で",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026年12月2日水曜日、Washington, D.C.で開かれたNvidiaのGTCカンファレンスの展示ホールを訪れる男性。Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "U.S.当局は、進行中の刑事捜査への協力を求めてNvidiaに召喚状を送り、先端コンピューターチップが中国へ密輸された可能性への監視を強めている。事情に詳しい関係者がReutersに語った。"
+              },
+              {
+                "t": "p",
+                "x": "関係者によると、Nvidiaは捜査の焦点ではなく、検察はU.S.輸出管理法違反の疑いを捜査し、起訴につなげるための証人として同社を扱っている。Nvidiaは声明で\"政府からのあらゆる情報提供要請に協力している\"と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Todd Blanche司法長官はFox Newsのインタビューで、Nvidiaを\"良き企業市民だ。彼らは要請に従い、協力的で、捜査の標的ではない\"と評した。"
+              },
+              {
+                "t": "p",
+                "x": "この動きを最初に報じたBloomberg Newsによると、検察はSuper Micro Computer製品の不正転用疑惑と、Singapore-basedのクラウド企業Megaspeedへの捜査に関連してNvidiaに情報を求めた。Reutersの報道では、NvidiaのクラウドパートナーであるMegaspeedは、対中U.S.輸出規制の対象となる同社AIハードウェアについて$13.3 billionの契約を計上していた。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.の輸出規制はNvidiaの最先端プロセッサーの中国への直接販売をおおむね禁じていたが、中国企業は最近まで、以前の規則では十分にカバーされていなかった海外のデータセンターやクラウドコンピューティングの仕組みを通じてそれらを利用できた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "DOJ传唤Nvidia\n作AI芯片走私案证人",
+          "body": "据Reuters援引知情人士报道，US检方在中国AI芯片走私调查中传唤Nvidia作证。",
+          "mini_headline": "DOJ传唤Nvidia\n涉芯片走私调查",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026年12月2日（周三），一名男子在Washington, D.C.举行的Nvidia GTC大会上参观展厅。Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "一位知情人士告诉Reuters，U.S.当局已向Nvidia发出传票，要求其协助正在进行的刑事调查，加强了对先进计算机芯片可能被走私至中国的审查。"
+              },
+              {
+                "t": "p",
+                "x": "该人士说，Nvidia并非这些调查的重点，检方而是将其视为证人，以协助调查并可能起诉涉嫌违反U.S.出口管制法的犯罪行为。Nvidia在声明中表示：\"我们配合政府的所有信息请求。\""
+              },
+              {
+                "t": "p",
+                "x": "司法部长Todd Blanche在接受Fox News采访时称Nvidia是\"良好的企业公民。他们在遵守规定，也很配合，他们不是调查对象。\""
+              },
+              {
+                "t": "p",
+                "x": "率先报道此事的Bloomberg News称，检方就涉嫌转移Super Micro Computer产品一事以及对Singapore-based云计算公司Megaspeed的调查，向Nvidia索取信息。据Reuters报道，Nvidia云合作伙伴Megaspeed就这家芯片制造商受U.S.对华出口管制的AI硬件签下了$13.3 billion的合同。"
+              },
+              {
+                "t": "p",
+                "x": "虽然U.S.出口管制在很大程度上禁止向中国直接销售Nvidia最先进的处理器，但直到最近，中国企业仍可通过此前规则未完全覆盖的海外数据中心和云计算安排使用这些处理器。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "DOJ cita a Nvidia como testigo\npor contrabando de chips de AI",
+          "body": "Fiscales de US citaron a Nvidia como testigo en casos de contrabando de chips de AI a China, según Reuters.",
+          "mini_headline": "El DOJ cita a Nvidia\npor contrabando de chips",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "Un hombre visita la sala de exposiciones de la conferencia GTC de Nvidia en Washington, D.C., el miércoles 2 de diciembre de 2026. Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "Las autoridades de U.S. enviaron citaciones a Nvidia para que colabore en investigaciones penales en curso, lo que intensifica el escrutinio sobre el posible contrabando de chips informáticos avanzados a China, dijo a Reuters una persona familiarizada con el asunto."
+              },
+              {
+                "t": "p",
+                "x": "Nvidia no es el foco de esas investigaciones; los fiscales la tratan como testigo para ayudar a investigar y, posiblemente, imputar presuntas violaciones penales de las leyes de control de exportaciones de U.S., según esa persona. \"Cooperamos con todas las solicitudes de información del gobierno\", dijo Nvidia en un comunicado."
+              },
+              {
+                "t": "p",
+                "x": "El fiscal general Todd Blanche describió a Nvidia en una entrevista con Fox News como un \"buen ciudadano corporativo. Están cumpliendo y cooperando, y no son objetivo de una investigación\"."
+              },
+              {
+                "t": "p",
+                "x": "Bloomberg News, que informó primero de la noticia, dijo que los fiscales pidieron información a Nvidia en relación con el presunto desvío de productos de Super Micro Computer y una investigación sobre Megaspeed, empresa de nube Singapore-based. Megaspeed, socio de nube de Nvidia, registró $13.3 billion en contratos por hardware de AI del fabricante de chips sujeto a los controles de exportación de U.S. sobre China, informó Reuters."
+              },
+              {
+                "t": "p",
+                "x": "Aunque los controles de exportación de U.S. impedían en gran medida la venta directa de los procesadores más avanzados de Nvidia a China, las empresas chinas podían hasta hace poco acceder a ellos mediante centros de datos en el extranjero y acuerdos de computación en la nube que las normas anteriores no cubrían por completo."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
+          "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
+          "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 구하려 Nvidia에 소환장을 보내며 첨단 컴퓨터 칩의 중국 밀수 가능성에 대한 감시를 강화했다고 사안을 잘 아는 인물이 Reuters에 말했다."
+              },
+              {
+                "t": "p",
+                "x": "이 인물에 따르면 Nvidia는 수사의 초점이 아니며, 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소할 수 있도록 돕는 증인으로 Nvidia를 대하고 있다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품의 전용 의혹, 그리고 Singapore-based 클라우드 기업 Megaspeed에 대한 수사와 관련해 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어에 대해 $13.3 billion 규모의 계약을 기록했다."
+              },
+              {
+                "t": "p",
+                "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔지만, 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식을 통해 이 프로세서를 이용할 수 있었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "DOJ、Nvidiaに召喚状\nAIチップ密輸の証人",
+          "body": "Reutersによると、US検察はAIチップ密輸捜査でNvidiaを証人として召喚した。",
+          "mini_headline": "DOJ、Nvidiaに召喚状\nチップ密輸捜査で",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026年12月2日水曜日、Washington, D.C.で開かれたNvidiaのGTCカンファレンスの展示ホールを訪れる男性。Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "U.S.当局は、進行中の刑事捜査への協力を求めてNvidiaに召喚状を送り、先端コンピューターチップが中国へ密輸された可能性への監視を強めている。事情に詳しい関係者がReutersに語った。"
+              },
+              {
+                "t": "p",
+                "x": "関係者によると、Nvidiaは捜査の焦点ではなく、検察はU.S.輸出管理法違反の疑いを捜査し、起訴につなげるための証人として同社を扱っている。Nvidiaは声明で\"政府からのあらゆる情報提供要請に協力している\"と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Todd Blanche司法長官はFox Newsのインタビューで、Nvidiaを\"良き企業市民だ。彼らは要請に従い、協力的で、捜査の標的ではない\"と評した。"
+              },
+              {
+                "t": "p",
+                "x": "この動きを最初に報じたBloomberg Newsによると、検察はSuper Micro Computer製品の不正転用疑惑と、Singapore-basedのクラウド企業Megaspeedへの捜査に関連してNvidiaに情報を求めた。Reutersの報道では、NvidiaのクラウドパートナーであるMegaspeedは、対中U.S.輸出規制の対象となる同社AIハードウェアについて$13.3 billionの契約を計上していた。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.の輸出規制はNvidiaの最先端プロセッサーの中国への直接販売をおおむね禁じていたが、中国企業は最近まで、以前の規則では十分にカバーされていなかった海外のデータセンターやクラウドコンピューティングの仕組みを通じてそれらを利用できた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "DOJ传唤Nvidia\n作AI芯片走私案证人",
+          "body": "据Reuters援引知情人士报道，US检方在中国AI芯片走私调查中传唤Nvidia作证。",
+          "mini_headline": "DOJ传唤Nvidia\n涉芯片走私调查",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "2026年12月2日（周三），一名男子在Washington, D.C.举行的Nvidia GTC大会上参观展厅。Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "一位知情人士告诉Reuters，U.S.当局已向Nvidia发出传票，要求其协助正在进行的刑事调查，加强了对先进计算机芯片可能被走私至中国的审查。"
+              },
+              {
+                "t": "p",
+                "x": "该人士说，Nvidia并非这些调查的重点，检方而是将其视为证人，以协助调查并可能起诉涉嫌违反U.S.出口管制法的犯罪行为。Nvidia在声明中表示：\"我们配合政府的所有信息请求。\""
+              },
+              {
+                "t": "p",
+                "x": "司法部长Todd Blanche在接受Fox News采访时称Nvidia是\"良好的企业公民。他们在遵守规定，也很配合，他们不是调查对象。\""
+              },
+              {
+                "t": "p",
+                "x": "率先报道此事的Bloomberg News称，检方就涉嫌转移Super Micro Computer产品一事以及对Singapore-based云计算公司Megaspeed的调查，向Nvidia索取信息。据Reuters报道，Nvidia云合作伙伴Megaspeed就这家芯片制造商受U.S.对华出口管制的AI硬件签下了$13.3 billion的合同。"
+              },
+              {
+                "t": "p",
+                "x": "虽然U.S.出口管制在很大程度上禁止向中国直接销售Nvidia最先进的处理器，但直到最近，中国企业仍可通过此前规则未完全覆盖的海外数据中心和云计算安排使用这些处理器。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "DOJ cita a Nvidia como testigo\npor contrabando de chips de AI",
+          "body": "Fiscales de US citaron a Nvidia como testigo en casos de contrabando de chips de AI a China, según Reuters.",
+          "mini_headline": "El DOJ cita a Nvidia\npor contrabando de chips",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+                "cap": "Un hombre visita la sala de exposiciones de la conferencia GTC de Nvidia en Washington, D.C., el miércoles 2 de diciembre de 2026. Evelyn Hockstein, REUTERS"
+              },
+              {
+                "t": "p",
+                "x": "Las autoridades de U.S. enviaron citaciones a Nvidia para que colabore en investigaciones penales en curso, lo que intensifica el escrutinio sobre el posible contrabando de chips informáticos avanzados a China, dijo a Reuters una persona familiarizada con el asunto."
+              },
+              {
+                "t": "p",
+                "x": "Nvidia no es el foco de esas investigaciones; los fiscales la tratan como testigo para ayudar a investigar y, posiblemente, imputar presuntas violaciones penales de las leyes de control de exportaciones de U.S., según esa persona. \"Cooperamos con todas las solicitudes de información del gobierno\", dijo Nvidia en un comunicado."
+              },
+              {
+                "t": "p",
+                "x": "El fiscal general Todd Blanche describió a Nvidia en una entrevista con Fox News como un \"buen ciudadano corporativo. Están cumpliendo y cooperando, y no son objetivo de una investigación\"."
+              },
+              {
+                "t": "p",
+                "x": "Bloomberg News, que informó primero de la noticia, dijo que los fiscales pidieron información a Nvidia en relación con el presunto desvío de productos de Super Micro Computer y una investigación sobre Megaspeed, empresa de nube Singapore-based. Megaspeed, socio de nube de Nvidia, registró $13.3 billion en contratos por hardware de AI del fabricante de chips sujeto a los controles de exportación de U.S. sobre China, informó Reuters."
+              },
+              {
+                "t": "p",
+                "x": "Aunque los controles de exportación de U.S. impedían en gran medida la venta directa de los procesadores más avanzados de Nvidia a China, las empresas chinas podían hasta hace poco acceder a ellos mediante centros de datos en el extranjero y acuerdos de computación en la nube que las normas anteriores no cubrían por completo."
               }
             ]
           }

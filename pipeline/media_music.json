@@ -1,7 +1,33 @@
-{"date":"2026-12-02","section":"music","media":[
-{"id":"germany-ai-remuneration-right","type":"image","src":"pipeline/media/germany-ai-remuneration-right.jpg"},
-{"id":"shaggy-umanitek-deepfakes","type":"image","src":"pipeline/media/shaggy-umanitek-deepfakes.jpg"},
-{"id":"seoulphil-gemini-carol","type":"svg"},
-{"id":"vibresia-ai-visualizer","type":"image","src":"pipeline/media/vibresia-ai-visualizer.jpg"},
-{"id":"chiptune-nes-text-to-music","type":"svg"}
-]}
+{
+  "date": "2026-12-03",
+  "section": "music",
+  "media": [
+    {
+      "id": "udio-sony-log-sample-order",
+      "type": "image",
+      "src": "pipeline/media/udio-sony-log-sample-order.jpg"
+    },
+    {
+      "id": "suno-holiday-carol-remixes",
+      "type": "image",
+      "src": "pipeline/media/suno-holiday-carol-remixes.jpg"
+    },
+    {
+      "id": "tom-morrison-cma-suno-probe",
+      "type": "image",
+      "src": "pipeline/media/tom-morrison-cma-suno-probe.jpg"
+    },
+    {
+      "id": "sample-app-ai-library-search",
+      "type": "video",
+      "src": "pipeline/media/sample-app-ai-library-search.mp4",
+      "poster": "pipeline/media/sample-app-ai-library-search.jpg"
+    },
+    {
+      "id": "arthur-hnatek-rave-drums",
+      "type": "video",
+      "src": "pipeline/media/arthur-hnatek-rave-drums.mp4",
+      "poster": "pipeline/media/arthur-hnatek-rave-drums.jpg"
+    }
+  ]
+}

@@ -13762,6 +13762,151 @@
           "x": "クローズドベータは12月2日に始まる。ウェイトリストに登録しよう。"
         }
       ]
+    },
+    "games/directx-sm610-neural-rendering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+        },
+        {
+          "t": "p",
+          "x": "MicrosoftはDirectX 12 Agility SDK 1.621とShader Model 6.10を正式リリースした。PCゲームにおけるニューラルレンダリングへの移行で、また一つ大きな節目となる。"
+        },
+        {
+          "t": "p",
+          "x": "中心となるのは、Microsoftのベンダー共通の線形代数APIであるLinAlg Matrixだ。専用の行列演算アクセラレーションハードウェアを共通のHLSLインターフェースで公開することで、開発者はベンダーごとの個別実装なしに機械学習の処理をレンダリングパイプラインへ直接組み込める。用途はニューラルテクスチャ圧縮、ニューラルマテリアル、レイトレーシングのノイズ除去、Neural Radiance Caching（NRC）などだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
+          "cap": "Traverse ResearchのEvolve GPUベンチマークは、LinAlg Matrix APIによりNeural Radiance Cachingの推論を4X〜10X高速化した。"
+        },
+        {
+          "t": "p",
+          "x": "Traverse Researchによると、新しい行列機能によりEvolveベンチマークでのNRC推論が4X〜10X高速化した。対応するのはすべてのNVIDIA RTX GPUs（開発者向けドライバー）、AMD Radeon RX 9000シリーズ、Intel Arc B-Series、一部のCore/Core Ultraチップで、Qualcommも対応予定だ。"
+        },
+        {
+          "t": "video",
+          "yt": "1yuRQ2EhWWQ"
+        },
+        {
+          "t": "p",
+          "x": "今回のリリースではVariable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth、DebugBreakも追加された。既存のゲームが速くなるわけではないが、標準化されたAPIのもとでニューラルレンダリングの土台を築く。"
+        }
+      ]
+    },
+    "games/onestore-mcp-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ONE storeは1日、ゲーム制作に使ったAIコーディングツールからそのままリリース準備まで進められる「ONE storeプラグイン」を公開したと明らかにした。"
+        },
+        {
+          "t": "p",
+          "x": "ONE storeプラグインは、Claude Code（クロード・コード）やCodex（コーデックス）などのAIコーディングツールにインストールして使う。開発者はAIと対話しながらリリース手続きの案内を受け、決済・広告機能の連携や商品情報の入力、リリース審査の申請ができる。プラグインは「ONEconsole MCP」を通じて、AIコーディングツールとONE storeの開発者センター「ONEconsole（ワンコンソール）」をつなぐ。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+          "cap": "[写真=ONE store]"
+        },
+        {
+          "t": "p",
+          "x": "ONE storeが8月にオープンしたAI創作ゲーム専用館には、誰でもゲームを登録できる。ONE storeに登録されたAIゲームは10月初めの78本から11月末には749本へと約10倍に増えた。さらにONE storeグローバルを通じて、AIゲームを海外123の国・地域にも配信できる。"
+        },
+        {
+          "t": "p",
+          "x": "個人開発の作品も着実にリリースされている。現在サービス中の「タイニーディフェンス」「ゲッコーマスターズ」「ペイブン」などは、ゲームエンジンに触れたことのないサーバー開発者や高校生らがAIを活用して作ったゲームだ。"
+        },
+        {
+          "t": "p",
+          "x": "ONE storeのチャン・ヒョングクCEOは「AIがゲームの作り方を変えた以上、リリースの仕方も変わるべきだ」とし、「AIが日常を変えるパラダイム転換の中で、ONE storeはゲームのリリースから収益化まで最も先んじて支援するプラットフォームになる」と述べた。"
+        }
+      ]
+    },
+    "games/khaos-composer-ai-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+          "cap": "Khaos Listening Space"
+        },
+        {
+          "t": "p",
+          "x": "Crytekで音楽・オーディオ担当ディレクターを務めたChris Greenが、ロンドンの企業Khaosを立ち上げた。作曲家が自分の音楽で、自分のマシン上でAIモデルを学習させ、そのモデルを完全に所有できるようにする会社だ。学習ツール「Khaos Workshop」は今週、アーリーアクセス登録リストに載る約200人の作曲家に開放される。"
+        },
+        {
+          "t": "p",
+          "x": "Khaosモデルのすべての出力には透かしが入り、記録され、その出力を形づくったトラックまでさかのぼって追跡される。モデルが使われると、それらのトラックの作り手と演奏者に対価が支払われる。Greenは、アーティストが所有するモデルがゲーム内でローカルに動作し、リアルタイムで音楽を生成する構想について、ゲーム開発会社やオーディオミドルウェア企業と話し合ってきた。ただし、これは提供済みの機能ではなく方向性だ。"
+        },
+        {
+          "t": "p",
+          "x": "「AIモデルは事実上、高度なインタラクティブ音楽システムだ」とGreenは語った。"
+        },
+        {
+          "t": "p",
+          "x": "Workshopは無料でローカル動作する。Listening Spaceでは、ファンやクライアントが作曲家の設定した範囲内でその作曲家のモデルを使う。作曲家はその収益の少なくとも90%を受け取る。事前登録された試験では、Khaosの帰属手法は£1あたり87p〜90pを正しい元のトラックに割り当てた。公式パートナーはPRS for Musicだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
+          "cap": "Khaos Rights Attribution"
+        }
+      ]
+    },
+    "games/itchio-demo-fest-ai-rules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ValveがSteam Next Festを2月に開催しないなか、Itch.ioはNew Games, Demos, and Moreフェスティバルの計画を正式に明らかにした。"
+        },
+        {
+          "t": "p",
+          "x": "Valveの中止は、AIを使った低品質ゲームがフェスティバルに大量に流れ込んだことで、さらに深刻なものになった。それから1日もたたないうちにItchは2月開催の独自フェスティバルを発表し、初リリース作品や大型コンテンツアップデートを対象に応募受付を始めている。"
+        },
+        {
+          "t": "p",
+          "x": "告知では「AIで大量生成された粗悪なページは不可」と明記し、「応募作の資格審査を行う」とも付け加えた。しかしプレイヤーからの圧倒的な反対意見にもかかわらず、AIゲームは認められる見通しで、FAQには「すべてのページにAIの使用開示を含めなければならない」とある。"
+        },
+        {
+          "t": "p",
+          "x": "ItchはBlueskyで「このような催しは初めてなので、大目に見てほしい」と述べた。しかし反応の大半は、それでもAIを認めたItchの判断を疑問視するもので、ある人は「みんなが何を見たいか、なぜわざわざ聞いたのか。ここにはチャンスがあったのに」と書き込んだ。"
+        },
+        {
+          "t": "p",
+          "x": "このイベントが、Steam Next Festが常に抱えてきたのと同じ問題に直面するかどうかは、まだわからない。"
+        }
+      ]
+    },
+    "games/valve-nextfest-cancel-feb27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "画像：Valve"
+        },
+        {
+          "t": "p",
+          "x": "Valveがデジタルストアでのデモを奨励・宣伝するため四半期ごとに1週間開催しているSteamイベント「Steam Next Fest」は、2月の開催が中止となる。生成AIで短期間に制作されたものを多く含む応募が殺到し、同社が対応しきれていないためだ。"
+        },
+        {
+          "t": "p",
+          "x": "このニュースはSteamworks Developmentのブログで伝えられたもので、応募数の増加という広く漠然とした問題以外に、特定の原因を挙げてはいない。Valveは以前から、膨大な数の応募によりSteamの承認が遅れると警告しており、多くの作品が予定していた発売日に間に合わなくなっていた。"
+        },
+        {
+          "t": "p",
+          "x": "Valveは審査・承認プロセスを効率化するため、スタッフの追加採用や新たなツールの導入を進めているほか、「ビルドが最初の提出で審査を通過する可能性を高めるため」応募プロセスのその他の変更も検討している。"
+        },
+        {
+          "t": "p",
+          "x": "今回の中止は開発者にとって頭の痛い問題だ。多くの開発者がイベント期間中にウィッシュリスト数を大きく伸ばしているからだ。ValveはSteam Next Festがいつ再開するのか、そもそも再開するのかも明言できていない。今後について示したのは、2027年初めに続報を出すということだけだ。"
+        }
+      ]
     }
   }
 }

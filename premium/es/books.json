@@ -12505,6 +12505,121 @@
           "x": "El jurado deliberará hasta enero, y los últimos ganadores recibirán su premio en la ceremonia de febrero."
         }
       ]
+    },
+    "books/ichitaro2027-enpitsu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+        },
+        {
+          "t": "p",
+          "x": "JustSystems Corporation anunció el 25 de noviembre que lanzará el 5 de febrero de 2027 los procesadores de texto en japonés «Ichitaro 2027 [edición conmemorativa del 45.º aniversario de ATOK]» e «Ichitaro 2027 Platinum [edición conmemorativa del 45.º aniversario de ATOK]». El precio de venta recomendado es de 29,700 yenes, y de 49,500 yenes la versión Platinum, entre otros."
+        },
+        {
+          "t": "p",
+          "x": "Incorpora [Enpitsu], una función basada en tecnología de IA generativa. Apoya cada fase de la creación de documentos («preparación», «redacción» y «acabado»): genera un borrador con solo introducir los puntos clave y permite reescribir el texto o continuarlo con un solo botón. También ofrece una función de revisión del documento desde el punto de vista del lector. Como usa un LLM local que funciona en el PC sin comunicarse con el exterior, puede emplearse incluso con documentos que contengan información confidencial o personal sin riesgo de filtraciones."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+        },
+        {
+          "t": "p",
+          "x": "También se añadieron la corrección de «expresiones inapropiadas», la colocación de furigana compatible con valores negativos y 7 tipos de puntos de énfasis, entre otras novedades. La versión Platinum incluye la herramienta de transcripción «JUST Voice Writer 2» y puede exportar directamente los resúmenes de IA como datos de borrador para [Enpitsu]."
+        },
+        {
+          "t": "p",
+          "x": "La última versión, «ATOK for Windows (Tech Ver.37)», incorpora un nuevo motor de conversión basado en [ATOK Intelligent Core], que analizó con un LLM un enorme volumen de texto en japonés. Para usar [Enpitsu] se necesitan 8GB de memoria o más."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+        }
+      ]
+    },
+    "books/books-sacem-ia-livre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El informe anual 2026 de la comisión de control de los organismos de gestión de derechos de autor y derechos conexos (CCOGDA), presentado el 2 de diciembre, examinó diez años de actividad de 12 organismos de gestión colectiva. En 10 años, los ingresos digitales de las sociedades de autores estudiadas pasaron, en millones de euros, de 67,1 a 811,7. Ni la Sofia ni el CFC figuran en el perímetro de la investigación principal."
+        },
+        {
+          "t": "p",
+          "x": "La SACD, la Spedidam, la Scam y la Sacem modificaron sus estatutos para cubrir explícitamente los usos de la IA. Sin embargo, el opt-out «no ha producido un efecto apreciable para ningún OGC». Solo se registran dos acuerdos: «Nada que se parezca todavía a una licencia de entrenamiento de grandes modelos de lenguaje»."
+        },
+        {
+          "t": "p",
+          "x": "El CFC extiende al libro su reflexión sobre licencias colectivas para la IA, con propuestas previstas en 2026, pero en su balance no figura ningún importe recaudado por la explotación de libros por parte de las IA. En el Reino Unido (Royaume-Uni), CLA, ALCS y PLS ya remuneran usos de la IA, y una licencia de entrenamiento requiere el acuerdo del editor y del autor."
+        },
+        {
+          "t": "p",
+          "x": "La SGDL propone a los candidatos a las elecciones presidenciales de 2027 un régimen de licencias negociadas entre los desarrolladores de IA y los organismos de gestión colectiva, que designa expresamente a la Sofia y al CFC."
+        }
+      ]
+    },
+    "books/ai-agent-directories-friedman": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Se multiplican los directorios y listas de editoriales, agentes, concursos y más, rara vez con alguna indicación de quién está detrás. PairPi, un directorio de 1,600+ agentes literarios en Estados Unidos (US) y Reino Unido (UK), dice que sus datos se extraen de los sitios web de los agentes y se promociona como alternativa a QueryTracker."
+        },
+        {
+          "t": "p",
+          "x": "Chill Subs y los directorios similares se enfrentan ahora a un problema existencial: si sus datos pueden extraerse, cualquiera puede usar la IA para crear en cuestión de días un directorio competidor de aspecto creíble. Un ingeniero de software calculó que alguien podría tener en línea un sitio de base de datos de mercados de aspecto legítimo en unos 15 minutos."
+        },
+        {
+          "t": "p",
+          "x": "Benjamin Davis, cofundador de Chill Subs, dice que una comparación lado a lado muestra que Poetry Marketplace copió su diseño y sus funciones; su fundadora, Ama-Bemma, que reconoce abiertamente haber usado IA en la reconstrucción, dice que estudió QueryTracker, Duotrope, the Grinder y Chill Subs."
+        },
+        {
+          "t": "p",
+          "x": "Estas bases de datos no son necesariamente de mejor calidad ni más fiables, y la ley no ofrece mucha ayuda: los hechos no están protegidos por derechos de autor. Davis teme lo que pase si se pierde a suficientes escritores; Chill Subs invierte más en funciones de comunidad."
+        }
+      ]
+    },
+    "books/epub-builder-by-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Books & Company lanza el 3 de diciembre de 2026 «EPUB Builder by AI», un servicio de producción de libros electrónicos que automatiza casi por completo con IA el proceso de creación de EPUB. Al introducir el PDF definitivo que se usa para imprimir la edición en papel y los datos necesarios, genera en aproximadamente 1 hora un EPUB adaptable (reflowable) de un nivel casi listo para la entrega. El plazo de la edición digital, que solía ser de alrededor de 1 semana, puede reducirse al mismo día en que se cierran los archivos de imprenta."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+          "cap": "El flujo de producción de libros electrónicos adaptables cambia de forma radical"
+        },
+        {
+          "t": "p",
+          "x": "Si el PDF definitivo se recibe antes de las 10 del día, se entrega a las 18 de ese mismo día. La IA lee la estructura del texto, los títulos, el ruby y otros elementos, y ensambla el EPUB. El EPUB resultante cumple la última versión de la «Guía de producción EPUB 3» de Denshokyo y se entrega tras pasar por EPUBCheck y un verificador de EPUB propio. No se necesitan datos de maquetación como los de InDesign, lo que abre la puerta a digitalizar títulos de fondo cuyos datos ya no existen."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+          "cap": "La edición digital puede publicarse el mismo día que la edición en papel"
+        },
+        {
+          "t": "p",
+          "x": "También se avanza en la accesibilidad, como la función de lectura en voz alta. Los manuscritos recibidos nunca se usan para entrenar IA. La tarifa es de 30,000–45,000 yenes por título (sin impuestos, hasta 300 páginas)."
+        }
+      ]
+    },
+    "books/books-oup-slopaganda-woty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
+          "cap": "© Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
+        }
+      ]
     }
   }
 }

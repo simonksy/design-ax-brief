@@ -6439,6 +6439,127 @@
           "x": "Stanford의 Eleni Linos, MD는 같은 호에 실린 사설에서 이 앱들이 아직 쓸 단계는 아니라면서도 \"기술은 빠르게 개선되고 있다\"고 짚었다."
         }
       ]
+    },
+    "medicine/mfds-simbi-exaone-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+        },
+        {
+          "t": "p",
+          "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
+        },
+        {
+          "t": "p",
+          "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
+        },
+        {
+          "t": "p",
+          "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+        },
+        {
+          "t": "p",
+          "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+        },
+        {
+          "t": "p",
+          "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
+        }
+      ]
+    },
+    "medicine/qureai-qct-fda-clearances": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
+        },
+        {
+          "t": "p",
+          "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+        },
+        {
+          "t": "p",
+          "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+        },
+        {
+          "t": "p",
+          "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
+        }
+      ]
+    },
+    "medicine/nccn-guidelines-ai-search": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
+        },
+        {
+          "t": "p",
+          "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
+        },
+        {
+          "t": "p",
+          "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
+        },
+        {
+          "t": "p",
+          "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
+        }
+      ]
+    },
+    "medicine/carrot-good-answers-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+          "cap": "사진: Knape, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
+        },
+        {
+          "t": "p",
+          "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+        },
+        {
+          "t": "p",
+          "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
+        }
+      ]
+    },
+    "medicine/medicine-acr-ai-accreditation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+        },
+        {
+          "t": "p",
+          "x": "미국영상의학회(American College of Radiology)가 월요일, 영상의학 기관이 인공지능을 어떻게 고르고 도입하고 모니터링하는지 평가하는 인증 프로그램을 내놓는다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
+        },
+        {
+          "t": "p",
+          "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 출발한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 기준으로 삼고, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 함께 다룬다."
+        },
+        {
+          "t": "p",
+          "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구 목록을 관리하고 문제가 생기면 쓸 보고 체계와 롤백 절차도 갖춰야 한다."
+        },
+        {
+          "t": "p",
+          "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
+        }
+      ]
     }
   }
 }

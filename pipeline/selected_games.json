@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "games",
   "items": [
     {
-      "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
-      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
-      "source": "Game Developer",
-      "published_iso": "2026-12-01T16:01:14Z",
-      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt0713cac601dc33da/6aa2df24bc525a4d1e8c9a06/steam_share_image.jpg?disable=upscale&width=1200&height=630&fit=crop",
-      "excerpt": "Valve cancelled the February 2027 Steam Next Fest, citing a substantial increase in games and review/onboarding delays, as a surge of AI-made submissions clogs Steam's approval pipeline.",
+      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+      "source": "GamesIndustry.biz",
+      "published_iso": "2026-12-02T19:00:00+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Xbox is rolling out developer updates including converting retail consoles to dev kits, free access to cross-platform tools and AI support for common development workflows, alongside faster certification approvals.",
       "category": "games",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Official Valve decision: an entire Next Fest is cancelled while Steam reworks review and onboarding under the AI-game flood. Indie devs who planned launches around February have to change their plans."
+      "rationale": "Platform-holder release: Xbox adds AI support for common dev workflows alongside retail-to-devkit conversion and faster cert, which changes how studios ship on Xbox right away."
     },
     {
-      "title": "\"Human developers should be at the forefront of software development\": GameMaker introduces guidelines for AI contributions",
-      "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
-      "source": "Rock Paper Shotgun",
-      "published_iso": "2026-12-01T19:00:00Z",
-      "og_image": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "GameMaker, the engine behind Undertale, published formal guidelines on AI-assisted code contributions to its codebase, saying developers can help shape the engine but the core codebase must remain human-led.",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "source": "Wccftech",
+      "published_iso": "2026-12-02T20:25:39+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
+      "excerpt": "Microsoft officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, centred on LinAlg Matrix, a cross-vendor hardware-accelerated matrix API for neural rendering, with up to 10x faster neural network inference shown in Evolve.",
       "category": "games",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "New engine policy: a major engine vendor sets formal rules for AI-assisted code contributions, which applies directly to devs who contribute to its codebase."
+      "rationale": "Official SDK release: Shader Model 6.10 gives graphics programmers a cross-vendor matrix API for neural rendering, so neural rendering is no longer tied to one GPU vendor's stack."
     },
     {
-      "title": "“声で”妹に運転を教えるシム『妹に運転を教える』2027年1月19日発売決定！デモ版が人気すぎて1日16万円超のAI費用でも話題に",
-      "url": "http://www.gamespark.jp/article/2026/12/01/175533.html",
-      "source": "Game*Spark",
-      "published_iso": "2026-12-01T21:18:15+09:00",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1225382.png",
-      "excerpt": "音声AIで妹に運転を教えるシムが1月19日発売決定。デモ版ではAI利用料が1日16万円超に達し、製品版ではAI利用料をゲーム価格に含める方針。",
+      "title": "게임 개발부터 출시까지 AI로…'원스토어 플러그인' 공개",
+      "url": "https://www.inews24.com/view/2032519",
+      "source": "아이뉴스24",
+      "published_iso": "2026-12-01T15:44:05+09:00",
+      "og_image": "https://image.inews24.com/v1/dd680db5f79942.jpg",
+      "excerpt": "원스토어가 클로드 코드·코덱스 등 AI 코딩 도구에 설치해 원콘솔 MCP로 결제·광고 연동과 출시 검수 요청까지 할 수 있는 '원스토어 플러그인'을 공개했다. AI 게임 전용관 등록작은 10월 초 78종에서 11월 말 749종으로 늘었다.",
       "category": "games",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "Voice-AI game gets a release date, with hard numbers on running costs (demo AI fees above ¥160k per day) and a decision to fold AI fees into the game's price. A concrete case study in LLM-game economics."
+      "rationale": "New tool release: a store plugin lets coding agents wire up billing and ads and file release review through MCP, so a developer can go from build to store submission inside the agent."
     },
     {
-      "title": "IrisGo brings in-game AI assistance to Acer's handheld gaming devices",
-      "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
-      "source": "GamesBeat",
-      "published_iso": "2026-12-01T14:30:00Z",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/01-volume-space-racing.jpg",
-      "excerpt": "IrisGo's AI OS will ship on Acer's Predator Atlas 8 and Atlas 7 handhelds, giving players a voice-triggered assistant key that answers questions mid-game without leaving play.",
+      "title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
+      "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
+      "source": "MCV/DEVELOP",
+      "published_iso": "2026-12-02T08:48:09+00:00",
+      "og_image": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
+      "excerpt": "Chris Green's London start-up Khaos opens its training tool to around 200 early-access composers this week, aiming at artist-owned AI models that generate music in the composer's own style.",
       "category": "games",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New hardware and software deal: an AI assistant ships on Acer's Predator handhelds with a dedicated hardware key. Shows in-game AI help moving to the device layer."
+      "rationale": "New product launch: game composers can train AI models on their own work and own them, with early access opening to about 200 composers this week. It is a model that does not take rights away from audio staff."
     },
     {
-      "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
-      "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/",
-      "source": "GameSpot",
-      "published_iso": "2026-12-01T17:19:59Z",
-      "og_image": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Spoken-Change.jpg",
-      "excerpt": "Spoken, a popular World of Warcraft: Forever add-on that gives AI voiceover to NPCs, books and zone lore, is swapping out its AI voices in an apparent bid to avoid legal trouble.",
+      "title": "Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback",
+      "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+      "source": "GamesRadar+",
+      "published_iso": "2026-12-02T13:03:24Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg",
+      "excerpt": "Itch.io announced its own demo festival after Valve cancelled February's Steam Next Fest, but its rules stop short of a full ban on games made with AI despite user requests.",
       "category": "games",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Follow-up with a concrete change: the Spoken add-on is replacing its AI voices because of legal risk. Shows where voice-likeness liability bites for modders."
+      "rationale": "New platform announcement: itch.io sets up a substitute demo festival with its own AI-submission rules, which gives indie devs who lost February's Steam slot a concrete alternative."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements": {
+      "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers": {
+        "verdict": "new",
+        "nearest": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
+        "new_action": ""
+      },
+      "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/": {
+        "verdict": "new",
+        "nearest": "https://wccftech.com/xbox-project-helix-console-pc-games-neural-rendering/",
+        "new_action": ""
+      },
+      "https://www.inews24.com/view/2032519": {
         "verdict": "follow-up",
-        "nearest": "https://www.rockpapershotgun.com/steams-review-queue-is-clogged-up-by-ai-slop-salacious-fire-emblem-ish-food-devils-gets-a-delay-because-its-devs-think-valve-is-inundated-with-genai-games",
-        "new_action": "Valve officially cancels the February 2027 Steam Next Fest and commits to review/onboarding improvements (11-04 card was a developer's speculation about the review backlog; no Valve decision then)"
+        "nearest": "https://www.inven.co.kr/webzine/news/?news=321517",
+        "new_action": "ONE store releases the 'ONE store plugin' for AI coding tools (Claude Code, Codex): through the ONE Console MCP it wires up billing and ads and submits release-review requests. The 09-30 card (games-onestore-ai-games) was about the AI-game storefront; this plugin is a new product release."
       },
-      "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions": {
+      "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/": {
         "verdict": "new",
-        "nearest": "https://www.ign.com/articles/nexus-mods-forces-mandatory-generative-ai-disclosures-and-filters",
+        "nearest": "",
         "new_action": ""
       },
-      "http://www.gamespark.jp/article/2026/12/01/175533.html": {
-        "verdict": "new",
-        "nearest": "https://www.4gamer.net/games/059/G105923/20261118013/",
-        "new_action": ""
-      },
-      "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/": {
-        "verdict": "new",
-        "nearest": "https://80.lv/articles/tencent-launches-ai-gaming-companions-that-watch-you-play-offer-advice/",
-        "new_action": ""
-      },
-      "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/": {
+      "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/": {
         "verdict": "follow-up",
-        "nearest": "https://www.destructoid.com/best-wow-forever-add-ons-to-avoid-ai-slop/",
-        "new_action": "Spoken add-on swaps out its AI NPC voices to avoid legal trouble (11-05 card was a guide to avoiding AI add-ons; this is a new change by the add-on itself)"
+        "nearest": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+        "new_action": "itch.io announces its own demo festival, with its own rules on AI-made games, as a separate platform's decision. The 12-02 card was Valve cancelling Steam Next Fest; this is a different company's new event."
       }
     },
-    "note": "Steam Next Fest cluster c0: kept #1 Game Developer; dropped #2 The Verge, #3 GamesIndustry.biz and #5 RPS (same event, the RPS piece is reactions). Satellites not picked: #6 GamesRadar disclosure stats (fresh numbers, but the disclosure-share story already ran 11-03 Destructoid and 11-24 AUTOMATON), #7 itch.io festival (a reaction to the same event, and AI is incidental), #8 Half-Life 2 dev opinion (commentary; the Steam fee debate already ran 11-18 Game*Spark). Dropped #9 Dexerto GTA 6 PC port Claude subscription: running GTA 6 PC-port crackdown story (11-25 PC Gamer), no new decision. Dropped #10 AUTOMATON: same game as #11; kept Game*Spark because it has the AI-cost and pricing detail. Dropped #15 Ragnarok Monster Marble: already carded 11-15 (likely-repeat). Not picked on merit: #14 Manor Lords (opinion), #16 Supercell CEO (exec opinion), #17 Google Playground India (regional expansion of the 10-11 card, low priority per brief), #18 Rogue Duck interview (evergreen). Cross-section check: relied on the orchestrator's binding archive scan (curator_brief); no games pick is flagged there. Outlets: 5 distinct, 1 card each."
+    "note": "Steam AI-disclosure surge cluster (#3 Eurogamer, #4 Kotaku, #5 GamesRadar potato games): dropped all three. It is the running disclosure-share story (11-03 Destructoid, 11-24 AUTOMATON) with updated numbers, not a new decision, and yesterday's curator skipped it for the same reason. Dropped #12 Ragnarok Monster Marble: already carded 11-15 (likely-repeat; the brief says do not pick). Dropped #13/#14 GTA 6 PC port takedown: running story from 11-25 (PC Gamer), low per the brief. Not picked on merit: #7 Devin for Gaming (an acquisition and exec profile, which is business noise), #8 MAGES Juggernaut (a team's reaction to criticism), #9 chess AI time-pressure research (niche), #10 Game*Spark PR inbox flood (commentary), #15 Manor Lords (opinion), #17 The Sandbox Studio (low per the brief, Web3), #18 Supercell CEO (interview). ONE store's predecessor (09-30 games-onestore-ai-games) is older than the 30-day digest, so nearest is left empty; the orchestrator should pass the archive URL if the story gate requires it. Cross-section: relied on the orchestrator's binding archive scan in curator_brief; no games pick is flagged there. Outlets: 5 distinct, 1 card each."
   }
 }

@@ -8684,6 +8684,118 @@
           "x": "Additional provisions under the EU's Artificial Intelligence Act (AI Act) will begin on 02 December. These include an expansion of the list of prohibited AI practices and the conclusion of the transition period regarding the technical labeling of AI-generated content."
         }
       ]
+    },
+    "politics/menendez-ai-claim-denials-bill": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Representatives Rob Menendez (NJ-08), Judy Chu (CA-28), and Greg Landsman (OH-01) introduced the Patients Before Algorithms Act, legislation to stop private health insurers from using automated AI systems to deny health care prescribed by health care providers. It comes amid growing scrutiny of insurers' reliance on AI review systems; a recent survey found that 84% of health insurers already use AI or machine learning in processes like prior authorizations and utilization management."
+        },
+        {
+          "t": "p",
+          "x": "The bill would require that any AI-generated or AI-assisted denial be independently reviewed by a licensed professional with relevant medical expertise before a final decision is issued; prohibit insurers from using an algorithm as the sole basis to deny care; require insurers to notify patients and providers whenever AI is used to review a claim; and direct GAO to examine how insurers use AI to approve or deny care."
+        },
+        {
+          "t": "p",
+          "x": "“Medical decisions belong in the hands of qualified medical professionals, not AI software,” said Congressman Rob Menendez. “An AI algorithm should never have the final say in denying healthcare to Americans,” said Congressman Greg Landsman."
+        }
+      ]
+    },
+    "politics/google-gemini-schools-class-action": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
+          "cap": "Students, teachers and parents gather across the street from a Google office in Chicago to protest the company's policy, Nov. 11, 2026. John J. Kim/Chicago Tribune via TNS"
+        },
+        {
+          "t": "p",
+          "x": "Google is facing a growing backlash over its push to embed artificial intelligence tools into schools. Parents from eight states filed a class-action lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products."
+        },
+        {
+          "t": "p",
+          "x": "Less than a month ago, Google said students using its software in the classroom will not be allowed to access its search engine unless their school system also opts in to using AI. The lawsuit says more than 150 million students use Google products in schools worldwide."
+        },
+        {
+          "t": "p",
+          "x": "Google said it builds tools “designed to support classroom learning—not maximize screen time or engagement,” adding that it gives schools control over the technology and “we will review the claims in this filing.”"
+        },
+        {
+          "t": "p",
+          "x": "Los Angeles Unified has disabled AI Overview and AI Mode on school-issued student devices. Democratic Reps. Greg Casar, Becca Balint and Pramila Jayapal asked the DOJ and FTC to investigate Google preventing schools from limiting students’ access to AI."
+        }
+      ]
+    },
+    "politics/uk-sovereign-ai-arondite-doubleword": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
+          "cap": "(L to R) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, AI Minister"
+        },
+        {
+          "t": "p",
+          "x": "Minister for AI Kanishka Narayan announced on 2 December the first two winners of the £180 million Sovereign AI R&D Procurement Scheme, which makes government an early customer for UK AI start-ups and SMEs. Companies keep the intellectual property they create, and both winners will carry out all project development in the UK."
+        },
+        {
+          "t": "p",
+          "x": "Arondite’s £3.1 million project, Sovereign Harness, extends its Cobalt mission orchestration platform, already used by the Royal Navy, 16 Air Assault Brigade and UK Commando Force, so defence can swap AI models in and out from a wide range of suppliers without replacing the systems underneath."
+        },
+        {
+          "t": "p",
+          "x": "Doubleword has won a £2 million contract to give government access, over 18 months, to leading open-weight AI models running on UK sovereign infrastructure, aiming to cut the cost of each unit of AI output by 50%."
+        },
+        {
+          "t": "p",
+          "x": "“AI needs to be a tool that serves British people,” Narayan said. The next round will open on 7th December."
+        }
+      ]
+    },
+    "politics/doj-nvidia-smuggling-subpoenas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+          "cap": "A man visits the exhibition hall at the Nvidia’s GTC conference in Washington, D.C., on Wednesday, Dec. 2, 2026. Evelyn Hockstein, REUTERS"
+        },
+        {
+          "t": "p",
+          "x": "U.S. authorities sent subpoenas to Nvidia for help in ongoing criminal investigations, ramping up scrutiny of potential smuggling of advanced computer chips to China, a person familiar with the matter told Reuters."
+        },
+        {
+          "t": "p",
+          "x": "Nvidia is not the focus of those probes and instead, prosecutors are treating it as a witness to help investigate and potentially charge alleged criminal violations of U.S. export control laws, the person said. \"We cooperate with all government requests for information,\" Nvidia said in a statement."
+        },
+        {
+          "t": "p",
+          "x": "Attorney General Todd Blanche described Nvidia in a Fox News interview as a \"good corporate citizen. They're complying and they're cooperative, and they're not a target of an investigation.\""
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News, which first reported the development, said prosecutors sought information from Nvidia in relation to the alleged diversion of Super Micro Computer products and a probe of Singapore-based cloud company Megaspeed. Megaspeed, an Nvidia cloud partner, recorded $13.3 billion in contracts for the chipmaker's AI hardware subject to U.S. export controls on China, Reuters reported."
+        },
+        {
+          "t": "p",
+          "x": "While U.S. export controls largely barred direct sales of Nvidia's most advanced processors to China, Chinese firms could until recently access them through overseas data centers and cloud-computing arrangements that were not fully covered by earlier rules."
+        }
+      ]
+    },
+    "politics/politics-eu-copyright-abroad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2231321141-1182x788.jpg",
+          "cap": "[Edwin Tan via Getty Images]"
+        },
+        {
+          "t": "p",
+          "x": "Council eyes clarifying if EU copyright rules cover AI models trained abroad. A Council document lays out options for the upcoming EU copyright reform."
+        },
+        {
+          "t": "p",
+          "x": "(The full article is behind Rapporteur Pro's paywall.)"
+        }
+      ]
     }
   }
 }

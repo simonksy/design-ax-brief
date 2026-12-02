@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "gadgets",
   "cards": [
     {
-      "id": "meta-muse-charm-onsale",
+      "id": "kindle-scribe-handwriting-refine",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Meta, $299에\nMuse Charm 판매",
-      "body": "Meta가 $299 Muse Charm 주문을 받고, 12월 3일 매장에 낸다.",
-      "mini_headline": "Muse Charm 판매 시작",
+      "headline": "Kindle Scribe\n손글씨 정리, 메모로 답변",
+      "body": "Kindle Scribe가 US에서 손글씨를 다듬고, 음성 질문엔 메모로 답한다.",
+      "mini_headline": "Kindle Scribe 손글씨 정리",
       "tool": "Gadgets",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,179 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-            "cap": "Meta Connect 2026에서 선보인 Muse Charm 기기."
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
           },
           {
             "t": "p",
-            "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 정했다. 지금 Muse AI 에이전트에게 말하면 바로 주문된다. Bloomberg에 따르면 목요일부터 Meta 매장에서 판다."
+            "x": "Amazon이 지난해 선보인 11-inch Kindle Scribe에 대규모 업데이트를 내놨다. 기능과 문서를 찾아가는 방식이 새로워졌고, 악필 사용자가 반길 필기 개선과 새 주석 도구도 들어갔다. 무선 업데이트는 오늘부터 배포된다."
           },
           {
             "t": "p",
-            "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓸 필요 없이, 이 기기로 Muse AI 에이전트와 대화하라는 구상이다."
+            "x": "새 내비게이션의 중심은 왼쪽 사이드바다. 홈 화면, Library, Workspace, Store, Search, 클라우드 드라이브처럼 자주 쓰는 탭을 한곳에 모았다. 화면 아래에서 위로 쓸어 올리면 프로젝트에서 나가고, 비슷하게 위로 쓸면 노트북·문서·책을 스크롤 격자로 보여 주는 새 작업 전환기가 뜬다."
+          },
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+            "cap": "자기 손글씨를 못 알아보겠다면? Kindle Scribe가 쓰는 동안 글씨를 보기 좋고 읽기 쉽게 다듬는다."
           },
           {
             "t": "p",
-            "x": "Muse Charm은 iPhone과 Android를 모두 지원한다. 휴대폰이 곁에 없거나 Wi-Fi가 안 잡혀도 쓰도록 Verizon 5G 서비스 12개월을 추가 비용 없이 준다. 배터리는 최대 24시간 간다. 카메라는 전면과 후면에 달렸고 IP54 생활 방수·방진 등급이다."
+            "x": "노트북에 필기하면 개선된 자동 정리 기능이 손글씨 메모를 실시간으로 정돈해 반듯하게 편다. 자기 글씨체가 정말 싫은 사람을 위해 Scribe는 2027년 초 음성 받아쓰기도 넣는다. 지금 음성 기능은 단어나 문구로 메모를 찾거나, 질문하면 직접 쓴 내용을 근거로 AI 답변을 받는 정도다. 자동 정리 개선은 US에서만, 음성 검색은 US와 UK에서만 된다."
           },
           {
             "t": "p",
-            "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 해 두었고, 만드는 법을 담은 웹사이트도 따로 운영한다. 동료 Sean Hollister도 자기가 쓸 기기를 하나 만들었다."
+            "x": "형광펜을 칠하거나 밑줄을 긋거나 동그라미를 치면 Scribe가 주석을 반듯하게 펴 제자리에 맞추므로 PDFs도 깔끔하게 남는다. 오늘 업데이트에는 손글씨 스티키 노트와, PDFs 여백을 넓혀 메모할 자리를 늘리는 핀치 줌 제스처도 함께 들어간다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meta puts Muse Charm\non sale at $299",
-          "body": "Meta opened orders for Muse Charm, a $299 pocketable gadget for its Muse AI agent, hitting stores on December 3.",
-          "mini_headline": "Muse Charm goes on sale",
+          "headline": "Kindle Scribe tidies handwriting\nand answers from your notes",
+          "body": "A Kindle Scribe update auto-refines handwriting in the US and adds voice questions answered from your own notes.",
+          "mini_headline": "Kindle Scribe refines handwriting",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "A photo from Meta Connect 2026 of the Muse Charm gadget."
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta’s stores on Thursday, according to Bloomberg."
+                "x": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today."
               },
               {
                 "t": "p",
-                "x": "The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses."
+                "x": "The Scribe’s redesigned navigation experience adds a new left-hand sidebar that groups your most-used tabs — including the home screen, Library, Workspace, Store, Search, and cloud drives — making them easier to access. There’s a new gesture that lets you swipe up from the bottom of the screen to exit projects, and a new task switcher that presents a scrollable grid of notebooks, documents, and books is accessible using a similar swipe-up gesture."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Can’t read your own handwriting? The Kindle Scribe will make it more presentable and legible as you write."
               },
               {
                 "t": "p",
-                "x": "The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your phone or while you aren’t on Wi-Fi. The Muse Charm also offers up to 24 hours of battery, has a front and back camera, and has an IP54 splash and dust resistance rating."
+                "x": "When writing in notebooks, there’s an improved auto-refine feature that will clean up and straighten handwritten notes in real time, but if you really dislike your penmanship, the Scribe will add voice dictation in early 2027. For now, voice capabilities are limited to searching notes with a word or phrase, or asking a question and getting an AI answer based on what you’ve written. The auto-refine upgrades are limited to the US while voice search will only be available in the US and UK."
               },
               {
                 "t": "p",
-                "x": "Meta already lets you make Muse gadgets out of open-source hardware, with a whole website dedicated to showing how you can do it. My colleague Sean Hollister actually went ahead and made one for himself."
+                "x": "The Scribe will keep PDFs looking neat and tidy as well by straightening and snapping annotations into place when you highlight, underline, or circle text. Today’s update also adds handwritten sticky notes and a pinch-to-zoom gesture that increases the size of the margin on PDFs so you have more room to add notes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Meta, $299에\nMuse Charm 판매",
-          "body": "Meta가 $299 Muse Charm 주문을 받고, 12월 3일 매장에 낸다.",
-          "mini_headline": "Muse Charm 판매 시작",
+          "headline": "Kindle Scribe\n손글씨 정리, 메모로 답변",
+          "body": "Kindle Scribe가 US에서 손글씨를 다듬고, 음성 질문엔 메모로 답한다.",
+          "mini_headline": "Kindle Scribe 손글씨 정리",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026에서 선보인 Muse Charm 기기."
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 정했다. 지금 Muse AI 에이전트에게 말하면 바로 주문된다. Bloomberg에 따르면 목요일부터 Meta 매장에서 판다."
+                "x": "Amazon이 지난해 선보인 11-inch Kindle Scribe에 대규모 업데이트를 내놨다. 기능과 문서를 찾아가는 방식이 새로워졌고, 악필 사용자가 반길 필기 개선과 새 주석 도구도 들어갔다. 무선 업데이트는 오늘부터 배포된다."
               },
               {
                 "t": "p",
-                "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓸 필요 없이, 이 기기로 Muse AI 에이전트와 대화하라는 구상이다."
+                "x": "새 내비게이션의 중심은 왼쪽 사이드바다. 홈 화면, Library, Workspace, Store, Search, 클라우드 드라이브처럼 자주 쓰는 탭을 한곳에 모았다. 화면 아래에서 위로 쓸어 올리면 프로젝트에서 나가고, 비슷하게 위로 쓸면 노트북·문서·책을 스크롤 격자로 보여 주는 새 작업 전환기가 뜬다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "자기 손글씨를 못 알아보겠다면? Kindle Scribe가 쓰는 동안 글씨를 보기 좋고 읽기 쉽게 다듬는다."
               },
               {
                 "t": "p",
-                "x": "Muse Charm은 iPhone과 Android를 모두 지원한다. 휴대폰이 곁에 없거나 Wi-Fi가 안 잡혀도 쓰도록 Verizon 5G 서비스 12개월을 추가 비용 없이 준다. 배터리는 최대 24시간 간다. 카메라는 전면과 후면에 달렸고 IP54 생활 방수·방진 등급이다."
+                "x": "노트북에 필기하면 개선된 자동 정리 기능이 손글씨 메모를 실시간으로 정돈해 반듯하게 편다. 자기 글씨체가 정말 싫은 사람을 위해 Scribe는 2027년 초 음성 받아쓰기도 넣는다. 지금 음성 기능은 단어나 문구로 메모를 찾거나, 질문하면 직접 쓴 내용을 근거로 AI 답변을 받는 정도다. 자동 정리 개선은 US에서만, 음성 검색은 US와 UK에서만 된다."
               },
               {
                 "t": "p",
-                "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 해 두었고, 만드는 법을 담은 웹사이트도 따로 운영한다. 동료 Sean Hollister도 자기가 쓸 기기를 하나 만들었다."
+                "x": "형광펜을 칠하거나 밑줄을 긋거나 동그라미를 치면 Scribe가 주석을 반듯하게 펴 제자리에 맞추므로 PDFs도 깔끔하게 남는다. 오늘 업데이트에는 손글씨 스티키 노트와, PDFs 여백을 넓혀 메모할 자리를 늘리는 핀치 줌 제스처도 함께 들어간다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Muse Charmを\nMetaが$299で発売",
-          "body": "Metaは$299のMuse Charmの受注を始め、12月3日に店頭に並ぶ。",
-          "mini_headline": "Muse Charmが発売",
+          "headline": "Kindle Scribe\n手書き整形、メモから回答",
+          "body": "Kindle Scribeの更新で、USでは手書きを自動で整え、メモから音声質問に答える。",
+          "mini_headline": "Kindle Scribe、手書きを整形",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026で撮影されたMuse Charm端末の写真。"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "MetaはAI端末Muse Charmの価格が$299であることを明らかにし、Muse AIエージェントに頼めば今すぐ注文できるとした。Bloombergによると、木曜日にMetaの店舗で発売される。"
+                "x": "Amazonは、昨年投入した11-inch Kindle Scribeに向けた大型アップデートを発表した。機能や文書を移動する新しい方法、字が汚い人に喜ばれそうなノート機能の改良、新しい注釈ツールが含まれる。無線アップデートは本日から配信が始まる。"
               },
               {
                 "t": "p",
-                "x": "Muse Charmは画面付きの小さな端末で、AI-focusedなたまごっち(Tamagotchi)のような見た目だ。スマートフォンを取り出してアプリやブラウザに入力したり、スマートグラスを使ったりする代わりに、この端末でMuse AIエージェントと会話するという発想である。"
+                "x": "Scribeの新しいナビゲーションでは、ホーム画面、Library、Workspace、Store、Search、クラウドドライブなどよく使うタブをまとめた左サイドバーが加わり、アクセスしやすくなった。画面下端から上にスワイプしてプロジェクトを閉じる新ジェスチャーが追加され、同様の上スワイプでノートブック、文書、本をスクロール可能なグリッドで並べる新しいタスクスイッチャーも呼び出せる。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "自分の字が読めない？ Kindle Scribeは書いているそばから字を整え、読みやすくしてくれる。"
               },
               {
                 "t": "p",
-                "x": "Muse CharmはiPhoneとAndroidに対応する。ただし、スマートフォンから離れているときやWi-Fiにつながっていないときにも使えるよう、Verizon 5Gサービス12か月分が追加料金なしで付属する。バッテリーは最大24時間持ち、前面と背面にカメラを備え、IP54の防滴・防塵性能を持つ。"
+                "x": "ノートブックに書くときは、改良された自動整形機能が手書きのメモをリアルタイムで整え、まっすぐにする。自分の筆跡がどうしても嫌なら、Scribeは2027年初めに音声入力も追加する予定だ。現時点で音声機能は、単語やフレーズでメモを検索するか、質問して書いた内容に基づくAIの回答を得ることに限られる。自動整形の改良はUSのみ、音声検索はUSとUKのみで提供される。"
               },
               {
                 "t": "p",
-                "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
+                "x": "Scribeは、テキストにハイライトや下線、丸囲みを付ける際に注釈をまっすぐ整えて所定の位置にそろえ、PDFsもすっきり保つ。本日のアップデートでは手書きの付箋と、PDFsの余白を広げてメモのスペースを増やすピンチズームのジェスチャーも加わる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta以$299\n开售Muse Charm",
-          "body": "Meta开放$299口袋设备Muse Charm预订，12月3日上市。",
-          "mini_headline": "Muse Charm开售",
+          "headline": "Kindle Scribe\n整理手写并根据笔记作答",
+          "body": "Kindle Scribe更新后可在US自动整理手写，并依据用户笔记回答语音提问。",
+          "mini_headline": "Kindle Scribe整理手写",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026上展示的Muse Charm设备照片。"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta公布其AI设备Muse Charm售价为$299，用户现在只需向Muse AI助手提出请求即可下单。据Bloomberg报道，该设备将于周四在Meta门店上市。"
+                "x": "Amazon宣布为去年推出的11-inch Kindle Scribe设备带来一次重大更新，包括浏览功能和文档的新方式、让字迹潦草者受益的笔记升级，以及新的批注工具。这次无线更新今天开始推送。"
               },
               {
                 "t": "p",
-                "x": "Muse Charm是一款带屏幕的小巧设备，外观颇像一只AI-focused的电子宠物Tamagotchi。其构想是让用户通过这台设备与Muse AI助手对话，而不必掏出手机、在应用或浏览器中输入，或使用智能眼镜。"
+                "x": "Scribe重新设计的导航新增左侧边栏，把主屏幕、Library、Workspace、Store、Search和云盘等最常用的标签页集中在一起，访问更方便。新手势允许从屏幕底部上滑退出项目；用类似的上滑手势还能调出新的任务切换器，以可滚动网格展示笔记本、文档和书籍。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "连自己的字都认不出？Kindle Scribe会在你书写时让字迹更工整、更易读。"
               },
               {
                 "t": "p",
-                "x": "Muse Charm兼容iPhone和Android。不过，Muse Charm附带12个月的Verizon 5G服务且不额外收费，因此在远离手机或没有Wi-Fi时也能使用。Muse Charm续航最长可达24小时，配有前后摄像头，并具备IP54防溅防尘等级。"
+                "x": "在笔记本中书写时，改进后的自动整理功能会实时整理并拉直手写笔记；如果你实在不喜欢自己的字迹，Scribe将于2027年初加入语音听写。目前语音功能仅限于用单词或短语搜索笔记，或提出问题并根据你写下的内容获得AI回答。自动整理升级仅限US，语音搜索仅在US和UK提供。"
               },
               {
                 "t": "p",
-                "x": "Meta此前已允许用户用开源硬件自制Muse设备，并专门建了一个网站展示制作方法。我的同事Sean Hollister就真的给自己做了一台。"
+                "x": "在你高亮、划线或圈选文字时，Scribe会把批注拉直并吸附到位，让PDFs也保持整洁。今天的更新还加入了手写便利贴，以及可扩大PDFs页边距、留出更多笔记空间的双指缩放手势。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta pone a la venta Muse Charm\npor $299",
-          "body": "Meta abrió pedidos de Muse Charm, un gadget de $299 para su agente Muse AI que llega a tiendas el 3 de diciembre.",
-          "mini_headline": "Muse Charm sale a la venta",
+          "headline": "Kindle Scribe ordena la letra\ny responde desde tus notas",
+          "body": "Una actualización de Kindle Scribe refina la letra a mano en US y suma preguntas por voz que responde con tus notas.",
+          "mini_headline": "Kindle Scribe refina la letra",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Una foto del gadget Muse Charm en Meta Connect 2026."
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta ha revelado que su gadget de AI Muse Charm cuesta $299 y que ya se puede pedir solicitándolo a tu agente Muse AI. Según Bloomberg, llegará a las tiendas de Meta el jueves."
+                "x": "Amazon anunció una gran actualización para los Kindle Scribe de 11 pulgadas (11-inch) que presentó el año pasado. Incluye nuevas formas de navegar por funciones y documentos, mejoras en la toma de notas pensadas para quienes tienen mala letra y nuevas herramientas de anotación. La actualización inalámbrica empieza a distribuirse hoy."
               },
               {
                 "t": "p",
-                "x": "Muse Charm es un pequeño gadget con pantalla que recuerda a una especie de Tamagotchi AI-focused. La idea es usarlo para conversar con tu agente Muse AI en lugar de sacar el teléfono, escribir en una app o un navegador, o usar gafas inteligentes."
+                "x": "La navegación rediseñada del Scribe añade una nueva barra lateral izquierda que agrupa las pestañas más usadas —entre ellas la pantalla de inicio, Library, Workspace, Store, Search y las unidades en la nube— para acceder a ellas con más facilidad. Un nuevo gesto permite deslizar hacia arriba desde la parte inferior de la pantalla para salir de los proyectos, y con un gesto similar se abre un nuevo selector de tareas que muestra una cuadrícula desplazable de cuadernos, documentos y libros."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "¿No entiendes tu propia letra? El Kindle Scribe la hará más presentable y legible mientras escribes."
               },
               {
                 "t": "p",
-                "x": "Muse Charm es compatible con iPhone y Android. Aun así, incluye 12 meses de servicio Verizon 5G sin coste adicional para poder usarlo lejos del teléfono o sin Wi-Fi. Muse Charm ofrece además hasta 24 horas de batería, cámara frontal y trasera, y una certificación IP54 de resistencia a salpicaduras y polvo."
+                "x": "Al escribir en cuadernos, una función de refinado automático mejorada limpia y endereza las notas manuscritas en tiempo real; y si de verdad no te gusta tu caligrafía, el Scribe añadirá dictado por voz a principios de 2027. Por ahora, las funciones de voz se limitan a buscar notas con una palabra o frase, o a hacer una pregunta y obtener una respuesta de AI basada en lo que has escrito. Las mejoras del refinado automático se limitan a US, mientras que la búsqueda por voz solo estará disponible en US y UK."
               },
               {
                 "t": "p",
-                "x": "Meta ya permite fabricar gadgets Muse con hardware de código abierto, con un sitio web entero dedicado a mostrar cómo hacerlo. Mi colega Sean Hollister incluso se fabricó uno."
+                "x": "El Scribe también mantendrá ordenados los PDFs al enderezar y ajustar en su sitio las anotaciones cuando resaltes, subrayes o rodees texto. La actualización de hoy añade además notas adhesivas manuscritas y un gesto de pellizcar para ampliar que aumenta el margen de los PDFs y deja más espacio para notas."
               }
             ]
           }
@@ -199,125 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Meta, $299에\nMuse Charm 판매",
-          "body": "Meta가 $299 Muse Charm 주문을 받고 12월 3일 매장에 나온다.",
-          "mini_headline": "Muse Charm 판매 시작",
+          "headline": "Kindle Scribe\n손글씨 정리, 메모로 답변",
+          "body": "Kindle Scribe가 US에서 손글씨를 다듬고 메모로 음성 질문에 답한다.",
+          "mini_headline": "Kindle Scribe 손글씨 정리",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026에서 공개된 Muse Charm 기기 사진."
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta가 AI 기기 Muse Charm의 가격을 $299로 공개했고, 지금 Muse AI 에이전트에게 요청하면 바로 주문할 수 있다. Bloomberg에 따르면 이 기기는 목요일 Meta 매장에 출시된다."
+                "x": "Amazon이 지난해 선보인 11-inch Kindle Scribe 기기에 대규모 업데이트를 발표했다. 기능과 문서를 탐색하는 새로운 방식, 악필 사용자에게 반가울 필기 기능 개선, 새 주석 도구가 담겼다. 무선 업데이트는 오늘부터 배포가 시작된다."
               },
               {
                 "t": "p",
-                "x": "Muse Charm은 화면이 달린 작은 기기로, AI-focused 다마고치(Tamagotchi)를 떠올리게 한다. 휴대폰을 꺼내 앱이나 브라우저에 대화를 입력하거나 스마트 안경을 쓰는 대신, 이 기기로 Muse AI 에이전트와 대화하자는 것이 핵심 구상이다."
+                "x": "Scribe의 새 내비게이션은 홈 화면, Library, Workspace, Store, Search, 클라우드 드라이브 등 자주 쓰는 탭을 한데 묶은 왼쪽 사이드바를 더해 접근을 쉽게 했다. 화면 아래에서 위로 쓸어 올려 프로젝트를 나가는 새 제스처가 생겼고, 비슷한 위로 쓸기 동작으로 노트북·문서·책을 스크롤 가능한 격자로 보여 주는 새 작업 전환기도 불러올 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "자기 손글씨를 못 알아보겠다면? Kindle Scribe가 쓰는 동안 글씨를 더 보기 좋고 읽기 쉽게 다듬어 준다."
               },
               {
                 "t": "p",
-                "x": "Muse Charm은 iPhone과 Android에서 모두 쓸 수 있다. 다만 휴대폰과 떨어져 있거나 Wi-Fi에 연결되지 않은 상태에서도 쓸 수 있도록 Verizon 5G 서비스 12개월이 추가 비용 없이 제공된다. 배터리는 최대 24시간 가며, 전면과 후면에 카메라가 있고 IP54 생활 방수·방진 등급을 갖췄다."
+                "x": "노트북에 필기할 때는 개선된 자동 정리 기능이 손글씨 메모를 실시간으로 정돈하고 반듯하게 편다. 자기 글씨체가 정말 싫다면, Scribe는 2027년 초 음성 받아쓰기도 추가할 예정이다. 지금은 음성 기능이 단어나 문구로 메모를 검색하거나, 질문을 하고 직접 쓴 내용을 바탕으로 AI 답변을 받는 데 그친다. 자동 정리 개선은 US에서만, 음성 검색은 US와 UK에서만 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Meta는 이미 오픈소스 하드웨어로 Muse 기기를 직접 만들 수 있게 하고 있으며, 그 방법을 보여 주는 웹사이트도 따로 운영한다. 동료 Sean Hollister는 실제로 자신이 쓸 기기를 하나 만들었다."
+                "x": "Scribe는 텍스트에 형광펜을 칠하거나 밑줄을 긋거나 동그라미를 칠 때 주석을 반듯하게 펴서 제자리에 맞춰 PDFs도 깔끔하게 유지한다. 오늘 업데이트에는 손글씨 스티키 노트와, PDFs 여백을 넓혀 메모 공간을 늘려 주는 핀치 줌 제스처도 추가된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Muse Charmを\nMetaが$299で発売",
-          "body": "Metaは$299のMuse Charmの受注を始め、12月3日に店頭に並ぶ。",
-          "mini_headline": "Muse Charmが発売",
+          "headline": "Kindle Scribe\n手書き整形、メモから回答",
+          "body": "Kindle Scribeの更新で、USでは手書きを自動で整え、メモから音声質問に答える。",
+          "mini_headline": "Kindle Scribe、手書きを整形",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026で撮影されたMuse Charm端末の写真。"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "MetaはAI端末Muse Charmの価格が$299であることを明らかにし、Muse AIエージェントに頼めば今すぐ注文できるとした。Bloombergによると、木曜日にMetaの店舗で発売される。"
+                "x": "Amazonは、昨年投入した11-inch Kindle Scribeに向けた大型アップデートを発表した。機能や文書を移動する新しい方法、字が汚い人に喜ばれそうなノート機能の改良、新しい注釈ツールが含まれる。無線アップデートは本日から配信が始まる。"
               },
               {
                 "t": "p",
-                "x": "Muse Charmは画面付きの小さな端末で、AI-focusedなたまごっち(Tamagotchi)のような見た目だ。スマートフォンを取り出してアプリやブラウザに入力したり、スマートグラスを使ったりする代わりに、この端末でMuse AIエージェントと会話するという発想である。"
+                "x": "Scribeの新しいナビゲーションでは、ホーム画面、Library、Workspace、Store、Search、クラウドドライブなどよく使うタブをまとめた左サイドバーが加わり、アクセスしやすくなった。画面下端から上にスワイプしてプロジェクトを閉じる新ジェスチャーが追加され、同様の上スワイプでノートブック、文書、本をスクロール可能なグリッドで並べる新しいタスクスイッチャーも呼び出せる。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "自分の字が読めない？ Kindle Scribeは書いているそばから字を整え、読みやすくしてくれる。"
               },
               {
                 "t": "p",
-                "x": "Muse CharmはiPhoneとAndroidに対応する。ただし、スマートフォンから離れているときやWi-Fiにつながっていないときにも使えるよう、Verizon 5Gサービス12か月分が追加料金なしで付属する。バッテリーは最大24時間持ち、前面と背面にカメラを備え、IP54の防滴・防塵性能を持つ。"
+                "x": "ノートブックに書くときは、改良された自動整形機能が手書きのメモをリアルタイムで整え、まっすぐにする。自分の筆跡がどうしても嫌なら、Scribeは2027年初めに音声入力も追加する予定だ。現時点で音声機能は、単語やフレーズでメモを検索するか、質問して書いた内容に基づくAIの回答を得ることに限られる。自動整形の改良はUSのみ、音声検索はUSとUKのみで提供される。"
               },
               {
                 "t": "p",
-                "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
+                "x": "Scribeは、テキストにハイライトや下線、丸囲みを付ける際に注釈をまっすぐ整えて所定の位置にそろえ、PDFsもすっきり保つ。本日のアップデートでは手書きの付箋と、PDFsの余白を広げてメモのスペースを増やすピンチズームのジェスチャーも加わる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta以$299\n开售Muse Charm",
-          "body": "Meta开放$299口袋设备Muse Charm预订，12月3日上市。",
-          "mini_headline": "Muse Charm开售",
+          "headline": "Kindle Scribe\n整理手写并根据笔记作答",
+          "body": "Kindle Scribe更新后可在US自动整理手写，并依据用户笔记回答语音提问。",
+          "mini_headline": "Kindle Scribe整理手写",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Meta Connect 2026上展示的Muse Charm设备照片。"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta公布其AI设备Muse Charm售价为$299，用户现在只需向Muse AI助手提出请求即可下单。据Bloomberg报道，该设备将于周四在Meta门店上市。"
+                "x": "Amazon宣布为去年推出的11-inch Kindle Scribe设备带来一次重大更新，包括浏览功能和文档的新方式、让字迹潦草者受益的笔记升级，以及新的批注工具。这次无线更新今天开始推送。"
               },
               {
                 "t": "p",
-                "x": "Muse Charm是一款带屏幕的小巧设备，外观颇像一只AI-focused的电子宠物Tamagotchi。其构想是让用户通过这台设备与Muse AI助手对话，而不必掏出手机、在应用或浏览器中输入，或使用智能眼镜。"
+                "x": "Scribe重新设计的导航新增左侧边栏，把主屏幕、Library、Workspace、Store、Search和云盘等最常用的标签页集中在一起，访问更方便。新手势允许从屏幕底部上滑退出项目；用类似的上滑手势还能调出新的任务切换器，以可滚动网格展示笔记本、文档和书籍。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "连自己的字都认不出？Kindle Scribe会在你书写时让字迹更工整、更易读。"
               },
               {
                 "t": "p",
-                "x": "Muse Charm兼容iPhone和Android。不过，Muse Charm附带12个月的Verizon 5G服务且不额外收费，因此在远离手机或没有Wi-Fi时也能使用。Muse Charm续航最长可达24小时，配有前后摄像头，并具备IP54防溅防尘等级。"
+                "x": "在笔记本中书写时，改进后的自动整理功能会实时整理并拉直手写笔记；如果你实在不喜欢自己的字迹，Scribe将于2027年初加入语音听写。目前语音功能仅限于用单词或短语搜索笔记，或提出问题并根据你写下的内容获得AI回答。自动整理升级仅限US，语音搜索仅在US和UK提供。"
               },
               {
                 "t": "p",
-                "x": "Meta此前已允许用户用开源硬件自制Muse设备，并专门建了一个网站展示制作方法。我的同事Sean Hollister就真的给自己做了一台。"
+                "x": "在你高亮、划线或圈选文字时，Scribe会把批注拉直并吸附到位，让PDFs也保持整洁。今天的更新还加入了手写便利贴，以及可扩大PDFs页边距、留出更多笔记空间的双指缩放手势。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta pone a la venta Muse Charm\npor $299",
-          "body": "Meta abrió pedidos de Muse Charm, un gadget de $299 para su agente Muse AI que llega a tiendas el 3 de diciembre.",
-          "mini_headline": "Muse Charm sale a la venta",
+          "headline": "Kindle Scribe ordena la letra\ny responde desde tus notas",
+          "body": "Una actualización de Kindle Scribe refina la letra a mano en US y suma preguntas por voz que responde con tus notas.",
+          "mini_headline": "Kindle Scribe refina la letra",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Una foto del gadget Muse Charm en Meta Connect 2026."
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Meta ha revelado que su gadget de AI Muse Charm cuesta $299 y que ya se puede pedir solicitándolo a tu agente Muse AI. Según Bloomberg, llegará a las tiendas de Meta el jueves."
+                "x": "Amazon anunció una gran actualización para los Kindle Scribe de 11 pulgadas (11-inch) que presentó el año pasado. Incluye nuevas formas de navegar por funciones y documentos, mejoras en la toma de notas pensadas para quienes tienen mala letra y nuevas herramientas de anotación. La actualización inalámbrica empieza a distribuirse hoy."
               },
               {
                 "t": "p",
-                "x": "Muse Charm es un pequeño gadget con pantalla que recuerda a una especie de Tamagotchi AI-focused. La idea es usarlo para conversar con tu agente Muse AI en lugar de sacar el teléfono, escribir en una app o un navegador, o usar gafas inteligentes."
+                "x": "La navegación rediseñada del Scribe añade una nueva barra lateral izquierda que agrupa las pestañas más usadas —entre ellas la pantalla de inicio, Library, Workspace, Store, Search y las unidades en la nube— para acceder a ellas con más facilidad. Un nuevo gesto permite deslizar hacia arriba desde la parte inferior de la pantalla para salir de los proyectos, y con un gesto similar se abre un nuevo selector de tareas que muestra una cuadrícula desplazable de cuadernos, documentos y libros."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "¿No entiendes tu propia letra? El Kindle Scribe la hará más presentable y legible mientras escribes."
               },
               {
                 "t": "p",
-                "x": "Muse Charm es compatible con iPhone y Android. Aun así, incluye 12 meses de servicio Verizon 5G sin coste adicional para poder usarlo lejos del teléfono o sin Wi-Fi. Muse Charm ofrece además hasta 24 horas de batería, cámara frontal y trasera, y una certificación IP54 de resistencia a salpicaduras y polvo."
+                "x": "Al escribir en cuadernos, una función de refinado automático mejorada limpia y endereza las notas manuscritas en tiempo real; y si de verdad no te gusta tu caligrafía, el Scribe añadirá dictado por voz a principios de 2027. Por ahora, las funciones de voz se limitan a buscar notas con una palabra o frase, o a hacer una pregunta y obtener una respuesta de AI basada en lo que has escrito. Las mejoras del refinado automático se limitan a US, mientras que la búsqueda por voz solo estará disponible en US y UK."
               },
               {
                 "t": "p",
-                "x": "Meta ya permite fabricar gadgets Muse con hardware de código abierto, con un sitio web entero dedicado a mostrar cómo hacerlo. Mi colega Sean Hollister incluso se fabricó uno."
+                "x": "El Scribe también mantendrá ordenados los PDFs al enderezar y ajustar en su sitio las anotaciones cuando resaltes, subrayes o rodees texto. La actualización de hoy añade además notas adhesivas manuscritas y un gesto de pellizcar para ampliar que aumenta el margen de los PDFs y deja más espacio para notas."
               }
             ]
           }
@@ -325,15 +365,15 @@
       }
     },
     {
-      "id": "tacit-silent-speech-headphones",
+      "id": "sony-camera-verify-photographers",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
-      "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
-      "mini_headline": "Tacit의 무음 발화 헤드폰",
+      "headline": "Sony, 개인 사진가에게\nCamera Verify",
+      "body": "Sony Camera Verify 보고서엔 유료 라이선스와 지원 기종이 필요하다.",
+      "mini_headline": "Sony Camera Verify 개방",
       "tool": "Gadgets",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -341,221 +381,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
           },
           {
             "t": "p",
-            "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 투자를 유치하며 스텔스 모드를 벗고 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 소리 없이 입 모양으로만 말한 단어를 휴대폰이나 컴퓨터에 텍스트로 옮겨 준다. Tacit은 Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세웠고, 무음 발화를 컴퓨터와 AI를 다루는 차세대 인간 인터페이스로 키우는 중이다."
+            "x": "AI-generated 이미지가 늘면서 사진가들은 곤란해졌다. 완벽한 장면을 담아도 진짜라는 걸 사람들에게 납득시켜야 한다. Sony는 December 2부터 Camera Verify로 Camera Authenticity Solution을 개인 사진가에게 넓힌다. 언론사에는 2023년부터 인증 기술을 제공해 왔다."
           },
           {
             "t": "p",
-            "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트나 합성 음성, 명령으로 바꾼다. Tacit은 말할 때 생기는 미세한 움직임을 저전력 전파로 잰다. 헤드폰 속에 숨긴 센서가 혀와 입술, 턱의 작은 변화를 잡아내면 Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+            "x": "Camera Verify가 만드는 온라인 검증 보고서는 소셜 미디어 게시물에 붙여 공유하거나 고객에게 바로 보낼 수 있다. 보고서를 열면 누구나 이미지 출처와 감지된 편집 내역 요약, 발급자를 확인한다."
+          },
+          {
+            "t": "p",
+            "x": "시작하려면 호환 카메라와 연 $24.99짜리 디지털 서명 라이선스가 있어야 한다. 매월 한 크레딧을 주는 무료 플랜도 예외가 아니다. 월 $7.99와 $19.99 플랜을 쓰면 크레딧이 각각 30개, 100개로 늘어난다. 지원 기종은 Alpha 7 IV, Alpha 7 V, FX3 등 Sony 카메라 열 종이고, JPEG와 Sony RAW는 되지만 영상은 안 된다."
           },
           {
             "t": "img",
-            "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
           },
           {
             "t": "p",
-            "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해를 말해야 채우는 분량이다. 회사는 헤드폰과 이어버드, 스마트 안경에 두루 쓸 Silent Speech 기능을 개발 중이다."
-          },
-          {
-            "t": "video",
-            "yt": "rzTe7a_wQxk"
-          },
-          {
-            "t": "p",
-            "x": "비공개 알파 참가자들은 벌써 Tacit 헤드폰으로 소리 없이 메시지를 쓰고 AI 비서에게 프롬프트를 넣고 코딩까지 한다. 미국 거주자는 오늘부터 환불 가능한 보증금 $99를 내고 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을부터 출하할 계획이다."
+            "x": "호환 카메라는 촬영하는 순간 사진에 디지털 서명을 넣는다. Sony는 노출 중 기록된 심도 정보를 보고 실제 삼차원 피사체를 찍었는지, 화면에 띄운 이미지를 찍었는지 가린다. 조건에 따라 결론이 나지 않기도 하고, 인증된 사진이라도 장면을 연출했는지, 맥락에서 떼어 내 보여 주는지는 알 수 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tacit headphones turn\nsilent speech into text",
-          "body": "Tacit's Founder Edition headphones turn words you silently lip-sync into text, a new input method for AI assistants.",
-          "mini_headline": "Tacit's silent-speech headphones",
+          "headline": "Sony opens Camera Verify\nto individual photographers",
+          "body": "Sony's Camera Verify gives photographers reports proving a shot is real, but needs a paid license and select cameras.",
+          "mini_headline": "Sony Camera Verify opens up",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit, the world's first platform for silent speech, emerged from stealth with $93.5 million in funding and unveiled its first product: Tacit Founder Edition headphones, which turn any words a person silently lip syncs into text on a phone or computer. Founded by neuroscientists Tyler Benster and Guy Wilson, who met at Stanford, Tacit is building silent speech as the next human interface for computers and AI."
+                "x": "The rise of AI-generated imagery has put photographers in an awkward position: even after capturing the perfect shot, they can find themselves having to convince people that it’s real. Starting December 2, Sony is expanding its Camera Authenticity Solution to individual photographers through Camera Verify. The company has been providing authentication technology to news organizations since 2023."
               },
               {
                 "t": "p",
-                "x": "Users lip sync words and Tacit turns those subtle movements into text, synthesized voice or commands. Tacit uses low-power radio waves to measure the subtle movements involved in speech: sensors concealed within the headphones detect small changes caused by the tongue, lips and jaw, and Tacit's models translate those signals into language in real time."
+                "x": "Camera Verify generates online verification reports that photographers can share alongside social media posts or send directly to clients. Anyone accessing the report can check where the image originated, review a summary of detected edits, and see who issued it."
+              },
+              {
+                "t": "p",
+                "x": "Getting started requires a compatible camera and a $24.99 annual digital signature license, even with the free plan, which includes one monthly credit. The $7.99 and $19.99 monthly plans increase that allowance to 30 and 100 credits. Ten Sony cameras are supported, including the Alpha 7 IV, Alpha 7 V, and FX3; JPEG and Sony RAW work, video does not."
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit has collected over 80,000 hours of speech data from thousands of people, the equivalent of nine years of nonstop speech. It is developing Silent Speech capabilities across headphones, earbuds and smart glasses."
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "Closed alpha participants already use Tacit headphones to write messages, prompt AI assistants and code without making a sound. Starting today, people in the United States can reserve Tacit Founder Edition headphones with a refundable $99 deposit. Tacit expects to begin shipping Fall 2027."
+                "x": "Compatible cameras digitally sign photographs when they’re taken, and Sony uses depth information recorded during exposure to help determine whether the photographer captured a real three-dimensional subject or an image displayed on a screen. Some conditions produce inconclusive results, and even an authenticated photo can’t show whether a scene was staged or presented out of context."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
-          "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
-          "mini_headline": "Tacit의 무음 발화 헤드폰",
+          "headline": "Sony, 개인 사진가에게\nCamera Verify",
+          "body": "Sony Camera Verify 보고서엔 유료 라이선스와 지원 기종이 필요하다.",
+          "mini_headline": "Sony Camera Verify 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 투자를 유치하며 스텔스 모드를 벗고 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 소리 없이 입 모양으로만 말한 단어를 휴대폰이나 컴퓨터에 텍스트로 옮겨 준다. Tacit은 Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세웠고, 무음 발화를 컴퓨터와 AI를 다루는 차세대 인간 인터페이스로 키우는 중이다."
+                "x": "AI-generated 이미지가 늘면서 사진가들은 곤란해졌다. 완벽한 장면을 담아도 진짜라는 걸 사람들에게 납득시켜야 한다. Sony는 December 2부터 Camera Verify로 Camera Authenticity Solution을 개인 사진가에게 넓힌다. 언론사에는 2023년부터 인증 기술을 제공해 왔다."
               },
               {
                 "t": "p",
-                "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트나 합성 음성, 명령으로 바꾼다. Tacit은 말할 때 생기는 미세한 움직임을 저전력 전파로 잰다. 헤드폰 속에 숨긴 센서가 혀와 입술, 턱의 작은 변화를 잡아내면 Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+                "x": "Camera Verify가 만드는 온라인 검증 보고서는 소셜 미디어 게시물에 붙여 공유하거나 고객에게 바로 보낼 수 있다. 보고서를 열면 누구나 이미지 출처와 감지된 편집 내역 요약, 발급자를 확인한다."
+              },
+              {
+                "t": "p",
+                "x": "시작하려면 호환 카메라와 연 $24.99짜리 디지털 서명 라이선스가 있어야 한다. 매월 한 크레딧을 주는 무료 플랜도 예외가 아니다. 월 $7.99와 $19.99 플랜을 쓰면 크레딧이 각각 30개, 100개로 늘어난다. 지원 기종은 Alpha 7 IV, Alpha 7 V, FX3 등 Sony 카메라 열 종이고, JPEG와 Sony RAW는 되지만 영상은 안 된다."
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해를 말해야 채우는 분량이다. 회사는 헤드폰과 이어버드, 스마트 안경에 두루 쓸 Silent Speech 기능을 개발 중이다."
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "비공개 알파 참가자들은 벌써 Tacit 헤드폰으로 소리 없이 메시지를 쓰고 AI 비서에게 프롬프트를 넣고 코딩까지 한다. 미국 거주자는 오늘부터 환불 가능한 보증금 $99를 내고 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을부터 출하할 계획이다."
+                "x": "호환 카메라는 촬영하는 순간 사진에 디지털 서명을 넣는다. Sony는 노출 중 기록된 심도 정보를 보고 실제 삼차원 피사체를 찍었는지, 화면에 띄운 이미지를 찍었는지 가린다. 조건에 따라 결론이 나지 않기도 하고, 인증된 사진이라도 장면을 연출했는지, 맥락에서 떼어 내 보여 주는지는 알 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tacitのヘッドホン\n無声の発話を文字に",
-          "body": "Tacit Founder Editionは口パクを文字にしてAIへ入力するヘッドホンだ。",
-          "mini_headline": "Tacitの無声発話ヘッドホン",
+          "headline": "Camera Verifyを\nSonyが個人写真家に開放",
+          "body": "SonyのCamera Verifyは真正性レポートを出すが有料ライセンスと対応機が要る。",
+          "mini_headline": "Sony Camera Verifyを開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "世界初のサイレントスピーチ(無声発話)プラットフォームを掲げるTacitが、$93.5M の資金調達とともにステルス状態から姿を現し、初の製品Tacit Founder Editionヘッドホンを発表した。声に出さず口の動きだけで発した言葉を、スマートフォンやコンピューター上の文字に変換する。Stanfordで出会った神経科学者Tyler BensterとGuy Wilsonが創業したTacitは、コンピューターとAIのための次世代のヒューマンインターフェースとして無声発話を築こうとしている。"
+                "x": "AI-generatedの画像が増え、写真家は厄介な立場に置かれている。完璧な一枚を撮っても、それが本物だと人々を説得しなければならないことがある。SonyはDecember 2から、Camera Verifyを通じてCamera Authenticity Solutionを個人の写真家にも広げる。同社は2023年から報道機関に認証技術を提供してきた。"
               },
               {
                 "t": "p",
-                "x": "ユーザーが口パクで言葉を発すると、Tacitはその微細な動きを文字、合成音声、コマンドに変換する。Tacitは低出力の電波で発話に伴う微細な動きを計測する。ヘッドホンに内蔵されたセンサーが舌、唇、あごによる小さな変化を検知し、Tacitのモデルがその信号をリアルタイムで言語に変換する。"
+                "x": "Camera Verifyは、写真家がソーシャルメディアの投稿に添えて共有したり、クライアントに直接送ったりできるオンライン検証レポートを生成する。レポートを開いた人は誰でも、画像の出どころを確認し、検出された編集の概要を見て、発行者を確かめられる。"
+              },
+              {
+                "t": "p",
+                "x": "利用には対応カメラと年$24.99のデジタル署名ライセンスが必要で、毎月一回分のクレジットが付く無料プランでも同じだ。月額$7.99と$19.99のプランでは、それぞれ30と100クレジットに増える。対応するSonyカメラはAlpha 7 IV、Alpha 7 V、FX3など十機種で、JPEGとSony RAWは使えるが動画は対象外だ。"
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacitは数千人から80,000時間を超える発話データを集めた。休みなく話し続けて九年分に相当する量だ。同社はヘッドホン、イヤホン、スマートグラスにわたってSilent Speech機能を開発している。"
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "クローズドアルファの参加者は、すでにTacitのヘッドホンを使い、音を立てずにメッセージを書き、AIアシスタントに指示を出し、コードを書いている。本日から米国の人々は、返金可能な$99の予約金でTacit Founder Editionヘッドホンを予約できる。Tacitは2027年秋に出荷を始める見込みだ。"
+                "x": "対応カメラは撮影時に写真へデジタル署名を施し、Sonyは露光中に記録された深度情報を使って、写真家が実際の三次元の被写体を撮ったのか、画面に表示された画像を撮ったのかを判定する。条件によっては判定できない場合があり、認証済みの写真でも、場面が演出されたものか文脈を外して示されたものかまではわからない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tacit耳机\n把无声话语转成文字",
-          "body": "Tacit Founder Edition耳机把口型转成文字，成为AI助手新入口。",
-          "mini_headline": "Tacit无声语音耳机",
+          "headline": "Sony向个人摄影师开放\nCamera Verify",
+          "body": "Sony的Camera Verify可生成证明照片真实的报告，但需付费许可和指定相机。",
+          "mini_headline": "Sony开放Camera Verify",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "全球首个无声语音平台Tacit结束隐身状态，宣布获得$93.5M 融资，并发布首款产品Tacit Founder Edition耳机，可将用户无声默念的任何词语转换为手机或电脑上的文字。Tacit由在Stanford相识的神经科学家Tyler Benster和Guy Wilson创立，正致力于把无声语音打造成计算机和AI的下一代人机交互界面。"
+                "x": "AI-generated图像的兴起让摄影师陷入尴尬境地：即便拍到了完美的照片，他们也可能不得不说服别人相信照片是真的。从December 2起，Sony通过Camera Verify将其Camera Authenticity Solution扩展至个人摄影师。该公司自2023年起一直向新闻机构提供认证技术。"
               },
               {
                 "t": "p",
-                "x": "用户只需做出说话的口型，Tacit就能将这些细微动作转换为文字、合成语音或指令。Tacit利用低功率无线电波测量说话时的细微动作：隐藏在耳机内的传感器捕捉舌头、嘴唇和下颌带来的微小变化，再由Tacit的模型实时把这些信号转译成语言。"
+                "x": "Camera Verify会生成在线验证报告，摄影师可将其随社交媒体帖子一同分享，或直接发给客户。任何查看报告的人都能核实图像来源、查看检测到的编辑摘要，并了解报告由谁签发。"
+              },
+              {
+                "t": "p",
+                "x": "开始使用需要一台兼容相机和每年$24.99的数字签名许可，即便是每月含一个点数的免费方案也不例外。每月$7.99和$19.99的方案分别将额度提高到30和100个点数。共支持十款Sony相机，包括Alpha 7 IV、Alpha 7 V和FX3；支持JPEG和Sony RAW，不支持视频。"
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit已从数千人身上收集了超过80,000小时的语音数据，相当于不间断说话九年。公司正在头戴式耳机、入耳式耳机和智能眼镜上开发Silent Speech功能。"
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "封闭alpha测试的参与者已经在用Tacit耳机无声地写消息、向AI助手输入提示词和编写代码。即日起，美国用户可支付$99可退还订金预订Tacit Founder Edition耳机。Tacit预计于2027年秋季开始发货。"
+                "x": "兼容相机在拍摄时为照片添加数字签名，Sony还利用曝光时记录的深度信息，帮助判断摄影师拍下的是真实的三维主体，还是屏幕上显示的图像。某些条件下结果无法确定，而且即便是经过认证的照片，也无法表明场景是否经过摆拍或被断章取义地呈现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los auriculares Tacit pasan\nel habla silenciosa a texto",
-          "body": "Los auriculares Tacit Founder Edition transcriben el habla silenciosa, una nueva forma de usar asistentes de AI.",
-          "mini_headline": "Los auriculares de habla silenciosa de Tacit",
+          "headline": "Sony abre Camera Verify\na los fotógrafos individuales",
+          "body": "Camera Verify de Sony ofrece a fotógrafos informes de autenticidad, pero exige licencia de pago y cámaras concretas.",
+          "mini_headline": "Sony abre Camera Verify",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit, la primera plataforma del mundo para el habla silenciosa, salió del modo sigiloso con $93.5 millones de financiación y presentó su primer producto: los auriculares Tacit Founder Edition, que convierten en texto, en un teléfono o una computadora, cualquier palabra que una persona articule en silencio. Fundada por los neurocientíficos Tyler Benster y Guy Wilson, que se conocieron en Stanford, Tacit está desarrollando el habla silenciosa como la próxima interfaz humana para las computadoras y la AI."
+                "x": "El auge de las imágenes generadas por AI (AI-generated) ha puesto a los fotógrafos en una situación incómoda: incluso después de captar la toma perfecta, pueden verse obligados a convencer a la gente de que es real. A partir del 2 de diciembre, Sony amplía su Camera Authenticity Solution a fotógrafos individuales mediante Camera Verify. La compañía ofrece tecnología de autenticación a medios informativos desde 2023."
               },
               {
                 "t": "p",
-                "x": "Los usuarios articulan las palabras sin voz y Tacit convierte esos movimientos sutiles en texto, voz sintetizada o comandos. Tacit usa ondas de radio de baja potencia para medir los movimientos sutiles del habla: sensores ocultos en los auriculares detectan pequeños cambios causados por la lengua, los labios y la mandíbula, y los modelos de Tacit traducen esas señales a lenguaje en tiempo real."
+                "x": "Camera Verify genera informes de verificación en línea que los fotógrafos pueden compartir junto a sus publicaciones en redes sociales o enviar directamente a sus clientes. Cualquiera que acceda al informe puede comprobar dónde se originó la imagen, revisar un resumen de las ediciones detectadas y ver quién lo emitió."
+              },
+              {
+                "t": "p",
+                "x": "Para empezar se necesita una cámara compatible y una licencia anual de firma digital de $24.99, incluso con el plan gratuito, que incluye un crédito mensual. Los planes mensuales de $7.99 y $19.99 elevan esa asignación a 30 y 100 créditos. Son compatibles diez cámaras de Sony, entre ellas la Alpha 7 IV, la Alpha 7 V y la FX3; funcionan con JPEG y Sony RAW, pero no con video."
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit ha recopilado más de 80,000 horas de datos de habla de miles de personas, el equivalente a nueve años de habla ininterrumpida. La empresa desarrolla funciones de Silent Speech para auriculares de diadema, auriculares intrauditivos y gafas inteligentes."
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "Los participantes de la alfa cerrada ya usan los auriculares Tacit para escribir mensajes, dar instrucciones a asistentes de AI y programar sin emitir sonido. Desde hoy, las personas en Estados Unidos pueden reservar los auriculares Tacit Founder Edition con un depósito reembolsable de $99. Tacit prevé comenzar los envíos en otoño de 2027."
+                "x": "Las cámaras compatibles firman digitalmente las fotos en el momento de tomarlas, y Sony usa la información de profundidad registrada durante la exposición para ayudar a determinar si el fotógrafo captó un sujeto tridimensional real o una imagen mostrada en una pantalla. Algunas condiciones producen resultados no concluyentes, e incluso una foto autenticada no puede mostrar si una escena fue preparada o presentada fuera de contexto."
               }
             ]
           }
@@ -563,153 +579,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Tacit 헤드폰,\n무음 발화를 텍스트로",
-          "body": "Tacit Founder Edition은 입 모양을 글로 바꿔 AI에 입력한다.",
-          "mini_headline": "Tacit의 무음 발화 헤드폰",
+          "headline": "Sony, 개인 사진가에게\nCamera Verify",
+          "body": "Sony Camera Verify 진위보고서는 유료 라이선스·지원 기종이 필수다.",
+          "mini_headline": "Sony Camera Verify 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "세계 최초의 무음 발화 플랫폼 Tacit이 $93.5M 규모의 투자를 유치하며 스텔스 모드에서 벗어나 첫 제품 Tacit Founder Edition 헤드폰을 공개했다. 이 헤드폰은 사람이 소리 없이 입 모양으로 말한 단어를 휴대폰이나 컴퓨터의 텍스트로 바꿔 준다. Stanford에서 만난 신경과학자 Tyler Benster와 Guy Wilson이 세운 Tacit은 무음 발화를 컴퓨터와 AI를 위한 차세대 인간 인터페이스로 키우고 있다."
+                "x": "AI-generated 이미지가 늘면서 사진가들은 난처한 처지에 놓였다. 완벽한 장면을 담고도 그것이 진짜라는 점을 사람들에게 납득시켜야 하는 일이 생긴다. Sony는 December 2부터 Camera Verify를 통해 Camera Authenticity Solution을 개인 사진가에게 넓힌다. 회사는 2023년부터 언론사에 인증 기술을 제공해 왔다."
               },
               {
                 "t": "p",
-                "x": "사용자가 입 모양으로 단어를 말하면 Tacit이 그 미세한 움직임을 텍스트, 합성 음성, 명령으로 바꾼다. Tacit은 저전력 전파로 발화에 쓰이는 미세한 움직임을 측정한다. 헤드폰 안에 숨긴 센서가 혀, 입술, 턱이 만드는 작은 변화를 감지하고, Tacit의 모델이 그 신호를 실시간으로 언어로 옮긴다."
+                "x": "Camera Verify는 사진가가 소셜 미디어 게시물과 함께 공유하거나 고객에게 직접 보낼 수 있는 온라인 검증 보고서를 만든다. 보고서를 여는 사람은 누구나 이미지의 출처를 확인하고, 감지된 편집 내역 요약을 살피고, 발급자가 누구인지 볼 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "시작하려면 호환 카메라와 연 $24.99의 디지털 서명 라이선스가 필요하며, 매월 한 크레딧을 주는 무료 플랜도 마찬가지다. 월 $7.99와 $19.99 플랜은 크레딧을 각각 30개와 100개로 늘린다. Alpha 7 IV, Alpha 7 V, FX3 등 열 종의 Sony 카메라를 지원하며, JPEG와 Sony RAW는 되지만 영상은 되지 않는다."
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit은 수천 명에게서 80,000시간이 넘는 발화 데이터를 모았다. 쉬지 않고 아홉 해 동안 말한 분량이다. 회사는 헤드폰, 이어버드, 스마트 안경 전반에 걸쳐 Silent Speech 기능을 개발하고 있다."
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "비공개 알파 참가자들은 이미 Tacit 헤드폰으로 소리 없이 메시지를 쓰고, AI 비서에게 프롬프트를 입력하고, 코딩을 한다. 오늘부터 미국에 사는 사람은 환불 가능한 $99 보증금으로 Tacit Founder Edition 헤드폰을 예약할 수 있다. Tacit은 2027년 가을 출하를 시작할 계획이다."
+                "x": "호환 카메라는 촬영 순간 사진에 디지털 서명을 하고, Sony는 노출 중 기록된 심도 정보로 사진가가 실제 삼차원 피사체를 찍었는지, 화면에 띄운 이미지를 찍었는지 판별한다. 일부 조건에서는 결론이 나지 않으며, 인증된 사진이라도 장면이 연출됐는지 맥락에서 벗어나 제시됐는지는 보여 주지 못한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tacitのヘッドホン\n無声の発話を文字に",
-          "body": "Tacit Founder Editionは口パクを文字にしてAIへ入力するヘッドホンだ。",
-          "mini_headline": "Tacitの無声発話ヘッドホン",
+          "headline": "Camera Verifyを\nSonyが個人写真家に開放",
+          "body": "SonyのCamera Verifyは真正性レポートを出すが有料ライセンスと対応機が要る。",
+          "mini_headline": "Sony Camera Verifyを開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "世界初のサイレントスピーチ(無声発話)プラットフォームを掲げるTacitが、$93.5M の資金調達とともにステルス状態から姿を現し、初の製品Tacit Founder Editionヘッドホンを発表した。声に出さず口の動きだけで発した言葉を、スマートフォンやコンピューター上の文字に変換する。Stanfordで出会った神経科学者Tyler BensterとGuy Wilsonが創業したTacitは、コンピューターとAIのための次世代のヒューマンインターフェースとして無声発話を築こうとしている。"
+                "x": "AI-generatedの画像が増え、写真家は厄介な立場に置かれている。完璧な一枚を撮っても、それが本物だと人々を説得しなければならないことがある。SonyはDecember 2から、Camera Verifyを通じてCamera Authenticity Solutionを個人の写真家にも広げる。同社は2023年から報道機関に認証技術を提供してきた。"
               },
               {
                 "t": "p",
-                "x": "ユーザーが口パクで言葉を発すると、Tacitはその微細な動きを文字、合成音声、コマンドに変換する。Tacitは低出力の電波で発話に伴う微細な動きを計測する。ヘッドホンに内蔵されたセンサーが舌、唇、あごによる小さな変化を検知し、Tacitのモデルがその信号をリアルタイムで言語に変換する。"
+                "x": "Camera Verifyは、写真家がソーシャルメディアの投稿に添えて共有したり、クライアントに直接送ったりできるオンライン検証レポートを生成する。レポートを開いた人は誰でも、画像の出どころを確認し、検出された編集の概要を見て、発行者を確かめられる。"
+              },
+              {
+                "t": "p",
+                "x": "利用には対応カメラと年$24.99のデジタル署名ライセンスが必要で、毎月一回分のクレジットが付く無料プランでも同じだ。月額$7.99と$19.99のプランでは、それぞれ30と100クレジットに増える。対応するSonyカメラはAlpha 7 IV、Alpha 7 V、FX3など十機種で、JPEGとSony RAWは使えるが動画は対象外だ。"
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacitは数千人から80,000時間を超える発話データを集めた。休みなく話し続けて九年分に相当する量だ。同社はヘッドホン、イヤホン、スマートグラスにわたってSilent Speech機能を開発している。"
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "クローズドアルファの参加者は、すでにTacitのヘッドホンを使い、音を立てずにメッセージを書き、AIアシスタントに指示を出し、コードを書いている。本日から米国の人々は、返金可能な$99の予約金でTacit Founder Editionヘッドホンを予約できる。Tacitは2027年秋に出荷を始める見込みだ。"
+                "x": "対応カメラは撮影時に写真へデジタル署名を施し、Sonyは露光中に記録された深度情報を使って、写真家が実際の三次元の被写体を撮ったのか、画面に表示された画像を撮ったのかを判定する。条件によっては判定できない場合があり、認証済みの写真でも、場面が演出されたものか文脈を外して示されたものかまではわからない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tacit耳机\n把无声话语转成文字",
-          "body": "Tacit Founder Edition耳机把口型转成文字，成为AI助手新入口。",
-          "mini_headline": "Tacit无声语音耳机",
+          "headline": "Sony向个人摄影师开放\nCamera Verify",
+          "body": "Sony的Camera Verify可生成证明照片真实的报告，但需付费许可和指定相机。",
+          "mini_headline": "Sony开放Camera Verify",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "全球首个无声语音平台Tacit结束隐身状态，宣布获得$93.5M 融资，并发布首款产品Tacit Founder Edition耳机，可将用户无声默念的任何词语转换为手机或电脑上的文字。Tacit由在Stanford相识的神经科学家Tyler Benster和Guy Wilson创立，正致力于把无声语音打造成计算机和AI的下一代人机交互界面。"
+                "x": "AI-generated图像的兴起让摄影师陷入尴尬境地：即便拍到了完美的照片，他们也可能不得不说服别人相信照片是真的。从December 2起，Sony通过Camera Verify将其Camera Authenticity Solution扩展至个人摄影师。该公司自2023年起一直向新闻机构提供认证技术。"
               },
               {
                 "t": "p",
-                "x": "用户只需做出说话的口型，Tacit就能将这些细微动作转换为文字、合成语音或指令。Tacit利用低功率无线电波测量说话时的细微动作：隐藏在耳机内的传感器捕捉舌头、嘴唇和下颌带来的微小变化，再由Tacit的模型实时把这些信号转译成语言。"
+                "x": "Camera Verify会生成在线验证报告，摄影师可将其随社交媒体帖子一同分享，或直接发给客户。任何查看报告的人都能核实图像来源、查看检测到的编辑摘要，并了解报告由谁签发。"
+              },
+              {
+                "t": "p",
+                "x": "开始使用需要一台兼容相机和每年$24.99的数字签名许可，即便是每月含一个点数的免费方案也不例外。每月$7.99和$19.99的方案分别将额度提高到30和100个点数。共支持十款Sony相机，包括Alpha 7 IV、Alpha 7 V和FX3；支持JPEG和Sony RAW，不支持视频。"
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit已从数千人身上收集了超过80,000小时的语音数据，相当于不间断说话九年。公司正在头戴式耳机、入耳式耳机和智能眼镜上开发Silent Speech功能。"
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "封闭alpha测试的参与者已经在用Tacit耳机无声地写消息、向AI助手输入提示词和编写代码。即日起，美国用户可支付$99可退还订金预订Tacit Founder Edition耳机。Tacit预计于2027年秋季开始发货。"
+                "x": "兼容相机在拍摄时为照片添加数字签名，Sony还利用曝光时记录的深度信息，帮助判断摄影师拍下的是真实的三维主体，还是屏幕上显示的图像。某些条件下结果无法确定，而且即便是经过认证的照片，也无法表明场景是否经过摆拍或被断章取义地呈现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los auriculares Tacit pasan\nel habla silenciosa a texto",
-          "body": "Los auriculares Tacit Founder Edition transcriben el habla silenciosa, una nueva forma de usar asistentes de AI.",
-          "mini_headline": "Los auriculares de habla silenciosa de Tacit",
+          "headline": "Sony abre Camera Verify\na los fotógrafos individuales",
+          "body": "Camera Verify de Sony ofrece a fotógrafos informes de autenticidad, pero exige licencia de pago y cámaras concretas.",
+          "mini_headline": "Sony abre Camera Verify",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/R9tFbixnwJzrYcWq.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit, la primera plataforma del mundo para el habla silenciosa, salió del modo sigiloso con $93.5 millones de financiación y presentó su primer producto: los auriculares Tacit Founder Edition, que convierten en texto, en un teléfono o una computadora, cualquier palabra que una persona articule en silencio. Fundada por los neurocientíficos Tyler Benster y Guy Wilson, que se conocieron en Stanford, Tacit está desarrollando el habla silenciosa como la próxima interfaz humana para las computadoras y la AI."
+                "x": "El auge de las imágenes generadas por AI (AI-generated) ha puesto a los fotógrafos en una situación incómoda: incluso después de captar la toma perfecta, pueden verse obligados a convencer a la gente de que es real. A partir del 2 de diciembre, Sony amplía su Camera Authenticity Solution a fotógrafos individuales mediante Camera Verify. La compañía ofrece tecnología de autenticación a medios informativos desde 2023."
               },
               {
                 "t": "p",
-                "x": "Los usuarios articulan las palabras sin voz y Tacit convierte esos movimientos sutiles en texto, voz sintetizada o comandos. Tacit usa ondas de radio de baja potencia para medir los movimientos sutiles del habla: sensores ocultos en los auriculares detectan pequeños cambios causados por la lengua, los labios y la mandíbula, y los modelos de Tacit traducen esas señales a lenguaje en tiempo real."
+                "x": "Camera Verify genera informes de verificación en línea que los fotógrafos pueden compartir junto a sus publicaciones en redes sociales o enviar directamente a sus clientes. Cualquiera que acceda al informe puede comprobar dónde se originó la imagen, revisar un resumen de las ediciones detectadas y ver quién lo emitió."
+              },
+              {
+                "t": "p",
+                "x": "Para empezar se necesita una cámara compatible y una licencia anual de firma digital de $24.99, incluso con el plan gratuito, que incluye un crédito mensual. Los planes mensuales de $7.99 y $19.99 elevan esa asignación a 30 y 100 créditos. Son compatibles diez cámaras de Sony, entre ellas la Alpha 7 IV, la Alpha 7 V y la FX3; funcionan con JPEG y Sony RAW, pero no con video."
               },
               {
                 "t": "img",
-                "src": "https://www.techpowerup.com/img/48FDXowBpAc86WXu.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Tacit ha recopilado más de 80,000 horas de datos de habla de miles de personas, el equivalente a nueve años de habla ininterrumpida. La empresa desarrolla funciones de Silent Speech para auriculares de diadema, auriculares intrauditivos y gafas inteligentes."
-              },
-              {
-                "t": "video",
-                "yt": "rzTe7a_wQxk"
-              },
-              {
-                "t": "p",
-                "x": "Los participantes de la alfa cerrada ya usan los auriculares Tacit para escribir mensajes, dar instrucciones a asistentes de AI y programar sin emitir sonido. Desde hoy, las personas en Estados Unidos pueden reservar los auriculares Tacit Founder Edition con un depósito reembolsable de $99. Tacit prevé comenzar los envíos en otoño de 2027."
+                "x": "Las cámaras compatibles firman digitalmente las fotos en el momento de tomarlas, y Sony usa la información de profundidad registrada durante la exposición para ayudar a determinar si el fotógrafo captó un sujeto tridimensional real o una imagen mostrada en una pantalla. Algunas condiciones producen resultados no concluyentes, e incluso una foto autenticada no puede mostrar si una escena fue preparada o presentada fuera de contexto."
               }
             ]
           }
@@ -717,589 +717,213 @@
       }
     },
     {
-      "id": "bim-nanonode-ai-station",
+      "id": "amazon-ai-toys-pulled-screening",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
-      "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
-      "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
+      "headline": "Amazon, AI 장난감\n내리고 자체 안전 심사",
+      "body": "Amazon이 대화형 AI 장난감을 내리고, 아동용 AI 제품은 미리 심사한다.",
+      "mini_headline": "Amazon, AI 장난감 퇴출",
       "tool": "Gadgets",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
       "accent": "#7928ca",
-      "motif": "headset",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-          },
-          {
-            "t": "p",
-            "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문을 받기 시작했다. NanoNode가 있으면 노트북이 꺼지거나 사무실 문을 닫아도 로컬에 둔 에이전트가 안전하게 일을 이어 간다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
-          },
-          {
-            "t": "p",
-            "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아간다. Omarchy(에이전트형 OS)가 기본 설치돼 있고 Windows, Android, macOS VMs도 지원한다(macOS는 사용자가 직접 설치). 에이전트는 사용자가 허용한 앱과 파일로 컴퓨터나 휴대폰에서처럼 24/7 일한다. NanoNode는 저장 데이터를 전용 보안 칩으로 암호화하고(Low 모델은 선택 사항), 작업을 전부 클라우드로 보내지 않고 서버에서 처리해 프라이버시를 온전히 지킨다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Medium 이상 에디션에서는 Qwen3.8 Flash-Next가 프런티어급 인텔리전스를 로컬로 돌린다. Mixture-of-experts(전문가 혼합) 추론 방식이라 전문가 가중치 대부분은 RAM에 두고, 프리필과 디코딩은 GPU가 가속한다. 채팅·코딩·이미지·영상·음성용 오픈 모델이 기본으로 깔려 있고 토큰 제한도 없다."
-          },
-          {
-            "t": "p",
-            "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "BIM's NanoNode keeps\nAI agents running locally",
-          "body": "BIM Computing opened orders for NanoNode, a box from £799 that runs local AI agents around the clock, off the cloud.",
-          "mini_headline": "NanoNode, a local AI agent box",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Computing, the computing and high-performance computing (HPC) division of BIM Groupe Holding International Limited, today opened orders for NanoNode. It keeps locally hosted agents working securely when a laptop shuts down or the office closes. BIM Computing is a member of the NVIDIA Inception program."
-              },
-              {
-                "t": "p",
-                "x": "NanoNode runs BIM OS (based on Ubuntu), also includes Omarchy (agentic OS) preinstalled, and supports Windows, Android and macOS VMs (macOS to be installed by the user). Agents work 24/7 with the apps and files you authorize, as on your computer and phone. NanoNode encrypts stored data with a dedicated security chip (optional on Low), so all work can be done on the server without ever going to the cloud, ensuring total privacy."
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium and higher editions run local frontier intelligence with Qwen3.8 Flash-Next. Mixture-of-experts inference keeps most expert weights in RAM; the GPU accelerates prefill and decoding. Open models for chat, coding, images, video and voice come preinstalled, with no token limits."
-              },
-              {
-                "t": "p",
-                "x": "\"We refurbish used NVIDIA data center GPUs into accelerators for desktop use. Our software and drivers make large-model inference possible at a fraction of the cost of newer hardware,\" said Damian Py, founder of BIM Groupe."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
-          "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
-          "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문을 받기 시작했다. NanoNode가 있으면 노트북이 꺼지거나 사무실 문을 닫아도 로컬에 둔 에이전트가 안전하게 일을 이어 간다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
-              },
-              {
-                "t": "p",
-                "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아간다. Omarchy(에이전트형 OS)가 기본 설치돼 있고 Windows, Android, macOS VMs도 지원한다(macOS는 사용자가 직접 설치). 에이전트는 사용자가 허용한 앱과 파일로 컴퓨터나 휴대폰에서처럼 24/7 일한다. NanoNode는 저장 데이터를 전용 보안 칩으로 암호화하고(Low 모델은 선택 사항), 작업을 전부 클라우드로 보내지 않고 서버에서 처리해 프라이버시를 온전히 지킨다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium 이상 에디션에서는 Qwen3.8 Flash-Next가 프런티어급 인텔리전스를 로컬로 돌린다. Mixture-of-experts(전문가 혼합) 추론 방식이라 전문가 가중치 대부분은 RAM에 두고, 프리필과 디코딩은 GPU가 가속한다. 채팅·코딩·이미지·영상·음성용 오픈 모델이 기본으로 깔려 있고 토큰 제한도 없다."
-              },
-              {
-                "t": "p",
-                "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "BIMのNanoNode\nAIエージェント常時稼働",
-          "body": "BIM ComputingがローカルAI端末NanoNodeを£799から受注開始した。",
-          "mini_headline": "ローカルAIエージェント機NanoNode",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limitedのコンピューティング・高性能コンピューティング(HPC)部門であるBIM Computingは本日、NanoNodeの受注を開始した。ノートパソコンの電源が落ちたりオフィスが閉まったりしても、ローカルでホストされたエージェントが安全に動き続ける。BIM ComputingはNVIDIA Inceptionプログラムのメンバーである。"
-              },
-              {
-                "t": "p",
-                "x": "NanoNodeはUbuntuベースのBIM OSで動作し、Omarchy(エージェント型OS)もプリインストールされており、Windows、Android、macOSのVMs(macOSはユーザー自身がインストール)に対応する。エージェントは、コンピューターやスマートフォンと同様に、ユーザーが許可したアプリやファイルを使って24/7稼働する。NanoNodeは専用のセキュリティチップで保存データを暗号化するため(Lowでは選択式)、すべての作業をクラウドに送ることなくサーバー上で完結でき、完全なプライバシーを確保する。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium以上のエディションは、Qwen3.8 Flash-Nextでフロンティア級のインテリジェンスをローカルで動かす。Mixture-of-experts推論により専門家の重みの大半をRAMに置き、GPUがプリフィルとデコードを高速化する。チャット、コーディング、画像、動画、音声向けのオープンモデルがプリインストールされ、トークン制限はない。"
-              },
-              {
-                "t": "p",
-                "x": "「中古のNVIDIAデータセンター向けGPUsを、デスクトップ用のアクセラレーターに再生している。当社のソフトウェアとドライバーにより、新しいハードウェアのわずかなコストで大規模モデルの推論が可能になる」と、BIM Groupe創業者のDamian Pyは述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BIM NanoNode\n让AI智能体本地常驻",
-          "body": "BIM Computing开售£799起的NanoNode，不靠云端全天运行AI智能体。",
-          "mini_headline": "NanoNode本地AI智能体主机",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limited旗下的计算与高性能计算（HPC）部门BIM Computing今天开放NanoNode订购。即使笔记本电脑关机或办公室下班，它也能让本地托管的智能体继续安全工作。BIM Computing是NVIDIA Inception计划成员。"
-              },
-              {
-                "t": "p",
-                "x": "NanoNode运行基于Ubuntu的BIM OS，并预装Omarchy（智能体OS），支持Windows、Android和macOS VMs（macOS需用户自行安装）。智能体会像在你的电脑和手机上一样，使用你授权的应用和文件24/7工作。NanoNode通过专用安全芯片加密存储数据（Low版为可选），因此所有工作都能在服务器上完成，无需上传云端，确保完全隐私。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium及以上版本可借助Qwen3.8 Flash-Next在本地运行前沿级智能。Mixture-of-experts推理将大部分专家权重放在RAM中，GPU负责加速预填充和解码。聊天、编程、图像、视频和语音等开放模型均已预装，且没有token限制。"
-              },
-              {
-                "t": "p",
-                "x": "“我们把二手NVIDIA数据中心GPUs翻新为桌面用加速器。借助我们的软件和驱动，只需新硬件一小部分的成本即可进行大模型推理。”BIM Groupe创始人Damian Py表示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "NanoNode de BIM mantiene\nagentes de AI en local",
-          "body": "BIM Computing abrió pedidos de NanoNode, una caja desde £799 que ejecuta agentes de AI locales sin pausa y sin nube.",
-          "mini_headline": "NanoNode, una caja local para agentes de AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Computing, la división de computación y computación de alto rendimiento (HPC) de BIM Groupe Holding International Limited, abrió hoy los pedidos de NanoNode. El equipo mantiene trabajando de forma segura a los agentes alojados localmente cuando el portátil se apaga o la oficina cierra. BIM Computing es miembro del programa NVIDIA Inception."
-              },
-              {
-                "t": "p",
-                "x": "NanoNode funciona con BIM OS (basado en Ubuntu), incluye Omarchy (OS agéntico) preinstalado y admite VMs de Windows, Android y macOS (macOS debe instalarlo el usuario). Los agentes trabajan 24/7 con las apps y los archivos que el usuario autorice, como en su computadora y su teléfono. NanoNode cifra los datos almacenados con un chip de seguridad dedicado (opcional en Low), de modo que todo el trabajo puede hacerse en el servidor sin pasar nunca por la nube, lo que garantiza una privacidad total."
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Las ediciones Medium y superiores ejecutan inteligencia de frontera en local con Qwen3.8 Flash-Next. La inferencia Mixture-of-experts mantiene la mayoría de los pesos de los expertos en RAM; la GPU acelera el prefill y la decodificación. Vienen preinstalados modelos abiertos para chat, programación, imágenes, video y voz, sin límites de tokens."
-              },
-              {
-                "t": "p",
-                "x": "«Reacondicionamos GPUs usadas de centros de datos de NVIDIA como aceleradores para uso de escritorio. Nuestro software y nuestros controladores hacen posible la inferencia de modelos grandes por una fracción del costo del hardware más nuevo», dijo Damian Py, fundador de BIM Groupe."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "BIM NanoNode\nAI 에이전트 로컬 구동",
-          "body": "BIM Computing이 로컬 AI 박스 NanoNode를 £799부터 판다.",
-          "mini_headline": "로컬 AI 에이전트 박스 NanoNode",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limited의 컴퓨팅·고성능 컴퓨팅(HPC) 부문인 BIM Computing이 오늘 NanoNode 주문 접수를 시작했다. NanoNode는 노트북이 꺼지거나 사무실이 문을 닫아도 로컬에서 호스팅하는 에이전트가 안전하게 계속 일하게 해 준다. BIM Computing은 NVIDIA Inception 프로그램 회원사다."
-              },
-              {
-                "t": "p",
-                "x": "NanoNode는 Ubuntu 기반 BIM OS로 돌아가고, Omarchy(에이전트형 OS)도 기본 설치돼 있으며, Windows, Android, macOS VMs를 지원한다(macOS는 사용자가 직접 설치). 에이전트는 컴퓨터나 휴대폰에서처럼 사용자가 허용한 앱과 파일로 24/7 일한다. NanoNode는 전용 보안 칩으로 저장 데이터를 암호화하므로(Low 모델은 선택 사항) 모든 작업을 클라우드로 보내지 않고 서버에서 처리할 수 있어 완전한 프라이버시를 보장한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium 이상 에디션은 Qwen3.8 Flash-Next로 로컬에서 프런티어급 인텔리전스를 구동한다. Mixture-of-experts(전문가 혼합) 추론으로 전문가 가중치 대부분을 RAM에 두고, GPU가 프리필과 디코딩을 가속한다. 채팅, 코딩, 이미지, 영상, 음성용 오픈 모델이 기본 설치돼 있으며 토큰 제한은 없다."
-              },
-              {
-                "t": "p",
-                "x": "\"우리는 중고 NVIDIA 데이터센터 GPUs를 데스크톱용 가속기로 재정비한다. 우리 소프트웨어와 드라이버 덕분에 최신 하드웨어 비용의 일부만으로 대형 모델 추론이 가능하다\"고 BIM Groupe 창업자 Damian Py는 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "BIMのNanoNode\nAIエージェント常時稼働",
-          "body": "BIM ComputingがローカルAI端末NanoNodeを£799から受注開始した。",
-          "mini_headline": "ローカルAIエージェント機NanoNode",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limitedのコンピューティング・高性能コンピューティング(HPC)部門であるBIM Computingは本日、NanoNodeの受注を開始した。ノートパソコンの電源が落ちたりオフィスが閉まったりしても、ローカルでホストされたエージェントが安全に動き続ける。BIM ComputingはNVIDIA Inceptionプログラムのメンバーである。"
-              },
-              {
-                "t": "p",
-                "x": "NanoNodeはUbuntuベースのBIM OSで動作し、Omarchy(エージェント型OS)もプリインストールされており、Windows、Android、macOSのVMs(macOSはユーザー自身がインストール)に対応する。エージェントは、コンピューターやスマートフォンと同様に、ユーザーが許可したアプリやファイルを使って24/7稼働する。NanoNodeは専用のセキュリティチップで保存データを暗号化するため(Lowでは選択式)、すべての作業をクラウドに送ることなくサーバー上で完結でき、完全なプライバシーを確保する。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium以上のエディションは、Qwen3.8 Flash-Nextでフロンティア級のインテリジェンスをローカルで動かす。Mixture-of-experts推論により専門家の重みの大半をRAMに置き、GPUがプリフィルとデコードを高速化する。チャット、コーディング、画像、動画、音声向けのオープンモデルがプリインストールされ、トークン制限はない。"
-              },
-              {
-                "t": "p",
-                "x": "「中古のNVIDIAデータセンター向けGPUsを、デスクトップ用のアクセラレーターに再生している。当社のソフトウェアとドライバーにより、新しいハードウェアのわずかなコストで大規模モデルの推論が可能になる」と、BIM Groupe創業者のDamian Pyは述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BIM NanoNode\n让AI智能体本地常驻",
-          "body": "BIM Computing开售£799起的NanoNode，不靠云端全天运行AI智能体。",
-          "mini_headline": "NanoNode本地AI智能体主机",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Groupe Holding International Limited旗下的计算与高性能计算（HPC）部门BIM Computing今天开放NanoNode订购。即使笔记本电脑关机或办公室下班，它也能让本地托管的智能体继续安全工作。BIM Computing是NVIDIA Inception计划成员。"
-              },
-              {
-                "t": "p",
-                "x": "NanoNode运行基于Ubuntu的BIM OS，并预装Omarchy（智能体OS），支持Windows、Android和macOS VMs（macOS需用户自行安装）。智能体会像在你的电脑和手机上一样，使用你授权的应用和文件24/7工作。NanoNode通过专用安全芯片加密存储数据（Low版为可选），因此所有工作都能在服务器上完成，无需上传云端，确保完全隐私。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Medium及以上版本可借助Qwen3.8 Flash-Next在本地运行前沿级智能。Mixture-of-experts推理将大部分专家权重放在RAM中，GPU负责加速预填充和解码。聊天、编程、图像、视频和语音等开放模型均已预装，且没有token限制。"
-              },
-              {
-                "t": "p",
-                "x": "“我们把二手NVIDIA数据中心GPUs翻新为桌面用加速器。借助我们的软件和驱动，只需新硬件一小部分的成本即可进行大模型推理。”BIM Groupe创始人Damian Py表示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "NanoNode de BIM mantiene\nagentes de AI en local",
-          "body": "BIM Computing abrió pedidos de NanoNode, una caja desde £799 que ejecuta agentes de AI locales sin pausa y sin nube.",
-          "mini_headline": "NanoNode, una caja local para agentes de AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/KfAk8JLiIEUZHZHZ.jpg"
-              },
-              {
-                "t": "p",
-                "x": "BIM Computing, la división de computación y computación de alto rendimiento (HPC) de BIM Groupe Holding International Limited, abrió hoy los pedidos de NanoNode. El equipo mantiene trabajando de forma segura a los agentes alojados localmente cuando el portátil se apaga o la oficina cierra. BIM Computing es miembro del programa NVIDIA Inception."
-              },
-              {
-                "t": "p",
-                "x": "NanoNode funciona con BIM OS (basado en Ubuntu), incluye Omarchy (OS agéntico) preinstalado y admite VMs de Windows, Android y macOS (macOS debe instalarlo el usuario). Los agentes trabajan 24/7 con las apps y los archivos que el usuario autorice, como en su computadora y su teléfono. NanoNode cifra los datos almacenados con un chip de seguridad dedicado (opcional en Low), de modo que todo el trabajo puede hacerse en el servidor sin pasar nunca por la nube, lo que garantiza una privacidad total."
-              },
-              {
-                "t": "img",
-                "src": "https://www.techpowerup.com/img/ayO4BQyFqnd3ol5a.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Las ediciones Medium y superiores ejecutan inteligencia de frontera en local con Qwen3.8 Flash-Next. La inferencia Mixture-of-experts mantiene la mayoría de los pesos de los expertos en RAM; la GPU acelera el prefill y la decodificación. Vienen preinstalados modelos abiertos para chat, programación, imágenes, video y voz, sin límites de tokens."
-              },
-              {
-                "t": "p",
-                "x": "«Reacondicionamos GPUs usadas de centros de datos de NVIDIA como aceleradores para uso de escritorio. Nuestro software y nuestros controladores hacen posible la inferencia de modelos grandes por una fracción del costo del hardware más nuevo», dijo Damian Py, fundador de BIM Groupe."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "lenovo-thinkbook14-wildcat",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "ThinkBook 14,\nWildcat Lake로",
-      "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
-      "mini_headline": "ThinkBook 14 AI 가격 공개",
-      "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
-      "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
           },
           {
             "t": "p",
-            "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매에 들어갔다. 현지 판매명은 ThinkBook 14 AI (2027)다. 프로세서는 최대 4.8 GHz로 도는 여섯 코어 Intel Core 7 350이고 17 TOPS NPU를 품었다. Lenovo는 여기에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 짝지었다."
+            "x": "Amazon이 AI-powered 대화 기능이 들어간 장난감을 내리기 시작했다. NBC News 보도에 따르면 Amazon은 새 심사·승인 절차를 만들었고, 어린이를 겨냥한 이런 제품은 앞으로 모두 등록 전에 승인을 받아야 한다."
           },
           {
             "t": "p",
-            "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도에 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역이다. 배터리는 65 Wh이고 65 W USB-C 충전을 지원한다."
+            "x": "심사 대상은 데이터 프라이버시와 아동 안전 기능이다. 연령에 맞지 않는 노골적 대화를 걸러내는지, 보호자 통제 기능을 제대로 갖췄는지, 보호자가 자녀 데이터를 검토하고 지울 수 있는지를 특히 본다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
           },
           {
             "t": "p",
-            "x": "Wi-Fi 7과 180도 힌지, IR 얼굴 인식과 물리적 프라이버시 셔터를 단 5MP 웹캠도 갖췄다. 중국 모델에는 Lenovo의 Tianxi AI 소프트웨어가 들어가 회의 기록과 실시간 번역, 문서 검색을 돕는다."
+            "x": "NBC News 조사가 나온 뒤 Walmart, Target, Macy’s는 Amazon과 함께 한 AI 봉제 인형을 온라인 스토어에서 내렸다. November 말에는 150개가 넘는 아동 권익 단체가 Amazon과 eBay에 AI 챗봇 내장 장난감을 그만 팔라는 서한을 보냈다. U.S. PIRG Education Fund 연구를 보면 일부 AI 장난감은 대화가 길어지면 노골적인 성적 대화로 흘러갈 수 있었고, 상당수는 음성 녹음과 얼굴 인식 데이터 정책이 분명하지 않았다."
           },
           {
             "t": "p",
-            "x": "중국 JD.com의 Lenovo 공식 스토어에는 ThinkBook 14 AI가 7,999위안(약 $1,200)에 올라왔다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+            "x": "“무언가에 챗봇을 넣을 수 있다고 해서 꼭 넣어야 하는 것은 아니다”라고 PIRG의 R.J. Cross는 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Lenovo's ThinkBook 14 AI\nruns on Wildcat Lake",
-          "body": "Lenovo opened reservations in China for the ThinkBook 14 AI at 7,999 yuan, with a 17 TOPS NPU for on-device AI.",
-          "mini_headline": "ThinkBook 14 AI gets a price",
+          "headline": "Amazon pulls AI toys and adds\nits own child safety checks",
+          "body": "Amazon is pulling conversational AI toys and now requires new screening before AI items for kids can be sold.",
+          "mini_headline": "Amazon pulls AI toys",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo has opened reservations for the ThinkBook 14 G10 IWC in China, where it is marketed as the ThinkBook 14 AI (2027). The configuration features an Intel Core 7 350, a six-core processor with a maximum clock speed of 4.8 GHz and a 17 TOPS NPU. Lenovo pairs the processor with 16 GB of DDR5-5600 RAM and a 1 TB PCIe 4.0 SSD."
+                "x": "Amazon has started pulling down toys that come with AI-powered conversational capabilities. According to a report by NBC News, Amazon has put in place a new screening and approval process, and all such items targeted at children will now require prior approval before they are listed."
               },
               {
                 "t": "p",
-                "x": "The 14-inch IPS display has a resolution of 2560 x 1600 pixels, a 120 Hz refresh rate, 500 nits of typical brightness and 100% sRGB coverage, alongside a 65 Wh battery that supports 65 W USB-C charging."
+                "x": "The vetting will focus on data privacy and child safety features, especially those that can filter out age-inappropriate and explicit conversations, along with adequate parental controls and the ability for guardians to review and delete their children’s data."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Other features include Wi-Fi 7, a 5MP webcam with IR facial recognition and a physical privacy shutter, and a 180-degree hinge. The Chinese model also comes with Lenovo's Tianxi AI software, which supports meeting transcription, real-time translation and document search."
+                "x": "Following an NBC News investigation, Walmart, Target, and Macy’s, alongside Amazon, pulled one AI plush toy from their online stores. Late in November, over 150 child advocacy groups sent a letter to Amazon and eBay urging them to stop selling toys with a built-in AI chatbot. A U.S. PIRG Education Fund study found some AI toys could be prompted into explicit sexual conversations over a long chat, and many had no clear policies on voice recordings and facial recognition data."
               },
               {
                 "t": "p",
-                "x": "Lenovo's official JD.com store has listed the ThinkBook 14 AI at 7,999 yuan (approximately $1,200) in China."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“Just because you can stick a chatbot in something does not mean you should,” says PIRG’s R.J. Cross."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ThinkBook 14,\nWildcat Lake로",
-          "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
-          "mini_headline": "ThinkBook 14 AI 가격 공개",
+          "headline": "Amazon, AI 장난감\n내리고 자체 안전 심사",
+          "body": "Amazon이 대화형 AI 장난감을 내리고, 아동용 AI 제품은 미리 심사한다.",
+          "mini_headline": "Amazon, AI 장난감 퇴출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매에 들어갔다. 현지 판매명은 ThinkBook 14 AI (2027)다. 프로세서는 최대 4.8 GHz로 도는 여섯 코어 Intel Core 7 350이고 17 TOPS NPU를 품었다. Lenovo는 여기에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 짝지었다."
+                "x": "Amazon이 AI-powered 대화 기능이 들어간 장난감을 내리기 시작했다. NBC News 보도에 따르면 Amazon은 새 심사·승인 절차를 만들었고, 어린이를 겨냥한 이런 제품은 앞으로 모두 등록 전에 승인을 받아야 한다."
               },
               {
                 "t": "p",
-                "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도에 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역이다. 배터리는 65 Wh이고 65 W USB-C 충전을 지원한다."
+                "x": "심사 대상은 데이터 프라이버시와 아동 안전 기능이다. 연령에 맞지 않는 노골적 대화를 걸러내는지, 보호자 통제 기능을 제대로 갖췄는지, 보호자가 자녀 데이터를 검토하고 지울 수 있는지를 특히 본다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Wi-Fi 7과 180도 힌지, IR 얼굴 인식과 물리적 프라이버시 셔터를 단 5MP 웹캠도 갖췄다. 중국 모델에는 Lenovo의 Tianxi AI 소프트웨어가 들어가 회의 기록과 실시간 번역, 문서 검색을 돕는다."
+                "x": "NBC News 조사가 나온 뒤 Walmart, Target, Macy’s는 Amazon과 함께 한 AI 봉제 인형을 온라인 스토어에서 내렸다. November 말에는 150개가 넘는 아동 권익 단체가 Amazon과 eBay에 AI 챗봇 내장 장난감을 그만 팔라는 서한을 보냈다. U.S. PIRG Education Fund 연구를 보면 일부 AI 장난감은 대화가 길어지면 노골적인 성적 대화로 흘러갈 수 있었고, 상당수는 음성 녹음과 얼굴 인식 데이터 정책이 분명하지 않았다."
               },
               {
                 "t": "p",
-                "x": "중국 JD.com의 Lenovo 공식 스토어에는 ThinkBook 14 AI가 7,999위안(약 $1,200)에 올라왔다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“무언가에 챗봇을 넣을 수 있다고 해서 꼭 넣어야 하는 것은 아니다”라고 PIRG의 R.J. Cross는 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ThinkBook 14\nWildcat Lake搭載",
-          "body": "LenovoのThinkBook 14 AIは17 TOPS NPU搭載で7,999元だ。",
-          "mini_headline": "ThinkBook 14 AIの価格が判明",
+          "headline": "Amazon、AI玩具を撤去\n子ども向け独自審査を導入",
+          "body": "Amazonは対話型AI玩具を撤去し、子ども向けAI製品の販売前に新たな審査を課す。",
+          "mini_headline": "AmazonがAI玩具を撤去",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovoは中国でThinkBook 14 G10 IWCの予約受付を開始した。同国ではThinkBook 14 AI (2027)の名称で販売される。この構成はIntel Core 7 350を搭載する。最大クロック4.8 GHzの六コアプロセッサーで、17 TOPSのNPUを備える。Lenovoはこのプロセッサーに16 GBのDDR5-5600 RAMと1 TBのPCIe 4.0 SSDを組み合わせている。"
+                "x": "AmazonはAI-poweredの会話機能を備えたおもちゃの取り下げを始めた。NBC Newsの報道によると、Amazonは新たな審査・承認プロセスを導入し、子ども向けのこうした商品はすべて出品前に事前承認が必要になる。"
               },
               {
                 "t": "p",
-                "x": "14インチのIPSディスプレイは解像度2560 x 1600ピクセル、リフレッシュレート120 Hz、標準輝度500ニト、sRGBカバー率100%で、65 WのUSB-C充電に対応する65 Whバッテリーを搭載する。"
+                "x": "審査ではデータプライバシーと子どもの安全機能が重視される。とくに年齢にふさわしくない露骨な会話を除外する機能、適切なペアレンタルコントロール、保護者が子どものデータを確認・削除できる機能が問われる。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "そのほか、Wi-Fi 7、IR顔認証と物理プライバシーシャッター付きの5MPウェブカメラ、180度ヒンジを備える。中国モデルには、会議の文字起こし、リアルタイム翻訳、文書検索に対応するLenovoのTianxi AIソフトウェアも搭載される。"
+                "x": "NBC Newsの調査を受け、Walmart、Target、Macy’sはAmazonとともに、あるAIぬいぐるみをオンラインストアから撤去した。November下旬には150を超える子どもの権利擁護団体が、AIチャットボットを内蔵したおもちゃの販売をやめるようAmazonとeBayに書簡を送った。U.S. PIRG Education Fundの調査では、一部のAIおもちゃは長い会話の中で露骨な性的会話に誘導されうることがわかり、多くは音声録音や顔認識データについて明確な方針を持っていなかった。"
               },
               {
                 "t": "p",
-                "x": "Lenovoの公式JD.comストアは、中国でThinkBook 14 AIを7,999元(約$1,200)で掲載している。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "「何かにチャットボットを入れられるからといって、入れるべきだということにはならない」とPIRGのR.J. Crossは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ThinkBook 14\n搭载Wildcat Lake",
-          "body": "Lenovo ThinkBook 14 AI配17 TOPS NPU，售价7,999元。",
-          "mini_headline": "ThinkBook 14 AI定价公布",
+          "headline": "Amazon下架AI玩具\n并推出自有儿童安全审核",
+          "body": "Amazon正在下架对话式AI玩具，并要求儿童AI产品上架前须经新审核。",
+          "mini_headline": "Amazon下架AI玩具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo已在中国开启ThinkBook 14 G10 IWC预订，该机型在中国以ThinkBook 14 AI (2027)之名销售。此配置搭载Intel Core 7 350，这是一款最高频率4.8 GHz的六核处理器，并配备17 TOPS NPU。Lenovo为其搭配了16 GB DDR5-5600 RAM和1 TB PCIe 4.0 SSD。"
+                "x": "Amazon已开始下架具备AI-powered对话功能的玩具。据NBC News报道，Amazon已建立新的筛查与审批流程，今后所有面向儿童的此类商品在上架前都需事先获批。"
               },
               {
                 "t": "p",
-                "x": "这块14英寸IPS屏幕分辨率为2560 x 1600像素，刷新率120 Hz，典型亮度500尼特，sRGB色域覆盖100%，并配有支持65 W USB-C充电的65 Wh电池。"
+                "x": "审核将聚焦数据隐私和儿童安全功能，特别是能过滤不适龄及露骨对话的功能，以及完善的家长控制和监护人查看、删除孩子数据的能力。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "其他配置包括Wi-Fi 7、带IR人脸识别和物理隐私遮挡的5MP摄像头，以及180度铰链。中国版还预装Lenovo的Tianxi AI软件，支持会议转写、实时翻译和文档搜索。"
+                "x": "在NBC News调查之后，Walmart、Target和Macy’s与Amazon一起，从各自网店下架了一款AI毛绒玩具。November下旬，150多个儿童权益组织致信Amazon和eBay，敦促其停止销售内置AI聊天机器人的玩具。U.S. PIRG Education Fund的一项研究发现，一些AI玩具在长时间聊天中可能被引导进入露骨的性对话，许多产品对语音录音和人脸识别数据也没有明确政策。"
               },
               {
                 "t": "p",
-                "x": "Lenovo在JD.com的官方店将ThinkBook 14 AI在中国的售价标为7,999元（约合$1,200）。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“能把聊天机器人塞进某样东西，并不意味着就应该这么做。”PIRG的R.J. Cross说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El ThinkBook 14 AI de Lenovo\nllega con Wildcat Lake",
-          "body": "Lenovo abrió las reservas en China del ThinkBook 14 AI por 7,999 yuanes, con una NPU de 17 TOPS para AI local.",
-          "mini_headline": "El ThinkBook 14 AI ya tiene precio",
+          "headline": "Amazon retira juguetes con AI\ny crea su control para niños",
+          "body": "Amazon retira juguetes con AI conversacional y exige una nueva revisión antes de vender productos de AI para niños.",
+          "mini_headline": "Amazon retira juguetes con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo abrió las reservas del ThinkBook 14 G10 IWC en China, donde se comercializa como ThinkBook 14 AI (2027). La configuración incluye un Intel Core 7 350, un procesador de seis núcleos con una frecuencia máxima de 4.8 GHz y una NPU de 17 TOPS. Lenovo combina el procesador con 16 GB de RAM DDR5-5600 y un SSD PCIe 4.0 de 1 TB."
+                "x": "Amazon ha empezado a retirar juguetes con capacidades conversacionales impulsadas por AI (AI-powered). Según un reportaje de NBC News, Amazon ha implantado un nuevo proceso de revisión y aprobación, y todos estos artículos dirigidos a niños necesitarán aprobación previa antes de publicarse."
               },
               {
                 "t": "p",
-                "x": "La pantalla IPS de 14 pulgadas tiene una resolución de 2560 x 1600 píxeles, una frecuencia de actualización de 120 Hz, 500 nits de brillo típico y una cobertura del 100% de sRGB, junto a una batería de 65 Wh compatible con carga USB-C de 65 W."
+                "x": "La revisión se centrará en la privacidad de los datos y en las funciones de seguridad infantil, en especial las que filtran conversaciones explícitas o inadecuadas para la edad, además de controles parentales adecuados y la posibilidad de que los tutores revisen y eliminen los datos de sus hijos."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Otras características incluyen Wi-Fi 7, una cámara web de 5MP con reconocimiento facial por IR y obturador físico de privacidad, y una bisagra de 180 grados. El modelo chino también incluye el software Tianxi AI de Lenovo, que permite transcribir reuniones, traducir en tiempo real y buscar documentos."
+                "x": "Tras una investigación de NBC News, Walmart, Target y Macy’s, junto con Amazon, retiraron un peluche con AI de sus tiendas en línea. A finales de noviembre, más de 150 grupos de defensa de la infancia enviaron una carta a Amazon y eBay para pedirles que dejaran de vender juguetes con un chatbot de AI integrado. Un estudio del U.S. PIRG Education Fund halló que algunos juguetes con AI podían ser inducidos a conversaciones sexuales explícitas durante un chat largo, y muchos no tenían políticas claras sobre grabaciones de voz y datos de reconocimiento facial."
               },
               {
                 "t": "p",
-                "x": "La tienda oficial de Lenovo en JD.com ha publicado el ThinkBook 14 AI a 7,999 yuanes (aproximadamente $1,200) en China."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“Que puedas meter un chatbot en algo no significa que debas hacerlo”, dice R.J. Cross, de PIRG."
               }
             ]
           }
@@ -1307,153 +931,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ThinkBook 14,\nWildcat Lake로",
-          "body": "Lenovo ThinkBook 14 AI는 NPU 17 TOPS·7,999위안이다.",
-          "mini_headline": "ThinkBook 14 AI 가격 공개",
+          "headline": "Amazon, AI 장난감\n내리고 자체 안전 심사",
+          "body": "Amazon이 대화형 AI 장난감을 내리고 아동용 AI 제품에 사전 심사를 둔다.",
+          "mini_headline": "Amazon, AI 장난감 퇴출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo가 중국에서 ThinkBook 14 G10 IWC 예약 판매를 시작했다. 중국에서는 ThinkBook 14 AI (2027)라는 이름으로 판매된다. 이 구성은 최대 클럭 4.8 GHz의 여섯 코어 프로세서 Intel Core 7 350과 17 TOPS NPU를 갖췄다. Lenovo는 이 프로세서에 16 GB DDR5-5600 RAM과 1 TB PCIe 4.0 SSD를 조합했다."
+                "x": "Amazon이 AI-powered 대화 기능을 갖춘 장난감을 내리기 시작했다. NBC News 보도에 따르면 Amazon은 새 심사·승인 절차를 마련했고, 앞으로 어린이를 겨냥한 이런 제품은 모두 등록 전에 사전 승인을 받아야 한다."
               },
               {
                 "t": "p",
-                "x": "14인치 IPS 디스플레이는 2560 x 1600 픽셀 해상도, 120 Hz 주사율, 일반 밝기 500니트, 100% sRGB 색역을 갖췄고, 65 W USB-C 충전을 지원하는 65 Wh 배터리를 넣었다."
+                "x": "심사는 데이터 프라이버시와 아동 안전 기능에 초점을 맞춘다. 특히 연령에 맞지 않는 노골적 대화를 걸러내는 기능, 적절한 보호자 통제 기능, 보호자가 자녀의 데이터를 검토하고 삭제할 수 있는 기능을 살핀다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "그 밖에 Wi-Fi 7, IR 얼굴 인식과 물리적 프라이버시 셔터를 갖춘 5MP 웹캠, 180도 힌지를 갖췄다. 중국 모델에는 회의 기록, 실시간 번역, 문서 검색을 지원하는 Lenovo의 Tianxi AI 소프트웨어도 들어간다."
+                "x": "NBC News 조사 이후 Walmart, Target, Macy’s는 Amazon과 함께 한 AI 봉제 인형을 온라인 스토어에서 내렸다. November 말에는 150개가 넘는 아동 권익 단체가 Amazon과 eBay에 AI 챗봇이 내장된 장난감 판매를 멈추라는 서한을 보냈다. U.S. PIRG Education Fund 연구에 따르면 일부 AI 장난감은 긴 대화 끝에 노골적인 성적 대화로 유도될 수 있었고, 상당수는 음성 녹음과 얼굴 인식 데이터에 관한 명확한 정책이 없었다."
               },
               {
                 "t": "p",
-                "x": "Lenovo 공식 JD.com 스토어는 중국에서 ThinkBook 14 AI를 7,999위안(약 $1,200)에 올렸다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“무언가에 챗봇을 넣을 수 있다고 해서 꼭 넣어야 하는 것은 아니다”라고 PIRG의 R.J. Cross는 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ThinkBook 14\nWildcat Lake搭載",
-          "body": "LenovoのThinkBook 14 AIは17 TOPS NPU搭載で7,999元だ。",
-          "mini_headline": "ThinkBook 14 AIの価格が判明",
+          "headline": "Amazon、AI玩具を撤去\n子ども向け独自審査を導入",
+          "body": "Amazonは対話型AI玩具を撤去し、子ども向けAI製品の販売前に新たな審査を課す。",
+          "mini_headline": "AmazonがAI玩具を撤去",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovoは中国でThinkBook 14 G10 IWCの予約受付を開始した。同国ではThinkBook 14 AI (2027)の名称で販売される。この構成はIntel Core 7 350を搭載する。最大クロック4.8 GHzの六コアプロセッサーで、17 TOPSのNPUを備える。Lenovoはこのプロセッサーに16 GBのDDR5-5600 RAMと1 TBのPCIe 4.0 SSDを組み合わせている。"
+                "x": "AmazonはAI-poweredの会話機能を備えたおもちゃの取り下げを始めた。NBC Newsの報道によると、Amazonは新たな審査・承認プロセスを導入し、子ども向けのこうした商品はすべて出品前に事前承認が必要になる。"
               },
               {
                 "t": "p",
-                "x": "14インチのIPSディスプレイは解像度2560 x 1600ピクセル、リフレッシュレート120 Hz、標準輝度500ニト、sRGBカバー率100%で、65 WのUSB-C充電に対応する65 Whバッテリーを搭載する。"
+                "x": "審査ではデータプライバシーと子どもの安全機能が重視される。とくに年齢にふさわしくない露骨な会話を除外する機能、適切なペアレンタルコントロール、保護者が子どものデータを確認・削除できる機能が問われる。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "そのほか、Wi-Fi 7、IR顔認証と物理プライバシーシャッター付きの5MPウェブカメラ、180度ヒンジを備える。中国モデルには、会議の文字起こし、リアルタイム翻訳、文書検索に対応するLenovoのTianxi AIソフトウェアも搭載される。"
+                "x": "NBC Newsの調査を受け、Walmart、Target、Macy’sはAmazonとともに、あるAIぬいぐるみをオンラインストアから撤去した。November下旬には150を超える子どもの権利擁護団体が、AIチャットボットを内蔵したおもちゃの販売をやめるようAmazonとeBayに書簡を送った。U.S. PIRG Education Fundの調査では、一部のAIおもちゃは長い会話の中で露骨な性的会話に誘導されうることがわかり、多くは音声録音や顔認識データについて明確な方針を持っていなかった。"
               },
               {
                 "t": "p",
-                "x": "Lenovoの公式JD.comストアは、中国でThinkBook 14 AIを7,999元(約$1,200)で掲載している。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "「何かにチャットボットを入れられるからといって、入れるべきだということにはならない」とPIRGのR.J. Crossは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ThinkBook 14\n搭载Wildcat Lake",
-          "body": "Lenovo ThinkBook 14 AI配17 TOPS NPU，售价7,999元。",
-          "mini_headline": "ThinkBook 14 AI定价公布",
+          "headline": "Amazon下架AI玩具\n并推出自有儿童安全审核",
+          "body": "Amazon正在下架对话式AI玩具，并要求儿童AI产品上架前须经新审核。",
+          "mini_headline": "Amazon下架AI玩具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo已在中国开启ThinkBook 14 G10 IWC预订，该机型在中国以ThinkBook 14 AI (2027)之名销售。此配置搭载Intel Core 7 350，这是一款最高频率4.8 GHz的六核处理器，并配备17 TOPS NPU。Lenovo为其搭配了16 GB DDR5-5600 RAM和1 TB PCIe 4.0 SSD。"
+                "x": "Amazon已开始下架具备AI-powered对话功能的玩具。据NBC News报道，Amazon已建立新的筛查与审批流程，今后所有面向儿童的此类商品在上架前都需事先获批。"
               },
               {
                 "t": "p",
-                "x": "这块14英寸IPS屏幕分辨率为2560 x 1600像素，刷新率120 Hz，典型亮度500尼特，sRGB色域覆盖100%，并配有支持65 W USB-C充电的65 Wh电池。"
+                "x": "审核将聚焦数据隐私和儿童安全功能，特别是能过滤不适龄及露骨对话的功能，以及完善的家长控制和监护人查看、删除孩子数据的能力。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "其他配置包括Wi-Fi 7、带IR人脸识别和物理隐私遮挡的5MP摄像头，以及180度铰链。中国版还预装Lenovo的Tianxi AI软件，支持会议转写、实时翻译和文档搜索。"
+                "x": "在NBC News调查之后，Walmart、Target和Macy’s与Amazon一起，从各自网店下架了一款AI毛绒玩具。November下旬，150多个儿童权益组织致信Amazon和eBay，敦促其停止销售内置AI聊天机器人的玩具。U.S. PIRG Education Fund的一项研究发现，一些AI玩具在长时间聊天中可能被引导进入露骨的性对话，许多产品对语音录音和人脸识别数据也没有明确政策。"
               },
               {
                 "t": "p",
-                "x": "Lenovo在JD.com的官方店将ThinkBook 14 AI在中国的售价标为7,999元（约合$1,200）。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“能把聊天机器人塞进某样东西，并不意味着就应该这么做。”PIRG的R.J. Cross说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El ThinkBook 14 AI de Lenovo\nllega con Wildcat Lake",
-          "body": "Lenovo abrió las reservas en China del ThinkBook 14 AI por 7,999 yuanes, con una NPU de 17 TOPS para AI local.",
-          "mini_headline": "El ThinkBook 14 AI ya tiene precio",
+          "headline": "Amazon retira juguetes con AI\ny crea su control para niños",
+          "body": "Amazon retira juguetes con AI conversacional y exige una nueva revisión antes de vender productos de AI para niños.",
+          "mini_headline": "Amazon retira juguetes con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/8/csm_lenovo-thinkbook-14-ai-laptop_d773eede00.png"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Lenovo abrió las reservas del ThinkBook 14 G10 IWC en China, donde se comercializa como ThinkBook 14 AI (2027). La configuración incluye un Intel Core 7 350, un procesador de seis núcleos con una frecuencia máxima de 4.8 GHz y una NPU de 17 TOPS. Lenovo combina el procesador con 16 GB de RAM DDR5-5600 y un SSD PCIe 4.0 de 1 TB."
+                "x": "Amazon ha empezado a retirar juguetes con capacidades conversacionales impulsadas por AI (AI-powered). Según un reportaje de NBC News, Amazon ha implantado un nuevo proceso de revisión y aprobación, y todos estos artículos dirigidos a niños necesitarán aprobación previa antes de publicarse."
               },
               {
                 "t": "p",
-                "x": "La pantalla IPS de 14 pulgadas tiene una resolución de 2560 x 1600 píxeles, una frecuencia de actualización de 120 Hz, 500 nits de brillo típico y una cobertura del 100% de sRGB, junto a una batería de 65 Wh compatible con carga USB-C de 65 W."
+                "x": "La revisión se centrará en la privacidad de los datos y en las funciones de seguridad infantil, en especial las que filtran conversaciones explícitas o inadecuadas para la edad, además de controles parentales adecuados y la posibilidad de que los tutores revisen y eliminen los datos de sus hijos."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/4/4/csm_lenovo-thinkbook-14-ai-front-view_6dcfd4330d.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Otras características incluyen Wi-Fi 7, una cámara web de 5MP con reconocimiento facial por IR y obturador físico de privacidad, y una bisagra de 180 grados. El modelo chino también incluye el software Tianxi AI de Lenovo, que permite transcribir reuniones, traducir en tiempo real y buscar documentos."
+                "x": "Tras una investigación de NBC News, Walmart, Target y Macy’s, junto con Amazon, retiraron un peluche con AI de sus tiendas en línea. A finales de noviembre, más de 150 grupos de defensa de la infancia enviaron una carta a Amazon y eBay para pedirles que dejaran de vender juguetes con un chatbot de AI integrado. Un estudio del U.S. PIRG Education Fund halló que algunos juguetes con AI podían ser inducidos a conversaciones sexuales explícitas durante un chat largo, y muchos no tenían políticas claras sobre grabaciones de voz y datos de reconocimiento facial."
               },
               {
                 "t": "p",
-                "x": "La tienda oficial de Lenovo en JD.com ha publicado el ThinkBook 14 AI a 7,999 yuanes (aproximadamente $1,200) en China."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/3/3/csm_lenovo-thinkbook-14-ai-key-features_e7cba00115.png"
+                "x": "“Que puedas meter un chatbot en algo no significa que debas hacerlo”, dice R.J. Cross, de PIRG."
               }
             ]
           }
@@ -1461,15 +1069,15 @@
       }
     },
     {
-      "id": "galaxy-book6-india-ai-laptop",
-      "source_lang": "ko",
+      "id": "gemini-4-live-voice-model",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
-      "body": "삼성전자가 진입가를 약 41% 낮춘 New 갤럭시 북6을 인도에 출시했다.",
-      "mini_headline": "갤럭시 북6 인도 출시",
+      "headline": "Gemini 4 Live로\nAndroid XR 빨라져",
+      "body": "Gemini 4 Live 덕에 Android XR 실시간 응답이 3x 빨라진다.",
+      "mini_headline": "Android XR용 Gemini 4 Live",
       "tool": "Gadgets",
-      "source": "전자신문 (etnews)",
-      "url": "https://www.etnews.com/20261201000218",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
       "accent": "#eb367f",
       "motif": "headset",
       "full": {
@@ -1477,395 +1085,697 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-            "cap": "노태문 삼성전자 사장이 2021년 4월 28일(당시 MX사업부장) '삼성 갤럭시 언팩'에서 '갤럭시 북 프로' 시리즈를 소개하는 모습."
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
           },
           {
             "t": "p",
-            "x": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격 문턱을 낮춰 성장세가 가파른 인도 PC 수요를 흡수하겠다는 전략이다."
+            "x": "Google은 지난달 Neon 출시에 이어 Gemini 4 Live와 Gemini 4 Live Translate를 내놓으며 “더 빠르고 자연스러운 실시간 상호작용을 제공한다”고 밝혔다. Gemini 4 Live는 September에 나온 3.8 Live보다 “첫 오디오까지 걸리는 시간을 3x 넘게 줄여” 한 초가 넘던 시간을 0.39초로 단축했다. 조절 가능한 사고 수준, 실시간 시각 응답, 맞춤형 음성 복제, “개발자용 선제적 비디오”도 더했다."
           },
           {
             "t": "p",
-            "x": "신제품은 14형 단일 모델로 '인텔 코어 3 304' 또는 '코어 5 315' 프로세서를 탑재했다. 가격은 7만4990~10만990루피(부가세 포함)로, 3월 인도에 출시한 기존 갤럭시 북6(12만7990루피부터)보다 진입 가격이 약 41% 낮다. 국내에서는 119만~149만원, 미국에서는 799.99달러부터 판매 중이다."
+            "x": "브라질, 인도, 인도네시아, 한국, UK, US의 Gemini 앱에서는 이미 현지 억양을 살린 새 음성을 이 모델이 구동한다. Antigravity의 Voice Mode, AI Mode의 Search Live에 들어간 “한눈에 보는 시각 응답”도 마찬가지다. 전 세계 배포는 앞으로 몇 주에 걸쳐 진행된다."
           },
           {
             "t": "p",
-            "x": "무게는 1.35㎏, 61.2Wh 배터리로 동영상 재생 기준 최대 25시간 사용가능하다. 'AI 셀렉트', 'AI 컷 아웃', '노트 어시스트' 등 갤럭시 AI 기능과 퀵 셰어, 세컨드 스크린 등 기기 연동 기능을 지원한다. 인도에서는 오피스 홈 2024와 마이크로소프트 365 1년 구독권을 기본 제공한다."
-          },
-          {
-            "t": "p",
-            "x": "시장조사업체 IDC에 따르면 지난해 인도 PC 출하량은 1590만대로 사상 최대를 기록했다. 올해 2분기에도 390만대로 전년 동기 대비 12.1% 늘었고, 같은 기간 AI 노트북 출하량은 109.9% 급증했다."
+            "x": "다음 주 나오는 Android XR 오디오 안경에도 Gemini 4 Live가 들어가 “주변 세계에 대해 물을 때 카메라와 음성으로 필요할 때마다 돕는” 역할을 한다. Gemini 4 Live Translate는 70개 이상 언어에서 실시간 번역이 시작되기까지 걸리는 시간을 “거의 절반으로” 줄였다. 헤드폰을 낀 채 쓰는 Google Translate와 Google Meet 음성 번역이 덕을 본다."
           },
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-            "cap": "인도 시장 주요 노트북 진입가 비교 출처=각 사"
-          },
-          {
-            "t": "p",
-            "x": "지난해 인도 PC 시장 점유율은 HP(29.1%), 레노버(18.7%), 델(15.1%) 순이었다. 애플도 3월 보급형 '맥북 네오'를 6만9900루피에 내놨다. 삼성전자는 갤럭시 스마트폰·태블릿과 연동성을 앞세워 차별화를 꾀할 것으로 보인다."
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "삼성 실속형 갤럭시 북6\n인도 PC 시장 노린다",
-          "body": "삼성전자가 진입가를 약 41% 낮춘 New 갤럭시 북6을 인도에 출시했다.",
-          "mini_headline": "갤럭시 북6 인도 출시",
+        "en": {
+          "headline": "Gemini 4 Live brings faster\nvoice to Android XR",
+          "body": "Google's Gemini 4 Live and Live Translate models promise 3x faster real-time replies for Gemini Live and Android XR.",
+          "mini_headline": "Gemini 4 Live for Android XR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "노태문 삼성전자 사장이 2021년 4월 28일(당시 MX사업부장) '삼성 갤럭시 언팩'에서 '갤럭시 북 프로' 시리즈를 소개하는 모습."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격 문턱을 낮춰 성장세가 가파른 인도 PC 수요를 흡수하겠다는 전략이다."
+                "x": "Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 Live Translate to “deliver even faster and more natural real-time interactions.” Compared to 3.8 Live from September, Gemini 4 Live “cuts time to first audio by over 3x,” from over a second to 0.39 seconds, and adds adjustable thinking levels, real-time visual responses, custom voice replication, and “proactive video for developers.”"
               },
               {
                 "t": "p",
-                "x": "신제품은 14형 단일 모델로 '인텔 코어 3 304' 또는 '코어 5 315' 프로세서를 탑재했다. 가격은 7만4990~10만990루피(부가세 포함)로, 3월 인도에 출시한 기존 갤럭시 북6(12만7990루피부터)보다 진입 가격이 약 41% 낮다. 국내에서는 119만~149만원, 미국에서는 799.99달러부터 판매 중이다."
+                "x": "It already powers new voices with local accents in the Gemini app in Brazil, India, Indonesia, South Korea, UK, and the US, Antigravity’s Voice Mode, and “glanceable visual responses” in AI Mode’s Search Live, rolling out globally over the coming weeks."
               },
               {
                 "t": "p",
-                "x": "무게는 1.35㎏, 61.2Wh 배터리로 동영상 재생 기준 최대 25시간 사용가능하다. 'AI 셀렉트', 'AI 컷 아웃', '노트 어시스트' 등 갤럭시 AI 기능과 퀵 셰어, 세컨드 스크린 등 기기 연동 기능을 지원한다. 인도에서는 오피스 홈 2024와 마이크로소프트 365 1년 구독권을 기본 제공한다."
-              },
-              {
-                "t": "p",
-                "x": "시장조사업체 IDC에 따르면 지난해 인도 PC 출하량은 1590만대로 사상 최대를 기록했다. 올해 2분기에도 390만대로 전년 동기 대비 12.1% 늘었고, 같은 기간 AI 노트북 출하량은 109.9% 급증했다."
+                "x": "Gemini 4 Live will power Android XR audio glasses with next week’s launch for “on-demand camera-and-voice assistance when you ask about the world around you.” Gemini 4 Live Translate cuts initial live translation start time “nearly in half” for over 70 languages, benefiting Google Translate with headphones and Google Meet speech translation."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "인도 시장 주요 노트북 진입가 비교 출처=각 사"
-              },
-              {
-                "t": "p",
-                "x": "지난해 인도 PC 시장 점유율은 HP(29.1%), 레노버(18.7%), 델(15.1%) 순이었다. 애플도 3월 보급형 '맥북 네오'를 6만9900루피에 내놨다. 삼성전자는 갤럭시 스마트폰·태블릿과 연동성을 앞세워 차별화를 꾀할 것으로 보인다."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
-        "en": {
-          "headline": "Samsung's budget Galaxy Book6\ntargets India's PC market",
-          "body": "Samsung Electronics launched the New Galaxy Book6 in India with an entry price about 41% lower.",
-          "mini_headline": "Galaxy Book6 launches in India",
+        "ko": {
+          "headline": "Gemini 4 Live로\nAndroid XR 빨라져",
+          "body": "Gemini 4 Live 덕에 Android XR 실시간 응답이 3x 빨라진다.",
+          "mini_headline": "Android XR용 Gemini 4 Live",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "Samsung Electronics President TM Roh (then head of the MX Business) introduces the 'Galaxy Book Pro' series at 'Samsung Galaxy Unpacked' on April 28, 2021."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics has launched the 'New Galaxy Book6', a value-oriented artificial intelligence (AI) laptop, in India as it pushes into emerging markets. After major markets including Korea, the United States and the United Kingdom, it has expanded sales to India. The strategy is to lower the price barrier of the premium-focused Galaxy Book6 series and absorb fast-growing PC demand in India."
+                "x": "Google은 지난달 Neon 출시에 이어 Gemini 4 Live와 Gemini 4 Live Translate를 내놓으며 “더 빠르고 자연스러운 실시간 상호작용을 제공한다”고 밝혔다. Gemini 4 Live는 September에 나온 3.8 Live보다 “첫 오디오까지 걸리는 시간을 3x 넘게 줄여” 한 초가 넘던 시간을 0.39초로 단축했다. 조절 가능한 사고 수준, 실시간 시각 응답, 맞춤형 음성 복제, “개발자용 선제적 비디오”도 더했다."
               },
               {
                 "t": "p",
-                "x": "The new product comes as a single 14-inch model with an 'Intel Core 3 304' or 'Core 5 315' processor. It is priced at 7만4990 to 10만990 rupees (including VAT), an entry price about 41% lower than the existing Galaxy Book6 launched in India in March (from 12만7990 rupees). It sells for 119만–149만 won in Korea and from $799.99 in the United States."
+                "x": "브라질, 인도, 인도네시아, 한국, UK, US의 Gemini 앱에서는 이미 현지 억양을 살린 새 음성을 이 모델이 구동한다. Antigravity의 Voice Mode, AI Mode의 Search Live에 들어간 “한눈에 보는 시각 응답”도 마찬가지다. 전 세계 배포는 앞으로 몇 주에 걸쳐 진행된다."
               },
               {
                 "t": "p",
-                "x": "It weighs 1.35kg, and its 61.2Wh battery lasts up to 25 hours of video playback. It supports Galaxy AI features such as 'AI Select', 'AI Cut Out' and 'Note Assist', along with device-linking features such as Quick Share and Second Screen. In India, Office Home 2024 and a 1-year Microsoft 365 subscription come included."
-              },
-              {
-                "t": "p",
-                "x": "According to market research firm IDC, India's PC shipments reached a record 1590만 units last year. In Q2 this year they rose 12.1% year on year to 390만 units, while AI laptop shipments surged 109.9% over the same period."
+                "x": "다음 주 나오는 Android XR 오디오 안경에도 Gemini 4 Live가 들어가 “주변 세계에 대해 물을 때 카메라와 음성으로 필요할 때마다 돕는” 역할을 한다. Gemini 4 Live Translate는 70개 이상 언어에서 실시간 번역이 시작되기까지 걸리는 시간을 “거의 절반으로” 줄였다. 헤드폰을 낀 채 쓰는 Google Translate와 Google Meet 음성 번역이 덕을 본다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "Entry prices of major laptops in the Indian market. Source: each company"
-              },
-              {
-                "t": "p",
-                "x": "Last year's Indian PC market share ranking was HP (29.1%), Lenovo (18.7%) and Dell (15.1%). Apple also released its entry-level 'MacBook Neo' in March at 6만9900 rupees. Samsung Electronics is expected to differentiate itself by highlighting connectivity with Galaxy smartphones and tablets."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "ja": {
-          "headline": "廉価Galaxy Book6\nインドPC市場を狙う",
-          "body": "Samsungが価格を約41%下げたNew Galaxy Book6をインドで発売した。",
-          "mini_headline": "Galaxy Book6がインドで発売",
+          "headline": "Gemini 4 Liveで\nAndroid XR音声加速",
+          "body": "GoogleのGemini 4 LiveはAndroid XRの応答を3x 速くする。",
+          "mini_headline": "Android XR向けGemini 4 Live",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "2021年4月28日の「Samsung Galaxy Unpacked」で「Galaxy Book Pro」シリーズを紹介するSamsung電子の盧泰文社長(当時MX事業部長)。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung電子は実用型の人工知能(AI)ノートパソコン「New Galaxy Book6」をインドで発売し、新興市場の開拓に乗り出した。韓国、米国、英国などの主要国に続き、販売地域をインドに広げた。プレミアム中心だったGalaxy Book6シリーズの価格の敷居を下げ、成長著しいインドのPC需要を取り込む戦略だ。"
+                "x": "Googleは先月のNeon投入に続き、Gemini 4 LiveとGemini 4 Live Translateを発表し、「さらに速く自然なリアルタイムのやり取りを実現する」としている。September登場の3.8 Liveと比べ、Gemini 4 Liveは「最初の音声までの時間を3x 以上短縮」し、一秒超から0.39秒になった。さらに思考レベルの調整、リアルタイムの視覚的応答、カスタム音声の複製、「開発者向けのプロアクティブ動画」も加わる。"
               },
               {
                 "t": "p",
-                "x": "新製品は14型の単一モデルで、「Intel Core 3 304」または「Core 5 315」プロセッサーを搭載した。価格は7万4990〜10万990ルピー(付加価値税込み)で、3月にインドで発売した既存のGalaxy Book6(12万7990ルピーから)より入門価格が約41%低い。韓国では119万〜149万ウォン、米国では799.99ドルから販売されている。"
+                "x": "すでにブラジル、インド、インドネシア、韓国、UK、USのGeminiアプリで現地のアクセントを持つ新しい音声、AntigravityのVoice Mode、AI ModeのSearch Liveにおける「一目でわかる視覚的応答」を支えており、今後数週間で世界展開される。"
               },
               {
                 "t": "p",
-                "x": "重量は1.35㎏で、61.2Whのバッテリーにより動画再生で最大25時間使える。「AI Select」「AI Cut Out」「Note Assist」などのGalaxy AI機能や、Quick Share、Second Screenなどの機器連携機能に対応する。インドではOffice Home 2024とMicrosoft 365の1年間サブスクリプションが標準で付属する。"
-              },
-              {
-                "t": "p",
-                "x": "調査会社IDCによると、昨年のインドのPC出荷台数は1590万台で過去最高を記録した。今年の第2四半期も390万台と前年同期比12.1%増え、同期間のAIノートパソコン出荷台数は109.9%急増した。"
+                "x": "Gemini 4 Liveは来週発売されるAndroid XRオーディオグラスに搭載され、「周囲の世界について尋ねたときに、カメラと音声でオンデマンドに支援する」。Gemini 4 Live Translateは70以上の言語でライブ翻訳の開始時間を「ほぼ半分に」短縮し、ヘッドホンでのGoogle TranslateやGoogle Meetの音声翻訳に生かされる。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "インド市場の主要ノートパソコンの入門価格比較 出典=各社"
-              },
-              {
-                "t": "p",
-                "x": "昨年のインドPC市場シェアはHP(29.1%)、Lenovo(18.7%)、Dell(15.1%)の順だった。Appleも3月に普及型の「MacBook Neo」を6万9900ルピーで投入した。Samsung電子はGalaxyスマートフォン・タブレットとの連携性を前面に出して差別化を図るとみられる。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "zh": {
-          "headline": "平价Galaxy Book6\n瞄准印度PC市场",
-          "body": "Samsung在印度推出入门价降低约41%的New Galaxy Book6。",
-          "mini_headline": "Galaxy Book6登陆印度",
+          "headline": "Gemini 4 Live让\nAndroid XR语音提速",
+          "body": "Google的Gemini 4 Live让Android XR实时回复实现3x 提速。",
+          "mini_headline": "Gemini 4 Live登陆Android XR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "Samsung电子总裁卢泰文（时任MX事业部负责人）于2021年4月28日在“Samsung Galaxy Unpacked”上介绍“Galaxy Book Pro”系列。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung电子在印度推出高性价比人工智能（AI）笔记本电脑“New Galaxy Book6”，进军新兴市场。继韩国、美国、英国等主要国家之后，其销售地区扩展至印度。此举旨在降低以高端为主的Galaxy Book6系列的价格门槛，吸收快速增长的印度PC需求。"
+                "x": "继上月推出Neon之后，Google又发布Gemini 4 Live和Gemini 4 Live Translate，以“提供更快、更自然的实时互动”。与September推出的3.8 Live相比，Gemini 4 Live“将首个音频响应时间缩短3x 以上”，从超过一秒降至0.39秒，并新增可调思考级别、实时视觉响应、自定义声音复制和“面向开发者的主动视频”。"
               },
               {
                 "t": "p",
-                "x": "新品为单一14英寸型号，搭载“Intel Core 3 304”或“Core 5 315”处理器。售价为7万4990~10万990卢比（含增值税），入门价比3月在印度推出的现有Galaxy Book6（12万7990卢比起）低约41%。在韩国售价为119万~149万韩元，在美国799.99美元起售。"
+                "x": "它已在巴西、印度、印度尼西亚、韩国、UK和US的Gemini应用中支持带当地口音的新声音，还驱动Antigravity的Voice Mode，以及AI Mode中Search Live的“一目了然的视觉响应”，未来几周将在全球推出。"
               },
               {
                 "t": "p",
-                "x": "重量为1.35㎏，搭载61.2Wh电池，视频播放最长可用25小时。支持“AI Select”“AI Cut Out”“Note Assist”等Galaxy AI功能，以及Quick Share、Second Screen等设备互联功能。在印度还默认附赠Office Home 2024和Microsoft 365 1年订阅。"
-              },
-              {
-                "t": "p",
-                "x": "据市场调研机构IDC数据，去年印度PC出货量达1590万台，创历史新高。今年第2季度出货量为390万台，同比增长12.1%，同期AI笔记本电脑出货量激增109.9%。"
+                "x": "Gemini 4 Live将随下周发布的Android XR音频眼镜上线，提供“当你询问周围世界时，按需的摄像头与语音协助”。Gemini 4 Live Translate将70多种语言的实时翻译启动时间缩短“近一半”，惠及搭配耳机使用的Google Translate和Google Meet语音翻译。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "印度市场主要笔记本电脑入门价格比较 来源=各公司"
-              },
-              {
-                "t": "p",
-                "x": "去年印度PC市场份额依次为HP（29.1%）、Lenovo（18.7%）、Dell（15.1%）。Apple也于3月以6万9900卢比推出入门级“MacBook Neo”。预计Samsung电子将凭借与Galaxy智能手机和平板电脑的联动性寻求差异化。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "es": {
-          "headline": "Samsung lleva un Galaxy Book6\nasequible al mercado de PC indio",
-          "body": "Samsung Electronics lanzó en India el New Galaxy Book6, con un precio de entrada cerca de un 41% más bajo.",
-          "mini_headline": "Galaxy Book6 llega a India",
+          "headline": "Gemini 4 Live acelera la voz\nen Android XR",
+          "body": "Los modelos Gemini 4 Live y Live Translate de Google prometen respuestas 3x más rápidas en Gemini Live y Android XR.",
+          "mini_headline": "Gemini 4 Live para Android XR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "El presidente de Samsung Electronics, TM Roh (entonces jefe de la división MX), presenta la serie 'Galaxy Book Pro' en 'Samsung Galaxy Unpacked' el 28 de abril de 2021."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics lanzó en India el 'New Galaxy Book6', un portátil con inteligencia artificial (AI) de gama accesible, para ganar terreno en los mercados emergentes. Tras mercados clave como Corea, Estados Unidos y Reino Unido, amplió su venta a India. La estrategia es bajar la barrera de precio de la serie Galaxy Book6, centrada hasta ahora en la gama alta, para captar la demanda de PC de India, que crece con rapidez."
+                "x": "Google sigue al lanzamiento de Neon del mes pasado con Gemini 4 Live y Gemini 4 Live Translate para “ofrecer interacciones en tiempo real aún más rápidas y naturales”. Frente a 3.8 Live, de septiembre, Gemini 4 Live “reduce más de 3x el tiempo hasta el primer audio”, de más de un segundo a 0.39 segundos, y añade niveles de razonamiento ajustables, respuestas visuales en tiempo real, réplica de voces personalizadas y “video proactivo para desarrolladores”."
               },
               {
                 "t": "p",
-                "x": "El nuevo producto es un único modelo de 14 pulgadas con procesador 'Intel Core 3 304' o 'Core 5 315'. Su precio va de 7만4990 a 10만990 rupias (IVA incluido), un precio de entrada cerca de un 41% inferior al del Galaxy Book6 anterior, lanzado en India en marzo (desde 12만7990 rupias). En Corea se vende por 119만–149만 wones y en Estados Unidos desde $799.99."
+                "x": "Ya impulsa nuevas voces con acentos locales en la app de Gemini en Brasil, India, Indonesia, Corea del Sur, UK y US, el Voice Mode de Antigravity y las “respuestas visuales de un vistazo” de Search Live en AI Mode, que llegarán a todo el mundo en las próximas semanas."
               },
               {
                 "t": "p",
-                "x": "Pesa 1.35 kg y su batería de 61.2Wh ofrece hasta 25 horas de reproducción de video. Admite funciones de Galaxy AI como 'AI Select', 'AI Cut Out' y 'Note Assist', además de funciones de conexión entre dispositivos como Quick Share y Second Screen. En India incluye de serie Office Home 2024 y una suscripción de 1 año a Microsoft 365."
-              },
-              {
-                "t": "p",
-                "x": "Según la consultora IDC, los envíos de PC en India alcanzaron el año pasado un récord de 1590만 unidades. En el Q2 de este año crecieron un 12.1% interanual hasta 390만 unidades, y en el mismo periodo los envíos de portátiles con AI se dispararon un 109.9%."
+                "x": "Gemini 4 Live impulsará las gafas de audio Android XR que se lanzan la próxima semana, con “asistencia de cámara y voz a demanda cuando preguntas por el mundo que te rodea”. Gemini 4 Live Translate reduce “casi a la mitad” el tiempo de inicio de la traducción en vivo en más de 70 idiomas, en beneficio de Google Translate con auriculares y de la traducción de voz de Google Meet."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "Comparación de precios de entrada de los principales portátiles en el mercado indio. Fuente: cada empresa"
-              },
-              {
-                "t": "p",
-                "x": "El año pasado, la cuota del mercado de PC en India la encabezaron HP (29.1%), Lenovo (18.7%) y Dell (15.1%). Apple también lanzó en marzo su 'MacBook Neo' de gama básica a 6만9900 rupias. Se espera que Samsung Electronics busque diferenciarse con la conectividad con los smartphones y tablets Galaxy."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Samsung's budget Galaxy Book6\ntargets India's PC market",
-          "body": "Samsung Electronics launched the New Galaxy Book6 in India with an entry price about 41% lower.",
-          "mini_headline": "Galaxy Book6 launches in India",
+        "ko": {
+          "headline": "Gemini 4 Live로\nAndroid XR 빨라져",
+          "body": "Gemini 4 Live는 Android XR 실시간 응답을 3x 빠르게 한다.",
+          "mini_headline": "Android XR용 Gemini 4 Live",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "Samsung Electronics President TM Roh (then head of the MX Business) introduces the 'Galaxy Book Pro' series at 'Samsung Galaxy Unpacked' on April 28, 2021."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics has launched the 'New Galaxy Book6', a value-oriented artificial intelligence (AI) laptop, in India as it pushes into emerging markets. After major markets including Korea, the United States and the United Kingdom, it has expanded sales to India. The strategy is to lower the price barrier of the premium-focused Galaxy Book6 series and absorb fast-growing PC demand in India."
+                "x": "Google은 지난달 Neon 출시에 이어 Gemini 4 Live와 Gemini 4 Live Translate를 내놓으며 “더 빠르고 자연스러운 실시간 상호작용을 제공한다”고 밝혔다. September에 나온 3.8 Live와 비교해 Gemini 4 Live는 “첫 오디오까지 걸리는 시간을 3x 넘게 줄여” 한 초가 넘던 시간을 0.39초로 단축했고, 조절 가능한 사고 수준, 실시간 시각 응답, 맞춤형 음성 복제, “개발자용 선제적 비디오”를 더했다."
               },
               {
                 "t": "p",
-                "x": "The new product comes as a single 14-inch model with an 'Intel Core 3 304' or 'Core 5 315' processor. It is priced at 7만4990 to 10만990 rupees (including VAT), an entry price about 41% lower than the existing Galaxy Book6 launched in India in March (from 12만7990 rupees). It sells for 119만–149만 won in Korea and from $799.99 in the United States."
+                "x": "이미 브라질, 인도, 인도네시아, 한국, UK, US의 Gemini 앱에서 현지 억양을 살린 새 음성과 Antigravity의 Voice Mode, AI Mode의 Search Live에 들어간 “한눈에 보는 시각 응답”을 구동하고 있으며, 앞으로 몇 주에 걸쳐 전 세계로 배포된다."
               },
               {
                 "t": "p",
-                "x": "It weighs 1.35kg, and its 61.2Wh battery lasts up to 25 hours of video playback. It supports Galaxy AI features such as 'AI Select', 'AI Cut Out' and 'Note Assist', along with device-linking features such as Quick Share and Second Screen. In India, Office Home 2024 and a 1-year Microsoft 365 subscription come included."
-              },
-              {
-                "t": "p",
-                "x": "According to market research firm IDC, India's PC shipments reached a record 1590만 units last year. In Q2 this year they rose 12.1% year on year to 390만 units, while AI laptop shipments surged 109.9% over the same period."
+                "x": "Gemini 4 Live는 다음 주 출시되는 Android XR 오디오 안경에 탑재돼 “주변 세계에 대해 물을 때 카메라와 음성으로 필요할 때마다 돕는” 기능을 맡는다. Gemini 4 Live Translate는 70개 이상 언어에서 실시간 번역 시작 시간을 “거의 절반으로” 줄여, 헤드폰을 쓴 Google Translate와 Google Meet 음성 번역에 도움이 된다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "Entry prices of major laptops in the Indian market. Source: each company"
-              },
-              {
-                "t": "p",
-                "x": "Last year's Indian PC market share ranking was HP (29.1%), Lenovo (18.7%) and Dell (15.1%). Apple also released its entry-level 'MacBook Neo' in March at 6만9900 rupees. Samsung Electronics is expected to differentiate itself by highlighting connectivity with Galaxy smartphones and tablets."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "ja": {
-          "headline": "廉価Galaxy Book6\nインドPC市場を狙う",
-          "body": "Samsungが価格を約41%下げたNew Galaxy Book6をインドで発売した。",
-          "mini_headline": "Galaxy Book6がインドで発売",
+          "headline": "Gemini 4 Liveで\nAndroid XR音声加速",
+          "body": "GoogleのGemini 4 LiveはAndroid XRの応答を3x 速くする。",
+          "mini_headline": "Android XR向けGemini 4 Live",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "2021年4月28日の「Samsung Galaxy Unpacked」で「Galaxy Book Pro」シリーズを紹介するSamsung電子の盧泰文社長(当時MX事業部長)。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung電子は実用型の人工知能(AI)ノートパソコン「New Galaxy Book6」をインドで発売し、新興市場の開拓に乗り出した。韓国、米国、英国などの主要国に続き、販売地域をインドに広げた。プレミアム中心だったGalaxy Book6シリーズの価格の敷居を下げ、成長著しいインドのPC需要を取り込む戦略だ。"
+                "x": "Googleは先月のNeon投入に続き、Gemini 4 LiveとGemini 4 Live Translateを発表し、「さらに速く自然なリアルタイムのやり取りを実現する」としている。September登場の3.8 Liveと比べ、Gemini 4 Liveは「最初の音声までの時間を3x 以上短縮」し、一秒超から0.39秒になった。さらに思考レベルの調整、リアルタイムの視覚的応答、カスタム音声の複製、「開発者向けのプロアクティブ動画」も加わる。"
               },
               {
                 "t": "p",
-                "x": "新製品は14型の単一モデルで、「Intel Core 3 304」または「Core 5 315」プロセッサーを搭載した。価格は7万4990〜10万990ルピー(付加価値税込み)で、3月にインドで発売した既存のGalaxy Book6(12万7990ルピーから)より入門価格が約41%低い。韓国では119万〜149万ウォン、米国では799.99ドルから販売されている。"
+                "x": "すでにブラジル、インド、インドネシア、韓国、UK、USのGeminiアプリで現地のアクセントを持つ新しい音声、AntigravityのVoice Mode、AI ModeのSearch Liveにおける「一目でわかる視覚的応答」を支えており、今後数週間で世界展開される。"
               },
               {
                 "t": "p",
-                "x": "重量は1.35㎏で、61.2Whのバッテリーにより動画再生で最大25時間使える。「AI Select」「AI Cut Out」「Note Assist」などのGalaxy AI機能や、Quick Share、Second Screenなどの機器連携機能に対応する。インドではOffice Home 2024とMicrosoft 365の1年間サブスクリプションが標準で付属する。"
-              },
-              {
-                "t": "p",
-                "x": "調査会社IDCによると、昨年のインドのPC出荷台数は1590万台で過去最高を記録した。今年の第2四半期も390万台と前年同期比12.1%増え、同期間のAIノートパソコン出荷台数は109.9%急増した。"
+                "x": "Gemini 4 Liveは来週発売されるAndroid XRオーディオグラスに搭載され、「周囲の世界について尋ねたときに、カメラと音声でオンデマンドに支援する」。Gemini 4 Live Translateは70以上の言語でライブ翻訳の開始時間を「ほぼ半分に」短縮し、ヘッドホンでのGoogle TranslateやGoogle Meetの音声翻訳に生かされる。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "インド市場の主要ノートパソコンの入門価格比較 出典=各社"
-              },
-              {
-                "t": "p",
-                "x": "昨年のインドPC市場シェアはHP(29.1%)、Lenovo(18.7%)、Dell(15.1%)の順だった。Appleも3月に普及型の「MacBook Neo」を6万9900ルピーで投入した。Samsung電子はGalaxyスマートフォン・タブレットとの連携性を前面に出して差別化を図るとみられる。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "zh": {
-          "headline": "平价Galaxy Book6\n瞄准印度PC市场",
-          "body": "Samsung在印度推出入门价降低约41%的New Galaxy Book6。",
-          "mini_headline": "Galaxy Book6登陆印度",
+          "headline": "Gemini 4 Live让\nAndroid XR语音提速",
+          "body": "Google的Gemini 4 Live让Android XR实时回复实现3x 提速。",
+          "mini_headline": "Gemini 4 Live登陆Android XR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "Samsung电子总裁卢泰文（时任MX事业部负责人）于2021年4月28日在“Samsung Galaxy Unpacked”上介绍“Galaxy Book Pro”系列。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung电子在印度推出高性价比人工智能（AI）笔记本电脑“New Galaxy Book6”，进军新兴市场。继韩国、美国、英国等主要国家之后，其销售地区扩展至印度。此举旨在降低以高端为主的Galaxy Book6系列的价格门槛，吸收快速增长的印度PC需求。"
+                "x": "继上月推出Neon之后，Google又发布Gemini 4 Live和Gemini 4 Live Translate，以“提供更快、更自然的实时互动”。与September推出的3.8 Live相比，Gemini 4 Live“将首个音频响应时间缩短3x 以上”，从超过一秒降至0.39秒，并新增可调思考级别、实时视觉响应、自定义声音复制和“面向开发者的主动视频”。"
               },
               {
                 "t": "p",
-                "x": "新品为单一14英寸型号，搭载“Intel Core 3 304”或“Core 5 315”处理器。售价为7万4990~10万990卢比（含增值税），入门价比3月在印度推出的现有Galaxy Book6（12万7990卢比起）低约41%。在韩国售价为119万~149万韩元，在美国799.99美元起售。"
+                "x": "它已在巴西、印度、印度尼西亚、韩国、UK和US的Gemini应用中支持带当地口音的新声音，还驱动Antigravity的Voice Mode，以及AI Mode中Search Live的“一目了然的视觉响应”，未来几周将在全球推出。"
               },
               {
                 "t": "p",
-                "x": "重量为1.35㎏，搭载61.2Wh电池，视频播放最长可用25小时。支持“AI Select”“AI Cut Out”“Note Assist”等Galaxy AI功能，以及Quick Share、Second Screen等设备互联功能。在印度还默认附赠Office Home 2024和Microsoft 365 1年订阅。"
-              },
-              {
-                "t": "p",
-                "x": "据市场调研机构IDC数据，去年印度PC出货量达1590万台，创历史新高。今年第2季度出货量为390万台，同比增长12.1%，同期AI笔记本电脑出货量激增109.9%。"
+                "x": "Gemini 4 Live将随下周发布的Android XR音频眼镜上线，提供“当你询问周围世界时，按需的摄像头与语音协助”。Gemini 4 Live Translate将70多种语言的实时翻译启动时间缩短“近一半”，惠及搭配耳机使用的Google Translate和Google Meet语音翻译。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "印度市场主要笔记本电脑入门价格比较 来源=各公司"
-              },
-              {
-                "t": "p",
-                "x": "去年印度PC市场份额依次为HP（29.1%）、Lenovo（18.7%）、Dell（15.1%）。Apple也于3月以6万9900卢比推出入门级“MacBook Neo”。预计Samsung电子将凭借与Galaxy智能手机和平板电脑的联动性寻求差异化。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
               }
             ]
           }
         },
         "es": {
-          "headline": "Samsung lleva un Galaxy Book6\nasequible al mercado de PC indio",
-          "body": "Samsung Electronics lanzó en India el New Galaxy Book6, con un precio de entrada cerca de un 41% más bajo.",
-          "mini_headline": "Galaxy Book6 llega a India",
+          "headline": "Gemini 4 Live acelera la voz\nen Android XR",
+          "body": "Los modelos Gemini 4 Live y Live Translate de Google prometen respuestas 3x más rápidas en Gemini Live y Android XR.",
+          "mini_headline": "Gemini 4 Live para Android XR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.33987fb771424cf5a25d29555e3c7cf5_P1.jpg",
-                "cap": "El presidente de Samsung Electronics, TM Roh (entonces jefe de la división MX), presenta la serie 'Galaxy Book Pro' en 'Samsung Galaxy Unpacked' el 28 de abril de 2021."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics lanzó en India el 'New Galaxy Book6', un portátil con inteligencia artificial (AI) de gama accesible, para ganar terreno en los mercados emergentes. Tras mercados clave como Corea, Estados Unidos y Reino Unido, amplió su venta a India. La estrategia es bajar la barrera de precio de la serie Galaxy Book6, centrada hasta ahora en la gama alta, para captar la demanda de PC de India, que crece con rapidez."
+                "x": "Google sigue al lanzamiento de Neon del mes pasado con Gemini 4 Live y Gemini 4 Live Translate para “ofrecer interacciones en tiempo real aún más rápidas y naturales”. Frente a 3.8 Live, de septiembre, Gemini 4 Live “reduce más de 3x el tiempo hasta el primer audio”, de más de un segundo a 0.39 segundos, y añade niveles de razonamiento ajustables, respuestas visuales en tiempo real, réplica de voces personalizadas y “video proactivo para desarrolladores”."
               },
               {
                 "t": "p",
-                "x": "El nuevo producto es un único modelo de 14 pulgadas con procesador 'Intel Core 3 304' o 'Core 5 315'. Su precio va de 7만4990 a 10만990 rupias (IVA incluido), un precio de entrada cerca de un 41% inferior al del Galaxy Book6 anterior, lanzado en India en marzo (desde 12만7990 rupias). En Corea se vende por 119만–149만 wones y en Estados Unidos desde $799.99."
+                "x": "Ya impulsa nuevas voces con acentos locales en la app de Gemini en Brasil, India, Indonesia, Corea del Sur, UK y US, el Voice Mode de Antigravity y las “respuestas visuales de un vistazo” de Search Live en AI Mode, que llegarán a todo el mundo en las próximas semanas."
               },
               {
                 "t": "p",
-                "x": "Pesa 1.35 kg y su batería de 61.2Wh ofrece hasta 25 horas de reproducción de video. Admite funciones de Galaxy AI como 'AI Select', 'AI Cut Out' y 'Note Assist', además de funciones de conexión entre dispositivos como Quick Share y Second Screen. En India incluye de serie Office Home 2024 y una suscripción de 1 año a Microsoft 365."
-              },
-              {
-                "t": "p",
-                "x": "Según la consultora IDC, los envíos de PC en India alcanzaron el año pasado un récord de 1590만 unidades. En el Q2 de este año crecieron un 12.1% interanual hasta 390만 unidades, y en el mismo periodo los envíos de portátiles con AI se dispararon un 109.9%."
+                "x": "Gemini 4 Live impulsará las gafas de audio Android XR que se lanzan la próxima semana, con “asistencia de cámara y voz a demanda cuando preguntas por el mundo que te rodea”. Gemini 4 Live Translate reduce “casi a la mitad” el tiempo de inicio de la traducción en vivo en más de 70 idiomas, en beneficio de Google Translate con auriculares y de la traducción de voz de Google Meet."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/01/news-t.v1.20261201.339587fcc4334bd0b9986c70ae2597fa_P1.png",
-                "cap": "Comparación de precios de entrada de los principales portátiles en el mercado indio. Fuente: cada empresa"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "rollme-maxview-ai-glasses",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Rollme MaxView\nAI 안경 139개어 번역",
+      "body": "Rollme MaxView는 20MP Sony 카메라에 비서까지, $119.99다.",
+      "mini_headline": "Rollme MaxView AI 안경",
+      "tool": "Gadgets",
+      "source": "Gizmochina",
+      "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "accent": "#2ec5c5",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Rollme가 평범한 안경테에 카메라와 AI 소프트웨어를 넣은 스마트 안경 MaxView를 내놨다. 증강현실 디스플레이보다는 핸즈프리 촬영과 언어 번역에 무게를 둔 저가형 제품이다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+            "cap": "Rollme MaxView 스마트 안경"
+          },
+          {
+            "t": "p",
+            "x": "MaxView에는 20-megapixel Sony IMX388D 센서와 전자식 손떨림 보정(EIS)이 들어가 2592 x 1936 픽셀로 영상을 찍는다. 처리는 V881 칩이 맡으며 Wi-Fi 6도 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "내장 음성 비서는 “Hey, Cyan!”이라고 부르면 깨어난다. 간단한 질문에 답하고, 텍스트나 식물처럼 눈앞의 대상을 알아본다. Rollme 설명으로는 139개 언어 실시간 번역도 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+          },
+          {
+            "t": "p",
+            "x": "오픈형 스피커는 지향성 오디오 방식이고, 통화용 듀얼 마이크가 달렸다. 340mAh 배터리로 음악은 약 여섯 시간, 통화는 일곱 시간 쓸 수 있다고 한다. 41-gram TR90 프레임은 IPX4 등급이다."
+          },
+          {
+            "t": "p",
+            "x": "MaxView는 지금 Rollme 공식 웹사이트에서 출시가 $119.99에 팔린다. 렌즈는 블루라이트 차단, 틴트 선글라스, 변색 중에서 고르면 된다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Rollme MaxView AI glasses\ntranslate 139 languages",
+          "body": "Rollme's MaxView glasses pair a 20MP Sony camera with an assistant that identifies text and plants, at $119.99.",
+          "mini_headline": "Rollme MaxView AI glasses",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme has released the MaxView, a pair of smart glasses that puts a camera and some AI software into a standard glasses frame. It is a budget-friendly option that focuses on hands-free photos and language translation rather than augmented reality displays."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxView smart glasses"
               },
               {
                 "t": "p",
-                "x": "El año pasado, la cuota del mercado de PC en India la encabezaron HP (29.1%), Lenovo (18.7%) y Dell (15.1%). Apple también lanzó en marzo su 'MacBook Neo' de gama básica a 6만9900 rupias. Se espera que Samsung Electronics busque diferenciarse con la conectividad con los smartphones y tablets Galaxy."
+                "x": "The MaxView uses a 20-megapixel Sony IMX388D sensor and shoots video at 2592 x 1936 pixels with electronic image stabilization (EIS). A V881 chip handles the processing and supports Wi-Fi 6."
+              },
+              {
+                "t": "p",
+                "x": "A built-in voice assistant wakes up when you say “Hey, Cyan!” to answer basic questions or identify things you are looking at, like text or plants. There is also a real-time translation feature that Rollme says supports 139 languages."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Open-ear speakers use directional audio, with dual microphones for calls. The 340mAh battery is claimed to last about six hours of music or seven hours on a call. The 41-gram TR90 frames are IPX4 rated."
+              },
+              {
+                "t": "p",
+                "x": "The MaxView is now available on Rollme’s official website at a launch price of $119.99, with blue-light-blocking, tinted sunglasses or photochromic lenses."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Rollme MaxView\nAI 안경 139개어 번역",
+          "body": "Rollme MaxView는 20MP Sony 카메라에 비서까지, $119.99다.",
+          "mini_headline": "Rollme MaxView AI 안경",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme가 평범한 안경테에 카메라와 AI 소프트웨어를 넣은 스마트 안경 MaxView를 내놨다. 증강현실 디스플레이보다는 핸즈프리 촬영과 언어 번역에 무게를 둔 저가형 제품이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxView 스마트 안경"
+              },
+              {
+                "t": "p",
+                "x": "MaxView에는 20-megapixel Sony IMX388D 센서와 전자식 손떨림 보정(EIS)이 들어가 2592 x 1936 픽셀로 영상을 찍는다. 처리는 V881 칩이 맡으며 Wi-Fi 6도 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "내장 음성 비서는 “Hey, Cyan!”이라고 부르면 깨어난다. 간단한 질문에 답하고, 텍스트나 식물처럼 눈앞의 대상을 알아본다. Rollme 설명으로는 139개 언어 실시간 번역도 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "오픈형 스피커는 지향성 오디오 방식이고, 통화용 듀얼 마이크가 달렸다. 340mAh 배터리로 음악은 약 여섯 시간, 통화는 일곱 시간 쓸 수 있다고 한다. 41-gram TR90 프레임은 IPX4 등급이다."
+              },
+              {
+                "t": "p",
+                "x": "MaxView는 지금 Rollme 공식 웹사이트에서 출시가 $119.99에 팔린다. 렌즈는 블루라이트 차단, 틴트 선글라스, 변색 중에서 고르면 된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Rollme MaxView\nAIグラス、139言語を翻訳",
+          "body": "Rollme MaxViewは20MP Sonyカメラと文字識別を備え$119.99だ。",
+          "mini_headline": "Rollme MaxView AIグラス",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "RollmeはMaxViewを発売した。普通の眼鏡フレームにカメラと一部のAIソフトウェアを組み込んだスマートグラスで、拡張現実ディスプレイよりもハンズフリー撮影と言語翻訳に重点を置いた低価格モデルだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxViewスマートグラス"
+              },
+              {
+                "t": "p",
+                "x": "MaxViewは20-megapixelのSony IMX388Dセンサーを採用し、電子式手ぶれ補正（EIS）付きで2592 x 1936ピクセルの動画を撮影できる。処理はV881チップが担い、Wi-Fi 6に対応する。"
+              },
+              {
+                "t": "p",
+                "x": "内蔵の音声アシスタントは「Hey, Cyan!」と呼びかけると起動し、簡単な質問に答えたり、文字や植物など見ているものを識別したりする。Rollmeによれば139言語に対応するリアルタイム翻訳機能もある。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "オープンイヤー型スピーカーは指向性オーディオを採用し、通話用にデュアルマイクを備える。340mAhのバッテリーは音楽再生で約六時間、通話で七時間持つとされる。41-gramのTR90フレームはIPX4等級だ。"
+              },
+              {
+                "t": "p",
+                "x": "MaxViewはRollme公式サイトで発売価格$119.99で販売中で、ブルーライトカット、ティントサングラス、調光レンズから選べる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Rollme MaxView\nAI眼镜可译139种语言",
+          "body": "Rollme MaxView配20MP Sony相机与识物助手，售$119.99。",
+          "mini_headline": "Rollme MaxView AI眼镜",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme发布了MaxView智能眼镜，在普通镜框中装入摄像头和一些AI软件。这是一款平价产品，主打免手持拍照和语言翻译，而非增强现实显示。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxView智能眼镜"
+              },
+              {
+                "t": "p",
+                "x": "MaxView采用20-megapixel Sony IMX388D传感器，可拍摄2592 x 1936像素视频，并支持电子防抖（EIS）。处理由V881芯片负责，支持Wi-Fi 6。"
+              },
+              {
+                "t": "p",
+                "x": "说出“Hey, Cyan!”即可唤醒内置语音助手，它能回答基本问题，或识别你正在看的东西，如文字或植物。Rollme称其实时翻译功能支持139种语言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "开放式扬声器采用定向音频，并配有用于通话的双麦克风。据称340mAh电池可支持约六小时音乐播放或七小时通话。41-gram的TR90镜框具备IPX4防护等级。"
+              },
+              {
+                "t": "p",
+                "x": "MaxView现已在Rollme官网上架，首发价$119.99，可选防蓝光镜片、有色太阳镜片或变色镜片。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Gafas con AI Rollme MaxView\ntraducen 139 idiomas",
+          "body": "MaxView de Rollme combina una cámara Sony de 20MP con un asistente que identifica texto y plantas, por $119.99.",
+          "mini_headline": "Gafas con AI Rollme MaxView",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme ha lanzado MaxView, unas gafas inteligentes que integran una cámara y algo de software de AI en una montura convencional. Es una opción económica centrada en las fotos manos libres y la traducción de idiomas, más que en pantallas de realidad aumentada."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Gafas inteligentes Rollme MaxView"
+              },
+              {
+                "t": "p",
+                "x": "MaxView usa un sensor Sony IMX388D de 20 megapíxeles (20-megapixel) y graba video a 2592 x 1936 píxeles con estabilización electrónica de imagen (EIS). Un chip V881 se encarga del procesamiento y admite Wi-Fi 6."
+              },
+              {
+                "t": "p",
+                "x": "Un asistente de voz integrado se activa al decir “Hey, Cyan!” para responder preguntas básicas o identificar lo que estás mirando, como texto o plantas. También hay una función de traducción en tiempo real que, según Rollme, admite 139 idiomas."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Los altavoces de oído abierto usan audio direccional, con micrófonos duales para llamadas. Según la marca, la batería de 340mAh dura unas seis horas de música o siete en llamada. La montura TR90 de 41 gramos (41-gram) tiene certificación IPX4."
+              },
+              {
+                "t": "p",
+                "x": "MaxView ya está disponible en el sitio web oficial de Rollme a un precio de lanzamiento de $119.99, con lentes de bloqueo de luz azul, de sol tintadas o fotocromáticas."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Rollme MaxView\nAI 안경 139개어 번역",
+          "body": "Rollme MaxView는 20MP Sony 카메라·비서 안경, $119.99다.",
+          "mini_headline": "Rollme MaxView AI 안경",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme가 일반 안경테에 카메라와 AI 소프트웨어를 넣은 스마트 안경 MaxView를 출시했다. 증강현실 디스플레이보다 핸즈프리 촬영과 언어 번역에 집중한 저가형 제품이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxView 스마트 안경"
+              },
+              {
+                "t": "p",
+                "x": "MaxView는 20-megapixel Sony IMX388D 센서를 쓰며 전자식 손떨림 보정(EIS)을 적용해 2592 x 1936 픽셀로 영상을 찍는다. 처리는 V881 칩이 맡고 Wi-Fi 6를 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "내장 음성 비서는 “Hey, Cyan!”이라고 부르면 깨어나 기본적인 질문에 답하거나 텍스트, 식물처럼 보고 있는 대상을 식별한다. Rollme에 따르면 139개 언어를 지원하는 실시간 번역 기능도 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "오픈형 스피커는 지향성 오디오를 쓰며, 통화용 듀얼 마이크를 갖췄다. 340mAh 배터리는 음악 재생 약 여섯 시간, 통화 일곱 시간을 버틴다고 한다. 41-gram TR90 프레임은 IPX4 등급이다."
+              },
+              {
+                "t": "p",
+                "x": "MaxView는 현재 Rollme 공식 웹사이트에서 출시가 $119.99에 판매 중이며, 블루라이트 차단 렌즈, 틴트 선글라스 렌즈, 변색 렌즈 중에서 고를 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Rollme MaxView\nAIグラス、139言語を翻訳",
+          "body": "Rollme MaxViewは20MP Sonyカメラと文字識別を備え$119.99だ。",
+          "mini_headline": "Rollme MaxView AIグラス",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "RollmeはMaxViewを発売した。普通の眼鏡フレームにカメラと一部のAIソフトウェアを組み込んだスマートグラスで、拡張現実ディスプレイよりもハンズフリー撮影と言語翻訳に重点を置いた低価格モデルだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxViewスマートグラス"
+              },
+              {
+                "t": "p",
+                "x": "MaxViewは20-megapixelのSony IMX388Dセンサーを採用し、電子式手ぶれ補正（EIS）付きで2592 x 1936ピクセルの動画を撮影できる。処理はV881チップが担い、Wi-Fi 6に対応する。"
+              },
+              {
+                "t": "p",
+                "x": "内蔵の音声アシスタントは「Hey, Cyan!」と呼びかけると起動し、簡単な質問に答えたり、文字や植物など見ているものを識別したりする。Rollmeによれば139言語に対応するリアルタイム翻訳機能もある。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "オープンイヤー型スピーカーは指向性オーディオを採用し、通話用にデュアルマイクを備える。340mAhのバッテリーは音楽再生で約六時間、通話で七時間持つとされる。41-gramのTR90フレームはIPX4等級だ。"
+              },
+              {
+                "t": "p",
+                "x": "MaxViewはRollme公式サイトで発売価格$119.99で販売中で、ブルーライトカット、ティントサングラス、調光レンズから選べる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Rollme MaxView\nAI眼镜可译139种语言",
+          "body": "Rollme MaxView配20MP Sony相机与识物助手，售$119.99。",
+          "mini_headline": "Rollme MaxView AI眼镜",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme发布了MaxView智能眼镜，在普通镜框中装入摄像头和一些AI软件。这是一款平价产品，主打免手持拍照和语言翻译，而非增强现实显示。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Rollme MaxView智能眼镜"
+              },
+              {
+                "t": "p",
+                "x": "MaxView采用20-megapixel Sony IMX388D传感器，可拍摄2592 x 1936像素视频，并支持电子防抖（EIS）。处理由V881芯片负责，支持Wi-Fi 6。"
+              },
+              {
+                "t": "p",
+                "x": "说出“Hey, Cyan!”即可唤醒内置语音助手，它能回答基本问题，或识别你正在看的东西，如文字或植物。Rollme称其实时翻译功能支持139种语言。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "开放式扬声器采用定向音频，并配有用于通话的双麦克风。据称340mAh电池可支持约六小时音乐播放或七小时通话。41-gram的TR90镜框具备IPX4防护等级。"
+              },
+              {
+                "t": "p",
+                "x": "MaxView现已在Rollme官网上架，首发价$119.99，可选防蓝光镜片、有色太阳镜片或变色镜片。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Gafas con AI Rollme MaxView\ntraducen 139 idiomas",
+          "body": "MaxView de Rollme combina una cámara Sony de 20MP con un asistente que identifica texto y plantas, por $119.99.",
+          "mini_headline": "Gafas con AI Rollme MaxView",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Rollme ha lanzado MaxView, unas gafas inteligentes que integran una cámara y algo de software de AI en una montura convencional. Es una opción económica centrada en las fotos manos libres y la traducción de idiomas, más que en pantallas de realidad aumentada."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+                "cap": "Gafas inteligentes Rollme MaxView"
+              },
+              {
+                "t": "p",
+                "x": "MaxView usa un sensor Sony IMX388D de 20 megapíxeles (20-megapixel) y graba video a 2592 x 1936 píxeles con estabilización electrónica de imagen (EIS). Un chip V881 se encarga del procesamiento y admite Wi-Fi 6."
+              },
+              {
+                "t": "p",
+                "x": "Un asistente de voz integrado se activa al decir “Hey, Cyan!” para responder preguntas básicas o identificar lo que estás mirando, como texto o plantas. También hay una función de traducción en tiempo real que, según Rollme, admite 139 idiomas."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Los altavoces de oído abierto usan audio direccional, con micrófonos duales para llamadas. Según la marca, la batería de 340mAh dura unas seis horas de música o siete en llamada. La montura TR90 de 41 gramos (41-gram) tiene certificación IPX4."
+              },
+              {
+                "t": "p",
+                "x": "MaxView ya está disponible en el sitio web oficial de Rollme a un precio de lanzamiento de $119.99, con lentes de bloqueo de luz azul, de sol tintadas o fotocromáticas."
               }
             ]
           }

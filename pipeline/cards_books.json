@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "books",
   "cards": [
     {
-      "id": "books-oup-slopaganda-woty",
-      "source_lang": "en",
+      "id": "books-idf-manuels-ia-tender",
+      "source_lang": "fr",
       "eyebrow": "AI NEWS",
-      "headline": "Oxford 올해의 단어는\nslopaganda",
-      "body": "OUP 올해의 단어는 AI-made 선전물, 사용이 한 해 새 1,300% 늘었다.",
-      "mini_headline": "Oxford 올해의 단어, Slopaganda",
+      "headline": "Île-de-France\n교과서를 IA에 개방",
+      "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
+      "mini_headline": "교과서, IA에 개방",
       "tool": "Books",
-      "source": "The Bookseller",
-      "url": "https://www.thebookseller.com/news/oxford-university-press-names-slopaganda-its-word-of-the-year",
+      "source": "Livres Hebdo",
+      "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
       "accent": "#f5a623",
       "motif": "swatch",
       "full": {
@@ -19,185 +19,368 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-            "cap": "© Shutterstock"
+            "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+            "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
           },
           {
             "t": "p",
-            "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 골랐다. OUP는 이 단어를 “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의한다. 출판사 집계로는 지난 12개월 동안 사용이 1,300% 늘었다."
+            "x": "Région Île-de-France가 11월 초 입찰 공고를 냈다. 2027년 3월부터 고등학교에 들어갈 교과서와 학습 자료 공급 건인데, 등재되는 디지털 교과서와 소모성 자료는 모두 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%는 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 한다. 이 IA는 콘텐츠를 복제하고 일부를 발췌할 뿐 아니라 각색·수정·번역하거나 다른 문서에 넣을 수도 있어야 한다."
+          },
+          {
+            "t": "p",
+            "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 한다. 못 갖춘 교과서는 더는 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하며 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+          },
+          {
+            "t": "p",
+            "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1 가격 명세서에는 이 권리를 따로 매긴 작업 단위가 없다. 안전장치는 있다. 콘텐츠를 로트 2의 IA 학습에 쓰지 않고, 생성한 자료에는 출처를 밝혀야 한다."
+          },
+          {
+            "t": "p",
+            "x": "추산 사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11이다. 입찰은 12월 11일에 마감한다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Oxford names slopaganda\nits word of the year",
-          "body": "Oxford University Press picked 'slopaganda', AI-made propaganda spread online, as usage rose 1,300% in a year.",
-          "mini_headline": "Slopaganda is Oxford's word",
+        "_src": {
+          "headline": "L'Île-de-France ouvre\nles manuels scolaires à l'IA",
+          "body": "Dès 2027, les manuels numériques franciliens devront accepter d'être transformés par l'IA, sans rémunération dédiée.",
+          "mini_headline": "Manuels scolaires\nouverts à l'IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "Le lycée Fénelon, à Paris - Photo Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press (OUP) has named ‘slopaganda’ as the Oxford Word of the Year 2026. Defined as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media”, its usage has increased by 1,300% in the past 12 months, according to the publisher."
+                "x": "Dans l’appel d’offres lancé début novembre par la Région Île-de-France pour fournir manuels et ressources aux lycées à partir de mars 2027, tout manuel ou consommable numérique référencé devra être « compatible IA » : un contenu « expressément ouvert » à 90 % à l’analyse, à l’indexation et à la fouille par l’IA du métaplayer, qui doit aussi pouvoir le reproduire, en extraire des passages, l’adapter, le modifier, le traduire ou l’intégrer à d’autres documents."
+              },
+              {
+                "t": "p",
+                "x": "12 mois après la notification, 100 % des manuels numériques référencés devront l’être : les autres ne seront plus ni référencés ni commandables. Les droits doivent être consentis « indépendamment des exceptions » du Code de la propriété intellectuelle, sans réserve lisible par machine."
+              },
+              {
+                "t": "p",
+                "x": "« Pour qu’un manuel soit acheté, l’éditeur doit accepter qu’une machine puisse le lire, le découper et le réécrire », estime Me Cédric Dubucq. « Avant, la Région achetait le droit de lire un manuel. Aujourd’hui, elle demande le droit de le transformer. » Le bordereau de prix du lot 1 ne comporte aucune unité d’œuvre dédiée à ces droits. Garde-fous : le contenu ne servira pas à entraîner l’IA du lot 2, et les sources devront figurer sur les supports générés."
+              },
+              {
+                "t": "p",
+                "x": "Le marché est estimé à 20 millions d'euros HT pour le lot 1 et 11 millions d'euros pour le lot 2. Les offres sont attendues le 11 décembre."
+              }
+            ]
+          },
+          "lang": "fr"
+        },
+        "en": {
+          "headline": "Île-de-France opens school\ntextbooks to IA (AI)",
+          "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
+          "mini_headline": "Textbooks opened to IA (AI)",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "The Lycée Fénelon in Paris - Photo Olivier Dion"
+              },
+              {
+                "t": "p",
+                "x": "In the tender launched in early November by the Région Île-de-France to supply textbooks and resources to high schools from March 2027, every listed digital textbook or consumable must be “compatible IA” (AI-compatible): content “expressly open” at 90% to analysis, indexing and mining by the métaplayer's AI, which must also be able to reproduce it, extract passages from it, adapt, modify or translate it, or integrate it into other documents."
+              },
+              {
+                "t": "p",
+                "x": "12 months after notification, 100% of listed digital textbooks must comply: the others will no longer be listed or available to order. The rights must be granted “independently of the exceptions” of the Code de la propriété intellectuelle, with no machine-readable reservation."
+              },
+              {
+                "t": "p",
+                "x": "“For a textbook to be bought, the publisher must accept that a machine can read it, cut it up and rewrite it,” says Me Cédric Dubucq. “Before, the Région bought the right to read a textbook. Today, it is asking for the right to transform it.” The price schedule for lot 1 includes no work unit dedicated to these rights. Safeguards: the content will not be used to train the lot 2 AI, and sources must appear on the generated materials."
+              },
+              {
+                "t": "p",
+                "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Oxford 올해의 단어는\nslopaganda",
-          "body": "OUP 올해의 단어는 AI-made 선전물, 사용이 한 해 새 1,300% 늘었다.",
-          "mini_headline": "Oxford 올해의 단어, Slopaganda",
+          "headline": "Île-de-France\n교과서를 IA에 개방",
+          "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
+          "mini_headline": "교과서, IA에 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 골랐다. OUP는 이 단어를 “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의한다. 출판사 집계로는 지난 12개월 동안 사용이 1,300% 늘었다."
+                "x": "Région Île-de-France가 11월 초 입찰 공고를 냈다. 2027년 3월부터 고등학교에 들어갈 교과서와 학습 자료 공급 건인데, 등재되는 디지털 교과서와 소모성 자료는 모두 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%는 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 한다. 이 IA는 콘텐츠를 복제하고 일부를 발췌할 뿐 아니라 각색·수정·번역하거나 다른 문서에 넣을 수도 있어야 한다."
+              },
+              {
+                "t": "p",
+                "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 한다. 못 갖춘 교과서는 더는 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하며 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+              },
+              {
+                "t": "p",
+                "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1 가격 명세서에는 이 권리를 따로 매긴 작업 단위가 없다. 안전장치는 있다. 콘텐츠를 로트 2의 IA 학습에 쓰지 않고, 생성한 자료에는 출처를 밝혀야 한다."
+              },
+              {
+                "t": "p",
+                "x": "추산 사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11이다. 입찰은 12월 11일에 마감한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Oxford、今年の言葉に\nslopagandaを選出",
-          "body": "OUP今年の言葉はAI-madeのプロパガンダを指し、使用は一年で1,300%増えた。",
-          "mini_headline": "Oxfordの言葉はSlopaganda",
+          "headline": "Île-de-France\n教科書をIAに開放",
+          "body": "2027年からÎle-de-Franceの電子教科書はIA改変を無償で認めねばならない。",
+          "mini_headline": "教科書をIAに開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "ParisのFénelon高校 - 写真 Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press（OUP）は「slopaganda」をOxford Word of the Year 2026に選んだ。「生成人工知能を使って作られ、オンラインで、とりわけソーシャルメディアを通じて広く拡散される低品質なプロパガンダ」と定義されるこの語の使用は、同社によると過去12か月で1,300%増加した。"
+                "x": "Région Île-de-Franceが2027年3月から高校に教科書と教材を供給するため11月初めに公示した入札では、登録されるすべての電子教科書・電子教材が「compatible IA」（IA対応）であることが求められる。コンテンツの90%をmétaplayerのIAによる分析・索引付け・マイニングに「明示的に開放」し、そのIAが複製、抜粋、翻案、修正、翻訳、他文書への組み込みを行えるようにしなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "通知から12か月後には、登録電子教科書の100%がこの条件を満たす必要があり、満たさないものは登録も注文もできなくなる。権利はCode de la propriété intellectuelleの「例外とは無関係に」許諾されねばならず、機械可読な留保も認められない。"
+              },
+              {
+                "t": "p",
+                "x": "「教科書を買ってもらうには、出版社は機械がそれを読み、切り分け、書き換えられることを受け入れなければならない」とMe Cédric Dubucqは指摘する。「以前、Régionは教科書を読む権利を買っていた。今は変形する権利を求めている」。ロット1の価格明細には、これらの権利に充てた作業単位がない。歯止めとして、コンテンツはロット2のIAの学習には使われず、生成された資料には出典を示さなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "契約規模は百万ユーロ単位で、ロット1が20（税抜、HT）、ロット2が11と見積もられている。入札の締め切りは12月11日だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Oxford年度词汇\n选定slopaganda",
-          "body": "OUP选出slopaganda，指AI-made的网络宣传，一年内使用量增长1,300%。",
-          "mini_headline": "Slopaganda成为Oxford年度词",
+          "headline": "Île-de-France\n教科书向IA开放",
+          "body": "自2027年起，Île-de-France数字教科书须接受IA改编，且无专门报酬。",
+          "mini_headline": "教科书向IA开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "Paris的Fénelon高中 - 摄影 Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press（OUP）将“slopaganda”评为Oxford Word of the Year 2026。该词被定义为“利用生成式人工智能制作、在网上尤其是通过社交媒体广泛传播的低质量宣传”，据该出版社称，其使用量在过去12个月内增长了1,300%。"
+                "x": "Région Île-de-France于11月初发起招标，自2027年3月起为高中提供教科书和教学资源。根据招标要求，所有入列的数字教科书或数字耗材都必须“compatible IA”（兼容IA）：内容须对métaplayer的IA“明确开放”90%，供其分析、索引和挖掘，该IA还须能够复制内容、摘录段落、改编、修改、翻译，或将其整合进其他文件。"
+              },
+              {
+                "t": "p",
+                "x": "通知发出12个月后，入列的数字教科书须100%达标，未达标者将不再入列，也无法订购。相关权利须“不受例外条款影响”地依据Code de la propriété intellectuelle授予，且不得附带机器可读的保留声明。"
+              },
+              {
+                "t": "p",
+                "x": "“教科书要被采购，出版商就必须接受机器可以阅读、拆分并改写它。”Me Cédric Dubucq表示，“过去，Région购买的是阅读教科书的权利；如今，它要求的是改造教科书的权利。”第1标段的价格清单中没有为这些权利设立任何专门的计价单位。保障措施是：内容不会用于训练第2标段的IA，生成的材料须注明来源。"
+              },
+              {
+                "t": "p",
+                "x": "该合同估值以百万欧元计，第1标段为20（不含税，HT），第2标段为11。投标截止日期为12月11日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Oxford elige slopaganda\ncomo su palabra del año",
-          "body": "Oxford University Press eligió 'slopaganda', propaganda AI-made difundida en línea, cuyo uso subió 1,300% en un año.",
-          "mini_headline": "Slopaganda, la palabra de Oxford",
+          "headline": "Île-de-France abre los libros\nde texto a la IA",
+          "body": "Desde 2027, los libros digitales de Île-de-France deberán aceptar ser transformados por la IA, sin pago específico.",
+          "mini_headline": "Libros de texto abiertos a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "El liceo Fénelon, en Paris - Foto Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
+                "x": "En la licitación lanzada a principios de noviembre por la Région Île-de-France para suministrar libros de texto y recursos a los liceos a partir de marzo de 2027, todo libro o material digital incluido en el catálogo deberá ser «compatible IA»: un contenido «expresamente abierto» en un 90% al análisis, la indexación y la minería por parte de la IA del métaplayer, que también deberá poder reproducirlo, extraer pasajes, adaptarlo, modificarlo, traducirlo o integrarlo en otros documentos."
+              },
+              {
+                "t": "p",
+                "x": "12 meses después de la notificación, el 100% de los libros digitales del catálogo deberá cumplirlo: los demás dejarán de estar en el catálogo y no podrán pedirse. Los derechos deberán cederse «con independencia de las excepciones» del Code de la propriété intellectuelle, sin reserva legible por máquina."
+              },
+              {
+                "t": "p",
+                "x": "«Para que se compre un libro de texto, la editorial debe aceptar que una máquina pueda leerlo, fragmentarlo y reescribirlo», afirma Me Cédric Dubucq. «Antes, la Région compraba el derecho a leer un libro de texto. Hoy pide el derecho a transformarlo.» La lista de precios del lote 1 no incluye ninguna unidad de obra dedicada a estos derechos. Salvaguardas: el contenido no servirá para entrenar la IA del lote 2 y las fuentes deberán figurar en los materiales generados."
+              },
+              {
+                "t": "p",
+                "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Oxford 올해의 단어\nslopaganda 선정",
-          "body": "OUP 올해의 단어는 AI-made 선전물로, 한 해 사용이 1,300% 늘었다.",
-          "mini_headline": "Oxford 올해의 단어는 Slopaganda",
+        "en": {
+          "headline": "Île-de-France opens school\ntextbooks to IA (AI)",
+          "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
+          "mini_headline": "Textbooks opened to IA (AI)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "The Lycée Fénelon in Paris - Photo Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press(OUP)가 ‘slopaganda’를 Oxford Word of the Year 2026으로 선정했다. “생성형 인공지능으로 만들어져 온라인, 특히 소셜미디어를 통해 널리 퍼지는 저품질 선전물”로 정의되는 이 단어는 출판사에 따르면 지난 12개월 동안 사용이 1,300% 늘었다."
+                "x": "In the tender launched in early November by the Région Île-de-France to supply textbooks and resources to high schools from March 2027, every listed digital textbook or consumable must be “compatible IA” (AI-compatible): content “expressly open” at 90% to analysis, indexing and mining by the métaplayer's AI, which must also be able to reproduce it, extract passages from it, adapt, modify or translate it, or integrate it into other documents."
+              },
+              {
+                "t": "p",
+                "x": "12 months after notification, 100% of listed digital textbooks must comply: the others will no longer be listed or available to order. The rights must be granted “independently of the exceptions” of the Code de la propriété intellectuelle, with no machine-readable reservation."
+              },
+              {
+                "t": "p",
+                "x": "“For a textbook to be bought, the publisher must accept that a machine can read it, cut it up and rewrite it,” says Me Cédric Dubucq. “Before, the Région bought the right to read a textbook. Today, it is asking for the right to transform it.” The price schedule for lot 1 includes no work unit dedicated to these rights. Safeguards: the content will not be used to train the lot 2 AI, and sources must appear on the generated materials."
+              },
+              {
+                "t": "p",
+                "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Île-de-France\n교과서를 IA에 개방",
+          "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
+          "mini_headline": "교과서, IA에 개방",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
+              },
+              {
+                "t": "p",
+                "x": "Région Île-de-France가 2027년 3월부터 고등학교에 교과서와 학습 자료를 공급하려고 11월 초 낸 입찰 공고에 따르면, 등재되는 모든 디지털 교과서와 소모성 자료는 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%를 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 하고, 이 IA는 콘텐츠를 복제하고 일부를 발췌하며 각색·수정·번역하거나 다른 문서에 통합할 수도 있어야 한다."
+              },
+              {
+                "t": "p",
+                "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 하며, 그렇지 않은 교과서는 더 이상 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하고, 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+              },
+              {
+                "t": "p",
+                "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1의 가격 명세서에는 이 권리에 대한 별도 작업 단위가 없다. 안전장치도 있다. 콘텐츠는 로트 2의 IA 학습에 쓰이지 않으며, 생성된 자료에는 출처를 밝혀야 한다."
+              },
+              {
+                "t": "p",
+                "x": "사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11로 추산된다. 입찰 마감은 12월 11일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Oxford、今年の言葉に\nslopagandaを選出",
-          "body": "OUP今年の言葉はAI-madeのプロパガンダを指し、使用は一年で1,300%増えた。",
-          "mini_headline": "Oxfordの言葉はSlopaganda",
+          "headline": "Île-de-France\n教科書をIAに開放",
+          "body": "2027年からÎle-de-Franceの電子教科書はIA改変を無償で認めねばならない。",
+          "mini_headline": "教科書をIAに開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "ParisのFénelon高校 - 写真 Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press（OUP）は「slopaganda」をOxford Word of the Year 2026に選んだ。「生成人工知能を使って作られ、オンラインで、とりわけソーシャルメディアを通じて広く拡散される低品質なプロパガンダ」と定義されるこの語の使用は、同社によると過去12か月で1,300%増加した。"
+                "x": "Région Île-de-Franceが2027年3月から高校に教科書と教材を供給するため11月初めに公示した入札では、登録されるすべての電子教科書・電子教材が「compatible IA」（IA対応）であることが求められる。コンテンツの90%をmétaplayerのIAによる分析・索引付け・マイニングに「明示的に開放」し、そのIAが複製、抜粋、翻案、修正、翻訳、他文書への組み込みを行えるようにしなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "通知から12か月後には、登録電子教科書の100%がこの条件を満たす必要があり、満たさないものは登録も注文もできなくなる。権利はCode de la propriété intellectuelleの「例外とは無関係に」許諾されねばならず、機械可読な留保も認められない。"
+              },
+              {
+                "t": "p",
+                "x": "「教科書を買ってもらうには、出版社は機械がそれを読み、切り分け、書き換えられることを受け入れなければならない」とMe Cédric Dubucqは指摘する。「以前、Régionは教科書を読む権利を買っていた。今は変形する権利を求めている」。ロット1の価格明細には、これらの権利に充てた作業単位がない。歯止めとして、コンテンツはロット2のIAの学習には使われず、生成された資料には出典を示さなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "契約規模は百万ユーロ単位で、ロット1が20（税抜、HT）、ロット2が11と見積もられている。入札の締め切りは12月11日だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Oxford年度词汇\n选定slopaganda",
-          "body": "OUP选出slopaganda，指AI-made的网络宣传，一年内使用量增长1,300%。",
-          "mini_headline": "Slopaganda成为Oxford年度词",
+          "headline": "Île-de-France\n教科书向IA开放",
+          "body": "自2027年起，Île-de-France数字教科书须接受IA改编，且无专门报酬。",
+          "mini_headline": "教科书向IA开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "Paris的Fénelon高中 - 摄影 Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press（OUP）将“slopaganda”评为Oxford Word of the Year 2026。该词被定义为“利用生成式人工智能制作、在网上尤其是通过社交媒体广泛传播的低质量宣传”，据该出版社称，其使用量在过去12个月内增长了1,300%。"
+                "x": "Région Île-de-France于11月初发起招标，自2027年3月起为高中提供教科书和教学资源。根据招标要求，所有入列的数字教科书或数字耗材都必须“compatible IA”（兼容IA）：内容须对métaplayer的IA“明确开放”90%，供其分析、索引和挖掘，该IA还须能够复制内容、摘录段落、改编、修改、翻译，或将其整合进其他文件。"
+              },
+              {
+                "t": "p",
+                "x": "通知发出12个月后，入列的数字教科书须100%达标，未达标者将不再入列，也无法订购。相关权利须“不受例外条款影响”地依据Code de la propriété intellectuelle授予，且不得附带机器可读的保留声明。"
+              },
+              {
+                "t": "p",
+                "x": "“教科书要被采购，出版商就必须接受机器可以阅读、拆分并改写它。”Me Cédric Dubucq表示，“过去，Région购买的是阅读教科书的权利；如今，它要求的是改造教科书的权利。”第1标段的价格清单中没有为这些权利设立任何专门的计价单位。保障措施是：内容不会用于训练第2标段的IA，生成的材料须注明来源。"
+              },
+              {
+                "t": "p",
+                "x": "该合同估值以百万欧元计，第1标段为20（不含税，HT），第2标段为11。投标截止日期为12月11日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Oxford elige slopaganda\ncomo su palabra del año",
-          "body": "Oxford University Press eligió 'slopaganda', propaganda AI-made difundida en línea, cuyo uso subió 1,300% en un año.",
-          "mini_headline": "Slopaganda, la palabra de Oxford",
+          "headline": "Île-de-France abre los libros\nde texto a la IA",
+          "body": "Desde 2027, los libros digitales de Île-de-France deberán aceptar ser transformados por la IA, sin pago específico.",
+          "mini_headline": "Libros de texto abiertos a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/688/qwe12.jpg",
-                "cap": "© Shutterstock"
+                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+                "cap": "El liceo Fénelon, en Paris - Foto Olivier Dion"
               },
               {
                 "t": "p",
-                "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
+                "x": "En la licitación lanzada a principios de noviembre por la Région Île-de-France para suministrar libros de texto y recursos a los liceos a partir de marzo de 2027, todo libro o material digital incluido en el catálogo deberá ser «compatible IA»: un contenido «expresamente abierto» en un 90% al análisis, la indexación y la minería por parte de la IA del métaplayer, que también deberá poder reproducirlo, extraer pasajes, adaptarlo, modificarlo, traducirlo o integrarlo en otros documentos."
+              },
+              {
+                "t": "p",
+                "x": "12 meses después de la notificación, el 100% de los libros digitales del catálogo deberá cumplirlo: los demás dejarán de estar en el catálogo y no podrán pedirse. Los derechos deberán cederse «con independencia de las excepciones» del Code de la propriété intellectuelle, sin reserva legible por máquina."
+              },
+              {
+                "t": "p",
+                "x": "«Para que se compre un libro de texto, la editorial debe aceptar que una máquina pueda leerlo, fragmentarlo y reescribirlo», afirma Me Cédric Dubucq. «Antes, la Région compraba el derecho a leer un libro de texto. Hoy pide el derecho a transformarlo.» La lista de precios del lote 1 no incluye ninguna unidad de obra dedicada a estos derechos. Salvaguardas: el contenido no servirá para entrenar la IA del lote 2 y las fuentes deberán figurar en los materiales generados."
+              },
+              {
+                "t": "p",
+                "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
               }
             ]
           }
@@ -205,15 +388,15 @@
       }
     },
     {
-      "id": "books-meta-canada-authors-ruling",
-      "source_lang": "en",
+      "id": "ichitaro2027-enpitsu",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
-      "body": "캐나다 법원이 관할권이 없다며 작가들의 Meta AI 집단소송을 각하했다.",
-      "mini_headline": "Meta, 캐나다 작가 소송서 이겨",
+      "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
+      "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
+      "mini_headline": "이치타로에 AI '엔피쓰'",
       "tool": "Books",
-      "source": "National Post",
-      "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/",
+      "source": "窓の杜 (Impress Watch)",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
       "accent": "#0070f3",
       "motif": "swatch",
       "full": {
@@ -221,345 +404,375 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-            "cap": "2023년 1월 12일 프랑스에서 찍은 사진. 태블릿 화면에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
+            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
           },
           {
             "t": "p",
-            "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들의 집단소송 시도를 무산시켰다. 작가들은 Meta가 인공지능 애플리케이션을 만들면서 자신들의 글을 허락 없이 썼다고 주장해 왔다."
+            "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
           },
           {
             "t": "p",
-            "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델을 학습시키려고 “섀도 라이브러리”에서 자신들의 책을 모았다고 주장했다. 손해배상과 Meta 수익 산정을 요구했고, 사용이 확인된 저작물마다 최소 $20,000를 청구했다."
+            "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
           },
           {
             "t": "p",
-            "x": "연방법원 심리에서 Meta는 이를 부인하지 않았다. 대신 그 어떤 일도 캐나다에서 벌어지지 않았다고 맞섰다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 했다."
+            "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
           },
           {
             "t": "p",
-            "x": "Meta는 소장을 각하해 달라고 신청했고, 연방법원 Jocelyne Gagné 판사가 이를 받아들였다. 판사는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
+            "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
           },
           {
-            "t": "p",
-            "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 짚었다."
+            "t": "img",
+            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Canadian court strikes authors'\nAI class action against Meta",
-          "body": "A Canadian court struck authors' proposed class action over books used to train Meta's AI for lack of jurisdiction.",
-          "mini_headline": "Meta beats Canadian authors' suit",
+        "ja": {
+          "headline": "一太郎2027が\nAI機能「援筆」を搭載",
+          "body": "2027年2月5日発売の一太郎2027は、準備・執筆・仕上げの各工程をAIが支援する。",
+          "mini_headline": "一太郎に\nAI「援筆」",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "This picture taken on January 12, 2023 in France shows a tablet displaying the logo of the company Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Global technology giant Meta, owner of Facebook, successfully killed a proposed class-action lawsuit launched by Canadian authors over unauthorized use of their writing to build artificial intelligence applications."
+                "x": "（株）ジャストシステムは11月25日、日本語ワープロソフト「一太郎2027 ［ATOK 45周年記念版］」および「一太郎2027 プラチナ ［ATOK 45周年記念版］」を2027年2月5日に発売すると発表した。希望小売価格は29,700円、プラチナが49,500円など。"
               },
               {
                 "t": "p",
-                "x": "Four authors launched the suit against Facebook Canada Ltd. and Meta Platforms, Inc. in April 2025, alleging Meta gathered their books through “shadow libraries” to train its Llama models. They sought damages and an accounting of Meta profits, or at least $20,000 for each copyrighted work found to have been used."
+                "x": "生成AI技術を活用した機能［援筆］（エンピツ）を搭載。文書作成における『準備』、『執筆』、『仕上げ』の各工程を支援し、要点を入力するだけで下書きを生成できるほか、ボタンひとつでの文章のリライトや続きの作成ができる。読み手目線での文書レビュー機能も備える。外部と通信せずPC上で動作するローカルLLMを採用しているため、機密情報や個人情報を含む文書でも情報漏えいの心配なく利用できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "At Federal Court proceedings, Meta didn’t deny doing that — but said none of it happened in Canada. “The datasets were downloaded in the United States. They were not used in Canada, and they were not trained on in Canada,” Meta’s James Beldock told court."
+                "x": "『不適切表現』の校正機能、マイナス値に対応したふりがな配置、7種類の傍点追加なども行われた。プラチナ版は文字起こしツール「JUSTボイスライター2」を同梱し、AI要約の内容を［援筆］の下書き用データとして直接出力できる。"
               },
               {
                 "t": "p",
-                "x": "Federal Court Judge Jocelyne Gagné granted Meta’s motion to strike the statement of claim. “I am of the view that it is plain and obvious that the plaintiffs’ claim is doomed to fail for lack of subject-matter jurisdiction,” she wrote."
+                "x": "最新「ATOK for Windows（Tech Ver.37）」は、膨大な日本語をLLMで解析した［ATOKインテリジェントコア］による新変換エンジンを搭載。［援筆］の利用にはメモリ8GB以上が必要。"
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Ichitaro 2027 adds\nAI feature Enpitsu",
+          "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
+          "mini_headline": "AI Enpitsu for Ichitaro",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Laura Rock Gaughan of the Association of Canadian Publishers said: “Our understanding is that it’s solely about jurisdiction — there’s been no finding about copyright infringement.”"
+                "x": "JustSystems Corporation announced on November 25 that it will release the Japanese word processors “Ichitaro 2027 [ATOK 45th Anniversary Edition]” and “Ichitaro 2027 Platinum [ATOK 45th Anniversary Edition]” on February 5, 2027. Suggested retail prices include 29,700 yen, and 49,500 yen for Platinum."
+              },
+              {
+                "t": "p",
+                "x": "It includes [Enpitsu], a feature built on generative AI technology. It supports each stage of document creation, “preparation,” “writing” and “finishing”: it can generate a draft from just the key points entered, and rewrite text or continue it with a single button. It also offers a document review function from the reader’s perspective. Because it uses a local LLM that runs on the PC without communicating externally, it can be used even for documents containing confidential or personal information without concern about leaks."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+              },
+              {
+                "t": "p",
+                "x": "Other additions include proofreading for “inappropriate expressions,” furigana placement that supports negative values, and 7 new types of emphasis dots. The Platinum edition bundles the transcription tool “JUST Voice Writer 2,” which can output AI summaries directly as draft data for [Enpitsu]."
+              },
+              {
+                "t": "p",
+                "x": "The latest “ATOK for Windows (Tech Ver.37)” features a new conversion engine based on [ATOK Intelligent Core], built by analyzing a vast body of Japanese with an LLM. Using [Enpitsu] requires 8GB or more of memory."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
         "ko": {
-          "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
-          "body": "캐나다 법원이 관할권이 없다며 작가들의 Meta AI 집단소송을 각하했다.",
-          "mini_headline": "Meta, 캐나다 작가 소송서 이겨",
+          "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
+          "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
+          "mini_headline": "이치타로에 AI '엔피쓰'",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "2023년 1월 12일 프랑스에서 찍은 사진. 태블릿 화면에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들의 집단소송 시도를 무산시켰다. 작가들은 Meta가 인공지능 애플리케이션을 만들면서 자신들의 글을 허락 없이 썼다고 주장해 왔다."
+                "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
               },
               {
                 "t": "p",
-                "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델을 학습시키려고 “섀도 라이브러리”에서 자신들의 책을 모았다고 주장했다. 손해배상과 Meta 수익 산정을 요구했고, 사용이 확인된 저작물마다 최소 $20,000를 청구했다."
+                "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
               },
-              {
-                "t": "p",
-                "x": "연방법원 심리에서 Meta는 이를 부인하지 않았다. 대신 그 어떤 일도 캐나다에서 벌어지지 않았다고 맞섰다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 했다."
-              },
-              {
-                "t": "p",
-                "x": "Meta는 소장을 각하해 달라고 신청했고, 연방법원 Jocelyne Gagné 판사가 이를 받아들였다. 판사는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 짚었다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "カナダ裁判所、作家の\nMetaへのAI訴訟退ける",
-          "body": "カナダの裁判所は管轄権がないとして、MetaのAI学習を巡る作家の集団訴訟を退けた。",
-          "mini_headline": "Meta、カナダ作家の訴訟に勝つ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "2023年1月12日にフランスで撮影された、Metaのロゴを表示したタブレット。(LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebookを傘下に持つ世界的テック大手Metaは、人工知能アプリケーションの構築に作品を無断で使われたとしてカナダの作家たちが起こそうとした集団訴訟を退けることに成功した。"
+                "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
               },
               {
                 "t": "p",
-                "x": "四人の作家は2025年4月、Facebook Canada Ltd.とMeta Platforms, Inc.を相手取って提訴し、MetaがLlamaモデルの学習のために「シャドーライブラリー」経由で自分たちの本を集めたと主張した。損害賠償とMetaの利益の算定、あるいは使用が確認された著作物ごとに少なくとも$20,000を求めていた。"
+                "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
               },
               {
-                "t": "p",
-                "x": "連邦裁判所での審理で、Metaはその行為を否定しなかったが、いずれもカナダでは起きていないと主張した。Meta側のJames Beldockは法廷で「データセットは米国でダウンロードされた。カナダでは使われておらず、カナダで学習にも使われていない」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "連邦裁判所のJocelyne Gagné判事は、訴状の却下を求めるMetaの申し立てを認めた。「原告の請求が事物管轄の欠如により失敗に終わることは明白だと考える」と判事は記した。"
-              },
-              {
-                "t": "p",
-                "x": "Association of Canadian Publishers（カナダ出版社協会）のLaura Rock Gaughanは「我々の理解では、これはもっぱら管轄権の問題であり、著作権侵害についての判断は示されていない」と述べた。"
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
         "zh": {
-          "headline": "加拿大法院驳回作家\n针对Meta的AI集体诉讼",
-          "body": "加拿大法院以缺乏管辖权为由，驳回作家就Meta用书训练AI提起的拟议集体诉讼。",
-          "mini_headline": "Meta胜诉加拿大作家诉讼",
+          "headline": "一太郎2027\n搭载AI功能“援笔”",
+          "body": "2027年2月5日发售的一太郎2027，将以AI辅助准备、写作和润色各个环节。",
+          "mini_headline": "一太郎搭载AI“援笔”",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "这张照片摄于2023年1月12日的法国，平板电脑上显示着Meta公司的标志。（LIONEL BONAVENTURE / AFP via Getty Images）"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebook母公司、全球科技巨头Meta成功驳回了一起由加拿大作家发起的拟议集体诉讼，作家们指控其未经授权使用他们的作品开发人工智能应用。"
+                "x": "JustSystems株式会社于11月25日宣布，将于2027年2月5日发售日语文字处理软件“一太郎2027［ATOK 45周年纪念版］”和“一太郎2027 白金版［ATOK 45周年纪念版］”。建议零售价为29,700日元，白金版为49,500日元等。"
               },
               {
                 "t": "p",
-                "x": "四位作家于2025年4月起诉Facebook Canada Ltd.和Meta Platforms, Inc.，指控Meta通过“影子图书馆”获取他们的书籍来训练Llama模型。他们要求损害赔偿并核算Meta的利润，或对每部被认定使用过的受版权保护作品至少赔偿$20,000。"
+                "x": "软件搭载了运用生成式AI技术的功能［援笔］。它支持文档写作中的“准备”“写作”“润色”各个环节，只需输入要点即可生成草稿，还能一键改写文章或续写。它还具备从读者视角审阅文档的功能。由于采用不与外部通信、在PC上运行的本地LLM，即便是含有机密信息或个人信息的文档，也可以放心使用，无需担心信息泄露。"
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "在联邦法院的审理中，Meta并未否认这一点，但表示这些行为都不是在加拿大发生的。Meta方面的James Beldock在法庭上说：“数据集是在美国下载的。它们没有在加拿大使用，也没有在加拿大用于训练。”"
+                "x": "此外还新增了“不当表达”校对功能、支持负值的注音假名排布，以及7种着重号等。白金版附带转写工具“JUSTボイスライター2”，可将AI摘要内容直接导出为［援笔］的草稿数据。"
               },
               {
                 "t": "p",
-                "x": "联邦法院法官Jocelyne Gagné批准了Meta撤销起诉书的动议。她写道：“我认为，原告的诉求因缺乏事物管辖权而注定失败，这一点显而易见。”"
+                "x": "最新的“ATOK for Windows（Tech Ver.37）”搭载了基于［ATOK智能核心］的新转换引擎，该核心用LLM分析了海量日语。使用［援笔］需要8GB以上内存。"
               },
               {
-                "t": "p",
-                "x": "加拿大出版商协会（Association of Canadian Publishers）的Laura Rock Gaughan表示：“据我们理解，这只涉及管辖权问题，并未就版权侵权作出任何认定。”"
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tribunal de Canadá anula demanda\nde autores sobre AI contra Meta",
-          "body": "Un tribunal canadiense anuló por falta de jurisdicción la demanda de autores contra Meta por entrenar su AI con libros.",
-          "mini_headline": "Meta gana a autores canadienses",
+          "headline": "Ichitaro 2027 incorpora la\nfunción de IA Enpitsu",
+          "body": "Ichitaro 2027, a la venta el 5 de febrero de 2027, apoya con IA cada fase: preparación, redacción y acabado.",
+          "mini_headline": "IA Enpitsu en Ichitaro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "Esta imagen, tomada el 12 de enero de 2023 en Francia, muestra una tableta con el logotipo de la empresa Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "El gigante tecnológico Meta, propietario de Facebook, logró frenar una propuesta de demanda colectiva presentada por autores canadienses por el uso no autorizado de sus textos para crear aplicaciones de inteligencia artificial."
+                "x": "JustSystems Corporation anunció el 25 de noviembre que lanzará el 5 de febrero de 2027 los procesadores de texto en japonés «Ichitaro 2027 [edición conmemorativa del 45.º aniversario de ATOK]» e «Ichitaro 2027 Platinum [edición conmemorativa del 45.º aniversario de ATOK]». El precio de venta recomendado es de 29,700 yenes, y de 49,500 yenes la versión Platinum, entre otros."
               },
               {
                 "t": "p",
-                "x": "Cuatro autores presentaron la demanda contra Facebook Canada Ltd. y Meta Platforms, Inc. en abril de 2025, alegando que Meta reunió sus libros a través de “bibliotecas en la sombra” para entrenar sus modelos Llama. Reclamaban daños y una rendición de cuentas de los beneficios de Meta, o al menos $20,000 por cada obra protegida que se demostrara utilizada."
+                "x": "Incorpora [Enpitsu], una función basada en tecnología de IA generativa. Apoya cada fase de la creación de documentos («preparación», «redacción» y «acabado»): genera un borrador con solo introducir los puntos clave y permite reescribir el texto o continuarlo con un solo botón. También ofrece una función de revisión del documento desde el punto de vista del lector. Como usa un LLM local que funciona en el PC sin comunicarse con el exterior, puede emplearse incluso con documentos que contengan información confidencial o personal sin riesgo de filtraciones."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "En el proceso ante el Tribunal Federal, Meta no negó haberlo hecho, pero afirmó que nada de ello ocurrió en Canadá. “Los conjuntos de datos se descargaron en Estados Unidos. No se usaron en Canadá ni se entrenó con ellos en Canadá”, dijo ante el tribunal James Beldock, de Meta."
+                "x": "También se añadieron la corrección de «expresiones inapropiadas», la colocación de furigana compatible con valores negativos y 7 tipos de puntos de énfasis, entre otras novedades. La versión Platinum incluye la herramienta de transcripción «JUST Voice Writer 2» y puede exportar directamente los resúmenes de IA como datos de borrador para [Enpitsu]."
               },
               {
                 "t": "p",
-                "x": "La jueza del Tribunal Federal Jocelyne Gagné aceptó la moción de Meta para desestimar la demanda. “Considero evidente y manifiesto que la pretensión de los demandantes está condenada al fracaso por falta de competencia material”, escribió."
+                "x": "La última versión, «ATOK for Windows (Tech Ver.37)», incorpora un nuevo motor de conversión basado en [ATOK Intelligent Core], que analizó con un LLM un enorme volumen de texto en japonés. Para usar [Enpitsu] se necesitan 8GB de memoria o más."
               },
               {
-                "t": "p",
-                "x": "Laura Rock Gaughan, de la Association of Canadian Publishers, dijo: “Entendemos que se trata únicamente de la jurisdicción; no ha habido ningún pronunciamiento sobre infracción de derechos de autor”."
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "캐나다 법원, 작가들의\nMeta AI 소송 각하",
-          "body": "캐나다 법원이 관할권 부족을 들어 작가들의 Meta AI 집단소송을 각하했다.",
-          "mini_headline": "Meta, 캐나다 작가 소송 이겨",
+        "en": {
+          "headline": "Ichitaro 2027 adds\nAI feature Enpitsu",
+          "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
+          "mini_headline": "AI Enpitsu for Ichitaro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "2023년 1월 12일 프랑스에서 촬영한 사진으로, 태블릿에 Meta 로고가 떠 있다. (LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebook 모회사인 글로벌 기술 대기업 Meta가 캐나다 작가들이 인공지능 애플리케이션을 만드는 데 자신들의 글을 무단으로 썼다며 제기한 집단소송 시도를 무산시켰다."
+                "x": "JustSystems Corporation announced on November 25 that it will release the Japanese word processors “Ichitaro 2027 [ATOK 45th Anniversary Edition]” and “Ichitaro 2027 Platinum [ATOK 45th Anniversary Edition]” on February 5, 2027. Suggested retail prices include 29,700 yen, and 49,500 yen for Platinum."
               },
               {
                 "t": "p",
-                "x": "작가 네 명은 2025년 4월 Facebook Canada Ltd.와 Meta Platforms, Inc.를 상대로 소송을 냈다. Meta가 Llama 모델 학습을 위해 “섀도 라이브러리”에서 자신들의 책을 모았다는 주장이다. 이들은 손해배상과 Meta 수익 산정을 요구했고, 최소한 사용이 확인된 저작물마다 $20,000를 청구했다."
+                "x": "It includes [Enpitsu], a feature built on generative AI technology. It supports each stage of document creation, “preparation,” “writing” and “finishing”: it can generate a draft from just the key points entered, and rewrite text or continue it with a single button. It also offers a document review function from the reader’s perspective. Because it uses a local LLM that runs on the PC without communicating externally, it can be used even for documents containing confidential or personal information without concern about leaks."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "연방법원 심리에서 Meta는 그 사실을 부인하지 않았다. 다만 어느 것도 캐나다에서 일어나지 않았다고 했다. Meta 측 James Beldock은 법정에서 “데이터셋은 미국에서 내려받았다. 캐나다에서 쓰이지 않았고, 캐나다에서 학습에 쓰이지도 않았다”고 말했다."
+                "x": "Other additions include proofreading for “inappropriate expressions,” furigana placement that supports negative values, and 7 new types of emphasis dots. The Platinum edition bundles the transcription tool “JUST Voice Writer 2,” which can output AI summaries directly as draft data for [Enpitsu]."
               },
               {
                 "t": "p",
-                "x": "연방법원 Jocelyne Gagné 판사는 소장을 각하해 달라는 Meta의 신청을 받아들였다. 그는 “원고들의 청구가 사물관할권이 없어 실패할 수밖에 없다는 점은 명백하다고 본다”고 썼다."
+                "x": "The latest “ATOK for Windows (Tech Ver.37)” features a new conversion engine based on [ATOK Intelligent Core], built by analyzing a vast body of Japanese with an LLM. Using [Enpitsu] requires 8GB or more of memory."
               },
               {
-                "t": "p",
-                "x": "캐나다출판인협회(Association of Canadian Publishers)의 Laura Rock Gaughan은 “우리가 이해하기로는 오로지 관할권 문제이며, 저작권 침해에 대한 판단은 나오지 않았다”고 말했다."
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
-        "ja": {
-          "headline": "カナダ裁判所、作家の\nMetaへのAI訴訟退ける",
-          "body": "カナダの裁判所は管轄権がないとして、MetaのAI学習を巡る作家の集団訴訟を退けた。",
-          "mini_headline": "Meta、カナダ作家の訴訟に勝つ",
+        "ko": {
+          "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
+          "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
+          "mini_headline": "이치타로에 AI '엔피쓰'",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "2023年1月12日にフランスで撮影された、Metaのロゴを表示したタブレット。(LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebookを傘下に持つ世界的テック大手Metaは、人工知能アプリケーションの構築に作品を無断で使われたとしてカナダの作家たちが起こそうとした集団訴訟を退けることに成功した。"
+                "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 출시한다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
               },
               {
                 "t": "p",
-                "x": "四人の作家は2025年4月、Facebook Canada Ltd.とMeta Platforms, Inc.を相手取って提訴し、MetaがLlamaモデルの学習のために「シャドーライブラリー」経由で自分たちの本を集めたと主張した。損害賠償とMetaの利益の算定、あるいは使用が確認された著作物ごとに少なくとも$20,000を求めていた。"
+                "x": "생성형 AI 기술을 활용한 기능 [엔피쓰(援筆)]를 탑재했다. 문서 작성의 '준비', '집필', '마무리' 각 과정을 지원해, 요점만 입력하면 초안을 만들 수 있고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓸 수 있다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. 외부와 통신하지 않고 PC에서 작동하는 로컬 LLM을 채택해, 기밀 정보나 개인 정보가 담긴 문서도 정보 유출 걱정 없이 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "連邦裁判所での審理で、Metaはその行為を否定しなかったが、いずれもカナダでは起きていないと主張した。Meta側のJames Beldockは法廷で「データセットは米国でダウンロードされた。カナダでは使われておらず、カナダで学習にも使われていない」と述べた。"
+                "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류의 방점 추가 등도 이뤄졌다. 플래티넘판은 받아쓰기 도구 'JUST 보이스라이터 2'를 함께 제공하며, AI 요약 내용을 [엔피쓰]의 초안용 데이터로 바로 내보낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "連邦裁判所のJocelyne Gagné判事は、訴状の却下を求めるMetaの申し立てを認めた。「原告の請求が事物管轄の欠如により失敗に終わることは明白だと考える」と判事は記した。"
+                "x": "최신 'ATOK for Windows(Tech Ver.37)'는 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어] 기반의 새 변환 엔진을 탑재했다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
               },
               {
-                "t": "p",
-                "x": "Association of Canadian Publishers（カナダ出版社協会）のLaura Rock Gaughanは「我々の理解では、これはもっぱら管轄権の問題であり、著作権侵害についての判断は示されていない」と述べた。"
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
         "zh": {
-          "headline": "加拿大法院驳回作家\n针对Meta的AI集体诉讼",
-          "body": "加拿大法院以缺乏管辖权为由，驳回作家就Meta用书训练AI提起的拟议集体诉讼。",
-          "mini_headline": "Meta胜诉加拿大作家诉讼",
+          "headline": "一太郎2027\n搭载AI功能“援笔”",
+          "body": "2027年2月5日发售的一太郎2027，将以AI辅助准备、写作和润色各个环节。",
+          "mini_headline": "一太郎搭载AI“援笔”",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "这张照片摄于2023年1月12日的法国，平板电脑上显示着Meta公司的标志。（LIONEL BONAVENTURE / AFP via Getty Images）"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "Facebook母公司、全球科技巨头Meta成功驳回了一起由加拿大作家发起的拟议集体诉讼，作家们指控其未经授权使用他们的作品开发人工智能应用。"
+                "x": "JustSystems株式会社于11月25日宣布，将于2027年2月5日发售日语文字处理软件“一太郎2027［ATOK 45周年纪念版］”和“一太郎2027 白金版［ATOK 45周年纪念版］”。建议零售价为29,700日元，白金版为49,500日元等。"
               },
               {
                 "t": "p",
-                "x": "四位作家于2025年4月起诉Facebook Canada Ltd.和Meta Platforms, Inc.，指控Meta通过“影子图书馆”获取他们的书籍来训练Llama模型。他们要求损害赔偿并核算Meta的利润，或对每部被认定使用过的受版权保护作品至少赔偿$20,000。"
+                "x": "软件搭载了运用生成式AI技术的功能［援笔］。它支持文档写作中的“准备”“写作”“润色”各个环节，只需输入要点即可生成草稿，还能一键改写文章或续写。它还具备从读者视角审阅文档的功能。由于采用不与外部通信、在PC上运行的本地LLM，即便是含有机密信息或个人信息的文档，也可以放心使用，无需担心信息泄露。"
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "在联邦法院的审理中，Meta并未否认这一点，但表示这些行为都不是在加拿大发生的。Meta方面的James Beldock在法庭上说：“数据集是在美国下载的。它们没有在加拿大使用，也没有在加拿大用于训练。”"
+                "x": "此外还新增了“不当表达”校对功能、支持负值的注音假名排布，以及7种着重号等。白金版附带转写工具“JUSTボイスライター2”，可将AI摘要内容直接导出为［援笔］的草稿数据。"
               },
               {
                 "t": "p",
-                "x": "联邦法院法官Jocelyne Gagné批准了Meta撤销起诉书的动议。她写道：“我认为，原告的诉求因缺乏事物管辖权而注定失败，这一点显而易见。”"
+                "x": "最新的“ATOK for Windows（Tech Ver.37）”搭载了基于［ATOK智能核心］的新转换引擎，该核心用LLM分析了海量日语。使用［援笔］需要8GB以上内存。"
               },
               {
-                "t": "p",
-                "x": "加拿大出版商协会（Association of Canadian Publishers）的Laura Rock Gaughan表示：“据我们理解，这只涉及管辖权问题，并未就版权侵权作出任何认定。”"
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tribunal de Canadá anula demanda\nde autores sobre AI contra Meta",
-          "body": "Un tribunal canadiense anuló por falta de jurisdicción la demanda de autores contra Meta por entrenar su AI con libros.",
-          "mini_headline": "Meta gana a autores canadienses",
+          "headline": "Ichitaro 2027 incorpora la\nfunción de IA Enpitsu",
+          "body": "Ichitaro 2027, a la venta el 5 de febrero de 2027, apoya con IA cada fase: preparación, redacción y acabado.",
+          "mini_headline": "IA Enpitsu en Ichitaro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2209690242_294999522.jpg",
-                "cap": "Esta imagen, tomada el 12 de enero de 2023 en Francia, muestra una tableta con el logotipo de la empresa Meta. (LIONEL BONAVENTURE / AFP via Getty Images)"
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
               },
               {
                 "t": "p",
-                "x": "El gigante tecnológico Meta, propietario de Facebook, logró frenar una propuesta de demanda colectiva presentada por autores canadienses por el uso no autorizado de sus textos para crear aplicaciones de inteligencia artificial."
+                "x": "JustSystems Corporation anunció el 25 de noviembre que lanzará el 5 de febrero de 2027 los procesadores de texto en japonés «Ichitaro 2027 [edición conmemorativa del 45.º aniversario de ATOK]» e «Ichitaro 2027 Platinum [edición conmemorativa del 45.º aniversario de ATOK]». El precio de venta recomendado es de 29,700 yenes, y de 49,500 yenes la versión Platinum, entre otros."
               },
               {
                 "t": "p",
-                "x": "Cuatro autores presentaron la demanda contra Facebook Canada Ltd. y Meta Platforms, Inc. en abril de 2025, alegando que Meta reunió sus libros a través de “bibliotecas en la sombra” para entrenar sus modelos Llama. Reclamaban daños y una rendición de cuentas de los beneficios de Meta, o al menos $20,000 por cada obra protegida que se demostrara utilizada."
+                "x": "Incorpora [Enpitsu], una función basada en tecnología de IA generativa. Apoya cada fase de la creación de documentos («preparación», «redacción» y «acabado»): genera un borrador con solo introducir los puntos clave y permite reescribir el texto o continuarlo con un solo botón. También ofrece una función de revisión del documento desde el punto de vista del lector. Como usa un LLM local que funciona en el PC sin comunicarse con el exterior, puede emplearse incluso con documentos que contengan información confidencial o personal sin riesgo de filtraciones."
+              },
+              {
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
               },
               {
                 "t": "p",
-                "x": "En el proceso ante el Tribunal Federal, Meta no negó haberlo hecho, pero afirmó que nada de ello ocurrió en Canadá. “Los conjuntos de datos se descargaron en Estados Unidos. No se usaron en Canadá ni se entrenó con ellos en Canadá”, dijo ante el tribunal James Beldock, de Meta."
+                "x": "También se añadieron la corrección de «expresiones inapropiadas», la colocación de furigana compatible con valores negativos y 7 tipos de puntos de énfasis, entre otras novedades. La versión Platinum incluye la herramienta de transcripción «JUST Voice Writer 2» y puede exportar directamente los resúmenes de IA como datos de borrador para [Enpitsu]."
               },
               {
                 "t": "p",
-                "x": "La jueza del Tribunal Federal Jocelyne Gagné aceptó la moción de Meta para desestimar la demanda. “Considero evidente y manifiesto que la pretensión de los demandantes está condenada al fracaso por falta de competencia material”, escribió."
+                "x": "La última versión, «ATOK for Windows (Tech Ver.37)», incorpora un nuevo motor de conversión basado en [ATOK Intelligent Core], que analizó con un LLM un enorme volumen de texto en japonés. Para usar [Enpitsu] se necesitan 8GB de memoria o más."
               },
               {
-                "t": "p",
-                "x": "Laura Rock Gaughan, de la Association of Canadian Publishers, dijo: “Entendemos que se trata únicamente de la jurisdicción; no ha habido ningún pronunciamiento sobre infracción de derechos de autor”."
+                "t": "img",
+                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
               }
             ]
           }
@@ -567,15 +780,15 @@
       }
     },
     {
-      "id": "books-kdp-stablecoin-payouts",
-      "source_lang": "en",
+      "id": "books-sacem-ia-livre",
+      "source_lang": "fr",
       "eyebrow": "AI NEWS",
-      "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
-      "body": "Amazon이 KDP의 AI 책 대량 등록을 막으려 스테이블코인 지급사를 제한한다.",
-      "mini_headline": "Amazon, AI 책 지급 조인다",
+      "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
+      "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
+      "mini_headline": "Sacem 없는 책",
       "tool": "Books",
-      "source": "GuruFocus (via The Information)",
-      "url": "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs",
+      "source": "ActuaLitté",
+      "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
       "accent": "#7928ca",
       "motif": "swatch",
       "full": {
@@ -583,255 +796,356 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+            "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
           },
           {
             "t": "p",
-            "x": "Amazon.com Inc.가 2026년 12월 1일 자가출판 창작자 상당수가 기대던 결제 채널을 끊었다. 여러 결제 처리업체는 이제 Kindle Direct Publishing으로 인세를 보낼 수 없다."
+            "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
           },
           {
             "t": "p",
-            "x": "Amazon은 이들 업체의 지급 경로를 막아 쏟아지는 저품질 AI-generated 도서를 더 세게 단속한다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라를 썼고 주로 아프리카 고객을 상대했다. 생성형 AI 도구가 퍼지면서 의심스러운 책을 무더기로 올리기도 쉬워졌다. 한 연구에서는 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수가 약 세 배로 늘었다."
+            "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
           },
           {
             "t": "p",
-            "x": "정당한 작가와 카탈로그 품질을 지키려는 안전장치도 새로 더했다. 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등이다."
+            "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+          },
+          {
+            "t": "p",
+            "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Amazon curbs stablecoin payouts\nto hit AI book farms",
-          "body": "Amazon is restricting several stablecoin payout providers, aiming at operations that mass-upload AI books to KDP.",
-          "mini_headline": "Amazon squeezes AI book payouts",
+        "_src": {
+          "headline": "IA : pourquoi le livre\nn'a pas encore sa Sacem",
+          "body": "La Sofia et le CFC, absents d'un rapport officiel, n'ont encore aucune licence rémunérant l'entraînement des IA.",
+          "mini_headline": "Le livre\nsans sa Sacem",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "On December 01, 2026, Amazon.com Inc. moved to cut off a payment channel that many self-publishing creators depend on, restricting several payment processors from sending royalties through Kindle Direct Publishing."
+                "x": "Le rapport annuel 2026 de la Commission de contrôle des organismes de gestion des droits d’auteur et des droits voisins (CCOGDA), présenté le 2 décembre, a passé au crible dix années d’activité de 12 organismes de gestion collective. En 10 ans, les recettes numériques des sociétés d’auteurs étudiées sont passées de 67,1 à 811,7 millions €. Ni la Sofia ni le CFC ne figurent dans le périmètre de l’enquête principale."
               },
               {
                 "t": "p",
-                "x": "Amazon is tightening controls on a wave of low-quality, AI-generated books by cutting off a payment route used by several payment processors. According to the report, those processors relied on stablecoin infrastructure from Bridge and mainly served customers in Africa. Generative AI tools have made it easy to upload large volumes of questionable titles. One study found that monthly new book releases on Amazon roughly tripled after ChatGPT launched."
+                "x": "La SACD, la Spedidam, la Scam et la Sacem ont modifié leurs statuts pour couvrir explicitement les usages de l’IA. L’opt-out « n’a pourtant produit d’effet sensible pour aucun OGC ». Seuls deux accords sont recensés : « Rien qui ressemble encore à une licence d’entraînement des grands modèles de langage. »"
               },
               {
                 "t": "p",
-                "x": "The company has added new safeguards, including weekly upload limits for publishers and disclosure requirements for AI-assisted writing, to protect legitimate authors and its catalog quality."
+                "x": "Le CFC étend sa réflexion sur des licences collectives pour l’IA au livre, avec des propositions attendues en 2026, mais aucun montant collecté au titre de l’exploitation des livres par les IA ne figure dans son bilan. Au Royaume-Uni, CLA, ALCS et PLS rémunèrent déjà des usages de l’IA, et une licence d’entraînement suppose l’accord de l’éditeur et de l’auteur."
+              },
+              {
+                "t": "p",
+                "x": "La SGDL propose aux candidats à la présidentielle de 2027 un régime de licences négociées entre les développeurs d’IA et les organismes de gestion collective, désignant expressément la Sofia et le CFC."
+              }
+            ]
+          },
+          "lang": "fr"
+        },
+        "en": {
+          "headline": "AI (IA): why books still\nhave no Sacem of their own",
+          "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
+          "mini_headline": "Books without their Sacem",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+              },
+              {
+                "t": "p",
+                "x": "The 2026 annual report of the commission overseeing copyright and related-rights management organisations (CCOGDA), presented on 2 December, reviewed ten years of activity at 12 collective management organisations. Over 10 years, the digital revenues of the authors' societies studied rose, in millions of euros, from 67.1 to 811.7. Neither Sofia nor CFC falls within the scope of the main investigation."
+              },
+              {
+                "t": "p",
+                "x": "SACD, Spedidam, Scam and Sacem have amended their statutes to explicitly cover uses of AI. Yet the opt-out “has not produced a noticeable effect for any OGC.” Only two agreements are recorded: “Nothing that yet resembles a training licence for large language models.”"
+              },
+              {
+                "t": "p",
+                "x": "CFC is extending its thinking on collective licences for AI to books, with proposals expected in 2026, but its accounts show no amount collected for the use of books by AI. In the United Kingdom (Royaume-Uni), CLA, ALCS and PLS already pay for uses of AI, and a training licence requires the agreement of both publisher and author."
+              },
+              {
+                "t": "p",
+                "x": "SGDL is proposing to candidates in the 2027 presidential election a system of licences negotiated between AI developers and collective management organisations, expressly naming Sofia and CFC."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
-          "body": "Amazon이 KDP의 AI 책 대량 등록을 막으려 스테이블코인 지급사를 제한한다.",
-          "mini_headline": "Amazon, AI 책 지급 조인다",
+          "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
+          "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
+          "mini_headline": "Sacem 없는 책",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "Amazon.com Inc.가 2026년 12월 1일 자가출판 창작자 상당수가 기대던 결제 채널을 끊었다. 여러 결제 처리업체는 이제 Kindle Direct Publishing으로 인세를 보낼 수 없다."
+                "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
               },
               {
                 "t": "p",
-                "x": "Amazon은 이들 업체의 지급 경로를 막아 쏟아지는 저품질 AI-generated 도서를 더 세게 단속한다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라를 썼고 주로 아프리카 고객을 상대했다. 생성형 AI 도구가 퍼지면서 의심스러운 책을 무더기로 올리기도 쉬워졌다. 한 연구에서는 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수가 약 세 배로 늘었다."
+                "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
               },
               {
                 "t": "p",
-                "x": "정당한 작가와 카탈로그 품질을 지키려는 안전장치도 새로 더했다. 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등이다."
+                "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amazon、AI本量産狙い\nステーブルコイン支払い制限",
-          "body": "AmazonはKDPへのAI本大量投稿を狙い、複数のステーブルコイン支払い業者を制限する。",
-          "mini_headline": "Amazon、AI本の支払いを締め付け",
+          "headline": "IA：なぜ書籍には\nSacemがないのか",
+          "body": "公式報告書から漏れたSofiaとCFCには、IA学習の対価を払うライセンスがまだない。",
+          "mini_headline": "Sacemなき書籍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年12月1日、Amazon.com Inc.は多くのセルフパブリッシングの作り手が頼る決済経路を断つ措置に踏み切り、複数の決済代行業者がKindle Direct Publishingを通じて印税を送ることを制限した。"
+                "x": "著作権・著作隣接権管理団体監督委員会（CCOGDA）が12月2日に発表した2026年の年次報告書は、12の集団管理団体の十年間の活動を精査した。10年で、調査対象の著作者団体のデジタル収入は（百万ユーロ単位で）67.1から811.7へ増えた。SofiaとCFCは本調査の対象に含まれていない。"
               },
               {
                 "t": "p",
-                "x": "Amazonは、複数の決済代行業者が使っていた支払い経路を遮断することで、低品質なAI-generated書籍の氾濫への管理を強めている。報道によると、これらの業者はBridgeのステーブルコイン基盤に依存し、主にアフリカの顧客を相手にしていた。生成AIツールにより、疑わしいタイトルを大量にアップロードすることが容易になった。ある調査では、ChatGPTの公開後、Amazonで毎月刊行される新刊の数はおよそ三倍に増えた。"
+                "x": "SACD、Spedidam、Scam、Sacemは定款を改め、IAの利用を明示的に対象とした。だがopt-outは「どのOGCにも目立った効果をもたらしていない」。確認された合意は二件のみで、「大規模言語モデルの学習ライセンスに似たものはまだない」。"
               },
               {
                 "t": "p",
-                "x": "同社は正当な著者とカタログの品質を守るため、出版者ごとの週間アップロード上限や、AI-assisted執筆の開示義務などの新たな安全策を導入した。"
+                "x": "CFCはIA向け集団ライセンスの検討を書籍に広げ、2026年に提案を示す予定だが、IAによる書籍利用で徴収した金額は決算に一切載っていない。Royaume-Uni（英国）ではCLA、ALCS、PLSがすでにIAの利用に対価を支払っており、学習ライセンスには出版社と著者の双方の同意が要る。"
+              },
+              {
+                "t": "p",
+                "x": "SGDLは2027年の大統領選の候補者に、IA開発者と集団管理団体が交渉するライセンス制度を提案し、SofiaとCFCを名指しした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon限制稳定币支付\n打击AI刷书工厂",
-          "body": "Amazon限制多家稳定币支付服务商，矛头指向向KDP批量上传AI书籍的团伙。",
-          "mini_headline": "Amazon收紧AI书籍付款",
+          "headline": "IA：为何图书\n仍无自己的Sacem",
+          "body": "Sofia与CFC未见于官方报告，至今仍无为IA训练付费的许可。",
+          "mini_headline": "没有Sacem的图书",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年12月1日，Amazon.com Inc.着手切断许多自出版创作者所依赖的一条支付渠道，限制多家支付处理商通过Kindle Direct Publishing发放版税。"
+                "x": "著作权及邻接权管理机构监督委员会（CCOGDA）于12月2日发布的2026年年度报告，审视了12家集体管理组织十年来的运营情况。10年间，受调查的作者协会的数字收入（以百万欧元计）从67.1增至811.7。Sofia和CFC均不在主要调查范围之内。"
               },
               {
                 "t": "p",
-                "x": "Amazon正通过切断多家支付处理商使用的付款通道，加强对大量低质量AI-generated书籍的管控。据报道，这些处理商依赖Bridge的稳定币基础设施，主要服务非洲客户。生成式AI工具让大批量上传可疑书籍变得容易。一项研究发现，ChatGPT推出后，Amazon每月新书发行量增加到约三倍。"
+                "x": "SACD、Spedidam、Scam和Sacem已修改章程，明确涵盖IA的使用。然而，opt-out“并未对任何OGC产生明显效果”。报告仅记录了两项协议：“目前还没有任何类似大语言模型训练许可的东西。”"
               },
               {
                 "t": "p",
-                "x": "该公司新增了多项保障措施，包括出版商每周上传上限以及AI-assisted写作的披露要求，以保护正当作者和目录质量。"
+                "x": "CFC正将IA集体许可的研究扩展到图书领域，相关提案预计于2026年提出，但其账目中没有任何因IA使用图书而收取的款项。在Royaume-Uni（英国），CLA、ALCS和PLS已在为IA的使用支付报酬，而训练许可须同时获得出版商和作者的同意。"
+              },
+              {
+                "t": "p",
+                "x": "SGDL向2027年总统选举的候选人提议，建立由IA开发者与集体管理组织协商许可的制度，并明确点名Sofia和CFC。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon limita pagos stablecoin\ncontra granjas de libros de AI",
-          "body": "Amazon restringe a varios proveedores de pagos en stablecoin para frenar a quienes suben libros de AI en masa a KDP.",
-          "mini_headline": "Amazon aprieta pagos de libros AI",
+          "headline": "IA: por qué el libro aún\nno tiene su Sacem",
+          "body": "La Sofia y el CFC, ausentes de un informe oficial, aún no tienen licencia que remunere el entrenamiento de las IA.",
+          "mini_headline": "El libro, sin su Sacem",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "El 1 de diciembre de 2026, Amazon.com Inc. decidió cortar un canal de pago del que dependen muchos creadores autopublicados, al impedir que varios procesadores de pagos enviaran regalías a través de Kindle Direct Publishing."
+                "x": "El informe anual 2026 de la comisión de control de los organismos de gestión de derechos de autor y derechos conexos (CCOGDA), presentado el 2 de diciembre, examinó diez años de actividad de 12 organismos de gestión colectiva. En 10 años, los ingresos digitales de las sociedades de autores estudiadas pasaron, en millones de euros, de 67,1 a 811,7. Ni la Sofia ni el CFC figuran en el perímetro de la investigación principal."
               },
               {
                 "t": "p",
-                "x": "Amazon endurece el control sobre una ola de libros AI-generated de baja calidad al cortar una vía de pago que usaban varios procesadores de pagos. Según el informe, esos procesadores dependían de la infraestructura de stablecoins de Bridge y atendían sobre todo a clientes de África. Las herramientas de AI generativa han facilitado subir grandes volúmenes de títulos dudosos. Un estudio halló que los lanzamientos mensuales de libros nuevos en Amazon se triplicaron aproximadamente tras el lanzamiento de ChatGPT."
+                "x": "La SACD, la Spedidam, la Scam y la Sacem modificaron sus estatutos para cubrir explícitamente los usos de la IA. Sin embargo, el opt-out «no ha producido un efecto apreciable para ningún OGC». Solo se registran dos acuerdos: «Nada que se parezca todavía a una licencia de entrenamiento de grandes modelos de lenguaje»."
               },
               {
                 "t": "p",
-                "x": "La empresa ha añadido nuevas salvaguardas, como límites semanales de subida para los editores y la obligación de declarar la escritura AI-assisted, para proteger a los autores legítimos y la calidad de su catálogo."
+                "x": "El CFC extiende al libro su reflexión sobre licencias colectivas para la IA, con propuestas previstas en 2026, pero en su balance no figura ningún importe recaudado por la explotación de libros por parte de las IA. En el Reino Unido (Royaume-Uni), CLA, ALCS y PLS ya remuneran usos de la IA, y una licencia de entrenamiento requiere el acuerdo del editor y del autor."
+              },
+              {
+                "t": "p",
+                "x": "La SGDL propone a los candidatos a las elecciones presidenciales de 2027 un régimen de licencias negociadas entre los desarrolladores de IA y los organismos de gestión colectiva, que designa expresamente a la Sofia y al CFC."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Amazon, 스테이블코인\n지급 제한해 AI 책 견제",
-          "body": "Amazon이 KDP AI 책 대량 등록을 겨냥해 스테이블코인 지급사들을 제한한다.",
-          "mini_headline": "Amazon, AI 책 지급 조인다",
+        "en": {
+          "headline": "AI (IA): why books still\nhave no Sacem of their own",
+          "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
+          "mini_headline": "Books without their Sacem",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "2026년 12월 1일 Amazon.com Inc.는 많은 자가출판 창작자가 의존하는 결제 채널을 끊는 조치에 나서, 여러 결제 처리업체가 Kindle Direct Publishing을 통해 인세를 보내지 못하도록 제한했다."
+                "x": "The 2026 annual report of the commission overseeing copyright and related-rights management organisations (CCOGDA), presented on 2 December, reviewed ten years of activity at 12 collective management organisations. Over 10 years, the digital revenues of the authors' societies studied rose, in millions of euros, from 67.1 to 811.7. Neither Sofia nor CFC falls within the scope of the main investigation."
               },
               {
                 "t": "p",
-                "x": "Amazon은 여러 결제 처리업체가 쓰던 지급 경로를 막아 저품질 AI-generated 도서의 범람을 더 강하게 통제하고 있다. 보도에 따르면 이 업체들은 Bridge의 스테이블코인 인프라에 의존했고 주로 아프리카 고객을 상대했다. 생성형 AI 도구 덕분에 의심스러운 책을 대량으로 올리기가 쉬워졌다. 한 연구에 따르면 ChatGPT 출시 이후 Amazon의 월간 신간 출간 수는 약 세 배로 늘었다."
+                "x": "SACD, Spedidam, Scam and Sacem have amended their statutes to explicitly cover uses of AI. Yet the opt-out “has not produced a noticeable effect for any OGC.” Only two agreements are recorded: “Nothing that yet resembles a training licence for large language models.”"
               },
               {
                 "t": "p",
-                "x": "회사는 정당한 작가와 카탈로그 품질을 지키기 위해 출판사별 주간 업로드 한도, AI-assisted 집필 공개 의무 등 새로운 안전장치를 더했다."
+                "x": "CFC is extending its thinking on collective licences for AI to books, with proposals expected in 2026, but its accounts show no amount collected for the use of books by AI. In the United Kingdom (Royaume-Uni), CLA, ALCS and PLS already pay for uses of AI, and a training licence requires the agreement of both publisher and author."
+              },
+              {
+                "t": "p",
+                "x": "SGDL is proposing to candidates in the 2027 presidential election a system of licences negotiated between AI developers and collective management organisations, expressly naming Sofia and CFC."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
+          "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
+          "mini_headline": "Sacem 없는 책",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+              },
+              {
+                "t": "p",
+                "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 면밀히 살폈다. 10년 동안 조사 대상 저작자 단체들의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 범위에 들지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명시적으로 포함했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+              },
+              {
+                "t": "p",
+                "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히고 있고 2026년에 제안을 내놓을 예정이지만, 책을 IA가 이용한 데 따른 징수액은 결산에 전혀 없다. Royaume-Uni(영국)에서는 CLA, ALCS, PLS가 이미 IA 이용에 대가를 지급하고 있으며, 학습 라이선스에는 출판사와 저자의 동의가 모두 필요하다."
+              },
+              {
+                "t": "p",
+                "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하며 Sofia와 CFC를 명시했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amazon、AI本量産狙い\nステーブルコイン支払い制限",
-          "body": "AmazonはKDPへのAI本大量投稿を狙い、複数のステーブルコイン支払い業者を制限する。",
-          "mini_headline": "Amazon、AI本の支払いを締め付け",
+          "headline": "IA：なぜ書籍には\nSacemがないのか",
+          "body": "公式報告書から漏れたSofiaとCFCには、IA学習の対価を払うライセンスがまだない。",
+          "mini_headline": "Sacemなき書籍",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年12月1日、Amazon.com Inc.は多くのセルフパブリッシングの作り手が頼る決済経路を断つ措置に踏み切り、複数の決済代行業者がKindle Direct Publishingを通じて印税を送ることを制限した。"
+                "x": "著作権・著作隣接権管理団体監督委員会（CCOGDA）が12月2日に発表した2026年の年次報告書は、12の集団管理団体の十年間の活動を精査した。10年で、調査対象の著作者団体のデジタル収入は（百万ユーロ単位で）67.1から811.7へ増えた。SofiaとCFCは本調査の対象に含まれていない。"
               },
               {
                 "t": "p",
-                "x": "Amazonは、複数の決済代行業者が使っていた支払い経路を遮断することで、低品質なAI-generated書籍の氾濫への管理を強めている。報道によると、これらの業者はBridgeのステーブルコイン基盤に依存し、主にアフリカの顧客を相手にしていた。生成AIツールにより、疑わしいタイトルを大量にアップロードすることが容易になった。ある調査では、ChatGPTの公開後、Amazonで毎月刊行される新刊の数はおよそ三倍に増えた。"
+                "x": "SACD、Spedidam、Scam、Sacemは定款を改め、IAの利用を明示的に対象とした。だがopt-outは「どのOGCにも目立った効果をもたらしていない」。確認された合意は二件のみで、「大規模言語モデルの学習ライセンスに似たものはまだない」。"
               },
               {
                 "t": "p",
-                "x": "同社は正当な著者とカタログの品質を守るため、出版者ごとの週間アップロード上限や、AI-assisted執筆の開示義務などの新たな安全策を導入した。"
+                "x": "CFCはIA向け集団ライセンスの検討を書籍に広げ、2026年に提案を示す予定だが、IAによる書籍利用で徴収した金額は決算に一切載っていない。Royaume-Uni（英国）ではCLA、ALCS、PLSがすでにIAの利用に対価を支払っており、学習ライセンスには出版社と著者の双方の同意が要る。"
+              },
+              {
+                "t": "p",
+                "x": "SGDLは2027年の大統領選の候補者に、IA開発者と集団管理団体が交渉するライセンス制度を提案し、SofiaとCFCを名指しした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon限制稳定币支付\n打击AI刷书工厂",
-          "body": "Amazon限制多家稳定币支付服务商，矛头指向向KDP批量上传AI书籍的团伙。",
-          "mini_headline": "Amazon收紧AI书籍付款",
+          "headline": "IA：为何图书\n仍无自己的Sacem",
+          "body": "Sofia与CFC未见于官方报告，至今仍无为IA训练付费的许可。",
+          "mini_headline": "没有Sacem的图书",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "2026年12月1日，Amazon.com Inc.着手切断许多自出版创作者所依赖的一条支付渠道，限制多家支付处理商通过Kindle Direct Publishing发放版税。"
+                "x": "著作权及邻接权管理机构监督委员会（CCOGDA）于12月2日发布的2026年年度报告，审视了12家集体管理组织十年来的运营情况。10年间，受调查的作者协会的数字收入（以百万欧元计）从67.1增至811.7。Sofia和CFC均不在主要调查范围之内。"
               },
               {
                 "t": "p",
-                "x": "Amazon正通过切断多家支付处理商使用的付款通道，加强对大量低质量AI-generated书籍的管控。据报道，这些处理商依赖Bridge的稳定币基础设施，主要服务非洲客户。生成式AI工具让大批量上传可疑书籍变得容易。一项研究发现，ChatGPT推出后，Amazon每月新书发行量增加到约三倍。"
+                "x": "SACD、Spedidam、Scam和Sacem已修改章程，明确涵盖IA的使用。然而，opt-out“并未对任何OGC产生明显效果”。报告仅记录了两项协议：“目前还没有任何类似大语言模型训练许可的东西。”"
               },
               {
                 "t": "p",
-                "x": "该公司新增了多项保障措施，包括出版商每周上传上限以及AI-assisted写作的披露要求，以保护正当作者和目录质量。"
+                "x": "CFC正将IA集体许可的研究扩展到图书领域，相关提案预计于2026年提出，但其账目中没有任何因IA使用图书而收取的款项。在Royaume-Uni（英国），CLA、ALCS和PLS已在为IA的使用支付报酬，而训练许可须同时获得出版商和作者的同意。"
+              },
+              {
+                "t": "p",
+                "x": "SGDL向2027年总统选举的候选人提议，建立由IA开发者与集体管理组织协商许可的制度，并明确点名Sofia和CFC。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon limita pagos stablecoin\ncontra granjas de libros de AI",
-          "body": "Amazon restringe a varios proveedores de pagos en stablecoin para frenar a quienes suben libros de AI en masa a KDP.",
-          "mini_headline": "Amazon aprieta pagos de libros AI",
+          "headline": "IA: por qué el libro aún\nno tiene su Sacem",
+          "body": "La Sofia y el CFC, ausentes de un informe oficial, aún no tienen licencia que remunere el entrenamiento de las IA.",
+          "mini_headline": "El libro, sin su Sacem",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.gurufocus.com/news-cards/0C000009EB.jpg"
+                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
               },
               {
                 "t": "p",
-                "x": "El 1 de diciembre de 2026, Amazon.com Inc. decidió cortar un canal de pago del que dependen muchos creadores autopublicados, al impedir que varios procesadores de pagos enviaran regalías a través de Kindle Direct Publishing."
+                "x": "El informe anual 2026 de la comisión de control de los organismos de gestión de derechos de autor y derechos conexos (CCOGDA), presentado el 2 de diciembre, examinó diez años de actividad de 12 organismos de gestión colectiva. En 10 años, los ingresos digitales de las sociedades de autores estudiadas pasaron, en millones de euros, de 67,1 a 811,7. Ni la Sofia ni el CFC figuran en el perímetro de la investigación principal."
               },
               {
                 "t": "p",
-                "x": "Amazon endurece el control sobre una ola de libros AI-generated de baja calidad al cortar una vía de pago que usaban varios procesadores de pagos. Según el informe, esos procesadores dependían de la infraestructura de stablecoins de Bridge y atendían sobre todo a clientes de África. Las herramientas de AI generativa han facilitado subir grandes volúmenes de títulos dudosos. Un estudio halló que los lanzamientos mensuales de libros nuevos en Amazon se triplicaron aproximadamente tras el lanzamiento de ChatGPT."
+                "x": "La SACD, la Spedidam, la Scam y la Sacem modificaron sus estatutos para cubrir explícitamente los usos de la IA. Sin embargo, el opt-out «no ha producido un efecto apreciable para ningún OGC». Solo se registran dos acuerdos: «Nada que se parezca todavía a una licencia de entrenamiento de grandes modelos de lenguaje»."
               },
               {
                 "t": "p",
-                "x": "La empresa ha añadido nuevas salvaguardas, como límites semanales de subida para los editores y la obligación de declarar la escritura AI-assisted, para proteger a los autores legítimos y la calidad de su catálogo."
+                "x": "El CFC extiende al libro su reflexión sobre licencias colectivas para la IA, con propuestas previstas en 2026, pero en su balance no figura ningún importe recaudado por la explotación de libros por parte de las IA. En el Reino Unido (Royaume-Uni), CLA, ALCS y PLS ya remuneran usos de la IA, y una licencia de entrenamiento requiere el acuerdo del editor y del autor."
+              },
+              {
+                "t": "p",
+                "x": "La SGDL propone a los candidatos a las elecciones presidenciales de 2027 un régimen de licencias negociadas entre los desarrolladores de IA y los organismos de gestión colectiva, que designa expresamente a la Sofia y al CFC."
               }
             ]
           }
@@ -839,361 +1153,271 @@
       }
     },
     {
-      "id": "books-minjinlee-anthropic-optout",
-      "source_lang": "ko",
+      "id": "ai-agent-directories-friedman",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "파친코 이민진\n앤트로픽 합의 거부",
-      "body": "이민진은 앤트로픽이 사과도 침해 인정도 하지 않아 합의에서 빠졌다고 밝혔다.",
-      "mini_headline": "이민진, 합의 거부",
+      "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
+      "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
+      "mini_headline": "AI-built 시장 목록",
       "tool": "Books",
-      "source": "한겨레",
-      "url": "https://www.hani.co.kr/arti/culture/book/1289768.html",
+      "source": "Jane Friedman",
+      "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-            "cap": "9년 만의 신작 ‘아메리칸 학원’을 들고 방한한 한국계 미국 작가 이민진(58)이 30일 오전 서울 여의도 63빌딩 세미나실에서 열린 신간 출간 기자 간담회에서 발언하고 있다. 현대문학 제공"
+            "t": "p",
+            "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
           },
           {
             "t": "p",
-            "x": "“너무나 충격을 받았습니다. 앤트로픽의 합의 보상안에도 전 동의할 수 없어서 동참하지 않았어요. 이건 범죄예요.” 한국계 미국 작가 이민진(58)이 지난해부터 불거진 앤트로픽의 저작권 침해 사건에 대해 30일 이렇게 밝혔다. 피해 당사자로서 첫 입장 표명이다."
+            "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
           },
           {
             "t": "p",
-            "x": "앤트로픽은 인공지능 클로드의 학습을 위해 2021~22년 700만종의 전세계 도서 디지털 해적판을 무단으로 내려받고, 이 가운데 영문으로 된 48만권 남짓에 대해서만 피해 작가들과 합의에 따라 보상하는 절차를 현재 진행하고 있다."
+            "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
           },
           {
             "t": "p",
-            "x": "이 작가는 앤트로픽의 집단 보상 합의안(총 15억달러 규모, 작품당 3천달러꼴)을 거부했으나, 개별 소송 여부 등은 아직 결정하지 못했다. ‘파친코’(2017)와 ‘백만장자를 위한 공짜 음식’(2007) 등 단독 저서 3종이 앤트로픽에 의해 무단 편취되었다."
-          },
-          {
-            "t": "p",
-            "x": "그는 “허락 없이 창작물을 가져가고서 제시한 합의안은 우리의 노력이나 시장 가치에 상응하는 조처가 아니라고 생각한다”며 “우리의 아이피(IP·지적 재산)를 통해 엄청난 부를 앤트로픽의 주주들이 취하는 것에 대해 전혀 사과가 없다”고 비판했다."
-          },
-          {
-            "t": "p",
-            "x": "‘아메리칸 학원’은 ‘파친코’ 이후 9년 만의 신작으로, 올해 아마존 선정 ‘올해의 책 1위’에 꼽히기도 했다."
+            "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "파친코 이민진\n앤트로픽 합의 거부",
-          "body": "이민진은 앤트로픽이 사과도 침해 인정도 하지 않아 합의에서 빠졌다고 밝혔다.",
-          "mini_headline": "이민진, 합의 거부",
+        "en": {
+          "headline": "AI-built market directories\nand the sites they draw from",
+          "body": "AI-built directories of agents, publishers and contests draw on sites like Chill Subs, raising reliability doubts.",
+          "mini_headline": "AI-built market\ndirectories",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "9년 만의 신작 ‘아메리칸 학원’을 들고 방한한 한국계 미국 작가 이민진(58)이 30일 오전 서울 여의도 63빌딩 세미나실에서 열린 신간 출간 기자 간담회에서 발언하고 있다. 현대문학 제공"
+                "t": "p",
+                "x": "Directories and lists of publishers, agents, contests, and more are multiplying—rarely with an indication of who’s behind them. PairPi, a directory of 1,600+ literary agents in the US and UK, says its data is pulled from agents’ websites and promotes itself as a QueryTracker alternative."
               },
               {
                 "t": "p",
-                "x": "“너무나 충격을 받았습니다. 앤트로픽의 합의 보상안에도 전 동의할 수 없어서 동참하지 않았어요. 이건 범죄예요.” 한국계 미국 작가 이민진(58)이 지난해부터 불거진 앤트로픽의 저작권 침해 사건에 대해 30일 이렇게 밝혔다. 피해 당사자로서 첫 입장 표명이다."
+                "x": "Chill Subs and directories like it now face an existential problem: if their data is scrapable, anyone can use AI to build a credible-looking, competing directory in a matter of days. A software engineer estimated someone could have a legitimate-looking market database site online in about 15 minutes."
               },
               {
                 "t": "p",
-                "x": "앤트로픽은 인공지능 클로드의 학습을 위해 2021~22년 700만종의 전세계 도서 디지털 해적판을 무단으로 내려받고, 이 가운데 영문으로 된 48만권 남짓에 대해서만 피해 작가들과 합의에 따라 보상하는 절차를 현재 진행하고 있다."
+                "x": "Chill Subs cofounder Benjamin Davis says a side-by-side comparison shows Poetry Marketplace copied its design and features; founder Ama-Bemma, open about using AI in the rebuild, says she studied QueryTracker, Duotrope, the Grinder, and Chill Subs."
               },
               {
                 "t": "p",
-                "x": "이 작가는 앤트로픽의 집단 보상 합의안(총 15억달러 규모, 작품당 3천달러꼴)을 거부했으나, 개별 소송 여부 등은 아직 결정하지 못했다. ‘파친코’(2017)와 ‘백만장자를 위한 공짜 음식’(2007) 등 단독 저서 3종이 앤트로픽에 의해 무단 편취되었다."
-              },
-              {
-                "t": "p",
-                "x": "그는 “허락 없이 창작물을 가져가고서 제시한 합의안은 우리의 노력이나 시장 가치에 상응하는 조처가 아니라고 생각한다”며 “우리의 아이피(IP·지적 재산)를 통해 엄청난 부를 앤트로픽의 주주들이 취하는 것에 대해 전혀 사과가 없다”고 비판했다."
-              },
-              {
-                "t": "p",
-                "x": "‘아메리칸 학원’은 ‘파친코’ 이후 9년 만의 신작으로, 올해 아마존 선정 ‘올해의 책 1위’에 꼽히기도 했다."
+                "x": "These databases aren’t necessarily better quality or more reliable, and the law doesn’t offer much help: facts aren’t protected by copyright. Davis fears what happens if enough writers are peeled away; Chill Subs is investing further in community features."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Pachinko author Min Jin Lee\nrejects Anthropic settlement",
-          "body": "Min Jin Lee said she opted out of the settlement because Anthropic neither apologized nor admitted infringement.",
-          "mini_headline": "Min Jin Lee rejects settlement",
+        "ko": {
+          "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
+          "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
+          "mini_headline": "AI-built 시장 목록",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "Korean American author Min Jin Lee (58), visiting Korea with ‘American Hagwon’, her first new book in 9 years, speaks at a press conference for the book held in a seminar room at the 63 Building in Yeouido, Seoul, on the morning of the 30th. Courtesy of Hyundae Munhak"
+                "t": "p",
+                "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
               },
               {
                 "t": "p",
-                "x": "“I was deeply shocked. I couldn’t agree to Anthropic’s settlement compensation plan either, so I didn’t join it. This is a crime.” Korean American author Min Jin Lee (58) said this on the 30th about Anthropic’s copyright infringement case, which came to light last year. It is her first public statement as one of the affected parties."
+                "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
               },
               {
                 "t": "p",
-                "x": "To train its artificial intelligence Claude, Anthropic downloaded digital pirated copies of 700만 (seven million) books from around the world without permission in 2021~22, and is now compensating affected authors under a settlement that covers only just over 48만 (four hundred eighty thousand) of them written in English."
+                "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
               },
               {
                 "t": "p",
-                "x": "Lee rejected Anthropic’s class settlement (15억달러, one and a half billion dollars, in total; about 3천달러, three thousand dollars, per work), but has not yet decided whether to sue on her own. 3 books she wrote alone, including ‘Pachinko’ (2017) and ‘Free Food for Millionaires’ (2007), were taken by Anthropic without permission."
-              },
-              {
-                "t": "p",
-                "x": "She criticized the deal, saying, “I think a settlement offered after taking our creative work without permission does not match our effort or market value,” and “there has been no apology at all for Anthropic’s shareholders taking enormous wealth through our IP (intellectual property).”"
-              },
-              {
-                "t": "p",
-                "x": "‘American Hagwon’ is her first new book in 9 years since ‘Pachinko’, and was also named No. 1 on Amazon’s Best Books of the Year list this year."
+                "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "パチンコのミン・ジン・リー\nAnthropic和解を拒否",
-          "body": "ミン・ジン・リーはAnthropicが謝罪も侵害認定もしないため和解から離脱したと述べた。",
-          "mini_headline": "ミン・ジン・リー、和解拒否",
+          "headline": "AI-builtの投稿先\nリストとその情報源",
+          "body": "AI-builtの投稿先リストはChill Subs等を情報源とし、信頼性が疑問視される。",
+          "mini_headline": "AI-builtの投稿先リスト",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "9年ぶりの新作『アメリカン・ハグォン』を携えて来韓した韓国系米国人作家ミン・ジン・リー（58）が、30日午前、ソウル・汝矣島の63ビルのセミナー室で開かれた新刊刊行記者懇談会で発言している。現代文学提供"
+                "t": "p",
+                "x": "出版社、エージェント、コンテストなどのディレクトリやリストが増えているが、誰が運営しているかが示されることはまれだ。USとUKの文芸エージェント1,600+人を収録するディレクトリPairPiは、データをエージェントのウェブサイトから取得していると説明し、QueryTrackerの代替として自らを宣伝している。"
               },
               {
                 "t": "p",
-                "x": "「本当に衝撃を受けました。Anthropicの和解補償案にも同意できず、参加しませんでした。これは犯罪です」。韓国系米国人作家ミン・ジン・リー（58）は30日、昨年から問題となっているAnthropicの著作権侵害事件についてこう語った。被害当事者として初めての立場表明である。"
+                "x": "Chill Subsやそれに類するディレクトリは今、存亡に関わる問題に直面している。データがスクレイピング可能なら、誰でもAIを使って数日でもっともらしい競合ディレクトリを作れてしまう。あるソフトウェアエンジニアは、本物らしく見える投稿先データベースサイトを約15分で公開できると見積もった。"
               },
               {
                 "t": "p",
-                "x": "Anthropicは人工知能Claudeの学習のため、2021~22年に世界の書籍700万点のデジタル海賊版を無断でダウンロードし、そのうち英語で書かれた48万冊余りについてのみ、被害を受けた作家との和解に基づいて補償する手続きを現在進めている。"
+                "x": "Chill Subsの共同創業者Benjamin Davis氏は、並べて比較するとPoetry Marketplaceが自社のデザインと機能を模倣したことがわかると言う。作り直しにAIを使ったことを公言している創業者のAma-Bemma氏は、QueryTracker、Duotrope、the Grinder、Chill Subsを研究したと述べている。"
               },
               {
                 "t": "p",
-                "x": "リー氏はAnthropicの集団補償和解案（総額15億ドル規模、作品当たり3千ドル程度）を拒否したが、個別に訴訟を起こすかどうかなどはまだ決めていない。『パチンコ』（2017）や『Free Food for Millionaires』（2007）など単独著書3点がAnthropicに無断で取得された。"
-              },
-              {
-                "t": "p",
-                "x": "リー氏は「許可なく創作物を持ち去ったうえで示された和解案は、私たちの努力や市場価値に見合う措置ではないと思う」とし、「私たちのIP（知的財産）を通じてAnthropicの株主が莫大な富を得ていることについて、まったく謝罪がない」と批判した。"
-              },
-              {
-                "t": "p",
-                "x": "『アメリカン・ハグォン』は『パチンコ』以来9年ぶりの新作で、今年Amazonが選ぶ「今年の本」の1位にも選ばれた。"
+                "x": "こうしたデータベースが必ずしも質が高い、あるいは信頼できるとは限らず、法律もあまり助けにならない。事実は著作権で保護されないからだ。Davis氏は十分な数の書き手が離れていった場合を懸念している。Chill Subsはコミュニティ機能への投資を強めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《弹子球游戏》作者李敏金\n拒绝Anthropic和解",
-          "body": "李敏金表示，因Anthropic既未道歉也未承认侵权，她退出了和解。",
-          "mini_headline": "李敏金拒绝和解",
+          "headline": "AI-built投稿名录\n及其数据来源",
+          "body": "AI-built的经纪人、出版商与比赛名录取材自Chill Subs等网站，可靠性存疑。",
+          "mini_headline": "AI-built投稿名录",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "携时隔9年的新作《American Hagwon》访韩的韩裔美国作家李敏金（58岁）30日上午在首尔汝矣岛63大厦研讨室举行的新书发布记者会上发言。现代文学供图"
+                "t": "p",
+                "x": "出版商、经纪人、比赛等各类名录和清单越来越多，却很少说明背后是谁。PairPi是一个收录US和UK 1,600+名文学经纪人的名录，称其数据取自经纪人的网站，并将自己宣传为QueryTracker的替代品。"
               },
               {
                 "t": "p",
-                "x": "“我非常震惊。我也无法同意Anthropic的和解赔偿方案，所以没有参与。这是犯罪。”韩裔美国作家李敏金（58岁）30日就去年以来曝出的Anthropic版权侵权事件如此表示。这是她作为受害当事人首次表态。"
+                "x": "Chill Subs及同类名录如今面临生存问题：如果数据可以被抓取，任何人都能用AI在几天内搭建一个看似可信的竞争名录。一位软件工程师估计，有人大约15分钟就能让一个看似正规的投稿数据库网站上线。"
               },
               {
                 "t": "p",
-                "x": "Anthropic为训练人工智能Claude，在2021~22年擅自下载了全球700万种图书的数字盗版，目前仅就其中48万余册英文图书，按照与受害作家达成的和解进行赔偿。"
+                "x": "Chill Subs联合创始人Benjamin Davis表示，并排对比可以看出Poetry Marketplace抄袭了其设计和功能；公开承认在重建中使用AI的创始人Ama-Bemma则表示，她研究过QueryTracker、Duotrope、the Grinder和Chill Subs。"
               },
               {
                 "t": "p",
-                "x": "李敏金拒绝了Anthropic的集体赔偿和解方案（总额15亿美元，每部作品约3千美元），但尚未决定是否单独提起诉讼。她的《弹子球游戏》（2017）和《Free Food for Millionaires》（2007）等3部独著作品遭Anthropic擅自获取。"
-              },
-              {
-                "t": "p",
-                "x": "她批评说：“未经许可拿走创作成果后提出的和解方案，我认为与我们的努力或市场价值并不相称”，“对于Anthropic股东通过我们的IP（知识产权）获取巨额财富，没有任何道歉”。"
-              },
-              {
-                "t": "p",
-                "x": "《American Hagwon》是继《弹子球游戏》之后时隔9年的新作，今年还被Amazon评为“年度好书第1名”。"
+                "x": "这些数据库的质量未必更好，也未必更可靠，而法律帮不上什么忙：事实不受版权保护。Davis担心如果足够多的作者被分流会发生什么；Chill Subs正在进一步投资社区功能。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Min Jin Lee, de Pachinko,\nrechaza el acuerdo de Anthropic",
-          "body": "Min Jin Lee dijo que dejó el acuerdo porque Anthropic no se disculpó ni reconoció la infracción.",
-          "mini_headline": "Min Jin Lee rechaza el acuerdo",
+          "headline": "Directorios AI-built y los\nsitios de los que se nutren",
+          "body": "Los directorios AI-built de agentes, editoriales y concursos usan sitios como Chill Subs y su fiabilidad se cuestiona.",
+          "mini_headline": "Directorios AI-built",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "La escritora estadounidense de origen coreano Min Jin Lee (58), de visita en Corea con ‘American Hagwon’, su primer libro nuevo en 9 años, habla en la rueda de prensa de presentación celebrada la mañana del día 30 en una sala de seminarios del edificio 63 de Yeouido, en Seúl. Cortesía de Hyundae Munhak"
+                "t": "p",
+                "x": "Se multiplican los directorios y listas de editoriales, agentes, concursos y más, rara vez con alguna indicación de quién está detrás. PairPi, un directorio de 1,600+ agentes literarios en Estados Unidos (US) y Reino Unido (UK), dice que sus datos se extraen de los sitios web de los agentes y se promociona como alternativa a QueryTracker."
               },
               {
                 "t": "p",
-                "x": "“Me quedé muy impactada. Tampoco pude aceptar la propuesta de compensación del acuerdo de Anthropic, así que no me sumé. Esto es un delito.” Así se pronunció el día 30 la escritora estadounidense de origen coreano Min Jin Lee (58) sobre el caso de infracción de derechos de autor de Anthropic, que salió a la luz el año pasado. Es su primera declaración como afectada."
+                "x": "Chill Subs y los directorios similares se enfrentan ahora a un problema existencial: si sus datos pueden extraerse, cualquiera puede usar la IA para crear en cuestión de días un directorio competidor de aspecto creíble. Un ingeniero de software calculó que alguien podría tener en línea un sitio de base de datos de mercados de aspecto legítimo en unos 15 minutos."
               },
               {
                 "t": "p",
-                "x": "Para entrenar su inteligencia artificial Claude, Anthropic descargó sin permiso en 2021~22 copias digitales piratas de 700만 (siete millones de) libros de todo el mundo, y ahora tramita la compensación a los autores afectados mediante un acuerdo que cubre solo algo más de 48만 (cuatrocientos ochenta mil) títulos en inglés."
+                "x": "Benjamin Davis, cofundador de Chill Subs, dice que una comparación lado a lado muestra que Poetry Marketplace copió su diseño y sus funciones; su fundadora, Ama-Bemma, que reconoce abiertamente haber usado IA en la reconstrucción, dice que estudió QueryTracker, Duotrope, the Grinder y Chill Subs."
               },
               {
                 "t": "p",
-                "x": "Lee rechazó el acuerdo de compensación colectiva de Anthropic (15억달러, mil quinientos millones de dólares, en total; unos 3천달러, tres mil dólares, por obra), pero aún no ha decidido si presentará una demanda individual. Anthropic tomó sin permiso 3 libros de su autoría exclusiva, entre ellos ‘Pachinko’ (2017) y ‘Free Food for Millionaires’ (2007)."
-              },
-              {
-                "t": "p",
-                "x": "“Creo que el acuerdo que ofrecieron después de llevarse nuestras obras sin permiso no corresponde a nuestro esfuerzo ni a su valor de mercado”, criticó, y añadió: “No ha habido ninguna disculpa por que los accionistas de Anthropic obtengan una enorme riqueza a través de nuestra IP (propiedad intelectual)”."
-              },
-              {
-                "t": "p",
-                "x": "‘American Hagwon’, su primer libro nuevo en 9 años desde ‘Pachinko’, fue elegido este año el número 1 en la lista de libros del año de Amazon."
+                "x": "Estas bases de datos no son necesariamente de mejor calidad ni más fiables, y la ley no ofrece mucha ayuda: los hechos no están protegidos por derechos de autor. Davis teme lo que pase si se pierde a suficientes escritores; Chill Subs invierte más en funciones de comunidad."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Pachinko author Min Jin Lee\nrejects Anthropic settlement",
-          "body": "Min Jin Lee said she opted out of the settlement because Anthropic neither apologized nor admitted infringement.",
-          "mini_headline": "Min Jin Lee rejects settlement",
+        "ko": {
+          "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
+          "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
+          "mini_headline": "AI-built 시장 목록",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "Korean American author Min Jin Lee (58), visiting Korea with ‘American Hagwon’, her first new book in 9 years, speaks at a press conference for the book held in a seminar room at the 63 Building in Yeouido, Seoul, on the morning of the 30th. Courtesy of Hyundae Munhak"
+                "t": "p",
+                "x": "출판사, 에이전트, 공모전 등의 디렉터리와 리스트가 늘고 있지만, 누가 만들었는지 밝히는 경우는 드물다. US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리 PairPi는 데이터를 에이전트 웹사이트에서 가져온다고 밝히며, 스스로를 QueryTracker의 대안으로 홍보한다."
               },
               {
                 "t": "p",
-                "x": "“I was deeply shocked. I couldn’t agree to Anthropic’s settlement compensation plan either, so I didn’t join it. This is a crime.” Korean American author Min Jin Lee (58) said this on the 30th about Anthropic’s copyright infringement case, which came to light last year. It is her first public statement as one of the affected parties."
+                "x": "Chill Subs와 비슷한 디렉터리들은 이제 존폐의 문제에 직면했다. 데이터를 긁어 갈 수 있다면 누구나 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만들 수 있다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
               },
               {
                 "t": "p",
-                "x": "To train its artificial intelligence Claude, Anthropic downloaded digital pirated copies of 700만 (seven million) books from around the world without permission in 2021~22, and is now compensating affected authors under a settlement that covers only just over 48만 (four hundred eighty thousand) of them written in English."
+                "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 비교해 보면 Poetry Marketplace가 자사의 디자인과 기능을 베꼈다는 것이 드러난다고 말한다. 재구축에 AI를 썼다고 공개한 창업자 Ama-Bemma는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 말한다."
               },
               {
                 "t": "p",
-                "x": "Lee rejected Anthropic’s class settlement (15억달러, one and a half billion dollars, in total; about 3천달러, three thousand dollars, per work), but has not yet decided whether to sue on her own. 3 books she wrote alone, including ‘Pachinko’ (2017) and ‘Free Food for Millionaires’ (2007), were taken by Anthropic without permission."
-              },
-              {
-                "t": "p",
-                "x": "She criticized the deal, saying, “I think a settlement offered after taking our creative work without permission does not match our effort or market value,” and “there has been no apology at all for Anthropic’s shareholders taking enormous wealth through our IP (intellectual property).”"
-              },
-              {
-                "t": "p",
-                "x": "‘American Hagwon’ is her first new book in 9 years since ‘Pachinko’, and was also named No. 1 on Amazon’s Best Books of the Year list this year."
+                "x": "이런 데이터베이스가 반드시 품질이 더 좋거나 더 믿을 만한 것은 아니며, 법도 별 도움이 되지 않는다. 사실은 저작권으로 보호되지 않기 때문이다. Davis는 충분히 많은 작가가 떨어져 나가면 어떻게 될지 우려한다. Chill Subs는 커뮤니티 기능에 더 투자하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "パチンコのミン・ジン・リー\nAnthropic和解を拒否",
-          "body": "ミン・ジン・リーはAnthropicが謝罪も侵害認定もしないため和解から離脱したと述べた。",
-          "mini_headline": "ミン・ジン・リー、和解拒否",
+          "headline": "AI-builtの投稿先\nリストとその情報源",
+          "body": "AI-builtの投稿先リストはChill Subs等を情報源とし、信頼性が疑問視される。",
+          "mini_headline": "AI-builtの投稿先リスト",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "9年ぶりの新作『アメリカン・ハグォン』を携えて来韓した韓国系米国人作家ミン・ジン・リー（58）が、30日午前、ソウル・汝矣島の63ビルのセミナー室で開かれた新刊刊行記者懇談会で発言している。現代文学提供"
+                "t": "p",
+                "x": "出版社、エージェント、コンテストなどのディレクトリやリストが増えているが、誰が運営しているかが示されることはまれだ。USとUKの文芸エージェント1,600+人を収録するディレクトリPairPiは、データをエージェントのウェブサイトから取得していると説明し、QueryTrackerの代替として自らを宣伝している。"
               },
               {
                 "t": "p",
-                "x": "「本当に衝撃を受けました。Anthropicの和解補償案にも同意できず、参加しませんでした。これは犯罪です」。韓国系米国人作家ミン・ジン・リー（58）は30日、昨年から問題となっているAnthropicの著作権侵害事件についてこう語った。被害当事者として初めての立場表明である。"
+                "x": "Chill Subsやそれに類するディレクトリは今、存亡に関わる問題に直面している。データがスクレイピング可能なら、誰でもAIを使って数日でもっともらしい競合ディレクトリを作れてしまう。あるソフトウェアエンジニアは、本物らしく見える投稿先データベースサイトを約15分で公開できると見積もった。"
               },
               {
                 "t": "p",
-                "x": "Anthropicは人工知能Claudeの学習のため、2021~22年に世界の書籍700万点のデジタル海賊版を無断でダウンロードし、そのうち英語で書かれた48万冊余りについてのみ、被害を受けた作家との和解に基づいて補償する手続きを現在進めている。"
+                "x": "Chill Subsの共同創業者Benjamin Davis氏は、並べて比較するとPoetry Marketplaceが自社のデザインと機能を模倣したことがわかると言う。作り直しにAIを使ったことを公言している創業者のAma-Bemma氏は、QueryTracker、Duotrope、the Grinder、Chill Subsを研究したと述べている。"
               },
               {
                 "t": "p",
-                "x": "リー氏はAnthropicの集団補償和解案（総額15億ドル規模、作品当たり3千ドル程度）を拒否したが、個別に訴訟を起こすかどうかなどはまだ決めていない。『パチンコ』（2017）や『Free Food for Millionaires』（2007）など単独著書3点がAnthropicに無断で取得された。"
-              },
-              {
-                "t": "p",
-                "x": "リー氏は「許可なく創作物を持ち去ったうえで示された和解案は、私たちの努力や市場価値に見合う措置ではないと思う」とし、「私たちのIP（知的財産）を通じてAnthropicの株主が莫大な富を得ていることについて、まったく謝罪がない」と批判した。"
-              },
-              {
-                "t": "p",
-                "x": "『アメリカン・ハグォン』は『パチンコ』以来9年ぶりの新作で、今年Amazonが選ぶ「今年の本」の1位にも選ばれた。"
+                "x": "こうしたデータベースが必ずしも質が高い、あるいは信頼できるとは限らず、法律もあまり助けにならない。事実は著作権で保護されないからだ。Davis氏は十分な数の書き手が離れていった場合を懸念している。Chill Subsはコミュニティ機能への投資を強めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《弹子球游戏》作者李敏金\n拒绝Anthropic和解",
-          "body": "李敏金表示，因Anthropic既未道歉也未承认侵权，她退出了和解。",
-          "mini_headline": "李敏金拒绝和解",
+          "headline": "AI-built投稿名录\n及其数据来源",
+          "body": "AI-built的经纪人、出版商与比赛名录取材自Chill Subs等网站，可靠性存疑。",
+          "mini_headline": "AI-built投稿名录",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "携时隔9年的新作《American Hagwon》访韩的韩裔美国作家李敏金（58岁）30日上午在首尔汝矣岛63大厦研讨室举行的新书发布记者会上发言。现代文学供图"
+                "t": "p",
+                "x": "出版商、经纪人、比赛等各类名录和清单越来越多，却很少说明背后是谁。PairPi是一个收录US和UK 1,600+名文学经纪人的名录，称其数据取自经纪人的网站，并将自己宣传为QueryTracker的替代品。"
               },
               {
                 "t": "p",
-                "x": "“我非常震惊。我也无法同意Anthropic的和解赔偿方案，所以没有参与。这是犯罪。”韩裔美国作家李敏金（58岁）30日就去年以来曝出的Anthropic版权侵权事件如此表示。这是她作为受害当事人首次表态。"
+                "x": "Chill Subs及同类名录如今面临生存问题：如果数据可以被抓取，任何人都能用AI在几天内搭建一个看似可信的竞争名录。一位软件工程师估计，有人大约15分钟就能让一个看似正规的投稿数据库网站上线。"
               },
               {
                 "t": "p",
-                "x": "Anthropic为训练人工智能Claude，在2021~22年擅自下载了全球700万种图书的数字盗版，目前仅就其中48万余册英文图书，按照与受害作家达成的和解进行赔偿。"
+                "x": "Chill Subs联合创始人Benjamin Davis表示，并排对比可以看出Poetry Marketplace抄袭了其设计和功能；公开承认在重建中使用AI的创始人Ama-Bemma则表示，她研究过QueryTracker、Duotrope、the Grinder和Chill Subs。"
               },
               {
                 "t": "p",
-                "x": "李敏金拒绝了Anthropic的集体赔偿和解方案（总额15亿美元，每部作品约3千美元），但尚未决定是否单独提起诉讼。她的《弹子球游戏》（2017）和《Free Food for Millionaires》（2007）等3部独著作品遭Anthropic擅自获取。"
-              },
-              {
-                "t": "p",
-                "x": "她批评说：“未经许可拿走创作成果后提出的和解方案，我认为与我们的努力或市场价值并不相称”，“对于Anthropic股东通过我们的IP（知识产权）获取巨额财富，没有任何道歉”。"
-              },
-              {
-                "t": "p",
-                "x": "《American Hagwon》是继《弹子球游戏》之后时隔9年的新作，今年还被Amazon评为“年度好书第1名”。"
+                "x": "这些数据库的质量未必更好，也未必更可靠，而法律帮不上什么忙：事实不受版权保护。Davis担心如果足够多的作者被分流会发生什么；Chill Subs正在进一步投资社区功能。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Min Jin Lee, de Pachinko,\nrechaza el acuerdo de Anthropic",
-          "body": "Min Jin Lee dijo que dejó el acuerdo porque Anthropic no se disculpó ni reconoció la infracción.",
-          "mini_headline": "Min Jin Lee rechaza el acuerdo",
+          "headline": "Directorios AI-built y los\nsitios de los que se nutren",
+          "body": "Los directorios AI-built de agentes, editoriales y concursos usan sitios como Chill Subs y su fiabilidad se cuestiona.",
+          "mini_headline": "Directorios AI-built",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://flexible.img.hani.co.kr/flexible/normal/899/552/imgdb/child/2026/1130/17960236992587_20261130502422.webp",
-                "cap": "La escritora estadounidense de origen coreano Min Jin Lee (58), de visita en Corea con ‘American Hagwon’, su primer libro nuevo en 9 años, habla en la rueda de prensa de presentación celebrada la mañana del día 30 en una sala de seminarios del edificio 63 de Yeouido, en Seúl. Cortesía de Hyundae Munhak"
+                "t": "p",
+                "x": "Se multiplican los directorios y listas de editoriales, agentes, concursos y más, rara vez con alguna indicación de quién está detrás. PairPi, un directorio de 1,600+ agentes literarios en Estados Unidos (US) y Reino Unido (UK), dice que sus datos se extraen de los sitios web de los agentes y se promociona como alternativa a QueryTracker."
               },
               {
                 "t": "p",
-                "x": "“Me quedé muy impactada. Tampoco pude aceptar la propuesta de compensación del acuerdo de Anthropic, así que no me sumé. Esto es un delito.” Así se pronunció el día 30 la escritora estadounidense de origen coreano Min Jin Lee (58) sobre el caso de infracción de derechos de autor de Anthropic, que salió a la luz el año pasado. Es su primera declaración como afectada."
+                "x": "Chill Subs y los directorios similares se enfrentan ahora a un problema existencial: si sus datos pueden extraerse, cualquiera puede usar la IA para crear en cuestión de días un directorio competidor de aspecto creíble. Un ingeniero de software calculó que alguien podría tener en línea un sitio de base de datos de mercados de aspecto legítimo en unos 15 minutos."
               },
               {
                 "t": "p",
-                "x": "Para entrenar su inteligencia artificial Claude, Anthropic descargó sin permiso en 2021~22 copias digitales piratas de 700만 (siete millones de) libros de todo el mundo, y ahora tramita la compensación a los autores afectados mediante un acuerdo que cubre solo algo más de 48만 (cuatrocientos ochenta mil) títulos en inglés."
+                "x": "Benjamin Davis, cofundador de Chill Subs, dice que una comparación lado a lado muestra que Poetry Marketplace copió su diseño y sus funciones; su fundadora, Ama-Bemma, que reconoce abiertamente haber usado IA en la reconstrucción, dice que estudió QueryTracker, Duotrope, the Grinder y Chill Subs."
               },
               {
                 "t": "p",
-                "x": "Lee rechazó el acuerdo de compensación colectiva de Anthropic (15억달러, mil quinientos millones de dólares, en total; unos 3천달러, tres mil dólares, por obra), pero aún no ha decidido si presentará una demanda individual. Anthropic tomó sin permiso 3 libros de su autoría exclusiva, entre ellos ‘Pachinko’ (2017) y ‘Free Food for Millionaires’ (2007)."
-              },
-              {
-                "t": "p",
-                "x": "“Creo que el acuerdo que ofrecieron después de llevarse nuestras obras sin permiso no corresponde a nuestro esfuerzo ni a su valor de mercado”, criticó, y añadió: “No ha habido ninguna disculpa por que los accionistas de Anthropic obtengan una enorme riqueza a través de nuestra IP (propiedad intelectual)”."
-              },
-              {
-                "t": "p",
-                "x": "‘American Hagwon’, su primer libro nuevo en 9 años desde ‘Pachinko’, fue elegido este año el número 1 en la lista de libros del año de Amazon."
+                "x": "Estas bases de datos no son necesariamente de mejor calidad ni más fiables, y la ley no ofrece mucha ayuda: los hechos no están protegidos por derechos de autor. Davis teme lo que pase si se pierde a suficientes escritores; Chill Subs invierte más en funciones de comunidad."
               }
             ]
           }
@@ -1201,141 +1425,201 @@
       }
     },
     {
-      "id": "books-jbpa-nippan-inquiry",
+      "id": "epub-builder-by-ai",
       "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
-      "body": "일본서적출판협회가 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 거듭 요구했다.",
-      "mini_headline": "출판협회, 닛판에 재질의",
+      "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
+      "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
+      "mini_headline": "EPUB 제작, AI로 자동화",
       "tool": "Books",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC2571K0V21C26A1000000/",
+      "source": "PR TIMES (Books&Company)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
+          },
+          {
             "t": "img",
-            "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+            "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+            "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
           },
           {
             "t": "p",
-            "x": "일본서적출판협회(서협)가 대형 출판 도매상 닛판그룹홀딩스(GHD)에 재질의서를 보냈다. 미국 인공지능(AI) 개발사 Anthropic에 서적을 판 일을 두고서다. Anthropic이 사들인 서적을 AI 학습에 썼는지 확인해 달라는 내용이다. 저작자와 저작권자가 문의할 창구를 닛판 그룹 안에 마련해 달라는 요청도 담았다."
+            "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+            "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
           },
           {
             "t": "p",
-            "x": "재질의서 날짜는 24일이다. 앞서 서협이 9월 17일 닛판 측에 문서를 냈고, 닛판 측은 10월 5일자로 답했다."
+            "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
           }
         ]
       },
       "text": {
         "ja": {
-          "headline": "アンソロピック向け販売で\n出版社団体が日販に再質問",
-          "body": "日本書籍出版協会は日販に再質問し、AI学習への利用確認と著作者窓口の設置を求めた。",
-          "mini_headline": "書協、日販に再質問",
+          "headline": "リフロー型電子書籍を\nAIでほぼ自動制作",
+          "body": "「EPUBビルダー by AI」は電子版の制作を約1週間から最短即日に短縮する。",
+          "mini_headline": "EPUB制作を\nAIで自動化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Companyは、2026年12月3日、AIによってEPUBの制作工程をほぼ自動化した電子書籍制作サービス「EPUBビルダー by AI」の提供を開始します。紙版の印刷に使う下版PDFと必要なデータを入力すると、約1時間で、ほぼ納品できる水準のリフロー型EPUBを出力します。1週間程度かかっていた電子版の納期は、最短で下版したその日になりました。"
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "リフロー型電子書籍制作のフローが劇的に変わる"
               },
               {
                 "t": "p",
-                "x": "日本書籍出版協会（書協）は出版取次大手の日販グループホールディングス（GHD）に対し、人工知能（AI）開発の米アンソロピックへの書籍販売を巡り、再質問書を送った。アンソロピックが購入した書籍をAI学習に利用したかを確認するよう求めた。著作者や著作権者向け問い合わせ窓口を日販グループ内に設けることも要望した。"
+                "x": "下版PDFを当日10時までに受け取れば、その日の18時に納品します。AIが本文、見出し、ルビなどの構造を読み取り、EPUBを組み上げます。出力したEPUBは電書協「EPUB 3 制作ガイド」の最新版に準拠し、EPUBCheckと独自のEPUBチェッカーを通して納品します。InDesignなどの組版データは不要で、データの残っていない既刊の電子化にも道が開けます。"
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "紙版の発売日に合わせて電子版も配信できる"
               },
               {
                 "t": "p",
-                "x": "再質問書は24日付。書協は9月17日に日販側へ文書を提出し、日販側は10月5日付で回答していた。"
+                "x": "読み上げ機能などのアクセシビリティ対応も進めています。お預かりした原稿をAIの学習に使うことはありません。料金は1点30,000〜45,000円（税別、300ページまで）。"
               }
             ]
           }
         },
         "en": {
-          "headline": "Japan publishers press Nippan\nagain on sales to Anthropic",
-          "body": "The Japan Book Publishers Association asked Nippan again to check AI training use and open an author contact point.",
-          "mini_headline": "Publishers press Nippan again",
+          "headline": "AI nearly automates reflowable\ne-book production",
+          "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
+          "mini_headline": "AI automates EPUB production",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "On December 3, 2026, Books & Company launches “EPUB Builder by AI,” an e-book production service that uses AI to almost fully automate the EPUB production process. Given the final print-ready PDF used to print the paper edition and the necessary data, it outputs a reflowable EPUB at a nearly deliverable level in about 1 hour. Delivery of the digital edition, which used to take about 1 week, can now be as soon as the day the print files are finalized."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "The workflow for producing reflowable e-books changes dramatically"
               },
               {
                 "t": "p",
-                "x": "The Japan Book Publishers Association sent a follow-up letter of inquiry to major book distributor Nippan Group Holdings (GHD) over its sales of books to American artificial intelligence (AI) developer Anthropic. It asked Nippan to confirm whether Anthropic used the books it bought for AI training. It also requested that a contact point for authors and copyright holders be set up within the Nippan group."
+                "x": "If the final PDF arrives by 10 a.m., the EPUB is delivered at 18:00 the same day. AI reads the structure of the body text, headings, ruby and so on, and assembles the EPUB. The output EPUB complies with the latest edition of Denshokyo’s “EPUB 3 Production Guide” and is delivered after passing EPUBCheck and the company’s own EPUB checker. Typesetting data such as InDesign files is not required, which opens a path to digitizing backlist titles whose data no longer exists."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "The digital edition can be released on the paper edition’s release date"
               },
               {
                 "t": "p",
-                "x": "The follow-up letter is dated the 24th. The association had submitted a document to Nippan on September 17, and Nippan replied in a letter dated October 5."
+                "x": "Accessibility support, such as read-aloud functions, is also in progress. Manuscripts entrusted to the company are never used for AI training. The price is 30,000–45,000 yen per title (excluding tax, up to 300 pages)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
-          "body": "일본서적출판협회가 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 거듭 요구했다.",
-          "mini_headline": "출판협회, 닛판에 재질의",
+          "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
+          "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
+          "mini_headline": "EPUB 제작, AI로 자동화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
               },
               {
                 "t": "p",
-                "x": "일본서적출판협회(서협)가 대형 출판 도매상 닛판그룹홀딩스(GHD)에 재질의서를 보냈다. 미국 인공지능(AI) 개발사 Anthropic에 서적을 판 일을 두고서다. Anthropic이 사들인 서적을 AI 학습에 썼는지 확인해 달라는 내용이다. 저작자와 저작권자가 문의할 창구를 닛판 그룹 안에 마련해 달라는 요청도 담았다."
+                "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
               },
               {
                 "t": "p",
-                "x": "재질의서 날짜는 24일이다. 앞서 서협이 9월 17일 닛판 측에 문서를 냈고, 닛판 측은 10월 5일자로 답했다."
+                "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "就向Anthropic售书\n出版团体再次质询日贩",
-          "body": "日本书籍出版协会再次质询日贩，要求确认是否用于AI训练并设立作者窗口。",
-          "mini_headline": "书协再次质询日贩",
+          "headline": "用AI几乎自动\n制作流式电子书",
+          "body": "“EPUB Builder by AI”将电子版制作周期从约1周缩短至最快当天。",
+          "mini_headline": "AI自动制作EPUB",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company将于2026年12月3日推出电子书制作服务“EPUB Builder by AI”（EPUBビルダー by AI），利用AI将EPUB制作流程几乎全部自动化。只需输入纸质版印刷所用的定稿PDF及必要数据，约1小时即可输出接近可交付水平的流式EPUB。过去需要约1周的电子版交付周期，最快可缩短至定稿当天。"
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "流式电子书的制作流程将发生巨大变化"
               },
               {
                 "t": "p",
-                "x": "日本书籍出版协会（书协）就向美国人工智能（AI）开发商Anthropic销售书籍一事，向出版发行巨头日贩集团控股公司（GHD）发出了再质询函，要求其确认Anthropic是否将所购书籍用于AI训练，并希望在日贩集团内部设立面向著作者和著作权人的咨询窗口。"
+                "x": "若当天10点前收到定稿PDF，即可于当天18点交付。AI会读取正文、标题、注音假名等结构并组装EPUB。输出的EPUB符合電書協《EPUB 3 制作指南》最新版，并经过EPUBCheck和自有EPUB检查工具检测后交付。无需InDesign等排版数据，也为数据已不存在的旧书电子化打开了通路。"
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "电子版可与纸质版同日发行"
               },
               {
                 "t": "p",
-                "x": "再质询函落款日期为24日。书协曾于9月17日向日贩方面提交文件，日贩方面于10月5日作出答复。"
+                "x": "朗读功能等无障碍支持也在推进中。受托稿件不会用于AI训练。费用为每种30,000～45,000日元（不含税，300页以内）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Editores japoneses vuelven a\npreguntar a Nippan por Anthropic",
-          "body": "La Asociación de Editores de Libros de Japón pidió de nuevo a Nippan aclarar el uso en AI y crear un canal de autores.",
-          "mini_headline": "Editores vuelven a preguntar a Nippan",
+          "headline": "La IA casi automatiza el libro\nelectrónico adaptable",
+          "body": "«EPUB Builder by AI» reduce la producción digital de cerca de 1 semana a, en el mejor caso, el mismo día.",
+          "mini_headline": "EPUB automatizado con IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company lanza el 3 de diciembre de 2026 «EPUB Builder by AI», un servicio de producción de libros electrónicos que automatiza casi por completo con IA el proceso de creación de EPUB. Al introducir el PDF definitivo que se usa para imprimir la edición en papel y los datos necesarios, genera en aproximadamente 1 hora un EPUB adaptable (reflowable) de un nivel casi listo para la entrega. El plazo de la edición digital, que solía ser de alrededor de 1 semana, puede reducirse al mismo día en que se cierran los archivos de imprenta."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "El flujo de producción de libros electrónicos adaptables cambia de forma radical"
               },
               {
                 "t": "p",
-                "x": "La Asociación de Editores de Libros de Japón envió una nueva carta de preguntas a la gran distribuidora editorial Nippan Group Holdings (GHD) sobre la venta de libros a la estadounidense Anthropic, desarrolladora de inteligencia artificial (AI). Le pidió confirmar si Anthropic utilizó los libros comprados para entrenar AI. También solicitó crear dentro del grupo Nippan un punto de contacto para autores y titulares de derechos de autor."
+                "x": "Si el PDF definitivo se recibe antes de las 10 del día, se entrega a las 18 de ese mismo día. La IA lee la estructura del texto, los títulos, el ruby y otros elementos, y ensambla el EPUB. El EPUB resultante cumple la última versión de la «Guía de producción EPUB 3» de Denshokyo y se entrega tras pasar por EPUBCheck y un verificador de EPUB propio. No se necesitan datos de maquetación como los de InDesign, lo que abre la puerta a digitalizar títulos de fondo cuyos datos ya no existen."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "La edición digital puede publicarse el mismo día que la edición en papel"
               },
               {
                 "t": "p",
-                "x": "La nueva carta está fechada el día 24. La asociación había entregado un documento a Nippan el 17 de septiembre, y Nippan respondió con fecha del 5 de octubre."
+                "x": "También se avanza en la accesibilidad, como la función de lectura en voz alta. Los manuscritos recibidos nunca se usan para entrenar IA. La tarifa es de 30,000–45,000 yenes por título (sin impuestos, hasta 300 páginas)."
               }
             ]
           }
@@ -1343,89 +1627,129 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Japan publishers press Nippan\nagain on sales to Anthropic",
-          "body": "The Japan Book Publishers Association asked Nippan again to check AI training use and open an author contact point.",
-          "mini_headline": "Publishers press Nippan again",
+          "headline": "AI nearly automates reflowable\ne-book production",
+          "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
+          "mini_headline": "AI automates EPUB production",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "On December 3, 2026, Books & Company launches “EPUB Builder by AI,” an e-book production service that uses AI to almost fully automate the EPUB production process. Given the final print-ready PDF used to print the paper edition and the necessary data, it outputs a reflowable EPUB at a nearly deliverable level in about 1 hour. Delivery of the digital edition, which used to take about 1 week, can now be as soon as the day the print files are finalized."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "The workflow for producing reflowable e-books changes dramatically"
               },
               {
                 "t": "p",
-                "x": "The Japan Book Publishers Association sent a follow-up letter of inquiry to major book distributor Nippan Group Holdings (GHD) over its sales of books to American artificial intelligence (AI) developer Anthropic. It asked Nippan to confirm whether Anthropic used the books it bought for AI training. It also requested that a contact point for authors and copyright holders be set up within the Nippan group."
+                "x": "If the final PDF arrives by 10 a.m., the EPUB is delivered at 18:00 the same day. AI reads the structure of the body text, headings, ruby and so on, and assembles the EPUB. The output EPUB complies with the latest edition of Denshokyo’s “EPUB 3 Production Guide” and is delivered after passing EPUBCheck and the company’s own EPUB checker. Typesetting data such as InDesign files is not required, which opens a path to digitizing backlist titles whose data no longer exists."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "The digital edition can be released on the paper edition’s release date"
               },
               {
                 "t": "p",
-                "x": "The follow-up letter is dated the 24th. The association had submitted a document to Nippan on September 17, and Nippan replied in a letter dated October 5."
+                "x": "Accessibility support, such as read-aloud functions, is also in progress. Manuscripts entrusted to the company are never used for AI training. The price is 30,000–45,000 yen per title (excluding tax, up to 300 pages)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Anthropic 책 판매\n출판단체, 닛판에 재질의",
-          "body": "일본서적출판협회는 닛판에 AI 학습 이용 확인과 저작자 창구 설치를 다시 요구했다.",
-          "mini_headline": "출판협회, 닛판에 재질의",
+          "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
+          "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
+          "mini_headline": "EPUB 제작, AI로 자동화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company는 2026년 12월 3일, AI로 EPUB 제작 공정을 거의 자동화한 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 거의 납품 가능한 수준의 리플로형 EPUB을 출력한다. 1주 정도 걸리던 전자판 납기는 최단으로 최종 인쇄 데이터를 넘긴 당일이 됐다."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
               },
               {
                 "t": "p",
-                "x": "일본서적출판협회(서협)는 대형 출판 도매상 닛판그룹홀딩스(GHD)에 미국 인공지능(AI) 개발사 Anthropic에 대한 서적 판매를 두고 재질의서를 보냈다. Anthropic이 구입한 서적을 AI 학습에 썼는지 확인해 달라고 요구했다. 저작자와 저작권자를 위한 문의 창구를 닛판 그룹 안에 마련해 달라는 요청도 했다."
+                "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르며, EPUBCheck와 자체 EPUB 체커를 거쳐 납품된다. InDesign 등의 조판 데이터가 필요 없어, 데이터가 남아 있지 않은 기간 도서의 전자화에도 길이 열린다."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
               },
               {
                 "t": "p",
-                "x": "재질의서는 24일자다. 서협은 9월 17일 닛판 측에 문서를 제출했고, 닛판 측은 10월 5일자로 답변했다."
+                "x": "음성 읽기 기능 등 접근성 대응도 진행하고 있다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "就向Anthropic售书\n出版团体再次质询日贩",
-          "body": "日本书籍出版协会再次质询日贩，要求确认是否用于AI训练并设立作者窗口。",
-          "mini_headline": "书协再次质询日贩",
+          "headline": "用AI几乎自动\n制作流式电子书",
+          "body": "“EPUB Builder by AI”将电子版制作周期从约1周缩短至最快当天。",
+          "mini_headline": "AI自动制作EPUB",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company将于2026年12月3日推出电子书制作服务“EPUB Builder by AI”（EPUBビルダー by AI），利用AI将EPUB制作流程几乎全部自动化。只需输入纸质版印刷所用的定稿PDF及必要数据，约1小时即可输出接近可交付水平的流式EPUB。过去需要约1周的电子版交付周期，最快可缩短至定稿当天。"
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "流式电子书的制作流程将发生巨大变化"
               },
               {
                 "t": "p",
-                "x": "日本书籍出版协会（书协）就向美国人工智能（AI）开发商Anthropic销售书籍一事，向出版发行巨头日贩集团控股公司（GHD）发出了再质询函，要求其确认Anthropic是否将所购书籍用于AI训练，并希望在日贩集团内部设立面向著作者和著作权人的咨询窗口。"
+                "x": "若当天10点前收到定稿PDF，即可于当天18点交付。AI会读取正文、标题、注音假名等结构并组装EPUB。输出的EPUB符合電書協《EPUB 3 制作指南》最新版，并经过EPUBCheck和自有EPUB检查工具检测后交付。无需InDesign等排版数据，也为数据已不存在的旧书电子化打开了通路。"
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "电子版可与纸质版同日发行"
               },
               {
                 "t": "p",
-                "x": "再质询函落款日期为24日。书协曾于9月17日向日贩方面提交文件，日贩方面于10月5日作出答复。"
+                "x": "朗读功能等无障碍支持也在推进中。受托稿件不会用于AI训练。费用为每种30,000～45,000日元（不含税，300页以内）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Editores japoneses vuelven a\npreguntar a Nippan por Anthropic",
-          "body": "La Asociación de Editores de Libros de Japón pidió de nuevo a Nippan aclarar el uso en AI y crear un canal de autores.",
-          "mini_headline": "Editores vuelven a preguntar a Nippan",
+          "headline": "La IA casi automatiza el libro\nelectrónico adaptable",
+          "body": "«EPUB Builder by AI» reduce la producción digital de cerca de 1 semana a, en el mejor caso, el mismo día.",
+          "mini_headline": "EPUB automatizado con IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Books & Company lanza el 3 de diciembre de 2026 «EPUB Builder by AI», un servicio de producción de libros electrónicos que automatiza casi por completo con IA el proceso de creación de EPUB. Al introducir el PDF definitivo que se usa para imprimir la edición en papel y los datos necesarios, genera en aproximadamente 1 hora un EPUB adaptable (reflowable) de un nivel casi listo para la entrega. El plazo de la edición digital, que solía ser de alrededor de 1 semana, puede reducirse al mismo día en que se cierran los archivos de imprenta."
+              },
+              {
                 "t": "img",
-                "src": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932176025112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c709c9db35400e7f1d40c69450edfd77"
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
+                "cap": "El flujo de producción de libros electrónicos adaptables cambia de forma radical"
               },
               {
                 "t": "p",
-                "x": "La Asociación de Editores de Libros de Japón envió una nueva carta de preguntas a la gran distribuidora editorial Nippan Group Holdings (GHD) sobre la venta de libros a la estadounidense Anthropic, desarrolladora de inteligencia artificial (AI). Le pidió confirmar si Anthropic utilizó los libros comprados para entrenar AI. También solicitó crear dentro del grupo Nippan un punto de contacto para autores y titulares de derechos de autor."
+                "x": "Si el PDF definitivo se recibe antes de las 10 del día, se entrega a las 18 de ese mismo día. La IA lee la estructura del texto, los títulos, el ruby y otros elementos, y ensambla el EPUB. El EPUB resultante cumple la última versión de la «Guía de producción EPUB 3» de Denshokyo y se entrega tras pasar por EPUBCheck y un verificador de EPUB propio. No se necesitan datos de maquetación como los de InDesign, lo que abre la puerta a digitalizar títulos de fondo cuyos datos ya no existen."
+              },
+              {
+                "t": "img",
+                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
+                "cap": "La edición digital puede publicarse el mismo día que la edición en papel"
               },
               {
                 "t": "p",
-                "x": "La nueva carta está fechada el día 24. La asociación había entregado un documento a Nippan el 17 de septiembre, y Nippan respondió con fecha del 5 de octubre."
+                "x": "También se avanza en la accesibilidad, como la función de lectura en voz alta. Los manuscritos recibidos nunca se usan para entrenar IA. La tarifa es de 30,000–45,000 yenes por título (sin impuestos, hasta 300 páginas)."
               }
             ]
           }

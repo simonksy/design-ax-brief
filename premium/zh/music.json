@@ -12429,6 +12429,145 @@
           "x": "AIMRO问世之际，业界正围绕Suno、Udio等AI生成工具搭建基础设施，而SZA、Jack Antonoff等艺人则批评这些模型。Stewart称ASCAP和BMI“一成不变”，并说：“我们是底层版权管理体系的镐和铲。”"
         }
       ]
+    },
+    "music/suno-holiday-carol-remixes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "对AI音乐生成平台Suno而言，就连圣诞歌曲这片圣地也免不了沾上人工智能。"
+        },
+        {
+          "t": "p",
+          "x": "Suno周三在博客文章中表示，将在平台上引入40余首公版节日歌曲供用户混音，包括《Jingle Bells》《Deck the Halls》《Silent Night》以及多种语言的经典曲目。公司表示，目标是让用户按自己的喜好改编这些歌曲，无论是翻唱、填新词，还是与其他歌曲混搭。"
+        },
+        {
+          "t": "p",
+          "x": "Suno在文章中说：“我们与行业伙伴共同打造的终极愿景，是建立一个让粉丝能够重新演绎所爱艺人音乐的空间。这些艺人必须主动选择加入（opt-in），一旦加入，粉丝每次重新演绎他们的歌曲，他们都能获得报酬。节日经典是一个愉快的起点，也让人初尝Suno上混音的未来方向。”"
+        },
+        {
+          "t": "p",
+          "x": "Warner Music Group、BMG和Believe均已与Suno达成协议，允许其曲库为“v6”模型提供支持；但Universal Music Group和Sony Music Entertainment则就涉嫌侵犯版权发起了新的法律战。上个月，Suno又遭Elvis Presley和Eminem歌曲的版权方提起两起新诉讼。"
+        },
+        {
+          "t": "p",
+          "x": "Suno在法律抗辩中否认侵犯艺人版权或利用音乐人身份，但承认曾使用所有公开可得、质量尚可的音乐文件训练模型。"
+        }
+      ]
+    },
+    "music/tom-morrison-cma-suno-probe": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Liberal Democrat（自由民主党）MP Tom Morrison呼吁Competition & Markets Authority调查Suno对UK音乐产业的影响。曾为Music Week撰写评论文章的Morrison，还在争取就AI音乐举行一场Westminster Hall辩论。"
+        },
+        {
+          "t": "p",
+          "x": "他写道：“对[在AI榜单服务SIQA登记的]AI-generated（AI生成）曲目的分析显示，其中92.8%是用Suno制作的。”诈骗者批量上传Suno-generated（Suno生成）曲目，用AI机器人刷播放量，攫取本应归人类艺人所有的版税；分析人士估计，流媒体欺诈每年造成的损失可能高达$2.2bn 。"
+        },
+        {
+          "t": "p",
+          "x": "他还提到Suno面临的诉讼、Italy（意大利）竞争主管机构对其服务条款的调查，以及其与MiniMax的合作。他写道：“Competition and Markets Authority可以就Suno正在造成的市场损害展开调查。”他还补充说，政府可以明确表示，Suno使用British IP进行训练需要获得商业许可。"
+        },
+        {
+          "t": "p",
+          "x": "Suno发言人表示：“我们的平台旨在创作全新的原创歌曲，而不是复制现有作品。”该公司称，通过与WMG的合作，它成为首个向版权方支付收入的AI音乐平台。"
+        }
+      ]
+    },
+    "music/sample-app-ai-library-search": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "20QVaKe26Ws"
+        },
+        {
+          "t": "p",
+          "x": "Sample是一款适用于Mac和Windows的桌面应用，制作人可以用plain-English（平实英语）描述想要的声音，以此搜索自己的采样库。"
+        },
+        {
+          "t": "p",
+          "x": "它不依赖文件名、文件夹或手动添加的标签，而是分析音频本身，依据乐器、质感、情绪和制作特征等属性查找声音。"
+        },
+        {
+          "t": "p",
+          "x": "用户可以搜索与参考采样相似或互补的声音，也可以混合两个参考采样，找到兼具二者特征的素材。结果可按调性、BPM和乐器进一步筛选，然后直接拖入或复制到DAW中。"
+        },
+        {
+          "t": "p",
+          "x": "Sample是独立应用，而非DAW插件。它在本地分析音频，源文件始终保留在用户电脑上，并在新增声音时让已连接的文件夹保持同步。激活后可离线使用；激活和更新需要联网。"
+        },
+        {
+          "t": "p",
+          "x": "价格与上市：Sample面向macOS和Windows，一次性买断，无需订阅。$129的首发价持续至2026年12月1日；12月2日起涨至$179。购买享有14天退款保证。"
+        }
+      ]
+    },
+    "music/arthur-hnatek-rave-drums": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
+          "cap": "（图片来源：Nadine Nutzi）"
+        },
+        {
+          "t": "p",
+          "x": "Arthur Hnatek的新作Undertow EP不是制作出来的，而是演奏出来的。这位曾与Tigran Hamasyan、Erik Truffaz和Shai Maestro巡演的瑞士爵士鼓手，如今的现场演出把硬件合成器、采样器与鼓组结合在一起，其中包括Torso Electronics S4和Cycle Instruments Tetrachords音序器。"
+        },
+        {
+          "t": "video",
+          "yt": "SsHklnxb8sU"
+        },
+        {
+          "t": "p",
+          "x": "为制作10月30日由Hessle Audio发行的Undertow，他在New York的The Bunker和Berlin的一间录音室录下数小时的鼓声，再把这些素材送入现场演出用的设备。在Sunder中，整段录音都是经过S4处理的鼓声，他的Ableton工程里只有五条音轨。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
+          "cap": "（图片来源：Nadine Nutzi）"
+        },
+        {
+          "t": "p",
+          "x": "Hnatek还用同一批鼓录音自行开发了一个RAVE-based AI模型进行实验，该模型基于ACIDS-IRCAM最早使用的RAVE Audio Models。他把这些录音中的全部鼓声以及此前多年的录音都输入了模型。"
+        },
+        {
+          "t": "p",
+          "x": "“你其实可以把一首Beethoven交响曲放进去，它会尝试重现那些声音。但它只能用自己知道的东西，而它知道的只有我的鼓声，于是就开始做出非常古怪的节拍。”Hnatek说。这些音频片段被放进了Sunder，为作品额外增添了一层故障感和抖动感。"
+        }
+      ]
+    },
+    "music/germany-ai-remuneration-right": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/07/shutterstock_2481370157.jpg"
+        },
+        {
+          "t": "p",
+          "x": "德国政府希望AI企业为其系统生成的内容向权利人付费。在dpa看到的、提交给欧盟委员会版权咨询的意见中，德国提议设立一项新的EU-wide报酬权，例如在生成式AI服务生成与人类创作作品相竞争的文本、音乐或视频时适用。"
+        },
+        {
+          "t": "p",
+          "x": "AI服务商须在内容生成环节付费，款项经集体管理组织流向权利人。只有免费提供作品用于AI训练的权利人才能获得报酬；提出反对的权利人仍可协商单独的许可协议。"
+        },
+        {
+          "t": "p",
+          "x": "德国还希望在EU提供AI模型的企业证明，无论模型在何处训练，均遵守EU版权法，并让退出AI训练的机制更易使用和核实。与此同时，德国警告新规可能使AI基础模型更加昂贵，或限制其可用性。"
+        },
+        {
+          "t": "p",
+          "x": "欧盟委员会尚未公布法律草案，但其工作计划中包含一项将于2027年第二季度推出、涉及版权的立法方案。在德国，集体管理组织GEMA已在慕尼黑地区法院赢得针对AI音乐生成器Suno的版权诉讼。"
+        }
+      ]
     }
   }
 }

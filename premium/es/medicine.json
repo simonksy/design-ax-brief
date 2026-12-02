@@ -6439,6 +6439,127 @@
           "x": "En un editorial adjunto, Eleni Linos, MD, de Stanford, escribió que las apps no están listas para usarse, pero que \"la tecnología está mejorando rápidamente\"."
         }
       ]
+    },
+    "medicine/mfds-simbi-exaone-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Con Simbi, el sistema de IA de apoyo a la revisión de medicamentos del Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) de Corea, ya en pleno funcionamiento, se conocen los detalles concretos de su operación: el organismo que lidera su desarrollo, el modelo de IA de base y el avance de cada fase."
+        },
+        {
+          "t": "p",
+          "x": "El Equipo de Impulso de la Transformación con IA de Alimentos y Medicamentos es una unidad tipo TF formada con hasta 20 miembros del personal existente. En el proyecto, que se extiende 3 años, de 2026 a 2028, con una inversión total de 22.300 millones de wones, la MFDS se encarga del análisis de tareas, la preparación de los datos de entrenamiento, la verificación de resultados y la evaluación del rendimiento, mientras que la construcción del sistema recae en proveedores externos."
+        },
+        {
+          "t": "p",
+          "x": "En línea con la política gubernamental de \"IA soberana\", la MFDS eligió EXAONE 4.5, de LG AI Research, entre los modelos que pueden ejecutarse en sus servidores GPU internos (en torno a 30B de tamaño). El modelo Simbi y la documentación de las solicitudes de autorización se gestionan y procesan únicamente en la red interna del Gobierno, aislada de internet."
+        },
+        {
+          "t": "p",
+          "x": "Desde el 30 de octubre se realiza una prueba piloto con usuarios internos y, de los 55 tipos de informes de revisión, este año se completó la función de redacción de borradores para 13, entre ellos los informes de revisión de autorización, los de calidad de principios activos y productos terminados, y los de resultados de estudios de bioequivalencia. La IA resume, traduce y extrae la documentación presentada para volcarla en los formularios, mientras que las opiniones de revisión y el juicio científico y profesional siguen a cargo de los revisores, como hasta ahora."
+        },
+        {
+          "t": "p",
+          "x": "La función de verificación de documentación para solicitantes, presentada el 2 de diciembre, es una comprobación previa que detecta, entre otras cosas, documentos faltantes antes de solicitar la autorización, y no sustituye la decisión sobre si procede autorizar."
+        }
+      ]
+    },
+    "medicine/qureai-qct-fda-clearances": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Qure.ai anunció hoy las autorizaciones 510(k) de la Administración de Alimentos y Medicamentos de EE. UU. (FDA) para qCT Lung y qCT CAC, su IA para la evaluación de nódulos pulmonares y el análisis del calcio en las arterias coronarias en CTs de tórax. Con ellas, Qure.ai supera los 40 hallazgos autorizados por la FDA (FDA-cleared), extiende su plataforma a la atención pulmonar, neurológica y cardiovascular, y abre una nueva fase en su expansión en EE. UU."
+        },
+        {
+          "t": "p",
+          "x": "qCT Lung está autorizado tanto para detección como para diagnóstico (CADe/CADx) y cubre 10 hallazgos en una sola decisión. Ayuda a los médicos a detectar nódulos pulmonares de 4 a 30 mm, a caracterizarlos por textura, espiculación y calcificación, y a cuantificarlos mediante mediciones de volumen y diámetro."
+        },
+        {
+          "t": "p",
+          "x": "qCT CAC mide la acumulación de calcio en las arterias del corazón tanto en exploraciones cardíacas específicas como en CT de tórax rutinarias. Ofrece a los médicos una puntuación global de calcio, clasifica a los pacientes en uno de cuatro grupos de riesgo y muestra cuánto calcio hay en cada una de las principales arterias del corazón."
+        },
+        {
+          "t": "p",
+          "x": "Cada año se identifican en EE. UU. más de 1,6 millones de nódulos pulmonares, y hasta la mitad nunca recibe el seguimiento que recomiendan las guías. Mediante qTrack, su software de coordinación asistencial, Qure.ai respalda el seguimiento y la planificación del tratamiento. Qure.ai trabaja con más de 20 sistemas de salud de EE. UU. en más de 250 centros del país."
+        }
+      ]
+    },
+    "medicine/nccn-guidelines-ai-search": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La National Comprehensive Cancer Network (NCCN®) presentó la siguiente evolución en la difusión de las NCCN Guidelines: el NCCN Guidelines Navigator™ incluye ahora la primera herramienta de chat con IA que responde únicamente con información verificada procedente directamente de las NCCN Guidelines®."
+        },
+        {
+          "t": "p",
+          "x": "La herramienta gratuita incluye ahora dos sesiones de chat con IA al mes para todos los usuarios, con acceso ampliado para los profesionales sanitarios que tengan un National Provider Identifier (NPI) válido. Una nueva suscripción, NCCN Guidelines Navigator™ Plus AI, añade más acceso a la IA y créditos de formación continua."
+        },
+        {
+          "t": "p",
+          "x": "\"El chat con IA ofrece respuestas usando únicamente contenido que figura directamente en las NCCN Guidelines\", explicó Gary Weyhmuller, vicepresidente ejecutivo y director de operaciones de la NCCN. Las respuestas enlazan directamente con el nodo de información correspondiente en el Navigator, incluidos árboles de decisión, principios, notas al pie y referencias."
+        },
+        {
+          "t": "p",
+          "x": "La NCCN también presenta un Model Context Protocol (MCP) Tool Set para conectar el contenido de la NCCN con plataformas externas e impulsar aplicaciones de IA y otras herramientas digitales con datos fiables y transparentes."
+        }
+      ]
+    },
+    "medicine/carrot-good-answers-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+          "cap": "Foto: Knape, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Carrot, una plataforma de fertilidad y cuidado familiar, lanzó el martes un nuevo agente de IA llamado Good Answers. Se trata de un acompañante conversacional de IA para la salud materna y de una nueva capacidad de Carrot Intelligence, la plataforma de IA de la empresa."
+        },
+        {
+          "t": "p",
+          "x": "El agente de IA permite a los usuarios hacer preguntas relacionadas con la salud y ofrece respuestas basadas en guías de práctica clínica e investigación revisada por pares. Cada respuesta incluye una etiqueta de solidez de la evidencia que indica qué tan sólida es la investigación de base, junto con citas de respaldo y una explicación de las limitaciones o lagunas de la investigación disponible. El agente no cita blogs ni foros en línea como fuentes."
+        },
+        {
+          "t": "p",
+          "x": "Si una madre hace una pregunta más urgente, como qué hacer si no ha sentido moverse al bebé en más de 24 horas, Good Answers le indicará que busque atención inmediata."
+        },
+        {
+          "t": "p",
+          "x": "Los primeros datos de Good Answers muestran que el 59% de las preguntas se hicieron fuera del horario laboral habitual y que el 34% de los usuarios utilizó el agente de IA para añadir preguntas de salud importantes que tratar en su próxima cita de OB/GYN. Carrot prevé ampliar el servicio a otras áreas en el futuro, como la fertilidad y la menopausia."
+        }
+      ]
+    },
+    "medicine/medicine-acr-ai-accreditation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+        },
+        {
+          "t": "p",
+          "x": "El American College of Radiology lanzará un programa de acreditación para evaluar cómo los centros de radiología seleccionan, implantan y supervisan la inteligencia artificial, según un anuncio del lunes."
+        },
+        {
+          "t": "p",
+          "x": "«La IA tiene un enorme potencial para mejorar la atención al paciente, pero implantar una solución de IA es solo el comienzo», afirmó Tessa S. Cook, MD, PhD, presidenta de la ACR Commission on Informatics."
+        },
+        {
+          "t": "p",
+          "x": "El programa ACR AI Accreditation comenzará con 10 sitios piloto a inicios de 2027. Se basa en el ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI y abarcará tanto la IA de imagen regulada por la FDA (FDA-regulated) como ciertas aplicaciones no reguladas como software como dispositivo médico."
+        },
+        {
+          "t": "p",
+          "x": "El proceso evaluará la gobernanza, la seguridad y la privacidad, la integración técnica, las pruebas de aceptación locales, la formación del personal y la supervisión continua del rendimiento. Los centros deberán mantener un inventario de las herramientas de IA implantadas y establecer protocolos de escalado y reversión para cuando surjan problemas."
+        },
+        {
+          "t": "p",
+          "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
+        }
+      ]
     }
   }
 }

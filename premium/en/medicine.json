@@ -6439,6 +6439,127 @@
           "x": "In an accompanying editorial, Eleni Linos, MD, of Stanford wrote that the apps are not ready for use but \"the technology is improving quickly.\""
         }
       ]
+    },
+    "medicine/mfds-simbi-exaone-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+        },
+        {
+          "t": "p",
+          "x": "As Korea's Ministry of Food and Drug Safety (MFDS) puts Simbi, its AI-assisted drug review system, into full operation, the specifics of how it runs have come into view, including the organization leading the build, the underlying AI model and the status of each development stage."
+        },
+        {
+          "t": "p",
+          "x": "The Food and Drug AI Transformation Task Force is a TF-style unit staffed with up to 20 existing personnel. In the project, which runs for 3 years from 2026 to 2028 with a total budget of 22.3 billion won, the MFDS handles work analysis, building training data, verifying outputs and evaluating performance, while the actual system build draws on external contractors."
+        },
+        {
+          "t": "p",
+          "x": "In line with the government's \"sovereign AI\" policy, the MFDS chose LG AI Research's EXAONE 4.5 from among models that can run on its in-house GPU servers (around 30B in size). The Simbi model and approval application materials are operated and processed only on the government's internal network, separated from the internet."
+        },
+        {
+          "t": "p",
+          "x": "A pilot for internal users began on October 30, and of its 55 types of review reports, the agency has this year finished developing draft-writing functions for 13, including approval review reports, quality review reports for drug substances and finished products, and bioequivalence study result review reports. AI summarizes, translates and extracts submitted materials into the templates, while reviewers continue to provide review opinions and scientific and professional judgment as before."
+        },
+        {
+          "t": "p",
+          "x": "A submission-check function for applicants, released on December 2, is a pre-check that looks for missing documents and similar gaps before an approval application is filed; it does not replace the judgment on whether approval can be granted."
+        }
+      ]
+    },
+    "medicine/qureai-qct-fda-clearances": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Qure.ai today announced US Food and Drug Administration (FDA) 510(k) clearances for qCT Lung and qCT CAC, its AI for lung nodule assessment and coronary artery calcium analysis on chest CTs. The clearances take Qure.ai past 40 FDA-cleared findings, extend its platform across lung, neuro and cardiovascular care, and mark a new phase in its US expansion."
+        },
+        {
+          "t": "p",
+          "x": "qCT Lung is cleared for both detection and diagnosis (CADe/CADx), covering 10 findings in a single decision. It assists physicians in detecting pulmonary nodules measuring 4 to 30 mm, characterizing them by texture, spiculation and calcification, and quantifying them through volume and diameter measurements."
+        },
+        {
+          "t": "p",
+          "x": "qCT CAC measures calcium buildup in the arteries of the heart on both dedicated heart scans and routine chest CT scans. It gives physicians an overall calcium score, places patients in one of four risk groups and shows how much calcium sits in each of the main heart arteries."
+        },
+        {
+          "t": "p",
+          "x": "More than 1.6 million lung nodules are identified in the US each year, and up to half never receive the follow-up that guidelines recommend. Through qTrack, its care coordination software, Qure.ai supports follow-up and treatment planning. Qure.ai works with more than 20 US health systems across 250+ US sites."
+        }
+      ]
+    },
+    "medicine/nccn-guidelines-ai-search": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The National Comprehensive Cancer Network (NCCN®) released the next evolution for NCCN Guidelines delivery: the NCCN Guidelines Navigator™ now includes the first AI chat tool that answers only with vetted information straight from the NCCN Guidelines®."
+        },
+        {
+          "t": "p",
+          "x": "The free tool now includes access to two AI chat sessions per month for all users, with expanded access for health care providers who hold a valid National Provider Identifier (NPI). A new NCCN Guidelines Navigator™ Plus AI subscription adds expanded AI access and continuing education credits."
+        },
+        {
+          "t": "p",
+          "x": "\"The AI chat provides answers only using content found directly in the NCCN Guidelines,\" explained Gary Weyhmuller, Executive Vice President/Chief Operating Officer, NCCN. Answers connect directly to the relevant node of information in the Navigator, including decision trees, principles, footnotes and references."
+        },
+        {
+          "t": "p",
+          "x": "NCCN is also introducing a Model Context Protocol (MCP) Tool Set to connect NCCN content with external platforms, to power AI applications and other digital tools with reliable and transparent data."
+        }
+      ]
+    },
+    "medicine/carrot-good-answers-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+          "cap": "Photo credit: Knape, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Carrot, a fertility and family care platform, launched a new AI agent called Good Answers on Tuesday. It's a conversational AI companion for maternal health and a new capability of Carrot Intelligence, the company's AI platform."
+        },
+        {
+          "t": "p",
+          "x": "The AI agent allows users to ask health-related questions and provides answers based on clinical practice guidelines and peer-reviewed research. Each answer includes an evidence-strength label indicating how strong the underlying research is, along with supporting citations and an explanation of the limitations or gaps in the available research. The agent does not cite blogs or online forums as sources."
+        },
+        {
+          "t": "p",
+          "x": "If a mother asks a more urgent question, like what to do if they haven't felt the baby move in over 24 hours, Good Answers will prompt the mother to seek more immediate care."
+        },
+        {
+          "t": "p",
+          "x": "Early data on Good Answers shows that 59% of questions happened outside of normal business hours and 34% of users leveraged the AI agent to add important health questions for discussion for their next OB/GYN appointment. Carrot plans to expand to other areas in the future, including fertility and menopause."
+        }
+      ]
+    },
+    "medicine/medicine-acr-ai-accreditation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+        },
+        {
+          "t": "p",
+          "x": "The American College of Radiology is launching an accreditation program aimed at evaluating how radiology facilities select, deploy and monitor artificial intelligence, according to a Monday announcement."
+        },
+        {
+          "t": "p",
+          "x": "“AI has tremendous potential to improve patient care, but deploying an AI solution is only the beginning,” said Tessa S. Cook, MD, PhD, chair of the ACR Commission on Informatics."
+        },
+        {
+          "t": "p",
+          "x": "The ACR AI Accreditation program will begin with 10 pilot sites in early 2027. It builds on the ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI and will address both FDA-regulated imaging AI and certain applications not regulated as software as a medical device."
+        },
+        {
+          "t": "p",
+          "x": "The process will assess governance, security and privacy, technical integration, local acceptance testing, staff training and continuous performance monitoring. Facilities will be expected to maintain an inventory of deployed AI tools and establish escalation and rollback protocols for when issues emerge."
+        },
+        {
+          "t": "p",
+          "x": "“AI quality cannot be a one-time check,” said Christoph Wald, MD, PhD, MBA, chair of the ACR Board of Chancellors."
+        }
+      ]
     }
   }
 }

@@ -14561,6 +14561,148 @@
           "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
         }
       ]
+    },
+    "design/fusion-assistant-nov26": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "TphSb513DF0"
+        },
+        {
+          "t": "p",
+          "x": "The November Fusion update (v.2707.1.23, November 30, 2026) brings faster work in large assemblies, easier access to electronic components, smarter manufacturing tools, and new ways to automate and share design work."
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant is expanding with three capabilities that work through natural language: Search finds Fusion data across a hub; Replace Component swaps parts or components in an assembly without leaving the design workflow; and users can add and manage CAD components in the BOM without changing source models."
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant can also turn a Fusion design into a PowerPoint presentation. Describe the purpose, audience and length, review and refine the proposed slide structure, then revise content conversationally before it generates a .pptx file."
+        },
+        {
+          "t": "img",
+          "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Other highlights include a Command Shortcut Manager (Preview), Esc to cancel long-running operations, AutoTimeline (Tech Preview) reconstructing more imported geometry, and more than 20 million Avnet electronic components in Fusion Electronics. In January 2027 Fusion moves to four plans with included AI capacity."
+        }
+      ]
+    },
+    "design/graswald-textur1-flux": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image. Black Forest Labs' forward deployed engineers did custom work with Graswald AI's fashion team so it holds logos, graphics and fabric true to the original product."
+        },
+        {
+          "t": "p",
+          "x": "When a general-purpose image model alters a fabric's weave, distorts a logo or changes the avatar between shots, the image misrepresents the product. TEXTUR 1 carries detail through from the original product at 4K, and keeps the same AI avatar consistent across an entire digital shoot."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+        },
+        {
+          "t": "p",
+          "x": "In blind head-to-head evaluations, TEXTUR 1 was preferred in 69% of cases against leading image models, including Nano Banana 2.1, Seedream 5.5, Muse Image and GPT Image. Evaluators preferred it for accuracy in 68% of comparisons and for detail in 70%."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+        },
+        {
+          "t": "p",
+          "x": "“Denim lives in the details: the weave, the wash, the stitching,” said Eelco Falkena of G-STAR. Next, the partners are building a learning loop where every approval, rejection and retouch can feed back into the model. TEXTUR 1 is available to fashion brands through Graswald AI."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+        }
+      ]
+    },
+    "design/meta-ai-label-penalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Meta is changing its rules for \"realistic\" AI-generated content on Facebook and Instagram. Until now it relied on vague \"AI info\" labels and an optional \"AI creator\" designation, and didn't penalize accounts that failed to label content."
+        },
+        {
+          "t": "p",
+          "x": "\"If someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label,\" the company says. Creators who don't select the \"AI label\" option on realistic AI images, video or audio will have their reach restricted; repeat offenders could face an account-level restriction."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Flagged posts will be labeled \"AI content,\" and on Facebook \"AI creator\" becomes \"AI-generated Page.\" Instagram will alert creators during posting when it detects watermarks and other signals, and add \"captured with a camera\" labels to posts from its in-app camera. Some AI-editing tools will also trigger the warnings; Meta admits its technology \"can make mistakes,\" and users can appeal."
+        }
+      ]
+    },
+    "design/aircad-browser-cad-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Built solo over nine months by Higharc co-founder and former CTO Peter Boyer, Aircad brings 2D drafting, 3D solid modelling, visual version diffs and an agentic command line to the browser."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A C++ engine compiled to WebAssembly renders through WebGL2, with a 3D NURBS modeller built on the open-source Open Cascade kernel. It reads and writes DWG, DXF, STEP and Rhino 3DM. Comparing two saved versions colour-codes added, modified or deleted entities in a visual ‘diff’ view."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Typing Ask invokes an AI agent wired into the same JavaScript API used to build Aircad’s tools. In a demo it found 184 dimensions over four feet and previewed their deletion in rose pink before applying. Users can prompt it to write persistent tools, and MCP lets Claude and ChatGPT drive drawings through the same review process."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Aircad offers a three-file free tier, a $29 monthly Pro plan and a $35-per-editor monthly Team plan."
+        }
+      ]
+    },
+    "design/ptc-creo-onshape-agents": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PTC has introduced new embedded AI capabilities in its Creo CAD and cloud-native Onshape CAD and PDM platforms at PTC NEXT Barcelona, intended to support workflows that involve requirements changes, model updates, validation and manufacturability checks while leaving final decisions to engineers."
+        },
+        {
+          "t": "p",
+          "x": "The Creo 2027 release adds the model-aware Creo AI Assistant, which uses 3D model information: File Attachments bring requirements, specifications and design standards into the AI workflow; Interactive Tables present AI-generated engineering information; Predictive Sketch Constraints and Predictive Assembly Placement suggest constraints and fastener locations; AI Renderings generate concept images from the model using natural-language prompts."
+        },
+        {
+          "t": "p",
+          "x": "Onshape adds Onshape Agents, which work on design and engineering tasks with permission-based controls and audit trails. Using natural language, they can build and test custom features, automate import and export workflow tasks and define and edit properties. New MCP servers cover metadata, import/export, drawings and rendering, alongside Replicate Annotations, Descriptive Image Search and AI Quick Render."
+        },
+        {
+          "t": "p",
+          "x": "The capabilities are being shown at PTC NEXT Barcelona on December 1–2."
+        }
+      ]
     }
   }
 }

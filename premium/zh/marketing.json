@@ -7127,6 +7127,121 @@
           "x": "Wix App Market页面列出四个档位：Free（10个额度，带水印）、Standard（55个额度，每月$10.00）、Pro（280个额度，每月$38.00）和Max（730个额度，每月$66.00）。发布稿和页面都没有说明一条视频消耗多少额度，发布稿也未提及虚拟形象广告的AI标识问题。"
         }
       ]
+    },
+    "marketing/openai-salesforce-dots-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI正扩大与Salesforce的合作，把新的销售、营销和营收运营工作流引入ChatGPT，并用OpenAI模型驱动更多Salesforce产品。Salesforce还将向其全部开发人员和知识工作者提供ChatGPT Enterprise和Codex。"
+        },
+        {
+          "t": "p",
+          "x": "借助目前处于测试阶段的增强版Salesforce插件，市场进入（go-to-market）团队可以在ChatGPT中通过语音梳理客户信息，并在ChatGPT或Slack中把持续进行的工作委派给OpenAI的主动式智能体dots。该插件新增Marketing Cloud和Revenue Cloud工作流，以及新的Sales Cloud技能：审查销售管道风险并起草跟进内容，准备定向营销活动供审核并评估效果，以及创建或修改需经过Salesforce审批流程的报价。"
+        },
+        {
+          "t": "p",
+          "x": "广告主还可以用Salesforce Data 360衡量归因于其ChatGPT Ads的转化。由OpenAI的GPT-Live模型驱动的Slack Voice将让所有人都能与Slackbot对话。ChatGPT工作区管理员控制插件访问和写入操作，Salesforce沿用现有权限，用户在屏幕上批准建议的记录更新。"
+        }
+      ]
+    },
+    "marketing/railu-agentic-ad-rails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": "漫画：Tin Cannes"
+        },
+        {
+          "t": "p",
+          "x": "除非智能体能在中立的基础设施上运行，否则智能体式购买永远不会成为常态。这正是周三上线的Railu背后的理念，它要为智能体式广告搭建中立的“轨道”。首席执行官兼联合创始人、PubMatic前CCO Jeffrey Hirsch将其形容为交易两端智能体之间的“结缔组织”。"
+        },
+        {
+          "t": "p",
+          "x": "Railu在买方和卖方都有客户，不过早期测试者大多是出版商。它将在官网公布价目表，买卖双方始终会看到同一张共享收据，上面列出Railu的收费以及在每类媒体上的花费。Hirsch表示，有了轨道，“拥有购买智能体的买家可以看到并对接任何一个销售智能体”。"
+        },
+        {
+          "t": "p",
+          "x": "Railu维护一个每小时更新的广告相关MCPs和智能体数据库，并用LLM判断哪些与广告技术相关。它的六条轨道涵盖发现、库存验证、交易、广告投放、通过共享曝光账本进行的证明以及结算，Railu在不经手资金的情况下支持结算。客户可在沙盒中模拟交易后再正式上线，Railu对AdCP和IAB的ARTF两套标准保持中立。"
+        }
+      ]
+    },
+    "marketing/visa-agentic-ready-merchants": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/11/visa-agentic-ready-ai-agent-payments-doorman-checking-robot-shoppers.jpg",
+          "cap": "Stripe、PayPal和Adyen等140多家企业与175家发卡机构一同测试Visa的AI代理支付"
+        },
+        {
+          "t": "p",
+          "x": "2026年11月17日，Visa将原本只面向发卡机构的Agentic Ready计划扩展到受理银行卡支付的企业。Adyen、Antom、Billtrust、Checkout.com、Fiserv、Global Payments、PayPal和Stripe位列“140多家首批参与者之中”。目前已有45个市场的超过175家发卡机构参与。"
+        },
+        {
+          "t": "p",
+          "x": "在这一受理阶段，商户、支付服务商、收单机构和B2B平台将测试由AI代理发起的购买如何在其现有支付基础设施上被识别、认证和处理。dLocal、Getnet、Moneris和Spreedly等收单机构正在测试代理式网络令牌交易，Billtrust、HighRadius和Versapay则测试代理识别与管控。Stripe表示，批准率是其测试内容之一。"
+        },
+        {
+          "t": "p",
+          "x": "Agentic Ready隶属于Visa Intelligent Commerce，这是Visa旗下涵盖由AI代理代人查找、挑选并支付商品的各类产品的总称。Visa尚未公布费用、交易量、批准率、完整参与者名单或覆盖国家。"
+        }
+      ]
+    },
+    "marketing/google-ads-ai-disclosure-label": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "我们知道，Google Ads会在部分地区给一些广告加上AI标签，例如“使用AI制作”或“使用AI编辑”。现在出现了一种新的标签格式，写着“AI Disclosure: Ad created or edited with AI”（AI披露：广告由AI创作或编辑）。"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads上这种新的AI标签格式由Govind Singh发现，他在X上发布了这张截图："
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google的帮助文档（并非新文档）写道："
+        },
+        {
+          "t": "p",
+          "x": "“广告AI标签设置可让你将素材披露为AI生成或编辑。包含你指定为AI-generated（AI生成）或编辑素材的广告，将在My Ad Center面板的‘此广告的制作方式’部分显示披露信息。该信息全球可见，并会提供广告中AI使用情况的详细信息，包括广告所用素材是否由AI创作或编辑。用户可以点击Search、YouTube和Discover中广告上的三点菜单。”"
+        },
+        {
+          "t": "p",
+          "x": "相关讨论见X。"
+        }
+      ]
+    },
+    "marketing/shopify-bfcm-18bn-ai-orders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/shopify-bfcm-2026-18-1-billion-ai-channel-orders-robot-butler-growth-chart-hidden-base.jpg",
+          "cap": "Shopify BFCM销售额达$18.1bn ，增长24%；AI渠道订单较未公开的基数增长6.6x"
+        },
+        {
+          "t": "p",
+          "x": "Shopify表示，商家在Black Friday Cyber Monday 2026期间售出$18.1 billion ，增长24%（按固定汇率计算增长25%）。销售峰值出现在Black Friday当天12:01 p.m. Eastern（美国东部时间），每分钟达$6.8 million ，高于2025年的$5.1 million 。"
+        },
+        {
+          "t": "p",
+          "x": "Shopify报告称，购物者超过94 million 人，超过127,600家商家迎来史上最佳单日，平均客单价为$118.11。"
+        },
+        {
+          "t": "p",
+          "x": "来自AI渠道的订单较2025年增长6.6倍，但Shopify未披露基数，因此该渠道的实际规模不得而知。"
+        },
+        {
+          "t": "p",
+          "x": "Shop Pay占订单的46%，但Shopify用新方法重新测算了2025年的基准，因此无法与去年公布的数字直接比较。周末的起止时间没有界定，方法论逐年变化，相关数字为近似值且未经审计。"
+        }
+      ]
     }
   }
 }

@@ -1,25 +1,47 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "politics",
   "cards": [
     {
-      "id": "cisa-agentic-offensive-guidance",
+      "id": "doj-nvidia-smuggling-subpoenas",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "CISA flags agentic attack\nframeworks hitting agencies",
-      "body": "CISA says attackers have used LLM-driven offensive frameworks against agencies and critical infrastructure.",
-      "mini_headline": "CISA warns of AI attack agents",
+      "headline": "DOJ subpoenas Nvidia as witness\nin AI chip smuggling probes",
+      "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
+      "mini_headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
       "tool": "Politics",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "accent": "#0070f3",
+      "source": "The Detroit News (Reuters)",
+      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+      "accent": "#f5a623",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
-          {"t": "p", "x": "CISA says it has observed and responded to numerous incidents in which threat actors used LLM-driven \"agentic offensive frameworks\" against federal civilian agencies, state, local, tribal and territorial (SLTT) governments, and critical infrastructure."},
-          {"t": "p", "x": "The frameworks named in the alert include ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI."},
-          {"t": "p", "x": "Alongside the alert, CISA issues defensive guidance for organizations facing these AI-driven attack tools."}
+          {
+            "t": "img",
+            "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+            "cap": "A man visits the exhibition hall at the Nvidia’s GTC conference in Washington, D.C., on Wednesday, Dec. 2, 2026. Evelyn Hockstein, REUTERS"
+          },
+          {
+            "t": "p",
+            "x": "U.S. authorities sent subpoenas to Nvidia for help in ongoing criminal investigations, ramping up scrutiny of potential smuggling of advanced computer chips to China, a person familiar with the matter told Reuters."
+          },
+          {
+            "t": "p",
+            "x": "Nvidia is not the focus of those probes and instead, prosecutors are treating it as a witness to help investigate and potentially charge alleged criminal violations of U.S. export control laws, the person said. \"We cooperate with all government requests for information,\" Nvidia said in a statement."
+          },
+          {
+            "t": "p",
+            "x": "Attorney General Todd Blanche described Nvidia in a Fox News interview as a \"good corporate citizen. They're complying and they're cooperative, and they're not a target of an investigation.\""
+          },
+          {
+            "t": "p",
+            "x": "Bloomberg News, which first reported the development, said prosecutors sought information from Nvidia in relation to the alleged diversion of Super Micro Computer products and a probe of Singapore-based cloud company Megaspeed. Megaspeed, an Nvidia cloud partner, recorded $13.3 billion in contracts for the chipmaker's AI hardware subject to U.S. export controls on China, Reuters reported."
+          },
+          {
+            "t": "p",
+            "x": "While U.S. export controls largely barred direct sales of Nvidia's most advanced processors to China, Chinese firms could until recently access them through overseas data centers and cloud-computing arrangements that were not fully covered by earlier rules."
+          }
         ]
       }
     }

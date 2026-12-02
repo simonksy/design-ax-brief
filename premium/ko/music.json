@@ -17559,6 +17559,145 @@
           "x": "업계가 Suno·Udio 같은 AI 생성기를 축으로 인프라를 쌓고 SZA와 Jack Antonoff 같은 아티스트가 이런 모델을 비판하는 와중에 AIMRO가 나왔다. Stewart는 ASCAP과 BMI를 “요지부동”이라고 부르며 “우리는 기반 권리 관리 시스템의 곡괭이와 삽”이라고 말했다."
         }
       ]
+    },
+    "music/suno-holiday-carol-remixes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "캐럴이라는 성역도 AI 음악 생성기 Suno를 비켜 가지 못한다."
+        },
+        {
+          "t": "p",
+          "x": "Suno는 수요일 블로그 게시물에서 “Jingle Bells”, “Deck the Halls”, “Silent Night”를 비롯해 여러 언어의 고전 곡까지, 퍼블릭 도메인에 속한 홀리데이 곡 40곡 이상을 플랫폼에 들여와 사용자가 리믹스하게 하겠다고 밝혔다. 커버든 새 가사든 다른 곡과의 매시업이든, 사용자가 원하는 대로 곡을 바꿔 보게 하는 게 목표라고 회사는 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "“우리가 업계 파트너들과 함께 만들어 가는 궁극적인 비전은 팬들이 좋아하는 아티스트의 음악을 새롭게 상상할 수 있는 공간을 만드는 것”이라고 Suno는 게시물에서 밝혔다. “아티스트는 직접 참여(opt-in)를 선택해야 하며, 참여하면 팬이 그들의 곡을 새롭게 해석할 때마다 대가를 받는다. 홀리데이 고전은 즐거운 출발점이자, Suno에서 리믹스가 나아갈 방향을 처음 맛보게 하는 시도다.”"
+        },
+        {
+          "t": "p",
+          "x": "Warner Music Group, BMG, Believe는 Suno와 계약을 맺고 자사 카탈로그로 “v6” 모델을 뒷받침한다. 반면 Universal Music Group과 Sony Music Entertainment는 저작권 침해를 둘러싸고 새 법정 다툼을 벌이는 중이다. 지난달에는 Elvis Presley와 Eminem 곡의 권리자들이 Suno를 상대로 소송 두 건을 새로 냈다."
+        },
+        {
+          "t": "p",
+          "x": "Suno는 소송에서 아티스트 저작권을 침해했다거나 음악가의 정체성을 이용했다는 주장을 줄곧 부인했다. 다만 공개된 음악 파일 가운데 품질이 적정한 것은 전부 모델 학습에 썼다고 인정했다."
+        }
+      ]
+    },
+    "music/tom-morrison-cma-suno-probe": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Liberal Democrat 소속 MP Tom Morrison이 Competition & Markets Authority에 Suno가 UK 음악 산업에 끼치는 영향을 조사해 달라고 요구했다. Music Week에 기고문을 낸 Morrison은 AI 음악을 다룰 Westminster Hall 토론도 추진 중이다."
+        },
+        {
+          "t": "p",
+          "x": "“[AI 차트 서비스 SIQA에 등록된] AI-generated 트랙을 분석한 결과, 이 트랙의 92.8%가 Suno로 만들어진 것으로 나타났다”고 그는 썼다. 사기범들은 Suno-generated 트랙을 대량으로 올린 뒤 AI 봇으로 스트리밍해 본래 인간 아티스트 몫이던 로열티를 빼 간다. 분석가들은 스트리밍 사기 피해를 연간 최대 $2.2bn 규모로 추산한다."
+        },
+        {
+          "t": "p",
+          "x": "그는 Suno를 둘러싼 여러 소송과 Italy 경쟁당국의 이용약관 조사, MiniMax와 맺은 파트너십도 짚었다. “Competition and Markets Authority는 Suno가 초래하는 시장 피해에 대해 조사에 착수할 수 있다”고 쓴 그는 British IP로 학습하려면 Suno가 상업 라이선스를 받아야 한다는 점을 정부(Government)가 분명히 할 수 있다고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Suno 대변인은 “우리 플랫폼은 기존 곡을 복제하려는 것이 아니라 새롭고 독창적인 곡을 만들도록 설계됐다”고 말했다. 회사는 WMG 파트너십 덕분에 권리자에게 수익을 배분한 첫 AI 음악 플랫폼이 됐다고 밝혔다."
+        }
+      ]
+    },
+    "music/sample-app-ai-library-search": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "20QVaKe26Ws"
+        },
+        {
+          "t": "p",
+          "x": "Sample은 Mac·Windows용 데스크톱 앱이다. 프로듀서가 원하는 사운드를 plain-English 문장, 곧 쉬운 영어로 묘사하면 자기 샘플 라이브러리에서 찾아 준다."
+        },
+        {
+          "t": "p",
+          "x": "파일명이나 폴더, 직접 붙인 태그에는 기대지 않는다. 오디오 자체를 분석해 악기, 질감, 분위기, 프로덕션 성격 같은 특성으로 사운드를 찾는다."
+        },
+        {
+          "t": "p",
+          "x": "기준 샘플과 비슷하거나 잘 어울리는 사운드를 고를 수 있고, 기준 샘플 두 개를 섞어 양쪽 특성을 함께 지닌 소재를 찾기도 한다. 결과는 키, BPM, 악기로 좁힌 뒤 DAW로 바로 끌어다 놓거나 복사하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "Sample은 DAW 플러그인이 아닌 독립 실행형 앱이다. 오디오를 로컬에서 분석하므로 원본 파일은 사용자 컴퓨터에 그대로 남고, 새 사운드가 들어오면 연결된 폴더를 동기화한다. 활성화 후에는 오프라인으로 쓸 수 있지만, 활성화와 업데이트에는 인터넷 연결이 있어야 한다."
+        },
+        {
+          "t": "p",
+          "x": "가격과 출시: Sample은 macOS와 Windows용이며 구독 없이 한 번만 사면 된다. $129 출시가는 2026년 12월 1일까지이고, 12월 2일부터 $179로 오른다. 14일 환불 보장도 붙는다."
+        }
+      ]
+    },
+    "music/arthur-hnatek-rave-drums": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
+          "cap": "(이미지 출처: Nadine Nutzi)"
+        },
+        {
+          "t": "p",
+          "x": "Arthur Hnatek은 새 Undertow EP를 프로듀싱하지 않았다. 연주했다. 스위스 재즈 드러머인 그는 Tigran Hamasyan, Erik Truffaz, Shai Maestro와 투어를 다녔다. 요즘은 Torso Electronics S4와 Cycle Instruments Tetrachords 시퀀서 같은 하드웨어 신시사이저와 샘플러를 드럼 키트에 엮은 라이브 세트를 연주한다."
+        },
+        {
+          "t": "video",
+          "yt": "SsHklnxb8sU"
+        },
+        {
+          "t": "p",
+          "x": "10월 30일 Hessle Audio에서 나온 Undertow를 만들려고 그는 New York의 The Bunker와 Berlin의 한 스튜디오에서 드럼 연주를 몇 시간 분량 녹음했고, 그 세션을 라이브 세트 장비에 통과시켰다. Sunder는 처음부터 끝까지 S4를 거친 드럼이고, Ableton 세션 트랙은 다섯 개뿐이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
+          "cap": "(이미지 출처: Nadine Nutzi)"
+        },
+        {
+          "t": "p",
+          "x": "Hnatek은 같은 드럼 녹음으로 직접 만든 RAVE-based AI 모델도 실험했다. ACIDS-IRCAM이 처음 쓴 RAVE Audio Models가 바탕이다. 모델에는 이번 세션의 드럼 녹음 전부에 앞선 수년 치 녹음까지 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "“사실 Beethoven 교향곡을 넣을 수도 있고, 그러면 모델은 그 소리를 재현하려고 하죠. 하지만 자기가 아는 것, 그러니까 오직 제 드럼 연주만 가지고 하니까 정말 이상한 비트를 만들기 시작해요”라고 Hnatek은 말한다. 그렇게 나온 오디오 조각은 Sunder에 들어가 글리치와 지터를 한 겹 더 입혔다."
+        }
+      ]
+    },
+    "music/germany-ai-remuneration-right": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/07/shutterstock_2481370157.jpg"
+        },
+        {
+          "t": "p",
+          "x": "독일 정부는 AI 기업이 자사 시스템으로 만든 콘텐츠의 대가를 권리자에게 내야 한다고 본다. dpa가 입수한 유럽연합 집행위원회 저작권 의견수렴 제출서에서 독일은 EU 전역(EU-wide)에 적용할 새 보상권을 제안했다. 생성형 AI 서비스가 사람이 만든 작품과 경쟁하는 텍스트, 음악, 영상을 만들어낼 때가 대표적인 적용 대상이다."
+        },
+        {
+          "t": "p",
+          "x": "AI 기업은 콘텐츠를 생성하는 시점에 돈을 내고, 이 돈은 저작권 관리단체를 거쳐 권리자에게 돌아간다. 다만 보상은 AI 학습에 자기 작품을 무상으로 내놓는 권리자만 받는다. 이를 거부한 권리자는 지금처럼 개별 라이선스 계약을 협상하면 된다."
+        },
+        {
+          "t": "p",
+          "x": "EU에서 AI 모델을 제공하는 기업은 모델을 어디서 학습시켰든 EU 저작권법을 지킨다는 점을 입증해야 한다는 것도 독일의 제안이다. AI 학습 거부(옵트아웃)도 더 쉽게 쓰고 확인할 수 있어야 한다고 했다. 다만 새 규정 탓에 AI 파운데이션 모델이 더 비싸지거나 이용이 제한될 수 있다는 경고도 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "법안 초안은 아직 나오지 않았지만, 집행위원회 업무 계획에는 2027년 두 번째 분기에 저작권 입법 패키지가 잡혀 있다. 독일에서는 저작권 관리단체 GEMA가 AI 음악 생성기 Suno를 상대로 낸 저작권 소송에서 이미 뮌헨 지방법원의 승소 판결을 받았다."
+        }
+      ]
     }
   }
 }

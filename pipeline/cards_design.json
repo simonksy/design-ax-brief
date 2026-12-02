@@ -1,167 +1,687 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "design",
   "cards": [
     {
-      "id": "ptc-creo-onshape-agents",
+      "id": "arkio-3-browser-vr",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "PTC, Creo와\nOnshape에 AI 비서",
-      "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
-      "mini_headline": "PTC, Creo에 AI 추가",
+      "headline": "Arkio 3.0이\n브라우저로 들어왔다",
+      "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저로 옮겼다.",
+      "mini_headline": "Arkio 3.0, 브라우저가 먼저",
+      "tool": "VR Prototype",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+            "cap": "Arkio"
+          },
+          {
+            "t": "p",
+            "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
+          },
+          {
+            "t": "img",
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+            "cap": "Arkio"
+          },
+          {
+            "t": "p",
+            "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+            "cap": "Arkio"
+          },
+          {
+            "t": "p",
+            "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
+          },
+          {
+            "t": "img",
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+            "cap": "Arkio"
+          },
+          {
+            "t": "p",
+            "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Arkio 3.0 brings its massing\ninto the browser",
+          "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
+          "mini_headline": "Arkio 3.0 goes browser-first",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Five years after launching as a showcase application for collaborative VR in architecture, Arkio has acknowledged the current limits of headset adoption and moved its primary workspace into a web browser. “Oh, it’s not going well because VR adoption is really not taking off,” said co-founder and CEO Hilmar Gunnarsson."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Formally announced on 3 November, Arkio 3.0 places a multimodal AI design agent on top of its proprietary volumetric kernel, which represents geometry as convex 3D cells in a parametric graph. Users can switch between GPT-6 Astra and GPT-6 Sol, and upload floor plans, sections, PDF briefs or a napkin sketch; designer and agent then edit the same live scene, including via sketch mark-ups and real-time voice."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "A rendering agent produces a ‘Live render’ preview, stills and ten-second walkthrough videos. The web platform and the installed 2.3 VR, desktop and mobile apps are currently separate; a native iPad app comes next, followed by an agent-centred VR and smart-glasses release. Exports include GLB, OBJ and IFC."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Pricing moves to a freemium web model with AI credits: Plus $18/month, Pro $35/month and Team $55 per seat per month, billed annually."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Arkio 3.0이\n브라우저로 들어왔다",
+          "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저로 옮겼다.",
+          "mini_headline": "Arkio 3.0, 브라우저가 먼저",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Arkio 3.0、\nマッシングをブラウザへ",
+          "body": "Arkio 3.0はボリュームカーネルとAIエージェントで空間設計をブラウザへ移した。",
+          "mini_headline": "Arkio 3.0はブラウザ優先へ",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "建築分野の共同VRを示すショーケースアプリとして登場してから五年、Arkioはヘッドセット普及の現状の限界を認め、主な作業環境をウェブブラウザへ移した。共同創業者兼CEOのHilmar Gunnarssonは「いや、うまくいっていない。VRの普及が本当に進んでいないからだ」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "11月3日に正式発表されたArkio 3.0は、形状をパラメトリックグラフ内の凸型3Dセルとして表現する独自のボリュメトリックカーネルの上に、マルチモーダルなAIデザインエージェントを載せた。ユーザーはGPT-6 AstraとGPT-6 Solを切り替えられ、平面図、断面図、PDFのブリーフ、ナプキンに描いたスケッチをアップロードできる。デザイナーとエージェントは同じライブシーンを編集し、スケッチへの書き込みやリアルタイム音声も使える。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "レンダリングエージェントは「Live render」プレビュー、静止画、十秒のウォークスルー動画を生成する。ウェブ版と、インストール型の2.3版VR・デスクトップ・モバイルアプリは現在別々だ。次はネイティブのiPadアプリで、その後にエージェント中心のVR・スマートグラス版が続く。書き出しはGLB、OBJ、IFCに対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "価格はAIクレジット付きのフリーミアム型ウェブモデルに移行する。年間契約でPlusは月額$18、Proは月額$35、Teamはシート単位で月額$55だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Arkio 3.0\n把体块建模搬进浏览器",
+          "body": "Arkio 3.0将空间建模搬进浏览器，并结合体积内核与AI智能体。",
+          "mini_headline": "Arkio 3.0转向浏览器优先",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Arkio以建筑协作VR展示应用的身份推出五年后，承认了头显普及目前的局限，并将主要工作空间搬进网页浏览器。联合创始人兼CEO Hilmar Gunnarsson说：“哦，进展并不顺利，因为VR普及确实没有起来。”"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Arkio 3.0于11月3日正式发布，在其自研体积内核之上加入多模态AI设计智能体；该内核把几何体表示为参数化图中的凸3D单元。用户可在GPT-6 Astra和GPT-6 Sol之间切换，并上传平面图、剖面图、PDF任务书或餐巾纸草图；随后设计师与智能体编辑同一个实时场景，也可通过草图标注和实时语音进行。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "渲染智能体可生成“Live render”预览、静帧以及十秒漫游视频。网页平台与已安装的2.3版VR、桌面和移动应用目前相互独立；下一步是原生iPad应用，随后是以智能体为中心的VR与智能眼镜版本。导出格式包括GLB、OBJ和IFC。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Arkio 3.0 lleva el modelado\nde masas al navegador",
+          "body": "Arkio 3.0 traslada el modelado espacial al navegador y combina un núcleo volumétrico con AI agéntica.",
+          "mini_headline": "Arkio 3.0 apuesta por el navegador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Cinco años después de su lanzamiento como aplicación de referencia para la VR colaborativa en arquitectura, Arkio ha reconocido los límites actuales de la adopción de visores y ha trasladado su espacio de trabajo principal a un navegador web. “Bueno, no va bien porque la adopción de la VR realmente no despega”, dijo su cofundador y CEO, Hilmar Gunnarsson."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Anunciado formalmente el 3 de noviembre, Arkio 3.0 coloca un agente de diseño AI multimodal sobre su núcleo volumétrico propio, que representa la geometría como celdas 3D convexas en un grafo paramétrico. Los usuarios pueden alternar entre GPT-6 Astra y GPT-6 Sol, y subir plantas, secciones, briefs en PDF o un boceto en una servilleta; después, diseñador y agente editan la misma escena en vivo, también mediante anotaciones sobre bocetos y voz en tiempo real."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Un agente de renderizado genera una vista previa ‘Live render’, imágenes fijas y vídeos de recorrido de diez segundos. La plataforma web y las aplicaciones instaladas 2.3 para VR, escritorio y móvil son por ahora independientes; después llegará una aplicación nativa para iPad y, más tarde, una versión para VR y gafas inteligentes centrada en el agente. Exporta a GLB, OBJ e IFC."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Arkio 3.0이\n브라우저로 들어왔다",
+          "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저에 옮겼다.",
+          "mini_headline": "Arkio 3.0, 브라우저 우선으로",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "건축 분야 협업 VR의 쇼케이스 앱으로 출시된 지 다섯 해 만에, Arkio는 헤드셋 보급의 현재 한계를 인정하고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "11월 3일 공식 발표된 Arkio 3.0은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현하는 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 오가며 쓸 수 있고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 이후 디자이너와 에이전트가 같은 라이브 장면을 함께 편집하며, 스케치 마크업과 실시간 음성도 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초 길이의 워크스루 영상을 만든다. 웹 플랫폼과 기존에 설치된 2.3 버전 VR·데스크톱·모바일 앱은 현재 따로 운영된다. 다음은 네이티브 iPad 앱이며, 이어 에이전트 중심의 VR·스마트 글래스 버전이 나온다. 내보내기 형식은 GLB, OBJ, IFC를 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "가격은 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Arkio 3.0、\nマッシングをブラウザへ",
+          "body": "Arkio 3.0はボリュームカーネルとAIエージェントで空間設計をブラウザへ移した。",
+          "mini_headline": "Arkio 3.0はブラウザ優先へ",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "建築分野の共同VRを示すショーケースアプリとして登場してから五年、Arkioはヘッドセット普及の現状の限界を認め、主な作業環境をウェブブラウザへ移した。共同創業者兼CEOのHilmar Gunnarssonは「いや、うまくいっていない。VRの普及が本当に進んでいないからだ」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "11月3日に正式発表されたArkio 3.0は、形状をパラメトリックグラフ内の凸型3Dセルとして表現する独自のボリュメトリックカーネルの上に、マルチモーダルなAIデザインエージェントを載せた。ユーザーはGPT-6 AstraとGPT-6 Solを切り替えられ、平面図、断面図、PDFのブリーフ、ナプキンに描いたスケッチをアップロードできる。デザイナーとエージェントは同じライブシーンを編集し、スケッチへの書き込みやリアルタイム音声も使える。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "レンダリングエージェントは「Live render」プレビュー、静止画、十秒のウォークスルー動画を生成する。ウェブ版と、インストール型の2.3版VR・デスクトップ・モバイルアプリは現在別々だ。次はネイティブのiPadアプリで、その後にエージェント中心のVR・スマートグラス版が続く。書き出しはGLB、OBJ、IFCに対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "価格はAIクレジット付きのフリーミアム型ウェブモデルに移行する。年間契約でPlusは月額$18、Proは月額$35、Teamはシート単位で月額$55だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Arkio 3.0\n把体块建模搬进浏览器",
+          "body": "Arkio 3.0将空间建模搬进浏览器，并结合体积内核与AI智能体。",
+          "mini_headline": "Arkio 3.0转向浏览器优先",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Arkio以建筑协作VR展示应用的身份推出五年后，承认了头显普及目前的局限，并将主要工作空间搬进网页浏览器。联合创始人兼CEO Hilmar Gunnarsson说：“哦，进展并不顺利，因为VR普及确实没有起来。”"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Arkio 3.0于11月3日正式发布，在其自研体积内核之上加入多模态AI设计智能体；该内核把几何体表示为参数化图中的凸3D单元。用户可在GPT-6 Astra和GPT-6 Sol之间切换，并上传平面图、剖面图、PDF任务书或餐巾纸草图；随后设计师与智能体编辑同一个实时场景，也可通过草图标注和实时语音进行。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "渲染智能体可生成“Live render”预览、静帧以及十秒漫游视频。网页平台与已安装的2.3版VR、桌面和移动应用目前相互独立；下一步是原生iPad应用，随后是以智能体为中心的VR与智能眼镜版本。导出格式包括GLB、OBJ和IFC。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Arkio 3.0 lleva el modelado\nde masas al navegador",
+          "body": "Arkio 3.0 traslada el modelado espacial al navegador y combina un núcleo volumétrico con AI agéntica.",
+          "mini_headline": "Arkio 3.0 apuesta por el navegador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Cinco años después de su lanzamiento como aplicación de referencia para la VR colaborativa en arquitectura, Arkio ha reconocido los límites actuales de la adopción de visores y ha trasladado su espacio de trabajo principal a un navegador web. “Bueno, no va bien porque la adopción de la VR realmente no despega”, dijo su cofundador y CEO, Hilmar Gunnarsson."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Anunciado formalmente el 3 de noviembre, Arkio 3.0 coloca un agente de diseño AI multimodal sobre su núcleo volumétrico propio, que representa la geometría como celdas 3D convexas en un grafo paramétrico. Los usuarios pueden alternar entre GPT-6 Astra y GPT-6 Sol, y subir plantas, secciones, briefs en PDF o un boceto en una servilleta; después, diseñador y agente editan la misma escena en vivo, también mediante anotaciones sobre bocetos y voz en tiempo real."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Un agente de renderizado genera una vista previa ‘Live render’, imágenes fijas y vídeos de recorrido de diez segundos. La plataforma web y las aplicaciones instaladas 2.3 para VR, escritorio y móvil son por ahora independientes; después llegará una aplicación nativa para iPad y, más tarde, una versión para VR y gafas inteligentes centrada en el agente. Exporta a GLB, OBJ e IFC."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+                "cap": "Arkio"
+              },
+              {
+                "t": "p",
+                "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fusion-assistant-nov26",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Autodesk\nAssistant 진화한다",
+      "body": "Fusion의 Autodesk Assistant가 말로 부품을 바꾸고 찾아 준다.",
+      "mini_headline": "Fusion Assistant 기능 늘었다",
       "tool": "Text-to-CAD",
-      "source": "Engineering.com",
-      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+      "source": "Autodesk Fusion Blog",
+      "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 AI 기능을 새로 내장해 공개했다. 요구 사항이 바뀌면 모델을 고치고 검증하고 제조 가능성까지 따져야 하는 작업을 거들지만, 최종 결정은 엔지니어 몫으로 남긴다."
+            "t": "video",
+            "yt": "TphSb513DF0"
           },
           {
             "t": "p",
-            "x": "Creo 2027 릴리스에는 3D 모델 정보를 읽는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments로 요구 사항·사양·설계 표준을 AI 작업 흐름에 불러오고, Interactive Tables에는 AI-generated(AI 생성) 엔지니어링 정보가 표시된다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안한다. AI Renderings는 자연어 프롬프트만으로 모델에서 콘셉트 이미지를 뽑는다."
+            "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업을 빠르게 하고 전자 부품을 다루기 쉽게 했다. 제조 도구는 한층 똑똑해졌고, 설계 작업을 자동화하고 공유하는 방법도 새로 생겼다."
           },
           {
             "t": "p",
-            "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖춘 Onshape Agents가 더해져 설계·엔지니어링 작업을 맡는다. 자연어로 맞춤 기능을 만들어 시험하고, 가져오기·내보내기 작업을 자동화하며, 속성을 정의하고 편집한다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다룬다. Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+            "x": "Autodesk Assistant에는 자연어로 쓰는 기능 세 가지가 새로 들어왔다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 끊지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 원본 모델을 고치지 않고 BOM에 CAD 컴포넌트를 넣고 관리하는 기능도 있다."
           },
           {
             "t": "p",
-            "x": "공개 무대는 12월 1–2일 열리는 PTC NEXT Barcelona다."
+            "x": "Fusion 설계를 PowerPoint 프레젠테이션으로 만드는 일도 Autodesk Assistant가 맡는다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 다듬으면 .pptx 파일이 나온다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview)도 추가됐다. Fusion Electronics에는 20 million 개가 넘는 Avnet 전자 부품이 들어왔다. 2027년 1월부터 Fusion은 AI 사용량을 포함한 네 가지 요금제로 바뀐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "PTC brings AI assistants\nto Creo and Onshape",
-          "body": "Creo 2027 gains a model-aware AI assistant, and Onshape Agents now build and test custom features.",
-          "mini_headline": "PTC adds AI to Creo",
+          "headline": "Autodesk Assistant learns\nnew tricks in Fusion",
+          "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
+          "mini_headline": "Fusion's Assistant expands",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC has introduced new embedded AI capabilities in its Creo CAD and cloud-native Onshape CAD and PDM platforms at PTC NEXT Barcelona, intended to support workflows that involve requirements changes, model updates, validation and manufacturability checks while leaving final decisions to engineers."
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "The Creo 2027 release adds the model-aware Creo AI Assistant, which uses 3D model information: File Attachments bring requirements, specifications and design standards into the AI workflow; Interactive Tables present AI-generated engineering information; Predictive Sketch Constraints and Predictive Assembly Placement suggest constraints and fastener locations; AI Renderings generate concept images from the model using natural-language prompts."
+                "x": "The November Fusion update (v.2707.1.23, November 30, 2026) brings faster work in large assemblies, easier access to electronic components, smarter manufacturing tools, and new ways to automate and share design work."
               },
               {
                 "t": "p",
-                "x": "Onshape adds Onshape Agents, which work on design and engineering tasks with permission-based controls and audit trails. Using natural language, they can build and test custom features, automate import and export workflow tasks and define and edit properties. New MCP servers cover metadata, import/export, drawings and rendering, alongside Replicate Annotations, Descriptive Image Search and AI Quick Render."
+                "x": "Autodesk Assistant is expanding with three capabilities that work through natural language: Search finds Fusion data across a hub; Replace Component swaps parts or components in an assembly without leaving the design workflow; and users can add and manage CAD components in the BOM without changing source models."
               },
               {
                 "t": "p",
-                "x": "The capabilities are being shown at PTC NEXT Barcelona on December 1–2."
+                "x": "Autodesk Assistant can also turn a Fusion design into a PowerPoint presentation. Describe the purpose, audience and length, review and refine the proposed slide structure, then revise content conversationally before it generates a .pptx file."
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Other highlights include a Command Shortcut Manager (Preview), Esc to cancel long-running operations, AutoTimeline (Tech Preview) reconstructing more imported geometry, and more than 20 million Avnet electronic components in Fusion Electronics. In January 2027 Fusion moves to four plans with included AI capacity."
               }
             ]
           }
         },
         "ko": {
-          "headline": "PTC, Creo와\nOnshape에 AI 비서",
-          "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
-          "mini_headline": "PTC, Creo에 AI 추가",
+          "headline": "Autodesk\nAssistant 진화한다",
+          "body": "Fusion의 Autodesk Assistant가 말로 부품을 바꾸고 찾아 준다.",
+          "mini_headline": "Fusion Assistant 기능 늘었다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 AI 기능을 새로 내장해 공개했다. 요구 사항이 바뀌면 모델을 고치고 검증하고 제조 가능성까지 따져야 하는 작업을 거들지만, 최종 결정은 엔지니어 몫으로 남긴다."
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027 릴리스에는 3D 모델 정보를 읽는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments로 요구 사항·사양·설계 표준을 AI 작업 흐름에 불러오고, Interactive Tables에는 AI-generated(AI 생성) 엔지니어링 정보가 표시된다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안한다. AI Renderings는 자연어 프롬프트만으로 모델에서 콘셉트 이미지를 뽑는다."
+                "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업을 빠르게 하고 전자 부품을 다루기 쉽게 했다. 제조 도구는 한층 똑똑해졌고, 설계 작업을 자동화하고 공유하는 방법도 새로 생겼다."
               },
               {
                 "t": "p",
-                "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖춘 Onshape Agents가 더해져 설계·엔지니어링 작업을 맡는다. 자연어로 맞춤 기능을 만들어 시험하고, 가져오기·내보내기 작업을 자동화하며, 속성을 정의하고 편집한다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다룬다. Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+                "x": "Autodesk Assistant에는 자연어로 쓰는 기능 세 가지가 새로 들어왔다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 끊지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 원본 모델을 고치지 않고 BOM에 CAD 컴포넌트를 넣고 관리하는 기능도 있다."
               },
               {
                 "t": "p",
-                "x": "공개 무대는 12월 1–2일 열리는 PTC NEXT Barcelona다."
+                "x": "Fusion 설계를 PowerPoint 프레젠테이션으로 만드는 일도 Autodesk Assistant가 맡는다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 다듬으면 .pptx 파일이 나온다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview)도 추가됐다. Fusion Electronics에는 20 million 개가 넘는 Avnet 전자 부품이 들어왔다. 2027년 1월부터 Fusion은 AI 사용량을 포함한 네 가지 요금제로 바뀐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PTCがCreoと\nOnshapeにAI搭載",
-          "body": "Creo 2027はAIアシスタントを備え、Onshape Agentsは独自機能を作る。",
-          "mini_headline": "PTC、CreoにAIを追加",
+          "headline": "Autodesk\nAssistantが進化",
+          "body": "Autodesk AssistantがFusionで、言葉による部品交換や検索を担う。",
+          "mini_headline": "FusionのAssistantが拡張",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTCはPTC NEXT Barcelonaで、Creo CADとクラウドネイティブのOnshape CAD・PDMプラットフォームに新たな組み込みAI機能を発表した。要件変更、モデル更新、検証、製造性チェックを伴うワークフローを支援しつつ、最終判断はエンジニアに委ねる設計である。"
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027リリースには、3Dモデル情報を活用するモデル認識型のCreo AI Assistantが加わる。File Attachmentsは要件・仕様・設計標準をAIワークフローに取り込み、Interactive TablesはAI-generated（AI生成）のエンジニアリング情報を提示する。Predictive Sketch ConstraintsとPredictive Assembly Placementは拘束条件と締結部品の位置を提案し、AI Renderingsは自然言語プロンプトでモデルからコンセプト画像を生成する。"
+                "x": "Fusionの11月アップデート(v.2707.1.23、2026年11月30日)は、大規模アセンブリでの作業高速化、電子部品へのアクセス改善、より賢い製造ツール、設計作業を自動化・共有する新たな手段をもたらす。"
               },
               {
                 "t": "p",
-                "x": "OnshapeにはOnshape Agentsが加わり、権限ベースの制御と監査証跡のもとで設計・エンジニアリング作業を担う。自然言語で独自機能を構築・検証し、インポートとエクスポートのワークフロー作業を自動化し、プロパティを定義・編集できる。新しいMCPサーバーはメタデータ、import/export、図面、レンダリングを扱い、Replicate Annotations、Descriptive Image Search、AI Quick Renderも併せて提供される。"
+                "x": "Autodesk Assistantは、自然言語で動く三つの機能が加わり拡張される。Searchはハブ全体からFusionのデータを探し、Replace Componentは設計ワークフローを離れずにアセンブリ内の部品やコンポーネントを差し替える。さらに、元のモデルを変更せずにBOMへCADコンポーネントを追加・管理できる。"
               },
               {
                 "t": "p",
-                "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
+                "x": "Autodesk AssistantはFusionの設計をPowerPointのプレゼンテーションに変換することもできる。目的、対象者、長さを伝え、提案されたスライド構成を確認・調整し、対話しながら内容を修正すると、.pptxファイルが生成される。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "ほかにもCommand Shortcut Manager(Preview)、時間のかかる処理をEscで中止する機能、読み込んだ形状をより多く再構築するAutoTimeline(Tech Preview)、Fusion Electronicsで使える20 million 点以上のAvnet電子部品などがある。2027年1月、FusionはAI容量を含む四つのプランに移行する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PTC为Creo和\nOnshape加入AI助手",
-          "body": "Creo 2027新增模型感知AI助手，Onshape Agents能构建并测试定制功能。",
-          "mini_headline": "PTC为Creo加入AI",
+          "headline": "Autodesk\nAssistant再进化",
+          "body": "Fusion更新后，Autodesk Assistant可用自然语言替换组件和搜索数据。",
+          "mini_headline": "Fusion的Assistant功能扩展",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC在PTC NEXT Barcelona上为其Creo CAD以及云原生的Onshape CAD和PDM平台推出新的内置AI功能，旨在支持涉及需求变更、模型更新、验证和可制造性检查的工作流程，同时将最终决定权留给工程师。"
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027版本新增可感知模型的Creo AI Assistant，利用3D模型信息：File Attachments将需求、规格和设计标准引入AI工作流程；Interactive Tables呈现AI-generated（AI生成）的工程信息；Predictive Sketch Constraints和Predictive Assembly Placement建议约束条件和紧固件位置；AI Renderings通过自然语言提示从模型生成概念图像。"
+                "x": "Fusion 11月更新（v.2707.1.23，2026年11月30日）让大型装配体中的工作更快，电子元件更易获取，制造工具更智能，并带来自动化和共享设计工作的新方式。"
               },
               {
                 "t": "p",
-                "x": "Onshape新增Onshape Agents，在基于权限的控制和审计记录下处理设计与工程任务。它们可通过自然语言构建并测试自定义功能，自动化导入和导出工作流程任务，并定义和编辑属性。新的MCP服务器涵盖元数据、import/export、图纸和渲染，同时推出的还有Replicate Annotations、Descriptive Image Search和AI Quick Render。"
+                "x": "Autodesk Assistant新增三项通过自然语言运作的功能：Search可在整个中心内查找Fusion数据；Replace Component可在不离开设计流程的情况下替换装配体中的零件或组件；用户还能在不改动源模型的前提下，在BOM中添加和管理CAD组件。"
               },
               {
                 "t": "p",
-                "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
+                "x": "Autodesk Assistant还能把Fusion设计转成PowerPoint演示文稿。用户说明目的、受众和篇幅，审阅并调整建议的幻灯片结构，再以对话方式修改内容，之后它会生成.pptx文件。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "其他亮点包括Command Shortcut Manager（Preview）、可用Esc取消耗时操作、能重建更多导入几何体的AutoTimeline（Tech Preview），以及Fusion Electronics中超过20 million 个Avnet电子元件。2027年1月起，Fusion将改为四种包含AI用量的方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PTC lleva asistentes de IA\na Creo y Onshape",
-          "body": "Creo 2027 suma un asistente de IA consciente del modelo, y Onshape Agents ya crea y prueba funciones a medida.",
-          "mini_headline": "PTC añade IA a Creo",
+          "headline": "Autodesk Assistant aprende\nnuevos trucos en Fusion",
+          "body": "Con la actualización de noviembre, Autodesk Assistant cambia componentes en Fusion, busca datos y crea presentaciones.",
+          "mini_headline": "Fusion amplía su Assistant",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC presentó en PTC NEXT Barcelona nuevas capacidades de AI integradas en Creo CAD y en las plataformas nativas en la nube Onshape CAD y PDM, pensadas para apoyar flujos de trabajo con cambios de requisitos, actualizaciones de modelos, validación y comprobaciones de fabricabilidad, mientras las decisiones finales quedan en manos de los ingenieros."
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "La versión Creo 2027 añade Creo AI Assistant, consciente del modelo, que usa la información del modelo 3D: File Attachments incorpora requisitos, especificaciones y estándares de diseño al flujo de trabajo de IA; Interactive Tables presenta información de ingeniería AI-generated (generada por IA); Predictive Sketch Constraints y Predictive Assembly Placement sugieren restricciones y ubicaciones de fijaciones; AI Renderings genera imágenes conceptuales a partir del modelo con instrucciones en lenguaje natural."
+                "x": "La actualización de noviembre de Fusion (v.2707.1.23, 30 de noviembre de 2026) acelera el trabajo en ensamblajes grandes, facilita el acceso a componentes electrónicos, mejora las herramientas de fabricación y añade nuevas formas de automatizar y compartir el trabajo de diseño."
               },
               {
                 "t": "p",
-                "x": "Onshape incorpora Onshape Agents, que realizan tareas de diseño e ingeniería con controles basados en permisos y registros de auditoría. Mediante lenguaje natural pueden crear y probar funciones a medida, automatizar tareas de flujos de importación y exportación, y definir y editar propiedades. Nuevos servidores MCP cubren metadatos, import/export, planos y renderizado, junto con Replicate Annotations, Descriptive Image Search y AI Quick Render."
+                "x": "Autodesk Assistant se amplía con tres funciones que operan mediante lenguaje natural: Search encuentra datos de Fusion en todo un hub; Replace Component sustituye piezas o componentes de un ensamblaje sin salir del flujo de diseño; y los usuarios pueden añadir y gestionar componentes CAD en la BOM sin modificar los modelos de origen."
               },
               {
                 "t": "p",
-                "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
+                "x": "Autodesk Assistant también puede convertir un diseño de Fusion en una presentación de PowerPoint. Se describen el propósito, el público y la extensión, se revisa y ajusta la estructura de diapositivas propuesta y luego se corrige el contenido de forma conversacional antes de que genere un archivo .pptx."
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Otras novedades incluyen Command Shortcut Manager (Preview), la tecla Esc para cancelar operaciones largas, AutoTimeline (Tech Preview), que reconstruye más geometría importada, y más de 20 millones de componentes electrónicos de Avnet en Fusion Electronics. En enero de 2027, Fusion pasará a cuatro planes con capacidad de AI incluida."
               }
             ]
           }
@@ -169,105 +689,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "PTC, Creo와\nOnshape에 AI 비서",
-          "body": "Creo 2027에 AI 비서가 붙고 Onshape Agents는 기능을 만든다.",
-          "mini_headline": "PTC, Creo에 AI 추가",
+          "headline": "Autodesk\nAssistant 진화한다",
+          "body": "Autodesk Assistant가 Fusion에서 말로 부품 교체·검색을 한다.",
+          "mini_headline": "Fusion Assistant 기능 확대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC가 PTC NEXT Barcelona에서 Creo CAD와 클라우드 네이티브 Onshape CAD·PDM 플랫폼에 새 내장 AI 기능을 선보였다. 요구 사항 변경, 모델 업데이트, 검증, 제조 가능성 점검이 얽힌 작업 흐름을 돕되 최종 결정은 엔지니어에게 맡기는 방식이다."
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027 릴리스에는 3D 모델 정보를 활용하는 모델 인식형 Creo AI Assistant가 들어갔다. File Attachments는 요구 사항·사양·설계 표준을 AI 작업 흐름으로 가져오고, Interactive Tables는 AI-generated(AI 생성) 엔지니어링 정보를 보여준다. Predictive Sketch Constraints와 Predictive Assembly Placement는 구속 조건과 체결 부품 위치를 제안하고, AI Renderings는 자연어 프롬프트로 모델에서 콘셉트 이미지를 만든다."
+                "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업 속도를 높이고, 전자 부품을 더 쉽게 쓸 수 있게 하며, 한층 똑똑해진 제조 도구와 설계 작업을 자동화·공유하는 새로운 방법을 더했다."
               },
               {
                 "t": "p",
-                "x": "Onshape에는 권한 기반 통제와 감사 기록을 갖추고 설계·엔지니어링 작업을 맡는 Onshape Agents가 더해졌다. 자연어로 맞춤 기능을 만들고 시험하며, 가져오기·내보내기 작업 흐름을 자동화하고 속성을 정의·편집할 수 있다. 새 MCP 서버는 메타데이터, import/export, 도면, 렌더링을 다루며 Replicate Annotations, Descriptive Image Search, AI Quick Render도 함께 나왔다."
+                "x": "Autodesk Assistant는 자연어로 작동하는 세 가지 기능을 새로 갖췄다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 벗어나지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 또 원본 모델을 고치지 않고도 BOM에 CAD 컴포넌트를 추가하고 관리할 수 있다."
               },
               {
                 "t": "p",
-                "x": "이 기능들은 12월 1–2일 PTC NEXT Barcelona에서 공개되고 있다."
+                "x": "Autodesk Assistant는 Fusion 설계를 PowerPoint 프레젠테이션으로 만들어 주기도 한다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 고치면 .pptx 파일이 생성된다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "이 밖에 Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview), Fusion Electronics에 들어온 20 million 개 이상의 Avnet 전자 부품이 있다. 2027년 1월부터 Fusion은 AI 사용량이 포함된 네 가지 요금제로 바뀐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PTCがCreoと\nOnshapeにAI搭載",
-          "body": "Creo 2027はAIアシスタントを備え、Onshape Agentsは独自機能を作る。",
-          "mini_headline": "PTC、CreoにAIを追加",
+          "headline": "Autodesk\nAssistantが進化",
+          "body": "Autodesk AssistantがFusionで、言葉による部品交換や検索を担う。",
+          "mini_headline": "FusionのAssistantが拡張",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTCはPTC NEXT Barcelonaで、Creo CADとクラウドネイティブのOnshape CAD・PDMプラットフォームに新たな組み込みAI機能を発表した。要件変更、モデル更新、検証、製造性チェックを伴うワークフローを支援しつつ、最終判断はエンジニアに委ねる設計である。"
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027リリースには、3Dモデル情報を活用するモデル認識型のCreo AI Assistantが加わる。File Attachmentsは要件・仕様・設計標準をAIワークフローに取り込み、Interactive TablesはAI-generated（AI生成）のエンジニアリング情報を提示する。Predictive Sketch ConstraintsとPredictive Assembly Placementは拘束条件と締結部品の位置を提案し、AI Renderingsは自然言語プロンプトでモデルからコンセプト画像を生成する。"
+                "x": "Fusionの11月アップデート(v.2707.1.23、2026年11月30日)は、大規模アセンブリでの作業高速化、電子部品へのアクセス改善、より賢い製造ツール、設計作業を自動化・共有する新たな手段をもたらす。"
               },
               {
                 "t": "p",
-                "x": "OnshapeにはOnshape Agentsが加わり、権限ベースの制御と監査証跡のもとで設計・エンジニアリング作業を担う。自然言語で独自機能を構築・検証し、インポートとエクスポートのワークフロー作業を自動化し、プロパティを定義・編集できる。新しいMCPサーバーはメタデータ、import/export、図面、レンダリングを扱い、Replicate Annotations、Descriptive Image Search、AI Quick Renderも併せて提供される。"
+                "x": "Autodesk Assistantは、自然言語で動く三つの機能が加わり拡張される。Searchはハブ全体からFusionのデータを探し、Replace Componentは設計ワークフローを離れずにアセンブリ内の部品やコンポーネントを差し替える。さらに、元のモデルを変更せずにBOMへCADコンポーネントを追加・管理できる。"
               },
               {
                 "t": "p",
-                "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
+                "x": "Autodesk AssistantはFusionの設計をPowerPointのプレゼンテーションに変換することもできる。目的、対象者、長さを伝え、提案されたスライド構成を確認・調整し、対話しながら内容を修正すると、.pptxファイルが生成される。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "ほかにもCommand Shortcut Manager(Preview)、時間のかかる処理をEscで中止する機能、読み込んだ形状をより多く再構築するAutoTimeline(Tech Preview)、Fusion Electronicsで使える20 million 点以上のAvnet電子部品などがある。2027年1月、FusionはAI容量を含む四つのプランに移行する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PTC为Creo和\nOnshape加入AI助手",
-          "body": "Creo 2027新增模型感知AI助手，Onshape Agents能构建并测试定制功能。",
-          "mini_headline": "PTC为Creo加入AI",
+          "headline": "Autodesk\nAssistant再进化",
+          "body": "Fusion更新后，Autodesk Assistant可用自然语言替换组件和搜索数据。",
+          "mini_headline": "Fusion的Assistant功能扩展",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC在PTC NEXT Barcelona上为其Creo CAD以及云原生的Onshape CAD和PDM平台推出新的内置AI功能，旨在支持涉及需求变更、模型更新、验证和可制造性检查的工作流程，同时将最终决定权留给工程师。"
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "Creo 2027版本新增可感知模型的Creo AI Assistant，利用3D模型信息：File Attachments将需求、规格和设计标准引入AI工作流程；Interactive Tables呈现AI-generated（AI生成）的工程信息；Predictive Sketch Constraints和Predictive Assembly Placement建议约束条件和紧固件位置；AI Renderings通过自然语言提示从模型生成概念图像。"
+                "x": "Fusion 11月更新（v.2707.1.23，2026年11月30日）让大型装配体中的工作更快，电子元件更易获取，制造工具更智能，并带来自动化和共享设计工作的新方式。"
               },
               {
                 "t": "p",
-                "x": "Onshape新增Onshape Agents，在基于权限的控制和审计记录下处理设计与工程任务。它们可通过自然语言构建并测试自定义功能，自动化导入和导出工作流程任务，并定义和编辑属性。新的MCP服务器涵盖元数据、import/export、图纸和渲染，同时推出的还有Replicate Annotations、Descriptive Image Search和AI Quick Render。"
+                "x": "Autodesk Assistant新增三项通过自然语言运作的功能：Search可在整个中心内查找Fusion数据；Replace Component可在不离开设计流程的情况下替换装配体中的零件或组件；用户还能在不改动源模型的前提下，在BOM中添加和管理CAD组件。"
               },
               {
                 "t": "p",
-                "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
+                "x": "Autodesk Assistant还能把Fusion设计转成PowerPoint演示文稿。用户说明目的、受众和篇幅，审阅并调整建议的幻灯片结构，再以对话方式修改内容，之后它会生成.pptx文件。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "其他亮点包括Command Shortcut Manager（Preview）、可用Esc取消耗时操作、能重建更多导入几何体的AutoTimeline（Tech Preview），以及Fusion Electronics中超过20 million 个Avnet电子元件。2027年1月起，Fusion将改为四种包含AI用量的方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PTC lleva asistentes de IA\na Creo y Onshape",
-          "body": "Creo 2027 suma un asistente de IA consciente del modelo, y Onshape Agents ya crea y prueba funciones a medida.",
-          "mini_headline": "PTC añade IA a Creo",
+          "headline": "Autodesk Assistant aprende\nnuevos trucos en Fusion",
+          "body": "Con la actualización de noviembre, Autodesk Assistant cambia componentes en Fusion, busca datos y crea presentaciones.",
+          "mini_headline": "Fusion amplía su Assistant",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "PTC presentó en PTC NEXT Barcelona nuevas capacidades de AI integradas en Creo CAD y en las plataformas nativas en la nube Onshape CAD y PDM, pensadas para apoyar flujos de trabajo con cambios de requisitos, actualizaciones de modelos, validación y comprobaciones de fabricabilidad, mientras las decisiones finales quedan en manos de los ingenieros."
+                "t": "video",
+                "yt": "TphSb513DF0"
               },
               {
                 "t": "p",
-                "x": "La versión Creo 2027 añade Creo AI Assistant, consciente del modelo, que usa la información del modelo 3D: File Attachments incorpora requisitos, especificaciones y estándares de diseño al flujo de trabajo de IA; Interactive Tables presenta información de ingeniería AI-generated (generada por IA); Predictive Sketch Constraints y Predictive Assembly Placement sugieren restricciones y ubicaciones de fijaciones; AI Renderings genera imágenes conceptuales a partir del modelo con instrucciones en lenguaje natural."
+                "x": "La actualización de noviembre de Fusion (v.2707.1.23, 30 de noviembre de 2026) acelera el trabajo en ensamblajes grandes, facilita el acceso a componentes electrónicos, mejora las herramientas de fabricación y añade nuevas formas de automatizar y compartir el trabajo de diseño."
               },
               {
                 "t": "p",
-                "x": "Onshape incorpora Onshape Agents, que realizan tareas de diseño e ingeniería con controles basados en permisos y registros de auditoría. Mediante lenguaje natural pueden crear y probar funciones a medida, automatizar tareas de flujos de importación y exportación, y definir y editar propiedades. Nuevos servidores MCP cubren metadatos, import/export, planos y renderizado, junto con Replicate Annotations, Descriptive Image Search y AI Quick Render."
+                "x": "Autodesk Assistant se amplía con tres funciones que operan mediante lenguaje natural: Search encuentra datos de Fusion en todo un hub; Replace Component sustituye piezas o componentes de un ensamblaje sin salir del flujo de diseño; y los usuarios pueden añadir y gestionar componentes CAD en la BOM sin modificar los modelos de origen."
               },
               {
                 "t": "p",
-                "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
+                "x": "Autodesk Assistant también puede convertir un diseño de Fusion en una presentación de PowerPoint. Se describen el propósito, el público y la extensión, se revisa y ajusta la estructura de diapositivas propuesta y luego se corrige el contenido de forma conversacional antes de que genere un archivo .pptx."
+              },
+              {
+                "t": "img",
+                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Otras novedades incluyen Command Shortcut Manager (Preview), la tecla Esc para cancelar operaciones largas, AutoTimeline (Tech Preview), que reconstruye más geometría importada, y más de 20 millones de componentes electrónicos de Avnet en Fusion Electronics. En enero de 2027, Fusion pasará a cuatro planes con capacidad de AI incluida."
               }
             ]
           }
@@ -275,527 +827,593 @@
       }
     },
     {
-      "id": "codex-browser-desktop-control",
+      "id": "graswald-textur1-flux",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
-      "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
-      "mini_headline": "Codex, 만든 앱 직접 테스트",
+      "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
+      "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
+      "mini_headline": "패션 촬영용 TEXTUR 1",
+      "tool": "KeyShot",
+      "source": "Black Forest Labs",
+      "url": "https://bfl.ai/blog/textur1-graswald",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "TEXTUR 1은 Graswald AI가 FLUX 3 Image를 바탕으로 만든 모델 착용(on-model) 패션 이미지 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 해서, 로고와 그래픽, 원단이 원래 제품과 똑같이 나오게 했다."
+          },
+          {
+            "t": "p",
+            "x": "범용 이미지 모델이 원단 짜임을 바꾸거나 로고를 일그러뜨리거나 컷마다 다른 아바타를 쓰면, 그 이미지는 제품을 잘못 보여 준다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 옮기고, 디지털 촬영 내내 같은 AI 아바타를 유지한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+          },
+          {
+            "t": "p",
+            "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 맞붙어 69%의 경우 선호됐다. 정확도에서는 68%, 디테일에서는 70%의 비교에서 평가자들이 이 모델을 골랐다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+          },
+          {
+            "t": "p",
+            "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 승인과 반려, 리터칭이 모두 모델에 다시 반영되는 학습 루프를 만들고 있다. 패션 브랜드는 Graswald AI에서 TEXTUR 1을 쓸 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Graswald's TEXTUR 1 keeps\ngarment detail on-model",
+          "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
+          "mini_headline": "TEXTUR 1 for fashion shots",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image. Black Forest Labs' forward deployed engineers did custom work with Graswald AI's fashion team so it holds logos, graphics and fabric true to the original product."
+              },
+              {
+                "t": "p",
+                "x": "When a general-purpose image model alters a fabric's weave, distorts a logo or changes the avatar between shots, the image misrepresents the product. TEXTUR 1 carries detail through from the original product at 4K, and keeps the same AI avatar consistent across an entire digital shoot."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "In blind head-to-head evaluations, TEXTUR 1 was preferred in 69% of cases against leading image models, including Nano Banana 2.1, Seedream 5.5, Muse Image and GPT Image. Evaluators preferred it for accuracy in 68% of comparisons and for detail in 70%."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "“Denim lives in the details: the weave, the wash, the stitching,” said Eelco Falkena of G-STAR. Next, the partners are building a learning loop where every approval, rejection and retouch can feed back into the model. TEXTUR 1 is available to fashion brands through Graswald AI."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "TEXTUR 1 de Graswald conserva\nel detalle de la prenda",
+          "body": "TEXTUR 1 de Graswald AI usa FLUX 3 Image para generar imágenes de moda con modelo fieles al detalle de la prenda.",
+          "mini_headline": "TEXTUR 1 para fotos de moda",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1 es el producto de Graswald AI para imágenes de moda con modelo, impulsado por FLUX 3 Image. Los ingenieros de despliegue avanzado (forward deployed engineers) de Black Forest Labs trabajaron a medida con el equipo de moda de Graswald AI para que conserve logotipos, gráficos y tejidos fieles al producto original."
+              },
+              {
+                "t": "p",
+                "x": "Cuando un modelo de imagen de uso general altera la trama de un tejido, deforma un logotipo o cambia el avatar entre tomas, la imagen representa mal el producto. TEXTUR 1 traslada el detalle del producto original a 4K y mantiene el mismo avatar de AI de forma coherente durante toda una sesión digital."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "En evaluaciones a ciegas cara a cara, TEXTUR 1 fue preferido en el 69% de los casos frente a los principales modelos de imagen, entre ellos Nano Banana 2.1, Seedream 5.5, Muse Image y GPT Image. Los evaluadores lo prefirieron por precisión en el 68% de las comparaciones y por detalle en el 70%."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "“El denim vive en los detalles: la trama, el lavado, las costuras”, dijo Eelco Falkena, de G-STAR. Ahora, los socios construyen un ciclo de aprendizaje en el que cada aprobación, rechazo y retoque pueda retroalimentar el modelo. TEXTUR 1 está disponible para marcas de moda a través de Graswald AI."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
+          "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
+          "mini_headline": "패션 촬영용 TEXTUR 1",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1은 Graswald AI가 FLUX 3 Image를 바탕으로 만든 모델 착용(on-model) 패션 이미지 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 해서, 로고와 그래픽, 원단이 원래 제품과 똑같이 나오게 했다."
+              },
+              {
+                "t": "p",
+                "x": "범용 이미지 모델이 원단 짜임을 바꾸거나 로고를 일그러뜨리거나 컷마다 다른 아바타를 쓰면, 그 이미지는 제품을 잘못 보여 준다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 옮기고, 디지털 촬영 내내 같은 AI 아바타를 유지한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 맞붙어 69%의 경우 선호됐다. 정확도에서는 68%, 디테일에서는 70%의 비교에서 평가자들이 이 모델을 골랐다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 승인과 반려, 리터칭이 모두 모델에 다시 반영되는 학습 루프를 만들고 있다. 패션 브랜드는 Graswald AI에서 TEXTUR 1을 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "TEXTUR 1、着用画像で\n服のディテールを保持",
+          "body": "TEXTUR 1はFLUX 3 Imageで服の細部を保つ着用画像を生成する。",
+          "mini_headline": "ファッション撮影向けTEXTUR 1",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1は、FLUX 3 Imageを基盤にモデル着用（on-model）のファッション画像をつくるGraswald AIの製品だ。Black Forest Labsのフォワードデプロイドエンジニアが Graswald AIのファッションチームと個別に開発を進め、ロゴやグラフィック、生地を元の製品どおりに保てるようにした。"
+              },
+              {
+                "t": "p",
+                "x": "汎用の画像モデルが生地の織りを変えたり、ロゴをゆがめたり、カットごとにアバターを変えたりすれば、その画像は製品を誤って伝えることになる。TEXTUR 1は元の製品のディテールを4K 解像度のまま引き継ぎ、デジタル撮影全体を通じて同じAIアバターを一貫して保つ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "ブラインドの一対一評価で、TEXTUR 1はNano Banana 2.1、Seedream 5.5、Muse Image、GPT Imageなど主要な画像モデルに対し、69%のケースで選ばれた。評価者は正確さで68%、ディテールで70%の比較においてこのモデルを選んだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STARのEelco Falkenaは「デニムはディテールに宿る。織り、ウォッシュ、ステッチだ」と語った。両社は次に、あらゆる承認、却下、レタッチがモデルに還元される学習ループを構築している。TEXTUR 1はGraswald AIを通じてファッションブランドに提供されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Graswald旗下\nTEXTUR 1留住服装细节",
+          "body": "Graswald AI的TEXTUR 1借FLUX 3 Image生成保真上身图。",
+          "mini_headline": "TEXTUR 1 用于时装拍摄",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1 是 Graswald AI 面向上身时装图像的产品，由 FLUX 3 Image 驱动。Black Forest Labs 的前线部署工程师与 Graswald AI 的时装团队进行了定制开发，使其能忠实保留原商品的标志、图案和面料。"
+              },
+              {
+                "t": "p",
+                "x": "当通用图像模型改变面料织纹、扭曲标志，或在不同镜头间改换虚拟模特时，图像就无法真实呈现商品。TEXTUR 1 以 4K 分辨率完整承接原商品的细节，并在整场数字拍摄中保持同一个 AI 虚拟模特的一致。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "在盲测一对一评估中，TEXTUR 1 与 Nano Banana 2.1、Seedream 5.5、Muse Image 和 GPT Image 等主流图像模型相比，在 69% 的情况下胜出。评估者在 68% 的比较中更认可其准确度，在 70% 的比较中更认可其细节。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STAR 的 Eelco Falkena 表示：“牛仔的灵魂在于细节：织纹、水洗、缝线。”接下来，双方正在搭建一个学习闭环，让每一次通过、驳回和修图都能回馈到模型中。时装品牌可通过 Graswald AI 使用 TEXTUR 1。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "es": {
+          "headline": "TEXTUR 1 de Graswald conserva\nel detalle de la prenda",
+          "body": "TEXTUR 1 de Graswald AI usa FLUX 3 Image para generar imágenes de moda con modelo fieles al detalle de la prenda.",
+          "mini_headline": "TEXTUR 1 para fotos de moda",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1 es el producto de Graswald AI para imágenes de moda con modelo, impulsado por FLUX 3 Image. Los ingenieros de despliegue avanzado (forward deployed engineers) de Black Forest Labs trabajaron a medida con el equipo de moda de Graswald AI para que conserve logotipos, gráficos y tejidos fieles al producto original."
+              },
+              {
+                "t": "p",
+                "x": "Cuando un modelo de imagen de uso general altera la trama de un tejido, deforma un logotipo o cambia el avatar entre tomas, la imagen representa mal el producto. TEXTUR 1 traslada el detalle del producto original a 4K y mantiene el mismo avatar de AI de forma coherente durante toda una sesión digital."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "En evaluaciones a ciegas cara a cara, TEXTUR 1 fue preferido en el 69% de los casos frente a los principales modelos de imagen, entre ellos Nano Banana 2.1, Seedream 5.5, Muse Image y GPT Image. Los evaluadores lo prefirieron por precisión en el 68% de las comparaciones y por detalle en el 70%."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "“El denim vive en los detalles: la trama, el lavado, las costuras”, dijo Eelco Falkena, de G-STAR. Ahora, los socios construyen un ciclo de aprendizaje en el que cada aprobación, rechazo y retoque pueda retroalimentar el modelo. TEXTUR 1 está disponible para marcas de moda a través de Graswald AI."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
+          "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
+          "mini_headline": "패션 촬영용 TEXTUR 1",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1은 FLUX 3 Image 기반으로 모델 착용(on-model) 패션 이미지를 만드는 Graswald AI의 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 진행해, 로고와 그래픽, 원단을 원래 제품 그대로 유지하도록 했다."
+              },
+              {
+                "t": "p",
+                "x": "범용 이미지 모델이 원단의 짜임을 바꾸거나 로고를 왜곡하거나 컷마다 아바타를 바꾸면, 그 이미지는 제품을 잘못 보여 주게 된다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 그대로 옮기고, 디지털 촬영 전체에서 같은 AI 아바타를 일관되게 유지한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 비교해 69%의 경우 선호됐다. 평가자들은 정확도에서 68%, 디테일에서 70%의 비교에서 이 모델을 택했다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 모든 승인과 반려, 리터칭이 모델에 다시 반영되는 학습 루프를 만들고 있다. TEXTUR 1은 Graswald AI를 통해 패션 브랜드에 제공된다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "TEXTUR 1、着用画像で\n服のディテールを保持",
+          "body": "TEXTUR 1はFLUX 3 Imageで服の細部を保つ着用画像を生成する。",
+          "mini_headline": "ファッション撮影向けTEXTUR 1",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1は、FLUX 3 Imageを基盤にモデル着用（on-model）のファッション画像をつくるGraswald AIの製品だ。Black Forest Labsのフォワードデプロイドエンジニアが Graswald AIのファッションチームと個別に開発を進め、ロゴやグラフィック、生地を元の製品どおりに保てるようにした。"
+              },
+              {
+                "t": "p",
+                "x": "汎用の画像モデルが生地の織りを変えたり、ロゴをゆがめたり、カットごとにアバターを変えたりすれば、その画像は製品を誤って伝えることになる。TEXTUR 1は元の製品のディテールを4K 解像度のまま引き継ぎ、デジタル撮影全体を通じて同じAIアバターを一貫して保つ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "ブラインドの一対一評価で、TEXTUR 1はNano Banana 2.1、Seedream 5.5、Muse Image、GPT Imageなど主要な画像モデルに対し、69%のケースで選ばれた。評価者は正確さで68%、ディテールで70%の比較においてこのモデルを選んだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STARのEelco Falkenaは「デニムはディテールに宿る。織り、ウォッシュ、ステッチだ」と語った。両社は次に、あらゆる承認、却下、レタッチがモデルに還元される学習ループを構築している。TEXTUR 1はGraswald AIを通じてファッションブランドに提供されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Graswald旗下\nTEXTUR 1留住服装细节",
+          "body": "Graswald AI的TEXTUR 1借FLUX 3 Image生成保真上身图。",
+          "mini_headline": "TEXTUR 1 用于时装拍摄",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "TEXTUR 1 是 Graswald AI 面向上身时装图像的产品，由 FLUX 3 Image 驱动。Black Forest Labs 的前线部署工程师与 Graswald AI 的时装团队进行了定制开发，使其能忠实保留原商品的标志、图案和面料。"
+              },
+              {
+                "t": "p",
+                "x": "当通用图像模型改变面料织纹、扭曲标志，或在不同镜头间改换虚拟模特时，图像就无法真实呈现商品。TEXTUR 1 以 4K 分辨率完整承接原商品的细节，并在整场数字拍摄中保持同一个 AI 虚拟模特的一致。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+              },
+              {
+                "t": "p",
+                "x": "在盲测一对一评估中，TEXTUR 1 与 Nano Banana 2.1、Seedream 5.5、Muse Image 和 GPT Image 等主流图像模型相比，在 69% 的情况下胜出。评估者在 68% 的比较中更认可其准确度，在 70% 的比较中更认可其细节。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+              },
+              {
+                "t": "p",
+                "x": "G-STAR 的 Eelco Falkena 表示：“牛仔的灵魂在于细节：织纹、水洗、缝线。”接下来，双方正在搭建一个学习闭环，让每一次通过、驳回和修图都能回馈到模型中。时装品牌可通过 Graswald AI 使用 TEXTUR 1。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "meta-ai-label-penalty",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
+      "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
+      "mini_headline": "Meta, 미표시 AI에 불이익",
       "tool": "AI Workflow",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
       "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 직접 조작한다. 새 기능을 만들어 바로 테스트하거나 버그를 재현할 수 있다는 게 OpenAI가 X에 올린 설명이다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
-          },
-          {
-            "t": "p",
-            "x": "사용자는 Codex가 일하는 모습을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 SSH로 직접 접속할 수 있다. 데모 영상 속 Codex는 2D 격투 게임을 만든 뒤 스마트폰 형식의 브라우저에서 테스트한다. 지원 티켓 처리에도 쓰인다. 고객의 빌드와 재현 절차를 받은 Codex가 브라우저와 데스크톱을 오가며 버그를 진단하는 식이다."
-          },
-          {
-            "t": "p",
-            "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 다만 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱을 쓸 수 있는 것은 아니다. DevDay 이후 OpenAI는 Codex Cloud의 GitLab·GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 거친 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 들였다."
-          },
-          {
-            "t": "p",
-            "x": "OpenAI가 재사용 가능한 클라우드 환경을 처음 내놓은 건 9월 말 DevDay에서였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Codex can now click through\nthe web apps it builds",
-          "body": "OpenAI's Codex can now control a browser and desktop to open, click through and test the web apps it builds.",
-          "mini_headline": "Codex tests its own apps",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. That lets it build and test new features or reproduce bugs, as OpenAI announced on X. Tasks keep running on an OpenAI virtual machine even after you close your laptop."
-              },
-              {
-                "t": "p",
-                "x": "Users can watch Codex work in real time, try out the finished web app through a private preview link, or SSH into the VM directly. In a demo video, Codex builds a 2D fighting game and tests it in the browser in smartphone format. Another use case involves support tickets, where Codex gets a customer's build and reproduction steps, then diagnoses the bug using the browser and desktop."
-              },
-              {
-                "t": "p",
-                "x": "Plus, Pro, and Business customers can spin up a standard environment without a repository from the web or desktop app. According to the documentation, browser and desktop access aren't available for every cloud task. Since DevDay, OpenAI has also rolled out broader Codex Cloud support for GitLab and GitHub Enterprise Cloud repositories, Tailscale access to internal databases, and short-lived credentials via OIDC."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI first showed off reusable cloud environments at DevDay in late September. On local machines, Codex has supported computer use since April."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
-          "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
-          "mini_headline": "Codex, 만든 앱 직접 테스트",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 직접 조작한다. 새 기능을 만들어 바로 테스트하거나 버그를 재현할 수 있다는 게 OpenAI가 X에 올린 설명이다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
-              },
-              {
-                "t": "p",
-                "x": "사용자는 Codex가 일하는 모습을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 SSH로 직접 접속할 수 있다. 데모 영상 속 Codex는 2D 격투 게임을 만든 뒤 스마트폰 형식의 브라우저에서 테스트한다. 지원 티켓 처리에도 쓰인다. 고객의 빌드와 재현 절차를 받은 Codex가 브라우저와 데스크톱을 오가며 버그를 진단하는 식이다."
-              },
-              {
-                "t": "p",
-                "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 다만 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱을 쓸 수 있는 것은 아니다. DevDay 이후 OpenAI는 Codex Cloud의 GitLab·GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 거친 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 들였다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI가 재사용 가능한 클라우드 환경을 처음 내놓은 건 9월 말 DevDay에서였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Codexが作った\nウェブアプリを自ら操作",
-          "body": "OpenAIのCodexがブラウザとデスクトップを操作し、自作のウェブアプリを検証する。",
-          "mini_headline": "Codex、自作アプリを自らテスト",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。OpenAIがXで発表したところによると、これにより新機能の構築とテストやバグの再現が可能になる。ノートパソコンを閉じた後も、タスクはOpenAIの仮想マシン上で動き続ける。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーはCodexの作業をリアルタイムで見守ったり、完成したウェブアプリを非公開のプレビューリンクで試したり、VMに直接SSHで接続したりできる。デモ動画では、Codexが2D格闘ゲームを作り、スマートフォン形式のブラウザでテストしている。別の活用例はサポートチケットで、Codexが顧客のビルドと再現手順を受け取り、ブラウザとデスクトップを使ってバグを診断する。"
-              },
-              {
-                "t": "p",
-                "x": "Plus、Pro、Businessの顧客は、ウェブまたはデスクトップアプリからリポジトリなしで標準環境を立ち上げられる。ドキュメントによると、ブラウザとデスクトップへのアクセスはすべてのクラウドタスクで使えるわけではない。OpenAIはDevDay以降、Codex CloudでGitLabとGitHub Enterprise Cloudのリポジトリへの対応を広げ、Tailscale経由の社内データベースへのアクセスや、OIDCによる短期認証情報も導入した。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは9月下旬のDevDayで、再利用可能なクラウド環境を初めて披露した。ローカルマシンでは、Codexは4月からコンピューター操作に対応している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Codex可点击测试\n自己构建的网页应用",
-          "body": "OpenAI的Codex现可操控浏览器和桌面，打开、点击并测试自己构建的网页应用。",
-          "mini_headline": "Codex测试自建应用",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAI的编程智能体Codex现在可以在Codex Cloud中操控浏览器和桌面。OpenAI在X上宣布，这让它能够构建并测试新功能或复现错误。即使合上笔记本电脑，任务也会继续在OpenAI的虚拟机上运行。"
-              },
-              {
-                "t": "p",
-                "x": "用户可以实时观看Codex工作，通过私密预览链接试用完成的网页应用，或直接SSH登录VM。在一段演示视频中，Codex制作了一款2D格斗游戏，并在智能手机格式的浏览器中进行测试。另一个用例是支持工单：Codex获取客户的构建版本和复现步骤，再用浏览器和桌面诊断错误。"
-              },
-              {
-                "t": "p",
-                "x": "Plus、Pro和Business客户可以在网页或桌面应用中，不依赖代码仓库启动标准环境。根据文档，并非所有云端任务都能使用浏览器和桌面访问。自DevDay以来，OpenAI还为Codex Cloud扩大了对GitLab和GitHub Enterprise Cloud仓库的支持，推出了通过Tailscale访问内部数据库的功能，以及基于OIDC的短期凭证。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI在9月下旬的DevDay上首次展示了可复用的云端环境。在本地机器上，Codex自4月起就已支持计算机操作。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Codex ya recorre con clics\nlas apps web que construye",
-          "body": "Codex de OpenAI ya puede controlar navegador y escritorio para abrir, recorrer y probar las apps web que construye.",
-          "mini_headline": "Codex prueba sus propias apps",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Codex, el agente de programación de OpenAI, ya puede controlar un navegador y un escritorio dentro de Codex Cloud. Eso le permite crear y probar nuevas funciones o reproducir errores, según anunció OpenAI en X. Las tareas siguen ejecutándose en una máquina virtual de OpenAI incluso después de cerrar el portátil."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden ver el trabajo de Codex en tiempo real, probar la app web terminada mediante un enlace de vista previa privado o conectarse directamente a la VM por SSH. En un video de demostración, Codex construye un juego de lucha 2D y lo prueba en el navegador con formato de smartphone. Otro caso de uso son los tickets de soporte: Codex recibe la compilación del cliente y los pasos para reproducir el fallo, y luego diagnostica el error con el navegador y el escritorio."
-              },
-              {
-                "t": "p",
-                "x": "Los clientes de Plus, Pro y Business pueden iniciar un entorno estándar sin repositorio desde la web o la app de escritorio. Según la documentación, el acceso al navegador y al escritorio no está disponible en todas las tareas en la nube. Desde DevDay, OpenAI también ha ampliado el soporte de Codex Cloud para repositorios de GitLab y GitHub Enterprise Cloud, ha añadido acceso a bases de datos internas mediante Tailscale y credenciales de corta duración mediante OIDC."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI mostró por primera vez los entornos en la nube reutilizables en DevDay, a finales de septiembre. En máquinas locales, Codex admite el control del equipo desde abril."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Codex가 만든 웹앱\n직접 클릭해 본다",
-          "body": "OpenAI의 Codex가 브라우저와 데스크톱을 조작해 만든 웹앱을 테스트한다.",
-          "mini_headline": "Codex, 만든 앱 직접 테스트",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAI의 코딩 에이전트 Codex가 이제 Codex Cloud 안에서 브라우저와 데스크톱을 조작할 수 있다. OpenAI가 X에서 밝힌 바에 따르면, 이를 통해 새 기능을 만들어 테스트하거나 버그를 재현할 수 있다. 노트북을 닫아도 작업은 OpenAI 가상 머신에서 계속 돌아간다."
-              },
-              {
-                "t": "p",
-                "x": "사용자는 Codex의 작업을 실시간으로 지켜보거나, 완성된 웹앱을 비공개 미리보기 링크로 써 보거나, VM에 직접 SSH로 접속할 수 있다. 데모 영상에서 Codex는 2D 격투 게임을 만들고 스마트폰 형식의 브라우저에서 테스트한다. 또 다른 활용 사례는 지원 티켓으로, Codex가 고객의 빌드와 재현 절차를 받아 브라우저와 데스크톱으로 버그를 진단한다."
-              },
-              {
-                "t": "p",
-                "x": "Plus, Pro, Business 고객은 웹이나 데스크톱 앱에서 저장소 없이 표준 환경을 띄울 수 있다. 문서에 따르면 모든 클라우드 작업에서 브라우저와 데스크톱 접근이 가능한 것은 아니다. OpenAI는 DevDay 이후 Codex Cloud에서 GitLab과 GitHub Enterprise Cloud 저장소 지원을 넓혔고, Tailscale을 통한 내부 데이터베이스 접근과 OIDC 기반 단기 자격 증명도 도입했다."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 9월 말 DevDay에서 재사용 가능한 클라우드 환경을 처음 선보였다. 로컬 머신에서는 Codex가 4월부터 컴퓨터 사용을 지원해 왔다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Codexが作った\nウェブアプリを自ら操作",
-          "body": "OpenAIのCodexがブラウザとデスクトップを操作し、自作のウェブアプリを検証する。",
-          "mini_headline": "Codex、自作アプリを自らテスト",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。OpenAIがXで発表したところによると、これにより新機能の構築とテストやバグの再現が可能になる。ノートパソコンを閉じた後も、タスクはOpenAIの仮想マシン上で動き続ける。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーはCodexの作業をリアルタイムで見守ったり、完成したウェブアプリを非公開のプレビューリンクで試したり、VMに直接SSHで接続したりできる。デモ動画では、Codexが2D格闘ゲームを作り、スマートフォン形式のブラウザでテストしている。別の活用例はサポートチケットで、Codexが顧客のビルドと再現手順を受け取り、ブラウザとデスクトップを使ってバグを診断する。"
-              },
-              {
-                "t": "p",
-                "x": "Plus、Pro、Businessの顧客は、ウェブまたはデスクトップアプリからリポジトリなしで標準環境を立ち上げられる。ドキュメントによると、ブラウザとデスクトップへのアクセスはすべてのクラウドタスクで使えるわけではない。OpenAIはDevDay以降、Codex CloudでGitLabとGitHub Enterprise Cloudのリポジトリへの対応を広げ、Tailscale経由の社内データベースへのアクセスや、OIDCによる短期認証情報も導入した。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは9月下旬のDevDayで、再利用可能なクラウド環境を初めて披露した。ローカルマシンでは、Codexは4月からコンピューター操作に対応している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Codex可点击测试\n自己构建的网页应用",
-          "body": "OpenAI的Codex现可操控浏览器和桌面，打开、点击并测试自己构建的网页应用。",
-          "mini_headline": "Codex测试自建应用",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "OpenAI的编程智能体Codex现在可以在Codex Cloud中操控浏览器和桌面。OpenAI在X上宣布，这让它能够构建并测试新功能或复现错误。即使合上笔记本电脑，任务也会继续在OpenAI的虚拟机上运行。"
-              },
-              {
-                "t": "p",
-                "x": "用户可以实时观看Codex工作，通过私密预览链接试用完成的网页应用，或直接SSH登录VM。在一段演示视频中，Codex制作了一款2D格斗游戏，并在智能手机格式的浏览器中进行测试。另一个用例是支持工单：Codex获取客户的构建版本和复现步骤，再用浏览器和桌面诊断错误。"
-              },
-              {
-                "t": "p",
-                "x": "Plus、Pro和Business客户可以在网页或桌面应用中，不依赖代码仓库启动标准环境。根据文档，并非所有云端任务都能使用浏览器和桌面访问。自DevDay以来，OpenAI还为Codex Cloud扩大了对GitLab和GitHub Enterprise Cloud仓库的支持，推出了通过Tailscale访问内部数据库的功能，以及基于OIDC的短期凭证。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI在9月下旬的DevDay上首次展示了可复用的云端环境。在本地机器上，Codex自4月起就已支持计算机操作。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Codex ya recorre con clics\nlas apps web que construye",
-          "body": "Codex de OpenAI ya puede controlar navegador y escritorio para abrir, recorrer y probar las apps web que construye.",
-          "mini_headline": "Codex prueba sus propias apps",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Codex, el agente de programación de OpenAI, ya puede controlar un navegador y un escritorio dentro de Codex Cloud. Eso le permite crear y probar nuevas funciones o reproducir errores, según anunció OpenAI en X. Las tareas siguen ejecutándose en una máquina virtual de OpenAI incluso después de cerrar el portátil."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden ver el trabajo de Codex en tiempo real, probar la app web terminada mediante un enlace de vista previa privado o conectarse directamente a la VM por SSH. En un video de demostración, Codex construye un juego de lucha 2D y lo prueba en el navegador con formato de smartphone. Otro caso de uso son los tickets de soporte: Codex recibe la compilación del cliente y los pasos para reproducir el fallo, y luego diagnostica el error con el navegador y el escritorio."
-              },
-              {
-                "t": "p",
-                "x": "Los clientes de Plus, Pro y Business pueden iniciar un entorno estándar sin repositorio desde la web o la app de escritorio. Según la documentación, el acceso al navegador y al escritorio no está disponible en todas las tareas en la nube. Desde DevDay, OpenAI también ha ampliado el soporte de Codex Cloud para repositorios de GitLab y GitHub Enterprise Cloud, ha añadido acceso a bases de datos internas mediante Tailscale y credenciales de corta duración mediante OIDC."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI mostró por primera vez los entornos en la nube reutilizables en DevDay, a finales de septiembre. En máquinas locales, Codex admite el control del equipo desde abril."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-native-app-look-study",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
-      "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
-      "mini_headline": "AI가 그린 낡은 네이티브 UI",
-      "tool": "Figma",
-      "source": "UX Collective",
-      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-            "cap": "연구에 쓰려고 여섯 모델이 만든 홈 화면."
+            "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+            "cap": "Meta"
           },
           {
             "t": "p",
-            "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 앱 세 개를 요청했다. 처음엔 플랫폼을 밝히지 않았고, 다음엔 “iPhone app” 또는 “Android app”을 붙였으며, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 화면은 모두 483개다. 짧게 답하면, 그렇다. 다만 요즘의 네이티브는 아니다."
+            "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 라벨을 달지 않은 계정에도 불이익은 없었다."
+          },
+          {
+            "t": "p",
+            "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 고르지 않은 크리에이터는 도달이 제한되고, 반복해서 어기면 계정 단위 제한을 받을 수 있다."
           },
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-            "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 실제로 달라지는 건 세 번째뿐이다."
+            "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+            "cap": "Meta"
           },
           {
             "t": "p",
-            "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 중 Material 3 Expressive가 보인 화면은 하나도 없다. “iPhone app”이라고 적어도 결과는 거의 그대로다. iOS 26의 플로팅 탭 바를 갖춘 목업은 단 하나도 없었다."
-          },
-          {
-            "t": "p",
-            "x": "규칙 문장이 되살리는 건 대개 기본값과 Liquid Glass의 표면 정도이고, 구조까지는 가져오지 못한다. 플로팅 탭 바와 인셋 시트가 나온 건 두 Claude 모델뿐이다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-            "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 띄우지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "그는 기대하는 컴포넌트를 현재 버전 이름으로 적으라고 조언한다. 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라고도 했다."
+            "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시하는 도중 워터마크 같은 신호를 잡으면 크리에이터에게 알리고, 앱 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 단다. 일부 AI 편집(AI-editing) 도구에서도 경고가 뜬다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했고, 사용자는 이의를 제기할 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI models draw native apps\nfrom a few years ago",
-          "body": "Six AI models designing the same apps drew Android as of 2021 and iPhone before iOS 26, even when told the platform.",
-          "mini_headline": "AI draws dated native UI",
+          "headline": "Meta will cut reach for\nunlabeled AI content",
+          "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
+          "mini_headline": "Meta penalizes unlabeled AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "Home screens generated by the six models for the study."
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli asked six models from three makers for the same three apps, with no platform, then “iPhone app” or “Android app”, then one more sentence: “Follow the current design conventions of the platform.” 483 screens in all. The short answer is yes, but not today’s native."
+                "x": "Meta is changing its rules for \"realistic\" AI-generated content on Facebook and Instagram. Until now it relied on vague \"AI info\" labels and an optional \"AI creator\" designation, and didn't penalize accounts that failed to label content."
+              },
+              {
+                "t": "p",
+                "x": "\"If someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label,\" the company says. Creators who don't select the \"AI label\" option on realistic AI images, video or audio will have their reach restricted; repeat offenders could face an account-level restriction."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5 as a “mobile app”, an “iPhone app”, then an “Android app”; only the third really changes."
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Naming Android brings the Material 3 of 2021; Material 3 Expressive appears on none of the 61 Android home and detail screens. Writing “iPhone app” changes almost nothing: no mockup has the floating tab bar of iOS 26."
-              },
-              {
-                "t": "p",
-                "x": "The conventions sentence mostly brings back the defaults and the surface of Liquid Glass, not its structure. The floating tab bar and the inset sheet only come from the two Claude models."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "With the sentence, Claude Opus 5.5 makes the tab bar float, GPT-6.1 Sol doesn’t."
-              },
-              {
-                "t": "p",
-                "x": "His advice: name the components you expect, in their current version, and hand the system layer to iOS and Android components rather than copying the mockup."
+                "x": "Flagged posts will be labeled \"AI content,\" and on Facebook \"AI creator\" becomes \"AI-generated Page.\" Instagram will alert creators during posting when it detects watermarks and other signals, and add \"captured with a camera\" labels to posts from its in-app camera. Some AI-editing tools will also trigger the warnings; Meta admits its technology \"can make mistakes,\" and users can appeal."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
-          "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
-          "mini_headline": "AI가 그린 낡은 네이티브 UI",
+          "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
+          "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
+          "mini_headline": "Meta, 미표시 AI에 불이익",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "연구에 쓰려고 여섯 모델이 만든 홈 화면."
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 앱 세 개를 요청했다. 처음엔 플랫폼을 밝히지 않았고, 다음엔 “iPhone app” 또는 “Android app”을 붙였으며, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 화면은 모두 483개다. 짧게 답하면, 그렇다. 다만 요즘의 네이티브는 아니다."
+                "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 라벨을 달지 않은 계정에도 불이익은 없었다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 고르지 않은 크리에이터는 도달이 제한되고, 반복해서 어기면 계정 단위 제한을 받을 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 실제로 달라지는 건 세 번째뿐이다."
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 중 Material 3 Expressive가 보인 화면은 하나도 없다. “iPhone app”이라고 적어도 결과는 거의 그대로다. iOS 26의 플로팅 탭 바를 갖춘 목업은 단 하나도 없었다."
-              },
-              {
-                "t": "p",
-                "x": "규칙 문장이 되살리는 건 대개 기본값과 Liquid Glass의 표면 정도이고, 구조까지는 가져오지 못한다. 플로팅 탭 바와 인셋 시트가 나온 건 두 Claude 모델뿐이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 띄우지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "그는 기대하는 컴포넌트를 현재 버전 이름으로 적으라고 조언한다. 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라고도 했다."
+                "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시하는 도중 워터마크 같은 신호를 잡으면 크리에이터에게 알리고, 앱 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 단다. 일부 AI 편집(AI-editing) 도구에서도 경고가 뜬다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했고, 사용자는 이의를 제기할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIモデルが描く\n数年前のネイティブアプリ",
-          "body": "AIは明示してもAndroidを2021年、iPhoneをiOS 26以前の姿で描く。",
-          "mini_headline": "AIが描く古いネイティブUI",
+          "headline": "Meta、AI表示なしの\n投稿の拡散を制限へ",
+          "body": "FacebookとInstagramでは、写実的なAIを明示しない投稿のリーチが減る。",
+          "mini_headline": "Meta、無表示AIに罰則",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "調査のために六つのモデルが生成したホーム画面。"
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poliは三つのメーカーの六つのモデルに、同じ三つのアプリを依頼した。まずプラットフォーム指定なしで、次に「iPhone app」または「Android app」と添えて、さらに「Follow the current design conventions of the platform.」という一文を加えた。計483画面。端的に言えば答えはイエスだが、今のネイティブではない。"
+                "x": "MetaはFacebookとInstagramにおける「リアルな」AI-generatedコンテンツ(AI生成コンテンツ)のルールを変更する。これまでは曖昧な「AI info」ラベルと任意の「AI creator」表示に頼り、ラベルを付けないアカウントにペナルティを科していなかった。"
+              },
+              {
+                "t": "p",
+                "x": "同社は「AI-generatedコンテンツが本物の写真、動画、録音と無理なく見間違えられるなら、ラベルが必要だ」としている。リアルなAI画像、動画、音声で「AI label」オプションを選ばないクリエイターはリーチが制限され、違反を繰り返せばアカウント単位の制限を受ける可能性がある。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5に「mobile app」「iPhone app」「Android app」として依頼した結果。はっきり変わるのは三つ目だけだ。"
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Androidと指定すると2021年のMaterial 3が出てくる。Androidのホーム画面と詳細画面61枚のどれにも、Material 3 Expressiveは現れない。「iPhone app」と書いてもほとんど変わらず、iOS 26のフローティングタブバーを備えたモックアップは一つもない。"
-              },
-              {
-                "t": "p",
-                "x": "慣習を求める一文で戻ってくるのは主にデフォルトとLiquid Glassの表面であり、その構造ではない。フローティングタブバーとインセットシートを出したのは二つのClaudeモデルだけだった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "この一文を加えると、Claude Opus 5.5はタブバーを浮かせるが、GPT-6.1 Solはそうしない。"
-              },
-              {
-                "t": "p",
-                "x": "彼の助言は、期待するコンポーネントを現行バージョンの名前で指定し、システム層はモックアップを写すのではなくiOSとAndroidのコンポーネントに任せることだ。"
+                "x": "対象となった投稿には「AI content」のラベルが付き、Facebookでは「AI creator」が「AI-generated Page」に変わる。Instagramは投稿時に透かしなどのシグナルを検出するとクリエイターに警告し、アプリ内カメラで撮影した投稿には「captured with a camera」ラベルを付ける。一部のAI-editingツール(AI編集ツール)も警告の対象になる。Metaは自社技術が「間違えることがある」と認めており、ユーザーは異議を申し立てられる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI模型画出的原生应用\n停留在几年前",
-          "body": "即便指定平台，AI模型画出的仍是2021年的Android和iOS 26前的iPhone。",
-          "mini_headline": "AI画出过时的原生UI",
+          "headline": "Meta将削减未标注\nAI内容的触达",
+          "body": "在Facebook和Instagram发布逼真AI内容却未声明的创作者，触达将被削减。",
+          "mini_headline": "Meta处罚未标注AI内容",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "六个模型为本研究生成的主屏幕。"
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli让来自三家厂商的六个模型生成同样的三款应用：先不指定平台，再加上“iPhone app”或“Android app”，最后再加一句：“Follow the current design conventions of the platform.” 共计483个屏幕。简短的回答是会，但不是今天的原生样式。"
+                "x": "Meta正在调整Facebook和Instagram上“逼真”AI-generated内容（AI生成内容）的规则。此前，它依赖含糊的“AI info”标签和可选的“AI creator”标识，也不会处罚未给内容加标签的账号。"
+              },
+              {
+                "t": "p",
+                "x": "该公司表示：“如果有人可能合理地把AI-generated内容误认为真实的照片、视频或录音，就需要加标签。”未在逼真的AI图像、视频或音频上选择“AI label”选项的创作者，其触达将受到限制；屡次违规者可能面临账号层面的限制。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5分别按“mobile app”“iPhone app”和“Android app”生成的结果，只有第三个真正有变化。"
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "指明Android会得到2021年的Material 3；在61个Android主屏幕和详情屏幕中，没有一个出现Material 3 Expressive。写上“iPhone app”几乎没有改变：没有任何一个样机带有iOS 26的悬浮标签栏。"
-              },
-              {
-                "t": "p",
-                "x": "这句设计规范提示主要带回了默认样式和Liquid Glass的表面，而非其结构。悬浮标签栏和内嵌面板只出现在两个Claude模型的结果中。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "加上这句话后，Claude Opus 5.5让标签栏悬浮起来，GPT-6.1 Sol则没有。"
-              },
-              {
-                "t": "p",
-                "x": "他的建议是：以当前版本名称写明你期望的组件，并把系统层交给iOS和Android组件，而不是照搬样机。"
+                "x": "被标记的帖子将标注“AI content”，在Facebook上“AI creator”将改为“AI-generated Page”。Instagram在发布过程中检测到水印等信号时会提醒创作者，并为应用内相机拍摄的帖子加上“captured with a camera”标签。部分AI-editing（AI编辑）工具也会触发警告；Meta承认其技术“可能出错”，用户可以申诉。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los modelos de AI dibujan apps\nnativas de hace unos años",
-          "body": "Seis modelos de AI diseñaron Android como en 2021 y iPhone como antes de iOS 26, aun indicando la plataforma.",
-          "mini_headline": "La AI dibuja UI nativa anticuada",
+          "headline": "Meta reducirá el alcance del\ncontenido de AI sin etiqueta",
+          "body": "Los creadores de Facebook e Instagram que publiquen contenido de AI realista sin indicarlo verán reducido su alcance.",
+          "mini_headline": "Meta penaliza la AI sin etiqueta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "Pantallas de inicio generadas por los seis modelos para el estudio."
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli pidió a seis modelos de tres fabricantes las mismas tres apps: primero sin plataforma, luego con “iPhone app” o “Android app” y después con una frase más: “Follow the current design conventions of the platform.” En total, 483 pantallas. La respuesta corta es sí, pero no el nativo de hoy."
+                "x": "Meta cambia sus normas sobre el contenido “realista” generado por AI (AI-generated) en Facebook e Instagram. Hasta ahora se apoyaba en vagas etiquetas “AI info” y en una designación opcional de “AI creator”, y no penalizaba a las cuentas que no etiquetaban su contenido."
+              },
+              {
+                "t": "p",
+                "x": "“Si alguien pudiera confundir razonablemente un contenido AI-generated con una foto, un vídeo o una grabación de audio reales, necesita una etiqueta”, afirma la compañía. Los creadores que no seleccionen la opción “AI label” en imágenes, vídeos o audio realistas de AI verán restringido su alcance; los reincidentes podrían sufrir una restricción a nivel de cuenta."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5 como “mobile app”, como “iPhone app” y luego como “Android app”; solo la tercera cambia de verdad."
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Nombrar Android trae el Material 3 de 2021; Material 3 Expressive no aparece en ninguna de las 61 pantallas de inicio y de detalle de Android. Escribir “iPhone app” no cambia casi nada: ninguna maqueta tiene la barra de pestañas flotante de iOS 26."
-              },
-              {
-                "t": "p",
-                "x": "La frase sobre las convenciones devuelve sobre todo los valores predeterminados y la superficie de Liquid Glass, no su estructura. La barra de pestañas flotante y la hoja insertada solo aparecen con los dos modelos de Claude."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "Con la frase, Claude Opus 5.5 hace flotar la barra de pestañas; GPT-6.1 Sol, no."
-              },
-              {
-                "t": "p",
-                "x": "Su consejo: nombrar los componentes que se esperan, en su versión actual, y dejar la capa del sistema a los componentes de iOS y Android en lugar de copiar la maqueta."
+                "x": "Las publicaciones señaladas llevarán la etiqueta “AI content” y, en Facebook, “AI creator” pasa a ser “AI-generated Page”. Instagram avisará a los creadores durante la publicación cuando detecte marcas de agua y otras señales, y añadirá etiquetas “captured with a camera” a las publicaciones hechas con su cámara integrada. Algunas herramientas de AI-editing también activarán los avisos; Meta admite que su tecnología “puede cometer errores” y los usuarios pueden apelar."
               }
             ]
           }
@@ -803,165 +1421,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 모델이 그린\n몇 년 전 네이티브 앱",
-          "body": "AI가 그린 Android는 2021년, iPhone은 iOS 26 이전이었다.",
-          "mini_headline": "AI가 그린 낡은 네이티브 UI",
+          "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
+          "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
+          "mini_headline": "Meta, 미표시 AI에 불이익",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "연구를 위해 여섯 모델이 생성한 홈 화면."
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli는 세 제조사의 여섯 모델에 같은 세 가지 앱을 요청했다. 처음엔 플랫폼 없이, 다음엔 “iPhone app” 또는 “Android app”을 붙여, 마지막엔 “Follow the current design conventions of the platform.”이라는 한 문장을 더했다. 모두 483개 화면이다. 짧게 답하면 그렇다. 다만 지금의 네이티브는 아니다."
+                "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 콘텐츠에 라벨을 달지 않은 계정에 불이익을 주지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 선택하지 않은 크리에이터는 도달이 제한되며, 반복 위반자는 계정 단위 제한을 받을 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5에 “mobile app”, “iPhone app”, “Android app”을 차례로 요청한 결과. 세 번째만 실제로 달라진다."
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Android를 지정하면 2021년의 Material 3가 나온다. Android 홈·상세 화면 61개 가운데 Material 3 Expressive가 나타난 화면은 하나도 없다. “iPhone app”이라고 적어도 거의 달라지지 않는다. iOS 26의 플로팅 탭 바를 갖춘 목업은 하나도 없다."
-              },
-              {
-                "t": "p",
-                "x": "규칙 문장은 주로 기본값과 Liquid Glass의 표면을 되살릴 뿐, 구조까지 가져오지는 못한다. 플로팅 탭 바와 인셋 시트는 두 Claude 모델에서만 나온다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "이 문장을 넣으면 Claude Opus 5.5는 탭 바를 띄우지만 GPT-6.1 Sol은 그러지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "그의 조언은 이렇다. 기대하는 컴포넌트를 현재 버전 이름으로 명시하고, 시스템 레이어는 목업을 베끼기보다 iOS와 Android 컴포넌트에 맡기라는 것이다."
+                "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시 과정에서 워터마크 등 신호를 감지하면 크리에이터에게 알리고, 앱 내 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 붙인다. 일부 AI 편집(AI-editing) 도구도 경고를 띄운다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했으며, 사용자는 이의를 제기할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIモデルが描く\n数年前のネイティブアプリ",
-          "body": "AIは明示してもAndroidを2021年、iPhoneをiOS 26以前の姿で描く。",
-          "mini_headline": "AIが描く古いネイティブUI",
+          "headline": "Meta、AI表示なしの\n投稿の拡散を制限へ",
+          "body": "FacebookとInstagramでは、写実的なAIを明示しない投稿のリーチが減る。",
+          "mini_headline": "Meta、無表示AIに罰則",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "調査のために六つのモデルが生成したホーム画面。"
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poliは三つのメーカーの六つのモデルに、同じ三つのアプリを依頼した。まずプラットフォーム指定なしで、次に「iPhone app」または「Android app」と添えて、さらに「Follow the current design conventions of the platform.」という一文を加えた。計483画面。端的に言えば答えはイエスだが、今のネイティブではない。"
+                "x": "MetaはFacebookとInstagramにおける「リアルな」AI-generatedコンテンツ(AI生成コンテンツ)のルールを変更する。これまでは曖昧な「AI info」ラベルと任意の「AI creator」表示に頼り、ラベルを付けないアカウントにペナルティを科していなかった。"
+              },
+              {
+                "t": "p",
+                "x": "同社は「AI-generatedコンテンツが本物の写真、動画、録音と無理なく見間違えられるなら、ラベルが必要だ」としている。リアルなAI画像、動画、音声で「AI label」オプションを選ばないクリエイターはリーチが制限され、違反を繰り返せばアカウント単位の制限を受ける可能性がある。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5に「mobile app」「iPhone app」「Android app」として依頼した結果。はっきり変わるのは三つ目だけだ。"
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Androidと指定すると2021年のMaterial 3が出てくる。Androidのホーム画面と詳細画面61枚のどれにも、Material 3 Expressiveは現れない。「iPhone app」と書いてもほとんど変わらず、iOS 26のフローティングタブバーを備えたモックアップは一つもない。"
-              },
-              {
-                "t": "p",
-                "x": "慣習を求める一文で戻ってくるのは主にデフォルトとLiquid Glassの表面であり、その構造ではない。フローティングタブバーとインセットシートを出したのは二つのClaudeモデルだけだった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "この一文を加えると、Claude Opus 5.5はタブバーを浮かせるが、GPT-6.1 Solはそうしない。"
-              },
-              {
-                "t": "p",
-                "x": "彼の助言は、期待するコンポーネントを現行バージョンの名前で指定し、システム層はモックアップを写すのではなくiOSとAndroidのコンポーネントに任せることだ。"
+                "x": "対象となった投稿には「AI content」のラベルが付き、Facebookでは「AI creator」が「AI-generated Page」に変わる。Instagramは投稿時に透かしなどのシグナルを検出するとクリエイターに警告し、アプリ内カメラで撮影した投稿には「captured with a camera」ラベルを付ける。一部のAI-editingツール(AI編集ツール)も警告の対象になる。Metaは自社技術が「間違えることがある」と認めており、ユーザーは異議を申し立てられる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI模型画出的原生应用\n停留在几年前",
-          "body": "即便指定平台，AI模型画出的仍是2021年的Android和iOS 26前的iPhone。",
-          "mini_headline": "AI画出过时的原生UI",
+          "headline": "Meta将削减未标注\nAI内容的触达",
+          "body": "在Facebook和Instagram发布逼真AI内容却未声明的创作者，触达将被削减。",
+          "mini_headline": "Meta处罚未标注AI内容",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "六个模型为本研究生成的主屏幕。"
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli让来自三家厂商的六个模型生成同样的三款应用：先不指定平台，再加上“iPhone app”或“Android app”，最后再加一句：“Follow the current design conventions of the platform.” 共计483个屏幕。简短的回答是会，但不是今天的原生样式。"
+                "x": "Meta正在调整Facebook和Instagram上“逼真”AI-generated内容（AI生成内容）的规则。此前，它依赖含糊的“AI info”标签和可选的“AI creator”标识，也不会处罚未给内容加标签的账号。"
+              },
+              {
+                "t": "p",
+                "x": "该公司表示：“如果有人可能合理地把AI-generated内容误认为真实的照片、视频或录音，就需要加标签。”未在逼真的AI图像、视频或音频上选择“AI label”选项的创作者，其触达将受到限制；屡次违规者可能面临账号层面的限制。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5分别按“mobile app”“iPhone app”和“Android app”生成的结果，只有第三个真正有变化。"
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "指明Android会得到2021年的Material 3；在61个Android主屏幕和详情屏幕中，没有一个出现Material 3 Expressive。写上“iPhone app”几乎没有改变：没有任何一个样机带有iOS 26的悬浮标签栏。"
-              },
-              {
-                "t": "p",
-                "x": "这句设计规范提示主要带回了默认样式和Liquid Glass的表面，而非其结构。悬浮标签栏和内嵌面板只出现在两个Claude模型的结果中。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "加上这句话后，Claude Opus 5.5让标签栏悬浮起来，GPT-6.1 Sol则没有。"
-              },
-              {
-                "t": "p",
-                "x": "他的建议是：以当前版本名称写明你期望的组件，并把系统层交给iOS和Android组件，而不是照搬样机。"
+                "x": "被标记的帖子将标注“AI content”，在Facebook上“AI creator”将改为“AI-generated Page”。Instagram在发布过程中检测到水印等信号时会提醒创作者，并为应用内相机拍摄的帖子加上“captured with a camera”标签。部分AI-editing（AI编辑）工具也会触发警告；Meta承认其技术“可能出错”，用户可以申诉。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los modelos de AI dibujan apps\nnativas de hace unos años",
-          "body": "Seis modelos de AI diseñaron Android como en 2021 y iPhone como antes de iOS 26, aun indicando la plataforma.",
-          "mini_headline": "La AI dibuja UI nativa anticuada",
+          "headline": "Meta reducirá el alcance del\ncontenido de AI sin etiqueta",
+          "body": "Los creadores de Facebook e Instagram que publiquen contenido de AI realista sin indicarlo verán reducido su alcance.",
+          "mini_headline": "Meta penaliza la AI sin etiqueta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg",
-                "cap": "Pantallas de inicio generadas por los seis modelos para el estudio."
+                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Mathieu Poli pidió a seis modelos de tres fabricantes las mismas tres apps: primero sin plataforma, luego con “iPhone app” o “Android app” y después con una frase más: “Follow the current design conventions of the platform.” En total, 483 pantallas. La respuesta corta es sí, pero no el nativo de hoy."
+                "x": "Meta cambia sus normas sobre el contenido “realista” generado por AI (AI-generated) en Facebook e Instagram. Hasta ahora se apoyaba en vagas etiquetas “AI info” y en una designación opcional de “AI creator”, y no penalizaba a las cuentas que no etiquetaban su contenido."
+              },
+              {
+                "t": "p",
+                "x": "“Si alguien pudiera confundir razonablemente un contenido AI-generated con una foto, un vídeo o una grabación de audio reales, necesita una etiqueta”, afirma la compañía. Los creadores que no seleccionen la opción “AI label” en imágenes, vídeos o audio realistas de AI verán restringido su alcance; los reincidentes podrían sufrir una restricción a nivel de cuenta."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*FgxlS98ElnP00DSdnvJGGg.png",
-                "cap": "Claude Sonnet 5.5 como “mobile app”, como “iPhone app” y luego como “Android app”; solo la tercera cambia de verdad."
+                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+                "cap": "Meta"
               },
               {
                 "t": "p",
-                "x": "Nombrar Android trae el Material 3 de 2021; Material 3 Expressive no aparece en ninguna de las 61 pantallas de inicio y de detalle de Android. Escribir “iPhone app” no cambia casi nada: ninguna maqueta tiene la barra de pestañas flotante de iOS 26."
-              },
-              {
-                "t": "p",
-                "x": "La frase sobre las convenciones devuelve sobre todo los valores predeterminados y la superficie de Liquid Glass, no su estructura. La barra de pestañas flotante y la hoja insertada solo aparecen con los dos modelos de Claude."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Y5sU3deBFWNd9gc-MKQ70Q.png",
-                "cap": "Con la frase, Claude Opus 5.5 hace flotar la barra de pestañas; GPT-6.1 Sol, no."
-              },
-              {
-                "t": "p",
-                "x": "Su consejo: nombrar los componentes que se esperan, en su versión actual, y dejar la capa del sistema a los componentes de iOS y Android en lugar de copiar la maqueta."
+                "x": "Las publicaciones señaladas llevarán la etiqueta “AI content” y, en Facebook, “AI creator” pasa a ser “AI-generated Page”. Instagram avisará a los creadores durante la publicación cuando detecte marcas de agua y otras señales, y añadirá etiquetas “captured with a camera” a las publicaciones hechas con su cámara integrada. Algunas herramientas de AI-editing también activarán los avisos; Meta admite que su tecnología “puede cometer errores” y los usuarios pueden apelar."
               }
             ]
           }
@@ -969,513 +1551,261 @@
       }
     },
     {
-      "id": "adobe-max-sneaks-firefly-boards",
+      "id": "aircad-browser-cad-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
-      "body": "세 사람이 Firefly Boards로 MAX 2026 Sneaks 세계를 빚었다.",
-      "mini_headline": "Adobe, Firefly로 Sneaks 제작",
-      "tool": "AI Workflow",
-      "source": "Adobe Blog",
-      "url": "https://blog.adobe.com/en/publish/2026/12/01/let-them-cook-how-adobes-designers-built-world-behind-max-sneaks",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-            "cap": "Adobe MAX 무대."
-          },
-          {
-            "t": "p",
-            "x": "Miami Beach에서 열린 Adobe MAX 2026의 Sneaks는 Terry Crews가 공동 진행했다. 그의 뒤 대형 스크린에는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐졌다. 이 세계는 16년째 Adobe MAX를 맡아 온 Joe Buchwald가 디자이너 Hannah Darby, Scott Benson과 함께 만들었다. 작업 무대는 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards였다."
-          },
-          {
-            "t": "p",
-            "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 섞고 방향을 비교할 수 있었다. 그는 커서 움직임을 지켜보며 생성 기록을 훑어봤다. Hannah와 Scott은 하루쯤 만에 무드보드와 스토리보드를 내놨고, 생성된 장면 속 영국 국기도 몇 초 만에 Adobe 깃발로 바뀌었다."
-          },
-          {
-            "t": "p",
-            "x": "제작의 모든 결정을 Firefly가 내린 건 아니다. 팀은 3D 장면을 조립해 Photoshop에서 다듬었고, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 입혔다. 한편 Adobe 연구진은 10개의 실험 프로젝트로 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "How Adobe's designers built\nthe world of MAX Sneaks",
-          "body": "A three-person Adobe team shaped the MAX 2026 Sneaks world in Firefly Boards before turning to 3D and Photoshop.",
-          "mini_headline": "Adobe builds Sneaks in Firefly",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Stage at Adobe MAX."
-              },
-              {
-                "t": "p",
-                "x": "At Adobe MAX 2026 in Miami Beach, Terry Crews co-hosted Sneaks in front of giant screens showing a mash-up of a candy factory and a British baking competition. Joe Buchwald, who has worked on Adobe MAX for 16 years, built the world with designers Hannah Darby and Scott Benson in Adobe Firefly Boards, the AI-powered, infinite visual workspace and collaborative canvas."
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards gave the team one place to combine prompts and references and compare directions; he could watch cursors and inspect generation history. Hannah and Scott dished up the mood boards and storyboards in about a day, and a generated scene's British flags were swapped for an Adobe flag in seconds."
-              },
-              {
-                "t": "p",
-                "x": "Firefly did not make every production decision: the team assembled 3D scenes, finished in Photoshop and added motion in After Effects for screens two or three stories tall. Across 10 experimental projects, Adobe researchers showed new ways to control video, audio, images, and design."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
-          "body": "세 사람이 Firefly Boards로 MAX 2026 Sneaks 세계를 빚었다.",
-          "mini_headline": "Adobe, Firefly로 Sneaks 제작",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAX 무대."
-              },
-              {
-                "t": "p",
-                "x": "Miami Beach에서 열린 Adobe MAX 2026의 Sneaks는 Terry Crews가 공동 진행했다. 그의 뒤 대형 스크린에는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐졌다. 이 세계는 16년째 Adobe MAX를 맡아 온 Joe Buchwald가 디자이너 Hannah Darby, Scott Benson과 함께 만들었다. 작업 무대는 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards였다."
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 섞고 방향을 비교할 수 있었다. 그는 커서 움직임을 지켜보며 생성 기록을 훑어봤다. Hannah와 Scott은 하루쯤 만에 무드보드와 스토리보드를 내놨고, 생성된 장면 속 영국 국기도 몇 초 만에 Adobe 깃발로 바뀌었다."
-              },
-              {
-                "t": "p",
-                "x": "제작의 모든 결정을 Firefly가 내린 건 아니다. 팀은 3D 장면을 조립해 Photoshop에서 다듬었고, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 입혔다. 한편 Adobe 연구진은 10개의 실험 프로젝트로 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MAX Sneaksの世界を\nAdobeチームはこう作った",
-          "body": "三人のチームがFirefly BoardsでMAX 2026 Sneaksを形にした。",
-          "mini_headline": "AdobeがFireflyでSneaksを制作",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAXのステージ。"
-              },
-              {
-                "t": "p",
-                "x": "Miami Beachで開かれたAdobe MAX 2026では、Terry Crewsがキャンディー工場とイギリスのベーキング競技番組を掛け合わせた映像が映る巨大スクリーンの前で、Sneaksの共同司会を務めた。Adobe MAXに16年携わってきたJoe Buchwaldは、デザイナーのHannah Darby、Scott Bensonとともに、AI-poweredの無限のビジュアルワークスペース兼共同作業キャンバスであるAdobe Firefly Boardsでこの世界を作り上げた。"
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boardsのおかげで、チームはプロンプトと参考資料を一か所で組み合わせ、方向性を比べられた。彼はカーソルの動きを見守り、生成履歴を確認できた。HannahとScottは一日ほどでムードボードとストーリーボードを仕上げ、生成したシーンのイギリス国旗は数秒でAdobeの旗に差し替えられた。"
-              },
-              {
-                "t": "p",
-                "x": "すべての制作判断をFireflyが担ったわけではない。チームは3Dシーンを組み立て、Photoshopで仕上げ、建物の二、三階分の高さがあるスクリーン向けにAfter Effectsで動きを加えた。Adobeの研究者は10件の実験的プロジェクトを通じて、動画、音声、画像、デザインを制御する新しい方法を示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Adobe设计师如何打造\nMAX Sneaks的世界",
-          "body": "三人团队用Firefly Boards打造MAX 2026 Sneaks，再转向3D。",
-          "mini_headline": "Adobe用Firefly打造Sneaks",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAX的舞台。"
-              },
-              {
-                "t": "p",
-                "x": "在Miami Beach举行的Adobe MAX 2026上，Terry Crews在巨型屏幕前联合主持了Sneaks，屏幕上呈现的是糖果工厂与英国烘焙比赛的混搭场景。参与Adobe MAX已有16年的Joe Buchwald与设计师Hannah Darby和Scott Benson一起，在Adobe Firefly Boards中构建了这个世界。Adobe Firefly Boards是AI-powered的无限视觉工作空间和协作画布。"
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards让团队可以在同一个地方组合提示词和参考素材、比较不同方向；他能看到光标动态，并查看生成历史。Hannah和Scott用了大约一天就做出了情绪板和故事板，生成场景中的英国国旗也在几秒内换成了Adobe旗帜。"
-              },
-              {
-                "t": "p",
-                "x": "并非所有制作决定都由Firefly完成：团队搭建了3D场景，在Photoshop中完成收尾，并在After Effects中为两三层楼高的屏幕加入动态效果。Adobe研究人员通过10个实验项目，展示了控制视频、音频、图像和设计的新方法。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Cómo los diseñadores de Adobe\ncrearon el mundo de MAX Sneaks",
-          "body": "Un equipo de tres personas de Adobe ideó el mundo de MAX 2026 Sneaks en Firefly Boards y luego pasó a 3D y Photoshop.",
-          "mini_headline": "Adobe crea Sneaks en Firefly",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Escenario de Adobe MAX."
-              },
-              {
-                "t": "p",
-                "x": "En Adobe MAX 2026, en Miami Beach, Terry Crews copresentó Sneaks frente a pantallas gigantes que mostraban una mezcla de una fábrica de dulces y un concurso británico de repostería. Joe Buchwald, que lleva 16 años trabajando en Adobe MAX, construyó ese mundo con los diseñadores Hannah Darby y Scott Benson en Adobe Firefly Boards, el espacio de trabajo visual infinito y lienzo colaborativo AI-powered."
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards dio al equipo un solo lugar para combinar prompts y referencias y comparar direcciones; él podía seguir los cursores e inspeccionar el historial de generación. Hannah y Scott sirvieron los moodboards y storyboards en aproximadamente un día, y las banderas británicas de una escena generada se cambiaron por una bandera de Adobe en segundos."
-              },
-              {
-                "t": "p",
-                "x": "Firefly no tomó todas las decisiones de producción: el equipo montó escenas en 3D, terminó en Photoshop y añadió movimiento en After Effects para pantallas de dos o tres pisos de altura. A lo largo de 10 proyectos experimentales, los investigadores de Adobe mostraron nuevas formas de controlar video, audio, imágenes y diseño."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Adobe 디자이너가 만든\nMAX Sneaks의 세계",
-          "body": "세 명의 팀이 Firefly Boards로 MAX 2026 Sneaks를 빚었다.",
-          "mini_headline": "Adobe, Firefly로 Sneaks 제작",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAX 무대."
-              },
-              {
-                "t": "p",
-                "x": "Miami Beach에서 열린 Adobe MAX 2026에서 Terry Crews는 사탕 공장과 영국 베이킹 경연을 섞은 장면이 펼쳐진 대형 스크린 앞에서 Sneaks를 공동 진행했다. 16년째 Adobe MAX를 맡아 온 Joe Buchwald는 디자이너 Hannah Darby, Scott Benson과 함께 AI-powered 무한 비주얼 작업 공간이자 협업 캔버스인 Adobe Firefly Boards에서 이 세계를 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards 덕분에 팀은 한곳에서 프롬프트와 레퍼런스를 결합하고 방향을 비교할 수 있었고, 그는 커서 움직임을 지켜보며 생성 기록을 살펴볼 수 있었다. Hannah와 Scott은 약 하루 만에 무드보드와 스토리보드를 내놓았고, 생성된 장면 속 영국 국기는 몇 초 만에 Adobe 깃발로 바뀌었다."
-              },
-              {
-                "t": "p",
-                "x": "모든 제작 결정을 Firefly가 내린 것은 아니다. 팀은 3D 장면을 조립하고 Photoshop에서 마무리한 뒤, 건물 두세 층 높이의 스크린에 맞춰 After Effects로 모션을 더했다. Adobe 연구진은 10개의 실험 프로젝트를 통해 비디오, 오디오, 이미지, 디자인을 제어하는 새로운 방법을 선보였다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MAX Sneaksの世界を\nAdobeチームはこう作った",
-          "body": "三人のチームがFirefly BoardsでMAX 2026 Sneaksを形にした。",
-          "mini_headline": "AdobeがFireflyでSneaksを制作",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAXのステージ。"
-              },
-              {
-                "t": "p",
-                "x": "Miami Beachで開かれたAdobe MAX 2026では、Terry Crewsがキャンディー工場とイギリスのベーキング競技番組を掛け合わせた映像が映る巨大スクリーンの前で、Sneaksの共同司会を務めた。Adobe MAXに16年携わってきたJoe Buchwaldは、デザイナーのHannah Darby、Scott Bensonとともに、AI-poweredの無限のビジュアルワークスペース兼共同作業キャンバスであるAdobe Firefly Boardsでこの世界を作り上げた。"
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boardsのおかげで、チームはプロンプトと参考資料を一か所で組み合わせ、方向性を比べられた。彼はカーソルの動きを見守り、生成履歴を確認できた。HannahとScottは一日ほどでムードボードとストーリーボードを仕上げ、生成したシーンのイギリス国旗は数秒でAdobeの旗に差し替えられた。"
-              },
-              {
-                "t": "p",
-                "x": "すべての制作判断をFireflyが担ったわけではない。チームは3Dシーンを組み立て、Photoshopで仕上げ、建物の二、三階分の高さがあるスクリーン向けにAfter Effectsで動きを加えた。Adobeの研究者は10件の実験的プロジェクトを通じて、動画、音声、画像、デザインを制御する新しい方法を示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Adobe设计师如何打造\nMAX Sneaks的世界",
-          "body": "三人团队用Firefly Boards打造MAX 2026 Sneaks，再转向3D。",
-          "mini_headline": "Adobe用Firefly打造Sneaks",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Adobe MAX的舞台。"
-              },
-              {
-                "t": "p",
-                "x": "在Miami Beach举行的Adobe MAX 2026上，Terry Crews在巨型屏幕前联合主持了Sneaks，屏幕上呈现的是糖果工厂与英国烘焙比赛的混搭场景。参与Adobe MAX已有16年的Joe Buchwald与设计师Hannah Darby和Scott Benson一起，在Adobe Firefly Boards中构建了这个世界。Adobe Firefly Boards是AI-powered的无限视觉工作空间和协作画布。"
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards让团队可以在同一个地方组合提示词和参考素材、比较不同方向；他能看到光标动态，并查看生成历史。Hannah和Scott用了大约一天就做出了情绪板和故事板，生成场景中的英国国旗也在几秒内换成了Adobe旗帜。"
-              },
-              {
-                "t": "p",
-                "x": "并非所有制作决定都由Firefly完成：团队搭建了3D场景，在Photoshop中完成收尾，并在After Effects中为两三层楼高的屏幕加入动态效果。Adobe研究人员通过10个实验项目，展示了控制视频、音频、图像和设计的新方法。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Cómo los diseñadores de Adobe\ncrearon el mundo de MAX Sneaks",
-          "body": "Un equipo de tres personas de Adobe ideó el mundo de MAX 2026 Sneaks en Firefly Boards y luego pasó a 3D y Photoshop.",
-          "mini_headline": "Adobe crea Sneaks en Firefly",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.adobe.com/en/publish/2026/12/01/media_1d87aa3a008fd4d0860683c832f4d9aca50b36591.png?width=1200&format=pjpg&optimize=medium",
-                "cap": "Escenario de Adobe MAX."
-              },
-              {
-                "t": "p",
-                "x": "En Adobe MAX 2026, en Miami Beach, Terry Crews copresentó Sneaks frente a pantallas gigantes que mostraban una mezcla de una fábrica de dulces y un concurso británico de repostería. Joe Buchwald, que lleva 16 años trabajando en Adobe MAX, construyó ese mundo con los diseñadores Hannah Darby y Scott Benson en Adobe Firefly Boards, el espacio de trabajo visual infinito y lienzo colaborativo AI-powered."
-              },
-              {
-                "t": "p",
-                "x": "Firefly Boards dio al equipo un solo lugar para combinar prompts y referencias y comparar direcciones; él podía seguir los cursores e inspeccionar el historial de generación. Hannah y Scott sirvieron los moodboards y storyboards en aproximadamente un día, y las banderas británicas de una escena generada se cambiaron por una bandera de Adobe en segundos."
-              },
-              {
-                "t": "p",
-                "x": "Firefly no tomó todas las decisiones de producción: el equipo montó escenas en 3D, terminó en Photoshop y añadió movimiento en After Effects para pantallas de dos o tres pisos de altura. A lo largo de 10 proyectos experimentales, los investigadores de Adobe mostraron nuevas formas de controlar video, audio, imágenes y diseño."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "genai-colorbrewer-palettes",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
-      "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
-      "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
-      "tool": "Design Tokens",
-      "source": "UX Collective",
-      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
+      "headline": "Aircad, CAD를\n근본부터 다시 짠다",
+      "body": "Aircad는 브라우저 하나로 2D 도면과 3D 솔리드 모델링을 함께 다룬다.",
+      "mini_headline": "Aircad, 브라우저 속 CAD",
+      "tool": "Text-to-CAD",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
       "accent": "#2ec5c5",
-      "motif": "swatch",
+      "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-            "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
           },
           {
             "t": "p",
-            "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다룰 때 주로 오래된 ColorBrewer 추천 시스템에 기댄다는 사실을 보여준다. 그가 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청하자, 두 모델은 서로 다른 팔레트를 내놨지만 둘 다 ColorBrewer의 해법을 따랐다."
+            "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저 안에 담았다."
           },
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-            "cap": "색각 이상 시뮬레이션으로 본 Claude의 PuOr 견본."
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
           },
           {
             "t": "p",
-            "x": "Claude가 고른 것은 ColorBrewer의 Purple–Orange(PuOr) 배색이다. 틀릴 수도 있는 자체 색각 이상 근사치를 피해 간 셈이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 택하고 tritanopia(청색맹)를 포함한 시뮬레이션까지 보여줬다."
+            "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 화면을 그리고, 오픈소스 Open Cascade 커널로 만든 3D NURBS 모델러가 들어 있다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에 색으로 구분돼 나타난다."
           },
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-            "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
           },
           {
             "t": "p",
-            "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있어도 포괄적인 테스트까지 스스로 해내지는 못한다고 짚는다."
+            "x": "Ask를 입력하면 AI 에이전트가 불려 나온다. 이 에이전트는 Aircad의 도구를 만들 때 쓴 것과 같은 JavaScript API에 연결돼 있다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아냈고, 적용하기 전에 지울 대상을 로즈 핑크로 미리 보여 줬다. 프롬프트로 영구적인 도구를 만들게 할 수도 있고, Claude와 ChatGPT도 MCP로 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+          },
+          {
+            "t": "p",
+            "x": "요금제는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜으로 나뉜다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI colorblind-safe palettes\nlean on ColorBrewer",
-          "body": "Generative AI systems asked for color-deficiency-safe palettes mostly fall back on ColorBrewer suggestions.",
-          "mini_headline": "AI palettes echo ColorBrewer",
+          "headline": "Aircad rethinks CAD\nfrom first principles",
+          "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
+          "mini_headline": "Aircad: CAD in the browser",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude recommended a Purple–Orange palette, whereas Grok recommended a Red–Blue palette."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne shows how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for addressing color‑deficiency constraints. She asked Claude and Grok to “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; each proposed a different palette, but both relied on ColorBrewer solutions."
+                "x": "Built solo over nine months by Higharc co-founder and former CTO Peter Boyer, Aircad brings 2D drafting, 3D solid modelling, visual version diffs and an agentic command line to the browser."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "Claude's PuOr swatches under simulated color deficiencies."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude chose ColorBrewer's Purple–Orange (PuOr) scheme, avoiding its own approximations for color deficiency that could have been in error. Grok chose ColorBrewer's RdBu (Red–Blue) and illustrated simulations, including tritanopia."
+                "x": "A C++ engine compiled to WebAssembly renders through WebGL2, with a 3D NURBS modeller built on the open-source Open Cascade kernel. It reads and writes DWG, DXF, STEP and Rhino 3DM. Comparing two saved versions colour-codes added, modified or deleted entities in a visual ‘diff’ view."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "Grok's RdBu simulations, including tritanopia."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "She notes a Generative AI system can approximate color deficiency tests but cannot execute a comprehensive test on its own."
+                "x": "Typing Ask invokes an AI agent wired into the same JavaScript API used to build Aircad’s tools. In a demo it found 184 dimensions over four feet and previewed their deletion in rose pink before applying. Users can prompt it to write persistent tools, and MCP lets Claude and ChatGPT drive drawings through the same review process."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad offers a three-file free tier, a $29 monthly Pro plan and a $35-per-editor monthly Team plan."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
-          "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
-          "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
+          "headline": "Aircad, CAD를\n근본부터 다시 짠다",
+          "body": "Aircad는 브라우저 하나로 2D 도면과 3D 솔리드 모델링을 함께 다룬다.",
+          "mini_headline": "Aircad, 브라우저 속 CAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다룰 때 주로 오래된 ColorBrewer 추천 시스템에 기댄다는 사실을 보여준다. 그가 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청하자, 두 모델은 서로 다른 팔레트를 내놨지만 둘 다 ColorBrewer의 해법을 따랐다."
+                "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저 안에 담았다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "색각 이상 시뮬레이션으로 본 Claude의 PuOr 견본."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude가 고른 것은 ColorBrewer의 Purple–Orange(PuOr) 배색이다. 틀릴 수도 있는 자체 색각 이상 근사치를 피해 간 셈이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 택하고 tritanopia(청색맹)를 포함한 시뮬레이션까지 보여줬다."
+                "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 화면을 그리고, 오픈소스 Open Cascade 커널로 만든 3D NURBS 모델러가 들어 있다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에 색으로 구분돼 나타난다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있어도 포괄적인 테스트까지 스스로 해내지는 못한다고 짚는다."
+                "x": "Ask를 입력하면 AI 에이전트가 불려 나온다. 이 에이전트는 Aircad의 도구를 만들 때 쓴 것과 같은 JavaScript API에 연결돼 있다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아냈고, 적용하기 전에 지울 대상을 로즈 핑크로 미리 보여 줬다. 프롬프트로 영구적인 도구를 만들게 할 수도 있고, Claude와 ChatGPT도 MCP로 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "요금제는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜으로 나뉜다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIの色覚配慮パレットは\nColorBrewer頼み",
-          "body": "色覚異常に配慮したパレットを求められた生成AIは、大半がColorBrewerに頼る。",
-          "mini_headline": "AIパレットはColorBrewer似",
+          "headline": "Aircad、CADを\n原理から再考する",
+          "body": "Aircadは2D製図と3Dソリッドモデリングをブラウザ上で実行するCADだ。",
+          "mini_headline": "Aircad、ブラウザで動くCAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "ClaudeはPurple–Orangeパレットを、GrokはRed–Blueパレットを推奨した。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyneは、Generative AIシステムが色覚異常という制約に対処する主な仕組みとして、長年使われてきたColorBrewerの提案システムに頼っていることを示す。彼女はClaudeとGrokに「Specify and illustrate a five-step diverging color scheme that passes color deficiency」と依頼した。両者は異なるパレットを提案したが、いずれもColorBrewerの解に依拠していた。"
+                "x": "Higharcの共同創業者で元CTOのPeter Boyerが九カ月かけて単独で開発したAircadは、2D製図、3Dソリッドモデリング、視覚的なバージョン差分、エージェント型コマンドラインをブラウザにもたらす。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "色覚異常をシミュレーションしたClaudeのPuOrスウォッチ。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "ClaudeはColorBrewerのPurple–Orange（PuOr）配色を選び、誤りかねない独自の色覚異常の近似を避けた。GrokはColorBrewerのRdBu（Red–Blue）を選び、tritanopia（青黄色覚異常）を含むシミュレーションを示した。"
+                "x": "WebAssemblyにコンパイルしたC++エンジンがWebGL2で描画し、オープンソースのOpen Cascadeカーネル上に構築した3D NURBSモデラーを備える。DWG、DXF、STEP、Rhino 3DMの読み書きに対応する。保存済みの二つのバージョンを比較すると、追加・変更・削除された要素が視覚的な「diff」ビューで色分けされる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "tritanopiaを含むGrokのRdBuシミュレーション。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "彼女は、Generative AIシステムは色覚異常テストを近似できても、包括的なテストを単独で実行することはできないと指摘する。"
+                "x": "Askと入力すると、Aircadのツール開発に使われたのと同じJavaScript APIにつながるAIエージェントが呼び出される。デモでは四フィートを超える寸法を184個見つけ、適用前に削除対象をローズピンクでプレビューした。ユーザーはプロンプトで永続的なツールを書かせることができ、MCPによってClaudeやChatGPTも同じレビュー手順を経て図面を操作できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircadは三ファイルまでの無料プラン、月額$29のProプラン、編集者ごとに月額$35のTeamプランを提供する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI色盲友好配色\n依赖ColorBrewer",
-          "body": "被要求生成色觉缺陷安全配色时，生成式AI系统大多会沿用ColorBrewer的建议。",
-          "mini_headline": "AI配色照搬ColorBrewer",
+          "headline": "Aircad从第一性原理\n重新思考CAD",
+          "body": "Aircad在浏览器中运行2D绘图与3D实体建模，并提供可视化版本差异和智能体命令行。",
+          "mini_headline": "Aircad：浏览器里的CAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude推荐了Purple–Orange配色，而Grok推荐了Red–Blue配色。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne展示了Generative AI系统如何依赖由来已久的ColorBrewer推荐系统，把它作为应对色觉缺陷约束的主要机制。她要求Claude和Grok“Specify and illustrate a five-step diverging color scheme that passes color deficiency”；两者各自提出了不同的配色，但都依赖ColorBrewer的方案。"
+                "x": "Aircad由Higharc联合创始人、前CTO Peter Boyer独自用九个月打造，把2D绘图、3D实体建模、可视化版本差异和智能体命令行带进浏览器。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "模拟色觉缺陷下Claude的PuOr色板。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude选择了ColorBrewer的Purple–Orange（PuOr）方案，避开了自身可能出错的色觉缺陷近似判断。Grok选择了ColorBrewer的RdBu（Red–Blue），并展示了包括tritanopia（蓝色盲）在内的模拟。"
+                "x": "其C++引擎编译为WebAssembly，通过WebGL2渲染，并配有基于开源Open Cascade内核的3D NURBS建模器。它可读写DWG、DXF、STEP和Rhino 3DM。比较两个已保存的版本时，新增、修改或删除的对象会在可视化“diff”视图中以颜色区分。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "Grok的RdBu模拟，包括tritanopia。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "她指出，Generative AI系统可以近似进行色觉缺陷测试，但无法独立完成全面测试。"
+                "x": "输入Ask即可调用一个AI智能体，它接入的正是构建Aircad各项工具所用的同一套JavaScript API。在演示中，它找出184个超过四英尺的尺寸标注，并在执行前以玫瑰粉色预览删除效果。用户可通过提示让它编写可长期使用的工具，MCP则让Claude和ChatGPT经由同样的审核流程操作图纸。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad提供可用三个文件的免费方案、每月$29的Pro方案，以及每位编辑者每月$35的Team方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI se apoya en ColorBrewer\nen paletas para daltónicos",
-          "body": "Al pedirles paletas seguras para el daltonismo, los sistemas de AI generativa recurren sobre todo a ColorBrewer.",
-          "mini_headline": "Las paletas de AI imitan ColorBrewer",
+          "headline": "Aircad replantea el CAD\ndesde sus principios",
+          "body": "Aircad ejecuta dibujo 2D y modelado sólido 3D en el navegador, con diffs de versiones y línea de comandos agéntica.",
+          "mini_headline": "Aircad: CAD en el navegador",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude recomendó una paleta Purple–Orange, mientras que Grok recomendó una paleta Red–Blue."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne muestra cómo los sistemas de Generative AI se apoyan en el veterano sistema de sugerencias ColorBrewer como su principal mecanismo para atender las restricciones de deficiencia del color. Pidió a Claude y a Grok: “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; cada uno propuso una paleta distinta, pero ambos recurrieron a soluciones de ColorBrewer."
+                "x": "Desarrollado en solitario durante nueve meses por Peter Boyer, cofundador y ex CTO de Higharc, Aircad lleva al navegador el dibujo 2D, el modelado sólido 3D, las comparaciones visuales de versiones y una línea de comandos agéntica."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "Muestras PuOr de Claude bajo deficiencias de color simuladas."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude eligió el esquema Purple–Orange (PuOr) de ColorBrewer y evitó sus propias aproximaciones a la deficiencia del color, que podían haber sido erróneas. Grok eligió RdBu (Red–Blue) de ColorBrewer e ilustró simulaciones, incluida la tritanopia."
+                "x": "Un motor en C++ compilado a WebAssembly renderiza mediante WebGL2, con un modelador NURBS 3D basado en el núcleo de código abierto Open Cascade. Lee y escribe DWG, DXF, STEP y Rhino 3DM. Al comparar dos versiones guardadas, las entidades añadidas, modificadas o eliminadas se marcan por colores en una vista visual de ‘diff’."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "Simulaciones RdBu de Grok, incluida la tritanopia."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "Señala que un sistema de Generative AI puede aproximar pruebas de deficiencia del color, pero no ejecutar por sí solo una prueba completa."
+                "x": "Al escribir Ask se invoca un agente de AI conectado a la misma JavaScript API usada para construir las herramientas de Aircad. En una demostración, encontró 184 cotas de más de cuatro pies y previsualizó su eliminación en rosa antes de aplicarla. Los usuarios pueden pedirle que escriba herramientas persistentes, y MCP permite que Claude y ChatGPT manejen los dibujos con el mismo proceso de revisión."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad ofrece un nivel gratuito de tres archivos, un plan Pro de $29 al mes y un plan Team de $35 al mes por editor."
               }
             ]
           }
@@ -1483,149 +1813,169 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 색맹 안전 팔레트는\n결국 ColorBrewer",
-          "body": "AI에 색각 이상 안전 팔레트를 물으면 대개 ColorBrewer를 따른다.",
-          "mini_headline": "AI 팔레트는 ColorBrewer 판박이",
+          "headline": "Aircad, CAD를\n근본부터 다시 짠다",
+          "body": "Aircad는 브라우저에서 2D 도면과 3D 솔리드 모델링을 함께 지원한다.",
+          "mini_headline": "Aircad, 브라우저 속 CAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude는 Purple–Orange 팔레트를, Grok은 Red–Blue 팔레트를 추천했다."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne은 Generative AI 시스템이 색각 이상 제약을 다루는 주된 수단으로 오래된 ColorBrewer 추천 시스템에 기댄다는 점을 보여준다. 그는 Claude와 Grok에 “Specify and illustrate a five-step diverging color scheme that passes color deficiency”라고 요청했다. 두 모델은 서로 다른 팔레트를 내놨지만 모두 ColorBrewer의 해법에 의존했다."
+                "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저로 가져온다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "색각 이상 시뮬레이션에서 본 Claude의 PuOr 견본."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude는 ColorBrewer의 Purple–Orange(PuOr) 배색을 골랐다. 틀릴 수 있는 자체 색각 이상 근사치를 피한 선택이다. Grok은 ColorBrewer의 RdBu(Red–Blue)를 고르고 tritanopia(청색맹)를 포함한 시뮬레이션을 보여줬다."
+                "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 렌더링하며, 오픈소스 Open Cascade 커널 기반의 3D NURBS 모델러를 갖췄다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에서 색으로 구분된다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "tritanopia를 포함한 Grok의 RdBu 시뮬레이션."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "그는 Generative AI 시스템이 색각 이상 테스트를 근사할 수는 있지만 스스로 포괄적인 테스트를 수행하지는 못한다고 지적한다."
+                "x": "Ask를 입력하면 Aircad의 도구를 만드는 데 쓴 것과 같은 JavaScript API에 연결된 AI 에이전트가 호출된다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아, 적용 전에 삭제 대상을 로즈 핑크로 미리 보여 줬다. 사용자는 프롬프트로 영구적인 도구를 작성하게 할 수 있고, MCP를 통해 Claude와 ChatGPT도 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜을 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIの色覚配慮パレットは\nColorBrewer頼み",
-          "body": "色覚異常に配慮したパレットを求められた生成AIは、大半がColorBrewerに頼る。",
-          "mini_headline": "AIパレットはColorBrewer似",
+          "headline": "Aircad、CADを\n原理から再考する",
+          "body": "Aircadは2D製図と3Dソリッドモデリングをブラウザ上で実行するCADだ。",
+          "mini_headline": "Aircad、ブラウザで動くCAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "ClaudeはPurple–Orangeパレットを、GrokはRed–Blueパレットを推奨した。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyneは、Generative AIシステムが色覚異常という制約に対処する主な仕組みとして、長年使われてきたColorBrewerの提案システムに頼っていることを示す。彼女はClaudeとGrokに「Specify and illustrate a five-step diverging color scheme that passes color deficiency」と依頼した。両者は異なるパレットを提案したが、いずれもColorBrewerの解に依拠していた。"
+                "x": "Higharcの共同創業者で元CTOのPeter Boyerが九カ月かけて単独で開発したAircadは、2D製図、3Dソリッドモデリング、視覚的なバージョン差分、エージェント型コマンドラインをブラウザにもたらす。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "色覚異常をシミュレーションしたClaudeのPuOrスウォッチ。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "ClaudeはColorBrewerのPurple–Orange（PuOr）配色を選び、誤りかねない独自の色覚異常の近似を避けた。GrokはColorBrewerのRdBu（Red–Blue）を選び、tritanopia（青黄色覚異常）を含むシミュレーションを示した。"
+                "x": "WebAssemblyにコンパイルしたC++エンジンがWebGL2で描画し、オープンソースのOpen Cascadeカーネル上に構築した3D NURBSモデラーを備える。DWG、DXF、STEP、Rhino 3DMの読み書きに対応する。保存済みの二つのバージョンを比較すると、追加・変更・削除された要素が視覚的な「diff」ビューで色分けされる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "tritanopiaを含むGrokのRdBuシミュレーション。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "彼女は、Generative AIシステムは色覚異常テストを近似できても、包括的なテストを単独で実行することはできないと指摘する。"
+                "x": "Askと入力すると、Aircadのツール開発に使われたのと同じJavaScript APIにつながるAIエージェントが呼び出される。デモでは四フィートを超える寸法を184個見つけ、適用前に削除対象をローズピンクでプレビューした。ユーザーはプロンプトで永続的なツールを書かせることができ、MCPによってClaudeやChatGPTも同じレビュー手順を経て図面を操作できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircadは三ファイルまでの無料プラン、月額$29のProプラン、編集者ごとに月額$35のTeamプランを提供する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI色盲友好配色\n依赖ColorBrewer",
-          "body": "被要求生成色觉缺陷安全配色时，生成式AI系统大多会沿用ColorBrewer的建议。",
-          "mini_headline": "AI配色照搬ColorBrewer",
+          "headline": "Aircad从第一性原理\n重新思考CAD",
+          "body": "Aircad在浏览器中运行2D绘图与3D实体建模，并提供可视化版本差异和智能体命令行。",
+          "mini_headline": "Aircad：浏览器里的CAD",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude推荐了Purple–Orange配色，而Grok推荐了Red–Blue配色。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne展示了Generative AI系统如何依赖由来已久的ColorBrewer推荐系统，把它作为应对色觉缺陷约束的主要机制。她要求Claude和Grok“Specify and illustrate a five-step diverging color scheme that passes color deficiency”；两者各自提出了不同的配色，但都依赖ColorBrewer的方案。"
+                "x": "Aircad由Higharc联合创始人、前CTO Peter Boyer独自用九个月打造，把2D绘图、3D实体建模、可视化版本差异和智能体命令行带进浏览器。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "模拟色觉缺陷下Claude的PuOr色板。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude选择了ColorBrewer的Purple–Orange（PuOr）方案，避开了自身可能出错的色觉缺陷近似判断。Grok选择了ColorBrewer的RdBu（Red–Blue），并展示了包括tritanopia（蓝色盲）在内的模拟。"
+                "x": "其C++引擎编译为WebAssembly，通过WebGL2渲染，并配有基于开源Open Cascade内核的3D NURBS建模器。它可读写DWG、DXF、STEP和Rhino 3DM。比较两个已保存的版本时，新增、修改或删除的对象会在可视化“diff”视图中以颜色区分。"
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "Grok的RdBu模拟，包括tritanopia。"
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "她指出，Generative AI系统可以近似进行色觉缺陷测试，但无法独立完成全面测试。"
+                "x": "输入Ask即可调用一个AI智能体，它接入的正是构建Aircad各项工具所用的同一套JavaScript API。在演示中，它找出184个超过四英尺的尺寸标注，并在执行前以玫瑰粉色预览删除效果。用户可通过提示让它编写可长期使用的工具，MCP则让Claude和ChatGPT经由同样的审核流程操作图纸。"
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad提供可用三个文件的免费方案、每月$29的Pro方案，以及每位编辑者每月$35的Team方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI se apoya en ColorBrewer\nen paletas para daltónicos",
-          "body": "Al pedirles paletas seguras para el daltonismo, los sistemas de AI generativa recurren sobre todo a ColorBrewer.",
-          "mini_headline": "Las paletas de AI imitan ColorBrewer",
+          "headline": "Aircad replantea el CAD\ndesde sus principios",
+          "body": "Aircad ejecuta dibujo 2D y modelado sólido 3D en el navegador, con diffs de versiones y línea de comandos agéntica.",
+          "mini_headline": "Aircad: CAD en el navegador",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*2HeaP8Djgt2QICRiBfw69A.png",
-                "cap": "Claude recomendó una paleta Purple–Orange, mientras que Grok recomendó una paleta Red–Blue."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
               },
               {
                 "t": "p",
-                "x": "Theresa-Marie Rhyne muestra cómo los sistemas de Generative AI se apoyan en el veterano sistema de sugerencias ColorBrewer como su principal mecanismo para atender las restricciones de deficiencia del color. Pidió a Claude y a Grok: “Specify and illustrate a five-step diverging color scheme that passes color deficiency”; cada uno propuso una paleta distinta, pero ambos recurrieron a soluciones de ColorBrewer."
+                "x": "Desarrollado en solitario durante nueve meses por Peter Boyer, cofundador y ex CTO de Higharc, Aircad lleva al navegador el dibujo 2D, el modelado sólido 3D, las comparaciones visuales de versiones y una línea de comandos agéntica."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*_IBGGs1K7_37sZfY4YMH4A.png",
-                "cap": "Muestras PuOr de Claude bajo deficiencias de color simuladas."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
               },
               {
                 "t": "p",
-                "x": "Claude eligió el esquema Purple–Orange (PuOr) de ColorBrewer y evitó sus propias aproximaciones a la deficiencia del color, que podían haber sido erróneas. Grok eligió RdBu (Red–Blue) de ColorBrewer e ilustró simulaciones, incluida la tritanopia."
+                "x": "Un motor en C++ compilado a WebAssembly renderiza mediante WebGL2, con un modelador NURBS 3D basado en el núcleo de código abierto Open Cascade. Lee y escribe DWG, DXF, STEP y Rhino 3DM. Al comparar dos versiones guardadas, las entidades añadidas, modificadas o eliminadas se marcan por colores en una vista visual de ‘diff’."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*okRXg66w-UY1vBv9-5cjvw.jpeg",
-                "cap": "Simulaciones RdBu de Grok, incluida la tritanopia."
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
               },
               {
                 "t": "p",
-                "x": "Señala que un sistema de Generative AI puede aproximar pruebas de deficiencia del color, pero no ejecutar por sí solo una prueba completa."
+                "x": "Al escribir Ask se invoca un agente de AI conectado a la misma JavaScript API usada para construir las herramientas de Aircad. En una demostración, encontró 184 cotas de más de cuatro pies y previsualizó su eliminación en rosa antes de aplicarla. Los usuarios pueden pedirle que escriba herramientas persistentes, y MCP permite que Claude y ChatGPT manejen los dibujos con el mismo proceso de revisión."
+              },
+              {
+                "t": "img",
+                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Aircad ofrece un nivel gratuito de tres archivos, un plan Pro de $29 al mes y un plan Team de $35 al mes por editor."
               }
             ]
           }

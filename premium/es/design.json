@@ -14398,6 +14398,148 @@
           "src": "https://www.cgchannel.com/wp-content/uploads/2026/11/261130_OctaneRender20271_USDExport.jpg"
         }
       ]
+    },
+    "design/fusion-assistant-nov26": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "TphSb513DF0"
+        },
+        {
+          "t": "p",
+          "x": "La actualización de noviembre de Fusion (v.2707.1.23, 30 de noviembre de 2026) acelera el trabajo en ensamblajes grandes, facilita el acceso a componentes electrónicos, mejora las herramientas de fabricación y añade nuevas formas de automatizar y compartir el trabajo de diseño."
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant se amplía con tres funciones que operan mediante lenguaje natural: Search encuentra datos de Fusion en todo un hub; Replace Component sustituye piezas o componentes de un ensamblaje sin salir del flujo de diseño; y los usuarios pueden añadir y gestionar componentes CAD en la BOM sin modificar los modelos de origen."
+        },
+        {
+          "t": "p",
+          "x": "Autodesk Assistant también puede convertir un diseño de Fusion en una presentación de PowerPoint. Se describen el propósito, el público y la extensión, se revisa y ajusta la estructura de diapositivas propuesta y luego se corrige el contenido de forma conversacional antes de que genere un archivo .pptx."
+        },
+        {
+          "t": "img",
+          "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Otras novedades incluyen Command Shortcut Manager (Preview), la tecla Esc para cancelar operaciones largas, AutoTimeline (Tech Preview), que reconstruye más geometría importada, y más de 20 millones de componentes electrónicos de Avnet en Fusion Electronics. En enero de 2027, Fusion pasará a cuatro planes con capacidad de AI incluida."
+        }
+      ]
+    },
+    "design/graswald-textur1-flux": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TEXTUR 1 es el producto de Graswald AI para imágenes de moda con modelo, impulsado por FLUX 3 Image. Los ingenieros de despliegue avanzado (forward deployed engineers) de Black Forest Labs trabajaron a medida con el equipo de moda de Graswald AI para que conserve logotipos, gráficos y tejidos fieles al producto original."
+        },
+        {
+          "t": "p",
+          "x": "Cuando un modelo de imagen de uso general altera la trama de un tejido, deforma un logotipo o cambia el avatar entre tomas, la imagen representa mal el producto. TEXTUR 1 traslada el detalle del producto original a 4K y mantiene el mismo avatar de AI de forma coherente durante toda una sesión digital."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+        },
+        {
+          "t": "p",
+          "x": "En evaluaciones a ciegas cara a cara, TEXTUR 1 fue preferido en el 69% de los casos frente a los principales modelos de imagen, entre ellos Nano Banana 2.1, Seedream 5.5, Muse Image y GPT Image. Los evaluadores lo prefirieron por precisión en el 68% de las comparaciones y por detalle en el 70%."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+        },
+        {
+          "t": "p",
+          "x": "“El denim vive en los detalles: la trama, el lavado, las costuras”, dijo Eelco Falkena, de G-STAR. Ahora, los socios construyen un ciclo de aprendizaje en el que cada aprobación, rechazo y retoque pueda retroalimentar el modelo. TEXTUR 1 está disponible para marcas de moda a través de Graswald AI."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+        }
+      ]
+    },
+    "design/meta-ai-label-penalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Meta cambia sus normas sobre el contenido “realista” generado por AI (AI-generated) en Facebook e Instagram. Hasta ahora se apoyaba en vagas etiquetas “AI info” y en una designación opcional de “AI creator”, y no penalizaba a las cuentas que no etiquetaban su contenido."
+        },
+        {
+          "t": "p",
+          "x": "“Si alguien pudiera confundir razonablemente un contenido AI-generated con una foto, un vídeo o una grabación de audio reales, necesita una etiqueta”, afirma la compañía. Los creadores que no seleccionen la opción “AI label” en imágenes, vídeos o audio realistas de AI verán restringido su alcance; los reincidentes podrían sufrir una restricción a nivel de cuenta."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
+          "cap": "Meta"
+        },
+        {
+          "t": "p",
+          "x": "Las publicaciones señaladas llevarán la etiqueta “AI content” y, en Facebook, “AI creator” pasa a ser “AI-generated Page”. Instagram avisará a los creadores durante la publicación cuando detecte marcas de agua y otras señales, y añadirá etiquetas “captured with a camera” a las publicaciones hechas con su cámara integrada. Algunas herramientas de AI-editing también activarán los avisos; Meta admite que su tecnología “puede cometer errores” y los usuarios pueden apelar."
+        }
+      ]
+    },
+    "design/aircad-browser-cad-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Desarrollado en solitario durante nueve meses por Peter Boyer, cofundador y ex CTO de Higharc, Aircad lleva al navegador el dibujo 2D, el modelado sólido 3D, las comparaciones visuales de versiones y una línea de comandos agéntica."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Un motor en C++ compilado a WebAssembly renderiza mediante WebGL2, con un modelador NURBS 3D basado en el núcleo de código abierto Open Cascade. Lee y escribe DWG, DXF, STEP y Rhino 3DM. Al comparar dos versiones guardadas, las entidades añadidas, modificadas o eliminadas se marcan por colores en una vista visual de ‘diff’."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Al escribir Ask se invoca un agente de AI conectado a la misma JavaScript API usada para construir las herramientas de Aircad. En una demostración, encontró 184 cotas de más de cuatro pies y previsualizó su eliminación en rosa antes de aplicarla. Los usuarios pueden pedirle que escriba herramientas persistentes, y MCP permite que Claude y ChatGPT manejen los dibujos con el mismo proceso de revisión."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Aircad ofrece un nivel gratuito de tres archivos, un plan Pro de $29 al mes y un plan Team de $35 al mes por editor."
+        }
+      ]
+    },
+    "design/ptc-creo-onshape-agents": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PTC presentó en PTC NEXT Barcelona nuevas capacidades de AI integradas en Creo CAD y en las plataformas nativas en la nube Onshape CAD y PDM, pensadas para apoyar flujos de trabajo con cambios de requisitos, actualizaciones de modelos, validación y comprobaciones de fabricabilidad, mientras las decisiones finales quedan en manos de los ingenieros."
+        },
+        {
+          "t": "p",
+          "x": "La versión Creo 2027 añade Creo AI Assistant, consciente del modelo, que usa la información del modelo 3D: File Attachments incorpora requisitos, especificaciones y estándares de diseño al flujo de trabajo de IA; Interactive Tables presenta información de ingeniería AI-generated (generada por IA); Predictive Sketch Constraints y Predictive Assembly Placement sugieren restricciones y ubicaciones de fijaciones; AI Renderings genera imágenes conceptuales a partir del modelo con instrucciones en lenguaje natural."
+        },
+        {
+          "t": "p",
+          "x": "Onshape incorpora Onshape Agents, que realizan tareas de diseño e ingeniería con controles basados en permisos y registros de auditoría. Mediante lenguaje natural pueden crear y probar funciones a medida, automatizar tareas de flujos de importación y exportación, y definir y editar propiedades. Nuevos servidores MCP cubren metadatos, import/export, planos y renderizado, junto con Replicate Annotations, Descriptive Image Search y AI Quick Render."
+        },
+        {
+          "t": "p",
+          "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
+        }
+      ]
     }
   }
 }

@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "movies",
   "items": [
     {
-      "title": "Kling 4.0 AI Video Model Now Outputs 4K With 10-Bit HDR",
-      "url": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
-      "source": "Animation World Network",
-      "published_iso": "2026-12-01T17:00:51+00:00",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky",
-      "excerpt": "Kling 4.0 shots can now come out at delivery resolution (native 4K) with 10-bit color depth for the grade, so no upscaling pass is needed; HDR also works at 1080p (reported alongside a Dolby Vision integration). This is a new capability update, not the October 4.0 launch.",
+      "title": "British Actors Union Equity Votes Yes On New Deal With Pact",
+      "url": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
+      "source": "Deadline",
+      "published_iso": "2026-12-02T15:26:11+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+      "excerpt": "98% of Equity's 8,000 film/TV actor members voted to accept the new Pact agreement, effective January 1, 2027 for three years. Pact calls it 'the first UK AI provisions between artists and producers on film and TV productions'; Equity says it puts 'consent and transparency at the heart of AI use in productions.' Also: pay rises of up to 24% on films over GBP 50M and a 72-hour notice rule for self-tapes. Streamer side letters with Netflix, Disney and Apple come next.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Follow-up with a concrete new release: native 4K 10-bit HDR output removes the upscale pass and makes AI shots gradable in a finishing pipeline (binding brief: movies only)."
+      "rationale": "Follow-up with a concrete new action: members ratified (98% yes) the first UK film/TV AI consent provisions, effective 2027-01-01, which changes the rules on every UK production."
     },
     {
-      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-      "source": "Netflix TechBlog",
-      "published_iso": "2026-11-30T17:01:05+00:00",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg",
-      "excerpt": "Netflix (team incl. Paul Debevec) details GlowNet, a video enhancement model that turns compressed 8-bit SDR footage into uncompressed, scene-referred 16-bit HDR. In one pass it removes artifacts, expands dynamic range and gamut, and upscales to 4K for compositing and grading; Netflix calls it the first video model to produce production-grade scene-referred HDR.",
+      "title": "Massif launches AI-powered locations database solution",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
+      "source": "Broadcast",
+      "published_iso": "2026-12-01T07:00:00+00:00",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg",
+      "excerpt": "Massif launched an AI location-scouting database and production platform covering Europe and North America. AI indexes uploaded location photos, permits and documents, so teams can search in natural language, find visually similar locations and explore them on a map, then produce presentation-ready location selects.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "Primary-source studio disclosure of a production-grade SDR-to-scene-referred-HDR model; directly relevant to archival/finishing and VFX plate work."
+      "rationale": "Shipping pre-production tool: natural-language and visual-similarity location search plus selects decks, which a locations team can use tomorrow."
     },
     {
-      "title": "ByteDance launches Seed Audio 1.5 with video references and separate audio tracks",
-      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
-      "source": "TechNode",
-      "published_iso": "2026-12-01T06:58:17+00:00",
-      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-      "excerpt": "ByteDance released Seed Audio 1.5 on November 30: audio generation guided by a reference video, separate (stem) audio tracks, and outputs up to six minutes. This is a sound-design and dubbing tool for video work.",
-      "tool": "Movies",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "rationale": "Launched (not rumored) video-referenced audio model with separate stems, useful for sound design and temp mixes; preferred over the 'reportedly' Seedance 3.0 item per brief."
-    },
-    {
-      "title": "Fantasy Hit 'Legend of the Ice People' Getting AI-Hybrid Series Treatment From 'Lilyhammer' Creatives (Exclusive)",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-01T16:10:00+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anne-Bjornstad-and-Eilif-Skodvin-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
-      "excerpt": "Banijay's Norwegian label Rubicon TV is producing 'The Ice People', a supernatural romantasy based on Margit Sandemo's bestselling saga. It will use AI-hybrid production methods to build the books' supernatural world. Lilyhammer creators Anne Bjornstad and Eilif Skodvin are behind it, and TV 2 Norway and TV4 Sweden have ordered the series.",
+      "title": "Microdrama Gets an AI Script Doctor as Singapore's Gengis AI Opens Writer's Room Beta",
+      "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+      "source": "Variety",
+      "published_iso": "2026-12-01T08:19:35+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1",
+      "excerpt": "Singapore's Gengis AI opens a beta of YAM Writer's Room, an AI script-development tool for microdrama writers. It is the first step toward a platform that turns scripts into finished AI films. The beta is timed to Asia TV Forum.",
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "New commissioned AI-hybrid scripted series from a major producer (Banijay) with broadcaster orders; adds an industry/production angle to the tool-heavy slate."
+      "rationale": "New tool launch (open beta) for screenwriters, adding a script-development angle; it is a different company and product from the 11-14 Screenburn card."
     },
     {
-      "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance",
-      "url": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
-      "source": "Reallusion (PR Newswire)",
-      "published_iso": "2026-12-01T13:03:00+00:00",
-      "og_image": "https://mmx.prnewswire.com/media/MS2045504/20261201052030EST_image_1.jpg?id=OA3108025&p=facebook",
-      "excerpt": "Reallusion launched Voice Performer, an audio-to-animation engine built into iClone. It builds on NVIDIA Audio2Face to generate expressive facial performance from voice, with director-level control (AI facial mocap/animation).",
+      "title": "AI·XR 콘퍼런스 'KAIX' 개최…추창민·홍의정 감독 AI영화 공개",
+      "url": "https://www.yna.co.kr/view/AKR20261202148400005",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-02T16:06:29+09:00",
+      "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
+      "excerpt": "K-Arts' AT Lab and KKAI Lab host KAIX 2026 at CGV Daehangno, Dec 3-5. 43 working creators premiere experimental AI films, including directors Choo Chang-min ('Masquerade'), Hong Eui-jeong, Lee Seok-hoon and Kim Tae-yeop ('Lovely Runner'). Also screening: Japan International AI Film Festival winners such as 'The Finding' and four K-Arts student works. Panels include USC ETC chair Erik Weaver and KT Studio Genie CEO Jung Geun-wook.",
       "tool": "Movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "New shipping product: voice-driven facial performance inside iClone with director controls, actionable for animators; distinct from the 10-14 Reallusion card (different product)."
+      "rationale": "New event that opens today: established Korean feature directors premiere AI films, a distinct story from The Collaboration 2026 / SIFF shorts already carded."
+    },
+    {
+      "title": "ByteDance launches Seed TTS 3.0 with more than 1,000 voices",
+      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
+      "source": "TechNode",
+      "published_iso": "2026-12-02T05:16:31+00:00",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "excerpt": "Seed TTS 3.0: 1,000+ voices, 100+ languages and 17 Chinese dialects, plus 80+ inline tags for emotion, nonverbal sounds and vocal traits ([sighs], [whispering]). It switches language while keeping a speaker's voice for localized video versions and clones a voice from a few seconds of audio. Available via Volcano Engine.",
+      "tool": "Movies",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "rationale": "Shipping voice model with cross-language voice-identity retention and inline performance tags, directly usable for dubbing/localization; replaces the paywalled WBD captioning pick and keeps the post/localization angle."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr": {
+      "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/": {
         "verdict": "follow-up",
-        "nearest": "https://www.youtube.com/watch?v=sh4bkvZQ1WE",
-        "new_action": "Kling 4.0 capability release: native 4K output with 10-bit HDR (also HDR at 1080p, Dolby Vision integration) - new release beyond the 11-16 Kling 4.0 test and the 11-19 Kling Image 4.0 8K card."
+        "nearest": "https://deadline.com/2026/11/equity-pact-deal-offer-ai-provisions-streamer-residuals-1237222636/",
+        "new_action": "Equity members ratified the Pact agreement (98% yes): the 11-17 card covered only the final offer. The AI consent/transparency provisions take effect 2027-01-01 for three years."
       },
-      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": {
+      "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article": {
         "verdict": "new",
-        "nearest": "https://www.kentertechhub.com/4by4-ai-pixell-macos-inter-bee-2026-en/",
+        "nearest": "https://www.hollywoodreporter.com/business/digital/david-ayer-acme-ai-grey-box-locations-1236756850/",
         "new_action": ""
       },
-      "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/": {
+      "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=u78B727zbRI",
+        "nearest": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
         "new_action": ""
       },
-      "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/": {
+      "https://www.yna.co.kr/view/AKR20261202148400005": {
         "verdict": "new",
-        "nearest": "https://deadline.com/2026/11/lionsgate-play-eklavya-ai-series-tiger-tv-1237232555/",
+        "nearest": "https://www.koreajoongangdaily.com/entertainment/seven-directors-to-unveil-ai-short-films-at-seoul-independent-film-festival/12955399",
         "new_action": ""
       },
-      "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html": {
+      "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #14 AWN EBS gen-AI animation block (= movies 11-26 yna EBS slate; binding brief, nobody picks). #10 Korea Times 'AI opens new creative possibilities' (The Collaboration 2026 / SIFF AI shorts already carded 11-05 JoongAng, 11-27 ElevenLabs, 11-28 4BY4 - screening report, no new release). #12 Curious Refuge Project Genie short (Genie 4 already covered; tutorial; brief says do not pick). Not picked on merit: #1 Seedance 3.0 (only a 'reportedly' plan per brief), #5 Gengis AI YAM Writer's Room beta (close to 11-14 Screenburn microdrama writing tool and microdrama saturation), #6 CJ Shortnapse/FlareFlow (distribution deal, AI secondary), #7 Massif locations database (sound but lower novelty; next backup), #11 Motionographer essay (opinion), #13 KLab Magic thief RAN (off-list, announcement of a slate). Reallusion: brief flags 10-14 movies-reallusion-escape-ai; Voice Performer is a different new product, so verdict new (predecessor is outside the 30-day digest, URL not available to curator). Cross-section: Kling assigned to movies only by orchestrator brief; published_urls.json not exhaustively grep-able from this agent - orchestrator archive scan should confirm GlowNet, Seed Audio, Ice People and Reallusion are not carded elsewhere."
+    "note": "Dropped as duplicates or binding exclusions: #17 Deadline Instagram AI restrictions (binding brief assigns it to design only). #2 THR Gossip Goblin profile (the 'Gods Don't Give Gifts' story was carded 11-24 and 11-30; this is pre-release coverage of Friday's qualifying run, with no new action of its own). #8 Cineplay Park Shin-woo interview and #14 Korea Times Collaboration 2026 screening (The Collaboration / SIFF AI shorts already carded 11-05, 11-27, 11-28; interview and screening report only). #3 No Film School column (opinion on the Fincher 'Cliff Booth' angle, carded 11-22 and 12-01). REPLACEMENT: #4 Slator WBD AI captioning was removed after the fetch pass found it paywalled (teaser only, too thin to card); replaced by the first backup, #9 Seed TTS 3.0. It is a separate ByteDance product release (TTS voice model: 1,000+ voices, cross-language voice retention, 80+ inline tags) from the 12-02 Seed Audio 1.5 card (video-referenced audio generation with separate tracks), so the verdict is new, with Seed Audio 1.5 as nearest. Not picked on merit: #10 Seedance 3.0 ('reportedly', not a launch), #6 Busan Intl AI Film Festival (festival angle is saturated; KAIX preferred, and Yonhap is held to 1 pick), #7 Korea's AI broadcast-content investor pitch (government export pitch, lower actionability), #12 CJ Shortnapse/FlareFlow (distribution deal, AI secondary), #16 ATF program preview, #15 Motionographer essay, #18 PVC podcast. Outlets: Deadline, Broadcast, Variety, Yonhap, TechNode (5 distinct). Cross-section: this agent cannot exhaustively grep published_urls.json, so the orchestrator's archive scan should confirm that Equity ratification, Massif, Gengis YAM, KAIX and Seed TTS 3.0 are not carded in another section. Note: the TechNode og_image is a generic site banner, so ax-media should source an in-article image."
   }
 }

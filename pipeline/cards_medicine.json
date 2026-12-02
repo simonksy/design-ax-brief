@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "section": "medicine",
   "cards": [
     {
-      "id": "medicine-acr-ai-accreditation",
+      "id": "caristo-cariheart-nice",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
-      "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
-      "mini_headline": "ACR, 영상의학 AI 인증 도입",
+      "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
+      "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
+      "mini_headline": "NICE, CaRi-Heart AI 승인",
       "tool": "Medicine",
-      "source": "Radiology Business",
-      "url": "https://radiologybusiness.com/topics/artificial-intelligence/acr-launches-first-accreditation-program-radiology-ai-use",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,197 +19,257 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+            "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+            "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
           },
           {
             "t": "p",
-            "x": "미국영상의학회(American College of Radiology)가 월요일, 영상의학 기관이 인공지능을 어떻게 고르고 도입하고 모니터링하는지 평가하는 인증 프로그램을 내놓는다고 발표했다."
+            "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
+            "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
           },
           {
             "t": "p",
-            "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 출발한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 기준으로 삼고, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 함께 다룬다."
+            "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
+          },
+          {
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+            "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
           },
           {
             "t": "p",
-            "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구 목록을 관리하고 문제가 생기면 쓸 보고 체계와 롤백 절차도 갖춰야 한다."
+            "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
           },
           {
             "t": "p",
-            "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
+            "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
+          },
+          {
+            "t": "p",
+            "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "First accreditation program\nfor radiology AI use",
-          "body": "The ACR will assess how imaging facilities select, deploy and monitor AI, starting with 10 pilot sites in early 2027.",
-          "mini_headline": "ACR accredits radiology AI",
+          "headline": "NICE clears CaRi-Heart AI\nfor heart attack risk on NHS",
+          "body": "NICE approved CaRi-Heart, which reads coronary inflammation on cardiac CT, for chest-pain patients across England.",
+          "mini_headline": "NICE clears CaRi-Heart AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "It is hoped the technology will save thousands of lives every year"
               },
               {
                 "t": "p",
-                "x": "The American College of Radiology is launching an accreditation program aimed at evaluating how radiology facilities select, deploy and monitor artificial intelligence, according to a Monday announcement."
+                "x": "An Artificial Intelligence (AI) tool which can predict heart attacks a decade in advance has been approved for use on the NHS. CaRi-Heart, developed by Oxford University spin-off company Caristo Diagnostics, can now be given to all patients in England who suffer chest pain and go on to have a cardiac CT scan."
               },
               {
                 "t": "p",
-                "x": "“AI has tremendous potential to improve patient care, but deploying an AI solution is only the beginning,” said Tessa S. Cook, MD, PhD, chair of the ACR Commission on Informatics."
+                "x": "The tool works by looking for \"hidden\" inflammation in the fat surrounding the coronary arteries, which is a key warning sign of a future heart attack."
               },
               {
                 "t": "p",
-                "x": "The ACR AI Accreditation program will begin with 10 pilot sites in early 2027. It builds on the ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI and will address both FDA-regulated imaging AI and certain applications not regulated as software as a medical device."
+                "x": "University of Oxford data suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes, and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart. Over a year, which typically involves 300,000 scans in England, it could lead to 7,740 fewer cardiac deaths."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Prof Charalambos Antoniades says with \"proper regulation... we can do miracles\" with AI in healthcare"
               },
               {
                 "t": "p",
-                "x": "The process will assess governance, security and privacy, technical integration, local acceptance testing, staff training and continuous performance monitoring. Facilities will be expected to maintain an inventory of deployed AI tools and establish escalation and rollback protocols for when issues emerge."
+                "x": "Cardiac CT scans currently check for any narrowed or blocked areas, but around 80% of the time they show no significant narrowing of the arteries. But experts already know 3% of this group each year will go on to suffer a heart attack, new heart failure or die due to heart issues."
               },
               {
                 "t": "p",
-                "x": "“AI quality cannot be a one-time check,” said Christoph Wald, MD, PhD, MBA, chair of the ACR Board of Chancellors."
+                "x": "Dr Nik Sabharwal, a consultant cardiologist at Oxford's John Radcliffe Hospital, said: \"This is game-changing technology which will help identify patients who are at higher risk.\" A pilot project has been testing CaRi-Heart at five hospital trusts in Oxford, Milton Keynes, Leicester, Liverpool and Wolverhampton."
+              },
+              {
+                "t": "p",
+                "x": "Caristo Diagnostics CEO Steve Deitsch said: \"NICE's recommendation gives us a path to bring this new capability into everyday NHS care.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
-          "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
-          "mini_headline": "ACR, 영상의학 AI 인증 도입",
+          "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
+          "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
+          "mini_headline": "NICE, CaRi-Heart AI 승인",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
               },
               {
                 "t": "p",
-                "x": "미국영상의학회(American College of Radiology)가 월요일, 영상의학 기관이 인공지능을 어떻게 고르고 도입하고 모니터링하는지 평가하는 인증 프로그램을 내놓는다고 발표했다."
+                "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
+                "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 출발한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 기준으로 삼고, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 함께 다룬다."
+                "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
               },
               {
                 "t": "p",
-                "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구 목록을 관리하고 문제가 생기면 쓸 보고 체계와 롤백 절차도 갖춰야 한다."
+                "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
               },
               {
                 "t": "p",
-                "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
+                "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
+              },
+              {
+                "t": "p",
+                "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放射線科AI利用に\n初の認定制度",
-          "body": "ACRは2027年初めに10の試行施設から、画像施設のAI選定・導入・監視を評価する。",
-          "mini_headline": "ACR、放射線科AIを認定へ",
+          "headline": "CaRi-Heart AI\nNICEがNHS導入承認",
+          "body": "NICEは心臓CTで冠動脈の炎症を読むCaRi-Heartを胸痛患者向けに承認した。",
+          "mini_headline": "NICE、CaRi-Heart AIを承認",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "この技術により毎年数千人の命が救われると期待されている"
               },
               {
                 "t": "p",
-                "x": "米国放射線学会(American College of Radiology)は月曜日、放射線科施設が人工知能をどのように選定・導入・監視しているかを評価する認定プログラムを開始すると発表した。"
+                "x": "心臓発作を10年前に予測できる人工知能（AI）ツールが、NHSでの使用を承認された。Oxford大学発のスピンオフ企業Caristo Diagnosticsが開発したCaRi-Heartは今後、イングランドで胸痛を訴え心臓CT検査を受けるすべての患者に提供できる。"
               },
               {
                 "t": "p",
-                "x": "「AIには患者ケアを改善する大きな可能性があるが、AIソリューションの導入は始まりにすぎない」と、ACR Commission on Informatics委員長のTessa S. Cook, MD, PhDは述べた。"
+                "x": "このツールは冠動脈を取り巻く脂肪に潜む「隠れた」炎症を探す。この炎症は将来の心臓発作を示す重要な警告サインである。"
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditationプログラムは2027年初めに10の試行施設で始まる。ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AIを基盤とし、FDA規制対象(FDA-regulated)の画像AIと、医療機器としてのソフトウェアとして規制されない一部のアプリケーションの両方を対象とする。"
+                "x": "Oxford大学のデータによると、CaRi-HeartでCT画像を解析した5,000人あたり、心臓死は129件、心臓発作は96件、脳卒中は22件、心不全は68件減る可能性がある。イングランドでは通常年間300,000件の検査が行われており、1年で心臓死を7,740件減らせる可能性がある。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades教授は「適切な規制があれば……医療AIで奇跡を起こせる」と語る"
               },
               {
                 "t": "p",
-                "x": "評価対象は、ガバナンス、セキュリティとプライバシー、技術的統合、現場での受け入れテスト、スタッフ教育、継続的な性能監視である。施設には、導入済みAIツールの一覧を管理し、問題発生時のエスカレーションとロールバックの手順を整えることが求められる。"
+                "x": "現在の心臓CT検査は血管の狭窄や閉塞を調べるが、約80%では動脈に有意な狭窄が見られない。しかし専門家は、この群の3%が毎年、心臓発作や新たな心不全を起こすか、心臓疾患で死亡することをすでに把握している。"
               },
               {
                 "t": "p",
-                "x": "「AIの品質は一度きりの確認で済むものではない」と、ACR Board of Chancellors議長のChristoph Wald, MD, PhD, MBAは述べた。"
+                "x": "OxfordのJohn Radcliffe Hospitalの循環器専門医Nik Sabharwal医師は「リスクの高い患者の特定に役立つ、状況を一変させる技術だ」と述べた。パイロット事業では、Oxford、Milton Keynes、Leicester、Liverpool、Wolverhamptonの五つの病院トラストでCaRi-Heartを試験してきた。"
+              },
+              {
+                "t": "p",
+                "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "放射科AI应用\n迎来首个认证项目",
-          "body": "ACR将从2027年初的10家试点机构起，评估影像机构如何选择、部署和监测AI。",
-          "mini_headline": "ACR推出放射科AI认证",
+          "headline": "CaRi-Heart AI\nNICE批准NHS使用",
+          "body": "NICE批准CaRi-Heart用于英格兰胸痛患者，该工具通过心脏CT识别冠状动脉炎症。",
+          "mini_headline": "NICE批准CaRi-Heart AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "人们希望这项技术每年能挽救数千人的生命"
               },
               {
                 "t": "p",
-                "x": "美国放射学会（American College of Radiology）周一宣布，将推出一项认证项目，评估放射科机构如何选择、部署和监测人工智能。"
+                "x": "一款可提前十年预测心脏病发作的人工智能（AI）工具已获准在NHS使用。CaRi-Heart由Oxford大学衍生公司Caristo Diagnostics开发，现可提供给英格兰所有出现胸痛并接受心脏CT扫描的患者。"
               },
               {
                 "t": "p",
-                "x": "“AI在改善患者照护方面潜力巨大，但部署AI解决方案只是开始。”ACR Commission on Informatics主席Tessa S. Cook, MD, PhD表示。"
+                "x": "该工具通过寻找冠状动脉周围脂肪中的“隐藏”炎症来发挥作用，这种炎症是未来心脏病发作的关键预警信号。"
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditation项目将于2027年初在10家试点机构启动。该项目以ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI为基础，既覆盖受FDA监管（FDA-regulated）的影像AI，也涵盖部分不作为医疗器械软件监管的应用。"
+                "x": "Oxford大学的数据显示，每有5,000人的CT扫描经CaRi-Heart分析，心源性死亡可减少129例，心脏病发作减少96例，中风减少22例，心力衰竭减少68例。英格兰一年通常进行300,000次扫描，据此每年可减少7,740例心源性死亡。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades教授表示，只要有“适当的监管……我们就能用AI在医疗领域创造奇迹”"
               },
               {
                 "t": "p",
-                "x": "评估内容包括治理、安全与隐私、技术集成、本地验收测试、人员培训和持续性能监测。机构需维护已部署AI工具的清单，并建立问题出现时的上报与回滚机制。"
+                "x": "目前心脏CT扫描用于检查血管是否狭窄或堵塞，但约80%的情况下并未发现动脉明显狭窄。然而专家已经知道，这一人群中每年有3%会发生心脏病发作、新发心力衰竭或死于心脏问题。"
               },
               {
                 "t": "p",
-                "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
+                "x": "Oxford John Radcliffe Hospital心脏病顾问医师Nik Sabharwal博士说：“这是一项颠覆性技术，将有助于识别高风险患者。”一个试点项目已在Oxford、Milton Keynes、Leicester、Liverpool和Wolverhampton的五家医院信托测试CaRi-Heart。"
+              },
+              {
+                "t": "p",
+                "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Primer programa de acreditación\npara el uso de IA en radiología",
-          "body": "El ACR evaluará cómo los centros de imagen eligen, implantan y vigilan la IA, con 10 sitios piloto a inicios de 2027.",
-          "mini_headline": "El ACR acredita la IA en radiología",
+          "headline": "NICE aprueba la IA CaRi-Heart\npara prever infartos en el NHS",
+          "body": "NICE aprobó CaRi-Heart, que detecta inflamación coronaria en la CT cardíaca, para pacientes con dolor torácico.",
+          "mini_headline": "NICE aprueba la IA CaRi-Heart",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "Se espera que la tecnología salve miles de vidas cada año"
               },
               {
                 "t": "p",
-                "x": "El American College of Radiology lanzará un programa de acreditación para evaluar cómo los centros de radiología seleccionan, implantan y supervisan la inteligencia artificial, según un anuncio del lunes."
+                "x": "Una herramienta de inteligencia artificial (IA) capaz de predecir infartos con una década de antelación ha sido aprobada para su uso en el NHS. CaRi-Heart, desarrollada por Caristo Diagnostics, empresa derivada de la Universidad de Oxford, podrá ofrecerse ahora a todos los pacientes de Inglaterra que sufran dolor torácico y se sometan a una CT cardíaca."
               },
               {
                 "t": "p",
-                "x": "«La IA tiene un enorme potencial para mejorar la atención al paciente, pero implantar una solución de IA es solo el comienzo», afirmó Tessa S. Cook, MD, PhD, presidenta de la ACR Commission on Informatics."
+                "x": "La herramienta busca inflamación \"oculta\" en la grasa que rodea las arterias coronarias, una señal de alarma clave de un futuro infarto."
               },
               {
                 "t": "p",
-                "x": "El programa ACR AI Accreditation comenzará con 10 sitios piloto a inicios de 2027. Se basa en el ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI y abarcará tanto la IA de imagen regulada por la FDA (FDA-regulated) como ciertas aplicaciones no reguladas como software como dispositivo médico."
+                "x": "Datos de la Universidad de Oxford indican que, por cada 5.000 personas cuyas CT se analicen con CaRi-Heart, podría haber 129 muertes cardíacas menos, 96 infartos menos, 22 ictus menos y 68 casos menos de insuficiencia cardíaca. En un año, que en Inglaterra suele suponer 300.000 exploraciones, podrían evitarse 7.740 muertes cardíacas."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "El profesor Charalambos Antoniades afirma que con \"una regulación adecuada... podemos hacer milagros\" con la IA en la sanidad"
               },
               {
                 "t": "p",
-                "x": "El proceso evaluará la gobernanza, la seguridad y la privacidad, la integración técnica, las pruebas de aceptación locales, la formación del personal y la supervisión continua del rendimiento. Los centros deberán mantener un inventario de las herramientas de IA implantadas y establecer protocolos de escalado y reversión para cuando surjan problemas."
+                "x": "Las CT cardíacas comprueban actualmente si hay zonas estrechadas u obstruidas, pero en torno al 80% de las veces no muestran un estrechamiento significativo de las arterias. Sin embargo, los expertos ya saben que el 3% de este grupo sufrirá cada año un infarto, una nueva insuficiencia cardíaca o morirá por problemas cardíacos."
               },
               {
                 "t": "p",
-                "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
+                "x": "El Dr. Nik Sabharwal, cardiólogo consultor del John Radcliffe Hospital de Oxford, afirmó: \"Es una tecnología transformadora que ayudará a identificar a los pacientes con mayor riesgo\". Un proyecto piloto ha probado CaRi-Heart en cinco fundaciones hospitalarias de Oxford, Milton Keynes, Leicester, Liverpool y Wolverhampton."
+              },
+              {
+                "t": "p",
+                "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
               }
             ]
           }
@@ -217,137 +277,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "영상의학 AI 활용에\n첫 인증 프로그램",
-          "body": "ACR은 2027년 초 10개 시범 기관부터 AI 선정·도입·감시를 평가한다.",
-          "mini_headline": "ACR, 영상의학 AI 인증 도입",
+          "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
+          "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
+          "mini_headline": "NICE, CaRi-Heart AI 승인",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "이 기술로 해마다 수천 명의 생명을 구할 수 있을 것으로 기대된다"
               },
               {
                 "t": "p",
-                "x": "미국영상의학회(American College of Radiology)는 영상의학 기관이 인공지능을 어떻게 선정·도입·모니터링하는지 평가하는 인증 프로그램을 시작한다고 월요일 발표했다."
+                "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발한 CaRi-Heart는 이제 잉글랜드에서 흉통을 겪고 심장 CT 검사를 받는 모든 환자에게 제공할 수 있다."
               },
               {
                 "t": "p",
-                "x": "“AI는 환자 진료를 개선할 엄청난 잠재력이 있지만, AI 솔루션 도입은 시작일 뿐입니다.” ACR Commission on Informatics 위원장 Tessa S. Cook, MD, PhD의 말이다."
+                "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 이 염증은 향후 심장마비를 알리는 핵심 경고 신호다."
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditation 프로그램은 2027년 초 10개 시범 기관에서 시작한다. ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI를 토대로 하며, FDA 규제를 받는(FDA-regulated) 영상 AI와 의료기기 소프트웨어로 규제되지 않는 일부 애플리케이션을 모두 다룬다."
+                "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석한 5,000명당 심장 관련 사망이 129건, 심장마비가 96건, 뇌졸중이 22건, 심부전이 68건 줄어들 수 있다. 잉글랜드에서 통상 한 해 300,000건의 검사가 이뤄지는 점을 감안하면 연간 심장 관련 사망을 7,740건 줄일 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
               },
               {
                 "t": "p",
-                "x": "평가 항목은 거버넌스, 보안과 개인정보 보호, 기술 통합, 현장 수용 테스트, 직원 교육, 지속적인 성능 모니터링이다. 기관은 도입한 AI 도구의 목록을 관리하고, 문제가 생겼을 때 쓸 보고 체계와 롤백 절차를 갖춰야 한다."
+                "x": "현재 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 확인하지만, 약 80%는 동맥에 유의미한 협착이 나타나지 않는다. 그러나 전문가들은 이 집단의 3%가 매년 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 이미 알고 있다."
               },
               {
                 "t": "p",
-                "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
+                "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 말했다. 시범 사업에서는 Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton의 다섯 개 병원 트러스트가 CaRi-Heart를 시험해 왔다."
+              },
+              {
+                "t": "p",
+                "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放射線科AI利用に\n初の認定制度",
-          "body": "ACRは2027年初めに10の試行施設から、画像施設のAI選定・導入・監視を評価する。",
-          "mini_headline": "ACR、放射線科AIを認定へ",
+          "headline": "CaRi-Heart AI\nNICEがNHS導入承認",
+          "body": "NICEは心臓CTで冠動脈の炎症を読むCaRi-Heartを胸痛患者向けに承認した。",
+          "mini_headline": "NICE、CaRi-Heart AIを承認",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "この技術により毎年数千人の命が救われると期待されている"
               },
               {
                 "t": "p",
-                "x": "米国放射線学会(American College of Radiology)は月曜日、放射線科施設が人工知能をどのように選定・導入・監視しているかを評価する認定プログラムを開始すると発表した。"
+                "x": "心臓発作を10年前に予測できる人工知能（AI）ツールが、NHSでの使用を承認された。Oxford大学発のスピンオフ企業Caristo Diagnosticsが開発したCaRi-Heartは今後、イングランドで胸痛を訴え心臓CT検査を受けるすべての患者に提供できる。"
               },
               {
                 "t": "p",
-                "x": "「AIには患者ケアを改善する大きな可能性があるが、AIソリューションの導入は始まりにすぎない」と、ACR Commission on Informatics委員長のTessa S. Cook, MD, PhDは述べた。"
+                "x": "このツールは冠動脈を取り巻く脂肪に潜む「隠れた」炎症を探す。この炎症は将来の心臓発作を示す重要な警告サインである。"
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditationプログラムは2027年初めに10の試行施設で始まる。ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AIを基盤とし、FDA規制対象(FDA-regulated)の画像AIと、医療機器としてのソフトウェアとして規制されない一部のアプリケーションの両方を対象とする。"
+                "x": "Oxford大学のデータによると、CaRi-HeartでCT画像を解析した5,000人あたり、心臓死は129件、心臓発作は96件、脳卒中は22件、心不全は68件減る可能性がある。イングランドでは通常年間300,000件の検査が行われており、1年で心臓死を7,740件減らせる可能性がある。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades教授は「適切な規制があれば……医療AIで奇跡を起こせる」と語る"
               },
               {
                 "t": "p",
-                "x": "評価対象は、ガバナンス、セキュリティとプライバシー、技術的統合、現場での受け入れテスト、スタッフ教育、継続的な性能監視である。施設には、導入済みAIツールの一覧を管理し、問題発生時のエスカレーションとロールバックの手順を整えることが求められる。"
+                "x": "現在の心臓CT検査は血管の狭窄や閉塞を調べるが、約80%では動脈に有意な狭窄が見られない。しかし専門家は、この群の3%が毎年、心臓発作や新たな心不全を起こすか、心臓疾患で死亡することをすでに把握している。"
               },
               {
                 "t": "p",
-                "x": "「AIの品質は一度きりの確認で済むものではない」と、ACR Board of Chancellors議長のChristoph Wald, MD, PhD, MBAは述べた。"
+                "x": "OxfordのJohn Radcliffe Hospitalの循環器専門医Nik Sabharwal医師は「リスクの高い患者の特定に役立つ、状況を一変させる技術だ」と述べた。パイロット事業では、Oxford、Milton Keynes、Leicester、Liverpool、Wolverhamptonの五つの病院トラストでCaRi-Heartを試験してきた。"
+              },
+              {
+                "t": "p",
+                "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "放射科AI应用\n迎来首个认证项目",
-          "body": "ACR将从2027年初的10家试点机构起，评估影像机构如何选择、部署和监测AI。",
-          "mini_headline": "ACR推出放射科AI认证",
+          "headline": "CaRi-Heart AI\nNICE批准NHS使用",
+          "body": "NICE批准CaRi-Heart用于英格兰胸痛患者，该工具通过心脏CT识别冠状动脉炎症。",
+          "mini_headline": "NICE批准CaRi-Heart AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "人们希望这项技术每年能挽救数千人的生命"
               },
               {
                 "t": "p",
-                "x": "美国放射学会（American College of Radiology）周一宣布，将推出一项认证项目，评估放射科机构如何选择、部署和监测人工智能。"
+                "x": "一款可提前十年预测心脏病发作的人工智能（AI）工具已获准在NHS使用。CaRi-Heart由Oxford大学衍生公司Caristo Diagnostics开发，现可提供给英格兰所有出现胸痛并接受心脏CT扫描的患者。"
               },
               {
                 "t": "p",
-                "x": "“AI在改善患者照护方面潜力巨大，但部署AI解决方案只是开始。”ACR Commission on Informatics主席Tessa S. Cook, MD, PhD表示。"
+                "x": "该工具通过寻找冠状动脉周围脂肪中的“隐藏”炎症来发挥作用，这种炎症是未来心脏病发作的关键预警信号。"
               },
               {
                 "t": "p",
-                "x": "ACR AI Accreditation项目将于2027年初在10家试点机构启动。该项目以ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI为基础，既覆盖受FDA监管（FDA-regulated）的影像AI，也涵盖部分不作为医疗器械软件监管的应用。"
+                "x": "Oxford大学的数据显示，每有5,000人的CT扫描经CaRi-Heart分析，心源性死亡可减少129例，心脏病发作减少96例，中风减少22例，心力衰竭减少68例。英格兰一年通常进行300,000次扫描，据此每年可减少7,740例心源性死亡。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "Charalambos Antoniades教授表示，只要有“适当的监管……我们就能用AI在医疗领域创造奇迹”"
               },
               {
                 "t": "p",
-                "x": "评估内容包括治理、安全与隐私、技术集成、本地验收测试、人员培训和持续性能监测。机构需维护已部署AI工具的清单，并建立问题出现时的上报与回滚机制。"
+                "x": "目前心脏CT扫描用于检查血管是否狭窄或堵塞，但约80%的情况下并未发现动脉明显狭窄。然而专家已经知道，这一人群中每年有3%会发生心脏病发作、新发心力衰竭或死于心脏问题。"
               },
               {
                 "t": "p",
-                "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
+                "x": "Oxford John Radcliffe Hospital心脏病顾问医师Nik Sabharwal博士说：“这是一项颠覆性技术，将有助于识别高风险患者。”一个试点项目已在Oxford、Milton Keynes、Leicester、Liverpool和Wolverhampton的五家医院信托测试CaRi-Heart。"
+              },
+              {
+                "t": "p",
+                "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Primer programa de acreditación\npara el uso de IA en radiología",
-          "body": "El ACR evaluará cómo los centros de imagen eligen, implantan y vigilan la IA, con 10 sitios piloto a inicios de 2027.",
-          "mini_headline": "El ACR acredita la IA en radiología",
+          "headline": "NICE aprueba la IA CaRi-Heart\npara prever infartos en el NHS",
+          "body": "NICE aprobó CaRi-Heart, que detecta inflamación coronaria en la CT cardíaca, para pacientes con dolor torácico.",
+          "mini_headline": "NICE aprueba la IA CaRi-Heart",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://radiologybusiness.com/sites/default/files/styles/twitter/public/2024-04/acr.jpeg?h=1090211e&itok=OKk0zKfO"
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+                "cap": "Se espera que la tecnología salve miles de vidas cada año"
               },
               {
                 "t": "p",
-                "x": "El American College of Radiology lanzará un programa de acreditación para evaluar cómo los centros de radiología seleccionan, implantan y supervisan la inteligencia artificial, según un anuncio del lunes."
+                "x": "Una herramienta de inteligencia artificial (IA) capaz de predecir infartos con una década de antelación ha sido aprobada para su uso en el NHS. CaRi-Heart, desarrollada por Caristo Diagnostics, empresa derivada de la Universidad de Oxford, podrá ofrecerse ahora a todos los pacientes de Inglaterra que sufran dolor torácico y se sometan a una CT cardíaca."
               },
               {
                 "t": "p",
-                "x": "«La IA tiene un enorme potencial para mejorar la atención al paciente, pero implantar una solución de IA es solo el comienzo», afirmó Tessa S. Cook, MD, PhD, presidenta de la ACR Commission on Informatics."
+                "x": "La herramienta busca inflamación \"oculta\" en la grasa que rodea las arterias coronarias, una señal de alarma clave de un futuro infarto."
               },
               {
                 "t": "p",
-                "x": "El programa ACR AI Accreditation comenzará con 10 sitios piloto a inicios de 2027. Se basa en el ACR-Society for Imaging Informatics in Medicine Practice Parameter for Imaging AI y abarcará tanto la IA de imagen regulada por la FDA (FDA-regulated) como ciertas aplicaciones no reguladas como software como dispositivo médico."
+                "x": "Datos de la Universidad de Oxford indican que, por cada 5.000 personas cuyas CT se analicen con CaRi-Heart, podría haber 129 muertes cardíacas menos, 96 infartos menos, 22 ictus menos y 68 casos menos de insuficiencia cardíaca. En un año, que en Inglaterra suele suponer 300.000 exploraciones, podrían evitarse 7.740 muertes cardíacas."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+                "cap": "El profesor Charalambos Antoniades afirma que con \"una regulación adecuada... podemos hacer milagros\" con la IA en la sanidad"
               },
               {
                 "t": "p",
-                "x": "El proceso evaluará la gobernanza, la seguridad y la privacidad, la integración técnica, las pruebas de aceptación locales, la formación del personal y la supervisión continua del rendimiento. Los centros deberán mantener un inventario de las herramientas de IA implantadas y establecer protocolos de escalado y reversión para cuando surjan problemas."
+                "x": "Las CT cardíacas comprueban actualmente si hay zonas estrechadas u obstruidas, pero en torno al 80% de las veces no muestran un estrechamiento significativo de las arterias. Sin embargo, los expertos ya saben que el 3% de este grupo sufrirá cada año un infarto, una nueva insuficiencia cardíaca o morirá por problemas cardíacos."
               },
               {
                 "t": "p",
-                "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
+                "x": "El Dr. Nik Sabharwal, cardiólogo consultor del John Radcliffe Hospital de Oxford, afirmó: \"Es una tecnología transformadora que ayudará a identificar a los pacientes con mayor riesgo\". Un proyecto piloto ha probado CaRi-Heart en cinco fundaciones hospitalarias de Oxford, Milton Keynes, Leicester, Liverpool y Wolverhampton."
+              },
+              {
+                "t": "p",
+                "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
               }
             ]
           }
@@ -355,15 +455,15 @@
       }
     },
     {
-      "id": "medicine-fda-genai-radiology-rsna",
-      "source_lang": "en",
+      "id": "mfds-simbi-exaone-launch",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
-      "body": "RSNA에 나온 FDA 관계자들은 생성형 AI 규제 경로가 아직 미정이라고 했다.",
-      "mini_headline": "FDA genAI 규제 경로 미정",
+      "headline": "식약처 AI 심사 심비\n엑사원 4.5로 정식 가동",
+      "body": "식약처가 엑사원 4.5 기반 심비를 가동하며 검토서 초안 13종을 우선 구현했다.",
+      "mini_headline": "식약처 AI 심비 가동",
       "tool": "Medicine",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "source": "데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345295",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -371,265 +471,335 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-            "cap": "북미영상의학회 연례 학술대회가 열리는 시카고 McCormick Place 컨벤션 센터."
+            "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
           },
           {
             "t": "p",
-            "x": "화요일 시카고 북미영상의학회(RSNA) 연례 학술대회 회의장은 영상의학과 의사, 벤처 투자자, 기기 개발자들로 가득 찼다. 이들은 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 흐름을 들었다."
+            "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
           },
           {
             "t": "p",
-            "x": "규제 대상 의료 인공지능 기기는 오랫동안 영상의학이 이끌어 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야 업무를 지원하고, 그 우위는 여전하다."
+            "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
           },
           {
             "t": "p",
-            "x": "지금까지 AI는 대부분 중간 위험군으로 분류돼 FDA의 510(k) 허가 경로를 밟았다. FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan의 설명이다. 그런데 생성형 AI가 나오면서 이 패러다임이 크게 바뀌는 중이다. 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 중심에는 대형 비전-언어 모델이 있다."
+            "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+          },
+          {
+            "t": "p",
+            "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+          },
+          {
+            "t": "p",
+            "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "FDA's path for generative AI\nin radiology remains open",
-          "body": "At RSNA, FDA officials said generative AI regulation remains open, though radiology holds 76% of 1,614 AI devices.",
-          "mini_headline": "FDA genAI path still open",
+        "ko": {
+          "headline": "식약처 AI 심사 심비\n엑사원 4.5로 정식 가동",
+          "body": "식약처가 엑사원 4.5 기반 심비를 가동하며 검토서 초안 13종을 우선 구현했다.",
+          "mini_headline": "식약처 AI 심비 가동",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "The McCormick Place convention center in Chicago, where the annual meeting of the Radiological Society of North America is being held."
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "At the annual meeting of the Radiological Society of North America in Chicago, a full room of radiologists, venture capitalists, and device developers assembled Tuesday to hear the latest on the regulation of artificial intelligence in medical devices from three representatives of the Food and Drug Administration."
+                "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
               },
               {
                 "t": "p",
-                "x": "Radiology has long dominated regulated artificial intelligence devices in medicine. As of November, 76% of products on the FDA’s list of 1,614 authorized AI and machine learning-enabled devices support work done by this specialty — and that lead isn’t diminishing."
+                "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
               },
               {
                 "t": "p",
-                "x": "Over time, most AI has presented moderate risk, falling under the FDA’s 510(k) clearance pathway, said Julie Sullivan, director of the division of radiological imaging and radiation therapy devices at the FDA’s Center for Devices and Radiological Health. But that paradigm is in the middle of a significant shift with the introduction of generative AI. Large vision-language models are at the heart of a suite of new tools being developed in radiology, including a new generation of automatic report drafting tools."
+                "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+              },
+              {
+                "t": "p",
+                "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+              },
+              {
+                "t": "p",
+                "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
-          "body": "RSNA에 나온 FDA 관계자들은 생성형 AI 규제 경로가 아직 미정이라고 했다.",
-          "mini_headline": "FDA genAI 규제 경로 미정",
+        "en": {
+          "headline": "MFDS launches AI reviewer Simbi\non EXAONE 4.5",
+          "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
+          "mini_headline": "MFDS launches AI reviewer Simbi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "북미영상의학회 연례 학술대회가 열리는 시카고 McCormick Place 컨벤션 센터."
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "화요일 시카고 북미영상의학회(RSNA) 연례 학술대회 회의장은 영상의학과 의사, 벤처 투자자, 기기 개발자들로 가득 찼다. 이들은 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 흐름을 들었다."
+                "x": "As Korea's Ministry of Food and Drug Safety (MFDS) puts Simbi, its AI-assisted drug review system, into full operation, the specifics of how it runs have come into view, including the organization leading the build, the underlying AI model and the status of each development stage."
               },
               {
                 "t": "p",
-                "x": "규제 대상 의료 인공지능 기기는 오랫동안 영상의학이 이끌어 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야 업무를 지원하고, 그 우위는 여전하다."
+                "x": "The Food and Drug AI Transformation Task Force is a TF-style unit staffed with up to 20 existing personnel. In the project, which runs for 3 years from 2026 to 2028 with a total budget of 22.3 billion won, the MFDS handles work analysis, building training data, verifying outputs and evaluating performance, while the actual system build draws on external contractors."
               },
               {
                 "t": "p",
-                "x": "지금까지 AI는 대부분 중간 위험군으로 분류돼 FDA의 510(k) 허가 경로를 밟았다. FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan의 설명이다. 그런데 생성형 AI가 나오면서 이 패러다임이 크게 바뀌는 중이다. 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 중심에는 대형 비전-언어 모델이 있다."
+                "x": "In line with the government's \"sovereign AI\" policy, the MFDS chose LG AI Research's EXAONE 4.5 from among models that can run on its in-house GPU servers (around 30B in size). The Simbi model and approval application materials are operated and processed only on the government's internal network, separated from the internet."
+              },
+              {
+                "t": "p",
+                "x": "A pilot for internal users began on October 30, and of its 55 types of review reports, the agency has this year finished developing draft-writing functions for 13, including approval review reports, quality review reports for drug substances and finished products, and bioequivalence study result review reports. AI summarizes, translates and extracts submitted materials into the templates, while reviewers continue to provide review opinions and scientific and professional judgment as before."
+              },
+              {
+                "t": "p",
+                "x": "A submission-check function for applicants, released on December 2, is a pre-check that looks for missing documents and similar gaps before an approval application is filed; it does not replace the judgment on whether approval can be granted."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放射線科の生成AI\nFDAの規制方針は未定",
-          "body": "RSNAでFDA当局者は、生成AIの規制は依然として定まっていないと述べた。",
-          "mini_headline": "FDAの生成AI規制は未定",
+          "headline": "韓国食薬処AI審査「シムビ」\nEXAONE 4.5で稼働",
+          "body": "食薬処はEXAONE 4.5基盤のシムビを稼働し、審査報告書13種の草案作成を実装した。",
+          "mini_headline": "食薬処、AI審査シムビを稼働",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "北米放射線学会の年次総会が開かれているシカゴのMcCormick Placeコンベンションセンター。"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "火曜日、シカゴで開かれた北米放射線学会(RSNA)の年次総会で、放射線科医、ベンチャーキャピタリスト、機器開発者が会場を埋め尽くし、米食品医薬品局(FDA)の担当者三人から医療機器における人工知能規制の最新動向を聞いた。"
+                "x": "韓国の食品医薬品安全処（食薬処）が医薬品AI審査補助システム「シムビ」を本格稼働させるなか、構築を主導する組織や基盤AIモデル、段階別の開発状況など、具体的な運用の輪郭が明らかになった。"
               },
               {
                 "t": "p",
-                "x": "放射線科は長年、医療分野で規制対象となる人工知能機器の中心を占めてきた。11月時点で、FDAが認可したAI・機械学習搭載機器1,614件のリストのうち76%がこの診療科の業務を支援するもので、その優位は縮まっていない。"
+                "x": "「食医薬人工知能転換推進団」は、既存の人員を最大20人まで活用して構成したTF形式の組織である。2026年から2028年までの3年間に総額223億ウォンを投じる事業で、食薬処は業務分析、学習データの構築、成果物の検証と性能評価を担い、実際のシステム構築には外部事業者の力を活用する。"
               },
               {
                 "t": "p",
-                "x": "これまでAIの大半は中程度のリスクとされ、FDAの510(k)クリアランス経路に該当してきたと、FDA医療機器・放射線保健センターの放射線画像・放射線治療機器部門ディレクター、Julie Sullivanは語った。だが生成AIの登場により、その枠組みは大きな転換の最中にある。大規模な視覚言語モデルは、新世代の読影レポート自動作成ツールを含め、放射線科で開発が進む一連の新ツールの中核をなしている。"
+                "x": "食薬処は政府の「ソブリンAI」方針に沿い、内部GPUサーバーの規模（30B 前後）に搭載できるモデルの中から、LG AI研究院の「EXAONE 4.5」を選定した。「シムビ」のモデルと許可申請資料は、インターネットから分離された政府内部のネットワークでのみ運用・処理する。"
+              },
+              {
+                "t": "p",
+                "x": "10月30日から内部ユーザーを対象に試験運用を始めており、審査報告書55種のうち、今年は許可審査報告書、原薬・製剤の品質審査報告書、生物学的同等性試験結果審査報告書など13種の草案作成機能の開発を終えた。AIが提出資料を要約・翻訳・抽出して様式に反映し、審査意見や科学的・専門的な判断は従来どおり審査官が行う。"
+              },
+              {
+                "t": "p",
+                "x": "12月2日に公開された申請者向けの申請資料検証機能は、許可申請前に提出資料の欠落などを確認する事前点検機能であり、許可の可否判断を代替するものではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "放射科生成式AI\nFDA监管路径仍未定",
-          "body": "FDA官员在RSNA上表示，生成式AI监管仍未定，而放射科占1,614款AI器械的76%。",
-          "mini_headline": "FDA生成式AI监管路径未定",
+          "headline": "韩国食药处AI审查Simbi\n基于EXAONE 4.5上线",
+          "body": "韩国食药处上线基于EXAONE 4.5的Simbi，率先实现13类审查报告草稿功能。",
+          "mini_headline": "韩国食药处AI审查Simbi上线",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "芝加哥McCormick Place会展中心，北美放射学会年会正在此举行。"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "周二，在芝加哥举行的北美放射学会（RSNA）年会上，放射科医生、风险投资人和器械开发者挤满了会场，听取美国食品药品监督管理局（FDA）三位代表介绍医疗器械人工智能监管的最新进展。"
+                "x": "韩国食品医药品安全处（食药处）全面启用药品AI审查辅助系统“Simbi”，主导系统建设的组织、底层AI模型以及各阶段开发进展等具体运营轮廓随之浮出水面。"
               },
               {
                 "t": "p",
-                "x": "长期以来，放射科一直在医疗领域受监管的人工智能器械中占据主导。截至11月，在FDA已授权的1,614款AI和机器学习器械清单中，76%的产品服务于这一专科，而且这一领先优势并未缩小。"
+                "x": "“食品医药人工智能转型推进团”是调用现有人员、最多20人组成的TF形式组织。在2026年至2028年为期3年、总投入223亿韩元的项目中，食药处负责业务分析、训练数据构建、成果验证及性能评估，实际系统建设则借助外部承包商的能力。"
               },
               {
                 "t": "p",
-                "x": "FDA器械与放射健康中心放射成像与放射治疗器械部门主任Julie Sullivan表示，长期以来，大多数AI属于中等风险，适用FDA的510(k)许可路径。但随着生成式AI的出现，这一范式正处于重大转变之中。大型视觉语言模型是放射科正在开发的一系列新工具的核心，其中包括新一代报告自动起草工具。"
+                "x": "食药处顺应政府“主权AI”方针，在可部署于内部GPU服务器规模（30B 左右）的模型中，选定了LG AI研究院的“EXAONE 4.5”。“Simbi”模型和许可申请材料仅在与互联网隔离的政府内部网络中运行和处理。"
+              },
+              {
+                "t": "p",
+                "x": "该系统自10月30日起面向内部用户试运行；在55类审查报告中，今年已完成许可审查报告、原料药及制剂质量审查报告、生物等效性试验结果审查报告等13类的草稿撰写功能开发。AI对提交材料进行摘要、翻译和提取并填入模板，审查意见及科学性、专业性判断仍与以往一样由审查员负责。"
+              },
+              {
+                "t": "p",
+                "x": "12月2日公开的面向申请人的申请材料核查功能，是在提交许可申请前检查提交材料是否有遗漏等的预检功能，并不替代对能否获批的判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA aún no fija la vía para\nla IA generativa en radiología",
-          "body": "En la RSNA, responsables de la FDA dijeron que la regulación de la IA generativa sigue abierta.",
-          "mini_headline": "La vía de la FDA para la IA generativa, abierta",
+          "headline": "Corea activa la IA Simbi\nbasada en EXAONE 4.5",
+          "body": "La MFDS coreana puso en marcha Simbi, basada en EXAONE 4.5, y redacta borradores de 13 tipos de informes de revisión.",
+          "mini_headline": "Corea activa la IA Simbi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "El centro de convenciones McCormick Place de Chicago, donde se celebra la reunión anual de la Radiological Society of North America."
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "En la reunión anual de la Radiological Society of North America (RSNA) en Chicago, una sala llena de radiólogos, inversores de capital riesgo y desarrolladores de dispositivos se reunió el martes para escuchar a tres representantes de la Food and Drug Administration (FDA) sobre las novedades en la regulación de la inteligencia artificial en dispositivos médicos."
+                "x": "Con Simbi, el sistema de IA de apoyo a la revisión de medicamentos del Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) de Corea, ya en pleno funcionamiento, se conocen los detalles concretos de su operación: el organismo que lidera su desarrollo, el modelo de IA de base y el avance de cada fase."
               },
               {
                 "t": "p",
-                "x": "La radiología domina desde hace tiempo los dispositivos de inteligencia artificial regulados en medicina. A noviembre, el 76 % de los productos de la lista de la FDA de 1.614 dispositivos autorizados con IA y aprendizaje automático respaldan el trabajo de esta especialidad, y esa ventaja no disminuye."
+                "x": "El Equipo de Impulso de la Transformación con IA de Alimentos y Medicamentos es una unidad tipo TF formada con hasta 20 miembros del personal existente. En el proyecto, que se extiende 3 años, de 2026 a 2028, con una inversión total de 22.300 millones de wones, la MFDS se encarga del análisis de tareas, la preparación de los datos de entrenamiento, la verificación de resultados y la evaluación del rendimiento, mientras que la construcción del sistema recae en proveedores externos."
               },
               {
                 "t": "p",
-                "x": "Con el tiempo, la mayoría de la IA ha presentado un riesgo moderado y se ha acogido a la vía de autorización 510(k) de la FDA, dijo Julie Sullivan, directora de la división de dispositivos de imagen radiológica y radioterapia del Center for Devices and Radiological Health de la FDA. Pero ese paradigma está en pleno cambio con la llegada de la IA generativa. Los grandes modelos de visión y lenguaje están en el centro de un conjunto de nuevas herramientas que se desarrollan en radiología, incluida una nueva generación de herramientas de redacción automática de informes."
+                "x": "En línea con la política gubernamental de \"IA soberana\", la MFDS eligió EXAONE 4.5, de LG AI Research, entre los modelos que pueden ejecutarse en sus servidores GPU internos (en torno a 30B de tamaño). El modelo Simbi y la documentación de las solicitudes de autorización se gestionan y procesan únicamente en la red interna del Gobierno, aislada de internet."
+              },
+              {
+                "t": "p",
+                "x": "Desde el 30 de octubre se realiza una prueba piloto con usuarios internos y, de los 55 tipos de informes de revisión, este año se completó la función de redacción de borradores para 13, entre ellos los informes de revisión de autorización, los de calidad de principios activos y productos terminados, y los de resultados de estudios de bioequivalencia. La IA resume, traduce y extrae la documentación presentada para volcarla en los formularios, mientras que las opiniones de revisión y el juicio científico y profesional siguen a cargo de los revisores, como hasta ahora."
+              },
+              {
+                "t": "p",
+                "x": "La función de verificación de documentación para solicitantes, presentada el 2 de diciembre, es una comprobación previa que detecta, entre otras cosas, documentos faltantes antes de solicitar la autorización, y no sustituye la decisión sobre si procede autorizar."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "영상의학 생성형 AI\nFDA 규제 경로는 미정",
-          "body": "FDA 관계자들은 RSNA에서 생성형 AI 규제가 아직 미정이라고 밝혔다.",
-          "mini_headline": "FDA genAI 규제 경로 미정",
+        "en": {
+          "headline": "MFDS launches AI reviewer Simbi\non EXAONE 4.5",
+          "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
+          "mini_headline": "MFDS launches AI reviewer Simbi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "북미영상의학회 연례 학술대회가 열리고 있는 시카고 McCormick Place 컨벤션 센터."
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "화요일 시카고에서 열린 북미영상의학회(RSNA) 연례 학술대회에서 영상의학과 의사, 벤처 투자자, 기기 개발자들이 회의장을 가득 메우고 미국 식품의약국(FDA) 대표 세 명에게서 의료기기 인공지능 규제의 최신 동향을 들었다."
+                "x": "As Korea's Ministry of Food and Drug Safety (MFDS) puts Simbi, its AI-assisted drug review system, into full operation, the specifics of how it runs have come into view, including the organization leading the build, the underlying AI model and the status of each development stage."
               },
               {
                 "t": "p",
-                "x": "영상의학은 오랫동안 의료 분야의 규제 대상 인공지능 기기를 주도해 왔다. 11월 기준 FDA가 승인한 AI·머신러닝 기반 기기 1,614개 목록 가운데 76%가 이 분야의 업무를 지원하며, 그 우위는 줄어들지 않고 있다."
+                "x": "The Food and Drug AI Transformation Task Force is a TF-style unit staffed with up to 20 existing personnel. In the project, which runs for 3 years from 2026 to 2028 with a total budget of 22.3 billion won, the MFDS handles work analysis, building training data, verifying outputs and evaluating performance, while the actual system build draws on external contractors."
               },
               {
                 "t": "p",
-                "x": "지금까지 대부분의 AI는 중간 수준의 위험으로 분류돼 FDA의 510(k) 허가 경로를 밟았다고 FDA 의료기기·방사선보건센터 방사선 영상·방사선 치료기기 부서장 Julie Sullivan은 말했다. 그러나 생성형 AI가 등장하면서 이 패러다임은 큰 전환의 한가운데에 있다. 대형 비전-언어 모델은 새로운 세대의 판독문 자동 작성 도구를 비롯해 영상의학에서 개발 중인 여러 새 도구의 핵심이다."
+                "x": "In line with the government's \"sovereign AI\" policy, the MFDS chose LG AI Research's EXAONE 4.5 from among models that can run on its in-house GPU servers (around 30B in size). The Simbi model and approval application materials are operated and processed only on the government's internal network, separated from the internet."
+              },
+              {
+                "t": "p",
+                "x": "A pilot for internal users began on October 30, and of its 55 types of review reports, the agency has this year finished developing draft-writing functions for 13, including approval review reports, quality review reports for drug substances and finished products, and bioequivalence study result review reports. AI summarizes, translates and extracts submitted materials into the templates, while reviewers continue to provide review opinions and scientific and professional judgment as before."
+              },
+              {
+                "t": "p",
+                "x": "A submission-check function for applicants, released on December 2, is a pre-check that looks for missing documents and similar gaps before an approval application is filed; it does not replace the judgment on whether approval can be granted."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放射線科の生成AI\nFDAの規制方針は未定",
-          "body": "RSNAでFDA当局者は、生成AIの規制は依然として定まっていないと述べた。",
-          "mini_headline": "FDAの生成AI規制は未定",
+          "headline": "韓国食薬処AI審査「シムビ」\nEXAONE 4.5で稼働",
+          "body": "食薬処はEXAONE 4.5基盤のシムビを稼働し、審査報告書13種の草案作成を実装した。",
+          "mini_headline": "食薬処、AI審査シムビを稼働",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "北米放射線学会の年次総会が開かれているシカゴのMcCormick Placeコンベンションセンター。"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "火曜日、シカゴで開かれた北米放射線学会(RSNA)の年次総会で、放射線科医、ベンチャーキャピタリスト、機器開発者が会場を埋め尽くし、米食品医薬品局(FDA)の担当者三人から医療機器における人工知能規制の最新動向を聞いた。"
+                "x": "韓国の食品医薬品安全処（食薬処）が医薬品AI審査補助システム「シムビ」を本格稼働させるなか、構築を主導する組織や基盤AIモデル、段階別の開発状況など、具体的な運用の輪郭が明らかになった。"
               },
               {
                 "t": "p",
-                "x": "放射線科は長年、医療分野で規制対象となる人工知能機器の中心を占めてきた。11月時点で、FDAが認可したAI・機械学習搭載機器1,614件のリストのうち76%がこの診療科の業務を支援するもので、その優位は縮まっていない。"
+                "x": "「食医薬人工知能転換推進団」は、既存の人員を最大20人まで活用して構成したTF形式の組織である。2026年から2028年までの3年間に総額223億ウォンを投じる事業で、食薬処は業務分析、学習データの構築、成果物の検証と性能評価を担い、実際のシステム構築には外部事業者の力を活用する。"
               },
               {
                 "t": "p",
-                "x": "これまでAIの大半は中程度のリスクとされ、FDAの510(k)クリアランス経路に該当してきたと、FDA医療機器・放射線保健センターの放射線画像・放射線治療機器部門ディレクター、Julie Sullivanは語った。だが生成AIの登場により、その枠組みは大きな転換の最中にある。大規模な視覚言語モデルは、新世代の読影レポート自動作成ツールを含め、放射線科で開発が進む一連の新ツールの中核をなしている。"
+                "x": "食薬処は政府の「ソブリンAI」方針に沿い、内部GPUサーバーの規模（30B 前後）に搭載できるモデルの中から、LG AI研究院の「EXAONE 4.5」を選定した。「シムビ」のモデルと許可申請資料は、インターネットから分離された政府内部のネットワークでのみ運用・処理する。"
+              },
+              {
+                "t": "p",
+                "x": "10月30日から内部ユーザーを対象に試験運用を始めており、審査報告書55種のうち、今年は許可審査報告書、原薬・製剤の品質審査報告書、生物学的同等性試験結果審査報告書など13種の草案作成機能の開発を終えた。AIが提出資料を要約・翻訳・抽出して様式に反映し、審査意見や科学的・専門的な判断は従来どおり審査官が行う。"
+              },
+              {
+                "t": "p",
+                "x": "12月2日に公開された申請者向けの申請資料検証機能は、許可申請前に提出資料の欠落などを確認する事前点検機能であり、許可の可否判断を代替するものではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "放射科生成式AI\nFDA监管路径仍未定",
-          "body": "FDA官员在RSNA上表示，生成式AI监管仍未定，而放射科占1,614款AI器械的76%。",
-          "mini_headline": "FDA生成式AI监管路径未定",
+          "headline": "韩国食药处AI审查Simbi\n基于EXAONE 4.5上线",
+          "body": "韩国食药处上线基于EXAONE 4.5的Simbi，率先实现13类审查报告草稿功能。",
+          "mini_headline": "韩国食药处AI审查Simbi上线",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "芝加哥McCormick Place会展中心，北美放射学会年会正在此举行。"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "周二，在芝加哥举行的北美放射学会（RSNA）年会上，放射科医生、风险投资人和器械开发者挤满了会场，听取美国食品药品监督管理局（FDA）三位代表介绍医疗器械人工智能监管的最新进展。"
+                "x": "韩国食品医药品安全处（食药处）全面启用药品AI审查辅助系统“Simbi”，主导系统建设的组织、底层AI模型以及各阶段开发进展等具体运营轮廓随之浮出水面。"
               },
               {
                 "t": "p",
-                "x": "长期以来，放射科一直在医疗领域受监管的人工智能器械中占据主导。截至11月，在FDA已授权的1,614款AI和机器学习器械清单中，76%的产品服务于这一专科，而且这一领先优势并未缩小。"
+                "x": "“食品医药人工智能转型推进团”是调用现有人员、最多20人组成的TF形式组织。在2026年至2028年为期3年、总投入223亿韩元的项目中，食药处负责业务分析、训练数据构建、成果验证及性能评估，实际系统建设则借助外部承包商的能力。"
               },
               {
                 "t": "p",
-                "x": "FDA器械与放射健康中心放射成像与放射治疗器械部门主任Julie Sullivan表示，长期以来，大多数AI属于中等风险，适用FDA的510(k)许可路径。但随着生成式AI的出现，这一范式正处于重大转变之中。大型视觉语言模型是放射科正在开发的一系列新工具的核心，其中包括新一代报告自动起草工具。"
+                "x": "食药处顺应政府“主权AI”方针，在可部署于内部GPU服务器规模（30B 左右）的模型中，选定了LG AI研究院的“EXAONE 4.5”。“Simbi”模型和许可申请材料仅在与互联网隔离的政府内部网络中运行和处理。"
+              },
+              {
+                "t": "p",
+                "x": "该系统自10月30日起面向内部用户试运行；在55类审查报告中，今年已完成许可审查报告、原料药及制剂质量审查报告、生物等效性试验结果审查报告等13类的草稿撰写功能开发。AI对提交材料进行摘要、翻译和提取并填入模板，审查意见及科学性、专业性判断仍与以往一样由审查员负责。"
+              },
+              {
+                "t": "p",
+                "x": "12月2日公开的面向申请人的申请材料核查功能，是在提交许可申请前检查提交材料是否有遗漏等的预检功能，并不替代对能否获批的判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA aún no fija la vía para\nla IA generativa en radiología",
-          "body": "En la RSNA, responsables de la FDA dijeron que la regulación de la IA generativa sigue abierta.",
-          "mini_headline": "La vía de la FDA para la IA generativa, abierta",
+          "headline": "Corea activa la IA Simbi\nbasada en EXAONE 4.5",
+          "body": "La MFDS coreana puso en marcha Simbi, basada en EXAONE 4.5, y redacta borradores de 13 tipos de informes de revisión.",
+          "mini_headline": "Corea activa la IA Simbi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
-                "cap": "El centro de convenciones McCormick Place de Chicago, donde se celebra la reunión anual de la Radiological Society of North America."
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
               },
               {
                 "t": "p",
-                "x": "En la reunión anual de la Radiological Society of North America (RSNA) en Chicago, una sala llena de radiólogos, inversores de capital riesgo y desarrolladores de dispositivos se reunió el martes para escuchar a tres representantes de la Food and Drug Administration (FDA) sobre las novedades en la regulación de la inteligencia artificial en dispositivos médicos."
+                "x": "Con Simbi, el sistema de IA de apoyo a la revisión de medicamentos del Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) de Corea, ya en pleno funcionamiento, se conocen los detalles concretos de su operación: el organismo que lidera su desarrollo, el modelo de IA de base y el avance de cada fase."
               },
               {
                 "t": "p",
-                "x": "La radiología domina desde hace tiempo los dispositivos de inteligencia artificial regulados en medicina. A noviembre, el 76 % de los productos de la lista de la FDA de 1.614 dispositivos autorizados con IA y aprendizaje automático respaldan el trabajo de esta especialidad, y esa ventaja no disminuye."
+                "x": "El Equipo de Impulso de la Transformación con IA de Alimentos y Medicamentos es una unidad tipo TF formada con hasta 20 miembros del personal existente. En el proyecto, que se extiende 3 años, de 2026 a 2028, con una inversión total de 22.300 millones de wones, la MFDS se encarga del análisis de tareas, la preparación de los datos de entrenamiento, la verificación de resultados y la evaluación del rendimiento, mientras que la construcción del sistema recae en proveedores externos."
               },
               {
                 "t": "p",
-                "x": "Con el tiempo, la mayoría de la IA ha presentado un riesgo moderado y se ha acogido a la vía de autorización 510(k) de la FDA, dijo Julie Sullivan, directora de la división de dispositivos de imagen radiológica y radioterapia del Center for Devices and Radiological Health de la FDA. Pero ese paradigma está en pleno cambio con la llegada de la IA generativa. Los grandes modelos de visión y lenguaje están en el centro de un conjunto de nuevas herramientas que se desarrollan en radiología, incluida una nueva generación de herramientas de redacción automática de informes."
+                "x": "En línea con la política gubernamental de \"IA soberana\", la MFDS eligió EXAONE 4.5, de LG AI Research, entre los modelos que pueden ejecutarse en sus servidores GPU internos (en torno a 30B de tamaño). El modelo Simbi y la documentación de las solicitudes de autorización se gestionan y procesan únicamente en la red interna del Gobierno, aislada de internet."
+              },
+              {
+                "t": "p",
+                "x": "Desde el 30 de octubre se realiza una prueba piloto con usuarios internos y, de los 55 tipos de informes de revisión, este año se completó la función de redacción de borradores para 13, entre ellos los informes de revisión de autorización, los de calidad de principios activos y productos terminados, y los de resultados de estudios de bioequivalencia. La IA resume, traduce y extrae la documentación presentada para volcarla en los formularios, mientras que las opiniones de revisión y el juicio científico y profesional siguen a cargo de los revisores, como hasta ahora."
+              },
+              {
+                "t": "p",
+                "x": "La función de verificación de documentación para solicitantes, presentada el 2 de diciembre, es una comprobación previa que detecta, entre otras cosas, documentos faltantes antes de solicitar la autorización, y no sustituye la decisión sobre si procede autorizar."
               }
             ]
           }
@@ -637,15 +807,15 @@
       }
     },
     {
-      "id": "medicine-nhs-llm-medication-safety",
+      "id": "qureai-qct-fda-clearances",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
-      "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
-      "mini_headline": "NHS 진료 속 LLM 약물 검토",
+      "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
+      "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
+      "mini_headline": "Qure.ai, FDA 허가 2건",
       "tool": "Medicine",
-      "source": "npj Digital Medicine",
-      "url": "https://www.nature.com/articles/s41746-026-03457-w",
+      "source": "PR Newswire (Qure.ai)",
+      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -653,101 +823,149 @@
         "blocks": [
           {
             "t": "p",
-            "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 자주 내지만 실제 임상 데이터로 검증받는 일은 드물다. 연구진은 NHS 1차 진료 현장에서 LLM 기반 약물 안전 시스템을 평가했다."
+            "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
           },
           {
             "t": "p",
-            "x": "문제 탐지 성능은 뛰어났다. 다만 임상적으로 복잡한 사례를 늘린 평가 표본에서 문제와 중재를 모두 맞힌 쌍은 46.9%뿐이었다. 오류는 약물 지식 부족보다 맥락 추론 실패에서 더 많이 나왔다. 연구진이 내놓은 분류 체계와 비식별화 사례는 안전한 임상 도입을 막는 주요 장벽을 보여 준다."
+            "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+          },
+          {
+            "t": "p",
+            "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+          },
+          {
+            "t": "p",
+            "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LLM medication reviews tested\nin real NHS primary care",
-          "body": "The LLM spotted issues well but got only 46.9% of issue-intervention pairs fully right in a complexity-enriched sample.",
-          "mini_headline": "LLM med reviews in NHS care",
+          "headline": "Qure.ai adds two FDA clearances\nfor lung nodules and calcium",
+          "body": "New 510(k) clearances for qCT Lung and qCT CAC take Qure.ai past 40 FDA-cleared findings in lung, neuro and heart care.",
+          "mini_headline": "Qure.ai wins two FDA clearances",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Large language models often match clinician-level performance on benchmarks but are rarely tested using real clinical data. We evaluated an LLM medication safety system in NHS primary care."
+                "x": "Qure.ai today announced US Food and Drug Administration (FDA) 510(k) clearances for qCT Lung and qCT CAC, its AI for lung nodule assessment and coronary artery calcium analysis on chest CTs. The clearances take Qure.ai past 40 FDA-cleared findings, extend its platform across lung, neuro and cardiovascular care, and mark a new phase in its US expansion."
               },
               {
                 "t": "p",
-                "x": "Issue detection was strong, but fully correct issue–intervention pairs occurred in only 46.9% of an evaluation sample enriched for clinical complexity. Contextual reasoning failures predominated over medication knowledge gaps. Our taxonomy and de-identified vignettes expose major barriers to safe clinical deployment."
+                "x": "qCT Lung is cleared for both detection and diagnosis (CADe/CADx), covering 10 findings in a single decision. It assists physicians in detecting pulmonary nodules measuring 4 to 30 mm, characterizing them by texture, spiculation and calcification, and quantifying them through volume and diameter measurements."
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC measures calcium buildup in the arteries of the heart on both dedicated heart scans and routine chest CT scans. It gives physicians an overall calcium score, places patients in one of four risk groups and shows how much calcium sits in each of the main heart arteries."
+              },
+              {
+                "t": "p",
+                "x": "More than 1.6 million lung nodules are identified in the US each year, and up to half never receive the follow-up that guidelines recommend. Through qTrack, its care coordination software, Qure.ai supports follow-up and treatment planning. Qure.ai works with more than 20 US health systems across 250+ US sites."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
-          "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
-          "mini_headline": "NHS 진료 속 LLM 약물 검토",
+          "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
+          "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
+          "mini_headline": "Qure.ai, FDA 허가 2건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 자주 내지만 실제 임상 데이터로 검증받는 일은 드물다. 연구진은 NHS 1차 진료 현장에서 LLM 기반 약물 안전 시스템을 평가했다."
+                "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
               },
               {
                 "t": "p",
-                "x": "문제 탐지 성능은 뛰어났다. 다만 임상적으로 복잡한 사례를 늘린 평가 표본에서 문제와 중재를 모두 맞힌 쌍은 46.9%뿐이었다. 오류는 약물 지식 부족보다 맥락 추론 실패에서 더 많이 나왔다. 연구진이 내놓은 분류 체계와 비식별화 사례는 안전한 임상 도입을 막는 주요 장벽을 보여 준다."
+                "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+              },
+              {
+                "t": "p",
+                "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMの服薬レビュー\n実際のNHS一次医療で検証",
-          "body": "LLMは問題検出に優れたが、問題と介入の組を完全に正解したのは46.9%にとどまった。",
-          "mini_headline": "NHS診療でLLMの服薬レビュー",
+          "headline": "Qure.aiにFDA認可\n肺結節・石灰化の2件",
+          "body": "Qure.aiはqCT 2製品の510(k)認可で、FDA認可の所見が40件を超えた。",
+          "mini_headline": "Qure.ai、FDA認可2件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "大規模言語モデルはベンチマークで臨床医並みの性能を示すことが多いが、実際の臨床データで検証されることはまれだ。我々はNHSのプライマリケアでLLMによる服薬安全システムを評価した。"
+                "x": "Qure.aiは本日、胸部CT画像（CTs）で肺結節の評価と冠動脈石灰化の解析を行うAI「qCT Lung」と「qCT CAC」が、米国食品医薬品局（FDA）の510(k)認可を取得したと発表した。これによりQure.aiのFDA認可済み（FDA-cleared）所見は40件を超え、プラットフォームは肺・神経・心血管領域に広がり、米国での事業拡大は新たな段階に入る。"
               },
               {
                 "t": "p",
-                "x": "問題の検出は優れていたが、臨床的に複雑な症例を多く含めた評価サンプルで、問題と介入の組が完全に正しかったのは46.9%にとどまった。服薬知識の不足よりも文脈的推論の失敗が多かった。我々の分類体系と匿名化した症例は、安全な臨床導入に向けた大きな障壁を示している。"
+                "x": "qCT Lungは検出と診断（CADe/CADx）の両方で認可を受け、1回の判定で10項目の所見をカバーする。医師による4〜30 mmの肺結節の検出を支援し、性状、スピキュラ、石灰化によって特徴づけ、体積と直径の計測で定量化する。"
+              },
+              {
+                "t": "p",
+                "x": "qCT CACは、心臓専用のスキャンと通常の胸部CTスキャンの両方で、心臓の動脈へのカルシウム沈着を測定する。医師に全体のカルシウムスコアを示し、患者を四つのリスク群のいずれかに分類し、主要な心臓の動脈ごとにどれだけカルシウムがあるかを示す。"
+              },
+              {
+                "t": "p",
+                "x": "米国では毎年160万個を超える肺結節が見つかっているが、最大で半数はガイドラインが推奨する経過観察を受けていない。Qure.aiはケア調整ソフトウェア「qTrack」を通じて、経過観察と治療計画を支援する。Qure.aiは米国の250以上の拠点で、20を超える米国の医療システムと連携している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLM用药审查\n在NHS真实基层医疗中检验",
-          "body": "LLM善于发现问题，但问题与干预配对完全正确的比例仅为46.9%。",
-          "mini_headline": "LLM在NHS中审查用药",
+          "headline": "Qure.ai获FDA许可\n覆盖肺结节与钙化",
+          "body": "Qure.ai两款qCT产品获510(k)许可，FDA许可发现项超过40项。",
+          "mini_headline": "Qure.ai获两项FDA许可",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "大语言模型在基准测试中往往能达到临床医生水平，却很少用真实临床数据检验。我们在NHS基层医疗中评估了一套LLM用药安全系统。"
+                "x": "Qure.ai今日宣布，其用于胸部CT影像（CTs）肺结节评估和冠状动脉钙化分析的AI产品qCT Lung与qCT CAC获得美国食品药品监督管理局（FDA）510(k)许可。此次许可使Qure.ai获FDA许可（FDA-cleared）的发现项超过40项，平台覆盖范围扩展至肺部、神经和心血管诊疗，也标志着其美国扩张进入新阶段。"
               },
               {
                 "t": "p",
-                "x": "该系统的问题识别能力很强，但在一份侧重临床复杂病例的评估样本中，问题与干预配对完全正确的仅占46.9%。情境推理失误多于用药知识缺口。我们的分类体系和去标识化病例揭示了安全临床部署面临的重大障碍。"
+                "x": "qCT Lung同时获得检测和诊断（CADe/CADx）许可，单次判定即可涵盖10项发现。它可协助医生检测4至30 mm的肺结节，按质地、毛刺和钙化进行特征描述，并通过体积和直径测量进行量化。"
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC可在专用心脏扫描和常规胸部CT扫描上测量心脏动脉中的钙沉积。它为医生提供总体钙化评分，将患者归入四个风险组之一，并显示各主要心脏动脉中的钙含量。"
+              },
+              {
+                "t": "p",
+                "x": "美国每年发现的肺结节超过160万个，其中多达一半从未接受指南建议的随访。Qure.ai通过其护理协调软件qTrack支持随访和治疗规划。Qure.ai与美国超过20个医疗系统合作，覆盖美国250多个站点。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Prueban un LLM de medicación\nen la atención primaria del NHS",
-          "body": "El LLM detectó bien los problemas, pero solo acertó del todo el 46,9 % de los pares problema-intervención.",
-          "mini_headline": "Un LLM revisa fármacos en el NHS",
+          "headline": "Qure.ai suma dos autorizaciones\nde la FDA: nódulos y calcio",
+          "body": "Las autorizaciones 510(k) de qCT Lung y qCT CAC llevan a Qure.ai a superar los 40 hallazgos autorizados por la FDA.",
+          "mini_headline": "Qure.ai obtiene dos autorizaciones de la FDA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los grandes modelos de lenguaje suelen igualar el rendimiento de los clínicos en pruebas de referencia, pero rara vez se evalúan con datos clínicos reales. Evaluamos un sistema de seguridad de la medicación basado en un LLM en la atención primaria del NHS."
+                "x": "Qure.ai anunció hoy las autorizaciones 510(k) de la Administración de Alimentos y Medicamentos de EE. UU. (FDA) para qCT Lung y qCT CAC, su IA para la evaluación de nódulos pulmonares y el análisis del calcio en las arterias coronarias en CTs de tórax. Con ellas, Qure.ai supera los 40 hallazgos autorizados por la FDA (FDA-cleared), extiende su plataforma a la atención pulmonar, neurológica y cardiovascular, y abre una nueva fase en su expansión en EE. UU."
               },
               {
                 "t": "p",
-                "x": "La detección de problemas fue sólida, pero los pares problema-intervención totalmente correctos solo se dieron en el 46,9 % de una muestra de evaluación enriquecida en complejidad clínica. Predominaron los fallos de razonamiento contextual sobre las lagunas de conocimiento farmacológico. Nuestra taxonomía y las viñetas anonimizadas revelan obstáculos importantes para un despliegue clínico seguro."
+                "x": "qCT Lung está autorizado tanto para detección como para diagnóstico (CADe/CADx) y cubre 10 hallazgos en una sola decisión. Ayuda a los médicos a detectar nódulos pulmonares de 4 a 30 mm, a caracterizarlos por textura, espiculación y calcificación, y a cuantificarlos mediante mediciones de volumen y diámetro."
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC mide la acumulación de calcio en las arterias del corazón tanto en exploraciones cardíacas específicas como en CT de tórax rutinarias. Ofrece a los médicos una puntuación global de calcio, clasifica a los pacientes en uno de cuatro grupos de riesgo y muestra cuánto calcio hay en cada una de las principales arterias del corazón."
+              },
+              {
+                "t": "p",
+                "x": "Cada año se identifican en EE. UU. más de 1,6 millones de nódulos pulmonares, y hasta la mitad nunca recibe el seguimiento que recomiendan las guías. Mediante qTrack, su software de coordinación asistencial, Qure.ai respalda el seguimiento y la planificación del tratamiento. Qure.ai trabaja con más de 20 sistemas de salud de EE. UU. en más de 250 centros del país."
               }
             ]
           }
@@ -755,73 +973,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LLM 약물 검토,\n실제 NHS 진료서 시험",
-          "body": "LLM은 문제를 잘 찾았지만 문제-중재 쌍을 다 맞힌 건 46.9%에 그쳤다.",
-          "mini_headline": "NHS 진료 속 LLM 약물 검토",
+          "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
+          "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
+          "mini_headline": "Qure.ai, FDA 허가 2건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "대형 언어 모델은 벤치마크에서 임상의 수준의 성능을 내는 경우가 많지만, 실제 임상 데이터로 검증되는 일은 드물다. 연구진은 NHS 1차 진료에서 LLM 기반 약물 안전 시스템을 평가했다."
+                "x": "Qure.ai는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석하는 AI인 qCT Lung과 qCT CAC가 미국 식품의약국(FDA) 510(k) 허가를 받았다고 오늘 발표했다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰고, 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌으며, 미국 사업 확장은 새로운 단계에 들어섰다."
               },
               {
                 "t": "p",
-                "x": "문제 탐지 성능은 뛰어났지만, 임상적 복잡성이 높은 사례를 늘린 평가 표본에서 문제와 중재가 모두 맞은 쌍은 46.9%에 불과했다. 약물 지식 부족보다 맥락 추론 실패가 더 많았다. 연구진이 제시한 분류 체계와 비식별화 사례는 안전한 임상 도입을 가로막는 주요 장벽을 드러낸다."
+                "x": "qCT Lung은 검출과 진단(CADe/CADx) 모두에 대해 허가를 받았으며, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 분류하며, 부피와 직경 측정으로 정량화한다."
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 의사에게 전체 칼슘 점수를 제시하고, 환자를 네 개 위험군 중 하나로 분류하며, 주요 심장 동맥마다 칼슘이 얼마나 쌓였는지 보여 준다."
+              },
+              {
+                "t": "p",
+                "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 지원한다. Qure.ai는 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMの服薬レビュー\n実際のNHS一次医療で検証",
-          "body": "LLMは問題検出に優れたが、問題と介入の組を完全に正解したのは46.9%にとどまった。",
-          "mini_headline": "NHS診療でLLMの服薬レビュー",
+          "headline": "Qure.aiにFDA認可\n肺結節・石灰化の2件",
+          "body": "Qure.aiはqCT 2製品の510(k)認可で、FDA認可の所見が40件を超えた。",
+          "mini_headline": "Qure.ai、FDA認可2件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "大規模言語モデルはベンチマークで臨床医並みの性能を示すことが多いが、実際の臨床データで検証されることはまれだ。我々はNHSのプライマリケアでLLMによる服薬安全システムを評価した。"
+                "x": "Qure.aiは本日、胸部CT画像（CTs）で肺結節の評価と冠動脈石灰化の解析を行うAI「qCT Lung」と「qCT CAC」が、米国食品医薬品局（FDA）の510(k)認可を取得したと発表した。これによりQure.aiのFDA認可済み（FDA-cleared）所見は40件を超え、プラットフォームは肺・神経・心血管領域に広がり、米国での事業拡大は新たな段階に入る。"
               },
               {
                 "t": "p",
-                "x": "問題の検出は優れていたが、臨床的に複雑な症例を多く含めた評価サンプルで、問題と介入の組が完全に正しかったのは46.9%にとどまった。服薬知識の不足よりも文脈的推論の失敗が多かった。我々の分類体系と匿名化した症例は、安全な臨床導入に向けた大きな障壁を示している。"
+                "x": "qCT Lungは検出と診断（CADe/CADx）の両方で認可を受け、1回の判定で10項目の所見をカバーする。医師による4〜30 mmの肺結節の検出を支援し、性状、スピキュラ、石灰化によって特徴づけ、体積と直径の計測で定量化する。"
+              },
+              {
+                "t": "p",
+                "x": "qCT CACは、心臓専用のスキャンと通常の胸部CTスキャンの両方で、心臓の動脈へのカルシウム沈着を測定する。医師に全体のカルシウムスコアを示し、患者を四つのリスク群のいずれかに分類し、主要な心臓の動脈ごとにどれだけカルシウムがあるかを示す。"
+              },
+              {
+                "t": "p",
+                "x": "米国では毎年160万個を超える肺結節が見つかっているが、最大で半数はガイドラインが推奨する経過観察を受けていない。Qure.aiはケア調整ソフトウェア「qTrack」を通じて、経過観察と治療計画を支援する。Qure.aiは米国の250以上の拠点で、20を超える米国の医療システムと連携している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLM用药审查\n在NHS真实基层医疗中检验",
-          "body": "LLM善于发现问题，但问题与干预配对完全正确的比例仅为46.9%。",
-          "mini_headline": "LLM在NHS中审查用药",
+          "headline": "Qure.ai获FDA许可\n覆盖肺结节与钙化",
+          "body": "Qure.ai两款qCT产品获510(k)许可，FDA许可发现项超过40项。",
+          "mini_headline": "Qure.ai获两项FDA许可",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "大语言模型在基准测试中往往能达到临床医生水平，却很少用真实临床数据检验。我们在NHS基层医疗中评估了一套LLM用药安全系统。"
+                "x": "Qure.ai今日宣布，其用于胸部CT影像（CTs）肺结节评估和冠状动脉钙化分析的AI产品qCT Lung与qCT CAC获得美国食品药品监督管理局（FDA）510(k)许可。此次许可使Qure.ai获FDA许可（FDA-cleared）的发现项超过40项，平台覆盖范围扩展至肺部、神经和心血管诊疗，也标志着其美国扩张进入新阶段。"
               },
               {
                 "t": "p",
-                "x": "该系统的问题识别能力很强，但在一份侧重临床复杂病例的评估样本中，问题与干预配对完全正确的仅占46.9%。情境推理失误多于用药知识缺口。我们的分类体系和去标识化病例揭示了安全临床部署面临的重大障碍。"
+                "x": "qCT Lung同时获得检测和诊断（CADe/CADx）许可，单次判定即可涵盖10项发现。它可协助医生检测4至30 mm的肺结节，按质地、毛刺和钙化进行特征描述，并通过体积和直径测量进行量化。"
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC可在专用心脏扫描和常规胸部CT扫描上测量心脏动脉中的钙沉积。它为医生提供总体钙化评分，将患者归入四个风险组之一，并显示各主要心脏动脉中的钙含量。"
+              },
+              {
+                "t": "p",
+                "x": "美国每年发现的肺结节超过160万个，其中多达一半从未接受指南建议的随访。Qure.ai通过其护理协调软件qTrack支持随访和治疗规划。Qure.ai与美国超过20个医疗系统合作，覆盖美国250多个站点。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Prueban un LLM de medicación\nen la atención primaria del NHS",
-          "body": "El LLM detectó bien los problemas, pero solo acertó del todo el 46,9 % de los pares problema-intervención.",
-          "mini_headline": "Un LLM revisa fármacos en el NHS",
+          "headline": "Qure.ai suma dos autorizaciones\nde la FDA: nódulos y calcio",
+          "body": "Las autorizaciones 510(k) de qCT Lung y qCT CAC llevan a Qure.ai a superar los 40 hallazgos autorizados por la FDA.",
+          "mini_headline": "Qure.ai obtiene dos autorizaciones de la FDA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los grandes modelos de lenguaje suelen igualar el rendimiento de los clínicos en pruebas de referencia, pero rara vez se evalúan con datos clínicos reales. Evaluamos un sistema de seguridad de la medicación basado en un LLM en la atención primaria del NHS."
+                "x": "Qure.ai anunció hoy las autorizaciones 510(k) de la Administración de Alimentos y Medicamentos de EE. UU. (FDA) para qCT Lung y qCT CAC, su IA para la evaluación de nódulos pulmonares y el análisis del calcio en las arterias coronarias en CTs de tórax. Con ellas, Qure.ai supera los 40 hallazgos autorizados por la FDA (FDA-cleared), extiende su plataforma a la atención pulmonar, neurológica y cardiovascular, y abre una nueva fase en su expansión en EE. UU."
               },
               {
                 "t": "p",
-                "x": "La detección de problemas fue sólida, pero los pares problema-intervención totalmente correctos solo se dieron en el 46,9 % de una muestra de evaluación enriquecida en complejidad clínica. Predominaron los fallos de razonamiento contextual sobre las lagunas de conocimiento farmacológico. Nuestra taxonomía y las viñetas anonimizadas revelan obstáculos importantes para un despliegue clínico seguro."
+                "x": "qCT Lung está autorizado tanto para detección como para diagnóstico (CADe/CADx) y cubre 10 hallazgos en una sola decisión. Ayuda a los médicos a detectar nódulos pulmonares de 4 a 30 mm, a caracterizarlos por textura, espiculación y calcificación, y a cuantificarlos mediante mediciones de volumen y diámetro."
+              },
+              {
+                "t": "p",
+                "x": "qCT CAC mide la acumulación de calcio en las arterias del corazón tanto en exploraciones cardíacas específicas como en CT de tórax rutinarias. Ofrece a los médicos una puntuación global de calcio, clasifica a los pacientes en uno de cuatro grupos de riesgo y muestra cuánto calcio hay en cada una de las principales arterias del corazón."
+              },
+              {
+                "t": "p",
+                "x": "Cada año se identifican en EE. UU. más de 1,6 millones de nódulos pulmonares, y hasta la mitad nunca recibe el seguimiento que recomiendan las guías. Mediante qTrack, su software de coordinación asistencial, Qure.ai respalda el seguimiento y la planificación del tratamiento. Qure.ai trabaja con más de 20 sistemas de salud de EE. UU. en más de 250 centros del país."
               }
             ]
           }
@@ -829,195 +1079,165 @@
       }
     },
     {
-      "id": "memorial-incidental-nodule-ai",
+      "id": "nccn-guidelines-ai-search",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
-      "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
-      "mini_headline": "검진 밖 폐암 찾는 AI",
+      "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
+      "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
+      "mini_headline": "NCCN, AI 지침 검색 도입",
       "tool": "Medicine",
-      "source": "PR Newswire (Memorial Healthcare System)",
-      "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+      "source": "PR Newswire (NCCN)",
+      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-            "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
+            "t": "p",
+            "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
           },
           {
             "t": "p",
-            "x": "교통사고 뒤나 복통으로 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 보일 때가 있다. Memorial Healthcare System은 인공지능의 도움을 받아 이런 소견을 빠짐없이 찾고 추적한다."
+            "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
           },
           {
             "t": "p",
-            "x": "Memorial은 Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 뒤, 다른 의료 목적의 영상 검사에서 나온 폐결절을 검토·추적해 폐암 140건을 진단했다. 환자 절반은 일반 폐암 검진 대상이 아니었다. Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 이 결과를 발표했다."
+            "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
           },
           {
             "t": "p",
-            "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾고 추적하는 일을 돕는다. 소견은 의사와 진료팀이 검토하고, 환자에게 추가 영상 검사나 경과 관찰, 진단 검사가 필요한지도 이들이 판단한다. 폐암 진단은 AI가 하지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
+            "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI nodule program finds\nlung cancers outside screening",
-          "body": "Memorial Healthcare's AI nodule program found 140 lung cancers, half in patients who didn't qualify for screening.",
-          "mini_headline": "AI finds unscreened lung cancers",
+          "headline": "NCCN adds AI search\nto its cancer care guidelines",
+          "body": "NCCN added an AI chat to its Guidelines Navigator that answers only with content drawn from the NCCN Guidelines.",
+          "mini_headline": "NCCN adds AI guideline search",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Dr. Luis Raez, Medical Director and Chief Scientific Officer, Memorial Cancer Institute"
+                "t": "p",
+                "x": "The National Comprehensive Cancer Network (NCCN®) released the next evolution for NCCN Guidelines delivery: the NCCN Guidelines Navigator™ now includes the first AI chat tool that answers only with vetted information straight from the NCCN Guidelines®."
               },
               {
                 "t": "p",
-                "x": "A CT scan ordered after a car accident or for abdominal pain can also reveal a spot on the lung that may need further evaluation. At Memorial Healthcare System, artificial intelligence is helping make sure findings like these are identified and tracked."
+                "x": "The free tool now includes access to two AI chat sessions per month for all users, with expanded access for health care providers who hold a valid National Provider Identifier (NPI). A new NCCN Guidelines Navigator™ Plus AI subscription adds expanded AI access and continuing education credits."
               },
               {
                 "t": "p",
-                "x": "Since launching the Memorial Cancer Institute Incidental Pulmonary Nodule Program, Memorial has identified 140 lung cancer diagnoses through the review and follow-up of pulmonary nodules discovered during imaging performed for other medical reasons. Half of these patients would not have qualified for routine lung cancer screening. The findings were presented by Luis E. Raez, MD, at the 2026 World Conference on Lung Cancer in Seoul."
+                "x": "\"The AI chat provides answers only using content found directly in the NCCN Guidelines,\" explained Gary Weyhmuller, Executive Vice President/Chief Operating Officer, NCCN. Answers connect directly to the relevant node of information in the Navigator, including decision trees, principles, footnotes and references."
               },
               {
                 "t": "p",
-                "x": "Memorial's AI-supported system works with its electronic medical records to help identify and track findings from CT scans. Physicians and care teams review those findings and determine whether patients need additional imaging, monitoring or diagnostic testing. AI does not diagnose lung cancer."
-              },
-              {
-                "t": "p",
-                "x": "“Without a coordinated way to identify and track those findings, patients can fall through the cracks,” Raez said."
+                "x": "NCCN is also introducing a Model Context Protocol (MCP) Tool Set to connect NCCN content with external platforms, to power AI applications and other digital tools with reliable and transparent data."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
-          "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
-          "mini_headline": "검진 밖 폐암 찾는 AI",
+          "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
+          "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
+          "mini_headline": "NCCN, AI 지침 검색 도입",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
+                "t": "p",
+                "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
               },
               {
                 "t": "p",
-                "x": "교통사고 뒤나 복통으로 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 보일 때가 있다. Memorial Healthcare System은 인공지능의 도움을 받아 이런 소견을 빠짐없이 찾고 추적한다."
+                "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
               },
               {
                 "t": "p",
-                "x": "Memorial은 Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 뒤, 다른 의료 목적의 영상 검사에서 나온 폐결절을 검토·추적해 폐암 140건을 진단했다. 환자 절반은 일반 폐암 검진 대상이 아니었다. Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 이 결과를 발표했다."
+                "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
               },
               {
                 "t": "p",
-                "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾고 추적하는 일을 돕는다. 소견은 의사와 진료팀이 검토하고, 환자에게 추가 영상 검사나 경과 관찰, 진단 검사가 필요한지도 이들이 판단한다. 폐암 진단은 AI가 하지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
+                "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI結節プログラム、\n検診対象外の肺がん発見",
-          "body": "MemorialのAI結節プログラムは肺がん140例を見つけ、半数は検診対象外だった。",
-          "mini_headline": "AIが検診外の肺がんを発見",
+          "headline": "NCCN、がん診療指針に\nAI検索を導入",
+          "body": "NCCNは、NCCN指針の内容だけで答えるAIチャットをNavigatorに追加した。",
+          "mini_headline": "NCCN、AI指針検索を導入",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Memorial Cancer Institute メディカルディレクター兼最高科学責任者のLuis Raez医師"
+                "t": "p",
+                "x": "全米総合がんネットワーク（NCCN®）は、NCCN Guidelinesの提供方法を次の段階へ進めた。NCCN Guidelines Navigator™に、NCCN Guidelines®から直接引いた検証済みの情報だけで回答する初のAIチャットツールが加わった。"
               },
               {
                 "t": "p",
-                "x": "交通事故の後や腹痛で撮影したCTでも、追加の評価が必要な肺の影が見つかることがある。Memorial Healthcare Systemでは、こうした所見を確実に特定し追跡するために人工知能が役立っている。"
+                "x": "この無料ツールでは、すべての利用者が月2回のAIチャットセッションを使えるようになり、有効なNational Provider Identifier（NPI）を持つ医療提供者には利用枠が拡大される。新たなNCCN Guidelines Navigator™ Plus AIのサブスクリプションでは、AIの利用枠拡大と継続教育単位が加わる。"
               },
               {
                 "t": "p",
-                "x": "Memorial Cancer InstituteのIncidental Pulmonary Nodule Program(偶発肺結節プログラム)の開始以来、Memorialは他の医療目的で行われた画像検査で見つかった肺結節を検討・追跡し、140件の肺がん診断につなげた。これらの患者の半数は、通常の肺がん検診の対象外だった。この結果は、ソウルで開かれた2026年の世界肺がん会議でLuis E. Raez, MDが発表した。"
+                "x": "NCCNのエグゼクティブ・バイス・プレジデント兼最高執行責任者、Gary Weyhmuller氏は「AIチャットは、NCCN Guidelinesに直接記載された内容だけを使って回答する」と説明した。回答は、意思決定ツリー、原則、脚注、参考文献など、Navigator内の該当する情報ノードに直接つながる。"
               },
               {
                 "t": "p",
-                "x": "MemorialのAI支援(AI-supported)システムは電子カルテと連携し、CT検査の所見の特定と追跡を助ける。医師とケアチームが所見を確認し、追加の画像検査、経過観察、診断検査が必要かを判断する。AIが肺がんを診断するわけではない。"
-              },
-              {
-                "t": "p",
-                "x": "「こうした所見を特定し追跡する組織的な仕組みがなければ、患者が見落とされかねない」とRaezは述べた。"
+                "x": "NCCNはまた、NCCNのコンテンツを外部プラットフォームと接続するModel Context Protocol（MCP）Tool Setを導入し、信頼性と透明性のあるデータでAIアプリケーションやその他のデジタルツールを支える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI肺结节项目\n发现筛查之外的肺癌",
-          "body": "Memorial的AI结节项目发现140例肺癌，其中一半患者不符合筛查条件。",
-          "mini_headline": "AI发现筛查之外的肺癌",
+          "headline": "NCCN癌症诊疗指南\n新增AI搜索",
+          "body": "NCCN在Navigator中加入仅依据NCCN指南作答的AI聊天功能。",
+          "mini_headline": "NCCN指南新增AI搜索",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Memorial Cancer Institute医疗总监兼首席科学官Luis Raez博士"
+                "t": "p",
+                "x": "美国国家综合癌症网络（NCCN®）推出了NCCN指南交付方式的新进展：NCCN Guidelines Navigator™现已纳入首个AI聊天工具，仅使用直接来自NCCN Guidelines®的经审核信息作答。"
               },
               {
                 "t": "p",
-                "x": "因车祸或腹痛而做的CT扫描，也可能发现需要进一步评估的肺部阴影。在Memorial Healthcare System，人工智能正帮助确保这类发现得到识别和追踪。"
+                "x": "这款免费工具现在为所有用户每月提供两次AI聊天会话，持有有效National Provider Identifier（NPI）的医疗服务提供者可获得更多使用权限。新推出的NCCN Guidelines Navigator™ Plus AI订阅则增加了更多AI使用权限和继续教育学分。"
               },
               {
                 "t": "p",
-                "x": "自Memorial Cancer Institute偶发肺结节项目（Incidental Pulmonary Nodule Program）启动以来，Memorial通过审查和随访因其他医疗原因进行影像检查时发现的肺结节，确诊了140例肺癌。其中一半患者本不符合常规肺癌筛查条件。Luis E. Raez, MD在首尔举行的2026年世界肺癌大会上公布了这些结果。"
+                "x": "NCCN执行副总裁兼首席运营官Gary Weyhmuller解释说：“AI聊天仅使用NCCN指南中直接包含的内容提供答案。”答案会直接链接到Navigator中相关的信息节点，包括决策树、原则、脚注和参考文献。"
               },
               {
                 "t": "p",
-                "x": "Memorial的AI辅助（AI-supported）系统与电子病历协同，帮助识别和追踪CT扫描中的发现。医生和护理团队审阅这些发现，判断患者是否需要进一步影像检查、监测或诊断检测。AI并不诊断肺癌。"
-              },
-              {
-                "t": "p",
-                "x": "“如果没有协调一致的方法来识别和追踪这些发现，患者就可能被遗漏。”Raez说。"
+                "x": "NCCN还推出了Model Context Protocol（MCP）Tool Set，将NCCN内容与外部平台连接，以可靠、透明的数据为AI应用及其他数字工具提供支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un programa con IA halla cáncer\nde pulmón fuera del cribado",
-          "body": "El programa de nódulos con IA de Memorial halló 140 cánceres de pulmón, la mitad en pacientes no aptos para cribado.",
-          "mini_headline": "La IA halla cánceres de pulmón no cribados",
+          "headline": "La NCCN añade búsqueda con IA\na sus guías oncológicas",
+          "body": "La NCCN añadió a su Guidelines Navigator un chat de IA que responde solo con contenido de las NCCN Guidelines.",
+          "mini_headline": "La NCCN añade búsqueda con IA a sus guías",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Dr. Luis Raez, director médico y director científico del Memorial Cancer Institute"
+                "t": "p",
+                "x": "La National Comprehensive Cancer Network (NCCN®) presentó la siguiente evolución en la difusión de las NCCN Guidelines: el NCCN Guidelines Navigator™ incluye ahora la primera herramienta de chat con IA que responde únicamente con información verificada procedente directamente de las NCCN Guidelines®."
               },
               {
                 "t": "p",
-                "x": "Una tomografía (CT) pedida tras un accidente de tráfico o por dolor abdominal también puede revelar una mancha en el pulmón que quizá requiera más evaluación. En Memorial Healthcare System, la inteligencia artificial ayuda a garantizar que estos hallazgos se identifiquen y se sigan."
+                "x": "La herramienta gratuita incluye ahora dos sesiones de chat con IA al mes para todos los usuarios, con acceso ampliado para los profesionales sanitarios que tengan un National Provider Identifier (NPI) válido. Una nueva suscripción, NCCN Guidelines Navigator™ Plus AI, añade más acceso a la IA y créditos de formación continua."
               },
               {
                 "t": "p",
-                "x": "Desde el lanzamiento del Incidental Pulmonary Nodule Program del Memorial Cancer Institute, Memorial ha identificado 140 diagnósticos de cáncer de pulmón mediante la revisión y el seguimiento de nódulos pulmonares hallados en pruebas de imagen realizadas por otros motivos médicos. La mitad de estos pacientes no habría cumplido los requisitos para el cribado habitual de cáncer de pulmón. Luis E. Raez, MD, presentó los resultados en la World Conference on Lung Cancer 2026, celebrada en Seúl."
+                "x": "\"El chat con IA ofrece respuestas usando únicamente contenido que figura directamente en las NCCN Guidelines\", explicó Gary Weyhmuller, vicepresidente ejecutivo y director de operaciones de la NCCN. Las respuestas enlazan directamente con el nodo de información correspondiente en el Navigator, incluidos árboles de decisión, principios, notas al pie y referencias."
               },
               {
                 "t": "p",
-                "x": "El sistema con apoyo de IA (AI-supported) de Memorial funciona con su historia clínica electrónica para ayudar a identificar y seguir los hallazgos de las CT. Los médicos y los equipos asistenciales revisan esos hallazgos y deciden si los pacientes necesitan más pruebas de imagen, seguimiento o pruebas diagnósticas. La IA no diagnostica el cáncer de pulmón."
-              },
-              {
-                "t": "p",
-                "x": "«Sin una forma coordinada de identificar y seguir esos hallazgos, los pacientes pueden quedar desatendidos», dijo Raez."
+                "x": "La NCCN también presenta un Model Context Protocol (MCP) Tool Set para conectar el contenido de la NCCN con plataformas externas e impulsar aplicaciones de IA y otras herramientas digitales con datos fiables y transparentes."
               }
             ]
           }
@@ -1025,125 +1245,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 결절 프로그램,\n검진 대상 밖 폐암 발견",
-          "body": "메모리얼 AI 결절 프로그램이 찾은 폐암 140건 중 절반은 검진 대상 밖이었다.",
-          "mini_headline": "검진 밖 폐암 찾는 AI",
+          "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
+          "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
+          "mini_headline": "NCCN, AI 지침 검색 도입",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Dr. Luis Raez, Memorial Cancer Institute 의료 책임자 겸 최고과학책임자"
+                "t": "p",
+                "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식의 다음 단계를 내놓았다. NCCN Guidelines Navigator™에 NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답하는 첫 AI 채팅 도구가 들어갔다."
               },
               {
                 "t": "p",
-                "x": "교통사고 뒤나 복통 때문에 찍은 CT에서도 추가 평가가 필요할 수 있는 폐의 작은 음영이 드러날 수 있다. Memorial Healthcare System에서는 인공지능이 이런 소견을 빠짐없이 찾아 추적하도록 돕고 있다."
+                "x": "이 무료 도구는 이제 모든 사용자에게 월 2회의 AI 채팅 세션을 제공하며, 유효한 National Provider Identifier(NPI)를 가진 의료 제공자에게는 이용 범위를 넓혀 준다. 새 NCCN Guidelines Navigator™ Plus AI 구독은 확대된 AI 이용과 보수교육 학점을 더한다."
               },
               {
                 "t": "p",
-                "x": "Memorial Cancer Institute 우연 폐결절 프로그램(Incidental Pulmonary Nodule Program)을 시작한 이후, Memorial은 다른 의료 목적으로 시행한 영상 검사에서 발견된 폐결절을 검토하고 추적해 폐암 140건을 진단했다. 이 환자의 절반은 일반 폐암 검진 대상에 해당하지 않았다. 이 결과는 Luis E. Raez, MD가 서울에서 열린 2026 세계폐암학회(World Conference on Lung Cancer)에서 발표했다."
+                "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
               },
               {
                 "t": "p",
-                "x": "Memorial의 AI 지원(AI-supported) 시스템은 전자의무기록과 연동해 CT 소견을 찾아내고 추적하도록 돕는다. 의사와 진료팀이 이 소견을 검토해 환자에게 추가 영상 검사, 경과 관찰, 진단 검사가 필요한지 판단한다. AI가 폐암을 진단하지는 않는다."
-              },
-              {
-                "t": "p",
-                "x": "“이런 소견을 찾아 추적하는 체계적인 방법이 없으면 환자가 관리에서 누락될 수 있습니다.” Raez의 말이다."
+                "x": "NCCN은 또한 NCCN 콘텐츠를 외부 플랫폼과 연결하는 Model Context Protocol(MCP) Tool Set을 선보여, 신뢰할 수 있고 투명한 데이터로 AI 애플리케이션과 기타 디지털 도구를 뒷받침한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI結節プログラム、\n検診対象外の肺がん発見",
-          "body": "MemorialのAI結節プログラムは肺がん140例を見つけ、半数は検診対象外だった。",
-          "mini_headline": "AIが検診外の肺がんを発見",
+          "headline": "NCCN、がん診療指針に\nAI検索を導入",
+          "body": "NCCNは、NCCN指針の内容だけで答えるAIチャットをNavigatorに追加した。",
+          "mini_headline": "NCCN、AI指針検索を導入",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Memorial Cancer Institute メディカルディレクター兼最高科学責任者のLuis Raez医師"
+                "t": "p",
+                "x": "全米総合がんネットワーク（NCCN®）は、NCCN Guidelinesの提供方法を次の段階へ進めた。NCCN Guidelines Navigator™に、NCCN Guidelines®から直接引いた検証済みの情報だけで回答する初のAIチャットツールが加わった。"
               },
               {
                 "t": "p",
-                "x": "交通事故の後や腹痛で撮影したCTでも、追加の評価が必要な肺の影が見つかることがある。Memorial Healthcare Systemでは、こうした所見を確実に特定し追跡するために人工知能が役立っている。"
+                "x": "この無料ツールでは、すべての利用者が月2回のAIチャットセッションを使えるようになり、有効なNational Provider Identifier（NPI）を持つ医療提供者には利用枠が拡大される。新たなNCCN Guidelines Navigator™ Plus AIのサブスクリプションでは、AIの利用枠拡大と継続教育単位が加わる。"
               },
               {
                 "t": "p",
-                "x": "Memorial Cancer InstituteのIncidental Pulmonary Nodule Program(偶発肺結節プログラム)の開始以来、Memorialは他の医療目的で行われた画像検査で見つかった肺結節を検討・追跡し、140件の肺がん診断につなげた。これらの患者の半数は、通常の肺がん検診の対象外だった。この結果は、ソウルで開かれた2026年の世界肺がん会議でLuis E. Raez, MDが発表した。"
+                "x": "NCCNのエグゼクティブ・バイス・プレジデント兼最高執行責任者、Gary Weyhmuller氏は「AIチャットは、NCCN Guidelinesに直接記載された内容だけを使って回答する」と説明した。回答は、意思決定ツリー、原則、脚注、参考文献など、Navigator内の該当する情報ノードに直接つながる。"
               },
               {
                 "t": "p",
-                "x": "MemorialのAI支援(AI-supported)システムは電子カルテと連携し、CT検査の所見の特定と追跡を助ける。医師とケアチームが所見を確認し、追加の画像検査、経過観察、診断検査が必要かを判断する。AIが肺がんを診断するわけではない。"
-              },
-              {
-                "t": "p",
-                "x": "「こうした所見を特定し追跡する組織的な仕組みがなければ、患者が見落とされかねない」とRaezは述べた。"
+                "x": "NCCNはまた、NCCNのコンテンツを外部プラットフォームと接続するModel Context Protocol（MCP）Tool Setを導入し、信頼性と透明性のあるデータでAIアプリケーションやその他のデジタルツールを支える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI肺结节项目\n发现筛查之外的肺癌",
-          "body": "Memorial的AI结节项目发现140例肺癌，其中一半患者不符合筛查条件。",
-          "mini_headline": "AI发现筛查之外的肺癌",
+          "headline": "NCCN癌症诊疗指南\n新增AI搜索",
+          "body": "NCCN在Navigator中加入仅依据NCCN指南作答的AI聊天功能。",
+          "mini_headline": "NCCN指南新增AI搜索",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Memorial Cancer Institute医疗总监兼首席科学官Luis Raez博士"
+                "t": "p",
+                "x": "美国国家综合癌症网络（NCCN®）推出了NCCN指南交付方式的新进展：NCCN Guidelines Navigator™现已纳入首个AI聊天工具，仅使用直接来自NCCN Guidelines®的经审核信息作答。"
               },
               {
                 "t": "p",
-                "x": "因车祸或腹痛而做的CT扫描，也可能发现需要进一步评估的肺部阴影。在Memorial Healthcare System，人工智能正帮助确保这类发现得到识别和追踪。"
+                "x": "这款免费工具现在为所有用户每月提供两次AI聊天会话，持有有效National Provider Identifier（NPI）的医疗服务提供者可获得更多使用权限。新推出的NCCN Guidelines Navigator™ Plus AI订阅则增加了更多AI使用权限和继续教育学分。"
               },
               {
                 "t": "p",
-                "x": "自Memorial Cancer Institute偶发肺结节项目（Incidental Pulmonary Nodule Program）启动以来，Memorial通过审查和随访因其他医疗原因进行影像检查时发现的肺结节，确诊了140例肺癌。其中一半患者本不符合常规肺癌筛查条件。Luis E. Raez, MD在首尔举行的2026年世界肺癌大会上公布了这些结果。"
+                "x": "NCCN执行副总裁兼首席运营官Gary Weyhmuller解释说：“AI聊天仅使用NCCN指南中直接包含的内容提供答案。”答案会直接链接到Navigator中相关的信息节点，包括决策树、原则、脚注和参考文献。"
               },
               {
                 "t": "p",
-                "x": "Memorial的AI辅助（AI-supported）系统与电子病历协同，帮助识别和追踪CT扫描中的发现。医生和护理团队审阅这些发现，判断患者是否需要进一步影像检查、监测或诊断检测。AI并不诊断肺癌。"
-              },
-              {
-                "t": "p",
-                "x": "“如果没有协调一致的方法来识别和追踪这些发现，患者就可能被遗漏。”Raez说。"
+                "x": "NCCN还推出了Model Context Protocol（MCP）Tool Set，将NCCN内容与外部平台连接，以可靠、透明的数据为AI应用及其他数字工具提供支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un programa con IA halla cáncer\nde pulmón fuera del cribado",
-          "body": "El programa de nódulos con IA de Memorial halló 140 cánceres de pulmón, la mitad en pacientes no aptos para cribado.",
-          "mini_headline": "La IA halla cánceres de pulmón no cribados",
+          "headline": "La NCCN añade búsqueda con IA\na sus guías oncológicas",
+          "body": "La NCCN añadió a su Guidelines Navigator un chat de IA que responde solo con contenido de las NCCN Guidelines.",
+          "mini_headline": "La NCCN añade búsqueda con IA a sus guías",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmx.prnewswire.com/media/MS2045651/Dr-Luis-Raez-Medical-Director-and-Chief-Scientific-Officer-Memorial-Cancer-Institute.jpg?id=OA3108491&p=facebook",
-                "cap": "Dr. Luis Raez, director médico y director científico del Memorial Cancer Institute"
+                "t": "p",
+                "x": "La National Comprehensive Cancer Network (NCCN®) presentó la siguiente evolución en la difusión de las NCCN Guidelines: el NCCN Guidelines Navigator™ incluye ahora la primera herramienta de chat con IA que responde únicamente con información verificada procedente directamente de las NCCN Guidelines®."
               },
               {
                 "t": "p",
-                "x": "Una tomografía (CT) pedida tras un accidente de tráfico o por dolor abdominal también puede revelar una mancha en el pulmón que quizá requiera más evaluación. En Memorial Healthcare System, la inteligencia artificial ayuda a garantizar que estos hallazgos se identifiquen y se sigan."
+                "x": "La herramienta gratuita incluye ahora dos sesiones de chat con IA al mes para todos los usuarios, con acceso ampliado para los profesionales sanitarios que tengan un National Provider Identifier (NPI) válido. Una nueva suscripción, NCCN Guidelines Navigator™ Plus AI, añade más acceso a la IA y créditos de formación continua."
               },
               {
                 "t": "p",
-                "x": "Desde el lanzamiento del Incidental Pulmonary Nodule Program del Memorial Cancer Institute, Memorial ha identificado 140 diagnósticos de cáncer de pulmón mediante la revisión y el seguimiento de nódulos pulmonares hallados en pruebas de imagen realizadas por otros motivos médicos. La mitad de estos pacientes no habría cumplido los requisitos para el cribado habitual de cáncer de pulmón. Luis E. Raez, MD, presentó los resultados en la World Conference on Lung Cancer 2026, celebrada en Seúl."
+                "x": "\"El chat con IA ofrece respuestas usando únicamente contenido que figura directamente en las NCCN Guidelines\", explicó Gary Weyhmuller, vicepresidente ejecutivo y director de operaciones de la NCCN. Las respuestas enlazan directamente con el nodo de información correspondiente en el Navigator, incluidos árboles de decisión, principios, notas al pie y referencias."
               },
               {
                 "t": "p",
-                "x": "El sistema con apoyo de IA (AI-supported) de Memorial funciona con su historia clínica electrónica para ayudar a identificar y seguir los hallazgos de las CT. Los médicos y los equipos asistenciales revisan esos hallazgos y deciden si los pacientes necesitan más pruebas de imagen, seguimiento o pruebas diagnósticas. La IA no diagnostica el cáncer de pulmón."
-              },
-              {
-                "t": "p",
-                "x": "«Sin una forma coordinada de identificar y seguir esos hallazgos, los pacientes pueden quedar desatendidos», dijo Raez."
+                "x": "La NCCN también presenta un Model Context Protocol (MCP) Tool Set para conectar el contenido de la NCCN con plataformas externas e impulsar aplicaciones de IA y otras herramientas digitales con datos fiables y transparentes."
               }
             ]
           }
@@ -1151,195 +1351,195 @@
       }
     },
     {
-      "id": "medicine-duly-body-shape-risk",
+      "id": "carrot-good-answers-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
-      "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
-      "mini_headline": "체형으로 질병 위험 예측",
+      "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
+      "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
+      "mini_headline": "Carrot, 임신 AI 에이전트",
       "tool": "Medicine",
-      "source": "AuntMinnie",
-      "url": "https://www.auntminnie.com/home/article/16542579/rsna-ai-predicts-disease-risk-from-3d-body-shape-alone",
+      "source": "MedCity News",
+      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "AI 모델이 복부의 3D 표면 형태 측정값만 보고 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다는 연구가 나왔다. 일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표했다."
-          },
-          {
-            "t": "p",
-            "x": "연구진은 환자 18,701명의 복부 CT 23,479건에서 환자별 외부 체표면 메시를 뽑아내고, 스캔마다 165개 기하학적 특징을 다중 작업 신경망에 넣었다. 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 썼다."
-          },
-          {
             "t": "img",
-            "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-            "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
+            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+            "cap": "사진: Knape, Getty Images"
           },
           {
             "t": "p",
-            "x": "CT 바이오마커 예측에서는 체표면 형태만 쓴 쪽이 인구통계 정보만 쓴 쪽보다 앞섰다(평균 r = 0.736 대 0.497). 형태만으로 낸 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787이었다."
+            "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
           },
           {
             "t": "p",
-            "x": "연구진은 3D 센서를 단 스마트폰 시제품도 만들었다. 다음 단계는 같은 환자의 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
+            "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+          },
+          {
+            "t": "p",
+            "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI reads disease risk\nfrom 3D body shape alone",
-          "body": "A model using only body-surface geometry predicted 13 disease risks, externally validated on 24,913 CT scans.",
-          "mini_headline": "Body shape predicts disease risk",
+          "headline": "Carrot launches an AI agent\nfor pregnancy and postpartum",
+          "body": "Carrot's Good Answers agent finds and grades clinical evidence to answer pregnancy and postpartum questions.",
+          "mini_headline": "Carrot's AI pregnancy agent",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "An AI model can estimate a person's risk for heart failure, kidney disease, hypertension and other conditions using only measurements from the 3D surface shape of the abdomen, according to a study presented November 30 at the RSNA annual meeting by researchers from Duly Health and Care in Illinois and partner institutions."
-              },
-              {
-                "t": "p",
-                "x": "The researchers gathered 23,479 abdominal CT scans from 18,701 patients, extracted each patient's external body surface mesh and fed 165 geometric features per scan into a multi-task neural network. It predicted 10 CT-derived biomarkers and 13 disease probabilities with no age or sex input. External validation used 24,913 independent scans from the Merlin Abdominal CT Dataset at Stanford University."
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "Five 3D body surface renderings reconstructed from abdominal CT, ordered by total body fat. Ayis Pyrros, MD, and RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "Photo credit: Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "Body surface geometry alone outperformed demographics alone in predicting CT biomarkers (mean r = 0.736 versus 0.497). Using shape only, AUROC reached 0.951 for visceral obesity, 0.801 for mortality risk, 0.799 for heart failure and 0.787 for chronic kidney disease."
+                "x": "Carrot, a fertility and family care platform, launched a new AI agent called Good Answers on Tuesday. It's a conversational AI companion for maternal health and a new capability of Carrot Intelligence, the company's AI platform."
               },
               {
                 "t": "p",
-                "x": "The researchers have built a smartphone prototype using a 3D sensor; the next step is a prospective study comparing smartphone scans with CT measurements in the same patients."
+                "x": "The AI agent allows users to ask health-related questions and provides answers based on clinical practice guidelines and peer-reviewed research. Each answer includes an evidence-strength label indicating how strong the underlying research is, along with supporting citations and an explanation of the limitations or gaps in the available research. The agent does not cite blogs or online forums as sources."
+              },
+              {
+                "t": "p",
+                "x": "If a mother asks a more urgent question, like what to do if they haven't felt the baby move in over 24 hours, Good Answers will prompt the mother to seek more immediate care."
+              },
+              {
+                "t": "p",
+                "x": "Early data on Good Answers shows that 59% of questions happened outside of normal business hours and 34% of users leveraged the AI agent to add important health questions for discussion for their next OB/GYN appointment. Carrot plans to expand to other areas in the future, including fertility and menopause."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
-          "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
-          "mini_headline": "체형으로 질병 위험 예측",
+          "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
+          "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
+          "mini_headline": "Carrot, 임신 AI 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI 모델이 복부의 3D 표면 형태 측정값만 보고 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다는 연구가 나왔다. 일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표했다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 환자 18,701명의 복부 CT 23,479건에서 환자별 외부 체표면 메시를 뽑아내고, 스캔마다 165개 기하학적 특징을 다중 작업 신경망에 넣었다. 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 썼다."
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "사진: Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "CT 바이오마커 예측에서는 체표면 형태만 쓴 쪽이 인구통계 정보만 쓴 쪽보다 앞섰다(평균 r = 0.736 대 0.497). 형태만으로 낸 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787이었다."
+                "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
               },
               {
                 "t": "p",
-                "x": "연구진은 3D 센서를 단 스마트폰 시제품도 만들었다. 다음 단계는 같은 환자의 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
+                "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+              },
+              {
+                "t": "p",
+                "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "3D体形だけで\nAIが病気リスクを読む",
-          "body": "体表面形状だけのモデルが13疾患のリスクを予測し、CT 24,913件で外部検証された。",
-          "mini_headline": "体形から病気リスクを予測",
+          "headline": "Carrot、妊娠・産後の\nAIエージェント投入",
+          "body": "Good Answersは臨床エビデンスを探して格付けし、妊娠・産後の質問に答える。",
+          "mini_headline": "Carrot、妊娠向けAIエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "イリノイ州のDuly Health and Careと提携機関の研究者が11月30日にRSNA年次総会で発表した研究によると、AIモデルは腹部の3D表面形状の測定値だけで、心不全、腎疾患、高血圧などのリスクを推定できる。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らは18,701人の患者から腹部CT 23,479件を集め、各患者の体表面メッシュを抽出し、1スキャンあたり165の幾何学的特徴をマルチタスクのニューラルネットワークに入力した。モデルは年齢や性別の入力なしに、CT由来(CT-derived)のバイオマーカー10種と13疾患の確率を予測した。外部検証には、Stanford UniversityのMerlin Abdominal CT Datasetから得た独立した24,913件のスキャンを用いた。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "腹部CTから再構成した五つの3D体表面レンダリング。総体脂肪量の順に並べている。Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "写真：Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "CTバイオマーカーの予測では、体表面形状のみの方が人口統計情報のみより優れていた(平均r = 0.736対0.497)。形状だけでAUROCは内臓肥満で0.951、死亡リスクで0.801、心不全で0.799、慢性腎臓病で0.787に達した。"
+                "x": "不妊治療・家族支援プラットフォームのCarrotは火曜日、新たなAIエージェント「Good Answers」を公開した。母体の健康に向けた対話型AIコンパニオンで、同社のAIプラットフォーム「Carrot Intelligence」の新機能である。"
               },
               {
                 "t": "p",
-                "x": "研究者らは3Dセンサーを使ったスマートフォンの試作機を作っており、次の段階は同じ患者でスマートフォンのスキャンとCT測定を比較する前向き研究となる。"
+                "x": "このAIエージェントは、利用者が健康に関する質問をすると、診療ガイドラインと査読済み研究に基づいて回答する。各回答には、根拠となる研究の強さを示すエビデンス強度ラベルに加え、裏付けとなる引用と、既存研究の限界や空白についての説明が付く。ブログやオンラインフォーラムは情報源として引用しない。"
+              },
+              {
+                "t": "p",
+                "x": "24時間以上胎動を感じていない場合どうすべきかといった、より緊急性の高い質問を母親がすると、Good Answersはすぐに受診するよう促す。"
+              },
+              {
+                "t": "p",
+                "x": "Good Answersの初期データでは、質問の59%が通常の営業時間外に寄せられ、利用者の34%がこのAIエージェントを使って次回のOB/GYN受診で相談したい重要な健康上の質問を追加していた。Carrotは今後、不妊治療や更年期など他の領域にも広げる計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI仅凭3D体形\n读出疾病风险",
-          "body": "仅用体表几何形状的模型预测了13种疾病风险，并在24,913例CT上完成外部验证。",
-          "mini_headline": "体形可预测疾病风险",
+          "headline": "Carrot推出孕产期\nAI智能体",
+          "body": "Carrot的Good Answers智能体检索并评级临床证据，解答孕期与产后问题。",
+          "mini_headline": "Carrot推出孕产AI智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "伊利诺伊州Duly Health and Care及合作机构的研究人员于11月30日在RSNA年会上发表的研究显示，一个AI模型仅凭腹部3D表面形状的测量数据，就能估算一个人罹患心力衰竭、肾病、高血压等疾病的风险。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员收集了18,701名患者的23,479份腹部CT扫描，提取每位患者的体表网格，并将每次扫描的165项几何特征输入多任务神经网络。该模型在不输入年龄和性别的情况下，预测了10项源自CT（CT-derived）的生物标志物和13种疾病概率。外部验证使用了Stanford University的Merlin Abdominal CT Dataset中的24,913份独立扫描。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "由腹部CT重建的五个3D体表渲染图，按全身脂肪总量排序。Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "图片来源：Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "在预测CT生物标志物方面，仅用体表几何形状优于仅用人口统计学信息（平均r = 0.736对0.497）。仅凭形状，AUROC在内脏肥胖上达到0.951，死亡风险0.801，心力衰竭0.799，慢性肾病0.787。"
+                "x": "生育与家庭护理平台Carrot于周二推出名为Good Answers的全新AI智能体。这是一款面向孕产妇健康的对话式AI伙伴，也是该公司AI平台Carrot Intelligence的一项新功能。"
               },
               {
                 "t": "p",
-                "x": "研究人员已用3D传感器制作了智能手机原型，下一步将开展前瞻性研究，在同一批患者中比较智能手机扫描与CT测量结果。"
+                "x": "用户可以向这款AI智能体提出健康相关问题，它会依据临床实践指南和同行评审研究作答。每个答案都附有证据强度标签，说明所依据研究的可靠程度，同时提供支持性引文，并说明现有研究的局限或空白。该智能体不会引用博客或网络论坛作为来源。"
+              },
+              {
+                "t": "p",
+                "x": "如果母亲提出更紧急的问题，例如超过24小时未感到胎动该怎么办，Good Answers会提示她尽快就医。"
+              },
+              {
+                "t": "p",
+                "x": "Good Answers的早期数据显示，59%的提问发生在正常工作时间之外，34%的用户借助该AI智能体添加了要在下次OB/GYN就诊时讨论的重要健康问题。Carrot计划未来扩展到生育和更年期等其他领域。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA lee el riesgo de enfermar\nsolo con la forma 3D del cuerpo",
-          "body": "Un modelo que solo usa la forma corporal predijo el riesgo de 13 enfermedades y se validó con 24.913 TC externas.",
-          "mini_headline": "La forma del cuerpo predice riesgos de salud",
+          "headline": "Carrot lanza un agente de IA\npara embarazo y posparto",
+          "body": "El agente Good Answers de Carrot busca y califica evidencia clínica para responder dudas sobre embarazo y posparto.",
+          "mini_headline": "El agente de IA de Carrot para el embarazo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Un modelo de IA puede estimar el riesgo de una persona de sufrir insuficiencia cardíaca, enfermedad renal, hipertensión y otras afecciones usando solo mediciones de la forma de la superficie 3D del abdomen, según un estudio presentado el 30 de noviembre en la reunión anual de la RSNA por investigadores de Duly Health and Care, en Illinois, y de instituciones asociadas."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores reunieron 23.479 TC abdominales de 18.701 pacientes, extrajeron la malla de la superficie corporal externa de cada paciente e introdujeron 165 características geométricas por estudio en una red neuronal multitarea. El modelo predijo 10 biomarcadores derivados de la CT (CT-derived) y 13 probabilidades de enfermedad sin datos de edad ni sexo. La validación externa usó 24.913 estudios independientes del Merlin Abdominal CT Dataset de la Stanford University."
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "Cinco representaciones 3D de la superficie corporal reconstruidas a partir de TC abdominales, ordenadas por grasa corporal total. Ayis Pyrros, MD, y RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "Foto: Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "La geometría de la superficie corporal por sí sola superó a los datos demográficos por sí solos en la predicción de biomarcadores de TC (r media = 0,736 frente a 0,497). Con solo la forma, el AUROC alcanzó 0,951 en obesidad visceral, 0,801 en riesgo de mortalidad, 0,799 en insuficiencia cardíaca y 0,787 en enfermedad renal crónica."
+                "x": "Carrot, una plataforma de fertilidad y cuidado familiar, lanzó el martes un nuevo agente de IA llamado Good Answers. Se trata de un acompañante conversacional de IA para la salud materna y de una nueva capacidad de Carrot Intelligence, la plataforma de IA de la empresa."
               },
               {
                 "t": "p",
-                "x": "Los investigadores han creado un prototipo para smartphone con un sensor 3D; el siguiente paso es un estudio prospectivo que compare los escaneos con smartphone y las mediciones de TC en los mismos pacientes."
+                "x": "El agente de IA permite a los usuarios hacer preguntas relacionadas con la salud y ofrece respuestas basadas en guías de práctica clínica e investigación revisada por pares. Cada respuesta incluye una etiqueta de solidez de la evidencia que indica qué tan sólida es la investigación de base, junto con citas de respaldo y una explicación de las limitaciones o lagunas de la investigación disponible. El agente no cita blogs ni foros en línea como fuentes."
+              },
+              {
+                "t": "p",
+                "x": "Si una madre hace una pregunta más urgente, como qué hacer si no ha sentido moverse al bebé en más de 24 horas, Good Answers le indicará que busque atención inmediata."
+              },
+              {
+                "t": "p",
+                "x": "Los primeros datos de Good Answers muestran que el 59% de las preguntas se hicieron fuera del horario laboral habitual y que el 34% de los usuarios utilizó el agente de IA para añadir preguntas de salud importantes que tratar en su próxima cita de OB/GYN. Carrot prevé ampliar el servicio a otras áreas en el futuro, como la fertilidad y la menopausia."
               }
             ]
           }
@@ -1347,125 +1547,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI, 3D 체형만으로\n질병 위험 읽어낸다",
-          "body": "체형만 본 모델이 13개 질병 위험을 예측했고 CT 24,913건에서 검증됐다.",
-          "mini_headline": "체형으로 질병 위험 예측",
+          "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
+          "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
+          "mini_headline": "Carrot, 임신 AI 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "일리노이주 Duly Health and Care와 협력 기관 연구진이 11월 30일 RSNA 연례 학술대회에서 발표한 연구에 따르면, AI 모델은 복부의 3D 표면 형태 측정값만으로 심부전, 신장 질환, 고혈압 등의 위험을 추정할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 환자 18,701명의 복부 CT 23,479건을 모아 각 환자의 외부 체표면 메시를 추출하고, 스캔당 165개의 기하학적 특징을 다중 작업 신경망에 입력했다. 이 모델은 나이나 성별 정보 없이 CT 유래(CT-derived) 바이오마커 10개와 질병 13종의 확률을 예측했다. 외부 검증에는 Stanford University의 Merlin Abdominal CT Dataset에서 가져온 독립 스캔 24,913건을 사용했다."
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "복부 CT로 재구성한 3D 체표면 렌더링 다섯 개를 총 체지방 순으로 배열했다. Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "사진: Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "CT 바이오마커 예측에서 체표면 형태만 쓴 경우가 인구통계 정보만 쓴 경우보다 나았다(평균 r = 0.736 대 0.497). 형태만으로 AUROC는 내장 비만 0.951, 사망 위험 0.801, 심부전 0.799, 만성 신장 질환 0.787에 이르렀다."
+                "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 위한 대화형 AI 동반자로, 회사의 AI 플랫폼 Carrot Intelligence에 새로 더해진 기능이다."
               },
               {
                 "t": "p",
-                "x": "연구진은 3D 센서를 쓴 스마트폰 시제품을 만들었으며, 다음 단계는 같은 환자에서 스마트폰 스캔과 CT 측정값을 비교하는 전향적 연구다."
+                "x": "이 AI 에이전트는 사용자가 건강 관련 질문을 하면 임상 진료 지침과 동료 심사 연구를 바탕으로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 보여 주는 근거 강도 라벨과 뒷받침 인용, 그리고 기존 연구의 한계나 공백에 대한 설명이 붙는다. 블로그나 온라인 포럼은 출처로 인용하지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문을 하면, Good Answers는 바로 진료를 받도록 안내한다."
+              },
+              {
+                "t": "p",
+                "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 외에 나왔고, 사용자의 34%는 이 AI 에이전트를 활용해 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "3D体形だけで\nAIが病気リスクを読む",
-          "body": "体表面形状だけのモデルが13疾患のリスクを予測し、CT 24,913件で外部検証された。",
-          "mini_headline": "体形から病気リスクを予測",
+          "headline": "Carrot、妊娠・産後の\nAIエージェント投入",
+          "body": "Good Answersは臨床エビデンスを探して格付けし、妊娠・産後の質問に答える。",
+          "mini_headline": "Carrot、妊娠向けAIエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "イリノイ州のDuly Health and Careと提携機関の研究者が11月30日にRSNA年次総会で発表した研究によると、AIモデルは腹部の3D表面形状の測定値だけで、心不全、腎疾患、高血圧などのリスクを推定できる。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らは18,701人の患者から腹部CT 23,479件を集め、各患者の体表面メッシュを抽出し、1スキャンあたり165の幾何学的特徴をマルチタスクのニューラルネットワークに入力した。モデルは年齢や性別の入力なしに、CT由来(CT-derived)のバイオマーカー10種と13疾患の確率を予測した。外部検証には、Stanford UniversityのMerlin Abdominal CT Datasetから得た独立した24,913件のスキャンを用いた。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "腹部CTから再構成した五つの3D体表面レンダリング。総体脂肪量の順に並べている。Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "写真：Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "CTバイオマーカーの予測では、体表面形状のみの方が人口統計情報のみより優れていた(平均r = 0.736対0.497)。形状だけでAUROCは内臓肥満で0.951、死亡リスクで0.801、心不全で0.799、慢性腎臓病で0.787に達した。"
+                "x": "不妊治療・家族支援プラットフォームのCarrotは火曜日、新たなAIエージェント「Good Answers」を公開した。母体の健康に向けた対話型AIコンパニオンで、同社のAIプラットフォーム「Carrot Intelligence」の新機能である。"
               },
               {
                 "t": "p",
-                "x": "研究者らは3Dセンサーを使ったスマートフォンの試作機を作っており、次の段階は同じ患者でスマートフォンのスキャンとCT測定を比較する前向き研究となる。"
+                "x": "このAIエージェントは、利用者が健康に関する質問をすると、診療ガイドラインと査読済み研究に基づいて回答する。各回答には、根拠となる研究の強さを示すエビデンス強度ラベルに加え、裏付けとなる引用と、既存研究の限界や空白についての説明が付く。ブログやオンラインフォーラムは情報源として引用しない。"
+              },
+              {
+                "t": "p",
+                "x": "24時間以上胎動を感じていない場合どうすべきかといった、より緊急性の高い質問を母親がすると、Good Answersはすぐに受診するよう促す。"
+              },
+              {
+                "t": "p",
+                "x": "Good Answersの初期データでは、質問の59%が通常の営業時間外に寄せられ、利用者の34%がこのAIエージェントを使って次回のOB/GYN受診で相談したい重要な健康上の質問を追加していた。Carrotは今後、不妊治療や更年期など他の領域にも広げる計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI仅凭3D体形\n读出疾病风险",
-          "body": "仅用体表几何形状的模型预测了13种疾病风险，并在24,913例CT上完成外部验证。",
-          "mini_headline": "体形可预测疾病风险",
+          "headline": "Carrot推出孕产期\nAI智能体",
+          "body": "Carrot的Good Answers智能体检索并评级临床证据，解答孕期与产后问题。",
+          "mini_headline": "Carrot推出孕产AI智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "伊利诺伊州Duly Health and Care及合作机构的研究人员于11月30日在RSNA年会上发表的研究显示，一个AI模型仅凭腹部3D表面形状的测量数据，就能估算一个人罹患心力衰竭、肾病、高血压等疾病的风险。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员收集了18,701名患者的23,479份腹部CT扫描，提取每位患者的体表网格，并将每次扫描的165项几何特征输入多任务神经网络。该模型在不输入年龄和性别的情况下，预测了10项源自CT（CT-derived）的生物标志物和13种疾病概率。外部验证使用了Stanford University的Merlin Abdominal CT Dataset中的24,913份独立扫描。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "由腹部CT重建的五个3D体表渲染图，按全身脂肪总量排序。Ayis Pyrros, MD, RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "图片来源：Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "在预测CT生物标志物方面，仅用体表几何形状优于仅用人口统计学信息（平均r = 0.736对0.497）。仅凭形状，AUROC在内脏肥胖上达到0.951，死亡风险0.801，心力衰竭0.799，慢性肾病0.787。"
+                "x": "生育与家庭护理平台Carrot于周二推出名为Good Answers的全新AI智能体。这是一款面向孕产妇健康的对话式AI伙伴，也是该公司AI平台Carrot Intelligence的一项新功能。"
               },
               {
                 "t": "p",
-                "x": "研究人员已用3D传感器制作了智能手机原型，下一步将开展前瞻性研究，在同一批患者中比较智能手机扫描与CT测量结果。"
+                "x": "用户可以向这款AI智能体提出健康相关问题，它会依据临床实践指南和同行评审研究作答。每个答案都附有证据强度标签，说明所依据研究的可靠程度，同时提供支持性引文，并说明现有研究的局限或空白。该智能体不会引用博客或网络论坛作为来源。"
+              },
+              {
+                "t": "p",
+                "x": "如果母亲提出更紧急的问题，例如超过24小时未感到胎动该怎么办，Good Answers会提示她尽快就医。"
+              },
+              {
+                "t": "p",
+                "x": "Good Answers的早期数据显示，59%的提问发生在正常工作时间之外，34%的用户借助该AI智能体添加了要在下次OB/GYN就诊时讨论的重要健康问题。Carrot计划未来扩展到生育和更年期等其他领域。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA lee el riesgo de enfermar\nsolo con la forma 3D del cuerpo",
-          "body": "Un modelo que solo usa la forma corporal predijo el riesgo de 13 enfermedades y se validó con 24.913 TC externas.",
-          "mini_headline": "La forma del cuerpo predice riesgos de salud",
+          "headline": "Carrot lanza un agente de IA\npara embarazo y posparto",
+          "body": "El agente Good Answers de Carrot busca y califica evidencia clínica para responder dudas sobre embarazo y posparto.",
+          "mini_headline": "El agente de IA de Carrot para el embarazo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Un modelo de IA puede estimar el riesgo de una persona de sufrir insuficiencia cardíaca, enfermedad renal, hipertensión y otras afecciones usando solo mediciones de la forma de la superficie 3D del abdomen, según un estudio presentado el 30 de noviembre en la reunión anual de la RSNA por investigadores de Duly Health and Care, en Illinois, y de instituciones asociadas."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores reunieron 23.479 TC abdominales de 18.701 pacientes, extrajeron la malla de la superficie corporal externa de cada paciente e introdujeron 165 características geométricas por estudio en una red neuronal multitarea. El modelo predijo 10 biomarcadores derivados de la CT (CT-derived) y 13 probabilidades de enfermedad sin datos de edad ni sexo. La validación externa usó 24.913 estudios independientes del Merlin Abdominal CT Dataset de la Stanford University."
-              },
-              {
                 "t": "img",
-                "src": "https://img.auntminnie.com/mindful/smg/workspaces/default/uploads/2026/11/body-composition-ai.Fj4Um624NM.jpg?auto=format%2Ccompress&fit=max&q=70&w=400",
-                "cap": "Cinco representaciones 3D de la superficie corporal reconstruidas a partir de TC abdominales, ordenadas por grasa corporal total. Ayis Pyrros, MD, y RSNA"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
+                "cap": "Foto: Knape, Getty Images"
               },
               {
                 "t": "p",
-                "x": "La geometría de la superficie corporal por sí sola superó a los datos demográficos por sí solos en la predicción de biomarcadores de TC (r media = 0,736 frente a 0,497). Con solo la forma, el AUROC alcanzó 0,951 en obesidad visceral, 0,801 en riesgo de mortalidad, 0,799 en insuficiencia cardíaca y 0,787 en enfermedad renal crónica."
+                "x": "Carrot, una plataforma de fertilidad y cuidado familiar, lanzó el martes un nuevo agente de IA llamado Good Answers. Se trata de un acompañante conversacional de IA para la salud materna y de una nueva capacidad de Carrot Intelligence, la plataforma de IA de la empresa."
               },
               {
                 "t": "p",
-                "x": "Los investigadores han creado un prototipo para smartphone con un sensor 3D; el siguiente paso es un estudio prospectivo que compare los escaneos con smartphone y las mediciones de TC en los mismos pacientes."
+                "x": "El agente de IA permite a los usuarios hacer preguntas relacionadas con la salud y ofrece respuestas basadas en guías de práctica clínica e investigación revisada por pares. Cada respuesta incluye una etiqueta de solidez de la evidencia que indica qué tan sólida es la investigación de base, junto con citas de respaldo y una explicación de las limitaciones o lagunas de la investigación disponible. El agente no cita blogs ni foros en línea como fuentes."
+              },
+              {
+                "t": "p",
+                "x": "Si una madre hace una pregunta más urgente, como qué hacer si no ha sentido moverse al bebé en más de 24 horas, Good Answers le indicará que busque atención inmediata."
+              },
+              {
+                "t": "p",
+                "x": "Los primeros datos de Good Answers muestran que el 59% de las preguntas se hicieron fuera del horario laboral habitual y que el 34% de los usuarios utilizó el agente de IA para añadir preguntas de salud importantes que tratar en su próxima cita de OB/GYN. Carrot prevé ampliar el servicio a otras áreas en el futuro, como la fertilidad y la menopausia."
               }
             ]
           }

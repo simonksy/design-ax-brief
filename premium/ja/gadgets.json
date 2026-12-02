@@ -14341,6 +14341,144 @@
           "x": "E Inkディスプレイは意外なほどアート作品に合うが、名作の表示にとどめるのがよい。AIの結果は予測しにくく無料クレジットを使い果たしかねないが、サブスクリプション不要という点がFraimicのキャンバスの魅力を高めている。"
         }
       ]
+    },
+    "gadgets/sony-camera-verify-photographers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "AI-generatedの画像が増え、写真家は厄介な立場に置かれている。完璧な一枚を撮っても、それが本物だと人々を説得しなければならないことがある。SonyはDecember 2から、Camera Verifyを通じてCamera Authenticity Solutionを個人の写真家にも広げる。同社は2023年から報道機関に認証技術を提供してきた。"
+        },
+        {
+          "t": "p",
+          "x": "Camera Verifyは、写真家がソーシャルメディアの投稿に添えて共有したり、クライアントに直接送ったりできるオンライン検証レポートを生成する。レポートを開いた人は誰でも、画像の出どころを確認し、検出された編集の概要を見て、発行者を確かめられる。"
+        },
+        {
+          "t": "p",
+          "x": "利用には対応カメラと年$24.99のデジタル署名ライセンスが必要で、毎月一回分のクレジットが付く無料プランでも同じだ。月額$7.99と$19.99のプランでは、それぞれ30と100クレジットに増える。対応するSonyカメラはAlpha 7 IV、Alpha 7 V、FX3など十機種で、JPEGとSony RAWは使えるが動画は対象外だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/photographer-taking-photo.jpg?resize=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "対応カメラは撮影時に写真へデジタル署名を施し、Sonyは露光中に記録された深度情報を使って、写真家が実際の三次元の被写体を撮ったのか、画面に表示された画像を撮ったのかを判定する。条件によっては判定できない場合があり、認証済みの写真でも、場面が演出されたものか文脈を外して示されたものかまではわからない。"
+        }
+      ]
+    },
+    "gadgets/amazon-ai-toys-pulled-screening": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-powered-talking-toy.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "AmazonはAI-poweredの会話機能を備えたおもちゃの取り下げを始めた。NBC Newsの報道によると、Amazonは新たな審査・承認プロセスを導入し、子ども向けのこうした商品はすべて出品前に事前承認が必要になる。"
+        },
+        {
+          "t": "p",
+          "x": "審査ではデータプライバシーと子どもの安全機能が重視される。とくに年齢にふさわしくない露骨な会話を除外する機能、適切なペアレンタルコントロール、保護者が子どものデータを確認・削除できる機能が問われる。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Kid-playing-with-Robot-AI-Toy.jpg?resize=1800%2C1080&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "NBC Newsの調査を受け、Walmart、Target、Macy’sはAmazonとともに、あるAIぬいぐるみをオンラインストアから撤去した。November下旬には150を超える子どもの権利擁護団体が、AIチャットボットを内蔵したおもちゃの販売をやめるようAmazonとeBayに書簡を送った。U.S. PIRG Education Fundの調査では、一部のAIおもちゃは長い会話の中で露骨な性的会話に誘導されうることがわかり、多くは音声録音や顔認識データについて明確な方針を持っていなかった。"
+        },
+        {
+          "t": "p",
+          "x": "「何かにチャットボットを入れられるからといって、入れるべきだということにはならない」とPIRGのR.J. Crossは言う。"
+        }
+      ]
+    },
+    "gadgets/gemini-4-live-voice-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Googleは先月のNeon投入に続き、Gemini 4 LiveとGemini 4 Live Translateを発表し、「さらに速く自然なリアルタイムのやり取りを実現する」としている。September登場の3.8 Liveと比べ、Gemini 4 Liveは「最初の音声までの時間を3x 以上短縮」し、一秒超から0.39秒になった。さらに思考レベルの調整、リアルタイムの視覚的応答、カスタム音声の複製、「開発者向けのプロアクティブ動画」も加わる。"
+        },
+        {
+          "t": "p",
+          "x": "すでにブラジル、インド、インドネシア、韓国、UK、USのGeminiアプリで現地のアクセントを持つ新しい音声、AntigravityのVoice Mode、AI ModeのSearch Liveにおける「一目でわかる視覚的応答」を支えており、今後数週間で世界展開される。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini 4 Liveは来週発売されるAndroid XRオーディオグラスに搭載され、「周囲の世界について尋ねたときに、カメラと音声でオンデマンドに支援する」。Gemini 4 Live Translateは70以上の言語でライブ翻訳の開始時間を「ほぼ半分に」短縮し、ヘッドホンでのGoogle TranslateやGoogle Meetの音声翻訳に生かされる。"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-live-translate-benchmarks.webp"
+        }
+      ]
+    },
+    "gadgets/rollme-maxview-ai-glasses": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "RollmeはMaxViewを発売した。普通の眼鏡フレームにカメラと一部のAIソフトウェアを組み込んだスマートグラスで、拡張現実ディスプレイよりもハンズフリー撮影と言語翻訳に重点を置いた低価格モデルだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-1024x576.jpg",
+          "cap": "Rollme MaxViewスマートグラス"
+        },
+        {
+          "t": "p",
+          "x": "MaxViewは20-megapixelのSony IMX388Dセンサーを採用し、電子式手ぶれ補正（EIS）付きで2592 x 1936ピクセルの動画を撮影できる。処理はV881チップが担い、Wi-Fi 6に対応する。"
+        },
+        {
+          "t": "p",
+          "x": "内蔵の音声アシスタントは「Hey, Cyan!」と呼びかけると起動し、簡単な質問に答えたり、文字や植物など見ているものを識別したりする。Rollmeによれば139言語に対応するリアルタイム翻訳機能もある。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/rollme-maxview-smart-glasses-2-1024x1024.jpg"
+        },
+        {
+          "t": "p",
+          "x": "オープンイヤー型スピーカーは指向性オーディオを採用し、通話用にデュアルマイクを備える。340mAhのバッテリーは音楽再生で約六時間、通話で七時間持つとされる。41-gramのTR90フレームはIPX4等級だ。"
+        },
+        {
+          "t": "p",
+          "x": "MaxViewはRollme公式サイトで発売価格$119.99で販売中で、ブルーライトカット、ティントサングラス、調光レンズから選べる。"
+        }
+      ]
+    },
+    "gadgets/meta-muse-charm-onsale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Meta Connect 2026で撮影されたMuse Charm端末の写真。"
+        },
+        {
+          "t": "p",
+          "x": "MetaはAI端末Muse Charmの価格が$299であることを明らかにし、Muse AIエージェントに頼めば今すぐ注文できるとした。Bloombergによると、木曜日にMetaの店舗で発売される。"
+        },
+        {
+          "t": "p",
+          "x": "Muse Charmは画面付きの小さな端末で、AI-focusedなたまごっち(Tamagotchi)のような見た目だ。スマートフォンを取り出してアプリやブラウザに入力したり、スマートグラスを使ったりする代わりに、この端末でMuse AIエージェントと会話するという発想である。"
+        },
+        {
+          "t": "p",
+          "x": "Muse CharmはiPhoneとAndroidに対応する。ただし、スマートフォンから離れているときやWi-Fiにつながっていないときにも使えるよう、Verizon 5Gサービス12か月分が追加料金なしで付属する。バッテリーは最大24時間持ち、前面と背面にカメラを備え、IP54の防滴・防塵性能を持つ。"
+        },
+        {
+          "t": "p",
+          "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
+        }
+      ]
     }
   }
 }
