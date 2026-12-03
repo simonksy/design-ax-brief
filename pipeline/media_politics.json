@@ -1,31 +1,30 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "politics",
   "media": [
     {
-      "id": "eu-aiact-intimate-image-guidance",
-      "type": "image",
-      "src": "pipeline/media/eu-aiact-intimate-image-guidance.jpg"
+      "id": "politics-cisa-postquantum-statement",
+      "type": "svg"
     },
     {
-      "id": "menendez-ai-claim-denials-bill",
+      "id": "politics-nvidia-huang-senate-testimony",
       "type": "image",
-      "src": "pipeline/media/menendez-ai-claim-denials-bill.jpg"
+      "src": "pipeline/media/politics-nvidia-huang-senate-testimony.jpg"
     },
     {
-      "id": "google-gemini-schools-class-action",
+      "id": "msit-budget-2027-ai",
       "type": "image",
-      "src": "pipeline/media/google-gemini-schools-class-action.jpg"
+      "src": "pipeline/media/msit-budget-2027-ai.jpg"
     },
     {
-      "id": "uk-sovereign-ai-arondite-doubleword",
+      "id": "politics-amazon-perplexity-agent-suit",
       "type": "image",
-      "src": "pipeline/media/uk-sovereign-ai-arondite-doubleword.jpg"
+      "src": "pipeline/media/politics-amazon-perplexity-agent-suit.jpg"
     },
     {
-      "id": "doj-nvidia-smuggling-subpoenas",
+      "id": "politics-ulsan-deepfake-candidate-fine",
       "type": "image",
-      "src": "pipeline/media/doj-nvidia-smuggling-subpoenas.jpg"
+      "src": "pipeline/media/politics-ulsan-deepfake-candidate-fine.jpg"
     }
   ]
 }

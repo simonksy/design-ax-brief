@@ -1,229 +1,194 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "books",
   "cards": [
     {
-      "id": "books-idf-manuels-ia-tender",
+      "id": "books-editis-illia-works",
       "source_lang": "fr",
       "eyebrow": "AI NEWS",
-      "headline": "Île-de-France\n교과서를 IA에 개방",
-      "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
-      "mini_headline": "교과서, IA에 개방",
+      "headline": "Editis, 합성 음성\nIllia Works 출범",
+      "body": "Editis가 Illia Works로 2026년까지 합성음성 책 스무 권가량 낸다.",
+      "mini_headline": "Editis, Illia Works 출범",
       "tool": "Books",
       "source": "Livres Hebdo",
-      "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
+      "url": "http://www.livreshebdo.fr/article/editis-lance-illia-works-une-maison-dedition-de-livres-audio-en-voix-de-synthese",
       "accent": "#f5a623",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-            "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
+            "t": "p",
+            "x": "Editis가 여덟 해 넘게 오디오북에 투자한 끝에 Illia Works를 출범한다. 그룹의 오디오 전문 출판사 Lizzie와는 따로 움직이는 조직으로, 음성 합성으로 만든 목소리가 읽어 주는 책을 낸다. 출발점은 경제성이다. 예상 판매량으로는 기존 제작비를 감당하지 못해 오디오로 나오지 못한 책이 많다."
           },
           {
             "t": "p",
-            "x": "Région Île-de-France가 11월 초 입찰 공고를 냈다. 2027년 3월부터 고등학교에 들어갈 교과서와 학습 자료 공급 건인데, 등재되는 디지털 교과서와 소모성 자료는 모두 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%는 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 한다. 이 IA는 콘텐츠를 복제하고 일부를 발췌할 뿐 아니라 각색·수정·번역하거나 다른 문서에 넣을 수도 있어야 한다."
+            "x": "새 출판사는 3일 목요일 첫 책을 내고 2026년 말까지 스무 권 안팎을 펴낸다. 2027년에는 200종이 목표다. 역사, 사회 에세이, 자기계발, true crime 등 논픽션(non-fiction)이 중심이다."
           },
           {
             "t": "p",
-            "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 한다. 못 갖춘 교과서는 더는 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하며 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+            "x": "Editis 오디오 부문 책임자 Liza Faja는 “Illia Works는 우리 출판사들의 명성을 만든 엄격함과 이 프로젝트에 필요한 투명성을 온전히 갖춰 추진하는 야심 찬 프로젝트”라고 말했다. 책은 저자 동의를 받아 만들고 사람이 검수한다. 가상 음성을 썼다는 사실도 청취자에게 알린다."
           },
           {
             "t": "p",
-            "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1 가격 명세서에는 이 권리를 따로 매긴 작업 단위가 없다. 안전장치는 있다. 콘텐츠를 로트 2의 IA 학습에 쓰지 않고, 생성한 자료에는 출처를 밝혀야 한다."
-          },
-          {
-            "t": "p",
-            "x": "추산 사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11이다. 입찰은 12월 11일에 마감한다."
+            "x": "Editis는 배우가 낭독하는 오디오북을 대체하는 게 아니라 보완하는 것이라고 밝혔다. 2027년에는 Lizzie의 출간 종수도 40% 늘려 650종 넘게 낼 계획이다."
           }
         ]
       },
       "text": {
         "_src": {
-          "headline": "L'Île-de-France ouvre\nles manuels scolaires à l'IA",
-          "body": "Dès 2027, les manuels numériques franciliens devront accepter d'être transformés par l'IA, sans rémunération dédiée.",
-          "mini_headline": "Manuels scolaires\nouverts à l'IA",
+          "headline": "Editis lance Illia Works\nl'audio en voix de synthèse",
+          "body": "Editis crée Illia Works, qui publiera une vingtaine de livres audio en voix de synthèse d'ici fin 2026.",
+          "mini_headline": "Editis lance Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "Le lycée Fénelon, à Paris - Photo Olivier Dion"
+                "t": "p",
+                "x": "Après plus de huit ans d’investissements dans le livre audio, Editis lance Illia Works. Cette nouvelle structure, distincte de Lizzie, la maison d’édition audio du groupe, proposera des livres lus par des voix générées par synthèse vocale. L’initiative répond à un constat économique : de nombreux ouvrages restent absents du marché audio, leur niveau de ventes potentiel ne permettant pas de couvrir les coûts d’une production traditionnelle."
               },
               {
                 "t": "p",
-                "x": "Dans l’appel d’offres lancé début novembre par la Région Île-de-France pour fournir manuels et ressources aux lycées à partir de mars 2027, tout manuel ou consommable numérique référencé devra être « compatible IA » : un contenu « expressément ouvert » à 90 % à l’analyse, à l’indexation et à la fouille par l’IA du métaplayer, qui doit aussi pouvoir le reproduire, en extraire des passages, l’adapter, le modifier, le traduire ou l’intégrer à d’autres documents."
+                "x": "La nouvelle maison publie ses premiers titres jeudi 3 décembre et prévoit une vingtaine de parutions d’ici à la fin de l’année 2026, avec un objectif de 200 titres en 2027, principalement en non-fiction : histoire, essais de société, développement personnel et true crime."
               },
               {
                 "t": "p",
-                "x": "12 mois après la notification, 100 % des manuels numériques référencés devront l’être : les autres ne seront plus ni référencés ni commandables. Les droits doivent être consentis « indépendamment des exceptions » du Code de la propriété intellectuelle, sans réserve lisible par machine."
+                "x": "« Illia Works est un projet ambitieux, mené avec toute l’exigence qui fait la réputation de nos maisons d’édition et toute la transparence que ce projet appelle », explique Liza Faja, directrice de l’audio chez Editis. Les productions seront réalisées avec l'accord des auteurs et feront l'objet d'une vérification humaine ; la présence d'une voix virtuelle sera signalée aux auditeurs."
               },
               {
                 "t": "p",
-                "x": "« Pour qu’un manuel soit acheté, l’éditeur doit accepter qu’une machine puisse le lire, le découper et le réécrire », estime Me Cédric Dubucq. « Avant, la Région achetait le droit de lire un manuel. Aujourd’hui, elle demande le droit de le transformer. » Le bordereau de prix du lot 1 ne comporte aucune unité d’œuvre dédiée à ces droits. Garde-fous : le contenu ne servira pas à entraîner l’IA du lot 2, et les sources devront figurer sur les supports générés."
-              },
-              {
-                "t": "p",
-                "x": "Le marché est estimé à 20 millions d'euros HT pour le lot 1 et 11 millions d'euros pour le lot 2. Les offres sont attendues le 11 décembre."
+                "x": "Editis précise vouloir compléter, et non remplacer, son offre de livres audio interprétés par des comédiens, et annonce une augmentation de 40 % des parutions de Lizzie en 2027, avec plus de 650 titres prévus."
               }
             ]
           },
           "lang": "fr"
         },
         "en": {
-          "headline": "Île-de-France opens school\ntextbooks to IA (AI)",
-          "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
-          "mini_headline": "Textbooks opened to IA (AI)",
+          "headline": "Editis launches Illia Works\nfor synthetic-voice audiobooks",
+          "body": "Editis has created Illia Works, which will publish around twenty synthetic-voice audiobooks by the end of 2026.",
+          "mini_headline": "Editis launches Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "The Lycée Fénelon in Paris - Photo Olivier Dion"
+                "t": "p",
+                "x": "After more than eight years of investment in audiobooks, Editis is launching Illia Works. This new structure, separate from Lizzie, the group's audio publishing house, will offer books read by voices generated through speech synthesis. The initiative responds to an economic reality: many books remain absent from the audio market because their potential sales are not enough to cover the costs of a traditional production."
               },
               {
                 "t": "p",
-                "x": "In the tender launched in early November by the Région Île-de-France to supply textbooks and resources to high schools from March 2027, every listed digital textbook or consumable must be “compatible IA” (AI-compatible): content “expressly open” at 90% to analysis, indexing and mining by the métaplayer's AI, which must also be able to reproduce it, extract passages from it, adapt, modify or translate it, or integrate it into other documents."
+                "x": "The new house publishes its first titles on Thursday, December 3 and plans around twenty releases by the end of 2026, with a target of 200 titles in 2027, mainly non-fiction: history, essays on society, personal development and true crime."
               },
               {
                 "t": "p",
-                "x": "12 months after notification, 100% of listed digital textbooks must comply: the others will no longer be listed or available to order. The rights must be granted “independently of the exceptions” of the Code de la propriété intellectuelle, with no machine-readable reservation."
+                "x": "“Illia Works is an ambitious project, carried out with all the rigor that has built the reputation of our publishing houses and all the transparency this project calls for,” explains Liza Faja, director of audio at Editis. The productions will be made with the authors' agreement and will be checked by humans; listeners will be told when a virtual voice is used."
               },
               {
                 "t": "p",
-                "x": "“For a textbook to be bought, the publisher must accept that a machine can read it, cut it up and rewrite it,” says Me Cédric Dubucq. “Before, the Région bought the right to read a textbook. Today, it is asking for the right to transform it.” The price schedule for lot 1 includes no work unit dedicated to these rights. Safeguards: the content will not be used to train the lot 2 AI, and sources must appear on the generated materials."
-              },
-              {
-                "t": "p",
-                "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
+                "x": "Editis says it wants to complement, not replace, its range of audiobooks performed by actors, and announces a 40% increase in Lizzie releases in 2027, with more than 650 titles planned."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Île-de-France\n교과서를 IA에 개방",
-          "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
-          "mini_headline": "교과서, IA에 개방",
+          "headline": "Editis, 합성 음성\nIllia Works 출범",
+          "body": "Editis가 Illia Works로 2026년까지 합성음성 책 스무 권가량 낸다.",
+          "mini_headline": "Editis, Illia Works 출범",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
+                "t": "p",
+                "x": "Editis가 여덟 해 넘게 오디오북에 투자한 끝에 Illia Works를 출범한다. 그룹의 오디오 전문 출판사 Lizzie와는 따로 움직이는 조직으로, 음성 합성으로 만든 목소리가 읽어 주는 책을 낸다. 출발점은 경제성이다. 예상 판매량으로는 기존 제작비를 감당하지 못해 오디오로 나오지 못한 책이 많다."
               },
               {
                 "t": "p",
-                "x": "Région Île-de-France가 11월 초 입찰 공고를 냈다. 2027년 3월부터 고등학교에 들어갈 교과서와 학습 자료 공급 건인데, 등재되는 디지털 교과서와 소모성 자료는 모두 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%는 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 한다. 이 IA는 콘텐츠를 복제하고 일부를 발췌할 뿐 아니라 각색·수정·번역하거나 다른 문서에 넣을 수도 있어야 한다."
+                "x": "새 출판사는 3일 목요일 첫 책을 내고 2026년 말까지 스무 권 안팎을 펴낸다. 2027년에는 200종이 목표다. 역사, 사회 에세이, 자기계발, true crime 등 논픽션(non-fiction)이 중심이다."
               },
               {
                 "t": "p",
-                "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 한다. 못 갖춘 교과서는 더는 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하며 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+                "x": "Editis 오디오 부문 책임자 Liza Faja는 “Illia Works는 우리 출판사들의 명성을 만든 엄격함과 이 프로젝트에 필요한 투명성을 온전히 갖춰 추진하는 야심 찬 프로젝트”라고 말했다. 책은 저자 동의를 받아 만들고 사람이 검수한다. 가상 음성을 썼다는 사실도 청취자에게 알린다."
               },
               {
                 "t": "p",
-                "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1 가격 명세서에는 이 권리를 따로 매긴 작업 단위가 없다. 안전장치는 있다. 콘텐츠를 로트 2의 IA 학습에 쓰지 않고, 생성한 자료에는 출처를 밝혀야 한다."
-              },
-              {
-                "t": "p",
-                "x": "추산 사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11이다. 입찰은 12월 11일에 마감한다."
+                "x": "Editis는 배우가 낭독하는 오디오북을 대체하는 게 아니라 보완하는 것이라고 밝혔다. 2027년에는 Lizzie의 출간 종수도 40% 늘려 650종 넘게 낼 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Île-de-France\n教科書をIAに開放",
-          "body": "2027年からÎle-de-Franceの電子教科書はIA改変を無償で認めねばならない。",
-          "mini_headline": "教科書をIAに開放",
+          "headline": "Editis、合成音声の\nIllia Works始動",
+          "body": "EditisがIllia Worksを設立、2026年末までに合成音声の本を二十点ほど出す。",
+          "mini_headline": "EditisがIllia Works始動",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "ParisのFénelon高校 - 写真 Olivier Dion"
+                "t": "p",
+                "x": "Editisは八年以上にわたるオーディオブックへの投資を経て、Illia Worksを立ち上げる。グループのオーディオ出版社Lizzieとは別のこの新組織は、音声合成で生成した声が読み上げる本を提供する。背景には経済的な事情がある。見込める販売数では従来型の制作コストをまかなえず、オーディオ市場に出ていない本が多いのだ。"
               },
               {
                 "t": "p",
-                "x": "Région Île-de-Franceが2027年3月から高校に教科書と教材を供給するため11月初めに公示した入札では、登録されるすべての電子教科書・電子教材が「compatible IA」（IA対応）であることが求められる。コンテンツの90%をmétaplayerのIAによる分析・索引付け・マイニングに「明示的に開放」し、そのIAが複製、抜粋、翻案、修正、翻訳、他文書への組み込みを行えるようにしなければならない。"
+                "x": "新レーベルは3日（木）に最初のタイトルを出し、2026年末までに二十点ほどを刊行する予定だ。2027年には200タイトルを目標とし、歴史、社会評論、自己啓発、true crimeといったノンフィクション（non-fiction）が中心となる。"
               },
               {
                 "t": "p",
-                "x": "通知から12か月後には、登録電子教科書の100%がこの条件を満たす必要があり、満たさないものは登録も注文もできなくなる。権利はCode de la propriété intellectuelleの「例外とは無関係に」許諾されねばならず、機械可読な留保も認められない。"
+                "x": "「Illia Worksは野心的なプロジェクトであり、当社の出版社の評判を支えてきた厳格さと、このプロジェクトに求められる透明性をもって進める」と、Editisのオーディオ部門責任者Liza Fajaは説明する。制作は著者の同意を得て行い、人による確認を経る。仮想音声を使っていることはリスナーに明示する。"
               },
               {
                 "t": "p",
-                "x": "「教科書を買ってもらうには、出版社は機械がそれを読み、切り分け、書き換えられることを受け入れなければならない」とMe Cédric Dubucqは指摘する。「以前、Régionは教科書を読む権利を買っていた。今は変形する権利を求めている」。ロット1の価格明細には、これらの権利に充てた作業単位がない。歯止めとして、コンテンツはロット2のIAの学習には使われず、生成された資料には出典を示さなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "契約規模は百万ユーロ単位で、ロット1が20（税抜、HT）、ロット2が11と見積もられている。入札の締め切りは12月11日だ。"
+                "x": "Editisは、俳優が朗読するオーディオブックを置き換えるのではなく補完するものだとし、2027年にLizzieの刊行点数を40%増やし、650タイトル超を予定していると発表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Île-de-France\n教科书向IA开放",
-          "body": "自2027年起，Île-de-France数字教科书须接受IA改编，且无专门报酬。",
-          "mini_headline": "教科书向IA开放",
+          "headline": "Editis推出合成语音\nIllia Works有声书",
+          "body": "Editis成立Illia Works，计划在2026年底前推出约二十部合成语音有声书。",
+          "mini_headline": "Editis推出Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "Paris的Fénelon高中 - 摄影 Olivier Dion"
+                "t": "p",
+                "x": "在有声书领域投入八年多之后，Editis推出Illia Works。这一新机构独立于集团旗下的有声出版社Lizzie，将提供由语音合成声音朗读的图书。此举出于经济考量：许多图书的预期销量不足以覆盖传统制作成本，因而一直缺席有声书市场。"
               },
               {
                 "t": "p",
-                "x": "Région Île-de-France于11月初发起招标，自2027年3月起为高中提供教科书和教学资源。根据招标要求，所有入列的数字教科书或数字耗材都必须“compatible IA”（兼容IA）：内容须对métaplayer的IA“明确开放”90%，供其分析、索引和挖掘，该IA还须能够复制内容、摘录段落、改编、修改、翻译，或将其整合进其他文件。"
+                "x": "新出版社于本月3日（周四）推出首批作品，计划到2026年底出版约二十部，2027年的目标为200部，以非虚构类（non-fiction）为主，包括历史、社会随笔、个人成长和true crime。"
               },
               {
                 "t": "p",
-                "x": "通知发出12个月后，入列的数字教科书须100%达标，未达标者将不再入列，也无法订购。相关权利须“不受例外条款影响”地依据Code de la propriété intellectuelle授予，且不得附带机器可读的保留声明。"
+                "x": "Editis有声书总监Liza Faja表示：“Illia Works是一个雄心勃勃的项目，我们将以成就旗下出版社声誉的严谨态度，以及这一项目所需的充分透明来推进。”作品将在作者同意下制作，并经过人工审核；使用虚拟声音一事会告知听众。"
               },
               {
                 "t": "p",
-                "x": "“教科书要被采购，出版商就必须接受机器可以阅读、拆分并改写它。”Me Cédric Dubucq表示，“过去，Région购买的是阅读教科书的权利；如今，它要求的是改造教科书的权利。”第1标段的价格清单中没有为这些权利设立任何专门的计价单位。保障措施是：内容不会用于训练第2标段的IA，生成的材料须注明来源。"
-              },
-              {
-                "t": "p",
-                "x": "该合同估值以百万欧元计，第1标段为20（不含税，HT），第2标段为11。投标截止日期为12月11日。"
+                "x": "Editis表示，此举是补充而非取代其由演员演绎的有声书，并宣布2027年Lizzie的出版量将增加40%，计划推出650部以上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Île-de-France abre los libros\nde texto a la IA",
-          "body": "Desde 2027, los libros digitales de Île-de-France deberán aceptar ser transformados por la IA, sin pago específico.",
-          "mini_headline": "Libros de texto abiertos a la IA",
+          "headline": "Editis lanza Illia Works,\naudiolibros con voz sintética",
+          "body": "Editis crea Illia Works, que publicará una veintena de audiolibros con voz sintética antes de que termine 2026.",
+          "mini_headline": "Editis lanza Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "El liceo Fénelon, en Paris - Foto Olivier Dion"
+                "t": "p",
+                "x": "Tras más de ocho años de inversión en el audiolibro, Editis lanza Illia Works. Esta nueva estructura, distinta de Lizzie, la editorial de audio del grupo, ofrecerá libros leídos por voces generadas mediante síntesis de voz. La iniciativa responde a una constatación económica: muchas obras siguen ausentes del mercado del audio porque su nivel de ventas potencial no permite cubrir los costes de una producción tradicional."
               },
               {
                 "t": "p",
-                "x": "En la licitación lanzada a principios de noviembre por la Région Île-de-France para suministrar libros de texto y recursos a los liceos a partir de marzo de 2027, todo libro o material digital incluido en el catálogo deberá ser «compatible IA»: un contenido «expresamente abierto» en un 90% al análisis, la indexación y la minería por parte de la IA del métaplayer, que también deberá poder reproducirlo, extraer pasajes, adaptarlo, modificarlo, traducirlo o integrarlo en otros documentos."
+                "x": "La nueva editorial publica sus primeros títulos el jueves 3 de diciembre y prevé una veintena de lanzamientos hasta finales de 2026, con un objetivo de 200 títulos en 2027, principalmente de no ficción: historia, ensayos sobre la sociedad, desarrollo personal y true crime."
               },
               {
                 "t": "p",
-                "x": "12 meses después de la notificación, el 100% de los libros digitales del catálogo deberá cumplirlo: los demás dejarán de estar en el catálogo y no podrán pedirse. Los derechos deberán cederse «con independencia de las excepciones» del Code de la propriété intellectuelle, sin reserva legible por máquina."
+                "x": "«Illia Works es un proyecto ambicioso, llevado a cabo con toda la exigencia que da fama a nuestras editoriales y con toda la transparencia que este proyecto requiere», explica Liza Faja, directora de audio de Editis. Las producciones se harán con el acuerdo de los autores y pasarán por una verificación humana; se indicará a los oyentes la presencia de una voz virtual."
               },
               {
                 "t": "p",
-                "x": "«Para que se compre un libro de texto, la editorial debe aceptar que una máquina pueda leerlo, fragmentarlo y reescribirlo», afirma Me Cédric Dubucq. «Antes, la Région compraba el derecho a leer un libro de texto. Hoy pide el derecho a transformarlo.» La lista de precios del lote 1 no incluye ninguna unidad de obra dedicada a estos derechos. Salvaguardas: el contenido no servirá para entrenar la IA del lote 2 y las fuentes deberán figurar en los materiales generados."
-              },
-              {
-                "t": "p",
-                "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
+                "x": "Editis precisa que quiere completar, y no sustituir, su oferta de audiolibros interpretados por actores, y anuncia un aumento del 40 % de los lanzamientos de Lizzie en 2027, con más de 650 títulos previstos."
               }
             ]
           }
@@ -231,156 +196,131 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Île-de-France opens school\ntextbooks to IA (AI)",
-          "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
-          "mini_headline": "Textbooks opened to IA (AI)",
+          "headline": "Editis launches Illia Works\nfor synthetic-voice audiobooks",
+          "body": "Editis has created Illia Works, which will publish around twenty synthetic-voice audiobooks by the end of 2026.",
+          "mini_headline": "Editis launches Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "The Lycée Fénelon in Paris - Photo Olivier Dion"
+                "t": "p",
+                "x": "After more than eight years of investment in audiobooks, Editis is launching Illia Works. This new structure, separate from Lizzie, the group's audio publishing house, will offer books read by voices generated through speech synthesis. The initiative responds to an economic reality: many books remain absent from the audio market because their potential sales are not enough to cover the costs of a traditional production."
               },
               {
                 "t": "p",
-                "x": "In the tender launched in early November by the Région Île-de-France to supply textbooks and resources to high schools from March 2027, every listed digital textbook or consumable must be “compatible IA” (AI-compatible): content “expressly open” at 90% to analysis, indexing and mining by the métaplayer's AI, which must also be able to reproduce it, extract passages from it, adapt, modify or translate it, or integrate it into other documents."
+                "x": "The new house publishes its first titles on Thursday, December 3 and plans around twenty releases by the end of 2026, with a target of 200 titles in 2027, mainly non-fiction: history, essays on society, personal development and true crime."
               },
               {
                 "t": "p",
-                "x": "12 months after notification, 100% of listed digital textbooks must comply: the others will no longer be listed or available to order. The rights must be granted “independently of the exceptions” of the Code de la propriété intellectuelle, with no machine-readable reservation."
+                "x": "“Illia Works is an ambitious project, carried out with all the rigor that has built the reputation of our publishing houses and all the transparency this project calls for,” explains Liza Faja, director of audio at Editis. The productions will be made with the authors' agreement and will be checked by humans; listeners will be told when a virtual voice is used."
               },
               {
                 "t": "p",
-                "x": "“For a textbook to be bought, the publisher must accept that a machine can read it, cut it up and rewrite it,” says Me Cédric Dubucq. “Before, the Région bought the right to read a textbook. Today, it is asking for the right to transform it.” The price schedule for lot 1 includes no work unit dedicated to these rights. Safeguards: the content will not be used to train the lot 2 AI, and sources must appear on the generated materials."
-              },
-              {
-                "t": "p",
-                "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
+                "x": "Editis says it wants to complement, not replace, its range of audiobooks performed by actors, and announces a 40% increase in Lizzie releases in 2027, with more than 650 titles planned."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Île-de-France\n교과서를 IA에 개방",
-          "body": "2027년부터 Île-de-France 교과서는 IA 변형을 무상 허용해야 한다.",
-          "mini_headline": "교과서, IA에 개방",
+          "headline": "Editis, 합성 음성\nIllia Works 출범",
+          "body": "Editis는 Illia Works로 2026년까지 합성음성 책 스무여 권을 낸다.",
+          "mini_headline": "Editis, Illia Works 출범",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "Paris의 Fénelon 고등학교 - 사진 Olivier Dion"
+                "t": "p",
+                "x": "Editis가 여덟 해 넘게 오디오북에 투자해 온 끝에 Illia Works를 출범한다. 그룹의 오디오 전문 출판사 Lizzie와 별개인 이 새 조직은 음성 합성으로 만든 목소리가 읽어 주는 책을 선보인다. 배경에는 경제적 판단이 있다. 예상 판매량으로는 기존 방식의 제작비를 감당할 수 없어 오디오 시장에 나오지 못한 책이 많다."
               },
               {
                 "t": "p",
-                "x": "Région Île-de-France가 2027년 3월부터 고등학교에 교과서와 학습 자료를 공급하려고 11월 초 낸 입찰 공고에 따르면, 등재되는 모든 디지털 교과서와 소모성 자료는 “compatible IA”(IA 호환)여야 한다. 콘텐츠의 90%를 métaplayer의 IA가 분석·색인·마이닝할 수 있게 “명시적으로 개방”해야 하고, 이 IA는 콘텐츠를 복제하고 일부를 발췌하며 각색·수정·번역하거나 다른 문서에 통합할 수도 있어야 한다."
+                "x": "새 출판사는 3일 목요일 첫 책을 내고, 2026년 말까지 스무 권 안팎을 출간할 계획이다. 2027년 목표는 200종이며, 역사, 사회 에세이, 자기계발, true crime 등 논픽션(non-fiction)이 중심이다."
               },
               {
                 "t": "p",
-                "x": "통지 12개월 뒤에는 등재 디지털 교과서의 100%가 이 조건을 갖춰야 하며, 그렇지 않은 교과서는 더 이상 등재되지도 주문되지도 않는다. 권리는 Code de la propriété intellectuelle의 “예외 규정과 무관하게” 부여해야 하고, 기계가 읽을 수 있는 유보 표시도 둘 수 없다."
+                "x": "Editis 오디오 부문 책임자 Liza Faja는 “Illia Works는 우리 출판사들의 명성을 만든 엄격함과 이 프로젝트에 필요한 투명성을 온전히 갖춰 추진하는 야심 찬 프로젝트”라고 설명했다. 제작은 저자의 동의를 받아 진행하고 사람이 검수하며, 가상 음성을 쓴다는 사실은 청취자에게 알린다."
               },
               {
                 "t": "p",
-                "x": "“교과서가 구매되려면 출판사는 기계가 그것을 읽고, 쪼개고, 다시 쓸 수 있다는 점을 받아들여야 한다”고 Me Cédric Dubucq는 말한다. “예전에 Région은 교과서를 읽을 권리를 샀다. 이제는 그것을 변형할 권리를 요구한다.” 로트 1의 가격 명세서에는 이 권리에 대한 별도 작업 단위가 없다. 안전장치도 있다. 콘텐츠는 로트 2의 IA 학습에 쓰이지 않으며, 생성된 자료에는 출처를 밝혀야 한다."
-              },
-              {
-                "t": "p",
-                "x": "사업 규모는 백만 유로 단위로 로트 1이 20(HT, 세금 별도), 로트 2가 11로 추산된다. 입찰 마감은 12월 11일이다."
+                "x": "Editis는 배우가 낭독하는 오디오북을 대체하려는 것이 아니라 보완하려는 것이라고 밝혔다. 2027년에는 Lizzie의 출간을 40% 늘려 650종 넘게 낼 예정이라고 덧붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Île-de-France\n教科書をIAに開放",
-          "body": "2027年からÎle-de-Franceの電子教科書はIA改変を無償で認めねばならない。",
-          "mini_headline": "教科書をIAに開放",
+          "headline": "Editis、合成音声の\nIllia Works始動",
+          "body": "EditisがIllia Worksを設立、2026年末までに合成音声の本を二十点ほど出す。",
+          "mini_headline": "EditisがIllia Works始動",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "ParisのFénelon高校 - 写真 Olivier Dion"
+                "t": "p",
+                "x": "Editisは八年以上にわたるオーディオブックへの投資を経て、Illia Worksを立ち上げる。グループのオーディオ出版社Lizzieとは別のこの新組織は、音声合成で生成した声が読み上げる本を提供する。背景には経済的な事情がある。見込める販売数では従来型の制作コストをまかなえず、オーディオ市場に出ていない本が多いのだ。"
               },
               {
                 "t": "p",
-                "x": "Région Île-de-Franceが2027年3月から高校に教科書と教材を供給するため11月初めに公示した入札では、登録されるすべての電子教科書・電子教材が「compatible IA」（IA対応）であることが求められる。コンテンツの90%をmétaplayerのIAによる分析・索引付け・マイニングに「明示的に開放」し、そのIAが複製、抜粋、翻案、修正、翻訳、他文書への組み込みを行えるようにしなければならない。"
+                "x": "新レーベルは3日（木）に最初のタイトルを出し、2026年末までに二十点ほどを刊行する予定だ。2027年には200タイトルを目標とし、歴史、社会評論、自己啓発、true crimeといったノンフィクション（non-fiction）が中心となる。"
               },
               {
                 "t": "p",
-                "x": "通知から12か月後には、登録電子教科書の100%がこの条件を満たす必要があり、満たさないものは登録も注文もできなくなる。権利はCode de la propriété intellectuelleの「例外とは無関係に」許諾されねばならず、機械可読な留保も認められない。"
+                "x": "「Illia Worksは野心的なプロジェクトであり、当社の出版社の評判を支えてきた厳格さと、このプロジェクトに求められる透明性をもって進める」と、Editisのオーディオ部門責任者Liza Fajaは説明する。制作は著者の同意を得て行い、人による確認を経る。仮想音声を使っていることはリスナーに明示する。"
               },
               {
                 "t": "p",
-                "x": "「教科書を買ってもらうには、出版社は機械がそれを読み、切り分け、書き換えられることを受け入れなければならない」とMe Cédric Dubucqは指摘する。「以前、Régionは教科書を読む権利を買っていた。今は変形する権利を求めている」。ロット1の価格明細には、これらの権利に充てた作業単位がない。歯止めとして、コンテンツはロット2のIAの学習には使われず、生成された資料には出典を示さなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "契約規模は百万ユーロ単位で、ロット1が20（税抜、HT）、ロット2が11と見積もられている。入札の締め切りは12月11日だ。"
+                "x": "Editisは、俳優が朗読するオーディオブックを置き換えるのではなく補完するものだとし、2027年にLizzieの刊行点数を40%増やし、650タイトル超を予定していると発表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Île-de-France\n教科书向IA开放",
-          "body": "自2027年起，Île-de-France数字教科书须接受IA改编，且无专门报酬。",
-          "mini_headline": "教科书向IA开放",
+          "headline": "Editis推出合成语音\nIllia Works有声书",
+          "body": "Editis成立Illia Works，计划在2026年底前推出约二十部合成语音有声书。",
+          "mini_headline": "Editis推出Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "Paris的Fénelon高中 - 摄影 Olivier Dion"
+                "t": "p",
+                "x": "在有声书领域投入八年多之后，Editis推出Illia Works。这一新机构独立于集团旗下的有声出版社Lizzie，将提供由语音合成声音朗读的图书。此举出于经济考量：许多图书的预期销量不足以覆盖传统制作成本，因而一直缺席有声书市场。"
               },
               {
                 "t": "p",
-                "x": "Région Île-de-France于11月初发起招标，自2027年3月起为高中提供教科书和教学资源。根据招标要求，所有入列的数字教科书或数字耗材都必须“compatible IA”（兼容IA）：内容须对métaplayer的IA“明确开放”90%，供其分析、索引和挖掘，该IA还须能够复制内容、摘录段落、改编、修改、翻译，或将其整合进其他文件。"
+                "x": "新出版社于本月3日（周四）推出首批作品，计划到2026年底出版约二十部，2027年的目标为200部，以非虚构类（non-fiction）为主，包括历史、社会随笔、个人成长和true crime。"
               },
               {
                 "t": "p",
-                "x": "通知发出12个月后，入列的数字教科书须100%达标，未达标者将不再入列，也无法订购。相关权利须“不受例外条款影响”地依据Code de la propriété intellectuelle授予，且不得附带机器可读的保留声明。"
+                "x": "Editis有声书总监Liza Faja表示：“Illia Works是一个雄心勃勃的项目，我们将以成就旗下出版社声誉的严谨态度，以及这一项目所需的充分透明来推进。”作品将在作者同意下制作，并经过人工审核；使用虚拟声音一事会告知听众。"
               },
               {
                 "t": "p",
-                "x": "“教科书要被采购，出版商就必须接受机器可以阅读、拆分并改写它。”Me Cédric Dubucq表示，“过去，Région购买的是阅读教科书的权利；如今，它要求的是改造教科书的权利。”第1标段的价格清单中没有为这些权利设立任何专门的计价单位。保障措施是：内容不会用于训练第2标段的IA，生成的材料须注明来源。"
-              },
-              {
-                "t": "p",
-                "x": "该合同估值以百万欧元计，第1标段为20（不含税，HT），第2标段为11。投标截止日期为12月11日。"
+                "x": "Editis表示，此举是补充而非取代其由演员演绎的有声书，并宣布2027年Lizzie的出版量将增加40%，计划推出650部以上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Île-de-France abre los libros\nde texto a la IA",
-          "body": "Desde 2027, los libros digitales de Île-de-France deberán aceptar ser transformados por la IA, sin pago específico.",
-          "mini_headline": "Libros de texto abiertos a la IA",
+          "headline": "Editis lanza Illia Works,\naudiolibros con voz sintética",
+          "body": "Editis crea Illia Works, que publicará una veintena de audiolibros con voz sintética antes de que termine 2026.",
+          "mini_headline": "Editis lanza Illia Works",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-                "cap": "El liceo Fénelon, en Paris - Foto Olivier Dion"
+                "t": "p",
+                "x": "Tras más de ocho años de inversión en el audiolibro, Editis lanza Illia Works. Esta nueva estructura, distinta de Lizzie, la editorial de audio del grupo, ofrecerá libros leídos por voces generadas mediante síntesis de voz. La iniciativa responde a una constatación económica: muchas obras siguen ausentes del mercado del audio porque su nivel de ventas potencial no permite cubrir los costes de una producción tradicional."
               },
               {
                 "t": "p",
-                "x": "En la licitación lanzada a principios de noviembre por la Région Île-de-France para suministrar libros de texto y recursos a los liceos a partir de marzo de 2027, todo libro o material digital incluido en el catálogo deberá ser «compatible IA»: un contenido «expresamente abierto» en un 90% al análisis, la indexación y la minería por parte de la IA del métaplayer, que también deberá poder reproducirlo, extraer pasajes, adaptarlo, modificarlo, traducirlo o integrarlo en otros documentos."
+                "x": "La nueva editorial publica sus primeros títulos el jueves 3 de diciembre y prevé una veintena de lanzamientos hasta finales de 2026, con un objetivo de 200 títulos en 2027, principalmente de no ficción: historia, ensayos sobre la sociedad, desarrollo personal y true crime."
               },
               {
                 "t": "p",
-                "x": "12 meses después de la notificación, el 100% de los libros digitales del catálogo deberá cumplirlo: los demás dejarán de estar en el catálogo y no podrán pedirse. Los derechos deberán cederse «con independencia de las excepciones» del Code de la propriété intellectuelle, sin reserva legible por máquina."
+                "x": "«Illia Works es un proyecto ambicioso, llevado a cabo con toda la exigencia que da fama a nuestras editoriales y con toda la transparencia que este proyecto requiere», explica Liza Faja, directora de audio de Editis. Las producciones se harán con el acuerdo de los autores y pasarán por una verificación humana; se indicará a los oyentes la presencia de una voz virtual."
               },
               {
                 "t": "p",
-                "x": "«Para que se compre un libro de texto, la editorial debe aceptar que una máquina pueda leerlo, fragmentarlo y reescribirlo», afirma Me Cédric Dubucq. «Antes, la Région compraba el derecho a leer un libro de texto. Hoy pide el derecho a transformarlo.» La lista de precios del lote 1 no incluye ninguna unidad de obra dedicada a estos derechos. Salvaguardas: el contenido no servirá para entrenar la IA del lote 2 y las fuentes deberán figurar en los materiales generados."
-              },
-              {
-                "t": "p",
-                "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
+                "x": "Editis precisa que quiere completar, y no sustituir, su oferta de audiolibros interpretados por actores, y anuncia un aumento del 40 % de los lanzamientos de Lizzie en 2027, con más de 650 títulos previstos."
               }
             ]
           }
@@ -388,15 +328,15 @@
       }
     },
     {
-      "id": "ichitaro2027-enpitsu",
-      "source_lang": "ja",
+      "id": "books-cambridge-copyright-watchdog",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
-      "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
-      "mini_headline": "이치타로에 AI '엔피쓰'",
+      "headline": "Cambridge 보고서\nUK에 AI 저작권 감독관",
+      "body": "Cambridge 보고서가 UK에 저작권 감독관과 AI 학습데이터 공개를 요구했다.",
+      "mini_headline": "UK에 AI 저작권 감독관 지정 촉구",
       "tool": "Books",
-      "source": "窓の杜 (Impress Watch)",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
+      "source": "The Bookseller",
+      "url": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
       "accent": "#0070f3",
       "motif": "swatch",
       "full": {
@@ -404,375 +344,185 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+            "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+            "cap": "Clementine Collett은 Mapping the Licensing of Creative Content for GenAI 연구를 맡았다 © Gemma Turnbull"
           },
           {
             "t": "p",
-            "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
-          },
-          {
-            "t": "p",
-            "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-          },
-          {
-            "t": "p",
-            "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
-          },
-          {
-            "t": "p",
-            "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
-          },
-          {
-            "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+            "x": "University of Cambridge가 낸 새 보고서는 UK 정부가 AI 기업에 AI 모델 학습에 쓴 데이터의 “세부적인 내용(granular details)”을 내놓도록 강제해야 한다고 요구했다. 정부가 저작권 감독관을 임명해야 한다는 주문도 담았다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "一太郎2027が\nAI機能「援筆」を搭載",
-          "body": "2027年2月5日発売の一太郎2027は、準備・執筆・仕上げの各工程をAIが支援する。",
-          "mini_headline": "一太郎に\nAI「援筆」",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
-              },
-              {
-                "t": "p",
-                "x": "（株）ジャストシステムは11月25日、日本語ワープロソフト「一太郎2027 ［ATOK 45周年記念版］」および「一太郎2027 プラチナ ［ATOK 45周年記念版］」を2027年2月5日に発売すると発表した。希望小売価格は29,700円、プラチナが49,500円など。"
-              },
-              {
-                "t": "p",
-                "x": "生成AI技術を活用した機能［援筆］（エンピツ）を搭載。文書作成における『準備』、『執筆』、『仕上げ』の各工程を支援し、要点を入力するだけで下書きを生成できるほか、ボタンひとつでの文章のリライトや続きの作成ができる。読み手目線での文書レビュー機能も備える。外部と通信せずPC上で動作するローカルLLMを採用しているため、機密情報や個人情報を含む文書でも情報漏えいの心配なく利用できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "『不適切表現』の校正機能、マイナス値に対応したふりがな配置、7種類の傍点追加なども行われた。プラチナ版は文字起こしツール「JUSTボイスライター2」を同梱し、AI要約の内容を［援筆］の下書き用データとして直接出力できる。"
-              },
-              {
-                "t": "p",
-                "x": "最新「ATOK for Windows（Tech Ver.37）」は、膨大な日本語をLLMで解析した［ATOKインテリジェントコア］による新変換エンジンを搭載。［援筆］の利用にはメモリ8GB以上が必要。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Ichitaro 2027 adds\nAI feature Enpitsu",
-          "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
-          "mini_headline": "AI Enpitsu for Ichitaro",
+          "headline": "Cambridge report urges UK\ncopyright watchdog for AI",
+          "body": "A Cambridge report urges the UK to appoint a copyright watchdog and force AI firms to disclose their training data.",
+          "mini_headline": "UK urged to name AI copyright watchdog",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett carried out the research for Mapping the Licensing of Creative Content for GenAI © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems Corporation announced on November 25 that it will release the Japanese word processors “Ichitaro 2027 [ATOK 45th Anniversary Edition]” and “Ichitaro 2027 Platinum [ATOK 45th Anniversary Edition]” on February 5, 2027. Suggested retail prices include 29,700 yen, and 49,500 yen for Platinum."
-              },
-              {
-                "t": "p",
-                "x": "It includes [Enpitsu], a feature built on generative AI technology. It supports each stage of document creation, “preparation,” “writing” and “finishing”: it can generate a draft from just the key points entered, and rewrite text or continue it with a single button. It also offers a document review function from the reader’s perspective. Because it uses a local LLM that runs on the PC without communicating externally, it can be used even for documents containing confidential or personal information without concern about leaks."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "Other additions include proofreading for “inappropriate expressions,” furigana placement that supports negative values, and 7 new types of emphasis dots. The Platinum edition bundles the transcription tool “JUST Voice Writer 2,” which can output AI summaries directly as draft data for [Enpitsu]."
-              },
-              {
-                "t": "p",
-                "x": "The latest “ATOK for Windows (Tech Ver.37)” features a new conversion engine based on [ATOK Intelligent Core], built by analyzing a vast body of Japanese with an LLM. Using [Enpitsu] requires 8GB or more of memory."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "A new report from the University of Cambridge has called on the UK government to force AI companies to provide “granular details” around the data used to train AI models, and urges the government to appoint a copyright watchdog."
               }
             ]
           }
         },
         "ko": {
-          "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
-          "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
-          "mini_headline": "이치타로에 AI '엔피쓰'",
+          "headline": "Cambridge 보고서\nUK에 AI 저작권 감독관",
+          "body": "Cambridge 보고서가 UK에 저작권 감독관과 AI 학습데이터 공개를 요구했다.",
+          "mini_headline": "UK에 AI 저작권 감독관 지정 촉구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett은 Mapping the Licensing of Creative Content for GenAI 연구를 맡았다 © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 내놓는다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
-              },
-              {
-                "t": "p",
-                "x": "생성형 AI를 쓴 기능 [엔피쓰(援筆)]가 새로 들어갔다. 문서 작성의 '준비', '집필', '마무리' 과정을 하나하나 돕는다. 요점만 입력하면 초안이 나오고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓴다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. LLM은 외부와 통신하지 않고 PC에서 돌아가는 로컬 방식이라 기밀 정보나 개인 정보가 담긴 문서도 유출 걱정 없이 쓸 수 있다."
-              },
+                "x": "University of Cambridge가 낸 새 보고서는 UK 정부가 AI 기업에 AI 모델 학습에 쓴 데이터의 “세부적인 내용(granular details)”을 내놓도록 강제해야 한다고 요구했다. 정부가 저작권 감독관을 임명해야 한다는 주문도 담았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Cambridge報告書、\nUKにAI著作権の監視機関を",
+          "body": "Cambridgeの報告書がUKに著作権監視機関の任命とAI学習データの開示を求めた。",
+          "mini_headline": "UKにAI著作権の監視機関を求める声",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Mapping the Licensing of Creative Content for GenAIの研究を担当したClementine Collett © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류 방점도 추가됐다. 플래티넘판에는 받아쓰기 도구 'JUST 보이스라이터 2'가 딸려 온다. AI 요약 내용은 [엔피쓰]의 초안용 데이터로 바로 내보낸다."
-              },
-              {
-                "t": "p",
-                "x": "최신 'ATOK for Windows(Tech Ver.37)'에는 새 변환 엔진이 들어갔다. 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어]가 바탕이다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "University of Cambridgeの新たな報告書は、UK政府に対し、AIモデルの学習に使われたデータについて「詳細な情報（granular details）」を提供するようAI企業に義務づけることを求め、著作権の監視機関を任命するよう促した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "一太郎2027\n搭载AI功能“援笔”",
-          "body": "2027年2月5日发售的一太郎2027，将以AI辅助准备、写作和润色各个环节。",
-          "mini_headline": "一太郎搭载AI“援笔”",
+          "headline": "Cambridge报告\n促UK设AI版权监管者",
+          "body": "Cambridge报告敦促UK任命版权监管者，并强制AI公司披露训练数据。",
+          "mini_headline": "UK被敦促任命AI版权监管者",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett承担了Mapping the Licensing of Creative Content for GenAI的研究 © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems株式会社于11月25日宣布，将于2027年2月5日发售日语文字处理软件“一太郎2027［ATOK 45周年纪念版］”和“一太郎2027 白金版［ATOK 45周年纪念版］”。建议零售价为29,700日元，白金版为49,500日元等。"
-              },
-              {
-                "t": "p",
-                "x": "软件搭载了运用生成式AI技术的功能［援笔］。它支持文档写作中的“准备”“写作”“润色”各个环节，只需输入要点即可生成草稿，还能一键改写文章或续写。它还具备从读者视角审阅文档的功能。由于采用不与外部通信、在PC上运行的本地LLM，即便是含有机密信息或个人信息的文档，也可以放心使用，无需担心信息泄露。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "此外还新增了“不当表达”校对功能、支持负值的注音假名排布，以及7种着重号等。白金版附带转写工具“JUSTボイスライター2”，可将AI摘要内容直接导出为［援笔］的草稿数据。"
-              },
-              {
-                "t": "p",
-                "x": "最新的“ATOK for Windows（Tech Ver.37）”搭载了基于［ATOK智能核心］的新转换引擎，该核心用LLM分析了海量日语。使用［援笔］需要8GB以上内存。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "University of Cambridge的一份新报告呼吁UK政府强制AI公司就用于训练AI模型的数据提供“细节信息”（granular details），并敦促政府任命一名版权监管者。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ichitaro 2027 incorpora la\nfunción de IA Enpitsu",
-          "body": "Ichitaro 2027, a la venta el 5 de febrero de 2027, apoya con IA cada fase: preparación, redacción y acabado.",
-          "mini_headline": "IA Enpitsu en Ichitaro",
+          "headline": "Informe de Cambridge pide a UK\nun regulador de copyright en AI",
+          "body": "Un informe de Cambridge pide a UK un regulador de copyright y que las firmas de AI revelen sus datos de entrenamiento.",
+          "mini_headline": "Piden a UK un regulador de copyright para la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett realizó la investigación de Mapping the Licensing of Creative Content for GenAI © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems Corporation anunció el 25 de noviembre que lanzará el 5 de febrero de 2027 los procesadores de texto en japonés «Ichitaro 2027 [edición conmemorativa del 45.º aniversario de ATOK]» e «Ichitaro 2027 Platinum [edición conmemorativa del 45.º aniversario de ATOK]». El precio de venta recomendado es de 29,700 yenes, y de 49,500 yenes la versión Platinum, entre otros."
-              },
-              {
-                "t": "p",
-                "x": "Incorpora [Enpitsu], una función basada en tecnología de IA generativa. Apoya cada fase de la creación de documentos («preparación», «redacción» y «acabado»): genera un borrador con solo introducir los puntos clave y permite reescribir el texto o continuarlo con un solo botón. También ofrece una función de revisión del documento desde el punto de vista del lector. Como usa un LLM local que funciona en el PC sin comunicarse con el exterior, puede emplearse incluso con documentos que contengan información confidencial o personal sin riesgo de filtraciones."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "También se añadieron la corrección de «expresiones inapropiadas», la colocación de furigana compatible con valores negativos y 7 tipos de puntos de énfasis, entre otras novedades. La versión Platinum incluye la herramienta de transcripción «JUST Voice Writer 2» y puede exportar directamente los resúmenes de IA como datos de borrador para [Enpitsu]."
-              },
-              {
-                "t": "p",
-                "x": "La última versión, «ATOK for Windows (Tech Ver.37)», incorpora un nuevo motor de conversión basado en [ATOK Intelligent Core], que analizó con un LLM un enorme volumen de texto en japonés. Para usar [Enpitsu] se necesitan 8GB de memoria o más."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "Un nuevo informe de la University of Cambridge pide al gobierno del Reino Unido (UK) que obligue a las empresas de AI a ofrecer «detalles pormenorizados» (“granular details”) sobre los datos usados para entrenar modelos de AI, e insta al gobierno a nombrar un regulador de copyright."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Ichitaro 2027 adds\nAI feature Enpitsu",
-          "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
-          "mini_headline": "AI Enpitsu for Ichitaro",
+        "ko": {
+          "headline": "Cambridge 보고서\nUK에 AI 저작권 감독관",
+          "body": "Cambridge 보고서가 UK에 저작권 감독관과 AI 학습데이터 공개를 촉구했다.",
+          "mini_headline": "UK에 AI 저작권 감독관 지정 촉구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett은 Mapping the Licensing of Creative Content for GenAI 연구를 수행했다 © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems Corporation announced on November 25 that it will release the Japanese word processors “Ichitaro 2027 [ATOK 45th Anniversary Edition]” and “Ichitaro 2027 Platinum [ATOK 45th Anniversary Edition]” on February 5, 2027. Suggested retail prices include 29,700 yen, and 49,500 yen for Platinum."
-              },
-              {
-                "t": "p",
-                "x": "It includes [Enpitsu], a feature built on generative AI technology. It supports each stage of document creation, “preparation,” “writing” and “finishing”: it can generate a draft from just the key points entered, and rewrite text or continue it with a single button. It also offers a document review function from the reader’s perspective. Because it uses a local LLM that runs on the PC without communicating externally, it can be used even for documents containing confidential or personal information without concern about leaks."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "Other additions include proofreading for “inappropriate expressions,” furigana placement that supports negative values, and 7 new types of emphasis dots. The Platinum edition bundles the transcription tool “JUST Voice Writer 2,” which can output AI summaries directly as draft data for [Enpitsu]."
-              },
-              {
-                "t": "p",
-                "x": "The latest “ATOK for Windows (Tech Ver.37)” features a new conversion engine based on [ATOK Intelligent Core], built by analyzing a vast body of Japanese with an LLM. Using [Enpitsu] requires 8GB or more of memory."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "University of Cambridge의 새 보고서가 UK 정부에 AI 기업이 AI 모델 학습에 쓴 데이터에 대해 “세부적인 내용(granular details)”을 제공하도록 강제하라고 요구했다. 보고서는 정부가 저작권 감독관을 임명해야 한다고도 촉구했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "이치타로 2027에\nAI 기능 '엔피쓰' 탑재",
-          "body": "2027년 2월 5일 나오는 이치타로 2027은 준비·집필·마무리를 AI로 돕는다.",
-          "mini_headline": "이치타로에 AI '엔피쓰'",
+        "ja": {
+          "headline": "Cambridge報告書、\nUKにAI著作権の監視機関を",
+          "body": "Cambridgeの報告書がUKに著作権監視機関の任命とAI学習データの開示を求めた。",
+          "mini_headline": "UKにAI著作権の監視機関を求める声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Mapping the Licensing of Creative Content for GenAIの研究を担当したClementine Collett © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "저스트시스템은 11월 25일 일본어 워드프로세서 '이치타로 2027 [ATOK 45주년 기념판]'과 '이치타로 2027 플래티넘 [ATOK 45주년 기념판]'을 2027년 2월 5일 출시한다고 발표했다. 희망 소매가는 29,700엔, 플래티넘은 49,500엔 등이다."
-              },
-              {
-                "t": "p",
-                "x": "생성형 AI 기술을 활용한 기능 [엔피쓰(援筆)]를 탑재했다. 문서 작성의 '준비', '집필', '마무리' 각 과정을 지원해, 요점만 입력하면 초안을 만들 수 있고 버튼 하나로 문장을 고쳐 쓰거나 이어 쓸 수 있다. 독자 시선에서 문서를 검토하는 기능도 갖췄다. 외부와 통신하지 않고 PC에서 작동하는 로컬 LLM을 채택해, 기밀 정보나 개인 정보가 담긴 문서도 정보 유출 걱정 없이 쓸 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "'부적절한 표현' 교정 기능, 마이너스 값에 대응한 후리가나 배치, 7종류의 방점 추가 등도 이뤄졌다. 플래티넘판은 받아쓰기 도구 'JUST 보이스라이터 2'를 함께 제공하며, AI 요약 내용을 [엔피쓰]의 초안용 데이터로 바로 내보낼 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "최신 'ATOK for Windows(Tech Ver.37)'는 방대한 일본어를 LLM으로 분석한 [ATOK 인텔리전트 코어] 기반의 새 변환 엔진을 탑재했다. [엔피쓰]를 쓰려면 메모리 8GB 이상이 필요하다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "University of Cambridgeの新たな報告書は、UK政府に対し、AIモデルの学習に使われたデータについて「詳細な情報（granular details）」を提供するようAI企業に義務づけることを求め、著作権の監視機関を任命するよう促した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "一太郎2027\n搭载AI功能“援笔”",
-          "body": "2027年2月5日发售的一太郎2027，将以AI辅助准备、写作和润色各个环节。",
-          "mini_headline": "一太郎搭载AI“援笔”",
+          "headline": "Cambridge报告\n促UK设AI版权监管者",
+          "body": "Cambridge报告敦促UK任命版权监管者，并强制AI公司披露训练数据。",
+          "mini_headline": "UK被敦促任命AI版权监管者",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett承担了Mapping the Licensing of Creative Content for GenAI的研究 © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems株式会社于11月25日宣布，将于2027年2月5日发售日语文字处理软件“一太郎2027［ATOK 45周年纪念版］”和“一太郎2027 白金版［ATOK 45周年纪念版］”。建议零售价为29,700日元，白金版为49,500日元等。"
-              },
-              {
-                "t": "p",
-                "x": "软件搭载了运用生成式AI技术的功能［援笔］。它支持文档写作中的“准备”“写作”“润色”各个环节，只需输入要点即可生成草稿，还能一键改写文章或续写。它还具备从读者视角审阅文档的功能。由于采用不与外部通信、在PC上运行的本地LLM，即便是含有机密信息或个人信息的文档，也可以放心使用，无需担心信息泄露。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "此外还新增了“不当表达”校对功能、支持负值的注音假名排布，以及7种着重号等。白金版附带转写工具“JUSTボイスライター2”，可将AI摘要内容直接导出为［援笔］的草稿数据。"
-              },
-              {
-                "t": "p",
-                "x": "最新的“ATOK for Windows（Tech Ver.37）”搭载了基于［ATOK智能核心］的新转换引擎，该核心用LLM分析了海量日语。使用［援笔］需要8GB以上内存。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "University of Cambridge的一份新报告呼吁UK政府强制AI公司就用于训练AI模型的数据提供“细节信息”（granular details），并敦促政府任命一名版权监管者。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ichitaro 2027 incorpora la\nfunción de IA Enpitsu",
-          "body": "Ichitaro 2027, a la venta el 5 de febrero de 2027, apoya con IA cada fase: preparación, redacción y acabado.",
-          "mini_headline": "IA Enpitsu en Ichitaro",
+          "headline": "Informe de Cambridge pide a UK\nun regulador de copyright en AI",
+          "body": "Un informe de Cambridge pide a UK un regulador de copyright y que las firmas de AI revelen sus datos de entrenamiento.",
+          "mini_headline": "Piden a UK un regulador de copyright para la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/01_l.png"
+                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+                "cap": "Clementine Collett realizó la investigación de Mapping the Licensing of Creative Content for GenAI © Gemma Turnbull"
               },
               {
                 "t": "p",
-                "x": "JustSystems Corporation anunció el 25 de noviembre que lanzará el 5 de febrero de 2027 los procesadores de texto en japonés «Ichitaro 2027 [edición conmemorativa del 45.º aniversario de ATOK]» e «Ichitaro 2027 Platinum [edición conmemorativa del 45.º aniversario de ATOK]». El precio de venta recomendado es de 29,700 yenes, y de 49,500 yenes la versión Platinum, entre otros."
-              },
-              {
-                "t": "p",
-                "x": "Incorpora [Enpitsu], una función basada en tecnología de IA generativa. Apoya cada fase de la creación de documentos («preparación», «redacción» y «acabado»): genera un borrador con solo introducir los puntos clave y permite reescribir el texto o continuarlo con un solo botón. También ofrece una función de revisión del documento desde el punto de vista del lector. Como usa un LLM local que funciona en el PC sin comunicarse con el exterior, puede emplearse incluso con documentos que contengan información confidencial o personal sin riesgo de filtraciones."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/03_l.png"
-              },
-              {
-                "t": "p",
-                "x": "También se añadieron la corrección de «expresiones inapropiadas», la colocación de furigana compatible con valores negativos y 7 tipos de puntos de énfasis, entre otras novedades. La versión Platinum incluye la herramienta de transcripción «JUST Voice Writer 2» y puede exportar directamente los resúmenes de IA como datos de borrador para [Enpitsu]."
-              },
-              {
-                "t": "p",
-                "x": "La última versión, «ATOK for Windows (Tech Ver.37)», incorpora un nuevo motor de conversión basado en [ATOK Intelligent Core], que analizó con un LLM un enorme volumen de texto en japonés. Para usar [Enpitsu] se necesitan 8GB de memoria o más."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/wf/docs/2160/014/04_l.png"
+                "x": "Un nuevo informe de la University of Cambridge pide al gobierno del Reino Unido (UK) que obligue a las empresas de AI a ofrecer «detalles pormenorizados» (“granular details”) sobre los datos usados para entrenar modelos de AI, e insta al gobierno a nombrar un regulador de copyright."
               }
             ]
           }
@@ -780,220 +530,267 @@
       }
     },
     {
-      "id": "books-sacem-ia-livre",
-      "source_lang": "fr",
+      "id": "books-webtoon-ai-audio-description",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
-      "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
-      "mini_headline": "Sacem 없는 책",
+      "headline": "AI가 그림을 소리로\n시각장애인 위한 웹툰",
+      "body": "국립장애인도서관이 AI로 인기 웹툰 300화에 장면 해설과 음성을 입혔다.",
+      "mini_headline": "AI가 읽어주는 웹툰",
       "tool": "Books",
-      "source": "ActuaLitté",
-      "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261203_0003894915",
       "accent": "#7928ca",
       "motif": "swatch",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+            "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+            "cap": "배리어프리 웹툰. (국립장애인도서관 제공)"
           },
           {
             "t": "p",
-            "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
+            "x": "등장인물의 표정과 움직임, 배경 그림까지 소리로 전달하는 웹툰이 나왔다. 그림 속 정보에 접근하기 어려웠던 시각장애인도 웹툰을 즐길 수 있게 됐다."
           },
           {
             "t": "p",
-            "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+            "x": "문화체육관광부 국립장애인도서관은 지난달 30일부터 인기 웹툰 6종을 배리어프리(무장벽) 콘텐츠로 제작해 시범서비스하고 있다."
           },
           {
             "t": "p",
-            "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+            "x": "'배리어프리(무장벽) 웹툰'은 장면과 등장인물의 행동을 음성으로 설명하고, 인물별 대사와 효과음 등을 더해 시각장애인도 이야기의 흐름과 감정을 이해하며 작품을 즐길 수 있도록 했다. 말풍선의 글자를 읽어주는 것을 넘어, 그림이 전달하는 정보까지 소리로 표현하는 것이 특징이다."
           },
           {
             "t": "p",
-            "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
+            "x": "서비스 작품은 '약한영웅', '서울역 네크로맨서', '궁(컬러판)', '청춘블라썸', '동네변호사 조들호 2기', '악녀는 화려하게 데뷔한다' 등 인기 웹툰 6종, 총 300화다."
+          },
+          {
+            "t": "p",
+            "x": "국립장애인도서관은 인공지능(AI) 기술을 활용해 원본 웹툰의 장면과 등장인물을 분석하고, 장면 해설과 인물별 음성, 효과음 등을 제작했다. AI가 생성한 내용은 제작자가 전체 내용을 확인하고 전문가·장애인 이용자의 검사로 보완했다."
+          },
+          {
+            "t": "p",
+            "x": "이번 사업은 국립장애인도서관과 웹툰 산업계의 협력으로 추진됐다. 재담미디어, 네이버웹툰, 카카오엔터테인먼트 등이 콘텐츠 활용에 협력했다."
+          },
+          {
+            "t": "p",
+            "x": "시범서비스는 국립장애인도서관 누리집을 통해 장애인 회원 등에 제공된다."
           }
         ]
       },
       "text": {
-        "_src": {
-          "headline": "IA : pourquoi le livre\nn'a pas encore sa Sacem",
-          "body": "La Sofia et le CFC, absents d'un rapport officiel, n'ont encore aucune licence rémunérant l'entraînement des IA.",
-          "mini_headline": "Le livre\nsans sa Sacem",
+        "ko": {
+          "headline": "AI가 그림을 소리로\n시각장애인 위한 웹툰",
+          "body": "국립장애인도서관이 AI로 인기 웹툰 300화에 장면 해설과 음성을 입혔다.",
+          "mini_headline": "AI가 읽어주는 웹툰",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "배리어프리 웹툰. (국립장애인도서관 제공)"
               },
               {
                 "t": "p",
-                "x": "Le rapport annuel 2026 de la Commission de contrôle des organismes de gestion des droits d’auteur et des droits voisins (CCOGDA), présenté le 2 décembre, a passé au crible dix années d’activité de 12 organismes de gestion collective. En 10 ans, les recettes numériques des sociétés d’auteurs étudiées sont passées de 67,1 à 811,7 millions €. Ni la Sofia ni le CFC ne figurent dans le périmètre de l’enquête principale."
+                "x": "등장인물의 표정과 움직임, 배경 그림까지 소리로 전달하는 웹툰이 나왔다. 그림 속 정보에 접근하기 어려웠던 시각장애인도 웹툰을 즐길 수 있게 됐다."
               },
               {
                 "t": "p",
-                "x": "La SACD, la Spedidam, la Scam et la Sacem ont modifié leurs statuts pour couvrir explicitement les usages de l’IA. L’opt-out « n’a pourtant produit d’effet sensible pour aucun OGC ». Seuls deux accords sont recensés : « Rien qui ressemble encore à une licence d’entraînement des grands modèles de langage. »"
+                "x": "문화체육관광부 국립장애인도서관은 지난달 30일부터 인기 웹툰 6종을 배리어프리(무장벽) 콘텐츠로 제작해 시범서비스하고 있다."
               },
               {
                 "t": "p",
-                "x": "Le CFC étend sa réflexion sur des licences collectives pour l’IA au livre, avec des propositions attendues en 2026, mais aucun montant collecté au titre de l’exploitation des livres par les IA ne figure dans son bilan. Au Royaume-Uni, CLA, ALCS et PLS rémunèrent déjà des usages de l’IA, et une licence d’entraînement suppose l’accord de l’éditeur et de l’auteur."
+                "x": "'배리어프리(무장벽) 웹툰'은 장면과 등장인물의 행동을 음성으로 설명하고, 인물별 대사와 효과음 등을 더해 시각장애인도 이야기의 흐름과 감정을 이해하며 작품을 즐길 수 있도록 했다. 말풍선의 글자를 읽어주는 것을 넘어, 그림이 전달하는 정보까지 소리로 표현하는 것이 특징이다."
               },
               {
                 "t": "p",
-                "x": "La SGDL propose aux candidats à la présidentielle de 2027 un régime de licences négociées entre les développeurs d’IA et les organismes de gestion collective, désignant expressément la Sofia et le CFC."
-              }
-            ]
-          },
-          "lang": "fr"
-        },
-        "en": {
-          "headline": "AI (IA): why books still\nhave no Sacem of their own",
-          "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
-          "mini_headline": "Books without their Sacem",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "x": "서비스 작품은 '약한영웅', '서울역 네크로맨서', '궁(컬러판)', '청춘블라썸', '동네변호사 조들호 2기', '악녀는 화려하게 데뷔한다' 등 인기 웹툰 6종, 총 300화다."
               },
               {
                 "t": "p",
-                "x": "The 2026 annual report of the commission overseeing copyright and related-rights management organisations (CCOGDA), presented on 2 December, reviewed ten years of activity at 12 collective management organisations. Over 10 years, the digital revenues of the authors' societies studied rose, in millions of euros, from 67.1 to 811.7. Neither Sofia nor CFC falls within the scope of the main investigation."
+                "x": "국립장애인도서관은 인공지능(AI) 기술을 활용해 원본 웹툰의 장면과 등장인물을 분석하고, 장면 해설과 인물별 음성, 효과음 등을 제작했다. AI가 생성한 내용은 제작자가 전체 내용을 확인하고 전문가·장애인 이용자의 검사로 보완했다."
               },
               {
                 "t": "p",
-                "x": "SACD, Spedidam, Scam and Sacem have amended their statutes to explicitly cover uses of AI. Yet the opt-out “has not produced a noticeable effect for any OGC.” Only two agreements are recorded: “Nothing that yet resembles a training licence for large language models.”"
+                "x": "이번 사업은 국립장애인도서관과 웹툰 산업계의 협력으로 추진됐다. 재담미디어, 네이버웹툰, 카카오엔터테인먼트 등이 콘텐츠 활용에 협력했다."
               },
               {
                 "t": "p",
-                "x": "CFC is extending its thinking on collective licences for AI to books, with proposals expected in 2026, but its accounts show no amount collected for the use of books by AI. In the United Kingdom (Royaume-Uni), CLA, ALCS and PLS already pay for uses of AI, and a training licence requires the agreement of both publisher and author."
-              },
-              {
-                "t": "p",
-                "x": "SGDL is proposing to candidates in the 2027 presidential election a system of licences negotiated between AI developers and collective management organisations, expressly naming Sofia and CFC."
+                "x": "시범서비스는 국립장애인도서관 누리집을 통해 장애인 회원 등에 제공된다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
-          "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
-          "mini_headline": "Sacem 없는 책",
+        "en": {
+          "headline": "AI turns drawings into sound:\nwebtoons for blind readers",
+          "body": "The National Library for Persons with Disabilities used AI to voice and narrate 300 popular webtoon episodes.",
+          "mini_headline": "Webtoons read aloud by AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "A barrier-free webtoon. (Provided by the National Library for Persons with Disabilities)"
               },
               {
                 "t": "p",
-                "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 꼼꼼히 들여다봤다. 10년 동안 조사 대상 저작자 단체의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 대상이 아니었다."
+                "x": "Webtoons that convey characters' facial expressions and movements, and even background art, through sound have arrived. Visually impaired readers, who had struggled to access the information in the drawings, can now enjoy webtoons too."
               },
               {
                 "t": "p",
-                "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명문화했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+                "x": "The National Library for Persons with Disabilities, under the Ministry of Culture, Sports and Tourism, has been running a pilot service since the 30th of last month, producing 6 popular webtoons as barrier-free content."
               },
               {
                 "t": "p",
-                "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히는 중이며 2026년에 제안을 내놓을 예정이다. 하지만 IA가 책을 이용해 생긴 징수액은 결산에 전혀 없다. Royaume-Uni(영국)의 CLA, ALCS, PLS는 이미 IA 이용 대가를 지급한다. 학습 라이선스를 내주려면 출판사와 저자가 모두 동의해야 한다."
+                "x": "The 'barrier-free webtoons' describe scenes and characters' actions in audio and add each character's dialogue and sound effects, so that visually impaired readers can follow the flow and emotion of the story and enjoy the work. Going beyond reading out the text in speech bubbles, they express even the information carried by the drawings in sound."
               },
               {
                 "t": "p",
-                "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하면서 Sofia와 CFC를 콕 집었다."
+                "x": "The service covers 6 popular webtoons, 300 episodes in total, including 'Weak Hero', 'Seoul Station Necromancer', 'Goong (Color Edition)', 'Youth Blossom', 'Neighborhood Lawyer Jo Deul-ho Season 2' and 'The Villainess Makes a Glamorous Debut'."
+              },
+              {
+                "t": "p",
+                "x": "The library used artificial intelligence (AI) technology to analyze the scenes and characters of the original webtoons and produced scene descriptions, character voices and sound effects. Producers reviewed all AI-generated content in full, and it was then refined through checks by experts and users with disabilities."
+              },
+              {
+                "t": "p",
+                "x": "The project was carried out in cooperation between the library and the webtoon industry. Jaedam Media, Naver Webtoon and Kakao Entertainment, among others, cooperated on the use of the content."
+              },
+              {
+                "t": "p",
+                "x": "The pilot service is offered through the library's website to members with disabilities, among others."
               }
             ]
           }
         },
         "ja": {
-          "headline": "IA：なぜ書籍には\nSacemがないのか",
-          "body": "公式報告書から漏れたSofiaとCFCには、IA学習の対価を払うライセンスがまだない。",
-          "mini_headline": "Sacemなき書籍",
+          "headline": "AIが絵を音声に\n視覚障害者向けウェブトゥーン",
+          "body": "国立障害者図書館がAIで人気ウェブトゥーン300話に場面解説と音声を付けた。",
+          "mini_headline": "AIが読み上げるウェブトゥーン",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "バリアフリーウェブトゥーン。（国立障害者図書館提供）"
               },
               {
                 "t": "p",
-                "x": "著作権・著作隣接権管理団体監督委員会（CCOGDA）が12月2日に発表した2026年の年次報告書は、12の集団管理団体の十年間の活動を精査した。10年で、調査対象の著作者団体のデジタル収入は（百万ユーロ単位で）67.1から811.7へ増えた。SofiaとCFCは本調査の対象に含まれていない。"
+                "x": "登場人物の表情や動き、背景の絵まで音で伝えるウェブトゥーンが登場した。絵の中の情報にアクセスしにくかった視覚障害者も、ウェブトゥーンを楽しめるようになった。"
               },
               {
                 "t": "p",
-                "x": "SACD、Spedidam、Scam、Sacemは定款を改め、IAの利用を明示的に対象とした。だがopt-outは「どのOGCにも目立った効果をもたらしていない」。確認された合意は二件のみで、「大規模言語モデルの学習ライセンスに似たものはまだない」。"
+                "x": "文化体育観光部の国立障害者図書館は先月30日から、人気ウェブトゥーン6作品をバリアフリー（無障壁）コンテンツとして制作し、試験サービスを行っている。"
               },
               {
                 "t": "p",
-                "x": "CFCはIA向け集団ライセンスの検討を書籍に広げ、2026年に提案を示す予定だが、IAによる書籍利用で徴収した金額は決算に一切載っていない。Royaume-Uni（英国）ではCLA、ALCS、PLSがすでにIAの利用に対価を支払っており、学習ライセンスには出版社と著者の双方の同意が要る。"
+                "x": "「バリアフリー（無障壁）ウェブトゥーン」は、場面や登場人物の行動を音声で説明し、人物ごとのセリフや効果音などを加えることで、視覚障害者も物語の流れや感情を理解しながら作品を楽しめるようにした。吹き出しの文字を読み上げるだけでなく、絵が伝える情報まで音で表現するのが特徴だ。"
               },
               {
                 "t": "p",
-                "x": "SGDLは2027年の大統領選の候補者に、IA開発者と集団管理団体が交渉するライセンス制度を提案し、SofiaとCFCを名指しした。"
+                "x": "サービス対象は『弱い英雄』『ソウル駅のネクロマンサー』『宮（カラー版）』『青春ブロッサム』『町の弁護士チョ・ドゥルホ 第2期』『悪女は華麗にデビューする』など人気ウェブトゥーン6作品、計300話だ。"
+              },
+              {
+                "t": "p",
+                "x": "国立障害者図書館は人工知能（AI）技術を使って原作ウェブトゥーンの場面と登場人物を分析し、場面解説や人物ごとの音声、効果音などを制作した。AIが生成した内容は制作者が全体を確認し、専門家や障害のある利用者による検査で補った。"
+              },
+              {
+                "t": "p",
+                "x": "今回の事業は国立障害者図書館とウェブトゥーン業界の協力で進められた。Jaedam Media、Naver Webtoon、Kakao Entertainmentなどがコンテンツの活用に協力した。"
+              },
+              {
+                "t": "p",
+                "x": "試験サービスは国立障害者図書館のウェブサイトを通じて、障害のある会員などに提供される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IA：为何图书\n仍无自己的Sacem",
-          "body": "Sofia与CFC未见于官方报告，至今仍无为IA训练付费的许可。",
-          "mini_headline": "没有Sacem的图书",
+          "headline": "AI把画面变成声音\n为视障者打造网络漫画",
+          "body": "韩国国立残疾人图书馆用AI为300话人气网络漫画配上场景解说和语音。",
+          "mini_headline": "AI朗读的网络漫画",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "无障碍网络漫画。（国立残疾人图书馆提供）"
               },
               {
                 "t": "p",
-                "x": "著作权及邻接权管理机构监督委员会（CCOGDA）于12月2日发布的2026年年度报告，审视了12家集体管理组织十年来的运营情况。10年间，受调查的作者协会的数字收入（以百万欧元计）从67.1增至811.7。Sofia和CFC均不在主要调查范围之内。"
+                "x": "一种连人物表情、动作乃至背景画面都用声音传达的网络漫画问世了。过去难以获取画面信息的视障人士，如今也能欣赏网络漫画。"
               },
               {
                 "t": "p",
-                "x": "SACD、Spedidam、Scam和Sacem已修改章程，明确涵盖IA的使用。然而，opt-out“并未对任何OGC产生明显效果”。报告仅记录了两项协议：“目前还没有任何类似大语言模型训练许可的东西。”"
+                "x": "文化体育观光部下属的国立残疾人图书馆自上月30日起，将6部人气网络漫画制作成无障碍内容，开展试点服务。"
               },
               {
                 "t": "p",
-                "x": "CFC正将IA集体许可的研究扩展到图书领域，相关提案预计于2026年提出，但其账目中没有任何因IA使用图书而收取的款项。在Royaume-Uni（英国），CLA、ALCS和PLS已在为IA的使用支付报酬，而训练许可须同时获得出版商和作者的同意。"
+                "x": "“无障碍网络漫画”用语音描述场景和人物动作，并加入各角色的台词和音效等，让视障人士也能理解故事的脉络与情感、欣赏作品。其特点是不只朗读对话框里的文字，还把画面所传达的信息转化为声音。"
               },
               {
                 "t": "p",
-                "x": "SGDL向2027年总统选举的候选人提议，建立由IA开发者与集体管理组织协商许可的制度，并明确点名Sofia和CFC。"
+                "x": "服务作品包括《弱英雄》《首尔站的死灵法师》《宫（彩色版）》《青春绽放》《小区律师赵德浩 第2季》《恶女华丽出道》等6部人气网络漫画，共300话。"
+              },
+              {
+                "t": "p",
+                "x": "国立残疾人图书馆运用人工智能（AI）技术分析原作网络漫画的场景和人物，制作了场景解说、角色配音和音效等。AI生成的内容由制作人员全面核对，并经专家和残障用户检查后加以完善。"
+              },
+              {
+                "t": "p",
+                "x": "该项目由国立残疾人图书馆与网络漫画业界合作推进，Jaedam Media、Naver Webtoon、Kakao Entertainment等在内容使用上提供了协助。"
+              },
+              {
+                "t": "p",
+                "x": "试点服务通过国立残疾人图书馆官网向残障会员等提供。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IA: por qué el libro aún\nno tiene su Sacem",
-          "body": "La Sofia y el CFC, ausentes de un informe oficial, aún no tienen licencia que remunere el entrenamiento de las IA.",
-          "mini_headline": "El libro, sin su Sacem",
+          "headline": "La AI pone voz a las viñetas\nwebtoons para personas ciegas",
+          "body": "La Biblioteca Nacional para Personas con Discapacidad usó AI para narrar 300 episodios de webtoons populares.",
+          "mini_headline": "Webtoons narrados por AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "Webtoon sin barreras. (Cortesía de la Biblioteca Nacional para Personas con Discapacidad)"
               },
               {
                 "t": "p",
-                "x": "El informe anual 2026 de la comisión de control de los organismos de gestión de derechos de autor y derechos conexos (CCOGDA), presentado el 2 de diciembre, examinó diez años de actividad de 12 organismos de gestión colectiva. En 10 años, los ingresos digitales de las sociedades de autores estudiadas pasaron, en millones de euros, de 67,1 a 811,7. Ni la Sofia ni el CFC figuran en el perímetro de la investigación principal."
+                "x": "Llegan webtoons que transmiten con sonido las expresiones y los movimientos de los personajes, e incluso los dibujos de fondo. Las personas con discapacidad visual, que tenían dificultades para acceder a la información de las imágenes, ahora también pueden disfrutar de los webtoons."
               },
               {
                 "t": "p",
-                "x": "La SACD, la Spedidam, la Scam y la Sacem modificaron sus estatutos para cubrir explícitamente los usos de la IA. Sin embargo, el opt-out «no ha producido un efecto apreciable para ningún OGC». Solo se registran dos acuerdos: «Nada que se parezca todavía a una licencia de entrenamiento de grandes modelos de lenguaje»."
+                "x": "La Biblioteca Nacional para Personas con Discapacidad, dependiente del Ministerio de Cultura, Deportes y Turismo, ofrece desde el día 30 del mes pasado un servicio piloto con 6 webtoons populares adaptados como contenido sin barreras."
               },
               {
                 "t": "p",
-                "x": "El CFC extiende al libro su reflexión sobre licencias colectivas para la IA, con propuestas previstas en 2026, pero en su balance no figura ningún importe recaudado por la explotación de libros por parte de las IA. En el Reino Unido (Royaume-Uni), CLA, ALCS y PLS ya remuneran usos de la IA, y una licencia de entrenamiento requiere el acuerdo del editor y del autor."
+                "x": "Los «webtoons sin barreras» describen por voz las escenas y las acciones de los personajes, y añaden los diálogos de cada personaje y efectos de sonido, para que las personas con discapacidad visual puedan seguir el hilo y las emociones de la historia y disfrutar de la obra. Su rasgo distintivo es que no se limitan a leer el texto de los bocadillos, sino que expresan con sonido incluso la información que transmiten los dibujos."
               },
               {
                 "t": "p",
-                "x": "La SGDL propone a los candidatos a las elecciones presidenciales de 2027 un régimen de licencias negociadas entre los desarrolladores de IA y los organismos de gestión colectiva, que designa expresamente a la Sofia y al CFC."
+                "x": "Las obras del servicio son 6 webtoons populares, con un total de 300 episodios, entre ellos 'Héroe débil', 'El nigromante de la estación de Seúl', 'Goong (edición en color)', 'Flor de juventud', 'Jo Deul-ho, abogado de barrio, temporada 2' y 'La villana debuta con esplendor'."
+              },
+              {
+                "t": "p",
+                "x": "La biblioteca usó tecnología de inteligencia artificial (AI) para analizar las escenas y los personajes de los webtoons originales y produjo descripciones de escenas, voces para cada personaje y efectos de sonido. Los productores revisaron íntegramente el contenido generado por la AI, que después se completó con revisiones de expertos y usuarios con discapacidad."
+              },
+              {
+                "t": "p",
+                "x": "El proyecto se impulsó en colaboración entre la biblioteca y la industria del webtoon. Jaedam Media, Naver Webtoon y Kakao Entertainment, entre otras, colaboraron en el uso de los contenidos."
+              },
+              {
+                "t": "p",
+                "x": "El servicio piloto se ofrece a los socios con discapacidad, entre otros, a través del sitio web de la biblioteca."
               }
             ]
           }
@@ -1001,151 +798,173 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "AI (IA): why books still\nhave no Sacem of their own",
-          "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
-          "mini_headline": "Books without their Sacem",
+          "headline": "AI turns drawings into sound:\nwebtoons for blind readers",
+          "body": "The National Library for Persons with Disabilities used AI to voice and narrate 300 popular webtoon episodes.",
+          "mini_headline": "Webtoons read aloud by AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "A barrier-free webtoon. (Provided by the National Library for Persons with Disabilities)"
               },
               {
                 "t": "p",
-                "x": "The 2026 annual report of the commission overseeing copyright and related-rights management organisations (CCOGDA), presented on 2 December, reviewed ten years of activity at 12 collective management organisations. Over 10 years, the digital revenues of the authors' societies studied rose, in millions of euros, from 67.1 to 811.7. Neither Sofia nor CFC falls within the scope of the main investigation."
+                "x": "Webtoons that convey characters' facial expressions and movements, and even background art, through sound have arrived. Visually impaired readers, who had struggled to access the information in the drawings, can now enjoy webtoons too."
               },
               {
                 "t": "p",
-                "x": "SACD, Spedidam, Scam and Sacem have amended their statutes to explicitly cover uses of AI. Yet the opt-out “has not produced a noticeable effect for any OGC.” Only two agreements are recorded: “Nothing that yet resembles a training licence for large language models.”"
+                "x": "The National Library for Persons with Disabilities, under the Ministry of Culture, Sports and Tourism, has been running a pilot service since the 30th of last month, producing 6 popular webtoons as barrier-free content."
               },
               {
                 "t": "p",
-                "x": "CFC is extending its thinking on collective licences for AI to books, with proposals expected in 2026, but its accounts show no amount collected for the use of books by AI. In the United Kingdom (Royaume-Uni), CLA, ALCS and PLS already pay for uses of AI, and a training licence requires the agreement of both publisher and author."
+                "x": "The 'barrier-free webtoons' describe scenes and characters' actions in audio and add each character's dialogue and sound effects, so that visually impaired readers can follow the flow and emotion of the story and enjoy the work. Going beyond reading out the text in speech bubbles, they express even the information carried by the drawings in sound."
               },
               {
                 "t": "p",
-                "x": "SGDL is proposing to candidates in the 2027 presidential election a system of licences negotiated between AI developers and collective management organisations, expressly naming Sofia and CFC."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "IA: 책에는 왜\n아직 Sacem이 없나",
-          "body": "보고서에 빠진 Sofia와 CFC는 아직 IA 학습 대가를 받는 라이선스가 없다.",
-          "mini_headline": "Sacem 없는 책",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "x": "The service covers 6 popular webtoons, 300 episodes in total, including 'Weak Hero', 'Seoul Station Necromancer', 'Goong (Color Edition)', 'Youth Blossom', 'Neighborhood Lawyer Jo Deul-ho Season 2' and 'The Villainess Makes a Glamorous Debut'."
               },
               {
                 "t": "p",
-                "x": "저작권·저작인접권 관리단체 통제위원회(CCOGDA)가 12월 2일 발표한 2026년 연례 보고서는 12개 집단관리단체의 지난 십 년 활동을 면밀히 살폈다. 10년 동안 조사 대상 저작자 단체들의 디지털 수입은 (백만 유로 기준) 67.1에서 811.7로 늘었다. Sofia와 CFC는 본조사 범위에 들지 않았다."
+                "x": "The library used artificial intelligence (AI) technology to analyze the scenes and characters of the original webtoons and produced scene descriptions, character voices and sound effects. Producers reviewed all AI-generated content in full, and it was then refined through checks by experts and users with disabilities."
               },
               {
                 "t": "p",
-                "x": "SACD, Spedidam, Scam, Sacem은 정관을 고쳐 IA 이용을 명시적으로 포함했다. 그러나 opt-out은 “어떤 OGC에도 뚜렷한 효과를 내지 못했다”. 확인된 협약은 두 건뿐이다. “거대 언어 모델 학습 라이선스와 닮은 것은 아직 없다.”"
+                "x": "The project was carried out in cooperation between the library and the webtoon industry. Jaedam Media, Naver Webtoon and Kakao Entertainment, among others, cooperated on the use of the content."
               },
               {
                 "t": "p",
-                "x": "CFC는 IA 집단 라이선스 논의를 책으로 넓히고 있고 2026년에 제안을 내놓을 예정이지만, 책을 IA가 이용한 데 따른 징수액은 결산에 전혀 없다. Royaume-Uni(영국)에서는 CLA, ALCS, PLS가 이미 IA 이용에 대가를 지급하고 있으며, 학습 라이선스에는 출판사와 저자의 동의가 모두 필요하다."
-              },
-              {
-                "t": "p",
-                "x": "SGDL은 2027년 대선 후보들에게 IA 개발사와 집단관리단체가 협상하는 라이선스 제도를 제안하며 Sofia와 CFC를 명시했다."
+                "x": "The pilot service is offered through the library's website to members with disabilities, among others."
               }
             ]
           }
         },
         "ja": {
-          "headline": "IA：なぜ書籍には\nSacemがないのか",
-          "body": "公式報告書から漏れたSofiaとCFCには、IA学習の対価を払うライセンスがまだない。",
-          "mini_headline": "Sacemなき書籍",
+          "headline": "AIが絵を音声に\n視覚障害者向けウェブトゥーン",
+          "body": "国立障害者図書館がAIで人気ウェブトゥーン300話に場面解説と音声を付けた。",
+          "mini_headline": "AIが読み上げるウェブトゥーン",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "バリアフリーウェブトゥーン。（国立障害者図書館提供）"
               },
               {
                 "t": "p",
-                "x": "著作権・著作隣接権管理団体監督委員会（CCOGDA）が12月2日に発表した2026年の年次報告書は、12の集団管理団体の十年間の活動を精査した。10年で、調査対象の著作者団体のデジタル収入は（百万ユーロ単位で）67.1から811.7へ増えた。SofiaとCFCは本調査の対象に含まれていない。"
+                "x": "登場人物の表情や動き、背景の絵まで音で伝えるウェブトゥーンが登場した。絵の中の情報にアクセスしにくかった視覚障害者も、ウェブトゥーンを楽しめるようになった。"
               },
               {
                 "t": "p",
-                "x": "SACD、Spedidam、Scam、Sacemは定款を改め、IAの利用を明示的に対象とした。だがopt-outは「どのOGCにも目立った効果をもたらしていない」。確認された合意は二件のみで、「大規模言語モデルの学習ライセンスに似たものはまだない」。"
+                "x": "文化体育観光部の国立障害者図書館は先月30日から、人気ウェブトゥーン6作品をバリアフリー（無障壁）コンテンツとして制作し、試験サービスを行っている。"
               },
               {
                 "t": "p",
-                "x": "CFCはIA向け集団ライセンスの検討を書籍に広げ、2026年に提案を示す予定だが、IAによる書籍利用で徴収した金額は決算に一切載っていない。Royaume-Uni（英国）ではCLA、ALCS、PLSがすでにIAの利用に対価を支払っており、学習ライセンスには出版社と著者の双方の同意が要る。"
+                "x": "「バリアフリー（無障壁）ウェブトゥーン」は、場面や登場人物の行動を音声で説明し、人物ごとのセリフや効果音などを加えることで、視覚障害者も物語の流れや感情を理解しながら作品を楽しめるようにした。吹き出しの文字を読み上げるだけでなく、絵が伝える情報まで音で表現するのが特徴だ。"
               },
               {
                 "t": "p",
-                "x": "SGDLは2027年の大統領選の候補者に、IA開発者と集団管理団体が交渉するライセンス制度を提案し、SofiaとCFCを名指しした。"
+                "x": "サービス対象は『弱い英雄』『ソウル駅のネクロマンサー』『宮（カラー版）』『青春ブロッサム』『町の弁護士チョ・ドゥルホ 第2期』『悪女は華麗にデビューする』など人気ウェブトゥーン6作品、計300話だ。"
+              },
+              {
+                "t": "p",
+                "x": "国立障害者図書館は人工知能（AI）技術を使って原作ウェブトゥーンの場面と登場人物を分析し、場面解説や人物ごとの音声、効果音などを制作した。AIが生成した内容は制作者が全体を確認し、専門家や障害のある利用者による検査で補った。"
+              },
+              {
+                "t": "p",
+                "x": "今回の事業は国立障害者図書館とウェブトゥーン業界の協力で進められた。Jaedam Media、Naver Webtoon、Kakao Entertainmentなどがコンテンツの活用に協力した。"
+              },
+              {
+                "t": "p",
+                "x": "試験サービスは国立障害者図書館のウェブサイトを通じて、障害のある会員などに提供される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IA：为何图书\n仍无自己的Sacem",
-          "body": "Sofia与CFC未见于官方报告，至今仍无为IA训练付费的许可。",
-          "mini_headline": "没有Sacem的图书",
+          "headline": "AI把画面变成声音\n为视障者打造网络漫画",
+          "body": "韩国国立残疾人图书馆用AI为300话人气网络漫画配上场景解说和语音。",
+          "mini_headline": "AI朗读的网络漫画",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "无障碍网络漫画。（国立残疾人图书馆提供）"
               },
               {
                 "t": "p",
-                "x": "著作权及邻接权管理机构监督委员会（CCOGDA）于12月2日发布的2026年年度报告，审视了12家集体管理组织十年来的运营情况。10年间，受调查的作者协会的数字收入（以百万欧元计）从67.1增至811.7。Sofia和CFC均不在主要调查范围之内。"
+                "x": "一种连人物表情、动作乃至背景画面都用声音传达的网络漫画问世了。过去难以获取画面信息的视障人士，如今也能欣赏网络漫画。"
               },
               {
                 "t": "p",
-                "x": "SACD、Spedidam、Scam和Sacem已修改章程，明确涵盖IA的使用。然而，opt-out“并未对任何OGC产生明显效果”。报告仅记录了两项协议：“目前还没有任何类似大语言模型训练许可的东西。”"
+                "x": "文化体育观光部下属的国立残疾人图书馆自上月30日起，将6部人气网络漫画制作成无障碍内容，开展试点服务。"
               },
               {
                 "t": "p",
-                "x": "CFC正将IA集体许可的研究扩展到图书领域，相关提案预计于2026年提出，但其账目中没有任何因IA使用图书而收取的款项。在Royaume-Uni（英国），CLA、ALCS和PLS已在为IA的使用支付报酬，而训练许可须同时获得出版商和作者的同意。"
+                "x": "“无障碍网络漫画”用语音描述场景和人物动作，并加入各角色的台词和音效等，让视障人士也能理解故事的脉络与情感、欣赏作品。其特点是不只朗读对话框里的文字，还把画面所传达的信息转化为声音。"
               },
               {
                 "t": "p",
-                "x": "SGDL向2027年总统选举的候选人提议，建立由IA开发者与集体管理组织协商许可的制度，并明确点名Sofia和CFC。"
+                "x": "服务作品包括《弱英雄》《首尔站的死灵法师》《宫（彩色版）》《青春绽放》《小区律师赵德浩 第2季》《恶女华丽出道》等6部人气网络漫画，共300话。"
+              },
+              {
+                "t": "p",
+                "x": "国立残疾人图书馆运用人工智能（AI）技术分析原作网络漫画的场景和人物，制作了场景解说、角色配音和音效等。AI生成的内容由制作人员全面核对，并经专家和残障用户检查后加以完善。"
+              },
+              {
+                "t": "p",
+                "x": "该项目由国立残疾人图书馆与网络漫画业界合作推进，Jaedam Media、Naver Webtoon、Kakao Entertainment等在内容使用上提供了协助。"
+              },
+              {
+                "t": "p",
+                "x": "试点服务通过国立残疾人图书馆官网向残障会员等提供。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IA: por qué el libro aún\nno tiene su Sacem",
-          "body": "La Sofia y el CFC, ausentes de un informe oficial, aún no tienen licencia que remunere el entrenamiento de las IA.",
-          "mini_headline": "El libro, sin su Sacem",
+          "headline": "La AI pone voz a las viñetas\nwebtoons para personas ciegas",
+          "body": "La Biblioteca Nacional para Personas con Discapacidad usó AI para narrar 300 episodios de webtoons populares.",
+          "mini_headline": "Webtoons narrados por AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
+                "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+                "cap": "Webtoon sin barreras. (Cortesía de la Biblioteca Nacional para Personas con Discapacidad)"
               },
               {
                 "t": "p",
-                "x": "El informe anual 2026 de la comisión de control de los organismos de gestión de derechos de autor y derechos conexos (CCOGDA), presentado el 2 de diciembre, examinó diez años de actividad de 12 organismos de gestión colectiva. En 10 años, los ingresos digitales de las sociedades de autores estudiadas pasaron, en millones de euros, de 67,1 a 811,7. Ni la Sofia ni el CFC figuran en el perímetro de la investigación principal."
+                "x": "Llegan webtoons que transmiten con sonido las expresiones y los movimientos de los personajes, e incluso los dibujos de fondo. Las personas con discapacidad visual, que tenían dificultades para acceder a la información de las imágenes, ahora también pueden disfrutar de los webtoons."
               },
               {
                 "t": "p",
-                "x": "La SACD, la Spedidam, la Scam y la Sacem modificaron sus estatutos para cubrir explícitamente los usos de la IA. Sin embargo, el opt-out «no ha producido un efecto apreciable para ningún OGC». Solo se registran dos acuerdos: «Nada que se parezca todavía a una licencia de entrenamiento de grandes modelos de lenguaje»."
+                "x": "La Biblioteca Nacional para Personas con Discapacidad, dependiente del Ministerio de Cultura, Deportes y Turismo, ofrece desde el día 30 del mes pasado un servicio piloto con 6 webtoons populares adaptados como contenido sin barreras."
               },
               {
                 "t": "p",
-                "x": "El CFC extiende al libro su reflexión sobre licencias colectivas para la IA, con propuestas previstas en 2026, pero en su balance no figura ningún importe recaudado por la explotación de libros por parte de las IA. En el Reino Unido (Royaume-Uni), CLA, ALCS y PLS ya remuneran usos de la IA, y una licencia de entrenamiento requiere el acuerdo del editor y del autor."
+                "x": "Los «webtoons sin barreras» describen por voz las escenas y las acciones de los personajes, y añaden los diálogos de cada personaje y efectos de sonido, para que las personas con discapacidad visual puedan seguir el hilo y las emociones de la historia y disfrutar de la obra. Su rasgo distintivo es que no se limitan a leer el texto de los bocadillos, sino que expresan con sonido incluso la información que transmiten los dibujos."
               },
               {
                 "t": "p",
-                "x": "La SGDL propone a los candidatos a las elecciones presidenciales de 2027 un régimen de licencias negociadas entre los desarrolladores de IA y los organismos de gestión colectiva, que designa expresamente a la Sofia y al CFC."
+                "x": "Las obras del servicio son 6 webtoons populares, con un total de 300 episodios, entre ellos 'Héroe débil', 'El nigromante de la estación de Seúl', 'Goong (edición en color)', 'Flor de juventud', 'Jo Deul-ho, abogado de barrio, temporada 2' y 'La villana debuta con esplendor'."
+              },
+              {
+                "t": "p",
+                "x": "La biblioteca usó tecnología de inteligencia artificial (AI) para analizar las escenas y los personajes de los webtoons originales y produjo descripciones de escenas, voces para cada personaje y efectos de sonido. Los productores revisaron íntegramente el contenido generado por la AI, que después se completó con revisiones de expertos y usuarios con discapacidad."
+              },
+              {
+                "t": "p",
+                "x": "El proyecto se impulsó en colaboración entre la biblioteca y la industria del webtoon. Jaedam Media, Naver Webtoon y Kakao Entertainment, entre otras, colaboraron en el uso de los contenidos."
+              },
+              {
+                "t": "p",
+                "x": "El servicio piloto se ofrece a los socios con discapacidad, entre otros, a través del sitio web de la biblioteca."
               }
             ]
           }
@@ -1153,271 +972,311 @@
       }
     },
     {
-      "id": "ai-agent-directories-friedman",
-      "source_lang": "en",
+      "id": "books-ridi-ai-piracy-agent",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
-      "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
-      "mini_headline": "AI-built 시장 목록",
+      "headline": "리디, AI로 불법 웹툰\n감시 12배 늘렸다",
+      "body": "리디가 자체 AI 에이전트로 매달 감시하는 불법 유통 작품을 12배 넘게 늘렸다.",
+      "mini_headline": "리디, AI로 불법 웹툰 감시",
       "tool": "Books",
-      "source": "Jane Friedman",
-      "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/",
+      "source": "플래텀",
+      "url": "https://platum.kr/archives/300099",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "p",
-            "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
+            "x": "리디가 자체 개발한 AI 에이전트로 불법 유통 콘텐츠의 탐지와 신고를 자동화한 뒤, 한 달에 모니터링하는 작품 수가 12배 이상 늘었다. 리디는 이 같은 불법 유통 대응 활동으로 ‘2026 대한민국 저작권 보호 대상’에서 한국저작권보호원장 표창을 받았다고 3일 밝혔다. 지난해 문화체육관광부 장관 표창에 이어 2년 연속 수상이다. 대한민국 저작권 보호 대상은 K-콘텐츠 저작권 보호에 기여한 기업과 개인에게 주는 상이다."
           },
           {
             "t": "p",
-            "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
+            "x": "리디는 2023년부터 불법 유통 대응 전담팀을 두고 콘텐츠 모니터링과 불법 사이트 운영자 추적, 해외 현지 대응을 해 왔다. 인터넷에 공개된 정보를 모아 분석하는 기법(OSINT)으로 불법 사이트 운영자를 찾아내는 역량도 키웠다."
           },
           {
             "t": "p",
-            "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
+            "x": "외부 기관과의 공조도 넓혔다. 한국저작권보호원, 웹툰불법유통대응협의체, 저작권해외진흥협회(COA) 등과 함께 해외 대형 불법 유통 사이트를 폐쇄시켰고, 무단 번역 콘텐츠와 복제 도구에 대한 대응도 강화하고 있다. 올해 하반기에는 구글의 저작권 보호 프로그램 TCRP(Trusted Copyright Removal Program) 공식 파트너사로 선정됐다. 이에 따라 구글에 저작권 침해 신고를 할 때 더 빠르게 처리받을 수 있게 됐다."
           },
           {
             "t": "p",
-            "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
+            "x": "리디에 따르면 지금까지 삭제 조치한 불법 콘텐츠는 누적 1억2,600만 건이다. 신고한 침해 콘텐츠의 차단율은 99.9%이며, 회사는 이를 통한 잠재적 피해 예방 효과를 약 1조원으로 추산했다."
+          },
+          {
+            "t": "p",
+            "x": "배기식 리디 대표는 “저작권 보호는 콘텐츠 산업의 지속적인 성장을 위해 반드시 필요한 과제”라며 “기술을 활용한 대응 역량을 강화하고 국내외 유관 기관과 협력해 불법 유통에 대응하고, 창작자가 정당하게 권리를 보호받을 수 있는 환경을 만들어 나가겠다”고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI-built market directories\nand the sites they draw from",
-          "body": "AI-built directories of agents, publishers and contests draw on sites like Chill Subs, raising reliability doubts.",
-          "mini_headline": "AI-built market\ndirectories",
+        "ko": {
+          "headline": "리디, AI로 불법 웹툰\n감시 12배 늘렸다",
+          "body": "리디가 자체 AI 에이전트로 매달 감시하는 불법 유통 작품을 12배 넘게 늘렸다.",
+          "mini_headline": "리디, AI로 불법 웹툰 감시",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Directories and lists of publishers, agents, contests, and more are multiplying—rarely with an indication of who’s behind them. PairPi, a directory of 1,600+ literary agents in the US and UK, says its data is pulled from agents’ websites and promotes itself as a QueryTracker alternative."
+                "x": "리디가 자체 개발한 AI 에이전트로 불법 유통 콘텐츠의 탐지와 신고를 자동화한 뒤, 한 달에 모니터링하는 작품 수가 12배 이상 늘었다. 리디는 이 같은 불법 유통 대응 활동으로 ‘2026 대한민국 저작권 보호 대상’에서 한국저작권보호원장 표창을 받았다고 3일 밝혔다. 지난해 문화체육관광부 장관 표창에 이어 2년 연속 수상이다. 대한민국 저작권 보호 대상은 K-콘텐츠 저작권 보호에 기여한 기업과 개인에게 주는 상이다."
               },
               {
                 "t": "p",
-                "x": "Chill Subs and directories like it now face an existential problem: if their data is scrapable, anyone can use AI to build a credible-looking, competing directory in a matter of days. A software engineer estimated someone could have a legitimate-looking market database site online in about 15 minutes."
+                "x": "리디는 2023년부터 불법 유통 대응 전담팀을 두고 콘텐츠 모니터링과 불법 사이트 운영자 추적, 해외 현지 대응을 해 왔다. 인터넷에 공개된 정보를 모아 분석하는 기법(OSINT)으로 불법 사이트 운영자를 찾아내는 역량도 키웠다."
               },
               {
                 "t": "p",
-                "x": "Chill Subs cofounder Benjamin Davis says a side-by-side comparison shows Poetry Marketplace copied its design and features; founder Ama-Bemma, open about using AI in the rebuild, says she studied QueryTracker, Duotrope, the Grinder, and Chill Subs."
+                "x": "외부 기관과의 공조도 넓혔다. 한국저작권보호원, 웹툰불법유통대응협의체, 저작권해외진흥협회(COA) 등과 함께 해외 대형 불법 유통 사이트를 폐쇄시켰고, 무단 번역 콘텐츠와 복제 도구에 대한 대응도 강화하고 있다. 올해 하반기에는 구글의 저작권 보호 프로그램 TCRP(Trusted Copyright Removal Program) 공식 파트너사로 선정됐다. 이에 따라 구글에 저작권 침해 신고를 할 때 더 빠르게 처리받을 수 있게 됐다."
               },
               {
                 "t": "p",
-                "x": "These databases aren’t necessarily better quality or more reliable, and the law doesn’t offer much help: facts aren’t protected by copyright. Davis fears what happens if enough writers are peeled away; Chill Subs is investing further in community features."
+                "x": "리디에 따르면 지금까지 삭제 조치한 불법 콘텐츠는 누적 1억2,600만 건이다. 신고한 침해 콘텐츠의 차단율은 99.9%이며, 회사는 이를 통한 잠재적 피해 예방 효과를 약 1조원으로 추산했다."
+              },
+              {
+                "t": "p",
+                "x": "배기식 리디 대표는 “저작권 보호는 콘텐츠 산업의 지속적인 성장을 위해 반드시 필요한 과제”라며 “기술을 활용한 대응 역량을 강화하고 국내외 유관 기관과 협력해 불법 유통에 대응하고, 창작자가 정당하게 권리를 보호받을 수 있는 환경을 만들어 나가겠다”고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
-          "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
-          "mini_headline": "AI-built 시장 목록",
+        "en": {
+          "headline": "RIDI uses AI to watch 12 times\nmore pirated webtoons",
+          "body": "RIDI's in-house AI agent has raised the number of pirated works it monitors each month more than 12-fold.",
+          "mini_headline": "RIDI uses AI to track piracy",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "출판사·에이전트·공모전 디렉터리와 리스트는 늘어나는데, 누가 만들었는지 밝히는 곳은 드물다. PairPi는 US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리다. 데이터는 에이전트 웹사이트에서 가져온다고 밝히고 QueryTracker의 대안을 자처한다."
+                "x": "After automating the detection and reporting of illegally distributed content with an AI agent it developed in-house, RIDI has increased the number of works it monitors per month more than 12-fold. RIDI said on the 3rd that its anti-piracy work earned it a commendation from the President of the Korea Copyright Protection Agency at the ‘2026 Korea Copyright Protection Awards’. It follows last year's commendation from the Minister of Culture, Sports and Tourism, making it 2 years in a row. The Korea Copyright Protection Awards go to companies and individuals who have contributed to protecting the copyright of K-content."
               },
               {
                 "t": "p",
-                "x": "Chill Subs 같은 디렉터리는 이제 존폐를 걱정할 처지다. 데이터만 긁어 갈 수 있으면 누구든 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만든다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
+                "x": "Since 2023, RIDI has run a dedicated anti-piracy team that monitors content, tracks down operators of illegal sites and responds on the ground overseas. It has also built up its ability to identify illegal site operators using a technique that collects and analyzes publicly available information on the internet (OSINT)."
               },
               {
                 "t": "p",
-                "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 놓고 보면 Poetry Marketplace가 자사 디자인과 기능을 베낀 게 드러난다고 말한다. 창업자 Ama-Bemma는 재구축에 AI를 썼다고 공개했다. 그는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 했다."
+                "x": "It has also widened cooperation with outside organizations. Together with the Korea Copyright Protection Agency, the Webtoon Piracy Response Council and the Copyright Overseas Promotion Association (COA), it has shut down large overseas piracy sites, and it is stepping up action against unauthorized translations and copying tools. In the second half of this year it was selected as an official partner of Google's copyright protection program TCRP (Trusted Copyright Removal Program). As a result, its copyright infringement reports to Google can now be processed faster."
               },
               {
                 "t": "p",
-                "x": "이런 데이터베이스라고 품질이 더 낫거나 더 믿을 만한 것도 아니다. 법도 별 도움이 안 된다. 사실 정보는 저작권으로 보호받지 못해서다. Davis는 작가가 충분히 많이 빠져나가면 어떻게 될지 걱정한다. Chill Subs는 커뮤니티 기능 투자를 늘리는 중이다."
+                "x": "According to RIDI, the illegal content it has had removed so far totals 1억2,600만 (one hundred twenty-six million) items. The blocking rate for the infringing content it reported is 99.9%, and the company estimates the potential damage prevented as a result at about 1조원 (one trillion won)."
+              },
+              {
+                "t": "p",
+                "x": "“Copyright protection is an essential task for the sustained growth of the content industry,” said RIDI CEO Bae Ki-sik. “We will strengthen our technology-based response capabilities, work with related organizations at home and abroad to counter illegal distribution, and build an environment in which creators can have their rights properly protected.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-builtの投稿先\nリストとその情報源",
-          "body": "AI-builtの投稿先リストはChill Subs等を情報源とし、信頼性が疑問視される。",
-          "mini_headline": "AI-builtの投稿先リスト",
+          "headline": "RIDI、AIで海賊版\n監視を12倍に拡大",
+          "body": "RIDIは自社AIエージェントで、毎月監視する違法流通作品を12倍以上に増やした。",
+          "mini_headline": "RIDI、AIで海賊版を監視",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "出版社、エージェント、コンテストなどのディレクトリやリストが増えているが、誰が運営しているかが示されることはまれだ。USとUKの文芸エージェント1,600+人を収録するディレクトリPairPiは、データをエージェントのウェブサイトから取得していると説明し、QueryTrackerの代替として自らを宣伝している。"
+                "x": "RIDIは自社開発のAIエージェントで違法流通コンテンツの検出と通報を自動化した結果、月間の監視作品数が12倍以上に増えた。RIDIはこうした違法流通対策が評価され、「2026 大韓民国著作権保護大賞」で韓国著作権保護院長表彰を受けたと3日明らかにした。昨年の文化体育観光部長官表彰に続き、2年連続の受賞となる。大韓民国著作権保護大賞は、K-コンテンツの著作権保護に貢献した企業や個人に贈られる賞だ。"
               },
               {
                 "t": "p",
-                "x": "Chill Subsやそれに類するディレクトリは今、存亡に関わる問題に直面している。データがスクレイピング可能なら、誰でもAIを使って数日でもっともらしい競合ディレクトリを作れてしまう。あるソフトウェアエンジニアは、本物らしく見える投稿先データベースサイトを約15分で公開できると見積もった。"
+                "x": "RIDIは2023年から違法流通対策の専任チームを置き、コンテンツの監視、違法サイト運営者の追跡、海外での現地対応を行ってきた。インターネット上の公開情報を収集・分析する手法（OSINT）で違法サイト運営者を突き止める能力も高めた。"
               },
               {
                 "t": "p",
-                "x": "Chill Subsの共同創業者Benjamin Davis氏は、並べて比較するとPoetry Marketplaceが自社のデザインと機能を模倣したことがわかると言う。作り直しにAIを使ったことを公言している創業者のAma-Bemma氏は、QueryTracker、Duotrope、the Grinder、Chill Subsを研究したと述べている。"
+                "x": "外部機関との連携も広げた。韓国著作権保護院、ウェブトゥーン違法流通対応協議体、著作権海外振興協会（COA）などとともに海外の大規模違法流通サイトを閉鎖させ、無断翻訳コンテンツや複製ツールへの対応も強化している。今年下半期にはGoogleの著作権保護プログラムTCRP（Trusted Copyright Removal Program）の公式パートナーに選ばれた。これにより、Googleへの著作権侵害の申し立てがより迅速に処理されるようになった。"
               },
               {
                 "t": "p",
-                "x": "こうしたデータベースが必ずしも質が高い、あるいは信頼できるとは限らず、法律もあまり助けにならない。事実は著作権で保護されないからだ。Davis氏は十分な数の書き手が離れていった場合を懸念している。Chill Subsはコミュニティ機能への投資を強めている。"
+                "x": "RIDIによると、これまでに削除した違法コンテンツは累計1억2,600만（1億2,600万）件に上る。通報した侵害コンテンツの遮断率は99.9%で、同社はこれによる潜在的な被害の防止効果を約1조원（1兆ウォン）と推計した。"
+              },
+              {
+                "t": "p",
+                "x": "RIDIのペ・ギシク代表は「著作権保護はコンテンツ産業の持続的な成長に欠かせない課題だ」とし、「技術を活用した対応力を強化し、国内外の関係機関と協力して違法流通に対応するとともに、クリエイターが正当に権利を守られる環境をつくっていく」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-built投稿名录\n及其数据来源",
-          "body": "AI-built的经纪人、出版商与比赛名录取材自Chill Subs等网站，可靠性存疑。",
-          "mini_headline": "AI-built投稿名录",
+          "headline": "RIDI用AI监控盗版\n监控规模增至12倍",
+          "body": "RIDI借助自研AI智能体，将每月监控的盗版作品数增至12倍以上。",
+          "mini_headline": "RIDI用AI监控盗版网漫",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "出版商、经纪人、比赛等各类名录和清单越来越多，却很少说明背后是谁。PairPi是一个收录US和UK 1,600+名文学经纪人的名录，称其数据取自经纪人的网站，并将自己宣传为QueryTracker的替代品。"
+                "x": "RIDI用自主研发的AI智能体实现了盗版内容检测与举报的自动化，此后每月监控的作品数量增至12倍以上。RIDI于3日表示，凭借这些打击盗版的举措，公司在“2026 大韩民国著作权保护大奖”中获得韩国著作权保护院院长表彰。继去年获得文化体育观光部长官表彰后，这是连续2年获奖。大韩民国著作权保护大奖颁给为K-内容著作权保护作出贡献的企业和个人。"
               },
               {
                 "t": "p",
-                "x": "Chill Subs及同类名录如今面临生存问题：如果数据可以被抓取，任何人都能用AI在几天内搭建一个看似可信的竞争名录。一位软件工程师估计，有人大约15分钟就能让一个看似正规的投稿数据库网站上线。"
+                "x": "RIDI自2023年起设立打击盗版专门团队，开展内容监控、追踪盗版网站运营者以及海外当地应对。公司还提升了利用收集分析互联网公开信息的技术（OSINT）查找盗版网站运营者的能力。"
               },
               {
                 "t": "p",
-                "x": "Chill Subs联合创始人Benjamin Davis表示，并排对比可以看出Poetry Marketplace抄袭了其设计和功能；公开承认在重建中使用AI的创始人Ama-Bemma则表示，她研究过QueryTracker、Duotrope、the Grinder和Chill Subs。"
+                "x": "公司也扩大了与外部机构的合作。RIDI与韩国著作权保护院、网络漫画盗版应对协议体、著作权海外振兴协会（COA）等一道关闭了海外大型盗版网站，并加强应对未经授权的翻译内容和复制工具。今年下半年，RIDI入选Google著作权保护计划TCRP（Trusted Copyright Removal Program）的官方合作伙伴，此后向Google提交的侵权举报可以得到更快处理。"
               },
               {
                 "t": "p",
-                "x": "这些数据库的质量未必更好，也未必更可靠，而法律帮不上什么忙：事实不受版权保护。Davis担心如果足够多的作者被分流会发生什么；Chill Subs正在进一步投资社区功能。"
+                "x": "据RIDI介绍，迄今已删除的盗版内容累计达1억2,600만（1亿2,600万）条。其举报的侵权内容拦截率为99.9%，公司估算由此避免的潜在损失约为1조원（约1万亿韩元）。"
+              },
+              {
+                "t": "p",
+                "x": "RIDI代表裴基植表示：“著作权保护是内容产业持续发展的必要课题。”他说：“我们将强化运用技术的应对能力，与国内外相关机构合作打击盗版，营造让创作者的权利得到正当保护的环境。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Directorios AI-built y los\nsitios de los que se nutren",
-          "body": "Los directorios AI-built de agentes, editoriales y concursos usan sitios como Chill Subs y su fiabilidad se cuestiona.",
-          "mini_headline": "Directorios AI-built",
+          "headline": "RIDI usa AI y vigila 12 veces\nmás webtoons piratas",
+          "body": "El agente de AI propio de RIDI ha multiplicado por más de 12 las obras piratas que vigila cada mes.",
+          "mini_headline": "RIDI vigila la piratería con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Se multiplican los directorios y listas de editoriales, agentes, concursos y más, rara vez con alguna indicación de quién está detrás. PairPi, un directorio de 1,600+ agentes literarios en Estados Unidos (US) y Reino Unido (UK), dice que sus datos se extraen de los sitios web de los agentes y se promociona como alternativa a QueryTracker."
+                "x": "Tras automatizar la detección y la denuncia de contenido distribuido ilegalmente con un agente de AI de desarrollo propio, RIDI ha multiplicado por más de 12 el número de obras que vigila al mes. RIDI anunció el día 3 que, por estas acciones contra la distribución ilegal, recibió una mención del presidente de la Agencia Coreana de Protección del Copyright en los ‘Premios de Protección del Copyright de Corea 2026’. Tras la mención del ministro de Cultura, Deportes y Turismo del año pasado, es el segundo galardón en 2 años consecutivos. Estos premios se conceden a empresas y personas que han contribuido a proteger el copyright del K-content."
               },
               {
                 "t": "p",
-                "x": "Chill Subs y los directorios similares se enfrentan ahora a un problema existencial: si sus datos pueden extraerse, cualquiera puede usar la IA para crear en cuestión de días un directorio competidor de aspecto creíble. Un ingeniero de software calculó que alguien podría tener en línea un sitio de base de datos de mercados de aspecto legítimo en unos 15 minutos."
+                "x": "Desde 2023, RIDI cuenta con un equipo dedicado a combatir la distribución ilegal que vigila contenidos, rastrea a los operadores de sitios ilegales y actúa sobre el terreno en el extranjero. También ha reforzado su capacidad para identificar a los operadores de sitios ilegales mediante una técnica que recopila y analiza información pública de internet (OSINT)."
               },
               {
                 "t": "p",
-                "x": "Benjamin Davis, cofundador de Chill Subs, dice que una comparación lado a lado muestra que Poetry Marketplace copió su diseño y sus funciones; su fundadora, Ama-Bemma, que reconoce abiertamente haber usado IA en la reconstrucción, dice que estudió QueryTracker, Duotrope, the Grinder y Chill Subs."
+                "x": "También ha ampliado la cooperación con organismos externos. Junto con la Agencia Coreana de Protección del Copyright, el Consejo de Respuesta a la Distribución Ilegal de Webtoons y la Asociación de Promoción del Copyright en el Extranjero (COA), ha cerrado grandes sitios piratas en el extranjero y refuerza su respuesta ante traducciones no autorizadas y herramientas de copia. En la segunda mitad de este año fue elegida socio oficial del programa de protección del copyright de Google, TCRP (Trusted Copyright Removal Program). Gracias a ello, sus denuncias de infracción ante Google se tramitan con mayor rapidez."
               },
               {
                 "t": "p",
-                "x": "Estas bases de datos no son necesariamente de mejor calidad ni más fiables, y la ley no ofrece mucha ayuda: los hechos no están protegidos por derechos de autor. Davis teme lo que pase si se pierde a suficientes escritores; Chill Subs invierte más en funciones de comunidad."
+                "x": "Según RIDI, el contenido ilegal retirado hasta ahora suma 1억2,600만 (ciento veintiséis millones) de piezas. La tasa de bloqueo del contenido infractor denunciado es del 99.9%, y la empresa estima el daño potencial evitado en unos 1조원 (un billón de wones)."
+              },
+              {
+                "t": "p",
+                "x": "«La protección del copyright es una tarea imprescindible para el crecimiento sostenido de la industria de contenidos», afirmó Bae Ki-sik, consejero delegado de RIDI. «Reforzaremos nuestra capacidad de respuesta basada en la tecnología, colaboraremos con organismos nacionales e internacionales para combatir la distribución ilegal y crearemos un entorno en el que los creadores puedan proteger legítimamente sus derechos»."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI-built 시장 목록\n그 출처가 된 사이트들",
-          "body": "AI-built 목록이 Chill Subs 등을 끌어 쓰며 신뢰성 의문을 낳는다.",
-          "mini_headline": "AI-built 시장 목록",
+        "en": {
+          "headline": "RIDI uses AI to watch 12 times\nmore pirated webtoons",
+          "body": "RIDI's in-house AI agent has raised the number of pirated works it monitors each month more than 12-fold.",
+          "mini_headline": "RIDI uses AI to track piracy",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "출판사, 에이전트, 공모전 등의 디렉터리와 리스트가 늘고 있지만, 누가 만들었는지 밝히는 경우는 드물다. US와 UK의 문학 에이전트 1,600+명을 담은 디렉터리 PairPi는 데이터를 에이전트 웹사이트에서 가져온다고 밝히며, 스스로를 QueryTracker의 대안으로 홍보한다."
+                "x": "After automating the detection and reporting of illegally distributed content with an AI agent it developed in-house, RIDI has increased the number of works it monitors per month more than 12-fold. RIDI said on the 3rd that its anti-piracy work earned it a commendation from the President of the Korea Copyright Protection Agency at the ‘2026 Korea Copyright Protection Awards’. It follows last year's commendation from the Minister of Culture, Sports and Tourism, making it 2 years in a row. The Korea Copyright Protection Awards go to companies and individuals who have contributed to protecting the copyright of K-content."
               },
               {
                 "t": "p",
-                "x": "Chill Subs와 비슷한 디렉터리들은 이제 존폐의 문제에 직면했다. 데이터를 긁어 갈 수 있다면 누구나 AI로 며칠 만에 그럴듯한 경쟁 디렉터리를 만들 수 있다. 한 소프트웨어 엔지니어는 그럴듯해 보이는 시장 데이터베이스 사이트를 약 15분 만에 띄울 수 있다고 추산했다."
+                "x": "Since 2023, RIDI has run a dedicated anti-piracy team that monitors content, tracks down operators of illegal sites and responds on the ground overseas. It has also built up its ability to identify illegal site operators using a technique that collects and analyzes publicly available information on the internet (OSINT)."
               },
               {
                 "t": "p",
-                "x": "Chill Subs 공동 창업자 Benjamin Davis는 나란히 비교해 보면 Poetry Marketplace가 자사의 디자인과 기능을 베꼈다는 것이 드러난다고 말한다. 재구축에 AI를 썼다고 공개한 창업자 Ama-Bemma는 QueryTracker, Duotrope, the Grinder, Chill Subs를 살펴봤다고 말한다."
+                "x": "It has also widened cooperation with outside organizations. Together with the Korea Copyright Protection Agency, the Webtoon Piracy Response Council and the Copyright Overseas Promotion Association (COA), it has shut down large overseas piracy sites, and it is stepping up action against unauthorized translations and copying tools. In the second half of this year it was selected as an official partner of Google's copyright protection program TCRP (Trusted Copyright Removal Program). As a result, its copyright infringement reports to Google can now be processed faster."
               },
               {
                 "t": "p",
-                "x": "이런 데이터베이스가 반드시 품질이 더 좋거나 더 믿을 만한 것은 아니며, 법도 별 도움이 되지 않는다. 사실은 저작권으로 보호되지 않기 때문이다. Davis는 충분히 많은 작가가 떨어져 나가면 어떻게 될지 우려한다. Chill Subs는 커뮤니티 기능에 더 투자하고 있다."
+                "x": "According to RIDI, the illegal content it has had removed so far totals 1억2,600만 (one hundred twenty-six million) items. The blocking rate for the infringing content it reported is 99.9%, and the company estimates the potential damage prevented as a result at about 1조원 (one trillion won)."
+              },
+              {
+                "t": "p",
+                "x": "“Copyright protection is an essential task for the sustained growth of the content industry,” said RIDI CEO Bae Ki-sik. “We will strengthen our technology-based response capabilities, work with related organizations at home and abroad to counter illegal distribution, and build an environment in which creators can have their rights properly protected.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-builtの投稿先\nリストとその情報源",
-          "body": "AI-builtの投稿先リストはChill Subs等を情報源とし、信頼性が疑問視される。",
-          "mini_headline": "AI-builtの投稿先リスト",
+          "headline": "RIDI、AIで海賊版\n監視を12倍に拡大",
+          "body": "RIDIは自社AIエージェントで、毎月監視する違法流通作品を12倍以上に増やした。",
+          "mini_headline": "RIDI、AIで海賊版を監視",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "出版社、エージェント、コンテストなどのディレクトリやリストが増えているが、誰が運営しているかが示されることはまれだ。USとUKの文芸エージェント1,600+人を収録するディレクトリPairPiは、データをエージェントのウェブサイトから取得していると説明し、QueryTrackerの代替として自らを宣伝している。"
+                "x": "RIDIは自社開発のAIエージェントで違法流通コンテンツの検出と通報を自動化した結果、月間の監視作品数が12倍以上に増えた。RIDIはこうした違法流通対策が評価され、「2026 大韓民国著作権保護大賞」で韓国著作権保護院長表彰を受けたと3日明らかにした。昨年の文化体育観光部長官表彰に続き、2年連続の受賞となる。大韓民国著作権保護大賞は、K-コンテンツの著作権保護に貢献した企業や個人に贈られる賞だ。"
               },
               {
                 "t": "p",
-                "x": "Chill Subsやそれに類するディレクトリは今、存亡に関わる問題に直面している。データがスクレイピング可能なら、誰でもAIを使って数日でもっともらしい競合ディレクトリを作れてしまう。あるソフトウェアエンジニアは、本物らしく見える投稿先データベースサイトを約15分で公開できると見積もった。"
+                "x": "RIDIは2023年から違法流通対策の専任チームを置き、コンテンツの監視、違法サイト運営者の追跡、海外での現地対応を行ってきた。インターネット上の公開情報を収集・分析する手法（OSINT）で違法サイト運営者を突き止める能力も高めた。"
               },
               {
                 "t": "p",
-                "x": "Chill Subsの共同創業者Benjamin Davis氏は、並べて比較するとPoetry Marketplaceが自社のデザインと機能を模倣したことがわかると言う。作り直しにAIを使ったことを公言している創業者のAma-Bemma氏は、QueryTracker、Duotrope、the Grinder、Chill Subsを研究したと述べている。"
+                "x": "外部機関との連携も広げた。韓国著作権保護院、ウェブトゥーン違法流通対応協議体、著作権海外振興協会（COA）などとともに海外の大規模違法流通サイトを閉鎖させ、無断翻訳コンテンツや複製ツールへの対応も強化している。今年下半期にはGoogleの著作権保護プログラムTCRP（Trusted Copyright Removal Program）の公式パートナーに選ばれた。これにより、Googleへの著作権侵害の申し立てがより迅速に処理されるようになった。"
               },
               {
                 "t": "p",
-                "x": "こうしたデータベースが必ずしも質が高い、あるいは信頼できるとは限らず、法律もあまり助けにならない。事実は著作権で保護されないからだ。Davis氏は十分な数の書き手が離れていった場合を懸念している。Chill Subsはコミュニティ機能への投資を強めている。"
+                "x": "RIDIによると、これまでに削除した違法コンテンツは累計1억2,600만（1億2,600万）件に上る。通報した侵害コンテンツの遮断率は99.9%で、同社はこれによる潜在的な被害の防止効果を約1조원（1兆ウォン）と推計した。"
+              },
+              {
+                "t": "p",
+                "x": "RIDIのペ・ギシク代表は「著作権保護はコンテンツ産業の持続的な成長に欠かせない課題だ」とし、「技術を活用した対応力を強化し、国内外の関係機関と協力して違法流通に対応するとともに、クリエイターが正当に権利を守られる環境をつくっていく」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-built投稿名录\n及其数据来源",
-          "body": "AI-built的经纪人、出版商与比赛名录取材自Chill Subs等网站，可靠性存疑。",
-          "mini_headline": "AI-built投稿名录",
+          "headline": "RIDI用AI监控盗版\n监控规模增至12倍",
+          "body": "RIDI借助自研AI智能体，将每月监控的盗版作品数增至12倍以上。",
+          "mini_headline": "RIDI用AI监控盗版网漫",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "出版商、经纪人、比赛等各类名录和清单越来越多，却很少说明背后是谁。PairPi是一个收录US和UK 1,600+名文学经纪人的名录，称其数据取自经纪人的网站，并将自己宣传为QueryTracker的替代品。"
+                "x": "RIDI用自主研发的AI智能体实现了盗版内容检测与举报的自动化，此后每月监控的作品数量增至12倍以上。RIDI于3日表示，凭借这些打击盗版的举措，公司在“2026 大韩民国著作权保护大奖”中获得韩国著作权保护院院长表彰。继去年获得文化体育观光部长官表彰后，这是连续2年获奖。大韩民国著作权保护大奖颁给为K-内容著作权保护作出贡献的企业和个人。"
               },
               {
                 "t": "p",
-                "x": "Chill Subs及同类名录如今面临生存问题：如果数据可以被抓取，任何人都能用AI在几天内搭建一个看似可信的竞争名录。一位软件工程师估计，有人大约15分钟就能让一个看似正规的投稿数据库网站上线。"
+                "x": "RIDI自2023年起设立打击盗版专门团队，开展内容监控、追踪盗版网站运营者以及海外当地应对。公司还提升了利用收集分析互联网公开信息的技术（OSINT）查找盗版网站运营者的能力。"
               },
               {
                 "t": "p",
-                "x": "Chill Subs联合创始人Benjamin Davis表示，并排对比可以看出Poetry Marketplace抄袭了其设计和功能；公开承认在重建中使用AI的创始人Ama-Bemma则表示，她研究过QueryTracker、Duotrope、the Grinder和Chill Subs。"
+                "x": "公司也扩大了与外部机构的合作。RIDI与韩国著作权保护院、网络漫画盗版应对协议体、著作权海外振兴协会（COA）等一道关闭了海外大型盗版网站，并加强应对未经授权的翻译内容和复制工具。今年下半年，RIDI入选Google著作权保护计划TCRP（Trusted Copyright Removal Program）的官方合作伙伴，此后向Google提交的侵权举报可以得到更快处理。"
               },
               {
                 "t": "p",
-                "x": "这些数据库的质量未必更好，也未必更可靠，而法律帮不上什么忙：事实不受版权保护。Davis担心如果足够多的作者被分流会发生什么；Chill Subs正在进一步投资社区功能。"
+                "x": "据RIDI介绍，迄今已删除的盗版内容累计达1억2,600만（1亿2,600万）条。其举报的侵权内容拦截率为99.9%，公司估算由此避免的潜在损失约为1조원（约1万亿韩元）。"
+              },
+              {
+                "t": "p",
+                "x": "RIDI代表裴基植表示：“著作权保护是内容产业持续发展的必要课题。”他说：“我们将强化运用技术的应对能力，与国内外相关机构合作打击盗版，营造让创作者的权利得到正当保护的环境。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Directorios AI-built y los\nsitios de los que se nutren",
-          "body": "Los directorios AI-built de agentes, editoriales y concursos usan sitios como Chill Subs y su fiabilidad se cuestiona.",
-          "mini_headline": "Directorios AI-built",
+          "headline": "RIDI usa AI y vigila 12 veces\nmás webtoons piratas",
+          "body": "El agente de AI propio de RIDI ha multiplicado por más de 12 las obras piratas que vigila cada mes.",
+          "mini_headline": "RIDI vigila la piratería con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Se multiplican los directorios y listas de editoriales, agentes, concursos y más, rara vez con alguna indicación de quién está detrás. PairPi, un directorio de 1,600+ agentes literarios en Estados Unidos (US) y Reino Unido (UK), dice que sus datos se extraen de los sitios web de los agentes y se promociona como alternativa a QueryTracker."
+                "x": "Tras automatizar la detección y la denuncia de contenido distribuido ilegalmente con un agente de AI de desarrollo propio, RIDI ha multiplicado por más de 12 el número de obras que vigila al mes. RIDI anunció el día 3 que, por estas acciones contra la distribución ilegal, recibió una mención del presidente de la Agencia Coreana de Protección del Copyright en los ‘Premios de Protección del Copyright de Corea 2026’. Tras la mención del ministro de Cultura, Deportes y Turismo del año pasado, es el segundo galardón en 2 años consecutivos. Estos premios se conceden a empresas y personas que han contribuido a proteger el copyright del K-content."
               },
               {
                 "t": "p",
-                "x": "Chill Subs y los directorios similares se enfrentan ahora a un problema existencial: si sus datos pueden extraerse, cualquiera puede usar la IA para crear en cuestión de días un directorio competidor de aspecto creíble. Un ingeniero de software calculó que alguien podría tener en línea un sitio de base de datos de mercados de aspecto legítimo en unos 15 minutos."
+                "x": "Desde 2023, RIDI cuenta con un equipo dedicado a combatir la distribución ilegal que vigila contenidos, rastrea a los operadores de sitios ilegales y actúa sobre el terreno en el extranjero. También ha reforzado su capacidad para identificar a los operadores de sitios ilegales mediante una técnica que recopila y analiza información pública de internet (OSINT)."
               },
               {
                 "t": "p",
-                "x": "Benjamin Davis, cofundador de Chill Subs, dice que una comparación lado a lado muestra que Poetry Marketplace copió su diseño y sus funciones; su fundadora, Ama-Bemma, que reconoce abiertamente haber usado IA en la reconstrucción, dice que estudió QueryTracker, Duotrope, the Grinder y Chill Subs."
+                "x": "También ha ampliado la cooperación con organismos externos. Junto con la Agencia Coreana de Protección del Copyright, el Consejo de Respuesta a la Distribución Ilegal de Webtoons y la Asociación de Promoción del Copyright en el Extranjero (COA), ha cerrado grandes sitios piratas en el extranjero y refuerza su respuesta ante traducciones no autorizadas y herramientas de copia. En la segunda mitad de este año fue elegida socio oficial del programa de protección del copyright de Google, TCRP (Trusted Copyright Removal Program). Gracias a ello, sus denuncias de infracción ante Google se tramitan con mayor rapidez."
               },
               {
                 "t": "p",
-                "x": "Estas bases de datos no son necesariamente de mejor calidad ni más fiables, y la ley no ofrece mucha ayuda: los hechos no están protegidos por derechos de autor. Davis teme lo que pase si se pierde a suficientes escritores; Chill Subs invierte más en funciones de comunidad."
+                "x": "Según RIDI, el contenido ilegal retirado hasta ahora suma 1억2,600만 (ciento veintiséis millones) de piezas. La tasa de bloqueo del contenido infractor denunciado es del 99.9%, y la empresa estima el daño potencial evitado en unos 1조원 (un billón de wones)."
+              },
+              {
+                "t": "p",
+                "x": "«La protección del copyright es una tarea imprescindible para el crecimiento sostenido de la industria de contenidos», afirmó Bae Ki-sik, consejero delegado de RIDI. «Reforzaremos nuestra capacidad de respuesta basada en la tecnología, colaboraremos con organismos nacionales e internacionales para combatir la distribución ilegal y crearemos un entorno en el que los creadores puedan proteger legítimamente sus derechos»."
               }
             ]
           }
@@ -1425,331 +1284,271 @@
       }
     },
     {
-      "id": "epub-builder-by-ai",
-      "source_lang": "ja",
+      "id": "books-vellum-automation-reinstated",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
-      "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
-      "mini_headline": "EPUB 제작, AI로 자동화",
+      "headline": "Vellum, AI 기능\nAutomation 되살려",
+      "body": "Vellum이 작가 의견에 AI 기능 Automation을 되살리고 환불도 내건다.",
+      "mini_headline": "Vellum, AI Automation 복원",
       "tool": "Books",
-      "source": "PR TIMES (Books&Company)",
-      "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html",
+      "source": "ALLi (Alliance of Independent Authors)",
+      "url": "https://selfpublishingadvice.org/vellum-reinstates-automation/",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "p",
-            "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
-          },
-          {
-            "t": "img",
-            "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-            "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
+            "x": "뉴스가 테니스 경기보다 빠르게 오간다고 느낄 때가 많은데, 지난주 중반에도 그랬다. 이번에 방침을 뒤집었다가 다시 뒤집은 곳은 e-book 서식 소프트웨어 Vellum이다."
           },
           {
             "t": "p",
-            "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-            "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
+            "x": "Vellum은 11월 초 작가가 쓰던 AI 어시스턴트를 Vellum 소프트웨어에 연결해 여러 파일 변환 같은 일괄 작업을 맡기는 기능을 내놓았다. 이튿날 사용자 커뮤니티가 반발하자 기능을 거둬들였는데, 이제 다시 돌아왔다."
           },
           {
             "t": "p",
-            "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
+            "x": "이번 결정은 주로 회사의 작은 팀이 최근 Author Nation 행사에서 작가들과 나눈 대화가 계기가 된 듯하다. Indie Author Magazine이 이 소식과 Vellum의 Brad West가 전한 이야기를 잘 정리해 뒀다. 요점은 이렇다. 처음 쏟아진 반발은 AI 사용 자체를 반대하는 창작자들에게서 나왔고, 목소리가 크고 공개적이었다. 반면 Author Nation에 온 작가들은 책을 세상에 내놓는 데 시간이 많이 드는 작업을 자동화해 집필에 시간을 더 쓰게 해 주는 기능이 얼마나 쓸모 있었을지 직접 이야기했다."
+          },
+          {
+            "t": "p",
+            "x": "Automation이라는 이 기능은 이제 다시 쓸 수 있다. Vellum은 AI를 플랫폼의 일부로 만든 게 아니라 이미 AI-assistant를 쓰는 사용자가 플랫폼에서도 쓰게 했을 뿐이라고 거듭 밝혔다. 올해 9월 1일 이후 Vellum을 산 사람 가운데 이번 변화가 싫어 더는 쓰고 싶지 않은 이에게는 환불을 제안했다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "リフロー型電子書籍を\nAIでほぼ自動制作",
-          "body": "「EPUBビルダー by AI」は電子版の制作を約1週間から最短即日に短縮する。",
-          "mini_headline": "EPUB制作を\nAIで自動化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Books & Companyは、2026年12月3日、AIによってEPUBの制作工程をほぼ自動化した電子書籍制作サービス「EPUBビルダー by AI」の提供を開始します。紙版の印刷に使う下版PDFと必要なデータを入力すると、約1時間で、ほぼ納品できる水準のリフロー型EPUBを出力します。1週間程度かかっていた電子版の納期は、最短で下版したその日になりました。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "リフロー型電子書籍制作のフローが劇的に変わる"
-              },
-              {
-                "t": "p",
-                "x": "下版PDFを当日10時までに受け取れば、その日の18時に納品します。AIが本文、見出し、ルビなどの構造を読み取り、EPUBを組み上げます。出力したEPUBは電書協「EPUB 3 制作ガイド」の最新版に準拠し、EPUBCheckと独自のEPUBチェッカーを通して納品します。InDesignなどの組版データは不要で、データの残っていない既刊の電子化にも道が開けます。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "紙版の発売日に合わせて電子版も配信できる"
-              },
-              {
-                "t": "p",
-                "x": "読み上げ機能などのアクセシビリティ対応も進めています。お預かりした原稿をAIの学習に使うことはありません。料金は1点30,000〜45,000円（税別、300ページまで）。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "AI nearly automates reflowable\ne-book production",
-          "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
-          "mini_headline": "AI automates EPUB production",
+          "headline": "Vellum brings back its\nAI Automation feature",
+          "body": "After Author Nation feedback, Vellum restored its AI-assistant Automation feature and is offering refunds.",
+          "mini_headline": "Vellum restores AI Automation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "On December 3, 2026, Books & Company launches “EPUB Builder by AI,” an e-book production service that uses AI to almost fully automate the EPUB production process. Given the final print-ready PDF used to print the paper edition and the necessary data, it outputs a reflowable EPUB at a nearly deliverable level in about 1 hour. Delivery of the digital edition, which used to take about 1 week, can now be as soon as the day the print files are finalized."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "The workflow for producing reflowable e-books changes dramatically"
+                "x": "The news can often feel as if it goes back and forth faster than a tennis match, and in the middle of last week I learned that it had done so again. This time the about-turn of the about-turn comes from Vellum, the e-book formatting software."
               },
               {
                 "t": "p",
-                "x": "If the final PDF arrives by 10 a.m., the EPUB is delivered at 18:00 the same day. AI reads the structure of the body text, headings, ruby and so on, and assembles the EPUB. The output EPUB complies with the latest edition of Denshokyo’s “EPUB 3 Production Guide” and is delivered after passing EPUBCheck and the company’s own EPUB checker. Typesetting data such as InDesign files is not required, which opens a path to digitizing backlist titles whose data no longer exists."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "The digital edition can be released on the paper edition’s release date"
+                "x": "You will recall that Vellum launched a feature at the start of November that enabled writers to connect their AI assistant to Vellum’s software so that it could carry out batch tasks for them like converting multiple files. The following day, in response to a backlash from the user community, the feature was withdrawn. Now it has been reintroduced."
               },
               {
                 "t": "p",
-                "x": "Accessibility support, such as read-aloud functions, is also in progress. Manuscripts entrusted to the company are never used for AI training. The price is 30,000–45,000 yen per title (excluding tax, up to 300 pages)."
+                "x": "This latest development seems to have come primarily from conversations the company’s small team had with authors at the recent Author Nation event. Indie Author Magazine has a really good rundown both of the story and of insights from Brad West at Vellum. The long and the short of it seems to be that the initial negative reaction came very loudly and very publicly from those creatives who are against any use of AI. But the authors who showed up at Author Nation reached out to say how valuable they would have found a feature that enables them to automate the time-consuming elements of getting a book out there and spend more time on the actual writing."
+              },
+              {
+                "t": "p",
+                "x": "The feature, called Automation, is now available again. Vellum has reiterated that it has not made AI part of its platform, just enabled those who already use an AI assistant to do so on the platform. It has also offered a refund to anyone purchasing Vellum after September 1 this year whose unhappiness with the development means they no longer wish to use it."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
-          "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
-          "mini_headline": "EPUB 제작, AI로 자동화",
+        "ja": {
+          "headline": "Vellum、AI機能\nAutomationを復活",
+          "body": "Vellumは作家の声を受けAI機能Automationを復活させ、返金にも応じる。",
+          "mini_headline": "Vellum、AI機能Automationを復活",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Books & Company가 2026년 12월 3일 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. EPUB 제작 공정을 AI로 거의 자동화했다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 리플로형 EPUB이 거의 납품 가능한 수준으로 나온다. 1주 정도 걸리던 전자판 납기도 빠르면 최종 인쇄 데이터를 넘긴 당일로 줄었다."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
+                "x": "ニュースはテニスの試合より速く行き来するように感じられることが多いが、先週半ばにまたそうなったことを知った。今回、方針転換をさらに転換したのは、e-bookの組版ソフトウェアVellumだ。"
               },
               {
                 "t": "p",
-                "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르고 EPUBCheck와 자체 EPUB 체커 검사를 거쳐 납품된다. InDesign 같은 조판 데이터가 필요 없으니 데이터가 남지 않은 기간 도서도 전자화할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
+                "x": "覚えている人もいるだろうが、Vellumは11月初め、作家が自分のAIアシスタントをVellumのソフトウェアに接続し、複数ファイルの変換といった一括作業を任せられる機能を公開した。ところが翌日、ユーザーコミュニティの反発を受けて機能を撤回した。それが今回、再び導入された。"
               },
               {
                 "t": "p",
-                "x": "음성 읽기 기능 같은 접근성 대응도 진행 중이다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
+                "x": "今回の動きは主に、同社の小さなチームが先日のAuthor Nationイベントで作家たちと交わした会話から生まれたようだ。Indie Author Magazineが、この件の経緯とVellumのBrad Westの話をうまくまとめている。要するに、当初の否定的な反応は、AIの利用に一切反対するクリエイターから非常に大きな声で公然と上がったものだった。しかしAuthor Nationに来ていた作家たちは、本を世に出すまでの手間のかかる作業を自動化し、実際の執筆により多くの時間を割ける機能があればどれほど役立ったかを伝えてきたという。"
+              },
+              {
+                "t": "p",
+                "x": "Automationという名のこの機能は、現在再び利用できる。Vellumは、AIをプラットフォームの一部にしたわけではなく、すでにAI-assistantを使っている人がプラットフォーム上でも使えるようにしただけだと改めて強調した。また、今年9月1日以降にVellumを購入し、今回の変更に不満でもう使いたくない人には返金に応じるとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用AI几乎自动\n制作流式电子书",
-          "body": "“EPUB Builder by AI”将电子版制作周期从约1周缩短至最快当天。",
-          "mini_headline": "AI自动制作EPUB",
+          "headline": "Vellum重新上线\nAI功能Automation",
+          "body": "Vellum听取Author Nation反馈后恢复AI功能Automation并退款。",
+          "mini_headline": "Vellum恢复AI功能Automation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Books & Company将于2026年12月3日推出电子书制作服务“EPUB Builder by AI”（EPUBビルダー by AI），利用AI将EPUB制作流程几乎全部自动化。只需输入纸质版印刷所用的定稿PDF及必要数据，约1小时即可输出接近可交付水平的流式EPUB。过去需要约1周的电子版交付周期，最快可缩短至定稿当天。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "流式电子书的制作流程将发生巨大变化"
+                "x": "新闻常常让人觉得比网球比赛来回得还快，上周中我得知又出现了一次这样的反转。这一次，反转再反转的是e-book排版软件Vellum。"
               },
               {
                 "t": "p",
-                "x": "若当天10点前收到定稿PDF，即可于当天18点交付。AI会读取正文、标题、注音假名等结构并组装EPUB。输出的EPUB符合電書協《EPUB 3 制作指南》最新版，并经过EPUBCheck和自有EPUB检查工具检测后交付。无需InDesign等排版数据，也为数据已不存在的旧书电子化打开了通路。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "电子版可与纸质版同日发行"
+                "x": "大家或许还记得，Vellum在11月初推出了一项功能，让作者可以把自己的AI助手连接到Vellum软件上，替他们完成批量转换多个文件之类的任务。第二天，由于用户社区的强烈反对，该功能被撤下。如今它又重新上线了。"
               },
               {
                 "t": "p",
-                "x": "朗读功能等无障碍支持也在推进中。受托稿件不会用于AI训练。费用为每种30,000～45,000日元（不含税，300页以内）。"
+                "x": "这次的最新进展似乎主要源于公司小团队在近期Author Nation活动上与作者们的交流。Indie Author Magazine对事件经过以及Vellum的Brad West的看法做了很好的梳理。简而言之，最初的负面反应来自那些反对任何AI使用的创作者，声音很大，也很公开。但出席Author Nation的作者们主动表示，如果有一项功能能把出书过程中耗时的环节自动化，让他们把更多时间花在真正的写作上，那会非常有价值。"
+              },
+              {
+                "t": "p",
+                "x": "这项名为Automation的功能现已重新开放。Vellum重申，它并没有把AI变成平台的一部分，只是让已经在使用AI-assistant的人也能在平台上使用。对于今年9月1日之后购买Vellum、因这一变化不满而不想再使用的用户，公司也提供退款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA casi automatiza el libro\nelectrónico adaptable",
-          "body": "«EPUB Builder by AI» reduce la producción digital de cerca de 1 semana a, en el mejor caso, el mismo día.",
-          "mini_headline": "EPUB automatizado con IA",
+          "headline": "Vellum recupera su función\nde AI llamada Automation",
+          "body": "Tras las opiniones en Author Nation, Vellum restauró Automation, su función de AI-assistant, y ofrece reembolsos.",
+          "mini_headline": "Vellum restaura su función de AI Automation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Books & Company lanza el 3 de diciembre de 2026 «EPUB Builder by AI», un servicio de producción de libros electrónicos que automatiza casi por completo con IA el proceso de creación de EPUB. Al introducir el PDF definitivo que se usa para imprimir la edición en papel y los datos necesarios, genera en aproximadamente 1 hora un EPUB adaptable (reflowable) de un nivel casi listo para la entrega. El plazo de la edición digital, que solía ser de alrededor de 1 semana, puede reducirse al mismo día en que se cierran los archivos de imprenta."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "El flujo de producción de libros electrónicos adaptables cambia de forma radical"
+                "x": "A menudo parece que las noticias van y vienen más rápido que en un partido de tenis, y a mediados de la semana pasada supe que había vuelto a ocurrir. Esta vez, el cambio de rumbo sobre el cambio de rumbo llega de Vellum, el software de maquetación de e-book."
               },
               {
                 "t": "p",
-                "x": "Si el PDF definitivo se recibe antes de las 10 del día, se entrega a las 18 de ese mismo día. La IA lee la estructura del texto, los títulos, el ruby y otros elementos, y ensambla el EPUB. El EPUB resultante cumple la última versión de la «Guía de producción EPUB 3» de Denshokyo y se entrega tras pasar por EPUBCheck y un verificador de EPUB propio. No se necesitan datos de maquetación como los de InDesign, lo que abre la puerta a digitalizar títulos de fondo cuyos datos ya no existen."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "La edición digital puede publicarse el mismo día que la edición en papel"
+                "x": "Recordarán que Vellum lanzó a principios de noviembre una función que permitía a los escritores conectar su asistente de AI al software de Vellum para que realizara tareas por lotes, como convertir varios archivos. Al día siguiente, ante el rechazo de la comunidad de usuarios, la función se retiró. Ahora se ha vuelto a introducir."
               },
               {
                 "t": "p",
-                "x": "También se avanza en la accesibilidad, como la función de lectura en voz alta. Los manuscritos recibidos nunca se usan para entrenar IA. La tarifa es de 30,000–45,000 yenes por título (sin impuestos, hasta 300 páginas)."
+                "x": "Este último giro parece deberse sobre todo a las conversaciones que el pequeño equipo de la empresa mantuvo con autores en el reciente evento Author Nation. Indie Author Magazine ofrece un buen resumen tanto de la historia como de las reflexiones de Brad West, de Vellum. En resumen, la reacción negativa inicial vino, de forma muy ruidosa y muy pública, de los creadores que se oponen a cualquier uso de la AI. Pero los autores que acudieron a Author Nation se acercaron para decir lo valiosa que les habría resultado una función que les permitiera automatizar las tareas que más tiempo consumen al publicar un libro y dedicar más tiempo a la escritura en sí."
+              },
+              {
+                "t": "p",
+                "x": "La función, llamada Automation, vuelve a estar disponible. Vellum ha reiterado que no ha convertido la AI en parte de su plataforma, sino que solo permite a quienes ya usan un asistente de AI (AI-assistant) hacerlo en ella. También ha ofrecido un reembolso a quien haya comprado Vellum después del 1 de septiembre de este año y, por su descontento con el cambio, ya no quiera usarlo."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Vellum, AI 기능\nAutomation 되살려",
+          "body": "Vellum이 작가 의견에 AI 기능 Automation을 되살리고 환불도 내건다.",
+          "mini_headline": "Vellum, AI Automation 복원",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "뉴스가 테니스 경기보다 빠르게 오간다고 느낄 때가 많은데, 지난주 중반에도 그랬다. 이번에 방침을 뒤집었다가 다시 뒤집은 곳은 e-book 서식 소프트웨어 Vellum이다."
+              },
+              {
+                "t": "p",
+                "x": "Vellum은 11월 초 작가가 쓰던 AI 어시스턴트를 Vellum 소프트웨어에 연결해 여러 파일 변환 같은 일괄 작업을 맡기는 기능을 내놓았다. 이튿날 사용자 커뮤니티가 반발하자 기능을 거둬들였는데, 이제 다시 돌아왔다."
+              },
+              {
+                "t": "p",
+                "x": "이번 결정은 주로 회사의 작은 팀이 최근 Author Nation 행사에서 작가들과 나눈 대화가 계기가 된 듯하다. Indie Author Magazine이 이 소식과 Vellum의 Brad West가 전한 이야기를 잘 정리해 뒀다. 요점은 이렇다. 처음 쏟아진 반발은 AI 사용 자체를 반대하는 창작자들에게서 나왔고, 목소리가 크고 공개적이었다. 반면 Author Nation에 온 작가들은 책을 세상에 내놓는 데 시간이 많이 드는 작업을 자동화해 집필에 시간을 더 쓰게 해 주는 기능이 얼마나 쓸모 있었을지 직접 이야기했다."
+              },
+              {
+                "t": "p",
+                "x": "Automation이라는 이 기능은 이제 다시 쓸 수 있다. Vellum은 AI를 플랫폼의 일부로 만든 게 아니라 이미 AI-assistant를 쓰는 사용자가 플랫폼에서도 쓰게 했을 뿐이라고 거듭 밝혔다. 올해 9월 1일 이후 Vellum을 산 사람 가운데 이번 변화가 싫어 더는 쓰고 싶지 않은 이에게는 환불을 제안했다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI nearly automates reflowable\ne-book production",
-          "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
-          "mini_headline": "AI automates EPUB production",
+        "ja": {
+          "headline": "Vellum、AI機能\nAutomationを復活",
+          "body": "Vellumは作家の声を受けAI機能Automationを復活させ、返金にも応じる。",
+          "mini_headline": "Vellum、AI機能Automationを復活",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "On December 3, 2026, Books & Company launches “EPUB Builder by AI,” an e-book production service that uses AI to almost fully automate the EPUB production process. Given the final print-ready PDF used to print the paper edition and the necessary data, it outputs a reflowable EPUB at a nearly deliverable level in about 1 hour. Delivery of the digital edition, which used to take about 1 week, can now be as soon as the day the print files are finalized."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "The workflow for producing reflowable e-books changes dramatically"
+                "x": "ニュースはテニスの試合より速く行き来するように感じられることが多いが、先週半ばにまたそうなったことを知った。今回、方針転換をさらに転換したのは、e-bookの組版ソフトウェアVellumだ。"
               },
               {
                 "t": "p",
-                "x": "If the final PDF arrives by 10 a.m., the EPUB is delivered at 18:00 the same day. AI reads the structure of the body text, headings, ruby and so on, and assembles the EPUB. The output EPUB complies with the latest edition of Denshokyo’s “EPUB 3 Production Guide” and is delivered after passing EPUBCheck and the company’s own EPUB checker. Typesetting data such as InDesign files is not required, which opens a path to digitizing backlist titles whose data no longer exists."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "The digital edition can be released on the paper edition’s release date"
+                "x": "覚えている人もいるだろうが、Vellumは11月初め、作家が自分のAIアシスタントをVellumのソフトウェアに接続し、複数ファイルの変換といった一括作業を任せられる機能を公開した。ところが翌日、ユーザーコミュニティの反発を受けて機能を撤回した。それが今回、再び導入された。"
               },
               {
                 "t": "p",
-                "x": "Accessibility support, such as read-aloud functions, is also in progress. Manuscripts entrusted to the company are never used for AI training. The price is 30,000–45,000 yen per title (excluding tax, up to 300 pages)."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "리플로형 전자책을\nAI로 거의 자동 제작",
-          "body": "'EPUB 빌더 by AI'는 전자판 제작 기간을 약 1주에서 최단 당일로 줄인다.",
-          "mini_headline": "EPUB 제작, AI로 자동화",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Books & Company는 2026년 12월 3일, AI로 EPUB 제작 공정을 거의 자동화한 전자책 제작 서비스 'EPUB 빌더 by AI'를 시작한다. 종이책 인쇄에 쓰는 최종 PDF와 필요한 데이터를 넣으면 약 1시간 만에 거의 납품 가능한 수준의 리플로형 EPUB을 출력한다. 1주 정도 걸리던 전자판 납기는 최단으로 최종 인쇄 데이터를 넘긴 당일이 됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "리플로형 전자책 제작 흐름이 크게 바뀐다"
+                "x": "今回の動きは主に、同社の小さなチームが先日のAuthor Nationイベントで作家たちと交わした会話から生まれたようだ。Indie Author Magazineが、この件の経緯とVellumのBrad Westの話をうまくまとめている。要するに、当初の否定的な反応は、AIの利用に一切反対するクリエイターから非常に大きな声で公然と上がったものだった。しかしAuthor Nationに来ていた作家たちは、本を世に出すまでの手間のかかる作業を自動化し、実際の執筆により多くの時間を割ける機能があればどれほど役立ったかを伝えてきたという。"
               },
               {
                 "t": "p",
-                "x": "최종 PDF를 당일 10시까지 받으면 그날 18시에 납품한다. AI가 본문, 제목, 루비 등의 구조를 읽어 EPUB을 조립한다. 출력된 EPUB은 전서협(電書協)의 'EPUB 3 제작 가이드' 최신판을 따르며, EPUBCheck와 자체 EPUB 체커를 거쳐 납품된다. InDesign 등의 조판 데이터가 필요 없어, 데이터가 남아 있지 않은 기간 도서의 전자화에도 길이 열린다."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "종이책 발매일에 맞춰 전자판도 배포할 수 있다"
-              },
-              {
-                "t": "p",
-                "x": "음성 읽기 기능 등 접근성 대응도 진행하고 있다. 맡긴 원고는 AI 학습에 쓰지 않는다. 요금은 1종당 30,000~45,000엔(세금 별도, 300쪽까지)이다."
+                "x": "Automationという名のこの機能は、現在再び利用できる。Vellumは、AIをプラットフォームの一部にしたわけではなく、すでにAI-assistantを使っている人がプラットフォーム上でも使えるようにしただけだと改めて強調した。また、今年9月1日以降にVellumを購入し、今回の変更に不満でもう使いたくない人には返金に応じるとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用AI几乎自动\n制作流式电子书",
-          "body": "“EPUB Builder by AI”将电子版制作周期从约1周缩短至最快当天。",
-          "mini_headline": "AI自动制作EPUB",
+          "headline": "Vellum重新上线\nAI功能Automation",
+          "body": "Vellum听取Author Nation反馈后恢复AI功能Automation并退款。",
+          "mini_headline": "Vellum恢复AI功能Automation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Books & Company将于2026年12月3日推出电子书制作服务“EPUB Builder by AI”（EPUBビルダー by AI），利用AI将EPUB制作流程几乎全部自动化。只需输入纸质版印刷所用的定稿PDF及必要数据，约1小时即可输出接近可交付水平的流式EPUB。过去需要约1周的电子版交付周期，最快可缩短至定稿当天。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "流式电子书的制作流程将发生巨大变化"
+                "x": "新闻常常让人觉得比网球比赛来回得还快，上周中我得知又出现了一次这样的反转。这一次，反转再反转的是e-book排版软件Vellum。"
               },
               {
                 "t": "p",
-                "x": "若当天10点前收到定稿PDF，即可于当天18点交付。AI会读取正文、标题、注音假名等结构并组装EPUB。输出的EPUB符合電書協《EPUB 3 制作指南》最新版，并经过EPUBCheck和自有EPUB检查工具检测后交付。无需InDesign等排版数据，也为数据已不存在的旧书电子化打开了通路。"
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "电子版可与纸质版同日发行"
+                "x": "大家或许还记得，Vellum在11月初推出了一项功能，让作者可以把自己的AI助手连接到Vellum软件上，替他们完成批量转换多个文件之类的任务。第二天，由于用户社区的强烈反对，该功能被撤下。如今它又重新上线了。"
               },
               {
                 "t": "p",
-                "x": "朗读功能等无障碍支持也在推进中。受托稿件不会用于AI训练。费用为每种30,000～45,000日元（不含税，300页以内）。"
+                "x": "这次的最新进展似乎主要源于公司小团队在近期Author Nation活动上与作者们的交流。Indie Author Magazine对事件经过以及Vellum的Brad West的看法做了很好的梳理。简而言之，最初的负面反应来自那些反对任何AI使用的创作者，声音很大，也很公开。但出席Author Nation的作者们主动表示，如果有一项功能能把出书过程中耗时的环节自动化，让他们把更多时间花在真正的写作上，那会非常有价值。"
+              },
+              {
+                "t": "p",
+                "x": "这项名为Automation的功能现已重新开放。Vellum重申，它并没有把AI变成平台的一部分，只是让已经在使用AI-assistant的人也能在平台上使用。对于今年9月1日之后购买Vellum、因这一变化不满而不想再使用的用户，公司也提供退款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA casi automatiza el libro\nelectrónico adaptable",
-          "body": "«EPUB Builder by AI» reduce la producción digital de cerca de 1 semana a, en el mejor caso, el mismo día.",
-          "mini_headline": "EPUB automatizado con IA",
+          "headline": "Vellum recupera su función\nde AI llamada Automation",
+          "body": "Tras las opiniones en Author Nation, Vellum restauró Automation, su función de AI-assistant, y ofrece reembolsos.",
+          "mini_headline": "Vellum restaura su función de AI Automation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Books & Company lanza el 3 de diciembre de 2026 «EPUB Builder by AI», un servicio de producción de libros electrónicos que automatiza casi por completo con IA el proceso de creación de EPUB. Al introducir el PDF definitivo que se usa para imprimir la edición en papel y los datos necesarios, genera en aproximadamente 1 hora un EPUB adaptable (reflowable) de un nivel casi listo para la entrega. El plazo de la edición digital, que solía ser de alrededor de 1 semana, puede reducirse al mismo día en que se cierran los archivos de imprenta."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-f085eb3e8ba9c3e87ab7cb2907bff8bc-2400x1096.png",
-                "cap": "El flujo de producción de libros electrónicos adaptables cambia de forma radical"
+                "x": "A menudo parece que las noticias van y vienen más rápido que en un partido de tenis, y a mediados de la semana pasada supe que había vuelto a ocurrir. Esta vez, el cambio de rumbo sobre el cambio de rumbo llega de Vellum, el software de maquetación de e-book."
               },
               {
                 "t": "p",
-                "x": "Si el PDF definitivo se recibe antes de las 10 del día, se entrega a las 18 de ese mismo día. La IA lee la estructura del texto, los títulos, el ruby y otros elementos, y ensambla el EPUB. El EPUB resultante cumple la última versión de la «Guía de producción EPUB 3» de Denshokyo y se entrega tras pasar por EPUBCheck y un verificador de EPUB propio. No se necesitan datos de maquetación como los de InDesign, lo que abre la puerta a digitalizar títulos de fondo cuyos datos ya no existen."
-              },
-              {
-                "t": "img",
-                "src": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png",
-                "cap": "La edición digital puede publicarse el mismo día que la edición en papel"
+                "x": "Recordarán que Vellum lanzó a principios de noviembre una función que permitía a los escritores conectar su asistente de AI al software de Vellum para que realizara tareas por lotes, como convertir varios archivos. Al día siguiente, ante el rechazo de la comunidad de usuarios, la función se retiró. Ahora se ha vuelto a introducir."
               },
               {
                 "t": "p",
-                "x": "También se avanza en la accesibilidad, como la función de lectura en voz alta. Los manuscritos recibidos nunca se usan para entrenar IA. La tarifa es de 30,000–45,000 yenes por título (sin impuestos, hasta 300 páginas)."
+                "x": "Este último giro parece deberse sobre todo a las conversaciones que el pequeño equipo de la empresa mantuvo con autores en el reciente evento Author Nation. Indie Author Magazine ofrece un buen resumen tanto de la historia como de las reflexiones de Brad West, de Vellum. En resumen, la reacción negativa inicial vino, de forma muy ruidosa y muy pública, de los creadores que se oponen a cualquier uso de la AI. Pero los autores que acudieron a Author Nation se acercaron para decir lo valiosa que les habría resultado una función que les permitiera automatizar las tareas que más tiempo consumen al publicar un libro y dedicar más tiempo a la escritura en sí."
+              },
+              {
+                "t": "p",
+                "x": "La función, llamada Automation, vuelve a estar disponible. Vellum ha reiterado que no ha convertido la AI en parte de su plataforma, sino que solo permite a quienes ya usan un asistente de AI (AI-assistant) hacerlo en ella. También ha ofrecido un reembolso a quien haya comprado Vellum después del 1 de septiembre de este año y, por su descontento con el cambio, ya no quiera usarlo."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Vellum, AI 기능인\nAutomation 복원",
+          "body": "Vellum이 작가 의견에 AI 기능 Automation을 되살리고 환불한다.",
+          "mini_headline": "Vellum, AI Automation 복원",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "뉴스는 테니스 경기보다 빠르게 오가는 것처럼 느껴질 때가 많은데, 지난주 중반 또 한 번 그런 일이 있었다는 것을 알게 됐다. 이번에 방침을 뒤집었다가 다시 뒤집은 곳은 e-book 서식 소프트웨어 Vellum이다."
+              },
+              {
+                "t": "p",
+                "x": "Vellum은 11월 초 작가가 자신의 AI 어시스턴트를 Vellum 소프트웨어에 연결해 여러 파일 변환 같은 일괄 작업을 맡길 수 있는 기능을 내놓았다. 그러나 이튿날 사용자 커뮤니티의 반발에 부딪혀 기능을 거둬들였다. 이제 그 기능이 다시 돌아왔다."
+              },
+              {
+                "t": "p",
+                "x": "이번 결정은 주로 회사의 소규모 팀이 최근 Author Nation 행사에서 작가들과 나눈 대화에서 나온 것으로 보인다. Indie Author Magazine이 이 소식과 Vellum의 Brad West가 전한 이야기를 잘 정리해 두었다. 요점은 이렇다. 처음의 부정적 반응은 AI 사용 자체에 반대하는 창작자들에게서 매우 크고 공개적으로 터져 나왔다. 하지만 Author Nation에 참석한 작가들은 책을 세상에 내놓는 데 시간이 많이 드는 작업을 자동화하고 실제 집필에 더 많은 시간을 쓰게 해 주는 기능이 얼마나 유용했을지 직접 전해 왔다."
+              },
+              {
+                "t": "p",
+                "x": "Automation이라는 이름의 이 기능은 이제 다시 쓸 수 있다. Vellum은 AI를 플랫폼의 일부로 만든 것이 아니라, 이미 AI-assistant를 쓰는 사용자가 플랫폼에서도 쓸 수 있게 했을 뿐이라고 거듭 밝혔다. 또 올해 9월 1일 이후 Vellum을 구매한 사람 가운데 이번 변화가 마음에 들지 않아 더는 쓰고 싶지 않은 이에게 환불을 제안했다."
               }
             ]
           }

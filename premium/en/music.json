@@ -13419,6 +13419,131 @@
           "x": "The Commission has yet to publish a draft law, but its work program includes a legislative package touching on copyright in the second quarter of 2027. In Germany, collecting society GEMA has already won a copyright case against AI music generator Suno at the Munich Regional Court."
         }
       ]
+    },
+    "music/prs-koda-suno-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+        },
+        {
+          "t": "p",
+          "x": "UK songwriter collecting society PRS has announced it is joining its Danish counterpart Koda in its copyright infringement lawsuit against Suno through the courts in Denmark."
+        },
+        {
+          "t": "p",
+          "x": "The two organisations say collaborating will \"enhance the evidence\" against Suno. That evidence now includes tracks generated on the AI platform that copy songs written by PRS members, including 'Take On Me' by A-ha, 'Fix You' by Coldplay, 'Wonderwall' by Oasis and 'Last Christmas' by Wham!"
+        },
+        {
+          "t": "p",
+          "x": "PRS CEO Ben McOwen Wilson says \"Suno's parasitic product has generated billions of dollars in value from a technology entirely dependent on the works of human creators\". Koda chief Gorm Arildsen adds: \"you can't cynically loot your way to a functioning AI market.\""
+        },
+        {
+          "t": "p",
+          "x": "Koda first sued Suno last year over training, making its model available in Europe and generating copycat tracks. Suno has also been sued by GEMA in Germany and SOCAN in Canada; the GEMA case has already got to trial, with the society so far winning."
+        }
+      ]
+    },
+    "music/giglab-venue-booking": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sunderland-based live music platform Gig Lab has secured funding from Innovate UK to develop AI-assisted tools for independent promoters and music venues. Working alongside Northumbria University and technology partner Sauce, the company will undertake a 12-month development and testing program in 2027, exploring how artificial intelligence can help venues make more informed booking decisions, reduce financial risk and expand the UK's touring circuit."
+        },
+        {
+          "t": "p",
+          "x": "According to Music Venue Trust's 2025 annual report, UK grassroots music venues operated on average profit margins of just 2.5%, with more than half failing to generate a profit. Gig Lab's proposed technology aims to reduce some of that uncertainty through intelligent artist-venue matching and integrated event management tools."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+        },
+        {
+          "t": "p",
+          "x": "An algorithm trained primarily on historical ticket sales, streaming figures, and audience behavior could inadvertently favor established artists, familiar genres, and proven markets. Encouragingly, Gig Lab is emphasizing human-led artificial intelligence, positioning the technology as a complement to industry expertise rather than a substitute for it."
+        },
+        {
+          "t": "p",
+          "x": "The best talent buyers have always known something that data alone cannot tell us: sometimes, an artist deserves a room before they can fill it."
+        }
+      ]
+    },
+    "music/djay-tracksense-pro6": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Algoriddim's djay Pro 6 adds a host of new AI-powered features. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in the cloud."
+        },
+        {
+          "t": "p",
+          "x": "Magic Cue Points automatically identifies key moments in a track and places cue points for you. Song structures are now shown and color-coded in the waveform. Live Edits and Track Slice let you create new arrangements and remixes on the fly, and Pre-Triggering lets you decide in advance which song section should come next."
+        },
+        {
+          "t": "p",
+          "x": "Phrase Sync lets you line up specific musical phrases and time automatic transitions around them. Automix has been rebuilt using TrackSense; Automix 2.0 can even fully take over, choosing and mixing the next batch of songs."
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6 is available for macOS and Windows in both a free, limited version and as a Pro subscription for $6.99 per month or $49.99 per year."
+        }
+      ]
+    },
+    "music/taylor-swift-ai-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Taylor Swift has voiced apprehension about AI music, calling the technology \"weird\" in a rare cover interview with The Hollywood Reporter, conducted by actress Julia Roberts."
+        },
+        {
+          "t": "p",
+          "x": "\"I'll do whatever I need to protect my music from being repurposed by AI or by other people,\" said Swift. \"Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all weird. I think the human experience will always prevail, but we still need guardrails and gatekeeping.\""
+        },
+        {
+          "t": "p",
+          "x": "Swift herself has been a victim of AI deepfakes and has filed trademark applications for her voice and likeness. Her label, Universal Music Group, is in copyright litigation against Suno, while doing AI licensing deals with Spotify, Udio, KLAY and ElevenLabs that let each artist decide whether to opt in."
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udio has been ordered to hand Sony Music a sample of its “prompt and output logs” by December 18. The deadline was set by Judge Jeannette A. Vargas of the US District Court for the Southern District of New York, in an order entered on the docket on Tuesday (December 1)."
+        },
+        {
+          "t": "p",
+          "x": "The logs are Udio’s records of the prompts users have typed into its AI music generator, and of the tracks it produced in response. The order follows a joint letter filed by Sony and Udio on November 18, asking the court to push the deadline back from November 20."
+        },
+        {
+          "t": "p",
+          "x": "“As the parties previously advised the Court, they have jointly engaged a neutral statistician to assist them in arriving at a representative sample of Udio’s prompt and output logs for production,” the letter states. It does not say how large the sample will be."
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainment and its labels Arista Music and Arista Records accuse Udio of copying their recordings without permission to train its AI models; Udio argues the training is “fair use.” The original case covers 333 recordings, and a second Sony suit asserts 30,117."
+        },
+        {
+          "t": "p",
+          "x": "Judge Hellerstein, who had overseen the original case since 2024, died on October 28, aged 92. Sony is the only major record company still suing Udio."
+        }
+      ]
     }
   }
 }

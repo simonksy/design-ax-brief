@@ -1,33 +1,32 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "music",
   "media": [
     {
-      "id": "udio-sony-log-sample-order",
+      "id": "cdbaby-ai-release-checks",
       "type": "image",
-      "src": "pipeline/media/udio-sony-log-sample-order.jpg"
+      "src": "pipeline/media/cdbaby-ai-release-checks.jpg"
     },
     {
-      "id": "suno-holiday-carol-remixes",
+      "id": "prs-koda-suno-suit",
       "type": "image",
-      "src": "pipeline/media/suno-holiday-carol-remixes.jpg"
+      "src": "pipeline/media/prs-koda-suno-suit.png"
     },
     {
-      "id": "tom-morrison-cma-suno-probe",
+      "id": "giglab-venue-booking",
       "type": "image",
-      "src": "pipeline/media/tom-morrison-cma-suno-probe.jpg"
+      "src": "pipeline/media/giglab-venue-booking.jpg"
     },
     {
-      "id": "sample-app-ai-library-search",
+      "id": "djay-tracksense-pro6",
       "type": "video",
-      "src": "pipeline/media/sample-app-ai-library-search.mp4",
-      "poster": "pipeline/media/sample-app-ai-library-search.jpg"
+      "src": "pipeline/media/djay-tracksense-pro6.mp4",
+      "poster": "pipeline/media/djay-tracksense-pro6.jpg"
     },
     {
-      "id": "arthur-hnatek-rave-drums",
-      "type": "video",
-      "src": "pipeline/media/arthur-hnatek-rave-drums.mp4",
-      "poster": "pipeline/media/arthur-hnatek-rave-drums.jpg"
+      "id": "taylor-swift-ai-guardrails",
+      "type": "image",
+      "src": "pipeline/media/taylor-swift-ai-guardrails.jpg"
     }
   ]
 }

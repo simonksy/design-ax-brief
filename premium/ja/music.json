@@ -12772,6 +12772,131 @@
           "x": "欧州委員会はまだ法案を公表していないが、作業計画には2027年第二四半期に著作権に関わる立法パッケージが盛り込まれている。ドイツでは、著作権管理団体GEMAがすでにミュンヘン地方裁判所でAI音楽生成サービスSunoに対する著作権訴訟に勝訴している。"
         }
       ]
+    },
+    "music/prs-koda-suno-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+        },
+        {
+          "t": "p",
+          "x": "UKの作詞作曲家著作権管理団体PRSは、デンマークの同種団体KodaがデンマークでSunoを相手取って起こした著作権侵害訴訟に加わると発表した。"
+        },
+        {
+          "t": "p",
+          "x": "両団体は、連携によってSunoに対する「証拠を強化」できるとしている。証拠には現在、PRS会員が書いた楽曲を模倣した、このAIプラットフォームで生成されたトラックが含まれる。A-haの'Take On Me'、Coldplayの'Fix You'、Oasisの'Wonderwall'、Wham!の'Last Christmas'などだ。"
+        },
+        {
+          "t": "p",
+          "x": "PRS CEOのBen McOwen Wilsonは「Sunoの寄生的な製品は、人間のクリエイターの作品に完全に依存した技術から数十億ドルの価値を生み出してきた」と述べた。Koda代表のGorm Arildsenは「冷笑的な略奪によって、機能するAI市場にたどり着くことはできない」と付け加えた。"
+        },
+        {
+          "t": "p",
+          "x": "Kodaは昨年、学習、欧州でのモデル提供、模倣トラックの生成をめぐって初めてSunoを提訴した。SunoはドイツのGEMAとカナダのSOCANからも提訴されている。GEMAの訴訟はすでに審理に入り、これまでのところ同団体が勝訴している。"
+        }
+      ]
+    },
+    "music/giglab-venue-booking": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sunderlandを拠点とするライブ音楽プラットフォームGig Labは、Innovate UKから資金を確保し、独立系プロモーターとライブ会場向けのAI-assistedツールを開発する。同社はNorthumbria University、技術パートナーのSauceと組み、2027年に12か月の開発・試験プログラムを実施する。人工知能が会場のより情報に基づいたブッキング判断、財務リスクの軽減、UKのツアー網の拡大にどう役立つかを探る。"
+        },
+        {
+          "t": "p",
+          "x": "Music Venue Trustの2025年年次報告によると、UKの草の根ライブ会場の平均利益率はわずか2.5%で、半数以上が利益を出せなかった。Gig Labが提案する技術は、アーティストと会場の賢いマッチングと統合イベント管理ツールで、その不確実性の一部を減らすことを狙う。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+        },
+        {
+          "t": "p",
+          "x": "過去のチケット販売、ストリーミングの数値、観客の行動を主に学習したアルゴリズムは、知らず知らずのうちに実績あるアーティスト、なじみのあるジャンル、確立された市場を優遇しかねない。心強いことに、Gig Labは人間主導の人工知能を重視し、この技術を業界の専門性の代わりではなく補完として位置づけている。"
+        },
+        {
+          "t": "p",
+          "x": "優れたブッキング担当者は、データだけでは分からないことを常に知っていた。アーティストは、会場を満員にできるようになる前に、その舞台に立つべき時があるということだ。"
+        }
+      ]
+    },
+    "music/djay-tracksense-pro6": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Algoriddimのdjay Pro 6には、AI-powered(AI活用)の新機能が多数加わった。TrackSenseはローカルに保存した曲もApple MusicやSpotifyからストリーミングする曲もすべて分析し、個々の音楽フレーズやヴァース、コーラス、ドロップなどを識別できる。この分析はすべてクラウドではなく端末上で行われる。"
+        },
+        {
+          "t": "p",
+          "x": "Magic Cue Pointsは曲の重要な瞬間を自動で見つけ、キューポイントを置いてくれる。曲の構成は波形上に色分けして表示されるようになった。Live EditsとTrack Sliceを使えば新しいアレンジやリミックスをその場で作れ、Pre-Triggeringでは次にどの曲セクションへ進むかを前もって決められる。"
+        },
+        {
+          "t": "p",
+          "x": "Phrase Syncは特定の音楽フレーズをそろえ、それに合わせて自動トランジションのタイミングを取る。AutomixはTrackSenseを用いて作り直され、Automix 2.0は次の曲群の選曲とミックスまで完全に任せられる。"
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6はmacOSとWindows向けに提供され、機能制限付きの無料版と、月額$6.99または年額$49.99のPro サブスクリプションがある。"
+        }
+      ]
+    },
+    "music/taylor-swift-ai-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Taylor Swiftは、俳優Julia Robertsが聞き手を務めたThe Hollywood Reporterの異例のカバーインタビューで、AI音楽への懸念を示し、この技術を「奇妙」と表現した。"
+        },
+        {
+          "t": "p",
+          "x": "「私の音楽がAIや他人によって転用されないよう、必要なことは何でもする」とSwiftは語った。「私の結婚式の偽の写真であれ、私の音楽をプロンプトにした奇妙な曲であれ、すべて奇妙だ。人間の経験は常に勝つと思うが、それでもガードレールとゲートキーピングは必要だ」"
+        },
+        {
+          "t": "p",
+          "x": "Swift自身もAIディープフェイクの被害を受けており、自身の声と肖像について商標出願を行っている。所属レーベルのUniversal Music GroupはSunoと著作権訴訟を争う一方、Spotify、Udio、KLAY、ElevenLabsとAIライセンス契約を結び、各アーティストが参加するかどうかを決められるようにしている。"
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udioは12月18日までに「プロンプトと出力ログ」の標本をSony Musicに引き渡すよう命じられた。期限を定めたのはUS（米国）ニューヨーク南部地区連邦地方裁判所のJeannette A. Vargas判事で、命令は火曜日（12月1日）に裁判記録に登録された。"
+        },
+        {
+          "t": "p",
+          "x": "このログは、ユーザーがUdioのAI音楽生成ツールに入力したプロンプトと、それに応じて生成された楽曲の記録である。今回の命令は、SonyとUdioが11月18日に提出した共同書簡を受けたもので、両社は11月20日だった期限の延期を裁判所に求めていた。"
+        },
+        {
+          "t": "p",
+          "x": "「当事者が以前裁判所に伝えたとおり、両者は提出用のUdioのプロンプトと出力ログの代表標本を導き出すため、中立的な統計専門家を共同で起用した」と書簡は述べる。標本の規模には触れていない。"
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainmentと傘下レーベルのArista Music、Arista Recordsは、UdioがAIモデルの学習のために自社の録音を無断で複製したと主張している。Udio側は学習は「フェアユース（fair use）」だと反論する。当初の訴訟は333の録音を対象とし、Sonyが起こした二つ目の訴訟は30,117の録音を主張している。"
+        },
+        {
+          "t": "p",
+          "x": "2024年から当初の訴訟を担当してきたHellerstein判事は10月28日に92歳で死去した。現在もUdioを訴えているメジャーレコード会社はSonyだけである。"
+        }
+      ]
     }
   }
 }

@@ -6560,6 +6560,149 @@
           "x": "“AI quality cannot be a one-time check,” said Christoph Wald, MD, PhD, MBA, chair of the ACR Board of Chancellors."
         }
       ]
+    },
+    "medicine/medgemma2-google-open-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+          "cap": "A sign outside Google headquarters on Feb. 2, 2023, in Mountain View, California. Justin Sullivan via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Google has launched MedGemma 2, the latest iteration of its open model designed for health AI developers, the tech giant announced Thursday."
+        },
+        {
+          "t": "p",
+          "x": "In the 18 months since the first version was released, MedGemma has been downloaded more than 10 million times, and developers have created more than 1,000 derivative models, from a clinical decision support app in rural Uganda to a dermatology screening tool at a large clinic in India."
+        },
+        {
+          "t": "p",
+          "x": "The latest iteration lets developers build applications that can query patient records, parse medical literature and determine clinical risk or severity scores. Google trained the model on a broader body of clinical data compared to the prior version."
+        },
+        {
+          "t": "p",
+          "x": "As an open model, MedGemma 2's architecture and supporting code are publicly available, enabling users to host the AI on their own hardware and adapt it to specific needs while retaining their own data and infrastructure."
+        },
+        {
+          "t": "p",
+          "x": "Last month, Google launched Gemini for Healthcare. OpenAI and Anthropic have also forayed into healthcare, though neither offers a dedicated open model built exclusively for the industry."
+        }
+      ]
+    },
+    "medicine/hca-timpani-nurses-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+          "cap": "A photo of nurses protesting on the street in Tampa, Florida."
+        },
+        {
+          "t": "p",
+          "x": "Nurses from several HCA Healthcare hospitals protested in Tampa, Florida, on Wednesday, calling for the company to drop scheduling software that relies on artificial intelligence (AI) technology from Palantir."
+        },
+        {
+          "t": "p",
+          "x": "Marissa Lee, RN, president of the National Nurses Organizing Committee (NNOC), said her hospital started using Timpani -- a scheduling program built on Foundry, Palantir's platform for storing and analyzing client data -- almost a year ago, and \"it has been an absolute failure.\" She said it does not appropriately \"balance the schedule\" of senior and junior nurses."
+        },
+        {
+          "t": "p",
+          "x": "In a NNOC/NNU survey of 256 nurses, nearly three-quarters said their schedules have become less manageable since HCA implemented Timpani. Also, 60% said the skills mix formula assigned by Timpani created unsafe staffing levels, and 56% reported higher rates of disciplinary actions for time-keeping infractions."
+        },
+        {
+          "t": "p",
+          "x": "The nurses also raised data privacy concerns. NNOC is negotiating new contracts at 18 HCA hospitals next year, and they called on HCA to end its contracts with Palantir. HCA had not responded to a request for comment."
+        }
+      ]
+    },
+    "medicine/oracle-anaesthesia-foundation-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+          "cap": "Fig. 1: Intraoperative management is reactive, time-critical and complex, yet large-scale perioperative data reveal reproducible physiologic and pharmacologic patterns that can enable proactive, personalized care."
+        },
+        {
+          "t": "p",
+          "x": "We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug–response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70–0.83), and generalized to external validation data from an independent hospital (r = 0.72–0.87)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+          "cap": "Fig. 3: ORacle outperforms practicing anaesthesiologists in forecasting intraoperative MAP within a controlled experimental setting."
+        },
+        {
+          "t": "p",
+          "x": "When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). It detected impending hypotension before onset (AUROC = 0.90)."
+        },
+        {
+          "t": "p",
+          "x": "Learned embeddings improved acute kidney injury prediction (AUROC = 0.74) and enabled retrospective counterfactual vasopressor simulations that shifted 20.1% of high-risk patients to lower acute kidney injury risk strata. ORacle provides a basis for proactive, patient-specific intraoperative decision support, pending validation in randomized trials."
+        }
+      ]
+    },
+    "medicine/duke-sage-triage-voice-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+          "cap": "Duke Regional Hospital houses Duke Cancer Center North Durham, part of the Duke Cancer Institute, in Durham, N.C."
+        },
+        {
+          "t": "p",
+          "x": "After positive results from a pilot program, the Duke Cancer Institute plans to roll out a conversational AI agent to the nurse triage line at all eight of its North Carolina locations."
+        },
+        {
+          "t": "p",
+          "x": "DCI started piloting health tech company Ellipsis Health's AI agent last fall to cut down on irrelevant calls reaching nurses. Pilot results show the tool reduced calls sent directly to triage nurses from 75% to 26%. The agent is estimated to save about 7,200 hours of triage staff time annually."
+        },
+        {
+          "t": "p",
+          "x": "The DCI treats about 80,000 patients annually, and its nurse triage line fields roughly 45,000 calls a year. About half the calls don't require a licensed nurse, according to Emily Norboge, chief research informatics officer at the DCI."
+        },
+        {
+          "t": "p",
+          "x": "Sage is the first point of contact: it asks about the nature of the call, then hands it off to the relevant staff member or resource. It passed Duke's AI governance review and a third-party review, and runs only during business hours. DCI is building out the tool to go live across its locations next year, with a target of February."
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "It is hoped the technology will save thousands of lives every year"
+        },
+        {
+          "t": "p",
+          "x": "An Artificial Intelligence (AI) tool which can predict heart attacks a decade in advance has been approved for use on the NHS. CaRi-Heart, developed by Oxford University spin-off company Caristo Diagnostics, can now be given to all patients in England who suffer chest pain and go on to have a cardiac CT scan."
+        },
+        {
+          "t": "p",
+          "x": "The tool works by looking for \"hidden\" inflammation in the fat surrounding the coronary arteries, which is a key warning sign of a future heart attack."
+        },
+        {
+          "t": "p",
+          "x": "University of Oxford data suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes, and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart. Over a year, which typically involves 300,000 scans in England, it could lead to 7,740 fewer cardiac deaths."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "Prof Charalambos Antoniades says with \"proper regulation... we can do miracles\" with AI in healthcare"
+        },
+        {
+          "t": "p",
+          "x": "Cardiac CT scans currently check for any narrowed or blocked areas, but around 80% of the time they show no significant narrowing of the arteries. But experts already know 3% of this group each year will go on to suffer a heart attack, new heart failure or die due to heart issues."
+        },
+        {
+          "t": "p",
+          "x": "Dr Nik Sabharwal, a consultant cardiologist at Oxford's John Radcliffe Hospital, said: \"This is game-changing technology which will help identify patients who are at higher risk.\" A pilot project has been testing CaRi-Heart at five hospital trusts in Oxford, Milton Keynes, Leicester, Liverpool and Wolverhampton."
+        },
+        {
+          "t": "p",
+          "x": "Caristo Diagnostics CEO Steve Deitsch said: \"NICE's recommendation gives us a path to bring this new capability into everyday NHS care.\""
+        }
+      ]
     }
   }
 }

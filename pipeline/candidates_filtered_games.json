@@ -1,163 +1,72 @@
 {
   "section": "games",
-  "now_iso": "2026-12-02T22:00:59Z",
+  "now_iso": "2026-12-03T22:01:29Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
-      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-      "source": "GamesIndustry.biz",
+      "title": "Google unveils new AI game dev tool called Pillowfort",
+      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+      "source": "Game Developer",
       "category": "games",
-      "published_iso": "2026-12-02T19:00:00+00:00",
-      "excerpt": "Xbox is rolling out developer updates including converting retail consoles to dev kits, free access to cross-platform tools and AI support for common development workflows, alongside faster certification approvals.",
-      "og_image": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "published_iso": "2026-12-03T15:55:13.000Z",
+      "excerpt": "Google Labs unveils Pillowfort, a Gemini 4-based experimental canvas for building, iterating on and exporting playable 2D and 3D games, developed with input from Ustwo Games and plai, who are building original games on it.",
+      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "cluster": "c0"
     },
     {
-      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
-      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
-      "source": "Wccftech",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge",
       "category": "games",
-      "published_iso": "2026-12-02T20:25:39+00:00",
-      "excerpt": "Microsoft officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, centred on LinAlg Matrix, a cross-vendor hardware-accelerated matrix API for neural rendering, with up to 10x faster neural network inference shown in Evolve.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+      "published_iso": "2026-12-03T18:00:00+00:00",
+      "excerpt": "Google's new Pillowfort tool pitches 'co-creation' with AI for game making: users sketch, prompt and directly edit on-screen elements rather than regenerate, and can export projects; launching now in the US.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
     },
     {
-      "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
-      "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
-      "source": "Eurogamer",
-      "category": "games",
-      "published_iso": "2026-12-02T13:44:00+00:00",
-      "excerpt": "Data on Steam releases shows a growing share of new games carry generative-AI disclosures, worsening the store's discoverability problem for developers.",
-      "og_image": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "Steam's AI Slop Problem Is Up 500 Percent, Even If Nobody's Playing",
-      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
-      "source": "Kotaku",
-      "category": "games",
-      "published_iso": "2026-12-02T15:30:53+00:00",
-      "excerpt": "SteamDB counts 5,820 new Steam releases in November 2026, and games using Steam's AI content disclosure rose from 2,217 in 2024 to 12,573 so far this year out of roughly 29,846 releases, though most draw few players.",
-      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-      "history_match": {
-        "score": 0.28,
-        "date": "2026-11-03",
-        "url": "https://www.destructoid.com/nearly-50-percent-steam-oct-26-admit-ai-slop/",
-        "title": "Nearly 50 percent of all of last month's Steam releases admit to containing AI slop",
-        "band": "related"
-      }
-    },
-    {
-      "title": "An unlikely Steam top seller forced me to investigate potato games, and all I found was gen AI hell",
-      "url": "https://www.gamesradar.com/games/an-unlikely-steam-top-seller-forced-me-to-investigate-potato-games-and-all-i-found-was-gen-ai-hell/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-12-02T21:56:05Z",
-      "excerpt": "A GamesRadar+ investigation into a cluster of potato-themed Steam games behind an unlikely top seller finds a wave of generative-AI-made copycats.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/Ex7T6KeNbNPYe3TuyFWeD4-1920-80.jpg"
-    },
-    {
-      "title": "Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback",
-      "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-12-02T13:03:24Z",
-      "excerpt": "Itch.io announced its own demo festival after Valve cancelled February's Steam Next Fest, but its rules stop short of a full ban on games made with AI despite user requests.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg",
-      "history_match": {
-        "score": 0.265,
-        "date": "2026-12-02",
-        "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
-        "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
-        "band": "related"
-      }
-    },
-    {
-      "title": "How Jenny Xu became an AI believer, sold Talofa Games and now runs Devin for Gaming | exclusive",
-      "url": "https://gamesbeat.com/how-jenny-xu-became-an-ai-believer-sold-talofa-games-and-now-runs-devin-for-gaming-exclusive/",
+      "title": "Google Labs shows off Pillowfort experimental AI game",
+      "url": "https://gamesbeat.com/google-labs-shows-off-pillowfort-experimental-ai-game/",
       "source": "GamesBeat",
       "category": "games",
-      "published_iso": "2026-12-02T18:00:00+00:00",
-      "excerpt": "Cognition acquired Talofa Games and its CEO Jenny Xu now leads Devin for Gaming, an initiative to bring game developers onto Cognition's Devin AI software-engineering agent.",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg"
-    },
-    {
-      "title": "Dev team behind studio MAGES's heavily AI-generated game says criticism from all over the world was \"quite mentally draining,\" explains purpose of the project",
-      "url": "https://automaton-media.com/en/news/dev-team-behind-studio-magess-heavily-ai-generated-game-says-criticism-from-all-over-the-world-was-quite-mentally-draining-explains-purpose-of-the-project/",
-      "source": "AUTOMATON WEST",
-      "category": "games",
-      "published_iso": "2026-12-02T09:21:45+00:00",
-      "excerpt": "Future Gadget Laboratory, a new MAGES sub-studio, explains the purpose behind its heavily AI-generated game Juggernaut after worldwide criticism.",
-      "og_image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261202-7608-header.jpg"
-    },
-    {
-      "title": "チェスAIに時計を見せたら、「残り時間に焦ってミスする傾向」まで学習した。強さよりも“人間くささ”を追究するAI研究",
-      "url": "https://automaton-media.com/articles/newsjp/20261202-482224/",
-      "source": "AUTOMATON",
-      "category": "games",
-      "published_iso": "2026-12-02T11:39:52+00:00",
-      "excerpt": "Research giving a chess AI access to the clock found it learned human-like time-pressure mistakes, part of work pursuing human-like rather than strongest play.",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482224-header.jpg"
-    },
-    {
-      "title": "“AIツール＆ゲームの台頭”で作品が紹介されにくくなった？メディアやインフルエンサーにメール殺到の実情",
-      "url": "http://www.gamespark.jp/article/2026/12/03/175607.html",
-      "source": "Game*Spark",
-      "category": "games",
-      "published_iso": "2026-12-03T01:01:03+09:00",
-      "excerpt": "Indie marketing firm Pirate PR says AI tools and the resulting flood of games have saturated media and creator inboxes with key emails, burying press releases; tools like CreatorFetch automate the outreach.",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226281.jpg"
-    },
-    {
-      "title": "게임 개발부터 출시까지 AI로…'원스토어 플러그인' 공개",
-      "url": "https://www.inews24.com/view/2032519",
-      "source": "아이뉴스24",
-      "category": "games",
-      "published_iso": "2026-12-01T15:44:05+09:00",
-      "excerpt": "원스토어가 클로드 코드·코덱스 등 AI 코딩 도구에 설치해 원콘솔 MCP로 결제·광고 연동과 출시 검수 요청까지 할 수 있는 '원스토어 플러그인'을 공개했다. AI 게임 전용관 등록작은 10월 초 78종에서 11월 말 749종으로 늘었다.",
-      "og_image": "https://image.inews24.com/v1/dd680db5f79942.jpg"
-    },
-    {
-      "title": "그라비티, AI 접목 신작 '라그나로크 몬스터 마블' 개발 돌입",
-      "url": "https://www.inews24.com/view/2031846",
-      "source": "아이뉴스24",
-      "category": "games",
-      "published_iso": "2026-11-30T13:16:27+09:00",
-      "excerpt": "그라비티가 로즈우드스튜디오와 AI 비서가 전적 분석·덱 변경·자동 대전을 대화형으로 지원하는 캐주얼 전략 보드게임 '라그나로크 몬스터 마블' 개발에 돌입했다.",
-      "og_image": "https://image.inews24.com/v1/f3ddaa0e508774.jpg",
+      "published_iso": "2026-12-03T18:00:00+00:00",
+      "excerpt": "Google Labs frames Pillowfort as a fix for two developer frustrations — engine boilerplate for testing ideas and 'slot machine' text-only AI game generators that break what already works — offering hands-on co-creation for 2D/3D games.",
+      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/google.jpg",
       "history_match": {
-        "score": 0.412,
-        "date": "2026-11-15",
-        "url": "https://zdnet.co.kr/view/?no=20261113171149",
-        "title": "루미웨이브, '라그나로크 몬스터 마블'에 AI 플레이어 도입 추진",
-        "band": "likely-repeat"
-      }
-    },
-    {
-      "title": "Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network",
-      "url": "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/",
-      "source": "Wccftech",
-      "category": "games",
-      "published_iso": "2026-12-02T11:14:51+00:00",
-      "excerpt": "Take-Two took down the AI-coding-assisted Victory-NVIDIA unofficial GTA VI PC port on GitHub along with about 3,400 forks.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-Victory-NVIDIA-Taken-Down-1920x1080.jpg",
-      "history_match": {
-        "score": 0.236,
-        "date": "2026-11-07",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-pc-sooner-than-you-expect-curb-ai-clone",
-        "title": "Former Rockstar Games tech director thinks GTA 6 could be coming to PC sooner than you'd expect to curb AI clones: \"It really has changed the world\"",
+        "score": 0.156,
+        "date": "2026-11-27",
+        "url": "https://mobidictum.com/ludo-ai-tileset-generator-2d-games/",
+        "title": "Ludo.ai launches AI Tileset Generator for 2D games",
         "band": "related"
-      }
+      },
+      "cluster": "c0"
     },
     {
-      "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company's Claude subscription",
-      "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
+      "title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "source": "Rock Paper Shotgun",
+      "category": "games",
+      "published_iso": "2026-12-03T16:59:50+00:00",
+      "excerpt": "Activision Quality Assurance United-CWA ratified its first contract covering 260+ QA testers, including guaranteed raises, overtime limits and 'guardrails on unilateral AI implementations in the workplace' — a formal collective agreement with AI terms at a major publisher. Note: AI is one clause among several.",
+      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+    },
+    {
+      "title": "Subnautica 2 Tar Trek ad sparks backlash over AI, leading Unknown Worlds to swiftly take it down and promise \"strict measures to ensure this doesn't happen again\"",
+      "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+      "source": "GamesRadar+",
+      "category": "games",
+      "published_iso": "2026-12-03T12:43:46Z",
+      "excerpt": "Unknown Worlds pulled a Subnautica 2 'Tar Trek' ad after backlash over AI-generated content, saying the devs 'weren't aware' of the tech's use and promising 'strict measures to ensure this doesn't happen again' — a formal studio response on AI in marketing assets.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
+    },
+    {
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
       "source": "Dexerto",
       "category": "games",
-      "published_iso": "2026-12-01T21:21:23+00:00",
-      "excerpt": "Foxhound's developer lost access to Claude at work and is setting up a backup for the GTA 6 fan port's Discord after Take-Two targeted related projects.",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/jason-lucia-gta-6-pc-port.jpg",
+      "published_iso": "2026-12-03T13:52:45.000Z",
+      "excerpt": "The developer behind an AI-assisted unofficial GTA 6 PC port has allegedly been arrested after exploiting a Claude AI vulnerability worth about $600,000. Note: GTA 6 recomp follow-up; legal angle is about the AI exploit, not a Take-Two filing.",
+      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/jason-lucia-trunk-gta-6.jpg",
       "history_match": {
-        "score": 0.186,
+        "score": 0.242,
         "date": "2026-11-05",
         "url": "http://www.gamey.kr/news/articleView.html?idxno=3019481",
         "title": "Power Moon Recomp: an unofficial native PC port of Super Mario Odyssey, built with the Claude coding agent, runs at 4K/60",
@@ -165,93 +74,105 @@
       }
     },
     {
-      "title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option, and 'it turned out really well'",
-      "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
-      "source": "PC Gamer",
+      "title": "Does AI cloning mean the end of simple games? | Opinion",
+      "url": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
+      "source": "GamesIndustry.biz",
       "category": "games",
-      "published_iso": "2026-12-01T13:52:14Z",
-      "excerpt": "The Manor Lords developer explains why he skipped AI voice actors in favour of recorded human voices, and says the result turned out well.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1277-80.jpg",
-      "history_match": {
-        "score": 0.155,
-        "date": "2026-11-03",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/there-was-some-really-fair-criticism-arc-raiders-devs-understand-why-players-were-so-upset-about-its-ai-use-but-admit-that-it-was-too-impractical-to-record-every-voice-line/",
-        "title": "'There was some really fair criticism': Arc Raiders' devs understand why players were so upset about its AI use but say that it was 'too impractical to record' every voice line",
-        "band": "related"
-      }
+      "published_iso": "2026-12-03T11:00:00+00:00",
+      "excerpt": "Opinion: AI tools let copycats clone any game that can be understood from its trailer within days; GI.biz argues only rich storyworlds resist fast AI cloning. Note: opinion piece.",
+      "og_image": "https://assetsio.gnwcdn.com/marc-belver-colomer-eZewFVKZbU8-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
-      "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
-      "source": "MCV/DEVELOP",
+      "title": "AIはゲーム開発者を救うか？元フロム開発者Hytacka氏が明かす、新作『OVERSEEKER』のボイス・表情制作の試行錯誤",
+      "url": "http://www.gamespark.jp/article/2026/12/03/175649.html",
+      "source": "Game*Spark",
       "category": "games",
-      "published_iso": "2026-12-02T08:48:09+00:00",
-      "excerpt": "Chris Green's London start-up Khaos opens its training tool to around 200 early-access composers this week, aiming at artist-owned AI models that generate music in the composer's own style.",
-      "og_image": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png"
+      "published_iso": "2026-12-03T21:30:03+09:00",
+      "excerpt": "Ex-FromSoftware developer Hytacka shares a dev video for OVERSEEKER detailing trial and error using AI for character voices and facial expressions — a concrete solo-dev AI voice/animation pipeline account.",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226725.png"
     },
     {
-      "title": "The Sandbox Studio launches as AI-native multiplayer game creation platform",
-      "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
-      "source": "PocketGamer.biz",
+      "title": "誰もがAIでゲームを作れる時代、勝負は「届け方」へ―89PRODUCE・山口修平氏が語るアプリゲーム業界の課題と未来",
+      "url": "http://www.gamespark.jp/article/2026/12/03/175647.html",
+      "source": "Game*Spark",
       "category": "games",
-      "published_iso": "2026-12-01T15:00:00+00:00",
-      "excerpt": "Animoca Brands launched The Sandbox Studio, an AI-native multiplayer game creation platform designed to help creators turn prototypes into published, monetised games.",
-      "og_image": "https://media.pocketgamer.biz/images/142472/90393/the-sandbox-studio-launches-to-help-creators-publish-and-monetise-multiplayer-games_l1200.jpg",
-      "history_match": {
-        "score": 0.227,
-        "date": "2026-11-18",
-        "url": "https://www.gamesindustry.biz/unity-acquires-3d-asset-creator-synty-studios-artist-created-content-to-be-integrated-into-ai-game-creation-platform-unity-spark",
-        "title": "Unity acquires 3D asset creator Synty Studios; artist-created content to be integrated into AI game-creation platform Unity Spark",
-        "band": "related"
-      }
+      "published_iso": "2026-12-03T21:00:03+09:00",
+      "excerpt": "At ThinkingAI Summit 2026 Tokyo, 89PRODUCE's Shuhei Yamaguchi (ex-Square Enix, Akatsuki) said AI agents are making mobile game production routine, shifting the battle to distribution and user acquisition. Note: conference talk.",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226700.jpg"
     },
     {
-      "title": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures",
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
-      "source": "Mobilegamer.biz",
+      "title": "『サイバーパンク2077』を“24時間以内”にクリアする汎用ゲームAIが現れる。でも性能は作品によりけり、結構ドジな一面も",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
+      "source": "AUTOMATON",
       "category": "games",
-      "published_iso": "2026-11-30T13:09:37+00:00",
-      "excerpt": "Supercell CEO Ilkka Paananen discusses how AI is changing game development and hitmaking: \"The world doesn't need two million new games. What the world needs is 10 fantastic new games.\"",
-      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+      "published_iso": "2026-12-03T10:25:16+00:00",
+      "excerpt": "NTU Singapore researchers led by Weihao Tan released Lumine 2, an open general game-playing agent (Qwen3.5-9B base, on Hugging Face) that can finish Cyberpunk 2077 within 24 hours on a single RTX 5090, with uneven performance across other titles.",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
+    },
+    {
+      "title": "「AI利用有無」でフィルタリングできるゲーム検索サイト「ホリダシ」が無料公開。Steamとunityroom対応、“ガチャ機能”で運命の出会いも",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482433/",
+      "source": "AUTOMATON",
+      "category": "games",
+      "published_iso": "2026-12-03T09:08:33+00:00",
+      "excerpt": "Free game discovery site HORIDASHI launches for Steam and unityroom titles with a filter for whether a game uses AI, plus a gacha-style random discovery feature.",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
+    },
+    {
+      "title": "Dev team behind studio MAGES's heavily AI-generated game says criticism from all over the world was \"quite mentally draining,\" explains purpose of the project",
+      "url": "https://automaton-media.com/en/news/dev-team-behind-studio-magess-heavily-ai-generated-game-says-criticism-from-all-over-the-world-was-quite-mentally-draining-explains-purpose-of-the-project/",
+      "source": "AUTOMATON",
+      "category": "games",
+      "published_iso": "2026-12-02T09:21:45+00:00",
+      "excerpt": "MAGES sub-studio Future Gadget Laboratory, makers of the heavily AI-generated Juggernaut, says worldwide criticism was mentally draining and explains the project's purpose as an AI production experiment.",
+      "og_image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261202-7608-header.jpg"
+    },
+    {
+      "title": "[CEDEC+KYUSHU 2026] How Much Can AI Agents Automate Game QA? Square Enix Presents Its Latest Initiatives",
+      "url": "https://saiganak.com/event/cedec-kyushu-2026-game-qa-automation-session/",
+      "source": "Saiga NAK",
+      "category": "games",
+      "published_iso": "2026-12-03T12:30:10+09:00",
+      "excerpt": "At CEDEC+KYUSHU 2026, Square Enix's Hiroshi Iwasaki presented how far AI agents can automate game QA, expanding test automation from reference videos in a human-AI collaboration workflow. Off-list source: no on-list outlet covered this session.",
+      "og_image": "https://i0.wp.com/uploads.saigacdn.com/2026/11/cedec-kyushu-2026-game-qa-automation-session-00.jpg?resize=1200,630"
+    },
+    {
+      "title": "An unlikely Steam top seller forced me to investigate potato games, and all I found was gen AI hell",
+      "url": "https://www.gamesradar.com/games/an-unlikely-steam-top-seller-forced-me-to-investigate-potato-games-and-all-i-found-was-gen-ai-hell/",
+      "source": "GamesRadar+",
+      "category": "games",
+      "published_iso": "2026-12-02T21:56:05Z",
+      "excerpt": "Investigation into a potato-peeling Steam top seller uncovers a wave of gen-AI copycat 'potato games' and the AI-imitation dispute around it.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Ex7T6KeNbNPYe3TuyFWeD4-1920-80.jpg"
+    },
+    {
+      "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+      "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+      "source": "Eurogamer",
+      "category": "games",
+      "published_iso": "2026-12-02T13:44:00+00:00",
+      "excerpt": "Data shows the number of Steam releases carrying generative-AI disclosures is rising sharply, compounding Steam's discoverability problem.",
+      "og_image": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
   "dedup": {
-    "dropped": 0,
-    "kept": 18,
+    "dropped": 1,
+    "kept": 15,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
-    "same_story_pairs": []
+    "review": 2,
+    "same_story_pairs": [
+      [
+        "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+        "https://gamesbeat.com/google-labs-shows-off-pillowfort-experimental-ai-game/",
+        0.349
+      ]
+    ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-03",
-      "title": "'VRChat' Faces User Backlash After Rejecting 'AI-Generated' Content Label",
-      "url": "https://roadtovr.com/vrchat-user-backlash-ai-content-label/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Nearly 50 percent of all of last month's Steam releases admit to containing AI slop",
-      "url": "https://www.destructoid.com/nearly-50-percent-steam-oct-26-admit-ai-slop/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "콘진원, 'AI 게임랩 데이 2026' 개최…게임 개발 AI 활용 사례 공유",
-      "url": "https://www.inews24.com/view/2021651"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "'There was some really fair criticism': Arc Raiders' devs understand why players were so upset about its AI use but say that it was 'too impractical to record' every voice line",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/there-was-some-really-fair-criticism-arc-raiders-devs-understand-why-players-were-so-upset-about-its-ai-use-but-admit-that-it-was-too-impractical-to-record-every-voice-line/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Introducing the official Unity plugin for Antigravity",
-      "url": "https://www.youtube.com/watch?v=gobNINSU3JE"
-    },
     {
       "date": "2026-11-04",
       "title": "Itch Removes 'A Couple Terabytes' Of AI Slop, Updates Filtering To Stem Tide Of Garbage Flood",
@@ -971,6 +892,31 @@
       "date": "2026-12-02",
       "title": "\"Human developers should be at the forefront of software development\": GameMaker introduces guidelines for AI contributions",
       "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
+      "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
+      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback",
+      "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "게임 개발부터 출시까지 AI로…'원스토어 플러그인' 공개",
+      "url": "https://www.inews24.com/view/2032519"
     }
   ]
 }

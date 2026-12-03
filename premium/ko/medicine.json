@@ -6560,6 +6560,149 @@
           "x": "“AI 품질은 일회성 점검으로 끝날 수 없습니다.” ACR Board of Chancellors 의장 Christoph Wald, MD, PhD, MBA의 말이다."
         }
       ]
+    },
+    "medicine/medgemma2-google-open-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+          "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Google이 의료 AI 개발자용 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "첫 버전이 나오고 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐다. 개발자들이 만든 파생 모델도 1,000개가 넘는다. 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 쓰임새도 다양하다."
+        },
+        {
+          "t": "p",
+          "x": "최신 버전으로는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도·중증도 점수를 산출하는 애플리케이션을 만들 수 있다. 학습에는 이전 버전보다 폭넓은 임상 데이터를 썼다."
+        },
+        {
+          "t": "p",
+          "x": "MedGemma 2는 아키텍처와 지원 코드를 공개한 개방형 모델이다. 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 고쳐 쓰면서도 데이터와 인프라를 그대로 유지한다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 지난달 Gemini for Healthcare를 내놨다. OpenAI와 Anthropic도 헬스케어 시장에 뛰어들었지만 이 산업 전용 개방형 모델을 낸 곳은 없다."
+        }
+      ]
+    },
+    "medicine/hca-timpani-nurses-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+          "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
+        },
+        {
+          "t": "p",
+          "x": "HCA Healthcare 산하 여러 병원 간호사들이 수요일 플로리다주 탬파에서 시위를 벌였다. 이들은 Palantir의 인공지능(AI) 기술로 만든 근무 일정 소프트웨어를 거둬들이라고 회사에 요구했다."
+        },
+        {
+          "t": "p",
+          "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전 Timpani를 들였다며 \"완전한 실패였다\"고 말했다. Timpani는 Palantir가 고객 데이터를 저장·분석하는 플랫폼 Foundry 위에 얹은 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
+        },
+        {
+          "t": "p",
+          "x": "NNOC/NNU가 간호사 256명에게 물은 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 60%는 Timpani의 숙련도 배합 공식 때문에 인력 배치가 안전하지 않은 수준이 됐다고 했다. 근태 위반에 따른 징계가 늘었다는 응답도 56%였다."
+        },
+        {
+          "t": "p",
+          "x": "간호사들은 데이터 프라이버시 문제도 꺼냈다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상한다. 간호사들은 HCA가 Palantir와 맺은 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
+        }
+      ]
+    },
+    "medicine/oracle-anaesthesia-foundation-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+          "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간에 쫓기며 복잡하다. 하지만 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나므로 선제적이고 개인화된 진료가 가능해질 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "연구진이 개발한 ORacle은 연속 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델로, 168,000건이 넘는 수술에서 모은 2900만 분 분량의 수술 중 데이터로 학습했다. 모델은 표준 약물–반응 곡선을 정확히 재구성했고 생리 예측에서 다른 벤치마크 모델을 앞섰다(Pearson r = 0.70–0.83). 독립 병원의 외부 검증 데이터에서도 일반화 성능을 보였다(r = 0.72–0.87)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+          "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사를 앞섰다."
+        },
+        {
+          "t": "p",
+          "x": "같은 예측 과제로 현직 마취과 의사와 맞붙인 결과, ORacle의 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 저혈압도 발생하기 전에 감지했다(AUROC = 0.90)."
+        },
+        {
+          "t": "p",
+          "x": "학습된 임베딩은 급성 신손상 예측도 끌어올렸다(AUROC = 0.74). 후향적 반사실 승압제 시뮬레이션에서는 고위험 환자의 20.1%가 더 낮은 급성 신손상 위험 층으로 옮겨 갔다. 무작위 임상시험 검증을 거친다면 ORacle은 환자 맞춤형 선제적 수술 중 의사결정 지원의 토대가 될 수 있다."
+        }
+      ]
+    },
+    "medicine/duke-sage-triage-voice-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+          "cap": "Durham, N.C.의 Duke Regional Hospital 안에 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 있다."
+        },
+        {
+          "t": "p",
+          "x": "Duke Cancer Institute가 시범 사업에서 좋은 결과를 얻자 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 들이기로 했다."
+        },
+        {
+          "t": "p",
+          "x": "DCI는 간호사에게 걸려 오는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 그 결과 분류 간호사에게 곧장 연결되는 전화 비율이 75%에서 26%로 떨어졌다. 분류 담당 인력이 아끼는 시간은 연간 약 7,200시간으로 추산된다."
+        },
+        {
+          "t": "p",
+          "x": "DCI가 치료하는 환자는 연간 약 80,000명이며 간호사 분류 상담 전화는 한 해 약 45,000건이 들어온다. DCI 최고 연구정보책임자 Emily Norboge에 따르면 이 중 약 절반은 면허 간호사가 받을 필요가 없는 전화다."
+        },
+        {
+          "t": "p",
+          "x": "Sage는 첫 응대 창구 역할을 한다. 전화 용건을 묻고 해당 직원이나 자원으로 연결한다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 모두 통과했고 업무 시간에만 돌아간다. DCI는 내년 2월 전 지점 가동을 목표로 도구를 구축하고 있다."
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
+        },
+        {
+          "t": "p",
+          "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
+        },
+        {
+          "t": "p",
+          "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
+        },
+        {
+          "t": "p",
+          "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
+        },
+        {
+          "t": "p",
+          "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
+        }
+      ]
     }
   }
 }

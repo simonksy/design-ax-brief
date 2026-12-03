@@ -20665,6 +20665,163 @@
           "x": "공개 무대는 12월 1–2일 열리는 PTC NEXT Barcelona다."
         }
       ]
+    },
+    "design/penpot-220-mcp-oauth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Penpot 2.20이 나왔다. AI 에이전트와 일하는 사람이라면 반길 큰 업데이트다. Penpot MCP 서버가 이제 대시보드에서도, 여러 파일에 걸쳐서도 동시에 돌아가고 클릭 몇 번이면 OAuth로 연결된다."
+        },
+        {
+          "t": "p",
+          "x": "Penpot MCP 서버가 나온 뒤 가장 큰 진전이다. AI 에이전트는 더는 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템과 제품 파일, 라이브러리를 함께 연결해 두면 에이전트가 그 사이를 오간다. 대시보드 작업: 에이전트가 프로젝트와 파일을 찾고 만들고 복제하고 정리하되, 늘 사용자 본인의 권한 안에서만 움직인다. 클릭 몇 번으로 연결: MCP 클라이언트가 이제 OAuth로 연결되니 Penpot에서 접근을 승인하면 끝이다. 새 피드백 채널이 생겨 에이전트가 Penpot 팀에 직접 의견을 보낼 수도 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+          "cap": "01-mcp-dashboard"
+        },
+        {
+          "t": "p",
+          "x": "새 계정은 이제 WebGL 렌더링을 켠 채로 시작한다. 복잡한 파일에서도 더 빠르고, 도형이나 보드를 내보내는 동안 인터페이스가 멈추지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+          "cap": "02-webgl-render"
+        },
+        {
+          "t": "p",
+          "x": "디자인 토큰 워크플로도 한결 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 분리할 수 있게 됐고, 색상 토큰 탭을 열면 커서가 검색 필드에 놓인다. 새 get-file-tokens 메서드로는 파일의 디자인 토큰을 읽어 CI 파이프라인에 곧바로 넘긴다. 대용량 파일 저장도 빨라졌다. 서버가 잠시 멈추면 알아서 다시 시도하고, 끝내 저장하지 못하면 작업 공간을 읽기 전용 모드로 돌린다."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+          "cap": "03-tokens-typo"
+        }
+      ]
+    },
+    "design/vercel-aisdk-71-steering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
+        },
+        {
+          "t": "p",
+          "x": "AI SDK 7.1을 오늘 내놓는다. AI SDK 7이 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 줬다면, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 다룰 제어 기능을 더한다. 진행 중인 턴의 방향을 바꾸고, 대규모 도구 세트로 넓히고, 스트림 도중 난 오류를 복구하고, 다중 프로세스 워크플로를 한 번의 실행으로 추적하는 기능이 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "주요 내용은 9개 범주로 나뉜다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide로 하는 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 쓰는 배치 처리, 실행 중인 에이전트 수정과 후속 지시 대기열로 하는 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지·참조 입력을 갖춘 비동기 비디오 생성, 에이전트·스트리밍 제어, 끝으로 WorkflowAgent.generate()와 내구성 실행마다 OpenTelemetry 트레이스 하나를 남기는 내구성 에이전트다."
+        },
+        {
+          "t": "p",
+          "x": "AI SDK는 출시 주기도 고정한다. 마이너 릴리스는 매달, 메이저 릴리스는 해마다 한 번 나온다. AI SDK 5 지원은 2026년 말에, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
+        }
+      ]
+    },
+    "design/automattic-miles-wordpress": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "cap": "Image Credits: Bryce Durbin / TechCrunch"
+        },
+        {
+          "t": "p",
+          "x": "WordPress.com 모회사 Automattic이 목요일, WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Miles를 만든 사람은 Andy Peatling이다. 그가 세운 스타트업 BuddyPress도 2008년 Automattic에 인수됐다. Peatling은 이후 17년 넘게 Automattic에서 여러 역할을 맡다가 2025년 회사를 나와 Miles를 만들었다."
+        },
+        {
+          "t": "p",
+          "x": "툴은 텍스트 프롬프트나 기존 웹사이트, 문서에서 출발해 웹사이트 제작용 디자인 브리프와 방향을 잡아 준다. 에이전트가 테마와 톤, 이미지, 레이아웃을 여러 갈래로 제안하면 사용자는 최종 디자인이 나올 때까지 계속 다듬는다. 완성본은 블록 WordPress 테마로 내보내 편집을 이어 간다."
+        },
+        {
+          "t": "p",
+          "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 Miles 개발을 이어 가며 다른 제품에도 힘을 보탠다고 전했다."
+        },
+        {
+          "t": "p",
+          "x": "Automattic은 AI 에이전트 활동이 늘면서 달라지는 웹에 맞춰 AI 제품 개발에 공을 들이고 있다. 이달 초에는 어떤 AI 에이전트로 만들었든 vibe-coded 앱과 웹사이트를 배포할 수 있는 인프라 툴 Spacefast를 내놨다."
+        },
+        {
+          "t": "p",
+          "x": "인수는 Automattic이 혼란스러운 시기에 이뤄졌다. 지난 몇 달 동안 임원이 잇따라 떠났고 이사회 내홍이 불거졌으며 전사 감원도 여러 차례 있었다."
+        }
+      ]
+    },
+    "design/mistral-crashtral-physics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+          "cap": "GPT-Image-2 prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사 설명으로는 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀 시뮬레이션은 대형 컴퓨팅 클러스터에서도 한 번에 몇 시간씩 걸리곤 한다. Crashtral이 이런 방법이나 공식 인증을 대신하지는 않는다. 엔지니어가 개발 초기에 설계안을 더 많이 시험하게 돕는 게 목표다."
+        },
+        {
+          "t": "video",
+          "yt": "mx3PYbXOKj8"
+        },
+        {
+          "t": "p",
+          "x": "Crashtral은 대규모 언어 모델과 같은 트랜스포머 아키텍처를 쓴다. 노드 수백만 개로 된 디지털 차량 메시를 토큰 수천 개로 나누고, 용접부·조인트·마운트에는 전용 토큰을 따로 둔다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고 재료 응력을 다섯 밀리초 간격으로 추적한다."
+        },
+        {
+          "t": "p",
+          "x": "Mistral은 학습용으로 차량 설계 여덟 가지에 걸쳐 전체 차량 시뮬레이션을 40,000건 넘게 만들었고, 모델 크기는 29M 개에서 1.5B 개 파라미터까지 시험했다. Stellantis가 자체 기준 데이터로 이 모델을 검증하는 중이다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
+        }
+      ]
+    },
+    "design/arkio-3-browser-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
+        }
+      ]
     }
   }
 }

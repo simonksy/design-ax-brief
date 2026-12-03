@@ -13620,6 +13620,127 @@
           "x": "Chris Peikert of the University of Michigan, a member of the Cryptography Incident Review Group (CIRG), believes lattices remain promising, especially because Anthropic did not attack the original LWE problem. “This algorithm should not be dismissed out of hand,” he says, though “substantial new ideas” would be needed for it to be anything near a practical threat. In July a preview of Anthropic’s Claude Mythos model helped researchers uncover an attack against HAWK, a signature scheme NIST had considered promising."
         }
       ]
+    },
+    "science/ucmerced-robot-trust-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/why-people-in-an-exper.jpg",
+          "cap": "A participant's-eye view of a robot leading them through a burning building. Credit: University of California, Merced"
+        },
+        {
+          "t": "p",
+          "x": "In a virtual-reality study from the University of California, Merced, participants faced simulated emergencies such as an active shooter or a fire, guided by an AI robot. Before the crisis, they entered a second building where the robot made two obvious navigation errors."
+        },
+        {
+          "t": "p",
+          "x": "Even so, 59% of people ignored nearby exits or hiding places and trailed the robot toward gunfire and flames. If the robot had a humanoid appearance, compliance leaped to 69%, versus 49% for a nonhumanoid one. Participants who liked the robot were more likely to follow it, while rating it as intelligent did not reliably predict following. They kept following it even in scenarios suggesting it needed rescuing."
+        },
+        {
+          "t": "p",
+          "x": "Only when the robot \"powered down\" and went silent did every participant flee or hide. Nearly 300 undergraduate students participated in the study."
+        },
+        {
+          "t": "p",
+          "x": "\"The fact that we found overreliance on AI isn't the headline,\" Holbrook said. \"It's the magnitude of the overreliance that matters.\" The researchers call for skepticism toward AI in high-stakes settings. The paper, \"Catastrophic overtrust in unreliable robots,\" appears in Computers in Human Behavior: Artificial Humans."
+        }
+      ]
+    },
+    "science/sted-fm-microscopy-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig1_HTML.png",
+          "cap": "Fig. 1: Overview of the STED-FM deep learning framework."
+        },
+        {
+          "t": "p",
+          "x": "Foundation models have increased the power of deep learning, but applying them to fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. A Université Laval team introduces STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy."
+        },
+        {
+          "t": "p",
+          "x": "STED-FM uses a vision transformer architecture trained via masked autoencoding on a new dataset of nearly 1 million STED images. Without extensive manual annotations, it learns expressive and discriminative latent representations that lead to strong performance across a wide array of downstream tasks, and it considerably reduces supervision requirements for classification and segmentation."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig4_HTML.png",
+          "cap": "Fig. 4: Image generation and latent attribute manipulation."
+        },
+        {
+          "t": "p",
+          "x": "Its representations enhance deep learning-based image denoising and improve generative quality in diffusion models, enabling latent attribute manipulation for the discovery of subtle nanostructures and phenotypes. The authors also integrate STED-FM's structure retrieval directly into automated STED acquisition pipelines."
+        }
+      ]
+    },
+    "science/byu-ai-voice-persuasion": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Whether an AI caller sounded like a man or a woman made no meaningful difference to how persuasive it was in live political phone conversations, according to new research published in PNAS. Women who took the calls tended to be more open to changing their minds than men, and people shifted their views more on national defense than on aid to the poor."
+        },
+        {
+          "t": "p",
+          "x": "Led by Ethan C. Busby of Brigham Young University, with colleagues at BYU and Purdue, the team recruited roughly 4,300 U.S. adults through Verasight. Each was randomly paired with a male- or female-sounding AI voice from 14 pretested synthetic voices. During a two- to three-minute call, OpenAI's GPT-4o generated replies spoken through the assigned voice, using identical instructions regardless of voice."
+        },
+        {
+          "t": "p",
+          "x": "The calls moderately shifted attitudes toward the AI's arguments, but the difference between male-sounding and female-sounding voices was not statistically significant. An exploratory analysis found female-sounding voices modestly less persuasive when advocating stereotypically masculine positions."
+        },
+        {
+          "t": "p",
+          "x": "\"Gender matters in political persuasion, but not based only on how people sound,\" Busby said."
+        }
+      ]
+    },
+    "science/jpas-quasar-sim-finetune": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Researchers led by the University of São Paulo developed an AI method that sorts sources in astronomical surveys into stars, galaxies, low-redshift quasars and high-redshift quasars. The study, first-authored by Daniel López-Cano, was published in The Astrophysical Journal."
+        },
+        {
+          "t": "img",
+          "src": "https://agencia.fapesp.br/files/upload/59671/2-cefca-selecao.jpg",
+          "cap": "The JST250 telescope and its JPCam camera at the Javalambre Astrophysical Observatory in Spain (photo: Centro de Estudios de Física del Cosmos de Aragón)"
+        },
+        {
+          "t": "p",
+          "x": "Using DESI spectra, the team produced about 1.5 million simulated sources for initial training. Then only the part of the network that turns input data into an internal representation was readjusted with real J-PAS observations — around 15,000 objects, including just 242 distant quasars — while the decision boundaries learned from the simulations stayed fixed."
+        },
+        {
+          "t": "p",
+          "x": "For distant quasars, the F1 score rose from 0.40 (simulations only) to 0.54 (real observations only) and reached 0.68 with the combined method; across all four categories the average F1 reached 0.83. The team used z = 2.1 as the threshold for distant quasars."
+        },
+        {
+          "t": "p",
+          "x": "\"First, with one telescope, we identify where the quasars are. Then we can use another instrument, with higher spectral resolution, to measure their light much more precisely,\" López-Cano says, pointing to programs such as WEAVE-QSO."
+        }
+      ]
+    },
+    "science/epfl-luna-tissue-map": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
+          "cap": "Cells flowing in from a scattered cloud and assembling into a mouse brain section. Credit: Tingyang Yu / 2026 EPFL, AI generated from LUNA CC BY-SA"
+        },
+        {
+          "t": "p",
+          "x": "Single-cell RNA sequencing separates cells from their surrounding tissue, losing information about their original positions. EPFL's Machine Learning for Biomedicine Laboratory (MLBio) developed LUNA, a generative AI model designed to bridge that gap. As described in Nature Methods, LUNA is a diffusion model: during training, noise was introduced into cell coordinates and the model learned to reverse it, using gene expression to predict how cells should be positioned."
+        },
+        {
+          "t": "p",
+          "x": "Trained on data from 2.85 million mouse brain cells, LUNA reconstructed brain slices from a second mouse in the MERFISH mouse brain atlas, which comprises more than 1.2 million cells. It reproduced anatomical features across 11 major brain regions and predicted the locations of cell types it had never encountered during training."
+        },
+        {
+          "t": "video",
+          "yt": "AIkNA3dbMlQ"
+        },
+        {
+          "t": "p",
+          "x": "In a mouse model of Parkinson's disease, the model helped identify regions with altered gene expression; laboratory experiments confirmed higher levels of abnormal alpha-synuclein there. LUNA currently works on two-dimensional slices, and the team is exploring three-dimensional reconstruction."
+        }
+      ]
     }
   }
 }

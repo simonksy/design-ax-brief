@@ -1,27 +1,127 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-02T22:00:59Z",
+  "now_iso": "2026-12-03T22:01:29Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "AI heart attack predictor developed in Oxford approved for NHS use",
-      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
-      "source": "BBC News",
+      "title": "Google deepens clinical AI push with new open model for developers (MedGemma 2)",
+      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+      "source": "Healthcare Dive",
+      "published_iso": "2026-12-03T18:04:00Z",
+      "excerpt": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools, runnable on servers or offline devices.",
+      "og_image": "https://imgproxy.divecdn.com/WLZbeXQ3wtJ2Y2PvROW_hcG-8uUt_OVeslH3fLP7RLQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
       "category": "medicine",
-      "published_iso": "2026-12-02T06:10:18Z",
-      "excerpt": "NICE has approved Caristo Diagnostics' CaRi-Heart AI, which reads coronary inflammation on cardiac CT to predict heart attacks a decade ahead, for all patients in England who have chest pain and a cardiac CT. Oxford data project 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 patients scanned.",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg"
+      "history_match": {
+        "score": 0.15,
+        "date": "2026-11-11",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/google-cloud-rolls-out-gemini-healthcare",
+        "title": "Google Cloud rolls out Gemini for healthcare",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
+      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "source": "Healthcare Dive",
+      "published_iso": "2026-12-03T15:36:20Z",
+      "excerpt": "Duke Cancer Institute is scaling Ellipsis' Sage AI voice agent to all eight North Carolina locations after a three-month pilot cut the share of calls routed directly to triage nurses by nearly two-thirds; the line fields about 45,000 calls a year.",
+      "og_image": "https://imgproxy.divecdn.com/gkfmmucsIwPTxoEAyWZoPhd8obVZ6K91-nxbJEz8wO8/g:nowe:0:323/c:3200:1807/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+      "category": "medicine"
+    },
+    {
+      "title": "Hospital use of generative AI explodes, data show",
+      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "source": "STAT",
+      "published_iso": "2026-12-03T16:25:47+00:00",
+      "excerpt": "STAT Health Tech: new data show rapid growth in hospital use of generative AI, plus the FDA's regulation of AI in radiology and a ChatGPT health privacy update.",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+      "category": "medicine",
+      "history_match": {
+        "score": 0.201,
+        "date": "2026-12-02",
+        "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+        "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+        "band": "related"
+      }
     },
     {
       "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
       "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
       "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-02T15:00:10Z",
-      "excerpt": "STAT's AI Prognosis looks at billing-code inflation driven by AI documentation tools and whether payers penalizing physicians will curb it, plus ChatGPT health-privacy news.",
+      "published_iso": "2026-12-02T15:00:10+00:00",
+      "excerpt": "STAT's AI Prognosis on AI-driven coding inflation from ambient documentation tools and whether payers penalizing physicians will fix it.",
       "og_image": "https://www.statnews.com/wp-content/uploads/2026/11/AIPrognosis_Wordpress_Snezana-Mahon-1024x576.jpg",
+      "category": "medicine"
+    },
+    {
+      "title": "Nurses Want Health System to Drop AI Scheduling Software",
+      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
+      "source": "MedPage Today",
+      "published_iso": "2026-12-03T15:39:04-05:00",
+      "excerpt": "Nurses at several HCA Healthcare hospitals protested in Tampa against Timpani, a Palantir Foundry-based AI scheduling program; in an NNOC/NNU survey of 256 nurses, nearly three-quarters said schedules became less manageable and 60% said its skills-mix formula created unsafe staffing.",
+      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+      "category": "medicine"
+    },
+    {
+      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+      "source": "Fierce Healthcare",
+      "published_iso": "2026-12-03T15:05:00-05:00",
+      "excerpt": "OpenEvidence is making its enterprise clinical AI platform available to health systems and practices nationwide, compatible with any certified EHR and free of license and integration fees.",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+      "category": "medicine"
+    },
+    {
+      "title": "FDA must keep pace with 'revolutionary' robotic tech, CDRH director says",
+      "url": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+      "source": "MedTech Dive",
+      "published_iso": "2026-12-03T20:27:00Z",
+      "excerpt": "At an FDA workshop on autonomous and remotely operated surgical robots, CDRH director Michelle Tarver said the agency must keep pace with the technology, which could bring surgical expertise to rural and underserved communities.",
+      "og_image": "https://imgproxy.divecdn.com/hvTfyP6mnIWqLyl6d-mb3H0qJ25VNL70A2lPi4hrPzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJ2ZXJfbmV4dXMyNl8xLTEwMjR4NjQ3XzAwMi5qcGc=.webp",
+      "category": "medicine",
       "history_match": {
-        "score": 0.153,
+        "score": 0.227,
+        "date": "2026-11-11",
+        "url": "https://www.medtechdive.com/news/fda-seeks-input-on-telesurgery-autonomous-robotics/874124/",
+        "title": "FDA seeks input on telesurgery, autonomous robotics",
+        "band": "related"
+      }
+    },
+    {
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
+      "url": "https://www.nature.com/articles/s41551-026-01847-9",
+      "source": "Nature Biomedical Engineering",
+      "published_iso": "2026-12-02T00:00:00Z",
+      "excerpt": "The ORacle foundation model for anaesthesiology learns patient-specific drug responses, anticipates instability before clinical deterioration and links intraoperative dynamics to postoperative outcomes, performing on par with anaesthesiologists.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+      "category": "medicine"
+    },
+    {
+      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
+      "url": "https://www.nature.com/articles/s41598-026-80800-x",
+      "source": "Scientific Reports",
+      "published_iso": "2026-12-02T00:00:00Z",
+      "excerpt": "In a randomized pilot across five German primary care practices (93 patients over 60, many with mild cognitive impairment), telephone counselling by an AI vaccination assistant improved complacency scores; flu vaccination rose 14.6 points vs 11.6 with nurse counselling. A confirmatory trial is under way.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+      "category": "medicine",
+      "history_match": {
+        "score": 0.17,
+        "date": "2026-11-29",
+        "url": "https://www.nature.com/articles/s41440-026-02876-2",
+        "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI-designed molecules look impressive. How often do they work?",
+      "url": "https://www.nature.com/articles/d41586-026-03887-2",
+      "source": "Nature",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "excerpt": "The gap between computational prediction and how an AI-designed molecule functions in a living system needs better measurement and reporting, Nature argues.",
+      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03887-2/d41586-026-03887-2_54030646.jpg",
+      "category": "medicine",
+      "history_match": {
+        "score": 0.159,
         "date": "2026-11-13",
         "url": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
         "title": "FDA, CMS look to collaborate with states on health AI",
@@ -29,124 +129,36 @@
       }
     },
     {
-      "title": "Large language models for medical history-taking",
-      "url": "https://www.nature.com/articles/s41746-026-03626-x",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-02T15:12:00Z",
-      "excerpt": "Editorial on a single-centre prospective randomized controlled trial (Luo et al.) in which a specialized LLM agent took patient histories as effectively as ophthalmology residents, with tradeoffs in interview time and patient anxiety relief.",
-      "og_image": null
-    },
-    {
-      "title": "AI '심비' 가동…엑사원4.5 기반 검토서 13종 우선 구현",
-      "url": "https://www.dailypharm.com/user/news/345295",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-12-03T06:00:33+09:00",
-      "excerpt": "식약처가 의약품 AI 심사 보조시스템 '심비'를 정식 가동하며 최대 20명 TF 운영, 국산 모델 엑사원 4.5 채택, 검토서 초안 13종 우선 구현 등 구체적 운영 윤곽을 공개했다. (11-30 출범 예고의 후속, 실제 가동 세부)",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
-    },
-    {
-      "title": "이미 찍은 영상의 재발견…국산 의료AI, 진단 넘어 추적으로",
-      "url": "https://www.dailypharm.com/user/news/345244",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-12-02T06:00:29+09:00",
-      "excerpt": "RSNA 2026에서 국내 영상기기·AI 기업들이 미국 허가 이동형 장비와 기존 판독망에 연결하는 AI로 북미 시장을 공략하고, 이미 촬영한 영상을 후속 검사·치료 추적에 활용하는 연구·협력 사례를 내놓았다.",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/news/thumbnail/2026/12/01/8bd4360c-304a-45bd-a473-4ff124b70c42.jpeg"
-    },
-    {
-      "title": "심평원, AI 심사·성과 중심 평가 전환...혁신과제 구체화",
-      "url": "https://www.dailypharm.com/user/news/345304",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-12-02T18:57:53+09:00",
-      "excerpt": "건강보험심사평가원이 AI 기반 심사체계 도입과 성과 중심 적정성 평가 전환 등 혁신과제 실행 방안을 위원회 합동 워크숍에서 논의했다. (워크숍 단계 — 최종 결정 아님)",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/news/thumbnail/2026/12/02/79e00c39-497e-41e6-bd8f-5b162c488893.jpg"
-    },
-    {
-      "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
-      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
-      "source": "PR Newswire (Qure.ai)",
-      "category": "medicine",
-      "published_iso": "2026-11-30T17:41:00Z",
-      "excerpt": "FDA 510(k) clearances for qCT Lung (CADe/CADx, 10 findings for 4-30 mm nodules) and qCT CAC (coronary calcium on chest CT) take Qure.ai past 40 FDA-cleared findings as it expands to 250+ U.S. sites. Note: lung-nodule angle overlaps recent coverage.",
-      "og_image": null
-    },
-    {
-      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance",
-      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
-      "source": "PR Newswire (NCCN)",
-      "category": "medicine",
-      "published_iso": "2026-12-01T14:04:00Z",
-      "excerpt": "The National Comprehensive Cancer Network released AI-powered search across its online NCCN Guidelines, the next step in how clinicians query the oncology treatment standards.",
-      "og_image": "https://mmx.prnewswire.com/media/MS842165/NCCN-Logo.jpg?id=OA3105401&p=facebook"
-    },
-    {
-      "title": "Legion Health Raises $17 Million Series A, Announces Utah Pilot for AI-Assisted Psychiatric Prescription Renewals",
-      "url": "https://www.prnewswire.com/news-releases/legion-health-raises-17-million-series-a-announces-utah-pilot-for-ai-assisted-psychiatric-prescription-renewals-302954960.html",
-      "source": "PR Newswire (Legion Health)",
-      "category": "medicine",
-      "published_iso": "2026-12-02T14:00:00Z",
-      "excerpt": "AI-native psychiatry clinic Legion Health will launch a Utah pilot by year end letting eligible patients request online AI-assisted renewals of select psychiatric medications; it has treated nearly 10,000 Texas patients. Funding framing — use only the Utah pilot angle.",
-      "og_image": null
-    },
-    {
-      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
-      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+      "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn't?",
+      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
       "source": "MedCity News",
-      "category": "medicine",
-      "published_iso": "2026-12-01T23:08:55Z",
-      "excerpt": "Fertility-benefits company Carrot launched Good Answers, an AI agent that finds and grades clinical evidence to answer pregnancy and postpartum questions.",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg"
+      "published_iso": "2026-12-03T00:31:05+00:00",
+      "excerpt": "Ambience CEO Nikhil Buduma explains the company's shift from ambient scribing to care orchestration and its deep Epic integration.",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-501239309.jpg",
+      "category": "medicine"
     },
     {
-      "title": "CHAI's CEO on how state AI sandboxes could fill the evidence gap",
-      "url": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/",
-      "source": "Healthcare Dive",
-      "category": "medicine",
-      "published_iso": "2026-12-02T09:46:49-05:00",
-      "excerpt": "As states race ahead with healthcare AI sandboxes while federal regulation stalls, Coalition for Health AI CEO Brian Anderson argues the industry's biggest obstacle is proof that the tools work. Interview — low priority.",
-      "og_image": null
+      "title": "Is AI care the new telehealth?",
+      "url": "https://endpoints.news/is-ai-care-the-new-telehealth/",
+      "source": "Endpoints News",
+      "published_iso": "2026-12-01T17:17:55+00:00",
+      "excerpt": "AI doctors vs telehealth debated at HLTH; Doctronic pilots AI prescriptions in Utah; DEA finalizes telehealth controlled-substances rule; ElevenLabs enters healthcare AI.",
+      "og_image": "https://endpoints.news/wp-content/uploads/2024/12/Healthtech_social.jpg",
+      "category": "medicine"
     }
   ],
   "dedup": {
-    "dropped": 1,
-    "kept": 11,
+    "dropped": 4,
+    "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 1,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-03",
-      "title": "용인세브란스병원, 흉부 엑스레이로 심장 기능 저하 예측 AI 개발",
-      "url": "https://medigatenews.com/news/1981314083"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Wearable devices + AI analysis may predict high blood pressure crisis up to 3 days early",
-      "url": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Athenahealth launches tool to bring patient health records into Anthropic's Claude",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/athenahealth-launches-tool-bring-patient-health-records-anthropics-claude"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Large language models show product name convergence in drug recommendations",
-      "url": "https://www.nature.com/articles/s44360-026-00205-y"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care",
-      "url": "https://www.who.int/europe/news/item/29-10-2026-governments-across-europe-and-central-asia-unanimously-adopt-new-vision-for-ai-in-health-care"
-    },
     {
       "date": "2026-11-04",
       "title": "AI-Generated Draft Response Tool, Message Turnaround Time, and After-Hours Replies Among Health Care Clinicians",
@@ -871,6 +883,31 @@
       "date": "2026-12-02",
       "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
       "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AI heart attack predictor developed in Oxford approved for NHS use",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AI '심비' 가동…엑사원4.5 기반 검토서 13종 우선 구현",
+      "url": "https://www.dailypharm.com/user/news/345295"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance",
+      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
+      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html"
     }
   ]
 }

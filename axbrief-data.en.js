@@ -6,56 +6,34 @@
     "label": "Design",
     "news": [
       {
-        "id": "arkio-3-browser-vr",
+        "id": "figma-chatgpt-canvas",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "VR Prototype",
-        "source": "AEC Magazine",
-        "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
-        "accent": "#eb367f",
-        "motif": "headset",
-        "image": "pipeline/media/arkio-3-browser-vr.jpg",
-        "headline": "Arkio 3.0 brings its massing\ninto the browser",
-        "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
-        "mini_headline": "Arkio 3.0 goes browser-first",
+        "tool": "Social",
+        "source": "Figma (YouTube)",
+        "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+        "accent": "#ff2d55",
+        "motif": "frame",
+        "video": "pipeline/media/figma-chatgpt-canvas.mp4",
+        "poster": "pipeline/media/figma-chatgpt-canvas.jpg",
+        "image": "pipeline/media/figma-chatgpt-canvas.jpg",
+        "headline": "Figma's live canvas now\nruns inside ChatGPT",
+        "body": "Teams can work live on the Figma canvas inside ChatGPT, selecting any element to build with context.",
+        "mini_headline": "Figma canvas in ChatGPT",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
-              "t": "img",
-              "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-              "cap": "Arkio"
+              "t": "video",
+              "yt": "nN06-Rq774Y"
             },
             {
               "t": "p",
-              "x": "Five years after launching as a showcase application for collaborative VR in architecture, Arkio has acknowledged the current limits of headset adoption and moved its primary workspace into a web browser. “Oh, it’s not going well because VR adoption is really not taking off,” said co-founder and CEO Hilmar Gunnarsson."
-            },
-            {
-              "t": "img",
-              "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-              "cap": "Arkio"
+              "x": "The Figma canvas is now directly in ChatGPT"
             },
             {
               "t": "p",
-              "x": "Formally announced on 3 November, Arkio 3.0 places a multimodal AI design agent on top of its proprietary volumetric kernel, which represents geometry as convex 3D cells in a parametric graph. Users can switch between GPT-6 Astra and GPT-6 Sol, and upload floor plans, sections, PDF briefs or a napkin sketch; designer and agent then edit the same live scene, including via sketch mark-ups and real-time voice."
-            },
-            {
-              "t": "img",
-              "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-              "cap": "Arkio"
-            },
-            {
-              "t": "p",
-              "x": "A rendering agent produces a ‘Live render’ preview, stills and ten-second walkthrough videos. The web platform and the installed 2.3 VR, desktop and mobile apps are currently separate; a native iPad app comes next, followed by an agent-centred VR and smart-glasses release. Exports include GLB, OBJ and IFC."
-            },
-            {
-              "t": "img",
-              "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-              "cap": "Arkio"
-            },
-            {
-              "t": "p",
-              "x": "Pricing moves to a freemium web model with AI credits: Plus $18/month, Pro $35/month and Team $55 per seat per month, billed annually."
+              "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
             }
           ]
         },
@@ -64,160 +42,77 @@
         "hasFull": true
       },
       {
-        "id": "fusion-assistant-nov26",
+        "id": "penpot-220-mcp-oauth",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Design Tokens",
+        "source": "Penpot",
+        "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/penpot-220-mcp-oauth.jpg",
+        "headline": "Penpot 2.20 takes its MCP\nserver across files",
+        "body": "Penpot 2.20 connects its MCP server over OAuth so agents can work across design system and product files.",
+        "mini_headline": "Penpot 2.20 multi-file MCP",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "vercel-aisdk-71-steering",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Figma",
+        "source": "Vercel",
+        "url": "https://vercel.com/blog/ai-sdk-7-1",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/vercel-aisdk-71-steering.jpg",
+        "headline": "Vercel AI SDK 7.1 adds\nmid-run steering",
+        "body": "AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing for teams building AI interfaces.",
+        "mini_headline": "AI SDK 7.1 ships",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "automattic-miles-wordpress",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Figma",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+        "accent": "#3b6bff",
+        "motif": "frame",
+        "image": "pipeline/media/automattic-miles-wordpress.jpg",
+        "headline": "Automattic buys Miles, an AI\nsite designer for WordPress",
+        "body": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling.",
+        "mini_headline": "Automattic buys Miles",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "mistral-crashtral-physics",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Text-to-CAD",
-        "source": "Autodesk Fusion Blog",
-        "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/fusion-assistant-nov26.jpg",
-        "headline": "Autodesk Assistant learns\nnew tricks in Fusion",
-        "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
-        "mini_headline": "Fusion's Assistant expands",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "graswald-textur1-flux",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Black Forest Labs",
-        "url": "https://bfl.ai/blog/textur1-graswald",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/graswald-textur1-flux.jpg",
-        "headline": "Graswald's TEXTUR 1 keeps\ngarment detail on-model",
-        "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
-        "mini_headline": "TEXTUR 1 for fashion shots",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "meta-ai-label-penalty",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "Engadget",
-        "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/meta-ai-label-penalty.jpg",
-        "headline": "Meta will cut reach for\nunlabeled AI content",
-        "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
-        "mini_headline": "Meta penalizes unlabeled AI",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "aircad-browser-cad-agent",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "AEC Magazine",
-        "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
-        "accent": "#2ec5c5",
-        "motif": "cube",
-        "image": "pipeline/media/aircad-browser-cad-agent.jpg",
-        "headline": "Aircad rethinks CAD\nfrom first principles",
-        "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
-        "mini_headline": "Aircad: CAD in the browser",
+        "video": "pipeline/media/mistral-crashtral-physics.mp4",
+        "poster": "pipeline/media/mistral-crashtral-physics.jpg",
+        "image": "pipeline/media/mistral-crashtral-physics.jpg",
+        "headline": "Mistral's Crashtral models\ncrash physics in seconds",
+        "body": "Mistral's Crashtral predicts full-vehicle front-impact deformation in seconds instead of hours.",
+        "mini_headline": "Mistral's Crashtral",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "tencent-hy3d-36-highpoly",
-            "eyebrow": "AI NEWS",
-            "tool": "KeyShot",
-            "source": "Pandaily",
-            "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
-            "source_lang": "en",
-            "headline": "Hy3D 3.6 targets high-poly 3D",
-            "body": "Hy3D 3.6 generates high-poly meshes with PBR textures for retopology, baking, printing and film work.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "cascadeur-20263-metahuman",
-            "eyebrow": "AI NEWS",
-            "tool": "KeyShot",
-            "source": "Animation World Network",
-            "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
-            "source_lang": "en",
-            "headline": "Cascadeur 2026.3 adds MetaHuman",
-            "body": "Nekki's update cleans mocap jitter automatically and lets outside AI assistants like Claude Code edit scenes.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "theia-drawing-to-cad",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "DEVELOP3D",
-            "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/theia-drawing-to-cad.png",
-            "source_lang": "en",
-            "headline": "THEIA turns drawings into 3D",
-            "body": "Spare Parts 3D's THEIA AI, which rebuilds 3D parts from 2D drawings, now delivers editable models in native CAD formats.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "uxc-solo-designer-ai-workflows",
-            "eyebrow": "AI NEWS",
-            "tool": "AI Workflow",
-            "source": "UX Collective",
-            "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-            "accent": "#ff5a4d",
-            "motif": "frame",
-            "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
-            "source_lang": "en",
-            "headline": "AI workflows for a solo designer",
-            "body": "A designer gone solo after a 30+ person team shares which AI workflows worked at a B2B scale-up and which failed.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "devto-agent-real-components",
-            "eyebrow": "AI NEWS",
-            "tool": "Design Tokens",
-            "source": "DEV Community",
-            "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/devto-agent-real-components.jpg",
-            "source_lang": "en",
-            "headline": "Feed agents real components",
-            "body": "Agents default to the same generic pricing block, so Clay UI lets them find and adapt real open-source components.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -556,6 +451,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "arkio-3-browser-vr",
+            "eyebrow": "AI NEWS",
+            "tool": "VR Prototype",
+            "source": "AEC Magazine",
+            "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+            "accent": "#eb367f",
+            "motif": "headset",
+            "image": "pipeline/media/arkio-3-browser-vr.jpg",
+            "source_lang": "en",
+            "headline": "Arkio 3.0 goes browser-first",
+            "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "fusion-assistant-nov26",
+            "eyebrow": "AI NEWS",
+            "tool": "Text-to-CAD",
+            "source": "Autodesk Fusion Blog",
+            "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/fusion-assistant-nov26.jpg",
+            "source_lang": "en",
+            "headline": "Fusion's Assistant expands",
+            "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "graswald-textur1-flux",
+            "eyebrow": "AI NEWS",
+            "tool": "KeyShot",
+            "source": "Black Forest Labs",
+            "url": "https://bfl.ai/blog/textur1-graswald",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/graswald-textur1-flux.jpg",
+            "source_lang": "en",
+            "headline": "TEXTUR 1 for fashion shots",
+            "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "meta-ai-label-penalty",
+            "eyebrow": "AI NEWS",
+            "tool": "AI Workflow",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+            "accent": "#ff5a4d",
+            "motif": "frame",
+            "image": "pipeline/media/meta-ai-label-penalty.jpg",
+            "source_lang": "en",
+            "headline": "Meta penalizes unlabeled AI",
+            "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "aircad-browser-cad-agent",
+            "eyebrow": "AI NEWS",
+            "tool": "Text-to-CAD",
+            "source": "AEC Magazine",
+            "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/aircad-browser-cad-agent.jpg",
+            "source_lang": "en",
+            "headline": "Aircad: CAD in the browser",
+            "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -564,40 +544,48 @@
     "label": "Marketing",
     "news": [
       {
-        "id": "similarweb-cue-agent",
+        "id": "iab-ai-signal-loss-report",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "PPC Land",
-        "url": "https://ppc.land/similarwebs-new-ai-agent-tells-marketers-what-to-do-not-just-what-happened/",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
         "accent": "#ff8a3d",
         "motif": "frame",
-        "image": "pipeline/media/similarweb-cue-agent.jpg",
-        "headline": "Similarweb Cue turns data\ninto marketing next steps",
-        "body": "Similarweb Cue turns its market estimates into plans and draft marketing materials, with agents that can act on them.",
-        "mini_headline": "Similarweb Cue moves to action",
+        "image": "pipeline/media/iab-ai-signal-loss-report.jpg",
+        "headline": "AI discovery is blurring\nadvertisers' customer journey",
+        "body": "IAB research finds 39% of advertisers are losing search query data as AI-powered discovery erodes attribution.",
+        "mini_headline": "AI blurs the customer journey",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://ppc.land/content/images/size/w2000/2026/12/similarweb-cue-ai-agent-marketing-recommendations-no-price-fortune-booth-automaton-disclaimer-scroll.jpg"
+              "src": "https://imgproxy.divecdn.com/yc5Z2dgVGP4t4yOFxhyoOKu2WSfny5uOKoLQW48do14/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk2ODE1MjU4LmpwZw==.webp"
             },
             {
               "t": "p",
-              "x": "Similarweb announced Similarweb Cue on December 1, 2026, describing it as \"an agentic digital growth platform designed to help enterprises grow efficiently.\" Cue turns Similarweb's estimates of traffic across websites, apps, search engines and AI chatbots into recommendations, plans and draft marketing material."
+              "x": "As more consumers adopt AI agents like Meta’s Muse to hunt for and compare products, 78% of advertisers say the agentic boom has hampered their ability to draw a clear line from first customer interaction to purchase."
             },
             {
               "t": "p",
-              "x": "The product is pitched around three functions: answering business questions, turning insights into \"prioritized plans, briefs, and assets,\" and learning from performance to optimize each subsequent cycle. The product page shows AI agents carrying out actions such as building dashboards, drafting ad copy and blog posts, and running content optimization; it does not say whether a person approves those actions or which systems the agents can access."
+              "x": "Conversion data has not been as sharply affected, with 19% of respondents seeing signal loss there compared to 39% for search query data. Failing to understand what happens between discovery and transaction risks over-crediting final-click channels while underestimating AI’s role."
             },
             {
               "t": "p",
-              "x": "Cue draws on Similarweb's existing datasets: 100M+ websites, 5M+ apps, 235M+ product SKUs, 2.5B AI prompts and 250M display ads. \"Until now, understanding where to redirect marketing investment required teams to piece together multiple disparate reports,\" said Chief Product Officer Benjamin Seror. \"That's a fundamental shift in how businesses use Similarweb.\""
+              "x": "“The most important finding isn’t that advertisers are losing data. It’s which data they're losing,” said Jack Koch, SVP of research and insights at the IAB. “Knowing a sale happened isn’t the same as knowing what led to it.”"
             },
             {
               "t": "p",
-              "x": "Similarweb is accepting early access applications, with the platform launching in early 2027. Puma and Graphite are quoted as early users without results figures. No price has been disclosed, and Similarweb's data remains estimated."
+              "x": "Sixty-one percent say AI platforms strip out or fail to share important consumer signals, while 38% use tracking systems that miss the full scope of conversion and engagement data. 63% say metrics like page views are less reliable than they once were."
+            },
+            {
+              "t": "p",
+              "x": "56% of advertisers see paid search most at risk from AI, 54% organic search and 32% social media. Still, 65% perceive the shift to AI-powered discovery as a positive for measurement and attribution; just 7% view it as a significant disruption."
+            },
+            {
+              "t": "p",
+              "x": "Advertiser Perceptions surveyed 350 measurement decision-makers at U.S. brands and agencies with $1 million+ annual ad budgets between July 30 and Aug. 19."
             }
           ]
         },
@@ -606,162 +594,75 @@
         "hasFull": true
       },
       {
-        "id": "openai-salesforce-dots-plugin",
+        "id": "snapchat-ads-manager-ai-assistant",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "source": "Social Media Today",
+        "url": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
         "accent": "#0070f3",
         "motif": "frame",
-        "video": "pipeline/media/openai-salesforce-dots-plugin.mp4",
-        "poster": "pipeline/media/openai-salesforce-dots-plugin.jpg",
-        "image": "pipeline/media/openai-salesforce-dots-plugin.jpg",
-        "headline": "Salesforce workflows move\ninto ChatGPT and dots",
-        "body": "An updated Salesforce plugin brings sales, marketing and revenue-operations workflows into ChatGPT and dots agents.",
-        "mini_headline": "Salesforce comes to ChatGPT",
+        "image": "pipeline/media/snapchat-ads-manager-ai-assistant.jpg",
+        "headline": "Snapchat opens its AI ads\nassistant to all advertisers",
+        "body": "Snapchat's Ads Manager AI assistant, which guides campaign setup and ad creation, is now open to every advertiser.",
+        "mini_headline": "Snapchat AI ads assistant for all",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "railu-agentic-ad-rails",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Marketing",
-        "source": "AdExchanger",
-        "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
-        "accent": "#7928ca",
-        "motif": "frame",
-        "image": "pipeline/media/railu-agentic-ad-rails.jpg",
-        "headline": "Railu builds neutral rails\nfor buying and selling agents",
-        "body": "Railu launched to let buy-side and sell-side AI agents transact with pricing transparency for both sides.",
-        "mini_headline": "Railu links ad agents",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "visa-agentic-ready-merchants",
+        "id": "niq-similarweb-ai-picks-sales",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
         "source": "PPC Land",
-        "url": "https://ppc.land/stripe-and-paypal-among-140-plus-firms-testing-visas-ai-agent-payments/",
-        "accent": "#2ec5c5",
+        "url": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
+        "accent": "#7928ca",
         "motif": "frame",
-        "image": "pipeline/media/visa-agentic-ready-merchants.jpg",
-        "headline": "Visa opens AI agent payments\nto Stripe, PayPal and more",
-        "body": "Visa's Agentic Ready program now covers merchants, with Stripe, PayPal and Adyen among 140-plus initial participants.",
-        "mini_headline": "Visa opens agent payments",
+        "image": "pipeline/media/niq-similarweb-ai-picks-sales.jpg",
+        "headline": "NIQ ties AI shopping picks\nto sales at 90+ e-retailers",
+        "body": "NIQ and Similarweb now show US brands which products AI assistants recommend and how those picks link to online sales.",
+        "mini_headline": "NIQ links AI picks to sales",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "google-ads-ai-disclosure-label",
+        "id": "kargo-os-ai-ad-layer",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "Search Engine Roundtable",
-        "url": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
+        "source": "PPC Land",
+        "url": "https://ppc.land/kargo-os-puts-three-ai-tools-under-the-hood-of-kargos-ad-business/",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "image": "pipeline/media/kargo-os-ai-ad-layer.jpg",
+        "headline": "Kargo OS adds an AI layer\nto Kargo's ad business",
+        "body": "Kargo OS adds automated media buying and creative approval and sizing tools, with MCP partner links planned into 2027.",
+        "mini_headline": "Kargo OS adds AI to ad buying",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "electroland-novadeal-ai-mall",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Marketing",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261203000338",
         "accent": "#eb367f",
         "motif": "frame",
-        "image": "pipeline/media/google-ads-ai-disclosure-label.jpg",
-        "headline": "Google Ads shows a new\nAI Disclosure ad label",
-        "body": "Google Ads is showing a new label reading 'AI Disclosure: Ad created or edited with AI' on ads.",
-        "mini_headline": "Google's new AI ad label",
+        "image": "pipeline/media/electroland-novadeal-ai-mall.jpg",
+        "headline": "Electroland opens NovaDeal,\nan appliance mall with AI picks",
+        "body": "Electroland's operator has opened NovaDeal, an appliance and digital mall built around AI recommendations.",
+        "mini_headline": "Electroland's AI appliance mall NovaDeal",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "ico-adtech-agent-accountability",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
-            "accent": "#ff8a3d",
-            "motif": "frame",
-            "image": "pipeline/media/ico-adtech-agent-accountability.jpg",
-            "source_lang": "en",
-            "headline": "ICO: advertisers own agent-run ads",
-            "body": "The ICO's 51-page adtech report keeps advertisers accountable when AI agents run their campaigns.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "bing-aimode-ads-labels",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Search Engine Roundtable",
-            "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/bing-aimode-ads-labels.jpg",
-            "source_lang": "en",
-            "headline": "Bing AI Mode ads blend in",
-            "body": "Microsoft Advertising's ads in Bing AI Mode are no longer outlined and now blend into the organic response.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "accc-ai-shopping-agent-liability",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/accc-ai-shopping-agent-liability.jpg",
-            "source_lang": "en",
-            "headline": "ACCC: sellers own agent claims",
-            "body": "The ACCC told Black Friday shoppers that businesses remain liable for what their AI chatbots and agents say.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "obsession-agent-instock-test",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "InternetRetailing",
-            "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/obsession-agent-instock-test.png",
-            "source_lang": "en",
-            "headline": "AI agents pick sold-out goods",
-            "body": "In an ob.session test of ChatGPT, Gemini and Claude, only 35% of over 400 recommended links were in stock.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "shopify-agentic-chargeback-proof",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PYMNTS",
-            "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/shopify-agentic-chargeback-proof.jpg",
-            "source_lang": "en",
-            "headline": "Shopify fights agent chargebacks",
-            "body": "A Nov. 25 Shopify changelog gives merchants more evidence to dispute chargebacks on orders placed by AI agents.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -1084,6 +985,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "similarweb-cue-agent",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/similarwebs-new-ai-agent-tells-marketers-what-to-do-not-just-what-happened/",
+            "accent": "#ff8a3d",
+            "motif": "frame",
+            "image": "pipeline/media/similarweb-cue-agent.jpg",
+            "source_lang": "en",
+            "headline": "Similarweb Cue moves to action",
+            "body": "Similarweb Cue turns its market estimates into plans and draft marketing materials, with agents that can act on them.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "openai-salesforce-dots-plugin",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "OpenAI",
+            "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/openai-salesforce-dots-plugin.jpg",
+            "source_lang": "en",
+            "headline": "Salesforce comes to ChatGPT",
+            "body": "An updated Salesforce plugin brings sales, marketing and revenue-operations workflows into ChatGPT and dots agents.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "railu-agentic-ad-rails",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "AdExchanger",
+            "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/railu-agentic-ad-rails.jpg",
+            "source_lang": "en",
+            "headline": "Railu links ad agents",
+            "body": "Railu launched to let buy-side and sell-side AI agents transact with pricing transparency for both sides.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "visa-agentic-ready-merchants",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/stripe-and-paypal-among-140-plus-firms-testing-visas-ai-agent-payments/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/visa-agentic-ready-merchants.jpg",
+            "source_lang": "en",
+            "headline": "Visa opens agent payments",
+            "body": "Visa's Agentic Ready program now covers merchants, with Stripe, PayPal and Adyen among 140-plus initial participants.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "google-ads-ai-disclosure-label",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "Search Engine Roundtable",
+            "url": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/google-ads-ai-disclosure-label.jpg",
+            "source_lang": "en",
+            "headline": "Google's new AI ad label",
+            "body": "Google Ads is showing a new label reading 'AI Disclosure: Ad created or edited with AI' on ads.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -1092,45 +1078,40 @@
     "label": "Music",
     "news": [
       {
-        "id": "udio-sony-log-sample-order",
+        "id": "cdbaby-ai-release-checks",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Music Business Worldwide",
-        "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+        "source": "Music Week",
+        "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
         "accent": "#ff2d55",
         "motif": "sphere",
-        "image": "pipeline/media/udio-sony-log-sample-order.jpg",
-        "headline": "Udio must hand Sony a sample\nof its prompt and output logs",
-        "body": "Udio must give Sony Music a statistically representative sample of its prompt and output logs by December 18.",
-        "mini_headline": "Udio must share prompt logs with Sony",
+        "image": "pipeline/media/cdbaby-ai-release-checks.jpg",
+        "headline": "CD Baby adds AI checks\nbefore human review",
+        "body": "CD Baby's relaunched platform runs AI checks that flag potential release issues before a human reviews them.",
+        "mini_headline": "CD Baby's AI release checks",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-              "cap": "Credit: Robert Way/Shutterstock"
+              "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
             },
             {
               "t": "p",
-              "x": "Udio has been ordered to hand Sony Music a sample of its “prompt and output logs” by December 18. The deadline was set by Judge Jeannette A. Vargas of the US District Court for the Southern District of New York, in an order entered on the docket on Tuesday (December 1)."
+              "x": "CD Baby has relaunched its platform with AI-powered release checks and a new analytics dashboard. The AI checks are built into the submission process and flag potential issues before a release reaches human review."
             },
             {
               "t": "p",
-              "x": "The logs are Udio’s records of the prompts users have typed into its AI music generator, and of the tracks it produced in response. The order follows a joint letter filed by Sony and Udio on November 18, asking the court to push the deadline back from November 20."
+              "x": "The D2C specialist says the platform, which features a \"dramatically streamlined release process\", is designed to help professional musicians and creators build their careers more easily. The relaunch follows the company's support for IFPI's Streaming Integrity Initiative (SII), launched in September 2026 to establish baseline practices for preventing streaming fraud."
             },
             {
               "t": "p",
-              "x": "“As the parties previously advised the Court, they have jointly engaged a neutral statistician to assist them in arriving at a representative sample of Udio’s prompt and output logs for production,” the letter states. It does not say how large the sample will be."
+              "x": "\"Artists deserve a platform built around that commitment, with the tools, infrastructure, and timely payments to help them build sustainable careers,\" said CD Baby president Molly Neuman. \"We rebuilt CD Baby for artists who release with purpose and connect with fans, and we want to help them succeed on their own terms.\""
             },
             {
               "t": "p",
-              "x": "Sony Music Entertainment and its labels Arista Music and Arista Records accuse Udio of copying their recordings without permission to train its AI models; Udio argues the training is “fair use.” The original case covers 333 recordings, and a second Sony suit asserts 30,117."
-            },
-            {
-              "t": "p",
-              "x": "Judge Hellerstein, who had overseen the original case since 2024, died on October 28, aged 92. Sony is the only major record company still suing Udio."
+              "x": "CD Baby delivers to more than 150 DSPs. Artists keep 100% ownership of their rights and pay a per-release fee. Part of Virgin Music Group since the UMG company's acquisition of Downtown earlier this year, CD Baby's distribution, trends and analytics are supported by Fuga."
             }
           ]
         },
@@ -1139,164 +1120,77 @@
         "hasFull": true
       },
       {
-        "id": "suno-holiday-carol-remixes",
+        "id": "prs-koda-suno-suit",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Variety",
-        "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
+        "source": "Complete Music Update",
+        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
         "accent": "#0070f3",
         "motif": "sphere",
-        "image": "pipeline/media/suno-holiday-carol-remixes.jpg",
-        "headline": "Suno adds public-domain carols\nfor AI holiday remixes",
-        "body": "Suno is adding more than 40 public-domain holiday songs, such as Silent Night, that users can remix with its AI tools.",
-        "mini_headline": "Suno adds carols to remix",
+        "image": "pipeline/media/prs-koda-suno-suit.png",
+        "headline": "PRS joins Koda in\nits lawsuit against Suno",
+        "body": "UK society PRS for Music joined Koda's suit against Suno, adding evidence of soundalikes of Coldplay and Oasis songs.",
+        "mini_headline": "PRS joins Suno lawsuit",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "tom-morrison-cma-suno-probe",
+        "id": "giglab-venue-booking",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Music Week",
-        "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+        "source": "Hypebot",
+        "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
         "accent": "#f5a623",
         "motif": "sphere",
-        "image": "pipeline/media/tom-morrison-cma-suno-probe.jpg",
-        "headline": "MP asks UK watchdog to\ninvestigate Suno's impact",
-        "body": "Lib Dem MP Tom Morrison asked the CMA to probe Suno, citing SIQA data that 92.8% of registered AI tracks came from it.",
-        "mini_headline": "MP seeks CMA probe of Suno",
+        "image": "pipeline/media/giglab-venue-booking.jpg",
+        "headline": "Gig Lab is building AI to\nde-risk grassroots gig booking",
+        "body": "UK platform Gig Lab is developing AI booking tools to help grassroots venues cut the financial risk of booking shows.",
+        "mini_headline": "AI to de-risk venue booking",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "sample-app-ai-library-search",
+        "id": "djay-tracksense-pro6",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "Synthtopia",
-        "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
         "accent": "#7928ca",
         "motif": "sphere",
-        "video": "pipeline/media/sample-app-ai-library-search.mp4",
-        "poster": "pipeline/media/sample-app-ai-library-search.jpg",
-        "image": "pipeline/media/sample-app-ai-library-search.jpg",
-        "headline": "Sample searches your sound\nlibrary in plain English",
-        "body": "Sample, a Mac and Windows app, searches a producer's local library by plain-English description and audio similarity.",
-        "mini_headline": "Plain-English sample search",
+        "video": "pipeline/media/djay-tracksense-pro6.mp4",
+        "poster": "pipeline/media/djay-tracksense-pro6.jpg",
+        "image": "pipeline/media/djay-tracksense-pro6.jpg",
+        "headline": "djay Pro 6 maps tracks\nwith on-device AI",
+        "body": "djay Pro 6's TrackSense uses on-device AI to split tracks into sections so DJs can rearrange songs live.",
+        "mini_headline": "djay Pro 6 TrackSense",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "arthur-hnatek-rave-drums",
+        "id": "taylor-swift-ai-guardrails",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Music",
-        "source": "MusicRadar",
-        "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+        "source": "Billboard",
+        "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "video": "pipeline/media/arthur-hnatek-rave-drums.mp4",
-        "poster": "pipeline/media/arthur-hnatek-rave-drums.jpg",
-        "image": "pipeline/media/arthur-hnatek-rave-drums.jpg",
-        "headline": "A drummer trains AI on\nyears of his own playing",
-        "body": "Swiss drummer Arthur Hnatek trained a RAVE-based AI model on years of his own drum recordings for his Undertow EP.",
-        "mini_headline": "Drummer trains AI on own kit",
+        "image": "pipeline/media/taylor-swift-ai-guardrails.jpg",
+        "headline": "Taylor Swift calls for\nguardrails on AI music",
+        "body": "Speaking with Julia Roberts, Taylor Swift said AI music and deepfakes need guardrails and vowed to protect her music.",
+        "mini_headline": "Swift wants AI guardrails",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "bumastemra-yourneurotune-lawsuit",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Digital Music News",
-            "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
-            "accent": "#ff2d55",
-            "motif": "sphere",
-            "image": "pipeline/media/bumastemra-yourneurotune-lawsuit.jpg",
-            "source_lang": "en",
-            "headline": "BumaStemra vs YourNeuroTune",
-            "body": "BumaStemra has taken legal action against YourNeuroTune over royalty-free business music allegedly made with Suno.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "musixmatch-pro-artists-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Music Week",
-            "url": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/musixmatch-pro-artists-ai.jpg",
-            "source_lang": "en",
-            "headline": "Musixmatch Pro adds AI lyrics",
-            "body": "Musixmatch's revamped artist platform adds AI lyric transcription and time-sync, fan analytics and a lyric merch Wallet.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mooer-gtrs-wing1000-nam",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Gearnews",
-            "url": "https://www.gearnews.com/mooer-gtrs-wing-1000/",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/mooer-gtrs-wing1000-nam.jpg",
-            "source_lang": "en",
-            "headline": "Mooer guitar runs NAM captures",
-            "body": "Mooer's GTRS Wing 1000 headless guitar imports Neural Amp Model captures via GTRS Studio alongside onboard effects.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "musicradar-ai-firmware-mods",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "MusicRadar",
-            "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/musicradar-ai-firmware-mods.jpg",
-            "source_lang": "en",
-            "headline": "AI modding meets synth makers",
-            "body": "Elektron and Akai weigh what AI-assisted modding means for instrument makers once users can rewrite their firmware.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "george-lynch-ai-session",
-            "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "MusicRadar",
-            "url": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/george-lynch-ai-session.jpg",
-            "source_lang": "en",
-            "headline": "Lynch's strange AI session",
-            "body": "Ex-Dokken guitarist George Lynch says he unknowingly played on an AI-made track and asked why it needed a human at all.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -1601,6 +1495,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "udio-sony-log-sample-order",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Music Business Worldwide",
+            "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+            "accent": "#ff2d55",
+            "motif": "sphere",
+            "image": "pipeline/media/udio-sony-log-sample-order.jpg",
+            "source_lang": "en",
+            "headline": "Udio must share prompt logs with Sony",
+            "body": "Udio must give Sony Music a statistically representative sample of its prompt and output logs by December 18.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "suno-holiday-carol-remixes",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Variety",
+            "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/suno-holiday-carol-remixes.jpg",
+            "source_lang": "en",
+            "headline": "Suno adds carols to remix",
+            "body": "Suno is adding more than 40 public-domain holiday songs, such as Silent Night, that users can remix with its AI tools.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "tom-morrison-cma-suno-probe",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Music Week",
+            "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/tom-morrison-cma-suno-probe.jpg",
+            "source_lang": "en",
+            "headline": "MP seeks CMA probe of Suno",
+            "body": "Lib Dem MP Tom Morrison asked the CMA to probe Suno, citing SIQA data that 92.8% of registered AI tracks came from it.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "sample-app-ai-library-search",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Synthtopia",
+            "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/sample-app-ai-library-search.jpg",
+            "source_lang": "en",
+            "headline": "Plain-English sample search",
+            "body": "Sample, a Mac and Windows app, searches a producer's local library by plain-English description and audio similarity.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "arthur-hnatek-rave-drums",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "MusicRadar",
+            "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/arthur-hnatek-rave-drums.jpg",
+            "source_lang": "en",
+            "headline": "Drummer trains AI on own kit",
+            "body": "Swiss drummer Arthur Hnatek trained a RAVE-based AI model on years of his own drum recordings for his Undertow EP.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -1609,41 +1588,36 @@
     "label": "Movies",
     "news": [
       {
-        "id": "equity-pact-ai-ratified",
+        "id": "higgsline-2d-inbetween",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "Deadline",
-        "url": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
+        "source": "Animation World Network",
+        "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
         "accent": "#0070f3",
         "motif": "frame",
-        "image": "pipeline/media/equity-pact-ai-ratified.jpg",
-        "headline": "Equity members ratify first\nUK film and TV AI terms",
-        "body": "Equity actors voted 98% for Pact's deal, putting AI consent and transparency into UK productions from 2027.",
-        "mini_headline": "Equity ratifies UK AI terms",
+        "image": "pipeline/media/higgsline-2d-inbetween.jpg",
+        "headline": "Higgsfield's Higgsline lets\nanimators redraw AI in-betweens",
+        "body": "Higgsline lets animators redraw every AI in-between and launches on web and desktop on Dec. 11.",
+        "mini_headline": "Higgsline redraws AI in-betweens",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-              "cap": "Equity General Secretary Paul W Fleming"
+              "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
             },
             {
               "t": "p",
-              "x": "Members of UK actors union Equity have voted overwhelmingly to accept a new set of contracts with producer trade body Pact. Almost all (98%) of Equity's 8,000-strong film and TV actor member base voted \"yes\" and the contracts, effective from January 1 2027 for three years, will now be taken up."
+              "x": "Higgsfield's Higgsline lets 2D animators redraw every AI in-between: artists draw the key frames, an AI model generates the in-betweens, and any frame can be redrawn by hand."
             },
             {
               "t": "p",
-              "x": "The new deal includes \"gamechanging\" AI provisions. There is also a 24% rise in pay rates for actors on movies budgeted over £50M ($66M), a 13% uplift for movies budgeted between £30M and £50M, and a 9% increase on TV shows. Equity negotiated a 3 percentage point uplift to \"streaming platform use fees\" and plans to negotiate separate \"side letter\" agreements with Netflix, Disney and Apple. Self-tape rules include a 72-hour notice period."
+              "x": "The company's own animators built the tool and used it to make the 9-minute sketchbook-style short 'REC' in 3 weeks for about $90,000. Higgsfield presented Higgsline and 'REC', directed by Stepan Abramov and Shakhnazar Borboev, at SIGGRAPH Asia in Kuala Lumpur."
             },
             {
               "t": "p",
-              "x": "One snag: a long-running dispute over stunt performers' usage royalties for un-filmed rehearsals is set for independent arbitration."
-            },
-            {
-              "t": "p",
-              "x": "Pact Deputy CEO Max Rumney said the terms provide \"the first UK AI provisions between artists and producers on film and TV productions.\" Equity General Secretary Paul Fleming called them \"the first UK-wide AI protections for performers – putting consent and transparency at the heart of AI use in productions.\""
+              "x": "Higgsline launches on web and desktop December 11, the day 'REC' premieres on YouTube; an iPad edition will follow."
             }
           ]
         },
@@ -1652,144 +1626,75 @@
         "hasFull": true
       },
       {
-        "id": "massif-ai-locations-db",
+        "id": "adobe-cornell-microedits",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Movies",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
+        "accent": "#f5a623",
+        "motif": "frame",
+        "image": "pipeline/media/adobe-cornell-microedits.jpg",
+        "headline": "Adobe and Cornell's Micro-Edits\ntunes rough-cut pacing",
+        "body": "Micro-Edits models frame-level timing tweaks within audio-visual sync windows so editors can test pacing faster.",
+        "mini_headline": "Micro-Edits tunes cut pacing",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "gist-spell-3dvfx",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Movies",
+        "source": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/gist-spell-3dvfx.jpg",
+        "headline": "SpeLL turns text prompts\ninto editable 3D effects",
+        "body": "GIST's SpeLL builds editable 3D VFX from professional assets, and 20 VFX designers rated it higher on editability.",
+        "mini_headline": "SpeLL writes editable 3D VFX",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "imagevault-likeness-audit",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
         "source": "Broadcast",
-        "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
-        "accent": "#f5a623",
-        "motif": "frame",
-        "image": "pipeline/media/massif-ai-locations-db.jpg",
-        "headline": "Massif indexes film locations\nfor natural-language search",
-        "body": "Massif's platform uses AI to index location photos, permits and documents across Europe and North America for search.",
-        "mini_headline": "Massif AI location search",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "gengis-yam-writers-room",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "Variety",
-        "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+        "url": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
         "accent": "#2ec5c5",
         "motif": "frame",
-        "image": "pipeline/media/gengis-yam-writers-room.jpg",
-        "headline": "Gengis AI opens a script tool\nfor microdrama writers",
-        "body": "Singapore's Gengis AI opened a beta of YAM Writer's Room, a first step toward turning microdrama scripts into AI films.",
-        "mini_headline": "Gengis AI script beta",
+        "image": "pipeline/media/imagevault-likeness-audit.jpg",
+        "headline": "ImageVault tracks who\ntouches actors' digital scans",
+        "body": "ImageVault ties each actor scan to agreed permissions and controls who can access digital-double data, and for how long.",
+        "mini_headline": "ImageVault audits digital doubles",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "kaix-2026-ai-films",
-        "source_lang": "ko",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261202148400005",
-        "accent": "#eb367f",
-        "motif": "frame",
-        "image": "pipeline/media/kaix-2026-ai-films.jpg",
-        "headline": "Choo Chang-min, Hong Eui-jeong\nshow AI films at KAIX",
-        "body": "KAIX 2026 screens experimental AI films by 43 creators from the 3rd to the 5th.",
-        "mini_headline": "KAIX shows AI films",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "bytedance-seed-tts-3",
+        "id": "ichi-killer-ai-anime",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "TechNode",
-        "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
-        "accent": "#7928ca",
+        "source": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
+        "accent": "#eb367f",
         "motif": "frame",
-        "image": "pipeline/media/bytedance-seed-tts-3.png",
-        "headline": "ByteDance Seed TTS 3.0 keeps\none voice across 100+ languages",
-        "body": "Seed TTS 3.0 keeps a speaker's own voice across languages for localized video and clones voices from seconds of audio.",
-        "mini_headline": "Seed TTS 3.0\nadds 1,000+ voices",
+        "image": "pipeline/media/ichi-killer-ai-anime.jpg",
+        "headline": "Ichi the Killer gets an\nAI-driven animated adaptation",
+        "body": "Stars Collective and C-C Entertainment plan to use AI tools at every stage of the new Ichi the Killer adaptation.",
+        "mini_headline": "Ichi the Killer goes AI-animated",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "yololiv-mozi-ai-lighting",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "RedShark News",
-            "url": "https://www.redsharknews.com/yololiv-mozi-ai-camera-lighting-control",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/yololiv-mozi-ai-lighting.jpg",
-            "source_lang": "en",
-            "headline": "Mozi sets camera and lights",
-            "body": "Mozi adjusts the YoloCam S3 and up to four lights from a reference image or prompt, with an Early Preview open now.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "curious-refuge-tarmac-animation",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Curious Refuge (YouTube)",
-            "url": "https://www.youtube.com/watch?v=dRDU8HXVzi8",
-            "accent": "#f5a623",
-            "motif": "frame",
-            "image": "pipeline/media/curious-refuge-tarmac-animation.jpg",
-            "source_lang": "en",
-            "headline": "Inside Tarmac's AI workflow",
-            "body": "Albert Bozesan walks through the AI workflow behind his animated sitcom Tarmac, from building reusable assets onward.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "4by4-pixell-cgv-4k-films",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "K-EnterTech Hub",
-            "url": "https://www.kentertechhub.com/4by4-ai-pixell-ai-films-en/",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/4by4-pixell-cgv-4k-films.jpg",
-            "source_lang": "en",
-            "headline": "PIXELL takes AI films to 4K",
-            "body": "4BY4 used AI PIXELL to upscale three AI films to 4K for THE COLLABORATION 2026, shown at CGV Apgujeong on Nov. 27.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "variety-rian-johnson-ai-stance",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Variety",
-            "url": "https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/variety-rian-johnson-ai-stance.jpg",
-            "source_lang": "en",
-            "headline": "Rian Johnson on AI nuance",
-            "body": "Vocal AI critic Rian Johnson warns against totally demonizing AI, and says his Poker Face revival is dead.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -2081,6 +1986,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "equity-pact-ai-ratified",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Deadline",
+            "url": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/equity-pact-ai-ratified.jpg",
+            "source_lang": "en",
+            "headline": "Equity ratifies UK AI terms",
+            "body": "Equity actors voted 98% for Pact's deal, putting AI consent and transparency into UK productions from 2027.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "massif-ai-locations-db",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Broadcast",
+            "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
+            "accent": "#f5a623",
+            "motif": "frame",
+            "image": "pipeline/media/massif-ai-locations-db.jpg",
+            "source_lang": "en",
+            "headline": "Massif AI location search",
+            "body": "Massif's platform uses AI to index location photos, permits and documents across Europe and North America for search.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "gengis-yam-writers-room",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Variety",
+            "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/gengis-yam-writers-room.jpg",
+            "source_lang": "en",
+            "headline": "Gengis AI script beta",
+            "body": "Singapore's Gengis AI opened a beta of YAM Writer's Room, a first step toward turning microdrama scripts into AI films.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "kaix-2026-ai-films",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261202148400005",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/kaix-2026-ai-films.jpg",
+            "source_lang": "ko",
+            "headline": "KAIX shows AI films",
+            "body": "KAIX 2026 screens experimental AI films by 43 creators from the 3rd to the 5th.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "bytedance-seed-tts-3",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "TechNode",
+            "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/bytedance-seed-tts-3.png",
+            "source_lang": "en",
+            "headline": "Seed TTS 3.0\nadds 1,000+ voices",
+            "body": "Seed TTS 3.0 keeps a speaker's own voice across languages for localized video and clones voices from seconds of audio.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2089,41 +2079,47 @@
     "label": "Games",
     "news": [
       {
-        "id": "xbox-devkit-ai-workflows",
+        "id": "google-pillowfort-gamelab",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/xbox-devkit-ai-workflows.png",
-        "headline": "Xbox adds AI help to\ncommon dev workflows",
-        "body": "Xbox is adding AI support for common dev workflows alongside faster approvals and retail-to-dev-kit conversion.",
-        "mini_headline": "Xbox adds AI dev workflows",
+        "video": "pipeline/media/google-pillowfort-gamelab.mp4",
+        "poster": "pipeline/media/google-pillowfort-gamelab.jpg",
+        "image": "pipeline/media/google-pillowfort-gamelab.jpg",
+        "headline": "Google Labs unveils Pillowfort\nfor building playable games",
+        "body": "Google Labs' Pillowfort, built on Gemini 4, lets creators build, iterate on and export playable 2D and 3D games.",
+        "mini_headline": "Google Labs unveils Pillowfort",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-              "cap": "Xbox Series X"
+              "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+              "cap": "Image via Google"
             },
             {
               "t": "p",
-              "x": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the PlayFab cross-platform and a new Playtest system for securely distributing early-access builds to playtesters and reviewers."
+              "x": "Google is unveiling another \"experimental\" generative AI game development initiative, just weeks after rolling out Google Playground, a platform for playing and making AI-generated games. Its new tool, dubbed \"Pillowfort,\" is an \"experimental canvas from Google Labs for building, iterating on, and exporting playable 2D and 3D games.\""
             },
             {
               "t": "p",
-              "x": "The full list was announced in an Xbox Wire post attributed to Xbox CTO Scott Van Vliet. Repetitive setup work moves into a command-line interface that can be controlled using AI, turning \"manual Partner Center tasks like game setup, sandbox configuration, test accounts and first sign-in into scriptable, agent-friendly workflows\"."
+              "x": "Google Labs product manager Elliott Breece explained that the Gemini 4-based tool was built based on conversations with professional and independent game developers, with Ustwo Studios and plai building original games on the platform to document \"what works.\""
             },
             {
               "t": "p",
-              "x": "The up-front concept approval step has been removed, which the firm says \"saves up to 14 business days of additional review\"; identity, legal, safety and release certification checks remain. Sources said Xbox is confident it can avoid the problems with AI-coded titles that have swamped Steam. Other changes: AMD FSR 4.1.2 upscaling, a faster Mesa-based shader compiler, Playtest builds for up to 10,000 players, and single-use review codes from December 4th."
+              "x": "\"Traditional engines demand hours of boilerplate coding just to test a simple idea, yet text-only AI game generators can feel like a slot machine—breaking what already works the moment you ask for a tweak,\" Breece said. Pillowfort is \"a web-based game creation canvas where you can start from an idea or sketch and shape a playable 2D or 3D game in minutes.\""
             },
             {
               "t": "p",
-              "x": "Van Vliet said the changes were \"a start\", with further improvements expected over the coming months."
+              "x": "Google promises that data uploaded by Pillowfort users is never used to train its models. Users can pause a live game to circle, sketch, or pin comments on screen, paired with conversational edits, and switch between playtesting and editing in real time. Games can be played via a browser link or exported as a ZIP file."
+            },
+            {
+              "t": "video",
+              "yt": "3Jp1vckrxhs"
             }
           ]
         },
@@ -2132,160 +2128,79 @@
         "hasFull": true
       },
       {
-        "id": "directx-sm610-neural-rendering",
-        "source_lang": "en",
+        "id": "overseeker-ai-voice-face",
+        "source_lang": "ja",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "Wccftech",
-        "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+        "source": "Game*Spark",
+        "url": "http://www.gamespark.jp/article/2026/12/03/175649.html",
         "accent": "#0070f3",
         "motif": "cube",
-        "video": "pipeline/media/directx-sm610-neural-rendering.mp4",
-        "poster": "pipeline/media/directx-sm610-neural-rendering.jpg",
-        "image": "pipeline/media/directx-sm610-neural-rendering.jpg",
-        "headline": "DirectX gets a cross-vendor\nneural rendering API",
-        "body": "Shader Model 6.10 adds LinAlg Matrix, a cross-vendor matrix API, showing up to 10x faster inference in Evolve.",
-        "mini_headline": "DirectX neural rendering API",
+        "video": "pipeline/media/overseeker-ai-voice-face.mp4",
+        "poster": "pipeline/media/overseeker-ai-voice-face.jpg",
+        "image": "pipeline/media/overseeker-ai-voice-face.jpg",
+        "headline": "Ex-FromSoftware dev's new game:\ntrying AI voices and faces",
+        "body": "Former FromSoftware developer Hytacka shared trial and error with AI voices and facial animation for a new game.",
+        "mini_headline": "Ex-FromSoftware dev and AI voices",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "onestore-mcp-plugin",
-        "source_lang": "ko",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "아이뉴스24",
-        "url": "https://www.inews24.com/view/2032519",
-        "accent": "#f5a623",
-        "motif": "cube",
-        "headline": "ONE store releases a plugin\nfor AI coding tools",
-        "body": "Through MCP, developers can link payments and ads and request launch review from inside AI coding tools.",
-        "mini_headline": "ONE store AI plugin",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "khaos-composer-ai-models",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "MCV/DEVELOP",
-        "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
-        "accent": "#2ec5c5",
-        "motif": "cube",
-        "image": "pipeline/media/khaos-composer-ai-models.png",
-        "headline": "Khaos lets game composers\nown their AI models",
-        "body": "Khaos opens its training tool to about 200 composers this week, letting each own an AI model built on their style.",
-        "mini_headline": "Composers own their AI",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "itchio-demo-fest-ai-rules",
+        "id": "subnautica2-ai-ad-pulled",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
         "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+        "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+        "accent": "#f5a623",
+        "motif": "cube",
+        "image": "pipeline/media/subnautica2-ai-ad-pulled.jpg",
+        "headline": "Subnautica 2 ad pulled\nafter backlash over AI",
+        "body": "Unknown Worlds pulled a Subnautica 2 ad over AI-generated content and promised strict measures to prevent a repeat.",
+        "mini_headline": "Subnautica 2 AI ad pulled",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "lumine2-cyberpunk-agent",
+        "source_lang": "ja",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "AUTOMATON",
+        "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "video": "pipeline/media/lumine2-cyberpunk-agent.mp4",
+        "poster": "pipeline/media/lumine2-cyberpunk-agent.jpg",
+        "image": "pipeline/media/lumine2-cyberpunk-agent.jpg",
+        "headline": "AI agent clears Cyberpunk 2077\nwithin 24 hours",
+        "body": "General-purpose game AI Lumine 2 can finish Cyberpunk 2077 within 24 hours.",
+        "mini_headline": "Game AI finishes in 24 hours",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "horidashi-ai-filter-search",
+        "source_lang": "ja",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "AUTOMATON",
+        "url": "https://automaton-media.com/articles/newsjp/20261203-482433/",
         "accent": "#eb367f",
         "motif": "cube",
-        "image": "pipeline/media/itchio-demo-fest-ai-rules.jpg",
-        "headline": "Itch.io's demo fest stops\nshort of an AI ban",
-        "body": "Itch.io's stand-in for the cancelled Steam Next Fest stops short of fully banning AI-made games despite user requests.",
-        "mini_headline": "Itch.io fest skips AI ban",
+        "image": "pipeline/media/horidashi-ai-filter-search.jpg",
+        "headline": "New game search site filters\nby whether AI was used",
+        "body": "Free site HORIDASHI lets users filter Steam and unityroom games by whether AI was used.",
+        "mini_headline": "Game search by AI use",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "games-krafton-raon1-mini-release",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Inven Global",
-            "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/games-krafton-raon1-mini-release.jpg",
-            "source_lang": "en",
-            "headline": "KRAFTON ships Raon-1 mini",
-            "body": "KRAFTON's in-house MoE model, 4B of about 30B parameters active, is free on Hugging Face with adjustable reasoning.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "games-without-ai-steam-event",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Eurogamer",
-            "url": "https://www.eurogamer.net/games-without-ai-steam-event",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/games-without-ai-steam-event.jpg",
-            "source_lang": "en",
-            "headline": "Games Without AI on Steam",
-            "body": "A third-party Steam event showcases indie games whose developers had to prove they were made without generative AI.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "shiftup-wmt2026-translation",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "아이뉴스24",
-            "url": "https://www.inews24.com/view/2030133",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "source_lang": "ko",
-            "headline": "Shift Up in WMT top tier",
-            "body": "Shift Up's AI translation for game localization made the top group at WMT 2026.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "games-dlss5-rdr2-31pct",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Wccftech",
-            "url": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/games-dlss5-rdr2-31pct.jpg",
-            "source_lang": "en",
-            "headline": "DLSS 5 in RDR2 costs 31%",
-            "body": "On an RTX 5080, DLSS 5 costs RDR2 31% of its 4K frame rate, and a single pass beats a double pass for lighting.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "games-mikami-gcon-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Kotaku",
-            "url": "https://kotaku.com/resident-evil-shinji-mikami-ai-kim-hyung-tae-job-losses-stellar-blade-2000759397",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/games-mikami-gcon-ai.jpg",
-            "source_lang": "en",
-            "headline": "Mikami wants AI gone",
-            "body": "At G-CON 2026, Shinji Mikami feared mass AI job losses, while Stellar Blade's Kim Hyung-tae took the opposite side.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -2624,6 +2539,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "xbox-devkit-ai-workflows",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "GamesIndustry.biz",
+            "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/xbox-devkit-ai-workflows.png",
+            "source_lang": "en",
+            "headline": "Xbox adds AI dev workflows",
+            "body": "Xbox is adding AI support for common dev workflows alongside faster approvals and retail-to-dev-kit conversion.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "directx-sm610-neural-rendering",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Wccftech",
+            "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/directx-sm610-neural-rendering.jpg",
+            "source_lang": "en",
+            "headline": "DirectX neural rendering API",
+            "body": "Shader Model 6.10 adds LinAlg Matrix, a cross-vendor matrix API, showing up to 10x faster inference in Evolve.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "onestore-mcp-plugin",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "아이뉴스24",
+            "url": "https://www.inews24.com/view/2032519",
+            "accent": "#f5a623",
+            "motif": "cube",
+            "source_lang": "ko",
+            "headline": "ONE store AI plugin",
+            "body": "Through MCP, developers can link payments and ads and request launch review from inside AI coding tools.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "khaos-composer-ai-models",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "MCV/DEVELOP",
+            "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/khaos-composer-ai-models.png",
+            "source_lang": "en",
+            "headline": "Composers own their AI",
+            "body": "Khaos opens its training tool to about 200 composers this week, letting each own an AI model built on their style.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "itchio-demo-fest-ai-rules",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "GamesRadar+",
+            "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/itchio-demo-fest-ai-rules.jpg",
+            "source_lang": "en",
+            "headline": "Itch.io fest skips AI ban",
+            "body": "Itch.io's stand-in for the cancelled Steam Next Fest stops short of fully banning AI-made games despite user requests.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2632,41 +2631,35 @@
     "label": "Books",
     "news": [
       {
-        "id": "books-idf-manuels-ia-tender",
+        "id": "books-editis-illia-works",
         "source_lang": "fr",
         "eyebrow": "AI NEWS",
         "tool": "Books",
         "source": "Livres Hebdo",
-        "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
+        "url": "http://www.livreshebdo.fr/article/editis-lance-illia-works-une-maison-dedition-de-livres-audio-en-voix-de-synthese",
         "accent": "#f5a623",
         "motif": "swatch",
-        "image": "pipeline/media/books-idf-manuels-ia-tender.jpg",
-        "headline": "Île-de-France opens school\ntextbooks to IA (AI)",
-        "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
-        "mini_headline": "Textbooks opened to IA (AI)",
+        "headline": "Editis launches Illia Works\nfor synthetic-voice audiobooks",
+        "body": "Editis has created Illia Works, which will publish around twenty synthetic-voice audiobooks by the end of 2026.",
+        "mini_headline": "Editis launches Illia Works",
         "full": {
           "mode": "summary",
           "blocks": [
             {
-              "t": "img",
-              "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-              "cap": "The Lycée Fénelon in Paris - Photo Olivier Dion"
+              "t": "p",
+              "x": "After more than eight years of investment in audiobooks, Editis is launching Illia Works. This new structure, separate from Lizzie, the group's audio publishing house, will offer books read by voices generated through speech synthesis. The initiative responds to an economic reality: many books remain absent from the audio market because their potential sales are not enough to cover the costs of a traditional production."
             },
             {
               "t": "p",
-              "x": "In the tender launched in early November by the Région Île-de-France to supply textbooks and resources to high schools from March 2027, every listed digital textbook or consumable must be “compatible IA” (AI-compatible): content “expressly open” at 90% to analysis, indexing and mining by the métaplayer's AI, which must also be able to reproduce it, extract passages from it, adapt, modify or translate it, or integrate it into other documents."
+              "x": "The new house publishes its first titles on Thursday, December 3 and plans around twenty releases by the end of 2026, with a target of 200 titles in 2027, mainly non-fiction: history, essays on society, personal development and true crime."
             },
             {
               "t": "p",
-              "x": "12 months after notification, 100% of listed digital textbooks must comply: the others will no longer be listed or available to order. The rights must be granted “independently of the exceptions” of the Code de la propriété intellectuelle, with no machine-readable reservation."
+              "x": "“Illia Works is an ambitious project, carried out with all the rigor that has built the reputation of our publishing houses and all the transparency this project calls for,” explains Liza Faja, director of audio at Editis. The productions will be made with the authors' agreement and will be checked by humans; listeners will be told when a virtual voice is used."
             },
             {
               "t": "p",
-              "x": "“For a textbook to be bought, the publisher must accept that a machine can read it, cut it up and rewrite it,” says Me Cédric Dubucq. “Before, the Région bought the right to read a textbook. Today, it is asking for the right to transform it.” The price schedule for lot 1 includes no work unit dedicated to these rights. Safeguards: the content will not be used to train the lot 2 AI, and sources must appear on the generated materials."
-            },
-            {
-              "t": "p",
-              "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
+              "x": "Editis says it wants to complement, not replace, its range of audiobooks performed by actors, and announces a 40% increase in Lizzie releases in 2027, with more than 650 titles planned."
             }
           ]
         },
@@ -2675,159 +2668,73 @@
         "hasFull": true
       },
       {
-        "id": "ichitaro2027-enpitsu",
-        "source_lang": "ja",
-        "eyebrow": "AI NEWS",
-        "tool": "Books",
-        "source": "窓の杜 (Impress Watch)",
-        "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
-        "accent": "#0070f3",
-        "motif": "swatch",
-        "image": "pipeline/media/ichitaro2027-enpitsu.png",
-        "headline": "Ichitaro 2027 adds\nAI feature Enpitsu",
-        "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
-        "mini_headline": "AI Enpitsu for Ichitaro",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "books-sacem-ia-livre",
-        "source_lang": "fr",
-        "eyebrow": "AI NEWS",
-        "tool": "Books",
-        "source": "ActuaLitté",
-        "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
-        "accent": "#7928ca",
-        "motif": "swatch",
-        "image": "pipeline/media/books-sacem-ia-livre.jpg",
-        "headline": "AI (IA): why books still\nhave no Sacem of their own",
-        "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
-        "mini_headline": "Books without their Sacem",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "ai-agent-directories-friedman",
+        "id": "books-cambridge-copyright-watchdog",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "Jane Friedman",
-        "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/",
-        "accent": "#2ec5c5",
+        "source": "The Bookseller",
+        "url": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
+        "accent": "#0070f3",
         "motif": "swatch",
-        "headline": "AI-built market directories\nand the sites they draw from",
-        "body": "AI-built directories of agents, publishers and contests draw on sites like Chill Subs, raising reliability doubts.",
-        "mini_headline": "AI-built market\ndirectories",
+        "image": "pipeline/media/books-cambridge-copyright-watchdog.jpg",
+        "headline": "Cambridge report urges UK\ncopyright watchdog for AI",
+        "body": "A Cambridge report urges the UK to appoint a copyright watchdog and force AI firms to disclose their training data.",
+        "mini_headline": "UK urged to name AI copyright watchdog",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "epub-builder-by-ai",
-        "source_lang": "ja",
+        "id": "books-webtoon-ai-audio-description",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "PR TIMES (Books&Company)",
-        "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261203_0003894915",
+        "accent": "#7928ca",
+        "motif": "swatch",
+        "image": "pipeline/media/books-webtoon-ai-audio-description.jpg",
+        "headline": "AI turns drawings into sound:\nwebtoons for blind readers",
+        "body": "The National Library for Persons with Disabilities used AI to voice and narrate 300 popular webtoon episodes.",
+        "mini_headline": "Webtoons read aloud by AI",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "books-ridi-ai-piracy-agent",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Books",
+        "source": "플래텀",
+        "url": "https://platum.kr/archives/300099",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "headline": "RIDI uses AI to watch 12 times\nmore pirated webtoons",
+        "body": "RIDI's in-house AI agent has raised the number of pirated works it monitors each month more than 12-fold.",
+        "mini_headline": "RIDI uses AI to track piracy",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "books-vellum-automation-reinstated",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Books",
+        "source": "ALLi (Alliance of Independent Authors)",
+        "url": "https://selfpublishingadvice.org/vellum-reinstates-automation/",
         "accent": "#eb367f",
         "motif": "swatch",
-        "image": "pipeline/media/epub-builder-by-ai.png",
-        "headline": "AI nearly automates reflowable\ne-book production",
-        "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
-        "mini_headline": "AI automates EPUB production",
+        "headline": "Vellum brings back its\nAI Automation feature",
+        "body": "After Author Nation feedback, Vellum restored its AI-assistant Automation feature and is offering refunds.",
+        "mini_headline": "Vellum restores AI Automation",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "books-wynnwilliams-pangram",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Bookseller",
-            "url": "https://www.thebookseller.com/news/sarah-wynn-williams-warns-ai-witch-hunts-are-unsustainable-in-publishing",
-            "accent": "#f5a623",
-            "motif": "swatch",
-            "image": "pipeline/media/books-wynnwilliams-pangram.jpg",
-            "source_lang": "en",
-            "headline": "Wynn-Williams on AI witch hunts",
-            "body": "The Careless People author calls Pangram witch hunts unsustainable and urges dialogue on AI use.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-magabala-meta-training",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "ActuaLitté",
-            "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
-            "accent": "#0070f3",
-            "motif": "swatch",
-            "image": "pipeline/media/books-magabala-meta-training.jpg",
-            "source_lang": "fr",
-            "headline": "Meta and Indigenous books",
-            "body": "Magabala Books says at least 37 of its titles were used without permission to train Meta’s AI.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-narayan-hay-keynote",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Bookseller",
-            "url": "https://www.thebookseller.com/news/minister-for-ai-opens-winter-hay-festival-with-keynote-on-governments-approach",
-            "accent": "#7928ca",
-            "motif": "swatch",
-            "image": "pipeline/media/books-narayan-hay-keynote.jpg",
-            "source_lang": "en",
-            "headline": "AI minister at Hay Festival",
-            "body": "Kanishka Narayan used his keynote on 26 November to set out the government’s current approach to AI.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-vulcain-manuscript-pause",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "ActuaLitté",
-            "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/books-vulcain-manuscript-pause.jpg",
-            "source_lang": "fr",
-            "headline": "Vulcain pauses manuscripts",
-            "body": "Swamped by 2500 manuscripts, including AI texts, the publisher pauses submissions for four months from 1 December.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-boersenverein-ki-umfrage",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Börsenblatt",
-            "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
-            "accent": "#eb367f",
-            "motif": "swatch",
-            "image": "pipeline/media/books-boersenverein-ki-umfrage.png",
-            "source_lang": "de",
-            "headline": "Börsenverein AI survey",
-            "body": "A survey aims to clarify how publishers use generative AI, what rules they set and what benefits they see.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -3167,6 +3074,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "books-idf-manuels-ia-tender",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Livres Hebdo",
+            "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
+            "accent": "#f5a623",
+            "motif": "swatch",
+            "image": "pipeline/media/books-idf-manuels-ia-tender.jpg",
+            "source_lang": "fr",
+            "headline": "Textbooks opened to IA (AI)",
+            "body": "From 2027, Île-de-France's digital textbooks must accept being transformed by AI (IA), with no dedicated pay.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "ichitaro2027-enpitsu",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "窓の杜 (Impress Watch)",
+            "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
+            "accent": "#0070f3",
+            "motif": "swatch",
+            "image": "pipeline/media/ichitaro2027-enpitsu.png",
+            "source_lang": "ja",
+            "headline": "AI Enpitsu for Ichitaro",
+            "body": "Ichitaro 2027, on sale February 5, 2027, uses AI to support each stage: preparation, writing and finishing.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "books-sacem-ia-livre",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "ActuaLitté",
+            "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
+            "accent": "#7928ca",
+            "motif": "swatch",
+            "image": "pipeline/media/books-sacem-ia-livre.jpg",
+            "source_lang": "fr",
+            "headline": "Books without their Sacem",
+            "body": "Sofia and CFC, absent from an official report, still have no licence paying for the training of AI (IA).",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "ai-agent-directories-friedman",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Jane Friedman",
+            "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "source_lang": "en",
+            "headline": "AI-built market\ndirectories",
+            "body": "AI-built directories of agents, publishers and contests draw on sites like Chill Subs, raising reliability doubts.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "epub-builder-by-ai",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "PR TIMES (Books&Company)",
+            "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html",
+            "accent": "#eb367f",
+            "motif": "swatch",
+            "image": "pipeline/media/epub-builder-by-ai.png",
+            "source_lang": "ja",
+            "headline": "AI automates EPUB production",
+            "body": "“EPUB Builder by AI” cuts e-book production from about 1 week to as little as the same day.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3175,45 +3166,40 @@
     "label": "Gadgets",
     "news": [
       {
-        "id": "kindle-scribe-handwriting-refine",
+        "id": "snap-specs-us-shipping",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
         "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+        "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
         "accent": "#ff5a4d",
         "motif": "headset",
-        "image": "pipeline/media/kindle-scribe-handwriting-refine.jpg",
-        "headline": "Kindle Scribe tidies handwriting\nand answers from your notes",
-        "body": "A Kindle Scribe update auto-refines handwriting in the US and adds voice questions answered from your own notes.",
-        "mini_headline": "Kindle Scribe refines handwriting",
+        "image": "pipeline/media/snap-specs-us-shipping.jpg",
+        "headline": "Snap’s $2,195 Specs AR glasses\nstart shipping to preorders",
+        "body": "Snap's $2,195 Specs AR glasses are shipping to preorder buyers, with an AI assistant you summon by saying “Hey Specs.”",
+        "mini_headline": "Snap Specs ship at $2,195",
         "full": {
-          "mode": "full",
+          "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
+              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
             },
             {
               "t": "p",
-              "x": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today."
+              "x": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a “limited number” available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible via voice or hand-tracking, and will be available in two sizes, although the 138-gram, 52mm edition is shipping first."
             },
             {
               "t": "p",
-              "x": "The Scribe’s redesigned navigation experience adds a new left-hand sidebar that groups your most-used tabs — including the home screen, Library, Workspace, Store, Search, and cloud drives — making them easier to access. There’s a new gesture that lets you swipe up from the bottom of the screen to exit projects, and a new task switcher that presents a scrollable grid of notebooks, documents, and books is accessible using a similar swipe-up gesture."
-            },
-            {
-              "t": "img",
-              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-              "cap": "Can’t read your own handwriting? The Kindle Scribe will make it more presentable and legible as you write."
+              "x": "They also have a 12MP camera, but Snap points out that they don’t use facial recognition, and says that a “prominent external LED in the center of the frame lights up” when they’re recording or taking a picture. On cellular models, the charging case connects directly to carriers including Verizon in the US, EE in the UK, and Orange in France."
             },
             {
               "t": "p",
-              "x": "When writing in notebooks, there’s an improved auto-refine feature that will clean up and straighten handwritten notes in real time, but if you really dislike your penmanship, the Scribe will add voice dictation in early 2027. For now, voice capabilities are limited to searching notes with a word or phrase, or asking a question and getting an AI answer based on what you’ve written. The auto-refine upgrades are limited to the US while voice search will only be available in the US and UK."
+              "x": "The 51-degree field of view was a bit limiting in The Verge’s earlier hands-on. Owners can use YouTube on the built-in browser or the NBA Hoops Lab AR lens; partners also include Spotify, Tripadvisor, and a lens promoting the new Avengers movie. Like Meta and Google’s smart glasses, Specs have an AI assistant you can prompt with voice commands like “Hey Specs,” although it was a bit slow to respond in the hands-on."
             },
             {
               "t": "p",
-              "x": "The Scribe will keep PDFs looking neat and tidy as well by straightening and snapping annotations into place when you highlight, underline, or circle text. Today’s update also adds handwritten sticky notes and a pinch-to-zoom gesture that increases the size of the margin on PDFs so you have more room to add notes."
+              "x": "Snap says it’s expecting to start shipping new orders in early 2027. Per Snap, the glasses use dual Snapdragon processors, a six-camera suite, 128GB of storage, and up to four hours of mixed use."
             }
           ]
         },
@@ -3222,160 +3208,75 @@
         "hasFull": true
       },
       {
-        "id": "sony-camera-verify-photographers",
+        "id": "plaud-one-engadget-review",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2331559/plaud-one-review/",
         "accent": "#0070f3",
         "motif": "headset",
-        "image": "pipeline/media/sony-camera-verify-photographers.jpg",
-        "headline": "Sony opens Camera Verify\nto individual photographers",
-        "body": "Sony's Camera Verify gives photographers reports proving a shot is real, but needs a paid license and select cameras.",
-        "mini_headline": "Sony Camera Verify opens up",
+        "image": "pipeline/media/plaud-one-engadget-review.jpg",
+        "headline": "Plaud One review: AI earbuds\nalmost done right",
+        "body": "Engadget finds Plaud One, earbuds that record, transcribe and summarize conversations, nearly gets AI earbuds right.",
+        "mini_headline": "Plaud One AI earbuds review",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "amazon-ai-toys-pulled-screening",
+        "id": "hunter-douglas-ai-shades",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Digital Trends",
-        "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
+        "source": "CNET",
+        "url": "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/",
         "accent": "#7928ca",
         "motif": "headset",
-        "image": "pipeline/media/amazon-ai-toys-pulled-screening.jpg",
-        "headline": "Amazon pulls AI toys and adds\nits own child safety checks",
-        "body": "Amazon is pulling conversational AI toys and now requires new screening before AI items for kids can be sold.",
-        "mini_headline": "Amazon pulls AI toys",
+        "image": "pipeline/media/hunter-douglas-ai-shades.jpg",
+        "headline": "Hunter Douglas shades now take\ncasual AI voice commands",
+        "body": "Hunter Douglas's AI now lets owners speak casually to their smart window shades instead of using rigid voice commands.",
+        "mini_headline": "Shades take casual AI commands",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "gemini-4-live-voice-model",
+        "id": "xiaomi-speaker2pro-xiaoai",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "9to5Google",
-        "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+        "source": "The Gadgeteer",
+        "url": "https://the-gadgeteer.com/2026/12/03/xiaomi-smart-speaker-2-pro/",
         "accent": "#eb367f",
         "motif": "headset",
-        "image": "pipeline/media/gemini-4-live-voice-model.jpg",
-        "headline": "Gemini 4 Live brings faster\nvoice to Android XR",
-        "body": "Google's Gemini 4 Live and Live Translate models promise 3x faster real-time replies for Gemini Live and Android XR.",
-        "mini_headline": "Gemini 4 Live for Android XR",
+        "image": "pipeline/media/xiaomi-speaker2pro-xiaoai.jpg",
+        "headline": "Xiaomi’s smart speaker acts on\ncomplaints, not commands",
+        "body": "Xiaomi's Smart Speaker 2 Pro, launching in China, has a Super XiaoAi expert mode that acts on vague complaints.",
+        "mini_headline": "Xiaomi speaker hears complaints",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "rollme-maxview-ai-glasses",
+        "id": "xiaomi-aiglasses-gen2",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Gizmochina",
-        "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+        "source": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
         "accent": "#2ec5c5",
         "motif": "headset",
-        "image": "pipeline/media/rollme-maxview-ai-glasses.jpg",
-        "headline": "Rollme MaxView AI glasses\ntranslate 139 languages",
-        "body": "Rollme's MaxView glasses pair a 20MP Sony camera with an assistant that identifies text and plants, at $119.99.",
-        "mini_headline": "Rollme MaxView AI glasses",
+        "image": "pipeline/media/xiaomi-aiglasses-gen2.jpg",
+        "headline": "Xiaomi’s second-gen AI glasses\ndebut later this month",
+        "body": "Xiaomi confirmed new AI glasses for later this month; rumors point to three versions, one with a built-in display.",
+        "mini_headline": "Xiaomi readies new AI glasses",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "sharp-simple-smartphone8",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
-            "accent": "#ff5a4d",
-            "motif": "headset",
-            "image": "pipeline/media/sharp-simple-smartphone8.jpg",
-            "source_lang": "en",
-            "headline": "Sharp phone flags scam calls",
-            "body": "Sharp's Simple Smartphone 8 analyzes calls as they happen and warns of scams on screen, by sound and by vibration.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "xda-esp32-agent-test",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "XDA Developers",
-            "url": "https://www.xda-developers.com/claude-code-codex-google-antigravity-write-same-esp32-firmware-only-one-worked-first-flash/",
-            "accent": "#0070f3",
-            "motif": "headset",
-            "image": "pipeline/media/xda-esp32-agent-test.jpg",
-            "source_lang": "en",
-            "headline": "One AI agent flashed first time",
-            "body": "XDA had Claude Code, Codex and Google Antigravity write the same ESP32 firmware, and only one worked first time.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "moe-smartglasses-detect",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261127000325",
-            "accent": "#7928ca",
-            "motif": "headset",
-            "image": "pipeline/media/moe-smartglasses-detect.jpg",
-            "source_lang": "ko",
-            "headline": "Smart glasses detection nears rollout",
-            "body": "The Education Ministry says its smart glasses detector for stopping exam cheating has reached commercialization.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "sheiko-gpsfree-autopilot",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Tom's Hardware",
-            "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-            "accent": "#2ec5c5",
-            "motif": "headset",
-            "image": "pipeline/media/sheiko-gpsfree-autopilot.jpg",
-            "source_lang": "en",
-            "headline": "Teen's GPS-free drone autopilot",
-            "body": "Eleventh-grader Yaroslav Sheiko built an AI autopilot that lets drones navigate without GPS or under jamming.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "s27-oneui95-ai-teardown",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Android Authority",
-            "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
-            "accent": "#eb367f",
-            "motif": "headset",
-            "image": "pipeline/media/s27-oneui95-ai-teardown.jpg",
-            "source_lang": "en",
-            "headline": "30+ AI features held for S27",
-            "body": "An APK teardown of One UI 9.5 lists over 30 Galaxy AI features that seem reserved for the Galaxy S27 launch.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -3715,6 +3616,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "kindle-scribe-handwriting-refine",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+            "accent": "#ff5a4d",
+            "motif": "headset",
+            "image": "pipeline/media/kindle-scribe-handwriting-refine.jpg",
+            "source_lang": "en",
+            "headline": "Kindle Scribe refines handwriting",
+            "body": "A Kindle Scribe update auto-refines handwriting in the US and adds voice questions answered from your own notes.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "sony-camera-verify-photographers",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Digital Trends",
+            "url": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
+            "accent": "#0070f3",
+            "motif": "headset",
+            "image": "pipeline/media/sony-camera-verify-photographers.jpg",
+            "source_lang": "en",
+            "headline": "Sony Camera Verify opens up",
+            "body": "Sony's Camera Verify gives photographers reports proving a shot is real, but needs a paid license and select cameras.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "amazon-ai-toys-pulled-screening",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Digital Trends",
+            "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
+            "accent": "#7928ca",
+            "motif": "headset",
+            "image": "pipeline/media/amazon-ai-toys-pulled-screening.jpg",
+            "source_lang": "en",
+            "headline": "Amazon pulls AI toys",
+            "body": "Amazon is pulling conversational AI toys and now requires new screening before AI items for kids can be sold.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "gemini-4-live-voice-model",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "9to5Google",
+            "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+            "accent": "#eb367f",
+            "motif": "headset",
+            "image": "pipeline/media/gemini-4-live-voice-model.jpg",
+            "source_lang": "en",
+            "headline": "Gemini 4 Live for Android XR",
+            "body": "Google's Gemini 4 Live and Live Translate models promise 3x faster real-time replies for Gemini Live and Android XR.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "rollme-maxview-ai-glasses",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Gizmochina",
+            "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+            "accent": "#2ec5c5",
+            "motif": "headset",
+            "image": "pipeline/media/rollme-maxview-ai-glasses.jpg",
+            "source_lang": "en",
+            "headline": "Rollme MaxView AI glasses",
+            "body": "Rollme's MaxView glasses pair a 20MP Sony camera with an assistant that identifies text and plants, at $119.99.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3723,41 +3709,41 @@
     "label": "Science",
     "news": [
       {
-        "id": "epfl-luna-tissue-map",
+        "id": "steam-enhancer-atlas",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Phys.org (EPFL)",
-        "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
-        "accent": "#0070f3",
+        "source": "Phys.org",
+        "url": "https://phys.org/news/2026-12-explore-genetic.html",
+        "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/epfl-luna-tissue-map.jpg",
-        "headline": "Generative AI places millions\nof cells back into tissue",
-        "body": "EPFL's LUNA model rebuilt the anatomy of mouse brain slices with 1.2 million cells, even placing unseen cell types.",
-        "mini_headline": "LUNA rebuilds tissue maps",
+        "image": "pipeline/media/steam-enhancer-atlas.jpg",
+        "headline": "AI maps the genetic switches\nacross 241 mammal genomes",
+        "body": "The STEAM model predicts enhancer activity in 32 developing cell groups, yielding more than 7,700 cross-species maps.",
+        "mini_headline": "AI maps mammal gene switches",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
-              "cap": "Cells flowing in from a scattered cloud and assembling into a mouse brain section. Credit: Tingyang Yu / 2026 EPFL, AI generated from LUNA CC BY-SA"
+              "src": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg",
+              "cap": "A single-cell chromatin-accessibility timelapse of mouse development from E10 to P0. Credit: Chengxiang Qiu et al., DOI: 10.62329/hxkk6249"
             },
             {
               "t": "p",
-              "x": "Single-cell RNA sequencing separates cells from their surrounding tissue, losing information about their original positions. EPFL's Machine Learning for Biomedicine Laboratory (MLBio) developed LUNA, a generative AI model designed to bridge that gap. As described in Nature Methods, LUNA is a diffusion model: during training, noise was introduced into cell coordinates and the model learned to reverse it, using gene expression to predict how cells should be positioned."
+              "x": "The lab of HHMI investigator Jay Shendure at the University of Washington built STEAM, a computational tool that predicts when and where enhancers — DNA segments that switch genes on — become active across mammal species."
             },
             {
               "t": "p",
-              "x": "Trained on data from 2.85 million mouse brain cells, LUNA reconstructed brain slices from a second mouse in the MERFISH mouse brain atlas, which comprises more than 1.2 million cells. It reproduced anatomical features across 11 major brain regions and predicted the locations of cell types it had never encountered during training."
-            },
-            {
-              "t": "video",
-              "yt": "AIkNA3dbMlQ"
+              "x": "The model was trained on mouse developmental data that included information from 3.9 million cell nuclei from 140 different cell types collected during mouse development. Genomes from the Zoonomia Project then helped it separate mouse-specific patterns from those shared across mammals. \"We had been sitting on the data for a couple of years,\" Shendure says."
             },
             {
               "t": "p",
-              "x": "In a mouse model of Parkinson's disease, the model helped identify regions with altered gene expression; laboratory experiments confirmed higher levels of abnormal alpha-synuclein there. LUNA currently works on two-dimensional slices, and the team is exploring three-dimensional reconstruction."
+              "x": "The team ultimately used STEAM to make predictions for 241 mammal genomes. It looked across 32 groups of developing cells and produced more than 7,700 maps of possible gene control switches, and it could even predict human enhancers that did not have an obvious matching enhancer in mice."
+            },
+            {
+              "t": "p",
+              "x": "Working with an interactive publishing platform, Shendure's team made the figures explorable, linked to the underlying code and data. \"With STEAM we want to make a playground for exploring enhancers,\" Shendure says. \"Not just something someone can read about but that they can use to follow their own questions.\" First author Chengxiang Qiu is now an assistant professor at Dartmouth College."
             }
           ]
         },
@@ -3766,159 +3752,75 @@
         "hasFull": true
       },
       {
-        "id": "robotic-2d-heterostack-lab",
+        "id": "ucmerced-robot-trust-vr",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Nature Sensors",
-        "url": "https://www.nature.com/articles/s44460-026-00144-x",
-        "accent": "#7928ca",
+        "source": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+        "accent": "#0070f3",
         "motif": "sphere",
-        "image": "pipeline/media/robotic-2d-heterostack-lab.png",
-        "headline": "Robot lab stacks 2D materials\nand improves as it learns",
-        "body": "A robotic system assembles van der Waals stacks of 2D materials and keeps improving through reinforcement learning.",
-        "mini_headline": "Self-improving 2D stacking robot",
+        "image": "pipeline/media/ucmerced-robot-trust-vr.jpg",
+        "headline": "People followed flawed robots\ninto danger in a VR test",
+        "body": "In a UC Merced VR study, 59% followed an AI robot toward danger after it erred twice, rising to 69% for a humanoid.",
+        "mini_headline": "People trusted flawed robots",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "princeton-living-neuron-computer",
+        "id": "sted-fm-microscopy-model",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "ScienceDaily (Princeton)",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+        "source": "Nature Methods",
+        "url": "https://www.nature.com/articles/s41592-026-03358-6",
         "accent": "#f5a623",
         "motif": "sphere",
-        "image": "pipeline/media/princeton-living-neuron-computer.jpg",
-        "headline": "Princeton builds a computer\nfrom living brain cells",
-        "body": "Tens of thousands of neurons grown through a 3D electrode mesh learned to distinguish patterns of electrical signals.",
-        "mini_headline": "Princeton's living-neuron computer",
+        "image": "pipeline/media/sted-fm-microscopy-model.png",
+        "headline": "A foundation model trained\non about a million STED images",
+        "body": "Laval-led STED-FM yields transferable representations for quantitative analysis of super-resolution microscopy images.",
+        "mini_headline": "A foundation model for STED",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "melbourne-diffxp3-landslide",
+        "id": "byu-ai-voice-persuasion",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Phys.org (University of Melbourne)",
-        "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
+        "source": "PsyPost",
+        "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
         "accent": "#eb367f",
         "motif": "sphere",
-        "image": "pipeline/media/melbourne-diffxp3-landslide.jpg",
-        "headline": "Physics-guided AI forecasts\nlandslides at new sites",
-        "body": "DiffX-P3 combines slope-failure physics with satellite data and predicted accelerating movement at four unseen sites.",
-        "mini_headline": "AI forecasts landslide risk",
+        "image": "pipeline/media/byu-ai-voice-persuasion.jpg",
+        "headline": "Male AI voices proved no more\npersuasive than female ones",
+        "body": "In a BYU-led PNAS study, AI callers debated about 4,300 US adults by phone, and male and female voices persuaded alike.",
+        "mini_headline": "Male AI voices no more persuasive",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "chime-frb-ml-repeaters",
+        "id": "jpas-quasar-sim-finetune",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "EurekAlert! (Science China Press)",
-        "url": "https://www.eurekalert.org/news-releases/1153789",
-        "accent": "#2ec5c5",
+        "source": "Phys.org",
+        "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+        "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/chime-frb-ml-repeaters.jpg",
-        "headline": "Clustering blurs the repeater\nsplit in fast radio bursts",
-        "body": "Unsupervised clustering of 4,527 CHIME sub-bursts put about 6% of repeater bursts among one-off-like ones.",
-        "mini_headline": "Clustering blurs FRB types",
+        "image": "pipeline/media/jpas-quasar-sim-finetune.jpg",
+        "headline": "Simulated skies help AI\nspot distant quasars",
+        "body": "A São Paulo model pre-trained on simulations and tuned on real J-PAS data hit a distant-quasar F1 of 0.68, up from 0.40.",
+        "mini_headline": "AI spots distant quasars",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "birmingham-cage-catalysts",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Phys.org (University of Birmingham)",
-            "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/birmingham-cage-catalysts.jpg",
-            "source_lang": "en",
-            "headline": "ML ranks cage catalysts",
-            "body": "Machine learning predicted cage activity, and 30 palladium cages tested in solution varied more than 10,000-fold.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "princeton-qubit-loss-decoder",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "arXiv (Princeton, Jeff D. Thompson group)",
-            "url": "https://arxiv.org/abs/2611.34891",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "Decoders for lost qubits",
-            "body": "Neural decoders use qubit-loss data in the surface code, avoiding costly decoding outside the stabilizer framework.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "snu-gaia-dark-matter-map",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "arXiv (accepted MNRAS)",
-            "url": "https://arxiv.org/abs/2611.33660",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/snu-gaia-dark-matter-map.png",
-            "source_lang": "en",
-            "headline": "Mapping local dark matter",
-            "body": "Networks trained on simulated Milky Ways turn real Gaia DR3 star motions into a local dark matter density map.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "zebra-prop-matbert",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Tech Xplore (Institute of Science Tokyo)",
-            "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/zebra-prop-matbert.jpg",
-            "source_lang": "en",
-            "headline": "Frozen model, 95% faster",
-            "body": "ZEBRA-Prop feeds frozen MatBERT text embeddings to a small network, cutting training time about 95% versus LLM-Prop.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "google-social-reasoning-bench",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Google Research",
-            "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/google-social-reasoning-bench.jpg",
-            "source_lang": "en",
-            "headline": "Secondhand motives trip AI",
-            "body": "Hidden-motive social simulations show LLMs reason worse through a user's account and need more detail than humans.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -4256,6 +4158,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "epfl-luna-tissue-map",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org (EPFL)",
+            "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/epfl-luna-tissue-map.jpg",
+            "source_lang": "en",
+            "headline": "LUNA rebuilds tissue maps",
+            "body": "EPFL's LUNA model rebuilt the anatomy of mouse brain slices with 1.2 million cells, even placing unseen cell types.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "robotic-2d-heterostack-lab",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Nature Sensors",
+            "url": "https://www.nature.com/articles/s44460-026-00144-x",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/robotic-2d-heterostack-lab.png",
+            "source_lang": "en",
+            "headline": "Self-improving 2D stacking robot",
+            "body": "A robotic system assembles van der Waals stacks of 2D materials and keeps improving through reinforcement learning.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "princeton-living-neuron-computer",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "ScienceDaily (Princeton)",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/princeton-living-neuron-computer.jpg",
+            "source_lang": "en",
+            "headline": "Princeton's living-neuron computer",
+            "body": "Tens of thousands of neurons grown through a 3D electrode mesh learned to distinguish patterns of electrical signals.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "melbourne-diffxp3-landslide",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org (University of Melbourne)",
+            "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/melbourne-diffxp3-landslide.jpg",
+            "source_lang": "en",
+            "headline": "AI forecasts landslide risk",
+            "body": "DiffX-P3 combines slope-failure physics with satellite data and predicted accelerating movement at four unseen sites.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "chime-frb-ml-repeaters",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "EurekAlert! (Science China Press)",
+            "url": "https://www.eurekalert.org/news-releases/1153789",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/chime-frb-ml-repeaters.jpg",
+            "source_lang": "en",
+            "headline": "Clustering blurs FRB types",
+            "body": "Unsupervised clustering of 4,527 CHIME sub-bursts put about 6% of repeater bursts among one-off-like ones.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4264,54 +4251,45 @@
     "label": "Medicine",
     "news": [
       {
-        "id": "caristo-cariheart-nice",
+        "id": "openevidence-free-ehr-enterprise",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
+        "source": "Fierce Healthcare",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
         "accent": "#00897b",
         "motif": "sphere",
-        "image": "pipeline/media/caristo-cariheart-nice.jpg",
-        "headline": "NICE clears CaRi-Heart AI\nfor heart attack risk on NHS",
-        "body": "NICE approved CaRi-Heart, which reads coronary inflammation on cardiac CT, for chest-pain patients across England.",
-        "mini_headline": "NICE clears CaRi-Heart AI",
+        "image": "pipeline/media/openevidence-free-ehr-enterprise.jpg",
+        "headline": "OpenEvidence opens its EHR AI\nfree to health systems",
+        "body": "OpenEvidence is offering its clinical AI to practices on any certified EHR, with no license or integration fees.",
+        "mini_headline": "OpenEvidence EHR AI goes free",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-              "cap": "It is hoped the technology will save thousands of lives every year"
+              "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+              "cap": "OpenEvidence's enterprise product combines outside medical evidence with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols. (ismagilov/GettyImages)"
             },
             {
               "t": "p",
-              "x": "An Artificial Intelligence (AI) tool which can predict heart attacks a decade in advance has been approved for use on the NHS. CaRi-Heart, developed by Oxford University spin-off company Caristo Diagnostics, can now be given to all patients in England who suffer chest pain and go on to have a cardiac CT scan."
+              "x": "OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide, compatible with any certified electronic health record system and free of license and integration fees."
             },
             {
               "t": "p",
-              "x": "The tool works by looking for \"hidden\" inflammation in the fat surrounding the coronary arteries, which is a key warning sign of a future heart attack."
+              "x": "The company launched a self-service portal, portal.openevidence.com, where health systems and practices can configure their EHR integrations, set up institutional access and business associate agreements. It has partnered with 500 health systems and provider groups; Johns Hopkins Medicine, Mount Sinai Health System and Cedars Sinai served as early deployment partners."
             },
             {
               "t": "p",
-              "x": "University of Oxford data suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes, and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart. Over a year, which typically involves 300,000 scans in England, it could lead to 7,740 fewer cardiac deaths."
-            },
-            {
-              "t": "img",
-              "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-              "cap": "Prof Charalambos Antoniades says with \"proper regulation... we can do miracles\" with AI in healthcare"
+              "x": "The enterprise product combines outside medical evidence, synthesized from over 35 million peer-reviewed papers, licensed full-text journals, clinical practice guidelines and regulatory databases, with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols."
             },
             {
               "t": "p",
-              "x": "Cardiac CT scans currently check for any narrowed or blocked areas, but around 80% of the time they show no significant narrowing of the arteries. But experts already know 3% of this group each year will go on to suffer a heart attack, new heart failure or die due to heart issues."
+              "x": "The company says roughly two-thirds of U.S. physicians use its platform; as of October, 1.2 million medical license-verified U.S. clinicians were using OpenEvidence, consulting it 45 million times in October alone."
             },
             {
               "t": "p",
-              "x": "Dr Nik Sabharwal, a consultant cardiologist at Oxford's John Radcliffe Hospital, said: \"This is game-changing technology which will help identify patients who are at higher risk.\" A pilot project has been testing CaRi-Heart at five hospital trusts in Oxford, Milton Keynes, Leicester, Liverpool and Wolverhampton."
-            },
-            {
-              "t": "p",
-              "x": "Caristo Diagnostics CEO Steve Deitsch said: \"NICE's recommendation gives us a path to bring this new capability into everyday NHS care.\""
+              "x": "At Cedars-Sinai, which integrated the platform with Epic in May, more than 60% of OpenEvidence queries are now powered by contextual evidence from the EHR just six months after launch."
             }
           ]
         },
@@ -4320,158 +4298,75 @@
         "hasFull": true
       },
       {
-        "id": "mfds-simbi-exaone-launch",
-        "source_lang": "ko",
+        "id": "medgemma2-google-open-model",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "데일리팜",
-        "url": "https://www.dailypharm.com/user/news/345295",
+        "source": "Healthcare Dive",
+        "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
         "accent": "#0070f3",
         "motif": "sphere",
-        "image": "pipeline/media/mfds-simbi-exaone-launch.jpg",
-        "headline": "MFDS launches AI reviewer Simbi\non EXAONE 4.5",
-        "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
-        "mini_headline": "MFDS launches AI reviewer Simbi",
+        "image": "pipeline/media/medgemma2-google-open-model.jpg",
+        "headline": "Google opens MedGemma 2\nfor clinical developers",
+        "body": "MedGemma 2 is an open model that parses health records and medical literature and can run on users' own hardware.",
+        "mini_headline": "Google opens MedGemma 2",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "qureai-qct-fda-clearances",
+        "id": "hca-timpani-nurses-protest",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "PR Newswire (Qure.ai)",
-        "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
+        "source": "MedPage Today",
+        "url": "https://www.medpagetoday.com/nursing/nursing/124125",
         "accent": "#f5a623",
         "motif": "sphere",
-        "headline": "Qure.ai adds two FDA clearances\nfor lung nodules and calcium",
-        "body": "New 510(k) clearances for qCT Lung and qCT CAC take Qure.ai past 40 FDA-cleared findings in lung, neuro and heart care.",
-        "mini_headline": "Qure.ai wins two FDA clearances",
+        "image": "pipeline/media/hca-timpani-nurses-protest.jpg",
+        "headline": "HCA nurses push back on\nPalantir-based AI scheduling",
+        "body": "In a union survey of 256 nurses, 60% said the Timpani scheduler's skills-mix formula created unsafe staffing.",
+        "mini_headline": "Nurses protest AI scheduling",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "nccn-guidelines-ai-search",
+        "id": "oracle-anaesthesia-foundation-model",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "PR Newswire (NCCN)",
-        "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
+        "source": "Nature Biomedical Engineering",
+        "url": "https://www.nature.com/articles/s41551-026-01847-9",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/nccn-guidelines-ai-search.jpg",
-        "headline": "NCCN adds AI search\nto its cancer care guidelines",
-        "body": "NCCN added an AI chat to its Guidelines Navigator that answers only with content drawn from the NCCN Guidelines.",
-        "mini_headline": "NCCN adds AI guideline search",
+        "image": "pipeline/media/oracle-anaesthesia-foundation-model.png",
+        "headline": "ORacle brings a foundation\nmodel to anaesthesia",
+        "body": "ORacle anticipates intraoperative instability before deterioration and performs on par with anaesthesiologists.",
+        "mini_headline": "ORacle AI for anaesthesia",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "carrot-good-answers-agent",
+        "id": "duke-sage-triage-voice-agent",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "MedCity News",
-        "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+        "source": "Healthcare Dive",
+        "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "image": "pipeline/media/carrot-good-answers-agent.jpg",
-        "headline": "Carrot launches an AI agent\nfor pregnancy and postpartum",
-        "body": "Carrot's Good Answers agent finds and grades clinical evidence to answer pregnancy and postpartum questions.",
-        "mini_headline": "Carrot's AI pregnancy agent",
+        "image": "pipeline/media/duke-sage-triage-voice-agent.jpg",
+        "headline": "Duke Cancer Institute scales\nan AI voice agent for triage",
+        "body": "A three-month pilot of Ellipsis' Sage cut the share of calls routed directly to triage nurses by nearly two-thirds.",
+        "mini_headline": "Duke expands AI triage agent",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "npj-clinical-llm-safety-divergence",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "npj Digital Medicine",
-            "url": "https://www.nature.com/articles/s41746-026-03455-y",
-            "accent": "#00897b",
-            "motif": "sphere",
-            "image": "pipeline/media/npj-clinical-llm-safety-divergence.png",
-            "source_lang": "en",
-            "headline": "Bigger LLMs, not safer",
-            "body": "Scaling clinical LLMs by size, retrieval or compute lifts accuracy, yet safety must be measured separately.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "dki-mri-newborn-hie-outcome",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "AuntMinnie",
-            "url": "https://www.auntminnie.com/clinical-news/mri/article/16543044/dki-may-improve-care-in-mild-newborn-hie-cases",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "source_lang": "en",
-            "headline": "MRI model for newborn HIE",
-            "body": "A model pairing diffusion kurtosis MRI with clinical data predicted 24-month outcomes in 740 mild-HIE newborns.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mfds-kpredict-adverse-event-platform",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "데일리팜",
-            "url": "https://www.dailypharm.com/user/news/345127",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/mfds-kpredict-adverse-event-platform.jpg",
-            "source_lang": "ko",
-            "headline": "AI to predict drug side effects",
-            "body": "MFDS will start piloting K-PREDICT, a research platform for predicting drug side effects, on December 4.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "sath-limbus-ai-autocontouring",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Shrewsbury and Telford Hospital NHS Trust",
-            "url": "https://www.sath.nhs.uk/news/ai-technology-helping-local-cancer-patients-access-treatment-faster/",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/sath-limbus-ai-autocontouring.png",
-            "source_lang": "en",
-            "headline": "AI speeds radiotherapy",
-            "body": "SaTH now uses Limbus AI auto-contouring for all radiotherapy sites, saving about 10 hours of contouring a week.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "npj-icu-ct-body-composition",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "npj Digital Medicine",
-            "url": "https://www.nature.com/articles/s41746-026-03509-1",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/npj-icu-ct-body-composition.png",
-            "source_lang": "en",
-            "headline": "ICU CT and mortality",
-            "body": "In 475 ICU patients, AI-measured body composition on admission chest CT was associated with 6-month mortality.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -4802,6 +4697,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "caristo-cariheart-nice",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
+            "accent": "#00897b",
+            "motif": "sphere",
+            "image": "pipeline/media/caristo-cariheart-nice.jpg",
+            "source_lang": "en",
+            "headline": "NICE clears CaRi-Heart AI",
+            "body": "NICE approved CaRi-Heart, which reads coronary inflammation on cardiac CT, for chest-pain patients across England.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mfds-simbi-exaone-launch",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "데일리팜",
+            "url": "https://www.dailypharm.com/user/news/345295",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/mfds-simbi-exaone-launch.jpg",
+            "source_lang": "ko",
+            "headline": "MFDS launches AI reviewer Simbi",
+            "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "qureai-qct-fda-clearances",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "PR Newswire (Qure.ai)",
+            "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "Qure.ai wins two FDA clearances",
+            "body": "New 510(k) clearances for qCT Lung and qCT CAC take Qure.ai past 40 FDA-cleared findings in lung, neuro and heart care.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "nccn-guidelines-ai-search",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "PR Newswire (NCCN)",
+            "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/nccn-guidelines-ai-search.jpg",
+            "source_lang": "en",
+            "headline": "NCCN adds AI guideline search",
+            "body": "NCCN added an AI chat to its Guidelines Navigator that answers only with content drawn from the NCCN Guidelines.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "carrot-good-answers-agent",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "MedCity News",
+            "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/carrot-good-answers-agent.jpg",
+            "source_lang": "en",
+            "headline": "Carrot's AI pregnancy agent",
+            "body": "Carrot's Good Answers agent finds and grades clinical evidence to answer pregnancy and postpartum questions.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4810,49 +4789,35 @@
     "label": "Politics",
     "news": [
       {
-        "id": "eu-aiact-intimate-image-guidance",
+        "id": "politics-cisa-postquantum-statement",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "European Commission (Shaping Europe's digital future)",
-        "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
         "accent": "#3b6bff",
         "motif": "cube",
-        "image": "pipeline/media/eu-aiact-intimate-image-guidance.jpg",
-        "headline": "EU seeks input on guidance for\nits AI intimate-image ban",
-        "body": "The Commission seeks comment until 8 Jan on how the AI Act's intimate-image and CSAM ban applies to providers.",
-        "mini_headline": "EU guidance on AI image ban",
+        "headline": "US agencies urge fast shift\nto post-quantum encryption",
+        "body": "ONCD, NSA and CISA say AI advances pose no immediate threat to encryption but urge a faster post-quantum shift.",
+        "mini_headline": "Post-quantum migration urged",
         "full": {
-          "mode": "full",
+          "mode": "summary",
           "blocks": [
             {
               "t": "p",
-              "x": "The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material."
-            },
-            {
-              "t": "img",
-              "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-              "cap": ""
+              "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation since the Industrial Revolution."
             },
             {
               "t": "p",
-              "x": "These concern the two prohibitions introduced with the AI Omnibus: AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act); and AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act)."
+              "x": "The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in mathematics, with real implications for the “cryptographic” systems that secure communications and other digital infrastructure."
             },
             {
               "t": "p",
-              "x": "These new prohibitions apply from 2 December 2026."
+              "x": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. The agencies' current assessment, in consultation with these companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, industry and the government must work together to expeditiously upgrade digital infrastructure and cybersecurity capabilities."
             },
             {
               "t": "p",
-              "x": "The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems."
-            },
-            {
-              "t": "p",
-              "x": "The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures."
-            },
-            {
-              "t": "p",
-              "x": "The Commission is seeking feedback from providers and deployers of AI systems, developers of general-purpose AI models, technical experts, civil society organisations, organisations protecting children and victims of technology-facilitated sexual violence, academia and research institutions, public authorities and supervisory authorities, and the general public. The consultation is open until 8 January 2027 22:00 (CET)."
+              "x": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture; the Administration has since further accelerated this effort, bringing together SI developers, cloud providers, chipmakers and critical infrastructure providers."
             }
           ]
         },
@@ -4861,160 +4826,75 @@
         "hasFull": true
       },
       {
-        "id": "menendez-ai-claim-denials-bill",
+        "id": "politics-nvidia-huang-senate-testimony",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "Office of Rep. Rob Menendez (house.gov)",
-        "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
         "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/menendez-ai-claim-denials-bill.jpg",
-        "headline": "House bill would require human\nreview of AI insurance denials",
-        "body": "The Patients Before Algorithms Act would bar AI as the sole basis for a claim denial and require clinician review.",
-        "mini_headline": "Bill targets AI claim denials",
+        "image": "pipeline/media/politics-nvidia-huang-senate-testimony.jpg",
+        "headline": "Huang says he believes AI chips\nwere smuggled into China",
+        "body": "At a Senate hearing, Nvidia's Jensen Huang said he believes the firm's AI chips were smuggled into China.",
+        "mini_headline": "Huang believes chips smuggled",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "google-gemini-schools-class-action",
-        "source_lang": "en",
+        "id": "msit-budget-2027-ai",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "Education Week (AP)",
-        "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261203060800017",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/google-gemini-schools-class-action.jpg",
-        "headline": "Parents sue Google over Gemini\nin its school products",
-        "body": "Parents from eight states filed a class action in Texas seeking an order to remove Gemini from Google's school tools.",
-        "mini_headline": "Parents sue Google over Gemini",
+        "image": "pipeline/media/msit-budget-2027-ai.jpg",
+        "headline": "MSIT budget: 29.7 trillion won\nFocus on AI transformation",
+        "body": "Of the 29.7 trillion won MSIT budget for next year approved by the National Assembly, 9.4 trillion won goes to AI.",
+        "mini_headline": "MSIT budget of 29.7 trillion won set",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "uk-sovereign-ai-arondite-doubleword",
+        "id": "politics-amazon-perplexity-agent-suit",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "GOV.UK (DSIT)",
-        "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+        "source": "Courthouse News Service",
+        "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
         "accent": "#2ec5c5",
         "motif": "cube",
-        "image": "pipeline/media/uk-sovereign-ai-arondite-doubleword.jpg",
-        "headline": "UK awards first contracts in\n£180m sovereign AI programme",
-        "body": "The first awards went to Arondite for frontline defence AI and to Doubleword for efficient government AI compute.",
-        "mini_headline": "UK's first sovereign AI awards",
+        "image": "pipeline/media/politics-amazon-perplexity-agent-suit.jpg",
+        "headline": "Amazon suit over Perplexity's\niPhone shopping agent proceeds",
+        "body": "A judge tossed Amazon's claims over Perplexity's desktop browser but let its iPhone shopping agent case proceed.",
+        "mini_headline": "Amazon v. Perplexity proceeds",
         "lang": "en",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "doj-nvidia-smuggling-subpoenas",
-        "source_lang": "en",
+        "id": "politics-ulsan-deepfake-candidate-fine",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "The Detroit News (Reuters)",
-        "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261203048600057",
         "accent": "#f5a623",
         "motif": "cube",
-        "image": "pipeline/media/doj-nvidia-smuggling-subpoenas.jpg",
-        "headline": "DOJ subpoenas Nvidia as witness\nin AI chip smuggling probes",
-        "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
-        "mini_headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
+        "image": "pipeline/media/politics-ulsan-deepfake-candidate-fine.jpg",
+        "headline": "Would-be candidate fined over\ndeepfake magazine-cover video",
+        "body": "The Ulsan District Court fined a would-be candidate who spread a deepfake without an AI label.",
+        "mini_headline": "Fine for spreading deepfake",
         "lang": "en",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-11-28",
-        "cards": [
-          {
-            "id": "politics-rsi-safety-act",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "TokenPost",
-            "url": "https://www.tokenpost.com/news/regulation/62603",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "image": "pipeline/media/politics-rsi-safety-act.jpg",
-            "source_lang": "en",
-            "headline": "Bill seeks AI R&D reports",
-            "body": "A bipartisan House bill would make large frontier developers file quarterly reports on AI's role in their own R&D.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-uk-datacenter-petition",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "The Register",
-            "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/politics-uk-datacenter-petition.jpg",
-            "source_lang": "en",
-            "headline": "UK rejects datacenter consultation",
-            "body": "Despite a 39,000-signature petition, the UK government says datacenter environmental checks stay project by project.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-au-deepfake-inquiry",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "ABC (Australia)",
-            "url": "https://www.abc.net.au/listen/programs/am/parliamentary-inquiry-pushes-for-ban-on-election-ai-deepfakes/107428080",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/politics-au-deepfake-inquiry.jpg",
-            "source_lang": "en",
-            "headline": "Inquiry backs deepfake ad ban",
-            "body": "A bipartisan Australian parliamentary inquiry urged a review of electoral law to outlaw deepfakes in political ads.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-gyeongnam-deepfake-referral",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "연합뉴스",
-            "url": "https://www.yna.co.kr/view/AKR20261127026700052",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/politics-gyeongnam-deepfake-referral.jpg",
-            "source_lang": "ko",
-            "headline": "12 referred in Gyeongnam poll case",
-            "body": "Police referred 12 people to prosecutors but did not refer Governor Park Wan-su or the deepfake video claim.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-russia-ai-strategy-2036",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "중국통신",
-            "url": "https://www.cn-insight.kr/news/articleView.html?idxno=3408",
-            "accent": "#ff5a4d",
-            "motif": "cube",
-            "image": "pipeline/media/politics-russia-ai-strategy-2036.jpg",
-            "source_lang": "ko",
-            "headline": "Russia to update AI strategy",
-            "body": "Putin called for updating Russia's national AI strategy and set out 4 requirements to support domestic models.",
-            "lang": "en",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-11-29",
         "cards": [
@@ -5350,6 +5230,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-03",
+        "cards": [
+          {
+            "id": "eu-aiact-intimate-image-guidance",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "European Commission (Shaping Europe's digital future)",
+            "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+            "accent": "#3b6bff",
+            "motif": "cube",
+            "image": "pipeline/media/eu-aiact-intimate-image-guidance.jpg",
+            "source_lang": "en",
+            "headline": "EU guidance on AI image ban",
+            "body": "The Commission seeks comment until 8 Jan on how the AI Act's intimate-image and CSAM ban applies to providers.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "menendez-ai-claim-denials-bill",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "Office of Rep. Rob Menendez (house.gov)",
+            "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/menendez-ai-claim-denials-bill.jpg",
+            "source_lang": "en",
+            "headline": "Bill targets AI claim denials",
+            "body": "The Patients Before Algorithms Act would bar AI as the sole basis for a claim denial and require clinician review.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "google-gemini-schools-class-action",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "Education Week (AP)",
+            "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/google-gemini-schools-class-action.jpg",
+            "source_lang": "en",
+            "headline": "Parents sue Google over Gemini",
+            "body": "Parents from eight states filed a class action in Texas seeking an order to remove Gemini from Google's school tools.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "uk-sovereign-ai-arondite-doubleword",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "GOV.UK (DSIT)",
+            "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/uk-sovereign-ai-arondite-doubleword.jpg",
+            "source_lang": "en",
+            "headline": "UK's first sovereign AI awards",
+            "body": "The first awards went to Arondite for frontline defence AI and to Doubleword for efficient government AI compute.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "doj-nvidia-smuggling-subpoenas",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "The Detroit News (Reuters)",
+            "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+            "accent": "#f5a623",
+            "motif": "cube",
+            "image": "pipeline/media/doj-nvidia-smuggling-subpoenas.jpg",
+            "source_lang": "en",
+            "headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
+            "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
+            "lang": "en",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -5367,60 +5332,38 @@
   "medicine",
   "politics"
 ];
-  window.AX_ARCHIVE_TOTAL = 5200;
+  window.AX_ARCHIVE_TOTAL = 5300;
   // back-compat (large-card app reads these until it becomes section-aware):
   window.AX_NEWS = [
   {
-    "id": "arkio-3-browser-vr",
+    "id": "figma-chatgpt-canvas",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
-    "tool": "VR Prototype",
-    "source": "AEC Magazine",
-    "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
-    "accent": "#eb367f",
-    "motif": "headset",
-    "image": "pipeline/media/arkio-3-browser-vr.jpg",
-    "headline": "Arkio 3.0 brings its massing\ninto the browser",
-    "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
-    "mini_headline": "Arkio 3.0 goes browser-first",
+    "tool": "Social",
+    "source": "Figma (YouTube)",
+    "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+    "accent": "#ff2d55",
+    "motif": "frame",
+    "video": "pipeline/media/figma-chatgpt-canvas.mp4",
+    "poster": "pipeline/media/figma-chatgpt-canvas.jpg",
+    "image": "pipeline/media/figma-chatgpt-canvas.jpg",
+    "headline": "Figma's live canvas now\nruns inside ChatGPT",
+    "body": "Teams can work live on the Figma canvas inside ChatGPT, selecting any element to build with context.",
+    "mini_headline": "Figma canvas in ChatGPT",
     "full": {
-      "mode": "summary",
+      "mode": "full",
       "blocks": [
         {
-          "t": "img",
-          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-          "cap": "Arkio"
+          "t": "video",
+          "yt": "nN06-Rq774Y"
         },
         {
           "t": "p",
-          "x": "Five years after launching as a showcase application for collaborative VR in architecture, Arkio has acknowledged the current limits of headset adoption and moved its primary workspace into a web browser. “Oh, it’s not going well because VR adoption is really not taking off,” said co-founder and CEO Hilmar Gunnarsson."
-        },
-        {
-          "t": "img",
-          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-          "cap": "Arkio"
+          "x": "The Figma canvas is now directly in ChatGPT"
         },
         {
           "t": "p",
-          "x": "Formally announced on 3 November, Arkio 3.0 places a multimodal AI design agent on top of its proprietary volumetric kernel, which represents geometry as convex 3D cells in a parametric graph. Users can switch between GPT-6 Astra and GPT-6 Sol, and upload floor plans, sections, PDF briefs or a napkin sketch; designer and agent then edit the same live scene, including via sketch mark-ups and real-time voice."
-        },
-        {
-          "t": "img",
-          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-          "cap": "Arkio"
-        },
-        {
-          "t": "p",
-          "x": "A rendering agent produces a ‘Live render’ preview, stills and ten-second walkthrough videos. The web platform and the installed 2.3 VR, desktop and mobile apps are currently separate; a native iPad app comes next, followed by an agent-centred VR and smart-glasses release. Exports include GLB, OBJ and IFC."
-        },
-        {
-          "t": "img",
-          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-          "cap": "Arkio"
-        },
-        {
-          "t": "p",
-          "x": "Pricing moves to a freemium web model with AI credits: Plus $18/month, Pro $35/month and Team $55 per seat per month, billed annually."
+          "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
         }
       ]
     },
@@ -5429,160 +5372,77 @@
     "hasFull": true
   },
   {
-    "id": "fusion-assistant-nov26",
+    "id": "penpot-220-mcp-oauth",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Design Tokens",
+    "source": "Penpot",
+    "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+    "accent": "#2ec5c5",
+    "motif": "swatch",
+    "image": "pipeline/media/penpot-220-mcp-oauth.jpg",
+    "headline": "Penpot 2.20 takes its MCP\nserver across files",
+    "body": "Penpot 2.20 connects its MCP server over OAuth so agents can work across design system and product files.",
+    "mini_headline": "Penpot 2.20 multi-file MCP",
+    "lang": "en",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "vercel-aisdk-71-steering",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Figma",
+    "source": "Vercel",
+    "url": "https://vercel.com/blog/ai-sdk-7-1",
+    "accent": "#0070f3",
+    "motif": "frame",
+    "image": "pipeline/media/vercel-aisdk-71-steering.jpg",
+    "headline": "Vercel AI SDK 7.1 adds\nmid-run steering",
+    "body": "AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing for teams building AI interfaces.",
+    "mini_headline": "AI SDK 7.1 ships",
+    "lang": "en",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "automattic-miles-wordpress",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Figma",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "accent": "#3b6bff",
+    "motif": "frame",
+    "image": "pipeline/media/automattic-miles-wordpress.jpg",
+    "headline": "Automattic buys Miles, an AI\nsite designer for WordPress",
+    "body": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling.",
+    "mini_headline": "Automattic buys Miles",
+    "lang": "en",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "mistral-crashtral-physics",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
     "tool": "Text-to-CAD",
-    "source": "Autodesk Fusion Blog",
-    "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
     "accent": "#7928ca",
     "motif": "cube",
-    "image": "pipeline/media/fusion-assistant-nov26.jpg",
-    "headline": "Autodesk Assistant learns\nnew tricks in Fusion",
-    "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
-    "mini_headline": "Fusion's Assistant expands",
-    "lang": "en",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "graswald-textur1-flux",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "KeyShot",
-    "source": "Black Forest Labs",
-    "url": "https://bfl.ai/blog/textur1-graswald",
-    "accent": "#f5a623",
-    "motif": "sphere",
-    "image": "pipeline/media/graswald-textur1-flux.jpg",
-    "headline": "Graswald's TEXTUR 1 keeps\ngarment detail on-model",
-    "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
-    "mini_headline": "TEXTUR 1 for fashion shots",
-    "lang": "en",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "meta-ai-label-penalty",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "AI Workflow",
-    "source": "Engadget",
-    "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-    "accent": "#ff5a4d",
-    "motif": "frame",
-    "image": "pipeline/media/meta-ai-label-penalty.jpg",
-    "headline": "Meta will cut reach for\nunlabeled AI content",
-    "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
-    "mini_headline": "Meta penalizes unlabeled AI",
-    "lang": "en",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "aircad-browser-cad-agent",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "Text-to-CAD",
-    "source": "AEC Magazine",
-    "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
-    "accent": "#2ec5c5",
-    "motif": "cube",
-    "image": "pipeline/media/aircad-browser-cad-agent.jpg",
-    "headline": "Aircad rethinks CAD\nfrom first principles",
-    "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
-    "mini_headline": "Aircad: CAD in the browser",
+    "video": "pipeline/media/mistral-crashtral-physics.mp4",
+    "poster": "pipeline/media/mistral-crashtral-physics.jpg",
+    "image": "pipeline/media/mistral-crashtral-physics.jpg",
+    "headline": "Mistral's Crashtral models\ncrash physics in seconds",
+    "body": "Mistral's Crashtral predicts full-vehicle front-impact deformation in seconds instead of hours.",
+    "mini_headline": "Mistral's Crashtral",
     "lang": "en",
     "hasFull": true,
     "locked": true
   }
 ];
   window.AX_DAYS = [
-  {
-    "date": "2026-11-28",
-    "cards": [
-      {
-        "id": "tencent-hy3d-36-highpoly",
-        "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Pandaily",
-        "url": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/tencent-hy3d-36-highpoly.png",
-        "source_lang": "en",
-        "headline": "Hy3D 3.6 targets high-poly 3D",
-        "body": "Hy3D 3.6 generates high-poly meshes with PBR textures for retopology, baking, printing and film work.",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "cascadeur-20263-metahuman",
-        "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Animation World Network",
-        "url": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
-        "accent": "#eb367f",
-        "motif": "sphere",
-        "image": "pipeline/media/cascadeur-20263-metahuman.jpg",
-        "source_lang": "en",
-        "headline": "Cascadeur 2026.3 adds MetaHuman",
-        "body": "Nekki's update cleans mocap jitter automatically and lets outside AI assistants like Claude Code edit scenes.",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "theia-drawing-to-cad",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "DEVELOP3D",
-        "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/theia-drawing-to-cad.png",
-        "source_lang": "en",
-        "headline": "THEIA turns drawings into 3D",
-        "body": "Spare Parts 3D's THEIA AI, which rebuilds 3D parts from 2D drawings, now delivers editable models in native CAD formats.",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "uxc-solo-designer-ai-workflows",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "UX Collective",
-        "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/uxc-solo-designer-ai-workflows.png",
-        "source_lang": "en",
-        "headline": "AI workflows for a solo designer",
-        "body": "A designer gone solo after a 30+ person team shares which AI workflows worked at a B2B scale-up and which failed.",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "devto-agent-real-components",
-        "eyebrow": "AI NEWS",
-        "tool": "Design Tokens",
-        "source": "DEV Community",
-        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/devto-agent-real-components.jpg",
-        "source_lang": "en",
-        "headline": "Feed agents real components",
-        "body": "Agents default to the same generic pricing block, so Clay UI lets them find and adapt real open-source components.",
-        "lang": "en",
-        "hasFull": true,
-        "locked": true
-      }
-    ]
-  },
   {
     "date": "2026-11-29",
     "cards": [
@@ -5916,6 +5776,91 @@
         "source_lang": "en",
         "headline": "AI palettes echo ColorBrewer",
         "body": "Generative AI systems asked for color-deficiency-safe palettes mostly fall back on ColorBrewer suggestions.",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "cards": [
+      {
+        "id": "arkio-3-browser-vr",
+        "eyebrow": "AI NEWS",
+        "tool": "VR Prototype",
+        "source": "AEC Magazine",
+        "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+        "accent": "#eb367f",
+        "motif": "headset",
+        "image": "pipeline/media/arkio-3-browser-vr.jpg",
+        "source_lang": "en",
+        "headline": "Arkio 3.0 goes browser-first",
+        "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "fusion-assistant-nov26",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "Autodesk Fusion Blog",
+        "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "image": "pipeline/media/fusion-assistant-nov26.jpg",
+        "source_lang": "en",
+        "headline": "Fusion's Assistant expands",
+        "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "graswald-textur1-flux",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Black Forest Labs",
+        "url": "https://bfl.ai/blog/textur1-graswald",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/graswald-textur1-flux.jpg",
+        "source_lang": "en",
+        "headline": "TEXTUR 1 for fashion shots",
+        "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "meta-ai-label-penalty",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/meta-ai-label-penalty.jpg",
+        "source_lang": "en",
+        "headline": "Meta penalizes unlabeled AI",
+        "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
+        "lang": "en",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "aircad-browser-cad-agent",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "AEC Magazine",
+        "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "image": "pipeline/media/aircad-browser-cad-agent.jpg",
+        "source_lang": "en",
+        "headline": "Aircad: CAD in the browser",
+        "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
         "lang": "en",
         "hasFull": true,
         "locked": true

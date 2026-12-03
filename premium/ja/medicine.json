@@ -6560,6 +6560,149 @@
           "x": "「AIの品質は一度きりの確認で済むものではない」と、ACR Board of Chancellors議長のChristoph Wald, MD, PhD, MBAは述べた。"
         }
       ]
+    },
+    "medicine/medgemma2-google-open-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+          "cap": "2023年2月2日、カリフォルニア州Mountain ViewのGoogle本社前の看板。Justin Sullivan via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Googleは木曜日、医療AI開発者向けオープンモデルの最新版MedGemma 2をリリースしたと発表した。"
+        },
+        {
+          "t": "p",
+          "x": "初版の公開から18か月で、MedGemmaのダウンロード数は1000万回を超え、開発者はウガンダ農村部の臨床意思決定支援アプリからインドの大規模クリニックの皮膚科スクリーニングツールまで、1,000を超える派生モデルを作った。"
+        },
+        {
+          "t": "p",
+          "x": "最新版では、患者記録の照会、医学文献の解析、臨床リスクや重症度スコアの算出ができるアプリケーションを開発者が構築できる。Googleは前版より幅広い臨床データでモデルを学習させた。"
+        },
+        {
+          "t": "p",
+          "x": "オープンモデルであるMedGemma 2はアーキテクチャと関連コードが公開されており、ユーザーは自前のハードウェアでAIをホストし、独自のデータとインフラを保持したまま用途に合わせて調整できる。"
+        },
+        {
+          "t": "p",
+          "x": "Googleは先月、Gemini for Healthcareを投入した。OpenAIとAnthropicもヘルスケア分野に進出しているが、いずれもこの業界専用のオープンモデルは提供していない。"
+        }
+      ]
+    },
+    "medicine/hca-timpani-nurses-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+          "cap": "フロリダ州タンパの路上で抗議する看護師たち。"
+        },
+        {
+          "t": "p",
+          "x": "HCA Healthcare傘下の複数の病院の看護師が水曜日、フロリダ州タンパで抗議活動を行い、Palantirの人工知能(AI)技術に依存する勤務スケジュール作成ソフトの使用中止を同社に求めた。"
+        },
+        {
+          "t": "p",
+          "x": "National Nurses Organizing Committee(NNOC)の会長を務めるMarissa Lee(RN)は、自身の病院がほぼ一年前にTimpaniの使用を始め、「完全な失敗だった」と述べた。TimpaniはPalantirの顧客データ保存・分析プラットフォームFoundry上に構築されたスケジュール作成プログラムだ。彼女は、ベテランと若手の看護師の「スケジュールのバランス」を適切に取れていないと指摘した。"
+        },
+        {
+          "t": "p",
+          "x": "NNOC/NNUが看護師256人を対象に行った調査では、ほぼ四分の三が、HCAがTimpaniを導入してからスケジュールの管理が難しくなったと回答した。また60%がTimpaniの割り当てるスキル配分の算式によって安全でない人員配置が生じたと答え、56%が勤怠違反による懲戒処分が増えたと報告した。"
+        },
+        {
+          "t": "p",
+          "x": "看護師らはデータプライバシーへの懸念も示した。NNOCは来年、HCAの18病院で新たな契約の交渉に臨む予定で、看護師らはHCAにPalantirとの契約打ち切りを求めた。HCAはコメントの依頼に応じていない。"
+        }
+      ]
+    },
+    "medicine/oracle-anaesthesia-foundation-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+          "cap": "Fig. 1: 術中管理は事後対応的で、時間的制約が厳しく複雑だが、大規模な周術期データからは再現性のある生理学的・薬理学的パターンが明らかになり、先手を打った個別化医療を可能にしうる。"
+        },
+        {
+          "t": "p",
+          "x": "研究チームは、168,000件超の手術から得た2900万分の術中データで学習し、連続的な生理データと投薬データを統合する生理学的基盤モデルORacleを開発した。モデルは標準的な薬物–反応曲線を正確に再構成し、生理学的予測で他のベンチマークモデルを上回り(Pearson r = 0.70–0.83)、独立した病院の外部検証データにも汎化した(r = 0.72–0.87)。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+          "cap": "Fig. 3: 管理された実験環境において、ORacleは術中MAPの予測で現役の麻酔科医を上回る。"
+        },
+        {
+          "t": "p",
+          "x": "同一の予測課題で現役の麻酔科医と直接比較したところ、ORacleは平均動脈圧の予測誤差が小さかった(MAEmodel = 13.3 ± 8.0% 対 MAEclinician = 18.3 ± 11.5%, P < 0.001)。また低血圧の発生を事前に検出した(AUROC = 0.90)。"
+        },
+        {
+          "t": "p",
+          "x": "学習された埋め込みは急性腎障害の予測を改善し(AUROC = 0.74)、後ろ向きの反実仮想的な昇圧薬シミュレーションを可能にして、高リスク患者の20.1%をより低い急性腎障害リスク層へ移した。ORacleは、ランダム化試験での検証を待つ段階ながら、先手を打った患者個別の術中意思決定支援の基盤となる。"
+        }
+      ]
+    },
+    "medicine/duke-sage-triage-voice-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+          "cap": "Durham, N.C.にあるDuke Regional Hospitalには、Duke Cancer Instituteの一部であるDuke Cancer Center North Durhamが入っている。"
+        },
+        {
+          "t": "p",
+          "x": "Duke Cancer Instituteは、試験導入で良好な結果が出たことを受け、ノースカロライナ州にある全八拠点の看護師トリアージ電話窓口に対話型AIエージェントを展開する計画だ。"
+        },
+        {
+          "t": "p",
+          "x": "DCIは、看護師に届く不要な電話を減らすため、昨秋ヘルステック企業Ellipsis HealthのAIエージェントの試験運用を始めた。試験の結果、トリアージ看護師に直接回される電話は75%から26%に減った。このエージェントにより、トリアージ担当者の時間を年間約7,200時間節約できると見込まれている。"
+        },
+        {
+          "t": "p",
+          "x": "DCIは年間約80,000人の患者を治療し、看護師トリアージ窓口は年に約45,000件の電話を受ける。DCIの最高研究情報責任者Emily Norbogeによると、電話の約半数は免許を持つ看護師の対応を必要としない。"
+        },
+        {
+          "t": "p",
+          "x": "Sageは最初の窓口として、電話の用件を尋ねたうえで担当職員や適切なリソースに引き継ぐ。DukeのAIガバナンス審査と第三者審査を通過しており、稼働は営業時間内に限られる。DCIは来年2月を目標に、全拠点での本格稼働に向けてツールの整備を進めている。"
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "この技術により毎年数千人の命が救われると期待されている"
+        },
+        {
+          "t": "p",
+          "x": "心臓発作を10年前に予測できる人工知能（AI）ツールが、NHSでの使用を承認された。Oxford大学発のスピンオフ企業Caristo Diagnosticsが開発したCaRi-Heartは今後、イングランドで胸痛を訴え心臓CT検査を受けるすべての患者に提供できる。"
+        },
+        {
+          "t": "p",
+          "x": "このツールは冠動脈を取り巻く脂肪に潜む「隠れた」炎症を探す。この炎症は将来の心臓発作を示す重要な警告サインである。"
+        },
+        {
+          "t": "p",
+          "x": "Oxford大学のデータによると、CaRi-HeartでCT画像を解析した5,000人あたり、心臓死は129件、心臓発作は96件、脳卒中は22件、心不全は68件減る可能性がある。イングランドでは通常年間300,000件の検査が行われており、1年で心臓死を7,740件減らせる可能性がある。"
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "Charalambos Antoniades教授は「適切な規制があれば……医療AIで奇跡を起こせる」と語る"
+        },
+        {
+          "t": "p",
+          "x": "現在の心臓CT検査は血管の狭窄や閉塞を調べるが、約80%では動脈に有意な狭窄が見られない。しかし専門家は、この群の3%が毎年、心臓発作や新たな心不全を起こすか、心臓疾患で死亡することをすでに把握している。"
+        },
+        {
+          "t": "p",
+          "x": "OxfordのJohn Radcliffe Hospitalの循環器専門医Nik Sabharwal医師は「リスクの高い患者の特定に役立つ、状況を一変させる技術だ」と述べた。パイロット事業では、Oxford、Milton Keynes、Leicester、Liverpool、Wolverhamptonの五つの病院トラストでCaRi-Heartを試験してきた。"
+        },
+        {
+          "t": "p",
+          "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
+        }
+      ]
     }
   }
 }

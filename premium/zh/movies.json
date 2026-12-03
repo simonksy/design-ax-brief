@@ -12897,6 +12897,129 @@
           "x": "该公司最新AI视频模型生成的镜头现在可直接以交付分辨率输出，并为调色提供更高的色彩深度，无需再做放大处理；高动态范围在1080p下同样可用。"
         }
       ]
+    },
+    "movies/adobe-cornell-microedits": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "宏观剪辑决定影片的整体叙事结构，而往往只涉及几帧的细微调整则左右着节奏、情感共鸣以及观众在画面上的视线落点。为了给剪辑师更多实验空间，Cornell University和Adobe Research的研究人员开发了计算式剪辑系统Micro-Edits，并在ACM Symposium on User Interface Software and Technology（UIST 2026）上发表。"
+        },
+        {
+          "t": "p",
+          "x": "该项目由Cornell计算机科学研究员Nhan (Nathan) Tran与Hijung Valentina Shin、Abe Davis和Mackenzie Leake共同主导，将微剪辑建模为音画同步窗口内的连续调整。系统从粗剪出发，把细微调整归为两类。"
+        },
+        {
+          "t": "p",
+          "x": "节奏剪辑关注时间上的节奏。剪辑师可在播放时借助预卷以及修剪或延长快捷键，沿时间线移动剪切点，缩短或延长停顿，塑造对白的流动。"
+        },
+        {
+          "t": "video",
+          "yt": "fQ0H7zXTITc"
+        },
+        {
+          "t": "p",
+          "x": "视角剪辑引导观众注意力。该工作区将视频与音频分离以支持L剪辑和J剪辑，并利用AI和优化帮助剪辑师平衡角色出镜时长、发现感知线索，还提供动作剪辑（cut-on-action）、眨眼前剪辑（cut-before-blink），以及可按角色、情绪和镜头类型筛选的反应镜头浏览器。"
+        }
+      ]
+    },
+    "movies/gist-spell-3dvfx": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+          "cap": "SpeLL利用大语言模型将文本提示转化为可编辑的3D视觉特效，让设计师在保留创作控制权的同时打磨AI生成的草稿。图片来源：作者"
+        },
+        {
+          "t": "p",
+          "x": "韩国光州科学技术院（GIST）SeungJun Kim教授与Ph.D.候选人Jeongseok Oh领导的研究团队开发了一个名为“SpeLL”的AI-based（基于AI的）框架，用于支持3D视觉特效的创作。该系统利用大语言模型（LLMs）将简单的文本描述转化为可编辑的3D视觉特效草稿。"
+        },
+        {
+          "t": "p",
+          "x": "“SpeLL旨在支持VFX艺术家，而不是取代他们，帮助把创意转化为可编辑的视觉特效。”Kim解释说。"
+        },
+        {
+          "t": "p",
+          "x": "SpeLL会解读诸如“绿色魔法光环”之类的提示，生成视觉参考，提取组件描述、空间布局和时间线索，然后从专业制作的VFX素材库中挑选元素，并在空间和时间上进行编排。设计师可以调整每个元素的位置、大小、颜色、纹理和持续时间。"
+        },
+        {
+          "t": "p",
+          "x": "在一项有20名专业VFX设计师参与的研究中，SpeLL更符合设计师的意图，在空间与时间布局质量和可编辑性方面获得更高评分；与手动工作流程相比，设计师完成任务的速度平均快约四倍。该研究获得了UIST的Best Paper Award。"
+        }
+      ]
+    },
+    "movies/imagevault-likeness-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+        },
+        {
+          "t": "p",
+          "x": "VFX总监Martin Davison与金融服务工程负责人Luke Fieldsend推出了ImageVault，用于管理对演员数字替身的访问。ImageVault将每份数字扫描与和表演者约定的权限绑定，并控制谁可以访问这些数据以及可访问多长时间。"
+        },
+        {
+          "t": "p",
+          "x": "此前，Equity会员以88%的赞成票批准了与Pact达成的三年协议，英国影视演员由此首次就其数字肖像获得集体保护。"
+        },
+        {
+          "t": "p",
+          "x": "“演员应该能够知道谁持有自己面部和身体的扫描，以及这些扫描被用于什么。”ImageVault联合创始人兼CTO Fieldsend说。"
+        },
+        {
+          "t": "p",
+          "x": "Vault保存表演者数字肖像数据的主副本，以及同意记录、许可和访问历史；Bridge在VFX供应商现有网络内运行，管理对工作副本的访问。访问仅限于约定的期限和权限，相关活动会记录在审计追踪中。"
+        }
+      ]
+    },
+    "movies/ichi-killer-ai-anime": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+          "cap": "原作漫画《杀手阿一》（Ichi the Killer）中的一格画面。Hideo Yamamoto"
+        },
+        {
+          "t": "p",
+          "x": "Hideo Yamamoto的《杀手阿一》（Ichi the Killer）将重返银幕。总部位于洛杉矶的Stars Collective与日本的C-C Entertainment正在开发这部漫画的动画改编版本，该漫画曾催生三池崇史（Takashi Miike）2001年那部以血腥著称的黑帮电影。"
+        },
+        {
+          "t": "p",
+          "x": "两家公司表示，目前仍在探索项目的创作方向和动画风格，但将直接取材于Yamamoto的漫画，并计划在制作的所有阶段使用AI工具。"
+        },
+        {
+          "t": "p",
+          "x": "“而现在，时隔多年看到他们借助AI重生……我真的很兴奋！”Yamamoto在声明中说。"
+        },
+        {
+          "t": "p",
+          "x": "Stars Collective近期作品包括《The Monkey》和Netflix的《The Rip》，正在打造一家专注于生成式AI的工作室。"
+        }
+      ]
+    },
+    "movies/equity-pact-ai-ratified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+          "cap": "Equity总书记Paul W Fleming"
+        },
+        {
+          "t": "p",
+          "x": "英国(UK)演员工会Equity的会员以压倒性多数投票通过了与制片行业组织Pact签订的一系列新合同。Equity旗下8,000名电影和TV演员会员中，几乎全部(98%)投了“赞成”票。这些合同自2027年1月1日起生效，为期三年，现将正式实施。"
+        },
+        {
+          "t": "p",
+          "x": "新协议包含“颠覆性”的AI条款。预算超过£50M ($66M) 的电影，演员薪酬上调24%；预算在£30M 至£50M 之间的电影上调13%；TV节目上调9%。Equity还争取到将“流媒体平台使用费”提高3个百分点，并计划与Netflix、Disney和Apple另行谈判“附函”协议。Self-tape(自录试镜)规则包括72小时的提前通知期。"
+        },
+        {
+          "t": "p",
+          "x": "仍有一个症结：围绕未拍摄排练的特技演员使用费的长期纠纷，将交由独立仲裁解决。"
+        },
+        {
+          "t": "p",
+          "x": "Pact副CEO Max Rumney表示，这些条款是“电影和TV制作中艺术家与制片方之间首批UK AI条款”。Equity总书记Paul Fleming称其为“首个面向表演者的UK-wide AI保护——将同意和透明度置于制作中AI使用的核心”。"
+        }
+      ]
     }
   }
 }

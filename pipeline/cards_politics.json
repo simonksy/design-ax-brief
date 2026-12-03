@@ -1,245 +1,167 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "politics",
   "cards": [
     {
-      "id": "eu-aiact-intimate-image-guidance",
+      "id": "politics-cisa-postquantum-statement",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
-      "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
-      "mini_headline": "EU, AI 이미지 금지 지침",
+      "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
+      "body": "ONCD·NSA·CISA는 당장 AI 위협은 없다면서도 양자내성 전환을 주문했다.",
+      "mini_headline": "양자내성 암호 전환 촉구",
       "tool": "Politics",
-      "source": "European Commission (Shaping Europe's digital future)",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "집행위원회가 비동의 성적 콘텐츠와 아동 성학대물을 만드는 AI 시스템을 금지 관행으로 다룬 지침 추가 초안을 내놓고 의견을 받는다."
-          },
-          {
-            "t": "img",
-            "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-            "cap": ""
+            "x": "국가사이버국장실(Office of the National Cyber Director)과 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency)은 최근 초지능(Super Intelligence, SI)의 발전이 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "대상은 AI Omnibus가 새로 넣은 금지 조항 두 개다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 만들거나 조작하는 AI 시스템(AI Act Article 5(1)(ba)), 다른 하나는 Directive 2011/93/EU가 정의한 콘텐츠나 퍼포먼스를 만들거나 조작하는 AI 시스템(AI Act Article 5(bb))이다."
+            "x": "U.S. 기업들이 만든 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 난제 일부를 풀 수 있음을 보여 줬다. 통신을 비롯한 디지털 인프라를 지키는 ‘암호’ 체계도 그 영향을 직접 받는다."
           },
           {
             "t": "p",
-            "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+            "x": "최근 미국 SI 기업들은 지금 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 기관들은 최근의 SI 발전이 해당 암호에 당장 광범위한 위협이 되지는 않는다고 본다. 다만 산업계와 정부가 함께 디지털 인프라와 사이버보안 역량을 서둘러 끌어올려야 한다."
           },
           {
             "t": "p",
-            "x": "이런 AI 시스템을 개발하고 쓰는 과정에서 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리가 심각한 위험에 놓인다는 판단에서 나온 조항이다."
-          },
-          {
-            "t": "p",
-            "x": "지침 초안은 이 조항을 일관되게 해석하고 현장에서 적용하도록 돕는다. 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들거나 빠지는 경우, 적절한 완화 조치가 무엇인지를 짚었다."
-          },
-          {
-            "t": "p",
-            "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
+            "x": "트럼프(Trump) 대통령은 6월, 국가 차원의 양자내성 암호 대비를 앞당기려고 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 행정부는 이후 SI 개발사와 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 작업에 더 속도를 붙였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "EU seeks input on guidance for\nits AI intimate-image ban",
-          "body": "The Commission seeks comment until 8 Jan on how the AI Act's intimate-image and CSAM ban applies to providers.",
-          "mini_headline": "EU guidance on AI image ban",
+          "headline": "US agencies urge fast shift\nto post-quantum encryption",
+          "body": "ONCD, NSA and CISA say AI advances pose no immediate threat to encryption but urge a faster post-quantum shift.",
+          "mini_headline": "Post-quantum migration urged",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material."
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation since the Industrial Revolution."
               },
               {
                 "t": "p",
-                "x": "These concern the two prohibitions introduced with the AI Omnibus: AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act); and AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act)."
+                "x": "The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in mathematics, with real implications for the “cryptographic” systems that secure communications and other digital infrastructure."
               },
               {
                 "t": "p",
-                "x": "These new prohibitions apply from 2 December 2026."
+                "x": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. The agencies' current assessment, in consultation with these companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, industry and the government must work together to expeditiously upgrade digital infrastructure and cybersecurity capabilities."
               },
               {
                 "t": "p",
-                "x": "The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems."
-              },
-              {
-                "t": "p",
-                "x": "The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures."
-              },
-              {
-                "t": "p",
-                "x": "The Commission is seeking feedback from providers and deployers of AI systems, developers of general-purpose AI models, technical experts, civil society organisations, organisations protecting children and victims of technology-facilitated sexual violence, academia and research institutions, public authorities and supervisory authorities, and the general public. The consultation is open until 8 January 2027 22:00 (CET)."
+                "x": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture; the Administration has since further accelerated this effort, bringing together SI developers, cloud providers, chipmakers and critical infrastructure providers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
-          "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
-          "mini_headline": "EU, AI 이미지 금지 지침",
+          "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
+          "body": "ONCD·NSA·CISA는 당장 AI 위협은 없다면서도 양자내성 전환을 주문했다.",
+          "mini_headline": "양자내성 암호 전환 촉구",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "집행위원회가 비동의 성적 콘텐츠와 아동 성학대물을 만드는 AI 시스템을 금지 관행으로 다룬 지침 추가 초안을 내놓고 의견을 받는다."
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "국가사이버국장실(Office of the National Cyber Director)과 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency)은 최근 초지능(Super Intelligence, SI)의 발전이 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "대상은 AI Omnibus가 새로 넣은 금지 조항 두 개다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 만들거나 조작하는 AI 시스템(AI Act Article 5(1)(ba)), 다른 하나는 Directive 2011/93/EU가 정의한 콘텐츠나 퍼포먼스를 만들거나 조작하는 AI 시스템(AI Act Article 5(bb))이다."
+                "x": "U.S. 기업들이 만든 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 난제 일부를 풀 수 있음을 보여 줬다. 통신을 비롯한 디지털 인프라를 지키는 ‘암호’ 체계도 그 영향을 직접 받는다."
               },
               {
                 "t": "p",
-                "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+                "x": "최근 미국 SI 기업들은 지금 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 기관들은 최근의 SI 발전이 해당 암호에 당장 광범위한 위협이 되지는 않는다고 본다. 다만 산업계와 정부가 함께 디지털 인프라와 사이버보안 역량을 서둘러 끌어올려야 한다."
               },
               {
                 "t": "p",
-                "x": "이런 AI 시스템을 개발하고 쓰는 과정에서 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리가 심각한 위험에 놓인다는 판단에서 나온 조항이다."
-              },
-              {
-                "t": "p",
-                "x": "지침 초안은 이 조항을 일관되게 해석하고 현장에서 적용하도록 돕는다. 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들거나 빠지는 경우, 적절한 완화 조치가 무엇인지를 짚었다."
-              },
-              {
-                "t": "p",
-                "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
+                "x": "트럼프(Trump) 대통령은 6월, 국가 차원의 양자내성 암호 대비를 앞당기려고 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 행정부는 이후 SI 개발사와 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 작업에 더 속도를 붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、AI性的画像の\n禁止指針で意見募集",
-          "body": "欧州委員会は1月8日まで、AI Actの性的画像・CSAM禁止の適用について意見を募る。",
-          "mini_headline": "EU、AI画像禁止の指針",
+          "headline": "US機関、耐量子暗号へ\n早期移行を促す",
+          "body": "ONCD・NSA・CISAは、AIの脅威は差し迫っていないとしつつ耐量子移行を促した。",
+          "mini_headline": "耐量子暗号への移行を要請",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "欧州委員会は、同意のない性的コンテンツや児童性的虐待コンテンツを生成するAIシステムについて、禁止行為に関するガイドラインの追補草案への意見を集めている。"
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "国家サイバー長官室（Office of the National Cyber Director）、国家安全保障局（National Security Agency）、サイバーセキュリティ・インフラストラクチャー安全保障庁（Cybersecurity and Infrastructure Security Agency）：超知能（Super Intelligence、SI）の近年の進歩は、産業革命以来もっとも重大かつ急速な技術的変革をもたらしつつある。"
               },
               {
                 "t": "p",
-                "x": "対象はAI Omnibusで導入された二つの禁止規定だ。一つは、特定可能な自然人を描いた同意のない性的・露骨なコンテンツを生成または改変するAIシステム（AI Act Article 5(1)(ba)）、もう一つはDirective 2011/93/EUの意味でのコンテンツやパフォーマンスを生成・改変するAIシステム（AI Act Article 5(bb)）である。"
+                "x": "U.S.企業が開発した最新世代のSIモデル、いわゆる「フロンティア（frontier）」モデルは、数学で最も複雑かつ未解決だった問題の一部を解く能力を示しており、通信やその他のデジタルインフラを守る「暗号」システムに現実的な影響を及ぼす。"
               },
               {
                 "t": "p",
-                "x": "新たな禁止規定は2026年12月2日から適用される。"
+                "x": "最近、米国のSI企業は、現在使われている一部の暗号の安全性に影響する発見を公表した。各機関がこれらの企業と協議したうえでの現時点の評価は、最近のSIの進歩はその暗号にとって差し迫った広範な脅威ではない、というものだ。ただし産業界と政府は協力し、デジタルインフラとサイバーセキュリティ能力を迅速に高度化しなければならない。"
               },
               {
                 "t": "p",
-                "x": "これらの禁止規定は、こうしたAIシステムの開発・利用から生じる人間の尊厳、プライバシー、性的自己決定、子どもの権利への深刻なリスクに対処することを目的とする。"
-              },
-              {
-                "t": "p",
-                "x": "欧州委員会は、これらの禁止規定を一貫して解釈し、実務に適用しやすくするためのガイドライン草案を作成した。関連する概念、提供者と導入者の責任、AIシステムが対象に含まれる場合と含まれない場合、適切な緩和措置の意義を明確にする内容が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "欧州委員会は、AIシステムの提供者・導入者、汎用AIモデルの開発者、技術専門家、市民社会組織、子どもやテクノロジーを介した性暴力の被害者を守る団体、学術・研究機関、公的機関・監督機関、一般市民から意見を求めている。募集期間は2027年1月8日22:00（CET）までだ。"
+                "x": "トランプ（Trump）大統領は6月、耐量子暗号への備えに向けた国の移行を加速するため、大統領令14412号（“Securing the Nation Against Advanced Cryptographic Attacks”、高度な暗号攻撃から国家を守る）に署名した。政権はその後、SI開発企業、クラウド事業者、半導体メーカー、重要インフラ事業者を結集し、この取り組みをさらに加速させている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU就AI私密图像禁令\n指南征求意见",
-          "body": "欧盟委员会就AI Act私密图像与CSAM禁令如何适用于提供者征求意见，截至1月8日。",
-          "mini_headline": "EU的AI图像禁令指南",
+          "headline": "US机构敦促加快\n转向后量子加密",
+          "body": "ONCD、NSA和CISA称AI进展对加密尚无紧迫威胁，但敦促加快后量子迁移。",
+          "mini_headline": "敦促后量子迁移",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "欧盟委员会正就一份指南增补草案征集反馈，该指南涉及生成未经同意私密内容和儿童性虐待内容的AI系统的禁止行为。"
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "国家网络总监办公室（Office of the National Cyber Director）、国家安全局（National Security Agency）、网络安全和基础设施安全局（Cybersecurity and Infrastructure Security Agency）：超级智能（Super Intelligence，SI）的最新进展正在带来自工业革命以来最重大、最迅速的技术变革。"
               },
               {
                 "t": "p",
-                "x": "这涉及AI Omnibus引入的两项禁令：生成或操纵描绘可识别自然人的未经同意私密或露骨性内容的AI系统（AI Act Article 5(1)(ba)）；以及生成和操纵Directive 2011/93/EU所界定内容或表演的AI系统（AI Act Article 5(bb)）。"
+                "x": "由U.S.企业开发的最新一代SI模型，即所谓“前沿”（frontier）模型，已展现出解决数学领域部分最复杂、此前悬而未决难题的能力，对保护通信及其他数字基础设施的“密码”系统具有现实影响。"
               },
               {
                 "t": "p",
-                "x": "这些新禁令自2026年12月2日起适用。"
+                "x": "近期，美国SI企业披露了影响当前所用部分密码安全性的发现。各机构在与这些企业磋商后作出的当前评估是：近期SI进展并未对该类密码构成即时且广泛的威胁。不过，产业界与政府必须携手，迅速升级数字基础设施和网络安全能力。"
               },
               {
                 "t": "p",
-                "x": "这些禁令旨在应对此类AI系统的开发和使用给人的尊严、隐私、性自主权和儿童权利带来的严重风险。"
-              },
-              {
-                "t": "p",
-                "x": "欧盟委员会已拟定指南草案，以促进对这些禁令的一致解释和实际适用，内容包括厘清相关概念、提供者和部署者的责任、AI系统可能落入或不落入适用范围的情形，以及适当缓解措施的相关性。"
-              },
-              {
-                "t": "p",
-                "x": "欧盟委员会正向AI系统的提供者和部署者、通用AI模型开发者、技术专家、民间社会组织、保护儿童和技术助长性暴力受害者的组织、学术和研究机构、公共机构和监管机构以及公众征求意见。征询截至2027年1月8日22:00（CET）。"
+                "x": "6月，特朗普（Trump）总统签署第14412号行政令（“Securing the Nation Against Advanced Cryptographic Attacks”，《保护国家免受高级密码攻击》），以加快国家向后量子密码就绪状态的转型；此后政府进一步加速这项工作，召集SI开发商、云服务商、芯片制造商和关键基础设施提供商共同参与。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU consulta la guía sobre su\nveto a imágenes íntimas con AI",
-          "body": "La Comisión consulta hasta el 8 de enero cómo aplica el AI Act su veto a imágenes íntimas y CSAM.",
-          "mini_headline": "Guía de la EU sobre el veto de imágenes con AI",
+          "headline": "Agencias US piden acelerar\nel paso al cifrado poscuántico",
+          "body": "ONCD, NSA y CISA dicen que los avances de AI no amenazan aún el cifrado, pero piden acelerar el paso poscuántico.",
+          "mini_headline": "Piden migrar al cifrado poscuántico",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La Comisión recaba opiniones sobre un borrador de adenda a las directrices sobre prácticas prohibidas para sistemas de AI que generan material íntimo no consentido y material de abuso sexual infantil."
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: los recientes avances en Super Intelligence (SI) están dando paso a la transformación tecnológica más significativa y rápida desde la Revolución Industrial."
               },
               {
                 "t": "p",
-                "x": "Se refieren a las dos prohibiciones introducidas con el AI Omnibus: los sistemas de AI que generan o manipulan material íntimo o sexualmente explícito no consentido que representa a personas físicas identificables (Article 5(1)(ba) del AI Act), y los sistemas de AI que generan y manipulan material o representaciones en el sentido de la Directive 2011/93/EU (Article 5(bb) del AI Act)."
+                "x": "La última generación de modelos de SI —los llamados modelos “frontier”— desarrollados por empresas estadounidenses (U.S.) ha demostrado capacidad para resolver algunos de los problemas matemáticos más complejos y hasta ahora sin solución, con implicaciones reales para los sistemas “criptográficos” que protegen las comunicaciones y otras infraestructuras digitales."
               },
               {
                 "t": "p",
-                "x": "Estas nuevas prohibiciones se aplican desde el 2 de diciembre de 2026."
+                "x": "Recientemente, empresas estadounidenses de SI han revelado hallazgos que afectan a la seguridad de parte de la criptografía en uso. La evaluación actual de las agencias, elaborada en consulta con estas empresas, es que los avances recientes de SI no representan una amenaza inmediata y generalizada para esa criptografía. Sin embargo, la industria y el Gobierno deben colaborar para modernizar con rapidez la infraestructura digital y las capacidades de ciberseguridad."
               },
               {
                 "t": "p",
-                "x": "Las prohibiciones buscan abordar los graves riesgos para la dignidad humana, la privacidad, la autonomía sexual y los derechos de los niños derivados del desarrollo y el uso de estos sistemas de AI."
-              },
-              {
-                "t": "p",
-                "x": "La Comisión ha preparado un borrador de directrices para facilitar una interpretación coherente y una aplicación práctica de estas prohibiciones. Esto incluye aclarar los conceptos pertinentes, las responsabilidades de proveedores y responsables del despliegue, las circunstancias en que los sistemas de AI pueden quedar dentro o fuera de su ámbito y la pertinencia de medidas de mitigación adecuadas."
-              },
-              {
-                "t": "p",
-                "x": "La Comisión busca opiniones de proveedores y responsables del despliegue de sistemas de AI, desarrolladores de modelos de AI de uso general, expertos técnicos, organizaciones de la sociedad civil, organizaciones que protegen a los niños y a las víctimas de violencia sexual facilitada por la tecnología, el mundo académico y las instituciones de investigación, las autoridades públicas y de supervisión, y el público en general. La consulta está abierta hasta el 8 de enero de 2027 a las 22:00 (CET)."
+                "x": "En junio, el presidente Trump firmó la Orden Ejecutiva 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) para acelerar la transición del país hacia una postura de preparación en criptografía poscuántica; desde entonces, la Administración ha acelerado aún más este esfuerzo, reuniendo a desarrolladores de SI, proveedores de nube, fabricantes de chips y proveedores de infraestructura crítica."
               }
             ]
           }
@@ -247,157 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "EU, AI 성적 이미지\n금지 지침 의견 수렴",
-          "body": "집행위가 1월 8일까지 AI Act 성적 이미지·CSAM 금지 의견을 받는다.",
-          "mini_headline": "EU, AI 이미지 금지 지침",
+          "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
+          "body": "ONCD·NSA·CISA가 AI 위협은 당장 없다며 양자내성 전환을 촉구했다.",
+          "mini_headline": "양자내성 암호 전환 촉구",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "집행위원회는 비동의 성적 콘텐츠와 아동 성학대물을 생성하는 AI 시스템의 금지 관행에 관한 지침 추가 초안을 놓고 의견을 모으고 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "국가사이버국장실(Office of the National Cyber Director), 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency): 최근 초지능(Super Intelligence, SI)의 발전은 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다."
               },
               {
                 "t": "p",
-                "x": "대상은 AI Omnibus로 도입된 두 가지 금지 조항이다. 하나는 식별 가능한 자연인을 묘사한 비동의 성적·노골적 콘텐츠를 생성하거나 조작하는 AI 시스템(AI Act Article 5(1)(ba))이고, 다른 하나는 Directive 2011/93/EU가 정의하는 콘텐츠나 퍼포먼스를 생성·조작하는 AI 시스템(AI Act Article 5(bb))이다."
+                "x": "U.S. 기업들이 개발한 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 일부 난제를 풀 수 있는 능력을 보여 줬다. 이는 통신과 기타 디지털 인프라를 보호하는 ‘암호’ 체계에 실질적인 영향을 미친다."
               },
               {
                 "t": "p",
-                "x": "새 금지 조항은 2026년 12월 2일부터 적용된다."
+                "x": "최근 미국 SI 기업들은 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 각 기관의 현재 평가는 최근의 SI 발전이 해당 암호에 즉각적이고 광범위한 위협이 되지는 않는다는 것이다. 다만 산업계와 정부는 함께 디지털 인프라와 사이버보안 역량을 신속히 고도화해야 한다."
               },
               {
                 "t": "p",
-                "x": "이 금지 조항은 이런 AI 시스템의 개발과 사용에서 비롯되는 인간 존엄성, 사생활, 성적 자기결정권, 아동 권리에 대한 심각한 위험에 대응하려는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "집행위원회는 이 금지 조항을 일관되게 해석하고 실제로 적용할 수 있도록 지침 초안을 마련했다. 여기에는 관련 개념, 제공자와 배포자의 책임, AI 시스템이 적용 범위에 들어가거나 벗어나는 상황, 적절한 완화 조치의 의미를 명확히 하는 내용이 담겼다."
-              },
-              {
-                "t": "p",
-                "x": "집행위원회는 AI 시스템 제공자와 배포자, 범용 AI 모델 개발자, 기술 전문가, 시민사회단체, 아동과 기술 매개 성폭력 피해자를 보호하는 단체, 학계와 연구기관, 공공기관과 감독기관, 일반 시민의 의견을 구한다. 의견 수렴은 2027년 1월 8일 22:00(CET)까지다."
+                "x": "트럼프(Trump) 대통령은 6월 국가의 양자내성 암호 대비 태세 전환을 앞당기기 위해 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 이후 행정부는 SI 개발사, 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 이 작업에 더욱 속도를 내고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、AI性的画像の\n禁止指針で意見募集",
-          "body": "欧州委員会は1月8日まで、AI Actの性的画像・CSAM禁止の適用について意見を募る。",
-          "mini_headline": "EU、AI画像禁止の指針",
+          "headline": "US機関、耐量子暗号へ\n早期移行を促す",
+          "body": "ONCD・NSA・CISAは、AIの脅威は差し迫っていないとしつつ耐量子移行を促した。",
+          "mini_headline": "耐量子暗号への移行を要請",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "欧州委員会は、同意のない性的コンテンツや児童性的虐待コンテンツを生成するAIシステムについて、禁止行為に関するガイドラインの追補草案への意見を集めている。"
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "国家サイバー長官室（Office of the National Cyber Director）、国家安全保障局（National Security Agency）、サイバーセキュリティ・インフラストラクチャー安全保障庁（Cybersecurity and Infrastructure Security Agency）：超知能（Super Intelligence、SI）の近年の進歩は、産業革命以来もっとも重大かつ急速な技術的変革をもたらしつつある。"
               },
               {
                 "t": "p",
-                "x": "対象はAI Omnibusで導入された二つの禁止規定だ。一つは、特定可能な自然人を描いた同意のない性的・露骨なコンテンツを生成または改変するAIシステム（AI Act Article 5(1)(ba)）、もう一つはDirective 2011/93/EUの意味でのコンテンツやパフォーマンスを生成・改変するAIシステム（AI Act Article 5(bb)）である。"
+                "x": "U.S.企業が開発した最新世代のSIモデル、いわゆる「フロンティア（frontier）」モデルは、数学で最も複雑かつ未解決だった問題の一部を解く能力を示しており、通信やその他のデジタルインフラを守る「暗号」システムに現実的な影響を及ぼす。"
               },
               {
                 "t": "p",
-                "x": "新たな禁止規定は2026年12月2日から適用される。"
+                "x": "最近、米国のSI企業は、現在使われている一部の暗号の安全性に影響する発見を公表した。各機関がこれらの企業と協議したうえでの現時点の評価は、最近のSIの進歩はその暗号にとって差し迫った広範な脅威ではない、というものだ。ただし産業界と政府は協力し、デジタルインフラとサイバーセキュリティ能力を迅速に高度化しなければならない。"
               },
               {
                 "t": "p",
-                "x": "これらの禁止規定は、こうしたAIシステムの開発・利用から生じる人間の尊厳、プライバシー、性的自己決定、子どもの権利への深刻なリスクに対処することを目的とする。"
-              },
-              {
-                "t": "p",
-                "x": "欧州委員会は、これらの禁止規定を一貫して解釈し、実務に適用しやすくするためのガイドライン草案を作成した。関連する概念、提供者と導入者の責任、AIシステムが対象に含まれる場合と含まれない場合、適切な緩和措置の意義を明確にする内容が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "欧州委員会は、AIシステムの提供者・導入者、汎用AIモデルの開発者、技術専門家、市民社会組織、子どもやテクノロジーを介した性暴力の被害者を守る団体、学術・研究機関、公的機関・監督機関、一般市民から意見を求めている。募集期間は2027年1月8日22:00（CET）までだ。"
+                "x": "トランプ（Trump）大統領は6月、耐量子暗号への備えに向けた国の移行を加速するため、大統領令14412号（“Securing the Nation Against Advanced Cryptographic Attacks”、高度な暗号攻撃から国家を守る）に署名した。政権はその後、SI開発企業、クラウド事業者、半導体メーカー、重要インフラ事業者を結集し、この取り組みをさらに加速させている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU就AI私密图像禁令\n指南征求意见",
-          "body": "欧盟委员会就AI Act私密图像与CSAM禁令如何适用于提供者征求意见，截至1月8日。",
-          "mini_headline": "EU的AI图像禁令指南",
+          "headline": "US机构敦促加快\n转向后量子加密",
+          "body": "ONCD、NSA和CISA称AI进展对加密尚无紧迫威胁，但敦促加快后量子迁移。",
+          "mini_headline": "敦促后量子迁移",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "欧盟委员会正就一份指南增补草案征集反馈，该指南涉及生成未经同意私密内容和儿童性虐待内容的AI系统的禁止行为。"
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "国家网络总监办公室（Office of the National Cyber Director）、国家安全局（National Security Agency）、网络安全和基础设施安全局（Cybersecurity and Infrastructure Security Agency）：超级智能（Super Intelligence，SI）的最新进展正在带来自工业革命以来最重大、最迅速的技术变革。"
               },
               {
                 "t": "p",
-                "x": "这涉及AI Omnibus引入的两项禁令：生成或操纵描绘可识别自然人的未经同意私密或露骨性内容的AI系统（AI Act Article 5(1)(ba)）；以及生成和操纵Directive 2011/93/EU所界定内容或表演的AI系统（AI Act Article 5(bb)）。"
+                "x": "由U.S.企业开发的最新一代SI模型，即所谓“前沿”（frontier）模型，已展现出解决数学领域部分最复杂、此前悬而未决难题的能力，对保护通信及其他数字基础设施的“密码”系统具有现实影响。"
               },
               {
                 "t": "p",
-                "x": "这些新禁令自2026年12月2日起适用。"
+                "x": "近期，美国SI企业披露了影响当前所用部分密码安全性的发现。各机构在与这些企业磋商后作出的当前评估是：近期SI进展并未对该类密码构成即时且广泛的威胁。不过，产业界与政府必须携手，迅速升级数字基础设施和网络安全能力。"
               },
               {
                 "t": "p",
-                "x": "这些禁令旨在应对此类AI系统的开发和使用给人的尊严、隐私、性自主权和儿童权利带来的严重风险。"
-              },
-              {
-                "t": "p",
-                "x": "欧盟委员会已拟定指南草案，以促进对这些禁令的一致解释和实际适用，内容包括厘清相关概念、提供者和部署者的责任、AI系统可能落入或不落入适用范围的情形，以及适当缓解措施的相关性。"
-              },
-              {
-                "t": "p",
-                "x": "欧盟委员会正向AI系统的提供者和部署者、通用AI模型开发者、技术专家、民间社会组织、保护儿童和技术助长性暴力受害者的组织、学术和研究机构、公共机构和监管机构以及公众征求意见。征询截至2027年1月8日22:00（CET）。"
+                "x": "6月，特朗普（Trump）总统签署第14412号行政令（“Securing the Nation Against Advanced Cryptographic Attacks”，《保护国家免受高级密码攻击》），以加快国家向后量子密码就绪状态的转型；此后政府进一步加速这项工作，召集SI开发商、云服务商、芯片制造商和关键基础设施提供商共同参与。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU consulta la guía sobre su\nveto a imágenes íntimas con AI",
-          "body": "La Comisión consulta hasta el 8 de enero cómo aplica el AI Act su veto a imágenes íntimas y CSAM.",
-          "mini_headline": "Guía de la EU sobre el veto de imágenes con AI",
+          "headline": "Agencias US piden acelerar\nel paso al cifrado poscuántico",
+          "body": "ONCD, NSA y CISA dicen que los avances de AI no amenazan aún el cifrado, pero piden acelerar el paso poscuántico.",
+          "mini_headline": "Piden migrar al cifrado poscuántico",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La Comisión recaba opiniones sobre un borrador de adenda a las directrices sobre prácticas prohibidas para sistemas de AI que generan material íntimo no consentido y material de abuso sexual infantil."
-              },
-              {
-                "t": "img",
-                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_2wtrNNgocrlaDgydYB8bNeveA_254327.jpg?itok=gM1clxzd",
-                "cap": ""
+                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: los recientes avances en Super Intelligence (SI) están dando paso a la transformación tecnológica más significativa y rápida desde la Revolución Industrial."
               },
               {
                 "t": "p",
-                "x": "Se refieren a las dos prohibiciones introducidas con el AI Omnibus: los sistemas de AI que generan o manipulan material íntimo o sexualmente explícito no consentido que representa a personas físicas identificables (Article 5(1)(ba) del AI Act), y los sistemas de AI que generan y manipulan material o representaciones en el sentido de la Directive 2011/93/EU (Article 5(bb) del AI Act)."
+                "x": "La última generación de modelos de SI —los llamados modelos “frontier”— desarrollados por empresas estadounidenses (U.S.) ha demostrado capacidad para resolver algunos de los problemas matemáticos más complejos y hasta ahora sin solución, con implicaciones reales para los sistemas “criptográficos” que protegen las comunicaciones y otras infraestructuras digitales."
               },
               {
                 "t": "p",
-                "x": "Estas nuevas prohibiciones se aplican desde el 2 de diciembre de 2026."
+                "x": "Recientemente, empresas estadounidenses de SI han revelado hallazgos que afectan a la seguridad de parte de la criptografía en uso. La evaluación actual de las agencias, elaborada en consulta con estas empresas, es que los avances recientes de SI no representan una amenaza inmediata y generalizada para esa criptografía. Sin embargo, la industria y el Gobierno deben colaborar para modernizar con rapidez la infraestructura digital y las capacidades de ciberseguridad."
               },
               {
                 "t": "p",
-                "x": "Las prohibiciones buscan abordar los graves riesgos para la dignidad humana, la privacidad, la autonomía sexual y los derechos de los niños derivados del desarrollo y el uso de estos sistemas de AI."
-              },
-              {
-                "t": "p",
-                "x": "La Comisión ha preparado un borrador de directrices para facilitar una interpretación coherente y una aplicación práctica de estas prohibiciones. Esto incluye aclarar los conceptos pertinentes, las responsabilidades de proveedores y responsables del despliegue, las circunstancias en que los sistemas de AI pueden quedar dentro o fuera de su ámbito y la pertinencia de medidas de mitigación adecuadas."
-              },
-              {
-                "t": "p",
-                "x": "La Comisión busca opiniones de proveedores y responsables del despliegue de sistemas de AI, desarrolladores de modelos de AI de uso general, expertos técnicos, organizaciones de la sociedad civil, organizaciones que protegen a los niños y a las víctimas de violencia sexual facilitada por la tecnología, el mundo académico y las instituciones de investigación, las autoridades públicas y de supervisión, y el público en general. La consulta está abierta hasta el 8 de enero de 2027 a las 22:00 (CET)."
+                "x": "En junio, el presidente Trump firmó la Orden Ejecutiva 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) para acelerar la transición del país hacia una postura de preparación en criptografía poscuántica; desde entonces, la Administración ha acelerado aún más este esfuerzo, reuniendo a desarrolladores de SI, proveedores de nube, fabricantes de chips y proveedores de infraestructura crítica."
               }
             ]
           }
@@ -405,141 +275,219 @@
       }
     },
     {
-      "id": "menendez-ai-claim-denials-bill",
+      "id": "politics-nvidia-huang-senate-testimony",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
-      "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
-      "mini_headline": "AI 보험 청구 거부 겨냥 법안",
+      "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
+      "body": "Nvidia의 황은 상원 청문회에서 AI 칩의 중국 밀반입을 사실로 본다고 했다.",
+      "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
       "tool": "Politics",
-      "source": "Office of Rep. Rob Menendez (house.gov)",
-      "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 막는 법안이다. 보험사가 AI 심사 시스템에 기대는 관행을 두고 감시가 강해지는 가운데 나왔다. 최근 조사에서는 건강보험사의 84%가 이미 사전 승인, 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+            "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 굳은 표정으로 증언하고 있다."
           },
           {
             "t": "p",
-            "x": "법안에 따르면 AI-generated 또는 AI-assisted 방식의 거부 결정은 모두 확정 전에 해당 의학 분야 전문성을 갖춘 면허 전문가가 독립적으로 검토해야 한다. 보험사는 알고리즘만 보고 진료를 거부할 수 없고, AI로 청구를 심사할 때마다 환자와 의료진에게 알려야 한다. GAO는 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사한다."
+            "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자가 의회(Capitol Hill)에서 세 시간 동안 거센 추궁을 받은 끝에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 본다고 말했다."
           },
           {
             "t": "p",
-            "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원도 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 했다."
+            "x": "황은 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 했다. 다만 밀반입은 회사가 아니라 고객 쪽에서 벌어진 일이라고 주장했다."
+          },
+          {
+            "t": "p",
+            "x": "앨리스 황(Alice Huang)과 연관된 Megaspeed가 중국 기업들에 칩을 넘겼느냐는 질문에는 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. Megaspeed는 동남아시아(South East Asia)에서 Nvidia 칩을 가장 많이 사들이는 곳으로, US 당국이 2024년부터 조사하고 있다."
+          },
+          {
+            "t": "p",
+            "x": "공화당과 민주당 의원들은 한목소리로 황을 몰아세웠다. 거짓말과 부패, 순진함을 지적했고 국가 안보를 위태롭게 했다고 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "위원회 지도부는 Nvidia 이사회 소환 가능성을 내비쳤다. 하워드 러트닉(Howard Lutnick) 상무장관에게는 12월 17일에 나오지 않으면 소환장을 보내기로 합의했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "House bill would require human\nreview of AI insurance denials",
-          "body": "The Patients Before Algorithms Act would bar AI as the sole basis for a claim denial and require clinician review.",
-          "mini_headline": "Bill targets AI claim denials",
+          "headline": "Huang says he believes AI chips\nwere smuggled into China",
+          "body": "At a Senate hearing, Nvidia's Jensen Huang said he believes the firm's AI chips were smuggled into China.",
+          "mini_headline": "Huang believes chips smuggled",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Representatives Rob Menendez (NJ-08), Judy Chu (CA-28), and Greg Landsman (OH-01) introduced the Patients Before Algorithms Act, legislation to stop private health insurers from using automated AI systems to deny health care prescribed by health care providers. It comes amid growing scrutiny of insurers' reliance on AI review systems; a recent survey found that 84% of health insurers already use AI or machine learning in processes like prior authorizations and utilization management."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "NVIDIA CEO Jensen Huang looks serious as he testifies before a Senate Banking Committee hearing."
               },
               {
                 "t": "p",
-                "x": "The bill would require that any AI-generated or AI-assisted denial be independently reviewed by a licensed professional with relevant medical expertise before a final decision is issued; prohibit insurers from using an algorithm as the sole basis to deny care; require insurers to notify patients and providers whenever AI is used to review a claim; and direct GAO to examine how insurers use AI to approve or deny care."
+                "x": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill."
               },
               {
                 "t": "p",
-                "x": "“Medical decisions belong in the hands of qualified medical professionals, not AI software,” said Congressman Rob Menendez. “An AI algorithm should never have the final say in denying healthcare to Americans,” said Congressman Greg Landsman."
+                "x": "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers."
+              },
+              {
+                "t": "p",
+                "x": "Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: \"Based on our investigation, we found no evidence that the claims were true.\" US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024."
+              },
+              {
+                "t": "p",
+                "x": "Republicans and Democrats alike strongly criticised Huang; lawmakers accused him of lying, corruption, naivety and endangering national security. Nvidia said the testimony showed \"the company's broad commitment to partner with government to promote national security and American technology leadership\"."
+              },
+              {
+                "t": "p",
+                "x": "Committee leaders indicated they would subpoena Nvidia's board, and agreed to subpoena Commerce Secretary Howard Lutnick if he did not appear on 17 December."
               }
             ]
           }
         },
         "ko": {
-          "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
-          "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
-          "mini_headline": "AI 보험 청구 거부 겨냥 법안",
+          "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
+          "body": "Nvidia의 황은 상원 청문회에서 AI 칩의 중국 밀반입을 사실로 본다고 했다.",
+          "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 막는 법안이다. 보험사가 AI 심사 시스템에 기대는 관행을 두고 감시가 강해지는 가운데 나왔다. 최근 조사에서는 건강보험사의 84%가 이미 사전 승인, 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 굳은 표정으로 증언하고 있다."
               },
               {
                 "t": "p",
-                "x": "법안에 따르면 AI-generated 또는 AI-assisted 방식의 거부 결정은 모두 확정 전에 해당 의학 분야 전문성을 갖춘 면허 전문가가 독립적으로 검토해야 한다. 보험사는 알고리즘만 보고 진료를 거부할 수 없고, AI로 청구를 심사할 때마다 환자와 의료진에게 알려야 한다. GAO는 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사한다."
+                "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자가 의회(Capitol Hill)에서 세 시간 동안 거센 추궁을 받은 끝에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 본다고 말했다."
               },
               {
                 "t": "p",
-                "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원도 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 했다."
+                "x": "황은 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 했다. 다만 밀반입은 회사가 아니라 고객 쪽에서 벌어진 일이라고 주장했다."
+              },
+              {
+                "t": "p",
+                "x": "앨리스 황(Alice Huang)과 연관된 Megaspeed가 중국 기업들에 칩을 넘겼느냐는 질문에는 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. Megaspeed는 동남아시아(South East Asia)에서 Nvidia 칩을 가장 많이 사들이는 곳으로, US 당국이 2024년부터 조사하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "공화당과 민주당 의원들은 한목소리로 황을 몰아세웠다. 거짓말과 부패, 순진함을 지적했고 국가 안보를 위태롭게 했다고 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "위원회 지도부는 Nvidia 이사회 소환 가능성을 내비쳤다. 하워드 러트닉(Howard Lutnick) 상무장관에게는 12월 17일에 나오지 않으면 소환장을 보내기로 합의했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "下院法案、AIによる\n保険拒否に人の審査",
-          "body": "Patients Before Algorithms ActはAI単独の拒否を禁じる。",
-          "mini_headline": "AIによる保険拒否を狙う法案",
+          "headline": "Huang氏、AIチップが\n中国に密輸されたとの見方",
+          "body": "NvidiaのHuang氏は上院公聴会で、AIチップが中国に密輸されたと思うと述べた。",
+          "mini_headline": "Huang氏、チップ密輸を認識",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Rob Menendez（NJ-08）、Judy Chu（CA-28）、Greg Landsman（OH-01）の各下院議員は、民間医療保険会社が自動化されたAIシステムを使って医療提供者の処方した医療を拒否することを止める法案、Patients Before Algorithms Actを提出した。保険会社のAI審査システムへの依存に対する監視が強まるなかでの動きで、最近の調査では医療保険会社の84%がすでに事前承認や利用管理などのプロセスでAIや機械学習を使っている。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "上院銀行委員会（Senate Banking Committee）の公聴会で証言する、厳しい表情のNVIDIA CEO ジェンスン・フアン（Jensen Huang）氏。"
               },
               {
                 "t": "p",
-                "x": "法案は、AI-generatedまたはAI-assistedのあらゆる拒否について、最終決定の前に関連する医学的専門性を持つ有資格の専門家が独立して審査することを求める。また、保険会社がアルゴリズムだけを根拠に医療を拒否することを禁じ、AIで請求を審査する際は必ず患者と医療提供者に通知させ、GAOに保険会社が医療の承認・拒否にAIをどう使っているかを調べるよう指示する。"
+                "x": "Nvidiaのジェンスン・フアン（Jensen Huang）CEOは、連邦議会（Capitol Hill）での三時間に及ぶ厳しい追及の中で、US上院議員らに対し、同社のAIチップが中国に密輸されたと考えていると述べた。"
               },
               {
                 "t": "p",
-                "x": "「医療上の判断は、AIソフトウェアではなく資格を持つ医療専門家の手に委ねられるべきだ」とRob Menendez下院議員は述べた。Greg Landsman下院議員は「AIアルゴリズムが米国人の医療を拒否する最終判断を下すことがあってはならない」と語った。"
+                "x": "フアン氏は公聴会で「残念ながら、当社のチップを搭載したコンピューターが密輸されていると確かに考えている」と述べたが、そうした行為は会社から直接生じたものではなく、顧客によるものだと主張した。"
+              },
+              {
+                "t": "p",
+                "x": "アリス・フアン（Alice Huang）氏と関係のある企業Megaspeedが中国の企業にチップを移転したと考えるかと問われると、フアン氏は「当社の調査に基づけば、その主張が事実であるという証拠は見つからなかった」と答えた。US当局は、東南アジア（South East Asia）におけるNvidiaチップの最大の購入者であるMegaspeedを2024年から調査している。"
+              },
+              {
+                "t": "p",
+                "x": "共和党と民主党はそろってフアン氏を強く批判し、議員らは虚偽、腐敗、甘さ、そして国家安全保障を危険にさらしたとして同氏を非難した。Nvidiaは、今回の証言が「国家安全保障と米国の技術的リーダーシップを推進するため政府と連携するという、当社の幅広いコミットメント」を示したとしている。"
+              },
+              {
+                "t": "p",
+                "x": "委員会の幹部はNvidiaの取締役会に召喚状を出す意向を示し、ハワード・ラトニック（Howard Lutnick）商務長官が12月17日に出席しなければ召喚状を出すことで合意した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "众议院法案要求AI保险\n拒赔须经人工审核",
-          "body": "Patients Before Algorithms Act禁止仅凭AI拒赔并需医生审核。",
-          "mini_headline": "法案瞄准AI拒赔",
+          "headline": "Huang称相信AI芯片\n已被走私到中国",
+          "body": "Nvidia的黄仁勋在参议院听证会上表示，他相信公司的AI芯片被走私到了中国。",
+          "mini_headline": "黄仁勋称芯片遭走私",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "众议员Rob Menendez（NJ-08）、Judy Chu（CA-28）和Greg Landsman（OH-01）提出了Patients Before Algorithms Act，旨在阻止私营健康保险公司使用自动化AI系统拒绝医疗服务提供者开具的医疗服务。此前，外界对保险公司依赖AI审核系统的审视日益加强；最近一项调查发现，84%的健康保险公司已在事先授权和使用管理等流程中使用AI或机器学习。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "NVIDIA CEO黄仁勋（Jensen Huang）在参议院银行委员会（Senate Banking Committee）听证会上作证时神情严肃。"
               },
               {
                 "t": "p",
-                "x": "该法案要求，任何AI-generated或AI-assisted的拒绝决定在作出最终决定前，须由具备相关医学专业知识的持证专业人员独立审核；禁止保险公司仅以算法作为拒绝医疗的唯一依据；要求保险公司在使用AI审核理赔时通知患者和医疗服务提供者；并指示GAO调查保险公司如何使用AI批准或拒绝医疗服务。"
+                "x": "Nvidia掌门人黄仁勋（Jensen Huang）在国会山（Capitol Hill）接受长达三小时的激烈质询时对US参议员表示，他相信公司的AI芯片被走私到了中国。"
               },
               {
                 "t": "p",
-                "x": "“医疗决定应掌握在合格的医疗专业人员手中，而不是AI软件，”众议员Rob Menendez表示。众议员Greg Landsman表示：“AI算法绝不应在拒绝为美国人提供医疗服务上拥有最终决定权。”"
+                "x": "黄仁勋在听证会上说：“遗憾的是，我确实认为装有我们芯片的电脑正在被走私。”但他辩称，此类行为并非直接源自公司，而是来自客户。"
+              },
+              {
+                "t": "p",
+                "x": "被问及是否认为与Alice Huang有关联的公司Megaspeed曾将芯片转移给中国企业时，黄仁勋回答：“根据我们的调查，我们没有发现证据表明这些说法属实。”US当局自2024年以来一直在调查Megaspeed，该公司是东南亚（South East Asia）最大的Nvidia芯片买家。"
+              },
+              {
+                "t": "p",
+                "x": "共和党人和民主党人都对黄仁勋提出强烈批评；议员们指责他撒谎、腐败、天真并危害国家安全。Nvidia表示，此次证词体现了“公司与政府合作、促进国家安全和美国技术领导地位的广泛承诺”。"
+              },
+              {
+                "t": "p",
+                "x": "委员会领导层表示将向Nvidia董事会发出传票，并同意若商务部长Howard Lutnick未于12月17日出席，将对其发出传票。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto exige revisión humana\nde rechazos de seguros por AI",
-          "body": "La Patients Before Algorithms Act vetaría la AI como única base para negar reclamaciones y exigiría revisión clínica.",
-          "mini_headline": "Proyecto contra rechazos de reclamaciones por AI",
+          "headline": "Huang cree que chips de AI\nllegaron de contrabando a China",
+          "body": "En una audiencia del Senado, Jensen Huang, de Nvidia, dijo creer que sus chips de AI llegaron de contrabando a China.",
+          "mini_headline": "Huang cree que hubo contrabando",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los representantes Rob Menendez (NJ-08), Judy Chu (CA-28) y Greg Landsman (OH-01) presentaron la Patients Before Algorithms Act, una ley para impedir que las aseguradoras de salud privadas usen sistemas automatizados de AI para negar la atención prescrita por los profesionales sanitarios. Llega en medio de un creciente escrutinio sobre la dependencia de las aseguradoras de sistemas de revisión con AI; una encuesta reciente reveló que el 84% de las aseguradoras de salud ya usa AI o aprendizaje automático en procesos como las autorizaciones previas y la gestión de utilización."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "El CEO de NVIDIA, Jensen Huang, con gesto serio mientras testifica en una audiencia del Comité Bancario del Senado (Senate Banking Committee)."
               },
               {
                 "t": "p",
-                "x": "El proyecto exigiría que toda denegación AI-generated o AI-assisted sea revisada de forma independiente por un profesional con licencia y experiencia médica pertinente antes de emitir una decisión final; prohibiría a las aseguradoras usar un algoritmo como única base para negar atención; obligaría a las aseguradoras a notificar a pacientes y proveedores cada vez que se use AI para revisar una reclamación, y encargaría a la GAO examinar cómo usan la AI las aseguradoras para aprobar o negar atención."
+                "x": "El jefe de Nvidia, Jensen Huang, dijo a senadores estadounidenses (US) que cree que los chips de AI de la empresa se introdujeron de contrabando en China, durante un duro interrogatorio de tres horas en Capitol Hill."
               },
               {
                 "t": "p",
-                "x": "“Las decisiones médicas deben estar en manos de profesionales médicos cualificados, no de software de AI”, dijo el congresista Rob Menendez. “Un algoritmo de AI nunca debería tener la última palabra para negar atención médica a los estadounidenses”, dijo el congresista Greg Landsman."
+                "x": "Huang dijo en la audiencia que \"lamentablemente, sí creo que se están pasando de contrabando equipos informáticos con nuestros chips dentro\", pero sostuvo que esa actividad no provenía directamente de la empresa, sino de sus clientes."
+              },
+              {
+                "t": "p",
+                "x": "Al preguntarle si creía que Megaspeed, la empresa vinculada a Alice Huang, había transferido chips a compañías en China, Huang respondió: \"Según nuestra investigación, no encontramos pruebas de que las acusaciones fueran ciertas\". Las autoridades de US investigan desde 2024 a Megaspeed, el mayor comprador de chips de Nvidia en el Sudeste Asiático (South East Asia)."
+              },
+              {
+                "t": "p",
+                "x": "Republicanos y demócratas criticaron con dureza a Huang; los legisladores lo acusaron de mentir, de corrupción, de ingenuidad y de poner en peligro la seguridad nacional. Nvidia afirmó que el testimonio mostró \"el amplio compromiso de la empresa de colaborar con el gobierno para promover la seguridad nacional y el liderazgo tecnológico estadounidense\"."
+              },
+              {
+                "t": "p",
+                "x": "Los líderes del comité indicaron que citarían a la junta directiva de Nvidia y acordaron citar al secretario de Comercio, Howard Lutnick, si no comparecía el 17 de diciembre."
               }
             ]
           }
@@ -547,89 +495,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "하원, AI 보험 거부에\n사람 검토 의무화 법안",
-          "body": "Patients Before Algorithms Act는 AI 단독 거부를 막는다.",
-          "mini_headline": "AI 보험 청구 거부 겨냥 법안",
+          "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
+          "body": "Nvidia의 황은 상원 청문회서 AI 칩이 중국에 밀반입됐다고 본다고 했다.",
+          "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Rob Menendez(NJ-08), Judy Chu(CA-28), Greg Landsman(OH-01) 하원의원이 Patients Before Algorithms Act를 발의했다. 민간 건강보험사가 자동화된 AI 시스템으로 의료진이 처방한 진료를 거부하지 못하게 하는 법안이다. 보험사의 AI 심사 시스템 의존에 대한 감시가 커지는 가운데 나온 법안으로, 최근 조사에서는 건강보험사의 84%가 이미 사전 승인과 이용 관리 같은 과정에 AI나 머신러닝을 쓰는 것으로 나타났다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 증언하며 심각한 표정을 짓고 있다."
               },
               {
                 "t": "p",
-                "x": "법안은 AI-generated 또는 AI-assisted 방식의 모든 거부 결정을 최종 결정 전에 관련 의학 전문성을 갖춘 면허 전문가가 독립적으로 검토하도록 요구한다. 또 보험사가 알고리즘만을 근거로 진료를 거부하지 못하게 하고, AI로 청구를 심사할 때마다 환자와 의료진에게 알리도록 하며, GAO에 보험사가 진료 승인·거부에 AI를 어떻게 쓰는지 조사하도록 지시한다."
+                "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자는 의회(Capitol Hill)에서 세 시간 동안 이어진 거센 추궁 속에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 생각한다고 말했다."
               },
               {
                 "t": "p",
-                "x": "Rob Menendez 하원의원은 “의료 결정은 AI 소프트웨어가 아니라 자격을 갖춘 의료 전문가의 손에 있어야 한다”고 말했다. Greg Landsman 하원의원은 “AI 알고리즘이 미국인의 의료를 거부하는 데 최종 결정권을 가져서는 절대 안 된다”고 말했다."
+                "x": "황은 청문회에서 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 말했다. 다만 이런 행위는 회사에서 직접 비롯된 것이 아니라 고객에게서 비롯됐다고 주장했다."
+              },
+              {
+                "t": "p",
+                "x": "앨리스 황(Alice Huang)과 연관된 기업 Megaspeed가 중국 기업들에 칩을 넘겼다고 보느냐는 질문에 황은 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. US 당국은 동남아시아(South East Asia) 최대의 Nvidia 칩 구매자인 Megaspeed를 2024년부터 조사해 왔다."
+              },
+              {
+                "t": "p",
+                "x": "공화당과 민주당 모두 황을 강하게 비판했다. 의원들은 그를 거짓말, 부패, 순진함, 국가 안보를 위태롭게 한 점을 들어 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "위원회 지도부는 Nvidia 이사회에 소환장을 발부하겠다는 뜻을 내비쳤고, 하워드 러트닉(Howard Lutnick) 상무장관이 12월 17일에 출석하지 않으면 소환장을 발부하기로 합의했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "下院法案、AIによる\n保険拒否に人の審査",
-          "body": "Patients Before Algorithms ActはAI単独の拒否を禁じる。",
-          "mini_headline": "AIによる保険拒否を狙う法案",
+          "headline": "Huang氏、AIチップが\n中国に密輸されたとの見方",
+          "body": "NvidiaのHuang氏は上院公聴会で、AIチップが中国に密輸されたと思うと述べた。",
+          "mini_headline": "Huang氏、チップ密輸を認識",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Rob Menendez（NJ-08）、Judy Chu（CA-28）、Greg Landsman（OH-01）の各下院議員は、民間医療保険会社が自動化されたAIシステムを使って医療提供者の処方した医療を拒否することを止める法案、Patients Before Algorithms Actを提出した。保険会社のAI審査システムへの依存に対する監視が強まるなかでの動きで、最近の調査では医療保険会社の84%がすでに事前承認や利用管理などのプロセスでAIや機械学習を使っている。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "上院銀行委員会（Senate Banking Committee）の公聴会で証言する、厳しい表情のNVIDIA CEO ジェンスン・フアン（Jensen Huang）氏。"
               },
               {
                 "t": "p",
-                "x": "法案は、AI-generatedまたはAI-assistedのあらゆる拒否について、最終決定の前に関連する医学的専門性を持つ有資格の専門家が独立して審査することを求める。また、保険会社がアルゴリズムだけを根拠に医療を拒否することを禁じ、AIで請求を審査する際は必ず患者と医療提供者に通知させ、GAOに保険会社が医療の承認・拒否にAIをどう使っているかを調べるよう指示する。"
+                "x": "Nvidiaのジェンスン・フアン（Jensen Huang）CEOは、連邦議会（Capitol Hill）での三時間に及ぶ厳しい追及の中で、US上院議員らに対し、同社のAIチップが中国に密輸されたと考えていると述べた。"
               },
               {
                 "t": "p",
-                "x": "「医療上の判断は、AIソフトウェアではなく資格を持つ医療専門家の手に委ねられるべきだ」とRob Menendez下院議員は述べた。Greg Landsman下院議員は「AIアルゴリズムが米国人の医療を拒否する最終判断を下すことがあってはならない」と語った。"
+                "x": "フアン氏は公聴会で「残念ながら、当社のチップを搭載したコンピューターが密輸されていると確かに考えている」と述べたが、そうした行為は会社から直接生じたものではなく、顧客によるものだと主張した。"
+              },
+              {
+                "t": "p",
+                "x": "アリス・フアン（Alice Huang）氏と関係のある企業Megaspeedが中国の企業にチップを移転したと考えるかと問われると、フアン氏は「当社の調査に基づけば、その主張が事実であるという証拠は見つからなかった」と答えた。US当局は、東南アジア（South East Asia）におけるNvidiaチップの最大の購入者であるMegaspeedを2024年から調査している。"
+              },
+              {
+                "t": "p",
+                "x": "共和党と民主党はそろってフアン氏を強く批判し、議員らは虚偽、腐敗、甘さ、そして国家安全保障を危険にさらしたとして同氏を非難した。Nvidiaは、今回の証言が「国家安全保障と米国の技術的リーダーシップを推進するため政府と連携するという、当社の幅広いコミットメント」を示したとしている。"
+              },
+              {
+                "t": "p",
+                "x": "委員会の幹部はNvidiaの取締役会に召喚状を出す意向を示し、ハワード・ラトニック（Howard Lutnick）商務長官が12月17日に出席しなければ召喚状を出すことで合意した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "众议院法案要求AI保险\n拒赔须经人工审核",
-          "body": "Patients Before Algorithms Act禁止仅凭AI拒赔并需医生审核。",
-          "mini_headline": "法案瞄准AI拒赔",
+          "headline": "Huang称相信AI芯片\n已被走私到中国",
+          "body": "Nvidia的黄仁勋在参议院听证会上表示，他相信公司的AI芯片被走私到了中国。",
+          "mini_headline": "黄仁勋称芯片遭走私",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "众议员Rob Menendez（NJ-08）、Judy Chu（CA-28）和Greg Landsman（OH-01）提出了Patients Before Algorithms Act，旨在阻止私营健康保险公司使用自动化AI系统拒绝医疗服务提供者开具的医疗服务。此前，外界对保险公司依赖AI审核系统的审视日益加强；最近一项调查发现，84%的健康保险公司已在事先授权和使用管理等流程中使用AI或机器学习。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "NVIDIA CEO黄仁勋（Jensen Huang）在参议院银行委员会（Senate Banking Committee）听证会上作证时神情严肃。"
               },
               {
                 "t": "p",
-                "x": "该法案要求，任何AI-generated或AI-assisted的拒绝决定在作出最终决定前，须由具备相关医学专业知识的持证专业人员独立审核；禁止保险公司仅以算法作为拒绝医疗的唯一依据；要求保险公司在使用AI审核理赔时通知患者和医疗服务提供者；并指示GAO调查保险公司如何使用AI批准或拒绝医疗服务。"
+                "x": "Nvidia掌门人黄仁勋（Jensen Huang）在国会山（Capitol Hill）接受长达三小时的激烈质询时对US参议员表示，他相信公司的AI芯片被走私到了中国。"
               },
               {
                 "t": "p",
-                "x": "“医疗决定应掌握在合格的医疗专业人员手中，而不是AI软件，”众议员Rob Menendez表示。众议员Greg Landsman表示：“AI算法绝不应在拒绝为美国人提供医疗服务上拥有最终决定权。”"
+                "x": "黄仁勋在听证会上说：“遗憾的是，我确实认为装有我们芯片的电脑正在被走私。”但他辩称，此类行为并非直接源自公司，而是来自客户。"
+              },
+              {
+                "t": "p",
+                "x": "被问及是否认为与Alice Huang有关联的公司Megaspeed曾将芯片转移给中国企业时，黄仁勋回答：“根据我们的调查，我们没有发现证据表明这些说法属实。”US当局自2024年以来一直在调查Megaspeed，该公司是东南亚（South East Asia）最大的Nvidia芯片买家。"
+              },
+              {
+                "t": "p",
+                "x": "共和党人和民主党人都对黄仁勋提出强烈批评；议员们指责他撒谎、腐败、天真并危害国家安全。Nvidia表示，此次证词体现了“公司与政府合作、促进国家安全和美国技术领导地位的广泛承诺”。"
+              },
+              {
+                "t": "p",
+                "x": "委员会领导层表示将向Nvidia董事会发出传票，并同意若商务部长Howard Lutnick未于12月17日出席，将对其发出传票。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto exige revisión humana\nde rechazos de seguros por AI",
-          "body": "La Patients Before Algorithms Act vetaría la AI como única base para negar reclamaciones y exigiría revisión clínica.",
-          "mini_headline": "Proyecto contra rechazos de reclamaciones por AI",
+          "headline": "Huang cree que chips de AI\nllegaron de contrabando a China",
+          "body": "En una audiencia del Senado, Jensen Huang, de Nvidia, dijo creer que sus chips de AI llegaron de contrabando a China.",
+          "mini_headline": "Huang cree que hubo contrabando",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los representantes Rob Menendez (NJ-08), Judy Chu (CA-28) y Greg Landsman (OH-01) presentaron la Patients Before Algorithms Act, una ley para impedir que las aseguradoras de salud privadas usen sistemas automatizados de AI para negar la atención prescrita por los profesionales sanitarios. Llega en medio de un creciente escrutinio sobre la dependencia de las aseguradoras de sistemas de revisión con AI; una encuesta reciente reveló que el 84% de las aseguradoras de salud ya usa AI o aprendizaje automático en procesos como las autorizaciones previas y la gestión de utilización."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+                "cap": "El CEO de NVIDIA, Jensen Huang, con gesto serio mientras testifica en una audiencia del Comité Bancario del Senado (Senate Banking Committee)."
               },
               {
                 "t": "p",
-                "x": "El proyecto exigiría que toda denegación AI-generated o AI-assisted sea revisada de forma independiente por un profesional con licencia y experiencia médica pertinente antes de emitir una decisión final; prohibiría a las aseguradoras usar un algoritmo como única base para negar atención; obligaría a las aseguradoras a notificar a pacientes y proveedores cada vez que se use AI para revisar una reclamación, y encargaría a la GAO examinar cómo usan la AI las aseguradoras para aprobar o negar atención."
+                "x": "El jefe de Nvidia, Jensen Huang, dijo a senadores estadounidenses (US) que cree que los chips de AI de la empresa se introdujeron de contrabando en China, durante un duro interrogatorio de tres horas en Capitol Hill."
               },
               {
                 "t": "p",
-                "x": "“Las decisiones médicas deben estar en manos de profesionales médicos cualificados, no de software de AI”, dijo el congresista Rob Menendez. “Un algoritmo de AI nunca debería tener la última palabra para negar atención médica a los estadounidenses”, dijo el congresista Greg Landsman."
+                "x": "Huang dijo en la audiencia que \"lamentablemente, sí creo que se están pasando de contrabando equipos informáticos con nuestros chips dentro\", pero sostuvo que esa actividad no provenía directamente de la empresa, sino de sus clientes."
+              },
+              {
+                "t": "p",
+                "x": "Al preguntarle si creía que Megaspeed, la empresa vinculada a Alice Huang, había transferido chips a compañías en China, Huang respondió: \"Según nuestra investigación, no encontramos pruebas de que las acusaciones fueran ciertas\". Las autoridades de US investigan desde 2024 a Megaspeed, el mayor comprador de chips de Nvidia en el Sudeste Asiático (South East Asia)."
+              },
+              {
+                "t": "p",
+                "x": "Republicanos y demócratas criticaron con dureza a Huang; los legisladores lo acusaron de mentir, de corrupción, de ingenuidad y de poner en peligro la seguridad nacional. Nvidia afirmó que el testimonio mostró \"el amplio compromiso de la empresa de colaborar con el gobierno para promover la seguridad nacional y el liderazgo tecnológico estadounidense\"."
+              },
+              {
+                "t": "p",
+                "x": "Los líderes del comité indicaron que citarían a la junta directiva de Nvidia y acordaron citar al secretario de Comercio, Howard Lutnick, si no comparecía el 17 de diciembre."
               }
             ]
           }
@@ -637,321 +637,641 @@
       }
     },
     {
-      "id": "google-gemini-schools-class-action",
-      "source_lang": "en",
+      "id": "msit-budget-2027-ai",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
-      "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
-      "mini_headline": "학부모, Gemini 두고 Google 제소",
+      "headline": "과기정통부 예산 29.7조\nAI 대전환에 무게",
+      "body": "국회가 확정한 과기정통부 내년 예산 29.7조원 중 9.4조원이 AI에 배정됐다.",
+      "mini_headline": "과기정통부 29.7조 확정",
       "tool": "Politics",
-      "source": "Education Week (AP)",
-      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203060800017",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-            "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+            "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+            "cap": "과학기술정보통신부 [과학기술정보통신부 제공]"
           },
           {
             "t": "p",
-            "x": "학교에 인공지능 도구를 들이려는 Google을 향한 반발이 거세다. 여덟 개 주 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 냈다. 금전 배상은 청구하지 않았다. 대신 Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 구했다."
+            "x": "과학기술정보통신부는 3일 정부안에서 815억원 증액된 29조7천290억원 규모의 내년 예산과 기금운용계획이 전날 국회 본회의 의결을 통해 최종 확정됐다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용까지 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근하지 못한다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+            "x": "다만 지난해에 이어 올해도 예산안 통과 이후 공개된 과기정통부 예산 관련 자료는 2페이지 남짓의 개략적인 설명에 그쳐, '깜깜이 예산'이라는 지적도 나올 것으로 보인다."
           },
           {
             "t": "p",
-            "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”고 설명했다. 학교에 기술 통제권을 주고 있다며 “이번 소장의 주장을 검토하겠다”고 덧붙였다."
+            "x": "과기정통부에 따르면 내년 예산은 올해 추경 예산 23조8천204억원을 기준으로 5조9천86억원(24.8%↑) 증액됐다."
           },
           {
             "t": "p",
-            "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교가 학생의 AI 접근을 제한하지 못하게 막는다며 DOJ와 FTC에 조사를 요청했다."
+            "x": "인공지능(AI)과 과학기술을 국가 혁신 엔진으로 삼기 위해 ▲ AI 대전환 ▲ 넥스트(NEXT) 첨단기술 확보 ▲ 과학기술·디지털 기반 균형 성장에 주로 투자한다."
+          },
+          {
+            "t": "p",
+            "x": "내년도 AI 대전환에는 9조4천억원을 투입하게 된다."
+          },
+          {
+            "t": "p",
+            "x": "AI 3대 강국을 목표로 AI 데이터센터 핵심 설루션 국산화, 핵심 분야 피지컬 AI 파운데이션 모델 개발, 차세대 AI 반도체 핵심기술 개발 및 조기 실증 3대 메가프로젝트에 전년 대비 약 5천억원 늘어난 8천억원을 투입한다."
+          },
+          {
+            "t": "p",
+            "x": "그래픽처리장치(GPU)와 고품질 데이터 인프라, 인재 등 지원에는 4조6천억원을 배정했다."
+          },
+          {
+            "t": "p",
+            "x": "소형모듈원자로(SMR) 등 7대 시드 프로젝트에 올해보다 4천억원 늘어난 1조3천억원을 투자하기로 했다."
+          },
+          {
+            "t": "p",
+            "x": "정부출연연구기관 예산은 연구과제중심제도(PBS) 폐지로 늘어난 인건비 예산에 따라 올해 2조6천억원에서 내년 3조2천억원으로 늘어나며, 기초연구에도 2조9천억원을 투입할 예정이다."
+          },
+          {
+            "t": "p",
+            "x": "AI 중심대학 전환 및 육성, 4대 과학기술원 AI 단과대 확충, 국가과학자 지원 및 대통령과학장학금 확대에도 예산이 들어간다."
+          },
+          {
+            "t": "p",
+            "x": "과학기술·디지털 기반 균형성장에는 9천억원을 투자한다."
+          },
+          {
+            "t": "p",
+            "x": "지역 연구개발(R&D)은 올해 대비 1천억원 늘어난 4천억원을 투입하고, 첨단 과학기술 기반 재난·재해 예방, 과학문화 서비스 및 정보통신 보조기기·디지털 배움터 보급 확대 등도 진행하기로 했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Parents sue Google over Gemini\nin its school products",
-          "body": "Parents from eight states filed a class action in Texas seeking an order to remove Gemini from Google's school tools.",
-          "mini_headline": "Parents sue Google over Gemini",
+        "ko": {
+          "headline": "과기정통부 예산 29.7조\nAI 대전환에 무게",
+          "body": "국회가 확정한 과기정통부 내년 예산 29.7조원 중 9.4조원이 AI에 배정됐다.",
+          "mini_headline": "과기정통부 29.7조 확정",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "Students, teachers and parents gather across the street from a Google office in Chicago to protest the company's policy, Nov. 11, 2026. John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "과학기술정보통신부 [과학기술정보통신부 제공]"
               },
               {
                 "t": "p",
-                "x": "Google is facing a growing backlash over its push to embed artificial intelligence tools into schools. Parents from eight states filed a class-action lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products."
+                "x": "과학기술정보통신부는 3일 정부안에서 815억원 증액된 29조7천290억원 규모의 내년 예산과 기금운용계획이 전날 국회 본회의 의결을 통해 최종 확정됐다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Less than a month ago, Google said students using its software in the classroom will not be allowed to access its search engine unless their school system also opts in to using AI. The lawsuit says more than 150 million students use Google products in schools worldwide."
+                "x": "다만 지난해에 이어 올해도 예산안 통과 이후 공개된 과기정통부 예산 관련 자료는 2페이지 남짓의 개략적인 설명에 그쳐, '깜깜이 예산'이라는 지적도 나올 것으로 보인다."
               },
               {
                 "t": "p",
-                "x": "Google said it builds tools “designed to support classroom learning—not maximize screen time or engagement,” adding that it gives schools control over the technology and “we will review the claims in this filing.”"
+                "x": "과기정통부에 따르면 내년 예산은 올해 추경 예산 23조8천204억원을 기준으로 5조9천86억원(24.8%↑) 증액됐다."
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified has disabled AI Overview and AI Mode on school-issued student devices. Democratic Reps. Greg Casar, Becca Balint and Pramila Jayapal asked the DOJ and FTC to investigate Google preventing schools from limiting students’ access to AI."
+                "x": "인공지능(AI)과 과학기술을 국가 혁신 엔진으로 삼기 위해 ▲ AI 대전환 ▲ 넥스트(NEXT) 첨단기술 확보 ▲ 과학기술·디지털 기반 균형 성장에 주로 투자한다."
+              },
+              {
+                "t": "p",
+                "x": "내년도 AI 대전환에는 9조4천억원을 투입하게 된다."
+              },
+              {
+                "t": "p",
+                "x": "AI 3대 강국을 목표로 AI 데이터센터 핵심 설루션 국산화, 핵심 분야 피지컬 AI 파운데이션 모델 개발, 차세대 AI 반도체 핵심기술 개발 및 조기 실증 3대 메가프로젝트에 전년 대비 약 5천억원 늘어난 8천억원을 투입한다."
+              },
+              {
+                "t": "p",
+                "x": "그래픽처리장치(GPU)와 고품질 데이터 인프라, 인재 등 지원에는 4조6천억원을 배정했다."
+              },
+              {
+                "t": "p",
+                "x": "소형모듈원자로(SMR) 등 7대 시드 프로젝트에 올해보다 4천억원 늘어난 1조3천억원을 투자하기로 했다."
+              },
+              {
+                "t": "p",
+                "x": "정부출연연구기관 예산은 연구과제중심제도(PBS) 폐지로 늘어난 인건비 예산에 따라 올해 2조6천억원에서 내년 3조2천억원으로 늘어나며, 기초연구에도 2조9천억원을 투입할 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "AI 중심대학 전환 및 육성, 4대 과학기술원 AI 단과대 확충, 국가과학자 지원 및 대통령과학장학금 확대에도 예산이 들어간다."
+              },
+              {
+                "t": "p",
+                "x": "과학기술·디지털 기반 균형성장에는 9천억원을 투자한다."
+              },
+              {
+                "t": "p",
+                "x": "지역 연구개발(R&D)은 올해 대비 1천억원 늘어난 4천억원을 투입하고, 첨단 과학기술 기반 재난·재해 예방, 과학문화 서비스 및 정보통신 보조기기·디지털 배움터 보급 확대 등도 진행하기로 했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
-          "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
-          "mini_headline": "학부모, Gemini 두고 Google 제소",
+        "en": {
+          "headline": "MSIT budget: 29.7 trillion won\nFocus on AI transformation",
+          "body": "Of the 29.7 trillion won MSIT budget for next year approved by the National Assembly, 9.4 trillion won goes to AI.",
+          "mini_headline": "MSIT budget of 29.7 trillion won set",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "Ministry of Science and ICT [Courtesy of the Ministry of Science and ICT]"
               },
               {
                 "t": "p",
-                "x": "학교에 인공지능 도구를 들이려는 Google을 향한 반발이 거세다. 여덟 개 주 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 냈다. 금전 배상은 청구하지 않았다. 대신 Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 구했다."
+                "x": "The Ministry of Science and ICT said on the 3rd that its budget and fund management plan for next year, totaling 29조7천290억원 after an increase of 815억원 over the government's proposal, was finalized by a vote of the National Assembly plenary session the previous day."
               },
               {
                 "t": "p",
-                "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용까지 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근하지 못한다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+                "x": "However, as last year, the ministry's budget materials released after the bill passed amounted to a rough outline of just over 2 pages, which is likely to draw criticism of a 'black-box budget.'"
               },
               {
                 "t": "p",
-                "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”고 설명했다. 학교에 기술 통제권을 주고 있다며 “이번 소장의 주장을 검토하겠다”고 덧붙였다."
+                "x": "According to the ministry, next year's budget is up 5조9천86억원 (24.8%↑) from this year's supplementary budget of 23조8천204억원."
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교가 학생의 AI 접근을 제한하지 못하게 막는다며 DOJ와 FTC에 조사를 요청했다."
+                "x": "To make artificial intelligence (AI) and science and technology the engines of national innovation, it will invest mainly in ▲ AI transformation ▲ securing NEXT advanced technologies ▲ balanced growth based on science, technology and digital."
+              },
+              {
+                "t": "p",
+                "x": "Next year, 9조4천억원 will go to AI transformation."
+              },
+              {
+                "t": "p",
+                "x": "With the goal of becoming one of the top 3 AI powers, it will put 8천억원, about 5천억원 more than the previous year, into 3 mega-projects: localizing core AI data center solutions, developing physical AI foundation models in key fields, and developing and quickly demonstrating core next-generation AI chip technologies."
+              },
+              {
+                "t": "p",
+                "x": "It allocated 4조6천억원 to support for graphics processing units (GPU), high-quality data infrastructure and talent."
+              },
+              {
+                "t": "p",
+                "x": "It will invest 1조3천억원, 4천억원 more than this year, in 7 seed projects including small modular reactors (SMR)."
+              },
+              {
+                "t": "p",
+                "x": "The budget for government-funded research institutes will rise from 2조6천억원 this year to 3조2천억원 next year, reflecting higher personnel costs after the abolition of the project-based system (PBS), and 2조9천억원 will go to basic research."
+              },
+              {
+                "t": "p",
+                "x": "Funding will also go to converting and fostering AI-focused universities, expanding AI colleges at the 4 science and technology institutes, supporting national scientists, and expanding the Presidential Science Scholarship."
+              },
+              {
+                "t": "p",
+                "x": "9천억원 will be invested in balanced growth based on science, technology and digital."
+              },
+              {
+                "t": "p",
+                "x": "Regional research and development (R&D) will receive 4천억원, up 1천억원 from this year, and the ministry will also expand disaster prevention based on advanced science and technology, science culture services, and the distribution of information and communications assistive devices and digital learning centers."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gemini学校導入で\n保護者がGoogle提訴",
-          "body": "八つの州の保護者がTexasで集団提訴し、GoogleにGemini削除を求めた。",
-          "mini_headline": "保護者、Geminiめぐり Googleを提訴",
+          "headline": "科技情通部予算29.7兆\nAI大転換に重点",
+          "body": "科技情通部の来年度予算29.7兆ウォンが国会で確定し、9.4兆ウォンをAIに配分した。",
+          "mini_headline": "科技情通部予算29.7兆ウォン確定",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026年11月11日、ChicagoのGoogleオフィスの向かいに集まり、同社の方針に抗議する生徒、教師、保護者。John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "科学技術情報通信部［科学技術情報通信部提供］"
               },
               {
                 "t": "p",
-                "x": "Googleは、学校に人工知能ツールを組み込む取り組みをめぐり、高まる反発に直面している。八つの州の保護者が火曜日、Texas州Marshallの連邦裁判所に集団訴訟を起こした。金銭的な損害賠償は求めず、Googleの教育製品からGemini AI技術を「排除」する命令を求めている。"
+                "x": "科学技術情報通信部は3日、政府案から 815억원 増額された 29조7천290억원 規模の来年度予算と基金運用計画が、前日の国会本会議での議決を経て最終確定したと明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Googleはひと月足らず前、学校システムがAIの利用にもオプトインしない限り、教室で同社ソフトウェアを使う生徒は検索エンジンにアクセスできなくなると表明した。訴状によると、世界の学校で150M 人を超える生徒がGoogle製品を使っている。"
+                "x": "ただし昨年に続き今年も、予算案可決後に公開された同部の予算関連資料は2ページ余りの概略的な説明にとどまり、「ブラックボックス予算」との指摘も出るとみられる。"
               },
               {
                 "t": "p",
-                "x": "Googleは、自社のツールは「スクリーンタイムやエンゲージメントの最大化ではなく、授業での学習を支えるよう設計されている」とし、学校に技術の管理権限を与えていると説明したうえで、「この訴状の主張を精査する」と述べた。"
+                "x": "同部によると、来年度予算は今年の補正予算 23조8천204억원 を基準に 5조9천86억원（24.8%↑）増額された。"
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unifiedは、学校が配布した生徒用端末でAI OverviewとAI Modeを無効にした。民主党のGreg Casar、Becca Balint、Pramila Jayapal各下院議員は、Googleが学校による生徒のAI利用制限を妨げているとして、DOJとFTCに調査を求めた。"
+                "x": "人工知能（AI）と科学技術を国家革新のエンジンとするため、▲AI大転換 ▲ネクスト（NEXT）先端技術の確保 ▲科学技術・デジタル基盤の均衡成長に主に投資する。"
+              },
+              {
+                "t": "p",
+                "x": "来年度のAI大転換には 9조4천억원 を投じる。"
+              },
+              {
+                "t": "p",
+                "x": "AI 3大強国を目標に、AIデータセンターの中核ソリューション国産化、中核分野のフィジカルAI基盤モデル開発、次世代AI半導体の中核技術開発と早期実証という3大メガプロジェクトに、前年比約 5천억원 増の 8천억원 を投じる。"
+              },
+              {
+                "t": "p",
+                "x": "グラフィックス処理装置（GPU）と高品質データインフラ、人材などの支援には 4조6천억원 を配分した。"
+              },
+              {
+                "t": "p",
+                "x": "小型モジュール炉（SMR）など7大シードプロジェクトには、今年より 4천억원 多い 1조3천억원 を投資することにした。"
+              },
+              {
+                "t": "p",
+                "x": "政府出資研究機関の予算は、研究課題中心制度（PBS）廃止に伴う人件費予算の増加により、今年の 2조6천억원 から来年は 3조2천억원 に増え、基礎研究にも 2조9천억원 を投じる予定だ。"
+              },
+              {
+                "t": "p",
+                "x": "AI中心大学への転換・育成、4大科学技術院のAI単科大学の拡充、国家科学者の支援、大統領科学奨学金の拡大にも予算が充てられる。"
+              },
+              {
+                "t": "p",
+                "x": "科学技術・デジタル基盤の均衡成長には 9천억원 を投資する。"
+              },
+              {
+                "t": "p",
+                "x": "地域研究開発（R&D）には今年比 1천억원 増の 4천억원 を投じ、先端科学技術に基づく災害予防、科学文化サービス、情報通信補助機器・デジタル学習拠点の普及拡大なども進める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "因Gemini进校园\n家长起诉Google",
-          "body": "八个州的家长在Texas提起集体诉讼，要求将Gemini从Google学校工具中移除。",
-          "mini_headline": "家长就Gemini起诉Google",
+          "headline": "科技部预算29.7万亿\n重点投向AI大转型",
+          "body": "国会确定的科技部明年预算29.7万亿韩元中，9.4万亿韩元用于AI。",
+          "mini_headline": "科技部29.7万亿预算获批",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026年11月11日，学生、教师和家长聚集在Chicago一处Google办公室对面，抗议该公司的政策。John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "科学技术信息通信部［科学技术信息通信部提供］"
               },
               {
                 "t": "p",
-                "x": "Google因推动将人工智能工具嵌入学校而面临日益强烈的反对。来自八个州的家长周二在Texas州Marshall的联邦法院提起集体诉讼，不寻求经济赔偿，而是要求法院下令从Google的教育产品中“清除”其Gemini AI技术。"
+                "x": "科学技术信息通信部3日表示，在政府案基础上增加 815억원、规模达 29조7천290억원 的明年预算和基金运用计划，已于前一天经国会全体会议表决最终确定。"
               },
               {
                 "t": "p",
-                "x": "不到一个月前，Google表示，除非学校系统也选择启用AI，否则在课堂上使用其软件的学生将无法访问其搜索引擎。诉状称，全球有超过150M 名学生在学校使用Google产品。"
+                "x": "不过，与去年一样，今年预算案通过后公布的科技部预算相关资料仅为2页多的概要说明，预计会招致“暗箱预算”的批评。"
               },
               {
                 "t": "p",
-                "x": "Google表示，其工具“旨在支持课堂学习——而非最大化屏幕时间或参与度”，并称它让学校掌控这项技术，“我们将审查这份诉状中的主张”。"
+                "x": "据科技部介绍，明年预算以今年追加预算 23조8천204억원 为基准，增加了 5조9천86억원（24.8%↑）。"
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified已在学校配发的学生设备上停用AI Overview和AI Mode。民主党众议员Greg Casar、Becca Balint和Pramila Jayapal要求DOJ和FTC调查Google阻止学校限制学生使用AI一事。"
+                "x": "为使人工智能（AI）和科学技术成为国家创新引擎，主要投资于▲AI大转型 ▲确保NEXT尖端技术 ▲以科学技术和数字为基础的均衡增长。"
+              },
+              {
+                "t": "p",
+                "x": "明年AI大转型将投入 9조4천억원。"
+              },
+              {
+                "t": "p",
+                "x": "以跻身AI 3大强国为目标，将向AI数据中心核心解决方案国产化、核心领域物理AI基础模型开发、下一代AI半导体核心技术开发及早期验证这3大超大型项目投入 8천억원，比上年增加约 5천억원。"
+              },
+              {
+                "t": "p",
+                "x": "对图形处理器（GPU）、高质量数据基础设施和人才等的支持拨款 4조6천억원。"
+              },
+              {
+                "t": "p",
+                "x": "决定向小型模块化反应堆（SMR）等7大种子项目投资 1조3천억원，比今年增加 4천억원。"
+              },
+              {
+                "t": "p",
+                "x": "由于废除研究课题中心制度（PBS）导致人员经费预算增加，政府出资研究机构预算将从今年的 2조6천억원 增至明年的 3조2천억원，基础研究也将投入 2조9천억원。"
+              },
+              {
+                "t": "p",
+                "x": "预算还将用于AI中心大学的转型和培育、扩充4大科学技术院的AI学院、支持国家科学家以及扩大总统科学奖学金。"
+              },
+              {
+                "t": "p",
+                "x": "以科学技术和数字为基础的均衡增长将投资 9천억원。"
+              },
+              {
+                "t": "p",
+                "x": "地区研发（R&D）将投入 4천억원，比今年增加 1천억원，并推进基于尖端科技的灾害预防、科学文化服务以及信息通信辅助设备和数字学习场所的普及扩大等。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Padres demandan a Google por\nGemini en productos escolares",
-          "body": "Padres de ocho estados piden en una demanda colectiva en Texas retirar Gemini de las herramientas escolares de Google.",
-          "mini_headline": "Padres demandan a Google por Gemini",
+          "headline": "El MSIT fija 29.7 billones\nde presupuesto, con foco en AI",
+          "body": "Del presupuesto de 29.7 billones de wones del MSIT aprobado por la Asamblea Nacional, 9.4 billones van a la AI.",
+          "mini_headline": "MSIT: presupuesto de 29.7 billones",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "Estudiantes, docentes y padres se reúnen frente a una oficina de Google en Chicago para protestar contra la política de la empresa, 11 de noviembre de 2026. John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "Ministerio de Ciencia y TIC [Cortesía del Ministerio de Ciencia y TIC]"
               },
               {
                 "t": "p",
-                "x": "Google enfrenta una reacción creciente por su impulso para integrar herramientas de inteligencia artificial en las escuelas. Padres de ocho estados presentaron el martes una demanda colectiva ante un tribunal federal en Marshall, Texas, en la que no reclaman daños económicos, sino una orden para “eliminar” la tecnología Gemini AI de Google de sus productos educativos."
+                "x": "El Ministerio de Ciencia y TIC informó el día 3 que su presupuesto y su plan de gestión de fondos para el próximo año, por 29조7천290억원 tras un aumento de 815억원 respecto a la propuesta del Gobierno, quedaron aprobados definitivamente en la sesión plenaria de la Asamblea Nacional del día anterior."
               },
               {
                 "t": "p",
-                "x": "Hace menos de un mes, Google dijo que los estudiantes que usan su software en el aula no podrán acceder a su buscador a menos que su sistema escolar también acepte usar AI. Según la demanda, más de 150 millones de estudiantes usan productos de Google en escuelas de todo el mundo."
+                "x": "No obstante, al igual que el año pasado, los documentos sobre el presupuesto del ministerio publicados tras la aprobación se limitaron a una explicación general de poco más de 2 páginas, por lo que se prevén críticas de 'presupuesto opaco'."
               },
               {
                 "t": "p",
-                "x": "Google afirmó que crea herramientas “diseñadas para apoyar el aprendizaje en el aula, no para maximizar el tiempo de pantalla ni la interacción”, y añadió que da a las escuelas el control sobre la tecnología y que “revisaremos las afirmaciones de esta demanda”."
+                "x": "Según el ministerio, el presupuesto del próximo año aumenta en 5조9천86억원 (24.8%↑) respecto al presupuesto suplementario de este año, de 23조8천204억원."
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified desactivó AI Overview y AI Mode en los dispositivos que las escuelas entregan a los estudiantes. Los representantes demócratas Greg Casar, Becca Balint y Pramila Jayapal pidieron al DOJ y a la FTC investigar que Google impida a las escuelas limitar el acceso de los estudiantes a la AI."
+                "x": "Para convertir la inteligencia artificial (AI) y la ciencia y la tecnología en motores de la innovación nacional, invertirá principalmente en ▲ la gran transformación hacia la AI ▲ la obtención de tecnologías avanzadas NEXT ▲ el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
+              },
+              {
+                "t": "p",
+                "x": "El próximo año se destinarán 9조4천억원 a la gran transformación hacia la AI."
+              },
+              {
+                "t": "p",
+                "x": "Con el objetivo de situarse entre las 3 mayores potencias de AI, invertirá 8천억원, unos 5천억원 más que el año anterior, en 3 megaproyectos: la localización de soluciones clave para centros de datos de AI, el desarrollo de modelos fundacionales de AI física en áreas clave y el desarrollo y la validación temprana de tecnologías clave de semiconductores de AI de próxima generación."
+              },
+              {
+                "t": "p",
+                "x": "Asignó 4조6천억원 al apoyo a unidades de procesamiento gráfico (GPU), infraestructura de datos de alta calidad y talento."
+              },
+              {
+                "t": "p",
+                "x": "Invertirá 1조3천억원, 4천억원 más que este año, en 7 proyectos semilla, entre ellos los pequeños reactores modulares (SMR)."
+              },
+              {
+                "t": "p",
+                "x": "El presupuesto de los institutos de investigación financiados por el Gobierno pasará de 2조6천억원 este año a 3조2천억원 el próximo, por el aumento de los gastos de personal tras la abolición del sistema basado en proyectos (PBS), y la investigación básica recibirá 2조9천억원."
+              },
+              {
+                "t": "p",
+                "x": "También habrá fondos para la transformación y el fomento de universidades centradas en AI, la ampliación de facultades de AI en los 4 institutos de ciencia y tecnología, el apoyo a científicos nacionales y la ampliación de la Beca Presidencial de Ciencias."
+              },
+              {
+                "t": "p",
+                "x": "Se invertirán 9천억원 en el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
+              },
+              {
+                "t": "p",
+                "x": "La investigación y desarrollo regional (R&D) recibirá 4천억원, 1천억원 más que este año, y también se ampliarán la prevención de desastres basada en ciencia y tecnología avanzadas, los servicios de cultura científica y la distribución de dispositivos de asistencia en información y comunicaciones y de espacios de aprendizaje digital."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Gemini 학교 탑재에\n학부모, Google 제소",
-          "body": "여덟 개 주 학부모가 Texas에서 Google Gemini 제거 집단소송을 냈다.",
-          "mini_headline": "학부모, Gemini 두고 Google 제소",
+        "en": {
+          "headline": "MSIT budget: 29.7 trillion won\nFocus on AI transformation",
+          "body": "Of the 29.7 trillion won MSIT budget for next year approved by the National Assembly, 9.4 trillion won goes to AI.",
+          "mini_headline": "MSIT budget of 29.7 trillion won set",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026년 11월 11일, 학생과 교사, 학부모가 Chicago의 Google 사무실 건너편에 모여 회사 정책에 항의하고 있다. John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "Ministry of Science and ICT [Courtesy of the Ministry of Science and ICT]"
               },
               {
                 "t": "p",
-                "x": "Google이 학교에 인공지능 도구를 심으려는 행보로 거세지는 반발에 직면했다. 여덟 개 주의 학부모들이 화요일 Texas주 Marshall 연방법원에 집단소송을 제기했다. 금전적 손해배상은 청구하지 않고, Google 교육 제품에서 Gemini AI 기술을 “제거”하라는 명령을 요구했다."
+                "x": "The Ministry of Science and ICT said on the 3rd that its budget and fund management plan for next year, totaling 29조7천290억원 after an increase of 815억원 over the government's proposal, was finalized by a vote of the National Assembly plenary session the previous day."
               },
               {
                 "t": "p",
-                "x": "Google은 한 달도 채 안 된 시점에, 학교 시스템이 AI 사용에도 동의하지 않으면 교실에서 자사 소프트웨어를 쓰는 학생은 검색 엔진에 접근할 수 없다고 밝혔다. 소장에 따르면 전 세계 학교에서 150M 명이 넘는 학생이 Google 제품을 쓴다."
+                "x": "However, as last year, the ministry's budget materials released after the bill passed amounted to a rough outline of just over 2 pages, which is likely to draw criticism of a 'black-box budget.'"
               },
               {
                 "t": "p",
-                "x": "Google은 자사 도구가 “화면 시청 시간이나 참여를 극대화하려는 것이 아니라 수업 학습을 지원하도록 설계됐다”며, 학교에 기술 통제권을 주고 있고 “이번 소장의 주장을 검토하겠다”고 밝혔다."
+                "x": "According to the ministry, next year's budget is up 5조9천86억원 (24.8%↑) from this year's supplementary budget of 23조8천204억원."
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified는 학교가 지급한 학생 기기에서 AI Overview와 AI Mode를 껐다. 민주당 Greg Casar, Becca Balint, Pramila Jayapal 하원의원은 Google이 학교의 학생 AI 접근 제한을 막고 있다며 DOJ와 FTC에 조사를 요청했다."
+                "x": "To make artificial intelligence (AI) and science and technology the engines of national innovation, it will invest mainly in ▲ AI transformation ▲ securing NEXT advanced technologies ▲ balanced growth based on science, technology and digital."
+              },
+              {
+                "t": "p",
+                "x": "Next year, 9조4천억원 will go to AI transformation."
+              },
+              {
+                "t": "p",
+                "x": "With the goal of becoming one of the top 3 AI powers, it will put 8천억원, about 5천억원 more than the previous year, into 3 mega-projects: localizing core AI data center solutions, developing physical AI foundation models in key fields, and developing and quickly demonstrating core next-generation AI chip technologies."
+              },
+              {
+                "t": "p",
+                "x": "It allocated 4조6천억원 to support for graphics processing units (GPU), high-quality data infrastructure and talent."
+              },
+              {
+                "t": "p",
+                "x": "It will invest 1조3천억원, 4천억원 more than this year, in 7 seed projects including small modular reactors (SMR)."
+              },
+              {
+                "t": "p",
+                "x": "The budget for government-funded research institutes will rise from 2조6천억원 this year to 3조2천억원 next year, reflecting higher personnel costs after the abolition of the project-based system (PBS), and 2조9천억원 will go to basic research."
+              },
+              {
+                "t": "p",
+                "x": "Funding will also go to converting and fostering AI-focused universities, expanding AI colleges at the 4 science and technology institutes, supporting national scientists, and expanding the Presidential Science Scholarship."
+              },
+              {
+                "t": "p",
+                "x": "9천억원 will be invested in balanced growth based on science, technology and digital."
+              },
+              {
+                "t": "p",
+                "x": "Regional research and development (R&D) will receive 4천억원, up 1천억원 from this year, and the ministry will also expand disaster prevention based on advanced science and technology, science culture services, and the distribution of information and communications assistive devices and digital learning centers."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gemini学校導入で\n保護者がGoogle提訴",
-          "body": "八つの州の保護者がTexasで集団提訴し、GoogleにGemini削除を求めた。",
-          "mini_headline": "保護者、Geminiめぐり Googleを提訴",
+          "headline": "科技情通部予算29.7兆\nAI大転換に重点",
+          "body": "科技情通部の来年度予算29.7兆ウォンが国会で確定し、9.4兆ウォンをAIに配分した。",
+          "mini_headline": "科技情通部予算29.7兆ウォン確定",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026年11月11日、ChicagoのGoogleオフィスの向かいに集まり、同社の方針に抗議する生徒、教師、保護者。John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "科学技術情報通信部［科学技術情報通信部提供］"
               },
               {
                 "t": "p",
-                "x": "Googleは、学校に人工知能ツールを組み込む取り組みをめぐり、高まる反発に直面している。八つの州の保護者が火曜日、Texas州Marshallの連邦裁判所に集団訴訟を起こした。金銭的な損害賠償は求めず、Googleの教育製品からGemini AI技術を「排除」する命令を求めている。"
+                "x": "科学技術情報通信部は3日、政府案から 815억원 増額された 29조7천290억원 規模の来年度予算と基金運用計画が、前日の国会本会議での議決を経て最終確定したと明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Googleはひと月足らず前、学校システムがAIの利用にもオプトインしない限り、教室で同社ソフトウェアを使う生徒は検索エンジンにアクセスできなくなると表明した。訴状によると、世界の学校で150M 人を超える生徒がGoogle製品を使っている。"
+                "x": "ただし昨年に続き今年も、予算案可決後に公開された同部の予算関連資料は2ページ余りの概略的な説明にとどまり、「ブラックボックス予算」との指摘も出るとみられる。"
               },
               {
                 "t": "p",
-                "x": "Googleは、自社のツールは「スクリーンタイムやエンゲージメントの最大化ではなく、授業での学習を支えるよう設計されている」とし、学校に技術の管理権限を与えていると説明したうえで、「この訴状の主張を精査する」と述べた。"
+                "x": "同部によると、来年度予算は今年の補正予算 23조8천204억원 を基準に 5조9천86억원（24.8%↑）増額された。"
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unifiedは、学校が配布した生徒用端末でAI OverviewとAI Modeを無効にした。民主党のGreg Casar、Becca Balint、Pramila Jayapal各下院議員は、Googleが学校による生徒のAI利用制限を妨げているとして、DOJとFTCに調査を求めた。"
+                "x": "人工知能（AI）と科学技術を国家革新のエンジンとするため、▲AI大転換 ▲ネクスト（NEXT）先端技術の確保 ▲科学技術・デジタル基盤の均衡成長に主に投資する。"
+              },
+              {
+                "t": "p",
+                "x": "来年度のAI大転換には 9조4천억원 を投じる。"
+              },
+              {
+                "t": "p",
+                "x": "AI 3大強国を目標に、AIデータセンターの中核ソリューション国産化、中核分野のフィジカルAI基盤モデル開発、次世代AI半導体の中核技術開発と早期実証という3大メガプロジェクトに、前年比約 5천억원 増の 8천억원 を投じる。"
+              },
+              {
+                "t": "p",
+                "x": "グラフィックス処理装置（GPU）と高品質データインフラ、人材などの支援には 4조6천억원 を配分した。"
+              },
+              {
+                "t": "p",
+                "x": "小型モジュール炉（SMR）など7大シードプロジェクトには、今年より 4천억원 多い 1조3천억원 を投資することにした。"
+              },
+              {
+                "t": "p",
+                "x": "政府出資研究機関の予算は、研究課題中心制度（PBS）廃止に伴う人件費予算の増加により、今年の 2조6천억원 から来年は 3조2천억원 に増え、基礎研究にも 2조9천억원 を投じる予定だ。"
+              },
+              {
+                "t": "p",
+                "x": "AI中心大学への転換・育成、4大科学技術院のAI単科大学の拡充、国家科学者の支援、大統領科学奨学金の拡大にも予算が充てられる。"
+              },
+              {
+                "t": "p",
+                "x": "科学技術・デジタル基盤の均衡成長には 9천억원 を投資する。"
+              },
+              {
+                "t": "p",
+                "x": "地域研究開発（R&D）には今年比 1천억원 増の 4천억원 を投じ、先端科学技術に基づく災害予防、科学文化サービス、情報通信補助機器・デジタル学習拠点の普及拡大なども進める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "因Gemini进校园\n家长起诉Google",
-          "body": "八个州的家长在Texas提起集体诉讼，要求将Gemini从Google学校工具中移除。",
-          "mini_headline": "家长就Gemini起诉Google",
+          "headline": "科技部预算29.7万亿\n重点投向AI大转型",
+          "body": "国会确定的科技部明年预算29.7万亿韩元中，9.4万亿韩元用于AI。",
+          "mini_headline": "科技部29.7万亿预算获批",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "2026年11月11日，学生、教师和家长聚集在Chicago一处Google办公室对面，抗议该公司的政策。John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "科学技术信息通信部［科学技术信息通信部提供］"
               },
               {
                 "t": "p",
-                "x": "Google因推动将人工智能工具嵌入学校而面临日益强烈的反对。来自八个州的家长周二在Texas州Marshall的联邦法院提起集体诉讼，不寻求经济赔偿，而是要求法院下令从Google的教育产品中“清除”其Gemini AI技术。"
+                "x": "科学技术信息通信部3日表示，在政府案基础上增加 815억원、规模达 29조7천290억원 的明年预算和基金运用计划，已于前一天经国会全体会议表决最终确定。"
               },
               {
                 "t": "p",
-                "x": "不到一个月前，Google表示，除非学校系统也选择启用AI，否则在课堂上使用其软件的学生将无法访问其搜索引擎。诉状称，全球有超过150M 名学生在学校使用Google产品。"
+                "x": "不过，与去年一样，今年预算案通过后公布的科技部预算相关资料仅为2页多的概要说明，预计会招致“暗箱预算”的批评。"
               },
               {
                 "t": "p",
-                "x": "Google表示，其工具“旨在支持课堂学习——而非最大化屏幕时间或参与度”，并称它让学校掌控这项技术，“我们将审查这份诉状中的主张”。"
+                "x": "据科技部介绍，明年预算以今年追加预算 23조8천204억원 为基准，增加了 5조9천86억원（24.8%↑）。"
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified已在学校配发的学生设备上停用AI Overview和AI Mode。民主党众议员Greg Casar、Becca Balint和Pramila Jayapal要求DOJ和FTC调查Google阻止学校限制学生使用AI一事。"
+                "x": "为使人工智能（AI）和科学技术成为国家创新引擎，主要投资于▲AI大转型 ▲确保NEXT尖端技术 ▲以科学技术和数字为基础的均衡增长。"
+              },
+              {
+                "t": "p",
+                "x": "明年AI大转型将投入 9조4천억원。"
+              },
+              {
+                "t": "p",
+                "x": "以跻身AI 3大强国为目标，将向AI数据中心核心解决方案国产化、核心领域物理AI基础模型开发、下一代AI半导体核心技术开发及早期验证这3大超大型项目投入 8천억원，比上年增加约 5천억원。"
+              },
+              {
+                "t": "p",
+                "x": "对图形处理器（GPU）、高质量数据基础设施和人才等的支持拨款 4조6천억원。"
+              },
+              {
+                "t": "p",
+                "x": "决定向小型模块化反应堆（SMR）等7大种子项目投资 1조3천억원，比今年增加 4천억원。"
+              },
+              {
+                "t": "p",
+                "x": "由于废除研究课题中心制度（PBS）导致人员经费预算增加，政府出资研究机构预算将从今年的 2조6천억원 增至明年的 3조2천억원，基础研究也将投入 2조9천억원。"
+              },
+              {
+                "t": "p",
+                "x": "预算还将用于AI中心大学的转型和培育、扩充4大科学技术院的AI学院、支持国家科学家以及扩大总统科学奖学金。"
+              },
+              {
+                "t": "p",
+                "x": "以科学技术和数字为基础的均衡增长将投资 9천억원。"
+              },
+              {
+                "t": "p",
+                "x": "地区研发（R&D）将投入 4천억원，比今年增加 1천억원，并推进基于尖端科技的灾害预防、科学文化服务以及信息通信辅助设备和数字学习场所的普及扩大等。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Padres demandan a Google por\nGemini en productos escolares",
-          "body": "Padres de ocho estados piden en una demanda colectiva en Texas retirar Gemini de las herramientas escolares de Google.",
-          "mini_headline": "Padres demandan a Google por Gemini",
+          "headline": "El MSIT fija 29.7 billones\nde presupuesto, con foco en AI",
+          "body": "Del presupuesto de 29.7 billones de wones del MSIT aprobado por la Asamblea Nacional, 9.4 billones van a la AI.",
+          "mini_headline": "MSIT: presupuesto de 29.7 billones",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-                "cap": "Estudiantes, docentes y padres se reúnen frente a una oficina de Google en Chicago para protestar contra la política de la empresa, 11 de noviembre de 2026. John J. Kim/Chicago Tribune via TNS"
+                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
+                "cap": "Ministerio de Ciencia y TIC [Cortesía del Ministerio de Ciencia y TIC]"
               },
               {
                 "t": "p",
-                "x": "Google enfrenta una reacción creciente por su impulso para integrar herramientas de inteligencia artificial en las escuelas. Padres de ocho estados presentaron el martes una demanda colectiva ante un tribunal federal en Marshall, Texas, en la que no reclaman daños económicos, sino una orden para “eliminar” la tecnología Gemini AI de Google de sus productos educativos."
+                "x": "El Ministerio de Ciencia y TIC informó el día 3 que su presupuesto y su plan de gestión de fondos para el próximo año, por 29조7천290억원 tras un aumento de 815억원 respecto a la propuesta del Gobierno, quedaron aprobados definitivamente en la sesión plenaria de la Asamblea Nacional del día anterior."
               },
               {
                 "t": "p",
-                "x": "Hace menos de un mes, Google dijo que los estudiantes que usan su software en el aula no podrán acceder a su buscador a menos que su sistema escolar también acepte usar AI. Según la demanda, más de 150 millones de estudiantes usan productos de Google en escuelas de todo el mundo."
+                "x": "No obstante, al igual que el año pasado, los documentos sobre el presupuesto del ministerio publicados tras la aprobación se limitaron a una explicación general de poco más de 2 páginas, por lo que se prevén críticas de 'presupuesto opaco'."
               },
               {
                 "t": "p",
-                "x": "Google afirmó que crea herramientas “diseñadas para apoyar el aprendizaje en el aula, no para maximizar el tiempo de pantalla ni la interacción”, y añadió que da a las escuelas el control sobre la tecnología y que “revisaremos las afirmaciones de esta demanda”."
+                "x": "Según el ministerio, el presupuesto del próximo año aumenta en 5조9천86억원 (24.8%↑) respecto al presupuesto suplementario de este año, de 23조8천204억원."
               },
               {
                 "t": "p",
-                "x": "Los Angeles Unified desactivó AI Overview y AI Mode en los dispositivos que las escuelas entregan a los estudiantes. Los representantes demócratas Greg Casar, Becca Balint y Pramila Jayapal pidieron al DOJ y a la FTC investigar que Google impida a las escuelas limitar el acceso de los estudiantes a la AI."
+                "x": "Para convertir la inteligencia artificial (AI) y la ciencia y la tecnología en motores de la innovación nacional, invertirá principalmente en ▲ la gran transformación hacia la AI ▲ la obtención de tecnologías avanzadas NEXT ▲ el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
+              },
+              {
+                "t": "p",
+                "x": "El próximo año se destinarán 9조4천억원 a la gran transformación hacia la AI."
+              },
+              {
+                "t": "p",
+                "x": "Con el objetivo de situarse entre las 3 mayores potencias de AI, invertirá 8천억원, unos 5천억원 más que el año anterior, en 3 megaproyectos: la localización de soluciones clave para centros de datos de AI, el desarrollo de modelos fundacionales de AI física en áreas clave y el desarrollo y la validación temprana de tecnologías clave de semiconductores de AI de próxima generación."
+              },
+              {
+                "t": "p",
+                "x": "Asignó 4조6천억원 al apoyo a unidades de procesamiento gráfico (GPU), infraestructura de datos de alta calidad y talento."
+              },
+              {
+                "t": "p",
+                "x": "Invertirá 1조3천억원, 4천억원 más que este año, en 7 proyectos semilla, entre ellos los pequeños reactores modulares (SMR)."
+              },
+              {
+                "t": "p",
+                "x": "El presupuesto de los institutos de investigación financiados por el Gobierno pasará de 2조6천억원 este año a 3조2천억원 el próximo, por el aumento de los gastos de personal tras la abolición del sistema basado en proyectos (PBS), y la investigación básica recibirá 2조9천억원."
+              },
+              {
+                "t": "p",
+                "x": "También habrá fondos para la transformación y el fomento de universidades centradas en AI, la ampliación de facultades de AI en los 4 institutos de ciencia y tecnología, el apoyo a científicos nacionales y la ampliación de la Beca Presidencial de Ciencias."
+              },
+              {
+                "t": "p",
+                "x": "Se invertirán 9천억원 en el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
+              },
+              {
+                "t": "p",
+                "x": "La investigación y desarrollo regional (R&D) recibirá 4천억원, 1천억원 más que este año, y también se ampliarán la prevención de desastres basada en ciencia y tecnología avanzadas, los servicios de cultura científica y la distribución de dispositivos de asistencia en información y comunicaciones y de espacios de aprendizaje digital."
               }
             ]
           }
@@ -959,15 +1279,15 @@
       }
     },
     {
-      "id": "uk-sovereign-ai-arondite-doubleword",
+      "id": "politics-amazon-perplexity-agent-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
-      "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
-      "mini_headline": "UK 첫 소버린 AI 계약",
+      "headline": "Perplexity 상대\nAmazon iPhone건",
+      "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
+      "mini_headline": "Amazon v. Perplexity 소송 계속",
       "tool": "Politics",
-      "source": "GOV.UK (DSIT)",
-      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "source": "Courthouse News Service",
+      "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -975,305 +1295,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-            "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+            "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+            "cap": "2022년 3월 18일 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 Amazon 로고가 걸려 있다. (AP Photo/Michael Sohn, File)"
           },
           {
             "t": "p",
-            "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 첫 고객으로 나서는 제도다. 기업은 자기가 만든 지적재산권을 그대로 갖고, 두 곳 모두 프로젝트 개발을 전부 UK에서 한다."
+            "x": "연방 판사가 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속 진행해도 된다고 판결했다. AI-powered(AI 기반) 검색엔진인 Perplexity의 서버가 허가 없이 고객 계정에 접속한다는 Amazon의 주장이 성립한다고 봤다."
           },
           {
             "t": "p",
-            "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 이미 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야에서 하부 시스템은 그대로 둔 채 여러 공급업체의 AI 모델을 바꿔 끼우게 하려는 사업이다."
+            "x": "U.S. 연방지방법원 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 근거한 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 살려 뒀다."
           },
           {
             "t": "p",
-            "x": "Doubleword는 £2 million 계약을 따냈다. 18개월 동안 UK 소버린 인프라에서 돌아가는 주요 open-weight AI 모델을 정부가 쓰게 하고, AI 출력 단위당 비용을 50% 줄이는 게 목표다."
+            "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 판결문에 적었다. Ninth Circuit 연방항소법원은 앞서 8월, Chesney 판사가 3월에 내린 예비적 금지명령을 뒤집은 바 있다."
           },
           {
             "t": "p",
-            "x": "Narayan 장관은 “AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 말했다. 다음 라운드는 12월 7일 열린다."
+            "x": "Amazon은 Perplexity가 소송 기간에 Comet for iOS의 AI 에이전트 기능을 꺼 두었다고 밝혔다. 이번 판결로 멈춰 있던 증거개시(discovery) 절차도 다시 열렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UK awards first contracts in\n£180m sovereign AI programme",
-          "body": "The first awards went to Arondite for frontline defence AI and to Doubleword for efficient government AI compute.",
-          "mini_headline": "UK's first sovereign AI awards",
+          "headline": "Amazon suit over Perplexity's\niPhone shopping agent proceeds",
+          "body": "A judge tossed Amazon's claims over Perplexity's desktop browser but let its iPhone shopping agent case proceed.",
+          "mini_headline": "Amazon v. Perplexity proceeds",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "(L to R) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, AI Minister"
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "An Amazon logo on the company's building in Schoenefeld near Berlin, Germany, March 18, 2022. (AP Photo/Michael Sohn, File)"
               },
               {
                 "t": "p",
-                "x": "Minister for AI Kanishka Narayan announced on 2 December the first two winners of the £180 million Sovereign AI R&D Procurement Scheme, which makes government an early customer for UK AI start-ups and SMEs. Companies keep the intellectual property they create, and both winners will carry out all project development in the UK."
+                "x": "Amazon can keep suing Perplexity over its AI shopping assistant on iPhones and iPads, a federal judge ruled Monday, saying the retailer made a case that the AI-powered search engine’s own servers are entering customer accounts without permission."
               },
               {
                 "t": "p",
-                "x": "Arondite’s £3.1 million project, Sovereign Harness, extends its Cobalt mission orchestration platform, already used by the Royal Navy, 16 Air Assault Brigade and UK Commando Force, so defence can swap AI models in and out from a wide range of suppliers without replacing the systems underneath."
+                "x": "U.S. District Judge Maxine Chesney threw out the rest of Amazon’s claim under the federal Computer Fraud and Abuse Act, including the part covering Perplexity’s desktop browser, but let the iPhone claim proceed, along with Amazon’s California computer fraud claim and its contract-interference claim."
               },
               {
                 "t": "p",
-                "x": "Doubleword has won a £2 million contract to give government access, over 18 months, to leading open-weight AI models running on UK sovereign infrastructure, aiming to cut the cost of each unit of AI output by 50%."
+                "x": "“Although, as Perplexity notes, Comet for iOS acts upon prompts from the user, it is Perplexity’s servers — not the user’s iPhone or iPad — that are the direct point of contact with Amazon’s servers,” Chesney wrote. The Ninth Circuit had reversed her March preliminary injunction in August."
               },
               {
                 "t": "p",
-                "x": "“AI needs to be a tool that serves British people,” Narayan said. The next round will open on 7th December."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
-          "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
-          "mini_headline": "UK 첫 소버린 AI 계약",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
-              },
-              {
-                "t": "p",
-                "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 첫 고객으로 나서는 제도다. 기업은 자기가 만든 지적재산권을 그대로 갖고, 두 곳 모두 프로젝트 개발을 전부 UK에서 한다."
-              },
-              {
-                "t": "p",
-                "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 이미 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야에서 하부 시스템은 그대로 둔 채 여러 공급업체의 AI 모델을 바꿔 끼우게 하려는 사업이다."
-              },
-              {
-                "t": "p",
-                "x": "Doubleword는 £2 million 계약을 따냈다. 18개월 동안 UK 소버린 인프라에서 돌아가는 주요 open-weight AI 모델을 정부가 쓰게 하고, AI 출력 단위당 비용을 50% 줄이는 게 목표다."
-              },
-              {
-                "t": "p",
-                "x": "Narayan 장관은 “AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 말했다. 다음 라운드는 12월 7일 열린다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "£180m 主権AI事業\nUKが初の契約授与",
-          "body": "初の契約は防衛AIのAronditeと政府AI計算のDoublewordが得た。",
-          "mini_headline": "UK初の主権AI契約",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "左から：Will Blyth（Arondite）、Meryem Arik（Doubleword）、Kanishka Narayan AI担当相"
-              },
-              {
-                "t": "p",
-                "x": "Kanishka Narayan AI担当相は12月2日、£180 millionのSovereign AI R&D Procurement Schemeで最初の受注企業二社を発表した。政府がUKのAIスタートアップやSMEsの早期顧客となる制度だ。企業は自ら生み出した知的財産を保持し、二社ともプロジェクト開発のすべてをUK国内で行う。"
-              },
-              {
-                "t": "p",
-                "x": "Aronditeの£3.1 millionのプロジェクト「Sovereign Harness」は、すでにRoyal Navy、16 Air Assault Brigade、UK Commando Forceが使うミッション・オーケストレーション基盤Cobaltを拡張する。これにより防衛部門は、基盤システムを入れ替えずに幅広い供給業者のAIモデルを差し替えられるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "Doublewordは£2 millionの契約を獲得し、18カ月にわたり、UKの主権インフラ上で動く主要なopen-weight AIモデルを政府が利用できるようにする。AI出力の単位あたりコストを50%削減することを目指す。"
-              },
-              {
-                "t": "p",
-                "x": "「AIは英国の人々に奉仕する道具でなければならない」とNarayan氏は述べた。次のラウンドは12月7日に始まる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "UK £180m 主权AI\n计划授出首批合同",
-          "body": "首批合同授予一线国防AI的Arondite和政府高效AI算力的Doubleword。",
-          "mini_headline": "UK首批主权AI合同",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "左起：Will Blyth，Arondite；Meryem Arik，Doubleword；Kanishka Narayan，AI大臣"
-              },
-              {
-                "t": "p",
-                "x": "AI大臣Kanishka Narayan于12月2日公布了£180 million Sovereign AI R&D Procurement Scheme的首批两家获选企业。该计划让政府成为UK AI初创企业和SMEs的早期客户。企业保留其创造的知识产权，两家获选企业都将在UK完成全部项目开发。"
-              },
-              {
-                "t": "p",
-                "x": "Arondite的£3.1 million项目Sovereign Harness将扩展其Cobalt任务编排平台。该平台已被Royal Navy、16 Air Assault Brigade和UK Commando Force使用，扩展后国防部门无需更换底层系统，即可接入或替换来自众多供应商的AI模型。"
-              },
-              {
-                "t": "p",
-                "x": "Doubleword赢得一份£2 million合同，将在18个月内让政府使用运行在UK主权基础设施上的领先open-weight AI模型，目标是将每单位AI产出的成本降低50%。"
-              },
-              {
-                "t": "p",
-                "x": "“AI需要成为服务英国民众的工具，”Narayan表示。下一轮将于12月7日开放。"
+                "x": "Amazon says Perplexity has turned off the AI agent features in Comet for iOS while the case is pending. The ruling also lifts a stay on discovery."
               }
             ]
           }
         },
         "es": {
-          "headline": "UK da los primeros contratos de\nsu plan de AI soberana de £180m",
-          "body": "Arondite ganó por AI de defensa en primera línea y Doubleword por cómputo eficiente de AI para el gobierno.",
-          "mini_headline": "Primeros contratos de AI soberana del UK",
+          "headline": "Amazon sigue contra Perplexity\npor su agente de compras iPhone",
+          "body": "Un juez archivó la parte del navegador de Perplexity, pero dejó avanzar el caso de Amazon sobre su agente de iPhone.",
+          "mini_headline": "Amazon v. Perplexity sigue adelante",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "(De izquierda a derecha) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, ministro de AI"
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "Un logotipo de Amazon en el edificio de la empresa en Schoenefeld, cerca de Berlín, Alemania, el 18 de marzo de 2022. (AP Photo/Michael Sohn, File)"
               },
               {
                 "t": "p",
-                "x": "El ministro de AI, Kanishka Narayan, anunció el 2 de diciembre los dos primeros adjudicatarios del Sovereign AI R&D Procurement Scheme, dotado con £180 million, que convierte al gobierno en cliente temprano de start-ups y SMEs de AI del UK. Las empresas conservan la propiedad intelectual que crean, y ambas adjudicatarias realizarán todo el desarrollo del proyecto en el UK."
+                "x": "Amazon puede seguir demandando a Perplexity por su asistente de compras con AI en iPhones y iPads, dictaminó el lunes un juez federal, al considerar que la minorista argumentó de forma plausible que los propios servidores del buscador AI-powered acceden a cuentas de clientes sin permiso."
               },
               {
                 "t": "p",
-                "x": "El proyecto de Arondite de £3.1 million, Sovereign Harness, amplía su plataforma de orquestación de misiones Cobalt, ya utilizada por la Royal Navy, la 16 Air Assault Brigade y la UK Commando Force, para que defensa pueda intercambiar modelos de AI de una amplia gama de proveedores sin sustituir los sistemas subyacentes."
+                "x": "La jueza de distrito de U.S. Maxine Chesney desestimó el resto de la reclamación de Amazon bajo la ley federal Computer Fraud and Abuse Act, incluida la parte relativa al navegador de escritorio de Perplexity, pero permitió que siguiera la reclamación sobre el iPhone, junto con la reclamación de Amazon por fraude informático en California y la de interferencia contractual."
               },
               {
                 "t": "p",
-                "x": "Doubleword ha obtenido un contrato de £2 million para dar al gobierno acceso, durante 18 meses, a modelos de AI open-weight líderes que funcionan sobre infraestructura soberana del UK, con el objetivo de reducir en un 50% el coste de cada unidad de producción de AI."
+                "x": "“Aunque, como señala Perplexity, Comet for iOS actúa a partir de las instrucciones del usuario, son los servidores de Perplexity —no el iPhone o el iPad del usuario— el punto de contacto directo con los servidores de Amazon”, escribió Chesney. El Ninth Circuit había revocado en agosto la medida cautelar que ella dictó en marzo."
               },
               {
                 "t": "p",
-                "x": "“La AI tiene que ser una herramienta al servicio de los británicos”, dijo Narayan. La próxima ronda se abrirá el 7 de diciembre."
+                "x": "Amazon afirma que Perplexity ha desactivado las funciones de agente de AI de Comet for iOS mientras el caso está pendiente. El fallo también levanta la suspensión de la fase de exhibición de pruebas (discovery)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Perplexity 상대\nAmazon iPhone건",
+          "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
+          "mini_headline": "Amazon v. Perplexity 소송 계속",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022년 3월 18일 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 Amazon 로고가 걸려 있다. (AP Photo/Michael Sohn, File)"
+              },
+              {
+                "t": "p",
+                "x": "연방 판사가 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속 진행해도 된다고 판결했다. AI-powered(AI 기반) 검색엔진인 Perplexity의 서버가 허가 없이 고객 계정에 접속한다는 Amazon의 주장이 성립한다고 봤다."
+              },
+              {
+                "t": "p",
+                "x": "U.S. 연방지방법원 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 근거한 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 살려 뒀다."
+              },
+              {
+                "t": "p",
+                "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 판결문에 적었다. Ninth Circuit 연방항소법원은 앞서 8월, Chesney 판사가 3월에 내린 예비적 금지명령을 뒤집은 바 있다."
+              },
+              {
+                "t": "p",
+                "x": "Amazon은 Perplexity가 소송 기간에 Comet for iOS의 AI 에이전트 기능을 꺼 두었다고 밝혔다. 이번 판결로 멈춰 있던 증거개시(discovery) 절차도 다시 열렸다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "iPhone巡るAmazon\n対Perplexity訴訟",
+          "body": "AmazonのPerplexity提訴、ブラウザ分は棄却されiPhone分は継続した。",
+          "mini_headline": "Amazon v. Perplexity訴訟が継続",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022年3月18日、ドイツ（Germany）・ベルリン（Berlin）近郊SchoenefeldにあるAmazonの建物に掲げられたAmazonのロゴ。（AP Photo/Michael Sohn, File）"
+              },
+              {
+                "t": "p",
+                "x": "連邦判事は月曜日、iPhonesとiPads向けのAIショッピングアシスタントを巡るAmazonのPerplexityに対する訴訟の継続を認める判断を示した。このAI-powered（AI搭載）検索エンジン自身のサーバーが許可なく顧客アカウントに入り込んでいるという同小売大手の主張に、根拠があるとした。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.連邦地裁のMaxine Chesney判事は、連邦コンピューター詐欺・不正利用防止法（Computer Fraud and Abuse Act）に基づくAmazonの請求のうち、Perplexityのデスクトップブラウザに関する部分を含む残りを退けた。一方でiPhoneに関する請求は、Amazonのカリフォルニア（California）州法上のコンピューター詐欺の請求、契約妨害（contract-interference）の請求とともに継続を認めた。"
+              },
+              {
+                "t": "p",
+                "x": "Chesney判事は「Perplexityが指摘するように、Comet for iOSはユーザーのプロンプトに応じて動作するが、Amazonのサーバーと直接接するのはユーザーのiPhoneやiPadではなく、Perplexityのサーバーである」と記した。第九巡回区控訴裁判所（Ninth Circuit）は8月、同判事が3月に出した仮差し止め命令を覆していた。"
+              },
+              {
+                "t": "p",
+                "x": "Amazonによると、Perplexityは訴訟係属中、Comet for iOSのAIエージェント機能を停止している。今回の判断で証拠開示（discovery）手続きの停止も解除された。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Amazon就iPhone\n诉Perplexity继续",
+          "body": "法官驳回Amazon对Perplexity桌面浏览器的诉求，iPhone代理部分继续。",
+          "mini_headline": "Amazon v. Perplexity案继续",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022年3月18日，德国（Germany）柏林（Berlin）附近Schoenefeld的Amazon大楼上的Amazon标志。（AP Photo/Michael Sohn, File）"
+              },
+              {
+                "t": "p",
+                "x": "一名联邦法官周一裁定，Amazon可继续就Perplexity在iPhones和iPads上的AI购物助手起诉对方，理由是这家零售商已证明，这款AI-powered（AI驱动）搜索引擎自身的服务器在未经许可的情况下进入客户账户。"
+              },
+              {
+                "t": "p",
+                "x": "U.S.联邦地区法官Maxine Chesney驳回了Amazon依据联邦《计算机欺诈和滥用法》（Computer Fraud and Abuse Act）提出的其余诉求，包括涉及Perplexity桌面浏览器的部分，但允许iPhone相关诉求继续，同时保留Amazon依据加州（California）法律提出的计算机欺诈诉求及干扰合同（contract-interference）诉求。"
+              },
+              {
+                "t": "p",
+                "x": "Chesney写道：“尽管正如Perplexity所指出的，Comet for iOS依据用户的提示行事，但与Amazon服务器直接接触的是Perplexity的服务器，而非用户的iPhone或iPad。”第九巡回上诉法院（Ninth Circuit）曾于8月推翻她3月发出的初步禁令。"
+              },
+              {
+                "t": "p",
+                "x": "Amazon称，案件审理期间Perplexity已关闭Comet for iOS中的AI代理功能。该裁决还解除了对证据开示（discovery）程序的中止。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "UK, £180m 소버린\nAI 사업 첫 계약",
-          "body": "첫 계약은 국방 AI의 Arondite, 정부 AI 연산의 Doubleword다.",
-          "mini_headline": "UK 첫 소버린 AI 계약",
+        "es": {
+          "headline": "Amazon sigue contra Perplexity\npor su agente de compras iPhone",
+          "body": "Un juez archivó la parte del navegador de Perplexity, pero dejó avanzar el caso de Amazon sobre su agente de iPhone.",
+          "mini_headline": "Amazon v. Perplexity sigue adelante",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "왼쪽부터 Will Blyth(Arondite), Meryem Arik(Doubleword), Kanishka Narayan AI 장관"
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "Un logotipo de Amazon en el edificio de la empresa en Schoenefeld, cerca de Berlín, Alemania, el 18 de marzo de 2022. (AP Photo/Michael Sohn, File)"
               },
               {
                 "t": "p",
-                "x": "Kanishka Narayan AI 장관은 12월 2일 £180 million 규모 Sovereign AI R&D Procurement Scheme의 첫 수혜 기업 두 곳을 발표했다. 정부가 UK AI 스타트업과 SMEs의 초기 고객이 되는 제도다. 기업은 자신이 만든 지적재산권을 보유하며, 두 기업 모두 프로젝트 개발 전부를 UK에서 진행한다."
+                "x": "Amazon puede seguir demandando a Perplexity por su asistente de compras con AI en iPhones y iPads, dictaminó el lunes un juez federal, al considerar que la minorista argumentó de forma plausible que los propios servidores del buscador AI-powered acceden a cuentas de clientes sin permiso."
               },
               {
                 "t": "p",
-                "x": "Arondite의 £3.1 million 프로젝트 Sovereign Harness는 이미 Royal Navy, 16 Air Assault Brigade, UK Commando Force가 쓰는 Cobalt 임무 오케스트레이션 플랫폼을 확장한다. 국방 분야가 하부 시스템을 바꾸지 않고도 다양한 공급업체의 AI 모델을 바꿔 끼울 수 있게 하려는 것이다."
+                "x": "La jueza de distrito de U.S. Maxine Chesney desestimó el resto de la reclamación de Amazon bajo la ley federal Computer Fraud and Abuse Act, incluida la parte relativa al navegador de escritorio de Perplexity, pero permitió que siguiera la reclamación sobre el iPhone, junto con la reclamación de Amazon por fraude informático en California y la de interferencia contractual."
               },
               {
                 "t": "p",
-                "x": "Doubleword는 £2 million 계약을 따내 18개월 동안 UK 소버린 인프라에서 구동되는 주요 open-weight AI 모델을 정부가 이용할 수 있게 한다. AI 출력 단위당 비용을 50% 줄이는 것이 목표다."
+                "x": "“Aunque, como señala Perplexity, Comet for iOS actúa a partir de las instrucciones del usuario, son los servidores de Perplexity —no el iPhone o el iPad del usuario— el punto de contacto directo con los servidores de Amazon”, escribió Chesney. El Ninth Circuit había revocado en agosto la medida cautelar que ella dictó en marzo."
               },
               {
                 "t": "p",
-                "x": "“AI는 영국 국민에게 봉사하는 도구가 돼야 한다”고 Narayan 장관은 말했다. 다음 라운드는 12월 7일에 열린다."
+                "x": "Amazon afirma que Perplexity ha desactivado las funciones de agente de AI de Comet for iOS mientras el caso está pendiente. El fallo también levanta la suspensión de la fase de exhibición de pruebas (discovery)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Perplexity 상대\nAmazon iPhone건",
+          "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
+          "mini_headline": "Amazon v. Perplexity 소송 계속",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022년 3월 18일, 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 걸린 Amazon 로고. (AP Photo/Michael Sohn, File)"
+              },
+              {
+                "t": "p",
+                "x": "연방 판사는 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속할 수 있다고 판결했다. 이 AI-powered(AI 기반) 검색엔진의 자체 서버가 허가 없이 고객 계정에 들어간다는 이 유통업체의 주장이 성립한다는 이유다."
+              },
+              {
+                "t": "p",
+                "x": "U.S. 연방지방법원의 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 따른 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. 다만 iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 유지했다."
+              },
+              {
+                "t": "p",
+                "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 썼다. 앞서 Ninth Circuit 연방항소법원은 8월, 그가 3월에 내린 예비적 금지명령을 뒤집었다."
+              },
+              {
+                "t": "p",
+                "x": "Amazon에 따르면 Perplexity는 소송이 진행되는 동안 Comet for iOS의 AI 에이전트 기능을 꺼 두었다. 이번 판결로 증거개시(discovery) 절차 정지도 풀렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "£180m 主権AI事業\nUKが初の契約授与",
-          "body": "初の契約は防衛AIのAronditeと政府AI計算のDoublewordが得た。",
-          "mini_headline": "UK初の主権AI契約",
+          "headline": "iPhone巡るAmazon\n対Perplexity訴訟",
+          "body": "AmazonのPerplexity提訴、ブラウザ分は棄却されiPhone分は継続した。",
+          "mini_headline": "Amazon v. Perplexity訴訟が継続",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "左から：Will Blyth（Arondite）、Meryem Arik（Doubleword）、Kanishka Narayan AI担当相"
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022年3月18日、ドイツ（Germany）・ベルリン（Berlin）近郊SchoenefeldにあるAmazonの建物に掲げられたAmazonのロゴ。（AP Photo/Michael Sohn, File）"
               },
               {
                 "t": "p",
-                "x": "Kanishka Narayan AI担当相は12月2日、£180 millionのSovereign AI R&D Procurement Schemeで最初の受注企業二社を発表した。政府がUKのAIスタートアップやSMEsの早期顧客となる制度だ。企業は自ら生み出した知的財産を保持し、二社ともプロジェクト開発のすべてをUK国内で行う。"
+                "x": "連邦判事は月曜日、iPhonesとiPads向けのAIショッピングアシスタントを巡るAmazonのPerplexityに対する訴訟の継続を認める判断を示した。このAI-powered（AI搭載）検索エンジン自身のサーバーが許可なく顧客アカウントに入り込んでいるという同小売大手の主張に、根拠があるとした。"
               },
               {
                 "t": "p",
-                "x": "Aronditeの£3.1 millionのプロジェクト「Sovereign Harness」は、すでにRoyal Navy、16 Air Assault Brigade、UK Commando Forceが使うミッション・オーケストレーション基盤Cobaltを拡張する。これにより防衛部門は、基盤システムを入れ替えずに幅広い供給業者のAIモデルを差し替えられるようになる。"
+                "x": "U.S.連邦地裁のMaxine Chesney判事は、連邦コンピューター詐欺・不正利用防止法（Computer Fraud and Abuse Act）に基づくAmazonの請求のうち、Perplexityのデスクトップブラウザに関する部分を含む残りを退けた。一方でiPhoneに関する請求は、Amazonのカリフォルニア（California）州法上のコンピューター詐欺の請求、契約妨害（contract-interference）の請求とともに継続を認めた。"
               },
               {
                 "t": "p",
-                "x": "Doublewordは£2 millionの契約を獲得し、18カ月にわたり、UKの主権インフラ上で動く主要なopen-weight AIモデルを政府が利用できるようにする。AI出力の単位あたりコストを50%削減することを目指す。"
+                "x": "Chesney判事は「Perplexityが指摘するように、Comet for iOSはユーザーのプロンプトに応じて動作するが、Amazonのサーバーと直接接するのはユーザーのiPhoneやiPadではなく、Perplexityのサーバーである」と記した。第九巡回区控訴裁判所（Ninth Circuit）は8月、同判事が3月に出した仮差し止め命令を覆していた。"
               },
               {
                 "t": "p",
-                "x": "「AIは英国の人々に奉仕する道具でなければならない」とNarayan氏は述べた。次のラウンドは12月7日に始まる。"
+                "x": "Amazonによると、Perplexityは訴訟係属中、Comet for iOSのAIエージェント機能を停止している。今回の判断で証拠開示（discovery）手続きの停止も解除された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK £180m 主权AI\n计划授出首批合同",
-          "body": "首批合同授予一线国防AI的Arondite和政府高效AI算力的Doubleword。",
-          "mini_headline": "UK首批主权AI合同",
+          "headline": "Amazon就iPhone\n诉Perplexity继续",
+          "body": "法官驳回Amazon对Perplexity桌面浏览器的诉求，iPhone代理部分继续。",
+          "mini_headline": "Amazon v. Perplexity案继续",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "左起：Will Blyth，Arondite；Meryem Arik，Doubleword；Kanishka Narayan，AI大臣"
+                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
+                "cap": "2022年3月18日，德国（Germany）柏林（Berlin）附近Schoenefeld的Amazon大楼上的Amazon标志。（AP Photo/Michael Sohn, File）"
               },
               {
                 "t": "p",
-                "x": "AI大臣Kanishka Narayan于12月2日公布了£180 million Sovereign AI R&D Procurement Scheme的首批两家获选企业。该计划让政府成为UK AI初创企业和SMEs的早期客户。企业保留其创造的知识产权，两家获选企业都将在UK完成全部项目开发。"
+                "x": "一名联邦法官周一裁定，Amazon可继续就Perplexity在iPhones和iPads上的AI购物助手起诉对方，理由是这家零售商已证明，这款AI-powered（AI驱动）搜索引擎自身的服务器在未经许可的情况下进入客户账户。"
               },
               {
                 "t": "p",
-                "x": "Arondite的£3.1 million项目Sovereign Harness将扩展其Cobalt任务编排平台。该平台已被Royal Navy、16 Air Assault Brigade和UK Commando Force使用，扩展后国防部门无需更换底层系统，即可接入或替换来自众多供应商的AI模型。"
+                "x": "U.S.联邦地区法官Maxine Chesney驳回了Amazon依据联邦《计算机欺诈和滥用法》（Computer Fraud and Abuse Act）提出的其余诉求，包括涉及Perplexity桌面浏览器的部分，但允许iPhone相关诉求继续，同时保留Amazon依据加州（California）法律提出的计算机欺诈诉求及干扰合同（contract-interference）诉求。"
               },
               {
                 "t": "p",
-                "x": "Doubleword赢得一份£2 million合同，将在18个月内让政府使用运行在UK主权基础设施上的领先open-weight AI模型，目标是将每单位AI产出的成本降低50%。"
+                "x": "Chesney写道：“尽管正如Perplexity所指出的，Comet for iOS依据用户的提示行事，但与Amazon服务器直接接触的是Perplexity的服务器，而非用户的iPhone或iPad。”第九巡回上诉法院（Ninth Circuit）曾于8月推翻她3月发出的初步禁令。"
               },
               {
                 "t": "p",
-                "x": "“AI需要成为服务英国民众的工具，”Narayan表示。下一轮将于12月7日开放。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "UK da los primeros contratos de\nsu plan de AI soberana de £180m",
-          "body": "Arondite ganó por AI de defensa en primera línea y Doubleword por cómputo eficiente de AI para el gobierno.",
-          "mini_headline": "Primeros contratos de AI soberana del UK",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.publishing.service.gov.uk/media/6b0eebf138738ae113e040f6/s960_KO2_0492.JPG",
-                "cap": "(De izquierda a derecha) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, ministro de AI"
-              },
-              {
-                "t": "p",
-                "x": "El ministro de AI, Kanishka Narayan, anunció el 2 de diciembre los dos primeros adjudicatarios del Sovereign AI R&D Procurement Scheme, dotado con £180 million, que convierte al gobierno en cliente temprano de start-ups y SMEs de AI del UK. Las empresas conservan la propiedad intelectual que crean, y ambas adjudicatarias realizarán todo el desarrollo del proyecto en el UK."
-              },
-              {
-                "t": "p",
-                "x": "El proyecto de Arondite de £3.1 million, Sovereign Harness, amplía su plataforma de orquestación de misiones Cobalt, ya utilizada por la Royal Navy, la 16 Air Assault Brigade y la UK Commando Force, para que defensa pueda intercambiar modelos de AI de una amplia gama de proveedores sin sustituir los sistemas subyacentes."
-              },
-              {
-                "t": "p",
-                "x": "Doubleword ha obtenido un contrato de £2 million para dar al gobierno acceso, durante 18 meses, a modelos de AI open-weight líderes que funcionan sobre infraestructura soberana del UK, con el objetivo de reducir en un 50% el coste de cada unidad de producción de AI."
-              },
-              {
-                "t": "p",
-                "x": "“La AI tiene que ser una herramienta al servicio de los británicos”, dijo Narayan. La próxima ronda se abrirá el 7 de diciembre."
+                "x": "Amazon称，案件审理期间Perplexity已关闭Comet for iOS中的AI代理功能。该裁决还解除了对证据开示（discovery）程序的中止。"
               }
             ]
           }
@@ -1281,15 +1601,15 @@
       }
     },
     {
-      "id": "doj-nvidia-smuggling-subpoenas",
-      "source_lang": "en",
+      "id": "politics-ulsan-deepfake-candidate-fine",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
-      "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
-      "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+      "headline": "딥페이크 표지 영상 유포\n입후보 예정자 벌금형",
+      "body": "울산지법이 AI 표시 없이 딥페이크를 퍼뜨린 입후보 예정자에게 벌금형을 선고했다.",
+      "mini_headline": "딥페이크 유포 벌금형",
       "tool": "Politics",
-      "source": "The Detroit News (Reuters)",
-      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203048600057",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
@@ -1297,345 +1617,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-            "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+            "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+            "cap": "울산지법 [연합뉴스 자료사진]"
           },
           {
             "t": "p",
-            "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 받으려 Nvidia에 소환장을 보냈다고 사안을 잘 아는 인물이 Reuters에 말했다. 첨단 컴퓨터 칩의 중국 밀수 가능성을 두고 감시를 한층 강화한 셈이다."
+            "x": "올해 6·3 지방선거를 앞두고 인공지능(AI) 딥페이크 기술로 자신이 유명 해외 시사주간지 표지 인물로 선정된 것처럼 영상을 제작해 유포한 입후보 예정자에게 벌금형이 선고됐다. 울산지법 형사12부(이영제 부장판사)는 공직선거법 위반 혐의로 재판에 넘겨진 A씨에게 벌금 200만원을 선고했다."
           },
           {
             "t": "p",
-            "x": "이 인물에 따르면 Nvidia는 수사 초점이 아니다. 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소하는 데 도움을 줄 증인으로 Nvidia를 본다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+            "x": "울산 모 구청장 선거 입후보 예정자였던 A씨는 올해 1월 휴대전화 앱으로 미국 유명 주간지 표지에 자기 얼굴을 합성하고 '세계를 주목시킨 울산의 리더'라는 문구를 써넣었다. 딥페이크 영상물은 '인공지능 기술 등을 이용해 만든 가상의 정보'라는 문구를 상시 표기해야 하는데도, A씨는 아무 표시 없이 SNS에 열흘가량 영상을 게시했다."
           },
           {
             "t": "p",
-            "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+            "x": "선관위는 올해 2월 A씨를 경찰에 고발했는데, 딥페이크 허위사실 공표 가중 처벌 규정이 2023년 12월 28일 신설된 후 첫 고발 사례였다. 선관위는 과태료 500만원도 부과했다."
           },
           {
             "t": "p",
-            "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품 전용 의혹과 Singapore-based 클라우드 기업 Megaspeed 수사를 두고 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어 계약을 $13.3 billion 규모로 기록했다."
-          },
-          {
-            "t": "p",
-            "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔다. 그래도 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식으로 이 프로세서를 쓸 수 있었다."
+            "x": "재판부는 \"딥페이크 영상은 유권자가 그 진위를 판별하기 매우 어렵고 ... 선거 결과에 치명적 왜곡을 초래할 수 있다\"고 양형 이유를 밝혔다. 다만 A씨가 직후 선거 출마를 포기한 점은 참작했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "DOJ subpoenas Nvidia as witness\nin AI chip smuggling probes",
-          "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
-          "mini_headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
+        "ko": {
+          "headline": "딥페이크 표지 영상 유포\n입후보 예정자 벌금형",
+          "body": "울산지법이 AI 표시 없이 딥페이크를 퍼뜨린 입후보 예정자에게 벌금형을 선고했다.",
+          "mini_headline": "딥페이크 유포 벌금형",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "A man visits the exhibition hall at the Nvidia’s GTC conference in Washington, D.C., on Wednesday, Dec. 2, 2026. Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "울산지법 [연합뉴스 자료사진]"
               },
               {
                 "t": "p",
-                "x": "U.S. authorities sent subpoenas to Nvidia for help in ongoing criminal investigations, ramping up scrutiny of potential smuggling of advanced computer chips to China, a person familiar with the matter told Reuters."
+                "x": "올해 6·3 지방선거를 앞두고 인공지능(AI) 딥페이크 기술로 자신이 유명 해외 시사주간지 표지 인물로 선정된 것처럼 영상을 제작해 유포한 입후보 예정자에게 벌금형이 선고됐다. 울산지법 형사12부(이영제 부장판사)는 공직선거법 위반 혐의로 재판에 넘겨진 A씨에게 벌금 200만원을 선고했다."
               },
               {
                 "t": "p",
-                "x": "Nvidia is not the focus of those probes and instead, prosecutors are treating it as a witness to help investigate and potentially charge alleged criminal violations of U.S. export control laws, the person said. \"We cooperate with all government requests for information,\" Nvidia said in a statement."
+                "x": "울산 모 구청장 선거 입후보 예정자였던 A씨는 올해 1월 휴대전화 앱으로 미국 유명 주간지 표지에 자기 얼굴을 합성하고 '세계를 주목시킨 울산의 리더'라는 문구를 써넣었다. 딥페이크 영상물은 '인공지능 기술 등을 이용해 만든 가상의 정보'라는 문구를 상시 표기해야 하는데도, A씨는 아무 표시 없이 SNS에 열흘가량 영상을 게시했다."
               },
               {
                 "t": "p",
-                "x": "Attorney General Todd Blanche described Nvidia in a Fox News interview as a \"good corporate citizen. They're complying and they're cooperative, and they're not a target of an investigation.\""
+                "x": "선관위는 올해 2월 A씨를 경찰에 고발했는데, 딥페이크 허위사실 공표 가중 처벌 규정이 2023년 12월 28일 신설된 후 첫 고발 사례였다. 선관위는 과태료 500만원도 부과했다."
               },
               {
                 "t": "p",
-                "x": "Bloomberg News, which first reported the development, said prosecutors sought information from Nvidia in relation to the alleged diversion of Super Micro Computer products and a probe of Singapore-based cloud company Megaspeed. Megaspeed, an Nvidia cloud partner, recorded $13.3 billion in contracts for the chipmaker's AI hardware subject to U.S. export controls on China, Reuters reported."
-              },
-              {
-                "t": "p",
-                "x": "While U.S. export controls largely barred direct sales of Nvidia's most advanced processors to China, Chinese firms could until recently access them through overseas data centers and cloud-computing arrangements that were not fully covered by earlier rules."
+                "x": "재판부는 \"딥페이크 영상은 유권자가 그 진위를 판별하기 매우 어렵고 ... 선거 결과에 치명적 왜곡을 초래할 수 있다\"고 양형 이유를 밝혔다. 다만 A씨가 직후 선거 출마를 포기한 점은 참작했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
-          "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
-          "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+        "en": {
+          "headline": "Would-be candidate fined over\ndeepfake magazine-cover video",
+          "body": "The Ulsan District Court fined a would-be candidate who spread a deepfake without an AI label.",
+          "mini_headline": "Fine for spreading deepfake",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "Ulsan District Court [Yonhap News file photo]"
               },
               {
                 "t": "p",
-                "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 받으려 Nvidia에 소환장을 보냈다고 사안을 잘 아는 인물이 Reuters에 말했다. 첨단 컴퓨터 칩의 중국 밀수 가능성을 두고 감시를 한층 강화한 셈이다."
+                "x": "A would-be candidate who, ahead of this year's June 3 local elections, used artificial intelligence (AI) deepfake technology to make and spread a video presenting themselves as the cover figure of a famous foreign current-affairs weekly has been fined. Criminal Division 12 of the Ulsan District Court (presiding judge Lee Young-je) sentenced A, who was indicted for violating the Public Official Election Act, to a fine of 200만원."
               },
               {
                 "t": "p",
-                "x": "이 인물에 따르면 Nvidia는 수사 초점이 아니다. 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소하는 데 도움을 줄 증인으로 Nvidia를 본다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+                "x": "A, then a prospective candidate for head of a district office in Ulsan, used a mobile phone app in January this year to put A's own face on the cover of a famous American weekly and add the phrase 'Ulsan's leader who caught the world's attention.' Although deepfake videos must always carry the phrase 'virtual information created using artificial intelligence technology, etc.,' A posted the video on SNS for about ten days without any label."
               },
               {
                 "t": "p",
-                "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+                "x": "The election commission reported A to the police in February this year, the first such complaint since a provision imposing heavier penalties for publishing false information via deepfakes was introduced on December 28, 2023. The commission also imposed an administrative fine of 500만원."
               },
               {
                 "t": "p",
-                "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품 전용 의혹과 Singapore-based 클라우드 기업 Megaspeed 수사를 두고 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어 계약을 $13.3 billion 규모로 기록했다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔다. 그래도 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식으로 이 프로세서를 쓸 수 있었다."
+                "x": "Explaining the sentence, the court said \"deepfake videos are very difficult for voters to judge as true or false ... and can cause fatal distortion of election results.\" It did, however, take into account that A gave up running in the election shortly afterward."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DOJ、Nvidiaに召喚状\nAIチップ密輸の証人",
-          "body": "Reutersによると、US検察はAIチップ密輸捜査でNvidiaを証人として召喚した。",
-          "mini_headline": "DOJ、Nvidiaに召喚状\nチップ密輸捜査で",
+          "headline": "ディープフェイク表紙動画\n立候補予定者に罰金刑",
+          "body": "蔚山地裁は、AI表示なしでディープフェイクを広めた立候補予定者に罰金刑を言い渡した。",
+          "mini_headline": "ディープフェイク拡散で罰金刑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026年12月2日水曜日、Washington, D.C.で開かれたNvidiaのGTCカンファレンスの展示ホールを訪れる男性。Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "蔚山地裁［聯合ニュース資料写真］"
               },
               {
                 "t": "p",
-                "x": "U.S.当局は、進行中の刑事捜査への協力を求めてNvidiaに召喚状を送り、先端コンピューターチップが中国へ密輸された可能性への監視を強めている。事情に詳しい関係者がReutersに語った。"
+                "x": "今年の6・3地方選挙を前に、人工知能（AI）のディープフェイク技術を使い、自身が有名な海外時事週刊誌の表紙人物に選ばれたかのような動画を作成・拡散した立候補予定者に罰金刑が言い渡された。蔚山地裁刑事12部（イ・ヨンジェ裁判長）は、公職選挙法違反の罪で起訴されたA氏に罰金 200만원 を言い渡した。"
               },
               {
                 "t": "p",
-                "x": "関係者によると、Nvidiaは捜査の焦点ではなく、検察はU.S.輸出管理法違反の疑いを捜査し、起訴につなげるための証人として同社を扱っている。Nvidiaは声明で\"政府からのあらゆる情報提供要請に協力している\"と述べた。"
+                "x": "蔚山のある区長選挙の立候補予定者だったA氏は今年1月、スマートフォンのアプリで米国の有名週刊誌の表紙に自分の顔を合成し、「世界を注目させた蔚山のリーダー」という文言を書き入れた。ディープフェイク動画には「人工知能技術などを用いて作成された仮想の情報」という文言を常時表示しなければならないにもかかわらず、A氏は何の表示もないままSNSに十日ほど動画を掲載した。"
               },
               {
                 "t": "p",
-                "x": "Todd Blanche司法長官はFox Newsのインタビューで、Nvidiaを\"良き企業市民だ。彼らは要請に従い、協力的で、捜査の標的ではない\"と評した。"
+                "x": "選挙管理委員会は今年2月にA氏を警察に告発したが、これはディープフェイクによる虚偽事実公表の加重処罰規定が2023年12月28日に新設されて以降、初の告発事例だった。選管は過料 500만원 も科した。"
               },
               {
                 "t": "p",
-                "x": "この動きを最初に報じたBloomberg Newsによると、検察はSuper Micro Computer製品の不正転用疑惑と、Singapore-basedのクラウド企業Megaspeedへの捜査に関連してNvidiaに情報を求めた。Reutersの報道では、NvidiaのクラウドパートナーであるMegaspeedは、対中U.S.輸出規制の対象となる同社AIハードウェアについて$13.3 billionの契約を計上していた。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.の輸出規制はNvidiaの最先端プロセッサーの中国への直接販売をおおむね禁じていたが、中国企業は最近まで、以前の規則では十分にカバーされていなかった海外のデータセンターやクラウドコンピューティングの仕組みを通じてそれらを利用できた。"
+                "x": "裁判部は「ディープフェイク動画は有権者がその真偽を見分けるのが非常に難しく ... 選挙結果に致命的な歪みをもたらしかねない」と量刑理由を述べた。ただし、A氏がその直後に出馬を断念した点は考慮した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DOJ传唤Nvidia\n作AI芯片走私案证人",
-          "body": "据Reuters援引知情人士报道，US检方在中国AI芯片走私调查中传唤Nvidia作证。",
-          "mini_headline": "DOJ传唤Nvidia\n涉芯片走私调查",
+          "headline": "散布深度伪造封面视频\n准候选人被判罚金",
+          "body": "蔚山地方法院对未标注AI而散布深度伪造内容的准候选人判处罚金。",
+          "mini_headline": "散布深度伪造被判罚金",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026年12月2日（周三），一名男子在Washington, D.C.举行的Nvidia GTC大会上参观展厅。Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "蔚山地方法院［韩联社资料图片］"
               },
               {
                 "t": "p",
-                "x": "一位知情人士告诉Reuters，U.S.当局已向Nvidia发出传票，要求其协助正在进行的刑事调查，加强了对先进计算机芯片可能被走私至中国的审查。"
+                "x": "今年6·3地方选举前夕，一名准候选人利用人工智能（AI）深度伪造技术制作并散布视频，使自己看似被选为某知名海外时事周刊的封面人物，被判处罚金。蔚山地方法院刑事12部（审判长이영제）以违反《公职选举法》罪，对被起诉的A某判处罚金 200만원。"
               },
               {
                 "t": "p",
-                "x": "该人士说，Nvidia并非这些调查的重点，检方而是将其视为证人，以协助调查并可能起诉涉嫌违反U.S.出口管制法的犯罪行为。Nvidia在声明中表示：\"我们配合政府的所有信息请求。\""
+                "x": "A某曾是蔚山某区厅长选举的准候选人，今年1月用手机应用将自己的脸合成到美国某知名周刊封面上，并写上“令世界瞩目的蔚山领袖”字样。按规定，深度伪造视频须始终标注“利用人工智能技术等制作的虚拟信息”字样，但A某未作任何标注，在SNS上发布该视频约十天。"
               },
               {
                 "t": "p",
-                "x": "司法部长Todd Blanche在接受Fox News采访时称Nvidia是\"良好的企业公民。他们在遵守规定，也很配合，他们不是调查对象。\""
+                "x": "选举管理委员会于今年2月向警方举报A某，这是2023年12月28日新设深度伪造发布虚假事实加重处罚规定后的首起举报案例。选管委还对其处以 500만원 罚款。"
               },
               {
                 "t": "p",
-                "x": "率先报道此事的Bloomberg News称，检方就涉嫌转移Super Micro Computer产品一事以及对Singapore-based云计算公司Megaspeed的调查，向Nvidia索取信息。据Reuters报道，Nvidia云合作伙伴Megaspeed就这家芯片制造商受U.S.对华出口管制的AI硬件签下了$13.3 billion的合同。"
-              },
-              {
-                "t": "p",
-                "x": "虽然U.S.出口管制在很大程度上禁止向中国直接销售Nvidia最先进的处理器，但直到最近，中国企业仍可通过此前规则未完全覆盖的海外数据中心和云计算安排使用这些处理器。"
+                "x": "法院在说明量刑理由时表示：“深度伪造视频让选民极难辨别真伪 ... 可能导致选举结果遭到致命扭曲。”不过，法院也考虑了A某随即放弃参选这一情节。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DOJ cita a Nvidia como testigo\npor contrabando de chips de AI",
-          "body": "Fiscales de US citaron a Nvidia como testigo en casos de contrabando de chips de AI a China, según Reuters.",
-          "mini_headline": "El DOJ cita a Nvidia\npor contrabando de chips",
+          "headline": "Multan a aspirante por difundir\nun video deepfake de portada",
+          "body": "El Tribunal de Distrito de Ulsan multó a un aspirante a candidato que difundió un deepfake sin la etiqueta de AI.",
+          "mini_headline": "Multa por difundir un deepfake",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "Un hombre visita la sala de exposiciones de la conferencia GTC de Nvidia en Washington, D.C., el miércoles 2 de diciembre de 2026. Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "Tribunal de Distrito de Ulsan [Foto de archivo de Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "Las autoridades de U.S. enviaron citaciones a Nvidia para que colabore en investigaciones penales en curso, lo que intensifica el escrutinio sobre el posible contrabando de chips informáticos avanzados a China, dijo a Reuters una persona familiarizada con el asunto."
+                "x": "Un aspirante a candidato que, antes de las elecciones locales del 3 de junio (6·3) de este año, creó y difundió con tecnología deepfake de inteligencia artificial (AI) un video en el que aparecía como si hubiera sido elegido figura de portada de un conocido semanario internacional de actualidad ha sido condenado a una multa. La Sala Penal 12 del Tribunal de Distrito de Ulsan (presidida por el juez Lee Young-je) impuso una multa de 200만원 a A, procesado por infringir la Ley de Elecciones de Cargos Públicos."
               },
               {
                 "t": "p",
-                "x": "Nvidia no es el foco de esas investigaciones; los fiscales la tratan como testigo para ayudar a investigar y, posiblemente, imputar presuntas violaciones penales de las leyes de control de exportaciones de U.S., según esa persona. \"Cooperamos con todas las solicitudes de información del gobierno\", dijo Nvidia en un comunicado."
+                "x": "A, que aspiraba a la jefatura de un distrito de Ulsan, usó en enero de este año una aplicación del teléfono móvil para colocar su propio rostro en la portada de un conocido semanario estadounidense y añadir la frase 'el líder de Ulsan que atrajo la atención del mundo'. Aunque los videos deepfake deben llevar siempre la leyenda 'información virtual creada mediante tecnología de inteligencia artificial, etc.', A publicó el video en SNS durante unos diez días sin ninguna indicación."
               },
               {
                 "t": "p",
-                "x": "El fiscal general Todd Blanche describió a Nvidia en una entrevista con Fox News como un \"buen ciudadano corporativo. Están cumpliendo y cooperando, y no son objetivo de una investigación\"."
+                "x": "La comisión electoral denunció a A ante la policía en febrero de este año, el primer caso de denuncia desde que el 28 de diciembre de 2023 se creó la norma que agrava las penas por difundir hechos falsos mediante deepfakes. La comisión también le impuso una sanción administrativa de 500만원."
               },
               {
                 "t": "p",
-                "x": "Bloomberg News, que informó primero de la noticia, dijo que los fiscales pidieron información a Nvidia en relación con el presunto desvío de productos de Super Micro Computer y una investigación sobre Megaspeed, empresa de nube Singapore-based. Megaspeed, socio de nube de Nvidia, registró $13.3 billion en contratos por hardware de AI del fabricante de chips sujeto a los controles de exportación de U.S. sobre China, informó Reuters."
-              },
-              {
-                "t": "p",
-                "x": "Aunque los controles de exportación de U.S. impedían en gran medida la venta directa de los procesadores más avanzados de Nvidia a China, las empresas chinas podían hasta hace poco acceder a ellos mediante centros de datos en el extranjero y acuerdos de computación en la nube que las normas anteriores no cubrían por completo."
+                "x": "El tribunal explicó su sentencia señalando que \"los videos deepfake hacen muy difícil que los votantes distingan su veracidad ... y pueden causar una distorsión fatal en los resultados electorales\". No obstante, tuvo en cuenta que A renunció a presentarse a las elecciones poco después."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "DOJ, Nvidia 소환\nAI 칩 밀수 수사 증인",
-          "body": "Reuters에 따르면 US 검찰이 Nvidia를 AI 칩 밀수 증인으로 소환했다.",
-          "mini_headline": "DOJ, Nvidia 소환\n칩 밀수 수사",
+        "en": {
+          "headline": "Would-be candidate fined over\ndeepfake magazine-cover video",
+          "body": "The Ulsan District Court fined a would-be candidate who spread a deepfake without an AI label.",
+          "mini_headline": "Fine for spreading deepfake",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026년 12월 2일 수요일, Washington, D.C.에서 열린 Nvidia GTC 콘퍼런스 전시장을 한 남성이 둘러보고 있다. Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "Ulsan District Court [Yonhap News file photo]"
               },
               {
                 "t": "p",
-                "x": "U.S. 당국이 진행 중인 형사 수사에 협조를 구하려 Nvidia에 소환장을 보내며 첨단 컴퓨터 칩의 중국 밀수 가능성에 대한 감시를 강화했다고 사안을 잘 아는 인물이 Reuters에 말했다."
+                "x": "A would-be candidate who, ahead of this year's June 3 local elections, used artificial intelligence (AI) deepfake technology to make and spread a video presenting themselves as the cover figure of a famous foreign current-affairs weekly has been fined. Criminal Division 12 of the Ulsan District Court (presiding judge Lee Young-je) sentenced A, who was indicted for violating the Public Official Election Act, to a fine of 200만원."
               },
               {
                 "t": "p",
-                "x": "이 인물에 따르면 Nvidia는 수사의 초점이 아니며, 검찰은 U.S. 수출통제법 위반 혐의를 조사하고 기소할 수 있도록 돕는 증인으로 Nvidia를 대하고 있다. Nvidia는 성명에서 \"정부의 모든 정보 요청에 협조한다\"고 밝혔다."
+                "x": "A, then a prospective candidate for head of a district office in Ulsan, used a mobile phone app in January this year to put A's own face on the cover of a famous American weekly and add the phrase 'Ulsan's leader who caught the world's attention.' Although deepfake videos must always carry the phrase 'virtual information created using artificial intelligence technology, etc.,' A posted the video on SNS for about ten days without any label."
               },
               {
                 "t": "p",
-                "x": "Todd Blanche 법무장관은 Fox News 인터뷰에서 Nvidia를 두고 \"모범적인 기업 시민이다. 그들은 요구에 따르고 협조하고 있으며, 수사 대상이 아니다\"라고 말했다."
+                "x": "The election commission reported A to the police in February this year, the first such complaint since a provision imposing heavier penalties for publishing false information via deepfakes was introduced on December 28, 2023. The commission also imposed an administrative fine of 500만원."
               },
               {
                 "t": "p",
-                "x": "이 소식을 처음 보도한 Bloomberg News는 검찰이 Super Micro Computer 제품의 전용 의혹, 그리고 Singapore-based 클라우드 기업 Megaspeed에 대한 수사와 관련해 Nvidia에 정보를 요청했다고 전했다. Reuters 보도에 따르면 Nvidia 클라우드 파트너인 Megaspeed는 대중국 U.S. 수출통제 대상인 이 칩 제조사의 AI 하드웨어에 대해 $13.3 billion 규모의 계약을 기록했다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 수출통제로 Nvidia 최첨단 프로세서의 중국 직접 판매는 대부분 막혔지만, 중국 기업들은 최근까지 이전 규정이 온전히 다루지 못한 해외 데이터센터와 클라우드 컴퓨팅 방식을 통해 이 프로세서를 이용할 수 있었다."
+                "x": "Explaining the sentence, the court said \"deepfake videos are very difficult for voters to judge as true or false ... and can cause fatal distortion of election results.\" It did, however, take into account that A gave up running in the election shortly afterward."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DOJ、Nvidiaに召喚状\nAIチップ密輸の証人",
-          "body": "Reutersによると、US検察はAIチップ密輸捜査でNvidiaを証人として召喚した。",
-          "mini_headline": "DOJ、Nvidiaに召喚状\nチップ密輸捜査で",
+          "headline": "ディープフェイク表紙動画\n立候補予定者に罰金刑",
+          "body": "蔚山地裁は、AI表示なしでディープフェイクを広めた立候補予定者に罰金刑を言い渡した。",
+          "mini_headline": "ディープフェイク拡散で罰金刑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026年12月2日水曜日、Washington, D.C.で開かれたNvidiaのGTCカンファレンスの展示ホールを訪れる男性。Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "蔚山地裁［聯合ニュース資料写真］"
               },
               {
                 "t": "p",
-                "x": "U.S.当局は、進行中の刑事捜査への協力を求めてNvidiaに召喚状を送り、先端コンピューターチップが中国へ密輸された可能性への監視を強めている。事情に詳しい関係者がReutersに語った。"
+                "x": "今年の6・3地方選挙を前に、人工知能（AI）のディープフェイク技術を使い、自身が有名な海外時事週刊誌の表紙人物に選ばれたかのような動画を作成・拡散した立候補予定者に罰金刑が言い渡された。蔚山地裁刑事12部（イ・ヨンジェ裁判長）は、公職選挙法違反の罪で起訴されたA氏に罰金 200만원 を言い渡した。"
               },
               {
                 "t": "p",
-                "x": "関係者によると、Nvidiaは捜査の焦点ではなく、検察はU.S.輸出管理法違反の疑いを捜査し、起訴につなげるための証人として同社を扱っている。Nvidiaは声明で\"政府からのあらゆる情報提供要請に協力している\"と述べた。"
+                "x": "蔚山のある区長選挙の立候補予定者だったA氏は今年1月、スマートフォンのアプリで米国の有名週刊誌の表紙に自分の顔を合成し、「世界を注目させた蔚山のリーダー」という文言を書き入れた。ディープフェイク動画には「人工知能技術などを用いて作成された仮想の情報」という文言を常時表示しなければならないにもかかわらず、A氏は何の表示もないままSNSに十日ほど動画を掲載した。"
               },
               {
                 "t": "p",
-                "x": "Todd Blanche司法長官はFox Newsのインタビューで、Nvidiaを\"良き企業市民だ。彼らは要請に従い、協力的で、捜査の標的ではない\"と評した。"
+                "x": "選挙管理委員会は今年2月にA氏を警察に告発したが、これはディープフェイクによる虚偽事実公表の加重処罰規定が2023年12月28日に新設されて以降、初の告発事例だった。選管は過料 500만원 も科した。"
               },
               {
                 "t": "p",
-                "x": "この動きを最初に報じたBloomberg Newsによると、検察はSuper Micro Computer製品の不正転用疑惑と、Singapore-basedのクラウド企業Megaspeedへの捜査に関連してNvidiaに情報を求めた。Reutersの報道では、NvidiaのクラウドパートナーであるMegaspeedは、対中U.S.輸出規制の対象となる同社AIハードウェアについて$13.3 billionの契約を計上していた。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.の輸出規制はNvidiaの最先端プロセッサーの中国への直接販売をおおむね禁じていたが、中国企業は最近まで、以前の規則では十分にカバーされていなかった海外のデータセンターやクラウドコンピューティングの仕組みを通じてそれらを利用できた。"
+                "x": "裁判部は「ディープフェイク動画は有権者がその真偽を見分けるのが非常に難しく ... 選挙結果に致命的な歪みをもたらしかねない」と量刑理由を述べた。ただし、A氏がその直後に出馬を断念した点は考慮した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DOJ传唤Nvidia\n作AI芯片走私案证人",
-          "body": "据Reuters援引知情人士报道，US检方在中国AI芯片走私调查中传唤Nvidia作证。",
-          "mini_headline": "DOJ传唤Nvidia\n涉芯片走私调查",
+          "headline": "散布深度伪造封面视频\n准候选人被判罚金",
+          "body": "蔚山地方法院对未标注AI而散布深度伪造内容的准候选人判处罚金。",
+          "mini_headline": "散布深度伪造被判罚金",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "2026年12月2日（周三），一名男子在Washington, D.C.举行的Nvidia GTC大会上参观展厅。Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "蔚山地方法院［韩联社资料图片］"
               },
               {
                 "t": "p",
-                "x": "一位知情人士告诉Reuters，U.S.当局已向Nvidia发出传票，要求其协助正在进行的刑事调查，加强了对先进计算机芯片可能被走私至中国的审查。"
+                "x": "今年6·3地方选举前夕，一名准候选人利用人工智能（AI）深度伪造技术制作并散布视频，使自己看似被选为某知名海外时事周刊的封面人物，被判处罚金。蔚山地方法院刑事12部（审判长이영제）以违反《公职选举法》罪，对被起诉的A某判处罚金 200만원。"
               },
               {
                 "t": "p",
-                "x": "该人士说，Nvidia并非这些调查的重点，检方而是将其视为证人，以协助调查并可能起诉涉嫌违反U.S.出口管制法的犯罪行为。Nvidia在声明中表示：\"我们配合政府的所有信息请求。\""
+                "x": "A某曾是蔚山某区厅长选举的准候选人，今年1月用手机应用将自己的脸合成到美国某知名周刊封面上，并写上“令世界瞩目的蔚山领袖”字样。按规定，深度伪造视频须始终标注“利用人工智能技术等制作的虚拟信息”字样，但A某未作任何标注，在SNS上发布该视频约十天。"
               },
               {
                 "t": "p",
-                "x": "司法部长Todd Blanche在接受Fox News采访时称Nvidia是\"良好的企业公民。他们在遵守规定，也很配合，他们不是调查对象。\""
+                "x": "选举管理委员会于今年2月向警方举报A某，这是2023年12月28日新设深度伪造发布虚假事实加重处罚规定后的首起举报案例。选管委还对其处以 500만원 罚款。"
               },
               {
                 "t": "p",
-                "x": "率先报道此事的Bloomberg News称，检方就涉嫌转移Super Micro Computer产品一事以及对Singapore-based云计算公司Megaspeed的调查，向Nvidia索取信息。据Reuters报道，Nvidia云合作伙伴Megaspeed就这家芯片制造商受U.S.对华出口管制的AI硬件签下了$13.3 billion的合同。"
-              },
-              {
-                "t": "p",
-                "x": "虽然U.S.出口管制在很大程度上禁止向中国直接销售Nvidia最先进的处理器，但直到最近，中国企业仍可通过此前规则未完全覆盖的海外数据中心和云计算安排使用这些处理器。"
+                "x": "法院在说明量刑理由时表示：“深度伪造视频让选民极难辨别真伪 ... 可能导致选举结果遭到致命扭曲。”不过，法院也考虑了A某随即放弃参选这一情节。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DOJ cita a Nvidia como testigo\npor contrabando de chips de AI",
-          "body": "Fiscales de US citaron a Nvidia como testigo en casos de contrabando de chips de AI a China, según Reuters.",
-          "mini_headline": "El DOJ cita a Nvidia\npor contrabando de chips",
+          "headline": "Multan a aspirante por difundir\nun video deepfake de portada",
+          "body": "El Tribunal de Distrito de Ulsan multó a un aspirante a candidato que difundió un deepfake sin la etiqueta de AI.",
+          "mini_headline": "Multa por difundir un deepfake",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-                "cap": "Un hombre visita la sala de exposiciones de la conferencia GTC de Nvidia en Washington, D.C., el miércoles 2 de diciembre de 2026. Evelyn Hockstein, REUTERS"
+                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
+                "cap": "Tribunal de Distrito de Ulsan [Foto de archivo de Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "Las autoridades de U.S. enviaron citaciones a Nvidia para que colabore en investigaciones penales en curso, lo que intensifica el escrutinio sobre el posible contrabando de chips informáticos avanzados a China, dijo a Reuters una persona familiarizada con el asunto."
+                "x": "Un aspirante a candidato que, antes de las elecciones locales del 3 de junio (6·3) de este año, creó y difundió con tecnología deepfake de inteligencia artificial (AI) un video en el que aparecía como si hubiera sido elegido figura de portada de un conocido semanario internacional de actualidad ha sido condenado a una multa. La Sala Penal 12 del Tribunal de Distrito de Ulsan (presidida por el juez Lee Young-je) impuso una multa de 200만원 a A, procesado por infringir la Ley de Elecciones de Cargos Públicos."
               },
               {
                 "t": "p",
-                "x": "Nvidia no es el foco de esas investigaciones; los fiscales la tratan como testigo para ayudar a investigar y, posiblemente, imputar presuntas violaciones penales de las leyes de control de exportaciones de U.S., según esa persona. \"Cooperamos con todas las solicitudes de información del gobierno\", dijo Nvidia en un comunicado."
+                "x": "A, que aspiraba a la jefatura de un distrito de Ulsan, usó en enero de este año una aplicación del teléfono móvil para colocar su propio rostro en la portada de un conocido semanario estadounidense y añadir la frase 'el líder de Ulsan que atrajo la atención del mundo'. Aunque los videos deepfake deben llevar siempre la leyenda 'información virtual creada mediante tecnología de inteligencia artificial, etc.', A publicó el video en SNS durante unos diez días sin ninguna indicación."
               },
               {
                 "t": "p",
-                "x": "El fiscal general Todd Blanche describió a Nvidia en una entrevista con Fox News como un \"buen ciudadano corporativo. Están cumpliendo y cooperando, y no son objetivo de una investigación\"."
+                "x": "La comisión electoral denunció a A ante la policía en febrero de este año, el primer caso de denuncia desde que el 28 de diciembre de 2023 se creó la norma que agrava las penas por difundir hechos falsos mediante deepfakes. La comisión también le impuso una sanción administrativa de 500만원."
               },
               {
                 "t": "p",
-                "x": "Bloomberg News, que informó primero de la noticia, dijo que los fiscales pidieron información a Nvidia en relación con el presunto desvío de productos de Super Micro Computer y una investigación sobre Megaspeed, empresa de nube Singapore-based. Megaspeed, socio de nube de Nvidia, registró $13.3 billion en contratos por hardware de AI del fabricante de chips sujeto a los controles de exportación de U.S. sobre China, informó Reuters."
-              },
-              {
-                "t": "p",
-                "x": "Aunque los controles de exportación de U.S. impedían en gran medida la venta directa de los procesadores más avanzados de Nvidia a China, las empresas chinas podían hasta hace poco acceder a ellos mediante centros de datos en el extranjero y acuerdos de computación en la nube que las normas anteriores no cubrían por completo."
+                "x": "El tribunal explicó su sentencia señalando que \"los videos deepfake hacen muy difícil que los votantes distingan su veracidad ... y pueden causar una distorsión fatal en los resultados electorales\". No obstante, tuvo en cuenta que A renunció a presentarse a las elecciones poco después."
               }
             ]
           }

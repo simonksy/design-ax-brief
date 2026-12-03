@@ -1,7 +1,31 @@
-{"date":"2026-12-03","section":"marketing","media":[
-{"id":"similarweb-cue-agent","type":"image","src":"pipeline/media/similarweb-cue-agent.jpg"},
-{"id":"openai-salesforce-dots-plugin","type":"video","src":"pipeline/media/openai-salesforce-dots-plugin.mp4","poster":"pipeline/media/openai-salesforce-dots-plugin.jpg"},
-{"id":"railu-agentic-ad-rails","type":"image","src":"pipeline/media/railu-agentic-ad-rails.jpg"},
-{"id":"visa-agentic-ready-merchants","type":"image","src":"pipeline/media/visa-agentic-ready-merchants.jpg"},
-{"id":"google-ads-ai-disclosure-label","type":"image","src":"pipeline/media/google-ads-ai-disclosure-label.jpg"}
-]}
+{
+  "date": "2026-12-04",
+  "section": "marketing",
+  "media": [
+    {
+      "id": "iab-ai-signal-loss-report",
+      "type": "image",
+      "src": "pipeline/media/iab-ai-signal-loss-report.jpg"
+    },
+    {
+      "id": "snapchat-ads-manager-ai-assistant",
+      "type": "image",
+      "src": "pipeline/media/snapchat-ads-manager-ai-assistant.jpg"
+    },
+    {
+      "id": "niq-similarweb-ai-picks-sales",
+      "type": "image",
+      "src": "pipeline/media/niq-similarweb-ai-picks-sales.jpg"
+    },
+    {
+      "id": "kargo-os-ai-ad-layer",
+      "type": "image",
+      "src": "pipeline/media/kargo-os-ai-ad-layer.jpg"
+    },
+    {
+      "id": "electroland-novadeal-ai-mall",
+      "type": "image",
+      "src": "pipeline/media/electroland-novadeal-ai-mall.jpg"
+    }
+  ]
+}

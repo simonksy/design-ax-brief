@@ -1,151 +1,133 @@
 {
- "section": "music",
- "now_iso": "2026-12-02T22:00:59Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "Suno Tries to Tie Christmas to AI With Holiday Remixes",
-   "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
-   "source": "Variety",
-   "category": "music",
-   "published_iso": "2026-12-02T15:00:00+00:00",
-   "excerpt": "Suno is adding more than 40 public-domain holiday songs (e.g. 'Jingle Bells', 'Silent Night') to its platform for users to remix with its AI tools, a seasonal push into AI remixing.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "Udio ordered to hand Sony Music a sample of its 'prompt and output logs' by December 18",
-   "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
-   "source": "Music Business Worldwide",
-   "category": "music",
-   "published_iso": "2026-12-02T11:18:09+00:00",
-   "excerpt": "In Sony Music's copyright suit against Udio (Judge Hellerstein, SDNY), Udio must produce a statistically representative sample of its prompt and output logs, designed with a neutral statistician, by December 18.",
-   "og_image": null
-  },
-  {
-   "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
-   "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
-   "source": "Complete Music Update",
-   "category": "music",
-   "published_iso": "2026-12-02T16:37:28Z",
-   "excerpt": "Days after 5,000 performers signed an open letter seeking legal control over their voice and likeness in the AI era, IP expert Hayleigh Bosher launched a UK parliamentary petition for a personality right covering AI digital replicas.",
-   "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
-  },
-  {
-   "title": "Taylor Swift Is Playing 'Whack-a-Mole' Against AI Music and the Wedding Details She Won't Share",
-   "url": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
-   "source": "Rolling Stone",
-   "category": "music",
-   "published_iso": "2026-12-02T15:36:58+00:00",
-   "excerpt": "In a Hollywood Reporter interview with Julia Roberts, Taylor Swift said she constantly fights AI fakes of her music and likeness and that the industry still needs 'guardrails and gatekeeping' against AI misuse.",
-   "og_image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Taylor-AI.jpg?w=1600&h=900&crop=1"
-  },
-  {
-   "title": "Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
-   "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
-   "source": "Synthtopia",
-   "category": "music",
-   "published_iso": "2026-12-02T20:55:47+00:00",
-   "excerpt": "Sample is a Mac/Windows app that searches a producer's local sample library from plain-English descriptions and audio similarity, analyzing files locally, suggesting complementary sounds and sending results to the DAW.",
-   "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/1-search.png"
-  },
-  {
-   "title": "Algoriddim djay Pro 6: Track Sense Breaks Songs Into Sections",
-   "url": "https://www.gearnews.com/algoriddim-djay-pro-dj/",
-   "source": "Gearnews",
-   "category": "music",
-   "published_iso": "2026-12-01T16:00:48+01:00",
-   "excerpt": "djay Pro 6 adds Track Sense, on-device AI analysis that segments songs into sections, plus Neural Mix stem routing and a Neural Mix crossfader for mixing stems from different songs live (stem separation built with AudioShake).",
-   "og_image": "https://cdn-uploads.gearnews.com/uploads/2025/09/algoriddim-djay-pro-6-T.jpg"
-  },
-  {
-   "title": "How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
-   "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
-   "source": "MusicRadar",
-   "category": "music",
-   "published_iso": "2026-12-01T13:33:42Z",
-   "excerpt": "Swiss drummer Arthur Hnatek trained a RAVE (IRCAM) neural audio model on years of his own drum recordings and uses it in a hybrid live/production workflow with Ableton and hardware samplers.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn-2560-80.jpg"
-  },
-  {
-   "title": "Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels'",
-   "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
-   "source": "Music Week",
-   "category": "music",
-   "published_iso": "2026-12-02T12:00:00+00:00",
-   "excerpt": "MP Tom Morrison has asked the Competition and Markets Authority to investigate Suno's impact on UK music (citing SIQA data that 92.8% of registered AI tracks were Suno-made) and is seeking a Westminster Hall debate on AI music.",
-   "og_image": "https://www.musicweek.com/cimages/915808afcdb6ca44a65ef576b7311444.jpg"
-  },
-  {
-   "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
-   "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
-   "source": "Hypebot",
-   "category": "music",
-   "published_iso": "2026-12-02T17:32:00Z",
-   "excerpt": "UK platform Gig Lab won Innovate UK funding to build AI-assisted booking tools for grassroots venues and promoters, with a 12-month test programme with Northumbria University in 2027; the piece flags bias toward established acts.",
-   "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
-  },
-  {
-   "title": "Korea's music copyright chief pushes royalties for AI-assisted songs after Meomuru's chart-topping hit earns nothing",
-   "url": "https://www.koreajoongangdaily.com/entertainment/koreas-music-copyright-chief-pushes-royalties-for-aiassisted-songs-after-meomurus-charttopping-hit-earns-nothing/13002002",
-   "source": "Korea JoongAng Daily",
-   "category": "music",
-   "published_iso": "2026-12-02T22:00:00Z",
-   "excerpt": "KOMCA chairman Lee Si-ha says the society is revising rules so AI-assisted songs can collect royalties, with mandatory disclosure and penalties for false registration, and will put it to the February general assembly.",
-   "og_image": "https://image.koreajoongangdaily.com/13002248.jpg?imageId=13002248&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-  },
-  {
-   "title": "Celia Cruz, Salsa Icon Who Died in 2003, Thanks Her 2026 Spotify Top Listeners With AI Message",
-   "url": "https://www.complex.com/music/a/alex-ocho/celia-cruz-ai-voice-spotify-wrapped-2026",
-   "source": "Complex",
-   "category": "music",
-   "published_iso": "2026-12-02T21:00:26Z",
-   "excerpt": "A Spotify Wrapped user reports receiving an AI-generated Spanish voice message from the late Celia Cruz thanking top listeners; the estate has authorized an ElevenLabs model of her speaking voice.",
-   "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_1079,w_1920,x_0,y_0/g_auto:aoi_782_157_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/hv1zbhknibnvlbirscng"
-  },
-  {
-   "title": "How CyberAgent Legit Made Dance Music With ElevenMusic",
-   "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
-   "source": "ElevenLabs",
-   "category": "music",
-   "published_iso": "2026-12-01T12:00:00Z",
-   "excerpt": "Japanese D.LEAGUE dance team CyberAgent Legit made three original show tracks with ElevenMusic, iterating prompts on rhythm, arrangement and vocal delivery and finishing in their own editor (vendor customer story).",
-   "og_image": "https://elevenlabs.io/cover.png"
-  },
-  {
-   "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
-   "url": "https://arxiv.org/abs/2612.01638",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-12-01T12:03:45Z",
-   "excerpt": "A full-song generator from lyrics and style prompts using dual-codebook audio tokens and cascaded acoustic refinement for high-fidelity stereo, also supporting rearrangement of existing songs.",
-   "og_image": null
-  },
-  {
-   "title": "Aria-Structure: Methods for Structural Reasoning in Music",
-   "url": "https://arxiv.org/abs/2612.00553",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-11-30T23:40:53Z",
-   "excerpt": "A multi-turn piano music system where users play a prompt, the model continues it and users steer structure in a chat-like loop; methods for structural reasoning in symbolic music models.",
-   "og_image": null
-  },
-  {
-   "title": "STRAdi: Real-Time Violin Transcription for Score Following",
-   "url": "https://arxiv.org/abs/2612.01513",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-12-01T10:48:58Z",
-   "excerpt": "A real-time neural violin transcription model for score following, tackling weak onsets, vibrato and portamento that defeat piano-centric transcription systems.",
-   "og_image": null
-  },
-  {
-   "title": "4 artists debut works from our first Dataland residency",
-   "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-   "source": "Google Blog",
-   "category": "music",
-   "published_iso": "2026-12-01T17:00:00Z",
-   "excerpt": "Google Arts & Culture x Refik Anadol's Dataland 'Plus Ultra' show includes Maya Man's AI karaoke piece whose instrumental soundtrack is generated in real time by an AI model; runs in LA to March 15, 2027.",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x1182.width-1300.jpg"
-  }
- ]
+  "section": "music",
+  "now_iso": "2026-12-03T22:01:29Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
+      "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+      "source": "Complete Music Update",
+      "published_iso": "2026-12-03T15:58:45Z",
+      "excerpt": "UK collecting society PRS for Music has joined Danish counterpart Koda's copyright lawsuit against Suno, adding evidence of Suno-generated soundalikes of songs by A-ha, Coldplay, Oasis and Wham!",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png",
+      "category": "music"
+    },
+    {
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "source": "The Verge",
+      "published_iso": "2026-12-02T15:40:16Z",
+      "excerpt": "djay Pro 6 adds TrackSense, on-device AI analysis that splits tracks into sections so DJs can anticipate mixes, rearrange songs live and trigger loops and jumps.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=0%2C8.1151832460733%2C100%2C83.769633507853&w=1200",
+      "category": "music"
+    },
+    {
+      "title": "CD Baby relaunches distribution platform with AI-powered release checks",
+      "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
+      "source": "Music Week",
+      "published_iso": "2026-12-03T14:30:00Z",
+      "excerpt": "CD Baby has relaunched its distribution platform with AI checks built into the submission process that flag potential issues before a release reaches human review, plus a new analytics dashboard.",
+      "og_image": "https://www.musicweek.com/cimages/08866a8d088582b7c8c16fe592fecf57.jpg",
+      "category": "music"
+    },
+    {
+      "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+      "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+      "source": "Music Business Worldwide",
+      "published_iso": "2026-12-03T16:23:29Z",
+      "excerpt": "Miami-based Influur says Pulse 2.0 takes artists and labels from a one-sentence brief to a finished creator campaign, handling creator discovery and execution with an AI agent.",
+      "og_image": "https://www.musicbusinessworldwide.com/files/2026/12/Influur_Pulse_3.png",
+      "category": "music"
+    },
+    {
+      "title": "Instagram Bans ‘Unlabeled Realistic AI Content’ From Recommendations",
+      "url": "https://variety.com/2026/digital/news/instagram-bans-unlabeled-realistic-ai-recommendations-1236963227/",
+      "source": "Variety",
+      "published_iso": "2026-12-02T17:02:59Z",
+      "excerpt": "Instagram said it will immediately keep realistic AI content posted without a label out of users' recommendations, and Meta will reduce reach for creators who don't disclose AI use.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/07/Instagram.jpg?w=1000&h=563&crop=1",
+      "category": "music"
+    },
+    {
+      "title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+      "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+      "source": "Billboard",
+      "published_iso": "2026-12-02T22:45:23Z",
+      "excerpt": "In a Hollywood Reporter interview with Julia Roberts, Taylor Swift says the industry still needs guardrails and gatekeeping around AI music and deepfakes and that she will do whatever it takes to protect her music.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024",
+      "category": "music"
+    },
+    {
+      "title": "The 10 Biggest AI Music Stories of 2026",
+      "url": "https://www.billboard.com/lists/biggest-ai-music-stories-2026-suno-lawsuits-spotify-remix/",
+      "source": "Billboard",
+      "published_iso": "2026-12-03T17:00:00Z",
+      "excerpt": "Billboard's year-end roundup of AI music, from the Suno lawsuits and label licensing deals to Spotify's development of a remix tool.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2024/05/042924-FOLLOW-THE-MONEY-AI-Scanning-Analyzing-Music-dark-blue-billboard-1548.jpg?w=1024",
+      "category": "music"
+    },
+    {
+      "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
+      "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
+      "source": "Hypebot",
+      "published_iso": "2026-12-02T17:32:00Z",
+      "excerpt": "UK music technology platform Gig Lab is developing AI-assisted booking tools to help grassroots venues reduce the financial risk of booking shows.",
+      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg",
+      "category": "music"
+    },
+    {
+      "title": "TIDAL Figured Out AI Was the Problem",
+      "url": "https://www.hypebot.com/tidal-figured-out-ai-was-the-problem/",
+      "source": "Hypebot",
+      "published_iso": "2026-12-03T15:25:24Z",
+      "excerpt": "Analysis of Tidal's ban on fully AI-generated tracks, taking effect December 9, set against Spotify's and Apple Music's approach to AI music.",
+      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/12-3-TIDAL.jpg",
+      "category": "music"
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "source": "WIRED",
+      "published_iso": "2026-12-01T14:00:00Z",
+      "excerpt": "YouTube developers relied heavily on generative AI to turn viewing-history datasets into personal narratives for this year's Recap, while trying not to make it feel creepy.",
+      "og_image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/191:100/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png",
+      "category": "music"
+    },
+    {
+      "title": "Major Artists and Creatives Are Pissing Off Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "source": "WIRED",
+      "published_iso": "2026-12-01T16:08:37Z",
+      "excerpt": "Admissions from David Fincher and Alanis Morissette that they use AI are meeting hostility from fans who feel betrayed.",
+      "og_image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/191:100/w_1280,c_limit/Losing-Our-Greats-Culture.jpg",
+      "category": "music"
+    },
+    {
+      "title": "‘Future of Jobs’ report predicts which roles will be most impacted by AI",
+      "url": "https://musically.com/2026/12/03/future-of-jobs-report-predicts-which-roles-will-be-most-impacted-by-ai/",
+      "source": "Music Ally",
+      "published_iso": "2026-12-03T13:30:00Z",
+      "excerpt": "Music Ally reads a new World Economic Forum Future of Jobs report for what it implies about which music-industry roles AI will affect most.",
+      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-99.png?fit=2000%2C1500&ssl=1",
+      "category": "music"
+    },
+    {
+      "title": "AI 시대 맞은 국악교육, 교실 밖 해법 찾는다",
+      "url": "https://www.newsis.com/view/NISX20261203_0003893800",
+      "source": "뉴시스",
+      "published_iso": "2026-12-03T10:48:26+09:00",
+      "excerpt": "한국국악교육학회와 국립민속국악원이 4일 남원에서 AI 확산 속 국악교육의 생존 전략과 전공자 진로를 모색하는 동계 공동학술대회를 연다.",
+      "og_image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309398_web.jpg",
+      "category": "music"
+    },
+    {
+      "title": "Lil Wayne's Team Reportedly Dismisses Video Showing Him Collapsing as Fake",
+      "url": "https://www.complex.com/music/a/backwoodsaltar/lil-wayne-ai-video-restaurant-collapse-fake",
+      "source": "Complex",
+      "published_iso": "2026-12-03T19:32:48Z",
+      "excerpt": "A seemingly AI-generated video of Lil Wayne collapsing in a restaurant spread online before his team reportedly dismissed it as fake.",
+      "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/yxdjzpevh968s27qtfwy",
+      "category": "music"
+    }
+  ]
 }

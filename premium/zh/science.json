@@ -12931,6 +12931,127 @@
           "x": "Cryptography Incident Review Group（CIRG）成员、University of Michigan（密歇根大学）的Chris Peikert认为格依然前景可期，尤其是因为Anthropic并未攻击原始的LWE问题。他说：“这个算法不应被轻易否定。”但要接近实际威胁，还需要“实质性的新想法”。七月，Anthropic的Claude Mythos模型预览版曾帮助研究人员发现了针对HAWK的攻击，HAWK是NIST曾看好的一种签名方案。"
         }
       ]
+    },
+    "science/ucmerced-robot-trust-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/why-people-in-an-exper.jpg",
+          "cap": "参与者视角：机器人带领他们穿过一座燃烧的建筑。图片来源：University of California, Merced"
+        },
+        {
+          "t": "p",
+          "x": "在University of California, Merced(UC Merced)开展的一项虚拟现实研究中，参与者在AI机器人的引导下经历枪手袭击或火灾等模拟紧急情况。危机发生前，他们进入另一栋建筑，机器人在那里犯了两次明显的导航错误。"
+        },
+        {
+          "t": "p",
+          "x": "即便如此，仍有59%的人无视附近的出口或藏身处，跟着机器人走向枪声和火焰。如果机器人外形为人形，服从率跃升至69%，非人形机器人则为49%。喜欢机器人的参与者更可能跟随它，而是否认为它聪明并不能可靠地预测是否跟随。即使在暗示机器人本身需要救援的情境中，参与者也继续跟随它。"
+        },
+        {
+          "t": "p",
+          "x": "只有当机器人“断电”并陷入沉默时，所有参与者才逃离或躲藏。近300名本科生参与了这项研究。"
+        },
+        {
+          "t": "p",
+          "x": "Holbrook说：“我们发现了对AI的过度依赖，这本身并不是重点。”“重要的是过度依赖的程度。”研究人员呼吁在高风险场景中对AI保持怀疑。论文《Catastrophic overtrust in unreliable robots》发表于Computers in Human Behavior: Artificial Humans。"
+        }
+      ]
+    },
+    "science/sted-fm-microscopy-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig1_HTML.png",
+          "cap": "Fig. 1: STED-FM深度学习框架概览。"
+        },
+        {
+          "t": "p",
+          "x": "基础模型提升了深度学习的能力，但由于分布偏移、数据集规模和标注稀缺，将其应用于荧光显微成像仍很困难。Université Laval团队推出了STED-FM，这是一个专为超分辨受激发射损耗(STED)显微成像打造的基础模型。"
+        },
+        {
+          "t": "p",
+          "x": "STED-FM采用视觉Transformer架构，以掩码自编码方式在一个包含近100万张STED图像的新数据集上训练。无需大量人工标注，它就能学到富有表达力和判别力的潜在表征，在多种下游任务中表现出色，并显著降低分类和分割对监督的需求。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig4_HTML.png",
+          "cap": "Fig. 4: 图像生成与潜在属性操控。"
+        },
+        {
+          "t": "p",
+          "x": "其表征增强了基于深度学习的图像去噪，并提升扩散模型的生成质量，使潜在属性操控成为可能，从而发现细微的纳米结构和表型。作者还将STED-FM的结构检索直接集成到自动化STED采集流程中。"
+        }
+      ]
+    },
+    "science/byu-ai-voice-persuasion": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "据发表在PNAS上的一项新研究，在实时政治电话交谈中，AI来电者听起来像男性还是女性，对其说服力没有实质影响。接听电话的女性往往比男性更愿意改变想法，而人们在国防议题上的观点变化大于在扶贫援助议题上。"
+        },
+        {
+          "t": "p",
+          "x": "这项BYU主导(BYU-led)的研究由Brigham Young University的Ethan C. Busby领衔，BYU和Purdue的同事参与。团队通过Verasight招募了约4,300名U.S.(美国)成年人。每人被随机分配一个听起来像男性或女性的AI声音，这些声音来自14个经过预测试的合成声音。在两到三分钟的通话中，OpenAI的GPT-4o生成回复并由分配的声音说出，无论声音如何，所用指令都相同。"
+        },
+        {
+          "t": "p",
+          "x": "通话在一定程度上使人们的态度向AI的论点靠拢，但男声与女声之间的差异在统计上并不显著。一项探索性分析发现，听起来像女性的声音在为刻板印象中偏男性化的立场辩护时，说服力略低。"
+        },
+        {
+          "t": "p",
+          "x": "Busby说：“在政治说服中，性别很重要，但并不只取决于人们听起来怎样。”"
+        }
+      ]
+    },
+    "science/jpas-quasar-sim-finetune": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "由圣保罗大学(University of São Paulo)牵头的研究人员开发了一种AI方法，可将天文巡天中的源分为恒星、星系、低红移类星体和高红移类星体。该研究第一作者为Daniel López-Cano，发表于The Astrophysical Journal。"
+        },
+        {
+          "t": "img",
+          "src": "https://agencia.fapesp.br/files/upload/59671/2-cefca-selecao.jpg",
+          "cap": "位于西班牙Javalambre天体物理天文台的JST250望远镜及其JPCam相机(照片：Centro de Estudios de Física del Cosmos de Aragón)"
+        },
+        {
+          "t": "p",
+          "x": "团队利用DESI光谱生成约150万个模拟源用于初始训练。随后，只用真实的J-PAS观测数据重新调整网络中将输入数据转为内部表征的部分——约15,000个天体，其中遥远类星体仅242个——而从模拟中学到的决策边界保持不变。"
+        },
+        {
+          "t": "p",
+          "x": "对于遥远类星体，F1分数从0.40(仅用模拟)升至0.54(仅用真实观测)，结合方法则达到0.68；四个类别的平均F1达到0.83。团队以z = 2.1作为遥远类星体的阈值。"
+        },
+        {
+          "t": "p",
+          "x": "López-Cano说：“首先，我们用一台望远镜确定类星体在哪里。然后可以用另一台光谱分辨率更高的仪器，更精确地测量它们的光。”他提到了WEAVE-QSO等项目。"
+        }
+      ]
+    },
+    "science/epfl-luna-tissue-map": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
+          "cap": "细胞从散落的云团中流入，组装成小鼠脑切片。图片来源：Tingyang Yu / 2026 EPFL，由LUNA经AI生成，CC BY-SA"
+        },
+        {
+          "t": "p",
+          "x": "单细胞RNA测序会把细胞从周围组织中分离出来，从而丢失其原始位置信息。EPFL的Machine Learning for Biomedicine Laboratory（MLBio）开发了生成式AI模型LUNA，旨在弥合这一缺口。据Nature Methods上的描述，LUNA是一种扩散模型：训练时向细胞坐标加入噪声，模型学习将其逆转，并借助基因表达预测细胞应处的位置。"
+        },
+        {
+          "t": "p",
+          "x": "LUNA以285万个小鼠脑细胞的数据训练后，在包含超过120万个细胞的MERFISH小鼠脑图谱中重建了另一只小鼠的脑切片。它在11个主要脑区再现了解剖特征，并预测了训练中从未接触过的细胞类型的位置。"
+        },
+        {
+          "t": "video",
+          "yt": "AIkNA3dbMlQ"
+        },
+        {
+          "t": "p",
+          "x": "在帕金森病小鼠模型中，该模型帮助识别出基因表达发生改变的区域；实验室实验证实这些区域异常α-突触核蛋白水平更高。LUNA目前只能处理平面切片，团队正在探索立体重建。"
+        }
+      ]
     }
   }
 }

@@ -13753,6 +13753,176 @@
           "x": "此次取消让开发者头疼，因为许多开发者的愿望单数量会在活动期间大幅增长。Valve无法说明Steam Next Fest何时回归，甚至是否会回归；对于未来，它唯一的表态是将在2027年初发布更新。"
         }
       ]
+    },
+    "games/overseeker-ai-voice-face": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
+        },
+        {
+          "t": "video",
+          "yt": "Fx833cu8vgQ"
+        },
+        {
+          "t": "p",
+          "x": "曾任职于FromSoftware、以ARPG《Rise of Rebellion～地罰上らば竜の降る～》开发者身份为人所知的Hytacka，公开了新作《OVERSEEKER》的第一支游戏制作视频。这位在游戏开发之外的工作之余坚持制作的开发者，讲述了如何用AI和简便的捕捉技术来弥补有限的资源。"
+        },
+        {
+          "t": "p",
+          "x": "面部动画采用了借助Unreal Engine的Live Link Face的方法。用智能手机前置摄像头拍下自己的面部动作，即可直接套用到Unreal Engine中的角色上，据称“门槛低得惊人”。"
+        },
+        {
+          "t": "p",
+          "x": "配音则使用AI语音生成服务ElevenLabs。从V2更新到V3，最大的变化是引入了俗称“情感标签”的功能，可以在文本中插入用括号括起的指示，细致地指定表演。另一方面，V3之后常常出现前一句和后一句听起来像完全不同的角色在说话的情况，因此也曾退回V2，以一致性为优先。"
+        },
+        {
+          "t": "p",
+          "x": "本作目前以英语配音进行制作，Hytacka表示，在开发后期再实装日语配音，是最能享受AI红利的方式。"
+        },
+        {
+          "t": "p",
+          "x": "至少就Hytacka而言，与其说AI是救世主，不如说它更接近一种需要自己不断打磨用法的可靠工具。"
+        }
+      ]
+    },
+    "games/subnautica2-ai-ad-pulled": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Subnautica 2刚刚在Early Access中推出了期待已久的2.0更新“Tar Trek”，但这次发布却因生成式AI而蒙上阴影。gen AI并未用于更新本身，而是用在了Tar Trek的广告中：标志里写着“update”的部分是AI-generated，引发了玩家的强烈反对。"
+        },
+        {
+          "t": "p",
+          "x": "开发商Unknown Worlds Entertainment替换了广告，并在Twitter上写道：“此帖的先前版本包含一张我们并不知道经过AI-modified的图片。我们确认，'update'一词是用AI添加的。我们已替换该图片。我们将采取严格措施，确保此类事件不再发生。”"
+        },
+        {
+          "t": "p",
+          "x": "尽管母公司Krafton转向“AI first”，Subnautica 2的开发团队此前曾向玩家保证绝不会使用生成式AI：“这是一项有趣的技术，但不是我们正在使用的东西。”"
+        },
+        {
+          "t": "p",
+          "x": "Tar Trek引入了Tar Delta区域，带来新的生物群落、生物和资源，以及FROG Chassis。"
+        }
+      ]
+    },
+    "games/lumine2-cyberpunk-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "以新加坡南洋理工大学Weihao Tan为第一作者的研究团队于12月2日发布了通用智能体“Lumine 2”。它能够自主进行游戏，据称可在24小时内通关《赛博朋克2077》。"
+        },
+        {
+          "t": "p",
+          "x": "Lumine 2号称是“首个能够通关长篇AAA游戏的通用智能体”。它已作为开放模型在Hugging Face上公开，由于基于Alibaba的轻量模型“Qwen3.5-9B”，据称可以在使用“GeForce RTX 5090”玩游戏的同一台机器上同时运行。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "它实时观看屏幕上的游戏画面，保留最长24秒的帧历史，并以200毫秒为间隔，批量下达30Hz的键盘和鼠标操作指令。训练共使用了超过1万小时的数据，其中来自134款游戏、累计8788小时的数据已作为开放数据集“Lumine2-data”公开。"
+        },
+        {
+          "t": "p",
+          "x": "在包括DLC在内共35款（其中14款未经训练）的测试中，它在已训练过的《赛博朋克2077》中约用23小时40分钟达成“恶魔结局”。这比HowLongToBeat上主线剧情平均的27.3小时更快，但需要注意，这是包含在训练数据中的“预习过”的记录。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+        },
+        {
+          "t": "p",
+          "x": "另一方面，在《Marvel’s Spider-Man 2》中，它把屏幕几乎全黑的状况判断为过场动画，足足等待了约3小时55分钟。在未经训练的游戏中，它常常卡在特有的机制或解谜上，研究团队表示，持续积累和运用经验的能力是今后的课题。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+          "cap": "＊摘自《Marvel’s Spider-Man 2》测试视频"
+        }
+      ]
+    },
+    "games/horidashi-ai-filter-search": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "独立游戏开发者犬G（KENJIGAMES）于12月2日公开了网站“ホリダシ（HORIDASHI）”，可免费探索在Steam和unityroom上发布的游戏。"
+        },
+        {
+          "t": "p",
+          "x": "犬G是一名独立游戏开发者，作品涵盖多种类型，包括3D动作游戏《お兄ちゃん～AIしてるよ！》、节奏游戏《魔法少女★マジカルエール》以及《Make It Till Monday》等。已发售的3D动作游戏《墨斬 -SUMIGIRI-》目前正面向Steam进行正式的商品化开发。"
+        },
+        {
+          "t": "p",
+          "x": "犬G于12月2日在Web上公开了“ホリダシ（HORIDASHI）”。该网站可以像抽卡一样，随机发掘Steam和unityroom上公开的作品。抽卡画面的演出是将随机选出的游戏“卡带”插入游戏机风格的UI中。即使抽中一款，也可以继续抽下去。智能手机版则是Game Boy风格的抽卡画面。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
+        },
+        {
+          "t": "p",
+          "x": "抽卡和搜索游戏时，既可以不加限制地从2个平台中寻找，也可以设定仅Steam或仅unityroom的条件。此外还可以按游戏类型筛选。"
+        },
+        {
+          "t": "p",
+          "x": "筛选条件中还包括按AI使用情况进行过滤。这基于开发者的公开申报，例如可按AI生成的图像、AI音乐与音效、翻译等各领域的使用情况进行筛选。还可以设置将开发中使用了AI的游戏全部排除在搜索结果之外。"
+        },
+        {
+          "t": "p",
+          "x": "犬G在公开该网站时表示，Steam上新作接连不断，加之使用AI的作品不断增加，有魅力的作品很容易被埋没。另一方面，免费游戏和Game Jam作品中也有许多有趣之作，却很难触达不使用专门网站的人，这也是其感受到的问题。由于本人也参加Game Jam，想必是出于希望提供与这类作品相遇机会的想法，才将本站作为“发掘”的场所公开。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“ホリダシ（HORIDASHI）”还支持收藏功能，会根据收藏的作品，将类型和倾向反映到抽选中。用户似乎可以自由选择是交给“命运的邂逅”，还是把它当作发掘符合自己喜好作品的地方。"
+        },
+        {
+          "t": "p",
+          "x": "“ホリダシ（HORIDASHI）”现已在Web上免费公开。"
+        }
+      ]
+    },
+    "games/xbox-devkit-ai-workflows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Xbox Series X"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft宣布为Xbox平台推出一系列面向开发者的新更新，包括取消游戏提交的初始审批步骤、将零售主机转为开发机（devkit）、推出PlayFab跨平台免费版，以及用于向测试玩家和评测者安全分发抢先体验版本的全新Playtest系统。"
+        },
+        {
+          "t": "p",
+          "x": "完整清单发布在署名为Xbox CTO Scott Van Vliet的Xbox Wire文章中。重复性的设置工作将转移到可由AI控制的命令行界面，把“游戏设置、沙盒配置、测试账号和首次登录等手动Partner Center任务变成可脚本化、便于智能体操作的工作流程”。"
+        },
+        {
+          "t": "p",
+          "x": "前期概念审批步骤已被取消，该公司称此举“最多可节省14个工作日的额外审核”；身份、法律、安全和发布认证检查仍然保留。知情人士称，Xbox有信心避免曾充斥Steam的AI-coded游戏问题。其他变化包括：AMD FSR 4.1.2超分辨率、基于Mesa的更快着色器编译器、最多支持10,000名玩家的Playtest版本，以及自12月4日起提供的一次性评测码。"
+        },
+        {
+          "t": "p",
+          "x": "Van Vliet表示这些变化只是“一个开始”，未来几个月还将有更多改进。"
+        }
+      ]
     }
   }
 }

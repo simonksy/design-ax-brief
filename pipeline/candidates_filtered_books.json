@@ -1,248 +1,200 @@
 {
   "section": "books",
-  "now_iso": "2026-12-02T22:00:59Z",
+  "now_iso": "2026-12-03T22:01:29Z",
   "window_hours": 336,
   "items": [
     {
+      "title": "Government urged to appoint copyright watchdog and force AI firms to reveal training data",
+      "url": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
+      "source": "The Bookseller",
+      "category": "books",
+      "published_iso": "2026-12-03T08:45:00Z",
+      "excerpt": "A new University of Cambridge report calls on the UK government to appoint a copyright watchdog and force AI companies to disclose granular details of the data used to train their models, backed by creative-industry bodies including authors and publishers.",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+      "history_match": {
+        "score": 0.164,
+        "date": "2026-11-22",
+        "url": "https://www.booksandpublishing.com.au/articles/2026/11/17/344957/australian-society-of-authors-media-organisations-launch-not-ais-to-take-campaign/",
+        "title": "Australian Society of Authors, Australian Publishers Association among orgs launching 'Not AI's to Take' campaign",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Literary agents need a united approach on AI detection",
+      "url": "https://www.thebookseller.com/comment/literary-agents-need-united-approach-on-ai-detection",
+      "source": "The Bookseller",
+      "category": "books",
+      "published_iso": "2026-12-03T08:45:00Z",
+      "excerpt": "Literary scout Kelly Farber argues that as AI sophistication grows and industry 'witch hunts' explode, literary agents need collective, shared standards for detecting AI-written submissions rather than ad hoc individual judgments.",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/555/shutterstock_18941542211.jpg"
+    },
+    {
+      "title": "Editis lance Illia Works, une maison d'édition de livres audio en voix de synthèse",
+      "url": "http://www.livreshebdo.fr/article/editis-lance-illia-works-une-maison-dedition-de-livres-audio-en-voix-de-synthese",
+      "source": "Livres Hebdo",
+      "category": "books",
+      "published_iso": "2026-12-03T10:00:43+01:00",
+      "excerpt": "French publishing group Editis launches Illia Works, a new imprint producing audiobooks read by synthetic (AI-generated) voices for titles not profitable enough for actor narration, separate from its Lizzie audio house; about twenty titles are announced by end of 2026.",
+      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Logo%20Editis.jpg"
+    },
+    {
+      "title": "Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence",
+      "url": "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec",
+      "source": "Livres Hebdo",
+      "category": "books",
+      "published_iso": "2026-12-03T14:06:40+01:00",
+      "excerpt": "After the Thélyson Orélien AI scandal, Quebec's book chain is responding with more legal actions, new AI contract clauses, research projects and interprofessional consultations, and is calling for transparency on AI use.",
+      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+      "history_match": {
+        "score": 0.186,
+        "date": "2026-12-01",
+        "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+        "title": "KI-Einsatz? Rowohlt veröffentlicht Orélien nicht",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Vladimir Tybin : « Le rôle de la BnF est de documenter la bascule du web par les intelligences artificielles génératives »",
+      "url": "http://www.livreshebdo.fr/article/vladimir-tybin-le-role-de-la-bnf-est-de-documenter-la-bascule-du-web-par-les-intelligences",
+      "source": "Livres Hebdo",
+      "category": "books",
+      "published_iso": "2026-12-02T15:58:49+01:00",
+      "excerpt": "As the BnF marks 30 years of digital legal deposit, its head of digital deposit explains how generative AI is upending web archiving and forcing new collection methods to preserve the digital memory of the era.",
+      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-11/Vladimir%20Tybin%2C%20Chef%20de%20service%20du%20De%CC%81po%CC%82t%20le%CC%81gal%20nume%CC%81rique%20-%20credit%20Laurent%20Julliand%20%20Agence%20Contextes%20%20BnF.jpg",
+      "history_match": {
+        "score": 0.191,
+        "date": "2026-11-28",
+        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Traduction par IA : « Le métier, l'artisanat du texte, reste invisible aux juges »",
+      "url": "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges",
+      "source": "ActuaLitté",
+      "category": "books",
+      "published_iso": "2026-12-03T11:20:00+01:00",
+      "excerpt": "In the LAIT 2026 study, experienced readers could not reliably tell published human literary translations from machine output (34 of 60 correct), yet preferred the human versions 67.6% of the time; a guest analysis (by a Transept co-founder) argues machines spot clumsiness but miss a translator's voice.",
+      "og_image": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
+    },
+    {
+      "title": "Green Book Alliance Weighs AI's Environmental Impact",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101913-green-book-alliance-weighs-ai-s-environmental-impact.html",
+      "source": "Publishers Weekly",
+      "category": "books",
+      "published_iso": "2026-12-03T00:00:00-05:00",
+      "excerpt": "At a Green Book Alliance webinar, the IPA's sustainability lead said publishers adding AI to workflows still lack reliable data on AI's energy and water use, leaving the book industry 'beholden' to tech companies' disclosures.",
+      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+    },
+    {
+      "title": "「だってばよ」はどう訳す？AIに「学習させない」仕組みも。マンガ出版で進むAI活用と導入の課題【IMART2026】",
+      "url": "https://manga.watch.impress.co.jp/docs/special/2161504.html",
+      "source": "MANGA Watch (Impress)",
+      "category": "books",
+      "published_iso": "2026-12-03T12:00:00+09:00",
+      "excerpt": "An IMART2026 session report on how manga publishers are deploying AI in editing and translation workflows (including how to render catchphrases like 'dattebayo') and building mechanisms to keep their works out of AI training.",
+      "og_image": "https://manga.watch.impress.co.jp/img/mgw/list/2161/504/1.jpg"
+    },
+    {
+      "title": "한국전자출판학회, 생성형 AI 시대 출판산업 변화와 저작권 논의",
+      "url": "https://www.donga.com/news/Culture/article/all/20261203/135136129/1",
+      "source": "동아일보",
+      "category": "books",
+      "published_iso": "2026-12-03T14:09:00+09:00",
+      "excerpt": "The Korean Society of Electronic Publishing holds its 2026 conference on 'publishing ecosystem and generative AI', examining AI's impact on Korean literature translation, planning, editing and printing, and revenue-sharing and copyright for publications used in AI training.",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135136174.1.png"
+    },
+    {
+      "title": "올해 한국출판학회 우수 논문상, 모두 'AI' 주제",
+      "url": "https://www.newsis.com/view/NISX20261203_0003893849",
+      "source": "뉴시스",
+      "category": "books",
+      "published_iso": "2026-12-03T10:18:03+09:00",
+      "excerpt": "Both of this year's Korean Society of Publishing Science best-paper awards went to AI-related research, including an analysis of China's AI publishing policy and research trends.",
+      "og_image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309346_web.jpg"
+    },
+    {
+      "title": "그림을 소리로…시각장애인도 즐기는 '인기 웹툰'",
+      "url": "https://www.newsis.com/view/NISX20261203_0003894915",
+      "source": "뉴시스",
+      "category": "books",
+      "published_iso": "2026-12-04T06:30:00+09:00",
+      "excerpt": "Korea's National Library for the Disabled used AI to analyse scenes and characters in six popular webtoons (300 episodes), generating scene narration, per-character voices and sound effects so blind readers can follow them; outputs were reviewed by producers and disabled users. Naver Webtoon and Kakao Entertainment cooperated.",
+      "og_image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg"
+    },
+    {
+      "title": "AI로 불법 웹툰 감시 12배 늘린 리디, 저작권 보호 대상 2년 연속 수상",
+      "url": "https://platum.kr/archives/300099",
+      "source": "플래텀",
+      "category": "books",
+      "published_iso": "2026-12-03T11:06:37+09:00",
+      "excerpt": "Ridi automated detection and takedown reporting of pirated webtoons and e-books with an in-house AI agent, raising the number of works monitored per month more than 12-fold, and won a 2026 Korea copyright protection award.",
+      "og_image": "https://cdn.platum.kr/wp-content/uploads/2026/12/ridi-1.jpg"
+    },
+    {
+      "title": "원작 소설에서 웹툰·드라마까지, K-콘텐츠 관계를 잇는 AI 지식 그래프 'K-Atlas'",
+      "url": "https://platum.kr/archives/299990",
+      "source": "플래텀",
+      "category": "books",
+      "published_iso": "2026-12-02T13:22:33+09:00",
+      "excerpt": "Twigfarm launched K-Atlas, an LLM-built knowledge graph linking Korean novels and webtoons to their drama/film adaptations, characters and creators, queryable in natural language; only ~7% of recent K-dramas list source works on Wikidata.",
+      "og_image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-35.jpg"
+    },
+    {
+      "title": "News Summary: Vellum Reinstates Automation Feature After Author Nation Feedback",
+      "url": "https://selfpublishingadvice.org/vellum-reinstates-automation/",
+      "source": "ALLi (Alliance of Independent Authors)",
+      "category": "books",
+      "published_iso": "2026-12-03T13:00:57+00:00",
+      "excerpt": "Ebook formatting software Vellum has reversed its reversal, bringing back the Automation feature that lets writers connect their AI assistant to Vellum after feedback at Author Nation, and is offering refunds.",
+      "og_image": "https://selfpublishingadvice.org/wp-content/uploads/2026/11/News-December-3.jpg",
+      "history_match": {
+        "score": 0.414,
+        "date": "2026-11-09",
+        "url": "https://smbtech.au/news/macbook-book-formatting-tool-vellum-reverses-course-on-ai-automation-after-author-backlash/",
+        "title": "Vellum reverses course on AI automation after author backlash",
+        "band": "likely-repeat"
+      }
+    },
+    {
+      "title": "The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/",
+      "source": "The Scholarly Kitchen",
+      "category": "books",
+      "published_iso": "2026-12-03T10:30:12+00:00",
+      "excerpt": "A year-end look at scholarly publishing argues that debates over AI, research integrity, peer review and open access in 2026 were one connected question about who maintains publishing's credibility.",
+      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/iStock-1363363662.jpg"
+    },
+    {
       "title": "More literary prize winners carry suspected AI use. Do experts prefer AI writing?",
       "url": "https://janefriedman.com/more-literary-prize-winners-carry-suspected-ai-use-do-experts-prefer-ai-writing/",
-      "source": "Jane Friedman (The Hot Sheet)",
+      "source": "Jane Friedman",
       "category": "books",
       "published_iso": "2026-12-02T17:00:00+00:00",
-      "excerpt": "Contests and awards that draw thousands of submissions largely do not have measures in place to prevent AI-generated work from winning; the piece rounds up recent prize winners flagged for suspected AI use and research on whether expert readers prefer AI prose.",
+      "excerpt": "Contests and awards that draw thousands of submissions largely have no measures to stop AI-generated work from winning, as more prize winners carry suspected AI use (premium newsletter article).",
       "og_image": "https://janefriedman.com/wp-content/uploads/2025/02/Premium-Content-image.png",
       "history_match": {
-        "score": 0.216,
+        "score": 0.236,
         "date": "2026-11-05",
         "url": "https://www.euronews.com/2026/11/04/goncourt-2026-winner-philippe-jaenada-admits-using-ai-in-novel-sparking-ai-debate-in-liter",
         "title": "Winner of France's top literary prize admits using AI for novel",
         "band": "related"
       }
-    },
-    {
-      "title": "AI-Built Market Directories Are Multiplying. What Happens to the Sites They Draw From?",
-      "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/",
-      "source": "Jane Friedman",
-      "category": "books",
-      "published_iso": "2026-12-02T17:00:00+00:00",
-      "excerpt": "New online directories of literary agents and publishers are proliferating, built with AI that scrapes and reassembles data from established resources (one founder says she studied QueryTracker, Duotrope, the Grinder and Chill Subs), raising accuracy and sustainability questions for the sites writers rely on.",
-      "og_image": "https://janefriedman.com/wp-content/uploads/2025/02/Bottom-Line-Free.png",
-      "history_match": {
-        "score": 0.189,
-        "date": "2026-11-08",
-        "url": "https://dev.ua/en/news/zasnovnyk-dou-ta-djinni-rozrobyv-vlasnu-shi-chytalku-1793793467",
-        "title": "The founder of DOU and Djinni built his own AI-powered e-reader with Claude",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Why AI Can Never Replace a Human Editor",
-      "url": "https://janefriedman.com/why-ai-can-never-replace-a-human-editor/",
-      "source": "Jane Friedman",
-      "category": "books",
-      "published_iso": "2026-12-01T10:00:00+00:00",
-      "excerpt": "Guest essay by author and editor Nathan Bransford weighing what AI manuscript-feedback tools can and cannot do versus a human editor invested in the book. Opinion piece.",
-      "og_image": "https://janefriedman.com/wp-content/uploads/2026/11/bransford_ai_human_editor-social.png"
-    },
-    {
-      "title": "Global Literacy Efforts Are Up Against AI and YouTube",
-      "url": "https://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101904-global-push-to-get-kids-reading-is-up-against-ai-and-youtube.html",
-      "source": "Publishers Weekly",
-      "category": "books",
-      "published_iso": "2026-12-01T05:00:00+00:00",
-      "excerpt": "Queen Camilla's 800,000-copy book giveaway in the U.K. is the latest of many efforts worldwide to promote children's reading, but drawing kids away from screens is made more complex by AI. (Date from PW RSS pubDate; no meta tag on page.)",
-      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133148-2.PNG"
-    },
-    {
-      "title": "RMIT launches \"machine resistant\" font",
-      "url": "https://www.booksandpublishing.com.au/articles/2026/12/02/347349/rmit-launches-machine-resistant-font/",
-      "source": "Books+Publishing",
-      "category": "books",
-      "published_iso": "2026-12-01T23:48:14+00:00",
-      "excerpt": "RMIT has launched a new 'machine resistant' font, Sans AI, designed to protect writing from AI scraping. (Paywalled beyond the lede; date from RSS pubDate.)",
-      "og_image": "https://www.booksandpublishing.com.au/wp-content/uploads/2026/12/SansAI-400x261.jpg"
-    },
-    {
-      "title": "Industry responds to Joint Select Committee on AI report; ABIA 2027 dates; Morrow promoted at Allen & Unwin",
-      "url": "https://www.booksandpublishing.com.au/articles/2026/12/02/347302/industry-responds-to-joint-select-committee-on-ai-report-abia-2027-dates-morrow-promoted-at-allen-unwin/",
-      "source": "Books+Publishing",
-      "category": "books",
-      "published_iso": "2026-12-01T22:19:40+00:00",
-      "excerpt": "Australian book-industry bodies respond to the federal Joint Select Committee on AI report. Paywalled news roundup; AI item is the lead but body not readable without subscription (date from RSS pubDate).",
-      "og_image": "https://www.booksandpublishing.com.au/wp-content/themes/murtaugh-HTML5-Reset-WordPress-Theme-c060ab9/images/ogimage_social_bp_rect.jpg",
-      "history_match": {
-        "score": 0.412,
-        "date": "2026-11-26",
-        "url": "https://www.booksandpublishing.com.au/articles/2026/11/25/346273/not-a-win-but-it-is-not-a-dead-loss-industry-responds-to-joint-select-committee-on-ai-report/",
-        "title": "\"Not a win – but it is not a dead loss\": Industry responds to Joint Select Committee on AI report",
-        "band": "likely-repeat"
-      }
-    },
-    {
-      "title": "Manuels scolaires et IA : ce que l'appel d'offres de la Région Île-de-France impose aux éditeurs",
-      "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
-      "source": "Livres Hebdo",
-      "category": "books",
-      "published_iso": "2026-12-02T17:15:42+01:00",
-      "excerpt": "To list their digital textbooks in Ile-de-France high schools from 2027, publishers must open their content to AI and accept that it be transformed, without identifiable compensation, under a tender launched by the Region in early November; a specialist lawyer analyses it.",
-      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Assises du livre et de l'édition : l'IA et le livre d'occasion au cœur des débats sur l'avenir de la filière",
-      "url": "http://www.livreshebdo.fr/article/assises-du-livre-et-de-ledition-lia-et-le-livre-doccasion-au-coeur-des-debats-sur-lavenir",
-      "source": "Livres Hebdo",
-      "category": "books",
-      "published_iso": "2026-12-01T20:17:06+01:00",
-      "excerpt": "AI and the weakening economic model of the book dominated the afternoon of the Assises du livre et de l'edition at the BnF in Paris on 1 December, across two round tables of publishers and industry professionals.",
-      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Discussion%20%20%2522A%CC%80%20l%E2%80%99heure%20du%20de%CC%81veloppement%20de%20l%E2%80%99intelligence%20artificielle%2C%20la%20lecture%20de%20livres%20est%20elle%20vitale%2522.JPG",
-      "history_match": {
-        "score": 0.166,
-        "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
-        "band": "related"
-      }
-    },
-    {
-      "title": "La création littéraire ne peut devenir ventriloque",
-      "url": "http://www.livreshebdo.fr/article/la-creation-litteraire-ne-peut-devenir-ventriloque",
-      "source": "Livres Hebdo",
-      "category": "books",
-      "published_iso": "2026-11-30T14:41:53+01:00",
-      "excerpt": "Op-ed: the Thelyson Orelien controversy reveals the literary world's contradictions on AI; creation has always borrowed, but AI lets whole works be produced without real creative intervention. Opinion; Orelien/Rowohlt news already carded 12-01.",
-      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-11/Ecriture%20plume%20e%CC%81crivain%20%28c%29%20Monika%20Skolimowska%20-%20DPA%20Picture%20Alliance%20via%20AFP.jpg"
-    },
-    {
-      "title": "Intelligence artificielle : pourquoi le livre n'a-t-il pas encore sa Sacem ?",
-      "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-12-02T20:00:00+01:00",
-      "excerpt": "The French oversight commission for collective-management bodies' 2026 annual report on the digital revolution finds authors' societies grew digital revenue 12x in ten years, and asks why books still lack a collective body to license and collect AI-training remuneration.",
-      "og_image": "https://actualitte.com/uploads/images/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem-6b106cb860c71080725299.jpg"
-    },
-    {
-      "title": "Livres sans IA : les éditeurs redéfinissent le contrat de confiance",
-      "url": "https://actualitte.com/article/135595/technologie/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-12-01T14:33:00+01:00",
-      "excerpt": "Signed author declarations, manuscripts run through detectors, labels on covers: facing generative AI, publishers are multiplying initiatives to guarantee the human origin of books. (Overlaps Belgian ADEB label 11-27 / Norway labelling 12-01 cards — needs a new angle.)",
-      "og_image": "https://actualitte.com/uploads/images/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance-6b0ecc6640d27565908677.jpg",
-      "history_match": {
-        "score": 0.278,
-        "date": "2026-11-27",
-        "url": "https://www.rtl.be/actu/les-editeurs-belges-veulent-un-label-sans-ia-pour-rassurer-les-lecteurs/2026-11-26/article/807924",
-        "title": "Les éditeurs belges veulent un label « sans IA » pour rassurer les lecteurs",
-        "band": "related"
-      }
-    },
-    {
-      "title": "L'intelligence artificielle répond aux questions sur les livres audio chez Audible",
-      "url": "https://actualitte.com/article/135534/technologie/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-11-29T14:38:00+01:00",
-      "excerpt": "Forgot a character or lost the plot? Audible is extending two AI features that let listeners ask questions about an audiobook or recap the events before they paused listening.",
-      "og_image": "https://actualitte.com/uploads/images/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible-6b0c2ab3939b6749786062.jpg",
-      "history_match": {
-        "score": 0.182,
-        "date": "2026-11-17",
-        "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-        "title": "Audible turns to AI to help users discover audiobooks",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Kindle Scribe Announces Major Updates",
-      "url": "https://goodereader.com/blog/kindle/kindle-scribe-announces-major-updates",
-      "source": "Good e-Reader",
-      "category": "books",
-      "published_iso": "2026-12-02T19:01:32+00:00",
-      "excerpt": "Kindle Scribe update adds a redesigned sidebar navigation, real-time 'auto-refine' that converts messy handwriting into clean fonts, voice search across notes and the ability to ask questions about notebook content, plus annotation upgrades.",
-      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/02135647/PDF-Annotation.jpg"
-    },
-    {
-      "title": "Neues Whitepaper: Die Vertrauensfrage im KI-Zeitalter",
-      "url": "https://www.boersenblatt.net/news/boersenverein/neues-whitepaper-die-vertrauensfrage-im-ki-zeitalter-450867",
-      "source": "Börsenblatt",
-      "category": "books",
-      "published_iso": "2026-11-30T10:20:38+01:00",
-      "excerpt": "The Boersenverein's IG Digital publishes a whitepaper, 'The book industry in the AI age: why trust becomes the decisive success factor', in which Eric Bartoletti (Bookwire) examines quality and other core questions of the AI revolution.",
-      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2025-11/AdobeStock_1575045661.jpeg?h=9cbe1644&itok=4_DEF2bc"
-    },
-    {
-      "title": "リフロー型電子書籍制作をAIでほぼ自動化 Books & Companyが「EPUBビルダー by AI」を提供開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html",
-      "source": "PR TIMES (Books&Company)",
-      "category": "books",
-      "published_iso": "2026-12-02T09:00:02+09:00",
-      "excerpt": "Books&Company launches 'EPUB Builder by AI', which nearly automates reflowable e-book production and cuts e-edition turnaround from about a week to as little as same day. Off-list (press release) — no on-list outlet covered AI ebook-production tools.",
-      "og_image": "https://prcdn.freetls.fastly.net/release_image/31153/25/31153-25-ceb662578188e558281350f007e065df-2400x1248.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-      "title": "「一太郎2027」は『準備・執筆・仕上げ』の各工程を支援するAI機能［援筆］を搭載",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
-      "source": "窓の杜 (Impress Watch)",
-      "category": "books",
-      "published_iso": "2026-11-30T08:08:00+09:00",
-      "excerpt": "JustSystems' Japanese word processor Ichitaro 2027 (on sale Feb 5, 2027) adds 'Enpitsu', an AI feature supporting the preparation, drafting and finishing stages of writing. Off-list; AI-writing-tool angle for Japanese writers.",
-      "og_image": "https://forest.watch.impress.co.jp/img/wf/list/2160/014/01.png"
-    },
-    {
-      "title": "出版社が自社ブランドで運営できる多言語マンガアプリ「MetAI Manga」提供開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000027.000126494.html",
-      "source": "PR TIMES (MetAI)",
-      "category": "books",
-      "published_iso": "2026-11-30T09:20:01+09:00",
-      "excerpt": "MetAI launches 'MetAI Manga', a white-label multilingual manga app publishers can run under their own brand, supporting translation into 150+ languages, tap-to-hear Japanese readings of speech bubbles and spread view on foldables. Off-list press release.",
-      "og_image": "https://prcdn.freetls.fastly.net/release_image/126494/27/126494-27-347e33a15e54406a9fd0a7902a0e3b3f-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
   ],
   "dedup": {
-    "dropped": 0,
-    "kept": 17,
+    "dropped": 1,
+    "kept": 16,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-03",
-      "title": "Project Hail Mary Author Says He 'Might Be Among the Last Generation of Fully Human Writers'",
-      "url": "https://nordic.ign.com/project-hail-mary/115139/project-hail-mary-author-says-he-might-be-among-the-last-generation-of-fully-human-writers"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "The AI Transparency Trap",
-      "url": "https://scholarlykitchen.sspnet.org/2026/11/02/the-ai-transparency-trap/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "AI에 출판계 '혼란'…저작권·이용료 논란에 표준계약서 손질",
-      "url": "https://www.ajunews.com/amp/20261102140302421"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Korean cartoonists take demands for AI consent, copyright safeguards to UNESCO",
-      "url": "https://www.koreatimes.co.kr/entertainment/20261030/korean-cartoonists-take-demands-for-ai-consent-copyright-safeguards-to-unesco"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Your writing was flagged as AI. What does that actually mean?",
-      "url": "https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram"
-    },
     {
       "date": "2026-11-04",
       "title": "Guest Post - What Accessibility at Scale Actually Requires of Academic Publishers",
@@ -962,6 +914,31 @@
       "date": "2026-12-02",
       "title": "Oxford University Press names 'slopaganda' its word of the year",
       "url": "https://www.thebookseller.com/news/oxford-university-press-names-slopaganda-its-word-of-the-year"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Manuels scolaires et IA : ce que l'appel d'offres de la Région Île-de-France impose aux éditeurs",
+      "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Intelligence artificielle : pourquoi le livre n'a-t-il pas encore sa Sacem ?",
+      "url": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "「一太郎2027」は『準備・執筆・仕上げ』の各工程を支援するAI機能［援筆］を搭載",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160014.html"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AI-Built Market Directories Are Multiplying. What Happens to the Sites They Draw From?",
+      "url": "https://janefriedman.com/ai-built-market-directories-are-multiplying-what-happens-to-the-sites-they-draw-from/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "リフロー型電子書籍制作をAIでほぼ自動化 Books & Companyが「EPUBビルダー by AI」を提供開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000031153.html"
     }
   ]
 }

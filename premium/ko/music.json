@@ -17698,6 +17698,131 @@
           "x": "법안 초안은 아직 나오지 않았지만, 집행위원회 업무 계획에는 2027년 두 번째 분기에 저작권 입법 패키지가 잡혀 있다. 독일에서는 저작권 관리단체 GEMA가 AI 음악 생성기 Suno를 상대로 낸 저작권 소송에서 이미 뮌헨 지방법원의 승소 판결을 받았다."
         }
       ]
+    },
+    "music/prs-koda-suno-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+        },
+        {
+          "t": "p",
+          "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 동종 단체 Koda가 덴마크 법원에서 Suno를 상대로 낸 저작권 침해 소송에 합류한다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "두 단체는 힘을 합쳐 Suno에 맞설 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 이 AI 플랫폼이 PRS 회원의 곡을 베껴 생성한 트랙들도 들어간다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
+        },
+        {
+          "t": "p",
+          "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일 GEMA와 캐나다 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고 지금까지는 GEMA가 앞서 있다."
+        }
+      ]
+    },
+    "music/giglab-venue-booking": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sunderland의 라이브 음악 플랫폼 Gig Lab이 Innovate UK 자금을 받아 독립 프로모터와 공연장용 AI-assisted 도구를 개발한다. 회사는 2027년 Northumbria University, 기술 파트너 Sauce와 12개월간 개발·테스트 프로그램을 진행한다. 인공지능이 공연장의 근거 있는 예약 결정을 돕고 재정 위험을 줄이며 UK 투어 순회망을 넓히는 데 어떻게 쓰일지 살핀다."
+        },
+        {
+          "t": "p",
+          "x": "Music Venue Trust의 2025년 연례 보고서를 보면 UK 풀뿌리 공연장의 평균 이익률은 2.5%에 그쳤고 절반 이상은 이익을 내지 못했다. Gig Lab이 내놓은 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 얼마간 덜어 보려 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+        },
+        {
+          "t": "p",
+          "x": "과거 티켓 판매량, 스트리밍 수치, 관객 행동을 주로 학습한 알고리즘은 이미 자리 잡은 아티스트와 익숙한 장르, 검증된 시장 쪽으로 기울기 쉽다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 내세우며 이 기술을 업계 전문성의 대체재가 아닌 보완재로 본다."
+        },
+        {
+          "t": "p",
+          "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알았다. 아티스트가 공연장을 채우기 전에 먼저 그 무대에 설 자격을 갖출 때도 있다는 사실 말이다."
+        }
+      ]
+    },
+    "music/djay-tracksense-pro6": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 들어갔다. TrackSense는 로컬에 저장한 곡이든 Apple Music이나 Spotify에서 스트리밍하는 곡이든 모두 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 가려낸다. 분석은 전부 클라우드가 아닌 기기 안에서 돌아간다."
+        },
+        {
+          "t": "p",
+          "x": "Magic Cue Points는 곡의 핵심 순간을 알아서 찾아 큐 포인트를 찍는다. 곡 구조는 이제 파형 위에 색으로 구분돼 보인다. Live Edits와 Track Slice로 새 편곡과 리믹스를 즉석에서 만들고, Pre-Triggering으로 다음에 이어질 곡 구간을 미리 정해 둘 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Phrase Sync는 특정 음악 프레이즈를 맞춰 자동 전환 시점을 잡는다. Automix는 TrackSense를 토대로 새로 만들어졌고 Automix 2.0은 다음 곡 선택과 믹싱까지 통째로 맡을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6는 macOS와 Windows용이다. 기능을 제한한 무료 버전과 월 $6.99 또는 연 $49.99짜리 Pro 구독이 있다."
+        }
+      ]
+    },
+    "music/taylor-swift-ai-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악을 향한 우려를 내비치며 이 기술이 \"이상하다\"고 했다."
+        },
+        {
+          "t": "p",
+          "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
+        },
+        {
+          "t": "p",
+          "x": "Swift 자신도 AI 딥페이크 피해를 겪었고 자기 목소리와 초상에 대한 상표를 출원했다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이면서도 Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺어 아티스트마다 참여 여부를 정하게 했다."
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udio가 12월 18일까지 Sony Music에 ‘프롬프트 및 출력 로그’ 표본을 넘기라는 명령을 받았다. 기한을 정한 사람은 US 뉴욕남부연방지방법원의 Jeannette A. Vargas 판사다. 명령은 화요일(12월 1일) 사건 기록에 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "로그에는 사용자가 Udio의 AI 음악 생성기에 입력한 프롬프트와 그 결과로 나온 트랙이 담긴다. 이번 명령은 Sony와 Udio가 11월 18일 낸 공동 서한을 따랐다. 두 회사는 서한에서 11월 20일이던 기한을 미뤄 달라고 법원에 요청했다."
+        },
+        {
+          "t": "p",
+          "x": "“양측이 앞서 법원에 알린 대로, 제출할 Udio 프롬프트 및 출력 로그의 대표 표본을 도출하기 위해 중립적인 통계 전문가를 공동으로 선임했다”고 서한은 밝혔다. 표본 규모는 밝히지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainment와 산하 레이블 Arista Music, Arista Records는 Udio가 AI 모델을 학습시키려고 자사 음원을 무단 복제했다고 주장한다. Udio는 학습이 “공정 이용(fair use)”이라고 맞선다. 원래 소송에 걸린 음원은 333곡이고, Sony가 낸 두 번째 소송은 30,117곡을 문제 삼는다."
+        },
+        {
+          "t": "p",
+          "x": "2024년부터 원래 사건을 맡아 온 Hellerstein 판사는 10월 28일 92세로 별세했다. Udio와 아직 소송 중인 메이저 음반사는 Sony 하나다."
+        }
+      ]
     }
   }
 }

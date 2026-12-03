@@ -6560,6 +6560,149 @@
           "x": "“AI质量不能只是一次性检查。”ACR Board of Chancellors主席Christoph Wald, MD, PhD, MBA表示。"
         }
       ]
+    },
+    "medicine/medgemma2-google-open-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+          "cap": "2023年2月2日，加利福尼亚州Mountain View的Google总部外的标识。Justin Sullivan via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Google周四宣布推出MedGemma 2，这是其面向医疗AI开发者的开放模型的最新版本。"
+        },
+        {
+          "t": "p",
+          "x": "自首个版本发布以来的18个月里，MedGemma下载量已超过1000万次，开发者打造了超过1,000个衍生模型，从乌干达农村的临床决策支持应用，到印度一家大型诊所的皮肤科筛查工具。"
+        },
+        {
+          "t": "p",
+          "x": "新版本让开发者能够构建可查询患者记录、解析医学文献并确定临床风险或严重程度评分的应用。与上一版本相比，Google用更广泛的临床数据训练了该模型。"
+        },
+        {
+          "t": "p",
+          "x": "作为开放模型，MedGemma 2的架构和配套代码均已公开，用户可在自有硬件上托管该AI并按具体需求调整，同时保留自己的数据和基础设施。"
+        },
+        {
+          "t": "p",
+          "x": "上个月，Google推出了Gemini for Healthcare。OpenAI和Anthropic也已进军医疗领域，但两者都没有提供专为该行业打造的开放模型。"
+        }
+      ]
+    },
+    "medicine/hca-timpani-nurses-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+          "cap": "佛罗里达州坦帕街头抗议的护士。"
+        },
+        {
+          "t": "p",
+          "x": "周三，HCA Healthcare旗下多家医院的护士在佛罗里达州坦帕举行抗议，要求公司停用依赖Palantir人工智能（AI）技术的排班软件。"
+        },
+        {
+          "t": "p",
+          "x": "National Nurses Organizing Committee（NNOC）主席Marissa Lee（RN）表示，她所在的医院将近一年前开始使用Timpani——一款基于Palantir客户数据存储与分析平台Foundry构建的排班程序——而且“这完全是失败的”。她说，该程序无法合理地为资深与资浅护士“平衡排班”。"
+        },
+        {
+          "t": "p",
+          "x": "在NNOC/NNU对256名护士的调查中，近四分之三表示自HCA启用Timpani以来，排班变得更难应对。此外，60%表示Timpani设定的技能配比公式造成了不安全的人员配置水平，56%表示因考勤违规受到的纪律处分有所增加。"
+        },
+        {
+          "t": "p",
+          "x": "护士们还提出了数据隐私方面的担忧。NNOC明年将在18家HCA医院谈判新合同，护士们呼吁HCA终止与Palantir的合同。HCA尚未回应置评请求。"
+        }
+      ]
+    },
+    "medicine/oracle-anaesthesia-foundation-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+          "cap": "Fig. 1: 术中管理具有被动应对、时间紧迫且复杂的特点，但大规模围术期数据揭示了可重复的生理与药理模式，有望实现主动、个性化的诊疗。"
+        },
+        {
+          "t": "p",
+          "x": "我们开发了ORacle，这是一个生理基础模型，基于来自超过168,000例手术的2900万分钟术中数据训练，整合了连续的生理与用药数据。该模型准确重建了经典的药物–反应曲线，在生理预测上优于其他基准模型（Pearson r = 0.70–0.83），并可泛化到一家独立医院的外部验证数据（r = 0.72–0.87）。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+          "cap": "Fig. 3: 在受控实验环境中，ORacle在预测术中MAP方面优于执业麻醉医生。"
+        },
+        {
+          "t": "p",
+          "x": "在相同预测任务上与执业麻醉医生正面比较时，ORacle预测平均动脉压的误差更低（MAEmodel = 13.3 ± 8.0% 对比 MAEclinician = 18.3 ± 11.5%，P < 0.001），并能在低血压发生前将其识别（AUROC = 0.90）。"
+        },
+        {
+          "t": "p",
+          "x": "学习得到的嵌入改善了急性肾损伤预测（AUROC = 0.74），并支持回顾性的反事实升压药模拟，使20.1%的高风险患者转入更低的急性肾损伤风险层级。ORacle为主动、个体化的术中决策支持奠定了基础，但仍有待随机试验验证。"
+        }
+      ]
+    },
+    "medicine/duke-sage-triage-voice-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+          "cap": "位于Durham, N.C.的Duke Regional Hospital内设有Duke Cancer Institute旗下的Duke Cancer Center North Durham。"
+        },
+        {
+          "t": "p",
+          "x": "在试点项目取得积极成果后，Duke Cancer Institute计划在其北卡罗来纳州全部八个院区的护士分诊热线部署对话式AI代理。"
+        },
+        {
+          "t": "p",
+          "x": "DCI去年秋季开始试点健康科技公司Ellipsis Health的AI代理，以减少打到护士那里的无关来电。试点结果显示，该工具将直接转给分诊护士的来电比例从75%降至26%。据估计，该代理每年可为分诊人员节省约7,200小时。"
+        },
+        {
+          "t": "p",
+          "x": "DCI每年治疗约80,000名患者，其护士分诊热线每年接听约45,000通电话。DCI首席研究信息官Emily Norboge表示，约一半来电并不需要持证护士处理。"
+        },
+        {
+          "t": "p",
+          "x": "Sage是第一联系点：它会询问来电事由，再转交给相关工作人员或资源。它已通过Duke的AI治理审查和第三方审查，仅在工作时间运行。DCI正在完善该工具，目标是明年2月在各院区上线。"
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "人们希望这项技术每年能挽救数千人的生命"
+        },
+        {
+          "t": "p",
+          "x": "一款可提前十年预测心脏病发作的人工智能（AI）工具已获准在NHS使用。CaRi-Heart由Oxford大学衍生公司Caristo Diagnostics开发，现可提供给英格兰所有出现胸痛并接受心脏CT扫描的患者。"
+        },
+        {
+          "t": "p",
+          "x": "该工具通过寻找冠状动脉周围脂肪中的“隐藏”炎症来发挥作用，这种炎症是未来心脏病发作的关键预警信号。"
+        },
+        {
+          "t": "p",
+          "x": "Oxford大学的数据显示，每有5,000人的CT扫描经CaRi-Heart分析，心源性死亡可减少129例，心脏病发作减少96例，中风减少22例，心力衰竭减少68例。英格兰一年通常进行300,000次扫描，据此每年可减少7,740例心源性死亡。"
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "Charalambos Antoniades教授表示，只要有“适当的监管……我们就能用AI在医疗领域创造奇迹”"
+        },
+        {
+          "t": "p",
+          "x": "目前心脏CT扫描用于检查血管是否狭窄或堵塞，但约80%的情况下并未发现动脉明显狭窄。然而专家已经知道，这一人群中每年有3%会发生心脏病发作、新发心力衰竭或死于心脏问题。"
+        },
+        {
+          "t": "p",
+          "x": "Oxford John Radcliffe Hospital心脏病顾问医师Nik Sabharwal博士说：“这是一项颠覆性技术，将有助于识别高风险患者。”一个试点项目已在Oxford、Milton Keynes、Leicester、Liverpool和Wolverhampton的五家医院信托测试CaRi-Heart。"
+        },
+        {
+          "t": "p",
+          "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
+        }
+      ]
     }
   }
 }
