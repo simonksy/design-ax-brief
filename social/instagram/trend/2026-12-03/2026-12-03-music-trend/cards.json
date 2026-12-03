@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "Suno·Udio, 장부를 열라",
+    "date": "2026.12.03",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 대조: Billboard·Music Week는 curl로 확인(DistroKid 게재일 11.17로 고침 — 아카이브 11.29는 수집일, Morrison 글 12.02). MBW 2건은 Cloudflare 차단이라 enrichment 본문으로 확인(12월 18일·중립 통계가, 생성 시점 보상·관리단체·EU 준수 입증). 92.8%(SIQA) 확인. 사진은 Morrison 한 장만, 나머지는 stat.",
+    "sources": [
+      "Billboard — DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal (2026.11.17)",
+      "Music Business Worldwide — Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (2026.12.02)",
+      "Music Week — Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels' (2026.12.02)",
+      "Music Business Worldwide — Udio ordered to hand Sony Music a sample of its prompt and output logs by December 18 (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 음악 · 11.17~12.03",
+      "thread": [
+        {
+          "d": "11.17",
+          "t": "유통 자료",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "보상권",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "CMA 조사",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.03",
+          "t": "로그 표본",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "AI 음악 회사에 속을 열어 보이라는 요구가 법정 밖으로 번진다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "Suno·Udio,\n장부를 열라",
+      "body": "한 건씩 보면 소송 하나, 제안 하나다. 꿰어 보면 유통사·정부·의회·법원이 같은 걸 요구한다. 무엇으로 만들었는지 내놓으라고.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.17",
+      "headline": "버티던 DistroKid도 내놨다",
+      "body": "처음엔 거부했던 DistroKid가 Suno 소송에 쓸 AI 업로드 자료를 UMG·Sony에 넘겼다. 소송 당사자도 아니다.",
+      "foot": "2026.11.17",
+      "_src": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+      "_id": "distrokid-suno-data-handover",
+      "stat_top": "처음엔 제출 거부",
+      "stat_arrow": "UMG·Sony가 강제 청구",
+      "stat_bottom": "자료 제출",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "독일, 생성할 때마다 보상",
+      "body": "독일이 EU 의견수렴에 낸 안이다. AI 기업이 생성 시점에 돈을 내고, 어디서 학습했든 EU 저작권 준수를 입증하라는 것.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+      "_id": "germany-ai-remuneration-right",
+      "stat_top": "지금은 개별 라이선스",
+      "stat_arrow": "독일 제안",
+      "stat_bottom": "관리단체 통해 보상",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "영국 의원, Suno를 CMA에",
+      "body": "자유민주당 Tom Morrison 의원은 SIQA 집계 AI 곡의 92.8%가 Suno산이라며 경쟁당국 조사를 청했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "_id": "tom-morrison-cma-suno-probe",
+      "media": "pipeline/media/tom-morrison-cma-suno-probe.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "Udio, 프롬프트 로그까지",
+      "body": "법원은 Udio에 사용자 프롬프트와 생성 결과 로그 표본을 Sony에 내라고 했다. 표본은 중립 통계 전문가가 고른다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "_id": "udio-sony-log-sample-order",
+      "stat_top": "제출 기한",
+      "stat_arrow": "프롬프트·출력 로그 표본",
+      "stat_bottom": "12월 18일",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

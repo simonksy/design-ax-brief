@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI, 이론의 답을 내다",
+    "date": "2026.12.03",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(동아사이언스 11.30→11.29, Nature 12.01→11.26(12.01은 업데이트), SciAm 격자 12.02→11.30 ET, SciAm 행렬 12.02→12.01 ET). 사진은 격자 카드 한 장만 쓰고 나머지는 stat·quote. 수치 50개 중 49개·98%·92%, Aaronson 11.25 인용, module LWE·2012·galactic, ω 9/4=2.25·11.24·10월 상한 확인.",
+    "sources": [
+      "Nature — Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists (2026.11.26)",
+      "동아사이언스 — 수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결 (2026.11.29)",
+      "Scientific American — Anthropic AI reveals major crack in encryption protection (2026.11.30)",
+      "Scientific American — OpenAI’s new math breakthrough might yield better AI—someday (2026.12.01)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 11.26~12.01",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "암호 소문",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.29",
+          "t": "이론물리",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.30",
+          "t": "격자 공격",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.01",
+          "t": "행렬 곱셈",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "AI가 계산 도구를 넘어 수학·물리 난제의 답을 직접 낸다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "AI, 이론의\n답을 내다",
+      "body": "한 건씩 보면 소문이거나 벤치마크다. 엿새 사이 물리·암호·행렬 곱셈에서 AI가 낸 답이 잇달아 검증대에 올랐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.11.26",
+      "headline": "AI가 암호를 깼다는 소문",
+      "body": "OpenAI·Anthropic 같은 연구소가 공개키 암호를 다항 시간에 푸는 알고리즘을 찾았다는 소문. 확인되지 않았다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.nature.com/articles/d41586-026-03875-6",
+      "_id": "nature-pubkey-crypto-rumour",
+      "quote": "AI 연구소들이 지금\n폭탄을 하나 이상\n쥐고 있다고 거의 확신한다",
+      "quote_by": "Scott Aaronson, 11월 25일 블로그 · Nature 인용"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "50문제 중 49개 풀다",
+      "body": "전문가가 낸 양자장론·중력 등 문제를 GPT-6-아스트라가 힌트 없이 풀었다. 오퍼스 5.5는 92%였다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.dongascience.com/news/81122",
+      "_id": "gpt6-astra-physics-49of50",
+      "stat_top": "전문가 출제 이론물리 50문제",
+      "stat_arrow": "GPT-6-아스트라, 힌트 없이",
+      "stat_bottom": "49개 정답",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.30",
+      "headline": "양자내성 격자에 첫 균열",
+      "body": "Anthropic AI가 2012년 나온 격자 문제를 예상보다 빨리 푸는 양자 알고리즘을 찾았다. 실제 키에선 아직 쓸모없다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+      "_id": "anthropic-lattice-attack-papers",
+      "media": "pipeline/media/anthropic-lattice-attack-papers.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "행렬 곱셈 지수, 2.25로",
+      "body": "10월 상한 2.25에 이어 11월 24일 하한도 2.25임을 OpenAI가 증명했다. 수학자들의 검증은 아직이다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+      "_id": "openai-matrix-multiplication-bound",
+      "stat_top": "행렬 곱셈 지수 ω 하한",
+      "stat_arrow": "그동안 증명된 건 2",
+      "stat_bottom": "9/4 = 2.25",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

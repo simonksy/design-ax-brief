@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "학교 속 AI, 가족이 막아선다",
+    "date": "2026.12.03",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Ars 11.15→11.12, Ars 11.20→11.19, 연합 11.30→11.27 현지 AP 보도, EdWeek 12.03→12.02). 7개 도시·AI 없는 검색 불가, 학생 4명·99% 이상 오탐(소장 인용 OIG), 50만 명·CIO 발언, 8개 주·Marshall 연방법원·배상 없음·Google 입장 확인. 11.12 시위 사진은 정치 구호 팻말이 커서 stat으로 바꿈.",
+    "sources": [
+      "Ars Technica — Google faces calls for AI moratoriums in schools after Gemini pilot backlash (2026.11.12)",
+      "Ars Technica — Traumatized teens sue school, cops after Doritos bag triggers AI gun alert (2026.11.19)",
+      "연합뉴스 — 학교서 AI 써도 될까…구글·美교육당국, AI 기능 두고 갈등 (2026.11.28)",
+      "Education Week (AP) — Google Faces Lawsuit From Parents Over AI in Schools (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 정책 · 11.12~12.02",
+      "thread": [
+        {
+          "d": "11.12",
+          "t": "시위",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.19",
+          "t": "총기 오탐",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.27",
+          "t": "AI 요약 끔",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.02",
+          "t": "집단소송",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "학교에 들어온 AI를 두고 가족들의 대응이 요구에서 차단·소송으로 옮겨 간다",
+      "eyebrow": "흐름 · 정책",
+      "headline": "학교 속 AI,\n가족이 막아선다",
+      "body": "한 건만 보면 지역 민원이다. 3주 사이 시위, 교육구의 차단, 집단소송이 이어지며 학교 AI가 법정에 섰다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.12",
+      "headline": "학교 Gemini 반대,\n7개 도시로",
+      "body": "Ars Technica에 따르면 가족들이 7개 도시에서 시위했다. Google은 AI 없는 검색 선택지는 두지 않겠다고 했다.",
+      "foot": "2026.11.12",
+      "_src": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
+      "_id": "politics-gemini-school-moratorium",
+      "stat_top": "Durham·Chicago·LA 등",
+      "stat_arrow": "학교 Gemini 반대 시위",
+      "stat_bottom": "7개 도시",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.11.19",
+      "headline": "과자 봉지가\n총으로 찍혔다",
+      "body": "볼티모어 학생 4명이 학교·경찰을 고소했다. 소장은 교육청 AI 총기 경보의 99% 이상이 오탐이었다고 적었다.",
+      "foot": "2026.11.19",
+      "_src": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
+      "_id": "baltimore-doritos-gun-alert-lawsuit",
+      "media": "pipeline/media/baltimore-doritos-gun-alert-lawsuit.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "headline": "LA 교육구,\n구글 AI 요약 껐다",
+      "body": "학생 50만 명의 LAUSD가 학생 기기의 AI 요약을 껐다. CIO는 기본 검색엔진을 하룻밤 만에 바꿀 수 있다고 했다.",
+      "foot": "2026.11.27",
+      "_src": "https://www.yna.co.kr/view/AKR20261128023900075",
+      "_id": "lausd-google-ai-summaries",
+      "media": "pipeline/media/lausd-google-ai-summaries.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "8개 주 학부모,\nGoogle 집단소송",
+      "body": "AP에 따르면 배상 없이 교육 제품에서 Gemini를 빼라는 소송이다. Google은 소장 내용을 검토하겠다고 밝혔다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+      "_id": "google-gemini-schools-class-action",
+      "media": "pipeline/media/google-gemini-schools-class-action.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "폰 AI 자리에 값이 붙는다",
+    "date": "2026.12.03",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(ColorOS 11.29→11.27, S27 11.28→11.27, ChatGPT 11.29→11.28, Qira 12.01→11.30)하고 시간순 정렬. 수치 Rs 289·20,000·Rs 959·100,000 크레딧, 버전 20271·30+, 앱 1.2026.328·useDotAsAssistant, 21종·Moto G 제외 확인. 사진은 S27 카드 한 장만, 나머지는 stat·quote.",
+    "sources": [
+      "Android Authority — Here's how much OnePlus could charge you for using ColorOS 17's AI features (2026.11.27)",
+      "Android Authority — Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27 (2026.11.27)",
+      "Digital Trends — ChatGPT on Android looks ready to move from chatting to doing things for you (2026.11.28)",
+      "Android Authority — Motorola confirms 21 phones that support Qira with Android 17 (2026.11.30)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 가젯 · 11.27~11.30",
+      "thread": [
+        {
+          "d": "11.27",
+          "t": "크레딧",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.27",
+          "t": "S27 전용",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.28",
+          "t": "기본 비서",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "11.30",
+          "t": "21종",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "폰 AI가 덤에서, 값을 매기고 자리를 다투는 기능이 됐다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "폰 AI 자리에\n값이 붙는다",
+      "body": "한 건씩 보면 유출 코드와 업데이트 소식이다. 나흘을 이어 보면 폰 AI를 요금제·새 기종·기본 비서로 묶는 수가 보인다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "_src": "https://www.androidauthority.com/coloros-17-ai-features-subscription-plans-3740729/",
+      "_id": "coloros17-ai-subscription-oneplus",
+      "kind": "stat",
+      "eyebrow": "2026.11.27",
+      "foot": "2026.11.27",
+      "headline": "Oppo, AI 기능에\n크레딧 요금",
+      "body": "X 게시물에 따르면 Oppo가 인도에서 ColorOS 17 AI 구독 3단계를 냈다. 실시간 번역·사진·전사만 크레딧을 쓴다.",
+      "stat_top": "Basic 월 Rs 289",
+      "stat_arrow": "2만 크레딧에서 10만 크레딧으로",
+      "stat_bottom": "Ultra 월 Rs 959",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "_src": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "_id": "s27-oneui95-ai-teardown",
+      "kind": "photo",
+      "eyebrow": "2026.11.27",
+      "foot": "2026.11.27",
+      "headline": "S27 몫으로\n묶인 AI 30+",
+      "body": "One UI 9.5 베타 코드는 AI 기능 30여 개를 S27 버전 20271에 묶었다. 일부는 유료 Premium 등급 몫이다.",
+      "media": "pipeline/media/s27-oneui95-ai-teardown.jpg"
+    },
+    {
+      "n": 4,
+      "_src": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "_id": "chatgpt-android-agent-teardown",
+      "kind": "quote",
+      "eyebrow": "2026.11.28",
+      "foot": "2026.11.28",
+      "headline": "ChatGPT, 기본\n비서 자리 노린다",
+      "body": "Android 앱 코드에 통화·문자·화면 읽기 권한이 숨어 있었다. Dot을 기본 비서로 쓰는 설정 흔적도 나왔다.",
+      "quote": "useDotAsAssistant",
+      "quote_by": "ChatGPT Android 1.2026.328 코드 속 문자열"
+    },
+    {
+      "n": 5,
+      "_src": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
+      "_id": "motorola-qira-21-phones",
+      "kind": "stat",
+      "eyebrow": "2026.11.30",
+      "foot": "2026.11.30",
+      "headline": "Motorola,\nQira를 21종에",
+      "body": "Android 17로 올리면 2024년 기종까지 21종이 AI 비서 Qira를 받는다. Moto G 시리즈는 목록에 없다.",
+      "stat_top": "Qira 지원 폰",
+      "stat_arrow": "Signature·Edge·Razr, 2024년 기종부터",
+      "stat_bottom": "21종",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
