@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "issue": "학교 속 AI, 가족이 막아선다",
+    "date": "2026.12.03",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "원문 4건 재대조(12-03): 게재일 Ars 11.12(시위는 11.11 수요일), Ars 11.19, 연합뉴스 11.28(AP 27일 현지 보도 인용 — 카드 날짜를 인용 기사 게재일 11.28로 고침), EdWeek(AP) 12.02. 7개 도시·AI 없는 검색 불가, 학생 4명·피고 교육청·경찰·Omnilert 확인. '99% 이상 오탐'은 소장 자체 수치가 아니라 교육 감사관(OIG) 보고서 수치라 출처를 고침. 50만 명·11월 16일 비활성화·켈라닉 CIO 발언(연합/AP), 8개 주·Marshall 연방법원·배상 청구 없음·Google '검토하겠다' 확인. 미디어: Ars 소송 사진은 Getty, 연합 사진은 AP, EdWeek 사진은 Chicago Tribune/TNS라 모두 뺌 → 3·4번 quote, 5번은 Marshall 연방법원 CC 사진(Michael Barera, CC BY-SA 4.0).",
+    "sources": [
+      "Ars Technica — Families fight to keep Google's “disturbing” AI off school-issued Chromebooks (2026.11.12)",
+      "Ars Technica — Traumatized teens sue school, cops after Doritos bag triggers AI gun alert (2026.11.19)",
+      "연합뉴스 — 학교서 AI 써도 될까…구글·美교육당국, AI 기능 두고 갈등 (2026.11.28)",
+      "Education Week (AP) — Google Faces Lawsuit From Parents Over AI in Schools (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 정책 · 11.12~12.02",
+      "thread": [
+        {
+          "d": "11.12",
+          "t": "시위",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.19",
+          "t": "총기 오탐",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.28",
+          "t": "AI 요약 끔",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.02",
+          "t": "집단소송",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "학교에 들어온 AI를 두고 가족들의 대응이 요구에서 차단·소송으로 옮겨 간다",
+      "eyebrow": "흐름 · 정책",
+      "headline": "학교 속 AI,\n가족이 막아선다",
+      "body": "한 건씩 보면 동네 민원이다. 3주 새 시위와 소송, 교육구의 차단이 잇따르더니 학교 AI가 결국 법정에 섰다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.12",
+      "headline": "학교 Gemini 반대,\n7개 도시로",
+      "body": "가족들이 7개 도시에서 시위에 나섰다. Google은 AI 없이 검색만 쓰는 선택지는 두지 않겠다고 했다.",
+      "foot": "2026.11.12",
+      "_src": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
+      "_id": "politics-gemini-school-moratorium",
+      "stat_top": "Durham·Chicago·LA 등",
+      "stat_arrow": "학교 Gemini 반대 시위",
+      "stat_bottom": "7개 도시",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.19",
+      "headline": "과자 봉지가\n총으로 찍혔다",
+      "body": "볼티모어 학생 4명이 교육청·경찰·Omnilert를 고소했다. 감사관 보고서상 이 교육청 AI 총기 경보는 99% 이상이 오탐이었다.",
+      "foot": "2026.11.19",
+      "_src": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
+      "_id": "baltimore-doritos-gun-alert-lawsuit",
+      "quote": "결국 사람이 AI에게\n자기 판단을\n맡겨 버린 사건이다",
+      "quote_by": "렌 캄당 · 원고 측 변호인 (NYT 인용)"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.11.28",
+      "headline": "LA 교육구,\n구글 AI 요약 껐다",
+      "body": "학생 50만 명의 LAUSD가 11월 16일 학생 기기의 구글 AI 요약을 조용히 껐다고 AP가 전했다.",
+      "foot": "2026.11.28",
+      "_src": "https://www.yna.co.kr/view/AKR20261128023900075",
+      "_id": "lausd-google-ai-summaries",
+      "quote": "우리에게는 선택권이 있다.\n하룻밤 만에 기본\n검색엔진을 바꿀 수도 있다",
+      "quote_by": "잭 켈라닉 · LAUSD 최고정보책임자"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "8개 주 학부모,\nGoogle 집단소송",
+      "body": "배상은 청구하지 않았다. 요구는 하나, 교육 제품에서 Gemini를 빼라는 것. Google은 소장을 검토하겠다고 했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+      "_id": "google-gemini-schools-class-action",
+      "media": "src/marshall-federal-courthouse.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

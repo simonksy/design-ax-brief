@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "Suno·Udio, 장부를 열라",
+    "date": "2026.12.03",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 재대조(12-03): Billboard는 curl 본문 확인(11.17 ET 게재 — 11.16 법원 제출, 처음 거부·지난달 강제 청구·당사자 아님). Music Week 12.02 기고문 확인(SIQA 92.8%, CMA 조사 요구). MBW 2건은 Cloudflare 차단이라 RSS·수집 기록의 게재 시각과 enrichment 본문으로 확인: 독일 기사 게재일 12.02→12.01(2026-12-01T19:45Z, dpa 입수 제출서), Udio 기사 12.03→12.02(RSS pubDate 12-02 11:18Z; Vargas 판사 명령 12.01 기록, 기한 12월 18일, 양측 공동 선임 중립 통계 전문가). 독일 stat은 '지금은 개별 라이선스' 대비가 오해 소지(거부한 권리자는 계속 개별 협상)라 생성 시점·관리단체·권리자 흐름으로 고침. 미디어: Morrison 사진을 Music Week 사본 대신 원본인 영국 의회 공식 초상(Laurie Noble, CC BY 3.0, Wikimedia Commons)으로 바꿈. 나머지는 stat(MBW 이미지는 Shutterstock).",
+    "sources": [
+      "Billboard — DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal (2026.11.17)",
+      "Music Business Worldwide — Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report) (2026.12.01)",
+      "Music Week — Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels' (2026.12.02)",
+      "Music Business Worldwide — Udio ordered to hand Sony Music a sample of its 'prompt and output logs' by December 18 (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 음악 · 11.17~12.02",
+      "thread": [
+        {
+          "d": "11.17",
+          "t": "유통 자료",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.01",
+          "t": "보상권",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "CMA 조사",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "로그 표본",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "AI 음악 회사에 무엇으로, 얼마나 만드는지 내놓으라는 요구가 법정 밖으로 번진다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "Suno·Udio,\n장부를 열라",
+      "body": "따로 보면 소송 하나, 제안 하나다. 모아 보면 유통사·정부·의회·법원이 한목소리다. AI 음악의 장부를 열라.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.17",
+      "headline": "DistroKid도 내놨다",
+      "body": "처음엔 거부했던 DistroKid가 Suno 소송에 쓸 AI 업로드 자료를 UMG·Sony에 넘겼다. 소송 당사자도 아니다.",
+      "foot": "2026.11.17",
+      "_src": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+      "_id": "distrokid-suno-data-handover",
+      "stat_top": "처음엔 제출 거부",
+      "stat_arrow": "UMG·Sony가 강제 청구",
+      "stat_bottom": "자료 제출",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "독일, 생성할 때마다 보상",
+      "body": "dpa가 입수한 독일 정부의 EU 제출서다. AI 기업이 생성 시점에 돈을 내고, 어디서 학습했든 EU 저작권 준수를 입증하라는 안.",
+      "foot": "2026.12.01",
+      "_src": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+      "_id": "germany-ai-remuneration-right",
+      "stat_top": "AI 기업이 생성할 때",
+      "stat_arrow": "저작권 관리단체를 거쳐",
+      "stat_bottom": "권리자에게 보상",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "영국 의원,\nSuno 조사 촉구",
+      "body": "자유민주당 Tom Morrison 의원은 SIQA에 등록된 AI 곡의 92.8%가 Suno로 만들어졌다며 경쟁당국(CMA) 조사를 청했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "_id": "tom-morrison-cma-suno-probe",
+      "media": "src/tom-morrison-official-portrait.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "Udio, 프롬프트 로그까지",
+      "body": "뉴욕 연방법원이 Udio에 프롬프트·생성 결과 로그 표본을 Sony에 내라고 했다. 사용자가 뭘 시켰는지까지 증거가 된다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "_id": "udio-sony-log-sample-order",
+      "stat_top": "제출 기한",
+      "stat_arrow": "프롬프트·출력 로그 표본",
+      "stat_bottom": "12월 18일",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

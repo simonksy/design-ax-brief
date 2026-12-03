@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "issue": "VR 건축 앱 Arkio, 3.0은 브라우저에서 AI 에이전트와",
+    "date": "2026.12.02",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "AEC Magazine(Martyn Day, 2026.12.02 16:55 UTC 게재) 원문을 Arkio 공식 블로그 'Introducing Arkio 3.0'(Hilmar Gunnarsson, 2026.11.03), 공식 사례 'Jason Fung Architect designs with the Arkio agent'(2026.11.05), arkio.is/pricing 으로 대조. 확인: 2021년 상용 출시 후 약 5년, 3.0 공식 발표 11월 3일(AEC는 웹 첫 공개를 10월 18일로 적음), 웹이 먼저·네이티브 iPad 앱 다음·VR/스마트글라스는 그 뒤(공식 메뉴 'Web Now / iPad app Next / VR & smart glasses Coming soon'과 일치), 군나르손 인용 'it's not going well because VR adoption is really not taking off', 고객 '수백 곳', 장시간 작업은 PC 클라이언트로 돌아감, 'BIM 2.0/Revit 대체가 아니다'(공식 블로그와 일치), IFC 내보내기는 일반 요소(분류된 벽·슬래브·개구부 아님). 가격 Plus 연간 월 $18(월결제 $25)·1,500 크레딧, Pro 월 $35·2,500, Team 좌석당 월 $55·3,500(최소 2석), 체험 300 크레딧 — 공식 가격 페이지와 일치. 제이슨 펑 '몇 주 → 약 1시간'은 Arkio가 공개한 고객 추정치(공식 사례: 첫 세 안 약 1시간)로 귀속하고, AEC가 독립 검증이 아니라고 단 점을 반영. 정정: 초안 날짜 2026.12.03 → 기사 게재일 2026.12.02. 초안 썸네일(pipeline/media/arkio-3-browser-vr.jpg, AEC 게재본)은 쓰지 않고 arkio.is 공식 이미지 3장 사용: 3.0 발표 커버 AI 렌더, 여름 오두막 화면(채팅 패널을 잘라 3D 뷰+Live render만), 6층 아파트 화면(채팅·툴바를 잘라 3D 모델만).",
+    "sources": [
+      "AEC Magazine — Arkio 3.0: VR’s second act starts in the browser (2026.12.02)",
+      "Arkio — Introducing Arkio 3.0 (2026.11.03)",
+      "Arkio — Jason Fung Architect designs with the Arkio agent (2026.11.05)",
+      "Arkio — Pricing and plans (2026.12.03 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "media": "src/arkio3-render.jpg",
+      "eyebrow": "AI × 디자인 · 2026.12.02",
+      "headline": "브라우저로 간 VR 앱",
+      "body": "건축 협업 VR의 대표 앱 Arkio가 3.0을 웹에 먼저 냈다. 헤드셋 대신 AI 설계 에이전트를 앞세웠다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "잘 안 되고 있어요.\nVR 보급이 영 늘지 않거든요.",
+      "quote_by": "힐마르 군나르손 · Arkio CEO",
+      "eyebrow": "왜 웹인가",
+      "headline": "CEO의 솔직한 고백",
+      "body": "고객은 '수백 곳'. 그 회사들마저 오래 작업할 땐 헤드셋 대신 PC 앱을 켠다고 했다.",
+      "foot": "2026.12.02",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "media": "src/arkio3-cabin-live-render.jpg",
+      "eyebrow": "어떻게 쓰나",
+      "headline": "그린 자리에 짓는다",
+      "body": "평면도·사진·냅킨 스케치를 올리면 에이전트가 3D로 짓는다. 모델 위에 표시하면 그 자리를 고친다.",
+      "foot": "2026.12.02",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "media": "src/arkio3-apartment-model.jpg",
+      "eyebrow": "AI 렌더와 다른 점",
+      "headline": "그림 뒤에 진짜 형상",
+      "body": "이미지 생성과 달리 고칠 수 있는 입체가 남는다. 다만 BIM은 아니라 IFC로 내보내도 벽·슬래브 구분이 없다.",
+      "foot": "2026.12.02",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "몇 주",
+      "stat_arrow": "외관 시안 3개, 첫 생성까지",
+      "stat_bottom": "약 1시간",
+      "stat_strike": false,
+      "eyebrow": "그래서 지금",
+      "headline": "시안은 빨라졌다",
+      "body": "Arkio가 공개한 베타 건축가의 추정이다. 다만 고객이 이해하는 속도까지 빨라지진 않는다고 AEC는 짚었다.",
+      "foot": "2026.12.02",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
